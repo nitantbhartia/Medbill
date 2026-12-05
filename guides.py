@@ -904,6 +904,26 @@ import guide_sent_out_lab_test_bill  # noqa: F401
 import guide_track_hospital_bills_one_stay  # noqa: F401
 import guide_wrong_info_hospital_bill_claim_denied  # noqa: F401
 import guide_anatomy_of_an_er_bill  # noqa: F401
+import guide_bronze_catastrophic_plans_hsa  # noqa: F401
+import guide_deductible_reset_january_hospital_bill  # noqa: F401
+import guide_er_doctor_bill_staffing_company  # noqa: F401
+import guide_flu_covid_rsv_test_charges  # noqa: F401
+import guide_fsa_deadline_use_it_or_lose_it  # noqa: F401
+import guide_health_care_sharing_ministry_hospital_bills  # noqa: F401
+import guide_hsa_fsa_limits_2027  # noqa: F401
+import guide_marketplace_grace_period_unpaid_premium_claims  # noqa: F401
+import guide_medicaid_retroactive_coverage_2027  # noqa: F401
+import guide_medical_bill_text_message_real_or_fake  # noqa: F401
+import guide_medicare_advantage_open_enrollment_january_march  # noqa: F401
+import guide_medicare_general_enrollment_period_part_b  # noqa: F401
+import guide_medicare_open_enrollment_december_7_deadline  # noqa: F401
+import guide_missed_open_enrollment_health_insurance_options  # noqa: F401
+import guide_new_insurance_january_hospital_billed_old_plan  # noqa: F401
+import guide_no_surprises_act_arbitration_patients  # noqa: F401
+import guide_out_of_pocket_maximum_2027  # noqa: F401
+import guide_pediatrix_bill_newborn_nicu  # noqa: F401
+import guide_premium_tax_credit_repayment_2026  # noqa: F401
+import guide_year_end_medical_bill_checklist  # noqa: F401
 
 
 def _extend_link_map_from_guides():
