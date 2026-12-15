@@ -6,6 +6,7 @@ register("mammogram-cost", {
     "title": "Mammogram Cost: 2026 Pricing With & Without Insurance",
     "meta_description": "Screening mammograms are free under ACA rules, but diagnostic mammograms cost $100\u2013$1,000. BillKarma flags the coding error that triggers unexpected charges.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,7 +28,7 @@ register("mammogram-cost", {
         },
         {
             "q": "Does Medicare cover mammograms?",
-            "a": "Yes. Medicare Part B covers one screening mammogram per year at no cost for all female beneficiaries age 40 and older. For women 35 to 39, Medicare covers one baseline screening mammogram at no cost. Diagnostic mammograms are covered under Part B but are subject to the Part B deductible ($257 in 2026) and 20% coinsurance after the deductible is met. Medigap plans cover most or all of that coinsurance. Medicare Advantage plans must cover preventive screening mammograms at no cost-sharing.",
+            "a": "Yes. Medicare Part B covers one screening mammogram per year at no cost for all female beneficiaries age 40 and older. For women 35 to 39, Medicare covers one baseline screening mammogram at no cost. Diagnostic mammograms are covered under Part B but are subject to the Part B deductible ($283 in 2026, $292 in 2027) and 20% coinsurance after the deductible is met. Medigap plans cover most or all of that coinsurance. Medicare Advantage plans must cover preventive screening mammograms at no cost-sharing.",
         },
     ],
     "body": f"""
@@ -159,7 +160,7 @@ register("mammogram-cost", {
     </thead>
     <tbody>
         <tr><td>ACA-compliant commercial plan</td><td>$0 (in-network)</td><td>Deductible + coinsurance</td><td>Usually $0; confirm with plan</td></tr>
-        <tr><td>Medicare Part B (Original)</td><td>$0 annually (age 40+)</td><td>$257 deductible + 20%</td><td>$0 with screening</td></tr>
+        <tr><td>Medicare Part B (Original)</td><td>$0 annually (age 40+)</td><td>$283 deductible (2026) + 20%</td><td>$0 with screening</td></tr>
         <tr><td>Medicare Advantage</td><td>$0 (required)</td><td>Plan-specific copay</td><td>$0 with screening</td></tr>
         <tr><td>Medicaid</td><td>$0 (most states)</td><td>Minimal or $0</td><td>Varies by state</td></tr>
         <tr><td>No insurance</td><td>$150&ndash;$600</td><td>$250&ndash;$1,000</td><td>+$50&ndash;$200</td></tr>
@@ -216,7 +217,7 @@ register("mammogram-cost", {
     </div>
     <div class="faq-item">
         <h3>Does Medicare cover mammograms?</h3>
-        <p>Yes. Medicare Part B covers one screening mammogram per year at no cost for all female beneficiaries age 40 and older. For women 35 to 39, Medicare covers one baseline screening mammogram at no cost. Diagnostic mammograms are covered under Part B but are subject to the Part B deductible ($257 in 2026) and 20% coinsurance after the deductible is met. Medigap plans cover most or all of that coinsurance. Medicare Advantage plans must cover preventive screening mammograms at no cost-sharing.</p>
+        <p>Yes. Medicare Part B covers one screening mammogram per year at no cost for all female beneficiaries age 40 and older. For women 35 to 39, Medicare covers one baseline screening mammogram at no cost. Diagnostic mammograms are covered under Part B but are subject to the Part B deductible ($283 in 2026, $292 in 2027) and 20% coinsurance after the deductible is met. Medigap plans cover most or all of that coinsurance. Medicare Advantage plans must cover preventive screening mammograms at no cost-sharing.</p>
     </div>
 </div>
 

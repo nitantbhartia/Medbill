@@ -6,6 +6,7 @@ register("chiropractic-billing", {
     "title": "Chiropractic Billing: Insurance Limits",
     "meta_description": "Chiropractic visits cost $30-$200 each but insurers cap visits at 20-30 per year. Learn CPT codes 98940-98943, Medicare's limited coverage, maintenance care.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -109,7 +110,7 @@ register("chiropractic-billing", {
     <li>The chiropractor&rsquo;s examination on your first visit is <strong>not covered</strong>&mdash;you pay the full exam fee out of pocket</li>
     <li>X-rays taken by the chiropractor are <strong>not covered</strong> by Medicare (though X-rays ordered by your medical doctor and taken at a radiology facility are covered under Part B)</li>
     <li>Therapies performed alongside the adjustment (e-stim, ultrasound, exercises) are <strong>not covered</strong></li>
-    <li>Medicare pays 80% of the approved amount for the manipulation after the Part B deductible ($257 in 2026)</li>
+    <li>Medicare pays 80% of the approved amount for the manipulation after the Part B deductible ($283 in 2026, $292 in 2027)</li>
 </ul>
 
 <p>A common and serious billing error occurs when chiropractors bill Medicare for non-covered services using modifier codes that make them appear covered. The HHS Office of Inspector General has repeatedly flagged this practice, finding that <strong>46% of Medicare chiropractic claims in their most recent audit</strong> either did not meet coverage criteria or were for non-covered services.</p>

@@ -6,6 +6,7 @@ register("physical-therapy-billing", {
     "title": "Physical Therapy Billing: Common Errors & Disputes (2026)",
     "meta_description": "Physical therapy billing errors cost patients hundreds. Learn the CPT codes, 8-minute rule, and how to spot duplicate charges before paying your PT bill.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -23,7 +24,7 @@ register("physical-therapy-billing", {
         },
         {
             "q": "Does Medicare cover physical therapy?",
-            "a": "Yes. Medicare Part B covers medically necessary outpatient PT after you meet the annual Part B deductible ($257 in 2026). Medicare pays 80% of the approved amount; you pay 20% coinsurance. In 2018, Congress eliminated the PT 'cap' — Medicare now covers ongoing PT as long as it is medically necessary and documented. There is no annual limit.",
+            "a": "Yes. Medicare Part B covers medically necessary outpatient PT after you meet the annual Part B deductible ($283 in 2026, $292 in 2027). Medicare pays 80% of the approved amount; you pay 20% coinsurance. In 2018, Congress eliminated the PT 'cap' — Medicare now covers ongoing PT as long as it is medically necessary and documented. There is no annual limit.",
         },
         {
             "q": "How do I dispute a physical therapy billing error?",
@@ -224,7 +225,7 @@ register("physical-therapy-billing", {
 
     <div class="faq-item">
         <h3>Does Medicare cover physical therapy?</h3>
-        <p>Yes. Medicare Part B covers medically necessary outpatient PT after the annual Part B deductible ($257 in 2026). Medicare pays 80%; you pay 20% coinsurance. There is no annual cap on PT coverage (the cap was eliminated in 2018), as long as PT is documented as medically necessary.</p>
+        <p>Yes. Medicare Part B covers medically necessary outpatient PT after the annual Part B deductible ($283 in 2026, $292 in 2027). Medicare pays 80%; you pay 20% coinsurance. There is no annual cap on PT coverage (the cap was eliminated in 2018), as long as PT is documented as medically necessary.</p>
     </div>
 
     <div class="faq-item">

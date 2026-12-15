@@ -6,8 +6,9 @@ register(
     "cobra-insurance-billing-guide",
     {
         "title": "COBRA Insurance: What It Costs and When to Use It",
-        "meta_description": "COBRA lets you keep employer coverage after job loss but premiums average $7,739/year. Learn when COBRA makes sense and how to avoid overpaying.",
+        "meta_description": "COBRA lets you keep employer coverage after job loss but you pay the full premium, about $833 a month on average for one person. See when it makes sense.",
         "published": "2026-02-23",
+        "reviewed_on": "2026-12-15",
         "author": "BillKarma Team",
         "category": "Insurance Basics",
         "faqs": [
@@ -45,7 +46,7 @@ register(
   <strong>In this guide</strong>
   <ol>
     <li><a href="#what-is-cobra">What COBRA Is and How It Works</a></li>
-    <li><a href="#cobra-costs">What COBRA Actually Costs in 2024</a></li>
+    <li><a href="#cobra-costs">What COBRA Actually Costs in 2026</a></li>
     <li><a href="#cobra-vs-aca">COBRA vs. ACA Marketplace: Side-by-Side Comparison</a></li>
     <li><a href="#billing-mistakes">Common COBRA Billing Mistakes</a></li>
     <li><a href="#is-it-worth-it">How to Calculate Whether COBRA Is Worth It</a></li>
@@ -83,10 +84,11 @@ register(
   your first payment.
 </p>
 
-<h2 id="cobra-costs">2. What COBRA Actually Costs in 2024</h2>
+<h2 id="cobra-costs">2. What COBRA Actually Costs in 2026</h2>
 <p>
-  The sticker shock of COBRA is real. The average employer-sponsored health plan costs $8,951/year
-  for self-only coverage and $25,560/year for family coverage (2024 KFF Employer Health Benefits Survey).
+  The sticker shock of COBRA is real. The average employer-sponsored health plan costs $9,804/year
+  for self-only coverage and $28,303/year for family coverage, according to the
+  <a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">2026 KFF Employer Health Benefits Survey</a>.
   Employees typically pay only a fraction of this while employed; on COBRA, they pay all of it plus 2%.
 </p>
 
@@ -96,27 +98,18 @@ register(
       <th>Coverage Type</th>
       <th>Average Annual Premium</th>
       <th>Average Monthly COBRA Cost</th>
-      <th>Typical Employee Share (Employed)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Self-only</td>
-      <td>$8,951</td>
-      <td>$762</td>
-      <td>~$153/month (20% of premium)</td>
-    </tr>
-    <tr>
-      <td>Employee + spouse</td>
-      <td>$19,200</td>
-      <td>$1,632</td>
-      <td>~$408/month (25% of premium)</td>
+      <td>$9,804</td>
+      <td>$833</td>
     </tr>
     <tr>
       <td>Family</td>
-      <td>$25,560</td>
-      <td>$2,173</td>
-      <td>~$543/month (25% of premium)</td>
+      <td>$28,303</td>
+      <td>$2,406</td>
     </tr>
   </tbody>
 </table>
@@ -187,7 +180,7 @@ register(
     <tr>
       <td>Out-of-Pocket Maximum</td>
       <td>Same as former employer plan</td>
-      <td>ACA capped: $9,450 self-only; $18,900 family (2026)</td>
+      <td>ACA capped: $10,600 self-only, $21,200 family in 2026; $12,000 and $24,000 in 2027</td>
     </tr>
   </tbody>
 </table>
@@ -452,7 +445,7 @@ register(
 
 <ul class="sources-list">
   <li><a href="https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-coverage.pdf" target="_blank" rel="noopener">DOL &mdash; COBRA Continuation Coverage FAQ</a></li>
-  <li><a href="https://www.kff.org/health-costs/report/employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2024 Employer Health Benefits Survey</a></li>
+  <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2026 Employer Health Benefits Survey</a></li>
   <li><a href="https://www.healthcare.gov/unemployed/cobra-coverage/" target="_blank" rel="noopener">HealthCare.gov &mdash; COBRA and Marketplace Coverage After Job Loss</a></li>
   <li><a href="https://www.irs.gov/affordable-care-act/individuals-and-families/aca-premium-tax-credit-and-cobra" target="_blank" rel="noopener">IRS &mdash; Premium Tax Credit vs. COBRA</a></li>
   <li><a href="https://www.ncsl.org/health/state-continuation-health-insurance-laws-mini-cobra" target="_blank" rel="noopener">NCSL &mdash; State Mini-COBRA Laws by State</a></li>

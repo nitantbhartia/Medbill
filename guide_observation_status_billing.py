@@ -6,6 +6,7 @@ register("hospital-observation-status", {
     "title": "Hospital Observation Status: The Medicare Billing Trap (2026)",
     "meta_description": "Observation status vs. inpatient admission: why the distinction costs Medicare patients an average of $3,200 more, and how to fight it before you leave the hospital.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -62,7 +63,7 @@ register("hospital-observation-status", {
     </thead>
     <tbody>
         <tr><td><strong>Medicare coverage</strong></td><td>Part A (hospital insurance)</td><td>Part B (outpatient medical insurance)</td></tr>
-        <tr><td><strong>Cost-sharing</strong></td><td>Part A deductible ($1,676 in 2026), then $0 for days 1&ndash;60</td><td>20% coinsurance on total bill, no cap</td></tr>
+        <tr><td><strong>Cost-sharing</strong></td><td>Part A deductible ($1,736 in 2026, $1,776 in 2027), then $0 for days 1&ndash;60</td><td>20% coinsurance on total bill, no cap</td></tr>
         <tr><td><strong>Prescription drugs in hospital</strong></td><td>Covered under Part A</td><td>Not covered; you may pay full retail price</td></tr>
         <tr><td><strong>Counts toward 3-day SNF rule</strong></td><td>Yes</td><td>No</td></tr>
         <tr><td><strong>Required hospital notice</strong></td><td>None specific</td><td>MOON form required within 36 hours</td></tr>
@@ -75,7 +76,7 @@ register("hospital-observation-status", {
 
 <p>The financial difference between inpatient and observation status under Medicare can be dramatic:</p>
 
-<p><strong>Inpatient example:</strong> A 4-night stay under Part A. You pay the Part A deductible of $1,676 for days 1&ndash;60. No additional daily charge. Prescription drugs administered during the stay are covered. Total patient cost: approximately $1,676.</p>
+<p><strong>Inpatient example:</strong> A 4-night stay under Part A. You pay the Part A deductible ($1,736 in 2026, $1,776 in 2027) for days 1&ndash;60. No additional daily charge. Prescription drugs administered during the stay are covered. Total patient cost: approximately $1,736.</p>
 
 <p><strong>Observation example:</strong> The same 4-night stay under Part B. You pay 20% coinsurance on the total allowed amount&mdash;with <em>no out-of-pocket cap</em> for Part B alone. If the allowed amount for the stay is $18,000, your 20% share is $3,600. Additionally, any prescription drugs administered (even your regular daily medications) may not be covered under Part B, adding hundreds or thousands more. Total patient cost: $3,600 or more.</p>
 
@@ -87,7 +88,7 @@ register("hospital-observation-status", {
     </div>
     <div class="line-item">
         <span>Inpatient (Part A): deductible only</span>
-        <span>$1,676.00</span>
+        <span>$1,736.00</span>
     </div>
     <div class="line-item">
         <span>Observation (Part B): 20% coinsurance, no cap</span>

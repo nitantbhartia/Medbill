@@ -6,6 +6,7 @@ register("heart-bypass-surgery-cost", {
     "title": "How Much Does Heart Bypass Surgery Cost in 2026?",
     "meta_description": "Heart bypass surgery (CABG) costs $70,000–$200,000+. Medicare pays $25,000–$40,000. Learn what drives costs, CPT codes, and how to avoid the 41% cardiac billing error rate.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -125,8 +126,8 @@ register("heart-bypass-surgery-cost", {
 <p>Your Medicare costs as a patient:</p>
 
 <ol>
-    <li><strong>Part A deductible:</strong> $1,676 per benefit period in 2026, which covers the first 60 days of inpatient care.</li>
-    <li><strong>Part B costs:</strong> Surgeon, anesthesiologist, and cardiologist fees are covered under Part B at 80% of the approved amount after your $257 deductible. You owe the remaining 20%.</li>
+    <li><strong>Part A deductible:</strong> $1,736 per benefit period in 2026, $1,776 in 2027, which covers the first 60 days of inpatient care.</li>
+    <li><strong>Part B costs:</strong> Surgeon, anesthesiologist, and cardiologist fees are covered under Part B at 80% of the approved amount after your $283 deductible (2026). You owe the remaining 20%.</li>
     <li><strong>Medicare Supplement (Medigap):</strong> If you have a Medigap plan, it covers most or all of the 20% coinsurance and the Part A deductible, leaving you with little to no out-of-pocket cost.</li>
 </ol>
 

@@ -6,6 +6,7 @@ register("acl-surgery-cost", {
     "title": "ACL Surgery Cost in 2026: Full Price Breakdown",
     "meta_description": "ACL reconstruction costs $20,000-$40,000 without insurance. With insurance, expect $2,000-$6,000. See costs by graft type, setting, and how to save.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -93,7 +94,7 @@ register("acl-surgery-cost", {
     <tbody>
         <tr><td>Employer PPO</td><td>$20,000&ndash;$40,000 billed</td><td>$2,000&ndash;$6,000</td></tr>
         <tr><td>High-deductible (HDHP)</td><td>$20,000&ndash;$40,000 billed</td><td>$3,000&ndash;$8,000 (may hit OOP max)</td></tr>
-        <tr><td>Medicare</td><td>~$8,000&ndash;$12,000 (Medicare rate)</td><td>$1,676 deductible + 20% coinsurance</td></tr>
+        <tr><td>Medicare</td><td>~$8,000&ndash;$12,000 (Medicare rate)</td><td>$1,736 deductible (2026) + 20% coinsurance</td></tr>
         <tr><td>Uninsured (hospital)</td><td>$25,000&ndash;$45,000</td><td>Full amount (negotiate 40&ndash;60% off)</td></tr>
         <tr><td>Uninsured (ASC)</td><td>$12,000&ndash;$22,000</td><td>Full amount</td></tr>
     </tbody>

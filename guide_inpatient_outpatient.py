@@ -6,6 +6,7 @@ register("inpatient-vs-outpatient-billing", {
     "title": "Inpatient vs. Outpatient Billing",
     "meta_description": "Inpatient vs. outpatient billing changes your cost dramatically — the same knee surgery can cost $4,800 or $18,000. Learn how to check your status and.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -23,7 +24,7 @@ register("inpatient-vs-outpatient-billing", {
         },
         {
             "q": "Does my deductible apply differently to inpatient vs. outpatient?",
-            "a": "For Medicare beneficiaries, yes — significantly so. Medicare Part A has a separate inpatient deductible ($1,676 per benefit period in 2026). Medicare Part B has a separate annual deductible ($257 in 2026) plus 20% coinsurance. Private insurance plans also often have different cost-sharing tiers for inpatient vs. outpatient services — check your plan's Summary of Benefits.",
+            "a": "For Medicare beneficiaries, yes — significantly so. Medicare Part A has a separate inpatient deductible ($1,736 per benefit period in 2026, $1,776 in 2027). Medicare Part B has a separate annual deductible ($283 in 2026, $292 in 2027) plus 20% coinsurance. Private insurance plans also often have different cost-sharing tiers for inpatient vs. outpatient services — check your plan's Summary of Benefits.",
         },
         {
             "q": "What surgery can be done outpatient vs. inpatient?",
@@ -104,7 +105,7 @@ register("inpatient-vs-outpatient-billing", {
     </div>
 </div>
 
-<p>Had the same 3-night stay been billed as inpatient, the Medicare Part A deductible of $1,676 would apply — and medications would be covered. The patient above paid $285 more than necessary and lost 3 days of SNF eligibility. This is the observation status trap.</p>
+<p>Had the same 3-night stay been billed as inpatient, the Medicare Part A deductible of $1,736 (2026) would apply — and medications would be covered. The patient above paid $225 more than necessary and lost 3 days of SNF eligibility. This is the observation status trap.</p>
 
 <h2 id="cost-comparison">3. Cost comparison: same procedure, different billing</h2>
 
@@ -147,7 +148,7 @@ register("inpatient-vs-outpatient-billing", {
         <tr><th>Cost element</th><th>Inpatient (Part A)</th><th>Outpatient/observation (Part B)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Deductible (2026)</td><td>$1,676 per benefit period</td><td>$257 per year (annual Part B deductible)</td></tr>
+        <tr><td>Deductible (2026)</td><td>$1,736 per benefit period</td><td>$283 per year (annual Part B deductible)</td></tr>
         <tr><td>Daily copay (days 1-60)</td><td>$0 (covered by deductible)</td><td>20% coinsurance per service</td></tr>
         <tr><td>Prescription drugs</td><td>Covered under Part A</td><td>NOT covered (must use Part D)</td></tr>
         <tr><td>SNF eligibility</td><td>Counts toward 3-day requirement</td><td>Does NOT count</td></tr>
@@ -163,7 +164,7 @@ register("inpatient-vs-outpatient-billing", {
 
 <ol>
     <li><strong>Request your complete medical record</strong> — you&rsquo;re entitled to it under HIPAA. Look for the admission order. If there&rsquo;s no inpatient admission order despite days of hospital care, the status assignment may be challengeable.</li>
-    <li><strong>File a QIO appeal (Medicare patients):</strong> Medicare beneficiaries can request a review by the Quality Improvement Organization (QIO) for their state within 120 days of discharge. The QIO can overturn observation classifications and require inpatient payment.</li>
+    <li><strong>Use the Medicare fast appeal, if you qualify:</strong> If you were admitted as an inpatient and then switched to observation, you may be able to <a href="/guides/hospital-changed-inpatient-to-observation-appeal/">file a fast appeal</a>. That appeal does not cover stays that were observation the whole time.</li>
     <li><strong>File an appeal with your insurer (private insurance):</strong> Submit a written appeal citing the clinical complexity of your case and the InterQual or Milliman criteria used to determine admission status. Many insurers will upgrade status on appeal.</li>
     <li><strong>Contact your state insurance commissioner</strong> if the appeal is denied and you believe the denial was improper. Most states have patient advocates who can intervene.</li>
 </ol>
@@ -218,7 +219,7 @@ register("inpatient-vs-outpatient-billing", {
 
     <div class="faq-item">
         <h3>Does my deductible apply the same for inpatient vs. outpatient?</h3>
-        <p>For Medicare, no. Part A has a separate inpatient deductible ($1,676 per benefit period in 2026); Part B has an annual deductible ($257 in 2026) plus 20% coinsurance. For private insurance, check your Summary of Benefits — many plans have different deductibles and coinsurance rates for inpatient vs. outpatient care.</p>
+        <p>For Medicare, no. Part A has a separate inpatient deductible ($1,736 per benefit period in 2026, $1,776 in 2027); Part B has an annual deductible ($283 in 2026, $292 in 2027) plus 20% coinsurance. For private insurance, check your Summary of Benefits — many plans have different deductibles and coinsurance rates for inpatient vs. outpatient care.</p>
     </div>
 </div>
 

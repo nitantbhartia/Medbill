@@ -6,7 +6,7 @@ register("medical-bill-text-message-real-or-fake", {
     "title": "Text About a Medical Bill: How to Tell If It's Real",
     "meta_description": "Got a text saying you owe a medical bill? Some are real and many are not. Don't tap the link. Use these 5 steps to check it and pay safely if it's yours.",
     "published": "2026-12-04",
-    "reviewed_on": "2026-12-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -137,7 +137,7 @@ register("medical-bill-text-message-real-or-fake", {
     <li><a href="https://consumer.ftc.gov/consumer-alerts/2025/04/unexpected-text-scam" target="_blank" rel="noopener">FTC &mdash; Is That Unexpected Text a Scam?</a></li>
     <li><a href="https://consumer.ftc.gov/consumer-alerts/2023/06/have-you-been-getting-scammy-text-messages" target="_blank" rel="noopener">FTC &mdash; Have You Been Getting Scammy Text Messages?</a></li>
     <li><a href="https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2025/04/top-text-scams-2024" target="_blank" rel="noopener">FTC &mdash; Top Text Scams of 2024</a></li>
-    <li><a href="https://www.teamhealth.com/wp-content/uploads/2022/11/Cedar-FAQ-TH-Brand-Central-Template-10.26.22.pdf" target="_blank" rel="noopener">TeamHealth &mdash; Patient Billing FAQ</a></li>
+    <li><a href="https://thbillpay.teamhealth.com/Information/FAQ" target="_blank" rel="noopener">TeamHealth &mdash; Patient Billing FAQ</a></li>
     <li><a href="https://www.pediatrix.com/pay-my-bill" target="_blank" rel="noopener">Pediatrix Medical Group &mdash; Pay My Bill (text messages)</a></li>
 </ul>
 """,

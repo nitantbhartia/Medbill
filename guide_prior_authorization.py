@@ -6,6 +6,7 @@ register("prior-authorization", {
     "title": "Prior Authorization",
     "meta_description": "Insurance plans improperly denied 13% of valid prior auth requests, yet 75% of appeals succeed. Learn what triggers PA requirements, why requests get denied.",
     "published": "2026-02-19",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -15,7 +16,7 @@ register("prior-authorization", {
         },
         {
             "q": "How long does prior authorization take?",
-            "a": "For non-urgent services, insurance plans are generally required to respond to PA requests within 3-15 business days depending on your state and plan type. For urgent requests, most plans must respond within 72 hours. A 2024 CMS rule tightened these timelines for Medicare Advantage plans to 7 calendar days for non-urgent and 72 hours for urgent requests. Commercially insured patients should check their plan documents for exact timelines.",
+            "a": "Since January 1, 2026, Medicare Advantage, Medicaid and CHIP plans must decide non-urgent requests within 7 calendar days and urgent ones within 72 hours. Job-based plans generally have up to 15 days for non-urgent requests, with one possible extension of up to 15 days, and 72 hours for urgent ones. State law can be stricter for plans the state regulates.",
         },
         {
             "q": "What are the most common reasons prior authorization is denied?",
@@ -206,7 +207,7 @@ register("prior-authorization", {
         <tr><th>Rule</th><th>Effective Date</th><th>Key Change</th></tr>
     </thead>
     <tbody>
-        <tr><td>CMS Interoperability &amp; Prior Authorization Final Rule</td><td>January 2024</td><td>Medicare Advantage, Medicaid, and CHIP plans must respond to urgent PA requests within 72 hours, non-urgent within 7 calendar days. Must state specific denial reasons.</td></tr>
+        <tr><td>CMS Interoperability &amp; Prior Authorization Final Rule</td><td>Issued January 2024; deadlines in effect since January 2026</td><td>Medicare Advantage, Medicaid, and CHIP plans must respond to urgent PA requests within 72 hours, non-urgent within 7 calendar days. Must state specific denial reasons.</td></tr>
         <tr><td>Gold Carding</td><td>Various states, 2022&ndash;2026</td><td>Several states require insurers to exempt physicians with high PA approval rates from routine PA requirements (&ldquo;gold carding&rdquo;). Check if your state has this protection.</td></tr>
         <tr><td>Step Therapy Exceptions</td><td>Many states</td><td>Dozens of states now require health plans to provide an exception to step therapy requirements when a patient has previously failed a required first-line drug, when it would cause adverse effects, or when a physician documents medical necessity.</td></tr>
         <tr><td>Prior Auth Transparency</td><td>Federal, 2024</td><td>Plans must publish their PA criteria publicly, including which services require PA and the clinical criteria used to make decisions.</td></tr>
@@ -246,7 +247,7 @@ register("prior-authorization", {
 
     <div class="faq-item">
         <h3>How long does prior authorization take?</h3>
-        <p>For non-urgent services, most plans are required to respond within 3&ndash;15 business days. A 2024 CMS rule requires Medicare Advantage plans to respond within 7 calendar days for non-urgent requests and 72 hours for urgent ones. Commercial plan timelines vary &mdash; check your plan documents for specifics.</p>
+        <p>Since January 1, 2026, Medicare Advantage, Medicaid and CHIP plans must decide non-urgent requests within 7 calendar days and urgent ones within 72 hours. Job-based plans generally have up to 15 days, plus one possible extension, and 72 hours for urgent requests. See <a href="/guides/how-long-does-prior-authorization-take/">the deadlines by plan type</a>.</p>
     </div>
 
     <div class="faq-item">

@@ -6,6 +6,7 @@ register("chemotherapy-cost", {
     "title": "How Much Does Chemotherapy Cost? (2026 Complete Guide)",
     "meta_description": "Chemotherapy costs $10,000–$200,000+ per treatment cycle. See drug-by-drug costs, Medicare coverage, patient assistance programs, and how hospitals mark up chemo drugs.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -15,7 +16,7 @@ register("chemotherapy-cost", {
         },
         {
             "q": "Does Medicare cover chemotherapy?",
-            "a": "Yes. Medicare Part B covers intravenous (IV) chemotherapy administered in a hospital outpatient department or physician&rsquo;s office. Medicare pays 80% of the approved amount after your Part B deductible ($257 in 2026), and you owe 20%. Oral chemotherapy drugs are covered under Medicare Part D, subject to your plan&rsquo;s formulary and cost-sharing. The Oral Parity Act has led more plans to align oral and IV chemo cost sharing, but coverage details vary by plan.",
+            "a": "Yes. Medicare Part B covers intravenous (IV) chemotherapy administered in a hospital outpatient department or physician&rsquo;s office. Medicare pays 80% of the approved amount after your Part B deductible ($283 in 2026, $292 in 2027), and you owe 20%. Oral chemotherapy drugs are covered under Medicare Part D, subject to your plan&rsquo;s formulary and cost-sharing. The Oral Parity Act has led more plans to align oral and IV chemo cost sharing, but coverage details vary by plan.",
         },
         {
             "q": "What is the CPT code for chemotherapy infusion?",
@@ -131,7 +132,7 @@ register("chemotherapy-cost", {
 <p>Medicare&rsquo;s coverage of chemotherapy splits across two parts depending on how the drug is administered:</p>
 
 <ul>
-    <li><strong>Part B (IV chemotherapy):</strong> Covers drugs administered by injection or infusion in a medical setting. Medicare pays 80% of the approved amount after the $257 Part B deductible. You owe 20%, which on a $5,000 drug infusion is $1,000 per visit&mdash;a significant burden over multiple cycles. Medigap plans typically cover this 20% coinsurance.</li>
+    <li><strong>Part B (IV chemotherapy):</strong> Covers drugs administered by injection or infusion in a medical setting. Medicare pays 80% of the approved amount after the $283 Part B deductible (2026). You owe 20%, which on a $5,000 drug infusion is $1,000 per visit&mdash;a significant burden over multiple cycles. Medigap plans typically cover this 20% coinsurance.</li>
     <li><strong>Part D (oral chemotherapy):</strong> Covered under your Part D drug plan subject to formulary placement and tier cost-sharing. The 2025 $2,000 annual out-of-pocket cap under the Inflation Reduction Act limits your maximum exposure for covered Part D drugs.</li>
 </ul>
 

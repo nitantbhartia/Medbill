@@ -6,6 +6,7 @@ register("nursing-home-billing", {
     "title": "Nursing Home Billing: Common Errors and How to Dispute Them",
     "meta_description": "Nursing homes average $8,929/month. Medicare covers only days 1–100. Learn common billing errors like therapy upcoding and phantom charges, and how to dispute.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -183,12 +184,6 @@ register("nursing-home-billing", {
     <h3>Chronic medications billed to Medicare Part A instead of Part D</h3>
     <p>A Medicare patient&rsquo;s monthly SNF statement included $620 in maintenance medications (lisinopril, atorvastatin, metformin) that she had been taking prior to her SNF admission. These are Part D drugs and cannot be billed to Part A.</p>
     <p>The patient&rsquo;s daughter disputed the charges with documentation showing the medications were on the pre-admission medication list. The facility reversed the charges. <strong>Refund: $620.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Observation status trap: $12,400 SNF bill avoided</h3>
-    <p>A patient hospitalized for 4 nights was classified under &ldquo;observation status&rdquo; for the first 2 nights before being changed to formal inpatient admission. When transferred to a SNF, Medicare denied coverage because the patient did not have a full 3-day qualifying inpatient stay.</p>
-    <p>An advocate helped the family appeal the observation status classification to the hospital. After review, the hospital changed the first 2 nights to inpatient admission status. <strong>Medicare coverage restored: $12,400 SNF bill covered.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

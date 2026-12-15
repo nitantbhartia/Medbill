@@ -6,6 +6,7 @@ register("physical-therapy-cost-per-session", {
     "title": "Physical Therapy Cost Per Session in 2026 (With & Without Insurance)",
     "meta_description": "Physical therapy costs $75–$350/session without insurance. With insurance, most patients pay a $20–$75 copay. See PT billing codes, visit limits, and how to spot billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -19,7 +20,7 @@ register("physical-therapy-cost-per-session", {
         },
         {
             "q": "Does Medicare cover physical therapy?",
-            "a": "Yes. Medicare Part B covers outpatient physical therapy when it's medically necessary and provided by a licensed PT. After meeting the Part B deductible ($257 in 2026), Medicare pays 80% and you pay 20%. There's no hard annual visit cap under Original Medicare, but the 'functional improvement standard' applies—coverage continues as long as you're making measurable progress. A Medigap supplement can cover your 20% coinsurance.",
+            "a": "Yes. Medicare Part B covers outpatient physical therapy when it's medically necessary and provided by a licensed PT. After meeting the Part B deductible ($283 in 2026, $292 in 2027), Medicare pays 80% and you pay 20%. There's no hard annual visit cap under Original Medicare, but the 'functional improvement standard' applies—coverage continues as long as you're making measurable progress. A Medigap supplement can cover your 20% coinsurance.",
         },
         {
             "q": "How many PT sessions will I need?",
@@ -228,7 +229,7 @@ register("physical-therapy-cost-per-session", {
 
     <div class="faq-item">
         <h3>Does Medicare cover physical therapy?</h3>
-        <p>Yes. Medicare Part B covers outpatient PT at 80% after your Part B deductible ($257 in 2026). You pay 20% coinsurance (~$25&ndash;$40/session). There&rsquo;s no hard annual cap, but you must show functional improvement. Medigap supplements cover your 20% share.</p>
+        <p>Yes. Medicare Part B covers outpatient PT at 80% after your Part B deductible ($283 in 2026, $292 in 2027). You pay 20% coinsurance (~$25&ndash;$40/session). There&rsquo;s no hard annual cap, but you must show functional improvement. Medigap supplements cover your 20% share.</p>
     </div>
 
     <div class="faq-item">

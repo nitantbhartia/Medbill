@@ -179,3 +179,10 @@ def test_goodbill_page_states_verified_terms():
     assert "20% of savings" in html
     assert "$1,000" in html
     assert "help.goodbill.com" in html
+
+
+def test_guides_sitemap_lastmod_uses_the_review_date():
+    guide = GUIDES["cobra-insurance-billing-guide"]
+    assert guide["reviewed_on"] > guide["published"]
+    xml = client.get("/sitemap-guides.xml").text
+    assert f"/guides/cobra-insurance-billing-guide/</loc><lastmod>{guide['reviewed_on']}</lastmod>" in xml

@@ -6,6 +6,7 @@ register("shoulder-surgery-cost", {
     "title": "Shoulder Surgery Cost: Prices by Procedure (2026)",
     "meta_description": "Shoulder surgery costs $5,000\u2013$50,000 depending on procedure. See 2026 Medicare rates for rotator cuff repair, SLAP repair, and replacement, plus how to cut your bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -160,7 +161,7 @@ register("shoulder-surgery-cost", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>Medicare beneficiaries:</strong> Medicare covers medically necessary shoulder surgery under Part B (outpatient) or Part A (inpatient, if overnight stay is required). The 2026 Part B deductible is $257, after which you owe 20% coinsurance. At a hospital outpatient department billing $14,000 for a rotator cuff repair, 20% of the Medicare allowed amount (not the charged amount) is your responsibility. Medigap Plan G covers that 20% coinsurance entirely.
+    <strong>Medicare beneficiaries:</strong> Medicare covers medically necessary shoulder surgery under Part B (outpatient) or Part A (inpatient, if overnight stay is required). The Part B deductible is $283 in 2026 ($292 in 2027), after which you owe 20% coinsurance. At a hospital outpatient department billing $14,000 for a rotator cuff repair, 20% of the Medicare allowed amount (not the charged amount) is your responsibility. Medigap Plan G covers that 20% coinsurance entirely.
 </div>
 
 <h2 id="lower-your-cost">7. Five ways to lower your shoulder surgery cost</h2>

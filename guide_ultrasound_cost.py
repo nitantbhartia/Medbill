@@ -6,6 +6,7 @@ register("ultrasound-cost", {
     "title": "How Much Does an Ultrasound Cost in 2026?",
     "meta_description": "Ultrasound costs range from $200 to $3,000+ depending on type and location. See what you should pay with and without insurance, common CPT codes, and how to spot billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -118,7 +119,7 @@ register("ultrasound-cost", {
 <p>Medicare Part B covers ultrasounds that are medically necessary and ordered by your physician. Coverage rules:</p>
 
 <ul>
-    <li>You pay the Part B deductible ($257 in 2026) if not yet met, then 20% coinsurance.</li>
+    <li>You pay the Part B deductible ($283 in 2026, $292 in 2027) if not yet met, then 20% coinsurance.</li>
     <li>Medicare pays 80% of the approved amount to the provider.</li>
     <li>If you have Medicare Supplement (Medigap) insurance, your coinsurance may be covered, reducing your cost to near $0.</li>
     <li>Medicare Advantage plans cover ultrasounds under their outpatient benefit, typically with a fixed copay.</li>

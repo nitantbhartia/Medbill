@@ -6,6 +6,7 @@ register("echocardiogram-cost", {
     "title": "Echocardiogram Cost in 2026: What You'll Pay With & Without Insurance",
     "meta_description": "Echocardiogram costs range from $500 at a freestanding center to $3,000+ at a hospital. Learn what Medicare covers, how prior auth works, and how to avoid surprise bills from out-of-network cardiologists.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -15,7 +16,7 @@ register("echocardiogram-cost", {
         },
         {
             "q": "Does Medicare cover echocardiograms?",
-            "a": "Yes. Medicare Part B covers echocardiograms when medically necessary — meaning there is a diagnosed or suspected cardiac condition such as coronary artery disease, heart failure, valvular disease, or unexplained symptoms (chest pain, shortness of breath, palpitations). Medicare pays 80% of the approved amount after the Part B deductible ($257 in 2026). You pay the remaining 20%.",
+            "a": "Yes. Medicare Part B covers echocardiograms when medically necessary — meaning there is a diagnosed or suspected cardiac condition such as coronary artery disease, heart failure, valvular disease, or unexplained symptoms (chest pain, shortness of breath, palpitations). Medicare pays 80% of the approved amount after the Part B deductible ($283 in 2026, $292 in 2027). You pay the remaining 20%.",
         },
         {
             "q": "Do I need prior authorization for an echocardiogram?",
@@ -103,7 +104,7 @@ register("echocardiogram-cost", {
     <li>Pre-operative cardiac risk assessment (when clinically indicated)</li>
 </ul>
 
-<p>Medicare pays 80% of the approved amount after the <strong>$257 Part B deductible</strong> (2026). You pay 20%. If you have a Medicare supplement (Medigap) plan, it typically covers that 20%. If you are in Medicare Advantage, your plan&rsquo;s cost-sharing rules apply instead.</p>
+<p>Medicare pays 80% of the approved amount after the <strong>$283 Part B deductible</strong> (2026). You pay 20%. If you have a Medicare supplement (Medigap) plan, it typically covers that 20%. If you are in Medicare Advantage, your plan&rsquo;s cost-sharing rules apply instead.</p>
 
 {_embed(mode="cost", cpt="93306", title="Look up echocardiogram costs", subtitle="See what Medicare pays for echocardiograms in your area.")}
 
@@ -185,7 +186,7 @@ register("echocardiogram-cost", {
 
     <div class="faq-item">
         <h3>Does Medicare cover echocardiograms?</h3>
-        <p>Yes, when medically necessary for a documented cardiac condition. Medicare Part B pays 80% of the approved amount after the $257 Part B deductible. Covered indications include heart failure, CAD, valvular disease, cardiomyopathy, and unexplained cardiac symptoms.</p>
+        <p>Yes, when medically necessary for a documented cardiac condition. Medicare Part B pays 80% of the approved amount after the $283 Part B deductible (2026). Covered indications include heart failure, CAD, valvular disease, cardiomyopathy, and unexplained cardiac symptoms.</p>
     </div>
 
     <div class="faq-item">

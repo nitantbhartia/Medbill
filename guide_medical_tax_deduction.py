@@ -6,6 +6,7 @@ register("medical-expenses-tax-deduction", {
     "title": "Medical Expense Tax Deduction: How to Deduct Medical Bills",
     "meta_description": "You can deduct medical expenses exceeding 7.5% of your AGI. See what qualifies, how to calculate your deduction, and common mistakes that trigger audits.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -166,7 +167,7 @@ register("medical-expenses-tax-deduction", {
 <ul>
     <li>Marketplace (ACA) premiums, minus any premium tax credit received</li>
     <li>COBRA continuation premiums</li>
-    <li>Medicare Part B ($185.00/month in 2026) and Part D premiums</li>
+    <li>Medicare Part B ($202.90/month in 2026) and Part D premiums</li>
     <li>Medigap/Medicare Supplement premiums</li>
     <li>Dental and vision insurance premiums (if paid after-tax)</li>
 </ul>

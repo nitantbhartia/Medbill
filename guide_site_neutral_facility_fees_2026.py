@@ -6,7 +6,7 @@ register("site-neutral-facility-fees-2026", {
     "title": "Site-Neutral Facility Fees in 2026: Will Your Bill Drop?",
     "meta_description": "Medicare cut its pay for infusions at many hospital-owned off-campus clinics in 2026. See who pays less, who doesn’t, and how to check your facility fee.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -28,7 +28,7 @@ register("site-neutral-facility-fees-2026", {
         },
         {
             "q": "Which states limit hospital facility fees?",
-            "a": "As of November 2026, Connecticut bars facility fees for most evaluation and management visits, Colorado bars them for certain uncovered preventive services, Maryland requires written notice first, and Maine requires posted disclosure. Check your state legislature for others.",
+            "a": "Connecticut bars facility fees for most evaluation and management visits, New York bars them for recommended preventive care, and Colorado bars them for certain uncovered preventive services. New Mexico bars billing them directly to patients for preventive care, vaccines and telehealth from January 1, 2027. Maryland requires written notice first, and Maine requires posted disclosure.",
         },
     ],
     "body": f"""
@@ -174,7 +174,7 @@ register("site-neutral-facility-fees-2026", {
 
 <h2 id="state-laws">6. States that limit facility fees</h2>
 
-<p>State laws can reach people Medicare&rsquo;s rule does not, including the privately insured and uninsured. As of November 2026, we confirmed these in the statutes:</p>
+<p>State laws can reach people Medicare&rsquo;s rule does not, including the privately insured and uninsured. As of December 2026, we confirmed these:</p>
 
 <ul>
     <li><strong>Connecticut</strong> (Conn. Gen. Stat. &sect; 19a-508c): Hospitals may not collect a facility fee for evaluation and management visits at off-campus hospital-based facilities. For uninsured patients at those off-campus sites, a facility fee may not exceed the Medicare rate. Since July 1, 2024, the ban also covers on-campus evaluation and management visits, with exceptions for the emergency department, observation stays and some specialties (such as oncology and orthopedics). See our <a href="/guides/connecticut-medical-billing-laws/">Connecticut billing laws guide</a>.</li>
@@ -183,7 +183,7 @@ register("site-neutral-facility-fees-2026", {
     <li><strong>Maine</strong> (22 M.R.S. &sect; 1718-B): Hospital-based facilities must post in the waiting area and online whether they charge a facility fee. See our <a href="/guides/maine-medical-billing/">Maine billing guide</a>.</li>
 </ul>
 
-<p>Other states, including Indiana and Texas, have debated facility-fee bills. We could not confirm current statute text there, so check your state legislature or attorney general&rsquo;s consumer office.</p>
+<p>New York bars the fee for recommended preventive care, and a New Mexico law (HB 306) bars billing it directly to patients for preventive care, vaccines and telehealth starting January 1, 2027. Indiana and other states have narrower rules. Our guide to <a href="/guides/facility-fee-laws-by-state/">facility fee laws by state</a> compares nine states and links to each law.</p>
 
 <div class="key-takeaway">
     <h3>Key takeaway</h3>
@@ -225,7 +225,7 @@ register("site-neutral-facility-fees-2026", {
     </div>
     <div class="faq-item">
         <h3>Which states limit hospital facility fees?</h3>
-        <p>As of November 2026, Connecticut bars facility fees for most evaluation and management visits, Colorado bars them for certain uncovered preventive services, Maryland requires written notice first, and Maine requires posted disclosure. Check your state legislature for others.</p>
+        <p>Connecticut bars facility fees for most evaluation and management visits, New York bars them for recommended preventive care, and Colorado bars them for certain uncovered preventive services. New Mexico bars billing them directly to patients for preventive care, vaccines and telehealth from January 1, 2027. Maryland requires written notice first, and Maine requires posted disclosure.</p>
     </div>
 </div>
 

@@ -211,9 +211,9 @@ def get_guides_by_category(category_slug: str) -> list[dict]:
 
 
 def get_guides_for_sitemap() -> list[tuple[str, str]]:
-    """Return (slug, published_date) pairs for all guides, sorted newest first."""
+    """Return (slug, last_changed_date) pairs for all guides, newest published first."""
     return [
-        (slug, g.get("published", "2026-01-01"))
+        (slug, max(g.get("published", "2026-01-01"), g["reviewed_on"]))
         for slug, g in sorted(GUIDES.items(), key=lambda x: x[1].get("published", ""), reverse=True)
         if slug not in GUIDE_REDIRECTS
     ]

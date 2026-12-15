@@ -6,6 +6,7 @@ register("medicare-advantage-billing", {
     "title": "Medicare Advantage Billing: What's Different",
     "meta_description": "Learn how Medicare Advantage billing differs from Original Medicare, common billing traps, and how to appeal denials when claims are not paid correctly.",
     "published": "2026-02-19",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -15,7 +16,7 @@ register("medicare-advantage-billing", {
         },
         {
             "q": "How does Medicare Advantage billing differ from Original Medicare?",
-            "a": "Original Medicare (Parts A and B) has standardized cost-sharing: a Part A deductible ($1,676 in 2026), 20% coinsurance under Part B, and no out-of-pocket maximum. Medicare Advantage plans set their own cost-sharing structures (copays, deductibles, coinsurance) within CMS limits, must have an out-of-pocket maximum ($9,350 for in-network services in 2026), and typically require you to use a network of providers. MA plans also frequently require prior authorization for services that Original Medicare does not.",
+            "a": "Original Medicare (Parts A and B) has standardized cost-sharing: a Part A deductible ($1,736 in 2026, $1,776 in 2027), 20% coinsurance under Part B, and no out-of-pocket maximum. Medicare Advantage plans set their own cost-sharing structures (copays, deductibles, coinsurance) within CMS limits, must have an out-of-pocket maximum ($9,250 for in-network services in 2026), and typically require you to use a network of providers. MA plans also frequently require prior authorization for services that Original Medicare does not.",
         },
         {
             "q": "Can Medicare Advantage plans deny care that Original Medicare would cover?",
@@ -23,7 +24,7 @@ register("medicare-advantage-billing", {
         },
         {
             "q": "What is the Medicare Advantage out-of-pocket maximum?",
-            "a": "CMS sets an annual maximum out-of-pocket (MOOP) limit for Medicare Advantage plans. In 2026, the in-network MOOP limit is $9,350. Combined in-network and out-of-network MOOP can be higher. Once you reach the MOOP, your plan covers 100% of covered in-network services for the rest of the year. Original Medicare has no out-of-pocket maximum, which is why many beneficiaries choose MA plans despite the network restrictions.",
+            "a": "CMS sets an annual maximum out-of-pocket (MOOP) limit for Medicare Advantage plans. In 2026, the in-network MOOP limit is $9,250. Combined in-network and out-of-network MOOP can be higher. Once you reach the MOOP, your plan covers 100% of covered in-network services for the rest of the year. Original Medicare has no out-of-pocket maximum, which is why many beneficiaries choose MA plans despite the network restrictions.",
         },
         {
             "q": "Can I see any doctor with Medicare Advantage?",
@@ -73,16 +74,16 @@ register("medicare-advantage-billing", {
         <tr><td>Provider choice</td><td>Any provider that accepts Medicare (most do)</td><td>Restricted to plan network (HMO) or preferred network (PPO)</td></tr>
         <tr><td>Referrals required</td><td>No</td><td>Yes for HMO plans; usually no for PPO</td></tr>
         <tr><td>Prior authorization</td><td>Required for limited services</td><td>Required for many more services</td></tr>
-        <tr><td>Part A deductible (2026)</td><td>$1,676 per benefit period</td><td>Plan-specific; may be $0 or different amount</td></tr>
+        <tr><td>Part A deductible (2026)</td><td>$1,736 per benefit period</td><td>Plan-specific; may be $0 or different amount</td></tr>
         <tr><td>Part B coinsurance</td><td>20% after deductible (no out-of-pocket max)</td><td>Varies by service; fixed copays common</td></tr>
-        <tr><td>Out-of-pocket maximum</td><td>None &mdash; unlimited exposure</td><td>$9,350 in-network maximum in 2026 (CMS limit)</td></tr>
+        <tr><td>Out-of-pocket maximum</td><td>None &mdash; unlimited exposure</td><td>$9,250 in-network maximum in 2026 (CMS limit)</td></tr>
         <tr><td>Supplemental benefits</td><td>Not included</td><td>Often includes dental, vision, hearing, fitness</td></tr>
         <tr><td>Drug coverage</td><td>Separate Part D plan needed</td><td>Usually included (MA-PD plans)</td></tr>
         <tr><td>Billing administration</td><td>CMS processes claims directly</td><td>Private insurer processes claims</td></tr>
     </tbody>
 </table>
 
-<p>The most important financial trade-off: Original Medicare has no out-of-pocket maximum, meaning a serious illness could cost you $20,000&ndash;$50,000+ in a single year. Medicare Advantage caps your exposure at the MOOP limit ($9,350 in-network in 2026), which is why MA plans are often the right financial choice &mdash; if you choose carefully and stay in-network.</p>
+<p>The most important financial trade-off: Original Medicare has no out-of-pocket maximum, meaning a serious illness could cost you $20,000&ndash;$50,000+ in a single year. Medicare Advantage caps your exposure at the MOOP limit ($9,250 in-network in 2026), which is why MA plans are often the right financial choice &mdash; if you choose carefully and stay in-network.</p>
 
 <h2 id="plan-types">3. MA plan types and network rules</h2>
 
@@ -180,7 +181,7 @@ register("medicare-advantage-billing", {
         <tr><td>2. Reconsideration</td><td>Qualified Independent Contractor (QIC)</td><td>30 days</td><td>72 hours</td></tr>
         <tr><td>3. ALJ Hearing</td><td>Administrative Law Judge (if &ge;$200 at stake, 2026)</td><td>90 days</td><td>10 days</td></tr>
         <tr><td>4. Medicare Appeals Council</td><td>Departmental Appeals Board</td><td>90 days</td><td>&mdash;</td></tr>
-        <tr><td>5. Federal District Court</td><td>Federal judiciary (if &ge;$1,760 at stake, 2026)</td><td>Varies</td><td>&mdash;</td></tr>
+        <tr><td>5. Federal District Court</td><td>Federal judiciary (if &ge;$1,960 at stake in 2026, $2,000 in 2027)</td><td>Varies</td><td>&mdash;</td></tr>
     </tbody>
 </table>
 
@@ -246,7 +247,7 @@ register("medicare-advantage-billing", {
 
     <div class="faq-item">
         <h3>How does Medicare Advantage billing differ from Original Medicare?</h3>
-        <p>Original Medicare has standardized cost-sharing with no out-of-pocket maximum. MA plans set their own cost-sharing (within CMS limits), must cap your annual out-of-pocket at $9,350 in-network (2026), and require you to use a network. MA plans also require prior authorization for many more services than Original Medicare. Billing disputes go through your MA plan rather than Medicare directly.</p>
+        <p>Original Medicare has standardized cost-sharing with no out-of-pocket maximum. MA plans set their own cost-sharing (within CMS limits), must cap your annual out-of-pocket at $9,250 in-network (2026), and require you to use a network. MA plans also require prior authorization for many more services than Original Medicare. Billing disputes go through your MA plan rather than Medicare directly.</p>
     </div>
 
     <div class="faq-item">
@@ -256,7 +257,7 @@ register("medicare-advantage-billing", {
 
     <div class="faq-item">
         <h3>What is the Medicare Advantage out-of-pocket maximum?</h3>
-        <p>In 2026, the CMS-set maximum is $9,350 for in-network services. Once you hit this limit, your plan covers 100% of covered in-network services for the rest of the year. Original Medicare has no out-of-pocket cap, making MA plans financially protective for beneficiaries with serious health conditions &mdash; as long as care stays in-network.</p>
+        <p>In 2026, the CMS-set maximum is $9,250 for in-network services. Once you hit this limit, your plan covers 100% of covered in-network services for the rest of the year. Original Medicare has no out-of-pocket cap, making MA plans financially protective for beneficiaries with serious health conditions &mdash; as long as care stays in-network.</p>
     </div>
 
     <div class="faq-item">

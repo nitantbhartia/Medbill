@@ -6,6 +6,7 @@ register("medical-debt-and-divorce", {
     "title": "Medical Debt and Divorce: Who Pays? (State-by-State)",
     "meta_description": "Divorcing with medical debt? In community property states, both spouses may owe. Learn how courts split medical debt, protect yourself, and avoid surprises.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -15,7 +16,7 @@ register("medical-debt-and-divorce", {
         },
         {
             "q": "Can a hospital come after me for my ex-spouse's medical bills?",
-            "a": "Yes, in some situations. Under the 'doctrine of necessities' (recognized in about 30 states), a spouse can be held liable for the other spouse's necessary medical expenses, even if their name isn't on the bill. This doctrine can survive divorce in some jurisdictions. Additionally, if you co-signed or guaranteed payment, creditors can pursue you regardless of what the divorce decree says.",
+            "a": "Yes, in some situations. Under the 'doctrine of necessities' (recognized in some states), a spouse can be held liable for the other spouse's necessary medical expenses, even if their name isn't on the bill. This doctrine can survive divorce in some jurisdictions. Additionally, if you co-signed or guaranteed payment, creditors can pursue you regardless of what the divorce decree says.",
         },
         {
             "q": "Does it matter if the medical debt was incurred before or during the marriage?",
@@ -112,7 +113,7 @@ register("medical-debt-and-divorce", {
 
 <h2 id="necessities">4. The doctrine of necessities: when you owe your spouse&rsquo;s bills</h2>
 
-<p>About <strong>30 states</strong> recognize the &ldquo;doctrine of necessities&rdquo; (also called &ldquo;necessaries&rdquo;), which holds that a spouse is liable for the other spouse&rsquo;s necessary living expenses, including medical care. This means a hospital or creditor can come after <em>you</em> for your spouse&rsquo;s medical bills&mdash;even if your name isn&rsquo;t on the bill.</p>
+<p>Some states recognize the &ldquo;doctrine of necessities&rdquo; (also called &ldquo;necessaries&rdquo;), which holds that a spouse is liable for the other spouse&rsquo;s necessary living expenses, including medical care. This means a hospital or creditor can come after <em>you</em> for your spouse&rsquo;s medical bills&mdash;even if your name isn&rsquo;t on the bill. Other states have ended or limited the rule. Minnesota&rsquo;s law, for example, now says spouses are not liable for each other&rsquo;s debts in most cases. See <a href="/guides/am-i-responsible-for-spouses-medical-bills/">the rules we checked state by state</a>.</p>
 
 <p>Key points about the necessities doctrine:</p>
 
@@ -212,7 +213,7 @@ register("medical-debt-and-divorce", {
 
     <div class="faq-item">
         <h3>Can a hospital come after me for my ex-spouse&rsquo;s medical bills?</h3>
-        <p>Yes, in some cases. Under the &ldquo;doctrine of necessities&rdquo; (recognized in ~30 states), a spouse can be liable for the other&rsquo;s necessary medical expenses. If you co-signed or both names are on the account, creditors can pursue either spouse.</p>
+        <p>Yes, in some cases. Under the &ldquo;doctrine of necessities&rdquo; (recognized in some states), a spouse can be liable for the other&rsquo;s necessary medical expenses. If you co-signed or both names are on the account, creditors can pursue either spouse.</p>
     </div>
 
     <div class="faq-item">
