@@ -6,16 +6,17 @@ register("medigap-medicare-supplement-guide", {
     "title": "Medigap Guide 2026: Plans, Costs, and When to Enroll",
     "meta_description": "Medigap (Medicare Supplement) plans cover the 20% Medicare doesn't pay. Compare Plans A, B, C, D, F, G, K, L, M, N&mdash;costs, coverage, and the best enrollment window for 2026.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
         {
             "q": "What is the best Medigap plan in 2026?",
-            "a": "Plan G is the most comprehensive Medigap plan available to new enrollees in 2026 (Plan F was eliminated for new Medicare enrollees after January 1, 2020). Plan G covers the Part B coinsurance, Part A deductible, Part A coinsurance, skilled nursing facility coinsurance, and foreign travel emergencies. You pay only the $257 annual Part B deductible. For most beneficiaries with ongoing medical needs, Plan G provides the most complete protection.",
+            "a": "Plan G is the most comprehensive Medigap plan available to new enrollees in 2026 (Plan F was eliminated for new Medicare enrollees after January 1, 2020). Plan G covers the Part B coinsurance, Part A deductible, Part A coinsurance, skilled nursing facility coinsurance, and foreign travel emergencies. You pay only the $283 annual Part B deductible. For most beneficiaries with ongoing medical needs, Plan G provides the most complete protection.",
         },
         {
             "q": "What is the difference between Medigap Plan F and Plan G?",
-            "a": "Plan F covers the Part B deductible ($257 in 2026) in addition to everything Plan G covers. Plan F is no longer available to people who became Medicare-eligible after January 1, 2020. If you are already enrolled in Plan F, you can keep it. For new enrollees, Plan G is the most comprehensive option and typically costs less than Plan F premiums.",
+            "a": "Plan F covers the Part B deductible ($283 in 2026, $292 in 2027) in addition to everything Plan G covers. Plan F is no longer available to people who became Medicare-eligible after January 1, 2020. If you are already enrolled in Plan F, you can keep it. For new enrollees, Plan G is the most comprehensive option and typically costs less than Plan F premiums.",
         },
         {
             "q": "When is the best time to enroll in Medigap?",
@@ -54,12 +55,12 @@ register("medigap-medicare-supplement-guide", {
 <p>The potential cost-sharing gaps that Medigap can cover include:</p>
 <ul>
     <li><strong>Medicare Part B coinsurance:</strong> The 20% you owe on all covered outpatient services, with no cap. This is the most valuable Medigap benefit for most enrollees.</li>
-    <li><strong>Medicare Part A deductible:</strong> $1,676 per benefit period in 2026. With multiple hospitalizations per year, this adds up fast.</li>
-    <li><strong>Medicare Part A coinsurance:</strong> $419/day for hospital days 61&ndash;90; $838/day for lifetime reserve days.</li>
-    <li><strong>Skilled nursing facility coinsurance:</strong> $209.50/day for days 21&ndash;100 of a SNF stay.</li>
+    <li><strong>Medicare Part A deductible:</strong> $1,736 per benefit period in 2026, $1,776 in 2027. With multiple hospitalizations per year, this adds up fast.</li>
+    <li><strong>Medicare Part A coinsurance:</strong> $434/day for hospital days 61&ndash;90; $868/day for lifetime reserve days.</li>
+    <li><strong>Skilled nursing facility coinsurance:</strong> $217/day for days 21&ndash;100 of a SNF stay.</li>
     <li><strong>Part B excess charges:</strong> The 15% above Medicare's approved amount that non-participating providers can charge (Plans F and G cover this).</li>
     <li><strong>Foreign travel emergencies:</strong> 80% of emergency care costs outside the U.S. after a $250 deductible (Plans C, D, F, G, M, N).</li>
-    <li><strong>Part B deductible:</strong> $257 in 2026. Only Plan F (not available to new enrollees) covers this.</li>
+    <li><strong>Part B deductible:</strong> $283 in 2026, $292 in 2027. Only Plan F (not available to new enrollees) covers this.</li>
 </ul>
 
 <h2 id="10-plans">The 10 Standardized Plan Types</h2>
@@ -88,7 +89,7 @@ register("medigap-medicare-supplement-guide", {
 <p>For most people comparing Medigap plans, the decision comes down to Plan G vs. Plan F (for those who can still get F) or Plan G vs. Plan N.</p>
 
 <h3>Plan F vs. Plan G</h3>
-<p>The only difference is that Plan F covers the $257 annual Part B deductible and Plan G does not. This means Plan F covers $257/year more than Plan G. However, Plan F premiums are typically $30&ndash;$60/month higher than Plan G. At $30/month higher, Plan F costs an extra $360/year to cover a $257 benefit&mdash;making Plan G the better financial deal for most enrollees.</p>
+<p>The only difference is that Plan F covers the $283 annual Part B deductible and Plan G does not. This means Plan F covers $283/year more than Plan G. However, Plan F premiums are typically $30&ndash;$60/month higher than Plan G. At $30/month higher, Plan F costs an extra $360/year to cover a $283 benefit&mdash;making Plan G the better financial deal for most enrollees.</p>
 
 <p>Plan F is also only available to people who became Medicare-eligible before January 1, 2020. If you first became eligible on or after that date, Plan F is not an option.</p>
 

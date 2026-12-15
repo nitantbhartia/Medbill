@@ -6,6 +6,7 @@ register("medicare-advantage-billing-problems", {
     "title": "Medicare Advantage Billing Problems: Prior Auth, Denials & How to Fight Back",
     "meta_description": "Medicare Advantage billing problems explained: prior auth delays, plan denials, out-of-network billing, CMS complaints, appeals, and when switching to Original Medicare makes sense.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -60,7 +61,7 @@ register("medicare-advantage-billing-problems", {
     <li>You receive an EOB (Explanation of Benefits) from the plan, not a Medicare Summary Notice</li>
 </ul>
 
-<p>On the positive side, MA plans are required to cap your out-of-pocket costs. In 2026, the maximum out-of-pocket for in-network services is $9,350 (federal cap). Original Medicare has no cap.</p>
+<p>On the positive side, MA plans are required to cap your out-of-pocket costs. In 2026, the maximum out-of-pocket for in-network services is $9,250 (federal cap). Original Medicare has no cap.</p>
 
 <h2 id="prior-auth">Prior Authorization: The Main Problem</h2>
 

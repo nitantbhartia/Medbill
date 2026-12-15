@@ -1,26 +1,24 @@
 GUIDE = {
     "slug": "is-hospital-required-to-give-itemized-bill",
     "title": "Is a Hospital Required to Give You an Itemized Bill?",
-    "meta_description": "Yes — you have the legal right to request an itemized hospital bill in all 50 states. Here's how to request it, what to look for, and what to do if they refuse.",
+    "meta_description": "Many states require hospitals to give you an itemized bill when you ask. How to request one in writing, what to look for, and what to do if they refuse.",
     "category": "Billing Basics",
     "published": "2026-04-15",
-    "reviewed_on": "2026-04-15",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "faqs": [
-        {"q": "Do I have a legal right to an itemized hospital bill?", "a": "Yes. All 50 states recognize patients' right to an itemized bill, and many have statutes requiring hospitals to provide one within a specific timeframe (typically 10–30 days of a written request). Federal price transparency rules and CMS conditions of participation also require hospitals to provide itemized bills upon request. A hospital that refuses is acting improperly."},
+        {"q": "Do I have a legal right to an itemized hospital bill?", "a": "In many states, yes. State laws differ on who must provide an itemized bill and how quickly. HIPAA also gives you the right to a copy of the billing records a hospital keeps about you, usually within 30 days of your request. Ask in writing, and check your state's rule if the hospital refuses."},
         {"q": "What is the difference between an itemized bill and a summary statement?", "a": "A summary statement (also called an Explanation of Benefits or UB-04 claim form) shows the total charges broken down by broad category — room and board, pharmacy, lab, etc. An itemized bill shows every individual service, supply, and medication as a separate line item with a CPT or HCPCS code, date, quantity, and charge. You need the itemized version to audit for errors."},
         {"q": "How do I request an itemized bill?", "a": "Call the hospital billing department and ask for an itemized bill. If they hesitate, cite your state's patient bill of rights or the AHA Patient Rights Statement. For best results, follow up in writing (letter or email) with 'This is a formal written request for a complete itemized statement of all charges for [your name, date of visit, account number].' Most hospitals comply within 5–10 business days."},
         {"q": "What should I look for in an itemized bill?", "a": "Look for: (1) duplicate charges — same CPT code on the same date, (2) charges for services you don't recall receiving, (3) unusually high quantities (e.g., 10 units of a medication you received once), (4) supply charges that seem excessive, and (5) any charge above 3x the Medicare rate. Compare each CPT code against the Medicare rate using BillKarma."},
     ],
-    "body": """<p class="lead">Yes — you have the right to an itemized hospital bill in every state. Hospitals routinely send summary statements that obscure individual charges. Requesting the itemized version is the first step in any bill audit, and it's your legal right.</p>
+    "body": """<p class="lead">Many states require hospitals to give you an itemized bill when you ask, and HIPAA lets you get a copy of your billing records in every state. The first statement you receive is often only a summary, so ask for the itemized version before you pay.</p>
 
 <h2>Your legal right to an itemized bill</h2>
-<p>Multiple legal frameworks establish this right:</p>
+<p>Two kinds of law can help:</p>
 <ul>
-  <li><strong>State patient bill of rights laws:</strong> Most states have statutes requiring itemized bills within 10–30 days of a written request. Many specify financial penalties for hospitals that refuse.</li>
-  <li><strong>CMS Conditions of Participation:</strong> Hospitals that accept Medicare must provide itemized bills upon patient request as a condition of their Medicare certification.</li>
-  <li><strong>The American Hospital Association Patient Rights Statement:</strong> Recognizes patients' right to an itemized copy of their bill.</li>
-  <li><strong>HIPAA:</strong> While primarily a privacy law, HIPAA access rights allow patients to request medical records, which can include billing records.</li>
+  <li><strong>State patient bill of rights laws:</strong> Many states have a law requiring itemized bills on request. Deadlines and penalties vary.</li>
+  <li><strong>HIPAA:</strong> Your right to see your health records <a href="https://www.law.cornell.edu/cfr/text/45/164.524" target="_blank" rel="noopener">includes billing records</a>. The hospital generally has 30 days to respond.</li>
 </ul>
 
 <h2>How to request an itemized bill</h2>
@@ -51,5 +49,5 @@ GUIDE = {
   <li>Check quantities on supply items (IV bags, medications, surgical supplies).</li>
 </ol>
 
-<div class="key-takeaway"><strong>Bottom line:</strong> You have a legal right to an itemized bill in all 50 states. Don't pay from the summary — request the line-by-line version, check every CPT code against Medicare rates, and dispute anything that doesn't add up. Nearly half of all hospital bills contain at least one error.</div>""",
+<div class="key-takeaway"><strong>Bottom line:</strong> Ask for the itemized bill in writing. Don't pay from the summary — request the line-by-line version, check every CPT code against Medicare rates, and dispute anything that doesn't add up.</div>""",
 }

@@ -6,6 +6,7 @@ register("medicare-part-d-explained", {
     "title": "Medicare Part D Explained: Drug Coverage in 2026",
     "meta_description": "Medicare Part D caps out-of-pocket drug costs at $2,000 in 2026. Learn formulary tiers, the late enrollment penalty, Extra Help, and how to appeal a denial.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -23,7 +24,7 @@ register("medicare-part-d-explained", {
         },
         {
             "q": "What is the Medicare Part D late enrollment penalty?",
-            "a": "If you do not enroll in Part D when you first become eligible (typically at age 65) and go more than 63 days without creditable drug coverage, you will owe a permanent late enrollment penalty. The penalty is 1% of the national base beneficiary premium ($36.78 in 2026) for each full month you were without coverage. For example, 24 months without coverage adds a permanent $8.83/month penalty&mdash;for life. The penalty increases each year as the base premium rises.",
+            "a": "If you do not enroll in Part D when you first become eligible (typically at age 65) and go more than 63 days without creditable drug coverage, you will owe a permanent late enrollment penalty. The penalty is 1% of the national base beneficiary premium ($38.99 in 2026, $41.33 in 2027) for each full month you were without coverage. For example, 24 months without coverage adds a permanent $8.83/month penalty&mdash;for life. The penalty increases each year as the base premium rises.",
         },
         {
             "q": "How do I appeal a Part D formulary denial?",
@@ -124,9 +125,9 @@ register("medicare-part-d-explained", {
 
 <h2 id="late-penalty">4. Late enrollment penalty</h2>
 
-<p>If you go 63 or more consecutive days without creditable drug coverage after your Initial Enrollment Period ends, you will owe a permanent late enrollment penalty when you do enroll in Part D. The penalty equals 1% of the national base beneficiary premium ($36.78 in 2026) multiplied by the number of full uncovered months.</p>
+<p>If you go 63 or more consecutive days without creditable drug coverage after your Initial Enrollment Period ends, you will owe a permanent late enrollment penalty when you do enroll in Part D. The penalty equals 1% of the national base beneficiary premium ($38.99 in 2026, $41.33 in 2027) multiplied by the number of full uncovered months.</p>
 
-<p>Example: You were eligible at 65 but waited until 67 to enroll&mdash;24 months without coverage. Your penalty: 24% x $36.78 = <strong>$8.83/month</strong>, permanently added to your Part D premium. Over 20 years of retirement, that totals more than $2,100 in unnecessary penalty payments.</p>
+<p>Example: You were eligible at 65 but waited until 67 to enroll&mdash;24 months without coverage. Your penalty: 24% x $38.99 = $9.36, rounded to <strong>$9.40/month</strong> in 2026, permanently added to your Part D premium. Over 20 years, that totals more than $2,200 in unnecessary penalty payments.</p>
 
 <p>Creditable coverage (employer drug plans, TRICARE, VA benefits, FEHB) pauses the penalty clock. Always get a &ldquo;creditable coverage&rdquo; notice from your employer and keep it for your records.</p>
 
@@ -209,7 +210,7 @@ register("medicare-part-d-explained", {
     </div>
     <div class="faq-item">
         <h3>What is the Medicare Part D late enrollment penalty?</h3>
-        <p>The penalty is 1% of the national base beneficiary premium ($36.78 in 2026) for each full month you went without creditable drug coverage after your Initial Enrollment Period. The penalty is permanent and increases each year as the base premium rises. Employer drug coverage, TRICARE, VA, and FEHB all count as creditable coverage.</p>
+        <p>The penalty is 1% of the national base beneficiary premium ($38.99 in 2026, $41.33 in 2027) for each full month you went without creditable drug coverage after your Initial Enrollment Period. The penalty is permanent and increases each year as the base premium rises. Employer drug coverage, TRICARE, VA, and FEHB all count as creditable coverage.</p>
     </div>
     <div class="faq-item">
         <h3>How do I appeal a Part D formulary denial?</h3>

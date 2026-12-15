@@ -6,6 +6,7 @@ register("kidney-stone-treatment-cost", {
     "title": "Kidney Stone Treatment Cost in 2026: ER, Shockwave & Surgery",
     "meta_description": "Kidney stone treatment costs range from $3,000 for an ER visit to $50,000+ for surgery. Learn what Medicare covers, how observation status affects your bill, and common billing errors to watch for.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -107,13 +108,13 @@ register("kidney-stone-treatment-cost", {
     </thead>
     <tbody>
         <tr><td>Medicare billing</td><td>Part A (hospital insurance)</td><td>Part B (medical insurance)</td></tr>
-        <tr><td>Medicare patient cost</td><td>$1,676 deductible (2026), then $0 for 60 days</td><td>20% coinsurance on all services, no cap</td></tr>
+        <tr><td>Medicare patient cost</td><td>$1,736 deductible (2026), then $0 for 60 days</td><td>20% coinsurance on all services, no cap</td></tr>
         <tr><td>Skilled nursing facility eligibility</td><td>Qualifies after 3-night inpatient stay</td><td>Does NOT qualify (observation doesn&rsquo;t count)</td></tr>
         <tr><td>Commercial insurance</td><td>Inpatient benefits apply</td><td>Outpatient benefits apply (often higher cost-sharing)</td></tr>
     </tbody>
 </table>
 
-<p>If you are kept overnight for kidney stone management, ask your doctor directly: <em>&ldquo;Am I being formally admitted as an inpatient or placed under observation?&rdquo;</em> You have the right to know your status. If placed under observation and you believe inpatient admission was warranted, you can request a review. Medicare patients can contact their Quality Improvement Organization (QIO) to appeal a hospital&rsquo;s decision to keep them as outpatient/observation.</p>
+<p>If you are kept overnight for kidney stone management, ask your doctor directly: <em>&ldquo;Am I being formally admitted as an inpatient or placed under observation?&rdquo;</em> You have the right to know your status. If placed under observation and you believe inpatient admission was warranted, ask for a review before you leave the hospital. For Medicare patients: If you were admitted as an inpatient and then switched to observation, you may be able to <a href="/guides/hospital-changed-inpatient-to-observation-appeal/">file a fast appeal</a>. That appeal does not cover stays that were observation the whole time.</p>
 
 <h2 id="insurance-coverage">4. Insurance coverage and Medicare DRGs</h2>
 

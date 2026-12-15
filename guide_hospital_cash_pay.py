@@ -4,14 +4,15 @@ from guides import register, _embed
 
 register("hospital-cash-pay-self-pay-discount", {
     "title": "Paying Cash at a Hospital",
-    "meta_description": "Cash prices at hospitals average 52% below gross charges. With high-deductible plans, you may save more paying cash than running through insurance. Here's.",
+    "meta_description": "When paying a hospital's cash price beats using your insurance, how to find the posted price, and why the payment may not count toward your deductible.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
         {
             "q": "Can I pay cash at a hospital even if I have insurance?",
-            "a": "Yes. You can choose to pay cash for any service, even if you have active insurance coverage. The hospital cannot require you to bill your insurance. However, you should weigh this carefully: if you pay cash, that payment typically does not count toward your deductible or out-of-pocket maximum, so it may not help you reach the threshold where your insurance starts covering 100% of costs.",
+            "a": "You can ask. Under a HIPAA rule, if you pay for a service in full yourself, the hospital must honor your request not to share that information with your health plan, unless a law requires it to. The hospital may ask for payment up front, and its contract with your insurer may affect whether it offers you the cash price. However, you should weigh this carefully: if you pay cash, that payment typically does not count toward your deductible or out-of-pocket maximum, so it may not help you reach the threshold where your insurance starts covering 100% of costs.",
         },
         {
             "q": "What is a discounted cash price at a hospital?",
@@ -35,7 +36,7 @@ register("hospital-cash-pay-self-pay-discount", {
         },
     ],
     "body": f"""
-<p class="lead">The average hospital&rsquo;s discounted cash price is <strong>52% below the gross charge</strong> for the same procedure, according to BillKarma&rsquo;s analysis of 6,000+ hospital price transparency files. And with more than 60% of Americans now enrolled in high-deductible health plans, millions of patients are effectively paying cash for much of their care anyway &mdash; just at the gross charge rate, without realizing a lower cash price exists. Here&rsquo;s how to find it, use it, and negotiate it further.</p>
+<p class="lead">A hospital&rsquo;s cash price can be lower than what you would pay through insurance before you meet your deductible, and sometimes it is higher. Here&rsquo;s how to find it, use it, and negotiate it further.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -65,7 +66,7 @@ register("hospital-cash-pay-self-pay-discount", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>You haven&rsquo;t met your deductible and the procedure costs less than your remaining deductible</td><td><strong>Very likely yes</strong></td><td>You&rsquo;re paying out of pocket either way &mdash; the cash price is almost always lower than the insured gross charge you&rsquo;d owe</td></tr>
+        <tr><td>You haven&rsquo;t met your deductible and the procedure costs less than your remaining deductible</td><td><strong>Very likely yes</strong></td><td>You&rsquo;re paying out of pocket either way &mdash; compare the cash price with your plan&rsquo;s negotiated rate and pay the lower one</td></tr>
         <tr><td>You&rsquo;re uninsured</td><td><strong>Yes</strong></td><td>Always ask for the discounted cash price instead of paying the gross charge</td></tr>
         <tr><td>The procedure is elective and shoppable (imaging, colonoscopy, non-urgent surgery)</td><td><strong>Often yes</strong></td><td>You have time to compare cash prices across facilities and negotiate</td></tr>
         <tr><td>Your insurer&rsquo;s negotiated rate at this hospital is close to the cash price</td><td><strong>Depends</strong></td><td>If the negotiated rate is lower, use insurance so the payment counts toward your deductible</td></tr>
@@ -84,7 +85,7 @@ register("hospital-cash-pay-self-pay-discount", {
 
 <p>The <strong>discounted cash price</strong> is the amount a hospital will accept from a patient paying without insurance. It is distinct from the gross charge (chargemaster list price) in an important way: it is the actual transactable price, not a fictional starting point.</p>
 
-<p>BillKarma pulls cash prices from the <code>hospital_prices.cash_price</code> field in our database, sourced directly from each hospital&rsquo;s CMS transparency file. You can see it on every hospital profile page and in our procedure search.</p>
+<p>BillKarma pulls cash prices from the price file each hospital must post. You can see it on every hospital profile page and in our procedure search.</p>
 
 <p><strong>How to find the cash price for your procedure:</strong></p>
 <ol>
@@ -272,11 +273,11 @@ register("hospital-cash-pay-self-pay-discount", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Can I pay cash at a hospital even if I have insurance?</h3>
-        <p>Yes. You can pay cash for any service regardless of whether you have insurance. The hospital cannot require you to bill your insurance. However, cash payments do not count toward your deductible or out-of-pocket maximum, so weigh whether you&rsquo;re likely to hit those thresholds during the plan year before opting out of insurance for a given procedure.</p>
+        <p>You can ask. Under a HIPAA rule, if you pay for a service in full yourself, the hospital must honor your request not to share that information with your health plan, unless a law requires it to. The hospital may ask for payment up front, and its contract with your insurer may affect whether it offers you the cash price. See <a href="/guides/use-cash-price-instead-of-insurance/">how to use the cash price instead of insurance</a>. However, cash payments do not count toward your deductible or out-of-pocket maximum, so weigh whether you&rsquo;re likely to hit those thresholds during the plan year before opting out of insurance for a given procedure.</p>
     </div>
     <div class="faq-item">
         <h3>What is a discounted cash price at a hospital?</h3>
-        <p>It is one of five price types CMS requires hospitals to post in their annual machine-readable price transparency files. It is the amount a hospital will accept from a patient paying without going through insurance &mdash; always lower than the gross charge (chargemaster price), and sometimes lower than some insurers&rsquo; negotiated rates. BillKarma pulls these prices from the <code>hospital_prices.cash_price</code> field for every hospital in our database.</p>
+        <p>It is one of five price types CMS requires hospitals to post in their annual machine-readable price transparency files. It is the amount a hospital will accept from a patient paying without going through insurance &mdash; always lower than the gross charge (chargemaster price), and sometimes lower than some insurers&rsquo; negotiated rates. BillKarma shows them where a hospital has posted a usable file.</p>
     </div>
     <div class="faq-item">
         <h3>How do I find a hospital&rsquo;s cash price before my procedure?</h3>

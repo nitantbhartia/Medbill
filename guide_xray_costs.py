@@ -6,6 +6,7 @@ register("how-much-does-xray-cost", {
     "title": "How Much Does an X-Ray Cost in 2026? (By Body Part)",
     "meta_description": "X-rays cost $100-$1,000 without insurance depending on body part and location. See costs for chest, hand, foot, spine, and knee X-rays plus how to save.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,7 +28,7 @@ register("how-much-does-xray-cost", {
         },
         {
             "q": "How much does Medicare pay for X-rays?",
-            "a": "Medicare pays $15-$50 for most X-rays (technical + professional components combined) at freestanding facilities, and $30-$100 at hospital outpatient departments. You pay 20% coinsurance after the Part B deductible ($257). A chest X-ray under Medicare costs you about $5-$8 out of pocket at a freestanding center.",
+            "a": "Medicare pays $15-$50 for most X-rays (technical + professional components combined) at freestanding facilities, and $30-$100 at hospital outpatient departments. You pay 20% coinsurance after the Part B deductible ($283 in 2026, $292 in 2027). A chest X-ray under Medicare costs you about $5-$8 out of pocket at a freestanding center.",
         },
     ],
     "body": f"""
@@ -115,7 +116,7 @@ register("how-much-does-xray-cost", {
 </ul>
 
 <h3>Medicare</h3>
-<p>Medicare Part B covers diagnostic X-rays at 80% after the $257 annual deductible. Your 20% coinsurance on most X-rays is <strong>$5&ndash;$15</strong> at freestanding centers. At hospital outpatient departments, it&rsquo;s $10&ndash;$30.</p>
+<p>Medicare Part B covers diagnostic X-rays at 80% after the $283 annual deductible (2026). Your 20% coinsurance on most X-rays is <strong>$5&ndash;$15</strong> at freestanding centers. At hospital outpatient departments, it&rsquo;s $10&ndash;$30.</p>
 
 <h2 id="xray-vs-ct-mri">5. When you need an X-ray vs. CT or MRI</h2>
 
@@ -175,7 +176,7 @@ register("how-much-does-xray-cost", {
 
     <div class="faq-item">
         <h3>How much does Medicare pay for X-rays?</h3>
-        <p>$15&ndash;$50 for most X-rays at freestanding facilities. You pay 20% coinsurance ($5&ndash;$15) after the $257 Part B deductible.</p>
+        <p>$15&ndash;$50 for most X-rays at freestanding facilities. You pay 20% coinsurance ($5&ndash;$15) after the $283 Part B deductible (2026).</p>
     </div>
 </div>
 

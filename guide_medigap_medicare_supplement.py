@@ -6,16 +6,17 @@ register("medigap-medicare-supplement", {
     "title": "Medigap Plans Explained: Medicare Supplement Guide (2026)",
     "meta_description": "Medigap Plan G covers nearly all Medicare gaps for $100\u2013$400/month. Compare Plans A\u2013N, premiums, and Advantage vs. Medigap to find your best fit in 2026.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
         {
             "q": "What is a Medigap plan and how does it work?",
-            "a": "A Medigap plan (also called a Medicare Supplement plan) is private health insurance that fills the cost gaps left by Original Medicare Parts A and B. Original Medicare typically pays 80% of approved costs after you meet the Part B deductible ($257 in 2026); Medigap pays some or all of the remaining 20%, plus other out-of-pocket costs like the Part A hospital deductible ($1,676 per benefit period in 2026) and excess charges. You keep your Original Medicare coverage and use Medigap as a secondary payer. Medigap plans are standardized by federal law, meaning a Plan G from one insurer covers the exact same benefits as a Plan G from any other insurer&mdash;only the premium differs.",
+            "a": "A Medigap plan (also called a Medicare Supplement plan) is private health insurance that fills the cost gaps left by Original Medicare Parts A and B. Original Medicare typically pays 80% of approved costs after you meet the Part B deductible ($283 in 2026, $292 in 2027); Medigap pays some or all of the remaining 20%, plus other out-of-pocket costs like the Part A hospital deductible ($1,736 per benefit period in 2026, $1,776 in 2027) and excess charges. You keep your Original Medicare coverage and use Medigap as a secondary payer. Medigap plans are standardized by federal law, meaning a Plan G from one insurer covers the exact same benefits as a Plan G from any other insurer&mdash;only the premium differs.",
         },
         {
             "q": "What does Medigap Plan G cover in 2026?",
-            "a": "Plan G covers: the Part A hospital coinsurance and an additional 365 hospital days after Medicare benefits are exhausted; the Part A hospice care coinsurance or copayment; the Part A deductible ($1,676 per benefit period); the Part B coinsurance or copayment; the Part B excess charges; skilled nursing facility coinsurance; and foreign travel emergency coverage (80% up to $50,000 lifetime, after $250 deductible). The only gap Plan G does not cover is the Part B deductible ($257 in 2026). Because Plan F (which covers the Part B deductible) is no longer available to new Medicare enrollees as of 2020, Plan G has become the most comprehensive option for new enrollees.",
+            "a": "Plan G covers: the Part A hospital coinsurance and an additional 365 hospital days after Medicare benefits are exhausted; the Part A hospice care coinsurance or copayment; the Part A deductible ($1,736 per benefit period in 2026, $1,776 in 2027); the Part B coinsurance or copayment; the Part B excess charges; skilled nursing facility coinsurance; and foreign travel emergency coverage (80% up to $50,000 lifetime, after $250 deductible). The only gap Plan G does not cover is the Part B deductible ($283 in 2026, $292 in 2027). Because Plan F (which covers the Part B deductible) is no longer available to new Medicare enrollees as of 2020, Plan G has become the most comprehensive option for new enrollees.",
         },
         {
             "q": "What is the difference between Medigap Plan G and Plan N?",
@@ -31,7 +32,7 @@ register("medigap-medicare-supplement", {
         },
     ],
     "body": f"""
-<p class="lead">Original Medicare leaves you with significant cost exposure: a Part A hospital deductible of <strong>$1,676 per benefit period</strong>, a Part B coinsurance of <strong>20% with no cap</strong>, and daily coinsurance for extended hospital stays that can reach <strong>$1,118 per day</strong> after 90 days. Medigap insurance fills these gaps&mdash;and BillKarma&rsquo;s analysis shows that Medicare beneficiaries with Plan G or Plan N <strong>average $4,200 less per year in out-of-pocket costs</strong> than those with Original Medicare alone. This guide explains every plan option, current 2026 premiums, and how to choose between Medigap and Medicare Advantage.</p>
+<p class="lead">Original Medicare leaves you with significant cost exposure: a Part A hospital deductible of <strong>$1,736 per benefit period in 2026</strong> ($1,776 in 2027), a Part B coinsurance of <strong>20% with no cap</strong>, and daily coinsurance for extended hospital stays that reaches <strong>$868 per day</strong> for lifetime reserve days in 2026 ($888 in 2027). Medigap insurance fills most of these gaps. This guide explains every plan option, current 2026 premiums, and how to choose between Medigap and Medicare Advantage.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -62,18 +63,18 @@ register("medigap-medicare-supplement", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>Part A hospital deductible (per benefit period)</td><td>$1,676</td><td>Yes (Plans C, D, F, G, M, N partially)</td></tr>
-        <tr><td>Part A hospital coinsurance (days 61&ndash;90)</td><td>$419/day</td><td>Yes (all plans)</td></tr>
-        <tr><td>Part A hospital coinsurance (days 91+, lifetime reserve)</td><td>$838/day</td><td>Yes (all plans)</td></tr>
-        <tr><td>Part B deductible</td><td>$257/year</td><td>Plans C and F only (not available to new enrollees since 2020)</td></tr>
+        <tr><td>Part A hospital deductible (per benefit period)</td><td>$1,736</td><td>Yes (Plans C, D, F, G, M, N partially)</td></tr>
+        <tr><td>Part A hospital coinsurance (days 61&ndash;90)</td><td>$434/day</td><td>Yes (all plans)</td></tr>
+        <tr><td>Part A hospital coinsurance (days 91+, lifetime reserve)</td><td>$868/day</td><td>Yes (all plans)</td></tr>
+        <tr><td>Part B deductible</td><td>$283/year</td><td>Plans C and F only (not available to new enrollees since 2020)</td></tr>
         <tr><td>Part B coinsurance (20% of all approved services)</td><td>Unlimited</td><td>Yes (all plans except K and L, which cover partial)</td></tr>
         <tr><td>Part B excess charges</td><td>Up to 15% above Medicare</td><td>Plans F and G only</td></tr>
-        <tr><td>Skilled nursing facility coinsurance (days 21&ndash;100)</td><td>$209.50/day</td><td>Most plans (not A or B)</td></tr>
+        <tr><td>Skilled nursing facility coinsurance (days 21&ndash;100)</td><td>$217/day</td><td>Most plans (not A or B)</td></tr>
         <tr><td>Foreign travel emergency (up to $50,000)</td><td>80% after $250 deductible</td><td>Plans C, D, F, G, M, N</td></tr>
     </tbody>
 </table>
 
-<p>The Part B coinsurance gap is the most financially dangerous for high utilizers of medical services. Without Medigap, a Medicare beneficiary who spends $60,000 in Medicare-approved charges in a year faces $12,000 in coinsurance. Plan G eliminates that exposure entirely (except for the $257 Part B deductible).</p>
+<p>The Part B coinsurance gap is the most financially dangerous for high utilizers of medical services. Without Medigap, a Medicare beneficiary who spends $60,000 in Medicare-approved charges in a year faces $12,000 in coinsurance. Plan G eliminates that exposure entirely (except for the $283 Part B deductible (2026)).</p>
 
 <h2 id="plan-comparison">2. Plan A through N comparison table</h2>
 
@@ -110,7 +111,7 @@ register("medigap-medicare-supplement", {
 <p>Plans C and F are no longer available to Medicare beneficiaries who became eligible on or after January 1, 2020. If you are already enrolled in Plan C or F, you may keep it.</p>
 
 <div class="key-takeaway">
-    <strong>For most new Medicare enrollees, Plan G offers the most comprehensive coverage available.</strong> It covers every Medicare gap except the $257 Part B deductible, which amounts to less than $22 per month in additional exposure&mdash;far less than the premium difference between Plan G and Plan F when F is available through the individual market.
+    <strong>For most new Medicare enrollees, Plan G offers the most comprehensive coverage available.</strong> It covers every Medicare gap except the $283 Part B deductible (2026), which amounts to less than $22 per month in additional exposure&mdash;far less than the premium difference between Plan G and Plan F when F is available through the individual market.
 </div>
 
 <h2 id="plan-g-plan-n">3. Plan G vs. Plan N: the most popular options</h2>
@@ -126,7 +127,7 @@ register("medigap-medicare-supplement", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>Part A deductible ($1,676)</td><td>Covered</td><td>Covered</td></tr>
+        <tr><td>Part A deductible ($1,736 in 2026, $1,776 in 2027)</td><td>Covered</td><td>Covered</td></tr>
         <tr><td>Part B coinsurance</td><td>Fully covered</td><td>Copay up to $20/office visit, $50/ER</td></tr>
         <tr><td>Part B excess charges</td><td>Covered</td><td>Not covered</td></tr>
         <tr><td>Skilled nursing coinsurance</td><td>Covered</td><td>Covered</td></tr>
@@ -184,12 +185,12 @@ register("medigap-medicare-supplement", {
     </thead>
     <tbody>
         <tr><td>Monthly premium</td><td>Part B ($185) + Medigap ($100&ndash;$400)</td><td>$0&ndash;$100 (often $0 for basic plans)</td></tr>
-        <tr><td>Annual out-of-pocket max</td><td>$257 (Part B deductible) + plan premium</td><td>Up to $9,350 in-network (2026 statutory max)</td></tr>
+        <tr><td>Annual out-of-pocket max</td><td>$283 (Part B deductible) + plan premium</td><td>Up to $9,250 in-network (2026 statutory max)</td></tr>
         <tr><td>Network restrictions</td><td>None &mdash; any Medicare-accepting provider</td><td>HMO: in-network only; PPO: in- and out-of-network</td></tr>
         <tr><td>Prior authorization</td><td>Required by Medicare (not by Medigap)</td><td>Required by the Advantage plan for most procedures</td></tr>
         <tr><td>Prescription drug coverage</td><td>Requires separate Part D plan</td><td>Usually included</td></tr>
         <tr><td>Extra benefits (dental, vision)</td><td>Not included</td><td>Often included</td></tr>
-        <tr><td>Predictability of costs</td><td>High &mdash; Plan G leaves only $257/year gap</td><td>Lower &mdash; OOP can reach $9,350+</td></tr>
+        <tr><td>Predictability of costs</td><td>High &mdash; Plan G leaves only the Part B deductible ($283 in 2026)</td><td>Lower &mdash; OOP can reach $9,250</td></tr>
         <tr><td>Best for</td><td>High utilizers; those wanting provider freedom</td><td>Healthy, lower utilizers; those wanting low premium</td></tr>
     </tbody>
 </table>
@@ -220,7 +221,7 @@ register("medigap-medicare-supplement", {
     <li><strong>Your provider submits the claim</strong> directly to Medicare. Medicare processes the claim and pays its share (typically 80% of the Medicare-approved amount).</li>
     <li><strong>Medicare automatically crossovers the claim</strong> to your Medigap insurer for the remaining cost-sharing. You do not need to file a separate claim for Medigap in most cases.</li>
     <li><strong>Your Medigap insurer pays</strong> the secondary portion according to your plan. For Plan G, that is the 20% coinsurance and the Part A deductible if applicable. You receive an Explanation of Benefits from each insurer.</li>
-    <li><strong>Your net cost</strong> on most services is $0 (after you have paid your $257 annual Part B deductible). For hospital stays with a Part A deductible, Plan G covers that deductible in full.</li>
+    <li><strong>Your net cost</strong> on most services is $0 (after you have paid your $283 annual Part B deductible). For hospital stays with a Part A deductible, Plan G covers that deductible in full.</li>
 </ol>
 
 <p><strong>When Medigap claims are denied:</strong> Medigap denial is rare, but it can occur if: (1) Medicare denies the underlying claim (Medigap cannot pay what Medicare refuses to cover), (2) the service is not covered by Medicare at all, or (3) there is a coordination of benefits error. If your Medigap claim is denied, request the denial in writing, confirm that Medicare did pay its share, and appeal using the insurer&rsquo;s grievance process.</p>
@@ -229,11 +230,11 @@ register("medigap-medicare-supplement", {
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
-    <h3>Hip replacement &mdash; Plan G keeps out-of-pocket to $257 on a $42,000 procedure</h3>
+    <h3>Hip replacement &mdash; Plan G keeps out-of-pocket to $283 on a $42,000 procedure</h3>
     <p>A 71-year-old retired nurse in Ohio enrolled in Medigap Plan G when she turned 65. In January 2026, she needed a total hip replacement. The hospital&rsquo;s charged amount: <strong>$42,000</strong>. Medicare&rsquo;s approved amount: <strong>$18,400</strong>.</p>
-    <p>Medicare paid 80% of the approved amount: <strong>$14,720</strong>. The remaining 20% coinsurance was <strong>$3,680</strong>. The hospital also billed the Part A inpatient deductible of <strong>$1,676</strong>. Total Medicare beneficiary liability before Medigap: <strong>$5,356</strong>.</p>
-    <p>Her Plan G paid the $3,680 coinsurance and the $1,676 Part A deductible in full. Her actual out-of-pocket cost for the entire hospitalization: <strong>$257</strong>&mdash;the annual Part B deductible she had already paid earlier in the year. She paid nothing additional.</p>
-    <p>Her Plan G premium was $185/month ($2,220/year). Against a single hospitalization saving her $5,356 in cost-sharing, Plan G returned more than two years of premiums in a single claim. She had also paid zero coinsurance on specialist visits and imaging throughout the year. <strong>Annual estimated out-of-pocket savings vs. Original Medicare alone: approximately $4,800.</strong></p>
+    <p>Medicare paid 80% of the approved amount: <strong>$14,720</strong>. The remaining 20% coinsurance was <strong>$3,680</strong>. The hospital also billed the Part A inpatient deductible of <strong>$1,736</strong>. Total Medicare beneficiary liability before Medigap: <strong>$5,416</strong>.</p>
+    <p>Her Plan G paid the $3,680 coinsurance and the $1,736 Part A deductible in full. Her actual out-of-pocket cost for the entire hospitalization: <strong>$283</strong>&mdash;the annual Part B deductible she had already paid earlier in the year. She paid nothing additional.</p>
+    <p>Her Plan G premium was $185/month ($2,220/year). Against a single hospitalization saving her $5,416 in cost-sharing, Plan G returned more than two years of premiums in a single claim. She had also paid zero coinsurance on specialist visits and imaging throughout the year. <strong>After premiums, she came out about $3,196 ahead on this one hospitalization.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -245,7 +246,7 @@ register("medigap-medicare-supplement", {
     </div>
     <div class="faq-item">
         <h3>What does Medigap Plan G cover in 2026?</h3>
-        <p>Plan G covers: the Part A hospital deductible ($1,676 per benefit period), all Part A and Part B coinsurance, skilled nursing facility coinsurance, Part B excess charges, and foreign travel emergency care (80% up to $50,000 lifetime). The only gap Plan G does not cover is the Part B deductible ($257 in 2026). It is the most comprehensive plan available to new Medicare enrollees since Plan F was closed to new enrollees in 2020.</p>
+        <p>Plan G covers: the Part A hospital deductible ($1,736 per benefit period in 2026, $1,776 in 2027), all Part A and Part B coinsurance, skilled nursing facility coinsurance, Part B excess charges, and foreign travel emergency care (80% up to $50,000 lifetime). The only gap Plan G does not cover is the Part B deductible ($283 in 2026, $292 in 2027). It is the most comprehensive plan available to new Medicare enrollees since Plan F was closed to new enrollees in 2020.</p>
     </div>
     <div class="faq-item">
         <h3>What is the difference between Medigap Plan G and Plan N?</h3>

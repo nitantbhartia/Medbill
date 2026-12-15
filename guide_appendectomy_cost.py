@@ -6,6 +6,7 @@ register("appendectomy-cost", {
     "title": "How Much Does an Appendectomy Cost in 2026?",
     "meta_description": "Emergency appendectomy costs $20,000–$50,000 on average. Perforated appendix can reach $100,000+. See CPT codes 44950, 44970, 44960 and how to fight surprise OON bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -166,7 +167,7 @@ register("appendectomy-cost", {
     </tbody>
 </table>
 
-<p>Medicare pays the hospital a fixed DRG rate regardless of what the hospital charges. The surgeon, anesthesiologist, and other physicians are paid separately under Part B. Medicare beneficiaries are responsible for the Part A deductible ($1,632 in 2026) and Part B coinsurance (20% after the Part B deductible of $257).</p>
+<p>Medicare pays the hospital a fixed DRG rate regardless of what the hospital charges. The surgeon, anesthesiologist, and other physicians are paid separately under Part B. Medicare beneficiaries are responsible for the Part A deductible ($1,632 in 2026) and Part B coinsurance (20% after the Part B deductible ($283 in 2026, $292 in 2027)).</p>
 
 <h2 id="billing-errors">7. Common billing errors in appendectomy claims</h2>
 

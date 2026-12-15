@@ -6,6 +6,7 @@ register("gallbladder-surgery-cost", {
     "title": "Gallbladder Surgery Cost in 2026: Full Breakdown",
     "meta_description": "Gallbladder removal costs $10,000-$25,000 at a hospital. Laparoscopic saves 30% vs open. See costs with and without insurance plus 5 ways to lower your bill.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -19,7 +20,7 @@ register("gallbladder-surgery-cost", {
         },
         {
             "q": "Does Medicare cover gallbladder surgery?",
-            "a": "Yes. Medicare covers cholecystectomy as medically necessary. Inpatient stays are billed under DRG 418 (laparoscopic cholecystectomy without complications, ~$8,500-$10,000) or DRG 417 (with complications, ~$13,000-$16,000). You pay the Part A deductible ($1,676). Outpatient laparoscopic cholecystectomy is also covered under Part B.",
+            "a": "Yes. Medicare covers cholecystectomy as medically necessary. Inpatient stays are billed under DRG 418 (laparoscopic cholecystectomy without complications, ~$8,500-$10,000) or DRG 417 (with complications, ~$13,000-$16,000). You pay the Part A deductible ($1,736 in 2026, $1,776 in 2027). Outpatient laparoscopic cholecystectomy is also covered under Part B.",
         },
         {
             "q": "Is laparoscopic gallbladder surgery cheaper than open?",
@@ -115,7 +116,7 @@ register("gallbladder-surgery-cost", {
     <tbody>
         <tr><td>Employer PPO</td><td>$12,000&ndash;$28,000</td><td>$1,500&ndash;$5,000</td></tr>
         <tr><td>HDHP</td><td>$12,000&ndash;$28,000</td><td>$3,000&ndash;$7,000</td></tr>
-        <tr><td>Medicare (inpatient)</td><td>$8,500&ndash;$10,000 (DRG)</td><td>$1,676 (Part A deductible)</td></tr>
+        <tr><td>Medicare (inpatient)</td><td>$8,500&ndash;$10,000 (DRG)</td><td>$1,736 in 2026 (Part A deductible)</td></tr>
         <tr><td>Medicaid</td><td>$6,000&ndash;$9,000</td><td>$0&ndash;$4</td></tr>
         <tr><td>Uninsured</td><td>$12,000&ndash;$35,000</td><td>Full amount (negotiate 40&ndash;60% off)</td></tr>
     </tbody>
@@ -183,7 +184,7 @@ register("gallbladder-surgery-cost", {
 
     <div class="faq-item">
         <h3>Does Medicare cover gallbladder surgery?</h3>
-        <p>Yes, under DRG 418 (~$8,500&ndash;$10,000 without complications). You pay the $1,676 Part A deductible. Outpatient laparoscopic cholecystectomy is covered under Part B with 20% coinsurance.</p>
+        <p>Yes, under DRG 418 (~$8,500&ndash;$10,000 without complications). You pay the $1,736 Part A deductible (2026). Outpatient laparoscopic cholecystectomy is covered under Part B with 20% coinsurance.</p>
     </div>
 
     <div class="faq-item">

@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("genetic-testing-cost", {
     "title": "Genetic Testing Cost & Insurance Coverage in 2026",
-    "meta_description": "Genetic testing costs range from $100 for carrier screening to $5,000+ for whole exome sequencing. Learn what insurance covers, when BRCA testing is free under ACA rules, and how billing errors affect 31% of genetic testing claims.",
+    "meta_description": "Genetic testing costs range from $100 for carrier screening to $5,000+ for whole exome sequencing. Learn what insurance covers, when BRCA testing is free under ACA rules, and which billing codes to check.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("genetic-testing-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Genetic testing has become dramatically more accessible&mdash;and more confusing from a billing standpoint. Costs range from <strong>under $100 for targeted carrier screening</strong> to <strong>$5,000 or more for whole exome sequencing</strong>. Insurance coverage depends heavily on the type of test, the clinical indication, and which lab you use. BillKarma data shows that <strong>genetic testing billing errors affect 31% of claims</strong>, mostly from incorrect CPT code selection for the specific gene tested. Here is what you need to know.</p>
+<p class="lead">Genetic testing has become dramatically more accessible&mdash;and more confusing from a billing standpoint. Costs range from <strong>under $100 for targeted carrier screening</strong> to <strong>$5,000 or more for whole exome sequencing</strong>. Insurance coverage depends heavily on the type of test, the clinical indication, and which lab you use. Billing depends on choosing the right CPT code for the specific gene tested, so check it. Here is what you need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -207,7 +208,7 @@ register("genetic-testing-cost", {
 
 <h2 id="billing-errors">8. Billing errors: wrong codes and unbundling</h2>
 
-<p>BillKarma data shows that <strong>genetic testing billing errors affect 31% of claims</strong>. The errors are different from other medical billing categories because they almost always involve coding specificity rather than simple duplicate or upcoding issues.</p>
+<p>Genetic testing errors often involve the specific code chosen, not just duplicates. Look for:</p>
 
 <p><strong>Incorrect CPT code for the specific gene tested (most common):</strong> The CPT code system for molecular pathology (81401&ndash;81479) has specific codes for hundreds of individual genes. Billing CPT 81479 (unlisted molecular pathology) when a specific code exists for the gene is both incorrect and almost guaranteed to trigger a denial. Conversely, billing a more expensive panel code when a targeted single-gene test was actually performed is an upcoding error. Both errors are common when billing staff are not familiar with the molecular pathology code set.</p>
 

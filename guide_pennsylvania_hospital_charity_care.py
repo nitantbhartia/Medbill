@@ -6,6 +6,7 @@ register("pennsylvania-hospital-charity-care", {
     "title": "Pennsylvania Hospital Charity Care: Act 169",
     "meta_description": "Pennsylvania's Act 169 requires hospitals to provide free care for low-income patients and bans wage garnishment for medical debt.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -212,13 +213,6 @@ register("pennsylvania-hospital-charity-care", {
     <p><strong>Situation:</strong> A Pittsburgh-area patient received a lawsuit summons from a medical debt collection agency seeking $6,800 on a 2023 hospital bill. The complaint referenced possible wage garnishment as a collection remedy.</p>
     <p><strong>Action:</strong> The patient&rsquo;s consumer attorney filed a written Answer citing Pennsylvania&rsquo;s prohibition on wage garnishment for consumer debt. The attorney also sent a letter to the collector explaining that even a court judgment does not entitle a private creditor to garnish Pennsylvania wages.</p>
     <p><strong>Outcome:</strong> The collection agency withdrew the lawsuit within 14 days of receiving the Answer. <strong>Amount saved: $6,800 in potential judgment exposure.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: Observation status misclassification corrected &mdash; $5,800 Part A deductible eliminated</h3>
-    <p><strong>Situation:</strong> A 71-year-old Medicare patient from Harrisburg spent 3 nights in a Pennsylvania hospital for a hip fracture evaluation. She was billed under observation status (outpatient) rather than inpatient. Her total Part B cost-sharing obligation was $5,800, compared to the $1,676 Part A deductible she would owe as an inpatient.</p>
-    <p><strong>Action:</strong> Her physician reviewed the chart and confirmed that her condition &mdash; inability to bear weight, risk of surgical intervention, elevated CRP &mdash; clearly met the two-midnight inpatient criteria. He amended the admission order, and the hospital reclassified the stay as inpatient.</p>
-    <p><strong>Outcome:</strong> The reclassification reduced her cost-sharing from $5,800 to $1,676 (the Part A deductible). Additionally, her 3-night inpatient stay now qualified her for Medicare skilled nursing facility coverage for her subsequent rehabilitation. <strong>Net savings: approximately $5,800 in immediate charges, plus avoided SNF out-of-pocket costs.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

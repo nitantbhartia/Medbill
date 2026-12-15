@@ -74,3 +74,4 @@ Not fixed, needs a person (details in the audit report): unsourced statistics an
 - Owner asked for 50 timely guides, live, with a sitemap submission. Topics, queries, sources, re-check dates and existing pages to refresh: `seo/trending-guides-2026-12-15.md`.
 - Same accuracy bar: no case studies, no unsourced statistics, examples labelled.
 - Next: in late January, check Search Console impressions for these slugs and fold any that compete with older guides.
+- Same day: corrected outdated or unsourced facts in older guides (list and open items in the file above). Guides now carry `reviewed_on` when edited, and the guides sitemap uses it as lastmod.

@@ -6,6 +6,7 @@ register("knee-arthroscopy-cost", {
     "title": "Knee Arthroscopy Cost in 2026: What to Expect",
     "meta_description": "Knee arthroscopy costs $5,000–$25,000+. At a surgery center it's 40–60% less. See costs by procedure type, Medicare coverage, CPT codes, and how to spot billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -87,7 +88,7 @@ register("knee-arthroscopy-cost", {
     <tbody>
         <tr><td>Employer PPO (meniscectomy, deductible not met)</td><td>$12,000&ndash;$18,000</td><td>Deductible ($1,500&ndash;$3,000) + 20% until OOP max</td></tr>
         <tr><td>Employer PPO (deductible met)</td><td>$12,000&ndash;$18,000</td><td>20% coinsurance (~$1,200&ndash;$1,800) up to OOP max</td></tr>
-        <tr><td>Medicare (outpatient, Part B)</td><td>APC payment</td><td>20% after Part B deductible ($257)</td></tr>
+        <tr><td>Medicare (outpatient, Part B)</td><td>APC payment</td><td>20% after Part B deductible ($283 in 2026, $292 in 2027)</td></tr>
         <tr><td>Medicaid</td><td>Medicaid rate</td><td>$0&ndash;$4</td></tr>
         <tr><td>Uninsured (hospital cash price)</td><td>$12,000&ndash;$25,000</td><td>Full amount (negotiate 40&ndash;60% reduction)</td></tr>
         <tr><td>Uninsured (ASC cash price)</td><td>$5,000&ndash;$12,000</td><td>Full amount (often posted online by ASCs)</td></tr>

@@ -66,17 +66,14 @@ Chosen from Search Console queries with no matching page, plus current news. Eac
 
 copay-card accumulators, TrumpRx and deductibles, newborn birthday rule, direct primary care and HSAs, missed-appointment fees, disability form fees, allergic-reaction ER monitoring, early-out collection vendors, pre-procedure pregnancy tests, full-body MRI, stitches in the ER.
 
-## Existing guides to refresh (not changed here)
+## Existing guides: what was corrected on 2026-12-15 and what is left
 
-- `going-uninsured-2027-hospital-bills`, `missed-open-enrollment-health-insurance-options`, `year-end-medical-bill-checklist`, `how-to-get-health-insurance`, `new-insurance-january-hospital-billed-old-plan`, `open-enrollment-health-insurance`, `how-to-choose-health-insurance`: Marketplace deadlines, if the extension is confirmed.
-- `observation-status-billing` and `medicare-observation-status-billing`: $1,676 is the 2025 Part A deductible (2026 is $1,736, 2027 is $1,776). 'No cap' on outpatient coinsurance is wrong per service.
-- `telehealth-billing-insurance`: Medicare home telehealth is not permanent; Medicare.gov says through Dec 31, 2027.
-- `what-preventive-care-is-free`: 99395 is ages 18-39 and 99396 is 40-64; unsourced 'BillKarma finding' of 42%.
-- `cobra-insurance-billing-guide`: 2024 premiums; unsourced BillKarma statistic.
-- `hospital-cash-pay-self-pay-discount`: overstates the right to keep a claim from insurance; unsourced data claims.
-- `is-hospital-required-to-give-itemized-bill`: 'all 50 states' claim is unsourced.
-- `pet-scan-cost`, `genetic-testing-cost`: unsourced figures. `medical-debt-and-divorce`: unsourced '30 states', and Minnesota changed its law in 2024.
-- `prior-authorization`: decision deadlines; the 72-hour and 7-day rules also cover Medicaid and CHIP.
-- `site-neutral-facility-fees-2026`: add New Mexico HB 306 and New York.
-- `er-doctor-bill-staffing-company`, `medical-bill-text-message-real-or-fake`: dead TeamHealth PDF link; use https://thbillpay.teamhealth.com/Information/FAQ.
-- HIPAA 30-day records guides: the limit drops to 15 calendar days by July 19, 2027.
+Corrected: Medicare 2025 amounts labelled 2026 (Part A $1,736, Part B $283, premium $202.90, 2027 amounts added in most places), both observation guides (appeal rights, 24-hour notice rule, cost example), telehealth, COBRA, preventive care, cash price, itemized bill, PET scan, genetic testing, divorce, prior authorization, site-neutral fees, ambulance, and the dead TeamHealth link.
+
+Still open:
+
+- Marketplace deadlines in `going-uninsured-2027-hospital-bills`, `missed-open-enrollment-health-insurance-options`, `year-end-medical-bill-checklist`, `how-to-get-health-insurance`, `new-insurance-january-hospital-billed-old-plan`, `open-enrollment-health-insurance`, `how-to-choose-health-insurance`: change only when HealthCare.gov posts the extension.
+- About 200 guides contain "BillKarma data/analysis" claims. Each needs a source from our own data, or removal.
+- Several older guides have source links that go to `#`, and case studies that name people or BillKarma results without an "illustrative" label.
+- HIPAA 30-day records guides: the limit is due to drop to 15 calendar days by July 19, 2027.
+- January 2027: switch 2026 Medicare amounts to 2027.

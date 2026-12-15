@@ -2667,8 +2667,8 @@ async def guides_sitemap():
 
     base = config.APP_URL.rstrip("/")
     guide_entries = "".join(
-        f"<url><loc>{base}/guides/{slug}/</loc><lastmod>{max(published, config.SITE_UPDATED)}</lastmod><priority>0.8</priority></url>"
-        for slug, published in get_guides_for_sitemap()
+        f"<url><loc>{base}/guides/{slug}/</loc><lastmod>{max(last_changed, config.SITE_UPDATED)}</lastmod><priority>0.8</priority></url>"
+        for slug, last_changed in get_guides_for_sitemap()
     )
     from guides import get_all_categories as _get_all_cats
     category_entries = "".join(

@@ -6,6 +6,7 @@ register("medical-device-billing", {
     "title": "Medical Device and Implant Billing",
     "meta_description": "Hospitals mark up medical devices 300-1000%. A $3,500 knee implant gets billed at $47,000. Learn how device pricing works, common markups, and how to dispute.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -185,7 +186,7 @@ register("medical-device-billing", {
     into the DRG payment. The hospital receives a single fixed payment for the entire episode &mdash; for
     example, approximately $12,000 for DRG 470 (major joint replacement without complications). The device
     is included. Medicare patients do not see an itemized device charge because the hospital absorbs it
-    within the DRG payment. Your out-of-pocket is the Part A deductible ($1,676 in 2026), regardless of
+    within the DRG payment. Your out-of-pocket is the Part A deductible ($1,736 in 2026, $1,776 in 2027), regardless of
     which implant was used.
 </p>
 

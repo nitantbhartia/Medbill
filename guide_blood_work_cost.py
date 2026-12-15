@@ -6,6 +6,7 @@ register("blood-work-cost", {
     "title": "Blood Work Cost Without Insurance in 2026 (Every Major Test)",
     "meta_description": "CMP costs $10–$120, CBC $8–$100, full annual panel $100–$500. Hospital labs charge 3–5x more than Quest or LabCorp. See every CPT code and how to avoid facility fee overcharges.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -171,7 +172,7 @@ register("blood-work-cost", {
 
 <ul>
     <li><strong>Commercial insurance:</strong> Labs are billed to your medical benefit. Each test has a CPT code and an allowed amount. If your deductible is not met, you pay the allowed amount. After deductible, you pay coinsurance (typically 20 to 30%). Most plans have $0 cost-sharing for in-network labs after deductible, but confirm with your specific plan.</li>
-    <li><strong>Medicare Part B:</strong> Covers 80% of the Medicare-approved amount for clinical laboratory services; you pay 20% coinsurance after the Part B deductible ($257 in 2026). However, clinical diagnostic lab tests ordered by your doctor are covered at 100% with $0 coinsurance under the Clinical Laboratory Fee Schedule&mdash;no deductible, no coinsurance. This applies to independent labs; hospital outpatient labs may be subject to the OPPS copayment instead.</li>
+    <li><strong>Medicare Part B:</strong> Covers 80% of the Medicare-approved amount for clinical laboratory services; you pay 20% coinsurance after the Part B deductible ($283 in 2026, $292 in 2027). However, clinical diagnostic lab tests ordered by your doctor are covered at 100% with $0 coinsurance under the Clinical Laboratory Fee Schedule&mdash;no deductible, no coinsurance. This applies to independent labs; hospital outpatient labs may be subject to the OPPS copayment instead.</li>
     <li><strong>Medicare Advantage:</strong> Plans vary widely. Some have $0 lab copays; others have tiered copays depending on whether labs are drawn at preferred vs. non-preferred facilities. Check your plan&rsquo;s Summary of Benefits.</li>
 </ul>
 

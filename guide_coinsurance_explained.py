@@ -6,6 +6,7 @@ register("what-is-coinsurance", {
     "title": "What Is Coinsurance? How the 80/20 Split Actually Works",
     "meta_description": "Coinsurance is the percentage you pay after your deductible is met. Learn how the 80/20 split works, how it differs from copays, and how to calculate your real exposure.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -232,11 +233,11 @@ register("what-is-coinsurance", {
     <tbody>
         <tr>
             <td><strong>Part A (Hospital)</strong></td>
-            <td>Days 1&ndash;60: $0 coinsurance after $1,676 deductible. Days 61&ndash;90: $419/day coinsurance. Days 91+: $838/day (lifetime reserve days).</td>
+            <td>Days 1&ndash;60: $0 coinsurance after $1,736 deductible (2026). Days 61&ndash;90: $434/day coinsurance. Days 91+: $868/day (lifetime reserve days).</td>
         </tr>
         <tr>
             <td><strong>Part B (Medical)</strong></td>
-            <td>20% coinsurance after $257 annual deductible for most covered services &mdash; with no out-of-pocket maximum. This is why Medigap plans are important for Medicare beneficiaries.</td>
+            <td>20% coinsurance after $283 annual deductible (2026) for most covered services &mdash; with no out-of-pocket maximum. This is why Medigap plans are important for Medicare beneficiaries.</td>
         </tr>
         <tr>
             <td><strong>Part D (Drugs)</strong></td>

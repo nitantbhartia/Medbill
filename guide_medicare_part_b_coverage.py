@@ -6,12 +6,13 @@ register("medicare-part-b-coverage-explained", {
     "title": "Medicare Part B Coverage Explained: What's Covered, What's Not, and the 20% Problem",
     "meta_description": "Medicare Part B covers doctor visits, outpatient care, and preventive services, but leaves you with 20% coinsurance forever. Learn costs, exclusions, and IRMAA surcharges for 2026.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
         {
             "q": "What is the Medicare Part B premium in 2026?",
-            "a": "The standard Medicare Part B premium in 2026 is $185 per month. Higher-income beneficiaries pay more under the Income-Related Monthly Adjustment Amount (IRMAA). If your modified adjusted gross income in 2024 exceeded $106,000 (individual) or $212,000 (married filing jointly), you pay a surcharge on top of the standard premium.",
+            "a": "The standard Medicare Part B premium in 2026 is $202.90 per month. Higher-income beneficiaries pay more under the Income-Related Monthly Adjustment Amount (IRMAA). If your modified adjusted gross income in 2024 exceeded $109,000 (individual) or $218,000 (married filing jointly), you pay a surcharge on top of the standard premium.",
         },
         {
             "q": "Does Medicare Part B cover dental, vision, and hearing?",
@@ -19,7 +20,7 @@ register("medicare-part-b-coverage-explained", {
         },
         {
             "q": "What is the Medicare Part B deductible in 2026?",
-            "a": "The Medicare Part B annual deductible in 2026 is $257. Once you meet this deductible in a calendar year, Medicare pays 80% of the approved amount for covered services and you pay the remaining 20% coinsurance with no cap.",
+            "a": "The Medicare Part B annual deductible in 2026 is $283. Once you meet this deductible in a calendar year, Medicare pays 80% of the approved amount for covered services and you pay the remaining 20% coinsurance with no cap.",
         },
         {
             "q": "How do I avoid the Medicare Part B IRMAA surcharge?",
@@ -31,7 +32,7 @@ register("medicare-part-b-coverage-explained", {
         },
     ],
     "body": f"""<article>
-<div class="answer-box"><strong>Quick Answer:</strong> Medicare Part B covers most outpatient medical services including doctor visits, preventive care, and durable medical equipment. After a $257 annual deductible, you pay 20% of every covered service with no cap&mdash;forever, unless you have Medigap. It does not cover dental, vision, hearing, or long-term care.</div>
+<div class="answer-box"><strong>Quick Answer:</strong> Medicare Part B covers most outpatient medical services including doctor visits, preventive care, and durable medical equipment. After a $283 annual deductible (2026), you pay 20% of every covered service with no cap&mdash;forever, unless you have Medigap. It does not cover dental, vision, hearing, or long-term care.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -94,8 +95,8 @@ register("medicare-part-b-coverage-explained", {
         <tr><th>Cost Component</th><th>2026 Amount</th><th>Notes</th></tr>
     </thead>
     <tbody>
-        <tr><td>Standard Monthly Premium</td><td>$185.00</td><td>Higher with IRMAA surcharge</td></tr>
-        <tr><td>Annual Deductible</td><td>$257.00</td><td>Per calendar year (January–December)</td></tr>
+        <tr><td>Standard Monthly Premium</td><td>$202.90</td><td>Higher with IRMAA surcharge</td></tr>
+        <tr><td>Annual Deductible</td><td>$283.00</td><td>Per calendar year (January–December)</td></tr>
         <tr><td>Coinsurance After Deductible</td><td>20%</td><td>No cap under Original Medicare</td></tr>
         <tr><td>Preventive Services</td><td>$0</td><td>No deductible or coinsurance applies</td></tr>
         <tr><td>Annual Wellness Visit</td><td>$0</td><td>Must be billed as preventive, not a regular visit</td></tr>
@@ -119,7 +120,7 @@ register("medicare-part-b-coverage-explained", {
 <p>This is not a hypothetical. Beneficiaries facing cancer, kidney disease, or other serious conditions frequently accumulate five-figure Part B obligations in a single year with no ceiling.</p>
 
 <div class="key-takeaway">
-    <strong>The fix for the 20% gap is Medigap.</strong> A Medigap Plan G covers the 20% Part B coinsurance after you pay the $257 annual deductible. Monthly premiums range from $100 to $300 depending on your age and location. For anyone with ongoing medical care, Medigap typically saves money within months.
+    <strong>The fix for the 20% gap is Medigap.</strong> A Medigap Plan G covers the 20% Part B coinsurance after you pay the $283 annual deductible (2026). Monthly premiums range from $100 to $300 depending on your age and location. For anyone with ongoing medical care, Medigap typically saves money within months.
 </div>
 
 <h2 id="dme">Durable Medical Equipment</h2>
@@ -146,11 +147,12 @@ register("medicare-part-b-coverage-explained", {
         <tr><th>2024 MAGI (Individual)</th><th>2024 MAGI (Married Filing Jointly)</th><th>2026 Monthly Premium</th></tr>
     </thead>
     <tbody>
-        <tr><td>&le;$106,000</td><td>&le;$212,000</td><td>$185.00</td></tr>
-        <tr><td>$106,001&ndash;$133,000</td><td>$212,001&ndash;$266,000</td><td>$259.00</td></tr>
-        <tr><td>$133,001&ndash;$167,000</td><td>$266,001&ndash;$334,000</td><td>$370.00</td></tr>
-        <tr><td>$167,001&ndash;$200,000</td><td>$334,001&ndash;$400,000</td><td>$480.90</td></tr>
-        <tr><td>&gt;$500,000</td><td>&gt;$750,000</td><td>$591.90</td></tr>
+        <tr><td>&le;$109,000</td><td>&le;$218,000</td><td>$202.90</td></tr>
+        <tr><td>$109,001&ndash;$137,000</td><td>$218,001&ndash;$274,000</td><td>$284.10</td></tr>
+        <tr><td>$137,001&ndash;$171,000</td><td>$274,001&ndash;$342,000</td><td>$405.80</td></tr>
+        <tr><td>$171,001&ndash;$205,000</td><td>$342,001&ndash;$410,000</td><td>$527.50</td></tr>
+        <tr><td>$205,001 to under $500,000</td><td>$410,001 to under $750,000</td><td>$649.20</td></tr>
+        <tr><td>$500,000 or more</td><td>$750,000 or more</td><td>$689.90</td></tr>
     </tbody>
 </table>
 
@@ -160,9 +162,11 @@ register("medicare-part-b-coverage-explained", {
 
 <p>The best time to enroll in a Medigap (Medicare Supplement) plan is during your six-month open enrollment window that starts the month you turn 65 and enroll in Part B. During this window, insurers cannot deny you coverage or charge you more due to pre-existing conditions.</p>
 
-<p>Outside this window, you may face medical underwriting&mdash;meaning you can be denied or charged more based on your health history. The most popular Medigap plan is <strong>Plan G</strong>, which covers the Part B coinsurance, the Part A deductible, and skilled nursing coinsurance, leaving you responsible only for the $257 annual deductible.</p>
+<p>Outside this window, you may face medical underwriting&mdash;meaning you can be denied or charged more based on your health history. The most popular Medigap plan is <strong>Plan G</strong>, which covers the Part B coinsurance, the Part A deductible, and skilled nursing coinsurance, leaving you responsible only for the $283 annual deductible (2026).</p>
 
 <ul class="sources-list">
+    <li><a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener">CMS &mdash; 2027 Medicare Parts A &amp; B Premiums and Deductibles</a></li>
+    <li><a href="https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener">CMS &mdash; 2026 Medicare Parts A &amp; B Premiums and Deductibles</a></li>
     <li><a href="https://www.medicare.gov/your-medicare-costs/part-b-costs" target="_blank" rel="noopener">Medicare.gov &mdash; Part B Costs</a></li>
     <li><a href="https://www.cms.gov/medicare/enrollment-renewal/part-b" target="_blank" rel="noopener">CMS &mdash; Medicare Part B Enrollment</a></li>
     <li><a href="https://www.ssa.gov/forms/ssa-44.pdf" target="_blank" rel="noopener">SSA Form SSA-44 &mdash; IRMAA Life-Changing Event Request</a></li>

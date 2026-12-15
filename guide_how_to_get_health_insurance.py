@@ -6,6 +6,7 @@ register("how-to-get-health-insurance", {
     "title": "How to Get Health Insurance in 2026: All Your Options",
     "meta_description": "6 ways to get health insurance in 2026: employer, ACA marketplace, Medicaid, Medicare, CHIP, and COBRA. Step-by-step guide to finding and enrolling in coverage.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -151,7 +152,7 @@ register("how-to-get-health-insurance", {
 
 <ul>
     <li><strong>Part A (Hospital Insurance):</strong> Covers inpatient hospital stays, skilled nursing facility care, hospice. Most people pay $0 premium if they or a spouse worked 40+ quarters paying Medicare taxes.</li>
-    <li><strong>Part B (Medical Insurance):</strong> Covers outpatient services, doctor visits, preventive care. Standard 2026 premium: $185/month.</li>
+    <li><strong>Part B (Medical Insurance):</strong> Covers outpatient services, doctor visits, preventive care. Standard 2026 premium: $202.90/month.</li>
     <li><strong>Part C (Medicare Advantage):</strong> Private insurance plans that bundle Part A and B, often with drug coverage. May offer lower cost-sharing and extra benefits.</li>
     <li><strong>Part D (Prescription Drug Coverage):</strong> Standalone drug plans or included with Medicare Advantage.</li>
 </ul>
