@@ -1740,14 +1740,23 @@ _FPL_ADD  =  5380   # each additional person
 async def state_protections_map(request: Request):
     canonical_url = f"{config.APP_URL.rstrip('/')}/map/"
     import json
+    from state_grades import CATEGORIES, CHECKED_ON_TEXT, CUTOFFS, EXTRA_SOURCES, JUDGMENT_CALLS, all_grades
     from state_rights import get_map_facts
+    grades = all_grades()
+    states = {code: {**facts, **grades[code]} for code, facts in get_map_facts().items()}
     return templates.TemplateResponse("state_map.html", {
         "request": request,
         "canonical_url": canonical_url,
         "og_title": "Interactive Medical Billing Protections Map by State | BillKarma",
         "meta_description": "See what your state does on medical billing: charity care, surprise billing laws, Medicaid expansion, wage garnishment and time limits on debt lawsuits.",
         "meta_robots": "index, follow",
-        "state_data_json": json.dumps(get_map_facts()),
+        "state_data_json": json.dumps(states),
+        "categories": CATEGORIES,
+        "cutoffs": CUTOFFS,
+        "judgment_calls": JUDGMENT_CALLS,
+        "sources": EXTRA_SOURCES,
+        "checked_on": CHECKED_ON_TEXT,
+        "not_graded": [s for s in states.values() if s["grade"] is None],
     })
 
 

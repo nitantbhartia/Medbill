@@ -66,6 +66,7 @@
 #map-tooltip.show { opacity: 1; }
 .tt-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
 .tt-name { font-size: 1.05rem; font-weight: 800; }
+.tt-grade { font-size: .85rem; font-weight: 800; padding: 3px 10px; border-radius: 100px; background: rgba(255,255,255,.15); }
 .tt-row { display: flex; justify-content: space-between; gap: 8px; margin-top: 4px; font-size: .82rem; }
 .tt-lbl { opacity: .6; }
 .tt-val { font-weight: 700; text-align: right; flex: 1; }
@@ -94,7 +95,14 @@
   transition: box-shadow 0.15s, border-color 0.15s;
 }
 .score-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.1); border-color: #0E1726; }
+.sc-grade {
+  width: 38px; height: 38px; border-radius: 9px; display: flex; align-items: center;
+  justify-content: center; font-size: .95rem; font-weight: 800; flex-shrink: 0; color: #fff;
+}
 .sc-info { min-width: 0; }
+.method { color: #3B4658; font-size: .92rem; line-height: 1.6; max-width: 720px; margin-bottom: 24px; }
+.method h3 { font-size: 1rem; font-weight: 800; color: #0E1726; margin: 20px 0 6px; }
+.method li { margin: 4px 0; }
 .sc-name { font-size: .86rem; font-weight: 700; color: #0E1726; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sc-score { font-size: .76rem; color: #5B6676; }
 
@@ -132,9 +140,13 @@
 <div class="map-container">
   <div class="map-wrap">
     <div class="map-legend">
-      <span class="legend-label">Medicaid expansion:</span>
-      <span class="legend-swatch"><span class="legend-dot" style="background:#16A34A"></span>Adopted</span>
-      <span class="legend-swatch"><span class="legend-dot" style="background:#D97706"></span>Not adopted</span>
+      <span class="legend-label">Grade:</span>
+      <span class="legend-swatch"><span class="legend-dot" style="background:#166534"></span>A</span>
+      <span class="legend-swatch"><span class="legend-dot" style="background:#65A30D"></span>B</span>
+      <span class="legend-swatch"><span class="legend-dot" style="background:#CA8A04"></span>C</span>
+      <span class="legend-swatch"><span class="legend-dot" style="background:#EA580C"></span>D</span>
+      <span class="legend-swatch"><span class="legend-dot" style="background:#B91C1C"></span>F</span>
+      <span class="legend-swatch"><span class="legend-dot" style="background:#6B7280"></span>Not graded yet</span>
     </div>
     <div id="map-loading" class="map-loading">
       <div class="spinner"></div>
@@ -146,6 +158,7 @@
   <div id="map-tooltip">
     <div class="tt-head">
       <span class="tt-name" id="tt-name"></span>
+      <span class="tt-grade" id="tt-grade"></span>
     </div>
     <div class="tt-row"><span class="tt-lbl">Medicaid Expanded</span><span class="tt-val" id="tt-medicaid"></span></div>
     <div class="tt-row"><span class="tt-lbl">Surprise Billing Law</span><span class="tt-val" id="tt-surprise"></span></div>
@@ -183,11 +196,33 @@
     <a href="/fight-debt" class="cta-btn">Check My Bill Now</a>
   </div>
 
-  <div class="section-title">About this map</div>
-  <p style="color:#5B6676;font-size:.92rem;line-height:1.7;max-width:720px;margin-bottom:24px;">
-    We checked these facts against state law in December 2026. We removed the earlier state grades because
-    they did not follow from the facts shown.
-  </p>
+  <div class="section-title">How we grade states</div>
+  <div class="method">
+    <p>This is BillKarma&rsquo;s own scoring of state law. It is not an official rating or legal advice. We checked the facts on {{ checked_on }}. Each state gets points in five categories, up to 100. States with the same facts get the same score. Laws that have not taken effect yet do not count.</p>
+    {% for name, weight, tiers in categories.values() %}
+    <h3>{{ name }}: up to {{ weight }} points</h3>
+    <ul>
+      {% for _, points, test in tiers %}<li><strong>{{ points }}:</strong> {{ test }}</li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+    <h3>Letters</h3>
+    <p>{% for letter, lowest in cutoffs %}{{ letter }}: {% if lowest %}{{ lowest }} or more{% else %}below that{% endif %}{% if not loop.last %}. {% endif %}{% endfor %}.</p>
+    <h3>How we handled unclear cases</h3>
+    <ul>
+      {% for call in judgment_calls %}<li>{{ call }}</li>
+      {% endfor %}
+    </ul>
+    {% for state in not_graded %}
+    <p><strong>{{ state.name }} is not graded yet.</strong> {{ state.reason }}</p>
+    {% endfor %}
+    <h3>Sources</h3>
+    <p>Each state page links to the state law on time limits. Where we have a state billing guide, it links to the other laws we used. These laws are not all in our guides yet:</p>
+    <ul>
+      {% for label, url in sources %}<li><a href="{{ url }}" target="_blank" rel="noopener">{{ label }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
 
   <p style="font-size:.82rem;color:#9CA3AF;margin-top:8px;">
     Sources: state statutes, state agencies and KFF. Where we could not confirm a state rule, we say so.
@@ -208,22 +243,25 @@ const FIPS_TO_ABBR = {
   "54":"WV","55":"WI","56":"WY"
 };
 
+const GRADE_COLORS = {A: "#166534", B: "#65A30D", C: "#CA8A04", D: "#EA580C", F: "#B91C1C"};
+
 function stateColor(d) {
-  return d.medicaid ? "#16A34A" : "#D97706";
+  return GRADE_COLORS[d.grade] || "#6B7280";
 }
 
 // Build state list
 (function() {
   const grid = document.getElementById("score-grid");
-  const sorted = Object.entries(STATE_DATA).sort((a, b) => a[1].name.localeCompare(b[1].name));
+  const sorted = Object.entries(STATE_DATA).sort((a, b) => (b[1].score ?? -1) - (a[1].score ?? -1) || a[1].name.localeCompare(b[1].name));
   sorted.forEach(([abbr, d]) => {
     const card = document.createElement("a");
     card.className = "score-card";
     card.href = `/rights/${d.slug}/`;
     card.innerHTML = `
+      <div class="sc-grade" style="background:${stateColor(d)}">${d.grade || "–"}</div>
       <div class="sc-info">
         <div class="sc-name">${d.name}</div>
-        <div class="sc-score">Time limit to sue: ${d.sol} years</div>
+        <div class="sc-score">${d.grade ? `${d.score} of 100` : "Not graded yet"}</div>
       </div>`;
     grid.appendChild(card);
   });
@@ -317,6 +355,7 @@ function handleHover(event, f) {
   const d = STATE_DATA[abbr];
 
   document.getElementById("tt-name").textContent = d.name;
+  document.getElementById("tt-grade").textContent = d.grade ? `${d.grade}, ${d.score} of 100` : "Not graded yet";
   document.getElementById("tt-medicaid").textContent = d.medicaid ? "✓ Yes" : "✗ No";
   document.getElementById("tt-surprise").textContent = d.surprise;
   document.getElementById("tt-charity").textContent = d.charity;

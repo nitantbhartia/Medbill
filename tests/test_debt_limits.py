@@ -114,13 +114,6 @@ def test_state_facts_drop_the_disproved_laws():
     assert {STATE_NAMES[c] for c in state_rights.NO_MEDICAID_EXPANSION} == set(NOT_EXPANDED)
 
 
-def test_map_shows_facts_without_the_old_grades():
-    page = client.get("/map/")
-    assert page.status_code == 200
-    assert not re.search(r'"(?:score|grade)":|[Ss]tates [Rr]anked|/ 100|longer SOL', page.text)
-    assert len(state_rights.get_map_facts()) == 51
-
-
 @pytest.mark.parametrize("path", ["main.py", "templates/confirm.html", "templates/chargemaster.html", "templates/landing.html"])
 def test_itemized_bill_wording_names_the_federal_records_right(path):
     text = (ROOT / path).read_text()

@@ -20,7 +20,7 @@ register("wyoming-medical-billing", {
         },
         {
             "q": "Does Wyoming require hospitals to offer charity care?",
-            "a": "We did not find a Wyoming law that requires charity care. Tax-exempt nonprofit hospitals must have a financial assistance policy under federal section 501(r). That rule does not cover for-profit hospitals. Ask any Wyoming hospital if it has a financial assistance program, and apply before you pay.",
+            "a": "Only at county memorial hospitals. State law says they must give free care to county residents who have no means to pay. We did not find a Wyoming law that covers other hospitals. Tax-exempt nonprofit hospitals must have a financial assistance policy under federal section 501(r). That rule does not cover for-profit hospitals. Ask any Wyoming hospital if it has a financial assistance program, and apply before you pay.",
         },
         {
             "q": "What is the statute of limitations on medical debt in Wyoming?",
@@ -32,7 +32,7 @@ register("wyoming-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Wyoming patients face some of the most challenging medical billing conditions in the country. Wyoming has not expanded Medicaid, and we found no state charity care mandate or surprise billing law. The federal No Surprises Act and IRS 501(r) charity care rules are Wyoming patients&rsquo; primary tools. Here&rsquo;s everything you need to know.</p>
+<p class="lead">Wyoming patients face some of the most challenging medical billing conditions in the country. Wyoming has not expanded Medicaid, and we found no statewide charity care mandate and no state ban on surprise bills. County memorial hospitals must give free care to county residents who have no means to pay. The federal No Surprises Act and IRS 501(r) charity care rules are Wyoming patients&rsquo; primary tools. Here&rsquo;s everything you need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -81,7 +81,7 @@ register("wyoming-medical-billing", {
 
 <h2 id="charity-care">3. Charity care: what WY hospitals offer and how to ask</h2>
 
-<p>We did not find a Wyoming law that requires charity care. However, nonprofit hospitals must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> under federal section 501(r). You have at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill</a> to apply. Given the state&rsquo;s high uninsured rate and high markup ratios, knowing how to access these programs is essential.</p>
+<p>Wyoming law requires county memorial hospitals to give <a href="https://wyoleg.gov/statutes/compress/title18.pdf" target="_blank" rel="noopener">free care to county residents who have no means to pay</a> (section 18-8-106). We did not find a state law that covers other hospitals. However, nonprofit hospitals must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> under federal section 501(r). You have at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill</a> to apply. Given the state&rsquo;s high uninsured rate and high markup ratios, knowing how to access these programs is essential.</p>
 
 <table>
     <thead>
@@ -197,7 +197,7 @@ register("wyoming-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Wyoming require charity care?</h3>
-        <p>We did not find a Wyoming law that requires charity care. Tax-exempt nonprofit hospitals must have a financial assistance policy under federal section 501(r). That rule does not cover for-profit hospitals. Ask any Wyoming hospital if it has a financial assistance program, and apply before you pay.</p>
+        <p>Only at county memorial hospitals. State law says they must give free care to county residents who have no means to pay. We did not find a Wyoming law that covers other hospitals. Tax-exempt nonprofit hospitals must have a financial assistance policy under federal section 501(r). That rule does not cover for-profit hospitals. Ask any Wyoming hospital if it has a financial assistance program, and apply before you pay.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Wyoming?</h3>
