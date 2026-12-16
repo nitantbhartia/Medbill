@@ -19,6 +19,7 @@
 .map-container {
   max-width: 1100px; margin: 0 auto; padding: 0 16px 48px;
 }
+.map-notice { margin: 24px 0 40px; padding: 14px 18px; border-radius: 12px; background: #FFFBEB; color: #78350F; font-size: .92rem; line-height: 1.55; }
 .map-wrap {
   background: #fff;
   border: 1px solid #E3E6EB;
@@ -54,7 +55,7 @@
   border-radius: 14px;
   padding: 16px 20px;
   font-size: .88rem;
-  max-width: 280px;
+  max-width: 360px;
   min-width: 220px;
   pointer-events: none;
   opacity: 0;
@@ -70,7 +71,6 @@
 .tt-row { display: flex; justify-content: space-between; gap: 8px; margin-top: 4px; font-size: .82rem; }
 .tt-lbl { opacity: .6; }
 .tt-val { font-weight: 700; text-align: right; flex: 1; }
-.tt-note { margin-top: 10px; font-size: .79rem; opacity: .75; line-height: 1.45; border-top: 1px solid rgba(255,255,255,.12); padding-top: 9px; }
 .tt-link { display: block; margin-top: 9px; color: #34D399; font-size: .8rem; font-weight: 700; }
 
 .section-title {
@@ -131,14 +131,14 @@
   <h1>Medical Billing Protections by State (2026)</h1>
   <p>How well does your state protect you from surprise bills, unaffordable hospital charges, and aggressive debt collection?</p>
   <div class="hero-stats">
-    <div class="hero-stat"><div class="val">51</div><div class="lbl">States Ranked</div></div>
-    <div class="hero-stat"><div class="val">6</div><div class="lbl">Grade Tiers</div></div>
-    <div class="hero-stat"><div class="val">A+</div><div class="lbl">Best: CA &amp; WA</div></div>
-    <div class="hero-stat"><div class="val">F</div><div class="lbl">Worst: MS &amp; WY</div></div>
+    <div class="hero-stat"><div class="val">51</div><div class="lbl">States, with D.C.</div></div>
+    <div class="hero-stat"><div class="val">41</div><div class="lbl">Expanded Medicaid</div></div>
+    <div class="hero-stat"><div class="val">2&ndash;10</div><div class="lbl">Years to Sue</div></div>
   </div>
 </div>
 
 <div class="map-container">
+  <p class="map-notice"><strong>Grades are under review.</strong> We corrected the facts for each state in December 2026. The scores and grades were set in April 2026, before those corrections, so rely on the facts and not the grade.</p>
   <div class="map-wrap">
     <div class="map-legend">
       <span class="legend-label">Grade:</span>
@@ -164,38 +164,32 @@
     <div class="tt-row"><span class="tt-lbl">Score</span><span class="tt-val" id="tt-score"></span></div>
     <div class="tt-row"><span class="tt-lbl">Medicaid Expanded</span><span class="tt-val" id="tt-medicaid"></span></div>
     <div class="tt-row"><span class="tt-lbl">Surprise Billing Law</span><span class="tt-val" id="tt-surprise"></span></div>
-    <div class="tt-row"><span class="tt-lbl">Free Care Up To</span><span class="tt-val" id="tt-charity"></span></div>
-    <div class="tt-row"><span class="tt-lbl">Debt SOL</span><span class="tt-val" id="tt-sol"></span></div>
+    <div class="tt-row"><span class="tt-lbl">Hospital Aid</span><span class="tt-val" id="tt-charity"></span></div>
+    <div class="tt-row"><span class="tt-lbl">Time Limit to Sue</span><span class="tt-val" id="tt-sol"></span></div>
     <div class="tt-row"><span class="tt-lbl">Wage Garnishment</span><span class="tt-val" id="tt-garnish"></span></div>
-    <div class="tt-note" id="tt-note"></div>
-    <a class="tt-link" id="tt-link" href="#">View full state guide</a>
+    <a class="tt-link" id="tt-link" href="#">View state rights</a>
   </div>
 
   <div class="section-title">Key Insights</div>
   <div class="insight-grid">
     <div class="insight-card">
-      <div class="big">CA &amp; WA</div>
-      <h3>Top-ranked states</h3>
-      <p>California and Washington offer the strongest patient protections — free charity care to 350–400% FPL, landmark surprise billing laws, and strong debt collection limits.</p>
-    </div>
-    <div class="insight-card">
-      <div class="big">8</div>
+      <div class="big">10</div>
       <h3>States without Medicaid expansion</h3>
-      <p>Alabama, Florida, Georgia, Kansas, Mississippi, Tennessee, Wyoming, and (until recently) South Carolina left millions uninsured and exposed to catastrophic medical debt.</p>
+      <p>Alabama, Florida, Georgia, Kansas, Mississippi, South Carolina, Tennessee, Texas, Wisconsin and Wyoming. Wisconsin covers adults up to the poverty level without the expansion.</p>
     </div>
     <div class="insight-card">
-      <div class="big">NC &amp; PA</div>
-      <h3>Wage garnishment banned</h3>
-      <p>North Carolina and Pennsylvania prohibit wage garnishment for consumer medical debt — a powerful protection most states don't offer.</p>
+      <div class="big">ME, PA, RI, SC, TX</div>
+      <h3>No wage garnishment for medical debt</h3>
+      <p>North Carolina courts also generally do not order it. New York bars it for hospital and health professional bills, and Delaware bars it for hospitals.</p>
     </div>
     <div class="insight-card">
       <div class="big">IL</div>
-      <h3>Most generous charity care</h3>
-      <p>Illinois requires hospitals to provide free or reduced care up to 600% of the federal poverty level — the most generous charity care law in the nation.</p>
+      <h3>Discounts up to 600% of the poverty level</h3>
+      <p>Most Illinois hospitals must give uninsured patients free care up to 200% of the federal poverty level and discounts up to 600%.</p>
     </div>
   </div>
 
-  <div class="section-title">All 50 States + D.C. Ranked</div>
+  <div class="section-title">All 50 States + D.C.</div>
   <div class="score-grid" id="score-grid"></div>
 
   <div class="cta-box">
@@ -206,47 +200,23 @@
 
   <div class="section-title">How States Are Scored</div>
   <p style="color:#5B6676;font-size:.92rem;line-height:1.7;max-width:720px;margin-bottom:24px;">
-    Each state is scored on a 100-point scale across five dimensions:
+    The April 2026 scores used a 100-point scale across five dimensions:
     <strong>Medicaid expansion</strong> (20 pts),
     <strong>surprise billing protections</strong> (25 pts — state law vs. federal-only),
     <strong>charity care mandate</strong> (25 pts — % FPL threshold required by law),
-    <strong>statute of limitations</strong> (15 pts — longer SOL = more consumer protection),
+    <strong>time limit to sue</strong> (15 pts),
     and <strong>wage garnishment limits</strong> (15 pts — lower cap = stronger protection).
-    Data reflects laws in effect as of April 2026.
+    The state facts were corrected in December 2026. The scores have not been updated yet.
   </p>
 
   <p style="font-size:.82rem;color:#9CA3AF;margin-top:8px;">
-    Sources: State statutes, Kaiser Family Foundation, National Consumer Law Center, CMS, Hospital Price Transparency data.
+    Sources: state statutes, state agencies and KFF. Where we could not confirm a state rule, we say so.
     General information only — not legal advice. Consult a consumer attorney for your specific situation.
   </p>
 </div>
 
 <script>
 const STATE_DATA = {{ state_data_json | safe }};
-
-const STATE_NAMES = {
-  AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",
-  CT:"Connecticut",DE:"Delaware",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",
-  IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",
-  ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",
-  MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",
-  NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",
-  OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",
-  SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",
-  WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming",DC:"D.C."
-};
-
-const STATE_SLUGS = {
-  AL:"alabama",AK:"alaska",AZ:"arizona",AR:"arkansas",CA:"california",CO:"colorado",
-  CT:"connecticut",DE:"delaware",FL:"florida",GA:"georgia",HI:"hawaii",ID:"idaho",
-  IL:"illinois",IN:"indiana",IA:"iowa",KS:"kansas",KY:"kentucky",LA:"louisiana",
-  ME:"maine",MD:"maryland",MA:"massachusetts",MI:"michigan",MN:"minnesota",MS:"mississippi",
-  MO:"missouri",MT:"montana",NE:"nebraska",NV:"nevada",NH:"new-hampshire",NJ:"new-jersey",
-  NM:"new-mexico",NY:"new-york",NC:"north-carolina",ND:"north-dakota",OH:"ohio",
-  OK:"oklahoma",OR:"oregon",PA:"pennsylvania",RI:"rhode-island",SC:"south-carolina",
-  SD:"south-dakota",TN:"tennessee",TX:"texas",UT:"utah",VT:"vermont",VA:"virginia",
-  WA:"washington",WV:"west-virginia",WI:"wisconsin",WY:"wyoming",DC:"district-of-columbia"
-};
 
 const FIPS_TO_ABBR = {
   "01":"AL","02":"AK","04":"AZ","05":"AR","06":"CA","08":"CO","09":"CT","10":"DE",
@@ -272,15 +242,14 @@ function gradeColor(grade) {
   const grid = document.getElementById("score-grid");
   const sorted = Object.entries(STATE_DATA).sort((a, b) => b[1].score - a[1].score);
   sorted.forEach(([abbr, d]) => {
-    const slug = STATE_SLUGS[abbr] || abbr.toLowerCase();
     const col = gradeColor(d.grade);
     const card = document.createElement("a");
     card.className = "score-card";
-    card.href = `/guides/${slug}-medical-billing/`;
+    card.href = `/rights/${d.slug}/`;
     card.innerHTML = `
       <div class="sc-grade" style="background:${col}">${d.grade}</div>
       <div class="sc-info">
-        <div class="sc-name">${STATE_NAMES[abbr] || abbr}</div>
+        <div class="sc-name">${d.name}</div>
         <div class="sc-score">Score: ${d.score}/100</div>
         <div class="sc-bar"><div class="sc-bar-fill" style="width:${d.score}%;background:${col}"></div></div>
       </div>`;
@@ -353,7 +322,7 @@ function gradeColor(grade) {
     svg.style.display = "block";
     attachTooltip();
   } catch(err) {
-    loading.innerHTML = '<p style="color:#9CA3AF">Map requires an internet connection. See the ranked list below.</p>';
+    loading.innerHTML = '<p style="color:#9CA3AF">Map requires an internet connection. See the list below.</p>';
     console.warn("Map error:", err);
   }
 })();
@@ -374,18 +343,16 @@ function handleHover(event, f) {
   const abbr = FIPS_TO_ABBR[f.id.toString().padStart(2, "0")];
   if (!abbr || !STATE_DATA[abbr]) return;
   const d = STATE_DATA[abbr];
-  const slug = STATE_SLUGS[abbr] || abbr.toLowerCase();
 
-  document.getElementById("tt-name").textContent = STATE_NAMES[abbr] || abbr;
+  document.getElementById("tt-name").textContent = d.name;
   document.getElementById("tt-grade").textContent = d.grade;
   document.getElementById("tt-score").textContent = d.score + " / 100";
   document.getElementById("tt-medicaid").textContent = d.medicaid ? "✓ Yes" : "✗ No";
   document.getElementById("tt-surprise").textContent = d.surprise;
-  document.getElementById("tt-charity").textContent = d.charity_fpl + " FPL";
+  document.getElementById("tt-charity").textContent = d.charity;
   document.getElementById("tt-sol").textContent = d.sol + " years";
   document.getElementById("tt-garnish").textContent = d.garnish;
-  document.getElementById("tt-note").textContent = d.highlight;
-  document.getElementById("tt-link").href = `/guides/${slug}-medical-billing/`;
+  document.getElementById("tt-link").href = `/rights/${d.slug}/`;
 
   positionTooltip(event);
   tooltip.classList.add("show");
@@ -397,9 +364,8 @@ function handleLeave() {
 
 function handleClick(event, f) {
   const abbr = FIPS_TO_ABBR[f.id.toString().padStart(2, "0")];
-  if (!abbr) return;
-  const slug = STATE_SLUGS[abbr] || abbr.toLowerCase();
-  window.location.href = `/guides/${slug}-medical-billing/`;
+  if (!abbr || !STATE_DATA[abbr]) return;
+  window.location.href = `/rights/${STATE_DATA[abbr].slug}/`;
 }
 
 function positionTooltip(event) {

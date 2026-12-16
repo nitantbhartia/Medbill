@@ -84,7 +84,7 @@ TERMS: list[dict] = [
      "definition": "Your legal right to demand proof that a debt collector owns your debt and the amount is correct. Under the FDCPA, you have 30 days from first contact to request this. Collectors must stop collection activity until they respond.",
      "cta_url": "/collection-notice", "cta_label": "Send validation letter"},
     {"term": "Statute of Limitations", "slug": "statute-of-limitations", "category": "Debt & Collections",
-     "definition": "The time period during which a creditor can sue you to collect a debt. Varies by state from 3 to 10 years for medical debt. After it expires, collectors can still contact you but generally cannot file a lawsuit.",
+     "definition": "The time period during which a creditor can sue you to collect a debt. For medical debt it ranges from 2 to 10 years by state, and can depend on whether you signed a contract. After it expires, collectors can still contact you but generally cannot file a lawsuit.",
      "cta_url": "/statute-of-limitations", "cta_label": "Check your state&rsquo;s SOL"},
     {"term": "Charity Care", "slug": "charity-care", "category": "Debt & Collections",
      "definition": "Financial assistance programs at nonprofit hospitals. Under IRS 501(r), nonprofit hospitals must have a Financial Assistance Policy and offer free or discounted care to patients who qualify based on income. You can apply retroactively.",

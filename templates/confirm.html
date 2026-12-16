@@ -20,7 +20,7 @@
     {% if data.bill and not coded_items %}
     <div class="bk-note bk-summary-bill">
         <h2 class="bk-h3">This looks like a summary bill</h2>
-        <p>We couldn&rsquo;t find billing codes on it, and the check needs them to compare each charge with Medicare. Ask the hospital for the itemized version; you have a right to it, and we&rsquo;ll write the request.</p>
+        <p>We couldn&rsquo;t find billing codes on it, and the check needs them to compare each charge with Medicare. Ask the hospital for the itemized version. Federal law gives you a right to copies of your billing records, and we&rsquo;ll write the request.</p>
         <a class="bk-btn" href="/itemized-bill?provider={{ (data.bill.provider_name or '') | urlencode }}">Request the itemized bill</a>
     </div>
     {% endif %}
