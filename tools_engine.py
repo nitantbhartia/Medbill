@@ -105,7 +105,7 @@ def _hospital_by_name(name: str) -> dict[str, Any] | None:
     with get_db() as db:
         row = db.execute(
             """
-            SELECT h.facility_id, h.name, h.ownership, h.is_nonprofit,
+            SELECT h.facility_id, h.name, h.state, h.ownership, h.is_nonprofit,
                    COALESCE(fbm.billing_grade, bm.billing_grade) AS billing_grade,
                    COALESCE(fbm.avg_markup, bm.avg_markup_vs_medicare) AS avg_markup
             FROM hospitals h
@@ -250,7 +250,7 @@ def _run_financial_assistance(payload: dict[str, Any]) -> tuple[str, str, dict[s
     hospital_name = (payload.get("hospital_name") or "").strip()
     hospital = _hospital_by_name(hospital_name)
 
-    ratio = income / get_fpl(household_size) * 100
+    ratio = income / get_fpl(household_size, hospital.get("state") if hospital else None) * 100
     likely_discount = "50-100%" if ratio <= 300 else "0-40%" if ratio <= 400 else "unlikely"
 
     is_nonprofit = None

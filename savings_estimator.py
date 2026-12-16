@@ -87,7 +87,7 @@ def _check_charity_care(
     if not income or household_size < 1:
         return None
 
-    fpl_pct = income / get_fpl(household_size) * 100
+    fpl_pct = income / get_fpl(household_size, hospital.get("state") if hospital else None) * 100
 
     is_nonprofit = False
     if hospital:
