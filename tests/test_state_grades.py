@@ -97,3 +97,8 @@ def test_a_missing_law_is_described_as_not_found():
     iowa, alabama = get_map_facts()["IA"], get_map_facts()["AL"]
     assert "We found no state law" in iowa["surprise"] and sg.CHECKED_ON_TEXT in iowa["surprise"]
     assert "We found no state law" in alabama["charity"] and sg.CHECKED_ON_TEXT in alabama["charity"]
+
+
+@pytest.mark.parametrize("code", ["ID", "MO", "UT"])
+def test_states_ungraded_over_an_aid_law_show_that_law(code):
+    assert "We found no state law" not in get_map_facts()[code]["charity"]
