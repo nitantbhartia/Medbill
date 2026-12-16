@@ -481,3 +481,207 @@ def test_letter_checkout_takes_cards_only(monkeypatch):
     payment.create_mail_checkout("order-1")
     assert (sent["payment_method_types[0]"], sent["wallet_options[link][display]"]) == ("card", "never")
     assert "payment_method_types[1]" not in sent
+
+
+# ── Found in the 2.0 review ────────────────────────────────────────────────────
+
+def timeline(bill):
+    return client.get(f"/api/m/bills/{bill[0]}/timeline", headers=bill[1]).json()["data"]
+
+
+def paid_order(bill, stripe):
+    order_id = new_order(bill)
+    pay(stripe, order_id)
+    assert stored_order()["status"] == "printing"
+    return order_id
+
+
+def age_everything(days):
+    old = mail_orders.hours_ago(24 * days)
+    with get_db() as db:
+        db.execute("UPDATE mail_orders SET created_at = ?, paid_at = ?, updated_at = ?", (old, old, old))
+        db.execute("UPDATE dispute_events SET occurred_at = ?", (old,))
+
+
+def printer_is_down(*_):
+    raise lob_client.LobUnavailable("unreachable")
+
+
+def follow_up_order(bill):
+    letter = client.post(f"/api/m/bills/{bill[0]}/follow-up-letter", json={"requestor_name": "Jordan Lee", "account_number": "40921"},
+                         headers=bill[1]).json()["data"]["letter"]
+    return place(bill, kind="follow_up", letter_text=preview(bill, letter_text=letter)["letter_text"])
+
+
+def test_a_lost_delivery_scan_does_not_block_the_follow_up(bill, lob, stripe):
+    order_id = paid_order(bill, stripe)
+    lob_event(order_id, "letter.certified.in_transit")
+    assert follow_up_order(bill).status_code == 409  # still on its way
+    age_everything(40)
+    assert timeline(bill)["next_action"] == "follow_up"
+    assert follow_up_order(bill).status_code == 200
+
+
+def test_a_reply_before_the_delivery_scan_allows_a_follow_up(bill, lob, stripe):
+    lob_event(paid_order(bill, stripe), "letter.certified.in_transit")
+    client.post(f"/api/m/bills/{bill[0]}/reply", json={"kind": "needs_info"}, headers=bill[1])
+    assert follow_up_order(bill).status_code == 200
+
+
+def test_a_letter_usps_never_finished_is_wiped_too(bill, stripe):
+    lob_event(paid_order(bill, stripe), "letter.certified.in_transit")
+    mail_tracking.forget_old_letters()
+    assert stored_order()["letter_text"]
+    age_everything(91)
+    mail_tracking.forget_old_letters()
+    assert stored_order()["letter_text"] is None and stored_order()["recipient_json"] is None
+
+
+def test_a_cancel_the_printer_did_not_answer_is_finished_for_them(bill, lob, stripe, monkeypatch):
+    order_id = paid_order(bill, stripe)
+    monkeypatch.setattr(lob_client, "cancel_letter", printer_is_down)
+    data = client.post(f"/api/m/mail-orders/{order_id}/cancel", headers=bill[1]).json()["data"]
+    assert (data["status"], data["cancel_pending"], data["can_cancel"], stripe.refunds) == ("printing", True, False, [])
+    mail_tracking.retry_cancellations()
+    assert stripe.refunds == []
+    monkeypatch.setattr(lob_client, "cancel_letter", lob.cancel_letter)
+    mail_tracking.retry_cancellations()
+    mail_tracking.retry_cancellations()
+    assert stored_order()["status"] == "refunded" and len(stripe.refunds) == 1
+
+
+def test_a_cancel_that_worked_without_an_answer_is_refunded_at_once(bill, lob, stripe, monkeypatch):
+    order_id = paid_order(bill, stripe)
+    monkeypatch.setattr(lob_client, "cancel_letter", printer_is_down)
+    monkeypatch.setattr(lob_client, "get_letter", lambda lob_id: {"id": lob_id, "deleted": True})
+    assert client.post(f"/api/m/mail-orders/{order_id}/cancel", headers=bill[1]).json()["data"]["status"] == "refunded"
+
+
+def test_a_late_cancel_the_printer_refuses_lets_the_letter_go(bill, lob, stripe, monkeypatch):
+    order_id = paid_order(bill, stripe)
+    monkeypatch.setattr(lob_client, "cancel_letter", printer_is_down)
+    client.post(f"/api/m/mail-orders/{order_id}/cancel", headers=bill[1])
+
+    def too_late(_):
+        raise lob_client.LobRejected("http_422")
+    monkeypatch.setattr(lob_client, "cancel_letter", too_late)
+    mail_tracking.retry_cancellations()
+    assert status(bill, order_id)["cancel_pending"] is False and stripe.refunds == []
+
+
+@pytest.mark.parametrize("how", ["webhook", "daily job"])
+def test_a_letter_deleted_at_lob_is_refunded(bill, lob, stripe, monkeypatch, how):
+    order_id = paid_order(bill, stripe)
+    if how == "webhook":
+        lob_event(order_id, "letter.deleted")
+    else:
+        monkeypatch.setattr(lob_client, "get_letter", lambda lob_id: {"id": lob_id, "deleted": True})
+        mail_tracking.catch_up()
+    assert stored_order()["status"] == "refunded" and len(stripe.refunds) == 1
+
+
+def test_deleting_the_bill_while_the_printer_is_down_still_cancels_later(bill, lob, stripe, monkeypatch):
+    paid_order(bill, stripe)
+    monkeypatch.setattr(lob_client, "cancel_letter", printer_is_down)
+    client.delete(f"/api/m/bills/{bill[0]}", headers=bill[1])
+    monkeypatch.setattr(lob_client, "cancel_letter", lob.cancel_letter)
+    mail_tracking.retry_cancellations()
+    assert stored_order()["status"] == "refunded" and len(stripe.refunds) == 1
+
+
+def test_the_font_knows_which_characters_it_has():
+    assert mail_letter.unprintable("José Núñez", "Łukasz Şahin Đặng", "Жанна – “$1,200” •\n" + "─" * 40) == []
+    assert mail_letter.unprintable("李 小龙", "김", "अ", "ع", "ok 😀") == ["李", "小", "龙", "김", "अ", "ع", "😀"]
+
+
+def test_characters_we_cannot_print_are_refused_before_payment(bill, stripe):
+    sender = {**SENDER, "name": "李小龙 Lee"}
+    shown = preview(bill, sender=sender)
+    assert shown["unprintable"] == ["李", "小", "龙"]
+    response = place(bill, sender=sender, letter_text=shown["letter_text"])
+    assert response.status_code == 400 and "李" in response.json()["detail"] and stripe.sessions == {}
+
+
+def test_accents_typed_as_separate_marks_are_joined(bill):
+    assert "José" in mail_letter.prepare_text("José​", SENDER, HOSPITAL)
+
+
+def test_the_team_gets_one_email_for_each_problem(bill, stripe, monkeypatch):
+    sent = []
+    monkeypatch.setattr(config, "OPS_NOTIFY_EMAIL", "ops@example.test")
+    monkeypatch.setattr("email_service.send_email", lambda to, subject, body: sent.append((to, body)) or True)
+    order_id = paid_order(bill, stripe)
+    mail_tracking.run_hourly()
+    assert sent == []
+    lob_event(order_id, "letter.certified.returned_to_sender")
+    mail_tracking.run_hourly()
+    mail_tracking.run_hourly()
+    assert len(sent) == 1 and sent[0][0] == "ops@example.test" and order_id in sent[0][1] and "Jordan" not in sent[0][1]
+
+
+def test_an_alert_that_fails_to_send_is_tried_again(bill, stripe, monkeypatch):
+    monkeypatch.setattr(config, "OPS_NOTIFY_EMAIL", "ops@example.test")
+    lob_event(paid_order(bill, stripe), "letter.certified.returned_to_sender")
+    monkeypatch.setattr("email_service.send_email", lambda *_: False)
+    mail_tracking.run_hourly()
+    sent = []
+    monkeypatch.setattr("email_service.send_email", lambda *args: sent.append(args) or True)
+    mail_tracking.run_hourly()
+    assert len(sent) == 1
+
+
+def refunded_in_stripe(full=True):
+    event = {"type": "charge.refunded", "data": {"object": {"payment_intent": stored_order()["stripe_payment_intent_id"], "refunded": full}}}
+    assert client.post("/stripe/webhook", json=event).status_code == 200 or client.post("/api/stripe/webhook", json=event).status_code == 200
+
+
+def test_a_refund_made_in_stripe_stops_the_letter(bill, lob, stripe):
+    order_id = paid_order(bill, stripe)
+    refunded_in_stripe(full=False)
+    assert stored_order()["status"] == "printing"
+    refunded_in_stripe()
+    assert stored_order()["status"] == "refunded" and lob.canceled == [f"ltr_{order_id}"]
+
+
+def test_a_refund_in_stripe_after_mailing_shows_on_the_timeline(bill, lob, stripe):
+    lob_event(paid_order(bill, stripe), "letter.certified.in_transit")
+    refunded_in_stripe()
+    refunded_in_stripe()
+    data = timeline(bill)
+    assert data["state"] == "in_transit" and [s["kind"] for s in data["steps"]].count("money_back") == 1
+
+
+def test_printing_shows_once_after_a_refund_that_came_too_late(bill, lob, stripe):
+    paid_order(bill, stripe)
+    with get_db() as db:
+        db.execute("UPDATE mail_orders SET cancel_until = datetime('now', '-1 minute')")
+    refunded_in_stripe()
+    assert [s["kind"] for s in timeline(bill)["steps"]][:3] == ["approved", "money_back", "printing"]
+
+
+def test_the_cancel_time_comes_from_lob(bill, lob, stripe):
+    order_id = new_order(bill)
+    lob.fail = lob_client.LobUnavailable("unreachable")
+    pay(stripe, order_id)
+    lob.created[order_id] = {"id": f"ltr_{order_id}", "send_date": "2030-01-01T12:00:00.000Z"}
+    mail_tracking.run_hourly()
+    assert status(bill, order_id)["cancel_until"] == "2030-01-01 11:45:00"
+
+
+def test_a_slow_printer_does_not_hold_up_other_pages(bill, lob, stripe, monkeypatch):
+    import asyncio
+
+    import httpx
+
+    import main
+    paid_order(bill, stripe)
+    monkeypatch.setattr(lob_client, "cancel_letter", lambda _: time.sleep(1.5))
+
+    async def both():
+        async with httpx.AsyncClient(transport=httpx.ASGITransport(app=main.app), base_url="http://test") as http:
+            deleting = asyncio.create_task(http.delete(f"/api/m/bills/{bill[0]}", headers=bill[1]))
+            await asyncio.sleep(0.2)
+            await http.get("/mail/return")
+            assert not deleting.done()
+            assert (await deleting).json()["data"]["letter_on_its_way"] is False
+    asyncio.run(both())

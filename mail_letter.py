@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import io
 import re
+import unicodedata
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -14,6 +15,7 @@ RULE = re.compile("─{10,}")
 FONT = Path(__file__).parent / "static" / "fonts" / "Inter-Variable.ttf"
 DPI = 600  # sharp black and white; the PDF library in requirements needs system packages the server may not have
 PAGE, MARGIN = (int(8.5 * DPI), 11 * DPI), DPI
+MISSING = "\U0010ffff"  # never assigned, so the font draws its empty box for it
 FONT_SIZE, LINE_HEIGHT = int(10.5 / 72 * DPI), int(15 / 72 * DPI)
 
 
@@ -32,11 +34,21 @@ def prepare_text(text: str, sender: dict, recipient: dict) -> str:
                 .replace("[Your Email / Mailing Address]", "my address above")
                 .replace("\n[Your Signature]", ""))
     prepared = ENCLOSURES.sub("", prepared)
-    return prepared.strip()
+    # Accents typed as separate marks become one letter, and invisible characters go; both would print badly.
+    return "".join(c for c in unicodedata.normalize("NFC", prepared) if unicodedata.category(c) != "Cf").strip()
 
 
 def blanks_left(text: str) -> list[str]:
     return list(dict.fromkeys(BLANK.findall(text)))
+
+
+def unprintable(*texts: str) -> list[str]:
+    """Characters our font doesn't have, like Chinese, Arabic and emoji. They would print as empty boxes.
+    Rules are drawn, not typed, so they are fine."""
+    font = ImageFont.truetype(str(FONT), 48)
+    box = bytes(font.getmask(MISSING))
+    characters = dict.fromkeys(c for c in unicodedata.normalize("NFC", RULE.sub("", "\n".join(texts))) if not c.isspace() and unicodedata.category(c) != "Cf")
+    return [c for c in characters if bytes(font.getmask(c)) == box]
 
 
 def _wrap(line: str, font: ImageFont.FreeTypeFont, width: int) -> list[str]:

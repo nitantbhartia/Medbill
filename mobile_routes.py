@@ -162,7 +162,7 @@ def delete_bill_everywhere(bill_id: int) -> bool:
 
 
 @router.delete("/device")
-async def delete_device(device_id: str = Depends(mobile_auth.device_from_request)):
+def delete_device(device_id: str = Depends(mobile_auth.device_from_request)):
     """'Delete my data': every bill this device scanned, plus its events, entitlement and registration."""
     with get_db() as db:
         bill_ids = [r["bill_id"] for r in db.execute(

@@ -3,9 +3,8 @@
 from __future__ import annotations
 
 import logging
-from datetime import datetime, timezone
-
 import config
+import email_service
 import lob_client
 import mail_orders
 import payment
@@ -24,15 +23,12 @@ SCAN_STEPS = {"in transit": "in_transit", "in local area": "in_transit", "proces
               "delivered": "delivered", "returned to sender": "returned"}
 REACHED_FROM = {"in_transit": ("printing",), "delivered": ("printing", "in_transit"),
                 "returned": ("printing", "in_transit", "delivered")}
-NOT_MAILED = ("letter.failed", "letter.rejected")
+NOT_MAILED = ("letter.failed", "letter.rejected", "letter.deleted")
 
 
 def _utc(iso: str | None) -> str:
     """Lob's ISO time as our UTC stamp. A missing or odd value means now."""
-    try:
-        return mail_orders.stamp(datetime.fromisoformat((iso or "").replace("Z", "+00:00")).astimezone(timezone.utc))
-    except ValueError:
-        return mail_orders.stamp()
+    return mail_orders.stamp(mail_orders.parse_time(iso))
 
 
 def _record_step(order: dict, step: str, occurred_at: str) -> None:
@@ -48,19 +44,27 @@ def handle_webhook(event: dict) -> None:
     if not row:
         return  # a letter from another product, or one whose id we haven't saved yet (the daily catch-up finds it)
     order = dict(row)
-    if name in NOT_MAILED and mail_orders.move(order, ("printing",), "refund_pending", last_error_code=name):
-        log.error("Lob could not mail order %s (%s); refunding", order["public_id"], name)
-        mail_orders.refund(order["id"])
+    if name in NOT_MAILED:
+        _refund_unmailed(order, name)
     elif name in WEBHOOK_STEPS:
         _record_step(order, WEBHOOK_STEPS[name], _utc(event.get("date_created")))
 
 
+def _refund_unmailed(order: dict, reason: str) -> None:
+    if mail_orders.move(order, ("printing",), "refund_pending", last_error_code=reason):
+        log.warning("Order %s was not mailed (%s); refunding", order["public_id"], reason)
+        mail_orders.refund(order["id"])
+
+
 def catch_up() -> None:
     """Daily: read each open letter's scans from Lob, in case a webhook never arrived."""
-    for order in _orders("status IN ('printing', 'in_transit')"):
+    for order in _orders("status IN ('printing', 'in_transit') AND paid_at > ?", (mail_orders.hours_ago(config.MAIL_KEEP_TEXT_DAYS * 24),)):
         try:
             letter = lob_client.get_letter(order["lob_id"])
         except (lob_client.LobRejected, lob_client.LobUnavailable):
+            continue
+        if letter.get("deleted"):
+            _refund_unmailed(order, "letter.deleted")
             continue
         for scan in letter.get("tracking_events") or []:
             step = SCAN_STEPS.get(str(scan.get("name") or "").lower())
@@ -77,9 +81,38 @@ def _orders(where: str, params: tuple = ()) -> list[dict]:
 
 
 def orders_needing_attention() -> list[dict]:
-    """Returned letters, letters with no delivery scan for two weeks, and refunds that keep failing."""
-    return _orders("status = 'returned' OR (status IN ('printing', 'in_transit') AND paid_at < ?) OR (status = 'refund_pending' AND updated_at < ?)",
-                   (mail_orders.hours_ago(config.MAIL_NO_SCAN_DAYS * 24), mail_orders.hours_ago(config.MAIL_GIVE_UP_HOURS)))
+    """Returned letters, letters with no delivery scan for two weeks, refunds that keep failing, and paid letters the printer hasn't taken."""
+    return _orders("status = 'returned' OR (status IN ('printing', 'in_transit') AND paid_at < ?) OR (status = 'refund_pending' AND updated_at < ?) "
+                   "OR (status IN ('paid', 'submitting') AND paid_at < ?)",
+                   (mail_orders.hours_ago(config.MAIL_NO_SCAN_DAYS * 24), mail_orders.hours_ago(config.MAIL_GIVE_UP_HOURS),
+                    mail_orders.hours_ago(config.MAIL_ALERT_HOURS)))
+
+
+ALERTS = {"returned": "came back to the sender", "refund_pending": "is owed a refund that keeps failing",
+          "printing": "has no delivery scan after two weeks", "in_transit": "has no delivery scan after two weeks",
+          "paid": "is paid but the printer hasn't taken it", "submitting": "is paid but the printer hasn't taken it"}
+
+
+def alert_team() -> None:
+    """One email about letters that need a person, sent once for each problem. Order numbers only, nothing about the patient."""
+    # One problem can show as two statuses, so the problem's words are what we remember.
+    orders = [o for o in orders_needing_attention() if o["alerted_status"] != ALERTS[o["status"]]]
+    if not orders or not config.OPS_NOTIFY_EMAIL:
+        return
+    lines = "".join(f"<li>Order {o['public_id']} {ALERTS[o['status']]}. Last error: {o['last_error_code'] or 'none'}.</li>" for o in orders)
+    if not email_service.send_email(config.OPS_NOTIFY_EMAIL, f"[BillKarma] Mailed letters that need attention: {len(orders)}", f"<ul>{lines}</ul>"):
+        return
+    with get_db() as db:
+        db.executemany("UPDATE mail_orders SET alerted_status = ? WHERE id = ?", [(ALERTS[o["status"]], o["id"]) for o in orders])
+
+
+def retry_cancellations() -> None:
+    """Letters someone canceled while the printer wasn't answering."""
+    for order in _orders("status = 'printing' AND cancel_requested_at IS NOT NULL"):
+        try:
+            mail_orders.finish_cancel(order)
+        except lob_client.LobUnavailable:
+            continue
 
 
 def check_payment(order: dict) -> int | None:
@@ -104,12 +137,14 @@ def run_hourly() -> None:
         mail_orders.submit(order["id"])
     for order in _orders("status = 'refund_pending'"):
         mail_orders.refund(order["id"])
+    alert_team()
 
 
 def forget_old_letters() -> None:
-    """Daily: wipe the text and addresses of finished letters. The payment record stays."""
-    marks = ",".join("?" * len(mail_orders.FINISHED))
+    """Daily: wipe the text and addresses of finished letters, and of mailed ones USPS has stopped reporting on. The payment record stays."""
+    done = (*mail_orders.FINISHED, "printing", "in_transit")
+    marks = ",".join("?" * len(done))
     with get_db() as db:
         db.execute(f"UPDATE mail_orders SET letter_text = NULL, sender_json = NULL, recipient_json = NULL "
                    f"WHERE status IN ({marks}) AND updated_at < ?",
-                   (*mail_orders.FINISHED, mail_orders.hours_ago(config.MAIL_KEEP_TEXT_DAYS * 24)))
+                   (*done, mail_orders.hours_ago(config.MAIL_KEEP_TEXT_DAYS * 24)))

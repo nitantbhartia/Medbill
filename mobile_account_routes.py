@@ -40,7 +40,7 @@ async def get_account(device_id: str = Depends(mobile_auth.device_from_request))
 
 
 @router.delete("/account")
-async def delete_account(device_id: str = Depends(mobile_auth.device_from_request)):
+def delete_account(device_id: str = Depends(mobile_auth.device_from_request)):
     account = mobile_accounts.account_for_device(device_id)
     if not account:
         raise HTTPException(403, "Sign in with Apple first")

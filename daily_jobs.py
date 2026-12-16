@@ -60,13 +60,18 @@ def _loop() -> None:
 
 
 def _mail_loop() -> None:
-    """People are told within a day that their letter is mailed or refunded, so these retries run every hour."""
+    """People are told within a day that their letter is mailed or refunded, so those retries run every hour.
+    A cancellation only has a few hours, so it is retried every few minutes."""
+    last_hourly = time.monotonic()
     while True:
-        time.sleep(config.MAIL_JOB_SECONDS)
+        time.sleep(config.MAIL_CANCEL_RETRY_SECONDS)
         try:
-            mail_tracking.run_hourly()
+            mail_tracking.retry_cancellations()
+            if time.monotonic() - last_hourly >= config.MAIL_JOB_SECONDS:
+                last_hourly = time.monotonic()
+                mail_tracking.run_hourly()
         except Exception:
-            log.exception("Hourly mail job failed")
+            log.exception("Mail job failed")
 
 
 def start_daily_jobs() -> None:

@@ -126,6 +126,20 @@ def state_of(bill_id: int) -> dict:
     return found
 
 
+def is_being_mailed(bill_id: int) -> bool:
+    """A letter we mail is still on its way to an answer. Not once they replied or its reply date passed, even if USPS never scanned it."""
+    _, events, orders = _load(bill_id)
+    for order in orders.values():
+        if order["status"] not in mail_orders.IN_PROGRESS:
+            continue
+        sent = next((i for i, e in enumerate(events) if e["kind"] == "approved" and e["mail_order_id"] == order["id"]), None)
+        if sent is None or order["status"] in ("paid", "submitting"):
+            return True
+        if today() <= _due(events[sent], order, events)["due"] and not any(e["kind"] == "reply" for e in events[sent + 1:]):
+            return True
+    return False
+
+
 def summary(bill_id: int) -> dict | None:
     """One line for My bills."""
     found = state_of(bill_id)
@@ -150,6 +164,8 @@ def _steps(found: dict) -> list[dict]:
     for event in found["events"]:
         if event["kind"] != "refunded" and _was_refunded(event, found["orders"]):
             continue  # "Not mailed" says it all; "Printed" would be wrong
+        if found["state"] == "printing" and event["kind"] == "printing" and event["mail_order_id"] == found["order"]["id"]:
+            continue  # shown below as happening now, whether or not Lob has the letter yet
         step = _step(event)
         if step["kind"] == "called":  # saving call notes twice in a day is one call
             if step["on"] in calls:
@@ -166,8 +182,7 @@ def _steps(found: dict) -> list[dict]:
         "lowered": [("confirm", "now"), ("resolved", "todo")],
         "resolved": [("resolved", "done")],
     }.get(state, [("next_step", "now"), ("resolved", "todo")])
-    if state == "printing":  # shown once, as happening now, whether or not Lob has the letter yet
-        steps = steps[:-1] if steps[-1]["kind"] == "printing" else steps
+    if state == "printing":
         ahead.insert(0, ("printing", "now"))
     for kind, status in ahead:
         on = due.isoformat() if kind == "reply_late" else steps[-1]["on"] if kind == "resolved" and status == "done" else None
@@ -200,8 +215,10 @@ def _mail_info(found: dict) -> dict | None:
 
 
 def public_order(order: dict) -> dict:
-    can_cancel = order["status"] == "paid" or (order["status"] == "printing" and order["cancel_until"] > mail_orders.stamp())
+    cancel_pending = order["status"] == "printing" and bool(order["cancel_requested_at"])
+    can_cancel = not cancel_pending and (order["status"] == "paid" or (order["status"] == "printing" and order["cancel_until"] > mail_orders.stamp()))
     no_scan = order["status"] in ("printing", "in_transit") and order["paid_at"] < mail_orders.hours_ago(config.MAIL_NO_SCAN_DAYS * 24)
     return {"order_id": order["public_id"], "kind": order["kind"], "status": order["status"], "amount_cents": order["amount_cents"],
             "tracking_number": order["tracking_number"], "expected_delivery": order["expected_delivery"],
-            "cancel_until": order["cancel_until"] if can_cancel else None, "can_cancel": can_cancel, "no_recent_scan": no_scan}
+            "cancel_until": order["cancel_until"] if can_cancel else None, "can_cancel": can_cancel,
+            "cancel_pending": cancel_pending, "no_recent_scan": no_scan}

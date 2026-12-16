@@ -158,7 +158,7 @@ async def phone_script(bill_id: int, device_id: str = Depends(mobile_auth.device
 
 
 @router.delete("/bills/{bill_id}")
-async def delete_bill(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+def delete_bill(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
     mobile_auth.require_device_bill_access(device_id, bill_id)
     letter_on_its_way = delete_bill_everywhere(bill_id)
     log_audit(action="mobile_delete_bill", resource_type="bill", resource_id=str(bill_id))

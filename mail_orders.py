@@ -20,11 +20,20 @@ from db import get_db
 log = logging.getLogger(__name__)
 IN_PROGRESS = ("paid", "submitting", "printing", "in_transit")
 FINISHED = ("delivered", "returned", "refunded", "expired")
+MONEY_BACK = ("refund_pending", "refunded")
 
 
 def stamp(moment: datetime | None = None) -> str:
     """UTC, in the same form as SQLite's CURRENT_TIMESTAMP."""
     return (moment or datetime.now(timezone.utc)).strftime("%Y-%m-%d %H:%M:%S")
+
+
+def parse_time(iso: str | None) -> datetime | None:
+    """Lob's ISO time in UTC. None when it is missing or odd."""
+    try:
+        return datetime.fromisoformat((iso or "").replace("Z", "+00:00")).astimezone(timezone.utc)
+    except ValueError:
+        return None
 
 
 def hours_ago(hours: float) -> str:
@@ -67,13 +76,6 @@ def mailed_today(device_id: str) -> int:
     with get_db() as db:
         return db.execute("SELECT COUNT(*) FROM mail_orders WHERE device_id = ? AND paid_at > ? AND status NOT IN ('refund_pending', 'refunded')",
                           (device_id, hours_ago(24))).fetchone()[0]
-
-
-def in_progress_for(bill_id: int) -> dict | None:
-    with get_db() as db:
-        row = db.execute(f"SELECT * FROM mail_orders WHERE bill_id = ? AND status IN ({','.join('?' * len(IN_PROGRESS))})",
-                         (bill_id, *IN_PROGRESS)).fetchone()
-    return dict(row) if row else None
 
 
 def create(device_id: str, bill_id: int, kind: str, text: str, sender: dict, recipient: dict, disputed: float | None) -> dict:
@@ -159,7 +161,10 @@ def _letter_after_timeout(order: dict) -> dict | None:
 
 
 def _mailed(order: dict, letter: dict) -> None:
-    cancel_until = datetime.now(timezone.utc) + timedelta(minutes=config.MAIL_CANCEL_MINUTES)
+    # Lob counts from when it made the letter, which can be well before now after a timeout and a retry.
+    prints_at = parse_time(letter.get("send_date"))
+    cancel_until = (prints_at - timedelta(minutes=config.MAIL_CANCEL_MARGIN_MINUTES) if prints_at
+                    else datetime.now(timezone.utc) + timedelta(minutes=config.MAIL_CANCEL_MINUTES))
     move(order, ("submitting",), "printing", lob_id=letter["id"], tracking_number=letter.get("tracking_number"),
          expected_delivery=letter.get("expected_delivery_date"), cancel_until=stamp(cancel_until), last_error_code=None)
     add_event(order["bill_id"], "printing", "lob", order["id"], external_id=f"{order['public_id']}:printing")
@@ -199,21 +204,54 @@ def _restore_sent_date(bill_id: int | None) -> None:
 
 
 def cancel(order: dict) -> bool:
-    """Stop a letter that hasn't been printed yet. True when it was stopped; the refund follows."""
+    """Stop a letter that hasn't been printed yet. True when it was stopped; the refund follows.
+    Raises LobUnavailable when the printer didn't answer: the request is kept and tried again every few minutes."""
     if move(order, ("paid",), "refund_pending", last_error_code="canceled"):
         refund(order["id"])
         return True
     order = _by_id(order["id"])
+    if order["status"] in MONEY_BACK:
+        return True
     if order["status"] != "printing" or order["cancel_until"] < stamp():
         return False
+    move(order, ("printing",), "printing", cancel_requested_at=stamp())
+    return finish_cancel(order)
+
+
+def finish_cancel(order: dict) -> bool:
+    """Ask Lob to stop the letter, and refund it once Lob has."""
     try:
-        lob_client.cancel_letter(order["lob_id"])
+        _stop_at_lob(order["lob_id"])
     except lob_client.LobRejected:
+        move(order, ("printing",), "printing", cancel_requested_at=None)
         return False
-    if not move(order, ("printing",), "refund_pending", last_error_code="canceled"):
-        return False
-    refund(order["id"])
-    return True
+    if move(order, ("printing",), "refund_pending", last_error_code="canceled"):
+        refund(order["id"])
+    return _by_id(order["id"])["status"] in MONEY_BACK  # Lob's webhook may have got there first
+
+
+def _stop_at_lob(lob_id: str) -> None:
+    """Returns once the letter is stopped. An earlier try may have worked even though its answer never arrived."""
+    try:
+        lob_client.cancel_letter(lob_id)
+    except (lob_client.LobRejected, lob_client.LobUnavailable):
+        if not lob_client.get_letter(lob_id).get("deleted"):
+            raise
+
+
+def record_outside_refund(charge: dict) -> None:
+    """Someone refunded a letter in Stripe's dashboard. Stop it if we still can; otherwise the timeline says the money went back."""
+    with get_db() as db:
+        row = db.execute("SELECT * FROM mail_orders WHERE stripe_payment_intent_id = ?", (charge.get("payment_intent"),)).fetchone()
+    if not row or not charge.get("refunded") or row["status"] in MONEY_BACK:  # `refunded` is only true for the full amount
+        return
+    order = dict(row)
+    try:
+        if cancel(order):
+            return
+    except lob_client.LobUnavailable:
+        pass  # tried again every few minutes
+    add_event(order["bill_id"], "money_back", "stripe", order["id"], external_id=f"{order['public_id']}:money_back")
 
 
 def forget_bill(bill_id: int) -> bool:

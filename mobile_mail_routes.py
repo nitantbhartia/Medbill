@@ -6,6 +6,7 @@ import json
 import re
 
 from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Request
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import RedirectResponse
 
 import bill_contact
@@ -152,9 +153,13 @@ def mail_preview(bill_id: int, payload: dict, device_id: str = Depends(mobile_au
     """The letter exactly as it will be printed, with anything still to fill in."""
     _open_bill(device_id, bill_id)
     _require_enabled()
-    text, _, _ = _letter_for_paper(payload)
+    text, sender, recipient = _letter_for_paper(payload)
     return ok({"letter_text": text, "pages": mail_letter.page_count(text), "max_pages": config.MAIL_MAX_PAGES,
-               "blanks": mail_letter.blanks_left(text)})
+               "blanks": mail_letter.blanks_left(text), "unprintable": _unprintable(text, sender, recipient)})
+
+
+def _unprintable(text: str, sender: dict, recipient: dict) -> list[str]:
+    return mail_letter.unprintable(text, *sender.values(), *recipient.values())
 
 
 def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
@@ -168,7 +173,7 @@ def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
         charges = db.execute("SELECT COUNT(*) FROM findings WHERE bill_id = ? AND finding_type != 'price_info'", (bill_id,)).fetchone()[0]
     if not charges:
         raise HTTPException(409, "This bill has no charges to dispute.")
-    if mail_orders.in_progress_for(bill_id):
+    if dispute_timeline.is_being_mailed(bill_id):
         raise HTTPException(409, "A letter for this bill is already being mailed.")
     if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
         raise HTTPException(429, f"You can mail {config.MAIL_LETTERS_PER_DAY} letters a day.")
@@ -187,6 +192,8 @@ def create_order(bill_id: int, payload: dict, device_id: str = Depends(mobile_au
         raise HTTPException(409, "The letter changed. Review it again before you pay.")
     if mail_letter.blanks_left(text):
         raise HTTPException(400, "Fill in the blanks in your letter first.")
+    if characters := _unprintable(text, sender, recipient):
+        raise HTTPException(400, f"We can't print these characters: {' '.join(characters[:10])}. Use English letters instead.")
     if mail_letter.page_count(text) > config.MAIL_MAX_PAGES:
         raise HTTPException(400, f"Letters can be at most {config.MAIL_MAX_PAGES} pages. Choose fewer charges.")
     for address, confirmed, who in ((sender, payload.get("sender_unit_confirmed"), "your"),
@@ -226,8 +233,8 @@ def cancel_order(order_id: str, device_id: str = Depends(mobile_auth.device_from
     order = _own_order(order_id, device_id)
     try:
         stopped = mail_orders.cancel(order)
-    except lob_client.LobUnavailable as exc:
-        raise HTTPException(503, "We couldn't reach the printer. Please try again in a minute.") from exc
+    except lob_client.LobUnavailable:
+        stopped = True  # the request is kept and tried again every few minutes; the order says cancel_pending until then
     if not stopped:
         raise HTTPException(409, "This letter is already being mailed and can't be stopped.")
     log_audit(action="mail_order_canceled", resource_type="mail_order", resource_id=order_id, bill_id=order["bill_id"])
@@ -245,7 +252,7 @@ async def lob_webhook(request: Request):
         event = json.loads(payload)
     except json.JSONDecodeError as exc:
         raise HTTPException(400, "Invalid JSON") from exc
-    mail_tracking.handle_webhook(event)
+    await run_in_threadpool(mail_tracking.handle_webhook, event)  # may refund, which calls Stripe
     return {"status": "ok", "data": {}}
 
 

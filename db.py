@@ -2280,6 +2280,8 @@ CREATE TABLE IF NOT EXISTS mail_orders (
     tracking_number TEXT,
     expected_delivery DATE,
     cancel_until TIMESTAMP,
+    cancel_requested_at TIMESTAMP,
+    alerted_status TEXT,
     attempts INTEGER NOT NULL DEFAULT 0,
     last_error_code TEXT,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
