@@ -1736,38 +1736,18 @@ async def tool_detail(request: Request, slug: str):
 _FPL_BASE = 15650   # 2026 federal poverty level, 1 person
 _FPL_ADD  =  5380   # each additional person
 
-# Map scores and grades, set by hand in April 2026, before the state facts were corrected.
-_STATE_GRADES = {
-    "AL": (22, "F"), "AK": (38, "D"), "AZ": (44, "D+"), "AR": (46, "C-"), "CA": (95, "A+"),
-    "CO": (72, "B+"), "CT": (78, "A-"), "DE": (65, "B"), "FL": (30, "D-"), "GA": (28, "F"),
-    "HI": (88, "A"), "ID": (42, "D+"), "IL": (82, "A-"), "IN": (48, "C"), "IA": (55, "C+"),
-    "KS": (25, "F"), "KY": (60, "B-"), "LA": (52, "C"), "ME": (62, "B-"), "MD": (70, "B+"),
-    "MA": (85, "A"), "MI": (58, "C+"), "MN": (75, "A-"), "MS": (18, "F"), "MO": (45, "C-"),
-    "MT": (58, "C+"), "NE": (50, "C"), "NV": (72, "B+"), "NH": (60, "B-"), "NJ": (74, "B+"),
-    "NM": (80, "A-"), "NY": (88, "A"), "NC": (48, "C"), "ND": (58, "C+"), "OH": (52, "C"),
-    "OK": (45, "C-"), "OR": (82, "A-"), "PA": (62, "B-"), "RI": (68, "B"), "SC": (40, "D+"),
-    "SD": (35, "D"), "TN": (28, "F"), "TX": (25, "F"), "UT": (52, "C"), "VT": (80, "A-"),
-    "VA": (65, "B"), "WA": (90, "A+"), "WV": (45, "C-"), "WI": (55, "C+"), "WY": (20, "F"),
-    "DC": (85, "A"),
-}
-
-
 @app.get("/map/", response_class=HTMLResponse)
 async def state_protections_map(request: Request):
     canonical_url = f"{config.APP_URL.rstrip('/')}/map/"
     import json
     from state_rights import get_map_facts
-    states = {
-        code: {**facts, "score": _STATE_GRADES[code][0], "grade": _STATE_GRADES[code][1]}
-        for code, facts in get_map_facts().items()
-    }
     return templates.TemplateResponse("state_map.html", {
         "request": request,
         "canonical_url": canonical_url,
         "og_title": "Interactive Medical Billing Protections Map by State | BillKarma",
         "meta_description": "See what your state does on medical billing: charity care, surprise billing laws, Medicaid expansion, wage garnishment and time limits on debt lawsuits.",
         "meta_robots": "index, follow",
-        "state_data_json": json.dumps(states),
+        "state_data_json": json.dumps(get_map_facts()),
     })
 
 

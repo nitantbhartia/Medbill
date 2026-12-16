@@ -19,7 +19,6 @@
 .map-container {
   max-width: 1100px; margin: 0 auto; padding: 0 16px 48px;
 }
-.map-notice { margin: 24px 0 40px; padding: 14px 18px; border-radius: 12px; background: #FFFBEB; color: #78350F; font-size: .92rem; line-height: 1.55; }
 .map-wrap {
   background: #fff;
   border: 1px solid #E3E6EB;
@@ -67,7 +66,6 @@
 #map-tooltip.show { opacity: 1; }
 .tt-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
 .tt-name { font-size: 1.05rem; font-weight: 800; }
-.tt-grade { font-size: .85rem; font-weight: 800; padding: 3px 10px; border-radius: 100px; background: rgba(255,255,255,.15); }
 .tt-row { display: flex; justify-content: space-between; gap: 8px; margin-top: 4px; font-size: .82rem; }
 .tt-lbl { opacity: .6; }
 .tt-val { font-weight: 700; text-align: right; flex: 1; }
@@ -96,15 +94,9 @@
   transition: box-shadow 0.15s, border-color 0.15s;
 }
 .score-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.1); border-color: #0E1726; }
-.sc-grade {
-  width: 38px; height: 38px; border-radius: 9px; display: flex; align-items: center;
-  justify-content: center; font-size: .9rem; font-weight: 800; flex-shrink: 0; color: #fff;
-}
 .sc-info { min-width: 0; }
 .sc-name { font-size: .86rem; font-weight: 700; color: #0E1726; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sc-score { font-size: .76rem; color: #5B6676; }
-.sc-bar { height: 3px; border-radius: 2px; margin-top: 5px; background: #E3E6EB; position: relative; overflow: hidden; }
-.sc-bar-fill { height: 100%; border-radius: 2px; }
 
 .cta-box {
   background: linear-gradient(135deg, #0E1726, #2B3648); color: #fff;
@@ -138,16 +130,11 @@
 </div>
 
 <div class="map-container">
-  <p class="map-notice"><strong>Grades are under review.</strong> We corrected the facts for each state in December 2026. The scores and grades were set in April 2026, before those corrections, so rely on the facts and not the grade.</p>
   <div class="map-wrap">
     <div class="map-legend">
-      <span class="legend-label">Grade:</span>
-      <span class="legend-swatch"><span class="legend-dot" style="background:#2B3648"></span>A+ / A</span>
-      <span class="legend-swatch"><span class="legend-dot" style="background:#16A34A"></span>A- / B+</span>
-      <span class="legend-swatch"><span class="legend-dot" style="background:#65A30D"></span>B / B-</span>
-      <span class="legend-swatch"><span class="legend-dot" style="background:#D97706"></span>C+ / C / C-</span>
-      <span class="legend-swatch"><span class="legend-dot" style="background:#EA580C"></span>D+ / D / D-</span>
-      <span class="legend-swatch"><span class="legend-dot" style="background:#DC2626"></span>F</span>
+      <span class="legend-label">Medicaid expansion:</span>
+      <span class="legend-swatch"><span class="legend-dot" style="background:#16A34A"></span>Adopted</span>
+      <span class="legend-swatch"><span class="legend-dot" style="background:#D97706"></span>Not adopted</span>
     </div>
     <div id="map-loading" class="map-loading">
       <div class="spinner"></div>
@@ -159,9 +146,7 @@
   <div id="map-tooltip">
     <div class="tt-head">
       <span class="tt-name" id="tt-name"></span>
-      <span class="tt-grade" id="tt-grade"></span>
     </div>
-    <div class="tt-row"><span class="tt-lbl">Score</span><span class="tt-val" id="tt-score"></span></div>
     <div class="tt-row"><span class="tt-lbl">Medicaid Expanded</span><span class="tt-val" id="tt-medicaid"></span></div>
     <div class="tt-row"><span class="tt-lbl">Surprise Billing Law</span><span class="tt-val" id="tt-surprise"></span></div>
     <div class="tt-row"><span class="tt-lbl">Hospital Aid</span><span class="tt-val" id="tt-charity"></span></div>
@@ -198,15 +183,10 @@
     <a href="/fight-debt" class="cta-btn">Check My Bill Now</a>
   </div>
 
-  <div class="section-title">How States Are Scored</div>
+  <div class="section-title">About this map</div>
   <p style="color:#5B6676;font-size:.92rem;line-height:1.7;max-width:720px;margin-bottom:24px;">
-    The April 2026 scores used a 100-point scale across five dimensions:
-    <strong>Medicaid expansion</strong> (20 pts),
-    <strong>surprise billing protections</strong> (25 pts — state law vs. federal-only),
-    <strong>charity care mandate</strong> (25 pts — % FPL threshold required by law),
-    <strong>time limit to sue</strong> (15 pts),
-    and <strong>wage garnishment limits</strong> (15 pts — lower cap = stronger protection).
-    The state facts were corrected in December 2026. The scores have not been updated yet.
+    We checked these facts against state law in December 2026. We removed the earlier state grades because
+    they did not follow from the facts shown.
   </p>
 
   <p style="font-size:.82rem;color:#9CA3AF;margin-top:8px;">
@@ -228,30 +208,22 @@ const FIPS_TO_ABBR = {
   "54":"WV","55":"WI","56":"WY"
 };
 
-function gradeColor(grade) {
-  if (grade === "A+" || grade === "A") return "#2B3648";
-  if (grade === "A-" || grade === "B+") return "#16A34A";
-  if (grade === "B" || grade === "B-")  return "#65A30D";
-  if (grade.startsWith("C"))            return "#D97706";
-  if (grade.startsWith("D"))            return "#EA580C";
-  return "#DC2626"; // F
+function stateColor(d) {
+  return d.medicaid ? "#16A34A" : "#D97706";
 }
 
-// Build score grid
+// Build state list
 (function() {
   const grid = document.getElementById("score-grid");
-  const sorted = Object.entries(STATE_DATA).sort((a, b) => b[1].score - a[1].score);
+  const sorted = Object.entries(STATE_DATA).sort((a, b) => a[1].name.localeCompare(b[1].name));
   sorted.forEach(([abbr, d]) => {
-    const col = gradeColor(d.grade);
     const card = document.createElement("a");
     card.className = "score-card";
     card.href = `/rights/${d.slug}/`;
     card.innerHTML = `
-      <div class="sc-grade" style="background:${col}">${d.grade}</div>
       <div class="sc-info">
         <div class="sc-name">${d.name}</div>
-        <div class="sc-score">Score: ${d.score}/100</div>
-        <div class="sc-bar"><div class="sc-bar-fill" style="width:${d.score}%;background:${col}"></div></div>
+        <div class="sc-score">Time limit to sue: ${d.sol} years</div>
       </div>`;
     grid.appendChild(card);
   });
@@ -280,7 +252,7 @@ function gradeColor(grade) {
       .attr("d", path)
       .attr("fill", f => {
         const abbr = FIPS_TO_ABBR[f.id.toString().padStart(2, "0")];
-        return abbr && STATE_DATA[abbr] ? gradeColor(STATE_DATA[abbr].grade) : "#D1D5DB";
+        return abbr && STATE_DATA[abbr] ? stateColor(STATE_DATA[abbr]) : "#D1D5DB";
       })
       .attr("data-abbr", f => FIPS_TO_ABBR[f.id.toString().padStart(2, "0")] || "")
       .on("mousemove", handleHover)
@@ -345,8 +317,6 @@ function handleHover(event, f) {
   const d = STATE_DATA[abbr];
 
   document.getElementById("tt-name").textContent = d.name;
-  document.getElementById("tt-grade").textContent = d.grade;
-  document.getElementById("tt-score").textContent = d.score + " / 100";
   document.getElementById("tt-medicaid").textContent = d.medicaid ? "✓ Yes" : "✗ No";
   document.getElementById("tt-surprise").textContent = d.surprise;
   document.getElementById("tt-charity").textContent = d.charity;

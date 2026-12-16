@@ -79,7 +79,7 @@ Still open:
 - Done the same day: every state law, bill and regulation named in the guides was checked against an official page we opened (1,238 claim checks: 424 confirmed, 677 corrected, 137 removed). `tests/test_guide_claims.py` blocks the disproved citations.
 - Done the same day: invented patient stories were removed from 227 guides. Sample bills now say inside the box that they are made up. `tests/test_guide_claims.py` blocks new stories and unlabelled sample bills.
 - Not checked: HSA and FSA limits in `hsa-fsa-medical-bills`, `open-enrollment-guide`, `deductible-explained`, `how-to-choose-health-insurance` and `ivf-cost` may be 2025 figures labelled 2026.
-- Done later on 2026-12-15: every tool, page and the map now read time limits from `debt_limits.py`. State facts for `/rights/` and `/map/` live in `state_rights.py`. Map grades are still the April 2026 hand-set ones, because the published weights cannot reproduce them. The page says so.
+- Done later on 2026-12-15: every tool, page and the map now read time limits from `debt_limits.py`. State facts for `/rights/` and `/map/` live in `state_rights.py`. The hand-set April 2026 map grades were removed, because the published weights cannot reproduce them.
 - Not done: poverty-level dollars. The official 2026 figure is $15,960 for one person and $5,680 for each extra person. Many guides, `main.py` and `tools_engine.py` use $15,650 or $14,580.
 - Recheck in January 2027: Medicaid look-back wording (changes January 1, 2027), Delaware charity care rules, Illinois home-lien ban, South Carolina itemized bill rule, West Virginia ground ambulance law.
 - Done the same day: guides now say the CFPB's 2025 medical debt rule was vacated on July 11, 2025.

@@ -114,11 +114,10 @@ def test_state_facts_drop_the_disproved_laws():
     assert {STATE_NAMES[c] for c in state_rights.NO_MEDICAID_EXPANSION} == set(NOT_EXPANDED)
 
 
-def test_map_shows_facts_and_says_grades_are_under_review():
+def test_map_shows_facts_without_the_old_grades():
     page = client.get("/map/")
     assert page.status_code == 200
-    assert "Grades are under review" in page.text
-    assert "longer SOL" not in page.text
+    assert not re.search(r'"(?:score|grade)":|[Ss]tates [Rr]anked|/ 100|longer SOL', page.text)
     assert len(state_rights.get_map_facts()) == 51
 
 
