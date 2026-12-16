@@ -336,6 +336,10 @@ MOBILE_EVENT_NAMES = {
     "notification_prompt_shown", "notification_prompt_accepted",
     "review_prompt_requested", "data_deleted",
     "outcome_reported", "win_shared", "signin_prompt_shown", "signin_completed", "letter_emailed", "assistance_policy_shown", "assistance_form_prefilled", "assistance_sent", "confirm_shown", "confirm_fixed", "confirm_skipped", "processing_question_answered", "processing_questions_skipped", "hold_call_started", "hold_call_human", "hold_call_connected", "hold_call_missed", "hold_call_failed", "hold_call_purchased", "outcome_verified", "outcome_verify_failed", "improve_prompt_shown", "improve_consent", "eob_prompt_shown", "eob_added", "insurance_check", "send_screen_viewed", "letter_sent", "call_started", "call_notes_saved", "assistance_checked", "assistance_letter_made",
+    "payment_plan_letter_made",
+    "timeline_viewed", "follow_up_started", "reply_recorded",
+    "mail_option_viewed", "mail_started", "mail_address_checked", "mail_recipient_confirmed", "mail_review_viewed",
+    "mail_checkout_opened", "mail_paid", "mail_canceled",
 }
 MOBILE_BILL_TYPES = {"er", "hospital_stay", "surgery", "lab_imaging", "doctor", "other"}
 MOBILE_AMOUNT_BANDS = {"under_500", "500_2k", "2k_10k", "over_10k", "unsure"}
@@ -400,6 +404,40 @@ EOB_MATCH_TOLERANCE_DOLLARS = 5.0
 BILLING_PHONE_DIGITS = (10, 11)
 MAX_BILLING_ADDRESS_LEN = 300
 SENT_CHANNELS = {"email", "call", "mail", "portal"}
+
+# Dispute timeline: when to expect a reply. The letter asks for one within 30 days; that is a request, not a legal deadline.
+REPLY_DAYS = 30
+MAIL_TRANSIT_DAYS = 5  # added when we don't know the delivery date
+CALL_CHECK_BACK_DAYS = 14
+REPLY_KINDS = {"needs_info", "payment_plan", "other"}  # "lowered" and "no_change" are outcomes
+US_DAY_OFFSET_HOURS = 8  # stored times are UTC; dates shown to people are US days
+
+# "Mail it for me": certified letters through Lob. Off until the Lob account, the terms and a pilot are done.
+MAIL_LETTERS_ENABLED = os.getenv("MAIL_LETTERS_ENABLED", "0") == "1"
+MAIL_LETTER_PRICE_CENTS = int(os.getenv("MAIL_LETTER_PRICE_CENTS", "1499"))
+MAIL_PAYMENT_PURPOSE = "mail_letter"
+MAIL_CONSENT_VERSION = "2026-12"
+MAIL_KINDS = {"dispute", "follow_up"}
+MAIL_MAX_PAGES = 6  # Lob charges more above this
+MAIL_MAX_TEXT_LEN = 30_000
+MAIL_NAME_MAX_LEN = 40  # Lob's limits
+MAIL_LINE_MAX_LEN = 64
+MAIL_ORDER_ID_BYTES = 18
+MAIL_LETTERS_PER_DAY = 5
+MAIL_CHECKS_PER_HOUR = 30
+MAIL_CANCEL_MARGIN_MINUTES = 15  # stop offering it this long before Lob's own deadline
+MAIL_CANCEL_MINUTES = 225  # when Lob doesn't say: it allows 4 hours by default
+MAIL_CANCEL_RETRY_SECONDS = 300
+MAIL_GIVE_UP_HOURS = 24
+MAIL_ALERT_HOURS = 3  # tell the team about paid letters the printer hasn't taken
+MAIL_STUCK_MINUTES = 15
+MAIL_CHECKOUT_HOURS = 25  # Stripe's checkout page lasts 24
+MAIL_NO_SCAN_DAYS = 14
+MAIL_KEEP_TEXT_DAYS = 90
+MAIL_JOB_SECONDS = 3600
+LOB_WEBHOOK_SECRET = os.getenv("LOB_WEBHOOK_SECRET", "")
+LOB_TIMEOUT_SECONDS = 30
+WEBHOOK_TOLERANCE_SECONDS = 300
 
 # Self-checking extraction (B14.1)
 OCR_LINE_MATH_TOLERANCE = 1.0

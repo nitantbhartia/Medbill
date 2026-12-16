@@ -214,7 +214,7 @@ def test_revenuecat_lookup_is_used_outside_mock_mode(monkeypatch):
 def test_delete_bill_removes_it_for_the_device():
     _, headers = new_device()
     bill_id = scan(headers)["bill_id"]
-    assert client.delete(f"/api/m/bills/{bill_id}", headers=headers).json()["data"] == {"deleted": True}
+    assert client.delete(f"/api/m/bills/{bill_id}", headers=headers).json()["data"] == {"deleted": True, "letter_on_its_way": False}
     assert client.get("/api/m/bills", headers=headers).json()["data"]["bills"] == []
 
 

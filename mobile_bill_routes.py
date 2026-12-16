@@ -8,6 +8,7 @@ from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, Uplo
 
 import bill_contact
 import config
+import dispute_timeline
 import line_confirmation
 import eob_observations
 import inbound_bills
@@ -22,10 +23,10 @@ import scanner
 from access_control import grant_bill_access
 from analyzer import infer_bill_type
 from api import ALLOWED_MIME_TYPES, VALID_OUTCOMES, _check_rate_limit, _request_client_key
-from compliance import delete_bill_data, log_audit
+from compliance import log_audit
 from db import get_db
 from dispute_workflow import build_dispute_letter, build_phone_script, split_script_sections
-from mobile_routes import ok
+from mobile_routes import delete_bill_everywhere, ok
 
 router = APIRouter(prefix="/api/m")
 
@@ -157,11 +158,11 @@ async def phone_script(bill_id: int, device_id: str = Depends(mobile_auth.device
 
 
 @router.delete("/bills/{bill_id}")
-async def delete_bill(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+def delete_bill(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
     mobile_auth.require_device_bill_access(device_id, bill_id)
-    delete_bill_data(bill_id)
+    letter_on_its_way = delete_bill_everywhere(bill_id)
     log_audit(action="mobile_delete_bill", resource_type="bill", resource_id=str(bill_id))
-    return ok({"deleted": True})
+    return ok({"deleted": True, "letter_on_its_way": letter_on_its_way})
 
 
 @router.post("/bills/{bill_id}/outcome")
@@ -177,8 +178,10 @@ async def report_outcome(bill_id: int, payload: dict, device_id: str = Depends(m
     reason = payload.get("reason_category")
     if reason is not None and reason not in config.REJECTION_REASONS:
         raise HTTPException(400, f"reason_category must be one of: {', '.join(config.REJECTION_REASONS)}")
+    received_on = dispute_timeline.valid_reply_date(payload.get("received_on"))
     bill = _bill_row(bill_id)
     saved = outcome_verification.record_reported(bill_id, bill, outcome, final_owed, reason)
+    dispute_timeline.record_outcome(bill_id, outcome, received_on)
     log_audit(action="mobile_report_outcome", resource_type="bill", resource_id=str(bill_id),
               metadata={"outcome": outcome, "actual_savings": saved})
     return ok({"actual_savings": saved})
@@ -201,6 +204,8 @@ async def verify_outcome(bill_id: int, pages: list[UploadFile] = File(...),
         raise HTTPException(503, "Bill reading is unavailable right now. Please try again later.") from exc
     except ValueError as exc:
         raise HTTPException(400, _read_error("statement", exc)) from exc
+    if result["verified"]:
+        dispute_timeline.record_verified(bill_id)
     log_audit(action="mobile_verify_outcome", resource_type="bill", resource_id=str(bill_id), bill_id=bill_id,
               metadata={"verified": result["verified"]})
     return ok(result)
@@ -252,7 +257,11 @@ async def sent(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth
     channel = payload.get("channel")
     if channel not in config.SENT_CHANNELS:
         raise HTTPException(400, f"channel must be one of: {', '.join(sorted(config.SENT_CHANNELS))}")
+    disputed = payload.get("disputed")
+    if not isinstance(disputed, (int, float)) or isinstance(disputed, bool):
+        disputed = None
     bill_contact.mark_sent(bill_id, channel)
+    dispute_timeline.record_sent(bill_id, channel, disputed)
     return ok({"sent_at": _bill_row(bill_id)["sent_at"], "channel": channel})
 
 

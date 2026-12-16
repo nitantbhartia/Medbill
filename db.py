@@ -2257,4 +2257,49 @@ CREATE TABLE IF NOT EXISTS concierge_requests (
     resolved_at TIMESTAMP
 );
 CREATE INDEX IF NOT EXISTS idx_concierge_requests_status ON concierge_requests(status);
+
+-- Dispute timeline and letters we mail. mail_orders has no foreign key: the payment record outlives the bill.
+CREATE TABLE IF NOT EXISTS mail_orders (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    public_id TEXT NOT NULL UNIQUE,
+    bill_id INTEGER,
+    device_id TEXT,
+    kind TEXT NOT NULL,
+    status TEXT NOT NULL,
+    letter_text TEXT,
+    sender_json TEXT,
+    recipient_json TEXT,
+    consent_version TEXT NOT NULL,
+    approved_at TIMESTAMP NOT NULL,
+    amount_cents INTEGER NOT NULL,
+    disputed REAL,
+    stripe_session_id TEXT UNIQUE,
+    stripe_payment_intent_id TEXT UNIQUE,
+    paid_at TIMESTAMP,
+    lob_id TEXT UNIQUE,
+    tracking_number TEXT,
+    expected_delivery DATE,
+    cancel_until TIMESTAMP,
+    cancel_requested_at TIMESTAMP,
+    alerted_status TEXT,
+    attempts INTEGER NOT NULL DEFAULT 0,
+    last_error_code TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_mail_orders_bill ON mail_orders(bill_id);
+CREATE INDEX IF NOT EXISTS idx_mail_orders_device ON mail_orders(device_id);
+CREATE INDEX IF NOT EXISTS idx_mail_orders_status ON mail_orders(status);
+
+CREATE TABLE IF NOT EXISTS dispute_events (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    bill_id INTEGER NOT NULL REFERENCES bills(id),
+    mail_order_id INTEGER REFERENCES mail_orders(id),
+    kind TEXT NOT NULL,
+    occurred_at TIMESTAMP NOT NULL,
+    source TEXT NOT NULL,
+    external_id TEXT UNIQUE,
+    detail_json TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_dispute_events_bill ON dispute_events(bill_id);
 """

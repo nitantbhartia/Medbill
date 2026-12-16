@@ -10,6 +10,7 @@ from pathlib import Path
 import config
 import dispute_service
 import hold_calls
+import mail_tracking
 import ocr_quality
 import rule_learning
 
@@ -34,6 +35,11 @@ def run_daily_jobs() -> None:
     except Exception:
         log.exception("Daily jobs: stale hold calls failed")
     try:
+        mail_tracking.catch_up()
+        mail_tracking.forget_old_letters()
+    except Exception:
+        log.exception("Daily jobs: mailed letters failed")
+    try:
         rule_learning.nightly_update()
     except Exception:
         log.exception("Daily jobs: rule demotions failed")
@@ -53,5 +59,21 @@ def _loop() -> None:
         run_daily_jobs()
 
 
+def _mail_loop() -> None:
+    """People are told within a day that their letter is mailed or refunded, so those retries run every hour.
+    A cancellation only has a few hours, so it is retried every few minutes."""
+    last_hourly = time.monotonic()
+    while True:
+        time.sleep(config.MAIL_CANCEL_RETRY_SECONDS)
+        try:
+            mail_tracking.retry_cancellations()
+            if time.monotonic() - last_hourly >= config.MAIL_JOB_SECONDS:
+                last_hourly = time.monotonic()
+                mail_tracking.run_hourly()
+        except Exception:
+            log.exception("Mail job failed")
+
+
 def start_daily_jobs() -> None:
     threading.Thread(target=_loop, daemon=True, name="daily-jobs").start()
+    threading.Thread(target=_mail_loop, daemon=True, name="mail-jobs").start()

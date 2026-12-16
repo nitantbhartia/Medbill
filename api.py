@@ -8,7 +8,8 @@ import sqlite3
 import time
 from datetime import datetime
 
-from fastapi import APIRouter, UploadFile, File, Form, HTTPException, Request
+from fastapi import APIRouter, BackgroundTasks, UploadFile, File, Form, HTTPException, Request
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import JSONResponse, StreamingResponse
 
 import appeals
@@ -16,6 +17,7 @@ import config
 import line_confirmation
 import email_service
 import household
+import mail_orders
 import scan_limits
 import scan_pipeline
 import scanner
@@ -1323,7 +1325,7 @@ async def export_bill(request: Request, bill_id: int):
 
 
 @router.delete("/bills/{bill_id}")
-async def delete_bill(request: Request, bill_id: int):
+def delete_bill(request: Request, bill_id: int):
     _require_admin_access(request)
     deleted = delete_bill_data(bill_id)
     if not deleted:
@@ -1340,7 +1342,7 @@ async def delete_bill(request: Request, bill_id: int):
 
 
 @router.post("/compliance/purge-old")
-async def purge_old(request: Request, days: int = Form(365)):
+def purge_old(request: Request, days: int = Form(365)):
     _require_admin_access(request)
     if days < 1 or days > 3650:
         raise HTTPException(400, "days must be between 1 and 3650")
@@ -1447,7 +1449,7 @@ async def inbound_email_webhook(request: Request, token: str = ""):
 
 
 @router.post("/stripe/webhook")
-async def stripe_webhook(request: Request):
+async def stripe_webhook(request: Request, background: BackgroundTasks):
     """Handle Stripe webhook events (payment.completed, charge.refunded)."""
     payload = await request.body()
     sig_header = request.headers.get("stripe-signature", "")
@@ -1509,6 +1511,10 @@ async def stripe_webhook(request: Request):
                 if bill_id:
                     log_audit(action="report_unlocked", resource_type="bill", resource_id=str(bill_id),
                               bill_id=bill_id, metadata={"session_id": session_id})
+        elif payment_purpose == config.MAIL_PAYMENT_PURPOSE:
+            order_id = await run_in_threadpool(mail_orders.record_payment, data)  # may refund, which calls Stripe
+            if order_id:
+                background.add_task(mail_orders.submit, order_id)  # Lob can be slow; Stripe shouldn't wait for it
         elif payment_purpose == "household":
             if household.activate_from_session(data):
                 log_audit(action="household_activated", resource_type="household_member",
@@ -1519,6 +1525,8 @@ async def stripe_webhook(request: Request):
             if bill_id:
                 log_audit(action="payment_completed", resource_type="dispute_payment",
                           resource_id=session_id, metadata={"bill_id": bill_id})
+    elif event_type == "charge.refunded":
+        await run_in_threadpool(mail_orders.record_outside_refund, data)
     elif event_type in ("customer.subscription.updated", "customer.subscription.deleted"):
         household.sync_subscription(data)
 

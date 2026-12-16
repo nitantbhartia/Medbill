@@ -1,0 +1,262 @@
+"""iOS app API: the dispute timeline, the follow-up letter, and letters we mail for a fee."""
+
+from __future__ import annotations
+
+import json
+import re
+
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Request
+from fastapi.concurrency import run_in_threadpool
+from fastapi.responses import RedirectResponse
+
+import bill_contact
+import config
+import dispute_timeline
+import follow_up_letter
+import lob_client
+import mail_letter
+import mail_orders
+import mail_tracking
+import mobile_auth
+import mobile_purchases
+from api import _check_rate_limit
+from compliance import log_audit
+from db import get_db
+from mobile_routes import ok
+
+router = APIRouter()
+ADDRESS_FIELDS = {"name": config.MAIL_NAME_MAX_LEN, "line1": config.MAIL_LINE_MAX_LEN, "line2": config.MAIL_LINE_MAX_LEN,
+                  "city": config.MAIL_LINE_MAX_LEN, "state": 2, "zip": 10}
+CHECK_THE_UNIT = {"deliverable_unnecessary_unit", "deliverable_incorrect_unit", "deliverable_missing_unit"}
+PO_BOX = re.compile(r"\bP\.?\s*O\.?\s*Box\b", re.IGNORECASE)
+ONE_LINE_ADDRESS = re.compile(r"(?P<street>.+?),\s*(?P<city>[^,]+),\s*(?P<state>[A-Za-z]{2})\.?,?\s+(?P<zip>\d{5}(?:-\d{4})?)\s*$", re.DOTALL)
+
+
+def _open_bill(device_id: str, bill_id: int) -> dict:
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    mobile_purchases.ensure_unlocked(device_id, bill_id)
+    with get_db() as db:
+        return dict(db.execute("SELECT * FROM bills WHERE id = ?", (bill_id,)).fetchone())
+
+
+def _address(payload, who: str) -> dict:
+    """Structured fields only, so a suite is never lost."""
+    if not isinstance(payload, dict):
+        raise HTTPException(400, f"{who} address is missing")
+    address = {field: " ".join(str(payload.get(field) or "").split()) for field in ADDRESS_FIELDS}
+    for field, limit in ADDRESS_FIELDS.items():
+        if len(address[field]) > limit:
+            raise HTTPException(400, f"{who} {field} can be at most {limit} characters")
+        if not address[field] and field != "line2":
+            raise HTTPException(400, f"{who} {field} is missing")
+    address["state"] = address["state"].upper()
+    if not re.fullmatch(r"[A-Z]{2}", address["state"]) or not re.fullmatch(r"\d{5}(-\d{4})?", address["zip"]):
+        raise HTTPException(400, f"{who} address needs a two-letter state and a ZIP code")
+    return address
+
+
+def _split_address(text: str | None) -> dict | None:
+    """The bill's or directory's one-line address as fields for the person to check. None when it can't be read safely."""
+    match = ONE_LINE_ADDRESS.search(" ".join((text or "").split()))
+    if not match:
+        return None
+    street, _, unit = match["street"].partition(",")
+    if "," in unit or not (PO_BOX.search(street) or re.match(r"\d", street)):
+        return None  # a department or hospital name is mixed in
+    return {"line1": street.strip(), "line2": unit.strip(), "city": match["city"].strip(), "state": match["state"].upper(), "zip": match["zip"]}
+
+
+def _check_with_lob(address: dict) -> dict:
+    try:
+        found = lob_client.verify_address(address)
+    except lob_client.LobRejected:
+        return {"result": "undeliverable", "normalized": address}
+    except lob_client.LobUnavailable as exc:
+        raise HTTPException(503, "We can't check addresses right now. Please try again later.") from exc
+    deliverability = found["deliverability"]
+    result = "ok" if deliverability == "deliverable" else "check_unit" if deliverability in CHECK_THE_UNIT else "undeliverable"
+    return {"result": result, "normalized": found["normalized"]}
+
+
+def _require_enabled() -> None:
+    if not mail_orders.is_enabled():
+        raise HTTPException(503, "Mailing isn't available right now.")
+
+
+@router.get("/api/m/bills/{bill_id}/timeline")
+def timeline(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    with get_db() as db:
+        device = db.execute("SELECT situations_json FROM mobile_devices WHERE device_id = ?", (device_id,)).fetchone()
+    in_collections = "collections" in json.loads(device["situations_json"] or "[]")
+    return ok({**dispute_timeline.build(bill_id), "in_collections": in_collections})
+
+
+@router.post("/api/m/bills/{bill_id}/reply")
+def reply(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """What the hospital said, when it isn't an outcome. Lowered and no change go to /outcome."""
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    if payload.get("kind") not in config.REPLY_KINDS:
+        raise HTTPException(400, f"kind must be one of: {', '.join(sorted(config.REPLY_KINDS))}")
+    dispute_timeline.record_reply(bill_id, payload["kind"], dispute_timeline.valid_reply_date(payload.get("received_on")))
+    return ok(dispute_timeline.build(bill_id))
+
+
+@router.post("/api/m/bills/{bill_id}/follow-up-letter")
+def make_follow_up(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    _open_bill(device_id, bill_id)
+    name = str(payload.get("requestor_name") or "[Your Name]")[:config.MAX_NAME_LEN]
+    account = str(payload.get("account_number") or "[Account Number]")[:config.MAX_ACCOUNT_NUMBER_LEN]
+    letter = follow_up_letter.build(bill_id, name, account)
+    if not letter:
+        raise HTTPException(409, "Send your first letter before a follow-up.")
+    return ok({**letter, "bill_id": bill_id})
+
+
+@router.get("/api/m/bills/{bill_id}/mail-options")
+def mail_options(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    bill = _open_bill(device_id, bill_id)
+    if not mail_orders.is_enabled():
+        return ok({"enabled": False, "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
+                   "recipient": None, "recipient_text": None, "recipient_source": None, "po_box": False, "phone": None})
+    contact = bill_contact.contact_for(bill)
+    text = contact["address"]
+    source = None if not text else "bill" if bill.get("billing_address") else "directory"
+    return ok({"enabled": True, "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
+               "recipient": _split_address(text), "recipient_text": text, "recipient_source": source,
+               "po_box": bool(PO_BOX.search(text or "")), "phone": contact["phone"]})
+
+
+@router.post("/api/m/mail/check-address")
+def check_address(payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """Nothing is stored. The address goes to Lob, so the person must have agreed first."""
+    _require_enabled()
+    if payload.get("agreed_to_share") is not True:
+        raise HTTPException(400, "The person must agree before an address is shared with Lob")
+    if not _check_rate_limit(f"m-mail-check:{device_id}", config.MAIL_CHECKS_PER_HOUR):
+        raise HTTPException(429, "Too many address checks. Try again later.")
+    return ok(_check_with_lob(_address(payload.get("address"), "The")))
+
+
+def _letter_for_paper(payload: dict) -> tuple[str, dict, dict]:
+    sender, recipient = _address(payload.get("sender"), "Your"), _address(payload.get("recipient"), "The hospital's")
+    text = payload.get("letter_text")
+    if not isinstance(text, str) or not text.strip():
+        raise HTTPException(400, "letter_text is missing")
+    if len(text) > config.MAIL_MAX_TEXT_LEN:
+        raise HTTPException(400, "This letter is too long to mail. Choose fewer charges.")
+    return mail_letter.prepare_text(text, sender, recipient), sender, recipient
+
+
+@router.post("/api/m/bills/{bill_id}/mail-preview")
+def mail_preview(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """The letter exactly as it will be printed, with anything still to fill in."""
+    _open_bill(device_id, bill_id)
+    _require_enabled()
+    text, sender, recipient = _letter_for_paper(payload)
+    return ok({"letter_text": text, "pages": mail_letter.page_count(text), "max_pages": config.MAIL_MAX_PAGES,
+               "blanks": mail_letter.blanks_left(text), "unprintable": _unprintable(text, sender, recipient)})
+
+
+def _unprintable(text: str, sender: dict, recipient: dict) -> list[str]:
+    return mail_letter.unprintable(text, *sender.values(), *recipient.values())
+
+
+def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
+    if payload.get("kind") not in config.MAIL_KINDS:
+        raise HTTPException(400, f"kind must be one of: {', '.join(sorted(config.MAIL_KINDS))}")
+    if payload.get("consent_version") != config.MAIL_CONSENT_VERSION:
+        raise HTTPException(400, "Update the app to mail a letter.")
+    if payload["kind"] == "follow_up" and not follow_up_letter.first_letter(bill_id):
+        raise HTTPException(409, "Send your first letter before a follow-up.")
+    with get_db() as db:
+        charges = db.execute("SELECT COUNT(*) FROM findings WHERE bill_id = ? AND finding_type != 'price_info'", (bill_id,)).fetchone()[0]
+    if not charges:
+        raise HTTPException(409, "This bill has no charges to dispute.")
+    if dispute_timeline.is_being_mailed(bill_id):
+        raise HTTPException(409, "A letter for this bill is already being mailed.")
+    if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
+        raise HTTPException(429, f"You can mail {config.MAIL_LETTERS_PER_DAY} letters a day.")
+
+
+@router.post("/api/m/bills/{bill_id}/mail-orders")
+def create_order(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """The person approved this exact text and recipient. Everything the app checked is checked again here."""
+    _open_bill(device_id, bill_id)
+    _require_enabled()
+    _refuse_unmailable(bill_id, device_id, payload)
+    if not _check_rate_limit(f"m-mail-order:{device_id}", config.MAIL_CHECKS_PER_HOUR):
+        raise HTTPException(429, "Too many tries. Try again later.")
+    text, sender, recipient = _letter_for_paper(payload)
+    if text != payload["letter_text"].strip():
+        raise HTTPException(409, "The letter changed. Review it again before you pay.")
+    if mail_letter.blanks_left(text):
+        raise HTTPException(400, "Fill in the blanks in your letter first.")
+    if characters := _unprintable(text, sender, recipient):
+        raise HTTPException(400, f"We can't print these characters: {' '.join(characters[:10])}. Use English letters instead.")
+    if mail_letter.page_count(text) > config.MAIL_MAX_PAGES:
+        raise HTTPException(400, f"Letters can be at most {config.MAIL_MAX_PAGES} pages. Choose fewer charges.")
+    for address, confirmed, who in ((sender, payload.get("sender_unit_confirmed"), "your"),
+                                    (recipient, payload.get("recipient_unit_confirmed"), "the hospital's")):
+        result = _check_with_lob(address)["result"]
+        if result == "undeliverable" or (result == "check_unit" and confirmed is not True):
+            raise HTTPException(400, f"USPS can't deliver to {who} address. Check it and try again.")
+    disputed = payload.get("disputed")
+    disputed = float(disputed) if isinstance(disputed, (int, float)) and not isinstance(disputed, bool) else None
+    try:
+        created = mail_orders.create(device_id, bill_id, payload["kind"], text, sender, recipient, disputed)
+    except mail_orders.payment.CheckoutFailed as exc:
+        raise HTTPException(502, "We couldn't open the payment page. You haven't been charged.") from exc
+    log_audit(action="mail_order_created", resource_type="mail_order", resource_id=created["order_id"], bill_id=bill_id)
+    return ok(created)
+
+
+def _own_order(order_id: str, device_id: str) -> dict:
+    order = mail_orders.get_order(order_id)
+    if not order or not order["bill_id"]:
+        raise HTTPException(404, "Letter not found")
+    mobile_auth.require_device_bill_access(device_id, order["bill_id"])
+    return order
+
+
+@router.get("/api/m/mail-orders/{order_id}")
+def order_status(order_id: str, background: BackgroundTasks, device_id: str = Depends(mobile_auth.device_from_request)):
+    """The app asks here after payment. Stripe is checked directly, in case its webhook is late."""
+    ready = mail_tracking.check_payment(_own_order(order_id, device_id))
+    if ready:
+        background.add_task(mail_orders.submit, ready)
+    return ok(dispute_timeline.public_order(_own_order(order_id, device_id)))
+
+
+@router.post("/api/m/mail-orders/{order_id}/cancel")
+def cancel_order(order_id: str, device_id: str = Depends(mobile_auth.device_from_request)):
+    order = _own_order(order_id, device_id)
+    try:
+        stopped = mail_orders.cancel(order)
+    except lob_client.LobUnavailable:
+        stopped = True  # the request is kept and tried again every few minutes; the order says cancel_pending until then
+    if not stopped:
+        raise HTTPException(409, "This letter is already being mailed and can't be stopped.")
+    log_audit(action="mail_order_canceled", resource_type="mail_order", resource_id=order_id, bill_id=order["bill_id"])
+    return ok(dispute_timeline.public_order(_own_order(order_id, device_id)))
+
+
+@router.post("/api/lob/webhook")
+async def lob_webhook(request: Request):
+    payload = await request.body()
+    if not config.LOB_WEBHOOK_SECRET:
+        raise HTTPException(503, "Webhook secret not configured")
+    if not lob_client.webhook_is_authentic(payload, request.headers.get("lob-signature", ""), request.headers.get("lob-signature-timestamp", "")):
+        raise HTTPException(400, "Invalid webhook signature")
+    try:
+        event = json.loads(payload)
+    except json.JSONDecodeError as exc:
+        raise HTTPException(400, "Invalid JSON") from exc
+    await run_in_threadpool(mail_tracking.handle_webhook, event)  # may refund, which calls Stripe
+    return {"status": "ok", "data": {}}
+
+
+@router.get("/mail/return")
+def back_to_app(result: str = ""):
+    """Stripe only returns to a web address, so this hands over to the app. The app trusts the order's status, not this link."""
+    return RedirectResponse(f"billkarma://mail-return?result={'paid' if result == 'paid' else 'canceled'}", status_code=302)

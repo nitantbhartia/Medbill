@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from datetime import datetime, timedelta
 
+import mail_orders
 from db import get_db
 
 
@@ -111,6 +112,7 @@ DELETE_BILL_ROWS = (
 def delete_bill_data(bill_id: int) -> bool:
     """Remove a bill and every row that points at it, including access and purchase records. All of it or none of it:
     if a step fails, the bill stays in the user's list so they can try again."""
+    mail_orders.forget_bill(bill_id)  # talks to the printer, so it can't be part of the transaction
     with get_db() as db:
         if not db.execute("SELECT id FROM bills WHERE id = ?", (bill_id,)).fetchone():
             return False

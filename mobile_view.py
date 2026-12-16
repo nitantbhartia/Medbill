@@ -5,6 +5,7 @@ from __future__ import annotations
 from fastapi import HTTPException
 
 import config
+import dispute_timeline
 import insurance_check
 import outcome_verification
 import mobile_purchases
@@ -198,5 +199,6 @@ def list_bill_summaries(device_id: str) -> list[dict]:
             "locked": not report.is_unlocked(row["id"]),
             "created_at": row["created_at"],
             "sent_at": row["sent_at"],
+            "timeline": dispute_timeline.summary(row["id"]),
         })
     return summaries

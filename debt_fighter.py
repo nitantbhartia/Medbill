@@ -738,10 +738,11 @@ LOB_API = "https://api.lob.com/v1"
 def _parse_address_for_lob(full_address: str) -> dict:
     """Best-effort parse of 'Street, City, ST 12345' into Lob address fields."""
     parts = [p.strip() for p in full_address.split(",")]
-    result = {"address_line1": full_address, "address_city": "", "address_state": "", "address_zip": "", "address_country": "US"}
+    result = {"address_line1": full_address, "address_line2": "", "address_city": "", "address_state": "", "address_zip": "", "address_country": "US"}
     if len(parts) >= 3:
         result["address_line1"] = parts[0]
-        result["address_city"] = parts[-2].strip() if len(parts) >= 3 else ""
+        result["address_line2"] = ", ".join(parts[1:-2])  # suite or unit
+        result["address_city"] = parts[-2]
         # Last part typically "ST 12345"
         last = parts[-1].strip().split()
         if len(last) == 2 and len(last[0]) == 2:
@@ -802,12 +803,14 @@ def send_certified_letter(
         "description": description,
         "to[name]": to_name,
         "to[address_line1]": to_addr["address_line1"],
+        "to[address_line2]": to_addr["address_line2"],
         "to[address_city]": to_addr["address_city"],
         "to[address_state]": to_addr["address_state"],
         "to[address_zip]": to_addr["address_zip"],
         "to[address_country]": "US",
         "from[name]": from_name,
         "from[address_line1]": from_addr["address_line1"],
+        "from[address_line2]": from_addr["address_line2"],
         "from[address_city]": from_addr["address_city"],
         "from[address_state]": from_addr["address_state"],
         "from[address_zip]": from_addr["address_zip"],
@@ -816,6 +819,7 @@ def send_certified_letter(
         "color": "false",
         "double_sided": "false",
         "extra_service": "certified",
+        "use_type": "operational",
     }
 
     body = urllib.parse.urlencode(params).encode()
@@ -837,9 +841,8 @@ def send_certified_letter(
         with urllib.request.urlopen(req, timeout=30) as resp:
             result = json.loads(resp.read())
     except urllib.error.HTTPError as e:
-        body_text = e.read().decode(errors="replace")
-        log.error("Lob error %s: %s", e.code, body_text)
-        raise RuntimeError(f"Lob error {e.code}: {body_text}") from e
+        log.error("Lob error %s", e.code)  # Lob's reply can repeat the patient's name and address
+        raise RuntimeError(f"Lob error {e.code}") from e
     except (OSError, ValueError) as e:
         log.error("Could not reach Lob: %s", e)
         raise RuntimeError(f"Could not reach Lob: {e}") from e

@@ -8,6 +8,7 @@ import re
 from fastapi import APIRouter, Depends, HTTPException, Request
 
 import config
+import mail_orders
 import mobile_accounts
 import mobile_auth
 import outcome_stats
@@ -153,8 +154,15 @@ async def hospital_insight(facility_id: str, device_id: str = Depends(mobile_aut
     })
 
 
+def delete_bill_everywhere(bill_id: int) -> bool:
+    """Delete a bill. True when a letter we mailed for it is already on its way and can't be stopped."""
+    letter_on_its_way = mail_orders.forget_bill(bill_id)
+    delete_bill_data(bill_id)
+    return letter_on_its_way
+
+
 @router.delete("/device")
-async def delete_device(device_id: str = Depends(mobile_auth.device_from_request)):
+def delete_device(device_id: str = Depends(mobile_auth.device_from_request)):
     """'Delete my data': every bill this device scanned, plus its events, entitlement and registration."""
     with get_db() as db:
         bill_ids = [r["bill_id"] for r in db.execute(
