@@ -52,7 +52,7 @@ register(
 </nav>
 
 <h2 id="cfpb-rule">1. What Shows on Your Credit Report Now</h2>
-<p><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">The three credit bureaus choose not to report</a> paid medical collections, medical collections under $500, or unpaid ones less than a year old. Unpaid medical debt over $500 can still appear after a year, unless your state bans it.</p>
+<p><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">The three credit bureaus choose not to report</a> paid medical collections, medical collections under $500, or unpaid ones less than a year old. Unpaid medical debt over $500 can still appear after a year, unless your state bans it. <a href="/guides/medical-debt-credit-report-2026/#state-protections">At least 14 states have laws that limit it</a>.</p>
 <p>A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
 <table>
@@ -359,7 +359,7 @@ register(
 
 <ul class="sources-list">
   <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
-  <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act-text" target="_blank" rel="noopener">FTC &mdash; Fair Debt Collection Practices Act (FDCPA) Full Text</a></li>
+  <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act (FDCPA) Full Text</a></li>
   <li><a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com &mdash; Free Credit Reports from All Three Bureaus</a></li>
   <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt-in-the-united-states/" target="_blank" rel="noopener">KFF &mdash; The Burden of Medical Debt in the United States</a></li>
 </ul>

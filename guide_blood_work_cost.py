@@ -164,7 +164,7 @@ register("blood-work-cost", {
     <li><strong>Share with your doctor</strong> as needed. You can download a PDF of results and bring it to your next appointment.</li>
 </ol>
 
-<p><strong>States with restrictions:</strong> New York, New Jersey, and Maryland currently restrict direct-access testing, requiring a physician order for most lab tests. Check your state&rsquo;s laws before ordering.</p>
+<p><strong>States with restrictions:</strong> <a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-58-1.7" target="_blank" rel="noopener">New York</a> and <a href="https://www.law.cornell.edu/regulations/maryland/COMAR-10-10-06-02" target="_blank" rel="noopener">Maryland</a> generally require an order from a doctor or other authorized person for most lab tests. Check your state&rsquo;s laws before ordering.</p>
 
 <h2 id="insurance-billing">6. How insurance bills for lab work</h2>
 

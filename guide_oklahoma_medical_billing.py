@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("oklahoma-medical-billing", {
     "title": "Oklahoma Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Oklahoma expanded Medicaid in 2021 (SQ 802). Federal law bans most surprise bills. Learn the 5-year debt SOL and how to cut your hospital bill. Free scan.",
+    "meta_description": "Oklahoma hospitals must discount bills for uninsured patients up to 300% of the poverty level. Learn SoonerCare rules and the 5-year debt limit. Free scan.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -16,7 +16,7 @@ register("oklahoma-medical-billing", {
         },
         {
             "q": "Does Oklahoma require hospitals to offer charity care?",
-            "a": "Oklahoma does not have a state law mandating charity care for nonprofit hospitals the way some other states do. Charity care at Oklahoma hospitals is largely voluntary. However, nonprofit hospitals must maintain community benefit programs (including charity care) to preserve their federal tax-exempt status under IRS rules. Most Oklahoma nonprofit hospitals do offer financial assistance — ask the billing department for a financial assistance application as soon as you receive your first bill.",
+            "a": "Every Oklahoma hospital must have a discount program for uninsured patients with household income up to 300% of the Federal Poverty Level, under 63 Okla. Stat. § 1-723.2. After the discount, the charge cannot be more than what Medicare would pay or the hospital's cost, whichever is greater. It covers medically necessary care, and you must prove that you qualify. The law does not require free care. Tax-exempt hospitals must also have a written financial assistance policy under federal 501(r) rules, and that may offer more.",
         },
         {
             "q": "What is the statute of limitations on medical debt in Oklahoma?",
@@ -28,17 +28,17 @@ register("oklahoma-medical-billing", {
         },
         {
             "q": "Can a hospital garnish my wages for medical debt in Oklahoma?",
-            "a": "Yes, but only after obtaining a court judgment. Oklahoma follows federal garnishment limits: up to 25% of disposable earnings per pay period. Oklahoma also provides a head-of-household exemption under 31 Okla. Stat. § 1 that may protect a larger portion of wages if you support a family. Exempt income includes Social Security, unemployment compensation, and workers' compensation. Always respond to collections lawsuits to preserve your rights.",
+            "a": "Yes, but only after obtaining a court judgment. Oklahoma follows federal garnishment limits: up to 25% of disposable earnings per pay period. If you support a family, you can ask the court for a hardship hearing under 31 Okla. Stat. § 1.1 to protect more of your pay. Exempt income includes Social Security, unemployment compensation, and workers' compensation. Always respond to collections lawsuits to preserve your rights.",
         },
     ],
     "body": f"""
-<p class="lead">Oklahoma voters approved Medicaid expansion through State Question 802 in 2020, covering approximately <strong>200,000 previously uninsured Oklahomans</strong> starting July 2021. Unlike many states, Oklahoma has no state law mandating charity care for nonprofit hospitals &mdash; making it critical to understand your rights under the federal No Surprises Act and Oklahoma&rsquo;s 5-year statute of limitations on medical debt.</p>
+<p class="lead">Oklahoma voters approved Medicaid expansion through State Question 802 in 2020, covering approximately <strong>200,000 previously uninsured Oklahomans</strong> starting July 2021. State law also says <a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os63.pdf" target="_blank" rel="noopener">every hospital must discount bills</a> for uninsured patients with income up to 300% FPL. This guide covers those rules, the federal No Surprises Act, and Oklahoma&rsquo;s time limits on medical debt.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
         <li><a href="#medicaid">Oklahoma SoonerCare Medicaid expansion (SQ 802)</a></li>
-        <li><a href="#charity-care">Charity care at Oklahoma hospitals</a></li>
+        <li><a href="#charity-care">Required discounts and charity care at Oklahoma hospitals</a></li>
         <li><a href="#surprise-billing">Surprise billing protections (No Surprises Act)</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt (5 years)</a></li>
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
@@ -52,14 +52,14 @@ register("oklahoma-medical-billing", {
 
 <h2 id="medicaid">1. Oklahoma SoonerCare Medicaid expansion (SQ 802)</h2>
 
-<p>Oklahoma&rsquo;s Medicaid expansion was approved by voters as State Question 802 on June 30, 2020, and took effect July 1, 2021. The expanded program is administered under SoonerCare, Oklahoma&rsquo;s Medicaid program.</p>
+<p>Oklahoma&rsquo;s <a href="https://oklahoma.gov/ohca/about/medicaid-expansion/expansion.html" target="_blank" rel="noopener">Medicaid expansion</a> was approved by voters as State Question 802 on June 30, 2020, and took effect July 1, 2021. It is part of SoonerCare, Oklahoma&rsquo;s Medicaid program.</p>
 
 <p>Key details about Oklahoma SoonerCare expansion:</p>
 <ul>
     <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with household income at or below <strong>138% FPL</strong> qualify. That&rsquo;s approximately $20,783 for a single person or $44,367 for a family of four in 2026.</li>
-    <li><strong>Retroactive coverage:</strong> SoonerCare can cover claims retroactively for up to 3 months before the application date. A recent hospital bill may be eligible.</li>
+    <li><strong>Coverage for past bills:</strong> For expansion adults, SoonerCare can reach back only <a href="https://oklahoma.gov/ohca/policies-and-rules/xpolicy/medical-assistance-for-adults-and-children-eligibility/soonercare-for-pregnant-women-and-families-with-children/certification--redetermination-and-notification/retroactive-eligibility.html" target="_blank" rel="noopener">one month before the month you apply</a>. Pregnant women and people under 19 can get up to two months. You must ask for it and send proof, so apply right away.</li>
     <li><strong>Enrollment:</strong> Apply at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a> or call 1-800-987-7767.</li>
-    <li><strong>Voter mandate:</strong> Because SQ 802 amended the Oklahoma Constitution, the legislature cannot roll back the expansion without another voter initiative.</li>
+    <li><strong>Voter mandate:</strong> SQ 802 <a href="https://ballotpedia.org/Oklahoma_State_Question_802,_Medicaid_Expansion_Initiative_(June_2020)" target="_blank" rel="noopener">amended the Oklahoma Constitution</a>. The legislature cannot end the expansion on its own. Voters would have to approve a change.</li>
 </ul>
 
 <table>
@@ -77,20 +77,22 @@ register("oklahoma-medical-billing", {
 </table>
 
 <div class="key-takeaway">
-    <strong>SoonerCare retroactive coverage can eliminate recent bills.</strong> If you were uninsured within the past 3 months and earn under 138% FPL, apply for SoonerCare immediately at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a>. Retroactive approval can zero out the bill entirely.
+    <strong>SoonerCare can pay some recent bills, but the window is short.</strong> If you were uninsured last month and earn under 138% FPL, apply now at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a> and ask for retroactive coverage.
 </div>
 
-<h2 id="charity-care">2. Charity care at Oklahoma hospitals</h2>
+<h2 id="charity-care">2. Required discounts and charity care at Oklahoma hospitals</h2>
 
-<p>Oklahoma does <em>not</em> have a state law mandating charity care programs at nonprofit hospitals. Charity care in Oklahoma is <strong>largely voluntary</strong>. However, federal IRS rules require all 501(c)(3) nonprofit hospitals to maintain a formal financial assistance policy as a condition of their tax-exempt status under IRS Notice 2014-2 and the ACA&rsquo;s Section 501(r) requirements.</p>
+<p>Oklahoma law requires <a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os63.pdf" target="_blank" rel="noopener">every hospital in the state</a>, including for-profit ones, to have a discount program for self-pay patients. The law is 63 Okla. Stat. &sect; 1-723.2.</p>
 
-<p>What this means for patients:</p>
 <ul>
-    <li><strong>Most nonprofit hospitals offer financial assistance</strong> &mdash; typically free care up to 200% FPL and discounts up to 300% FPL &mdash; but the terms vary widely.</li>
-    <li><strong>You must ask.</strong> Oklahoma hospitals are not required to proactively offer charity care. Always ask the billing department for a &ldquo;financial assistance application&rdquo; or &ldquo;charity care application&rdquo; in writing.</li>
-    <li><strong>For-profit hospitals</strong> have no charity care obligation under state or IRS rules, though some voluntarily offer discounts.</li>
-    <li><strong>Application deadline:</strong> Apply within 240 days of the first billing statement at most hospitals (set by federal 501(r) rules).</li>
+    <li><strong>Who qualifies:</strong> People with household income up to 300% FPL who do not have, and do not qualify for, private or public hospital coverage.</li>
+    <li><strong>How much you save:</strong> The charge cannot be more than what Medicare would pay or the hospital&rsquo;s own cost, whichever is greater.</li>
+    <li><strong>What it covers:</strong> Medically necessary hospital care only.</li>
+    <li><strong>You must prove it:</strong> Send proof of income and ask for the discount in writing.</li>
+    <li><strong>If the hospital sues you:</strong> You can use this law as a defense. The court then limits what the hospital can collect.</li>
 </ul>
+
+<p>Federal rules may get you more help. Every tax-exempt hospital must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> and make it widely known. Each hospital sets its own income limits, and some offer free care. You have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill after you leave the hospital</a> to apply. Ask the billing department for the &ldquo;financial assistance application.&rdquo;</p>
 
 {_embed(mode="markup", title="Compare your Oklahoma hospital bill to Medicare rates", subtitle="Enter a CPT code and charged amount to see the markup over Medicare.", height="420")}
 
@@ -117,7 +119,7 @@ register("oklahoma-medical-billing", {
 
 <h2 id="statute-of-limitations">4. Statute of limitations on medical debt in Oklahoma (5 years)</h2>
 
-<p>Oklahoma&rsquo;s statute of limitations on written contracts is <strong>5 years</strong> under 12 Okla. Stat. &sect;&nbsp;95(1). Most hospital bills are treated as written contracts because patients sign financial responsibility forms at admission.</p>
+<p>Oklahoma&rsquo;s statute of limitations on written contracts is <strong>5 years</strong> under <a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os12.pdf" target="_blank" rel="noopener">12 Okla. Stat. &sect;&nbsp;95</a>. Most hospital bills are treated as written contracts because patients sign financial responsibility forms at admission.</p>
 
 <table>
     <thead>
@@ -133,7 +135,7 @@ register("oklahoma-medical-billing", {
 <p><strong>What resets the clock in Oklahoma:</strong></p>
 <ul>
     <li>Any voluntary payment on the debt &mdash; even $1 &mdash; restarts the 5-year SOL.</li>
-    <li>A written acknowledgment of the debt can restart the SOL.</li>
+    <li>A written acknowledgment of the debt that you sign can restart the SOL.</li>
     <li>Verbal acknowledgment alone does not restart the SOL in Oklahoma.</li>
 </ul>
 
@@ -141,11 +143,11 @@ register("oklahoma-medical-billing", {
 
 <h2 id="debt-collection">5. Debt collection and wage garnishment in Oklahoma</h2>
 
-<p>Oklahoma follows federal garnishment limits: up to <strong>25% of disposable earnings</strong> per pay period. Oklahoma also provides a head-of-household exemption that can significantly limit garnishment if you are the primary earner supporting a family.</p>
+<p>A creditor can take up to <strong>25% of disposable earnings</strong> per pay period. Oklahoma law <a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os31.pdf" target="_blank" rel="noopener">protects the other 75%</a>, and the <a href="https://www.law.cornell.edu/uscode/text/15/1673" target="_blank" rel="noopener">federal limit</a> can protect more if your pay is low. If you support a family, you can ask the court to protect more.</p>
 
 <ul>
-    <li><strong>Head-of-household exemption (31 Okla. Stat. &sect; 1):</strong> If you are the head of a family (supporting a spouse, child, or other dependent), your wages may be largely exempt from garnishment. Consult an Oklahoma attorney to determine if this applies to your situation.</li>
-    <li><strong>Homestead exemption:</strong> Oklahoma provides an unlimited homestead exemption for your primary residence, one of the strongest in the nation. A creditor cannot force the sale of your home to pay a medical debt judgment.</li>
+    <li><strong>Hardship hearing (<a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os31.pdf" target="_blank" rel="noopener">31 Okla. Stat. &sect; 1.1</a>):</strong> If your pay supports a family or other dependents, you can ask the court to protect the part you need to support them. You must file an application. You cannot use this if you have no dependents.</li>
+    <li><strong>Homestead exemption:</strong> Oklahoma protects the home you live in with no dollar limit in most cases. <a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os31.pdf" target="_blank" rel="noopener">The limit is on land</a>: up to 1 acre in a city or town, or 160 acres outside one. If you use more than 25% of the home for business, a $5,000 limit applies.</li>
     <li><strong>Judgment first:</strong> No wage garnishment or property seizure without a court judgment. Always respond to collections lawsuits.</li>
     <li><strong>Federal FDCPA protections:</strong> Third-party collectors are subject to the Fair Debt Collection Practices Act. File FDCPA complaints with the <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a>.</li>
 </ul>
@@ -156,10 +158,10 @@ register("oklahoma-medical-billing", {
 <p>Request an itemized statement in writing from the hospital billing department, listing every CPT code, revenue code, description, date, quantity, and unit price. Keep a record of the request date.</p>
 
 <h3>Step 2: Apply for SoonerCare if eligible</h3>
-<p>Check Medicaid eligibility first (up to 138% FPL). Apply at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a>. Retroactive coverage can eliminate bills from the past 3 months.</p>
+<p>Check Medicaid eligibility first (up to 138% FPL). Apply at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a>. Coverage for adults reaches back only one month before the month you apply, so do not wait.</p>
 
-<h3>Step 3: Apply for hospital financial assistance</h3>
-<p>Even without a state mandate, most Oklahoma nonprofit hospitals offer financial assistance. Ask the billing department directly for a &ldquo;financial assistance application.&rdquo; Submit it with income documentation (pay stubs, tax return) within 240 days of the first billing statement.</p>
+<h3>Step 3: Ask for the state discount and financial assistance</h3>
+<p>If you are uninsured and earn up to 300% FPL, ask for the discount under 63 Okla. Stat. &sect; 1-723.2. Also ask for the hospital&rsquo;s &ldquo;financial assistance application.&rdquo; Submit it with income documentation (pay stubs, tax return) within 240 days of the first billing statement.</p>
 
 <h3>Step 4: Check for billing errors and surprise bill violations</h3>
 <p>Use our <a href="/calculator">Medicare rate calculator</a> to benchmark charges. Look for surprise bills from out-of-network ancillary providers &mdash; these may violate the No Surprises Act.</p>
@@ -172,7 +174,7 @@ register("oklahoma-medical-billing", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>Oklahoma has no state charity care mandate &mdash; but you still have rights.</strong> Federal IRS rules require nonprofit hospitals to offer financial assistance, and SQ 802 expanded Medicaid to 200,000+ Oklahomans. Always ask for financial assistance and check SoonerCare eligibility before paying any bill.
+    <strong>Uninsured in Oklahoma? Do not pay the full charge.</strong> State law requires a discount if you earn up to 300% FPL. Tax-exempt hospitals must also have a financial assistance policy. Check SoonerCare first, then ask for both.
 </div>
 
 <h2 id="bill-example">7. Annotated Oklahoma hospital bill</h2>
@@ -212,7 +214,7 @@ register("oklahoma-medical-billing", {
     <h3>Case study: $9,800 ER bill reduced to $0 via SoonerCare retroactive coverage &mdash; Oklahoma City</h3>
     <p><strong>Situation:</strong> An uninsured Oklahoma City retail worker visited the ER for a kidney stone episode. Total bill: $9,800 from an Integris Health nonprofit hospital.</p>
     <p><strong>Patient profile:</strong> Single, annual income $20,200 &mdash; approximately 129% FPL. Under the 138% SoonerCare limit.</p>
-    <p><strong>Action:</strong> The patient was unaware of SoonerCare eligibility. BillKarma identified the gap and guided the patient through the application at mysoonercare.org. Application submitted within 60 days of the ER visit.</p>
+    <p><strong>Action:</strong> The patient was unaware of SoonerCare eligibility. BillKarma identified the gap and guided the patient through the application at mysoonercare.org. The patient applied the month after the ER visit and asked for retroactive coverage.</p>
     <p><strong>Result:</strong> SoonerCare approved retroactive coverage. The hospital billed Medicaid and the patient&rsquo;s balance was zeroed out.</p>
     <p><strong>Savings: $9,800.</strong></p>
 </div>
@@ -234,7 +236,7 @@ register("oklahoma-medical-billing", {
 </div>
 
 <div class="key-takeaway">
-    <strong>Oklahoma&rsquo;s unlimited homestead exemption is one of the strongest in the nation.</strong> Even if a medical debt collector wins a judgment against you, they cannot force the sale of your home to collect. Focus your energy on resolving the debt through charity care or negotiation rather than worrying about losing your home.
+    <strong>Oklahoma has strong protection for your home.</strong> Even if a collector wins a judgment for medical debt, the home you live in is generally safe from a forced sale, within the land limits above. Focus on lowering the bill through discounts, charity care or negotiation.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -242,11 +244,11 @@ register("oklahoma-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>When did Oklahoma expand Medicaid and who qualifies?</h3>
-        <p>Oklahoma expanded Medicaid through State Question 802, approved by voters in June 2020 and effective July 1, 2021. Adults age 19&ndash;64 earning up to 138% FPL ($20,783 single in 2026) qualify for SoonerCare. Apply at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a> for retroactive coverage going back up to 3 months.</p>
+        <p>Oklahoma expanded Medicaid through State Question 802, approved by voters in June 2020 and effective July 1, 2021. Adults age 19&ndash;64 earning up to 138% FPL ($20,783 single in 2026) qualify for SoonerCare. Apply at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a>. Coverage for expansion adults can reach back one month before the month you apply.</p>
     </div>
     <div class="faq-item">
         <h3>Does Oklahoma require hospitals to offer charity care?</h3>
-        <p>Oklahoma has no state law mandating charity care. However, IRS rules require all 501(c)(3) nonprofit hospitals to maintain a financial assistance policy. Most Oklahoma nonprofit hospitals offer free care up to 200% FPL and discounts up to 300% FPL. Ask the billing department directly for the application.</p>
+        <p>Every Oklahoma hospital must offer a <a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os63.pdf" target="_blank" rel="noopener">discount to uninsured patients</a> with income up to 300% FPL. The charge cannot be more than the Medicare rate or the hospital&rsquo;s cost, whichever is greater. Tax-exempt hospitals must also have a written financial assistance policy under federal rules. Ask the billing department for both.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Oklahoma?</h3>
@@ -258,16 +260,21 @@ register("oklahoma-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Oklahoma protect my home from medical debt collectors?</h3>
-        <p>Yes. Oklahoma provides an unlimited homestead exemption under 31 Okla. Stat. &sect;&nbsp;1 protecting your primary residence from forced sale to satisfy a judgment. This is one of the strongest homestead exemptions in the country. Wage garnishment is limited to 25% of disposable earnings, and a head-of-household exemption may provide additional wage protection.</p>
+        <p>Yes. Under 31 Okla. Stat. &sect;&sect; 1 and 2, the home you live in is protected from a forced sale over medical debt. There is usually no dollar limit, but there is a land limit: 1 acre in a city or town, or 160 acres outside one. Wage garnishment is limited to 25% of disposable earnings. If you support a family, you can ask the court to protect more.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://law.justia.com/codes/oklahoma/title-12/section-12-95/" target="_blank" rel="noopener">12 Okla. Stat. &sect; 95: Time limits on contract claims</a></li>
+    <li><a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os63.pdf" target="_blank" rel="noopener">63 Okla. Stat. &sect; 1-723.2: Discounts for Self-Pay Patients</a></li>
+    <li><a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os12.pdf" target="_blank" rel="noopener">12 Okla. Stat. &sect; 95: Time Limits on Contract Claims</a></li>
+    <li><a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os31.pdf" target="_blank" rel="noopener">31 Okla. Stat. &sect;&sect; 1, 1.1 and 2: Homestead and Wage Protections</a></li>
+    <li><a href="https://oklahoma.gov/ohca/policies-and-rules/xpolicy/medical-assistance-for-adults-and-children-eligibility/soonercare-for-pregnant-women-and-families-with-children/certification--redetermination-and-notification/retroactive-eligibility.html" target="_blank" rel="noopener">Oklahoma Health Care Authority: Retroactive Eligibility Rule</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital Financial Assistance Policies</a></li>
     <li><a href="https://oklahoma.gov/ohca/individuals.html" target="_blank" rel="noopener">Oklahoma Health Care Authority: Members and Applicants</a></li>
-    <li><a href="https://www.sos.ok.gov/documents/questions/802.pdf" target="_blank" rel="noopener">Oklahoma State Question 802: Medicaid Expansion Constitutional Amendment</a></li>
+    <li><a href="https://oklahoma.gov/ohca/about/medicaid-expansion/expansion.html" target="_blank" rel="noopener">Oklahoma Health Care Authority: Medicaid Expansion</a></li>
+    <li><a href="https://ballotpedia.org/Oklahoma_State_Question_802,_Medicaid_Expansion_Initiative_(June_2020)" target="_blank" rel="noopener">Ballotpedia: Oklahoma State Question 802 and Constitution Article XXV-A</a></li>
     <li><a href="https://www.oid.ok.gov/consumers/" target="_blank" rel="noopener">Oklahoma Insurance Department: Consumer Resources and Complaint Filing</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
     <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>

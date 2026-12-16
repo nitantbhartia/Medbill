@@ -32,7 +32,7 @@ register("medical-billing-codes-explained", {
         },
         {
             "q": "Can I request the billing codes on my medical bill?",
-            "a": "Yes. Under federal law, you have the right to request an itemized bill that includes CPT codes, ICD-10 diagnosis codes, and the charge for each line item. Call the provider&rsquo;s billing department and specifically ask for an itemized statement with procedure codes and diagnosis codes. If they only send a summary bill with descriptions like &ldquo;Lab Services&rdquo; or &ldquo;Office Visit,&rdquo; call back and request the version with codes. You need the codes to verify charges and compare against Medicare rates.",
+            "a": "Yes. HIPAA gives you the right to copies of your billing records, and many states also require an itemized bill. Call the provider&rsquo;s billing department and specifically ask for an itemized statement with procedure codes and diagnosis codes. If they only send a summary bill with descriptions like &ldquo;Lab Services&rdquo; or &ldquo;Office Visit,&rdquo; call back and request the version with codes. You need the codes to verify charges and compare against Medicare rates.",
         },
     ],
     "body": f"""

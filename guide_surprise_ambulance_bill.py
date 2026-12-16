@@ -4,6 +4,7 @@ register("surprise-ambulance-bill", {
     "title": "Got a Surprise Ambulance Bill? Here's What To Do",
     "meta_description": "Ground ambulances are excluded from the No Surprises Act, but you can still negotiate. Learn typical costs, state protections, and how to reduce a surprise ambulance bill.",
     "published": "2026-04-06",
+    "reviewed_on": "2026-12-15",
     "category": "Patient Rights",
     "faqs": [
         {
@@ -16,7 +17,7 @@ register("surprise-ambulance-bill", {
         },
         {
             "question": "What states have ground ambulance balance billing protections?",
-            "answer": "As of 2026, states with meaningful ground ambulance balance billing protections include New York, California, Texas, Illinois, and Colorado, among others. State laws vary significantly in scope — some cap balance bills at the Medicare rate, others require ambulance providers to accept in-network rates from insurers. Check your state insurance department's website for current rules.",
+            "answer": "As of 2026, states with ground ambulance balance billing protections include California, New York, Texas, Washington, and Colorado (private ambulance companies only). Illinois protections start January 1, 2027. These laws cover state-regulated health plans, so many employer plans are left out. Check your state insurance department's website for current rules.",
         },
     ],
     "body": f"""<article>
@@ -53,9 +54,12 @@ register("surprise-ambulance-bill", {
 <h2>Check If You're Actually Protected by State Law</h2>
 <p>While federal law leaves you exposed, many states have enacted their own ground ambulance protections. Before negotiating or paying, check your state's rules:</p>
 <ul>
-  <li><strong>New York:</strong> Requires ambulance providers to accept insurance payment as payment in full for in-network emergency transport; balance billing is prohibited for many services.</li>
-  <li><strong>California:</strong> Has broad surprise billing protections that extend to ground ambulance in some contexts.</li>
-  <li><strong>Texas, Illinois, Colorado:</strong> Have enacted or strengthened ground ambulance balance billing limits in recent years.</li>
+  <li><strong>New York:</strong> For emergency ambulance care, the ambulance service <a href="https://newyork.public.law/laws/n.y._insurance_law_section_3216" target="_blank" rel="noopener">must take the insurer&rsquo;s payment as payment in full</a>. It can bill you only for your copay, coinsurance or deductible.</li>
+  <li><strong>California:</strong> Since 2024, state-regulated plan members <a href="https://california.public.law/codes/health_and_safety_code_section_1371.56" target="_blank" rel="noopener">owe no more than their in-network cost share</a> for an out-of-network ground ambulance.</li>
+  <li><strong>Texas:</strong> State-regulated plan members <a href="https://statutes.capitol.texas.gov/Docs/IN/htm/IN.1271.htm" target="_blank" rel="noopener">can be billed only their plan&rsquo;s cost share</a> (section 1271.159). This law expires September 1, 2027.</li>
+  <li><strong>Washington:</strong> Out-of-network ground ambulances <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.49.200" target="_blank" rel="noopener">may not balance bill</a> for covered services.</li>
+  <li><strong>Colorado:</strong> The ban covers <a href="https://doi.colorado.gov/insurance-products/health-insurance/health-insurance-initiatives/out-of-network-health-care" target="_blank" rel="noopener">private ground ambulance companies</a>, not fire departments or government services.</li>
+  <li><strong>Illinois:</strong> A <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.3a.htm" target="_blank" rel="noopener">ground ambulance ban</a> starts January 1, 2027.</li>
 </ul>
 <p>Contact your state insurance commissioner's office to ask specifically: "Does my state have ground ambulance balance billing protections?" This is a yes/no question they can answer quickly. If the answer is yes, file a complaint immediately — you may owe nothing beyond your standard cost-sharing.</p>
 
@@ -111,5 +115,15 @@ register("surprise-ambulance-bill", {
   <li>If no hardship program applies, negotiate a lump-sum settlement using the Medicare rate as your anchor.</li>
   <li>Get any agreed reduction in writing before paying.</li>
 </ol>
+
+<h2 id="sources">Sources</h2>
+<ul class="sources-list">
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1371.56" target="_blank" rel="noopener">California Health and Safety Code 1371.56</a></li>
+    <li><a href="https://newyork.public.law/laws/n.y._insurance_law_section_3216" target="_blank" rel="noopener">New York Insurance Law 3216</a></li>
+    <li><a href="https://statutes.capitol.texas.gov/Docs/IN/htm/IN.1271.htm" target="_blank" rel="noopener">Texas Insurance Code Chapter 1271</a></li>
+    <li><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.49.200" target="_blank" rel="noopener">Washington RCW 48.49.200</a></li>
+    <li><a href="https://doi.colorado.gov/insurance-products/health-insurance/health-insurance-initiatives/out-of-network-health-care" target="_blank" rel="noopener">Colorado Division of Insurance &mdash; Out-of-network health care</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.3a.htm" target="_blank" rel="noopener">Illinois Insurance Code 356z.3a</a></li>
+</ul>
 </article>""",
 })

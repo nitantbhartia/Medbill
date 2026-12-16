@@ -204,7 +204,7 @@ register("settle-medical-debt-collections", {
 
 <div class="case-study">
     <h3>Case 2: $3,400 lab collection — settled for $680 (20%) near SOL</h3>
-    <p>A $3,400 lab bill from 2022 was in collections. The patient checked the <a href="/statute-of-limitations">SOL calculator</a> — the debt was 8 months from expiring in their state (California — 4 years on written contracts). They sent a settlement letter offering $510 (15%), citing the approaching SOL. The collector accepted $680 (20%).</p>
+    <p>A $3,400 lab bill from 2022 was in collections. The patient checked the <a href="/statute-of-limitations">SOL calculator</a> — the debt was 8 months from expiring in their state (<a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California &mdash; 4 years on written contracts</a>). They sent a settlement letter offering $510 (15%), citing the approaching SOL. The collector accepted $680 (20%).</p>
     <p><strong>Total savings: $2,720 (80%). SOL leverage made the difference.</strong></p>
 </div>
 
@@ -251,7 +251,7 @@ register("settle-medical-debt-collections", {
     <li><a href="https://www.ftc.gov/reports/structure-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: The Structure and Practices of the Debt Buying Industry</a></li>
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt and Credit Score Changes (2023)</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (Full Text)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act (Full Text)</a></li>
     <li><a href="https://www.irs.gov/taxtopics/tc431" target="_blank" rel="noopener">IRS: Topic 431 — Canceled Debt and Form 1099-C</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
 </ul>

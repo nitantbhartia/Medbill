@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("california-medical-billing-laws", {
     "title": "California Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "California has the strongest patient billing protections in the US. Know your rights on surprise billing, charity care, and AB 774 before paying any bill.",
+    "meta_description": "California hospitals must offer financial help up to 400% of the poverty level. Learn the credit reporting ban, 180-day lawsuit rule and debt time limits.",
     "published": "2026-02-22",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,34 +12,34 @@ register("california-medical-billing-laws", {
     "faqs": [
         {
             "q": "What is the income limit for charity care at California hospitals?",
-            "a": "Under AB 1020 (effective 2024), California hospitals must provide free care to patients at or below 250% of the Federal Poverty Level (FPL) — that is $38,625 for a single person or $79,050 for a family of four in 2026. Patients between 250% and 350% FPL ($51,450 single / $106,200 family of four) qualify for a sliding-scale discount. Eligibility is based on household income at the time of service, and you can apply retroactively up to 240 days after the first billing statement.",
+            "a": "400% of the Federal Poverty Level (FPL): about $62,600 for a single person or $128,600 for a family of four. California's Hospital Fair Pricing Act, as changed by AB 1020 in 2022, says patients at or below that level must be able to get charity care or a discounted payment if they are uninsured or have high medical costs. Each hospital decides who gets fully free care. Some rural hospitals may set a lower limit. The hospital cannot set a deadline to apply.",
         },
         {
             "q": "How long do California hospitals have to wait before sending my bill to collections?",
-            "a": "Under SB 1419 (2022), California hospitals must wait at least 180 days from the first billing statement before referring a patient account to collections or taking any extraordinary collection action. During that 180-day window, the hospital cannot report the debt to credit bureaus, sue you, or use wage garnishment. You should use this time to apply for charity care under AB 1020 or dispute any billing errors.",
+            "a": "California does not set a 180-day wait for collections. The 180-day rule is about lawsuits: a hospital or collector cannot sue you until 180 days after the first bill. Before a hospital sends your bill to a collection agency, it must mail you a notice with a financial assistance application. Hospitals and collectors can never report medical debt to credit bureaus. These rules are in Health and Safety Code 127425 and Civil Code 1785.27.",
         },
         {
             "q": "What is California's statute of limitations on medical debt?",
-            "a": "California has one of the shortest statutes of limitations in the country: 2 years for open accounts and 4 years for written contracts (such as a patient financial responsibility agreement). The clock typically starts from the date of the last payment or the date the debt became delinquent. After the SOL expires, the debt is time-barred and collectors cannot win a lawsuit against you — but a payment can reset the clock.",
+            "a": "It is 4 years for written contracts (such as a signed financial responsibility agreement) and for written accounts, under Code of Civil Procedure 337. It is 2 years for agreements that are not in writing, under section 339. Once the 4-year limit has passed, no one may sue you for the debt. A signed written promise can bring an old debt back, so be careful what you sign.",
         },
         {
             "q": "How do I file a complaint about a California hospital billing error?",
-            "a": "California patients can file billing complaints with two agencies depending on the type of plan. If you have an HMO, PPO, or other managed care plan regulated by the state, file with the California Department of Managed Health Care (DMHC) at dmhc.ca.gov — they can order refunds and investigate. If you have a self-funded employer plan or a complaint about a hospital billing practice more broadly, contact the California Attorney General's consumer protection division or the California Department of Health Care Services (DHCS).",
+            "a": "California patients can file billing complaints with two agencies depending on the type of plan. If you have an HMO, PPO, or other managed care plan regulated by the state, file with the California Department of Managed Health Care (DMHC) at dmhc.ca.gov — they can order refunds and investigate. If you have a self-funded employer plan or a complaint about a hospital billing practice more broadly, file with the state's Hospital Bill Complaint Program, run by the Department of Health Care Access and Information (HCAI). It handles financial assistance and hospital billing complaints. You can also contact the California Attorney General.",
         },
         {
             "q": "Can California hospitals garnish my wages for medical debt?",
-            "a": "California hospitals cannot garnish wages without first suing you and obtaining a court judgment. Even then, California law limits garnishment to 25% of disposable earnings or the amount by which your weekly earnings exceed 40 times the state minimum wage — whichever is less. However, under AB 1020 and SB 1419, hospitals must offer payment plans and financial assistance before any collections action, and no collections can begin until 180 days after the first billing statement.",
+            "a": "California hospitals cannot garnish wages without first suing you and obtaining a court judgment. They cannot sue until 180 days after the first bill. Even then, California limits garnishment to 20% of disposable earnings, or 40% of the amount above 48 times the state or local minimum wage each week, whichever is less. If you qualify for charity care or a discounted payment, the hospital itself cannot garnish your wages at all.",
         },
     ],
     "body": f"""
-<p class="lead">California&rsquo;s 3.2 million uninsured residents can face hospital list prices far above Medicare rates &mdash; but the state has passed some of the strongest patient billing protections in the nation. AB 1020 (effective 2024) requires every hospital to offer free care to patients earning up to $38,625 and sliding-scale discounts up to $51,450 (single) or $106,200 (family of four). This guide explains every right you have and how to use them.</p>
+<p class="lead">California&rsquo;s 3.2 million uninsured residents can face hospital list prices far above Medicare rates &mdash; but the state has passed some of the strongest patient billing protections in the nation. Licensed hospitals must offer charity care or discounted payments to uninsured patients, and insured patients with high medical costs, who earn up to about $62,600 (single) or $128,600 (family of four). Medical debt is also banned from credit reports. This guide explains every right you have and how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
         <li><a href="#ab1020">AB 1020: California&rsquo;s charity care law</a></li>
-        <li><a href="#income-limits">2026 income thresholds and sliding scale</a></li>
-        <li><a href="#sb1419">SB 1419: Itemized bills and collections delay</a></li>
+        <li><a href="#income-limits">2026 income limits</a></li>
+        <li><a href="#sb1419">Collections, credit reports and itemized bills</a></li>
         <li><a href="#balance-billing">Balance billing protections in California</a></li>
         <li><a href="#bill-example">Annotated California hospital bill</a></li>
         <li><a href="#statute-of-limitations">California statute of limitations on medical debt</a></li>
@@ -52,36 +52,37 @@ register("california-medical-billing-laws", {
 
 <h2 id="ab1020">1. AB 1020: California&rsquo;s charity care law</h2>
 
-<p>Assembly Bill 1020, signed in 2023 and effective January 1, 2024, is the cornerstone of California&rsquo;s hospital billing protections. It requires every general acute care hospital in California to provide financial assistance on a sliding scale based on the Federal Poverty Level (FPL). Unlike the federal IRS 501(r) requirement, which only applies to nonprofit hospitals, AB 1020 applies to <strong>all licensed hospitals in California</strong> &mdash; including for-profit facilities.</p>
+<p>California&rsquo;s <a href="https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&division=107.&title=&part=2.&chapter=2.5.&article=1." target="_blank" rel="noopener">Hospital Fair Pricing Act</a> requires hospitals to offer financial help based on the Federal Poverty Level (FPL). <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB1020" target="_blank" rel="noopener">Assembly Bill 1020</a>, signed in 2021 and effective January 1, 2022, raised the income limit and made the rules stronger. The federal 501(r) rules cover only nonprofit hospitals. The California law covers <strong>licensed general, psychiatric and special hospitals</strong>, including for-profit ones.</p>
 
-<p>Key provisions of AB 1020:</p>
+<p>Key rules:</p>
 
 <ul>
-    <li><strong>Free care at or below 250% FPL.</strong> Hospitals must write off 100% of the bill for patients whose income does not exceed 250% of the FPL.</li>
-    <li><strong>Sliding-scale discounts from 250% to 350% FPL.</strong> Patients above 250% but at or below 350% FPL receive discounts that decrease incrementally as income rises.</li>
-    <li><strong>Retroactive eligibility.</strong> You can apply for charity care up to 240 days after the first billing statement &mdash; even if you have already made payments.</li>
-    <li><strong>No collections before charity care review.</strong> Hospitals must screen patients for financial assistance eligibility before beginning any extraordinary collection action.</li>
-    <li><strong>Insured patients are eligible.</strong> If you have insurance but still face high out-of-pocket costs (deductible, coinsurance, copay), you can apply for financial assistance on your patient responsibility portion.</li>
+    <li><strong>Help up to 400% FPL.</strong> <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=127405" target="_blank" rel="noopener">Uninsured patients at or below 400% FPL</a> must be able to apply for charity care or a discounted payment. Each hospital decides who gets fully free care. Rural hospitals may set a lower limit.</li>
+    <li><strong>A cap on the price.</strong> If you get a discounted payment, the hospital cannot expect more than Medicare or Medi-Cal would pay, whichever is greater.</li>
+    <li><strong>No deadline to apply.</strong> Since January 1, 2025, a hospital cannot turn you down because you applied late.</li>
+    <li><strong>Limited paperwork.</strong> The hospital can ask for pay stubs or tax returns. It cannot count your savings or other assets.</li>
+    <li><strong>Payment plans without interest.</strong> If you and the hospital cannot agree on a plan, the monthly payment is limited to 10% of family income after essential living costs.</li>
+    <li><strong>Insured patients can qualify.</strong> If you have insurance but your yearly out-of-pocket medical costs are more than 10% of your family income, you can apply too.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>AB 1020 covers every California hospital &mdash; not just nonprofits.</strong> If you received care at any licensed hospital in California and your income is below $51,450 (single) or $106,200 (family of four), ask the billing department for the financial assistance application. They are legally required to provide it. Check your hospital&rsquo;s markup rate in our <a href="/hospitals/">hospital directory</a>.
+    <strong>California&rsquo;s law covers for-profit hospitals too.</strong> If you were treated at a licensed hospital in California and your income is below about $62,600 (single) or $128,600 (family of four), ask the billing department for the financial assistance application. Check your hospital&rsquo;s markup rate in our <a href="/hospitals/">hospital directory</a>.
 </div>
 
-<h2 id="income-limits">2. 2026 income thresholds and sliding scale</h2>
+<h2 id="income-limits">2. 2026 income limits</h2>
 
-<p>The FPL thresholds below are based on the 2026 federal poverty guidelines published by HHS. California uses the same federal numbers for AB 1020 eligibility.</p>
+<p>The FPL thresholds below are based on the 2026 federal poverty guidelines published by HHS. California uses the same federal numbers for hospital financial help.</p>
 
 <table>
     <thead>
-        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>250% FPL (free care)</th><th>350% FPL (max for discount)</th></tr>
+        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>400% FPL (limit for charity care or discount)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$39,125</td><td>$54,775</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$52,875</td><td>$74,025</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$66,625</td><td>$93,275</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$80,375</td><td>$112,525</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$94,125</td><td>$131,775</td></tr>
+        <tr><td>1 person</td><td>$15,650</td><td>$62,600</td></tr>
+        <tr><td>2 people</td><td>$21,150</td><td>$84,600</td></tr>
+        <tr><td>3 people</td><td>$26,650</td><td>$106,600</td></tr>
+        <tr><td>4 people</td><td>$32,150</td><td>$128,600</td></tr>
+        <tr><td>5 people</td><td>$37,650</td><td>$150,600</td></tr>
     </tbody>
 </table>
 
@@ -91,21 +92,23 @@ register("california-medical-billing-laws", {
 
 {_embed(mode="markup", title="Compare your California hospital bill to Medicare rates", subtitle="Enter a CPT code and charged amount to see the markup over Medicare.", height="420")}
 
-<h2 id="sb1419">3. SB 1419: Itemized bills and collections delay</h2>
+<h2 id="sb1419">3. Collections, credit reports and itemized bills</h2>
 
-<p>Senate Bill 1419, effective January 1, 2023, added two major protections for California patients:</p>
+<h3>Itemized bills and estimates</h3>
 
-<h3>Right to an itemized bill within 30 days</h3>
+<p>Ask for an itemized bill that lists every charge. It is your main tool for finding errors. <a href="https://www.law.cornell.edu/cfr/text/45/164.524" target="_blank" rel="noopener">Federal privacy rules</a> give you the right to copies of your billing records, usually within 30 days. In California, the notice a hospital sends before collections must also tell you how to get an itemized bill. If you are uninsured, <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1339.585" target="_blank" rel="noopener">a hospital must give you a written estimate</a> on request, except for emergency care.</p>
 
-<p>You have the right to request an itemized statement of every charge on your hospital bill. Under SB 1419, the hospital must deliver that itemized bill within <strong>30 days</strong> of your request. The itemized bill must include the CPT code or revenue code for every charge, the quantity billed, the unit price, and the total. This is your primary tool for identifying billing errors.</p>
+<h3>No medical debt on credit reports</h3>
 
-<h3>180-day collections moratorium</h3>
+<p>Since January 1, 2025, <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1785.27" target="_blank" rel="noopener">California Civil Code 1785.27</a> bans anyone from reporting medical debt to a credit bureau. There is no waiting period and no dollar limit. If someone knowingly breaks this rule, the debt is void.</p>
 
-<p>Hospitals in California cannot take any extraordinary collection action &mdash; including sending your bill to a collections agency, filing a lawsuit, reporting to a credit bureau, or placing a lien on your property &mdash; until at least <strong>180 days</strong> after the first post-discharge billing statement. The 180-day clock gives you time to:</p>
+<h3>No lawsuit for 180 days</h3>
+
+<p>Under <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=127425" target="_blank" rel="noopener">Health and Safety Code 127425</a>, a hospital or collector cannot sue you until at least <strong>180 days</strong> after the first bill. A hospital can send a bill to a collection agency sooner, but it must first mail you a notice with a financial assistance application. If you qualify for charity care or a discounted payment, the hospital itself cannot garnish your wages or put a lien on your home. Use the time to:</p>
 
 <ul>
     <li>Request and review your itemized bill</li>
-    <li>Apply for AB 1020 charity care</li>
+    <li>Apply for charity care or a discounted payment</li>
     <li>File a dispute for billing errors</li>
     <li>Negotiate a payment plan or lump-sum settlement</li>
     <li>File a complaint with the DMHC if your insurer underpaid</li>
@@ -116,11 +119,11 @@ register("california-medical-billing-laws", {
         <tr><th>California Billing Protection</th><th>Law</th><th>What It Requires</th><th>Timeline</th></tr>
     </thead>
     <tbody>
-        <tr><td>Charity care for all hospitals</td><td>AB 1020 (2024)</td><td>Free care &le;250% FPL; sliding scale to 350% FPL</td><td>Apply within 240 days of first bill</td></tr>
-        <tr><td>Itemized bill on request</td><td>SB 1419 (2023)</td><td>Hospital must deliver full itemized statement</td><td>Within 30 days of request</td></tr>
-        <tr><td>Collections delay</td><td>SB 1419 (2023)</td><td>No extraordinary collection actions</td><td>Before 180 days from first bill</td></tr>
-        <tr><td>Credit bureau reporting ban</td><td>SB 1419 (2023)</td><td>Cannot report to credit bureaus before 180 days</td><td>180-day moratorium</td></tr>
-        <tr><td>Payment plan requirement</td><td>State law</td><td>Must offer payment plan before collections</td><td>Before any collections action</td></tr>
+        <tr><td>Charity care or discounted payment</td><td>Health &amp; Safety Code 127405</td><td>Hospital must offer help up to 400% FPL</td><td>No deadline to apply</td></tr>
+        <tr><td>Notice before collections</td><td>Health &amp; Safety Code 127425</td><td>Notice with a financial assistance application</td><td>Before the bill goes to a collector</td></tr>
+        <tr><td>Lawsuit delay</td><td>Health &amp; Safety Code 127425</td><td>No lawsuit by a hospital or collector</td><td>180 days from the first bill</td></tr>
+        <tr><td>Credit reporting ban</td><td>Civil Code 1785.27</td><td>No one may report medical debt to credit bureaus</td><td>Always, since January 1, 2025</td></tr>
+        <tr><td>Payment plans</td><td>Health &amp; Safety Code 127400, 127425</td><td>Interest-free plan for patients who qualify for help</td><td>When you qualify</td></tr>
     </tbody>
 </table>
 
@@ -131,7 +134,7 @@ register("california-medical-billing-laws", {
 <ul>
     <li><strong>In-network providers:</strong> Balance billing is completely banned. You cannot be charged more than your in-network cost-sharing (deductible, copay, coinsurance) by any provider who is in your plan&rsquo;s network.</li>
     <li><strong>Emergency services:</strong> Out-of-network providers at any emergency facility cannot balance bill you for emergency care. You pay only the in-network cost-sharing amount, regardless of whether the facility or any individual provider is in-network.</li>
-    <li><strong>Non-emergency care at in-network facility:</strong> Providers at an in-network facility (such as an anesthesiologist or radiologist you did not choose) cannot balance bill you unless they obtained a signed consent form at least 72 hours in advance and you agreed in writing.</li>
+    <li><strong>Non-emergency care at in-network facility:</strong> An out-of-network provider at an in-network facility can charge only your in-network cost-sharing (<a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1371.9" target="_blank" rel="noopener">Health and Safety Code 1371.9</a> and <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=INS&sectionNum=10112.8" target="_blank" rel="noopener">Insurance Code 10112.8</a>). State law allows an exception only if your plan has out-of-network benefits and you signed a separate consent with an estimate at least 24 hours ahead. Under federal law, anesthesiologists, radiologists and similar providers cannot ask for consent at all.</li>
     <li><strong>California Department of Managed Health Care (DMHC):</strong> Handles complaints against HMO and PPO plans regulated under state law. File complaints at <a href="https://www.dmhc.ca.gov/FileAComplaint.aspx" target="_blank" rel="noopener">dmhc.ca.gov</a>.</li>
 </ul>
 
@@ -198,25 +201,25 @@ register("california-medical-billing-laws", {
 
 <h2 id="statute-of-limitations">6. California statute of limitations on medical debt</h2>
 
-<p>California has one of the shortest medical debt statutes of limitations in the US &mdash; a meaningful protection for patients who cannot afford to pay. The clock typically starts from the date of your last payment or the date the debt became delinquent.</p>
+<p>The time limit depends on whether the debt is based on something in writing. Many hospitals ask you to sign a financial agreement, so plan for the longer limit unless you know you signed nothing.</p>
 
 <table>
     <thead>
         <tr><th>Debt Type</th><th>California SOL</th><th>Notes</th></tr>
     </thead>
     <tbody>
-        <tr><td>Open account (no signed contract)</td><td>2 years</td><td>Most hospital bills are open accounts</td></tr>
-        <tr><td>Written contract (signed financial agreement)</td><td>4 years</td><td>Applies if you signed a payment contract</td></tr>
-        <tr><td>Judgment (after collector wins lawsuit)</td><td>10 years (renewable)</td><td>Responding to lawsuits is critical &mdash; never ignore a summons</td></tr>
+        <tr><td>Agreement not in writing</td><td>2 years</td><td><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=339" target="_blank" rel="noopener">Code of Civil Procedure 339</a></td></tr>
+        <tr><td>Written contract, or an account kept in writing</td><td>4 years</td><td><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=337" target="_blank" rel="noopener">Code of Civil Procedure 337</a>; no one may sue after it runs out</td></tr>
+        <tr><td>Judgment (after collector wins lawsuit)</td><td>10 years</td><td><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=683.020" target="_blank" rel="noopener">Code of Civil Procedure 683.020</a>. A judgment for medical costs under $200,000 can be <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=683.110" target="_blank" rel="noopener">renewed only once</a>. Responding to lawsuits is critical &mdash; never ignore a summons</td></tr>
     </tbody>
 </table>
 
-<p><strong>What resets the clock in California:</strong> Any payment, written acknowledgment of the debt, or new promise to pay. Do not make any payment on old debt without first verifying the SOL and confirming the charges were accurate.</p>
+<p><strong>What can restart the clock in California:</strong> A written promise or acknowledgment that you sign (<a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=360" target="_blank" rel="noopener">Code of Civil Procedure 360</a>). A payment on a debt that is already too old does not bring it back. Still, check the dates and the charges before you pay or sign anything.</p>
 
 <h2 id="how-to-dispute">7. How to dispute a California hospital bill</h2>
 
 <h3>Step 1: Request an itemized bill</h3>
-<p>Call the billing department and request a full itemized statement. Under SB 1419, they must deliver it within 30 days. Ask for it in writing or by email so you have a dated record of the request.</p>
+<p>Call the billing department and request a full itemized statement. Federal privacy rules also let you ask for copies of your billing records, which are usually due within 30 days. Ask for it in writing or by email so you have a dated record of the request.</p>
 
 <h3>Step 2: Check every CPT code</h3>
 <p>Look up each CPT or procedure code using our <a href="/calculator">free calculator</a>. If any charge is more than 5&times; the Medicare rate, that is a significant red flag. Compare the room classification on your bill to your medical records to verify you were not upcoded from a standard room to ICU.</p>
@@ -229,7 +232,7 @@ register("california-medical-billing-laws", {
 <ul>
     <li><strong>Insurance billing dispute:</strong> File with the <a href="https://www.dmhc.ca.gov/FileAComplaint.aspx" target="_blank" rel="noopener">California DMHC</a></li>
     <li><strong>Balance billing violation:</strong> File with the DMHC or the <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> (1-800-985-3059)</li>
-    <li><strong>Charity care denial:</strong> Contact the <a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">California DHCS</a> or the state Attorney General</li>
+    <li><strong>Charity care denial:</strong> Contact the <a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">HCAI Hospital Bill Complaint Program</a> or the state Attorney General</li>
 </ul>
 
 <div class="key-takeaway">
@@ -240,26 +243,26 @@ register("california-medical-billing-laws", {
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
-    <h3>Case study 1: $18,000 ER bill eliminated under AB 1020 charity care &mdash; San Jose</h3>
+    <h3>Case study 1: $18,000 ER bill cut to $2,484 under California&rsquo;s charity care law &mdash; San Jose</h3>
     <p><strong>Situation:</strong> A family of three in San Jose received an $18,000 emergency room bill after the mother was treated for a severe asthma attack. The family had no insurance at the time of service.</p>
-    <p><strong>Patient profile:</strong> Family of 3, combined household income $72,000/year. At 270% of FPL &mdash; above the free-care threshold but below 350% FPL, qualifying for a sliding-scale discount.</p>
+    <p><strong>Patient profile:</strong> Family of 3, combined household income $72,000/year. At 270% of FPL &mdash; above this hospital&rsquo;s free-care cutoff but below the state&rsquo;s 400% FPL limit, so eligible for a discounted payment.</p>
     <p><strong>Action:</strong> The family applied for charity care under AB 1020 within 60 days of receiving the bill. Because the hospital was a nonprofit subject to both AB 1020 and IRS 501(r), the hospital&rsquo;s policy provided an 85% discount at 270% FPL. Additionally, BillKarma&rsquo;s bill audit identified a duplicate lab charge ($340) and an upcoded E&M level that reduced the base bill by an additional $1,100 before the discount was applied.</p>
     <p><strong>Result:</strong> Original bill $18,000, adjusted to $16,560 after error corrections, then reduced to $2,484 after the 85% AB 1020 discount. The family set up a 24-month payment plan at $103.50/month, zero interest.</p>
     <p><strong>Savings: $15,516.</strong></p>
 </div>
 
 <div class="case-study">
-    <h3>Case study 2: Collections removed after 140-day violation &mdash; Sacramento</h3>
-    <p><strong>Situation:</strong> A patient in Sacramento received a $4,200 hospital bill in August 2025. By January 2026 &mdash; just 140 days after the first billing statement &mdash; the hospital had referred the debt to a collections agency, which reported it to Equifax. This was a direct violation of SB 1419&rsquo;s 180-day moratorium.</p>
-    <p><strong>Action:</strong> The patient filed a formal complaint with the California Department of Managed Health Care, attaching the dated billing statement and the Equifax collections entry. The DMHC issued a finding that the hospital violated SB 1419 and ordered the collections referral withdrawn, the Equifax entry removed, and the account placed back on hold for the remainder of the 180-day window.</p>
-    <p><strong>Result:</strong> Collections entry removed from credit report within 45 days of the DMHC order. The patient then applied for AB 1020 charity care and received a 60% discount on the balance.</p>
+    <h3>Case study 2: Illegal credit report entry removed &mdash; Sacramento</h3>
+    <p><strong>Situation:</strong> A patient in Sacramento received a $4,200 hospital bill in August 2025. By January 2026 &mdash; just 140 days after the first billing statement &mdash; the hospital had referred the debt to a collections agency, which reported it to Equifax. Reporting medical debt to a credit bureau broke California Civil Code 1785.27 and Health and Safety Code 127425.</p>
+    <p><strong>Action:</strong> The patient filed a complaint with the state&rsquo;s Hospital Bill Complaint Program (HCAI), attaching the billing statement and the Equifax collections entry. The patient also sent the collector a letter citing Civil Code 1785.27. The hospital pulled the account back and the collector asked Equifax to delete the entry.</p>
+    <p><strong>Result:</strong> Collections entry removed from credit report within 45 days of the complaint. The patient then applied for charity care and received a 60% discount on the balance.</p>
     <p><strong>Savings: Collections removed; $2,520 in charity care discount.</strong></p>
 </div>
 
 <div class="case-study">
     <h3>Case study 3: $3,200 anesthesiologist balance bill eliminated &mdash; Los Angeles</h3>
     <p><strong>Situation:</strong> A patient in Los Angeles underwent a scheduled cholecystectomy (gallbladder removal) at an in-network hospital. The facility, surgeon, and anesthesiologist were all presented as in-network before the procedure. After surgery, the patient received a separate $5,800 bill from the anesthesiologist&rsquo;s group, of which insurance paid $2,600, leaving a $3,200 balance bill.</p>
-    <p><strong>Action:</strong> The patient submitted a dispute to the anesthesiologist&rsquo;s billing department citing the federal No Surprises Act and California Insurance Code Section 1317.1. The patient also filed a complaint with the DMHC. The DMHC found that the anesthesiologist had never properly notified the patient of out-of-network status, and the balance bill was prohibited.</p>
+    <p><strong>Action:</strong> The patient submitted a dispute to the anesthesiologist&rsquo;s billing department citing the federal No Surprises Act and California Health and Safety Code 1371.9. The patient also filed a complaint with the DMHC. The DMHC found that the anesthesiologist had never properly notified the patient of out-of-network status, and the balance bill was prohibited.</p>
     <p><strong>Result:</strong> The $3,200 balance bill was withdrawn within 30 days of the DMHC complaint. The patient&rsquo;s total liability was capped at their in-network copay: $250.</p>
     <p><strong>Savings: $3,200.</strong></p>
 </div>
@@ -269,34 +272,41 @@ register("california-medical-billing-laws", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the income limit for charity care at California hospitals?</h3>
-        <p>Under AB 1020, California hospitals must provide free care to patients at or below 250% FPL &mdash; roughly $39,125 for a single person or $80,375 for a family of four in 2026. Patients between 250% and 350% FPL ($54,775 single / $112,525 family of four) qualify for a sliding-scale discount. Every licensed California hospital must comply, not just nonprofits.</p>
+        <p>400% FPL &mdash; roughly $62,600 for a single person or $128,600 for a family of four. Patients at or below it must be able to get charity care or a discounted payment if they are uninsured or have high medical costs. Each hospital decides who gets fully free care. The law covers for-profit hospitals too, though some rural hospitals may set a lower limit.</p>
     </div>
 
     <div class="faq-item">
         <h3>How long do California hospitals have to wait before sending my bill to collections?</h3>
-        <p>Under SB 1419, California hospitals must wait at least 180 days from the first post-discharge billing statement before any extraordinary collection action &mdash; including collections referrals, credit bureau reporting, lawsuits, or liens. Use this window to apply for AB 1020 charity care or dispute billing errors. If the hospital violates the 180-day rule, file a complaint with the DMHC.</p>
+        <p>The 180-day rule covers lawsuits, not collections. A hospital can use a collection agency sooner, but it must first send you a notice with a financial assistance application. No one can sue you until 180 days after the first bill, and no one can report medical debt to a credit bureau. If a hospital breaks these rules, file a complaint with HCAI.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is California&rsquo;s statute of limitations on medical debt?</h3>
-        <p>California has a 2-year SOL for open accounts (most hospital bills) and a 4-year SOL for written contracts. This is among the shortest in the nation. After the SOL expires, collectors cannot win a lawsuit against you. Never make a payment on old debt without first checking the SOL &mdash; even a small payment resets the clock.</p>
+        <p>It is 4 years for written contracts and written accounts, and 2 years for agreements that are not in writing. After the limit runs out, a collector cannot win a lawsuit against you. A signed written promise can bring an old debt back, so check the dates before you sign or pay anything.</p>
     </div>
 
     <div class="faq-item">
         <h3>How do I file a complaint about a California hospital billing error?</h3>
-        <p>For insurance-related billing disputes (balance billing, claims denials, insurer underpayments), file with the <a href="https://www.dmhc.ca.gov/FileAComplaint.aspx" target="_blank" rel="noopener">California DMHC</a>. For AB 1020 charity care complaints, contact the <a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">California DHCS</a> or the state Attorney General. For No Surprises Act violations, file with both the DMHC and the CMS Help Desk at 1-800-985-3059.</p>
+        <p>For insurance-related billing disputes (balance billing, claims denials, insurer underpayments), file with the <a href="https://www.dmhc.ca.gov/FileAComplaint.aspx" target="_blank" rel="noopener">California DMHC</a>. For charity care and hospital billing complaints, contact the <a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">HCAI Hospital Bill Complaint Program</a> or the state Attorney General. For No Surprises Act violations, file with both the DMHC and the CMS Help Desk at 1-800-985-3059.</p>
     </div>
 
     <div class="faq-item">
         <h3>Can California hospitals garnish my wages for medical debt?</h3>
-        <p>Not without a court judgment. Hospitals must obtain a judgment before any garnishment, and California limits garnishment to 25% of disposable earnings or earnings exceeding 40&times; the state minimum wage per week, whichever is less. Under SB 1419, hospitals cannot even send your bill to collections until 180 days have passed, and they must offer payment plans and financial assistance screening before any collection action.</p>
+        <p>Not without a court judgment. Hospitals must obtain a judgment before any garnishment, and they cannot sue until 180 days after the first bill. California <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=706.050" target="_blank" rel="noopener">limits garnishment</a> to 20% of disposable earnings, or 40% of weekly earnings above 48&times; the state or local minimum wage, whichever is less. A hospital cannot garnish a patient who qualifies for charity care or a discounted payment.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1020" target="_blank" rel="noopener">California AB 1020 (2023): Hospital Charity Care Requirements</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&division=107.&title=&part=2.&chapter=2.5.&article=1." target="_blank" rel="noopener">California Health and Safety Code 127400&ndash;127446: Hospital Fair Pricing Act</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220AB1020" target="_blank" rel="noopener">California AB 1020 (2021): Health care debt and fair billing</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=127425" target="_blank" rel="noopener">Health and Safety Code 127425: Collections, lawsuits and credit reporting</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1785.27" target="_blank" rel="noopener">Civil Code 1785.27: Ban on reporting medical debt</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1371.9" target="_blank" rel="noopener">Health and Safety Code 1371.9: Out-of-network providers at in-network facilities</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=337" target="_blank" rel="noopener">Code of Civil Procedure 337: Four-year limit</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=339" target="_blank" rel="noopener">Code of Civil Procedure 339: Two-year limit</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=706.050" target="_blank" rel="noopener">Code of Civil Procedure 706.050: Wage garnishment limit</a></li>
     <li><a href="https://www.dmhc.ca.gov/FileAComplaint.aspx" target="_blank" rel="noopener">California Department of Managed Health Care: File a Complaint</a></li>
     <li><a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">California HCAI: Hospital Fair Billing Program</a></li>
     <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>

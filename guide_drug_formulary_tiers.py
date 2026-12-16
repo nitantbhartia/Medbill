@@ -153,7 +153,7 @@ register("how-drug-formulary-tiers-work", {
 <ul>
     <li>Call your insurer before using a manufacturer copay card and ask specifically: &ldquo;Does your plan use an accumulator adjustment program?&rdquo;</li>
     <li>If your plan has an accumulator, look for manufacturer patient assistance programs (PAPs) instead, which provide the drug directly rather than through insurance and have no accumulator interaction.</li>
-    <li>Several states (including California, Virginia, and others) have passed laws restricting accumulator programs. Check your state&rsquo;s rules.</li>
+    <li>Several states, including <a href="https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3407.20/" target="_blank" rel="noopener">Virginia</a>, <a href="https://newyork.public.law/laws/n.y._insurance_law_section_3221" target="_blank" rel="noopener">New York</a> and <a href="https://colorado.public.law/statutes/crs_10-16-161" target="_blank" rel="noopener">Colorado</a>, make state-regulated plans count some or all third-party help toward your costs. Check your state&rsquo;s rules.</li>
     <li>For Medicare patients: manufacturer copay cards generally cannot be used for Part D drugs (anti-kickback statute). Use Medicare&rsquo;s Extra Help program or manufacturer PAPs instead.</li>
 </ul>
 
@@ -229,6 +229,8 @@ register("how-drug-formulary-tiers-work", {
 
 <ul class="sources-list">
     <li><a href="https://www.medicare.gov/health-drug-plans/part-d" target="_blank" rel="noopener">Medicare.gov &mdash; Medicare drug coverage (Part D)</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3407.20/" target="_blank" rel="noopener">Code of Virginia 38.2-3407.20</a></li>
+    <li><a href="https://colorado.public.law/statutes/crs_10-16-161" target="_blank" rel="noopener">Colorado Revised Statutes 10-16-161</a></li>
 </ul>
 """,
 })

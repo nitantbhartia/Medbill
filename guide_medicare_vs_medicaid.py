@@ -195,7 +195,7 @@ register("medicare-vs-medicaid-explained", {
     <tbody>
         <tr><td>Balance billing</td><td>Provider bills you for amount above Medicaid rate</td><td>Illegal in all states; report to your state Medicaid office</td></tr>
         <tr><td>Provider won&rsquo;t accept Medicaid</td><td>Limited access to specialists</td><td>Contact your Medicaid managed care plan for referrals</td></tr>
-        <tr><td>Retroactive eligibility not applied</td><td>Bills from before your Medicaid start date</td><td>Medicaid covers 3 months retroactively; resubmit claims</td></tr>
+        <tr><td>Retroactive eligibility not applied</td><td>Bills from before your Medicaid start date</td><td>Medicaid can reach back up to 3 months (1 or 2 months if you apply from January 1, 2027); resubmit claims</td></tr>
         <tr><td>Wrongful copay charges</td><td>Charged copays above Medicaid limits</td><td>Medicaid copays cannot exceed $4 for most services</td></tr>
     </tbody>
 </table>

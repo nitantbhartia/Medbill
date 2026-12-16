@@ -81,7 +81,7 @@ register("medical-bill-dispute-phone-scripts", {
 
 <h2 id="script-itemized-bill">2. Script 1: Requesting an itemized bill</h2>
 
-<p>An itemized bill is the foundation of every dispute. Without CPT codes and individual charges, you&rsquo;re arguing in the dark. Under federal law, you have the right to an itemized statement&mdash;but most hospitals only send summary bills unless you ask.</p>
+<p>An itemized bill is the foundation of every dispute. Without CPT codes and individual charges, you&rsquo;re arguing in the dark. HIPAA gives you the right to copies of your billing records, and many states also require an itemized bill. Most hospitals only send a summary unless you ask.</p>
 
 <div class="bill-example">
     <div class="bill-header">SCRIPT: REQUESTING AN ITEMIZED BILL</div>
@@ -565,7 +565,7 @@ register("medical-bill-dispute-phone-scripts", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act-text" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act &mdash; Full Text</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act &mdash; Full Text</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Patient Protections and Dispute Process</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">Kaiser Family Foundation: Claims Denials and Appeals in ACA Marketplace Plans</a></li>
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>

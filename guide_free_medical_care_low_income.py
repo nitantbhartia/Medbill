@@ -24,7 +24,7 @@ register("free-medical-care-low-income", {
         },
         {
             "q": "What if I already received a bill — can these programs apply retroactively?",
-            "a": "For hospital charity care, yes — in most cases you can apply for financial assistance retroactively, even after receiving a bill. Nonprofit hospitals under IRS 501(r) must accept charity care applications until the bill is paid in full. For Medicaid, retroactive coverage up to 3 months before the application date is available in some states. Act quickly — hospitals must pause collections while a financial assistance application is under review.",
+            "a": "For hospital charity care, yes — in most cases you can apply for financial assistance retroactively, even after receiving a bill. Nonprofit hospitals under IRS 501(r) must accept charity care applications until the bill is paid in full. For Medicaid, retroactive coverage up to 3 months before the application date is available in many states. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others. Act quickly — hospitals must pause collections while a financial assistance application is under review.",
         },
         {
             "q": "Are free clinics the same as Federally Qualified Health Centers?",
@@ -78,7 +78,7 @@ register("free-medical-care-low-income", {
 <ul>
     <li><strong>What it covers:</strong> Doctor visits, hospital care, prescriptions, mental health, substance use treatment, dental (in many states), and long-term care</li>
     <li><strong>Cost:</strong> Free for most recipients; small copays in some states</li>
-    <li><strong>Retroactive coverage:</strong> Some states cover up to 3 months before your application date</li>
+    <li><strong>Retroactive coverage:</strong> Many states cover up to 3 months before your application date. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others.</li>
     <li><strong>How to apply:</strong> Healthcare.gov or your state Medicaid agency (search "[your state] Medicaid apply")</li>
 </ul>
 

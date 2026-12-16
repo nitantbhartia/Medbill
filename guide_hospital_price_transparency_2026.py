@@ -91,7 +91,7 @@ register("hospital-price-transparency-rules-2026", {
 
 <p><strong>The Transparency in Coverage Rule.</strong> Since July 2022 (machine-readable files) and January 2023 (patient-facing tools), health insurers have been required to publish their own negotiated rate data. This means pricing information is now available from both sides: the hospital publishes what each insurer pays, and the insurer publishes what it pays each hospital. These two datasets can be cross-referenced to verify accuracy.</p>
 
-<p><strong>State-level requirements.</strong> Several states have enacted their own transparency laws that go beyond the federal rule. Colorado, Maine, and Oregon now require hospitals to provide good-faith price estimates before scheduled services. New York and California have enacted balance billing protections tied to transparency data. These state rules complement the federal rule and close some of its enforcement gaps.</p>
+<p><strong>State-level requirements.</strong> Several states have their own price estimate laws. Maine providers <a href="https://legislature.maine.gov/statutes/22/title22sec1718-C.html" target="_blank" rel="noopener">must give an uninsured or self-pay patient an estimate</a> on request. Texas facilities <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_324.101" target="_blank" rel="noopener">must give an estimate</a> for a planned admission or procedure within 10 business days of a request. California hospitals <a href="https://california.public.law/codes/health_and_safety_code_section_1339.585" target="_blank" rel="noopener">must give a written estimate</a> to people without health coverage.</p>
 
 <div class="key-takeaway">
     <strong>Already have a bill you want to check?</strong> <a href="/scan">Upload your bill to BillKarma</a> and we&rsquo;ll compare every line item to Medicare rates and flag charges worth disputing &mdash; no price file reading required.
@@ -404,6 +404,9 @@ register("hospital-price-transparency-rules-2026", {
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Prices Paid to Hospitals by Private Health Plans &mdash; Hospital Price Transparency Analysis</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
     <li><a href="https://www.federalregister.gov/documents/2020/11/12/2020-24591/transparency-in-coverage" target="_blank" rel="noopener">Federal Register: Transparency in Coverage Final Rule (85 FR 72158) &mdash; insurer machine-readable file and price comparison tool requirements</a></li>
+    <li><a href="https://legislature.maine.gov/statutes/22/title22sec1718-C.html" target="_blank" rel="noopener">Maine Title 22, section 1718-C</a></li>
+    <li><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_324.101" target="_blank" rel="noopener">Texas Health and Safety Code 324.101</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1339.585" target="_blank" rel="noopener">California Health and Safety Code 1339.585</a></li>
 </ul>
 """,
 })

@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("nevada-medical-billing", {
     "title": "Nevada Medical Billing Rights: What Patients Can Do",
-    "meta_description": "Nevada bans surprise billing and requires charity care under 300% FPL. Learn your rights, how to apply for assistance, and how to dispute inflated bills.",
+    "meta_description": "Nevada bans surprise emergency bills and makes big hospitals cut bills 30% for many uninsured inpatients. Learn your rights and how to dispute a bill.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -16,15 +16,15 @@ register("nevada-medical-billing", {
         },
         {
             "q": "How do I apply for charity care at a Nevada hospital?",
-            "a": "Ask the hospital's financial assistance office for an application. You'll need proof of income (pay stubs, tax return, or bank statements) and proof of Nevada residency. Nevada law requires nonprofit hospitals to provide free care to patients under 200% of the federal poverty level and discounted care on a sliding scale up to 300% FPL.",
+            "a": "Ask the hospital's financial assistance office for an application. You'll need proof of income (pay stubs, tax return, or bank statements) and proof of Nevada residency. Each hospital sets its own income limits. Federal rules require every tax-exempt hospital to have a written financial assistance policy. Nevada law adds a discount: major hospitals must cut the bill by at least 30% for uninsured inpatients who do not qualify for public coverage and who set up payment arrangements within 30 days of the notice (NRS 439B.260).",
         },
         {
             "q": "What is the federal poverty level for Nevada charity care in 2026?",
-            "a": "In 2026, 200% FPL is $29,160 for a single person and $60,000 for a family of four. Patients below these thresholds typically qualify for free care at Nevada nonprofit hospitals. Between 200% and 300% FPL, you qualify for sliding-scale discounts that reduce your bill proportionally.",
+            "a": "In 2026, 200% FPL is $29,160 for a single person and $60,000 for a family of four. Nevada law does not set these as charity care limits. Each hospital picks its own, so ask for its written policy. Many use 200% FPL as a cutoff for free care.",
         },
         {
             "q": "How do I file a complaint about a Nevada hospital bill?",
-            "a": "For surprise billing and insurance disputes, contact the Nevada Division of Insurance at doi.nv.gov or call 1-888-872-3234. For charity care denials and hospital billing practices, contact the Nevada Attorney General's Consumer Protection Division at ag.nv.gov. For Medicaid billing issues, contact Nevada Medicaid at dhcfp.nv.gov.",
+            "a": "For surprise billing and insurance disputes, contact the Nevada Division of Insurance at doi.nv.gov or call 1-888-872-3234. For disputes over hospital charges or payment arrangements, contact the state's Office for Consumer Health Assistance, which includes the Bureau for Hospital Patients. For Medicaid issues, contact Nevada Medicaid, now part of the Nevada Health Authority, at nvha.nv.gov.",
         },
         {
             "q": "Are Nevada hospital prices publicly available?",
@@ -32,7 +32,7 @@ register("nevada-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Nevada hospital list prices can be several times what Medicare pays. But Nevada patients have real legal tools: <a href="https://www.leg.state.nv.us/nrs/nrs-439b.html" target="_blank" rel="noopener">Nevada law</a> bans surprise bills for emergency care, nonprofit hospitals must provide free care to patients under 200% of the federal poverty level, and the state runs dedicated complaint channels for billing disputes. Here&rsquo;s what every Nevada patient needs to know.</p>
+<p class="lead">Nevada hospital list prices can be several times what Medicare pays. But Nevada patients have real legal tools: <a href="https://www.leg.state.nv.us/nrs/nrs-439b.html" target="_blank" rel="noopener">Nevada law</a> bans surprise bills for emergency care, major hospitals must give many uninsured inpatients at least 30% off, and a state office helps with hospital billing disputes. Here&rsquo;s what every Nevada patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -68,7 +68,15 @@ register("nevada-medical-billing", {
 
 <h2 id="charity-care">2. Charity care: who qualifies and how to apply</h2>
 
-<p>Every nonprofit hospital in Nevada must provide financial assistance under IRS 501(r) rules. Nevada law adds additional requirements, including written notification to every patient about available assistance and a streamlined application process.</p>
+<p>Every tax-exempt hospital must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written, public financial assistance policy</a> under IRS 501(r) rules. The rules do not set an income limit, so each hospital picks its own. Nevada law adds these rules:</p>
+
+<ul>
+    <li><strong>30% discount at major hospitals:</strong> <a href="https://www.leg.state.nv.us/nrs/nrs-439b.html" target="_blank" rel="noopener">NRS 439B.260</a> says a major hospital must cut the bill by at least 30% for an inpatient who has no insurance, does not qualify for public coverage, and makes reasonable payment arrangements within 30 days of the notice. A major hospital has 200 or more beds, alone or with its sister hospitals in the county, and is not run by the government.</li>
+    <li><strong>Written notice:</strong> When you leave, the hospital must give you written notice of this discount and of any other discount policies it has (<a href="https://www.leg.state.nv.us/nrs/nrs-449a.html" target="_blank" rel="noopener">NRS 449A.118</a>).</li>
+    <li><strong>Some free inpatient care:</strong> In counties with two or more hospitals, hospitals with more than 100 beds must give a set amount of free care each year to very low-income inpatients (NRS 439B.300 to 439B.320). The income limits are far below 200% FPL.</li>
+</ul>
+
+<p>The table shows typical hospital policies, not state rules:</p>
 
 <table>
     <thead>
@@ -148,8 +156,8 @@ register("nevada-medical-billing", {
     <tbody>
         <tr><td>Surprise billing / balance billing</td><td>Nevada Division of Insurance</td><td>doi.nv.gov &mdash; 1-888-872-3234</td></tr>
         <tr><td>Insurance claim denial</td><td>Nevada Division of Insurance</td><td>File online at doi.nv.gov</td></tr>
-        <tr><td>Charity care denial</td><td>Nevada Attorney General</td><td>ag.nv.gov/Consumer</td></tr>
-        <tr><td>Medicaid billing errors</td><td>Nevada DHCFP</td><td>dhcfp.nv.gov</td></tr>
+        <tr><td>Hospital charges, discounts or payment arrangements</td><td>Office for Consumer Health Assistance (Bureau for Hospital Patients)</td><td>1-888-333-1597 &mdash; <a href="https://adsd.nv.gov/programs/OCHA/" target="_blank" rel="noopener">adsd.nv.gov/programs/OCHA</a></td></tr>
+        <tr><td>Medicaid billing errors</td><td>Nevada Medicaid (Nevada Health Authority)</td><td>nvha.nv.gov</td></tr>
         <tr><td>Hospital billing fraud</td><td>Nevada AG / HHS OIG</td><td>oig.hhs.gov/fraud/report-fraud</td></tr>
     </tbody>
 </table>
@@ -158,9 +166,11 @@ register("nevada-medical-billing", {
 
 <h2 id="payment-plans">6. Payment plans and financial assistance</h2>
 
-<p>If you don&rsquo;t qualify for full charity care, Nevada hospitals are still required to offer reasonable payment plans. Under IRS 501(r), nonprofit hospitals cannot charge interest to patients who qualify for financial assistance, and they cannot pursue aggressive debt collection (lawsuits, wage garnishment, credit reporting) while a financial assistance application is pending.</p>
+<p>If you don&rsquo;t qualify for full charity care, ask about the 30% discount in NRS 439B.260 and set up payments within 30 days of the notice. If you and a major hospital cannot agree on fair payments, the Bureau for Hospital Patients can step in.</p>
 
-<p>Nevada Medicaid (Access to Healthcare Network) covers adults up to 138% FPL under the ACA Medicaid expansion Nevada adopted in 2013. If you&rsquo;re uninsured and your income is below this level, applying for Medicaid may eliminate your hospital debt entirely for future care. Apply through Nevada DWSS at dwss.nv.gov.</p>
+<p>Nevada also limits hospital collections (<a href="https://www.leg.state.nv.us/nrs/nrs-449a.html" target="_blank" rel="noopener">NRS 449A.159</a>). If you have insurance or may qualify for public coverage, the hospital must wait for that decision before it collects more than your copay or deductible. Collection and interest cannot start until at least 30 days after you are mailed a bill for your share. Interest is capped at the prime rate plus 2%, and the hospital cannot add collection fees. Under IRS 501(r), nonprofit hospitals must also pause lawsuits, wage garnishment and credit reporting while a financial assistance application is pending.</p>
+
+<p>Nevada Medicaid covers adults up to 138% FPL. The <a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">expansion started in January 2014</a>. It can also <a href="https://www.dss.nv.gov/programs/Medicaid/general-medical-information/2-general-information-2fmc/" target="_blank" rel="noopener">go back up to 3 months</a> before the month you apply, if you had medical care then and would have qualified. Federal law cuts this to 1 month for expansion adults who apply on or after January 1, 2027. Apply through the Nevada Division of Social Services at dss.nv.gov.</p>
 
 <div class="key-takeaway">
     <strong>Not sure what your bill should cost?</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare pays for any procedure on your Nevada hospital bill &mdash; then use that as your baseline for negotiation.
@@ -196,15 +206,15 @@ register("nevada-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>How do I apply for charity care at a Nevada hospital?</h3>
-        <p>Ask the hospital&rsquo;s financial assistance office for an application. Bring proof of income and Nevada residency. Nevada nonprofit hospitals must provide free care to patients under 200% FPL and sliding-scale discounts up to 300% FPL. Apply before making any payments.</p>
+        <p>Ask the hospital&rsquo;s financial assistance office for an application. Bring proof of income and Nevada residency. Each hospital sets its own income limits in a written policy. Nevada law also makes major hospitals cut the bill by at least 30% for many uninsured inpatients who set up payments within 30 days of the notice (NRS 439B.260).</p>
     </div>
     <div class="faq-item">
         <h3>What is the federal poverty level for Nevada charity care in 2026?</h3>
-        <p>In 2026, 200% FPL is $29,160 for a single person and $60,000 for a family of four. Patients below these thresholds typically qualify for free care at Nevada nonprofit hospitals. Between 200&ndash;300% FPL, you qualify for sliding-scale discounts.</p>
+        <p>In 2026, 200% FPL is $29,160 for a single person and $60,000 for a family of four. Nevada law does not set these as charity care limits. Each hospital picks its own, so ask for its written policy.</p>
     </div>
     <div class="faq-item">
         <h3>How do I file a complaint about a Nevada hospital bill?</h3>
-        <p>For surprise billing and insurance disputes, contact the Nevada Division of Insurance at doi.nv.gov or 1-888-872-3234. For charity care denials, contact the Nevada Attorney General&rsquo;s Consumer Protection Division at ag.nv.gov. For Medicaid billing errors, contact Nevada DHCFP at dhcfp.nv.gov.</p>
+        <p>For surprise billing and insurance disputes, contact the Nevada Division of Insurance at doi.nv.gov or 1-888-872-3234. For disputes over hospital charges or payment arrangements, contact the <a href="https://adsd.nv.gov/programs/OCHA/" target="_blank" rel="noopener">Office for Consumer Health Assistance</a>. For Medicaid billing errors, contact Nevada Medicaid at nvha.nv.gov.</p>
     </div>
     <div class="faq-item">
         <h3>Are Nevada hospital prices publicly available?</h3>
@@ -217,7 +227,11 @@ register("nevada-medical-billing", {
 <ul class="sources-list">
     <li><a href="https://www.leg.state.nv.us/nrs/nrs-439b.html" target="_blank" rel="noopener">NRS 439B.700 to 439B.760: Nevada limits on out-of-network emergency billing</a></li>
     <li><a href="https://doi.nv.gov/Consumers/" target="_blank" rel="noopener">Nevada Division of Insurance: Consumers</a></li>
-    <li><a href="https://dhcfp.nv.gov/" target="_blank" rel="noopener">Nevada Division of Health Care Financing and Policy (Medicaid)</a></li>
+    <li><a href="https://www.leg.state.nv.us/nrs/nrs-439b.html" target="_blank" rel="noopener">NRS 439B.260: 30% discount for uninsured inpatients at major hospitals</a></li>
+    <li><a href="https://www.leg.state.nv.us/nrs/nrs-449a.html" target="_blank" rel="noopener">NRS 449A.118 and 449A.159: Discount notices and hospital collection limits</a></li>
+    <li><a href="https://www.leg.state.nv.us/nrs/nrs-232.html" target="_blank" rel="noopener">NRS 232.462: Bureau for Hospital Patients</a></li>
+    <li><a href="https://adsd.nv.gov/programs/OCHA/" target="_blank" rel="noopener">Nevada Office for Consumer Health Assistance</a></li>
+    <li><a href="https://www.nvha.nv.gov/" target="_blank" rel="noopener">Nevada Health Authority (Nevada Medicaid)</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
     <li><a href="https://www.kff.org/private-insurance/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/" target="_blank" rel="noopener">KFF: Surprise Medical Bills: New Protections for Consumers</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>

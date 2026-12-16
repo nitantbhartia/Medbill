@@ -24,7 +24,7 @@ register("freestanding-er-billing", {
         },
         {
             "q": "Can I dispute a freestanding ER bill?",
-            "a": "Yes. Request an itemized bill with CPT codes and compare charges to Medicare rates using BillKarma. Challenge the ER visit level if your condition was minor. If the freestanding ER was out-of-network, the No Surprises Act may protect you from balance billing. In states like Texas and Colorado that regulate freestanding ERs, you may have additional protections against surprise billing.",
+            "a": "Yes. Request an itemized bill with CPT codes and compare charges to Medicare rates using BillKarma. Challenge the ER visit level if your condition was minor. If the freestanding ER was out-of-network, the No Surprises Act may protect you from balance billing. States like Texas and Colorado also make freestanding ERs give you notices about fees and networks.",
         },
         {
             "q": "How can I tell if a facility is a freestanding ER or an urgent care?",
@@ -144,16 +144,14 @@ register("freestanding-er-billing", {
         <tr><th>State</th><th># of Freestanding ERs</th><th>Key Regulations</th></tr>
     </thead>
     <tbody>
-        <tr><td>Texas</td><td>200+</td><td>Must post prices for 25 common services; must disclose they are not an urgent care; surprise billing protections since 2019</td></tr>
-        <tr><td>Colorado</td><td>60+</td><td>Must display pricing for common ER services; cannot balance bill for emergency care; must disclose facility type</td></tr>
-        <tr><td>Ohio</td><td>30+</td><td>Must be licensed as an ER; limited billing transparency requirements</td></tr>
-        <tr><td>Florida</td><td>20+</td><td>Freestanding ERs must be hospital-affiliated; out-of-network protections for emergency care</td></tr>
-        <tr><td>Oregon</td><td>5+</td><td>Banned freestanding ERs not affiliated with a hospital; strong consumer protections</td></tr>
+        <tr><td>Texas</td><td>200+</td><td><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.155" target="_blank" rel="noopener">Must post notice</a> that they charge rates comparable to a hospital ER, may charge a facility fee, and may be out of network; <a href="https://texas.public.law/statutes/tex._ins._code_section_1271.155" target="_blank" rel="noopener">state law limits balance billing</a> for emergency care in state-regulated plans</td></tr>
+        <tr><td>Colorado</td><td>60+</td><td><a href="https://colorado.public.law/statutes/crs_25-3-119" target="_blank" rel="noopener">Must tell you in writing</a> that it is an emergency facility, and after screening give you prices for its 25 most common services and the networks it is in</td></tr>
+        <tr><td>Florida</td><td>20+</td><td>Off-campus ERs run by hospitals <a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.1041.html" target="_blank" rel="noopener">must post signs</a> saying hospital ER rates apply; <a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0600-0699/0627/Sections/0627.64194.html" target="_blank" rel="noopener">state law protects</a> insured patients from out-of-network emergency bills</td></tr>
         <tr><td>Federal (all states)</td><td>&mdash;</td><td>No Surprises Act prevents balance billing for emergency services at out-of-network freestanding ERs</td></tr>
     </tbody>
 </table>
 
-<p>If you received care at a freestanding ER in Texas, the facility was required to post its prices and disclose that it is not an urgent care clinic. If it failed to do so, you may have grounds for a complaint with the Texas Department of Insurance. Learn more about the No Surprises Act protections in our <a href="/guides/no-surprises-act-explained/">No Surprises Act guide</a>.</p>
+<p>If you received care at a freestanding ER in Texas, the facility was required to post a notice about its fees and networks and <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.156" target="_blank" rel="noopener">give you a written disclosure</a> listing its facility fees. If it failed to do so, you can <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.154" target="_blank" rel="noopener">file a complaint</a> with the state health agency that licenses it. Learn more about the No Surprises Act protections in our <a href="/guides/no-surprises-act-explained/">No Surprises Act guide</a>.</p>
 
 <h2 id="how-to-dispute">5. How to dispute a freestanding ER bill</h2>
 
@@ -251,6 +249,10 @@ register("freestanding-er-billing", {
     <li><a href="https://www.tdi.texas.gov/" target="_blank" rel="noopener">Texas Department of Insurance: Freestanding ER Regulations</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Implementation</a></li>
     <li><a href="https://www.acep.org/" target="_blank" rel="noopener">American College of Emergency Physicians: Emergency Department Coding Guidelines</a></li>
+    <li><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.155" target="_blank" rel="noopener">Texas Health and Safety Code 254.155</a></li>
+    <li><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.156" target="_blank" rel="noopener">Texas Health and Safety Code 254.156</a></li>
+    <li><a href="https://colorado.public.law/statutes/crs_25-3-119" target="_blank" rel="noopener">Colorado Revised Statutes 25-3-119</a></li>
+    <li><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.1041.html" target="_blank" rel="noopener">Florida Statutes 395.1041</a></li>
 </ul>
 """,
 })

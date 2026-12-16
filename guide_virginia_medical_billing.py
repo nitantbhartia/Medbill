@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("virginia-medical-billing-laws", {
     "title": "Virginia Medical Billing Laws: Balance Billing Protections",
-    "meta_description": "Virginia's HB 1251 bans surprise balance bills. Learn Virginia charity care rules, medical debt protections, wage garnishment limits, and how to dispute.",
+    "meta_description": "Virginia's HB 1251 bans surprise balance bills. Learn charity care rules, the time limit on medical debt, wage garnishment limits and how to dispute.",
     "published": "2026-02-28",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,19 +12,19 @@ register("virginia-medical-billing-laws", {
     "faqs": [
         {
             "q": "Does Virginia law protect patients from surprise balance billing?",
-            "a": "Yes. Virginia HB 1251 (effective January 1, 2021) prohibits out-of-network providers from balance billing patients who receive emergency services or non-emergency services at an in-network facility without prior consent. If you receive a surprise balance bill in violation of HB 1251, the provider must accept the insurer's payment or enter Virginia's arbitration process. You owe only your in-network cost-sharing amount. The federal No Surprises Act (effective January 2022) provides an additional layer of protection. File a complaint with the Virginia Bureau of Insurance if a provider attempts to balance bill you in violation of HB 1251.",
+            "a": "Yes. Virginia HB 1251, now Virginia Code § 38.2-3445.01, took effect January 1, 2021. Out-of-network providers cannot balance bill you for emergency care. They also cannot balance bill you for surgery or ancillary services, such as anesthesia, radiology or lab work, at an in-network facility. You owe only your in-network cost-sharing. The provider and your insurer settle the rest, through arbitration if needed. The federal No Surprises Act adds protection, including for self-funded employer plans. File complaints with the Virginia Bureau of Insurance.",
         },
         {
             "q": "What is the statute of limitations on medical debt in Virginia?",
-            "a": "Virginia applies a 5-year statute of limitations to medical debt under Virginia Code Section 8.01-246(2) for oral contracts and Section 8.01-246(4) for written contracts. The clock starts from the date of last payment or the date the debt became delinquent. After 5 years, the debt is time-barred and a collector cannot win a lawsuit if you raise the SOL defense. Making any payment or written acknowledgment of the debt can restart the 5-year clock. Always verify the original service date and last payment date before taking any action on old Virginia medical debt.",
+            "a": "Three years for most medical debt. Under Virginia Code § 8.01-246(B), a lawsuit must start within 3 years of the due date on the final invoice, even if you signed a contract. If you break a payment plan, the 3 years run from that day. The rule does not cover care paid for under Virginia's Medicaid programs. A signed written promise to pay, or a signed letter that admits the debt, can start a new period (§ 8.01-229). If you are sued, answer by the deadline and raise the time limit as a defense. Get legal advice before you pay or sign anything on an old debt.",
         },
         {
             "q": "Can Virginia hospitals garnish my wages for medical debt?",
-            "a": "Yes, but only after obtaining a court judgment. Virginia law is among the most protective in the nation for wage garnishment: under Virginia Code Section 34-29, 75% of disposable earnings are exempt from garnishment, meaning a creditor can take at most 25% of disposable earnings. Additionally, wages below 40 times the federal minimum wage per week are entirely exempt. Virginia also has a homestead exemption of $25,000 (Virginia Code Section 34-4) that protects equity in your primary residence from judgment creditors. The best defense is to apply for financial assistance or negotiate a payment plan before a lawsuit is filed.",
+            "a": "Only after a court judgment, and not if you qualify for the hospital's financial aid (Virginia Code § 59.1-612). When garnishment is allowed, § 34-29 limits it to the smaller of 25% of disposable earnings or the amount above 40 times the state or federal minimum wage, whichever wage is higher. With the 2026 state minimum wage of $12.77, the first $510.80 a week is protected. Virginia also protects up to $50,000 of value in your main home (§ 34-4). Apply for aid or set up a payment plan before a lawsuit is filed.",
         },
         {
             "q": "Does Virginia require hospitals to provide charity care or financial assistance?",
-            "a": "Virginia does not have a single state statute mandating specific charity care income thresholds, but nonprofit Virginia hospitals must comply with IRS Section 501(r), which requires a written Financial Assistance Policy (FAP), limits on charges for qualifying patients, and a 240-day application window. Virginia also operates the Virginia Indigent Care Program (VICP), which reimburses participating hospitals for uncompensated care provided to uninsured patients below 200% FPL. Major Virginia health systems like Inova Health, Sentara Healthcare, and VCU Health publish financial assistance programs covering patients up to 300-400% FPL.",
+            "a": "Virginia sets no income limit for free care, but it does set rules for every hospital. Hospitals must make reasonable efforts to screen uninsured patients for Medicaid and financial aid (Virginia Code § 32.1-137.010). They must offer a payment plan to uninsured patients who qualify for aid. They must post their charity care policy and put it on bills sent to uninsured patients (§ 32.1-137.01). Nonprofit hospitals must also follow federal section 501(r), which gives you at least 240 days from the first bill to apply. Income limits differ by hospital, so ask for the policy.",
         },
         {
             "q": "How do I file a complaint about a Virginia hospital bill or insurance denial?",
@@ -32,7 +32,7 @@ register("virginia-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Virginia&rsquo;s balance billing law (HB 1251) bans surprise out-of-network bills at in-network facilities &mdash; yet <strong>most Virginia patients never invoke it</strong>. Meanwhile, Virginia&rsquo;s wage garnishment protections are among the strongest in the country: <strong>75% of disposable earnings are exempt</strong>, compared to the federal floor of just 75% of the amount above 30&times; minimum wage. Here is how to use Virginia law to protect yourself.</p>
+<p class="lead">Virginia&rsquo;s balance billing law (HB 1251) bans surprise out-of-network bills for emergency care and for surgery and related services at in-network facilities. Virginia also <strong>bars medical debt from credit reports</strong> and protects more of a low earner&rsquo;s pay than federal law does. Here is how to use Virginia law to protect yourself.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -52,18 +52,18 @@ register("virginia-medical-billing-laws", {
 
 <h2 id="balance-billing">1. Virginia&rsquo;s balance billing protections (HB 1251)</h2>
 
-<p>Virginia&rsquo;s <strong>HB 1251</strong>, signed into law in 2020 and effective January 1, 2021, provides robust protections against surprise out-of-network medical bills. The law was one of the strongest state-level balance billing protections enacted before the federal No Surprises Act took effect in January 2022.</p>
+<p>Virginia&rsquo;s <strong>HB 1251</strong> (<a href="https://law.lis.virginia.gov/vacode/38.2-3445.01/" target="_blank" rel="noopener">Virginia Code &sect; 38.2-3445.01</a>), signed into law in 2020 and effective January 1, 2021, provides robust protections against surprise out-of-network medical bills. The law was one of the strongest state-level balance billing protections enacted before the federal No Surprises Act took effect in January 2022.</p>
 
 <p>HB 1251 protects Virginia patients in two primary scenarios:</p>
 
 <ul>
     <li><strong>Emergency services</strong> &mdash; If you receive emergency care at any Virginia hospital, out-of-network providers who treat you during that emergency cannot balance bill you. You owe only your in-network cost-sharing amount (copay, coinsurance, or deductible).</li>
-    <li><strong>Non-emergency services at in-network facilities</strong> &mdash; If you go to an in-network hospital or surgical center and are treated by an out-of-network physician (such as an anesthesiologist, radiologist, or assistant surgeon) without your prior written consent, that provider cannot balance bill you.</li>
+    <li><strong>Non-emergency services at in-network facilities</strong> &mdash; If you go to an in-network facility, out-of-network providers of surgical or ancillary services cannot balance bill you. That covers surgery, anesthesia, pathology, radiology, hospitalist and lab services.</li>
 </ul>
 
-<p>When a balance billing dispute arises, Virginia law establishes an <strong>arbitration process</strong>. The out-of-network provider and the insurer submit their payment proposals, and an independent arbitrator selects one. The patient is held harmless throughout &mdash; you pay only your in-network cost-sharing amount regardless of the arbitration outcome.</p>
+<p>When a balance billing dispute arises, Virginia law sets up an <a href="https://law.lis.virginia.gov/vacode/38.2-3445.02/" target="_blank" rel="noopener">arbitration process</a>. The out-of-network provider and the insurer submit their payment proposals, and an independent arbitrator selects one. The patient is held harmless throughout &mdash; you pay only your in-network cost-sharing amount regardless of the arbitration outcome.</p>
 
-<p><strong>How HB 1251 meshes with the federal No Surprises Act:</strong> The federal NSA (effective January 2022) provides a floor of protection nationwide. Virginia&rsquo;s HB 1251 applies to state-regulated insurance plans (individual, small group, and large group plans regulated by the Virginia Bureau of Insurance). Self-funded employer plans, which are regulated under federal ERISA, fall under the federal NSA rather than HB 1251. In practice, Virginia patients with state-regulated plans receive protection from both laws, and the stronger provision applies.</p>
+<p><strong>How HB 1251 meshes with the federal No Surprises Act:</strong> The federal NSA (effective January 2022) provides a floor of protection nationwide. Virginia&rsquo;s HB 1251 applies to state-regulated insurance plans (individual, small group, and large group plans regulated by the Virginia Bureau of Insurance). Self-funded employer plans, which are regulated under federal ERISA, fall under the federal NSA rather than HB 1251. </p>
 
 <div class="key-takeaway">
     <strong>Received an out-of-network bill after visiting an in-network Virginia hospital?</strong> Under HB 1251, you likely owe only your in-network cost-sharing amount. <a href="/scan">Upload your bill to BillKarma</a> &mdash; we identify balance billing violations and generate a dispute letter citing Virginia Code &sect; 38.2-3445.01 and the federal No Surprises Act.
@@ -76,7 +76,7 @@ register("virginia-medical-billing-laws", {
     <tbody>
         <tr><td>Emergency care at any facility</td><td>Patient owes in-network cost-sharing only</td><td>Patient owes in-network cost-sharing only</td></tr>
         <tr><td>OON provider at in-network facility (no consent)</td><td>Patient owes in-network cost-sharing only</td><td>Patient owes in-network cost-sharing only</td></tr>
-        <tr><td>OON provider with prior written consent</td><td>Balance billing allowed if consent given 72+ hours before service</td><td>Balance billing allowed if consent given 72+ hours before service</td></tr>
+        <tr><td>OON provider with prior written consent</td><td>The state section lists no consent exception</td><td>For some non-emergency care, balance billing allowed if consent given 72+ hours before service</td></tr>
         <tr><td>Dispute resolution</td><td>Virginia arbitration process (Virginia Code &sect; 38.2-3445.02)</td><td>Federal IDR (Independent Dispute Resolution) process</td></tr>
         <tr><td>Complaint filing</td><td>Virginia Bureau of Insurance (BOI)</td><td>CMS No Surprises Help Desk</td></tr>
     </tbody>
@@ -84,7 +84,7 @@ register("virginia-medical-billing-laws", {
 
 <h2 id="charity-care">2. Virginia charity care and financial assistance</h2>
 
-<p>Virginia patients have access to financial assistance through three overlapping frameworks: <strong>IRS Section 501(r)</strong> requirements for nonprofit hospitals, the <strong>Virginia Indigent Care Program (VICP)</strong>, and individual hospital financial assistance policies.</p>
+<p>Three sets of rules help Virginia patients: <strong>IRS Section 501(r)</strong> for nonprofit hospitals, <strong>Virginia&rsquo;s own screening and payment plan law</strong>, and each hospital&rsquo;s own policy.</p>
 
 <p><strong>IRS Section 501(r)</strong> applies to all nonprofit Virginia hospitals (which represent the majority of hospital beds in the Commonwealth) and requires:</p>
 
@@ -95,7 +95,7 @@ register("virginia-medical-billing-laws", {
     <li>No extraordinary collection actions (lawsuits, wage garnishment, liens, credit reporting) without first making reasonable efforts to determine FAP eligibility</li>
 </ul>
 
-<p><strong>Virginia Indigent Care Program (VICP):</strong> Virginia operates the VICP through the Department of Medical Assistance Services (DMAS). The program reimburses participating hospitals for a portion of uncompensated care provided to uninsured Virginia residents with household incomes below <strong>200% of the federal poverty level</strong>. While VICP is a reimbursement mechanism for hospitals rather than a direct patient benefit, it creates a financial incentive for Virginia hospitals to provide free or reduced-cost care to low-income uninsured patients.</p>
+<p><strong>Virginia&rsquo;s hospital rules:</strong> Virginia law does not set an income limit for free care. But <a href="https://law.lis.virginia.gov/vacode/32.1-137.010/" target="_blank" rel="noopener">Virginia Code &sect; 32.1-137.010</a> says every hospital must make reasonable efforts to screen uninsured patients for Medicaid and for the hospital&rsquo;s own aid. If you are uninsured and qualify for aid, the hospital must tell you about a payment plan based on what you can pay, with no plan fees. The hospital must do this screening before lawsuits, wage garnishment or other harsh collection steps. Hospitals must also <a href="https://law.lis.virginia.gov/vacode/32.1-137.01/" target="_blank" rel="noopener">post their charity care policy</a> and include it with bills sent to uninsured patients.</p>
 
 <p>Major Virginia health systems publish generous financial assistance programs:</p>
 
@@ -120,26 +120,34 @@ register("virginia-medical-billing-laws", {
 
 <h2 id="medical-debt">3. Virginia medical debt protections</h2>
 
-<p>Virginia provides several important protections for patients facing medical debt, including a relatively short statute of limitations, strong wage garnishment limits, and restrictions on hospital liens.</p>
+<p>Virginia provides several important protections for patients facing medical debt, including time limits on lawsuits, wage garnishment limits, a ban on credit reporting, and a low cap on hospital liens.</p>
 
-<p><strong>Statute of limitations (5 years):</strong> Virginia applies a <strong>5-year statute of limitations</strong> to medical debt under <strong>Virginia Code &sect; 8.01-246</strong>. The clock starts from the date of last payment or the date the account became delinquent. After 5 years, the debt is time-barred &mdash; a collector cannot win a lawsuit if you raise the SOL as an affirmative defense. Making any payment or written acknowledgment can restart the clock. Check whether your debt may be time-barred using our <a href="/statute-of-limitations">statute of limitations tool</a>.</p>
+<p><strong>Statute of limitations (3 years):</strong> Under <a href="https://law.lis.virginia.gov/vacode/8.01-246/" target="_blank" rel="noopener">Virginia Code &sect; 8.01-246</a>, a lawsuit over medical debt must start within <strong>3 years</strong> of the due date on the final invoice, even if you signed a contract. A payment plan can allow longer, and if you break one, the 3 years run from that day. After the limit passes, you can raise it as a defense in court. A <a href="https://law.lis.virginia.gov/vacode/8.01-229/" target="_blank" rel="noopener">signed written promise or admission of the debt</a> can start a new period. Check your dates with our <a href="/statute-of-limitations">statute of limitations tool</a>.</p>
 
-<p><strong>SB 1164 &mdash; Medical debt collection restrictions:</strong> Virginia&rsquo;s <strong>SB 1164</strong> (enacted 2022) imposed additional restrictions on medical debt collection practices. Key provisions include requirements that hospitals provide patients with information about financial assistance before initiating collection, prohibitions on reporting medical debt to credit bureaus before the billing and appeals process is complete, and extended timelines for patients to apply for financial assistance before collections escalate.</p>
+<p><strong>Credit reporting ban:</strong> Virginia hospitals, licensed providers, ambulance agencies and collectors <a href="https://law.lis.virginia.gov/vacode/59.1-444.4/" target="_blank" rel="noopener">may not report medical debt to credit bureaus</a> (Virginia Code &sect; 59.1-444.4).</p>
 
-<p><strong>Wage garnishment protections:</strong> Virginia&rsquo;s wage garnishment statute (<strong>Virginia Code &sect; 34-29</strong>) is among the most protective in the nation. Under Virginia law:</p>
+<p><strong>Medical debt collection limits:</strong> <a href="https://law.lis.virginia.gov/vacode/59.1-612/" target="_blank" rel="noopener">Virginia Code &sect; 59.1-612</a> sets more rules:</p>
 
 <ul>
-    <li><strong>75% of disposable earnings are exempt</strong> from garnishment &mdash; a creditor can take at most 25% of disposable earnings per pay period</li>
-    <li>Wages below <strong>40 times the federal minimum wage per week</strong> ($290/week at the current $7.25/hour federal minimum) are entirely exempt from garnishment</li>
-    <li>A court judgment is always required before garnishment begins &mdash; no collector can garnish Virginia wages without a court order</li>
+    <li>Hospitals and other large facilities cannot charge interest or late fees until 90 days after the final bill is due. After that, the cap is 3% a year.</li>
+    <li>Medical creditors and collectors cannot foreclose on your home or put a lien on your personal property over medical debt.</li>
+    <li>They cannot garnish your wages if you qualify for the hospital&rsquo;s financial aid.</li>
+    <li>They must wait 120 days after the final bill is due before steps like a lawsuit, and give you a written notice at least 30 days ahead.</li>
 </ul>
 
-<p><strong>Hospital lien restrictions:</strong> Under <strong>Virginia Code &sect; 8.01-66.2</strong>, Virginia hospitals may place a lien on personal injury settlements or judgments for unpaid hospital bills. However, the lien is limited to one-third of the net recovery after attorney fees. The lien does not attach to the patient&rsquo;s home, wages, or other personal property &mdash; only to third-party liability recoveries. If no personal injury claim exists, the hospital cannot use this lien mechanism.</p>
+<p><strong>Wage garnishment protections:</strong> Under <a href="https://law.lis.virginia.gov/vacode/34-29/" target="_blank" rel="noopener">Virginia Code &sect; 34-29</a>, a creditor with a court judgment can take only the smaller of these two amounts each week:</p>
 
-<p><strong>Homestead exemption:</strong> Virginia&rsquo;s homestead exemption (<strong>Virginia Code &sect; 34-4</strong>) protects <strong>$25,000</strong> of equity in your primary residence from judgment creditors, plus an additional $500 for each dependent. For veterans, the exemption increases to $50,000. While more modest than some states, this exemption provides baseline protection for Virginia homeowners facing medical debt judgments.</p>
+<ul>
+    <li><strong>25% of your disposable earnings</strong> (pay after required deductions), or</li>
+    <li><strong>The amount above 40 times the minimum wage.</strong> Virginia uses the higher of the state or federal rate. The <a href="https://law.lis.virginia.gov/vacode/40.1-28.10/" target="_blank" rel="noopener">state minimum wage</a> is $12.77 in 2026, so the first <strong>$510.80 a week</strong> is safe. It rises to $13.75 on January 1, 2027, which makes the safe amount $550.</li>
+</ul>
+
+<p><strong>Hospital lien cap:</strong> If someone else caused your injury, a hospital can claim part of your injury recovery. Under <a href="https://law.lis.virginia.gov/vacode/8.01-66.2/" target="_blank" rel="noopener">Virginia Code &sect; 8.01-66.2</a>, that lien is for a just and reasonable charge and <strong>cannot exceed $2,500</strong> for a hospital. The cap is $750 for each doctor, nurse, physical therapist or pharmacy. The lien is on your claim against the person at fault, not on your home or wages.</p>
+
+<p><strong>Homestead exemption:</strong> <a href="https://law.lis.virginia.gov/vacode/34-4/" target="_blank" rel="noopener">Virginia Code &sect; 34-4</a> protects up to <strong>$50,000</strong> of value in your main home. It also protects $5,000 of other property ($10,000 if you are 65 or older), plus $500 for each dependent. These amounts adjust for inflation starting April 1, 2027. Veterans with a service-connected disability of 40% or more get <a href="https://law.lis.virginia.gov/vacode/34-4.1/" target="_blank" rel="noopener">another $10,000</a>.</p>
 
 <div class="key-takeaway">
-    <strong>Being contacted about Virginia medical debt?</strong> Verify the original service date before making any payment &mdash; Virginia&rsquo;s 5-year SOL may have expired. Use our <a href="/calculator">free calculator</a> to check whether the original charges were accurate, and review your <a href="/statute-of-limitations">statute of limitations status</a> before responding to any collector.
+    <strong>Being contacted about Virginia medical debt?</strong> Check the due date on the final invoice before making any payment &mdash; Virginia&rsquo;s 3-year limit may have passed. Use our <a href="/calculator">free calculator</a> to check whether the original charges were accurate, and review your <a href="/statute-of-limitations">statute of limitations status</a> before responding to any collector.
 </div>
 
 <h2 id="hospital-pricing">4. Hospital pricing transparency in Virginia</h2>
@@ -163,12 +171,12 @@ register("virginia-medical-billing-laws", {
 
 <p><strong>Complaint process:</strong> Virginia patients can file a complaint with the BOI online at <strong>scc.virginia.gov</strong> for issues including claim denials, balance billing violations, delays in claim processing, and network adequacy problems. The BOI investigates each complaint and can order insurers to comply with Virginia insurance law.</p>
 
-<p><strong>External review rights:</strong> Under <strong>Virginia Code &sect; 38.2-5900 et seq.</strong>, Virginia patients have the right to an external review of insurance denials based on medical necessity, experimental treatment, or similar coverage disputes. The process works as follows:</p>
+<p><strong>External review rights:</strong> Under <a href="https://law.lis.virginia.gov/vacode/38.2-3561/" target="_blank" rel="noopener">Virginia Code &sect; 38.2-3561</a> and related sections, Virginia patients have the right to an external review of insurance denials based on medical necessity, experimental treatment, or similar coverage disputes. The process works as follows:</p>
 
 <ol>
     <li><strong>Exhaust internal appeals.</strong> File a written internal appeal with your insurer. The insurer must respond within 30 days (standard) or 72 hours (urgent/expedited).</li>
     <li><strong>Request external review.</strong> If the internal appeal is denied, file a request for external review with the Virginia BOI within 120 days of the final internal denial.</li>
-    <li><strong>Independent review.</strong> The BOI assigns the case to an independent review organization (IRO). The IRO reviews all medical records and issues a decision within 45 days (standard) or 72 hours (expedited).</li>
+    <li><strong>Independent review.</strong> The BOI assigns the case to an independent review organization (IRO). The IRO reviews all medical records and issues a decision within 45 days (standard) or <a href="https://law.lis.virginia.gov/vacode/38.2-3562/" target="_blank" rel="noopener">72 hours</a> (expedited).</li>
     <li><strong>Binding decision.</strong> If the IRO overturns the denial, the insurer must cover the service. The decision is binding on the insurer.</li>
 </ol>
 
@@ -179,14 +187,14 @@ register("virginia-medical-billing-laws", {
 <p>Follow these steps to dispute a hospital bill in Virginia, using Virginia-specific agencies and laws:</p>
 
 <ol>
-    <li><strong>Request an itemized bill.</strong> Virginia patients have the right to a detailed itemized statement showing every charge by CPT code, revenue code, and description. If the hospital provides only a summary bill, submit a written request for an itemized statement.</li>
+    <li><strong>Request an itemized bill.</strong> Virginia law says you can get an <a href="https://law.lis.virginia.gov/vacode/8.01-413/" target="_blank" rel="noopener">itemized listing of charges</a> from a provider at no cost, up to three times every 12 months. Ask in writing, and ask for the billing codes.</li>
     <li><strong>Compare charges to Medicare rates.</strong> Use <a href="/scan">BillKarma&rsquo;s bill scanner</a> to compare each line item to the Medicare benchmark. Charges exceeding 3&ndash;4&times; Medicare are candidates for dispute.</li>
     <li><strong>Check for billing errors.</strong> Common Virginia hospital billing errors include duplicate charges, E&amp;M upcoding, unbundled lab panels, facility fees for non-HOPD clinics, and balance billing violations under HB 1251.</li>
     <li><strong>Apply for financial assistance.</strong> If your income is below 400% FPL, submit a financial assistance application to the hospital. You have at least 240 days from the first billing statement under IRS 501(r). Gather pay stubs, tax returns, and a hardship letter.</li>
     <li><strong>Submit a written dispute to the hospital billing department.</strong> Cite specific errors, attach supporting documentation (EOB, itemized bill, Medicare rate comparison), and reference Virginia Code &sect; 38.2-3445.01 (balance billing) or IRS 501(r) (financial assistance) as applicable. Send via certified mail and keep copies.</li>
     <li><strong>File a complaint with the Virginia Bureau of Insurance.</strong> For insurance-related disputes (claim denials, balance billing, network issues), file a complaint at <strong>scc.virginia.gov</strong>. For hospital licensing violations, contact the <strong>Virginia Department of Health (VDH)</strong> Office of Licensure and Certification.</li>
-    <li><strong>Request external review if applicable.</strong> For medical necessity or coverage denials, use the Virginia BOI external review process (Virginia Code &sect; 38.2-5900 et seq.) after exhausting internal appeals.</li>
-    <li><strong>Negotiate or enter a payment plan.</strong> If the dispute does not fully resolve the bill, negotiate a reduced lump-sum payment or request a zero-interest payment plan. Virginia hospitals are required to offer payment plans under their FAP if you qualify for financial assistance.</li>
+    <li><strong>Request external review if applicable.</strong> For medical necessity or coverage denials, use the Virginia BOI external review process (Virginia Code &sect; 38.2-3561) after exhausting internal appeals.</li>
+    <li><strong>Negotiate or enter a payment plan.</strong> If the dispute does not fully resolve the bill, negotiate a reduced lump-sum payment or request a zero-interest payment plan. Virginia hospitals must offer a payment plan to uninsured patients who qualify for aid.</li>
 </ol>
 
 <h2 id="bill-example">7. Annotated Virginia hospital bill</h2>
@@ -200,7 +208,7 @@ register("virginia-medical-billing-laws", {
         <span>$2,840.00</span>
     </div>
     <div class="line-item error">
-        <span>Dr. James Smith (OON Anesthesiologist) &mdash; Balance Bill for $1,650 above insurance payment &nbsp; &#10060; <em>Balance billing violation under Virginia HB 1251 (Virginia Code &sect; 38.2-3445.01). Patient visited an in-network facility and did not consent to an out-of-network anesthesiologist. Under HB 1251, the patient owes only the in-network cost-sharing amount. The provider must resolve the payment dispute with the insurer through Virginia&rsquo;s arbitration process, not bill the patient.</em></span>
+        <span>Dr. James Smith (OON Anesthesiologist) &mdash; Balance Bill for $1,650 above insurance payment &nbsp; &#10060; <em>Balance billing violation under Virginia HB 1251 (Virginia Code &sect; 38.2-3445.01). Patient visited an in-network facility and was treated by an out-of-network anesthesiologist. Under HB 1251, the patient owes only the in-network cost-sharing amount. The provider must resolve the payment dispute with the insurer through Virginia&rsquo;s arbitration process, not bill the patient.</em></span>
         <span>$1,650.00</span>
     </div>
     <div class="line-item flagged">
@@ -251,7 +259,7 @@ register("virginia-medical-billing-laws", {
 <div class="case-study">
     <h3>Case Study 3: Time-barred Virginia medical debt &mdash; $8,900 collection lawsuit dismissed</h3>
     <p><strong>Situation:</strong> A Hampton Roads patient was sued by a debt collection agency for an <strong>$8,900</strong> hospital bill from a Sentara facility. The original date of service was March 2019, and the patient had made no payments since July 2020. The lawsuit was filed in November 2025 &mdash; more than 5 years after the last payment.</p>
-    <p><strong>Action:</strong> The patient filed a written Answer to the lawsuit asserting Virginia&rsquo;s 5-year statute of limitations under <strong>Virginia Code &sect; 8.01-246</strong> as an affirmative defense. She documented the original service date (March 2019) and the last payment date (July 2020), showing that more than 5 years had elapsed. She had not made any interim payments or written acknowledgments that could have restarted the clock.</p>
+    <p><strong>Action:</strong> The patient filed a written Answer to the lawsuit asserting Virginia&rsquo;s 3-year limit for medical debt under <strong>Virginia Code &sect; 8.01-246</strong> as an affirmative defense. She documented the original service date (March 2019) and the last payment date (July 2020), showing that more than 3 years had elapsed. She had not made any interim payments or written acknowledgments that could have restarted the clock.</p>
     <p><strong>Outcome:</strong> The court granted a motion to dismiss based on the expired statute of limitations. <strong>The $8,900 debt was eliminated. The patient owed nothing.</strong></p>
 </div>
 
@@ -260,42 +268,45 @@ register("virginia-medical-billing-laws", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does Virginia law protect patients from surprise balance billing?</h3>
-        <p>Yes. Virginia HB 1251 (effective January 1, 2021, codified at Virginia Code &sect; 38.2-3445.01) prohibits out-of-network providers from balance billing patients who receive emergency services or non-emergency services at an in-network facility without prior written consent. You owe only your in-network cost-sharing amount. The federal No Surprises Act provides additional protection for self-funded employer plans. File a complaint with the Virginia Bureau of Insurance if a provider balance bills you in violation of HB 1251.</p>
+        <p>Yes. Virginia HB 1251, now Virginia Code &sect; 38.2-3445.01, took effect January 1, 2021. Out-of-network providers cannot balance bill you for emergency care. They also cannot balance bill you for surgery or ancillary services, such as anesthesia, radiology or lab work, at an in-network facility. You owe only your in-network cost-sharing. The provider and your insurer settle the rest, through arbitration if needed. The federal No Surprises Act adds protection, including for self-funded employer plans. File complaints with the Virginia Bureau of Insurance.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Virginia?</h3>
-        <p>Virginia applies a 5-year statute of limitations under Virginia Code &sect; 8.01-246. The clock starts from the date of last payment or the date the debt became delinquent. After 5 years, the debt is time-barred and a collector cannot prevail in court if you raise the SOL defense. Any payment or written acknowledgment can restart the 5-year clock. Never ignore a lawsuit summons &mdash; you must file a written Answer asserting the SOL defense, or a default judgment will be entered against you.</p>
+        <p>Three years for most medical debt. Under Virginia Code &sect; 8.01-246(B), a lawsuit must start within 3 years of the due date on the final invoice, even if you signed a contract. If you break a payment plan, the 3 years run from that day. The rule does not cover care paid for under Virginia&rsquo;s Medicaid programs. A signed written promise to pay, or a signed letter that admits the debt, can start a new period (&sect; 8.01-229). If you are sued, answer by the deadline and raise the time limit as a defense. Get legal advice before you pay or sign anything on an old debt.</p>
     </div>
 
     <div class="faq-item">
         <h3>Can Virginia hospitals garnish my wages for medical debt?</h3>
-        <p>Only after a court judgment. Virginia Code &sect; 34-29 exempts 75% of disposable earnings from garnishment, meaning at most 25% can be taken. Wages below 40 times the federal minimum wage per week ($290/week) are entirely exempt. Virginia also provides a homestead exemption of $25,000 (plus $500 per dependent) under Virginia Code &sect; 34-4. The strongest defense is to apply for financial assistance or negotiate before a lawsuit is filed.</p>
+        <p>Only after a court judgment, and not if you qualify for the hospital&rsquo;s financial aid (Virginia Code &sect; 59.1-612). When garnishment is allowed, &sect; 34-29 limits it to the smaller of 25% of disposable earnings or the amount above 40 times the state or federal minimum wage, whichever wage is higher. With the 2026 state minimum wage of $12.77, the first $510.80 a week is protected. Virginia also protects up to $50,000 of value in your main home (&sect; 34-4). Apply for aid or set up a payment plan before a lawsuit is filed.</p>
     </div>
 
     <div class="faq-item">
         <h3>Does Virginia require hospitals to provide charity care or financial assistance?</h3>
-        <p>Virginia has no single state mandate for charity care thresholds, but nonprofit hospitals must comply with IRS Section 501(r), requiring a written FAP, AGB charge limits, and a 240-day application window. Virginia also operates the Virginia Indigent Care Program (VICP), reimbursing hospitals for care to uninsured patients below 200% FPL. Major systems like Inova (up to 400% FPL), UVA Health (up to 400% FPL), and VCU Health (up to 300% FPL) publish substantial financial assistance programs.</p>
+        <p>Virginia sets no income limit for free care, but it does set rules for every hospital. Hospitals must make reasonable efforts to screen uninsured patients for Medicaid and financial aid (Virginia Code &sect; 32.1-137.010). They must offer a payment plan to uninsured patients who qualify for aid. They must post their charity care policy and put it on bills sent to uninsured patients (&sect; 32.1-137.01). Nonprofit hospitals must also follow federal section 501(r), which gives you at least 240 days from the first bill to apply. Income limits differ by hospital, so ask for the policy.</p>
     </div>
 
     <div class="faq-item">
         <h3>How do I file a complaint about a Virginia hospital bill or insurance denial?</h3>
-        <p>For insurance disputes (claim denials, balance billing, network adequacy), file a complaint with the Virginia Bureau of Insurance at scc.virginia.gov. For hospital licensing complaints, contact the Virginia Department of Health (VDH) Office of Licensure and Certification. For federal No Surprises Act violations, file with CMS at cms.gov/nosurprises. You also have the right to external review of medical necessity denials through the BOI under Virginia Code &sect; 38.2-5900 et seq.</p>
+        <p>For insurance disputes (claim denials, balance billing, network adequacy), file a complaint with the Virginia Bureau of Insurance at scc.virginia.gov. For hospital licensing complaints, contact the Virginia Department of Health (VDH) Office of Licensure and Certification. For federal No Surprises Act violations, file with CMS at cms.gov/nosurprises. You also have the right to external review of medical necessity denials through the BOI under Virginia Code &sect; 38.2-3561.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3445.01/" target="_blank" rel="noopener">Virginia Code &sect; 38.2-3445.01 &mdash; Balance Billing Protections (HB 1251)</a></li>
-    <li><a href="https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-246/" target="_blank" rel="noopener">Virginia Code &sect; 8.01-246 &mdash; Statute of Limitations for Personal Actions</a></li>
-    <li><a href="https://law.lis.virginia.gov/vacode/title34/chapter4/section34-29/" target="_blank" rel="noopener">Virginia Code &sect; 34-29 &mdash; Maximum Portion of Disposable Earnings Subject to Garnishment</a></li>
-    <li><a href="https://law.lis.virginia.gov/vacode/title34/chapter2/section34-4/" target="_blank" rel="noopener">Virginia Code &sect; 34-4 &mdash; Virginia Homestead Exemption</a></li>
-    <li><a href="https://law.lis.virginia.gov/vacode/title38.2/chapter59/section38.2-5900/" target="_blank" rel="noopener">Virginia Code &sect; 38.2-5900 et seq. &mdash; External Review of Health Insurance Denials</a></li>
-    <li><a href="https://law.lis.virginia.gov/vacode/title8.01/chapter3/section8.01-66.2/" target="_blank" rel="noopener">Virginia Code &sect; 8.01-66.2 &mdash; Hospital Liens on Personal Injury Recoveries</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/38.2-3445.01/" target="_blank" rel="noopener">Virginia Code &sect; 38.2-3445.01: Balance Billing Prohibited (HB 1251)</a></li>
+    <li><a href="https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB1251" target="_blank" rel="noopener">Virginia HB 1251 (2020): Bill Summary</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/8.01-246/" target="_blank" rel="noopener">Virginia Code &sect; 8.01-246: Time Limits on Contract Claims</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/32.1-137.010/" target="_blank" rel="noopener">Virginia Code &sect; 32.1-137.010: Hospital Financial Assistance and Payment Plans</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/59.1-444.4/" target="_blank" rel="noopener">Virginia Code &sect; 59.1-444.4: Reporting of Medical Debt Prohibited</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/59.1-612/" target="_blank" rel="noopener">Virginia Code &sect; 59.1-612: Medical Debt Billing and Collection Rules</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/34-29/" target="_blank" rel="noopener">Virginia Code &sect; 34-29: Wage Garnishment Limits</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/34-4/" target="_blank" rel="noopener">Virginia Code &sect; 34-4: Homestead Exemption</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/8.01-66.2/" target="_blank" rel="noopener">Virginia Code &sect; 8.01-66.2: Hospital Liens on Injury Claims</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/38.2-3561/" target="_blank" rel="noopener">Virginia Code &sect; 38.2-3561: External Review of Insurance Denials</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections for Patients</a></li>
     <li><a href="https://www.scc.virginia.gov/pages/Bureau-of-Insurance" target="_blank" rel="noopener">Virginia Bureau of Insurance &mdash; Consumer Complaints and External Review</a></li>
-    <li><a href="https://www.dmas.virginia.gov/" target="_blank" rel="noopener">Virginia Department of Medical Assistance Services (DMAS) &mdash; Virginia Indigent Care Program</a></li>
     <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,

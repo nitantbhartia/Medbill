@@ -16,7 +16,7 @@ register("medical-bill-financial-hardship", {
         },
         {
             "q": "Can I get Medicaid to pay old medical bills?",
-            "a": "Yes. In most states, Medicaid covers medical bills incurred up to 3 months before your application date. This is called retroactive Medicaid coverage. If you had medical expenses during those 3 months and your income qualifies, Medicaid can pay those bills even though you were not enrolled at the time. Apply as soon as possible — the 3-month retroactive window is measured from when you submit your application.",
+            "a": "Yes. In most states, Medicaid covers medical bills incurred up to 3 months before your application date. This is called retroactive Medicaid coverage. If you had medical expenses during those 3 months and your income qualifies, Medicaid can pay those bills even though you were not enrolled at the time. Apply as soon as possible — the window is measured from when you submit your application. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others.",
         },
         {
             "q": "What is a hospital hardship program?",
@@ -100,7 +100,7 @@ register("medical-bill-financial-hardship", {
 
 <h3>Retroactive coverage</h3>
 
-<p>The most underused Medicaid benefit: in most states, Medicaid covers medical bills from up to <strong>3 months before your application date</strong>. If you had a $10,000 hospital visit 2 months ago and you qualify for Medicaid, that bill can be covered retroactively.</p>
+<p>The most underused Medicaid benefit: in most states, Medicaid covers medical bills from up to <strong>3 months before your application date</strong>. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others. If you had a $10,000 hospital visit 2 months ago and you qualify for Medicaid, that bill can be covered retroactively.</p>
 
 <h3>What Medicaid covers</h3>
 
@@ -124,14 +124,14 @@ register("medical-bill-financial-hardship", {
         <tr><th>State</th><th>Program</th><th>Key benefit</th></tr>
     </thead>
     <tbody>
-        <tr><td>California</td><td>AB 1020 Hospital Fair Pricing</td><td>Limits bills to Medi-Cal rates for patients under 400% FPL</td></tr>
-        <tr><td>New York</td><td>Hospital Financial Assistance Law</td><td>Requires charity care for uninsured under 300% FPL</td></tr>
-        <tr><td>Illinois</td><td>Hospital Uninsured Patient Discount Act</td><td>Discounts required for uninsured under 600% FPL</td></tr>
-        <tr><td>New Jersey</td><td>Charity Care Program</td><td>Free care under 200% FPL; sliding scale to 300% FPL</td></tr>
-        <tr><td>Colorado</td><td>Hospital Discounted Care</td><td>Income-based sliding scale at all licensed hospitals</td></tr>
-        <tr><td>Maryland</td><td>Medical Debt Protection Act</td><td>Limits bills for patients under 500% FPL</td></tr>
-        <tr><td>Oregon</td><td>Hospital Financial Assistance</td><td>Prohibits most collections if patient qualifies for assistance</td></tr>
-        <tr><td>Washington</td><td>Charity Care Law</td><td>Free care under 300% FPL at all hospitals</td></tr>
+        <tr><td>California</td><td><a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">Hospital Fair Pricing Act</a></td><td>Free or discounted care for uninsured patients and patients with high medical costs at or below 400% FPL</td></tr>
+        <tr><td>New York</td><td><a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">Hospital Financial Assistance Law</a></td><td>Requires free or reduced-price care for eligible patients up to 400% FPL</td></tr>
+        <tr><td>Illinois</td><td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">Hospital Uninsured Patient Discount Act</a></td><td>Discounts for uninsured patients up to 600% FPL (300% at rural and critical access hospitals)</td></tr>
+        <tr><td>New Jersey</td><td><a href="https://www.njleg.state.nj.us/legislative-downloads?downloadType=Statutes" target="_blank" rel="noopener">Charity Care Program</a></td><td>Free or reduced-charge hospital care at or below 300% FPL, with asset limits</td></tr>
+        <tr><td>Colorado</td><td><a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">Hospital Discounted Care</a></td><td>Discounts up to 250% FPL, with payments capped by income</td></tr>
+        <tr><td>Maryland</td><td><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&amp;section=19-214.1&amp;enactments=false" target="_blank" rel="noopener">Hospital financial assistance law</a></td><td>Free care up to 200% FPL and reduced-cost care up to 500% FPL in a financial hardship</td></tr>
+        <tr><td>Oregon</td><td><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">Hospital Financial Assistance</a></td><td>Nonprofit hospitals give free care up to 200% FPL and discounts up to 400%; hospitals must screen many patients before billing</td></tr>
+        <tr><td>Washington</td><td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=70.170.060" target="_blank" rel="noopener">Charity Care Law</a></td><td>Free care up to 300% FPL at large hospitals and 200% FPL at others</td></tr>
     </tbody>
 </table>
 
@@ -257,7 +257,7 @@ register("medical-bill-financial-hardship", {
 
     <div class="faq-item">
         <h3>Can I get Medicaid to pay old medical bills?</h3>
-        <p>Yes. In most states, Medicaid covers bills from up to 3 months before your application date. If you qualify for Medicaid now and had medical expenses in the past 3 months, apply immediately. The 3-month window is measured from your application date, not from when you are approved.</p>
+        <p>Yes. In most states, Medicaid covers bills from up to 3 months before your application date. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others. If you qualify for Medicaid now and had medical expenses in the past 3 months, apply immediately. The 3-month window is measured from your application date, not from when you are approved.</p>
     </div>
 
     <div class="faq-item">
@@ -285,6 +285,9 @@ register("medical-bill-financial-hardship", {
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://bphc.hrsa.gov/about-health-centers" target="_blank" rel="noopener">HRSA: About Health Centers — Federally Qualified Health Centers</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California Health and Safety Code 127405</a></li>
+    <li><a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">New York Public Health Law 2807-k</a></li>
+    <li><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=70.170.060" target="_blank" rel="noopener">Washington RCW 70.170.060</a></li>
 </ul>
 """,
 })

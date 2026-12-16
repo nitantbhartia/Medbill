@@ -62,7 +62,7 @@ register("how-to-read-your-medical-bill", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>Key rule:</strong> Always request an <em>itemized</em> bill, not just a summary statement. Summary statements lump charges together, making it impossible to audit individual services. Federal law gives you the right to an itemized bill&mdash;just call the billing department and ask.
+    <strong>Key rule:</strong> Always request an <em>itemized</em> bill, not just a summary statement. Summary statements lump charges together, making it impossible to audit individual services. HIPAA gives you the right to copies of your billing records, and many states also require an itemized bill.
 </div>
 
 <h2 id="real-bill">2. An example bill, annotated</h2>

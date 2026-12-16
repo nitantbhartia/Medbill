@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("north-dakota-medical-billing", {
     "title": "North Dakota Medical Billing Laws & Rights (2026)",
-    "meta_description": "ND NDCC §26.1-36-09.16 bans surprise billing and Medicaid covers adults up to 138% FPL. Learn your rights and how to dispute inflated hospital bills in North Dakota.",
+    "meta_description": "Federal law bans most surprise bills in North Dakota, and Medicaid covers adults up to 138% FPL. Learn the 6-year debt limit and wage garnishment rules.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,27 +12,27 @@ register("north-dakota-medical-billing", {
     "faqs": [
         {
             "q": "Does North Dakota have surprise billing protections?",
-            "a": "Yes. NDCC §26.1-36-09.16 prohibits balance billing by out-of-network providers in certain situations, and the federal No Surprises Act (effective January 2022) provides comprehensive protections statewide. Out-of-network providers at in-network facilities generally cannot bill you beyond your in-network cost-sharing. File complaints with the ND Insurance Department at insurance.nd.gov.",
+            "a": "Yes, mainly through the federal No Surprises Act, in effect since January 2022. It limits you to in-network cost-sharing for emergency care and for most out-of-network providers at in-network facilities. North Dakota law adds protection for air ambulance bills under state-regulated health plans. File complaints with the ND Insurance Department at insurance.nd.gov or the federal help desk at 1-800-985-3059.",
         },
         {
             "q": "How do I apply for charity care at a North Dakota hospital?",
-            "a": "Request a financial assistance application from the hospital's financial counseling office. ND nonprofit hospitals are required to provide charity care under IRS 501(r) rules. Bring proof of income (pay stubs or tax return) and proof of ND residency. Apply before making any payment to preserve your eligibility for retroactive consideration.",
+            "a": "Request a financial assistance application from the hospital's financial counseling office. Tax-exempt hospitals must have a written financial assistance policy under federal 501(r) rules. Bring proof of income (pay stubs or tax return) and proof of ND residency. You have 240 days from the first bill after you leave the hospital to apply.",
         },
         {
             "q": "Does North Dakota have Medicaid expansion?",
-            "a": "Yes. North Dakota expanded Medicaid in 2014 under the ACA. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level — approximately $20,120 for a single person in 2026. Apply through the ND Health and Human Services at hhs.nd.gov.",
+            "a": "Yes. North Dakota has expanded Medicaid. It covers adults ages 19–64 with household income at or below 138% of the federal poverty level — approximately $20,120 for a single person in 2026. Apply through the ND Health and Human Services at hhs.nd.gov.",
         },
         {
             "q": "What is the statute of limitations on medical debt in North Dakota?",
-            "a": "Under NDCC §28-01-16, the statute of limitations on written contracts in North Dakota is 6 years. After 6 years from the date of last activity, a creditor cannot successfully sue you in court to collect the debt. Making a payment or acknowledging the debt in writing can restart this clock.",
+            "a": "Under NDCC §28-01-16, a creditor has 6 years to sue on a contract in North Dakota, written or not. After that, raise the time limit in your answer if you are sued. A payment, or a new promise to pay that you put in writing and sign, can restart this clock.",
         },
         {
             "q": "How much of my wages can be garnished for a medical debt in North Dakota?",
-            "a": "North Dakota follows the federal garnishment limit: creditors may garnish the lesser of 25% of your disposable earnings or the amount by which your weekly disposable income exceeds 30 times the federal minimum wage. Certain income such as Social Security benefits is fully exempt from garnishment.",
+            "a": "Less than under federal law. North Dakota caps garnishment at the lesser of 25% of your disposable weekly earnings or the amount above 40 times the federal minimum wage. The cap drops by another $20 for each dependent who lives with you, if you give your employer a signed list. Social Security benefits are generally protected.",
         },
     ],
     "body": f"""
-<p class="lead">North Dakota hospital list prices can be several times what Medicare pays. NDCC §26.1-36-09.16 protects patients from surprise balance bills, Medicaid covers adults up to 138% FPL since the 2014 expansion, and nonprofit hospitals must offer charity care. Here&rsquo;s what every North Dakota patient needs to know.</p>
+<p class="lead">North Dakota hospital list prices can be several times what Medicare pays. The federal No Surprises Act bans most surprise bills, Medicaid covers adults up to 138% FPL, and tax-exempt hospitals must have a financial assistance policy. Here&rsquo;s what every North Dakota patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -51,24 +51,25 @@ register("north-dakota-medical-billing", {
 
 <h2 id="surprise-billing">1. North Dakota surprise billing protections</h2>
 
-<p>North Dakota NDCC §26.1-36-09.16 prohibits insurers from requiring enrollees to pay more than their in-network cost-sharing when out-of-network providers deliver care at in-network facilities. The federal No Surprises Act reinforces these protections and extends them to additional situations beginning January 1, 2022.</p>
+<p>The <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">federal No Surprises Act</a> has protected North Dakota patients since January 1, 2022. We did not find a broader North Dakota law on surprise hospital bills. State law does cover <a href="https://ndlegis.gov/cencode/t26-1c47.pdf" target="_blank" rel="noopener">air ambulances (NDCC &sect; 26.1-47-09)</a>. If you have a state-regulated health plan, the plan&rsquo;s payment counts as in-network and as full payment for an out-of-network air ambulance.</p>
 
-<p>Key protections under North Dakota law and federal rules:</p>
+<p>Key protections:</p>
 
 <ul>
     <li><strong>Emergency services</strong>: No balance billing from any out-of-network provider for emergency care, regardless of facility network status.</li>
-    <li><strong>Non-emergency services at in-network facilities</strong>: Ancillary providers (anesthesiologists, radiologists, lab services) cannot balance bill without prior written consent and advance cost disclosure.</li>
+    <li><strong>Non-emergency services at in-network facilities</strong>: You owe only in-network cost-sharing for most out-of-network care. Ancillary providers (anesthesiologists, radiologists, lab services) cannot ask you to give up this protection.</li>
     <li><strong>Good Faith Estimates</strong>: Uninsured or self-pay patients must receive a written cost estimate before scheduled services.</li>
-    <li><strong>Independent Dispute Resolution</strong>: Payment disputes between insurers and providers go to binding arbitration &mdash; not passed on to the patient.</li>
+    <li><strong>Independent Dispute Resolution</strong>: Payment disputes between insurers and providers are settled between them, not passed on to you.</li>
+    <li><strong>Ground ambulance</strong>: The federal law does not cover ground ambulance bills.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>Received a surprise bill from a North Dakota hospital?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we automatically flag balance billing violations and charges that exceed what ND law allows.
+    <strong>Received a surprise bill from a North Dakota hospital?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we automatically flag balance billing violations and charges that look too high.
 </div>
 
 <h2 id="charity-care">2. Charity care: who qualifies and how to apply</h2>
 
-<p>Every nonprofit hospital in North Dakota must provide financial assistance under IRS 501(r) rules. Hospitals must notify patients in writing about available assistance programs and maintain a published financial assistance policy. Many ND hospitals use a standardized income-based sliding scale.</p>
+<p>Every tax-exempt hospital must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> and make it widely known. That is a federal rule. It sets no income limit, so each hospital picks its own, and it does not cover for-profit hospitals. We did not find a North Dakota statute that requires free hospital care at a set income. The discounts below are typical, not required.</p>
 
 <table>
     <thead>
@@ -92,7 +93,7 @@ register("north-dakota-medical-billing", {
     <li>Documentation of any government benefits or other income sources</li>
 </ul>
 
-<p>Apply before paying anything. Under IRS 501(r) rules, nonprofit hospitals cannot pursue aggressive collections (lawsuits, garnishment, credit reporting) while an application is under review. Most ND hospitals process applications within 10&ndash;14 business days.</p>
+<p>Apply before you pay if you can. You have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill after you leave the hospital</a>. A tax-exempt hospital must wait at least 120 days from that bill before steps such as a lawsuit, garnishment or credit reporting. It must pause those steps while it reviews a complete application.</p>
 
 <h2 id="real-bill">3. Annotated North Dakota hospital bill</h2>
 
@@ -149,25 +150,25 @@ register("north-dakota-medical-billing", {
     <tbody>
         <tr><td>Surprise billing / balance billing</td><td>ND Insurance Department</td><td>insurance.nd.gov &mdash; 1-800-247-0560</td></tr>
         <tr><td>Insurance claim denial</td><td>ND Insurance Department</td><td>File online at insurance.nd.gov</td></tr>
-        <tr><td>Charity care denial</td><td>ND Health and Human Services</td><td>hhs.nd.gov &mdash; 1-800-755-2604</td></tr>
+        <tr><td>Charity care denial</td><td>The hospital</td><td>Ask for the reason in writing, then appeal in writing</td></tr>
         <tr><td>Medicaid billing errors</td><td>ND Medicaid</td><td>hhs.nd.gov/healthcare/medicaid</td></tr>
         <tr><td>Hospital billing fraud</td><td>ND AG / HHS OIG</td><td>oig.hhs.gov/fraud/report-fraud</td></tr>
     </tbody>
 </table>
 
-<p>When filing a complaint, include your itemized bill, any written correspondence with the hospital or insurer, your EOB (Explanation of Benefits), and a clear timeline of what occurred. The ND Insurance Department acknowledges most complaints within 5&ndash;7 business days.</p>
+<p>When filing a complaint, include your itemized bill, any written correspondence with the hospital or insurer, your EOB (Explanation of Benefits), and a clear timeline of what occurred.</p>
 
 <h2 id="statute-of-limitations">6. Statute of limitations on medical debt</h2>
 
-<p>Under NDCC §28-01-16, the statute of limitations on written contracts in North Dakota is <strong>6 years</strong>. After 6 years from the date of last activity, a creditor cannot win a court judgment to compel payment of a medical debt.</p>
+<p>Under <a href="https://ndlegis.gov/cencode/t28c01.pdf" target="_blank" rel="noopener">NDCC &sect; 28-01-16</a>, a creditor has <strong>6 years</strong> to sue on a contract in North Dakota. This covers written and unwritten contracts. After that, a court should dismiss the case if you raise the time limit in your answer.</p>
 
 <p>Key points to understand:</p>
 
 <ul>
-    <li>The SOL clock generally starts on the date of service or the date of last payment, whichever is later.</li>
-    <li>Making any partial payment or acknowledging the debt in writing restarts the 6-year clock.</li>
+    <li>The clock starts when the creditor first had the right to sue, which is usually when the bill went unpaid.</li>
+    <li>A payment can restart the clock. So can a new promise to pay, but only if it is in writing and signed by you (NDCC &sect; 28-01-36).</li>
     <li>The SOL prevents a lawsuit but does not erase the debt &mdash; collectors can still contact you.</li>
-    <li>North Dakota&rsquo;s 6-year SOL is longer than New Hampshire (3 years) but shorter than Rhode Island and West Virginia (both 10 years).</li>
+    <li>If a creditor wins in court, it can take part of your pay. North Dakota caps this at <a href="https://ndlegis.gov/cencode/t32c09-1.pdf" target="_blank" rel="noopener">the lesser of 25% of disposable weekly earnings or the amount above 40 times the federal minimum wage</a>, minus $20 for each dependent living with you. Give your employer a signed list of dependents within 10 days of the notice.</li>
 </ul>
 
 <div class="key-takeaway">
@@ -194,30 +195,35 @@ register("north-dakota-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does North Dakota have surprise billing protections?</h3>
-        <p>Yes. NDCC §26.1-36-09.16 prohibits balance billing in certain situations, and the federal No Surprises Act applies statewide. Out-of-network providers at in-network facilities generally cannot bill beyond your in-network cost-sharing. File complaints with the ND Insurance Department at insurance.nd.gov.</p>
+        <p>Yes, mainly through the federal No Surprises Act. It limits you to in-network cost-sharing for emergency care and for most out-of-network care at in-network facilities. State law adds protection for air ambulance bills. File complaints with the ND Insurance Department at insurance.nd.gov or call the federal help desk at 1-800-985-3059.</p>
     </div>
     <div class="faq-item">
         <h3>How do I apply for charity care at a North Dakota hospital?</h3>
-        <p>Contact the hospital&rsquo;s financial counseling office and request a financial assistance application. Bring proof of income and ND residency. Apply before making any payments &mdash; hospitals may not retroactively grant assistance after payment is received.</p>
+        <p>Contact the hospital&rsquo;s financial counseling office and request a financial assistance application. Bring proof of income and ND residency. You have 240 days from the first bill after you leave the hospital to apply.</p>
     </div>
     <div class="faq-item">
         <h3>Does North Dakota have Medicaid expansion?</h3>
-        <p>Yes. North Dakota expanded Medicaid in 2014. Adults ages 19&ndash;64 with income at or below 138% FPL (approximately $20,120/year for a single person) qualify. Apply through ND DHS at hhs.nd.gov.</p>
+        <p>Yes. <a href="https://www.hhs.nd.gov/healthcare/medicaid-expansion" target="_blank" rel="noopener">Medicaid Expansion</a> covers adults ages 19&ndash;64 with income at or below 138% FPL (approximately $20,120/year for a single person). Apply through ND Health and Human Services at hhs.nd.gov.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in North Dakota?</h3>
-        <p>Under NDCC §28-01-16, the SOL is 6 years. After 6 years from the date of last activity, creditors cannot win a court judgment. Making any payment or written acknowledgment can reset this clock.</p>
+        <p>Under NDCC &sect; 28-01-16, it is 6 years. If you are sued after that, raise the time limit in your written answer. A payment, or a signed written promise to pay, can restart the clock.</p>
     </div>
     <div class="faq-item">
         <h3>How much can a creditor garnish from my wages in North Dakota?</h3>
-        <p>North Dakota follows the federal cap of 25% of disposable earnings or the amount exceeding 30 times the federal minimum wage per week, whichever is less. Social Security and certain other income is fully exempt from garnishment.</p>
+        <p>North Dakota law is <a href="https://ndlegis.gov/cencode/t32c09-1.pdf" target="_blank" rel="noopener">stronger than the federal limit</a>. A creditor can take the lesser of 25% of disposable weekly earnings or the amount above 40 times the federal minimum wage. The cap drops by $20 for each dependent who lives with you. Social Security benefits are generally protected.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.legis.nd.gov/cencode/t28c01.pdf" target="_blank" rel="noopener">NDCC §28-01-16: Statute of Limitations on Written Contracts</a></li>
+    <li><a href="https://ndlegis.gov/cencode/t28c01.pdf" target="_blank" rel="noopener">NDCC Chapter 28-01: Time Limits on Lawsuits</a></li>
+    <li><a href="https://ndlegis.gov/cencode/t32c09-1.pdf" target="_blank" rel="noopener">NDCC Chapter 32-09.1: Garnishment</a></li>
+    <li><a href="https://ndlegis.gov/cencode/t26-1c47.pdf" target="_blank" rel="noopener">NDCC Chapter 26.1-47: Air Ambulance Rules</a></li>
+    <li><a href="https://www.hhs.nd.gov/healthcare/medicaid-expansion" target="_blank" rel="noopener">ND Health and Human Services: Medicaid Expansion</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital Financial Assistance Policies</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and Collections</a></li>
     <li><a href="https://www.insurance.nd.gov/consumers" target="_blank" rel="noopener">North Dakota Insurance Department: Consumers</a></li>
     <li><a href="https://www.hhs.nd.gov/healthcare/medicaid" target="_blank" rel="noopener">ND Health and Human Services: Medicaid Program</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Consumer Resources</a></li>

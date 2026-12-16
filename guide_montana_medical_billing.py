@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("montana-medical-billing", {
     "title": "Montana Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Montana's MCA §33-22-2001 bans surprise billing and charity care is required. Learn the 8-year SOL, rural CAH issues, and how to dispute a Montana hospital bill.",
+    "meta_description": "Montana nonprofit hospitals must have a financial help policy, and debt lawsuits now have a 6-year limit. Learn your rights and how to dispute a bill.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,15 +12,15 @@ register("montana-medical-billing", {
     "faqs": [
         {
             "q": "How long does a hospital have to sue me for a medical debt in Montana?",
-            "a": "Montana's statute of limitations for written contracts (including hospital bills) is 8 years under MCA §27-2-202. This is one of the longest statutes of limitations for medical debt in the United States. The clock starts from the date the debt became due. Making a payment or written acknowledgment of the debt can restart the 8-year period. Consult Montana Legal Services at montanalegalservices.org before acting on any old medical debt.",
+            "a": "A hospital has 6 years to sue on a written contract under MCA §27-2-202. The limit used to be 8 years. A 2025 law cut it to 6 years for lawsuits filed on or after October 1, 2025. Other contracts have a 5-year limit. The clock generally starts when the debt became due. A part payment or a signed, written statement that you owe the debt can restart it (MCA §27-2-409). Consult Montana Legal Services at montanalegalservices.org before acting on any old medical debt.",
         },
         {
             "q": "Does Montana have surprise billing protections?",
-            "a": "Yes. Montana MCA §33-22-2001 provides surprise billing protections for patients with state-regulated health insurance. These state protections work alongside the federal No Surprises Act to prevent out-of-network providers from balance billing patients at in-network facilities. File complaints with the Montana Commissioner of Securities and Insurance at csimt.gov or call 1-800-332-6148.",
+            "a": "Yes, mostly under federal law. The No Surprises Act limits you to in-network cost-sharing for emergencies and most out-of-network care at in-network facilities. Montana has its own law for some air ambulance bills (MCA §33-2-2302). For help, call the federal help desk at 1-800-985-3059 or the Montana Commissioner of Securities and Insurance at 1-800-332-6148.",
         },
         {
             "q": "Does Montana have Medicaid expansion?",
-            "a": "Yes. Montana expanded Medicaid in January 2016 through the HELP (Healthy Montana Plan) Act, covering adults up to 138% of the federal poverty level. In 2026, that is approximately $20,783 for a single person. Montana Medicaid (Healthy Montana Kids Plus and adult expansion) is administered by the Department of Public Health and Human Services. Apply at dphhs.mt.gov/MontanaHealthcarePrograms or call 1-800-362-8312.",
+            "a": "Yes. Montana expanded Medicaid in January 2016 through the HELP (Health and Economic Livelihood Partnership) Act, covering adults up to 138% of the federal poverty level. In 2026, that is approximately $20,783 for a single person. Montana Medicaid (Healthy Montana Kids Plus and adult expansion) is administered by the Department of Public Health and Human Services. Apply at dphhs.mt.gov/MontanaHealthcarePrograms or call 1-800-362-8312.",
         },
         {
             "q": "What is a Critical Access Hospital (CAH) and why do they charge more in Montana?",
@@ -28,16 +28,16 @@ register("montana-medical-billing", {
         },
         {
             "q": "How much can a creditor garnish from my paycheck in Montana?",
-            "a": "Montana follows federal garnishment limits, allowing creditors to garnish up to 25% of disposable weekly earnings. A hospital must first sue you and obtain a court judgment before any garnishment can occur. Montana also has protections for certain property, including homestead exemptions. Contact Montana Legal Services at montanalegalservices.org for free legal help if you are facing wage garnishment for medical debt.",
+            "a": "Under MCA §25-13-614, a creditor can take the lesser of 25% of your disposable weekly earnings or the amount above 30 times the federal minimum wage. A hospital must first sue you and obtain a court judgment before any garnishment can occur. Montana also has protections for certain property, including homestead exemptions. Contact Montana Legal Services at montanalegalservices.org for free legal help if you are facing wage garnishment for medical debt.",
         },
     ],
     "body": f"""
-<p class="lead">Montana hospital list prices can be several times what Medicare pays. Montana patients benefit from MCA §33-22-2001 surprise billing protections, a HELP Act Medicaid expansion since 2016, required charity care programs at nonprofit hospitals, and one of the nation&rsquo;s longest medical debt statutes of limitations at 8 years. Here&rsquo;s everything Montana patients need to know.</p>
+<p class="lead">Montana hospital list prices can be several times what Medicare pays. Montana patients have federal surprise billing protections, a HELP Act Medicaid expansion since 2016, and required financial assistance policies at nonprofit hospitals. The time limit to sue on a written contract is now 6 years, down from 8. Here&rsquo;s everything Montana patients need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
-        <li><a href="#surprise-billing">Montana surprise billing protections (MCA §33-22-2001)</a></li>
+        <li><a href="#surprise-billing">Surprise billing protections in Montana</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated Montana hospital bill</a></li>
         <li><a href="#cah">Critical Access Hospitals: why rural Montana bills are higher</a></li>
@@ -51,18 +51,18 @@ register("montana-medical-billing", {
     </ol>
 </nav>
 
-<h2 id="surprise-billing">1. Montana surprise billing protections (MCA §33-22-2001)</h2>
+<h2 id="surprise-billing">1. Surprise billing protections in Montana</h2>
 
-<p>Montana MCA §33-22-2001 (Montana&rsquo;s health insurance statutes) provides surprise billing protections for patients with state-regulated insurance. These work in concert with the federal No Surprises Act:</p>
+<p>In Montana, your main protection is the federal No Surprises Act. The state law we found is narrower. It covers emergency trips by certain out-of-network air ambulances: your insurer must take on the extra charges, and you owe only your normal cost-sharing (<a href="https://mca.legmt.gov/bills/mca/title_0330/chapter_0020/part_0230/section_0020/0330-0020-0230-0020.html" target="_blank" rel="noopener">MCA §33-2-2302</a>). The federal act works like this:</p>
 
 <ul>
-    <li><strong>Emergency services</strong>: Insurers must reimburse emergency care at in-network cost-sharing rates, and out-of-network emergency providers cannot balance bill patients beyond their in-network cost-sharing amount.</li>
-    <li><strong>Non-emergency care at in-network facilities</strong>: Out-of-network providers (anesthesiologists, radiologists, surgical assistants, hospitalists) cannot balance bill without advance written disclosure and the patient&rsquo;s signed consent at least 72 hours before the service.</li>
+    <li><strong>Emergency services</strong>: You owe only your in-network cost-sharing, even if the hospital or doctor is out-of-network. Ground ambulances are not covered.</li>
+    <li><strong>Non-emergency care at in-network facilities</strong>: Most out-of-network providers cannot balance bill you without written notice and your signed consent. Ancillary providers, such as anesthesiologists and radiologists, cannot ask you to waive this protection.</li>
     <li><strong>Good Faith Estimates</strong>: Uninsured or self-pay patients must receive a written cost estimate before scheduled services. Disputes for bills more than $400 above the estimate go through the Patient-Provider Dispute Resolution process.</li>
     <li><strong>Self-insured employer plans</strong>: Covered by the federal NSA, enforced by the U.S. Department of Labor.</li>
 </ul>
 
-<p>File state-level complaints with the Montana Commissioner of Securities and Insurance at csimt.gov or call 1-800-332-6148. File federal NSA complaints at cms.gov/nosurprises.</p>
+<p>File No Surprises Act complaints at cms.gov/nosurprises or call 1-800-985-3059. For help with an insurer, contact the Montana Commissioner of Securities and Insurance at csimt.gov or 1-800-332-6148.</p>
 
 <div class="key-takeaway">
     <strong>Got a surprise bill from a Montana hospital?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we flag balance billing violations, duplicate charges, and line items overpriced relative to Medicare rates, including rural CAH-specific markups.
@@ -70,7 +70,7 @@ register("montana-medical-billing", {
 
 <h2 id="charity-care">2. Charity care: who qualifies and how to apply</h2>
 
-<p>Montana requires nonprofit hospitals to maintain financial assistance programs under IRS 501(r). Montana DPHHS also requires hospitals participating in Medicaid to have charity care policies available to patients. The major Montana health systems &mdash; Billings Clinic, SCL Health (Benefis), and Providence Montana &mdash; all offer financial assistance programs.</p>
+<p>Montana law (<a href="https://mca.legmt.gov/bills/mca/title_0500/chapter_0050/part_0010/section_0210/0500-0050-0010-0210.html" target="_blank" rel="noopener">MCA §50-5-121</a>) requires nonprofit hospitals to have a written financial assistance policy, follow it, and make it public. The policy must meet federal and state health department standards. No hospital may transfer you because you cannot pay. The law does not set income limits, so each hospital picks its own. Federal IRS 501(r) rules also apply. The major Montana health systems &mdash; Billings Clinic, SCL Health (Benefis), and Providence Montana &mdash; all offer financial assistance programs.</p>
 
 <table>
     <thead>
@@ -155,7 +155,7 @@ register("montana-medical-billing", {
 
 <h2 id="medicaid">6. Montana Medicaid HELP Act expansion</h2>
 
-<p>Montana expanded Medicaid in January 2016 under the HELP (Healthy Montana Plan) Act, covering adults aged 19&ndash;64 up to 138% FPL. The program was subsequently made permanent through voter approval and legislative renewal.</p>
+<p>Montana expanded Medicaid in January 2016 under the <a href="https://mca.legmt.gov/bills/mca/title_0530/chapter_0060/part_0130/section_0010/0530-0060-0130-0010.html" target="_blank" rel="noopener">HELP (Health and Economic Livelihood Partnership) Act</a>, covering adults aged 19&ndash;64 up to 138% FPL. In 2025, lawmakers <a href="https://nbcmontana.com/news/local/without-fanfare-gianforte-signs-bill-to-continue-medicaid-expansion-program" target="_blank" rel="noopener">removed the program&rsquo;s end date</a> by passing House Bill 245.</p>
 
 <p>In 2026, 138% FPL thresholds in Montana are approximately:</p>
 <ul>
@@ -165,7 +165,7 @@ register("montana-medical-billing", {
     <li>$43,056 for a family of four</li>
 </ul>
 
-<p>Apply through Montana DPHHS at dphhs.mt.gov/MontanaHealthcarePrograms, at any county DPHHS office, or by calling 1-800-362-8312. Montana Medicaid can be retroactive for up to 3 months before your application date, which can cover a past hospitalization if you qualify.</p>
+<p>Apply through Montana DPHHS at dphhs.mt.gov/MontanaHealthcarePrograms, at any county DPHHS office, or by calling 1-800-362-8312. Montana Medicaid can go back up to 3 months before you apply, if you ask for it on your application. From January 1, 2027, <a href="https://dphhs.mt.gov/medicaidchanges" target="_blank" rel="noopener">the limit drops</a> to 1 month for expansion adults and 2 months for most other groups.</p>
 
 <h2 id="complaints">7. How to file a complaint in Montana</h2>
 
@@ -186,14 +186,14 @@ register("montana-medical-billing", {
 
 <h2 id="sol">8. Statute of limitations and debt collection</h2>
 
-<p>Under <strong>MCA §27-2-202</strong>, Montana&rsquo;s statute of limitations for written contracts is <strong>8 years</strong> &mdash; one of the longest for medical debt in the United States. This means creditors have 8 years from the date the debt became due to file a lawsuit, so don&rsquo;t assume a bill is too old to collect without verifying the date.</p>
+<p>Under <a href="https://mca.legmt.gov/bills/mca/title_0270/chapter_0020/part_0020/section_0020/0270-0020-0020-0020.html" target="_blank" rel="noopener">MCA §27-2-202</a>, a creditor has <strong>6 years</strong> to sue on a written contract and 5 years on other contracts. The limit for written contracts used to be 8 years. <a href="https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0174.pdf" target="_blank" rel="noopener">A 2025 law</a> cut it to 6 for lawsuits filed on or after October 1, 2025. Many older web pages still say 8. The clock generally starts when the debt became due, so check the date.</p>
 
 <p><strong>Key considerations:</strong></p>
 <ul>
-    <li>Making any payment on a debt &mdash; even $1 &mdash; can restart the 8-year clock in Montana.</li>
-    <li>A written acknowledgment that you owe the debt may also restart the limitations period.</li>
-    <li>Wage garnishment is capped at 25% of disposable weekly earnings under federal law.</li>
-    <li>Montana homestead exemptions protect up to $350,000 in home equity from most judgment creditors.</li>
+    <li>A part payment, even a small one, can restart the clock (<a href="https://mca.legmt.gov/bills/mca/title_0270/chapter_0020/part_0040/section_0090/0270-0020-0040-0090.html" target="_blank" rel="noopener">MCA §27-2-409</a>).</li>
+    <li>A signed, written statement that you owe the debt can also restart it.</li>
+    <li>Wage garnishment is capped at the lesser of 25% of disposable weekly earnings or the amount above 30 times the federal minimum wage (<a href="https://mca.legmt.gov/bills/mca/title_0250/chapter_0130/part_0060/section_0140/0250-0130-0060-0140.html" target="_blank" rel="noopener">MCA §25-13-614</a>).</li>
+    <li>Montana&rsquo;s homestead exemption was $350,000 in 2021 and rises 4% each year (<a href="https://mca.legmt.gov/bills/mca/title_0700/chapter_0320/part_0010/section_0040/0700-0320-0010-0040.html" target="_blank" rel="noopener">MCA §70-32-104</a>). That works out to about $425,800 in 2026.</li>
     <li>Hospitals must obtain a court judgment before garnishing wages or placing liens on property.</li>
 </ul>
 
@@ -219,15 +219,15 @@ register("montana-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How long does a hospital have to sue me for a medical debt in Montana?</h3>
-        <p>Montana&rsquo;s statute of limitations for written contracts is 8 years under MCA §27-2-202 &mdash; one of the longest in the nation. After 8 years from when the debt became due, a hospital generally cannot win a collection lawsuit. Making any payment or written acknowledgment can restart the clock. Contact Montana Legal Services at montanalegalservices.org for free help with old debts.</p>
+        <p>A hospital has 6 years to sue on a written contract under MCA §27-2-202. It was 8 years until a 2025 law changed it for lawsuits filed on or after October 1, 2025. A part payment or a signed, written statement that you owe the debt can restart the clock. Contact Montana Legal Services at montanalegalservices.org for free help with old debts.</p>
     </div>
     <div class="faq-item">
         <h3>Does Montana have surprise billing protections?</h3>
-        <p>Yes. Montana MCA §33-22-2001 provides surprise billing protections for patients with state-regulated insurance, working alongside the federal No Surprises Act. Out-of-network providers at in-network facilities cannot balance bill without advance written consent. File complaints with the Montana Commissioner of Securities and Insurance at csimt.gov or 1-800-332-6148.</p>
+        <p>Yes, mostly under the federal No Surprises Act. It covers emergencies and most out-of-network care at in-network facilities. Montana&rsquo;s own law covers some air ambulance bills (MCA §33-2-2302). Call the federal help desk at 1-800-985-3059 or the Montana Commissioner of Securities and Insurance at 1-800-332-6148.</p>
     </div>
     <div class="faq-item">
         <h3>Does Montana have Medicaid expansion?</h3>
-        <p>Yes. Montana expanded Medicaid in January 2016 under the HELP Act, covering adults up to 138% FPL &mdash; approximately $20,783 for a single person in 2026. Coverage can be retroactive up to 3 months. Apply at dphhs.mt.gov/MontanaHealthcarePrograms or call 1-800-362-8312.</p>
+        <p>Yes. Montana expanded Medicaid in January 2016 under the HELP Act, covering adults up to 138% FPL &mdash; approximately $20,783 for a single person in 2026. Coverage can go back up to 3 months. From January 1, 2027, that drops to 1 month for expansion adults. Apply at dphhs.mt.gov/MontanaHealthcarePrograms or call 1-800-362-8312.</p>
     </div>
     <div class="faq-item">
         <h3>What is a Critical Access Hospital and why do they charge more?</h3>
@@ -235,14 +235,19 @@ register("montana-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>How much can a creditor garnish from my paycheck in Montana?</h3>
-        <p>Montana follows the federal 25% of disposable weekly earnings limit for wage garnishment. A hospital must first obtain a court judgment before garnishing. Montana also has homestead exemptions protecting up to $350,000 in home equity. Contact Montana Legal Services at montanalegalservices.org for free help if facing garnishment.</p>
+        <p>A creditor can take the lesser of 25% of disposable weekly earnings or the amount above 30 times the federal minimum wage (MCA §25-13-614). A hospital must first obtain a court judgment before garnishing. Montana&rsquo;s homestead exemption protects about $425,800 of home value in 2026. Contact Montana Legal Services at montanalegalservices.org for free help if facing garnishment.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://leg.mt.gov/bills/mca/title_0270/chapter_0020/part_0020/section_0020/0270-0020-0020-0020.html" target="_blank" rel="noopener">MCA §27-2-202: Montana Statute of Limitations on Written Contracts</a></li>
+    <li><a href="https://mca.legmt.gov/bills/mca/title_0270/chapter_0020/part_0020/section_0020/0270-0020-0020-0020.html" target="_blank" rel="noopener">MCA §27-2-202: Time limit to sue on contracts</a></li>
+    <li><a href="https://mca.legmt.gov/bills/mca/title_0500/chapter_0050/part_0010/section_0210/0500-0050-0010-0210.html" target="_blank" rel="noopener">MCA §50-5-121: Hospital financial assistance policies</a></li>
+    <li><a href="https://mca.legmt.gov/bills/mca/title_0330/chapter_0020/part_0230/section_0020/0330-0020-0230-0020.html" target="_blank" rel="noopener">MCA §33-2-2302: Air ambulance bills</a></li>
+    <li><a href="https://mca.legmt.gov/bills/mca/title_0250/chapter_0130/part_0060/section_0140/0250-0130-0060-0140.html" target="_blank" rel="noopener">MCA §25-13-614: Wage garnishment limits</a></li>
+    <li><a href="https://mca.legmt.gov/bills/mca/title_0700/chapter_0320/part_0010/section_0040/0700-0320-0010-0040.html" target="_blank" rel="noopener">MCA §70-32-104: Homestead exemption amount</a></li>
+    <li><a href="https://dphhs.mt.gov/medicaidchanges" target="_blank" rel="noopener">Montana DPHHS: Changes to Medicaid</a></li>
     <li><a href="https://csimt.gov/your-insurance/" target="_blank" rel="noopener">Montana Commissioner of Securities and Insurance: Your Insurance</a></li>
     <li><a href="https://dphhs.mt.gov/MontanaHealthcarePrograms/medicaid" target="_blank" rel="noopener">Montana DPHHS: Medicaid and HELP Act Expansion Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Federal Surprise Billing Protections</a></li>

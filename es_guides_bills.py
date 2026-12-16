@@ -27,8 +27,8 @@ ITEMIZED = {
 </nav>
 
 <h2 id="derecho">Su derecho a una factura detallada</h2>
-<p>La ley federal exige que los hospitales que participan en Medicare, que son prácticamente todos los hospitales de Estados Unidos, den una factura detallada de los cargos cuando el paciente la pide. Este requisito está en las Condiciones de Participación de Medicare (Medicare Conditions of Participation, 42 CFR §482.13), que los hospitales deben cumplir para recibir pagos de Medicare y Medicaid.</p>
-<p>Además, muchos estados tienen sus propias leyes sobre facturas detalladas. California, Nueva York, Texas y Florida, entre otros, tienen leyes de derechos del paciente que incluyen una factura detallada. Algunos estados exigen que el hospital la entregue sin que el paciente la pida.</p>
+<p>Ninguna ley federal obliga a todos los hospitales a enviar una factura detallada. Pero la ley federal de privacidad, llamada HIPAA, le da derecho a pedir <a href="https://www.law.cornell.edu/cfr/text/45/164.524" target="_blank" rel="noopener">copias de sus registros de facturación</a>, por lo general dentro de 30 días.</p>
+<p>Además, muchos estados tienen sus propias leyes sobre facturas detalladas. Nueva York, Texas y Florida, entre otros, tienen leyes de derechos del paciente que incluyen una factura detallada. Algunos estados exigen que el hospital la entregue sin que el paciente la pida.</p>
 <p>La regla de transparencia de precios de hospitales (Hospital Price Transparency Rule, vigente desde enero de 2021 y reforzada en 2024) exige que los hospitales publiquen sus precios estándar. Esto quiere decir que usted puede comparar su factura detallada con los precios publicados por el propio hospital (el chargemaster).</p>
 
 <h2 id="como-pedirla">Cómo pedirla</h2>
@@ -91,12 +91,12 @@ ITEMIZED = {
 </div>
 """,
     "faqs": [
-        ("¿El hospital tiene que darme una factura detallada?", "Sí. Según la ley federal y los reglamentos de todos los estados, usted tiene derecho a pedir un estado de cuenta detallado de todos los cargos. Los hospitales que participan en Medicare, que son casi todos, deben darlo si se lo piden. Pídalo por escrito a facturación; deben responder en un plazo razonable, que normalmente es de 30 días. Algunos estados exigen que el hospital entregue la factura detallada sin que usted la pida."),
+        ("¿El hospital tiene que darme una factura detallada?", "En muchos estados, sí. Las leyes estatales varían. En todo el país, la ley federal de privacidad (HIPAA) le da derecho a copias de sus registros de facturación, por lo general dentro de 30 días. Pídalo por escrito a facturación; deben responder en un plazo razonable, que normalmente es de 30 días. Algunos estados exigen que el hospital entregue la factura detallada sin que usted la pida."),
         ("¿Cuál es la diferencia entre una factura resumida y una detallada?", "Una factura resumida agrupa los cargos en categorías amplias, como “habitación y comida”, “farmacia” o “suministros médicos”, con una sola cantidad cada una. Una factura detallada enumera cada servicio, suministro y procedimiento en su propia línea, con fecha, cantidad, precio por unidad, código CPT o de ingresos y cargo total. No se puede buscar errores en una factura resumida. Necesita la versión detallada."),
         ("¿Cómo comparo los cargos del hospital con las tarifas de Medicare?", "Cada línea de su factura detallada debe tener un código CPT (para procedimientos) o un código de ingresos (para habitación y suministros). Busque cada código CPT en la Lista de Tarifas de Médicos de Medicare de CMS o use la herramienta de costos de BillKarma. Las tarifas de Medicare son datos públicos. Si el hospital cobra de 5 a 10 veces la tarifa de Medicare por un procedimiento, es un punto para negociar: cítelo específicamente cuando hable con facturación."),
     ],
     "sources": [
-        ("CMS Medicare Conditions of Participation: Patient Rights (42 CFR §482.13)", "https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc/downloads/usersguide.pdf"),
+        ("45 CFR 164.524: derecho a copias de sus registros médicos y de facturación", "https://www.law.cornell.edu/cfr/text/45/164.524"),
         ("CMS Hospital Price Transparency Requirements", "https://www.cms.gov/hospital-price-transparency"),
         ("GAO: Hospital Billing Practices and Price Transparency", "https://www.gao.gov/products/gao-22-104622"),
         ("KFF: Patient Rights and Hospital Billing", "https://www.kff.org/health-costs/issue-brief/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/"),

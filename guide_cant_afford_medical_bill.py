@@ -24,7 +24,7 @@ register("cant-afford-medical-bill", {
         },
         {
             "q": "Can the hospital sue me if I can't pay?",
-            "a": "Hospitals rarely sue patients directly for medical debt. They are more likely to send the bill to collections. However, collection agencies can and do file lawsuits, especially for balances over $5,000. Each state has a statute of limitations on medical debt (typically 3-6 years). You can avoid this by addressing the bill early through financial assistance, negotiation, or payment plans.",
+            "a": "Hospitals rarely sue patients directly for medical debt. They are more likely to send the bill to collections. However, collection agencies can and do file lawsuits, especially for balances over $5,000. Each state has a statute of limitations on medical debt (3 to 6 years in most states, and 2 to 10 overall). You can avoid this by addressing the bill early through financial assistance, negotiation, or payment plans.",
         },
         {
             "q": "What is the best way to pay off medical debt?",
@@ -136,17 +136,17 @@ register("cant-afford-medical-bill", {
 
 <h3>Option 6: Ask about Medicaid retroactive coverage</h3>
 
-<p>In most states, Medicaid can cover medical bills up to <strong>3 months before your application date</strong>. If your income is low enough to qualify for Medicaid now, it may cover bills you already received. This is one of the most underused programs available.</p>
+<p>In most states, Medicaid can cover medical bills up to <strong>3 months before your application date</strong>. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others. If your income is low enough to qualify for Medicaid now, it may cover bills you already received. This is one of the most underused programs available.</p>
 
 <h3>Option 7: Explore state-specific assistance programs</h3>
 
 <p>Many states have programs beyond federal requirements:</p>
 
 <ul>
-    <li><strong>California</strong> — AB 1020 limits hospital bills to the amount you would have paid under Medi-Cal if you're under 400% FPL</li>
-    <li><strong>New York</strong> — Hospital Financial Assistance Law covers uninsured patients earning up to 300% FPL</li>
-    <li><strong>Illinois</strong> — Hospital Uninsured Patient Discount Act requires discounts for patients under 600% FPL</li>
-    <li><strong>Colorado</strong> — Hospital Discounted Care program with income-based sliding scale</li>
+    <li><strong>California</strong> — The Hospital Fair Pricing Act <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">limits discounted bills to what Medicare or Medi-Cal would pay</a>, whichever is greater, for uninsured and high-cost patients up to 400% FPL</li>
+    <li><strong>New York</strong> — Hospitals must <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">waive charges below 200% FPL</a> and give discounts up to 400% FPL</li>
+    <li><strong>Illinois</strong> — The <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">Hospital Uninsured Patient Discount Act</a> requires free care up to 200% FPL and discounts up to 600% FPL for uninsured patients at most hospitals</li>
+    <li><strong>Colorado</strong> — <a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">Hospital Discounted Care</a> covers patients up to 250% FPL and caps hospital payments at <a href="https://colorado.public.law/statutes/crs_25.5-3-503" target="_blank" rel="noopener">4% of monthly income</a></li>
 </ul>
 
 <p>Check our <a href="/hospitals/">hospital directory</a> for facility-specific financial assistance details and state law summaries.</p>
@@ -274,7 +274,7 @@ register("cant-afford-medical-bill", {
 
     <div class="faq-item">
         <h3>Can the hospital sue me if I can't pay?</h3>
-        <p>Hospitals rarely sue patients directly. They are more likely to send the bill to a collection agency. Collection agencies can file lawsuits, but it is uncommon for balances under $5,000. Each state has a <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> on medical debt (3-6 years). Address the bill early through financial assistance, negotiation, or a payment plan to avoid this entirely.</p>
+        <p>Hospitals rarely sue patients directly. They are more likely to send the bill to a collection agency. Collection agencies can file lawsuits, but it is uncommon for balances under $5,000. Each state has a <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> on medical debt (3 to 6 years in most states). Address the bill early through financial assistance, negotiation, or a payment plan to avoid this entirely.</p>
     </div>
 
     <div class="faq-item">
@@ -290,6 +290,7 @@ register("cant-afford-medical-bill", {
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
+    <li>State laws: <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California Health &amp; Safety Code 127405</a>, <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">New York Public Health Law 2807-k</a>, <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">Illinois 210 ILCS 89/10</a>, <a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">Colorado C.R.S. 25.5-3-501</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt Credit Reporting Changes (2023)</a></li>
 </ul>
 """,

@@ -16,7 +16,7 @@ register("fertility-preservation-cost", {
         },
         {
             "q": "Does insurance cover egg freezing?",
-            "a": "Coverage is highly variable. Twenty states have fertility insurance mandates, but most mandate IVF coverage rather than elective fertility preservation. Fertility preservation for medical reasons — such as upcoming chemotherapy that may damage fertility — is more commonly covered. Check your Summary Plan Description for 'fertility benefits' and 'infertility treatment' sections, and call your insurer to ask specifically about oocyte cryopreservation and whether medical necessity changes coverage.",
+            "a": "Coverage is highly variable. About 25 states have fertility insurance laws, and 22 require some coverage of fertility preservation, usually when treatment such as chemotherapy may harm fertility. Few cover elective preservation. Fertility preservation for medical reasons — such as upcoming chemotherapy that may damage fertility — is more commonly covered. Check your Summary Plan Description for 'fertility benefits' and 'infertility treatment' sections, and call your insurer to ask specifically about oocyte cryopreservation and whether medical necessity changes coverage.",
         },
         {
             "q": "What is oncofertility coverage?",
@@ -104,7 +104,7 @@ register("fertility-preservation-cost", {
     </tbody>
 </table>
 
-<p>The 20 states with fertility insurance mandates include California, New York, Illinois, Texas, and others. However, the mandate details vary significantly — some require IVF coverage but not elective preservation, some apply only to fully-insured plans (not self-funded employer plans), and some have age or diagnosis requirements. Check your state's mandate specifics at RESOLVE: the National Infertility Association.</p>
+<p>About <a href="https://resolve.org/learn/financial-resources/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">25 states have fertility insurance laws</a>, including <a href="https://california.public.law/codes/health_and_safety_code_section_1374.55" target="_blank" rel="noopener">California</a>, <a href="https://newyork.public.law/laws/n.y._insurance_law_section_3221" target="_blank" rel="noopener">New York</a>, <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356m.htm" target="_blank" rel="noopener">Illinois</a>, and <a href="https://texas.public.law/statutes/tex._ins._code_section_1366.003" target="_blank" rel="noopener">Texas</a>. However, the details vary significantly — some require IVF coverage but not elective preservation, some apply only to fully-insured plans (not self-funded employer plans), and some have age or diagnosis requirements. Check your state's mandate specifics at RESOLVE: the National Infertility Association.</p>
 
 <h2 id="oncofertility">3. Oncofertility: medical necessity changes everything</h2>
 
@@ -200,7 +200,7 @@ register("fertility-preservation-cost", {
 
     <div class="faq-item">
         <h3>Does insurance cover egg freezing?</h3>
-        <p>Coverage varies widely. Twenty states have fertility mandates, but most cover IVF rather than elective preservation. Fertility preservation before cancer treatment (oncofertility) is more likely to be covered under medical necessity. Large employers like Apple, Google, and Salesforce offer $20,000–$40,000 in fertility benefits.</p>
+        <p>Coverage varies widely. About 25 states have fertility insurance laws, but few cover elective preservation. Fertility preservation before cancer treatment (oncofertility) is more likely to be covered under medical necessity. Large employers like Apple, Google, and Salesforce offer $20,000–$40,000 in fertility benefits.</p>
     </div>
 
     <div class="faq-item">
@@ -225,6 +225,7 @@ register("fertility-preservation-cost", {
     <li><a href="https://www.asco.org/practice-patients/cancer-survivorship/fertility-issues/fertility-preservation" target="_blank" rel="noopener">ASCO: Fertility Preservation in Patients with Cancer</a></li>
     <li><a href="https://resolve.org/learn/financial-resources/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE: Insurance Coverage by State</a></li>
     <li><a href="https://www.livestrong.org/we-can-help/livestrong-fertility/" target="_blank" rel="noopener">LIVESTRONG Fertility: Discounted Services for Cancer Patients</a></li>
+    <li><a href="https://resolve.org/learn/financial-resources/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE &mdash; Insurance coverage by state</a></li>
 </ul>
 """,
 })

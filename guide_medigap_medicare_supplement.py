@@ -205,7 +205,7 @@ register("medigap-medicare-supplement", {
     <li><strong>Open Enrollment Period (OEP):</strong> Begins the month you turn 65 and are enrolled in Medicare Part B. Lasts 6 months. During this window, you have guaranteed issue rights: no insurer can deny coverage or charge you more based on health history.</li>
     <li><strong>After OEP in most states:</strong> Insurers can use medical underwriting. Common conditions that trigger higher premiums or denial include diabetes, heart disease, COPD, stroke history, cancer, and obesity. In states without guaranteed issue protections, missing your OEP is a significant risk.</li>
     <li><strong>Guaranteed issue rights outside OEP:</strong> You have guaranteed issue rights if: your Medicare Advantage plan is leaving your area, you move out of the plan&rsquo;s service area, your employer coverage ends, or you are within 12 months of your first Medicare Advantage enrollment and want to return to Original Medicare.</li>
-    <li><strong>State protections:</strong> Several states&mdash;including California, Connecticut, Maine, Massachusetts, New York, Oregon, and Washington&mdash;require guaranteed issue or annual enrollment periods that give more flexibility than federal rules. If you live in one of these states, your switching options are broader.</li>
+    <li><strong>State protections:</strong> <a href="https://www.kff.org/medicare/issue-brief/medigap-enrollment-and-consumer-protections-vary-across-states/" target="_blank" rel="noopener">Connecticut, Maine, Massachusetts, and New York</a> let people 65 and older buy at least some Medigap plans all year or once a year, whatever their health. California gives you <a href="https://california.public.law/codes/insurance_code_section_10192.11" target="_blank" rel="noopener">a 60-day window around your birthday</a> to switch to a plan with equal or lesser benefits. <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.66.045" target="_blank" rel="noopener">Washington</a> limits health questions when you replace one Medigap plan with another. If you live in one of these states, your switching options are broader.</li>
 </ul>
 
 <div class="key-takeaway">
@@ -271,6 +271,8 @@ register("medigap-medicare-supplement", {
     <li><a href="https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf" target="_blank" rel="noopener">CMS: Choosing a Medigap Policy &mdash; A Guide to Health Insurance for People with Medicare (2026)</a></li>
     <li><a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">Medicare.gov: Medicare Costs</a></li>
     <li><a href="https://www.medicare.gov/health-drug-plans/medigap" target="_blank" rel="noopener">Medicare.gov: Medicare Supplement Insurance (Medigap)</a></li>
+    <li><a href="https://california.public.law/codes/insurance_code_section_10192.11" target="_blank" rel="noopener">California Insurance Code 10192.11</a></li>
+    <li><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.66.045" target="_blank" rel="noopener">Washington RCW 48.66.045</a></li>
 </ul>
 """,
 })

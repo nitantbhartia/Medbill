@@ -12,19 +12,19 @@ register("wyoming-medical-billing", {
     "faqs": [
         {
             "q": "Did Wyoming expand Medicaid?",
-            "a": "No. Wyoming is one of the few remaining states that has not expanded Medicaid under the ACA. Wyoming Medicaid covers only very limited populations: children, pregnant women, parents with dependent children up to 54% FPL, and people with disabilities. The majority of low-income adults who would qualify for Medicaid in other states remain uninsured in Wyoming. The Wyoming legislature has repeatedly rejected expansion as of early 2026.",
+            "a": "No. Wyoming had not adopted the ACA Medicaid expansion as of November 2026. Wyoming Medicaid covers certain groups: children, pregnant women, parents of children under 18 with very low incomes (about 43% of the federal poverty level), and some older or disabled people. Most adults without children cannot get it, however low their income. If you earn at least 100% of the poverty level, check for marketplace help at healthcare.gov.",
         },
         {
             "q": "Does Wyoming have surprise billing protections?",
-            "a": "Wyoming does not have a state-specific surprise billing law. However, the federal No Surprises Act (effective January 1, 2022) applies to all states including Wyoming. It prohibits out-of-network providers at in-network facilities from balance billing beyond your in-network cost-sharing for emergency and many non-emergency services. File federal complaints at cms.gov/nosurprises or call 1-800-985-3059.",
+            "a": "We did not find a Wyoming surprise billing law. But the federal No Surprises Act applies in Wyoming. Out-of-network providers cannot bill you more than your in-network cost-sharing for emergency care, or for most care at in-network facilities. File complaints at cms.gov/nosurprises or call 1-800-985-3059.",
         },
         {
             "q": "Does Wyoming require hospitals to offer charity care?",
-            "a": "Wyoming does not have a state law requiring charity care. Nonprofit hospitals must maintain financial assistance programs under IRS 501(r) rules. For-profit hospitals have no state requirement. Always ask any Wyoming hospital — especially critical access hospitals — whether they have a financial assistance program. Many do even without a legal obligation.",
+            "a": "We did not find a Wyoming law that requires charity care. Tax-exempt nonprofit hospitals must have a financial assistance policy under federal section 501(r). That rule does not cover for-profit hospitals. Ask any Wyoming hospital if it has a financial assistance program, and apply before you pay.",
         },
         {
             "q": "What is the statute of limitations on medical debt in Wyoming?",
-            "a": "Under Wyo. Stat. §1-3-105, the statute of limitations on written contracts in Wyoming is 8 years. After 8 years from the date of last activity, a creditor cannot successfully sue you to collect the debt. Making any partial payment or written acknowledgment of the debt can restart this clock.",
+            "a": "It depends on whether you signed a contract. Under Wyo. Stat. § 1-3-105, a creditor has 10 years to sue on a written contract and 8 years on an unwritten one. A partial payment, or a signed letter that admits the debt or promises to pay, restarts the clock (§ 1-3-119). If you are sued after the limit, you must raise it as a defense in court.",
         },
         {
             "q": "Why are Wyoming hospital markups so high?",
@@ -32,7 +32,7 @@ register("wyoming-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Wyoming patients face some of the most challenging medical billing conditions in the country. Wyoming has not expanded Medicaid, has no state charity care mandate, no state surprise billing law, and a 17% uninsured rate. The federal No Surprises Act and IRS 501(r) charity care rules are Wyoming patients&rsquo; primary tools. Here&rsquo;s everything you need to know.</p>
+<p class="lead">Wyoming patients face some of the most challenging medical billing conditions in the country. Wyoming has not expanded Medicaid, and we found no state charity care mandate or surprise billing law. The federal No Surprises Act and IRS 501(r) charity care rules are Wyoming patients&rsquo; primary tools. Here&rsquo;s everything you need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -52,11 +52,11 @@ register("wyoming-medical-billing", {
 
 <h2 id="no-medicaid-expansion">1. Wyoming&rsquo;s Medicaid gap: who falls through</h2>
 
-<p>Wyoming is one of a small number of states that has not adopted Medicaid expansion under the ACA. This creates a coverage gap that leaves many low-income Wyoming adults uninsured with no path to public coverage:</p>
+<p>Wyoming is one of 10 states that <a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">has not adopted Medicaid expansion</a> under the ACA. This creates a coverage gap that leaves many low-income Wyoming adults uninsured with no path to public coverage:</p>
 
 <ul>
-    <li><strong>Who Wyoming Medicaid covers</strong>: Children up to 100% FPL, pregnant women up to 158% FPL, parents with dependent children up to 54% FPL ($6,540/year for a family of three in 2026), and people with qualifying disabilities.</li>
-    <li><strong>The Medicaid gap</strong>: Adults without dependent children and parents earning between 54% and 100% FPL do not qualify for Medicaid but may also earn too little to afford ACA marketplace plans after subsidies.</li>
+    <li><strong>Who Wyoming Medicaid covers</strong>: <a href="https://health.wyo.gov/healthcarefin/medicaid/programs-and-eligibility/" target="_blank" rel="noopener">Children</a> up to age 5 at 154% FPL and ages 6&ndash;18 at 133% FPL, pregnant women up to 154% FPL (with 12 months of coverage after birth), parents with children under 18 up to about <a href="https://www.kff.org/medicaid/state-indicator/medicaid-income-eligibility-limits-for-parents/" target="_blank" rel="noopener">43% FPL</a>, and some people with disabilities.</li>
+    <li><strong>The Medicaid gap</strong>: Adults without dependent children and parents earning between about 43% and 100% FPL do not qualify for Medicaid but may also earn too little to afford ACA marketplace plans after subsidies.</li>
     <li><strong>Marketplace coverage</strong>: Adults earning at or above 100% FPL ($14,580/year for a single person) can apply for ACA marketplace coverage with income-based subsidies at healthcare.gov.</li>
     <li><strong>Critical access hospitals</strong>: Many Wyoming hospitals are federally designated Critical Access Hospitals, which have some additional obligations but also serve extremely rural areas where accessing any care requires long travel.</li>
 </ul>
@@ -67,7 +67,7 @@ register("wyoming-medical-billing", {
 
 <h2 id="surprise-billing">2. Federal surprise billing protections in Wyoming</h2>
 
-<p>Wyoming has no state-level surprise billing law. However, the federal No Surprises Act (effective January 1, 2022) provides comprehensive protections that apply to Wyoming patients through federal enforcement.</p>
+<p>We did not find a Wyoming surprise billing law. However, the federal No Surprises Act (effective January 1, 2022) provides comprehensive protections that apply to Wyoming patients through federal enforcement.</p>
 
 <p>Key federal protections that apply in Wyoming:</p>
 
@@ -82,7 +82,7 @@ register("wyoming-medical-billing", {
 
 <h2 id="charity-care">3. Charity care: what WY hospitals offer and how to ask</h2>
 
-<p>Wyoming has no state law requiring charity care. However, nonprofit hospitals &mdash; including most of Wyoming&rsquo;s critical access hospitals &mdash; must maintain financial assistance programs under IRS 501(r) rules. Given the state&rsquo;s high uninsured rate and high markup ratios, knowing how to access these programs is essential.</p>
+<p>We did not find a Wyoming law that requires charity care. However, nonprofit hospitals must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> under federal section 501(r). You have at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill</a> to apply. Given the state&rsquo;s high uninsured rate and high markup ratios, knowing how to access these programs is essential.</p>
 
 <table>
     <thead>
@@ -171,18 +171,17 @@ register("wyoming-medical-billing", {
 
 <h2 id="statute-of-limitations">7. Statute of limitations on medical debt</h2>
 
-<p>Under Wyo. Stat. §1-3-105, Wyoming&rsquo;s statute of limitations on written contracts is <strong>8 years</strong>. This means creditors have 8 years from the date of last activity to file a lawsuit to collect a medical debt.</p>
+<p>Under <a href="https://wyoleg.gov/statutes/compress/title01.pdf" target="_blank" rel="noopener">Wyo. Stat. &sect; 1-3-105</a>, a creditor has <strong>10 years</strong> to sue on a written contract and <strong>8 years</strong> on an unwritten one. Ask the hospital for a copy of anything you signed to see which limit applies.</p>
 
 <ul>
-    <li>The SOL clock typically starts on the date of service or the date of last payment, whichever is later.</li>
-    <li>Any partial payment or written acknowledgment of the debt restarts the 8-year period.</li>
-    <li>After the SOL expires, collectors can still contact you but cannot win a court judgment.</li>
-    <li>Wyoming&rsquo;s 8-year SOL is longer than most states but shorter than Rhode Island and West Virginia (both 10 years).</li>
+    <li>The clock starts when the creditor first has the right to sue, usually after you miss a payment.</li>
+    <li>A partial payment, or a signed letter that admits the debt or promises to pay, restarts the clock (Wyo. Stat. &sect; 1-3-119).</li>
+    <li>After the limit passes, you can use it as a defense. You must answer the lawsuit and raise it.</li>
     <li>The three credit bureaus do not report medical collections under $500. This is their own policy, not a federal rule.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>Wyoming&rsquo;s 17% uninsured rate combined with an 8-year SOL creates long-lasting financial risk.</strong> If you receive a collection notice for a Wyoming medical debt, verify the original date of service before making any payment &mdash; any payment restarts the 8-year clock.
+    <strong>Wyoming gives creditors 8 to 10 years to sue.</strong> If you get a collection notice for an old medical debt, check the dates before you pay. Any payment restarts the clock.
 </div>
 
 <h2 id="case-studies">8. Case studies</h2>
@@ -205,19 +204,19 @@ register("wyoming-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Did Wyoming expand Medicaid?</h3>
-        <p>No. Wyoming has not expanded Medicaid as of early 2026. Wyoming Medicaid covers only very limited populations (children, pregnant women, parents up to 54% FPL, and people with disabilities). Low-income adults without dependents in Wyoming typically have no public insurance option. Check marketplace coverage at healthcare.gov.</p>
+        <p>No. Wyoming had not adopted the ACA Medicaid expansion as of November 2026. Wyoming Medicaid covers certain groups: children, pregnant women, parents of children under 18 with very low incomes (about 43% of the federal poverty level), and some older or disabled people. Most adults without children cannot get it, however low their income. If you earn at least 100% of the poverty level, check for marketplace help at healthcare.gov.</p>
     </div>
     <div class="faq-item">
         <h3>Does Wyoming have surprise billing protections?</h3>
-        <p>Wyoming has no state-level law, but the federal No Surprises Act applies. Out-of-network providers at in-network facilities cannot balance bill beyond your in-network cost-sharing without advance written consent. File federal complaints at cms.gov/nosurprises or call 1-800-985-3059.</p>
+        <p>We did not find a Wyoming surprise billing law. But the federal No Surprises Act applies in Wyoming. Out-of-network providers cannot bill you more than your in-network cost-sharing for emergency care, or for most care at in-network facilities. File complaints at cms.gov/nosurprises or call 1-800-985-3059.</p>
     </div>
     <div class="faq-item">
         <h3>Does Wyoming require charity care?</h3>
-        <p>State law does not mandate charity care. Nonprofit hospitals must have financial assistance programs under IRS 501(r). Always ask any Wyoming hospital &mdash; including for-profit facilities &mdash; whether they offer assistance. Apply before making any payment.</p>
+        <p>We did not find a Wyoming law that requires charity care. Tax-exempt nonprofit hospitals must have a financial assistance policy under federal section 501(r). That rule does not cover for-profit hospitals. Ask any Wyoming hospital if it has a financial assistance program, and apply before you pay.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Wyoming?</h3>
-        <p>Under Wyo. Stat. §1-3-105, the SOL is 8 years. After 8 years from the date of last activity, creditors cannot win a court judgment. Any partial payment or written acknowledgment can restart the clock.</p>
+        <p>It depends on whether you signed a contract. Under Wyo. Stat. &sect; 1-3-105, a creditor has 10 years to sue on a written contract and 8 years on an unwritten one. A partial payment, or a signed letter that admits the debt or promises to pay, restarts the clock (&sect; 1-3-119). If you are sued after the limit, you must raise it as a defense in court.</p>
     </div>
     <div class="faq-item">
         <h3>Why are Wyoming hospital markups so high?</h3>
@@ -228,9 +227,13 @@ register("wyoming-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://wyoleg.gov/statutes/compress/title01.pdf" target="_blank" rel="noopener">Wyo. Stat. §1-3-105: Statute of Limitations on Written Contracts (8 years)</a></li>
+    <li><a href="https://wyoleg.gov/statutes/compress/title01.pdf" target="_blank" rel="noopener">Wyo. Stat. &sect;&sect; 1-3-105 and 1-3-119: Time Limits on Contract Claims</a></li>
     <li><a href="https://doi.wyo.gov/consumers" target="_blank" rel="noopener">Wyoming Department of Insurance: Consumers</a></li>
-    <li><a href="https://health.wyo.gov/healthcarefin/medicaid/" target="_blank" rel="noopener">Wyoming Department of Health: Medicaid Program Information</a></li>
+    <li><a href="https://health.wyo.gov/healthcarefin/medicaid/programs-and-eligibility/" target="_blank" rel="noopener">Wyoming Department of Health: Medicaid Programs and Eligibility</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">KFF: Status of State Medicaid Expansion Decisions</a></li>
+    <li><a href="https://www.kff.org/medicaid/state-indicator/medicaid-income-eligibility-limits-for-parents/" target="_blank" rel="noopener">KFF: Medicaid Income Limits for Parents</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Financial Assistance Policies</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and Collection</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act (Federal Surprise Billing Protections)</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>

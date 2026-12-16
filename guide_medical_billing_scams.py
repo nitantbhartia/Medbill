@@ -84,7 +84,7 @@ register("medical-billing-scams", {
         <tr>
             <td>2</td>
             <td><strong>No itemized breakdown available</strong></td>
-            <td>Legitimate providers must provide an itemized bill upon request. A refusal or inability to produce one is a major red flag.</td>
+            <td>Legitimate providers can give you an itemized bill when you ask. A refusal or inability to produce one is a major red flag.</td>
             <td>Request an <a href="/guides/how-to-get-itemized-hospital-bill/">itemized bill</a> in writing. If they can&rsquo;t produce one, it&rsquo;s likely fake.</td>
         </tr>
         <tr>

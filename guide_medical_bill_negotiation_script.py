@@ -166,7 +166,6 @@ register("medical-bill-negotiation-script", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.law.cornell.edu/cfr/text/42/482.13" target="_blank" rel="noopener">42 CFR 482.13: Hospital Condition of Participation, Patient&rsquo;s Rights</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/new-requirements-for-501c3-hospitals-under-the-affordable-care-act" target="_blank" rel="noopener">IRS: 501(r) Requirements for Nonprofit Hospitals</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt in the United States &mdash; Survey Findings</a></li>
 </ul>
