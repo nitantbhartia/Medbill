@@ -12,7 +12,7 @@ register("arkansas-medical-billing", {
     "faqs": [
         {
             "q": "Are Arkansas hospitals required to offer charity care?",
-            "a": "Yes, for nonprofit hospitals, under federal law. Section 501(r) of the tax code requires every tax-exempt hospital to have a written financial assistance policy and to publicize it. We did not find an Arkansas statute that adds its own requirement. Each hospital sets its own income limit. You can apply up to 240 days after your first bill.",
+            "a": "Yes, for nonprofit hospitals, under federal law. Section 501(r) of the tax code requires every tax-exempt hospital to have a written financial assistance policy and to publicize it. We did not find an Arkansas law that requires charity care at hospitals in general. One law covers the state's teaching hospital, UAMS, for patients a county or city certifies as unable to pay. Each hospital sets its own income limit. You can apply up to 240 days after your first bill.",
         },
         {
             "q": "What is Arkansas Works and does Arkansas have Medicaid expansion?",
@@ -51,7 +51,7 @@ register("arkansas-medical-billing", {
 
 <h2 id="charity-care">1. Charity care at Arkansas nonprofit hospitals</h2>
 
-<p>We did not find an Arkansas statute that requires hospitals to offer charity care. The duty comes from <strong>federal tax law</strong>: section 501(r) applies to every tax-exempt (nonprofit) hospital in Arkansas. <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">The federal rules</a> require:</p>
+<p>We did not find an Arkansas law that requires charity care at hospitals in general. One law covers the state&rsquo;s teaching hospital, UAMS. If your county or city certifies that you cannot pay, <a href="https://codes.findlaw.com/ar/title-6-education/ar-code-sect-6-64-504/" target="_blank" rel="noopener">you pay only the part you can afford</a>, within a set quota. For other hospitals, the duty comes from <strong>federal tax law</strong>: section 501(r) applies to every tax-exempt (nonprofit) hospital in Arkansas. <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">The federal rules</a> require:</p>
 
 <ul>
     <li><strong>A written policy.</strong> It must say who qualifies, whether care is free or discounted, and how to apply.</li>
@@ -243,6 +243,7 @@ register("arkansas-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://codes.findlaw.com/ar/title-6-education/ar-code-sect-6-64-504/" target="_blank" rel="noopener">Ark. Code 6-64-504: Patients certified as unable to pay (FindLaw)</a></li>
     <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital financial assistance policies</a></li>
     <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and collection limits</a></li>
     <li><a href="https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2021R%2FPublic%2F&file=1032.pdf&ddBienniumSession=2021%2F2021R" target="_blank" rel="noopener">Arkansas Act 1032 of 2021: Text of &sect; 16-56-106(b) and the 5-year change that did not take effect</a></li>
