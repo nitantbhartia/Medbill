@@ -60,7 +60,8 @@ CHARITY_CARE_LAWS = {
     "MN": "Hospitals must check whether uninsured patients qualify for help before collections.",
     "MT": "Nonprofit hospitals must have, follow and publish a charity care policy.",
     "NV": "Major hospitals must cut bills by at least 30% for uninsured inpatients who do not qualify for public coverage and set up payments within 30 days.",
-    "NJ": "All acute care hospitals must offer free or sliding-scale care, based on income and assets.",
+    "NJ": "All acute care hospitals must give free care up to 200% FPL and discounts up to 300% FPL, with an asset test.",
+    "NM": "Health care facilities must offer to check whether you qualify for insurance or aid before they seek payment.",
     "NY": "Hospitals must waive charges below 200% FPL and discount bills to 400% FPL if you are uninsured or underinsured.",
     "NC": "Hospitals in the state debt program discount bills by 50% to 100% up to 300% FPL.",
     "OH": "Hospitals in the state program must give free basic care at or below the poverty level.",
@@ -69,6 +70,7 @@ CHARITY_CARE_LAWS = {
     "RI": "Hospitals must give uninsured residents free care up to 200% FPL and discounts to 300% FPL, with an asset test.",
     "TN": "Hospitals cannot charge uninsured patients more than 175% of the cost of care.",
     "TX": "Nonprofit hospitals must provide charity care. The law sets no single statewide income level.",
+    "VA": "Hospitals must screen uninsured patients for Medicaid and hospital aid, and offer payment plans to those who qualify for aid.",
     "VT": "Uninsured patients get free care up to 250% FPL and 40% off to 400% FPL.",
     "WA": "Large hospitals must give free care up to 300% FPL and discounts to 400% FPL. Other hospitals have lower limits.",
 }
@@ -95,7 +97,6 @@ COLLECTION_PROTECTIONS = {
 }
 
 FEDERAL_GARNISHMENT = "Up to 25% of take-home pay (federal limit)"
-GARNISHMENT_UNCONFIRMED = "Federal limit of 25% applies. We have not confirmed the state rule."
 
 # The most a creditor can take from pay for a medical debt, after winning in court
 WAGE_GARNISHMENT = {
@@ -124,8 +125,10 @@ WAGE_GARNISHMENT = {
     "MI": FEDERAL_GARNISHMENT,
     "MN": "10% to 25%, depending on income",
     "MS": "Up to 25%, after 30 fully protected days",
+    "MO": "Up to 25%, or 10% for a head of family",
     "MT": "Up to 25%",
     "NE": "Up to 25%, or 15% for a head of family",
+    "NV": "18% to 25%, depending on pay",
     "NH": "Pay you earn after the order is served is protected",
     "NJ": "None if your income is below 600% FPL",
     "NM": "Up to 25%. No collection at or below 200% FPL",
@@ -147,6 +150,7 @@ WAGE_GARNISHMENT = {
     "WA": "Up to 20%",
     "WV": "Up to 20%",
     "WI": "Up to 20%. None if household income is below the poverty line",
+    "WY": "Up to 25%",
 }
 
 FEDERAL_RIGHTS = [
@@ -193,7 +197,7 @@ def get_state_rights(slug: str) -> dict | None:
         "payment_text": describe_payment_rule(code),
         "law": DEBT_LIMITS[code]["law"],
         "law_url": DEBT_LIMITS[code]["url"],
-        "garnishment": WAGE_GARNISHMENT.get(code, GARNISHMENT_UNCONFIRMED),
+        "garnishment": WAGE_GARNISHMENT[code],
         "federal_rights": FEDERAL_RIGHTS,
         "state_rights": [law for law in laws if law],
         "balance_billing": BALANCE_BILLING_LAWS.get(code),
@@ -212,7 +216,7 @@ def get_map_facts() -> dict[str, dict]:
             "surprise": BALANCE_BILLING_LAWS.get(code, "Federal law. No broader state law confirmed."),
             "charity": CHARITY_CARE_LAWS.get(code, "Federal rules for nonprofit hospitals. No state rule confirmed."),
             "sol": years_label(code),
-            "garnish": WAGE_GARNISHMENT.get(code, GARNISHMENT_UNCONFIRMED),
+            "garnish": WAGE_GARNISHMENT[code],
         }
         for code, name in STATE_NAMES.items()
     }

@@ -128,7 +128,8 @@ def test_itemized_bill_wording_names_the_federal_records_right(path):
     assert "right to copies of your billing records" in text
 
 
-@pytest.mark.parametrize("path", ["templates/settle_debt.html", "templates/statute_of_limitations.html", "templates/rights_index.html"])
+@pytest.mark.parametrize("path", ["templates/settle_debt.html", "templates/statute_of_limitations.html", "templates/rights_index.html",
+                                  "templates/rights_state.html", "templates/state_map.html"])
 def test_pages_do_not_show_the_old_range(path):
     assert not re.search(r"3(?:&ndash;| to )10", (ROOT / path).read_text())
 
@@ -142,3 +143,13 @@ def test_advisor_and_autopilot_use_the_shared_table():
     for name in ("advisor.py", "autopilot.py"):
         assert "from debt_limits import" in (ROOT / name).read_text()
 
+
+
+def test_unreachable_lookup_page_stays_removed():
+    """Its template held a second table and said any payment always restarts the clock."""
+    assert not (ROOT / "templates/sol_lookup.html").exists()
+    assert client.get("/tools/sol-lookup/").status_code == 404
+
+
+def test_every_state_has_a_garnishment_rule():
+    assert set(state_rights.WAGE_GARNISHMENT) == set(STATE_NAMES)
