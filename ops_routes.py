@@ -15,6 +15,7 @@ import config
 import dispute_service
 import hospital_locations
 import household
+import leftover_data
 import price_file_loader
 import referrals
 import traffic
@@ -125,6 +126,15 @@ async def ops_partners(request: Request):
             "days": config.PARTNER_REPORT_DAYS,
             "meta_robots": "noindex, nofollow",
         },
+    )
+
+
+@router.get("/ops/leftover-data", response_class=HTMLResponse)
+async def ops_leftover_data(request: Request):
+    _require_ops(request)
+    return templates.TemplateResponse(
+        "ops_leftover_data.html",
+        {"request": request, "counts": leftover_data.count_leftovers(), "meta_robots": "noindex, nofollow"},
     )
 
 
