@@ -36,8 +36,6 @@ register(
         "body": f"""
 <p class="lead">
   Medicare covers 67 million Americans&mdash;but its billing rules trip up patients and providers alike.
-  BillKarma&rsquo;s analysis of 6,800+ hospitals found that Medicare billing errors appear in roughly 1 in 4 inpatient claims,
-  costing beneficiaries an estimated $1.3 billion in unnecessary out-of-pocket costs annually.
   Whether you&rsquo;re facing a hospital stay, a string of outpatient visits, or a surprise balance bill, understanding
   how Part A and Part B billing actually work is your first line of defense.
 </p>
@@ -251,6 +249,8 @@ register(
     affects your bill with our <a href="/calculator">Medicare cost calculator</a>.
   </p>
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
   <h3>Error Type 1: Wrong Provider Participation Status</h3>

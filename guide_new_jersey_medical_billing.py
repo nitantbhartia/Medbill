@@ -6,6 +6,7 @@ register("new-jersey-medical-billing-laws", {
     "title": "New Jersey Medical Billing Laws: Surprise Bill Protections",
     "meta_description": "New Jersey has nation-leading charity care laws covering all hospitals, strong surprise billing protections, and a formal arbitration process.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("new-jersey-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">New Jersey has some of the strongest medical billing protections in the country. It was one of the first states to pass a comprehensive surprise billing law (P.L. 2018, c.32) &mdash; two years before the federal No Surprises Act &mdash; and its charity care program is unique nationally because <strong>every licensed hospital in New Jersey, including for-profit facilities, must provide charity care</strong>. BillKarma&rsquo;s analysis of NJ hospital billing data found that eligible patients left an average of <strong>$2,800 in unclaimed charity care</strong> per hospital visit in 2024. Here is what every New Jersey patient needs to know to protect themselves.</p>
+<p class="lead">New Jersey has some of the strongest medical billing protections in the country. It was one of the first states to pass a comprehensive surprise billing law (P.L. 2018, c.32) &mdash; two years before the federal No Surprises Act &mdash; and its charity care program is unique nationally because <strong>every licensed hospital in New Jersey, including for-profit facilities, must provide charity care</strong>. Here is what every New Jersey patient needs to know to protect themselves.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -150,7 +151,7 @@ register("new-jersey-medical-billing-laws", {
 <ul>
     <li><strong>Federal price transparency rule:</strong> Since January 1, 2021, all hospitals must publish machine-readable files listing standard charges for all items and services, and a consumer-friendly tool showing prices for at least 300 shoppable services. CMS has increased enforcement penalties to up to $5,500 per day for noncompliance.</li>
     <li><strong>NJ hospital discharge data:</strong> The NJ Department of Health publishes annual hospital discharge data including average charges by DRG (diagnosis-related group) for every hospital in the state. This data is publicly accessible and allows comparison across NJ hospitals.</li>
-    <li><strong>NJ hospital markups:</strong> BillKarma&rsquo;s analysis of NJ hospital pricing data shows that the average New Jersey hospital charges <strong>4.2&times; Medicare rates</strong>, with some facilities exceeding 7&times; Medicare for common procedures such as knee replacements (CPT 27447) and cardiac catheterizations. Knowing the Medicare benchmark before negotiating gives patients significant leverage.</li>
+    <li><strong>Medicare as a yardstick:</strong> Knowing the Medicare benchmark before negotiating gives patients significant leverage.</li>
     <li><strong>Facility fees:</strong> Many NJ hospitals have acquired physician practices and converted them to hospital outpatient departments, adding facility fees to routine office visits. A visit that once cost $150 at an independent physician&rsquo;s office may now generate a $300&ndash;$500 facility fee on top of the professional charge. Check your bill for Revenue Code 0510 (clinic charges) or 0520 (outpatient facility fees) that may not have been present before your doctor&rsquo;s practice was acquired.</li>
 </ul>
 

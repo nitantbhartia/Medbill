@@ -6,15 +6,13 @@ register("cardiac-billing", {
     "title": "Cardiac Procedure Billing: Stents",
     "meta_description": "Cardiac bills have the highest error rate of any procedure. A stent billed at $78,000 may cost Medicare $2,800. Learn what to look for and how to dispute.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "How much does a heart stent procedure cost?",
-            "a": "A coronary stent placement (CPT 92928) has a Medicare allowable rate of approximately $2,800 for the professional component. However, hospitals typically bill $30,000&ndash;$80,000 for the full encounter, which includes facility fees, the stent device itself, cardiac catheterization, monitoring, and anesthesia. Your out-of-pocket cost depends on your insurance plan, deductible, and whether your cardiologist and facility are in-network. BillKarma&rsquo;s analysis finds stent bills frequently contain duplicate monitoring charges and unbundled supply codes that add $5,000&ndash;$20,000 in potential overcharges."
-        },
-        {
-            "q": "What is a facility fee on a cardiac bill?",
+            "a": "A coronary stent placement (CPT 92928) has a Medicare allowable rate of approximately $2,800 for the professional component. However, hospitals typically bill $30,000&ndash;$80,000 for the full encounter, which includes facility fees, the stent device itself, cardiac catheterization, monitoring, and anesthesia. Your out-of-pocket cost depends on your insurance plan, deductible, and whether your cardiologist and facility are in-network.",
             "a": "A facility fee is a separate charge from your cardiologist&rsquo;s professional fee, billed by the hospital for use of its cardiac catheterization lab, nursing staff, equipment, and overhead. Facility fees for cardiac procedures often run $10,000&ndash;$60,000 and represent the largest single line item on most cardiac bills. Facility fees are legitimate charges, but they are sometimes billed twice &mdash; once as a global facility charge and again as individual supply or room charges that overlap with the global fee. Reviewing your itemized bill line by line is the only way to catch this."
         },
         {
@@ -33,9 +31,7 @@ register("cardiac-billing", {
     "body": f"""
 <p class="lead">
   Cardiac procedures are the most expensive &mdash; and the most error-prone &mdash; bills in American medicine.
-  BillKarma&rsquo;s analysis of 6,800+ hospitals found that cardiac procedure bills contain potential billing
-  discrepancies at a rate of 76%, the highest of any procedure category, with average potential savings of
-  $8,400 per bill. A coronary stent that Medicare prices at $2,800 is routinely billed at $30,000&ndash;$80,000.
+  A coronary stent that Medicare prices at $2,800 is routinely billed at $30,000&ndash;$80,000.
   A pacemaker insertion priced at $4,600 by Medicare draws hospital bills of $60,000&ndash;$120,000. According to
   the Health Care Cost Institute, heart disease accounts for more than $230 billion in U.S. healthcare spending
   annually, and a significant portion of that cost falls on patients through cost-sharing tied to inflated
@@ -177,9 +173,7 @@ register("cardiac-billing", {
 <h2 id="billing-errors">3. Common Cardiac Billing Errors</h2>
 <p>
   Cardiac bills are long and technical. Most patients never read them line by line. That is exactly why billing
-  errors in this category go undetected at such high rates. The table below lists the most common errors
-  BillKarma identifies on cardiac bills and what to look for on your itemized statement.
-</p>
+  errors in this category are easy to miss.</p>
 
 <table>
   <thead>
@@ -257,9 +251,7 @@ register("cardiac-billing", {
   your insurer, which shows what was submitted and what was allowed. The two documents together tell the full story.
 </p>
 
-<div class="key-takeaway">
-  <strong>Key Takeaway:</strong> Duplicate monitoring codes and vague supply charges are the two most common
-  errors BillKarma finds on cardiac bills. Both are invisible on a summary bill &mdash; you must request the
+<div class="key-takeaway">Duplicate and unbundled charges don&rsquo;t show up on a summary bill &mdash; you must request the
   itemized statement to see them.
   <a href="/calculator">Use BillKarma&rsquo;s calculator to compare your cardiac charges against Medicare benchmarks.</a>
 </div>
@@ -493,9 +485,7 @@ register("cardiac-billing", {
       professional component. However, hospitals typically bill $30,000&ndash;$80,000 for the full encounter,
       which includes facility fees, the stent device itself, cardiac catheterization, monitoring, and anesthesia.
       Your out-of-pocket cost depends on your insurance plan, deductible, and whether your cardiologist and
-      facility are in-network. BillKarma&rsquo;s analysis finds stent bills frequently contain duplicate
-      monitoring charges and unbundled supply codes that add $5,000&ndash;$20,000 in potential overcharges.
-    </p>
+      facility are in-network.</p>
   </div>
 
   <div class="faq-item">

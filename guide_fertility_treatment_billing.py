@@ -6,6 +6,7 @@ register("fertility-treatment-billing", {
     "title": "IVF and Fertility Treatment Costs: Insurance",
     "meta_description": "A single IVF cycle costs $15,000-$30,000. Learn which states mandate coverage, how to appeal denials, medication savings, and financing options that cut.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -73,7 +74,7 @@ register("fertility-treatment-billing", {
     </tbody>
 </table>
 
-<p><strong>Total for one fresh IVF cycle with ICSI and PGT:</strong> $18,000&ndash;$38,000. BillKarma's analysis of fertility clinic billing found that 28% of IVF bills contain charges for add-on procedures (ICSI, assisted hatching) that were not discussed with the patient beforehand. A frozen embryo transfer (FET) cycle using previously frozen embryos costs $3,000&ndash;$6,000, making subsequent attempts significantly cheaper if you have frozen embryos available. Compare fertility clinic pricing in your area using our <a href="/hospitals/">hospital directory</a>.</p>
+<p><strong>Total for one fresh IVF cycle with ICSI and PGT:</strong> $18,000&ndash;$38,000. A frozen embryo transfer (FET) cycle using previously frozen embryos costs $3,000&ndash;$6,000, making subsequent attempts significantly cheaper if you have frozen embryos available. Compare fertility clinic pricing in your area using our <a href="/hospitals/">hospital directory</a>.</p>
 
 <div class="key-takeaway">
     <strong>Received a fertility treatment bill?</strong> <a href="/scan">Upload it to BillKarma</a> to verify every line item against expected costs. We flag duplicate charges, unbundled services, and inflated lab fees that fertility clinics commonly add.

@@ -4,14 +4,15 @@ from guides import register, _embed
 
 register("radiation-therapy-cost", {
     "title": "Radiation Therapy Cost: What to Expect in 2026",
-    "meta_description": "Radiation therapy costs $10,000–$120,000 depending on type. IMRT, proton therapy, CyberKnife prices explained with CPT codes and how to avoid $4,200 average billing errors.",
+    "meta_description": "Radiation therapy costs $10,000–$120,000 depending on type. IMRT, proton therapy, CyberKnife prices explained with CPT codes and how to check the bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
         {
             "q": "How much does radiation therapy cost in 2026?",
-            "a": "Radiation therapy costs vary widely by modality: conventional external beam radiation (EBRT) runs $10,000 to $50,000 for a full course, intensity-modulated radiation therapy (IMRT) costs $15,000 to $50,000, stereotactic radiosurgery (CyberKnife, Gamma Knife) runs $20,000 to $100,000, and proton therapy costs $30,000 to $120,000. Most treatments require 20 to 40 sessions delivered daily over 4 to 8 weeks. When billing errors occur in radiation therapy, BillKarma&rsquo;s data shows patients are overcharged by an average of $4,200 per case.",
+            "a": "Radiation therapy costs vary widely by modality: conventional external beam radiation (EBRT) runs $10,000 to $50,000 for a full course, intensity-modulated radiation therapy (IMRT) costs $15,000 to $50,000, stereotactic radiosurgery (CyberKnife, Gamma Knife) runs $20,000 to $100,000, and proton therapy costs $30,000 to $120,000. Most treatments require 20 to 40 sessions delivered daily over 4 to 8 weeks.",
         },
         {
             "q": "Does insurance cover radiation therapy?",
@@ -32,7 +33,7 @@ register("radiation-therapy-cost", {
     ],
     "body": f"""
 <div class="answer-box">
-    <p><strong>Direct answer:</strong> Radiation therapy costs <strong>$10,000 to $120,000</strong> for a full treatment course depending on the modality and number of sessions. IMRT runs <strong>$15,000&ndash;$50,000</strong>; proton therapy can reach <strong>$120,000</strong>. Prior authorization is required by nearly all insurers. When billing errors occur, BillKarma&rsquo;s data shows patients are overcharged by an average of <strong>$4,200 per case</strong>.</p>
+    <p><strong>Direct answer:</strong> Radiation therapy costs <strong>$10,000 to $120,000</strong> for a full treatment course depending on the modality and number of sessions. IMRT runs <strong>$15,000&ndash;$50,000</strong>; proton therapy can reach <strong>$120,000</strong>. Prior authorization is required by nearly all insurers.</p>
 </div>
 
 <nav class="toc">
@@ -76,7 +77,7 @@ register("radiation-therapy-cost", {
     </tbody>
 </table>
 
-<p>Cost ranges above represent the total bill including treatment planning, simulation, daily delivery, and quality assurance. The daily delivery charge (e.g., one unit of CPT 77386) is just one component of a multi-code billing structure. BillKarma&rsquo;s data shows that when billing errors occur in radiation therapy, patients are overcharged by an average of <strong>$4,200 per case</strong>.</p>
+<p>Cost ranges above represent the total bill including treatment planning, simulation, daily delivery, and quality assurance. The daily delivery charge (e.g., one unit of CPT 77386) is just one component of a multi-code billing structure.</p>
 
 <p>Look up what Medicare pays for your radiation therapy delivery code:</p>
 
@@ -214,7 +215,7 @@ register("radiation-therapy-cost", {
 
 <h2 id="billing-errors">9. Common radiation billing errors</h2>
 
-<p>BillKarma&rsquo;s data shows radiation therapy bills overcharge patients by an average of <strong>$4,200 per case</strong> when errors occur. The most common errors in radiation oncology billing:</p>
+<p>The most common errors in radiation oncology billing:</p>
 
 <ol>
     <li><strong>Wrong number of fractions billed:</strong> The most common error. If your prescription called for 30 fractions but 32 are billed, the overcharge for IMRT delivery plus IGRT add-ons is approximately $1,000 per extra fraction. Count the dates of service on your itemized bill and compare to your treatment calendar.</li>
@@ -225,7 +226,7 @@ register("radiation-therapy-cost", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>Radiation therapy bills are long, complex, and often contain fraction count errors.</strong> <a href="/fight-debt">Use BillKarma&rsquo;s radiation billing audit tools</a> to verify your fraction count, identify upcoded delivery codes, and generate dispute letters targeting the most common $4,200-per-case overcharge errors.
+    <strong>Radiation therapy bills are long, complex, and often contain fraction count errors.</strong> <a href="/fight-debt">Use BillKarma&rsquo;s radiation billing audit tools</a> to verify your fraction count, identify upcoded delivery codes, and generate dispute letters.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -233,7 +234,7 @@ register("radiation-therapy-cost", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does radiation therapy cost in 2026?</h3>
-        <p>Radiation therapy costs vary by modality: conventional EBRT runs $10,000 to $50,000 for a full course, IMRT costs $15,000 to $50,000, stereotactic radiosurgery (CyberKnife, Gamma Knife) runs $20,000 to $100,000, and proton therapy costs $30,000 to $120,000. Most treatments require 20 to 40 sessions over 4 to 8 weeks. When billing errors occur, patients are overcharged by an average of $4,200 per case.</p>
+        <p>Radiation therapy costs vary by modality: conventional EBRT runs $10,000 to $50,000 for a full course, IMRT costs $15,000 to $50,000, stereotactic radiosurgery (CyberKnife, Gamma Knife) runs $20,000 to $100,000, and proton therapy costs $30,000 to $120,000. Most treatments require 20 to 40 sessions over 4 to 8 weeks.</p>
     </div>
     <div class="faq-item">
         <h3>Does insurance cover radiation therapy?</h3>

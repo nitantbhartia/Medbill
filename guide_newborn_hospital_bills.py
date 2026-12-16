@@ -8,6 +8,7 @@ register(
         "title": "Newborn Hospital Bills: What to Expect and How to Audit",
         "meta_description": "The average hospital birth costs $13,811. Parents get 2 separate bills—one for mom, one for baby—and miss errors in both. Here's how to catch them.",
         "published": "2026-02-23",
+        "reviewed_on": "2026-12-15",
         "author": "BillKarma Team",
         "category": "Procedure Costs",
         "faqs": [
@@ -36,11 +37,7 @@ register(
 <p class="lead">
   The arrival of a newborn is one of life&rsquo;s most joyful events&mdash;and one of its most expensive.
   The average hospital birth in the United States costs $13,811 before insurance, and parents routinely
-  receive two separate billing statements they didn&rsquo;t expect: one for the mother, one for the baby.
-  BillKarma&rsquo;s analysis of 6,800+ hospitals found that newborn billing errors appear in nearly 1 in 3
-  maternity and neonatal claims, with the median overbill totaling $1,400&mdash;a figure most families pay
-  without question amid the exhaustion of early parenthood.
-</p>
+  receive two separate billing statements they didn&rsquo;t expect: one for the mother, one for the baby.</p>
 
 <nav class="toc">
   <strong>In this guide</strong>
@@ -230,9 +227,7 @@ register(
 <h2 id="common-errors">4. Common Newborn Billing Errors</h2>
 <p>
   Newborn billing errors are particularly common because two simultaneous admissions create two streams
-  of documentation that must be coded correctly and cross-referenced. Here are the errors BillKarma
-  identifies most frequently in newborn claims.
-</p>
+  of documentation that must be coded correctly and cross-referenced.</p>
 <p>
   <strong>Wrong nursery day count:</strong> The most common newborn billing error. Hospitals sometimes
   bill for the discharge day or miscalculate the total days in the nursery. Always verify by counting
@@ -317,6 +312,8 @@ register(
     to see what else you may qualify for.
   </p>
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
   <h3>Case Study: NICU Billing Error &mdash; $8,400 Overbill Caught</h3>

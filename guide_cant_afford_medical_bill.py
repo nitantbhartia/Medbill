@@ -6,6 +6,7 @@ register("cant-afford-medical-bill", {
     "title": "Can't Afford Your Medical Bill? 7 Options Before It Goes to",
     "meta_description": "Can't pay your medical bill? You have 7 real options — from charity care to payment plans to negotiation. Act before collections and save 50-100% on what you.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -31,7 +32,7 @@ register("cant-afford-medical-bill", {
         },
     ],
     "body": f"""
-<p class="lead">The average American household carries <strong>$4,600 in medical debt</strong>, and a 2024 KFF survey found that <strong>41% of adults — roughly 100 million people — currently have some form of medical debt</strong>. But here is what most people don't know: hospitals would rather work with you than send your bill to collections, where they'll recover only 4-7 cents per dollar. BillKarma's analysis of 6,200 hospitals found that <strong>the median hospital markup is 3.4x the Medicare rate</strong>, which means there is significant room to negotiate down from the sticker price.</p>
+<p class="lead">The average American household carries <strong>$4,600 in medical debt</strong>, and a 2024 KFF survey found that <strong>41% of adults — roughly 100 million people — currently have some form of medical debt</strong>. But here is what most people don't know: hospitals would rather work with you than send your bill to collections, where they'll recover only 4-7 cents per dollar.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -70,7 +71,7 @@ register("cant-afford-medical-bill", {
 
 <h3>Option 1: Check the bill for errors</h3>
 
-<p>Before paying anything, make sure the bill is correct. BillKarma's analysis found that <strong>roughly 1 in 3 hospital bills contain at least one billing error</strong> — duplicate charges, unbundled lab codes, services not received, or charges that should have been covered by insurance. An error in your favor is the fastest way to reduce what you owe.</p>
+<p>Before paying anything, make sure the bill is correct. An error in your favor is the fastest way to reduce what you owe.</p>
 
 <p><a href="/scan">Upload your bill to BillKarma</a> to check for errors. Common findings include:</p>
 

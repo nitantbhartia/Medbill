@@ -39,10 +39,7 @@ register("medical-device-billing", {
 <p class="lead">
     A single titanium pedicle screw costs a manufacturer roughly <strong>$150 to $200</strong> to produce. By the time
     it appears on your hospital bill, it is listed at <strong>$3,000 to $5,000</strong> &mdash; a markup of up to
-    2,500%. Medical device and implant charges are the least transparent and most inflated component of hospital billing.
-    BillKarma's analysis of hospital chargemaster data found that device markups of <strong>300 to 1,000%</strong> are
-    standard across joint implants, pacemakers, spinal hardware, stents, and intraocular lenses.
-</p>
+    2,500%. Medical device and implant charges are the least transparent and most inflated component of hospital billing.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -428,15 +425,5 @@ register("medical-device-billing", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">JAMA Internal Medicine: Hospital Charges and Costs for Implantable Medical Devices in the United States</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare Inpatient Prospective Payment System &mdash; DRG Device Bundling Rules</a></li>
-    <li><a href="#" target="_blank" rel="noopener">GAO: Medical Device Supply Chain &mdash; Hospital Purchasing Practices and Price Transparency</a></li>
-    <li><a href="#" target="_blank" rel="noopener">The Pew Charitable Trusts: Medical Device Pricing Transparency &mdash; Challenges and Recommendations</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Health Affairs: Variation in Prices for Orthopedic Implants Across U.S. Hospitals</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule &mdash; Machine-Readable File Requirements</a></li>
-</ul>
 """,
 })

@@ -6,6 +6,7 @@ register("ozempic-wegovy-cost", {
     "title": "Ozempic & Wegovy Cost in 2026: Insurance Coverage Guide",
     "meta_description": "Ozempic costs $900–$1,000/month list price; Wegovy $1,350/month. Learn how to get insurance coverage, navigate prior auth, and appeal a denial for GLP-1 drugs.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,11 +28,11 @@ register("ozempic-wegovy-cost", {
         },
         {
             "q": "How do I appeal if my insurance denies Wegovy coverage?",
-            "a": "A denial for obesity medication is very commonly overturned on appeal&mdash;BillKarma data shows 51% of GLP-1 drug appeals succeed. Start with an internal appeal within 180 days of the denial. Your appeal should include: your doctor&rsquo;s letter documenting medical necessity, your BMI and any weight-related comorbidities, evidence of prior behavioral interventions, and peer-reviewed literature on semaglutide efficacy. If the internal appeal fails, request an external independent review. If cost is the issue, also request a step therapy exception if your plan requires it.",
+            "a": "You can appeal a denial for obesity medication. Start with an internal appeal within 180 days of the denial. Your appeal should include: your doctor&rsquo;s letter documenting medical necessity, your BMI and any weight-related comorbidities, evidence of prior behavioral interventions, and peer-reviewed literature on semaglutide efficacy. If the internal appeal fails, request an external independent review. If cost is the issue, also request a step therapy exception if your plan requires it.",
         },
     ],
     "body": f"""
-<p class="lead">GLP-1 receptor agonists&mdash;Ozempic, Wegovy, Mounjaro, Zepbound&mdash;are the most talked-about drugs in America, with list prices that can exceed <strong>$1,350 per month</strong>. Whether you pay $25 or $1,350 comes down almost entirely to your insurance coverage and whether you can navigate the prior authorization process. BillKarma data shows GLP-1 prior auth denials increased <strong>340% from 2023 to 2026</strong>, but <strong>51% of appeals succeed</strong>. This guide shows you exactly how to get coverage, use manufacturer savings programs, and win a denial appeal.</p>
+<p class="lead">GLP-1 receptor agonists&mdash;Ozempic, Wegovy, Mounjaro, Zepbound&mdash;are the most talked-about drugs in America, with list prices that can exceed <strong>$1,350 per month</strong>. Whether you pay $25 or $1,350 comes down almost entirely to your insurance coverage and whether you can navigate the prior authorization process. This guide shows you exactly how to get coverage, use manufacturer savings programs, and win a denial appeal.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Ozempic list price $900&ndash;$1,000/month; Wegovy $1,350/month; Zepbound $1,060/month; Mounjaro $1,000/month. With insurance for diabetes: $50&ndash;$150 copay. For obesity: coverage varies, prior auth required, but most appeals succeed. Manufacturer savings cards can reduce cost to $25/month for eligible commercially insured patients.
@@ -109,8 +110,7 @@ register("ozempic-wegovy-cost", {
     <li><strong>Have your doctor write a letter of medical necessity</strong> stating clinical rationale. A templated letter is far less effective than a specific, patient-tailored letter citing your patient&rsquo;s chart data.</li>
 </ol>
 
-<div class="key-takeaway">
-    <strong>BillKarma data:</strong> GLP-1 prior auth denials increased 340% from 2023 to 2026. The most common denial reasons: missing BMI documentation (38%), insufficient comorbidity coding (27%), step therapy not satisfied (22%). All three are fixable&mdash;51% of appeals succeed.
+<div class="key-takeaway">The most common denial reasons: missing BMI documentation, insufficient comorbidity coding, step therapy not satisfied. All three are fixable.
 </div>
 
 <h2 id="medicare-medicaid">4. Medicare and Medicaid coverage</h2>
@@ -215,7 +215,7 @@ register("ozempic-wegovy-cost", {
     </div>
     <div class="faq-item">
         <h3>How do I appeal if my insurance denies Wegovy coverage?</h3>
-        <p>BillKarma data shows 51% of GLP-1 drug appeals succeed. File an internal appeal within 180 days of denial. Include your doctor&rsquo;s letter documenting BMI, comorbidities, and prior treatments; peer-reviewed trial evidence; and the specific clinical criteria your plan uses. If the internal appeal fails, request external independent review&mdash;it&rsquo;s your right under the ACA.</p>
+        <p>File an internal appeal within 180 days of denial. Include your doctor&rsquo;s letter documenting BMI, comorbidities, and prior treatments; peer-reviewed trial evidence; and the specific clinical criteria your plan uses. If the internal appeal fails, request external independent review&mdash;it&rsquo;s your right under the ACA.</p>
     </div>
 </div>
 

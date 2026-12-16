@@ -6,6 +6,7 @@ register("patient-rights-emergency-room", {
     "title": "Your Rights in the Emergency Room: What Hospitals Can",
     "meta_description": "Federal law guarantees your right to ER care regardless of insurance. Learn what EMTALA protects, what hospitals can't do, and how to fight an ER bill.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -230,6 +231,8 @@ register("patient-rights-emergency-room", {
         </tr>
     </tbody>
 </table>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: ER demanded insurance card before treating chest pain</h3>

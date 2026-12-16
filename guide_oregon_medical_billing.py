@@ -6,6 +6,7 @@ register("oregon-medical-billing", {
     "title": "Oregon Medical Billing Rights: Patient Protections Explained",
     "meta_description": "Oregon bans surprise billing, requires charity care up to 400% FPL, and offers free patient advocates. Learn Oregon's medical billing laws and how to use them.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("oregon-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Oregon has some of the nation&rsquo;s strongest patient billing protections &mdash; a surprise billing ban (ORS 743B.524) that predates federal law, mandatory charity care up to 400% FPL at most nonprofit hospitals, and a <strong>free Consumer Assistance Program</strong> that provides billing advocates at no cost to Oregon patients. Yet BillKarma&rsquo;s analysis of 62 Oregon hospitals finds median hospital charges still average 4.2&times; the Medicare rate. Knowing Oregon&rsquo;s laws can save you thousands.</p>
+<p class="lead">Oregon has some of the nation&rsquo;s strongest patient billing protections &mdash; a surprise billing ban (ORS 743B.524) that predates federal law, mandatory charity care up to 400% FPL at most nonprofit hospitals, and a <strong>free Consumer Assistance Program</strong> that provides billing advocates at no cost to Oregon patients. Knowing Oregon&rsquo;s laws can save you thousands.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +41,7 @@ register("oregon-medical-billing", {
         <li><a href="#charity-care">Charity care requirements and how to apply</a></li>
         <li><a href="#real-bill">Annotated Oregon hospital bill</a></li>
         <li><a href="#consumer-assistance">Oregon Consumer Assistance Program (free advocates)</a></li>
-        <li><a href="#major-hospitals">Oregon hospital systems and billing data</a></li>
+        <li><a href="#major-hospitals">Oregon hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Oregon</a></li>
         <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
@@ -137,23 +138,11 @@ register("oregon-medical-billing", {
     <strong>Want to know if your bill was overcharged?</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare pays for any CPT code on your Oregon bill &mdash; then bring that data to your CAP advocate for a stronger negotiation.
 </div>
 
-<h2 id="major-hospitals">5. Oregon hospital systems and billing data</h2>
+<h2 id="major-hospitals">5. Oregon hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Max FPL</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>OHSU Health</td><td>Portland</td><td>5.1&times;</td><td>500% FPL sliding scale</td></tr>
-        <tr><td>Legacy Health</td><td>Portland Metro</td><td>4.3&times;</td><td>400% FPL sliding scale</td></tr>
-        <tr><td>Providence Health &amp; Services</td><td>Statewide</td><td>4.4&times;</td><td>400% FPL sliding scale</td></tr>
-        <tr><td>PeaceHealth</td><td>Eugene/Springfield</td><td>3.9&times;</td><td>400% FPL sliding scale</td></tr>
-        <tr><td>Adventist Health</td><td>Portland/Tillamook</td><td>4.0&times;</td><td>300% FPL sliding scale</td></tr>
-        <tr><td>Samaritan Health Services</td><td>Mid-Willamette Valley</td><td>3.7&times;</td><td>400% FPL sliding scale</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
-<p>BillKarma&rsquo;s analysis of 62 Oregon hospitals finds the median markup over Medicare is 4.2&times;, with OHSU (academic medical center) at 5.1&times; and community hospitals averaging 3.8&times;. Use our <a href="/hospitals/">hospital directory</a> to see grades and markup data for specific Oregon hospitals near you.</p>
+<p>Use our <a href="/hospitals/">hospital directory</a> to see grades and markup data for specific Oregon hospitals near you.</p>
 
 <h2 id="complaints">6. How to file a complaint in Oregon</h2>
 

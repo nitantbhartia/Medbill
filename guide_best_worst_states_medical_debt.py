@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("best-worst-states-medical-debt", {
     "title": "Best and Worst States for Medical Debt Protections",
-    "meta_description": "Patients in top-5 states pay 67% less on identical hospital bills than bottom-5 states. See our full 50-state scorecard on medical debt protections.",
+    "meta_description": "See our full 50-state scorecard on medical debt protections.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("best-worst-states-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead"><strong>BillKarma analysis found that patients in top-5 states pay an average of 67% less on identical hospital bills than patients in bottom-5 states.</strong> The state you live in determines whether a $18,000 hospital bill costs you $0 or $18,000&mdash;not because of your insurance, but because of state law. This guide ranks all 50 states on five critical medical debt protection criteria and shows you exactly what to do based on where you live.</p>
+<p class="lead">The state you live in determines whether a $18,000 hospital bill costs you $0 or $18,000&mdash;not because of your insurance, but because of state law. This guide ranks all 50 states on five critical medical debt protection criteria and shows you exactly what to do based on where you live.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -145,6 +146,8 @@ register("best-worst-states-medical-debt", {
 </table>
 
 <h2 id="case-study-18k">5. Case study: same $18,000 bill in California vs. Mississippi</h2>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>$18,000 emergency appendectomy: $0 in California, $18,000 in Mississippi</h3>

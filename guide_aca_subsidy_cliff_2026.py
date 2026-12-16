@@ -6,6 +6,7 @@ register("aca-subsidy-cliff-2026", {
     "title": "ACA Subsidy Cliff 2026: What to Do If Your Premium Doubled",
     "meta_description": "Enhanced ACA subsidies expired in 2026, raising premiums for 22 million Americans. Learn your coverage options, how to appeal bills, and financial help.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -90,6 +91,8 @@ register("aca-subsidy-cliff-2026", {
 <p><strong>People just above 400% FPL.</strong> This is the true &ldquo;cliff.&rdquo; A single person earning $62,401 gets zero premium subsidies, while someone earning $62,399 still qualifies. The enhanced subsidies had smoothed this cliff away. Now it&rsquo;s back, and a $2 difference in income can mean $3,000+ per year in premium costs.</p>
 
 <p><strong>Older enrollees (50&ndash;64).</strong> ACA premiums are age-rated: insurers can charge older adults up to 3x more than younger adults. A 60-year-old earning $60,000 may face a benchmark Silver plan premium of $1,200/month before subsidies. Under the enhanced formula, that premium was capped at about $425/month. Under the original formula, the subsidy drops significantly, potentially leaving a premium of $700&ndash;$900/month.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Self-employed couple loses $4,800/year in subsidies</h3>

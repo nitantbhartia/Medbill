@@ -6,6 +6,7 @@ register("massachusetts-medical-billing-laws", {
     "title": "Massachusetts Medical Billing Laws: Health Safety Net",
     "meta_description": "Massachusetts has near-universal coverage and unique billing protections including the Health Safety Net, Chapter 93A treble damages, and MassHealth.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("massachusetts-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Massachusetts pioneered universal health coverage in 2006 &mdash; a full four years before the Affordable Care Act &mdash; and maintains the lowest uninsured rate in the nation at roughly 2.5%. But near-universal coverage does not mean zero billing problems. Underinsured residents still face high deductibles, and the state&rsquo;s hospital prices average <strong>3.8&times; over Medicare rates</strong>. The good news: Massachusetts offers uniquely powerful patient protections, including the Health Safety Net (HSN) program, MassHealth retroactive coverage, and Chapter 93A &mdash; a consumer protection law that allows <strong>treble (triple) damages</strong> for unfair billing practices. This guide explains every tool available to Massachusetts patients.</p>
+<p class="lead">Massachusetts pioneered universal health coverage in 2006 &mdash; a full four years before the Affordable Care Act &mdash; and maintains the lowest uninsured rate in the nation at roughly 2.5%. But near-universal coverage does not mean zero billing problems. Underinsured residents still face high deductibles. The good news: Massachusetts offers uniquely powerful patient protections, including the Health Safety Net (HSN) program, MassHealth retroactive coverage, and Chapter 93A &mdash; a consumer protection law that allows <strong>treble (triple) damages</strong> for unfair billing practices. This guide explains every tool available to Massachusetts patients.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -185,7 +186,7 @@ register("massachusetts-medical-billing-laws", {
     <li><strong>Good Faith Estimates.</strong> Under the federal No Surprises Act, uninsured and self-pay patients must receive a Good Faith Estimate before scheduled services. In Massachusetts, this works alongside existing state disclosure requirements.</li>
 </ul>
 
-<p>Use our <a href="/calculator">free calculator</a> to look up the Medicare benchmark for any CPT code and compare it to what your Massachusetts hospital charged. CHIA data shows that Massachusetts hospital prices average 3.8&times; over Medicare &mdash; knowing the benchmark gives you leverage in any dispute or financial assistance negotiation.</p>
+<p>Use our <a href="/calculator">free calculator</a> to look up the Medicare benchmark for any CPT code and compare it to what your Massachusetts hospital charged. Knowing the benchmark gives you leverage in any dispute or financial assistance negotiation.</p>
 
 <h2 id="how-to-dispute">7. How to dispute a Massachusetts hospital bill</h2>
 

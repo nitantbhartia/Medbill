@@ -32,7 +32,7 @@ register("inpatient-vs-outpatient-billing", {
         },
     ],
     "body": f"""
-<p class="lead">The same knee replacement can cost you <strong>$4,800 out-of-pocket at an outpatient surgery center</strong> or <strong>$18,000 at a hospital as an inpatient</strong> — for identical surgery, by the same surgeon. The difference comes down to four words on your chart: &ldquo;admitted as inpatient&rdquo; vs. &ldquo;under observation.&rdquo; According to BillKarma&rsquo;s analysis of hospital pricing data across 6,800+ facilities, the average inpatient markup vs. Medicare is <strong>3.8x</strong> — nearly double the 2.1x average for equivalent outpatient procedures.</p>
+<p class="lead">The same knee replacement can cost you <strong>$4,800 out-of-pocket at an outpatient surgery center</strong> or <strong>$18,000 at a hospital as an inpatient</strong> — for identical surgery, by the same surgeon. The difference comes down to four words on your chart: &ldquo;admitted as inpatient&rdquo; vs. &ldquo;under observation.&rdquo;</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

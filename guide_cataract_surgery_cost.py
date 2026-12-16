@@ -32,7 +32,7 @@ register("cataract-surgery-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Cataract surgery is the most common surgery performed in the United States&mdash;more than 4 million procedures each year. For Medicare patients, the out-of-pocket cost can be close to zero for a standard procedure. But the bill can climb to <strong>$5,000 or more per eye</strong> when premium lens upgrades, laser add-ons, and facility fees enter the picture. This guide breaks down every cost component, explains exactly what Medicare and commercial insurance cover, and shows you how to spot the billing errors that appear in <strong>26% of cataract surgery claims</strong> according to BillKarma&rsquo;s claims data.</p>
+<p class="lead">Cataract surgery is the most common surgery performed in the United States&mdash;more than 4 million procedures each year. For Medicare patients, the out-of-pocket cost can be close to zero for a standard procedure. But the bill can climb to <strong>$5,000 or more per eye</strong> when premium lens upgrades, laser add-ons, and facility fees enter the picture. This guide breaks down every cost component, explains exactly what Medicare and commercial insurance cover.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
     <strong>Direct answer:</strong> Without insurance, cataract surgery costs <strong>$3,500&ndash;$7,000 per eye</strong> for a standard procedure. With Medicare, you pay only the 20% coinsurance after your $283 Part B deductible (2026)&mdash;typically <strong>$200&ndash;$500 out of pocket per eye</strong> for the basic procedure. Medigap plans cover the 20%, bringing your cost to near zero. Premium IOL lenses ($1,500&ndash;$3,000/eye) and laser-assisted surgery ($500&ndash;$1,500/eye) are <strong>never covered</strong> by Medicare or commercial insurance.
@@ -157,7 +157,7 @@ register("cataract-surgery-cost", {
 
 <h2 id="billing-errors">6. Common billing errors to look for</h2>
 
-<p>BillKarma&rsquo;s analysis of ophthalmology claims found billing errors in <strong>26% of cataract surgery claims</strong>. The most common errors are:</p>
+<p>The most common errors are:</p>
 
 <ul>
     <li><strong>Upcoding 66984 to 66982:</strong> The most frequent error. Some billing departments routinely use the complex code (66982) for all cataract procedures to collect a higher reimbursement. Check your operative note&mdash;if the surgeon&rsquo;s notes describe a routine procedure with no complications or special techniques, billing 66982 is incorrect.</li>
@@ -208,9 +208,7 @@ register("cataract-surgery-cost", {
     </div>
 </div>
 
-<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">
-    <strong>Received a cataract surgery bill you think is wrong?</strong><br>
-    BillKarma finds billing errors in 26% of ophthalmology claims. Upload your bill and we&rsquo;ll flag every line item that doesn&rsquo;t add up&mdash;and show you exactly how to dispute it.
+<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">Upload your bill and we&rsquo;ll flag every line item that doesn&rsquo;t add up&mdash;and show you exactly how to dispute it.
     <br><br>
     <a href="/fight-debt" style="background:#2563eb;color:#fff;padding:0.5rem 1.25rem;border-radius:4px;text-decoration:none;font-weight:600;">Fight your bill &rarr;</a>
 </div>

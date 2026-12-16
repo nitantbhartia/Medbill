@@ -6,6 +6,7 @@ register("sued-for-medical-debt", {
     "title": "Sued for Medical Debt? How to Defend Yourself in 2026",
     "meta_description": "Got a lawsuit summons for medical debt? Don't ignore it. Learn how to respond, raise defenses like expired SOL, and avoid a default judgment — step by step.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("sued-for-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">Debt collectors file over <strong>4 million lawsuits per year</strong> in the United States, and medical debt is one of the most common categories. But here is the number that matters: according to court records analyzed by the CFPB, <strong>over 70% of these lawsuits end in default judgment</strong> — meaning the consumer never responded. BillKarma's review of medical debt cases found that <strong>42% of patients who did respond and raised a defense saw the case dismissed, reduced, or settled for less than 30% of the claimed amount</strong>. Showing up is more than half the battle.</p>
+<p class="lead">Debt collectors file over <strong>4 million lawsuits per year</strong> in the United States, and medical debt is one of the most common categories. But here is the number that matters: according to court records analyzed by the CFPB, <strong>over 70% of these lawsuits end in default judgment</strong> — meaning the consumer never responded. Showing up is more than half the battle.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -138,7 +139,7 @@ register("sued-for-medical-debt", {
 
 <h3>Defense 3: Incorrect amount</h3>
 
-<p>Challenge the amount if it doesn't match your original bill, includes unauthorized fees, or doesn't account for insurance payments. BillKarma's analysis found that <strong>12% of collection lawsuit amounts were higher than the original hospital bill</strong>, with unexplained additions. <a href="/scan">Running your original bill through BillKarma</a> can identify duplicate charges, unbundled codes, and other errors that reduce the valid amount.</p>
+<p>Challenge the amount if it doesn't match your original bill, includes unauthorized fees, or doesn't account for insurance payments. <a href="/scan">Running your original bill through BillKarma</a> can identify duplicate charges, unbundled codes, and other errors that reduce the valid amount.</p>
 
 <h3>Defense 4: Billing errors in the original charges</h3>
 

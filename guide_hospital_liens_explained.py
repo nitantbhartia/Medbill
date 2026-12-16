@@ -6,6 +6,7 @@ register("hospital-liens-explained", {
     "title": "Hospital Liens: What They Are and How to Fight Them (2026)",
     "meta_description": "A hospital lien lets hospitals claim part of your injury settlement. Learn how liens work, your rights, and strategies to reduce or eliminate them.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -173,6 +174,8 @@ register("hospital-liens-explained", {
     <li><strong>Itemized bill review:</strong> Request a fully itemized bill and check for duplicate charges, unbundled services, upcoded procedures, and charges for services not actually provided. See our <a href="/guides/how-to-get-itemized-hospital-bill/">itemized bill guide</a> for how to request and review one.</li>
     <li><strong>Insurance rate comparison:</strong> If you have health insurance, compare the lien amount against what your insurer would have paid for the same services. The gap between billed charges and negotiated rates is often 50&ndash;80%.</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: lien invalidated on procedural grounds</h3>

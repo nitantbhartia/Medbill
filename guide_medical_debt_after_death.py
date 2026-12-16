@@ -6,6 +6,7 @@ register("medical-debt-after-death", {
     "title": "Medical Debt After Death: Who Is Responsible? (2026)",
     "meta_description": "When someone dies with medical debt, the estate may owe but family rarely does. Learn who is responsible, community property rules, and how to respond.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -89,6 +90,8 @@ register("medical-debt-after-death", {
 </table>
 
 <p>In the remaining <strong>41 common-law states</strong>, a surviving spouse is generally not responsible for the deceased spouse&rsquo;s medical debt unless they co-signed a financial agreement or personally guaranteed payment. The debt is the estate&rsquo;s responsibility only.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $47,000 in medical debt after a spouse&rsquo;s death in California</h3>
@@ -191,15 +194,5 @@ register("medical-debt-after-death", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Consumer Financial Protection Bureau: What Happens to Debt When Someone Dies</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Federal Trade Commission: Debts and Deceased Relatives FAQ</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicaid Estate Recovery Overview</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Consumer Law Center: Surviving Debt (Medical Debt Chapter)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Bar Association: Community Property and Debt After Death</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Academy of Elder Law Attorneys: Medicaid Planning and Estate Recovery</a></li>
-</ul>
 """,
 })

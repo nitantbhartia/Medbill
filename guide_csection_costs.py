@@ -6,6 +6,7 @@ register("how-much-does-c-section-cost", {
     "title": "How Much Does a C-Section Cost in 2026? Full Breakdown",
     "meta_description": "Average C-section costs $23,000-$28,000 before insurance. See what you'll actually pay with or without coverage, plus 5 ways to lower your bill.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -87,6 +88,8 @@ register("how-much-does-c-section-cost", {
         <tr><td>Newborn care</td><td>Pediatrician exam, hearing screen, metabolic tests, nursery</td><td>$1,500&ndash;$3,000</td></tr>
     </tbody>
 </table>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Example bill: planned C-section at a suburban hospital</h3>

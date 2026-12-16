@@ -6,6 +6,7 @@ register("medical-debt-statute-of-limitations", {
     "title": "Medical Debt Statute of Limitations by State (2026)",
     "meta_description": "Can they still sue you? Look up your state's exact deadline. Most are 3-6 years. Free 50-state table with timeframes, exceptions, and what resets the clock.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -31,7 +32,7 @@ register("medical-debt-statute-of-limitations", {
         },
     ],
     "body": f"""
-<p class="lead">Medical debt weighs on roughly <strong>100 million Americans — about 41% of adults</strong>, according to a <a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">2022 KFF survey</a>. But most people carrying that debt don&rsquo;t know it has a legal expiration date. After the statute of limitations passes, collectors lose the power to sue you in court — and BillKarma&rsquo;s review of bills referred to collections found that <strong>38% contained billing errors that predated the collections referral</strong>, errors that should have been disputed before the debt was ever sold. Understanding your state&rsquo;s rules can mean the difference between paying thousands you don&rsquo;t legally owe and confidently moving on.</p>
+<p class="lead">Medical debt weighs on roughly <strong>100 million Americans — about 41% of adults</strong>, according to a <a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">2022 KFF survey</a>. But most people carrying that debt don&rsquo;t know it has a legal expiration date. After the statute of limitations passes, collectors lose the power to sue you in court. Understanding your state&rsquo;s rules can mean the difference between paying thousands you don&rsquo;t legally owe and confidently moving on.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

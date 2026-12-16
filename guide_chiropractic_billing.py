@@ -69,7 +69,7 @@ register("chiropractic-billing", {
     </tbody>
 </table>
 
-<p>The spine has 5 regions: cervical (neck), thoracic (mid-back), lumbar (low back), sacral, and pelvic. The most commonly billed code is <strong>98941</strong> (3&ndash;4 regions), which covers a typical full-spine adjustment. If your chiropractor only adjusted your low back and neck (2 regions), the correct code is <strong>98940</strong>&mdash;not 98941. BillKarma data shows that 38% of chiropractic bills use 98941 (3&ndash;4 regions) when the visit notes support only 98940 (1&ndash;2 regions), making region upcoding the most common chiropractic billing error.</p>
+<p>The spine has 5 regions: cervical (neck), thoracic (mid-back), lumbar (low back), sacral, and pelvic. The most commonly billed code is <strong>98941</strong> (3&ndash;4 regions), which covers a typical full-spine adjustment. If your chiropractor only adjusted your low back and neck (2 regions), the correct code is <strong>98940</strong>&mdash;not 98941.</p>
 
 {_embed(mode="cost", cpt="98941", title="Look up chiropractic costs", subtitle="See what Medicare pays for spinal manipulation in your area.")}
 
@@ -131,6 +131,8 @@ register("chiropractic-billing", {
 </ul>
 
 <p>Medicare is particularly strict: the moment a patient reaches maximum improvement, all subsequent chiropractic visits are classified as maintenance and will not be reimbursed. The chiropractor is required to issue an Advance Beneficiary Notice (ABN) informing the patient that Medicare will not pay, <strong>before</strong> providing the maintenance visit. If the chiropractor does not give you an ABN and Medicare denies the claim, the chiropractor cannot bill you for the visit.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: 40 visits billed when insurance covers 20&mdash;patient stuck with $3,200</h3>

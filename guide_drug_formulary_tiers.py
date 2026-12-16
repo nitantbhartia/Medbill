@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("how-drug-formulary-tiers-work", {
     "title": "How Drug Formulary Tiers Work & How to Pay Less (2026)",
-    "meta_description": "Most insurance plans use a 5-tier drug formulary. Learn what each tier costs, how to request a tier exception, what step therapy means, and why 41% of specialty drug patients overpay.",
+    "meta_description": "Most insurance plans use a 5-tier drug formulary. Learn what each tier costs, how to request a tier exception, what step therapy means.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -31,7 +32,7 @@ register("how-drug-formulary-tiers-work", {
         },
     ],
     "body": f"""
-<p class="lead">Your insurance plan&rsquo;s formulary is a list of covered drugs with each drug assigned to a &ldquo;tier&rdquo; that determines how much you pay. BillKarma data shows that <strong>41% of patients on specialty drugs pay more than they need to</strong> because they don&rsquo;t know how to request exceptions, use manufacturer assistance, or compare tier placement across plans. Here is exactly how the tier system works and how to use it to your advantage.</p>
+<p class="lead">Your insurance plan&rsquo;s formulary is a list of covered drugs with each drug assigned to a &ldquo;tier&rdquo; that determines how much you pay. Here is exactly how the tier system works and how to use it to your advantage.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
     <strong>The key move most patients miss:</strong> Before filling a prescription, look up your drug&rsquo;s tier in your plan&rsquo;s formulary. If it is Tier 3 or higher, ask your doctor whether a lower-tier equivalent exists. If there is no adequate lower-tier option, ask your doctor to submit a formulary exception or tier exception request. This single step can save hundreds of dollars per month.
@@ -174,6 +175,8 @@ register("how-drug-formulary-tiers-work", {
     <li>You are close to your out-of-pocket maximum and every dollar of drug spend counts</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $4,800/year saved by switching tiers at open enrollment</h3>
     <p><strong>Situation:</strong> James takes a Tier 5 specialty biologic for rheumatoid arthritis, costing him $650/month in coinsurance. His insurer uses an accumulator program, so the manufacturer&rsquo;s copay card had no effect on his OOP max.</p>
@@ -225,12 +228,7 @@ register("how-drug-formulary-tiers-work", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicare Part D Formulary Requirements</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Inflation Reduction Act &mdash; Medicare Drug Price Negotiation and Part D Out-of-Pocket Cap</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Prescription Drug Cost-Sharing in Marketplace Plans (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Social Security Administration: Medicare Extra Help (Low Income Subsidy)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">AHIP: Drug Formulary Management and Step Therapy Guidelines</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Academy for State Health Policy: Accumulator Adjustment Program State Laws (2025)</a></li>
+    <li><a href="https://www.medicare.gov/health-drug-plans/part-d" target="_blank" rel="noopener">Medicare.gov &mdash; Medicare drug coverage (Part D)</a></li>
 </ul>
 """,
 })

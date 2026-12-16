@@ -91,6 +91,8 @@ register("hip-replacement-surgery-cost", {
     </tbody>
 </table>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>$48,000 vs. $22,000 for the same surgery</h3>
     <p>A 62-year-old in Phoenix compared prices for total hip replacement. The academic medical center quoted $48,000; a community hospital quoted $34,000; and an orthopedic ASC quoted $22,000. All three used the same implant brand. She chose the ASC and saved <strong>$26,000</strong>. Her insurance covered it at the ASC with a lower copay too.</p>

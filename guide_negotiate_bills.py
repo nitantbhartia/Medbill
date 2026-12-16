@@ -6,6 +6,7 @@ register("how-to-negotiate-medical-bills", {
     "title": "How to Negotiate Medical Bills: Scripts That Work (2026)",
     "meta_description": "Practical scripts and strategies to negotiate your medical bill down by 30-60%. Works whether you have insurance or not. Examples with dollar amounts.",
     "published": "2026-02-18",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -98,6 +99,8 @@ register("how-to-negotiate-medical-bills", {
 <p><strong>Typical result:</strong> 30&ndash;60% reduction.</p>
 
 
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Phone script</h3>

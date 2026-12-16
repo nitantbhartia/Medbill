@@ -6,6 +6,7 @@ register("how-to-get-medical-bills-reduced", {
     "title": "How to Get Medical Bills Reduced After Insurance Pays",
     "meta_description": "Still owe thousands after insurance? 7 proven strategies to reduce your medical bills after insurance pays, with negotiation scripts and aid.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -273,6 +274,8 @@ register("how-to-get-medical-bills-reduced", {
 <p><strong>Final bill: $3,161.81</strong> &mdash; a 74% reduction from the original $12,000 charge, achieved by combining error correction, rate negotiation, a prompt-pay discount, and financial assistance. The patient paid $3,200 (rounded) on a 12-month, 0% interest payment plan.</p>
 
 {_embed(mode="cost", cpt="99285", title="Check your ER bill against Medicare rates", subtitle="Enter the CPT code from your emergency room bill to see the Medicare benchmark.")}
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Single mother reduces $8,400 orthopedic bill to $1,200</h3>

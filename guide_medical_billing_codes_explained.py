@@ -6,6 +6,7 @@ register("medical-billing-codes-explained", {
     "title": "Medical Billing Codes Explained: CPT",
     "meta_description": "Confused by medical billing codes? Plain-English guide to CPT, ICD-10, HCPCS, and DRG codes on your hospital bill. Learn to spot upcoding and billing errors.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -275,6 +276,8 @@ register("medical-billing-codes-explained", {
 <p>Contact the billing department with specific code-level objections. Instead of saying &ldquo;my bill is too high,&rdquo; say: &ldquo;CPT 99215 was billed for a 20-minute routine follow-up. The documentation supports a Level 3 visit, CPT 99213. I&rsquo;m requesting a coding review and adjustment.&rdquo; Billing departments take code-level disputes far more seriously than general complaints.</p>
 
 {_embed(mode="cost", cpt="99213", title="Compare your bill to Medicare rates", subtitle="Enter any CPT code to see what Medicare pays in your area.")}
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Upcoding caught on an ER bill &mdash; $1,800 saved</h3>

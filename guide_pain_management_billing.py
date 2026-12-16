@@ -6,6 +6,7 @@ register("pain-management-billing", {
     "title": "Pain Management Billing: Injections, Procedures & Insurance (2026)",
     "meta_description": "Epidural injections, nerve blocks, and spinal cord stimulators generate some of the most error-prone bills in medicine. Learn CPT codes, prior auth rules, and how to catch upcoding.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -31,7 +32,7 @@ register("pain-management-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Pain management is one of the most procedure-intensive specialties in medicine — and one of the most billing-error-prone. BillKarma data shows <strong>pain management billing errors affect 38% of procedure claims</strong>, with urine drug test upcoding as the single most common issue. Procedures range from epidural steroid injections at <strong>$1,000–$3,500 each</strong> to spinal cord stimulator implants costing <strong>$30,000–$80,000</strong>. Prior authorization is almost always required. Here is what every patient needs to know before, during, and after a pain management procedure.</p>
+<p class="lead">Pain management is one of the most procedure-intensive specialties in medicine — and one of the most billing-error-prone. Procedures range from epidural steroid injections at <strong>$1,000–$3,500 each</strong> to spinal cord stimulator implants costing <strong>$30,000–$80,000</strong>. Prior authorization is almost always required. Here is what every patient needs to know before, during, and after a pain management procedure.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -158,12 +159,12 @@ register("pain-management-billing", {
 
 <h2 id="billing-errors">7. Common billing errors to catch</h2>
 
-<p>Pain management billing errors affect 38% of procedure claims in BillKarma's review data. Here are the patterns most worth checking:</p>
+<p>Here are the patterns most worth checking:</p>
 
 <ul>
     <li><strong>Wrong CPT for injection approach:</strong> Interlaminar ESI (62323) and transforaminal ESI (64483) are different procedures with different CPT codes and different reimbursement rates. Verify the code matches the approach documented in the procedure note.</li>
     <li><strong>Billing with and without fluoroscopy guidance simultaneously:</strong> The "with imaging" and "without imaging" codes for the same procedure should never appear together on the same claim. If you see both, one is erroneous.</li>
-    <li><strong>Urine drug test upcoding (80305 to 80307):</strong> As detailed above — the single most common pain management billing error BillKarma identifies. Review every UDS charge on your bill.</li>
+    <li>Review every UDS charge on your bill.</li>
     <li><strong>Bilateral procedure billing errors:</strong> Some insurers require a bilateral modifier (modifier -50) when the same injection is given on both sides. Others require two separate line items. Incorrect modifier use can result in underpayment (passed to you) or duplicate billing.</li>
     <li><strong>Wrong place-of-service code:</strong> Procedures done in an office, ambulatory surgery center (ASC), or hospital outpatient department have different facility fees and reimbursement rates. The place-of-service code must match the actual setting.</li>
     <li><strong>Evaluation and management (E&M) billed on the same day as a procedure:</strong> When a separate, significant E&M service occurred on the same day as a procedure, it can be billed with a modifier (-25). Without documentation of a separately identifiable E&M service, billing both is an error.</li>
@@ -196,7 +197,7 @@ register("pain-management-billing", {
 
     <div class="faq-item">
         <h3>Why is my urine drug test from a pain management clinic so expensive?</h3>
-        <p>Urine drug screens are frequently upcoded from basic immunoassay tests ($30–$150, CPT 80305/80306) to high-complexity mass spectrometry panels ($500–$2,000, CPT 80307). BillKarma identifies this as the most common pain management billing error. Verify which code was billed and whether it matches the test actually performed. This is one of the most actively investigated billing fraud patterns in the country.</p>
+        <p>Urine drug screens are frequently upcoded from basic immunoassay tests ($30–$150, CPT 80305/80306) to high-complexity mass spectrometry panels ($500–$2,000, CPT 80307). Verify which code was billed and whether it matches the test actually performed. This is one of the most actively investigated billing fraud patterns in the country.</p>
     </div>
 
     <div class="faq-item">

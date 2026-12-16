@@ -8,6 +8,7 @@ register(
         "title": "How to Use Your HSA or FSA to Pay Medical Bills",
         "meta_description": "HSA contribution limits hit $4,300 in 2026. Learn which medical expenses qualify, how to use HSA and FSA funds strategically, and why your HSA beats a.",
         "published": "2026-02-23",
+        "reviewed_on": "2026-12-15",
         "author": "BillKarma Team",
         "category": "Insurance Basics",
         "faqs": [
@@ -35,9 +36,7 @@ register(
         "body": f"""
 <p class="lead">
   Health Savings Accounts and Flexible Spending Accounts are among the most underutilized tools in personal finance.
-  BillKarma&rsquo;s analysis of 6,800+ hospitals found that fewer than 1 in 5 patients with HSA-eligible accounts
-  use them optimally&mdash;many pay bills by credit card and carry interest charges on expenses that could have been
-  covered tax-free. With HSA contribution limits reaching $4,300 for individuals and $8,550 for families in 2026,
+  With HSA contribution limits reaching $4,300 for individuals and $8,550 for families in 2026,
   the tax advantage alone is worth hundreds of dollars annually for most account holders.
 </p>
 
@@ -349,6 +348,8 @@ register(
     to make sure the bills you&rsquo;re paying are actually yours to pay.
   </p>
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
   <h3>Case Study: HSA Triple Tax Advantage vs. Credit Card</h3>

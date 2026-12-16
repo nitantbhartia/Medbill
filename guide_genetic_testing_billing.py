@@ -6,6 +6,7 @@ register("genetic-testing-billing", {
     "title": "Genetic Testing Bills: Insurance Coverage",
     "meta_description": "Genetic tests cost $250-$10,000 and surprise bills are common. Learn about BRCA, prenatal, and pharmacogenomic testing costs, insurance pre-auth rules, and.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -69,7 +70,7 @@ register("genetic-testing-billing", {
     </tbody>
 </table>
 
-<p>The gap between what a test costs to run ($100&ndash;$500 for most panels) and what labs bill insurance ($2,000&ndash;$10,000) is where the profit&mdash;and the surprise bills&mdash;come from. BillKarma's analysis of genetic testing claims found that 31% of patients who received surprise bills were charged more than 10x the lab's self-pay price. When insurance denies the claim, the lab sends the full billed amount to the patient.</p>
+<p>The gap between what a test costs to run ($100&ndash;$500 for most panels) and what labs bill insurance ($2,000&ndash;$10,000) is where the profit&mdash;and the surprise bills&mdash;come from. When insurance denies the claim, the lab sends the full billed amount to the patient.</p>
 
 <div class="key-takeaway">
     <strong>Always ask before testing:</strong> "Which lab will perform this test? Is that lab in-network with my insurance? Has pre-authorization been obtained?" If you already have a bill, <a href="/scan">scan it with BillKarma</a>&mdash;we flag inflated lab charges and out-of-network billing in seconds.
@@ -130,6 +131,8 @@ register("genetic-testing-billing", {
 </div>
 
 <p>The insurer paid $2,100 toward the BRCA analysis (81162) and denied the other two genetic codes as "not pre-authorized." The lab sent the patient a bill for <strong>$5,700</strong>.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $7,800 BRCA test bill reduced to $250</h3>

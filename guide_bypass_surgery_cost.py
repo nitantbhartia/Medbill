@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("heart-bypass-surgery-cost", {
     "title": "How Much Does Heart Bypass Surgery Cost in 2026?",
-    "meta_description": "Heart bypass surgery (CABG) costs $70,000–$200,000+. Medicare pays $25,000–$40,000. Learn what drives costs, CPT codes, and how to avoid the 41% cardiac billing error rate.",
+    "meta_description": "Heart bypass surgery (CABG) costs $70,000–$200,000+. Medicare pays $25,000–$40,000. Learn what drives costs, CPT codes, and how to check your bill for errors.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -33,7 +33,7 @@ register("heart-bypass-surgery-cost", {
     ],
     "body": f"""
 <div class="answer-box">
-    <p><strong>Direct answer:</strong> Heart bypass surgery costs <strong>$70,000 to $200,000+</strong> depending on the number of bypasses and the facility. Medicare pays <strong>$25,000 to $40,000</strong>. Commercial insurance typically covers 80%+ after your deductible, leaving most insured patients with <strong>$3,000 to $10,000</strong> out of pocket. Cardiac bills carry the highest billing error rate of any specialty&mdash;41%&mdash;making itemized bill review essential.</p>
+    <p><strong>Direct answer:</strong> Heart bypass surgery costs <strong>$70,000 to $200,000+</strong> depending on the number of bypasses and the facility. Medicare pays <strong>$25,000 to $40,000</strong>. Commercial insurance typically covers 80%+ after your deductible, leaving most insured patients with <strong>$3,000 to $10,000</strong> out of pocket. Cardiac bills have many separate charges, so ask for the itemized bill and review it.</p>
 </div>
 
 <nav class="toc">
@@ -76,7 +76,7 @@ register("heart-bypass-surgery-cost", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s analysis of cardiac billing data shows that cardiac surgical bills carry a <strong>41% error rate</strong>&mdash;the highest of any medical specialty. The combination of multiple simultaneous CPT codes, add-on procedures, and extended ICU stays creates significant opportunity for billing errors and upcoding.</p>
+<p>The combination of multiple simultaneous CPT codes, add-on procedures, and extended ICU stays creates significant opportunity for billing errors and upcoding.</p>
 
 <p>Look up the Medicare benchmark for your bypass surgery CPT code:</p>
 
@@ -162,7 +162,7 @@ register("heart-bypass-surgery-cost", {
 
 <h2 id="billing-errors">7. Cardiac billing errors and how to catch them</h2>
 
-<p>BillKarma&rsquo;s data shows cardiac surgery generates the highest billing error rate of any specialty at <strong>41%</strong>. Common errors in bypass surgery billing include:</p>
+<p>Common errors in bypass surgery billing include:</p>
 
 <ol>
     <li><strong>Duplicate procedure billing:</strong> The same CPT code billed by both the hospital (technical component) and the surgeon (professional component) when only one charge is appropriate.</li>

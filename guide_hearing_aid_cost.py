@@ -6,6 +6,7 @@ register("hearing-aid-cost", {
     "title": "Hearing Aid Cost & Insurance Coverage in 2026",
     "meta_description": "Hearing aids cost $200–$7,000/pair in 2026. Medicare covers $0 for traditional aids, but OTC options are now legal. See HCPCS codes, state Medicaid coverage, and how to spot billing fraud.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -179,7 +180,7 @@ register("hearing-aid-cost", {
 
 <h2 id="billing-fraud">7. Billing fraud: Medicare&rsquo;s most-targeted category</h2>
 
-<p>Hearing aid billing fraud is among the most actively investigated categories in Medicare Advantage audits. BillKarma&rsquo;s data confirms this pattern&mdash;hearing aid billing fraud is one of Medicare&rsquo;s most targeted fraud categories, with the OIG issuing multiple enforcement actions annually.</p>
+<p>Hearing aid billing fraud is among the most actively investigated categories in Medicare Advantage audits.</p>
 
 <p>Common fraud patterns to watch for on your EOB:</p>
 

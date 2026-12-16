@@ -6,6 +6,7 @@ register("colonoscopy-billing", {
     "title": "Colonoscopy Billing",
     "meta_description": "A preventive colonoscopy is free under ACA — until a polyp is removed. Learn how the reclassification loophole works, what the 2023 federal rule changed, and.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("colonoscopy-billing", {
         },
     ],
     "body": f"""
-<p class="lead">BillKarma\u2019s analysis of billing records across 6,800+ hospitals found that <strong>nearly 1 in 4 preventive colonoscopy claims</strong> is reclassified to a diagnostic or therapeutic code when a polyp is removed during the procedure &mdash; generating an average unexpected patient bill of <strong>$871</strong> per claim. A 2023 federal rule was designed to close this gap, but enforcement remains uneven: a <a href="https://www.kff.org/private-insurance/issue-brief/preventive-services-aca-colonoscopy-cost-sharing/" target="_blank" rel="noopener">2023 KFF analysis</a> found that millions of Americans on grandfathered or self-insured plans are still unprotected. Here\u2019s exactly how the colonoscopy loophole works, who it hits hardest, and what you can do about a bill that shouldn\u2019t have arrived in the first place.</p>
+<p class="lead">A preventive colonoscopy can be billed as diagnostic when a polyp is removed. A 2023 federal rule was designed to close this gap, but enforcement remains uneven: a <a href="https://www.kff.org/private-insurance/issue-brief/preventive-services-aca-colonoscopy-cost-sharing/" target="_blank" rel="noopener">2023 KFF analysis</a> found that millions of Americans on grandfathered or self-insured plans are still unprotected. Here\u2019s exactly how the colonoscopy loophole works, who it hits hardest, and what you can do about a bill that shouldn\u2019t have arrived in the first place.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

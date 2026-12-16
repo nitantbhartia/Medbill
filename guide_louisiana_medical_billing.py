@@ -6,6 +6,7 @@ register("louisiana-medical-billing", {
     "title": "Louisiana Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Louisiana expanded Medicaid under LA RS 46:446.1 covering 138% FPL. Learn the 3-year debt SOL, charity hospital legacy system, and how to cut your bill. Free scan.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("louisiana-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Louisiana is home to <strong>approximately 140 licensed hospitals</strong>, including a legacy network of publicly funded facilities that has served low-income patients for nearly a century. Since expanding Medicaid in 2016 under LA RS 46:446.1, Louisiana has covered over 700,000 previously uninsured residents. Yet BillKarma&rsquo;s analysis of Louisiana hospital charge data found a median markup of <strong>3.9&times; Medicare rates</strong> for uninsured and out-of-network patients &mdash; and Louisiana&rsquo;s 3-year prescriptive period on medical debt is among the shortest in the nation. This guide explains every protection available to Louisiana patients.</p>
+<p class="lead">Louisiana is home to <strong>approximately 140 licensed hospitals</strong>, including a legacy network of publicly funded facilities that has served low-income patients for nearly a century. Since expanding Medicaid in 2016 under LA RS 46:446.1, Louisiana has covered over 700,000 previously uninsured residents. This guide explains every protection available to Louisiana patients.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

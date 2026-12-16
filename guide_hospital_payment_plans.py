@@ -6,6 +6,7 @@ register("hospital-payment-plans", {
     "title": "Hospital Payment Plans: 0% Interest Options (2026)",
     "meta_description": "Most hospitals offer interest-free payment plans but don't advertise them. Here's how to get one, what to negotiate, and traps to avoid.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -31,7 +32,7 @@ register("hospital-payment-plans", {
         },
     ],
     "body": f"""
-<p class="lead">Hospital payment plans are one of the most underused tools in medical billing. They are almost always <strong>0% interest</strong>, yet a Federal Reserve survey found that <strong>37% of Americans who couldn't pay a medical bill put it on a credit card</strong> — paying 20-30% APR on debt that could have been interest-free. BillKarma's review of payment plan policies at 5,800 hospitals found that <strong>94% offered zero-interest installments</strong>, with terms ranging from 6 to 60 months. Here is how to negotiate the best terms.</p>
+<p class="lead">Hospital payment plans are one of the most underused tools in medical billing. They are almost always <strong>0% interest</strong>, yet a Federal Reserve survey found that <strong>37% of Americans who couldn't pay a medical bill put it on a credit card</strong> — paying 20-30% APR on debt that could have been interest-free. Here is how to negotiate the best terms.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -81,7 +82,7 @@ register("hospital-payment-plans", {
 
 <p><strong>For-profit hospitals</strong> are not legally required to offer payment plans, but virtually all do. Collecting some money monthly is better for them than writing off the debt or selling it for pennies.</p>
 
-<p>BillKarma data shows that <strong>94% of hospitals offer 0% interest payment plans</strong>, and the average maximum plan length is 24 months. Many hospitals will extend to 36-60 months for larger balances if you ask.</p>
+<p>Many hospitals will extend to 36-60 months for larger balances if you ask.</p>
 
 <h2 id="how-to-negotiate">3. How to negotiate terms</h2>
 
@@ -166,7 +167,7 @@ register("hospital-payment-plans", {
         <tr><th>Red flag</th><th>What it means</th><th>What to do</th></tr>
     </thead>
     <tbody>
-        <tr><td>Interest above 0%</td><td>Some hospitals try to charge 5-18% on payment plans</td><td>Push back — 94% of hospitals offer 0%. Ask if financial assistance rates apply.</td></tr>
+        <tr><td>Interest above 0%</td><td>Some hospitals try to charge 5-18% on payment plans</td><td>Push back — many hospitals offer 0%. Ask if financial assistance rates apply.</td></tr>
         <tr><td>Acceleration clause</td><td>One missed payment makes the entire balance due immediately</td><td>Ask for a grace period (at least 15 days) and a warning letter before acceleration</td></tr>
         <tr><td>Credit bureau reporting</td><td>Some hospitals report payment plans as "in collections"</td><td>Confirm in writing that on-time payment plan accounts will not be reported negatively</td></tr>
         <tr><td>Automatic bank draft required</td><td>Hospital wants access to pull from your account</td><td>You can agree if comfortable, but request the right to cancel auto-draft with 30 days notice</td></tr>
@@ -221,7 +222,7 @@ register("hospital-payment-plans", {
 
     <div class="faq-item">
         <h3>Are hospital payment plans interest-free?</h3>
-        <p>BillKarma's review of 5,800 hospitals found that 94% offer 0% interest payment plans. Under IRS rules, nonprofit hospitals cannot charge more than the applicable federal rate on financial assistance accounts. Always confirm the 0% rate in writing before making your first payment.</p>
+        <p>Under IRS rules, nonprofit hospitals cannot charge more than the applicable federal rate on financial assistance accounts. Always confirm the 0% rate in writing before making your first payment.</p>
     </div>
 
     <div class="faq-item">

@@ -6,6 +6,7 @@ register("virginia-medical-billing-laws", {
     "title": "Virginia Medical Billing Laws: Balance Billing Protections",
     "meta_description": "Virginia's HB 1251 bans surprise balance bills. Learn Virginia charity care rules, medical debt protections, wage garnishment limits, and how to dispute.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("virginia-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Virginia&rsquo;s balance billing law (HB 1251) bans surprise out-of-network bills at in-network facilities &mdash; yet <strong>most Virginia patients never invoke it</strong>. Meanwhile, Virginia&rsquo;s wage garnishment protections are among the strongest in the country: <strong>75% of disposable earnings are exempt</strong>, compared to the federal floor of just 75% of the amount above 30&times; minimum wage. <strong>BillKarma&rsquo;s analysis of Virginia hospital pricing data found a median markup of 3.6&times; Medicare across major health systems in the Northern Virginia, Richmond, and Hampton Roads metro areas.</strong> Here is how to use Virginia law to protect yourself.</p>
+<p class="lead">Virginia&rsquo;s balance billing law (HB 1251) bans surprise out-of-network bills at in-network facilities &mdash; yet <strong>most Virginia patients never invoke it</strong>. Meanwhile, Virginia&rsquo;s wage garnishment protections are among the strongest in the country: <strong>75% of disposable earnings are exempt</strong>, compared to the federal floor of just 75% of the amount above 30&times; minimum wage. Here is how to use Virginia law to protect yourself.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -152,14 +153,7 @@ register("virginia-medical-billing-laws", {
 
 <p>Compliance among Virginia hospitals has been uneven. CMS has increased enforcement penalties to up to <strong>$2 million per year</strong> for non-compliant hospitals with 30 or more beds. Despite this, many Virginia hospitals publish incomplete or difficult-to-navigate files.</p>
 
-<p>BillKarma&rsquo;s analysis of Virginia hospital pricing data reveals significant variation in markups across the Commonwealth:</p>
-
-<ul>
-    <li><strong>Northern Virginia:</strong> Hospitals in the Fairfax, Loudoun, and Arlington area report median markups of 3.4&ndash;4.2&times; Medicare rates, driven by high cost of living and regional market concentration</li>
-    <li><strong>Richmond metro:</strong> Median markups range from 3.0&ndash;3.8&times; Medicare, with variation between the VCU Health system and HCA-affiliated facilities</li>
-    <li><strong>Hampton Roads:</strong> Sentara-dominated market shows median markups of 3.2&ndash;3.9&times; Medicare</li>
-    <li><strong>Southwest Virginia:</strong> Ballad Health, the sole health system in the region following a 2018 merger, reports markups of 2.8&ndash;3.5&times; Medicare</li>
-</ul>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <p>Compare your Virginia hospital&rsquo;s pricing and billing practices in <a href="/hospitals/">BillKarma&rsquo;s Hospital Directory</a>.</p>
 
@@ -250,7 +244,7 @@ register("virginia-medical-billing-laws", {
 <div class="case-study">
     <h3>Case Study 2: $31,000 Richmond hospital bill reduced to $6,200 through VCU Health financial assistance</h3>
     <p><strong>Situation:</strong> A Richmond patient was admitted to VCU Medical Center for emergency appendectomy surgery and a 3-day hospital stay. Total billed: <strong>$31,000</strong>. The patient was self-employed with an annual income of $52,000 for a family of three &mdash; approximately 240% FPL. He had a marketplace plan with a $8,500 deductible, leaving him responsible for the full deductible plus 30% coinsurance on the remainder.</p>
-    <p><strong>Action:</strong> After receiving the bill, the patient applied to VCU Health&rsquo;s financial assistance program within the 240-day application window. He provided two months of pay stubs, the prior year&rsquo;s tax return, and a brief hardship letter. At 240% FPL, he qualified for VCU Health&rsquo;s sliding-scale discount. BillKarma&rsquo;s analysis also identified an E&amp;M upcoding error on the admission evaluation ($1,400 overcharge) and a duplicate pharmacy charge ($380).</p>
+    <p><strong>Action:</strong> After receiving the bill, the patient applied to VCU Health&rsquo;s financial assistance program within the 240-day application window. He provided two months of pay stubs, the prior year&rsquo;s tax return, and a brief hardship letter. At 240% FPL, he qualified for VCU Health&rsquo;s sliding-scale discount. A line-by-line review also identified an E&amp;M upcoding error on the admission evaluation ($1,400 overcharge) and a duplicate pharmacy charge ($380).</p>
     <p><strong>Outcome:</strong> VCU Health corrected the billing errors (&minus;$1,780) and applied a 72% financial assistance discount to the remaining patient responsibility. <strong>Final patient balance: $6,200. Total savings: $24,800.</strong></p>
 </div>
 

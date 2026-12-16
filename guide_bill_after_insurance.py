@@ -6,6 +6,7 @@ register("why-you-owe-after-insurance-paid", {
     "title": "Why Do I Still Owe Money After Insurance Paid? (2026)",
     "meta_description": "You had insurance and they paid — so why is there still a balance? Learn the 7 reasons you owe after insurance, spot billing errors, and fight back.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -165,7 +166,7 @@ register("why-you-owe-after-insurance-paid", {
 
 <h2 id="common-errors">4. The 3 most common billing errors after insurance payment</h2>
 
-<p>BillKarma&rsquo;s analysis of thousands of post-insurance bills shows three error patterns that account for the majority of incorrect remaining balances:</p>
+<p>Check for these three error patterns when the balance left after insurance looks wrong:</p>
 
 <h3>Error 1: Insurance payment applied to billed amount instead of allowed amount</h3>
 
@@ -268,6 +269,8 @@ register("why-you-owe-after-insurance-paid", {
 </ul>
 
 <p>In all of these cases, you can only be charged <strong>in-network cost-sharing rates</strong>. The provider and insurer must negotiate the rest between themselves &mdash; you are kept out of the middle.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Example: Anesthesiologist balance bill at in-network hospital</h3>

@@ -6,6 +6,7 @@ register("ivf-cost", {
     "title": "IVF Cost in 2026: What Insurance Covers & How to Afford It",
     "meta_description": "A single IVF cycle costs $12,000–$25,000 without insurance. See what 20 state mandates cover, employer fertility benefits, CPT codes, and how to spot billing errors on fertility claims.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,7 +28,7 @@ register("ivf-cost", {
         },
         {
             "q": "What billing errors should I look for on my IVF EOB?",
-            "a": "Common IVF billing errors include unbundled monitoring visits that should be included in the global cycle fee, charges for services billed under infertility diagnosis codes when your plan only covers fertility preservation, duplicate lab charges across multiple cycle days, and upcoded embryo culture codes. BillKarma&rsquo;s data shows fertility billing errors affect 33% of IVF claims due to the complex multi-procedure nature of the treatment.",
+            "a": "Common IVF billing errors include unbundled monitoring visits that should be included in the global cycle fee, charges for services billed under infertility diagnosis codes when your plan only covers fertility preservation, duplicate lab charges across multiple cycle days, and upcoded embryo culture codes.",
         },
     ],
     "body": f"""
@@ -195,7 +196,7 @@ register("ivf-cost", {
 
 <h2 id="billing-errors">7. Common billing errors and how to catch them</h2>
 
-<p>BillKarma&rsquo;s analysis finds that fertility billing errors affect <strong>33% of IVF claims</strong>&mdash;the highest error rate of any procedure category we track. The complexity of multi-procedure, multi-day billing creates ample opportunity for mistakes.</p>
+<p>The complexity of multi-procedure, multi-day billing creates ample opportunity for mistakes.</p>
 
 <p>The most common errors:</p>
 
@@ -250,7 +251,7 @@ register("ivf-cost", {
     </div>
     <div class="faq-item">
         <h3>What billing errors should I look for on my IVF EOB?</h3>
-        <p>Common IVF billing errors include unbundled monitoring visits that should be included in the global cycle fee, charges for services billed under infertility diagnosis codes when your plan only covers fertility preservation, duplicate lab charges across multiple cycle days, and upcoded embryo culture codes. BillKarma&rsquo;s data shows fertility billing errors affect 33% of IVF claims due to the complex multi-procedure nature of the treatment.</p>
+        <p>Common IVF billing errors include unbundled monitoring visits that should be included in the global cycle fee, charges for services billed under infertility diagnosis codes when your plan only covers fertility preservation, duplicate lab charges across multiple cycle days, and upcoded embryo culture codes.</p>
     </div>
 </div>
 

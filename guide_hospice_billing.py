@@ -6,6 +6,7 @@ register("hospice-billing", {
     "title": "Hospice Billing: What Medicare Covers",
     "meta_description": "Medicare hospice covers nearly all end-of-life care. Learn the 4 care levels, what is NOT covered, room and board rules, and how to spot billing errors.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -153,6 +154,8 @@ register("hospice-billing", {
     <li><strong>Ambulance transport billed to the patient:</strong> If the hospice agency arranges transport to an inpatient facility for GIP-level care, the transport is part of the hospice benefit.</li>
     <li><strong>Attending physician billed at full fee:</strong> The patient&rsquo;s attending physician (not the hospice medical director) can bill Medicare Part B for visits, but only for the patient&rsquo;s portion of cost-sharing. If the attending physician bills the patient for the full visit charge, this is incorrect.</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Family billed $12,000 for drugs that should have been covered under hospice benefit</h3>

@@ -32,7 +32,7 @@ register("how-to-get-health-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">An estimated <strong>28 million Americans remain uninsured</strong> in 2026&mdash;and BillKarma data shows <strong>60% of them qualify for subsidized or free coverage</strong> but haven&rsquo;t enrolled. Whether you just lost a job, started a new one, aged off your parents&rsquo; plan, or simply never had coverage, there is likely a path to affordable health insurance available to you right now. This guide covers all six ways to get covered, with step-by-step instructions for each.</p>
+<p class="lead">An estimated <strong>28 million Americans remain uninsured</strong> in 2026. Whether you just lost a job, started a new one, aged off your parents&rsquo; plan, or simply never had coverage, there is likely a path to affordable health insurance available to you right now. This guide covers all six ways to get covered, with step-by-step instructions for each.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> The 6 main ways to get health insurance are: 1) employer-sponsored plan, 2) ACA marketplace (healthcare.gov), 3) Medicaid (income-based, apply anytime), 4) Medicare (age 65+ or disability), 5) CHIP (children under 19), 6) other options including COBRA, student health plans, and military/VA coverage. If you&rsquo;re uninsured today, check Medicaid first&mdash;you may qualify immediately.
@@ -184,7 +184,7 @@ register("how-to-get-health-insurance", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>BillKarma stat:</strong> 28 million Americans remain uninsured in 2026. 60% qualify for subsidized coverage but haven&rsquo;t enrolled. The most common reason: they assumed they don&rsquo;t qualify or thought it would be too expensive. Use the healthcare.gov plan finder or talk to a free navigator&mdash;you may be surprised what&rsquo;s available. <a href="/fight-debt">BillKarma can help you understand your options.</a>
+    <strong>Check before you assume:</strong> many people qualify for subsidized coverage without knowing it. Use the healthcare.gov plan finder or talk to a free navigator&mdash;you may be surprised what&rsquo;s available. <a href="/fight-debt">BillKarma can help you understand your options.</a>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

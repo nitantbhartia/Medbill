@@ -6,6 +6,7 @@ register("hair-loss-treatment-cost", {
     "title": "Hair Loss Treatment Cost & Insurance Coverage in 2026",
     "meta_description": "Insurance covers alopecia areata treatment and cranial prostheses — but not finasteride, PRP, or hair transplants. Here's how to get coverage and what you'll pay out of pocket.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -15,7 +16,7 @@ register("hair-loss-treatment-cost", {
         },
         {
             "q": "Does insurance cover wigs for cancer patients?",
-            "a": "Yes, more often than people realize. Cranial prostheses (the medical term for a wig prescribed for hair loss from chemotherapy or alopecia areata) are covered by many commercial insurers and by Medicare Part B when ordered by a physician and billed under HCPCS code A9282 with the appropriate diagnosis code. Coverage ranges from $300 to the full cost of the prosthesis (up to $3,000). You need a letter of medical necessity from your oncologist or dermatologist. BillKarma data shows these claims are denied incorrectly in 44% of cases — almost always reversible with correct HCPCS coding.",
+            "a": "Yes, more often than people realize. Cranial prostheses (the medical term for a wig prescribed for hair loss from chemotherapy or alopecia areata) are covered by many commercial insurers and by Medicare Part B when ordered by a physician and billed under HCPCS code A9282 with the appropriate diagnosis code. Coverage ranges from $300 to the full cost of the prosthesis (up to $3,000). You need a letter of medical necessity from your oncologist or dermatologist.",
         },
         {
             "q": "Is finasteride covered by insurance for hair loss?",
@@ -31,7 +32,7 @@ register("hair-loss-treatment-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Hair loss treatment sits at the intersection of medical and cosmetic care — and the distinction determines whether your insurer pays or you do. Most hair loss costs are out-of-pocket. But <strong>cranial prostheses for alopecia or chemotherapy hair loss are covered by many insurers and Medicare, and BillKarma data shows these claims are denied incorrectly in 44% of cases</strong> — nearly always reversed with correct HCPCS coding. Knowing which treatments are covered and how to bill them correctly can save hundreds to thousands of dollars.</p>
+<p class="lead">Hair loss treatment sits at the intersection of medical and cosmetic care — and the distinction determines whether your insurer pays or you do. Most hair loss costs are out-of-pocket. But <strong>cranial prostheses for alopecia or chemotherapy hair loss are covered by many insurers and Medicare</strong>. Knowing which treatments are covered and how to bill them correctly can save hundreds to thousands of dollars.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Insurance covers alopecia areata treatment, treatment of underlying causes, scalp biopsies, and cranial prostheses (wigs) for medical hair loss. It does not cover finasteride for hair loss, minoxidil, PRP, or hair transplant surgery.
@@ -65,7 +66,7 @@ register("hair-loss-treatment-cost", {
         <tr><td>Topical/oral immunotherapy for alopecia areata</td><td><strong>Yes</strong></td><td>JAK inhibitors (baricitinib, ritlecitinib) — prior auth usually required</td></tr>
         <tr><td>Thyroid or deficiency treatment causing hair loss</td><td><strong>Yes</strong></td><td>Treated as underlying condition</td></tr>
         <tr><td>Scalp biopsy (diagnosis)</td><td><strong>Yes</strong></td><td>CPT 11100/11101; $300–$800</td></tr>
-        <tr><td>Cranial prosthesis (wig) for alopecia areata or chemo</td><td><strong>Often yes</strong></td><td>HCPCS A9282; denied incorrectly in 44% of cases</td></tr>
+        <tr><td>Cranial prosthesis (wig) for alopecia areata or chemo</td><td><strong>Often yes</strong></td><td>HCPCS A9282</td></tr>
         <tr><td>Finasteride for male pattern baldness</td><td><strong>No</strong></td><td>Covered for BPH — different diagnosis code</td></tr>
         <tr><td>Minoxidil (Rogaine)</td><td><strong>No</strong></td><td>OTC; $20–$40/month</td></tr>
         <tr><td>PRP hair treatment</td><td><strong>No</strong></td><td>Considered experimental; $1,500–$3,500 series</td></tr>
@@ -95,7 +96,7 @@ register("hair-loss-treatment-cost", {
 
 <h2 id="cranial-prosthesis">3. Cranial prostheses (wigs) — the most missed covered benefit</h2>
 
-<p>A <strong>cranial prosthesis</strong> is the medical term for a wig prescribed for medically caused hair loss. Despite being a covered benefit under many commercial plans and Medicare, BillKarma data shows these claims are <strong>denied incorrectly in 44% of cases</strong> — almost always because the claim was submitted with the wrong code or without proper documentation.</p>
+<p>A <strong>cranial prosthesis</strong> is the medical term for a wig prescribed for medically caused hair loss.</p>
 
 <p>Who qualifies:</p>
 <ul>
@@ -158,7 +159,7 @@ register("hair-loss-treatment-cost", {
 
 <h2 id="how-to-appeal">7. How to appeal a cranial prosthesis denial</h2>
 
-<p>If your cranial prosthesis claim was denied, here is how to reverse it. The 44% incorrect denial rate means these appeals succeed at a high rate when properly documented.</p>
+<p>If your cranial prosthesis claim was denied, here is how to reverse it. Appeals are stronger when the code and documentation are right.</p>
 
 <ol>
     <li><strong>Get the denial letter and find the specific reason.</strong> Common incorrect denial reasons: "cosmetic item not covered," "incorrect code," "missing diagnosis code," or "not medically necessary."</li>
@@ -186,7 +187,7 @@ register("hair-loss-treatment-cost", {
 
     <div class="faq-item">
         <h3>Does insurance cover wigs for cancer patients?</h3>
-        <p>Yes, more often than most patients know. Cranial prostheses are covered under HCPCS A9282 by many commercial insurers and Medicare Part B when ordered by a physician for chemotherapy-related or alopecia areata hair loss. You need a letter of medical necessity and the correct diagnosis code. BillKarma data shows 44% of these claims are denied incorrectly and reversed on appeal with correct coding.</p>
+        <p>Yes, more often than most patients know. Cranial prostheses are covered under HCPCS A9282 by many commercial insurers and Medicare Part B when ordered by a physician for chemotherapy-related or alopecia areata hair loss. You need a letter of medical necessity and the correct diagnosis code.</p>
     </div>
 
     <div class="faq-item">

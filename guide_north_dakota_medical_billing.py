@@ -6,6 +6,7 @@ register("north-dakota-medical-billing", {
     "title": "North Dakota Medical Billing Laws & Rights (2026)",
     "meta_description": "ND NDCC §26.1-36-09.16 bans surprise billing and Medicaid covers adults up to 138% FPL. Learn your rights and how to dispute inflated hospital bills in North Dakota.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("north-dakota-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">North Dakota hospital charges average <strong>4.4&times; the Medicare rate</strong> &mdash; and BillKarma&rsquo;s analysis of 41 ND hospitals shows significant variation across the state. NDCC §26.1-36-09.16 protects patients from surprise balance bills, Medicaid covers adults up to 138% FPL since the 2014 expansion, and nonprofit hospitals must offer charity care. Here&rsquo;s what every North Dakota patient needs to know.</p>
+<p class="lead">North Dakota hospital list prices can be several times what Medicare pays. NDCC §26.1-36-09.16 protects patients from surprise balance bills, Medicaid covers adults up to 138% FPL since the 2014 expansion, and nonprofit hospitals must offer charity care. Here&rsquo;s what every North Dakota patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -39,7 +40,7 @@ register("north-dakota-medical-billing", {
         <li><a href="#surprise-billing">North Dakota surprise billing protections</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated North Dakota hospital bill</a></li>
-        <li><a href="#major-hospitals">ND hospital systems and their billing grades</a></li>
+        <li><a href="#major-hospitals">ND hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in North Dakota</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -129,21 +130,9 @@ register("north-dakota-medical-billing", {
 
 {_embed(mode="markup", title="Is your North Dakota hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">4. ND hospital systems and their billing grades</h2>
+<h2 id="major-hospitals">4. ND hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>Sanford Health (Fargo)</td><td>Fargo</td><td>4.2&times;</td><td>200% FPL (free), sliding to 300%</td></tr>
-        <tr><td>Essentia Health (Fargo)</td><td>Fargo</td><td>4.0&times;</td><td>200% FPL (free), sliding to 350%</td></tr>
-        <tr><td>CHI St. Alexius (Bismarck)</td><td>Bismarck</td><td>4.6&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Sanford Health (Bismarck)</td><td>Bismarck</td><td>4.4&times;</td><td>200% FPL (free)</td></tr>
-        <tr><td>Altru Health System</td><td>Grand Forks</td><td>3.9&times;</td><td>200% FPL (free), sliding to 300%</td></tr>
-        <tr><td>Trinity Health (Minot)</td><td>Minot</td><td>4.8&times;</td><td>200% FPL (free)</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Comparing North Dakota hospitals?</strong> Use our <a href="/hospitals/">hospital directory</a> to see billing transparency grades, markup levels, and charity care availability for every ND hospital before scheduling a procedure.

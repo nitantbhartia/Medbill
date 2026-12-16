@@ -6,6 +6,7 @@ register("std-testing-cost", {
     "title": "STD Testing Cost in 2026: Free Options & What Insurance Covers",
     "meta_description": "STD testing is $0 under the ACA for covered preventive screenings. Without insurance: $25–$500. See CPT codes, free testing resources, and how to dispute a wrongful charge.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("std-testing-cost", {
         },
     ],
     "body": f"""
-<p class="lead">STD testing can be <strong>completely free</strong> under the ACA&rsquo;s preventive care mandate&mdash;or it can cost hundreds of dollars, depending on how your provider bills it. BillKarma&rsquo;s data shows preventive STI testing is one of the most commonly mis-billed ACA preventive services: <strong>38% of patients are charged when they legally should not be</strong>. This guide covers exactly what is covered at $0, what free alternatives exist, and what to do when you receive a bill you should not have gotten.</p>
+<p class="lead">STD testing can be <strong>completely free</strong> under the ACA&rsquo;s preventive care mandate&mdash;or it can cost hundreds of dollars, depending on how your provider bills it. This guide covers exactly what is covered at $0, what free alternatives exist, and what to do when you receive a bill you should not have gotten.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Chlamydia, gonorrhea, syphilis, HIV, and hepatitis B screening are covered at <strong>$0 cost-sharing</strong> under the ACA for eligible patients at wellness visits. Without insurance: $150&ndash;$500 for a full panel at a commercial lab, or <strong>free</strong> at Planned Parenthood or a local health department based on income.

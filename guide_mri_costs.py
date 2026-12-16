@@ -6,6 +6,7 @@ register("mri-costs", {
     "title": "How Much Does an MRI Cost? (2026 Price Guide)",
     "meta_description": "MRI scans average $1,325 but hospitals charge $400–$12,000. See 2026 Medicare rates for 5 common CPT codes and learn how to dispute inflated bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -73,7 +74,7 @@ register("mri-costs", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s analysis of MRI charges across 6,000+ hospitals found that hospital outpatient MRI charges average <strong>5.1x the Medicare rate</strong>, compared to 2.8x at freestanding imaging centers. That gap means hundreds to thousands of dollars per scan.</p>
+
 
 <p>Look up the Medicare rate for any CPT code on your MRI bill:</p>
 

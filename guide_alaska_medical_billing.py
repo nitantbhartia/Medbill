@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("alaska-medical-billing", {
     "title": "Alaska Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Alaska has the highest hospital markups in the US at 6.2× Medicare. Learn your rights, charity care options, and how to dispute inflated Alaska medical bills.",
+    "meta_description": "Learn your rights, charity care options, and how to dispute inflated Alaska medical bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -23,7 +24,7 @@ register("alaska-medical-billing", {
         },
         {
             "q": "Why are Alaska hospital bills so much higher than other states?",
-            "a": "Alaska consistently has the highest healthcare costs in the United States. BillKarma's analysis of 47 Alaska hospitals finds a median markup of 6.2× the Medicare rate — the highest in the nation. Factors include extreme geographic isolation, high cost of living, limited hospital competition, and the expense of attracting and retaining healthcare workers in remote communities.",
+            "a": "Alaska consistently has the highest healthcare costs in the United States. Factors include extreme geographic isolation, high cost of living, limited hospital competition, and the expense of attracting and retaining healthcare workers in remote communities.",
         },
         {
             "q": "Can Alaska hospitals garnish my wages for a medical debt?",
@@ -31,7 +32,7 @@ register("alaska-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Alaska hospitals charge a median <strong>6.2&times; the Medicare rate</strong> &mdash; the highest markup in the United States, according to BillKarma&rsquo;s analysis of 47 Alaska hospitals. High geographic isolation, limited competition, and extreme operating costs drive bills that can devastate even middle-income families. Despite the absence of a state surprise billing law, Alaska patients have federal protections, Medicaid coverage up to 138% FPL, and the right to negotiate. Here&rsquo;s everything you need to know.</p>
+<p class="lead">Alaska&rsquo;s geographic isolation, limited competition, and extreme operating costs drive bills that can devastate even middle-income families. Despite the absence of a state surprise billing law, Alaska patients have federal protections, Medicaid coverage up to 138% FPL, and the right to negotiate. Here&rsquo;s everything you need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -53,14 +54,7 @@ register("alaska-medical-billing", {
 
 <p>Alaska&rsquo;s extreme geography creates a healthcare market unlike any other state. More than half of Alaska&rsquo;s communities are not connected to the road system, requiring medevac flights that cost $30,000&ndash;$80,000 per transport. Hospitals in cities like Anchorage, Fairbanks, and Juneau face no meaningful regional competition for most specialty services.</p>
 
-<p>BillKarma&rsquo;s analysis of 47 Alaska hospitals finds:</p>
-
-<ul>
-    <li><strong>Median markup: 6.2&times; Medicare</strong> &mdash; the highest of any state in the nation</li>
-    <li>Anchorage-area hospitals average 5.9&times; Medicare rates</li>
-    <li>Rural and critical access hospitals average 7.1&times; Medicare due to lower patient volumes</li>
-    <li>Common procedures like a knee replacement billed at $85,000&ndash;$120,000 vs. a Medicare allowable of roughly $13,000</li>
-</ul>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Received an Alaska hospital bill?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we compare every charge against Medicare rates and flag overpriced line items specific to Alaska&rsquo;s market.
@@ -207,7 +201,7 @@ register("alaska-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Why are Alaska hospital bills so much higher than other states?</h3>
-        <p>BillKarma&rsquo;s analysis finds a median markup of 6.2&times; Medicare at Alaska&rsquo;s 47 hospitals &mdash; the highest in the nation. Geographic isolation, lack of regional competition, high operating costs, and expensive medevac transport all contribute to Alaska&rsquo;s extreme healthcare prices.</p>
+        <p>Geographic isolation, lack of regional competition, high operating costs, and expensive medevac transport all contribute to Alaska&rsquo;s extreme healthcare prices.</p>
     </div>
     <div class="faq-item">
         <h3>Can Alaska hospitals garnish my wages for a medical debt?</h3>

@@ -91,6 +91,8 @@ register("medical-debt-and-divorce", {
     </tbody>
 </table>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>$87,000 cancer treatment bill in a community property state</h3>
     <p>Sarah was diagnosed with breast cancer during her marriage in California. Treatment cost $87,000 after insurance. Two years later, the couple divorced. Because the debt was incurred during the marriage, the court treated it as community debt and split it $43,500 each&mdash;even though only Sarah received the treatment. Sarah&rsquo;s attorney successfully argued for a 60/40 split based on income disparity, reducing Sarah&rsquo;s share to <strong>$34,800</strong>.</p>

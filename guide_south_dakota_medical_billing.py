@@ -6,6 +6,7 @@ register("south-dakota-medical-billing", {
     "title": "South Dakota Medical Billing Laws & Rights (2026)",
     "meta_description": "SD expanded Medicaid in 2023 via Amendment D. SDCL §15-2-13 gives a 6-year SOL on medical debt. Learn your rights, charity care options, and how to dispute SD hospital bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("south-dakota-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">South Dakota hospital charges average <strong>4.8&times; the Medicare rate</strong> &mdash; and BillKarma&rsquo;s analysis of 57 SD hospitals shows wide variation across the state. South Dakota was one of the <strong>last states to expand Medicaid</strong>, finally doing so in July 2023 via Amendment D passed by voters. The state relies on the federal No Surprises Act for surprise billing protection and has voluntary (not mandated) charity care for most hospitals. Here&rsquo;s what every South Dakota patient needs to know.</p>
+<p class="lead">South Dakota hospital list prices can be several times what Medicare pays. South Dakota was one of the <strong>last states to expand Medicaid</strong>, finally doing so in July 2023 via Amendment D passed by voters. The state relies on the federal No Surprises Act for surprise billing protection and has voluntary (not mandated) charity care for most hospitals. Here&rsquo;s what every South Dakota patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +41,7 @@ register("south-dakota-medical-billing", {
         <li><a href="#surprise-billing">Surprise billing protections under federal law</a></li>
         <li><a href="#charity-care">Charity care: what SD hospitals offer and how to ask</a></li>
         <li><a href="#real-bill">Annotated South Dakota hospital bill</a></li>
-        <li><a href="#major-hospitals">SD hospital systems and their billing grades</a></li>
+        <li><a href="#major-hospitals">SD hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in South Dakota</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -144,21 +145,9 @@ register("south-dakota-medical-billing", {
 
 {_embed(mode="markup", title="Is your South Dakota hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">5. SD hospital systems and their billing grades</h2>
+<h2 id="major-hospitals">5. SD hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Available</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>Sanford USD Medical Center</td><td>Sioux Falls</td><td>4.6&times;</td><td>Yes &mdash; income-based sliding scale</td></tr>
-        <tr><td>Avera McKennan Hospital</td><td>Sioux Falls</td><td>4.5&times;</td><td>Yes &mdash; 200% FPL free, sliding to 300%</td></tr>
-        <tr><td>Sanford Health (Rapid City)</td><td>Rapid City</td><td>5.1&times;</td><td>Yes &mdash; income-based sliding scale</td></tr>
-        <tr><td>Monument Health (RC Regional)</td><td>Rapid City</td><td>5.3&times;</td><td>Yes &mdash; 200% FPL free, sliding to 350%</td></tr>
-        <tr><td>Avera Sacred Heart</td><td>Yankton</td><td>4.4&times;</td><td>Yes &mdash; 200% FPL free</td></tr>
-        <tr><td>Watertown Regional</td><td>Watertown</td><td>4.8&times;</td><td>Yes &mdash; income-based</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Choosing a South Dakota hospital?</strong> Use our <a href="/hospitals/">hospital directory</a> to compare billing transparency grades, markup ratios, and charity care availability for every SD hospital before you schedule a procedure.

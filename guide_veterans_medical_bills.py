@@ -6,6 +6,7 @@ register("veterans-medical-bill-rights", {
     "title": "Veterans Medical Bill Rights: VA Benefits Explained",
     "meta_description": "Veterans can get free or low-cost healthcare through the VA. Learn your priority group, copay rates, how to fight wrongful bills, and community care options.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -93,6 +94,8 @@ register("veterans-medical-bill-rights", {
 </table>
 
 <p><small>*Group 7 veterans do not pay inpatient copays for the first 90 days; they pay a small daily rate thereafter. Annual medication copay cap for Groups 7&ndash;8 is $700.</small></p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: VA vs. private insurance costs</h3>

@@ -6,6 +6,7 @@ register("copay-vs-coinsurance-vs-deductible", {
     "title": "Copay vs. Coinsurance vs. Deductible",
     "meta_description": "Copay, coinsurance, deductible — most Americans mix them up and overpay. Learn what each term means, how they interact, and how to spot billing errors.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -27,7 +28,7 @@ register("copay-vs-coinsurance-vs-deductible", {
         },
         {
             "q": "Can a hospital bill me the wrong cost-sharing amount?",
-            "a": "Yes, and it happens frequently. Common errors include applying out-of-network cost-sharing to in-network providers, billing coinsurance before the deductible is actually met, and double-counting services. According to BillKarma's analysis, cost-sharing errors appear in roughly 1 in 8 bills — always compare your bill to your Explanation of Benefits (EOB).",
+            "a": "Yes, and it happens frequently. Common errors include applying out-of-network cost-sharing to in-network providers, billing coinsurance before the deductible is actually met, and double-counting services.",
         },
         {
             "q": "What is the out-of-pocket maximum?",
@@ -152,7 +153,7 @@ register("copay-vs-coinsurance-vs-deductible", {
 
 <h2 id="common-errors">5. Five cost-sharing billing errors to look for</h2>
 
-<p>According to BillKarma&rsquo;s analysis of billing patterns across thousands of claims, these are the most common cost-sharing errors:</p>
+<p>Look for these cost-sharing errors:</p>
 
 <h3>a) Deductible not properly credited</h3>
 <p>If you&rsquo;ve paid some of your deductible earlier in the year, subsequent bills should only apply the <em>remaining</em> deductible balance. Billing systems sometimes reset or mis-sync, applying the full deductible again. Fix: call your insurer, get your current deductible accumulator balance, and compare it to what the bill shows.</p>
@@ -241,7 +242,7 @@ register("copay-vs-coinsurance-vs-deductible", {
 
     <div class="faq-item">
         <h3>Can a hospital bill me the wrong cost-sharing amount?</h3>
-        <p>Yes, frequently. BillKarma&rsquo;s analysis finds cost-sharing errors in roughly 1 in 8 bills reviewed. The most common: applying a full deductible that was already partially met, billing coinsurance before the deductible is exhausted, and applying out-of-network rates to in-network providers. Always compare your bill to your EOB. If they don&rsquo;t match, file a dispute.</p>
+        <p>Yes. Errors to check for: applying a full deductible that was already partially met, billing coinsurance before the deductible is exhausted, and applying out-of-network rates to in-network providers. Always compare your bill to your EOB. If they don&rsquo;t match, file a dispute.</p>
     </div>
 
     <div class="faq-item">

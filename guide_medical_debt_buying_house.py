@@ -6,6 +6,7 @@ register("medical-debt-buying-house", {
     "title": "Medical Debt and Buying a House",
     "meta_description": "Medical debt rules changed for homebuyers. Learn how medical collections affect mortgage approval, FICO scores lenders use, and strategies to buy a house.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -231,6 +232,8 @@ register("medical-debt-buying-house", {
 
 <p><strong>VA&rsquo;s residual income approach:</strong> VA loans use a residual income test instead of relying solely on DTI ratios. This means the VA looks at how much money you have left after all expenses &mdash; not just the ratio of debt to income. Medical payment plans reduce your residual income but are treated more leniently than other debts. Combined with the VA&rsquo;s overall borrower-friendly guidelines, this makes VA loans the most forgiving option for buyers with medical debt.</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: FHA approval with $8,200 in medical collections</h3>
     <p>A BillKarma user in Houston had $8,200 in medical collections from a 2023 hospitalization. His FICO 5 score was 612. He applied for an FHA loan with a 3.5% down payment. Under FHA guidelines, the $8,200 in medical collections was excluded from his outstanding collection calculation. The underwriter asked for a letter of explanation (see Section 6) but did not require him to pay off or establish payment plans for the medical debt.</p>
@@ -294,7 +297,7 @@ register("medical-debt-buying-house", {
 
 <p><strong>Strategy 3: Dispute inaccurate reporting.</strong> Pull your credit reports from all three bureaus. If any medical collection violates current rules (paid collections still showing, debts under $500, debts less than 12 months old), dispute them immediately. Bureau disputes must be resolved within 30 days. This alone can remove entries that should not be there.</p>
 
-<p><strong>Strategy 4: Check the underlying bill for errors.</strong> <a href="/scan">Upload your original medical bill to BillKarma</a> before settling with a collector. If the original bill contained errors &mdash; duplicate charges, upcoding, unbundling &mdash; the collection amount is wrong. You may owe significantly less than the collector claims. BillKarma&rsquo;s analysis shows 38% of medical bills in collections contain billing errors.</p>
+<p><strong>Strategy 4: Check the underlying bill for errors.</strong> <a href="/scan">Upload your original medical bill to BillKarma</a> before settling with a collector. If the original bill contained errors &mdash; duplicate charges, upcoding, unbundling &mdash; the collection amount is wrong. You may owe significantly less than the collector claims.</p>
 
 <p><strong>Strategy 5: Request a rapid rescore.</strong> If you pay off or settle a medical collection during the mortgage process, ask your loan officer to request a rapid rescore through their credit reporting provider. A rapid rescore updates your FICO score within 3&ndash;5 business days, compared to the 30&ndash;60 days a normal bureau update takes. This can save weeks in your home-buying timeline.</p>
 

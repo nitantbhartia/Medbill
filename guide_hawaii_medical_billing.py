@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("hawaii-medical-billing", {
     "title": "Hawaii Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Hawaii's employer mandate and 97%+ insured rate keep markups lower at 3.8× Medicare. Learn HRS §432E surprise billing rights and how to dispute Hawaii medical bills.",
+    "meta_description": "Hawaii's employer mandate and 97%+ insured rate shape how hospital bills work. Learn HRS §432E surprise billing rights and how to dispute Hawaii medical bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("hawaii-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Hawaii hospitals charge a median <strong>3.8&times; the Medicare rate</strong> &mdash; among the lowest markups in the nation, according to BillKarma&rsquo;s analysis of 24 Hawaii hospitals. The state&rsquo;s 1974 Prepaid Health Care Act employer mandate and a 97%+ insured rate create a healthcare market fundamentally different from most states. Hawaii patients also benefit from HRS §432E surprise billing protections and one of the lowest wage garnishment caps in the country at 5%. Here&rsquo;s what every Hawaii patient needs to know.</p>
+<p class="lead">The state&rsquo;s 1974 Prepaid Health Care Act employer mandate and a 97%+ insured rate create a healthcare market fundamentally different from most states. Hawaii patients also benefit from HRS §432E surprise billing protections and one of the lowest wage garnishment caps in the country at 5%. Here&rsquo;s what every Hawaii patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +41,7 @@ register("hawaii-medical-billing", {
         <li><a href="#surprise-billing">Hawaii surprise billing protections (HRS §432E)</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated Hawaii hospital bill</a></li>
-        <li><a href="#major-hospitals">Hawaii hospital systems and billing grades</a></li>
+        <li><a href="#major-hospitals">Hawaii hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Hawaii</a></li>
         <li><a href="#garnishment">Wage garnishment and debt collection rules</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -132,21 +133,9 @@ register("hawaii-medical-billing", {
 
 {_embed(mode="markup", title="Is your Hawaii hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">5. Hawaii hospital systems and billing grades</h2>
+<h2 id="major-hospitals">5. Hawaii hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>The Queen&rsquo;s Medical Center</td><td>Honolulu</td><td>3.7&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>Hawaii Pacific Health (Pali Momi)</td><td>Aiea / Oahu</td><td>3.9&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Hawaii Pacific Health (Straub)</td><td>Honolulu</td><td>4.0&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Maui Health System (HHSC)</td><td>Maui</td><td>3.8&times;</td><td>200% FPL (free), varies</td></tr>
-        <tr><td>Hilo Medical Center</td><td>Hilo, Big Island</td><td>3.4&times;</td><td>200% FPL (free), sliding scale</td></tr>
-        <tr><td>Kauai Veterans Memorial Hospital</td><td>Kauai</td><td>4.1&times;</td><td>200% FPL (free), sliding scale</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Choosing a Hawaii hospital?</strong> Check our <a href="/hospitals/">hospital directory</a> for billing transparency grades, markup levels, and charity care availability for every Hawaii hospital, broken out by island.
@@ -203,7 +192,7 @@ register("hawaii-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>What is the Hawaii Prepaid Health Care Act?</h3>
-        <p>The Hawaii PHCA (1974) requires most employers to provide health insurance to employees working 20+ hours per week, with employers paying at least 50% of premiums. This law is the primary reason Hawaii has an insured rate of over 97% &mdash; the highest in the nation &mdash; and is why Hawaii hospital markups (3.8&times; Medicare) are among the lowest in the US.</p>
+        <p>The Hawaii PHCA (1974) requires most employers to provide health insurance to employees working 20+ hours per week, with employers paying at least 50% of premiums. This law is the primary reason Hawaii has an insured rate of over 97% &mdash; the highest in the nation.</p>
     </div>
     <div class="faq-item">
         <h3>Does Hawaii have Medicaid expansion?</h3>

@@ -6,6 +6,7 @@ register("tummy-tuck-covered-by-insurance", {
     "title": "Is a Tummy Tuck Covered by Insurance? When It Is (2026)",
     "meta_description": "Standard tummy tucks are not covered. But a panniculectomy (CPT 15830) often is when medically necessary. Learn the documentation that wins approvals and how to appeal a denial.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -169,7 +170,7 @@ register("tummy-tuck-covered-by-insurance", {
 
 <h2 id="billing-errors">8. Billing errors that hurt patients</h2>
 
-<p>Cosmetic procedure billing disputes are among the fastest-growing categories in BillKarma&rsquo;s claims analysis, and they frequently involve errors that work against patients in both directions:</p>
+<p>Billing errors on cosmetic procedures can work against patients in both directions:</p>
 
 <ul>
     <li><strong>Classifying a panniculectomy as cosmetic abdominoplasty:</strong> Some billing departments default to a cosmetic code even when the clinical documentation supports a medical necessity code. This results in the covered component being denied and the patient receiving a bill for the full amount. The fix is to request the claim be re-coded to CPT 15830 with the medical necessity documentation attached.</li>

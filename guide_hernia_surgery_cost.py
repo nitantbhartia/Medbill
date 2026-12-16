@@ -6,6 +6,7 @@ register("hernia-repair-cost", {
     "title": "Hernia Repair Surgery Cost in 2026: All Types Explained",
     "meta_description": "Hernia repair costs $4,000–$15,000 for inguinal, $10,000–$25,000 for hiatal. See 2026 Medicare rates for CPT codes 49505, 49650, 43280 and learn how to dispute billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("hernia-repair-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Hernia repair is one of the most common surgeries in the United States&mdash;about <strong>800,000 inguinal hernia repairs</strong> are performed every year. Total costs range from <strong>$4,000 to $25,000</strong> depending on the hernia type, surgical approach, and where you have it done. Ambulatory surgery centers charge 40 to 55 percent less than hospitals for routine repairs. BillKarma&rsquo;s data shows billing errors affect <strong>31% of hernia surgery claims</strong>, most commonly from wrong CPT code selection. This guide shows you what each type of hernia repair should cost, what the billing looks like, and how to protect yourself.</p>
+<p class="lead">Hernia repair is one of the most common surgeries in the United States&mdash;about <strong>800,000 inguinal hernia repairs</strong> are performed every year. Total costs range from <strong>$4,000 to $25,000</strong> depending on the hernia type, surgical approach, and where you have it done. Ambulatory surgery centers charge 40 to 55 percent less than hospitals for routine repairs. This guide shows you what each type of hernia repair should cost, what the billing looks like, and how to protect yourself.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Inguinal hernia repair averages <strong>$4,000&ndash;$15,000</strong> at a hospital or <strong>$2,500&ndash;$7,000</strong> at an ASC. Insurance covers medically necessary repairs but almost always requires prior authorization. Medicare pays approximately <strong>$800&ndash;$1,200</strong> for the surgeon&rsquo;s fee on a standard inguinal repair.
@@ -193,7 +194,7 @@ register("hernia-repair-cost", {
 
 <h2 id="billing-errors">7. Common billing errors in hernia surgery</h2>
 
-<p>BillKarma&rsquo;s analysis found billing errors in <strong>31% of hernia surgery claims</strong>. The most common errors:</p>
+<p>The most common errors:</p>
 
 <ol>
     <li><strong>Wrong CPT code: initial vs. recurrent repair.</strong> Recurrent inguinal hernia repair (49520 open, 49651 laparoscopic) has a higher Medicare rate than initial repair (49505, 49650). Billing the initial-repair code for a recurrent hernia is both an underpayment error (you may owe more than you should) and a documentation error. Conversely, billing recurrent codes for an initial repair is overbilling. Both happen frequently.</li>

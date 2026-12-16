@@ -6,6 +6,7 @@ register("debt-validation-letter-medical-debt", {
     "title": "How to Write a Debt Validation Letter for Medical Debt (2026",
     "meta_description": "Send a debt validation letter within 30 days to force collectors to prove your debt is valid. Free template, step-by-step instructions, and tips.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -31,7 +32,7 @@ register("debt-validation-letter-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">According to the CFPB, <strong>1 in 5 consumers who dispute a debt with a collector get the debt reduced or eliminated</strong> — and it starts with a single letter. The debt validation letter is the most powerful tool in the FDCPA, yet fewer than 10% of consumers use it. BillKarma's analysis of 3,800 medical debt cases found that <strong>collectors failed to provide adequate validation in 31% of cases</strong> where patients sent a timely letter, leading to debts being dropped or significantly reduced.</p>
+<p class="lead">According to the CFPB, <strong>1 in 5 consumers who dispute a debt with a collector get the debt reduced or eliminated</strong> — and it starts with a single letter. The debt validation letter is the most powerful tool in the FDCPA, yet fewer than 10% of consumers use it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -81,7 +82,7 @@ register("debt-validation-letter-medical-debt", {
         <tr><td>Complex billing codes</td><td>Medical bills involve CPT codes, modifiers, and diagnosis codes that collectors rarely have the expertise to explain or verify</td></tr>
         <tr><td>Multiple handoffs</td><td>Bills pass from provider to biller to hospital system to collection agency — documentation gets lost at each transfer</td></tr>
         <tr><td>Insurance complications</td><td>If insurance was never billed or was billed incorrectly, the entire balance may be wrong</td></tr>
-        <tr><td>Billing errors</td><td>BillKarma data shows 38% of bills sent to collections contained errors — duplicate charges, unbundled codes, or wrong amounts</td></tr>
+        <tr><td>Billing errors</td><td>The original bill may contain duplicate charges, unbundled codes or wrong amounts</td></tr>
         <tr><td>Debt sales</td><td>Medical debt is often sold in bulk portfolios. The buyer may not have individual account documentation</td></tr>
     </tbody>
 </table>

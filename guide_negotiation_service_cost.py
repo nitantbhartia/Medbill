@@ -6,6 +6,7 @@ register("medical-bill-negotiation-service-cost", {
     "title": "Medical Bill Negotiation Services: What They Really Cost",
     "meta_description": "Negotiators charge 10–25% of savings, often with a $1,000 cap or minimum fee. See what Resolve, Goodbill, CareRoute and BillKarma cost on real bill sizes.",
     "published": "2026-11-11",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiating Bills",
     "faqs": [
@@ -92,6 +93,8 @@ register("medical-bill-negotiation-service-cost", {
 <h2 id="math">3. The math on three bill sizes</h2>
 
 <p>Here is what each service would charge on three example bills, using only the published prices above. The savings amounts are examples to show the math, not promises of what any service will get you.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Example 1: $2,400 ER bill, reduced by $900</h3>

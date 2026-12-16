@@ -32,7 +32,7 @@ register("pennsylvania-hospital-charity-care", {
         },
     ],
     "body": f"""
-<p class="lead">Pennsylvania&rsquo;s Act 169 &mdash; the Uncompensated Care Act &mdash; is one of the strongest hospital charity care laws in the United States, yet <strong>BillKarma&rsquo;s analysis of Pennsylvania hospital billing data found that over $1.1 billion in Act 169 charity care went unclaimed in 2024</strong>, largely because hospitals are not required to proactively screen all patients. If you earn under $31,300 as an individual or $64,300 as a family of four, you may qualify for free or deeply discounted care at any Pennsylvania hospital &mdash; and collectors <em>cannot</em> garnish your wages to collect the debt regardless.</p>
+<p class="lead">Pennsylvania&rsquo;s Act 169 &mdash; the Uncompensated Care Act &mdash; is one of the strongest hospital charity care laws in the United States. If you earn under $31,300 as an individual or $64,300 as a family of four, you may qualify for free or deeply discounted care at any Pennsylvania hospital &mdash; and collectors <em>cannot</em> garnish your wages to collect the debt regardless.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

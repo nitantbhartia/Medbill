@@ -32,7 +32,7 @@ register("what-is-coinsurance", {
         },
     ],
     "body": f"""
-<p class="lead">Coinsurance is the percentage of a medical bill you pay after your deductible is met. It sounds simple &mdash; but BillKarma data shows patients underestimate their total cost-sharing by an average of <strong>$1,800</strong> because they calculate only their deductible and forget that coinsurance can stack thousands of dollars of additional exposure on top of it. Here is exactly how coinsurance works and how to calculate your real out-of-pocket costs.</p>
+<p class="lead">Coinsurance is the percentage of a medical bill you pay after your deductible is met. Here is exactly how coinsurance works and how to calculate your real out-of-pocket costs.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -269,6 +269,8 @@ register("what-is-coinsurance", {
     <li><strong>Your actual cost: $1,800</strong> (capped by OOP max, not the coinsurance formula).</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: Coinsurance math prevents a $2,200 planning error</h3>
     <p><strong>Situation:</strong> Kevin needed knee surgery. His plan had a $2,500 deductible, 20% coinsurance, and $8,500 OOP max. He had already paid $1,200 toward his deductible. The surgeon quoted a $22,000 allowed amount. Kevin assumed he would owe his deductible ($1,300 remaining) plus maybe a small copay.</p>
@@ -312,11 +314,10 @@ register("what-is-coinsurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Coinsurance Definition and Examples</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: 2026 Medicare Cost-Sharing</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Employer Health Benefits Survey (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">IRS: Publication 969 &mdash; Health Savings Accounts (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Consumer Financial Protection Bureau: Medical Cost-Sharing Survey (2025)</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/co-insurance/" target="_blank" rel="noopener">HealthCare.gov &mdash; Coinsurance</a></li>
+    <li><a href="https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener">CMS &mdash; 2026 Medicare Parts A and B premiums and deductibles</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2026 Employer Health Benefits Survey</a></li>
+    <li><a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener">IRS &mdash; Publication 969, Health Savings Accounts</a></li>
 </ul>
 """,
 })

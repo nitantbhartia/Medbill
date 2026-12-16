@@ -6,6 +6,7 @@ register("hmo-ppo-epo-hdhp-plan-types", {
     "title": "HMO vs. PPO vs. EPO vs. HDHP: Which Plan Is Right for You?",
     "meta_description": "HMO, PPO, EPO, HDHP — what's the difference? This plain-English guide compares all four plan types on cost, network flexibility, referrals, and who each is best for.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("hmo-ppo-epo-hdhp-plan-types", {
         },
     ],
     "body": f"""
-<p class="lead">Choosing a health insurance plan type is one of the most consequential financial decisions you make each year &mdash; and most people do it in under 10 minutes during open enrollment. BillKarma data shows that <strong>34% of patients chose a plan without verifying that their current doctors were in-network</strong>, leading directly to unexpected out-of-network charges. Here is a plain-English breakdown of the four main plan types and how to choose the right one.</p>
+<p class="lead">Choosing a health insurance plan type is one of the most consequential financial decisions you make each year &mdash; and most people do it in under 10 minutes during open enrollment. Here is a plain-English breakdown of the four main plan types and how to choose the right one.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -203,8 +204,7 @@ register("hmo-ppo-epo-hdhp-plan-types", {
 
 <ol>
     <li>
-        <strong>Check if your current doctors are in-network first.</strong> Before comparing premiums or deductibles, look up each plan&rsquo;s provider directory and verify your primary care doctor, key specialists, and preferred hospital are listed. A 34% rate of patients skipping this step is the leading cause of unexpected OON bills. Use the insurer&rsquo;s online directory and call the provider to confirm &mdash; directories are sometimes outdated.
-    </li>
+        <strong>Check if your current doctors are in-network first.</strong> Before comparing premiums or deductibles, look up each plan&rsquo;s provider directory and verify your primary care doctor, key specialists, and preferred hospital are listed. Use the insurer&rsquo;s online directory and call the provider to confirm &mdash; directories are sometimes outdated.</li>
     <li>
         <strong>Estimate your annual care needs.</strong> If you had significant medical needs last year, assume a similar pattern. Count specialist visits, prescriptions, imaging, and planned procedures. Run the total annual cost math: (12 &times; premium) + expected cost-sharing for each plan you are comparing.
     </li>
@@ -215,6 +215,8 @@ register("hmo-ppo-epo-hdhp-plan-types", {
         <strong>Factor in travel and where you live.</strong> If you travel frequently or split time between states, a PPO with out-of-network coverage protects you. An HMO or EPO in a rural area with a thin network can leave you without local providers.
     </li>
 </ol>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Checking in-network status saves $3,800</h3>
@@ -263,11 +265,10 @@ register("hmo-ppo-epo-hdhp-plan-types", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Health Plan Types &mdash; HMO, PPO, EPO, POS</a></li>
-    <li><a href="#" target="_blank" rel="noopener">IRS Revenue Procedure 2025-19: HDHP Thresholds for 2026</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Employer Health Benefits Survey (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: No Surprises Act Overview</a></li>
-    <li><a href="#" target="_blank" rel="noopener">U.S. Department of Labor: Choosing a Health Plan</a></li>
+    <li><a href="https://www.healthcare.gov/choose-a-plan/plan-types/" target="_blank" rel="noopener">HealthCare.gov &mdash; Plan and network types</a></li>
+    <li><a href="https://www.irs.gov/pub/irs-drop/rp-25-19.pdf" target="_blank" rel="noopener">IRS &mdash; Revenue Procedure 2025-19</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2026 Employer Health Benefits Survey</a></li>
+    <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
 </ul>
 """,
 })

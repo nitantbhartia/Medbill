@@ -6,6 +6,7 @@ register("medical-bill-dispute-phone-scripts", {
     "title": "Medical Bill Dispute Phone Scripts: Exactly What to Say",
     "meta_description": "Word-for-word phone scripts for disputing medical bills with hospitals, insurers, and collectors. Tested against real billing scenarios. Just read and call.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -185,6 +186,8 @@ register("medical-bill-dispute-phone-scripts", {
 </div>
 
 <p>Use the <a href="/calculator">BillKarma calculator</a> to look up the Medicare rate for any CPT code before making this call. Having the exact dollar figure turns a vague complaint into a specific, data-backed request.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Example: ER visit overcharge reduced by $1,840</h3>

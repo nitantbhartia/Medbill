@@ -28,11 +28,11 @@ register("physical-therapy-cost-per-session", {
         },
         {
             "q": "What are common physical therapy billing errors?",
-            "a": "The most common PT billing error is time unit manipulation—billing for more 15-minute therapy units than were actually delivered. Regulations require at least 8 minutes of direct contact to bill one unit. Other errors include billing for a licensed PT when an aide provided the service, duplicate charges for the same modality in one session, upcoding an evaluation level (97162 vs 97161), and billing for services on dates the patient wasn't present. BillKarma finds PT billing errors in 28% of claims.",
+            "a": "The most common PT billing error is time unit manipulation—billing for more 15-minute therapy units than were actually delivered. Regulations require at least 8 minutes of direct contact to bill one unit. Other errors include billing for a licensed PT when an aide provided the service, duplicate charges for the same modality in one session, upcoding an evaluation level (97162 vs 97161), and billing for services on dates the patient wasn't present.",
         },
     ],
     "body": f"""
-<p class="lead">Physical therapy costs <strong>$75&ndash;$350 per session</strong> without insurance. With insurance, most patients pay a <strong>$20&ndash;$75 copay</strong> per visit. But PT bills are riddled with errors&mdash;BillKarma finds billing mistakes in 28% of PT claims, most involving manipulated time units. Here&rsquo;s what PT actually costs, what insurance covers, and how to protect yourself.</p>
+<p class="lead">Physical therapy costs <strong>$75&ndash;$350 per session</strong> without insurance. With insurance, most patients pay a <strong>$20&ndash;$75 copay</strong> per visit. Here&rsquo;s what PT actually costs, what insurance covers, and how to protect yourself.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> A standard follow-up PT session costs $100&ndash;$200 without insurance, or a $20&ndash;$75 insurance copay. Your initial evaluation runs higher ($150&ndash;$300). Medicare Part B covers PT at 80% after your deductible. Most private plans cap visits at 30&ndash;60/year. Time unit fraud is the #1 PT billing error&mdash;always request an itemized bill.
@@ -184,7 +184,7 @@ register("physical-therapy-cost-per-session", {
 
 <h2 id="billing-errors">7. Common PT billing errors</h2>
 
-<p>BillKarma finds billing errors in <strong>28% of physical therapy claims</strong>. Time unit manipulation is the most common, but there are several others to watch for:</p>
+<p>Time unit manipulation is the most common, but there are several others to watch for:</p>
 
 <ul>
     <li><strong>Time unit manipulation:</strong> Billing 4 units (60 minutes of timed therapy) when only 45 minutes were provided. Each unit requires 8+ minutes. A 45-minute session can only bill 3 units by CMS rules&mdash;not 4.</li>
@@ -194,6 +194,8 @@ register("physical-therapy-cost-per-session", {
     <li><strong>Services not provided:</strong> Billing for ultrasound, traction, or other modalities that were not documented or performed.</li>
     <li><strong>Wrong date of service:</strong> Billing on a day the patient was not seen (common in high-volume clinics).</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>$1,200 PT overcharge caught with an itemized bill</h3>

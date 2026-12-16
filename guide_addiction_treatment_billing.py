@@ -6,6 +6,7 @@ register("addiction-treatment-billing", {
     "title": "Addiction Treatment Billing: Coverage & Costs (2026)",
     "meta_description": "Federal parity law requires equal SUD coverage. Detox costs $600–$1,000/day. Learn CPT codes H0008–H0020, insurer denial tactics, and how to appeal using parity law.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -27,11 +28,11 @@ register("addiction-treatment-billing", {
         },
         {
             "q": "What can I do if my insurer denies addiction treatment coverage?",
-            "a": "First, get the denial in writing with the specific reason code and the clinical criteria used. File an internal appeal within your plan&rsquo;s deadline (typically 60&ndash;180 days). For medical necessity denials, your treatment provider should submit clinical documentation using ASAM criteria. For suspected parity violations, file a complaint with your state insurance commissioner and the U.S. Department of Labor (for employer-sponsored plans). In 2024, the DOL strengthened parity enforcement rules; plans must now provide a comparative analysis of treatment limitations on request. BillKarma data shows that 61% of SUD treatment denials appealed with ASAM documentation are overturned.",
+            "a": "First, get the denial in writing with the specific reason code and the clinical criteria used. File an internal appeal within your plan&rsquo;s deadline (typically 60&ndash;180 days). For medical necessity denials, your treatment provider should submit clinical documentation using ASAM criteria. For suspected parity violations, file a complaint with your state insurance commissioner and the U.S. Department of Labor (for employer-sponsored plans). In 2024, the DOL strengthened parity enforcement rules; plans must now provide a comparative analysis of treatment limitations on request.",
         },
     ],
     "body": f"""
-<p class="lead">Medical detoxification for substance use disorder costs <strong>$600 to $1,000 per day</strong>&mdash;and federal law requires most health insurance plans to cover it on the same terms as any other medical care. Yet SUD treatment claims are denied at higher rates than almost any other category of care: BillKarma data shows that <strong>41% of residential SUD treatment authorizations are initially denied</strong> by commercial insurers, compared to 18% for comparable medical inpatient admissions. This guide covers the CPT codes on SUD treatment bills, the parity law rights that protect you, and how to appeal a denial effectively.</p>
+<p class="lead">Medical detoxification for substance use disorder costs <strong>$600 to $1,000 per day</strong>&mdash;and federal law requires most health insurance plans to cover it on the same terms as any other medical care. This guide covers the CPT codes on SUD treatment bills, the parity law rights that protect you, and how to appeal a denial effectively.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -164,7 +165,7 @@ register("addiction-treatment-billing", {
 <ol>
     <li><strong>Get the denial in writing immediately.</strong> Document the specific reason code, the clinical criteria cited, and the deadline for appeal.</li>
     <li><strong>Request the plan&rsquo;s MHPAEA comparative analysis.</strong> Under the 2024 final rules, your plan must provide this upon request. It often reveals the inconsistencies that support a parity violation argument.</li>
-    <li><strong>Obtain ASAM-based clinical documentation from your treatment provider.</strong> The most effective appeals include a letter from the treating clinician explaining how the patient meets ASAM Level 3 (or Level 4) criteria for residential care. BillKarma data shows that <strong>61% of SUD treatment denials appealed with ASAM documentation are overturned</strong>.</li>
+    <li><strong>Obtain ASAM-based clinical documentation from your treatment provider.</strong> The most effective appeals include a letter from the treating clinician explaining how the patient meets ASAM Level 3 (or Level 4) criteria for residential care.</li>
     <li><strong>File a parity complaint simultaneously.</strong> File with your state insurance commissioner (commercial plans) or the U.S. Department of Labor (employer self-funded plans). Parity complaints often prompt insurers to reconsider denials more quickly than internal appeals alone.</li>
     <li><strong>Request an independent medical review.</strong> Most states require commercial insurers to offer independent external review for medical necessity denials. For SUD treatment, external reviewers apply ASAM criteria, which are typically more favorable to patients than insurer proprietary criteria.</li>
     <li><strong>Consult a patient advocate or attorney.</strong> For high-dollar denials, organizations like the Substance Abuse and Mental Health Services Administration (SAMHSA) helpline (1-800-662-4357) and state legal aid organizations can provide free guidance.</li>
@@ -217,7 +218,7 @@ register("addiction-treatment-billing", {
     </div>
     <div class="faq-item">
         <h3>What can I do if my insurer denies addiction treatment coverage?</h3>
-        <p>Get the denial in writing, request the plan&rsquo;s MHPAEA comparative analysis, and file an internal appeal with ASAM clinical documentation from your treatment provider. BillKarma data shows that 61% of SUD treatment denials appealed with ASAM documentation are overturned. File a parity complaint with your state insurance commissioner simultaneously.</p>
+        <p>Get the denial in writing, request the plan&rsquo;s MHPAEA comparative analysis, and file an internal appeal with ASAM clinical documentation from your treatment provider. File a parity complaint with your state insurance commissioner simultaneously.</p>
     </div>
 </div>
 

@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("stent-surgery-cost", {
     "title": "Heart Stent Surgery Cost in 2026: What You'll Actually Pay",
-    "meta_description": "A heart stent procedure (PCI) costs $20,000–$60,000+. Medicare pays $8,000–$15,000. See the full cost breakdown, billing errors affecting 38% of procedures, and questions to ask before surgery.",
+    "meta_description": "A heart stent procedure (PCI) costs $20,000–$60,000+. Medicare pays $8,000–$15,000. See the full cost breakdown, billing errors to check, and questions to ask before surgery.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -28,14 +28,14 @@ register("stent-surgery-cost", {
         },
         {
             "q": "What are the most common billing errors in stent procedures?",
-            "a": "BillKarma finds billing errors in 38% of cardiac catheterization lab procedures. Common errors include: billing for a drug-eluting stent when a bare-metal stent was placed (or vice versa), duplicate charges for the catheterization procedure and the stent placement, separate facility fees for a procedure that was bundled in the global surgical period, incorrect CPT code selection (92928 vs. 92929 for the number of vessels treated), and unbundled charges for imaging that should be included in the procedure code.",
+            "a": "Common errors include: billing for a drug-eluting stent when a bare-metal stent was placed (or vice versa), duplicate charges for the catheterization procedure and the stent placement, separate facility fees for a procedure that was bundled in the global surgical period, incorrect CPT code selection (92928 vs. 92929 for the number of vessels treated), and unbundled charges for imaging that should be included in the procedure code.",
         },
     ],
     "body": f"""
-<p class="lead">A heart stent procedure (percutaneous coronary intervention, or PCI) costs <strong>$20,000&ndash;$60,000+</strong> without insurance. Medicare pays <strong>$8,000&ndash;$15,000</strong> for the same procedure. With insurance, most patients pay <strong>$3,000&ndash;$10,000</strong> out of pocket. But billing errors affect 38% of stent procedures&mdash;here&rsquo;s what to check before and after your procedure.</p>
+<p class="lead">A heart stent procedure (percutaneous coronary intervention, or PCI) costs <strong>$20,000&ndash;$60,000+</strong> without insurance. Medicare pays <strong>$8,000&ndash;$15,000</strong> for the same procedure. With insurance, most patients pay <strong>$3,000&ndash;$10,000</strong> out of pocket. Here&rsquo;s what to check before and after your procedure.</p>
 
 <div class="answer-box">
-    <strong>Quick answer:</strong> PCI (stent placement) runs $20,000&ndash;$60,000 total. The stent device itself costs $1,500&ndash;$3,000 for drug-eluting or $500&ndash;$1,000 for bare-metal. Insurance typically covers 80% after deductible. Medicare pays $8,000&ndash;$15,000 depending on complexity. Get an itemized bill afterward&mdash;38% of cardiac cath lab bills contain errors.
+    <strong>Quick answer:</strong> PCI (stent placement) runs $20,000&ndash;$60,000 total. The stent device itself costs $1,500&ndash;$3,000 for drug-eluting or $500&ndash;$1,000 for bare-metal. Insurance typically covers 80% after deductible. Medicare pays $8,000&ndash;$15,000 depending on complexity. Get an itemized bill afterward.
 </div>
 
 <nav class="toc">
@@ -97,6 +97,8 @@ register("stent-surgery-cost", {
     </tbody>
 </table>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Emergency stent: $68,000 bill, $9,200 patient cost</h3>
     <p>A 61-year-old teacher in Ohio had an emergency single-vessel PCI after a heart attack. The hospital&rsquo;s total charges were $68,000. His PPO paid the contracted rate of roughly $32,000, and his responsibility was his annual out-of-pocket maximum of $9,200&mdash;which he hit entirely on this one event. His deductible had not been met prior to this emergency.</p>
@@ -146,7 +148,7 @@ register("stent-surgery-cost", {
 
 <h2 id="billing-errors">6. Common billing errors in stent procedures</h2>
 
-<p>BillKarma finds errors in <strong>38% of cardiac catheterization lab bills</strong>. These are the most common:</p>
+<p>Check your bill for these:</p>
 
 <ul>
     <li><strong>Wrong stent code:</strong> Billing C1874 (drug-eluting) when a bare-metal stent (C1877) was placed, or billing multiple stents when only one was implanted.</li>
@@ -209,7 +211,7 @@ register("stent-surgery-cost", {
 
     <div class="faq-item">
         <h3>What is the most common billing error in stent procedures?</h3>
-        <p>Billing errors affect 38% of cath lab procedures. The most common include: wrong stent device code, duplicate diagnostic catheterization charges, unbundled imaging codes that should be included in the procedure, and incorrect vessel counts. Always request an itemized bill with HCPCS device codes.</p>
+        <p>The most common include: wrong stent device code, duplicate diagnostic catheterization charges, unbundled imaging codes that should be included in the procedure, and incorrect vessel counts. Always request an itemized bill with HCPCS device codes.</p>
     </div>
 
     <div class="faq-item">

@@ -6,6 +6,7 @@ register("delaware-medical-billing", {
     "title": "Delaware Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Delaware's SB 125 bans surprise billing and DHSS requires charity care. Learn your rights, how to dispute a DE hospital bill, and how to reduce what you owe.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("delaware-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Delaware hospitals charge a median <strong>4.1&times; the Medicare rate</strong> according to BillKarma&rsquo;s analysis of 18 Delaware hospitals. Delaware patients benefit from SB 125 surprise billing protections, a DHSS charity care requirement for nonprofit hospitals, and one of the nation&rsquo;s strongest wage garnishment caps at 15%. Here&rsquo;s what every Delaware patient needs to know to protect themselves from inflated medical bills.</p>
+<p class="lead">Delaware patients benefit from SB 125 surprise billing protections, a DHSS charity care requirement for nonprofit hospitals, and one of the nation&rsquo;s strongest wage garnishment caps at 15%. Here&rsquo;s what every Delaware patient needs to know to protect themselves from inflated medical bills.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -39,7 +40,7 @@ register("delaware-medical-billing", {
         <li><a href="#surprise-billing">Delaware surprise billing protections (SB 125)</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated Delaware hospital bill</a></li>
-        <li><a href="#major-hospitals">Delaware hospital systems and billing grades</a></li>
+        <li><a href="#major-hospitals">Delaware hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Delaware</a></li>
         <li><a href="#garnishment">Wage garnishment and debt collection rules</a></li>
         <li><a href="#sol">Statute of limitations on medical debt</a></li>
@@ -130,21 +131,9 @@ register("delaware-medical-billing", {
 
 {_embed(mode="markup", title="Is your Delaware hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">4. Delaware hospital systems and billing grades</h2>
+<h2 id="major-hospitals">4. Delaware hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>ChristianaCare (Christiana Hospital)</td><td>Newark / Wilmington</td><td>3.9&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>ChristianaCare (Wilmington Hospital)</td><td>Wilmington</td><td>4.1&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>Bayhealth (Kent General)</td><td>Dover</td><td>4.3&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Bayhealth (Milford Memorial)</td><td>Milford</td><td>4.5&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Nemours Children&rsquo;s Hospital</td><td>Wilmington</td><td>3.6&times;</td><td>200% FPL (free), varies</td></tr>
-        <tr><td>Beebe Healthcare</td><td>Lewes / Rehoboth</td><td>4.2&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Choosing a Delaware hospital?</strong> Check our <a href="/hospitals/">hospital directory</a> for billing transparency grades, markup levels, and charity care availability at every Delaware hospital.

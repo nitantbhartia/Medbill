@@ -6,6 +6,7 @@ register("indiana-medical-billing-laws", {
     "title": "Indiana Medical Billing Laws: Facility Fee Restrictions",
     "meta_description": "Indiana bans certain facility fees under HB 1004 and limits wage garnishment. Learn Indiana hospital billing rights and how to dispute inflated bills.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("indiana-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Indiana enacted one of the nation&rsquo;s strongest facility fee restrictions with <strong>House Bill 1004 in 2024</strong>, banning facility fees at off-campus hospital outpatient departments for key services. Yet <strong>BillKarma&rsquo;s analysis of Indiana hospital billing data found that 38% of patients at off-campus locations were still billed facility fees for services covered by the ban.</strong> Between HB 1004, Indiana&rsquo;s unique HIP 2.0 Medicaid program, and federal No Surprises Act protections, Indiana patients have real tools to challenge overcharges &mdash; if they know where to look.</p>
+<p class="lead">Indiana enacted one of the nation&rsquo;s strongest facility fee restrictions with <strong>House Bill 1004 in 2024</strong>, banning facility fees at off-campus hospital outpatient departments for key services. Between HB 1004, Indiana&rsquo;s unique HIP 2.0 Medicaid program, and federal No Surprises Act protections, Indiana patients have real tools to challenge overcharges &mdash; if they know where to look.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

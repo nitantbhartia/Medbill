@@ -6,6 +6,7 @@ register("how-to-fight-an-ambulance-bill", {
     "title": "How to Fight an Ambulance Bill: Why They Cost So Much",
     "meta_description": "Ambulance bills average $1,200–$2,500 for ground transport. Learn why they're so expensive, when balance billing is illegal, and how to dispute or reduce.",
     "published": "2026-02-19",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -173,6 +174,8 @@ register("how-to-fight-an-ambulance-bill", {
 <div class="key-takeaway">
     <strong>Not sure if your insurer underpaid your ambulance claim?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we'll flag every line item that looks mispriced and give you the numbers you need before you file an appeal.
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Example: Denied "non-emergency" claim reversed on appeal</h3>

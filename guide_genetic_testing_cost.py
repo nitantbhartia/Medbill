@@ -216,6 +216,8 @@ register("genetic-testing-cost", {
 
 <p><strong>Billing preventive BRCA testing as diagnostic:</strong> If BRCA testing qualifies for the ACA no-cost-sharing preventive mandate but is billed under a diagnostic code, you will be charged cost-sharing that should not apply. The diagnosis code and billing context must identify the service as preventive (Z-code diagnosis) to trigger the no-cost-sharing benefit.</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: Preventive BRCA test billed as diagnostic</h3>
     <p><strong>Situation:</strong> Diane, 42, had a strong family history of BRCA-related breast cancer and qualified for free BRCA testing under the ACA preventive mandate. Her genetic counselor ordered the test and it was performed through a hospital-affiliated genetics center. Diane received a bill for $847.</p>
@@ -224,7 +226,7 @@ register("genetic-testing-cost", {
     <p><strong>Result:</strong> The claim was reprocessed as preventive. Diane&rsquo;s bill was reduced to $0. <strong>Savings: $847.</strong></p>
 </div>
 
-<p>If you have received a genetic testing bill that seems inconsistent with your insurance coverage, <a href="/fight-debt">let BillKarma review it</a>. Genetic testing billing errors require specific expertise to identify and correct.</p>
+<p>Genetic testing billing errors require specific expertise to identify and correct.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -258,11 +260,9 @@ register("genetic-testing-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">U.S. Preventive Services Task Force: BRCA-Related Cancer Risk Assessment (2019)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Coverage Requirements (ACA)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Human Genome Research Institute: Genetic Information Nondiscrimination Act (GINA)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">ACOG: Carrier Screening in the Age of Genomic Medicine</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American College of Medical Genetics: Molecular Pathology CPT Coding Guide (2026)</a></li>
+    <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations" target="_blank" rel="noopener">USPSTF &mdash; A and B Recommendations</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive health services</a></li>
+    <li><a href="https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination" target="_blank" rel="noopener">NHGRI &mdash; Genetic Discrimination</a></li>
 </ul>
 """,
 })

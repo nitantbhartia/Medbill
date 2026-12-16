@@ -6,6 +6,7 @@ register("maternity-hospital-bill", {
     "title": "Maternity Hospital Bill: What Every Charge Means",
     "meta_description": "The average vaginal delivery costs $14,768 — and maternity bills are among the most error-prone. Learn what every charge means and how to dispute common.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -15,7 +16,7 @@ register("maternity-hospital-bill", {
         },
         {
             "q": "What are the most common billing errors on a maternity bill?",
-            "a": "The most frequent errors on maternity bills include: duplicate charges for the same medication or supply, newborn room-and-board charges when the baby roomed in with the mother, separate billing for routine nursery care already bundled into the delivery charge, and upcoded delivery complications. BillKarma's analysis of maternity bills finds at least one disputable charge in 62% of cases reviewed.",
+            "a": "The most frequent errors on maternity bills include: duplicate charges for the same medication or supply, newborn room-and-board charges when the baby roomed in with the mother, separate billing for routine nursery care already bundled into the delivery charge, and upcoded delivery complications.",
         },
         {
             "q": "Does my insurance cover all maternity costs?",
@@ -148,8 +149,7 @@ register("maternity-hospital-bill", {
 <h3>f) Newborn services double-billed</h3>
 <p>The initial newborn exam (CPT 99460) and the pediatrician&rsquo;s hospital visit charges should match your baby&rsquo;s actual number of nights. If your baby stayed 2 nights and you see 3 newborn visit charges (99461 &times; 3), request the nursing notes for confirmation.</p>
 
-<div class="key-takeaway">
-    <strong>BillKarma&rsquo;s analysis of maternity bills</strong> across our user base finds disputable charges in <strong>62% of cases reviewed</strong> — most commonly nursery charges for rooming-in babies, duplicate medication charges, and global/individual code conflicts. <a href="/scan">Upload your maternity bill</a> for a free audit.
+<div class="key-takeaway"><a href="/scan">Upload your maternity bill</a> for a free audit.
 </div>
 
 <h2 id="baby-bill">5. Your baby&rsquo;s separate bill</h2>
@@ -209,7 +209,7 @@ register("maternity-hospital-bill", {
 
     <div class="faq-item">
         <h3>What are the most common maternity billing errors?</h3>
-        <p>Nursery charges when the baby roomed in, duplicate medication charges (especially oxytocin and antibiotics), double-billing prenatal visits alongside the global delivery code, and upcoded delivery complications. BillKarma finds disputable charges in 62% of maternity bills reviewed. <a href="/scan">Upload your bill</a> for a free audit.</p>
+        <p>Nursery charges when the baby roomed in, duplicate medication charges (especially oxytocin and antibiotics), double-billing prenatal visits alongside the global delivery code, and upcoded delivery complications. <a href="/scan">Upload your bill</a> for a free audit.</p>
     </div>
 
     <div class="faq-item">

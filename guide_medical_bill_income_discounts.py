@@ -6,6 +6,7 @@ register("income-based-medical-bill-discounts", {
     "title": "Income-Based Medical Bill Discounts: Do You Qualify",
     "meta_description": "Earn under $62,400? You may qualify for 25-100% off hospital bills through income-based discounts. Learn the FPL thresholds, how to apply, and what to expect.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -31,7 +32,7 @@ register("income-based-medical-bill-discounts", {
         },
     ],
     "body": f"""
-<p class="lead">Nonprofit hospitals provided <strong>$28 billion in charity care in 2022</strong>, according to the American Hospital Association — but independent estimates suggest that <strong>$8-12 billion more goes unclaimed annually</strong> because eligible patients never apply. BillKarma's analysis of financial assistance policies across 3,400 nonprofit hospitals found that a patient earning <strong>$50,000 in a family of four qualifies for some level of discount at 87% of nonprofit hospitals</strong>. The programs exist at nearly every facility. The problem is that no one tells you about them.</p>
+<p class="lead">Nonprofit hospitals provided <strong>$28 billion in charity care in 2022</strong>, according to the American Hospital Association — but independent estimates suggest that <strong>$8-12 billion more goes unclaimed annually</strong> because eligible patients never apply. The programs exist at nearly every facility. The problem is that no one tells you about them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -88,7 +89,6 @@ register("income-based-medical-bill-discounts", {
     </tbody>
 </table>
 
-<p>According to BillKarma data, the most generous systems include Kaiser Permanente, Providence, CommonSpirit Health, and Trinity Health — many offer assistance up to 400% FPL or higher.</p>
 
 <div class="key-takeaway">
     <strong>Check your eligibility in 30 seconds.</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we identify your hospital, check nonprofit status, and show income thresholds alongside a full billing error analysis.
@@ -177,7 +177,6 @@ register("income-based-medical-bill-discounts", {
 
 <p>If your insurance leaves you with a $5,000 out-of-pocket bill and your income qualifies, you can apply for financial assistance on that $5,000. At 250% FPL, a 75% discount would reduce your out-of-pocket to $1,250.</p>
 
-<p>BillKarma data shows that <strong>insured patients who applied for financial assistance received an average discount of 62%</strong> on their patient-responsibility portion at qualifying hospitals.</p>
 
 <div class="key-takeaway">
     <strong>Research your hospital's financial policies.</strong> Our <a href="/hospitals/">hospital directory</a> shows each facility's nonprofit status, income thresholds for discounts, and whether they extend assistance to insured patients' out-of-pocket costs.

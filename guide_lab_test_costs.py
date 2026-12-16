@@ -6,6 +6,7 @@ register("why-lab-test-bills-are-so-high", {
     "title": "Why Lab Test Bills Are So High — And How to Get a Fair Price",
     "meta_description": "A basic blood panel costs $14 at Medicare rates but hospitals bill $300–$500. Learn how lab test pricing works, which codes to check, and how to cut your.",
     "published": "2026-02-19",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -169,6 +170,8 @@ register("why-lab-test-bills-are-so-high", {
 <div class="key-takeaway">
     <strong>Think your lab billed individual tests instead of a panel?</strong> <a href="/scan">Scan your bill with BillKarma</a> &mdash; we automatically detect unbundling violations and calculate the dollar amount you're owed back.
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Real unbundling example: $487 billed instead of $14</h3>

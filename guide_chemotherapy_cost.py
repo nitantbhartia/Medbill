@@ -33,7 +33,7 @@ register("chemotherapy-cost", {
     ],
     "body": f"""
 <div class="answer-box">
-    <p><strong>Direct answer:</strong> Chemotherapy costs <strong>$10,000 to $200,000+ per treatment course</strong> depending on the drug regimen, number of cycles, and facility. Hospitals mark up chemo drugs an average of <strong>3.5 times</strong> the wholesale price. Medicare Part B covers IV chemo at 80% after your deductible. Patient assistance programs can cover drug costs entirely for qualifying patients. BillKarma&rsquo;s data shows a <strong>37% billing error rate</strong> in oncology claims.</p>
+    <p><strong>Direct answer:</strong> Chemotherapy costs <strong>$10,000 to $200,000+ per treatment course</strong> depending on the drug regimen, number of cycles, and facility. Hospitals mark up chemo drugs an average of <strong>3.5 times</strong> the wholesale price. Medicare Part B covers IV chemo at 80% after your deductible. Patient assistance programs can cover drug costs entirely for qualifying patients.</p>
 </div>
 
 <nav class="toc">
@@ -149,7 +149,7 @@ register("chemotherapy-cost", {
 
 <p>Chemotherapy drug markups are among the highest in all of medicine. Hospitals purchase drugs at the Average Wholesale Price (AWP) or below (especially 340B-eligible hospitals, which can purchase drugs at 25 to 50% below AWP), then charge patients and insurers multiples of that price.</p>
 
-<p>BillKarma&rsquo;s analysis of oncology billing data shows hospitals charge an average of <strong>3.5 times AWP</strong> for chemotherapy drugs. For a drug with an AWP of $3,000 per dose, the bill reads $10,500. At a 340B-eligible hospital that acquired the drug for $1,500, the effective markup is 7 times acquisition cost.</p>
+<p>At a 340B-eligible hospital that acquired the drug for $1,500, the effective markup is 7 times acquisition cost.</p>
 
 <p>To benchmark the drug charge on your bill:</p>
 <ol>
@@ -210,7 +210,7 @@ register("chemotherapy-cost", {
 
 <h2 id="billing-errors">8. Common oncology billing errors</h2>
 
-<p>BillKarma&rsquo;s analysis identifies a <strong>37% billing error rate</strong> in oncology claims. The most common errors specific to chemotherapy billing:</p>
+<p>The most common errors specific to chemotherapy billing:</p>
 
 <ol>
     <li><strong>Wrong NDC code:</strong> Billing for a more expensive drug formulation than was administered, or listing the wrong drug entirely. Request the NDC code on your itemized bill and verify it matches what you received.</li>

@@ -6,6 +6,7 @@ register("stroke-treatment-billing", {
     "title": "Stroke Treatment Billing: Costs & How to Dispute (2026)",
     "meta_description": "Stroke bills average $20,396 for ischemic and $40,000+ for hemorrhagic events. Learn 7 common billing errors and how to dispute tPA markups and ICU overcharges.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -15,7 +16,7 @@ register("stroke-treatment-billing", {
         },
         {
             "q": "Why is tPA (alteplase) so expensive on my hospital bill?",
-            "a": "Hospitals bill tPA (alteplase) at $8,000&ndash;$15,000, but the actual drug acquisition cost is typically under $2,000. The markup covers hospital overhead, pharmacy staff, and profit margin. BillKarma&rsquo;s analysis found tPA drug charges are inflated an average of 9.3x acquisition cost. You can dispute the drug charge by requesting your itemized bill and comparing the billed J-code (J0153) to published wholesale acquisition costs.",
+            "a": "Hospitals bill tPA (alteplase) at $8,000&ndash;$15,000, but the actual drug acquisition cost is typically under $2,000. The markup covers hospital overhead, pharmacy staff, and profit margin. You can dispute the drug charge by requesting your itemized bill and comparing the billed J-code (J0153) to published wholesale acquisition costs.",
         },
         {
             "q": "What is a DRG and how does it affect my stroke bill?",
@@ -158,11 +159,7 @@ register("stroke-treatment-billing", {
   cost for a 100 mg vial of alteplase is approximately $7,000 list price, but hospital acquisition
   costs under contract are typically far lower &mdash; often under $2,000. The markup can exceed 9x.
 </p>
-<p>
-  <strong>BillKarma&rsquo;s analysis of stroke hospitalization bills across 6,000+ hospitals found that
-  drug charges &mdash; particularly tPA and anticoagulant administration &mdash; are the most commonly
-  inflated line items, with markups averaging 9.3x the drug acquisition cost.</strong>
-</p>
+
 <p>
   Other drugs commonly inflated on stroke bills include heparin (anticoagulant), labetalol
   (blood pressure control), and mannitol (brain swelling). Request the pharmacy charge detail
@@ -340,7 +337,7 @@ register("stroke-treatment-billing", {
 
 <h2 id="common-errors">7. Common Stroke Billing Errors</h2>
 <p>
-  Based on BillKarma&rsquo;s review of stroke bills, the following errors appear most frequently:
+  Look for these errors:
 </p>
 <ul>
   <li><strong>tPA markup:</strong> The J0153 drug code billed at 5&ndash;12x the actual drug acquisition cost.</li>
@@ -424,7 +421,7 @@ register("stroke-treatment-billing", {
   </div>
   <div class="faq-item">
     <h3>Why is tPA (alteplase) so expensive on my hospital bill?</h3>
-    <p>Hospitals bill tPA (alteplase) at $8,000&ndash;$15,000, but the actual drug acquisition cost is typically under $2,000. The markup covers hospital overhead, pharmacy staff, and profit margin. BillKarma&rsquo;s analysis found tPA drug charges are inflated an average of 9.3x acquisition cost. You can dispute the drug charge by requesting your itemized bill and comparing the billed J-code (J0153) to published wholesale acquisition costs.</p>
+    <p>Hospitals bill tPA (alteplase) at $8,000&ndash;$15,000, but the actual drug acquisition cost is typically under $2,000. The markup covers hospital overhead, pharmacy staff, and profit margin. You can dispute the drug charge by requesting your itemized bill and comparing the billed J-code (J0153) to published wholesale acquisition costs.</p>
   </div>
   <div class="faq-item">
     <h3>What is a DRG and how does it affect my stroke bill?</h3>

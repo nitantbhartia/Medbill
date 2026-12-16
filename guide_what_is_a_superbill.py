@@ -6,6 +6,7 @@ register("what-is-a-superbill", {
     "title": "What Is a Superbill? How to Get Out-of-Network Insurance",
     "meta_description": "A superbill gets you reimbursed by insurance for out-of-network care. Learn what a superbill includes, how to request one, and how to submit it correctly.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -234,6 +235,8 @@ register("what-is-a-superbill", {
     <li><strong>Out-of-network coinsurance</strong> &mdash; The percentage your plan pays after the deductible is met. Typical out-of-network coinsurance ranges from 40% to 70%. See our <a href="/guides/copay-vs-coinsurance-vs-deductible/">copay vs. coinsurance vs. deductible guide</a> for details.</li>
     <li><strong>Out-of-network out-of-pocket maximum</strong> &mdash; The most you&rsquo;ll pay in a year for out-of-network care. After you hit this cap, your plan pays 100%. Not all plans have an out-of-network out-of-pocket maximum &mdash; check your Summary of Benefits.</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: therapy patient getting reimbursed through superbills</h3>

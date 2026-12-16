@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("orthopedic-surgery-billing-costs", {
     "title": "Orthopedic Surgery Billing: What Knee",
-    "meta_description": "Knee replacements average $35,000. BillKarma finds the same procedure varies by $40,000 between hospitals in the same city. Learn how to pay less.",
+    "meta_description": "Knee replacements average $35,000. Learn how to pay less.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -33,9 +34,7 @@ register("orthopedic-surgery-billing-costs", {
     "body": f"""
 <p class="lead">
   Orthopedic surgery is among the most expensive &mdash; and most price-variable &mdash; care categories in American
-  medicine. BillKarma&rsquo;s analysis of 6,800+ hospitals found that a standard knee replacement (CPT 27447) ranges
-  from $18,000 to $91,000 at hospitals in the same metropolitan area, for the same procedure performed by surgeons
-  with comparable credentials. The implant alone can be billed at 300% of what the hospital paid for it. This guide
+  medicine. The implant alone can be billed at 300% of what the hospital paid for it. This guide
   breaks down every component of orthopedic billing, shows you where the overcharges concentrate, and explains
   how to compare hospitals before you commit.
 </p>

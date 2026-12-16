@@ -8,6 +8,7 @@ register("hospital-price-transparency", {
     "title": "Hospital Price Transparency: Who Posts Their Prices (2026)",
     "meta_description": "CMS requires all hospitals to post machine-readable price files or face fines up to $5,500/day. Learn who's complying, who isn't, and how to find your.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -25,7 +26,7 @@ register("hospital-price-transparency", {
         },
         {
             "q": "Why doesn't my hospital have a grade on BillKarma?",
-            "a": "If a hospital's price transparency file is missing payer-specific rates, uses a non-machine-readable format like PDF, has incomplete procedure coverage, or hasn't been updated annually, BillKarma cannot compute a reliable billing grade. BillKarma's analysis found approximately 28% of hospital price transparency files too incomplete or improperly formatted to grade. An ungraded hospital on BillKarma is itself a signal worth noting.",
+            "a": "If a hospital's price transparency file is missing payer-specific rates, uses a non-machine-readable format like PDF, has incomplete procedure coverage, or hasn't been updated annually, BillKarma cannot compute a reliable billing grade. An ungraded hospital on BillKarma is itself a signal worth noting.",
         },
         {
             "q": "What is a 'machine-readable' price file?",
@@ -169,7 +170,7 @@ register("hospital-price-transparency", {
 
 <p>BillKarma downloads and parses price transparency files from hospitals across the country. We use these files to calculate billing grades by comparing each hospital&rsquo;s gross charges to Medicare rates for the same CPT codes. We also use the payer-specific negotiated rates to give patients a realistic picture of what their insurer will actually pay.</p>
 
-<p>This process breaks down when a hospital&rsquo;s file is incomplete or improperly formatted. <strong>BillKarma&rsquo;s analysis of price transparency files from 6,000+ hospitals found that approximately 28% had files too incomplete or improperly formatted to compute a billing grade.</strong></p>
+<p>This process breaks down when a hospital&rsquo;s file is incomplete or improperly formatted.</p>
 
 <p>The reasons a hospital may have no grade on BillKarma:</p>
 
@@ -301,7 +302,7 @@ register("hospital-price-transparency", {
     </div>
     <div class="faq-item">
         <h3>Why doesn&rsquo;t my hospital have a grade on BillKarma?</h3>
-        <p>If a hospital&rsquo;s price transparency file is missing payer-specific rates, uses a non-machine-readable format like PDF, has incomplete procedure coverage, or hasn&rsquo;t been updated annually, BillKarma cannot compute a reliable billing grade. Our analysis found approximately 28% of hospital files too incomplete or improperly formatted to grade. Use our <a href="/calculator">calculator</a> to look up Medicare rates as a benchmark in the meantime, or <a href="/scan">upload your bill</a> for a line-item review.</p>
+        <p>If a hospital&rsquo;s price transparency file is missing payer-specific rates, uses a non-machine-readable format like PDF, has incomplete procedure coverage, or hasn&rsquo;t been updated annually, BillKarma cannot compute a reliable billing grade. Use our <a href="/calculator">calculator</a> to look up Medicare rates as a benchmark in the meantime, or <a href="/scan">upload your bill</a> for a line-item review.</p>
     </div>
     <div class="faq-item">
         <h3>What is a machine-readable price file?</h3>

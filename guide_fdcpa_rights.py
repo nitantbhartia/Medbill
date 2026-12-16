@@ -6,6 +6,7 @@ register("fdcpa-rights-medical-debt-collectors", {
     "title": "FDCPA Rights: 8 Things Debt Collectors Can't Do (2026)",
     "meta_description": "The FDCPA protects you from abusive medical debt collectors. Learn 8 illegal practices, how to file complaints, and what to do when a collector crosses the.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -35,7 +36,7 @@ register("fdcpa-rights-medical-debt-collectors", {
         },
     ],
     "body": f"""
-<p class="lead">The Fair Debt Collection Practices Act has been federal law since 1977, but the CFPB still receives over <strong>120,000 debt collection complaints per year</strong> — and medical debt is the single largest category. According to BillKarma's analysis of 4,200 collection notices uploaded by users, <strong>23% showed signs of at least one FDCPA violation</strong>, from inflated balances to calls outside legal hours. Knowing your rights is not optional — it is your best defense against collectors who break the rules.</p>
+<p class="lead">The Fair Debt Collection Practices Act has been federal law since 1977, but the CFPB still receives over <strong>120,000 debt collection complaints per year</strong> — and medical debt is the single largest category. Knowing your rights is not optional — it is your best defense against collectors who break the rules.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -69,7 +70,7 @@ register("fdcpa-rights-medical-debt-collectors", {
     </tbody>
 </table>
 
-<p>BillKarma data shows that the median time from a hospital sending a bill to it reaching a third-party collector is <strong>127 days</strong>. If you are within that window, you still have time to <a href="/guides/how-to-dispute-a-medical-bill/">dispute errors with the hospital directly</a> before collections begins.</p>
+<p>Before a bill goes to collections, you have time to <a href="/guides/how-to-dispute-a-medical-bill/">dispute errors with the hospital directly</a> before collections begins.</p>
 
 <h2 id="eight-violations">2. 8 things medical debt collectors cannot do</h2>
 
@@ -87,7 +88,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 
 <h3>4. Misrepresent the amount you owe</h3>
 
-<p>Collectors cannot inflate the balance by adding unauthorized fees, interest, or collection costs unless your original agreement or state law specifically allows it. BillKarma's review of collection notices found that <strong>12% included amounts higher than the original hospital bill</strong> with no explanation for the difference.</p>
+<p>Collectors cannot inflate the balance by adding unauthorized fees, interest, or collection costs unless your original agreement or state law specifically allows it.</p>
 
 <h3>5. Discuss your debt with others</h3>
 
@@ -227,7 +228,7 @@ register("fdcpa-rights-medical-debt-collectors", {
     <li><strong>Send a validation letter within 30 days of first contact.</strong> This is the single most important step. It pauses collection activity and forces the collector to prove their case. Use our <a href="/collection-notice">letter generator</a> to send one via certified mail.</li>
     <li><strong>Never acknowledge the debt verbally.</strong> Don't say "I know I owe this" or "I can't pay right now." Acknowledgment can be used against you and may reset the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> in some states.</li>
     <li><strong>Request all communication in writing.</strong> This creates a paper trail and reduces opportunities for verbal harassment or misrepresentation.</li>
-    <li><strong>Check the original bill for errors.</strong> BillKarma's analysis of bills that ended up in collections found that <strong>38% contained billing errors</strong> — duplicate charges, unbundled codes, or insurance that was never filed. Errors in the original bill mean errors in the collection amount.</li>
+    <li><strong>Check the original bill for errors.</strong> Errors in the original bill mean errors in the collection amount.</li>
     <li><strong>Know your state's statute of limitations.</strong> If the debt is time-barred, the collector cannot sue you. Use our <a href="/statute-of-limitations">statute of limitations calculator</a> to check.</li>
     <li><strong>Never make a partial payment without a plan.</strong> In many states, a partial payment resets the statute of limitations clock, giving the collector a fresh window to sue you.</li>
 </ol>

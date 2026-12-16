@@ -172,7 +172,7 @@ register("therapy-cost-per-session", {
 
 <h2 id="billing-codes">6. Therapy billing codes explained</h2>
 
-<p>Understanding the CPT codes on your Explanation of Benefits (EOB) lets you verify you were billed correctly for the session you actually received. Therapists sometimes bill for a longer session than was provided&mdash;a form of upcoding that affects 19% of mental health claims according to BillKarma&rsquo;s data.</p>
+<p>Understanding the CPT codes on your Explanation of Benefits (EOB) lets you verify you were billed correctly for the session you actually received.</p>
 
 <table>
     <thead>
@@ -198,7 +198,7 @@ register("therapy-cost-per-session", {
 
 <h2 id="billing-errors">7. Common therapy billing errors</h2>
 
-<p>BillKarma&rsquo;s analysis finds that billing errors affect <strong>19% of mental health claims</strong>&mdash;a rate higher than most medical specialties. The most common errors include:</p>
+<p>The most common errors include:</p>
 
 <ol>
     <li><strong>Upcoded session length:</strong> Billing 90837 (60 min) for a 45-minute session. The difference is about $26 in Medicare rates&mdash;but insurers may pay $50 to $80 more for the longer code.</li>

@@ -6,6 +6,7 @@ register("medical-debt-forgiveness-programs", {
     "title": "Medical Debt Forgiveness Programs: 7 Real Options for 2026",
     "meta_description": "Charity care, RIP Medical Debt, state-specific programs, hospital financial assistance, and more. Find debt forgiveness you actually qualify for.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -35,7 +36,7 @@ register("medical-debt-forgiveness-programs", {
         },
     ],
     "body": f"""
-<p class="lead">"Medical debt forgiveness" is one of the most searched health finance terms in the United States, and for good reason: <strong>100 million Americans carry medical debt</strong>, and the options for relief have never been better. In 2023, nonprofit hospitals provided <strong>$28 billion in charity care</strong>. The nonprofit Undue Medical Debt (formerly RIP Medical Debt) has forgiven over <strong>$10 billion</strong> in medical debt since its founding. BillKarma's analysis of 3,400 nonprofit hospitals found that <strong>only 22% of patients who likely qualified for financial assistance ever applied</strong> — meaning billions more could be forgiven if people knew where to look.</p>
+<p class="lead">"Medical debt forgiveness" is one of the most searched health finance terms in the United States, and for good reason: <strong>100 million Americans carry medical debt</strong>, and the options for relief have never been better. In 2023, nonprofit hospitals provided <strong>$28 billion in charity care</strong>. The nonprofit Undue Medical Debt (formerly RIP Medical Debt) has forgiven over <strong>$10 billion</strong> in medical debt since its founding.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -100,8 +101,7 @@ register("medical-debt-forgiveness-programs", {
 <p>Check your eligibility instantly with our <a href="/charity-care">charity care eligibility checker</a>.</p>
 
 <div class="key-takeaway">
-    <strong>Fix errors before applying for forgiveness.</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; reduce the bill to the correct amount first, then apply for charity care on what's left. BillKarma data shows 1 in 3 bills contain errors that inflate the total.
-</div>
+    <strong>Fix errors before applying for forgiveness.</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; reduce the bill to the correct amount first, then apply for charity care on what's left.</div>
 
 <h2 id="nonprofit-buyback">3. Nonprofit debt buyback programs</h2>
 

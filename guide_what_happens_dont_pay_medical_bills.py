@@ -6,6 +6,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     "title": "What Happens If You Don\u2019t Pay Medical Bills? (2026)",
     "meta_description": "What really happens when you don\u2019t pay medical bills? Month-by-month timeline from first notice to collections, credit damage, lawsuits, and wage garnishment.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -266,6 +267,8 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 <h3>f) If the bill is already in collections</h3>
 
 <p>You still have options. Request debt validation. Negotiate a settlement (collection agencies routinely accept 30&ndash;60% of the original amount). Get any settlement agreement in writing before making a payment. Confirm that the collector will report the debt as &ldquo;paid in full&rdquo; or request a &ldquo;pay for delete&rdquo; agreement. If you can&rsquo;t afford the bill, read our <a href="/guides/cant-afford-medical-bill/">guide on what to do when you can&rsquo;t afford a medical bill</a>.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $14,200 ER bill reduced to $0 through charity care</h3>

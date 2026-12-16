@@ -6,6 +6,7 @@ register("how-long-to-pay-medical-bill", {
     "title": "How Long Do You Have to Pay a Medical Bill? Deadlines, Grace",
     "meta_description": "Medical bill due dates are not as final as they look. Learn the real timeline from billing to collections, grace periods, and how to use time strategically.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -35,7 +36,7 @@ register("how-long-to-pay-medical-bill", {
         },
     ],
     "body": f"""
-<p class="lead">That medical bill sitting on your counter has a &ldquo;due date&rdquo; printed on it &mdash; but it&rsquo;s not as final as it looks. Most hospitals give 30&ndash;90 days before any consequences, and there are crucial windows of time where you have leverage to negotiate, dispute, or arrange a payment plan. BillKarma&rsquo;s analysis of billing timelines at over 5,000 hospitals found that <strong>the average time from first bill to collections referral is 152 days</strong> &mdash; far longer than the 30-day &ldquo;due on receipt&rdquo; printed on most statements. Here&rsquo;s the real timeline of what happens after you receive a medical bill, and how to use each window strategically.</p>
+<p class="lead">That medical bill sitting on your counter has a &ldquo;due date&rdquo; printed on it &mdash; but it&rsquo;s not as final as it looks. Most hospitals give 30&ndash;90 days before any consequences, and there are crucial windows of time where you have leverage to negotiate, dispute, or arrange a payment plan. Here&rsquo;s the real timeline of what happens after you receive a medical bill, and how to use each window strategically.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -129,7 +130,7 @@ register("how-long-to-pay-medical-bill", {
 <p>This is when you have maximum leverage. The hospital hasn&rsquo;t given up on collecting, hasn&rsquo;t sold the debt, and has every reason to work with you. During this window:</p>
 
 <ol>
-    <li><strong>Check for billing errors first.</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; roughly 1 in 3 hospital bills contain at least one error. Fixing errors can reduce your bill by 10&ndash;30% before you negotiate anything else.</li>
+    <li><strong>Check for billing errors first.</strong> <a href="/scan">Upload your bill to BillKarma</a> to check it for errors. Fixing errors can reduce your bill by 10&ndash;30% before you negotiate anything else.</li>
     <li><strong>Apply for financial assistance.</strong> Use our <a href="/charity-care">charity care eligibility checker</a> to see if you qualify. Nonprofit hospitals must accept applications for at least 240 days from the first billing statement. Qualifying can mean 50&ndash;100% of the bill written off.</li>
     <li><strong>Negotiate the total.</strong> Reference <a href="/calculator">Medicare rates</a> for your procedures and offer 150&ndash;200% of Medicare as a fair price. Hospitals routinely accept less than sticker price from patients who negotiate during this window.</li>
     <li><strong>Set up a payment plan.</strong> Hospital payment plans are almost always 0% interest. See our <a href="/guides/hospital-payment-plans/">payment plan guide</a> for negotiation scripts and red flags to watch for.</li>
@@ -147,6 +148,8 @@ register("how-long-to-pay-medical-bill", {
 <h3>Days 120+: the collections window</h3>
 
 <p>Once the bill is with a collector, your options change but don&rsquo;t disappear. See <a href="/guides/medical-debt-statute-of-limitations/">our full statute of limitations guide</a> for state-specific rules on how long collectors can pursue you.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Strategic timing: $7,200 ER bill resolved for $1,440</h3>
@@ -233,7 +236,7 @@ register("how-long-to-pay-medical-bill", {
         <tr>
             <td><strong>Bill is 0&ndash;30 days old</strong></td>
             <td><a href="/scan">Scan your bill for errors</a>, request an itemized statement, check your EOB</td>
-            <td>Errors found in ~33% of bills. Average savings from error correction: 10&ndash;30%</td>
+            <td> Average savings from error correction: 10&ndash;30%</td>
         </tr>
         <tr>
             <td><strong>Bill is 30&ndash;90 days old</strong></td>

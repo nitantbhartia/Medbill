@@ -6,6 +6,7 @@ register("surprise-medical-bills-after-surgery", {
     "title": "Surprise Medical Bills After Surgery: Why They Happen",
     "meta_description": "Got a surprise bill after surgery from the anesthesiologist, assistant surgeon, or lab? Learn why it happens and exactly how to dispute it legally.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -188,6 +189,8 @@ register("surprise-medical-bills-after-surgery", {
     <li>Request the anesthesia record and verify the base units, time units, and any qualifying circumstance codes (see our <a href="/guides/anesthesia-billing/">complete anesthesia billing guide</a> for details)</li>
     <li>If the NSA does not apply, negotiate using the Medicare rate as a benchmark</li>
 </ol>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>$3,200 anesthesia surprise bill eliminated after knee replacement</h3>

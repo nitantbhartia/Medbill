@@ -6,6 +6,7 @@ register("medical-billing-coding-mistakes", {
     "title": "10 Medical Billing and Coding Mistakes That Cost You Money",
     "meta_description": "Medical billing errors inflate 30-80% of hospital bills. Learn the 10 most common coding mistakes, how to spot them, and how to get overcharges reversed.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -96,6 +97,8 @@ register("medical-billing-coding-mistakes", {
     <li>A Level 4 or 5 visit requires documented medical decision-making of moderate or high complexity. If your visit was routine, a high-level code is suspect.</li>
     <li>Compare the time spent with you (ask front-desk staff or check your patient portal) against the code billed. Level 5 visits typically require 40+ minutes of physician time.</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Upcoding caught and reversed &mdash; $1,240 refund</h3>

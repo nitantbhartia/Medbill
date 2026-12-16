@@ -32,7 +32,7 @@ register("blood-work-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Blood work is one of the most common medical services&mdash;and one of the most widely mispriced. A comprehensive metabolic panel that costs <strong>$10 to $25</strong> at a direct-to-consumer lab can cost <strong>$80 to $250</strong> at a hospital outpatient lab for the exact same test. The difference is not test quality&mdash;it is the hospital&rsquo;s facility fee. BillKarma&rsquo;s data shows laboratory billing errors affect <strong>24% of claims</strong>, most from facility fee overcharges that patients never see coming. This guide gives you the price for every major blood test, explains where to get the cheapest draws, and shows you how to read and dispute your lab bill.</p>
+<p class="lead">Blood work is one of the most common medical services&mdash;and one of the most widely mispriced. A comprehensive metabolic panel that costs <strong>$10 to $25</strong> at a direct-to-consumer lab can cost <strong>$80 to $250</strong> at a hospital outpatient lab for the exact same test. The difference is not test quality&mdash;it is the hospital&rsquo;s facility fee. This guide gives you the price for every major blood test, explains where to get the cheapest draws, and shows you how to read and dispute your lab bill.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> CMP costs <strong>$10&ndash;$25</strong> at a direct-to-consumer lab or <strong>$60&ndash;$120</strong> at a hospital. CBC is <strong>$8&ndash;$20</strong> vs. <strong>$50&ndash;$100</strong>. A full annual panel runs <strong>$50&ndash;$150</strong> via GoodRx/discount labs or <strong>$250&ndash;$500</strong> at a hospital. Always choose an independent lab over a hospital outpatient lab for routine blood work.
@@ -178,7 +178,7 @@ register("blood-work-cost", {
 
 <h2 id="billing-errors">7. Common lab billing errors</h2>
 
-<p>BillKarma&rsquo;s analysis found billing errors in <strong>24% of laboratory claims</strong>. The most common:</p>
+<p>Errors to look for:</p>
 
 <ol>
     <li><strong>Hospital facility fee on routine outpatient lab draw.</strong> The most frequent and most costly error. Patients are charged a hospital facility fee for a blood draw they could have gotten at a freestanding lab for a fraction of the price. While this is technically correct billing (not an error), it is a cost trap patients can avoid with advance planning. If you already received the facility fee bill, call the hospital and ask if they will rebill at the outpatient lab rate or provide a charity care discount.</li>

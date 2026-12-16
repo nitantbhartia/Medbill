@@ -6,6 +6,7 @@ register("michigan-hospital-billing-rights", {
     "title": "Michigan Hospital Billing Rights: Patients' Rights Act",
     "meta_description": "Michigan's Patients' Right to Independent Review Act and Medicaid expansion give patients strong protections. Learn Michigan's charity care rules.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("michigan-hospital-billing-rights", {
         },
     ],
     "body": f"""
-<p class="lead">Michigan patients who appeal insurance denials through the state&rsquo;s independent review process succeed at a rate of <strong>54%</strong> &mdash; yet most Michigan patients never file one. <strong>BillKarma&rsquo;s analysis of Michigan hospital billing data found that the Detroit and Ann Arbor metro areas have some of the highest hospital-to-Medicare markup ratios in the Midwest, with a median of 3.8&times; across major health systems.</strong> Michigan&rsquo;s Patients&rsquo; Bill of Rights, independent review law, and Medicaid expansion give you real tools. Here is how to use them.</p>
+<p class="lead">Michigan patients who appeal insurance denials through the state&rsquo;s independent review process succeed at a rate of <strong>54%</strong> &mdash; yet most Michigan patients never file one. Michigan&rsquo;s Patients&rsquo; Bill of Rights, independent review law, and Medicaid expansion give you real tools. Here is how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

@@ -32,7 +32,7 @@ register("florida-hospital-billing-rights", {
         },
     ],
     "body": f"""
-<p class="lead">Florida&rsquo;s 2.8 million uninsured residents face ER markups that average <strong>5.3&times; over Medicare rates</strong> &mdash; the third-highest ER markup rate among large states, according to BillKarma&rsquo;s analysis of Florida hospital billing data. But Florida offers one of the nation&rsquo;s strongest wage garnishment shields: heads of household have <strong>100% of their wages protected</strong> under the state constitution. Combined with federal No Surprises Act protections and IRS charity care rules at nonprofits, Florida patients who know their rights can significantly reduce or eliminate large hospital bills. Here&rsquo;s how.</p>
+<p class="lead">But Florida offers one of the nation&rsquo;s strongest wage garnishment shields: heads of household have <strong>100% of their wages protected</strong> under the state constitution. Combined with federal No Surprises Act protections and IRS charity care rules at nonprofits, Florida patients who know their rights can significantly reduce or eliminate large hospital bills. Here&rsquo;s how.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

@@ -6,6 +6,7 @@ register("air-ambulance-bills", {
     "title": "Air Ambulance Bills: $50,000+ Costs and How to Fight Back",
     "meta_description": "Air ambulance bills average $36,400 and can exceed $100,000. Learn how the No Surprises Act protects you, plus 5 strategies to reduce or eliminate air.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -244,6 +245,8 @@ register("air-ambulance-bills", {
 </div>
 
 <p><strong>Medicare comparison for this flight:</strong> Medicare would reimburse approximately $6,515 (base) + $1,488 (62 miles &times; ~$24/mile) = <strong>$8,003</strong>. The billed amount of $52,220 represents a <strong>552% markup</strong> over what Medicare pays.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>NSA dispute: $47,000 balance bill eliminated</h3>

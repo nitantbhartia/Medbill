@@ -32,7 +32,7 @@ register("what-does-medicare-cover", {
         },
     ],
     "body": f"""
-<p class="lead">Medicare covers more than 67 million Americans&mdash;yet a <strong>BillKarma analysis found billing errors in 31% of Medicare claims</strong>. Understanding exactly what Medicare covers, what it doesn&rsquo;t, and how billing works is your best defense against overpaying. Here is the complete 2026 guide.</p>
+<p class="lead">Medicare covers more than 67 million Americans. Understanding exactly what Medicare covers, what it doesn&rsquo;t, and how billing works is your best defense against overpaying. Here is the complete 2026 guide.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1.25rem 1.5rem;margin:1.5rem 0;border-radius:4px;">
     <strong>Direct answer:</strong> Medicare has four parts. Part A covers hospital stays, skilled nursing, hospice, and home health. Part B covers doctor visits, outpatient care, and preventive services. Part C (Medicare Advantage) bundles A+B through private insurers and often adds dental, vision, and drug coverage. Part D covers prescription drugs. Medicare does <em>not</em> cover routine dental, vision, hearing aids, long-term custodial care, or most care received outside the U.S.
@@ -154,7 +154,7 @@ register("what-does-medicare-cover", {
 
 <h2 id="billing-issues">7. Common Medicare billing issues</h2>
 
-<p>BillKarma finds billing errors in <strong>31% of Medicare claims</strong> reviewed. The most common problems:</p>
+<p>The most common problems:</p>
 
 <ul>
     <li><strong>Balance billing by participating providers</strong> &mdash; illegal. Participating providers must accept Medicare&rsquo;s approved amount as payment in full. If a participating provider bills you for more than your deductible and coinsurance, dispute it.</li>
@@ -203,11 +203,8 @@ register("what-does-medicare-cover", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicare &amp; You 2026 Handbook</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Medicare Advantage in 2025 (Enrollment Update)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: 2026 Medicare Parts A and B Premiums and Deductibles</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Medicare.gov: What Medicare Covers</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: An Overview of the Medicare Part D Prescription Drug Benefit (2025)</a></li>
+    <li><a href="https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener">CMS &mdash; 2026 Medicare Parts A and B premiums and deductibles</a></li>
+    <li><a href="https://www.medicare.gov/health-drug-plans/part-d" target="_blank" rel="noopener">Medicare.gov &mdash; Medicare drug coverage (Part D)</a></li>
 </ul>
 """,
 })

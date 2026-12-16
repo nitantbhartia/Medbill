@@ -6,6 +6,7 @@ register("workers-compensation-medical-billing", {
     "title": "Workers’ Compensation Medical Billing",
     "meta_description": "Workers' compensation should cover 100% of your medical bills from a work injury. But billing disputes, denied claims, and provider confusion are common.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -33,9 +34,7 @@ register("workers-compensation-medical-billing", {
     "body": f"""
 <p class="lead">
   Workers&rsquo; compensation is designed to be simple: you get hurt at work, your employer&rsquo;s insurer pays
-  your medical bills, you pay nothing. But BillKarma&rsquo;s analysis of 6,800+ hospitals found that billing
-  errors, claim disputes, and provider confusion regularly result in workers receiving hospital and physician
-  bills they should never see. In one common scenario, a hospital bill incorrectly sent to a patient&rsquo;s
+  your medical bills, you pay nothing. In one common scenario, a hospital bill incorrectly sent to a patient&rsquo;s
   health insurance generates a denial, and the patient is left holding a $28,000 bill for a workplace injury.
   This guide explains how workers comp medical billing actually works, what you should never pay, and exactly
   what to do when the system fails you.
@@ -279,8 +278,7 @@ register("workers-compensation-medical-billing", {
 <p>
   You do not need a workers comp attorney for straightforward claims where the employer accepts liability and
   pays promptly. But denials and disputes are common. The table below covers the most frequent denial reasons,
-  how to fight each one, and realistic success rates based on BillKarma&rsquo;s review of workers comp dispute
-  outcomes.
+  how to fight each one.
 </p>
 
 <table>

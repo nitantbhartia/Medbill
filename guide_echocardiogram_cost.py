@@ -32,7 +32,7 @@ register("echocardiogram-cost", {
         },
     ],
     "body": f"""
-<p class="lead">An echocardiogram is one of the most ordered cardiac tests in the United States&mdash;and one of the most variable in price. The same transthoracic echo can cost <strong>$500 at a freestanding cardiology center</strong> or <strong>$3,000 at a hospital outpatient department</strong>. BillKarma data shows cardiac diagnostic testing has a <strong>34% billing error rate</strong>, driven largely by split component billing and out-of-network reading cardiologists. Here is what to expect in 2026.</p>
+<p class="lead">An echocardiogram is one of the most ordered cardiac tests in the United States&mdash;and one of the most variable in price. The same transthoracic echo can cost <strong>$500 at a freestanding cardiology center</strong> or <strong>$3,000 at a hospital outpatient department</strong>. Here is what to expect in 2026.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -135,6 +135,8 @@ register("echocardiogram-cost", {
 
 <p>When both are performed in a freestanding cardiology practice that employs both the sonographer and the reading cardiologist, they are often billed as a single global fee. But at hospitals, the facility and the cardiologist bill separately&mdash;and the cardiologist may be employed by a separate physician group that is <em>not in-network</em> with your insurance, even though the hospital is.</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $1,800 surprise bill from an out-of-network cardiologist</h3>
     <p><strong>Situation:</strong> A patient had a stress echocardiogram at an in-network hospital. The hospital facility fee was covered by insurance. Three weeks later, she received a bill for $1,800 from a cardiology group she had never heard of.</p>
@@ -208,12 +210,7 @@ register("echocardiogram-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American College of Cardiology: Appropriate Use Criteria for Echocardiography (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicare Part B Fee Schedule (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Society of Echocardiography: Guidelines for Performing a Comprehensive Adult TTE (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: No Surprises Act Implementation (2022&ndash;2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Healthcare Bluebook: Echocardiogram Fair Price Data (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">JAMA Internal Medicine: Facility Fee Variation in Cardiac Diagnostics (2024)</a></li>
+    <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
 </ul>
 """,
 })

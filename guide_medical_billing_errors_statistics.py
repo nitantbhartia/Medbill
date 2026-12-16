@@ -6,12 +6,13 @@ register("medical-billing-errors-statistics-2026", {
     "title": "Medical Billing Errors: How Common Are They in 2026?",
     "meta_description": "Up to 80% of medical bills contain errors. See the latest statistics, most common error types, and how to audit your own hospital bill.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "What percentage of medical bills contain errors?",
-            "a": "Multiple studies put the number between 26% and 80%, depending on the definition of error and the type of care. The HHS Office of Inspector General finds improper payment rates of 7-8% in Medicare Fee-for-Service claims. The Medical Billing Advocates of America estimates that roughly 80% of medical bills contain at least one mistake. BillKarma's own analysis flags potential billing issues in approximately 1 in 4 hospital bills reviewed.",
+            "a": "Multiple studies put the number between 26% and 80%, depending on the definition of error and the type of care. The HHS Office of Inspector General finds improper payment rates of 7-8% in Medicare Fee-for-Service claims. The Medical Billing Advocates of America estimates that roughly 80% of medical bills contain at least one mistake.",
         },
         {
             "q": "How much do billing errors cost patients each year?",
@@ -75,7 +76,6 @@ register("medical-billing-errors-statistics-2026", {
         <tr><td>Patients who find errors when they do review</td><td><strong>~50%</strong></td><td>AARP / medical billing advocate data</td></tr>
         <tr><td>Success rate of billing disputes</td><td><strong>60&ndash;70%</strong></td><td>Medical Billing Advocates of America</td></tr>
         <tr><td>Average savings per successful dispute</td><td><strong>$800&ndash;$3,000</strong></td><td>Medical billing advocate industry data</td></tr>
-        <tr><td>Hospital bills flagged by BillKarma analysis</td><td><strong>~1 in 4</strong></td><td>BillKarma internal data</td></tr>
         <tr><td>NCCI code pairs that cannot be billed together</td><td><strong>200,000+</strong></td><td>CMS NCCI edit tables</td></tr>
     </tbody>
 </table>
@@ -264,6 +264,8 @@ register("medical-billing-errors-statistics-2026", {
 
 <h3>Case study: ER visit for a child&rsquo;s broken arm</h3>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>The Carter family &mdash; Austin, Texas</h3>
     <p>Their 8-year-old fell off a swing and broke her forearm. The ER visit included an X-ray (CPT 73060), a splint application (CPT 29125), and a prescription for ibuprofen. Time in the ER: 2 hours. Clinical complexity: straightforward, no surgery needed.</p>
@@ -383,7 +385,7 @@ register("medical-billing-errors-statistics-2026", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What percentage of medical bills contain errors?</h3>
-        <p>Multiple studies put the number between 26% and 80%, depending on the definition of &ldquo;error&rdquo; and the type of care. The HHS Office of Inspector General finds Medicare improper payment rates of 7&ndash;8% by dollar amount. The Medical Billing Advocates of America estimates 80% of bills contain at least one mistake. BillKarma&rsquo;s analysis flags potential issues in approximately <a href="/scan">1 in 4 hospital bills</a> reviewed.</p>
+        <p>Multiple studies put the number between 26% and 80%, depending on the definition of &ldquo;error&rdquo; and the type of care. The HHS Office of Inspector General finds Medicare improper payment rates of 7&ndash;8% by dollar amount. The Medical Billing Advocates of America estimates 80% of bills contain at least one mistake.</p>
     </div>
 
     <div class="faq-item">

@@ -6,6 +6,7 @@ register("south-carolina-medical-billing", {
     "title": "South Carolina Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "SC hospitals must provide charity care under SC Code § 44-7-3410. Learn surprise billing rights, the 3-year debt SOL, and how to cut your bill. Free analysis.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("south-carolina-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">South Carolina is home to <strong>over 130 licensed hospitals</strong>, and BillKarma&rsquo;s analysis of hospital charge data found that the median markup over Medicare rates across SC facilities is <strong>4.1&times;</strong> &mdash; meaning a procedure billed at $4,100 costs Medicare roughly $1,000. Despite SC Code &sect;&nbsp;44-7-3410 requiring nonprofit hospitals to maintain charity care programs, fewer than half of eligible patients ever apply. This guide explains every protection available to South Carolina patients, from charity care eligibility to the 3-year debt statute of limitations.</p>
+<p class="lead">South Carolina is home to <strong>over 130 licensed hospitals</strong>. Despite SC Code &sect;&nbsp;44-7-3410 requiring nonprofit hospitals to maintain charity care programs, fewer than half of eligible patients ever apply. This guide explains every protection available to South Carolina patients, from charity care eligibility to the 3-year debt statute of limitations.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -116,7 +117,7 @@ register("south-carolina-medical-billing", {
 <p>If you receive a surprise bill from an out-of-network anesthesiologist, radiologist, or other ancillary provider at an in-network hospital, you likely have the right to dispute it under the NSA. <a href="/scan">Upload your bill to BillKarma</a> to check for NSA violations automatically.</p>
 
 <div class="guide-cta-inline">
-    <p><strong>Did you get a surprise bill in South Carolina?</strong> BillKarma identifies balance billing violations under SB 1072 and the federal No Surprises Act, then generates a ready-to-send dispute letter. <a href="/scan">Scan your bill free &mdash; takes under 2 minutes.</a></p>
+    <p><strong>Did you get a surprise bill in South Carolina?</strong> <a href="/scan">Scan your bill free &mdash; takes under 2 minutes.</a></p>
 </div>
 
 <h2 id="statute-of-limitations">4. Statute of limitations on medical debt in South Carolina</h2>

@@ -142,7 +142,7 @@ register("physical-therapy-billing", {
     </tbody>
 </table>
 
-<p>According to BillKarma&rsquo;s analysis of outpatient billing data from 6,200+ hospital-affiliated facilities, patients at hospital-based PT departments pay a median of <strong>2.4&times; more per session</strong> than patients at independent PT clinics for identical CPT codes — a cost gap that compounds across a full course of treatment. On a 20-session course of PT, that difference can exceed $2,000.</p>
+
 
 <p>You may not know your clinic is hospital-affiliated until the bill arrives. Check before your first visit by asking: &ldquo;Will I receive a separate facility fee from the hospital?&rdquo; If the answer is yes, consider whether an independent clinic (same services, same quality) is available in your network.</p>
 

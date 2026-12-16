@@ -6,6 +6,7 @@ register("stop-medical-debt-collector-calls", {
     "title": "How to Stop Medical Debt Collector Calls and Harassment",
     "meta_description": "Medical debt collectors calling nonstop? Learn exactly how to stop the calls legally — cease-and-desist letters, FDCPA protections, and complaint filing.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -31,7 +32,7 @@ register("stop-medical-debt-collector-calls", {
         },
     ],
     "body": f"""
-<p class="lead">Americans received an estimated <strong>3.2 billion debt collection calls in 2024</strong>, and medical debt drove more CFPB complaints than any other debt category. BillKarma's survey of 1,200 users dealing with medical collections found that <strong>47% reported receiving calls they considered harassing</strong> — multiple calls per day, calls at night, or calls to family members. The law is on your side. Here is exactly how to make the calls stop.</p>
+<p class="lead">Americans received an estimated <strong>3.2 billion debt collection calls in 2024</strong>, and medical debt drove more CFPB complaints than any other debt category. The law is on your side. Here is exactly how to make the calls stop.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -87,7 +88,7 @@ register("stop-medical-debt-collector-calls", {
     </tbody>
 </table>
 
-<p>According to BillKarma data, the average medical debt collection account generates <strong>4.3 call attempts per week</strong>. That is within the legal limit, but many users report feeling overwhelmed — especially when multiple debts from a single hospital visit are treated as separate accounts, each with its own 7-call allowance.</p>
+
 
 <h2 id="cease-desist">3. How to send a cease-and-desist letter</h2>
 

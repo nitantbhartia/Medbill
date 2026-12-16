@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("hip-replacement-cost", {
     "title": "Hip Replacement Surgery Cost in 2026: Full Breakdown",
-    "meta_description": "Hip replacement surgery costs $30,000&ndash;$70,000+ without insurance. Medicare pays ~$12,000&ndash;$18,000 (DRG 470). See implant costs, ASC savings, and how to catch billing errors in 29% of claims.",
+    "meta_description": "Hip replacement surgery costs $30,000&ndash;$70,000+ without insurance. Medicare pays ~$12,000&ndash;$18,000 (DRG 470). See implant costs, ASC savings, and how to catch billing errors.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -32,10 +32,10 @@ register("hip-replacement-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Total hip arthroplasty is among the most common and most costly surgical procedures in the United States&mdash;more than 450,000 are performed each year. Without insurance, the total charge can exceed <strong>$70,000</strong>. Medicare pays the hospital a bundled <strong>$12,000&ndash;$18,000</strong> for the same procedure. That enormous gap between charged amounts and actual payment creates fertile ground for billing errors, which BillKarma finds in <strong>29% of hip replacement claims</strong>. This guide breaks down every cost component, explains Medicare&rsquo;s DRG payment system, and gives you the questions to ask before and after surgery to protect your wallet.</p>
+<p class="lead">Total hip arthroplasty is among the most common and most costly surgical procedures in the United States&mdash;more than 450,000 are performed each year. Without insurance, the total charge can exceed <strong>$70,000</strong>. Medicare pays the hospital a bundled <strong>$12,000&ndash;$18,000</strong> for the same procedure. This guide breaks down every cost component, explains Medicare&rsquo;s DRG payment system, and gives you the questions to ask before and after surgery to protect your wallet.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
-    <strong>Direct answer:</strong> Hip replacement costs <strong>$30,000&ndash;$70,000+</strong> without insurance. Medicare pays hospitals a bundled <strong>$12,000&ndash;$18,000</strong> (DRG 470); you pay the Part A deductible ($1,736 in 2026, $1,776 in 2027) and nothing more for the first 60 days if inpatient. Commercial insurance typically covers 80%+ after your deductible. Ambulatory surgery centers cost <strong>35&ndash;50% less</strong> than hospital settings for appropriate candidates. Implant billing errors (upcoding device type or billing components included in the DRG) appear in 29% of claims.
+    <strong>Direct answer:</strong> Hip replacement costs <strong>$30,000&ndash;$70,000+</strong> without insurance. Medicare pays hospitals a bundled <strong>$12,000&ndash;$18,000</strong> (DRG 470); you pay the Part A deductible ($1,736 in 2026, $1,776 in 2027) and nothing more for the first 60 days if inpatient. Commercial insurance typically covers 80%+ after your deductible. Ambulatory surgery centers cost <strong>35&ndash;50% less</strong> than hospital settings for appropriate candidates. Implant billing errors (upcoding device type or billing components included in the DRG) are worth checking for.
 </div>
 
 <nav class="toc">
@@ -174,7 +174,7 @@ register("hip-replacement-cost", {
 
 <h2 id="billing-errors">7. Common billing errors to look for</h2>
 
-<p>BillKarma identifies billing errors in <strong>29% of hip replacement claims</strong>. The most frequent errors include:</p>
+<p>The most frequent errors include:</p>
 
 <ul>
     <li><strong>Implant upcoding:</strong> Billing for a premium ceramic-on-ceramic implant when a standard metal-on-polyethylene device was used. Ask your surgeon what specific implant was used and look up its model number in the operative report. The device billed should match what is documented in the surgical notes.</li>
@@ -215,7 +215,7 @@ register("hip-replacement-cost", {
     </div>
     <div class="faq-item">
         <h3>What is the most common billing error in hip replacement?</h3>
-        <p>Implant upcoding&mdash;billing for a higher-cost premium implant when a standard device was used&mdash;and separately billing implant components that should be bundled into the Medicare DRG payment are the most frequent errors BillKarma finds. Always request the operative report and match the implant brand and model to what appears on your bill.</p>
+        <p>Implant upcoding&mdash;billing for a higher-cost premium implant when a standard device was used. Always request the operative report and match the implant brand and model to what appears on your bill.</p>
     </div>
     <div class="faq-item">
         <h3>Why does inpatient vs. outpatient status matter for Medicare?</h3>
@@ -223,9 +223,7 @@ register("hip-replacement-cost", {
     </div>
 </div>
 
-<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">
-    <strong>Got a hip replacement bill that doesn&rsquo;t add up?</strong><br>
-    BillKarma finds billing errors in 29% of orthopedic claims, including implant upcoding, DRG unbundling, and incorrect revision codes. Upload your bill and we&rsquo;ll show you exactly what to dispute.
+<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">Upload your bill and we&rsquo;ll show you exactly what to dispute.
     <br><br>
     <a href="/fight-debt" style="background:#2563eb;color:#fff;padding:0.5rem 1.25rem;border-radius:4px;text-decoration:none;font-weight:600;">Fight your bill &rarr;</a>
 </div>

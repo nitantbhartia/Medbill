@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("sleep-study-cost", {
     "title": "Sleep Study Cost in 2026: In-Lab vs. Home Test",
-    "meta_description": "In-lab sleep studies cost $1,000&ndash;$7,000; home sleep tests run $150&ndash;$500. Medicare covers both. See CPT codes, prior auth rules, and billing errors found in 23% of sleep medicine claims.",
+    "meta_description": "In-lab sleep studies cost $1,000&ndash;$7,000; home sleep tests run $150&ndash;$500. Medicare covers both. See CPT codes, prior auth rules, and billing errors to check for.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,10 +32,10 @@ register("sleep-study-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Sleep studies diagnose obstructive sleep apnea (OSA), the most common sleep disorder in the United States&mdash;affecting an estimated 30 million Americans, most of them undiagnosed. A single overnight sleep study is the gateway to CPAP coverage, and the test itself is covered by Medicare and most commercial insurance. But facility type, billing codes, and prior authorization rules create a surprisingly complicated billing landscape. BillKarma finds billing errors in <strong>23% of sleep medicine claims</strong>. This guide shows you what each test costs, what insurance covers, and how to avoid paying for a test you shouldn&rsquo;t have been billed for.</p>
+<p class="lead">Sleep studies diagnose obstructive sleep apnea (OSA), the most common sleep disorder in the United States&mdash;affecting an estimated 30 million Americans, most of them undiagnosed. A single overnight sleep study is the gateway to CPAP coverage, and the test itself is covered by Medicare and most commercial insurance. But facility type, billing codes, and prior authorization rules create a surprisingly complicated billing landscape. This guide shows you what each test costs, what insurance covers, and how to avoid paying for a test you shouldn&rsquo;t have been billed for.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
-    <strong>Direct answer:</strong> In-lab polysomnography costs <strong>$1,000&ndash;$7,000</strong> without insurance; a home sleep apnea test costs <strong>$150&ndash;$500</strong>. With insurance, expect <strong>$300&ndash;$800 out of pocket</strong> for an in-lab study after your deductible. Medicare covers both under Part B at 80% after the deductible with a physician order. Prior authorization is common for the in-lab study&mdash;insurers often require an HSAT first for straightforward OSA. Billing errors in 23% of claims include billing PSG when only an HSAT was done and unbundled scoring charges.
+    <strong>Direct answer:</strong> In-lab polysomnography costs <strong>$1,000&ndash;$7,000</strong> without insurance; a home sleep apnea test costs <strong>$150&ndash;$500</strong>. With insurance, expect <strong>$300&ndash;$800 out of pocket</strong> for an in-lab study after your deductible. Medicare covers both under Part B at 80% after the deductible with a physician order. Prior authorization is common for the in-lab study&mdash;insurers often require an HSAT first for straightforward OSA. Billing errors to check for include billing PSG when only an HSAT was done and unbundled scoring charges.
 </div>
 
 <nav class="toc">
@@ -145,7 +146,7 @@ register("sleep-study-cost", {
 
 <h2 id="billing-errors">7. Common billing errors to look for</h2>
 
-<p>BillKarma identifies billing errors in <strong>23% of sleep medicine claims</strong>. The most common:</p>
+<p>Errors to look for:</p>
 
 <ul>
     <li><strong>Billing PSG (95810) when only an HSAT (95806) was performed:</strong> The PSG code pays significantly more than the HSAT code. If you wore a portable home device rather than spending the night in a sleep lab with monitoring leads, the claim should use 95806 or 95800, not 95810.</li>
@@ -192,7 +193,7 @@ register("sleep-study-cost", {
     </div>
     <div class="faq-item">
         <h3>What is the most common sleep study billing error?</h3>
-        <p>Billing the in-lab PSG code (CPT 95810) when the patient actually took a portable home sleep apnea test device home (which should be billed as CPT 95806) is the most common error BillKarma finds. The PSG code pays substantially more. If you slept in your own bed with a portable device rather than spending the night at a sleep center, your bill should not show CPT 95810.</p>
+        <p>A common one is billing an in-lab sleep study (CPT 95810) when you had a home test. The in-lab code pays substantially more. If you slept in your own bed with a portable device rather than spending the night at a sleep center, your bill should not show CPT 95810.</p>
     </div>
     <div class="faq-item">
         <h3>Do I need prior authorization for a sleep study?</h3>
@@ -204,9 +205,7 @@ register("sleep-study-cost", {
     </div>
 </div>
 
-<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">
-    <strong>Got a sleep study bill that seems too high?</strong><br>
-    BillKarma finds billing errors in 23% of sleep medicine claims&mdash;including PSG upcoding, unbundled scoring, and duplicate billing. Upload your bill and we&rsquo;ll show you what you actually owe.
+<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">Upload your bill and we&rsquo;ll show you what you actually owe.
     <br><br>
     <a href="/fight-debt" style="background:#2563eb;color:#fff;padding:0.5rem 1.25rem;border-radius:4px;text-decoration:none;font-weight:600;">Fight your bill &rarr;</a>
 </div>

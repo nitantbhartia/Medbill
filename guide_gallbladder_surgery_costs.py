@@ -102,6 +102,8 @@ register("gallbladder-surgery-cost", {
     </tbody>
 </table>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>ER gallstone attack: $22,000 total bill</h3>
     <p>A 38-year-old in Georgia went to the ER at 2 AM with severe abdominal pain. Diagnosis: gallstones with acute cholecystitis. She had laparoscopic cholecystectomy the next morning and was discharged that evening. Total bill: ER visit ($4,800) + surgery and hospital ($17,200) = <strong>$22,000</strong>. With her PPO insurance, she owed $3,200 (deductible + coinsurance). A scheduled surgery at an ASC would have been ~$12,000 total&mdash;but gallstone attacks don&rsquo;t wait for appointments.</p>

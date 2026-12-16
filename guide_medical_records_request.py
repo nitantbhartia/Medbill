@@ -6,6 +6,7 @@ register("how-to-request-medical-records", {
     "title": "How to Request Your Medical Records: Your HIPAA Rights (2026)",
     "meta_description": "HIPAA guarantees your right to your medical records within 30 days. Learn exactly how to request them, what providers can charge, and what to do if denied.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -35,7 +36,7 @@ register("how-to-request-medical-records", {
         },
     ],
     "body": f"""
-<p class="lead">HIPAA gives every patient an unconditional right to their medical records — and providers must respond within 30 days. Yet most patients don't know what to request, where to ask, or what they can legally be charged. BillKarma's analysis found that <strong>28% of billing errors are only detectable by comparing the medical record to the itemized bill</strong> — meaning your records are not just a right, they are a financial protection tool.</p>
+<p class="lead">HIPAA gives every patient an unconditional right to their medical records — and providers must respond within 30 days. Yet most patients don't know what to request, where to ask, or what they can legally be charged.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:16px 20px;margin:24px 0;border-radius:4px;">
     <strong>Quick answer:</strong> Submit a written HIPAA records request with your name, date of birth, dates of service, specific records needed, and preferred delivery method. Providers must respond within 30 days. Electronic records must be provided at minimal or no cost. They cannot deny access because you owe money.
@@ -178,8 +179,7 @@ register("how-to-request-medical-records", {
     <li><strong>Duplicate tests:</strong> Lab or imaging billed twice when records show it was performed once</li>
 </ul>
 
-<div class="key-takeaway">
-    <strong>BillKarma finding:</strong> 28% of billing errors are only detectable by comparing the medical record to the itemized bill. Upload both to <a href="/scan">BillKarma's scanner</a> to run a complete cross-check.
+<div class="key-takeaway">Upload both to <a href="/scan">BillKarma's scanner</a> to run a complete cross-check.
 </div>
 
 {_embed(mode="scan", title="Cross-check your bill against your medical records", subtitle="Upload your itemized bill and records to find errors invisible to a bill-only review.")}

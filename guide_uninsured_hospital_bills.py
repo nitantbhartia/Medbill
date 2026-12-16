@@ -6,6 +6,7 @@ register("uninsured-hospital-bill", {
     "title": "Uninsured and Got a Hospital Bill? How to Cut It by 50-80%",
     "meta_description": "Uninsured patients are billed 2-4x more than insured patients for the same care. Learn how to get the self-pay discount, charity care, and negotiate your.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -27,11 +28,11 @@ register("uninsured-hospital-bill", {
         },
         {
             "q": "Should I negotiate a hospital bill as an uninsured patient?",
-            "a": "Absolutely. You have more room to negotiate than insured patients because your starting price is the inflated chargemaster rate. Ask for the self-pay discount first. Then reference the Medicare rate (use BillKarma's calculator). Offer to pay 150-200% of the Medicare rate as a lump sum. BillKarma data shows the median hospital charges 3.4x the Medicare rate — negotiating down to 2x Medicare still represents a 40% discount off the chargemaster.",
+            "a": "Absolutely. You have more room to negotiate than insured patients because your starting price is the inflated chargemaster rate. Ask for the self-pay discount first. Then reference the Medicare rate (use BillKarma's calculator). Offer to pay 150-200% of the Medicare rate as a lump sum.",
         },
     ],
     "body": f"""
-<p class="lead">Roughly <strong>27 million Americans have no health insurance</strong>, and they face a hidden penalty: chargemaster prices. The same ER visit that costs an insured patient $2,800 can be billed at <strong>$7,400 or more to an uninsured patient</strong>. BillKarma's analysis of 6,200 hospitals found that the <strong>median chargemaster markup is 3.4x the Medicare rate</strong>, and uninsured patients are the ones most likely to see that full sticker price. But you don't have to pay it. Between self-pay discounts, charity care, and negotiation, most uninsured patients can reduce their bills by 50-80%.</p>
+<p class="lead">Roughly <strong>27 million Americans have no health insurance</strong>, and they face a hidden penalty: chargemaster prices. The same ER visit that costs an insured patient $2,800 can be billed at <strong>$7,400 or more to an uninsured patient</strong>. But you don't have to pay it. Between self-pay discounts, charity care, and negotiation, most uninsured patients can reduce their bills by 50-80%.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -70,13 +71,7 @@ register("uninsured-hospital-bill", {
 
 <p>Many hospitals offer a <strong>self-pay discount</strong> (also called a cash-pay discount) to uninsured patients. This is a percentage off the chargemaster price, typically 20-50%. Some hospitals apply it automatically; others require you to ask.</p>
 
-<p>BillKarma data shows that among hospitals with published self-pay policies:</p>
-
-<ul>
-    <li><strong>35% offer a 20-30% discount</strong></li>
-    <li><strong>42% offer a 30-50% discount</strong></li>
-    <li><strong>23% offer 50%+ or price to Medicare/Medicaid rates</strong></li>
-</ul>
+<p>Many hospitals offer a self-pay discount, but the size varies and you usually have to ask.</p>
 
 <p><strong>How to ask:</strong> Call the billing department and say: "I am uninsured. What is your self-pay or cash-pay discount?" If they say they don't offer one, ask to speak with a supervisor or the patient financial services department. Many hospitals have these policies but front-line staff don't always know about them.</p>
 
@@ -211,7 +206,7 @@ register("uninsured-hospital-bill", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Why do uninsured patients pay more for hospital care?</h3>
-        <p>Hospitals charge uninsured patients the chargemaster rate — the full sticker price that insurance companies negotiate 40-70% discounts from. BillKarma's analysis shows the median chargemaster markup is 3.4x the Medicare rate. Uninsured patients pay the most for the same services because no one is negotiating on their behalf. The self-pay discount and <a href="/charity-care">charity care</a> are designed to correct this.</p>
+        <p>Hospitals charge uninsured patients the chargemaster rate — the full sticker price that insurance companies negotiate 40-70% discounts from. Uninsured patients pay the most for the same services because no one is negotiating on their behalf. The self-pay discount and <a href="/charity-care">charity care</a> are designed to correct this.</p>
     </div>
 
     <div class="faq-item">
@@ -231,7 +226,7 @@ register("uninsured-hospital-bill", {
 
     <div class="faq-item">
         <h3>Should I negotiate a hospital bill as an uninsured patient?</h3>
-        <p>Always. Your starting price is the inflated chargemaster rate — there is significant room to negotiate. Use our <a href="/calculator">calculator</a> to find the Medicare rate for each CPT code and offer 150-200% of Medicare as a lump sum. BillKarma data shows the median markup is 3.4x Medicare, so even 2x Medicare is a major discount.</p>
+        <p>Always. Your starting price is the inflated chargemaster rate — there is significant room to negotiate. Use our <a href="/calculator">calculator</a> to find the Medicare rate for each CPT code and offer 150-200% of Medicare as a lump sum.</p>
     </div>
 </div>
 

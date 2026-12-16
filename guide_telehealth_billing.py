@@ -169,6 +169,8 @@ register("telehealth-billing-insurance", {
     <li><strong>Audio-only coded as video visit.</strong> Billing a phone-only call under video telehealth codes (with modifier 95) instead of telephone codes (99441&ndash;99443) is a coding error that can lead to claim denial or audit.</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $0 telehealth visit billed as $280</h3>
     <p><strong>Situation:</strong> James used his insurer&rsquo;s preferred telehealth platform (Amwell) for a sick visit, expecting his plan&rsquo;s $0 telehealth copay. He received a bill for $280.</p>
@@ -177,7 +179,7 @@ register("telehealth-billing-insurance", {
     <p><strong>Result:</strong> James&rsquo;s bill was reduced to $0, matching his plan&rsquo;s telehealth benefit. <strong>A simple coding correction saved him $280.</strong></p>
 </div>
 
-<p>If you have received a telehealth bill that seems incorrect, <a href="/fight-debt">let BillKarma review it</a>. We identify place-of-service errors, missing modifiers, and parity violations automatically.</p>
+<p>We identify place-of-service errors, missing modifiers, and parity violations automatically.</p>
 
 <h2 id="verify">8. How to verify coverage before your visit</h2>
 
