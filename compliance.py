@@ -76,29 +76,46 @@ def export_bill_data(bill_id: int) -> dict | None:
     }
 
 
+# Every row that points at a bill, children before parents. tests/test_bill_deletion.py fails if a new table is missing.
+_CASES = "SELECT id FROM dispute_cases WHERE bill_id = ?"
+DELETE_BILL_ROWS = (
+    "DELETE FROM dispute_replies WHERE case_id IN (" + _CASES + ")",
+    "DELETE FROM followup_queue WHERE case_id IN (" + _CASES + ")",
+    "DELETE FROM dispute_cases WHERE bill_id = ?",
+    "DELETE FROM dispute_payments WHERE bill_id = ?",
+    "DELETE FROM esign_records WHERE bill_id = ?",
+    "DELETE FROM dispute_claim_events WHERE claim_id IN (SELECT id FROM dispute_claims WHERE bill_id = ?)",
+    "DELETE FROM dispute_claims WHERE bill_id = ?",
+    "DELETE FROM negotiation_messages WHERE negotiation_id IN (SELECT id FROM negotiations WHERE bill_id = ?)",
+    "DELETE FROM negotiations WHERE bill_id = ?",
+    "DELETE FROM dispute_outcomes WHERE bill_id = ?",
+    "DELETE FROM extraction_corrections WHERE bill_id = ?",
+    "DELETE FROM hold_call_events WHERE call_id IN (SELECT id FROM hold_calls WHERE bill_id = ?)",
+    "DELETE FROM hold_calls WHERE bill_id = ?",
+    "DELETE FROM public_stories WHERE bill_id = ?",
+    "DELETE FROM bill_notices WHERE bill_id = ?",
+    "DELETE FROM shadow_findings WHERE bill_id = ?",
+    "DELETE FROM findings WHERE bill_id = ?",
+    "DELETE FROM line_items WHERE bill_id = ?",
+    "DELETE FROM consent_logs WHERE bill_id = ?",
+    "DELETE FROM audit_logs WHERE bill_id = ?",
+    "DELETE FROM evidence_uploads WHERE bill_id = ?",
+    "DELETE FROM report_unlocks WHERE bill_id = ?",
+    "DELETE FROM bill_access_sessions WHERE bill_id = ?",
+    # An organization's case is its own record, so it stays without the bill.
+    "UPDATE advocacy_cases SET bill_id = NULL WHERE bill_id = ?",
+    "DELETE FROM bills WHERE id = ?",
+)
+
+
 def delete_bill_data(bill_id: int) -> bool:
+    """Remove a bill and every row that points at it, including access and purchase records. All of it or none of it:
+    if a step fails, the bill stays in the user's list so they can try again."""
     with get_db() as db:
-        bill = db.execute("SELECT id FROM bills WHERE id = ?", (bill_id,)).fetchone()
-        if not bill:
+        if not db.execute("SELECT id FROM bills WHERE id = ?", (bill_id,)).fetchone():
             return False
-        # dependent tables (manual cleanup to avoid relying on ON DELETE CASCADE)
-        neg_ids = [
-            row["id"]
-            for row in db.execute("SELECT id FROM negotiations WHERE bill_id = ?", (bill_id,)).fetchall()
-        ]
-        for neg_id in neg_ids:
-            db.execute("DELETE FROM negotiation_messages WHERE negotiation_id = ?", (neg_id,))
-        db.execute("DELETE FROM negotiations WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM dispute_outcomes WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM extraction_corrections WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM hold_call_events WHERE call_id IN (SELECT id FROM hold_calls WHERE bill_id = ?)", (bill_id,))
-        db.execute("DELETE FROM hold_calls WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM public_stories WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM findings WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM line_items WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM consent_logs WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM audit_logs WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM bills WHERE id = ?", (bill_id,))
+        for statement in DELETE_BILL_ROWS:
+            db.execute(statement, (bill_id,))
     return True
 
 
