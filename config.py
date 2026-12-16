@@ -325,6 +325,7 @@ MOBILE_SCAN_MAX_PAGES = SCAN_MAX_PAGES
 MOBILE_EVENT_PROPS_MAX_BYTES = 2048
 MOBILE_PLUS_CACHE_SECONDS = 600
 MOBILE_HOSPITAL_SEARCH_LIMIT = 10
+MOBILE_SEARCHES_PER_HOUR = 300  # the app searches at every pause in typing, so one name can take several
 MOBILE_EVENT_NAMES = {
     "onboarding_step_viewed", "onboarding_completed", "onboarding_skipped",
     "hospital_insight_shown",

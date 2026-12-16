@@ -667,3 +667,13 @@ def test_v2_permission_error_is_a_503_not_a_crash(monkeypatch):
     monkeypatch.setattr(mobile_purchases, "_get_json", forbidden)
     response = client.post(f"/api/m/bills/{bill_id}/unlock", json={"transaction_id": "2000000123"}, headers=headers)
     assert response.status_code == 503
+
+
+def test_typing_several_hospital_names_is_not_rate_limited(monkeypatch):
+    """The app searches at every pause in typing. Ten an hour, the old limit, ran out during setup."""
+    _, headers = new_device()
+    for _ in range(40):
+        assert client.get("/api/m/hospitals/search?q=Kaiser", headers=headers).status_code == 200
+    monkeypatch.setattr(config, "MOBILE_SEARCHES_PER_HOUR", 40)
+    assert client.get("/api/m/hospitals/search?q=Kaiser", headers=headers).status_code == 429
+    assert client.get("/api/m/hospitals/search?q=K", headers=headers).status_code == 200  # too short to look up, so never counted
