@@ -1,5 +1,6 @@
 """Guides must not cite BillKarma statistics we can't reproduce, or link to nothing."""
 import re
+from pathlib import Path
 
 import pytest
 
@@ -116,3 +117,8 @@ def test_example_boxes_say_they_are_made_up(slug):
         assert kind == "bill-example", box[:200]
         assert "Itemized Statement" not in box and "Explanation of Benefits &mdash;" not in box, box[:200]
         assert re.search(r"example|sample", box, re.IGNORECASE) or DOCUMENT_TEMPLATE.search(box), box[:200]
+
+
+def test_made_up_label_is_styled():
+    css = (Path(__file__).parent.parent / "static/css/site.css").read_text()
+    assert ".article-body .example-label {" in css
