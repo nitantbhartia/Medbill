@@ -20,7 +20,7 @@ register("workers-compensation-medical-billing", {
         },
         {
             "q": "Can I choose my own doctor for a work injury?",
-            "a": "It depends on the state. Some states (including California and Florida) allow workers to choose their own doctor after initial treatment or after a certain period. Others require you to see a workers comp-designated employer medical provider (EMP) for initial treatment, and may require authorization before you can see a different provider. Check your state&rsquo;s workers compensation rules before switching providers, or you may risk having that treatment denied."
+            "a": "It depends on the state. In California, you can pick your own doctor after 30 days if your employer has no medical provider network. In Florida, the insurer picks the doctor, but you can ask in writing for one change. Others require you to see a workers comp-designated employer medical provider (EMP) for initial treatment, and may require authorization before you can see a different provider. Check your state&rsquo;s workers compensation rules before switching providers, or you may risk having that treatment denied."
         },
         {
             "q": "What happens if my employer says my injury isn\u2019t work-related?",
@@ -49,7 +49,6 @@ register("workers-compensation-medical-billing", {
     <li><a href="#fee-schedules">Workers Comp Fee Schedules</a></li>
     <li><a href="#state-comparison">Coverage Rules by State Type</a></li>
     <li><a href="#bill-example">Bill Example: Incorrect Billing on a WC Claim</a></li>
-    <li><a href="#case-studies">Case Studies</a></li>
     <li><a href="#when-to-get-attorney">When to Get an Attorney</a></li>
     <li><a href="#ime-billing">IME Billing</a></li>
     <li><a href="#returning-to-work">Returning to Work and Ongoing Billing</a></li>
@@ -196,6 +195,7 @@ register("workers-compensation-medical-billing", {
 
 <h2 id="bill-example">6. Bill Example: Incorrect Billing on a WC Claim</h2>
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <div class="line-item error">Emergency department visit &mdash; 99285 | Billed to: patient health insurance | $4,200 <span class="flag-reason">This visit was for a workplace back injury with an open WC claim. Should be billed to WC insurer with claim number, not health insurance. Health insurance denied &mdash; now billing patient directly.</span></div>
   <div class="line-item error">Radiology &mdash; lumbar spine X-ray 72100 | Billed to: patient health insurance | $640 <span class="flag-reason">Same issue. WC insurer pre-authorized this imaging. Provider must resubmit to WC insurer.</span></div>
   <div class="line-item error">Orthopedic consult &mdash; 99243 | Not authorized &mdash; billed to patient | $380 <span class="flag-reason">Referral to orthopedic specialist was not pre-authorized by WC insurer. Patient should not have been seen without authorization confirmation. Dispute: patient did not know authorization was required.</span></div>
@@ -203,78 +203,17 @@ register("workers-compensation-medical-billing", {
   <div class="line-total">Total incorrectly billed to patient: $5,220 | Correctly billed to WC insurer: $1,800 | Action required: redirect all bills to WC insurer and dispute unauthorized consult.</div>
 </div>
 
-<h2 id="case-studies">7. Case Studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="key-takeaway">
   <strong>Key Takeaway 3:</strong> A denied workers comp claim is not the end. Most denials can be appealed before
   a state workers comp board. Workers comp attorneys typically work on contingency &mdash; you pay nothing unless
   they win. Consult an attorney before concluding you have no recourse.
   <a href="/hospitals/">Read our guide to disputing medical bills during insurance claim disputes.</a>
 </div>
-<div class="case-study">
-  <h3>Disputed Claim Leaves Patient with $28,000 in Medical Bills</h3>
-  <p>
-    A warehouse worker tore his rotator cuff lifting a pallet. He reported the injury the same day and saw an
-    employer-designated provider who documented the mechanism of injury. The employer&rsquo;s WC insurer disputed
-    the claim, alleging the injury was pre-existing and not work-related. The dispute left three months of treatment
-    &mdash; surgery, anesthesia, facility, and post-op PT &mdash; unpaid. Providers billed the patient directly:
-    $28,400 total.
-  </p>
-  <p>
-    The patient retained a workers comp attorney. The attorney obtained the treating surgeon&rsquo;s opinion letter
-    establishing the work injury as the &ldquo;major contributing cause&rdquo; of the rotator cuff tear. A hearing
-    before the state workers comp board resulted in a ruling in the patient&rsquo;s favor. The WC insurer was ordered
-    to pay all medical bills. The attorney collected a fee from the settlement, not from the patient.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Do not pay bills while a WC claim dispute is pending. Notify providers in writing
-    of the pending appeal. Consult an attorney &mdash; most workers comp attorneys take cases on contingency and
-    are paid only from the settlement.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Unauthorized Treatment Billed to Patient: $4,200 Dispute</h3>
-  <p>
-    A factory worker with a knee injury was referred by her WC-authorized physician to a pain management specialist.
-    Neither the worker nor the specialist confirmed pre-authorization from the WC insurer before the appointment.
-    The insurer denied the $4,200 specialist bill as unauthorized. The specialist then billed the patient.
-  </p>
-  <p>
-    The patient contacted her WC claims adjuster and argued that she had reasonably relied on her authorized
-    physician&rsquo;s referral and had no knowledge that specialist authorization was separate. The claims adjuster
-    agreed to pay the bill as a one-time exception given the circumstances, noting that the referring physician
-    should have confirmed authorization before the referral.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Before seeing any specialist, confirm in writing with your WC adjuster that the visit
-    is pre-authorized. Do not rely on verbal assurances from the referring provider that authorization has been
-    handled.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Denied Claim Appeal Wins Coverage After Initial Rejection</h3>
-  <p>
-    A delivery driver developed carpal tunnel syndrome after two years of repetitive lifting. His employer&rsquo;s
-    WC insurer denied the claim, citing insufficient evidence that the condition was work-related (occupational
-    disease claims face higher proof standards than acute injury claims in most states). He received a denial letter
-    and $14,000 in unbilled medical expenses.
-  </p>
-  <p>
-    He filed a formal appeal with his state workers comp commission, supported by a letter from his treating
-    neurologist establishing that repetitive occupational exposure was the major contributing cause of his carpal
-    tunnel. The commission ruled in his favor at the hearing. The insurer was ordered to pay all past medical
-    expenses and ongoing treatment. He owed nothing.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Occupational disease claims (repetitive stress, occupational exposure) require medical
-    documentation linking the condition to work activity. Ask your treating physician to document the causal
-    connection specifically in their records and in any letters supporting your claim.
-  </p>
-</div>
 
-<h2 id="when-to-get-attorney">8. Disputes, Denials, and When to Get an Attorney</h2>
+<h2 id="when-to-get-attorney">7. Disputes, Denials, and When to Get an Attorney</h2>
 <p>
   You do not need a workers comp attorney for straightforward claims where the employer accepts liability and
   pays promptly. But denials and disputes are common. The table below covers the most frequent denial reasons,
@@ -352,7 +291,7 @@ register("workers-compensation-medical-billing", {
   <a href="/calculator">Estimate your workers comp medical cost exposure during a claim dispute.</a>
 </div>
 
-<h2 id="ime-billing">9. IME Billing</h2>
+<h2 id="ime-billing">8. IME Billing</h2>
 <p>
   An Independent Medical Examination (IME) is an examination by a physician selected by the WC insurer to evaluate
   your condition, your treatment needs, or your ability to return to work. Despite the word &ldquo;independent,&rdquo;
@@ -369,7 +308,7 @@ register("workers-compensation-medical-billing", {
   workers comp judges give weight to both opinions based on the quality of the medical reasoning.
 </p>
 
-<h2 id="returning-to-work">10. Returning to Work and Ongoing Medical Billing</h2>
+<h2 id="returning-to-work">9. Returning to Work and Ongoing Medical Billing</h2>
 <p>
   Returning to work &mdash; even light duty or modified duty &mdash; does not automatically end your workers comp
   medical coverage. You remain entitled to medical treatment for the work injury for as long as treatment is
@@ -403,7 +342,7 @@ register("workers-compensation-medical-billing", {
   </div>
   <div class="faq-item">
     <h3>Can I choose my own doctor for a work injury?</h3>
-    <p>It depends on the state. Some states (including California and Florida) allow workers to choose their own doctor after initial treatment or after a certain period. Others require you to see a workers comp-designated employer medical provider (EMP) for initial treatment, and may require authorization before you can see a different provider. Check your state&rsquo;s workers compensation rules before switching providers, or you may risk having that treatment denied.</p>
+    <p>It depends on the state. In California, you can <a href="https://california.public.law/codes/labor_code_section_4600" target="_blank" rel="noopener">pick your own doctor after 30 days</a> if your employer has no medical provider network. In Florida, the insurer picks the doctor, but you can <a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0400-0499/0440/Sections/0440.13.html" target="_blank" rel="noopener">ask in writing for one change</a>. Others require you to see a workers comp-designated employer medical provider (EMP) for initial treatment, and may require authorization before you can see a different provider. Check your state&rsquo;s workers compensation rules before switching providers, or you may risk having that treatment denied.</p>
   </div>
   <div class="faq-item">
     <h3>What happens if my employer says my injury isn&rsquo;t work-related?</h3>
@@ -419,9 +358,9 @@ register("workers-compensation-medical-billing", {
   <li><a href="https://www.dol.gov/agencies/owcp/dfec" rel="nofollow">U.S. Department of Labor &mdash; Office of Workers&rsquo; Compensation Programs</a></li>
   <li><a href="https://www.nasi.org/research/workers-compensation/" rel="nofollow">National Academy of Social Insurance &mdash; Workers&rsquo; Comp Research</a></li>
   <li><a href="https://www.iaiabc.org/" rel="nofollow">International Association of Industrial Accident Boards and Commissions</a></li>
-  <li><a href="https://www.wcri.org/" rel="nofollow">Workers Compensation Research Institute &mdash; State Fee Schedule Comparisons</a></li>
-  <li><a href="https://www.dol.gov/agencies/owcp/energy/regs/compliance/FeeSchedule" rel="nofollow">OWCP Medical Fee Schedule Reference</a></li>
-  <li><a href="https://www.nolo.com/legal-encyclopedia/workers-compensation.html" rel="nofollow">Nolo &mdash; Workers&rsquo; Compensation Law Overview by State</a></li>
+  <li><a href="https://www.dol.gov/agencies/owcp/regs/feeschedule/fee" rel="nofollow">U.S. Department of Labor: OWCP Fee Schedules Overview</a></li>
+    <li><a href="https://california.public.law/codes/labor_code_section_4600" target="_blank" rel="noopener">California Labor Code 4600</a></li>
+    <li><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0400-0499/0440/Sections/0440.13.html" target="_blank" rel="noopener">Florida Statutes 440.13</a></li>
 </ul>
 """
 })

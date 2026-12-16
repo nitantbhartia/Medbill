@@ -51,7 +51,6 @@ register("stroke-treatment-billing", {
     <li><a href="#bill-example">Annotated Bill Example</a></li>
     <li><a href="#common-errors">Common Stroke Billing Errors</a></li>
     <li><a href="#how-to-dispute">How to Dispute a Stroke Bill</a></li>
-    <li><a href="#case-studies">Case Studies</a></li>
     <li><a href="#faq">Frequently Asked Questions</a></li>
     <li><a href="#sources">Sources</a></li>
   </ol>
@@ -284,6 +283,7 @@ register("stroke-treatment-billing", {
 </p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <div class="line-item">
     <span class="code">DRG 062</span>
     <span class="desc">Ischemic stroke with complication &mdash; base DRG charge</span>
@@ -361,54 +361,10 @@ register("stroke-treatment-billing", {
   <li><strong>Escalate if needed.</strong> If the hospital doesn&rsquo;t respond within 30 days, contact your state insurance commissioner (for insured claims) or the hospital&rsquo;s patient advocate office. Filing a complaint with CMS is also an option for Medicare patients.</li>
 </ol>
 
-<h2 id="case-studies">9. Case Studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-  <h3>Case Study 1: tPA Markup Dispute &mdash; $6,200 Recovered</h3>
-  <p>
-    A 68-year-old Medicare patient from Ohio received a 72 mg dose of alteplase (tPA) during his
-    ischemic stroke hospitalization. His itemized bill showed a J0153 charge of $14,400. After
-    researching the wholesale acquisition cost through the hospital&rsquo;s own 340B drug pricing
-    disclosure (required by CMS), he filed a written dispute citing the 9x markup over the
-    $1,590 acquisition cost documented in publicly available 340B ceiling price data.
-  </p>
-  <p>
-    The hospital adjusted the drug charge to $3,800 &mdash; reflecting a more defensible markup
-    over cost &mdash; and issued a credit of $10,600 against his balance. His Medicare secondary
-    supplemental insurance applied, resulting in $6,200 in direct out-of-pocket savings.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study 2: ICU vs. Step-Down Reclassification &mdash; $8,400 Reduction</h3>
-  <p>
-    A 72-year-old woman was hospitalized for 5 days following a hemorrhagic stroke. Her itemized
-    bill showed 5 days of ICU charges at $4,200/day ($21,000 total). Her discharge summary noted
-    that she was transferred from the ICU to the neurology step-down unit on Day 3.
-  </p>
-  <p>
-    She requested her nursing notes and found that the transfer order was signed at 2:14 PM on
-    Day 3. The step-down unit charges $1,800/day, a difference of $2,400/day. Correcting Days
-    3&ndash;5 (3 days) reduced her room charges by $7,200 before cost-sharing was applied. Her
-    insurer accepted the correction, reducing her 20% coinsurance exposure by $1,440.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study 3: Rehab Therapy Overbilling &mdash; $1,900 Removed</h3>
-  <p>
-    A 59-year-old stroke patient was billed for 12 physical therapy sessions (CPT 97110) during a
-    7-day inpatient stay, at $280 per session ($3,360 total). When he requested his therapy records,
-    he found documentation for only 8 sessions. Four sessions billed on weekend dates had no
-    corresponding signed therapy notes.
-  </p>
-  <p>
-    He submitted a written dispute with copies of the therapy note index showing 8 dated entries.
-    The hospital removed 4 unbilled session charges ($1,120) and also corrected a duplicate OT
-    charge from the same weekend dates, for a total removal of $1,900 from his balance.
-  </p>
-</div>
+
 
 {_embed(mode="cost", cpt="97110", title="Stroke Rehab Cost Lookup", subtitle="Compare Medicare rates to hospital charges for stroke rehabilitation")}
 

@@ -97,14 +97,6 @@ register("mental-health-billing-and-parity-rights", {
 </div>
 
 
-
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Example: Visit cap parity violation — $3,200 in denied claims reversed</h3>
-    <p>A patient's employer health plan capped outpatient mental health therapy at 30 visits per year. Physical therapy had no annual visit limit. The patient had exceeded 30 therapy visits and was denied coverage for the remaining sessions. After filing a parity complaint with the Department of Labor (the agency overseeing employer plans), the insurer was required to retroactively cover all denied sessions and remove the visit cap. <strong>Total recovered: $3,200.</strong></p>
-</div>
-
 <h2 id="cpt-codes">3. Mental health CPT codes and billing basics</h2>
 
 <p>Understanding the billing codes used for mental health services helps you verify that your claims were submitted correctly and your insurer processed them fairly:</p>
@@ -164,10 +156,6 @@ register("mental-health-billing-and-parity-rights", {
 </div>
 
 
-<div class="case-study">
-    <h3>Example: "Not medically necessary" denial reversed on external review</h3>
-    <p>A patient receiving intensive outpatient therapy (IOP) for depression had claims denied after session 20, with the insurer citing "medical necessity not established." The treating psychiatrist submitted a letter documenting the patient's GAD-7 score, treatment response, and clinical rationale for continued care. The internal appeal was denied. On external review, the independent reviewer found the insurer's criteria more restrictive than evidence-based guidelines for equivalent medical conditions—a parity violation. All sessions were covered retroactively. <strong>Total recovered: $4,800.</strong></p>
-</div>
 
 <div class="key-takeaway">
     <strong>Wondering how much your insurer should have paid for your denied therapy sessions?</strong> Use the <a href="/calculator">BillKarma cost calculator</a> &mdash; enter the CPT code from your denial letter to see the Medicare benchmark rate and gauge how far off your insurer's reimbursement actually was.
@@ -244,11 +232,8 @@ register("mental-health-billing-and-parity-rights", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Other-Insurance-Protections/mhpaea_factsheet" target="_blank" rel="noopener">CMS: Mental Health Parity and Addiction Equity Act (MHPAEA)</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">Department of Labor: MHPAEA Compliance Guidance</a></li>
-    <li><a href="https://www.hhs.gov/sites/default/files/mhpaea-report-to-congress-2022.pdf" target="_blank" rel="noopener">HHS: MHPAEA Report to Congress (2022)</a></li>
-    <li><a href="https://kffhealthnews.org/news/article/mental-health-parity-insurance-denials/" target="_blank" rel="noopener">KFF Health News: Mental Health Coverage Denials and Parity</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health and Substance Use Disorder Parity</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule — Mental Health CPT Rates (2026)</a></li>
-    <li><a href="https://www.naic.org/documents/prod_serv_consumer_mental_health_guide.pdf" target="_blank" rel="noopener">NAIC: Consumer Guide to Mental Health Benefits</a></li>
 </ul>
 """,
 })

@@ -12,11 +12,11 @@ register("medical-billing-rights-overview", {
     "faqs": [
         {
             "q": "Do I have the right to an itemized medical bill?",
-            "a": "Yes. Under federal law, you have the right to request an itemized statement from any healthcare provider. The No Surprises Act reinforced this by requiring providers to give uninsured and self-pay patients a good faith estimate before scheduled services. Most states also have their own itemized bill requirements, with some mandating that hospitals provide itemized bills automatically rather than only on request. Always request a bill with CPT codes and individual line items, not just a summary total."
+            "a": "In many states, yes. State laws differ on who must give you one and how fast. Everywhere in the US, HIPAA gives you the right to copies of your billing records. The No Surprises Act also gives uninsured and self-pay patients a good faith estimate before scheduled care. Always request a bill with CPT codes and individual line items, not just a summary total."
         },
         {
             "q": "How long does a hospital have to bill me after treatment?",
-            "a": "There is no single federal time limit for billing. Time limits vary by state and range from as little as 6 months to as long as 10 years, with most states falling between 2 and 6 years. Many states require prompt billing — California requires providers to bill within 365 days of service for insured patients, while Texas requires initial billing within the first billing cycle after service. If you receive a bill years after treatment, check your state's timely billing laws."
+            "a": "There is no single federal time limit for billing. Some states set one. In Texas, a provider generally must send the bill by the first day of the 11th month after the service. Every state also limits how long a creditor has to sue over a debt, usually 2 to 10 years. If you receive a bill years after treatment, check both rules for your state."
         },
         {
             "q": "Can a hospital sue me for unpaid medical bills?",
@@ -125,7 +125,7 @@ register("medical-billing-rights-overview", {
 <p>If a medical bill goes to a third-party debt collector, the Fair Debt Collection Practices Act gives you these specific protections:</p>
 
 <ul>
-    <li><strong>Right to debt validation.</strong> Within 30 days of first contact, you can request written validation of the debt — the original creditor, the amount, and proof that you owe it. The collector must stop collection efforts until they provide validation.</li>
+    <li><strong>Right to debt validation.</strong> You have 30 days after you receive the collector's validation notice to dispute the debt in writing and ask for proof. The notice shows the end date. If you dispute in time, the collector must stop collecting until it sends verification.</li>
     <li><strong>Limits on contact.</strong> Collectors cannot call before 8 a.m. or after 9 p.m. They cannot contact you at work if you tell them your employer prohibits it. They cannot use abusive language or make threats they cannot legally carry out.</li>
     <li><strong>Right to cease communication.</strong> You can send a written letter telling a collector to stop contacting you. After receiving it, they can only contact you to confirm they will stop or to notify you of a specific legal action.</li>
     <li><strong>No false or misleading statements.</strong> Collectors cannot misrepresent the amount owed, threaten legal action they do not intend to take, or falsely claim to be attorneys or government officials.</li>
@@ -149,38 +149,38 @@ register("medical-billing-rights-overview", {
     <tbody>
         <tr>
             <td><strong>California</strong></td>
-            <td>Timely billing + charity care</td>
-            <td>Providers must bill insured patients within 365 days; nonprofit hospitals must offer financial assistance to patients under 400% FPL; limits charges for uninsured to Medicare rates</td>
+            <td>Billing limits + charity care</td>
+            <td>Contracted providers <a href="https://california.public.law/codes/health_and_safety_code_section_1379" target="_blank" rel="noopener">can&rsquo;t bill you</a> for money your health plan owes them; hospitals <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">must offer financial assistance</a> to uninsured patients and patients with high medical costs at or below 400% FPL</td>
         </tr>
         <tr>
             <td><strong>New York</strong></td>
-            <td>Surprise bill ban + credit protections</td>
-            <td>State surprise bill law (predates NSA); prohibits medical debt on credit reports; requires hospitals to offer financial assistance</td>
+            <td>Credit protections + charity care</td>
+            <td><a href="https://newyork.public.law/laws/n.y._public_health_law_section_4926" target="_blank" rel="noopener">Bars hospitals and other providers</a> from reporting medical debt to credit bureaus; <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">requires hospitals to offer financial assistance</a></td>
         </tr>
         <tr>
             <td><strong>Texas</strong></td>
-            <td>Surprise bill mediation</td>
-            <td>State mediation process for surprise out-of-network bills exceeding $500; applies to state-regulated insurance plans</td>
+            <td>Billing deadline + surprise bill rules</td>
+            <td>Providers generally <a href="https://statutes.capitol.texas.gov/Docs/CP/htm/CP.146.htm" target="_blank" rel="noopener">must bill by the first day of the 11th month</a> after the service; a <a href="https://statutes.capitol.texas.gov/Docs/IN/htm/IN.1467.htm" target="_blank" rel="noopener">state mediation and arbitration process</a> settles many out-of-network bills between the provider and a state-regulated plan</td>
         </tr>
         <tr>
             <td><strong>Colorado</strong></td>
             <td>Medical debt credit ban</td>
-            <td>Prohibits medical debt from appearing on consumer credit reports under state law; limits interest on medical debt to 3%</td>
+            <td><a href="https://leg.colorado.gov/bills/hb23-1126" target="_blank" rel="noopener">Keeps medical debt off consumer credit reports</a>; <a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">limits interest on medical debt to 3%</a></td>
         </tr>
         <tr>
             <td><strong>Illinois</strong></td>
             <td>Charity care mandate</td>
-            <td>Nonprofit hospitals must provide free care to patients under 200% FPL and discounted care up to 600% FPL; among the most generous thresholds in the country</td>
+            <td>Most hospitals <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">must give free care</a> to uninsured patients at or below 200% FPL and discounts up to 600% FPL; rural and critical access hospitals have lower limits (125% and 300%)</td>
         </tr>
         <tr>
             <td><strong>Oregon</strong></td>
             <td>Hospital financial assistance</td>
-            <td>All hospitals (including for-profit) must screen patients for financial assistance before pursuing collections; limits charges for qualifying patients</td>
+            <td>Hospitals <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">must screen patients for financial assistance</a> before sending a bill if they are uninsured, on Medicaid, or owe more than $500 (ORS 442.615)</td>
         </tr>
         <tr>
             <td><strong>Maryland</strong></td>
             <td>Rate regulation</td>
-            <td>Only state with all-payer hospital rate regulation &mdash; the Health Services Cost Review Commission sets rates that all insurers and hospitals must follow</td>
+            <td>The state&rsquo;s Health Services Cost Review Commission <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&amp;section=19-219&amp;enactments=false" target="_blank" rel="noopener">regulates hospital rates</a>, and hospitals may charge only at those rates</td>
         </tr>
     </tbody>
 </table>
@@ -193,18 +193,11 @@ register("medical-billing-rights-overview", {
 
 <ul>
     <li><strong>Timely billing:</strong> How long the provider has to send you the initial bill after the date of service. If they miss this window, they may be prohibited from billing you at all. Not all states have specific timely billing laws.</li>
-    <li><strong>Statute of limitations:</strong> How long a creditor or collector has to file a lawsuit against you for unpaid medical debt. Once this expires, the debt becomes "time-barred" and cannot be collected through the courts (though the creditor can still attempt voluntary collection). This ranges from 3 to 10 years depending on the state.</li>
+    <li><strong>Statute of limitations:</strong> How long a creditor or collector has to file a lawsuit against you for unpaid medical debt. Once this expires, the debt becomes "time-barred" and cannot be collected through the courts (though the creditor can still attempt voluntary collection). This usually ranges from 2 to 10 years depending on the state.</li>
 </ul>
 
 <p>If you receive a bill that seems unreasonably old, check both deadlines. A bill that arrives three years after service may violate your state's timely billing requirement even if it falls within the statute of limitations for lawsuits. See our <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations guide</a> for state-by-state details.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $8,400 ER bill arrives 14 months late in California</h3>
-    <p>A patient in California received an $8,400 emergency room bill 14 months after the date of service. The patient had been insured at the time of the visit, but the hospital had failed to bill the insurance company within the insurer's timely filing window (typically 90 to 180 days). Under California law (Health and Safety Code Section 127425), hospitals cannot bill insured patients more than 365 days after service. The patient sent a written response citing the law and noting the bill arrived outside the 365-day window. The hospital withdrew the bill entirely. <strong>Result: $8,400 bill eliminated.</strong></p>
-    <p>Have an old or suspicious bill? <a href="/scan">Scan it with BillKarma</a> to check for timing issues, coding errors, and overcharges before you pay.</p>
-</div>
 
 <h2 id="transparency">6. Price transparency requirements</h2>
 
@@ -228,7 +221,7 @@ register("medical-billing-rights-overview", {
     <li><strong>Always request an itemized bill with CPT codes.</strong> A summary statement is not enough. You need individual line items to identify errors, duplicates, and overcharges. Our <a href="/guides/medical-bill-audit-checklist/">12-point audit checklist</a> walks you through exactly what to look for on each line.</li>
     <li><strong>Compare every bill to your Explanation of Benefits.</strong> Your insurer's EOB shows what was billed, what they paid, and what you owe. If the provider's bill does not match the EOB, one of them is wrong.</li>
     <li><strong>Check for No Surprises Act protections.</strong> If you see out-of-network charges from an ER visit or from a provider you did not choose at an in-network facility, cite the NSA and request reprocessing.</li>
-    <li><strong>Request debt validation before paying a collector.</strong> If a medical bill goes to collections, send a written validation request within 30 days. Do not pay until the debt is validated with documentation.</li>
+    <li><strong>Request debt validation before paying a collector.</strong> If a medical bill goes to collections, send a written dispute and validation request within 30 days of receiving the validation notice. Do not pay until the debt is validated with documentation.</li>
     <li><strong>Apply for financial assistance at nonprofit hospitals.</strong> Under 501(r), nonprofit hospitals must have a written financial assistance policy and screen patients before pursuing collections. Apply even if you have insurance — many policies cover the patient-responsibility portion. See our <a href="/guides/hospital-financial-assistance-guide/">financial assistance guide</a> for a step-by-step walkthrough.</li>
     <li><strong>Know your state's deadlines.</strong> Check timely billing laws and the statute of limitations for medical debt in your state. An old bill may be uncollectible.</li>
     <li><strong>File complaints when rights are violated.</strong> Report No Surprises Act violations to CMS at cms.gov/nosurprises. Report FDCPA violations to the CFPB at consumerfinance.gov. Report state law violations to your state attorney general.</li>
@@ -244,7 +237,7 @@ register("medical-billing-rights-overview", {
 
     <div class="faq-item">
         <h3>How long does a hospital have to bill me after treatment?</h3>
-        <p>Time limits vary by state. California requires billing within 365 days for insured patients. Texas requires initial billing within the first billing cycle. Many states do not have specific timely billing laws, but all have a statute of limitations on debt collection lawsuits (typically 3 to 10 years). See our <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations guide</a> for state-specific deadlines.</p>
+        <p>Time limits vary by state. In Texas, a provider generally <a href="https://statutes.capitol.texas.gov/Docs/CP/htm/CP.146.htm" target="_blank" rel="noopener">must send the bill</a> by the first day of the 11th month after the service. Many states do not have specific timely billing laws, but all have a statute of limitations on debt collection lawsuits (usually 2 to 10 years). See our <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations guide</a> for state-specific deadlines.</p>
     </div>
 
     <div class="faq-item">
@@ -259,7 +252,7 @@ register("medical-billing-rights-overview", {
 
     <div class="faq-item">
         <h3>Can medical debt appear on my credit report?</h3>
-        <p>Medical debt under $500 is excluded from credit reports. Paid medical collections are removed entirely. Unpaid medical debt cannot appear for at least one year from the date it was sent to collections. Some states like Colorado and New York ban medical debt from credit reports under state law. See our <a href="/guides/medical-debt-credit-score/">medical debt and credit guide</a> for full details.</p>
+        <p>Medical debt under $500 is excluded from credit reports. Paid medical collections are removed entirely. Unpaid medical debt cannot appear for at least one year from the date it was sent to collections. Some states like <a href="https://leg.colorado.gov/bills/hb23-1126" target="_blank" rel="noopener">Colorado</a> and <a href="https://newyork.public.law/laws/n.y._public_health_law_section_4926" target="_blank" rel="noopener">New York</a> ban medical debt from credit reports under state law. See our <a href="/guides/medical-debt-credit-score/">medical debt and credit guide</a> for full details.</p>
     </div>
 </div>
 
@@ -268,6 +261,14 @@ register("medical-billing-rights-overview", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS &mdash; Section 501(r) requirements for hospitals</a></li>
+    <li><a href="https://statutes.capitol.texas.gov/Docs/CP/htm/CP.146.htm" target="_blank" rel="noopener">Texas Civil Practice and Remedies Code Chapter 146 &mdash; Timely billing</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1379" target="_blank" rel="noopener">California Health and Safety Code 1379</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California Health and Safety Code 127405</a></li>
+    <li><a href="https://leg.colorado.gov/bills/hb23-1126" target="_blank" rel="noopener">Colorado HB23-1126 &mdash; Medical debt and credit reports</a></li>
+    <li><a href="https://newyork.public.law/laws/n.y._public_health_law_section_4926" target="_blank" rel="noopener">New York Public Health Law 4926</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">Illinois Hospital Uninsured Patient Discount Act</a></li>
+    <li><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">Oregon Revised Statutes Chapter 442</a></li>
+    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&amp;section=19-219&amp;enactments=false" target="_blank" rel="noopener">Maryland Health-General 19-219</a></li>
 </ul>
 """,
 })

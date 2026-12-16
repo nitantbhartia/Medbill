@@ -104,7 +104,8 @@ register("how-to-fight-an-ambulance-bill", {
 <h2 id="common-errors">3. Common ambulance billing errors</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Metro Ambulance Services — Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Sample Provider — Date of Service: 01/15/2026</div>
     <div class="line-item error">
         <span>A0433 — ALS2, Critical Care Transport &nbsp; &#10060; <em>Patient received BLS care only per PCR</em></span>
         <span>$2,100</span>
@@ -175,13 +176,6 @@ register("how-to-fight-an-ambulance-bill", {
     <strong>Not sure if your insurer underpaid your ambulance claim?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we'll flag every line item that looks mispriced and give you the numbers you need before you file an appeal.
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Example: Denied "non-emergency" claim reversed on appeal</h3>
-    <p>A patient was transported by ambulance after a fall at home with suspected hip fracture. The insurer denied the claim as a "non-emergency transport" because the patient was conscious. The patient obtained a letter from the ER physician confirming that moving the patient by car would have risked worsening the fracture and that ambulance transport was the medically appropriate method.</p>
-    <p>The insurer reversed the denial on first appeal and paid the contracted rate. <strong>Patient savings: $1,840 (the initially denied balance).</strong></p>
-</div>
 
 <h2 id="negotiate">6. How to negotiate directly with the ambulance company</h2>
 
@@ -201,10 +195,6 @@ register("how-to-fight-an-ambulance-bill", {
 
 <p>Always get any settlement agreement in writing before sending payment. State that the payment is "payment in full" and ask for confirmation that the account will be closed and not sent to collections.</p>
 
-<div class="case-study">
-    <h3>Example: Uninsured patient settles $2,400 ambulance bill for $800</h3>
-    <p>An uninsured patient received a $2,400 ground ambulance bill for an 8-mile transport. The patient called billing, explained they were uninsured and unable to pay the full amount, and asked for the uninsured rate. The company offered 50% off ($1,200). The patient then asked if they could settle for the Medicare rate ($451 base + mileage). After a brief hold, the billing rep agreed to $800 as payment in full. <strong>Total savings: $1,600 (67% reduction).</strong></p>
-</div>
 
 <p>Ready to check whether your ambulance charges were reasonable? <a href="/scan">Upload your bill to BillKarma</a> and we'll compare every line against Medicare rates automatically.</p>
 
@@ -264,10 +254,10 @@ register("how-to-fight-an-ambulance-bill", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act — Ambulance Provisions</a></li>
-    <li><a href="https://www.gao.gov/products/gao-22-105078" target="_blank" rel="noopener">GAO: Air Ambulance: Available Data Show Privately-Insured Patients Are at Financial Risk (2022)</a></li>
+    <li><a href="https://www.gao.gov/products/gao-19-292" target="_blank" rel="noopener">GAO: Air Ambulance: Available Data Show Privately-Insured Patients Are at Financial Risk (2019)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/ambulance" target="_blank" rel="noopener">CMS Medicare Ambulance Fee Schedule (2026)</a></li>
     <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB: What is the No Surprises Act?</a></li>
-    <li><a href="https://kffhealthnews.org/news/article/ground-ambulance-surprise-bills-no-surprises-act/" target="_blank" rel="noopener">KFF Health News: Ground Ambulance Billing and Patient Protections</a></li>
+    <li><a href="https://www.kff.org/private-insurance/ground-ambulance-rides-and-potential-for-surprise-billing/" target="_blank" rel="noopener">KFF: Ground Ambulance Rides and Potential for Surprise Billing</a></li>
 </ul>
 """,
 })

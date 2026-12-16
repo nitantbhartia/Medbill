@@ -24,7 +24,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
         },
         {
             "q": "Can my wages be garnished for medical debt?",
-            "a": "In most states, yes. If a hospital or collection agency sues you and wins a court judgment, they can garnish your wages. Federal law limits wage garnishment to 25% of disposable earnings. However, four states \u2014 Texas, Pennsylvania, North Carolina, and South Carolina \u2014 prohibit or severely restrict wage garnishment for medical debt. Other states have their own caps that may be lower than the federal limit.",
+            "a": "In most states, yes. If a hospital or collection agency sues you and wins a court judgment, they can garnish your wages. Federal law limits wage garnishment to 25% of disposable earnings. However, four states \u2014 Texas, Pennsylvania, North Carolina, and South Carolina \u2014 protect all or most wages from medical debt. New York also protects wages from hospital and doctor bills. Other states have their own caps that may be lower than the federal limit.",
         },
         {
             "q": "Can a hospital refuse to treat me if I owe them money?",
@@ -32,7 +32,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
         },
         {
             "q": "What is the statute of limitations on medical debt?",
-            "a": "The statute of limitations on medical debt varies by state, ranging from 3 to 10 years. After the statute of limitations expires, a creditor can no longer sue you to collect the debt. However, the debt does not disappear \u2014 collectors can still contact you and ask for payment. Making a partial payment or acknowledging the debt in writing can restart the statute of limitations in some states, so be cautious about any communication with collectors on old debts.",
+            "a": "The statute of limitations on medical debt varies by state, ranging from 2 to 10 years. After the statute of limitations expires, you can use the expired limit as a defense if a creditor sues. However, the debt does not disappear \u2014 collectors can still contact you and ask for payment. Making a partial payment or acknowledging the debt in writing can restart the statute of limitations in some states, so be cautious about any communication with collectors on old debts.",
         },
     ],
     "body": f"""
@@ -65,7 +65,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
         <tr><td><strong>30 days</strong></td><td>First bill arrives. This is your initial statement, usually showing insurance adjustments and your patient responsibility.</td><td>Review for errors. Request an itemized bill. <a href="/scan">Upload your bill to BillKarma</a> to check for overcharges.</td></tr>
         <tr><td><strong>60 days</strong></td><td>Second notice arrives, often marked &ldquo;Past Due.&rdquo; Late fees may be added (typically $15&ndash;$50). The provider&rsquo;s billing department begins outbound collection calls.</td><td>Call the billing department. Ask about payment plans, hardship discounts, or <a href="/guides/hospital-financial-assistance-charity-care/">charity care programs</a>.</td></tr>
         <tr><td><strong>90 days</strong></td><td>Final notice before collections. The letter may warn that your account will be &ldquo;referred to a collection agency&rdquo; if not resolved. Internal collection efforts intensify.</td><td>This is your last window to negotiate directly with the provider. Apply for financial assistance now.</td></tr>
-        <tr><td><strong>120 days</strong></td><td>Account may be transferred to the hospital&rsquo;s internal collection department or a third-party collection agency. You begin receiving calls and letters from the collector.</td><td>Know your rights under the Fair Debt Collection Practices Act. Request debt validation in writing within 30 days of first contact.</td></tr>
+        <tr><td><strong>120 days</strong></td><td>Account may be transferred to the hospital&rsquo;s internal collection department or a third-party collection agency. You begin receiving calls and letters from the collector.</td><td>Know your rights under the Fair Debt Collection Practices Act. Dispute the debt in writing within 30 days of receiving the validation notice.</td></tr>
         <tr><td><strong>180 days</strong></td><td>Most providers have now sold or assigned the debt to a third-party collection agency. The original provider may no longer negotiate directly.</td><td>Negotiate with the collection agency. Many will accept 30&ndash;60 cents on the dollar. Get any agreement in writing before paying.</td></tr>
         <tr><td><strong>1 year</strong></td><td>If unpaid and over $500, the debt can now appear on your credit report (under 2023 credit bureau rules, medical debt cannot be reported until it has been in collections for at least one year).</td><td>Check your credit reports at annualcreditreport.com. Dispute any medical debt that was reported before the one-year waiting period.</td></tr>
         <tr><td><strong>3+ years</strong></td><td>The creditor or collection agency may file a lawsuit, depending on the debt amount and your state&rsquo;s statute of limitations (3&ndash;10 years). If they win a judgment, they can pursue wage garnishment or bank levies in most states.</td><td>Check your state&rsquo;s statute of limitations. If the debt is near expiration, do not make partial payments or acknowledge it in writing &mdash; this can restart the clock.</td></tr>
@@ -87,14 +87,14 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 <h3>Your rights when contacted by a collector</h3>
 
 <ul>
-    <li><strong>Debt validation:</strong> Within 30 days of a collector&rsquo;s first contact, you can send a written request demanding they verify the debt. They must provide the original creditor name, the amount owed, and proof that you owe it. Until they validate, they cannot continue collection activity.</li>
+    <li><strong>Debt validation:</strong> You have 30 days after you receive a collector&rsquo;s validation notice to dispute the debt in writing and ask for proof. If you dispute in time, the collector must stop collecting until it sends verification.</li>
     <li><strong>Cease communication:</strong> You can send a written request telling the collector to stop contacting you. They must comply, though this does not erase the debt.</li>
     <li><strong>No harassment:</strong> Under the Fair Debt Collection Practices Act (FDCPA), collectors cannot call before 8 a.m. or after 9 p.m., use threats or obscene language, call your workplace if you ask them to stop, or misrepresent the amount owed.</li>
     <li><strong>No false threats:</strong> A collector cannot threaten to sue you unless they genuinely intend to. They cannot threaten wage garnishment without a court judgment.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>Don&rsquo;t ignore collection letters.</strong> The first letter from a collector starts a 30-day clock for you to request debt validation. If you miss that window, you lose an important legal protection. For more on your rights, see our <a href="/guides/medical-bill-collections-rights/">guide to medical bill collection rights</a>.
+    <strong>Don&rsquo;t ignore collection letters.</strong> Receiving the collector&rsquo;s validation notice starts a 30-day clock to dispute the debt in writing. The notice shows the end date. You can still dispute later, but the collector no longer has to pause. For more on your rights, see our <a href="/guides/medical-bill-collections-rights/">guide to medical bill collection rights</a>.
 </div>
 
 <h2 id="credit-impact">3. Impact on your credit score (2023&ndash;2025 rules)</h2>
@@ -113,7 +113,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     </tbody>
 </table>
 
-<p>These changes, implemented by Equifax, Experian, and TransUnion in coordination with the Consumer Financial Protection Bureau (CFPB), removed many medical collections from credit reports. The CFPB also proposed a rule in 2024 to ban medical debt from credit reports entirely, though that rule&rsquo;s implementation status depends on regulatory proceedings.</p>
+<p>These changes, implemented by Equifax, Experian, and TransUnion in coordination with the Consumer Financial Protection Bureau (CFPB), removed many medical collections from credit reports. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
 <h3>What this means in practice</h3>
 
@@ -138,12 +138,12 @@ register("what-happens-if-you-dont-pay-medical-bills", {
         <tr><th>State</th><th>Notable Protections</th></tr>
     </thead>
     <tbody>
-        <tr><td>Maryland</td><td>Hospitals must screen patients for financial assistance before suing. No lawsuits allowed against patients earning under 200% of the federal poverty level.</td></tr>
-        <tr><td>Colorado</td><td>Hospitals cannot sue, garnish wages, or report to credit bureaus for patients who qualify for financial assistance or earn under 250% FPL.</td></tr>
-        <tr><td>Washington</td><td>Nonprofit hospitals must offer charity care to patients under 300% FPL. Restrictions on lawsuits and liens against low-income patients.</td></tr>
-        <tr><td>New Mexico</td><td>Limits on interest rates on medical debt (4%). Requires 120-day notice before filing suit.</td></tr>
-        <tr><td>California</td><td>Nonprofit hospitals must offer charity care to patients under 400% FPL. Limits on billing insured patients more than in-network cost-sharing.</td></tr>
-        <tr><td>Minnesota</td><td>Hospital liens on primary residences are prohibited. Income-based financial assistance required.</td></tr>
+        <tr><td>Maryland</td><td>Hospitals cannot <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&amp;section=19-214.2&amp;enactments=false" target="_blank" rel="noopener">sue within 240 days of the first bill, or sue over $500 or less</a>. They must give <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&amp;section=19-214.1&amp;enactments=false" target="_blank" rel="noopener">free care at or below 200% of the federal poverty level</a>.</td></tr>
+        <tr><td>Colorado</td><td>Patients with income up to <a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">250% FPL</a> can get <a href="https://colorado.public.law/statutes/crs_25.5-3-503" target="_blank" rel="noopener">discounted hospital care</a>. Payments are capped at 4% of monthly income, and the balance is cleared after 36 months.</td></tr>
+        <tr><td>Washington</td><td>Large hospitals must give <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=70.170.060" target="_blank" rel="noopener">free care at or below 300% FPL</a>. Other hospitals must give it up to 200% FPL. Discounts go higher.</td></tr>
+        <tr><td>New Mexico</td><td>No <a href="https://www.nmlegis.gov/Sessions/21%20Regular/final/SB0071.pdf" target="_blank" rel="noopener">collection actions against patients at or below 200% FPL</a> for health care bills.</td></tr>
+        <tr><td>California</td><td>Hospitals must have <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">charity care or discounts for patients up to 400% FPL</a> who are uninsured or have high medical costs. No lawsuit until <a href="https://california.public.law/codes/health_and_safety_code_section_127425" target="_blank" rel="noopener">180 days after the first bill</a>.</td></tr>
+        <tr><td>Minnesota</td><td>Hospitals must <a href="https://www.revisor.mn.gov/statutes/cite/144.587" target="_blank" rel="noopener">screen uninsured patients for charity care</a>. Medical debt <a href="https://www.revisor.mn.gov/statutes/cite/332C.03" target="_blank" rel="noopener">cannot be reported to credit bureaus</a>.</td></tr>
     </tbody>
 </table>
 
@@ -152,6 +152,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 <p>If a hospital or collection agency files a lawsuit, you will be served with a summons and complaint. <strong>Do not ignore it.</strong> If you don&rsquo;t respond, the court will enter a default judgment against you, which gives the creditor the legal right to garnish your wages, levy your bank accounts, and in some states, place a lien on your property. If you respond, you can raise defenses &mdash; including that the bill was incorrect, that you were not offered financial assistance, or that the statute of limitations has expired.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Example: What a medical debt lawsuit costs you &mdash; $6,800 emergency room bill</div>
     <div class="line-item">
         <span>Original ER bill (CPT 99285 &mdash; Level 5 emergency visit + imaging)</span>
@@ -190,13 +191,14 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 <h3>States that restrict wage garnishment for medical debt</h3>
 
 <ul>
-    <li><strong>Texas</strong> &mdash; Prohibits wage garnishment for most consumer debts, including medical debt. Creditors can still pursue bank levies.</li>
-    <li><strong>Pennsylvania</strong> &mdash; Wage garnishment is not allowed for medical debt or most consumer debts. Only student loans, taxes, and child support can be garnished.</li>
-    <li><strong>North Carolina</strong> &mdash; Prohibits wage garnishment for consumer debts including medical bills.</li>
-    <li><strong>South Carolina</strong> &mdash; Prohibits wage garnishment for consumer debts including medical bills.</li>
+    <li><strong>Texas</strong> &mdash; <a href="https://texas.public.law/statutes/tex._prop._code_section_42.001" target="_blank" rel="noopener">Current wages cannot be garnished</a> for medical debt. Creditors can still pursue bank levies.</li>
+    <li><strong>Pennsylvania</strong> &mdash; <a href="https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.081.027.000..HTM" target="_blank" rel="noopener">Wages are exempt</a>, with a short list of exceptions such as child support. Medical debt is not on the list.</li>
+    <li><strong>North Carolina</strong> &mdash; A court cannot take <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-362.html" target="_blank" rel="noopener">pay from the last 60 days</a> if you show your family needs it.</li>
+    <li><strong>South Carolina</strong> &mdash; <a href="https://www.scstatehouse.gov/code/t15c039.php" target="_blank" rel="noopener">Pay for your work cannot be used</a> to satisfy a judgment.</li>
+    <li><strong>New York</strong> &mdash; Wages <a href="https://newyork.public.law/laws/n.y._civil_practice_law_and_rules_section_5231" target="_blank" rel="noopener">cannot be garnished</a> for a judgment won by a hospital or licensed health professional.</li>
 </ul>
 
-<p>Other states have lower garnishment caps than the federal 25% limit. For example, Massachusetts limits garnishment to 15% of gross wages, and New York protects the first $469.50 per week (as of 2025) from any garnishment. For a full breakdown, see our <a href="/guides/medical-debt-wage-garnishment/">guide to medical debt wage garnishment by state</a>.</p>
+<p>Other states have lower garnishment caps than the federal 25% limit. For example, Massachusetts limits garnishment to <a href="https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIV/Chapter246/Section28" target="_blank" rel="noopener">15% of gross wages</a>, and Arizona limits it to <a href="https://www.azleg.gov/ars/33/01131.htm" target="_blank" rel="noopener">10% of take-home pay</a>. For a full breakdown, see our <a href="/guides/medical-debt-wage-garnishment/">guide to medical debt wage garnishment by state</a>.</p>
 
 <div class="key-takeaway">
     <strong>Garnishment is preventable.</strong> Wage garnishment only happens after a lawsuit and court judgment. If you are served with a lawsuit, respond to it &mdash; even if you owe the money. Showing up in court allows you to negotiate a payment plan, raise defenses, and potentially get the amount reduced. Default judgments (when you don&rsquo;t respond) are the number one cause of medical debt wage garnishment.
@@ -254,7 +256,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
 <h3>c) Apply for financial assistance or charity care</h3>
 
-<p>Every nonprofit hospital is required to have a financial assistance program. Eligibility varies, but many programs cover patients earning up to 200&ndash;400% of the federal poverty level ($62,400&ndash;$124,800 for a family of four in 2025). Financial assistance can reduce your bill by 50&ndash;100%. See our <a href="/guides/hospital-financial-assistance-charity-care/">guide to hospital financial assistance and charity care</a> for eligibility criteria and application steps.</p>
+<p>Every nonprofit hospital is required to have a financial assistance program. Eligibility varies, but many programs cover patients earning up to 200&ndash;400% of the federal poverty level ($66,000&ndash;$132,000 for a family of four in 2026). Financial assistance can reduce your bill by 50&ndash;100%. See our <a href="/guides/hospital-financial-assistance-charity-care/">guide to hospital financial assistance and charity care</a> for eligibility criteria and application steps.</p>
 
 <h3>d) Write a hardship letter</h3>
 
@@ -268,19 +270,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
 <p>You still have options. Request debt validation. Negotiate a settlement (collection agencies routinely accept 30&ndash;60% of the original amount). Get any settlement agreement in writing before making a payment. Confirm that the collector will report the debt as &ldquo;paid in full&rdquo; or request a &ldquo;pay for delete&rdquo; agreement. If you can&rsquo;t afford the bill, read our <a href="/guides/cant-afford-medical-bill/">guide on what to do when you can&rsquo;t afford a medical bill</a>.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $14,200 ER bill reduced to $0 through charity care</h3>
-    <p>A 34-year-old self-employed graphic designer in Ohio went to the emergency room for severe abdominal pain that turned out to be appendicitis. The ER visit and emergency surgery generated a $14,200 bill. She earned $38,000 per year and had no health insurance. She ignored the first two bills out of panic.</p>
-    <p>At the 75-day mark, she called the hospital&rsquo;s billing department and asked about financial assistance. The hospital was a nonprofit system with a charity care policy covering patients under 300% of the federal poverty level ($46,800 for a single person in 2025). Her income qualified. She submitted a one-page application with her tax return and two pay stubs. Three weeks later, the hospital notified her that the entire $14,200 balance was forgiven under their charity care program. <strong>Total paid: $0.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study: $3,400 bill negotiated to $1,020 using Medicare rate comparison</h3>
-    <p>A 52-year-old teacher in Georgia received a $3,400 bill for an outpatient orthopedic consultation and knee X-rays at a hospital-owned clinic. The bill included a $1,800 facility fee (CPT 99214) and $1,600 for bilateral knee X-rays (CPT 73562). She used the BillKarma calculator and found that the Medicare rate for the same services totaled approximately $340.</p>
-    <p>She called the billing department, cited the Medicare rates, and asked for a &ldquo;fair cash rate.&rdquo; The hospital offered a 50% reduction to $1,700. She countered at $1,020 (3x the Medicare rate), citing the hospital&rsquo;s own financial assistance policy, which stated that uninsured patients should not be charged more than the amount generally billed to insured patients. The hospital accepted. <strong>Savings: $2,380 (70% reduction).</strong></p>
-</div>
 
 <div class="key-takeaway">
     <strong>The bottom line:</strong> Doing nothing is the worst financial decision you can make with a medical bill. Even a single phone call to the billing department can result in a 20&ndash;50% reduction. Applying for financial assistance can eliminate the bill entirely. The system is designed to reward patients who engage and penalize those who don&rsquo;t. <a href="/scan">Start by uploading your bill</a> to see what you actually owe.
@@ -306,7 +296,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
     <div class="faq-item">
         <h3>Can my wages be garnished for medical debt?</h3>
-        <p>In most states, yes &mdash; but only after a creditor sues you and wins a court judgment. Federal law limits garnishment to 25% of disposable earnings. Four states &mdash; Texas, Pennsylvania, North Carolina, and South Carolina &mdash; prohibit or severely restrict wage garnishment for medical debt. See our <a href="/guides/medical-debt-wage-garnishment/">wage garnishment guide</a> for your state&rsquo;s rules.</p>
+        <p>In most states, yes &mdash; but only after a creditor sues you and wins a court judgment. Federal law limits garnishment to 25% of disposable earnings. Texas, Pennsylvania, North Carolina, South Carolina and New York protect all or most wages from medical debt. See our <a href="/guides/medical-debt-wage-garnishment/">wage garnishment guide</a> for your state&rsquo;s rules.</p>
     </div>
 
     <div class="faq-item">
@@ -316,7 +306,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt?</h3>
-        <p>The statute of limitations on medical debt varies by state, ranging from 3 to 10 years. After it expires, a creditor can no longer sue you. However, the debt does not disappear &mdash; collectors can still contact you. Be cautious: making a partial payment or acknowledging the debt in writing can restart the statute of limitations in some states.</p>
+        <p>The statute of limitations on medical debt varies by state, ranging from 2 to 10 years. After it expires, you can use it as a defense if a creditor sues. See our <a href="/guides/medical-debt-statute-of-limitations/">50-state table</a>. However, the debt does not disappear &mdash; collectors can still contact you. Be cautious: making a partial payment or acknowledging the debt in writing can restart the statute of limitations in some states.</p>
     </div>
 </div>
 
@@ -326,10 +316,12 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-kicks-off-rulemaking-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Rulemaking to Remove Medical Bills from Credit Reports (2024)</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt-in-the-united-states/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; The Burden of Medical Debt in the United States</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/legislation/emtala" target="_blank" rel="noopener">CMS &mdash; Emergency Medical Treatment and Labor Act (EMTALA) Overview</a></li>
-    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals" target="_blank" rel="noopener">IRS &mdash; Requirements for 501(c)(3) Hospitals: Financial Assistance and Community Benefit</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act" target="_blank" rel="noopener">Federal Trade Commission &mdash; Fair Debt Collection Practices Act (FDCPA)</a></li>
-    <li><a href="https://www.equifax.com/newsroom/all-news/equifax-experian-transunion-support-us-consumers-medical-debt/" target="_blank" rel="noopener">Equifax, Experian, TransUnion &mdash; Joint Statement on Medical Debt Credit Reporting Changes (2023)</a></li>
-    <li><a href="https://www.dol.gov/agencies/whd/garnishment" target="_blank" rel="noopener">U.S. Department of Labor &mdash; Wage Garnishment: Federal Limits and Employee Protections</a></li>
+    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Requirements for 501(c)(3) Hospitals, Section 501(r)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act</a></li>
+    <li><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">CFPB: Medical Debt and Your Credit Report</a></li>
+    <li>State wage rules: <a href="https://texas.public.law/statutes/tex._prop._code_section_42.001" target="_blank" rel="noopener">Texas</a>, <a href="https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.081.027.000..HTM" target="_blank" rel="noopener">Pennsylvania</a>, <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-362.html" target="_blank" rel="noopener">North Carolina</a>, <a href="https://www.scstatehouse.gov/code/t15c039.php" target="_blank" rel="noopener">South Carolina</a>, <a href="https://newyork.public.law/laws/n.y._civil_practice_law_and_rules_section_5231" target="_blank" rel="noopener">New York</a>, <a href="https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIV/Chapter246/Section28" target="_blank" rel="noopener">Massachusetts</a>, <a href="https://www.azleg.gov/ars/33/01131.htm" target="_blank" rel="noopener">Arizona</a></li>
+    <li>State hospital billing rules: <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&amp;section=19-214.2&amp;enactments=false" target="_blank" rel="noopener">Maryland</a>, <a href="https://colorado.public.law/statutes/crs_25.5-3-503" target="_blank" rel="noopener">Colorado</a>, <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=70.170.060" target="_blank" rel="noopener">Washington</a>, <a href="https://www.nmlegis.gov/Sessions/21%20Regular/final/SB0071.pdf" target="_blank" rel="noopener">New Mexico</a>, <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California</a>, <a href="https://www.revisor.mn.gov/statutes/cite/144.587" target="_blank" rel="noopener">Minnesota</a></li>
+    <li><a href="https://www.dol.gov/agencies/whd/wage-garnishment" target="_blank" rel="noopener">U.S. Department of Labor: Wage Garnishment</a></li>
 </ul>
 """,
 })

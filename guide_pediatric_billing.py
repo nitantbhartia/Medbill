@@ -89,15 +89,15 @@ register("pediatric-billing", {
         <tr><th>Family Size</th><th>2026 FPL (100%)</th><th>200% FPL</th><th>250% FPL</th><th>300% FPL</th></tr>
     </thead>
     <tbody>
-        <tr><td>2</td><td>$21,150</td><td>$42,300</td><td>$52,875</td><td>$63,450</td></tr>
-        <tr><td>3</td><td>$26,650</td><td>$53,300</td><td>$66,625</td><td>$79,950</td></tr>
-        <tr><td>4</td><td>$32,150</td><td>$64,300</td><td>$80,375</td><td>$96,450</td></tr>
-        <tr><td>5</td><td>$37,650</td><td>$75,300</td><td>$94,125</td><td>$112,950</td></tr>
-        <tr><td>6</td><td>$43,150</td><td>$86,300</td><td>$107,875</td><td>$129,450</td></tr>
+        <tr><td>2</td><td>$21,640</td><td>$43,280</td><td>$54,100</td><td>$64,920</td></tr>
+        <tr><td>3</td><td>$27,320</td><td>$54,640</td><td>$68,300</td><td>$81,960</td></tr>
+        <tr><td>4</td><td>$33,000</td><td>$66,000</td><td>$82,500</td><td>$99,000</td></tr>
+        <tr><td>5</td><td>$38,680</td><td>$77,360</td><td>$96,700</td><td>$116,040</td></tr>
+        <tr><td>6</td><td>$44,360</td><td>$88,720</td><td>$110,900</td><td>$133,080</td></tr>
     </tbody>
 </table>
 
-<p>Most states set CHIP eligibility between 200% and 300% FPL. For example, in New York, children in families earning up to 400% FPL ($128,600 for a family of four) qualify for CHIP. In Texas, the limit is 201% FPL ($64,623 for a family of four). Check your state&rsquo;s income limits at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a> or call 1-877-KIDS-NOW.</p>
+<p>Most states set <a href="https://www.kff.org/affordable-care-act/state-indicator/medicaid-and-chip-income-eligibility-limits-for-children-as-a-percent-of-the-federal-poverty-level/" target="_blank" rel="noopener">CHIP eligibility</a> between 200% and 300% FPL. For example, in New York, children in families earning up to 400% FPL ($132,000 for a family of four) qualify for CHIP. In Texas, the limit is 201% FPL ($66,330 for a family of four). Check your state&rsquo;s income limits at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a> or call 1-877-KIDS-NOW.</p>
 
 <p>CHIP covers:</p>
 <ul>
@@ -138,18 +138,12 @@ register("pediatric-billing", {
 
 <p>Neonatal Intensive Care Unit (NICU) bills are among the highest in all of healthcare. The average NICU stay costs <strong>$3,000&ndash;$12,000 per day</strong> depending on the level of care, and stays can last days to months. Even a brief 3-day NICU admission can produce a $45,000 bill.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $45,000 NICU bill for 3-day stay reduced to $4,500 through financial assistance</h3>
-    <p>A family in Ohio welcomed their first child, who was admitted to the NICU for 3 days due to respiratory distress after delivery. The baby required supplemental oxygen and monitoring but no ventilator or surgical intervention (Level II NICU care). The hospital bill totaled <strong>$45,200</strong>: $8,500 per day for NICU room and board ($25,500), $6,800 for respiratory therapy, $4,200 for lab work and monitoring, $3,400 for medications, and $5,300 in facility and equipment charges.</p>
-    <p>The family had employer-sponsored insurance, but the NICU was at a children&rsquo;s hospital that was out-of-network. Their insurer paid $12,000 (the out-of-network allowed amount), leaving a balance of $33,200. The family applied for the hospital&rsquo;s financial assistance program. With a household income of $72,000 and a family of three, they qualified for an 85% discount under the hospital&rsquo;s charity care policy. Their final responsibility: <strong>$4,500</strong> (payable over 12 months at 0% interest). <strong>Total reduction: $40,700 from original bill.</strong></p>
-</div>
 
 <p>NICU billing errors are common because the billing is complex&mdash;multiple daily charges for room, nursing, respiratory, pharmacy, lab, and monitoring. Here is an example of a NICU bill with common errors:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Children&rsquo;s Regional Medical Center &mdash; NICU &mdash; Baby M. &mdash; DOS: 01/15&ndash;01/17/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Sample Hospital &mdash; NICU &mdash; Sample patient &mdash; DOS: 01/15&ndash;01/17/2026</div>
     <div class="line-item flagged">
         <span>NICU Room &amp; Board, Level III (3 days) &nbsp; &#9888; <em>Medical record documents Level II care only (no ventilator, no surgery). Level III rate is $4,200/day higher.</em></span>
         <span>$36,000</span>
@@ -203,17 +197,7 @@ register("pediatric-billing", {
 
 <p><strong>If you received a bill for any of these services from an in-network provider, it is likely a billing error.</strong> The most common mistake is the provider billing the vaccine administration under a non-preventive diagnosis code, which causes the insurer&rsquo;s system to apply cost-sharing. Call your insurer and ask them to reprocess the claim under the preventive care benefit. For a full overview, see our <a href="/guides/preventive-care-billing/">preventive care billing guide</a>.</p>
 
-<div class="case-study">
-    <h3>Case study: Family billed $380 for routine vaccines that should have been free</h3>
-    <p>A mother took her 4-year-old to the pediatrician for a well-child visit and routine vaccinations (DTaP booster, IPV, MMR, and varicella). The visit was covered at 100% as preventive care, but the vaccine administration charges ($95 per vaccine &times; 4 = $380) were billed to the family&rsquo;s deductible.</p>
-    <p>The mother called her insurer and learned the pediatrician&rsquo;s office had submitted the vaccine CPT codes (90700, 90713, 90707, 90716) with a diagnosis code for the child&rsquo;s previously diagnosed asthma rather than the well-child visit code (Z00.129). The insurer reprocessed the claim with the correct preventive diagnosis code, and the $380 charge was reversed to $0. <strong>Savings: $380.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: Newborn circumcision billed on both mother&rsquo;s and baby&rsquo;s charts&mdash;$1,200 duplicate reversed</h3>
-    <p>Parents in Virginia reviewed their hospital bills after their son&rsquo;s birth and noticed a $1,200 circumcision charge on the baby&rsquo;s account. When they cross-referenced the mother&rsquo;s itemized bill, they found the same circumcision (CPT 54150) billed under the mother&rsquo;s chart as well&mdash;a clear duplicate.</p>
-    <p>They contacted the hospital billing department with both itemized statements highlighting the duplicate charge. The hospital confirmed the error and reversed the $1,200 charge from the mother&rsquo;s account within two weeks. <strong>Total savings: $1,200.</strong> This is a common newborn billing error&mdash;always request itemized bills for both the mother and baby and compare them line by line.</p>
-</div>
 
 <h2 id="fighting-overcharges">6. How to fight pediatric billing overcharges</h2>
 
@@ -228,7 +212,7 @@ register("pediatric-billing", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>Nonprofit children&rsquo;s hospitals must offer financial assistance.</strong> If your family earns less than 300&ndash;400% of the federal poverty level (roughly $96,000&ndash;$128,000 for a family of four), you likely qualify for a significant discount. Check the hospital&rsquo;s billing policies in our <a href="/hospitals/">hospital directory</a> before you assume you must pay the full amount.
+    <strong>Nonprofit children&rsquo;s hospitals must offer financial assistance.</strong> If your family earns less than 300&ndash;400% of the federal poverty level (roughly $99,000&ndash;$132,000 for a family of four), you likely qualify for a significant discount. Check the hospital&rsquo;s billing policies in our <a href="/hospitals/">hospital directory</a> before you assume you must pay the full amount.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -241,7 +225,7 @@ register("pediatric-billing", {
 
     <div class="faq-item">
         <h3>What is CHIP and does my child qualify?</h3>
-        <p>CHIP provides low-cost or free health coverage for children in families earning too much for Medicaid but unable to afford private insurance. Income limits vary by state, generally covering families at 200&ndash;300% of the federal poverty level. A family of four earning up to $64,000&ndash;$96,000 typically qualifies. Premiums are $0&ndash;$50/month. Apply at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a>.</p>
+        <p>CHIP provides low-cost or free health coverage for children in families earning too much for Medicaid but unable to afford private insurance. Income limits vary by state, generally covering families at 200&ndash;300% of the federal poverty level. A family of four earning up to $66,000&ndash;$99,000 typically qualifies. Premiums are $0&ndash;$50/month. Apply at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a>.</p>
     </div>
 
     <div class="faq-item">
@@ -263,11 +247,11 @@ register("pediatric-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicaid.gov/chip/index.html" target="_blank" rel="noopener">CMS: Children&rsquo;s Health Insurance Program (CHIP) Overview</a></li>
-    <li><a href="https://www.childrenshospitals.org/issues-and-advocacy/graduate-medical-education/fact-sheets/childrens-hospitals-graduate-medical-education-fact-sheet" target="_blank" rel="noopener">Children&rsquo;s Hospital Association: Fact Sheet on Children&rsquo;s Hospital Financing</a></li>
-    <li><a href="https://www.kff.org/medicaid/fact-sheet/medicaid-and-chip-coverage-for-children/" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility and Enrollment Data</a></li>
+    <li><a href="https://www.medicaid.gov/chip" target="_blank" rel="noopener">Medicaid.gov: Children&rsquo;s Health Insurance Program (CHIP)</a></li>
+    <li><a href="https://www.kff.org/medicaid/medicaid-and-chip-eligibility-enrollment-and-renewal-policies-as-states-prepare-for-major-medicaid-policy-changes/" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility, Enrollment, and Renewal Policies</a></li>
     <li><a href="https://www.healthcare.gov/preventive-care-children/" target="_blank" rel="noopener">Healthcare.gov: Preventive Care Benefits for Children</a></li>
-    <li><a href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-hospital-inpatient-prospective-payment-system" target="_blank" rel="noopener">CMS: Hospital Inpatient Prospective Payment System (NICU DRG Rates)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS: Acute Inpatient Prospective Payment System</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/medicaid-and-chip-income-eligibility-limits-for-children-as-a-percent-of-the-federal-poverty-level/" target="_blank" rel="noopener">KFF &mdash; Medicaid and CHIP income limits for children</a></li>
 </ul>
 """,
 })

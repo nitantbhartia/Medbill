@@ -46,7 +46,6 @@ register("endoscopy-billing", {
         <li><a href="#hospital-vs-asc">Hospital vs. surgery center costs</a></li>
         <li><a href="#bill-example">Annotated bill example</a></li>
         <li><a href="#dispute">How to dispute endoscopy charges</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -221,6 +220,7 @@ register("endoscopy-billing", {
 <p>Below is a representative bill for an upper endoscopy with biopsy (CPT 43239) at a hospital outpatient department. Items marked as <strong>flagged</strong> warrant a closer look; items marked as <strong>errors</strong> should be disputed.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="line-item">
         <span class="service">EGD with biopsy (CPT 43239) &mdash; facility fee</span>
         <span class="charge">$3,800</span>
@@ -275,24 +275,6 @@ register("endoscopy-billing", {
 
 <p>See our <a href="/guides/dispute-bill/">complete dispute guide</a> for letter templates. For additional help with endoscopy billing errors, <a href="/scan">upload your bill to BillKarma</a> for an automated review.</p>
 
-<h2 id="case-studies">10. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case 1: Screening-to-diagnostic reclassification dispute saves $1,400</h3>
-    <p>A 57-year-old patient in Minneapolis scheduled a surveillance upper endoscopy for known Barrett&rsquo;s esophagus. The gastroenterologist took two biopsies during the procedure. Her insurer reclassified the claim from preventive to diagnostic and applied her $2,000 deductible, sending her a bill for $1,800. BillKarma flagged the reclassification and generated a dispute letter citing her original referral order as a preventive surveillance scope. After two rounds of internal appeals, the insurer reversed the reclassification and covered the procedure under preventive benefits, reducing her bill from $1,800 to <strong>$0 owed</strong>.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case 2: Out-of-network anesthesia charge reversed</h3>
-    <p>A 44-year-old in Miami received a separate $1,150 anesthesia bill from an out-of-network CRNA after an EGD performed at an in-network hospital. He had not been informed the anesthesia provider was out-of-network and had not consented to out-of-network care. BillKarma identified this as a likely No Surprises Act violation and generated a dispute letter. The anesthesia provider agreed to apply in-network rates, reducing the bill from $1,150 to <strong>$280</strong> (the patient&rsquo;s in-network coinsurance).</p>
-</div>
-
-<div class="case-study">
-    <h3>Case 3: Duplicate pathology charge removed</h3>
-    <p>A 50-year-old in Boston received two separate pathology bills totaling $960 after an EGD with biopsy. One bill was from the hospital&rsquo;s in-house pathology department; the other was from an outside pathology group. BillKarma identified that both bills referenced the same specimen date and the same tissue type &mdash; a stomach biopsy. After the patient contacted both billing departments, the outside group confirmed the specimen had already been analyzed and billed by the hospital. The duplicate charge of <strong>$480 was reversed</strong>.</p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -325,7 +307,7 @@ register("endoscopy-billing", {
     <li>Centers for Medicare &amp; Medicaid Services. <em>2026 Medicare Physician Fee Schedule &mdash; CPT 43235, 43239, 43251, 43270, 43247.</em> <a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">cms.gov</a></li>
     <li>American Society for Gastrointestinal Endoscopy (ASGE). <em>Understanding Endoscopy Bills.</em> <a href="https://www.asge.org" target="_blank" rel="noopener">asge.org</a></li>
     <li>Centers for Medicare &amp; Medicaid Services. <em>No Surprises Act: Overview and Patient Protections.</em> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a></li>
-    <li>Agency for Healthcare Research and Quality (AHRQ). <em>HCUPnet: Upper Endoscopy Utilization Statistics.</em> <a href="https://hcupnet.ahrq.gov" target="_blank" rel="noopener">hcupnet.ahrq.gov</a></li>
+    <li><a href="https://hcup-us.ahrq.gov/" target="_blank" rel="noopener">AHRQ: Healthcare Cost and Utilization Project (HCUP)</a></li>
 </ul>
 """,
 })

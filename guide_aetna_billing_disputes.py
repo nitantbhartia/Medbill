@@ -5,6 +5,7 @@ register("aetna-insurance-billing-disputes", {
     "title": "Aetna Billing Disputes: Denials, Prior Auth, and Balance Bills",
     "meta_description": "How to dispute Aetna insurance denials, navigate prior auth appeals, use the Independent Review Organization process, and handle CVS Health integration billing issues.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -133,7 +134,7 @@ register("aetna-insurance-billing-disputes", {
 </ul>
 
 <ul class="sources-list">
-    <li><a href="https://www.aetna.com/individuals-families/using-your-aetna-benefits/appeals-grievances.html" target="_blank" rel="noopener">Aetna &mdash; Appeals and Grievances</a></li>
+    <li><a href="https://www.aetna.com/individuals-families/member-rights-resources/complaints-grievances-appeals.html" target="_blank" rel="noopener">Aetna: Complaints, Grievances and Appeals</a></li>
     <li><a href="https://www.cms.gov/CCIIO/Resources/Fact-Sheets-and-FAQs/aca_implementation_faqs" target="_blank" rel="noopener">CMS &mdash; ACA External Review Requirements</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa" target="_blank" rel="noopener">Department of Labor &mdash; EBSA (ERISA Plans)</a></li>
     <li><a href="https://www.caremark.com" target="_blank" rel="noopener">CVS Caremark &mdash; Pharmacy Benefits</a></li>

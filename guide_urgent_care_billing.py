@@ -43,7 +43,6 @@ register("urgent-care-billing", {
         <li><a href="#cost-comparison">Urgent care vs. ER vs. primary care costs</a></li>
         <li><a href="#common-errors">6 urgent care billing errors to catch</a></li>
         <li><a href="#how-to-dispute">How to dispute an urgent care bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -102,7 +101,8 @@ register("urgent-care-billing", {
 <h2 id="annotated-bill">3. An urgent care bill, annotated</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Bill &mdash; City Medical Urgent Care (Hospital Affiliated) &mdash; 02/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Bill &mdash; Sample Hospital &mdash; 02/10/2026</div>
     <div class="line-item error">
         <span>99215 &mdash; Office/outpatient visit, high complexity &nbsp; &#10060; <em>Visit was for a sinus infection. Should be 99213 (low complexity, established patient). Difference: ~$72.</em></span>
         <span>Billed: $380.00</span>
@@ -185,24 +185,6 @@ register("urgent-care-billing", {
 
 <div class="key-takeaway"><strong>Compare urgent care costs near you.</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare pays for any CPT code you see on your urgent care bill.</div>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Sinus infection upcoded to 99215: $180 recovered</h3>
-    <p>A patient in Texas visited an urgent care clinic for a 3-day sinus headache. The clinic billed 99215 (high complexity) at $380. The patient requested her medical record and found the visit note described a &ldquo;mild URI with sinus pressure,&rdquo; low complexity. She submitted a dispute letter with the medical record, citing AMA E/M coding guidelines. The clinic rebilled at 99213. <strong>Recovery: $180 after insurance adjustment.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Surprise facility fee at hospital-owned clinic: $295 waived</h3>
-    <p>A patient in Ohio used an urgent care clinic inside a hospital medical campus without realizing it was classified as a hospital outpatient department. He received a $295 facility fee bill in addition to the visit bill. After calling the clinic&rsquo;s billing department and explaining he chose the location because he believed it was equivalent to an independent urgent care, and that the entrance signage didn&rsquo;t disclose the hospital classification, the facility fee was waived as a goodwill adjustment. <strong>Recovery: $295.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>X-ray billed but not taken: $95 refunded</h3>
-    <p>A patient in Florida visited urgent care for ankle pain. The bill showed CPT 73600 (ankle X-ray, two views) at $95. The patient was certain the technician had only taken one view due to positioning difficulty, but was billed for two. When she requested the radiology report, it confirmed only one view was taken. The clinic issued a corrected bill. <strong>Refund: $47 (half the billed amount).</strong></p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -235,10 +217,8 @@ register("urgent-care-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/physician-fee-schedule" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.ama-assn.org/practice-management/cpt/em-office-or-other-outpatient-services" target="_blank" rel="noopener">AMA: E/M Coding — Office or Outpatient Services</a></li>
-    <li><a href="https://www.healthsystemtracker.org/brief/hospital-owned-urgent-care-centers-charge-more/" target="_blank" rel="noopener">Peterson-KFF Health System Tracker: Hospital-Owned Urgent Care Cost Differences</a></li>
-    <li><a href="https://www.consumerreports.org/health/urgent-care/urgent-care-center-billing-pitfalls/" target="_blank" rel="noopener">Consumer Reports: Urgent Care Billing Pitfalls</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule</a></li>
+    <li><a href="https://www.ama-assn.org/practice-management/cpt/cpt-evaluation-and-management" target="_blank" rel="noopener">AMA: CPT Evaluation and Management</a></li>
     <li><a href="https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/HospitalOutpatientPPS" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System (HOPPS)</a></li>
 </ul>
 """,

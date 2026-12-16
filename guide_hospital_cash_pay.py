@@ -47,7 +47,6 @@ register("hospital-cash-pay-self-pay-discount", {
         <li><a href="#negotiate-further">How to negotiate the cash price further</a></li>
         <li><a href="#traps">The traps: when cash pricing backfires</a></li>
         <li><a href="#step-by-step">Step-by-step: how to pay cash for a planned procedure</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -135,6 +134,7 @@ register("hospital-cash-pay-self-pay-discount", {
 </ol>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Cash vs. Insurance: MRI Lumbar Spine (CPT 72148) &mdash; Example Comparison</div>
     <div class="line-item">
         <span>Hospital gross charge (list price)</span>
@@ -182,11 +182,6 @@ register("hospital-cash-pay-self-pay-discount", {
 
 <p>The Medicare rate is what the federal government pays for the same service based on a detailed cost analysis. If a hospital accepts Medicare patients &mdash; and virtually all do &mdash; they receive the Medicare rate and do not lose money on it. This makes it the most credible negotiation anchor available to patients.</p>
 
-<div class="case-study">
-    <h3>Phone script: negotiating below the posted cash price</h3>
-    <p>&ldquo;I&rsquo;m planning to pay cash for [PROCEDURE], CPT [CODE]. I saw your posted discounted cash price is $[AMOUNT]. I&rsquo;ve also looked at the Medicare rate for this procedure, which is approximately $[MEDICARE RATE]. I&rsquo;d like to pay promptly by [date] and settle this in full. Would you be willing to accept $[1.5&ndash;2.5x Medicare] to resolve this today?&rdquo;</p>
-    <p><em>Be specific. A concrete offer is harder to decline than a vague request for a discount.</em></p>
-</div>
 
 <h3>Offer prompt payment</h3>
 
@@ -194,7 +189,7 @@ register("hospital-cash-pay-self-pay-discount", {
 
 <h3>Ask about charity care at the same time</h3>
 
-<p>If your income is below 400% of the Federal Poverty Level (approximately $62,400 for an individual in 2026), you may qualify for financial assistance on top of any cash discount. All nonprofit hospitals are required to have financial assistance programs under IRS Section 501(r). Ask both questions: &ldquo;What is your discounted cash rate, and what financial assistance programs do you offer?&rdquo; See our full guide to <a href="/guides/hospital-billing-grades-explained/">hospital billing grades</a> for context on whether your hospital is likely to have generous financial assistance policies.</p>
+<p>If your income is below 400% of the Federal Poverty Level (approximately $63,840 for an individual in 2026), you may qualify for financial assistance on top of any cash discount. All nonprofit hospitals are required to have financial assistance programs under IRS Section 501(r). Ask both questions: &ldquo;What is your discounted cash rate, and what financial assistance programs do you offer?&rdquo; See our full guide to <a href="/guides/hospital-billing-grades-explained/">hospital billing grades</a> for context on whether your hospital is likely to have generous financial assistance policies.</p>
 
 <h2 id="traps">5. The traps: when cash pricing backfires</h2>
 
@@ -238,35 +233,12 @@ register("hospital-cash-pay-self-pay-discount", {
 
 <p><strong>Step 7: Pay after the procedure, once you confirm no unexpected services were added.</strong> If you pre-pay in full, it is harder to dispute add-on charges. Pay by credit card so you have dispute rights if the final bill differs from the agreed price.</p>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: Uninsured patient negotiates colonoscopy from $2,800 to $590</h3>
-    <p>A 52-year-old self-employed patient in North Carolina needed a diagnostic colonoscopy (CPT 45380). Uninsured, she initially received a quote of $2,800 &mdash; the hospital&rsquo;s gross charge. She called BillKarma&rsquo;s hospital directory, found the facility&rsquo;s posted discounted cash price of $980, and looked up the Medicare rate of $198.</p>
-    <p>She called the billing department and offered to pay $590 in full within five business days ($590 is approximately 3x the Medicare rate). The billing supervisor countered at $720. She accepted.</p>
-    <p><strong>Gross charge: $2,800. Final cash price paid: $720. Savings: $2,080 (74% off gross charge).</strong></p>
-    <p>She also asked about the pathology bill separately &mdash; the colonoscopy included biopsy specimens read by a separate pathology group. She negotiated that bill to $95 from a $380 gross charge, using the same Medicare-rate anchor approach.</p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: HDHP patient saves $340 by paying cash before meeting deductible</h3>
-    <p>A patient in Minnesota with a $4,000 deductible needed an MRI of the lumbar spine (CPT 72148) in January &mdash; early in the plan year, with $4,000 remaining on his deductible. His insurer&rsquo;s negotiated rate at the in-network hospital was $480. The hospital&rsquo;s posted discounted cash price was $310. Medicare&rsquo;s 2026 rate for 72148 is $97.</p>
-    <p>Since his deductible was $4,000 and he was unlikely to hit it that year based on his expected care, the insured path meant paying $480 out of pocket with the payment counting toward the deductible he&rsquo;d never reach anyway. The cash path cost $310.</p>
-    <p><strong>Insured out-of-pocket: $480. Cash out-of-pocket: $310. Savings: $170 on this one procedure.</strong></p>
-    <p>He applied the same analysis to three other imaging studies that year and saved $340 total by choosing cash &mdash; while correctly running a $6,800 surgery through insurance in October, by which point his deductible was nearly met from a prior hospitalization.</p>
-</div>
+
 
 <div class="key-takeaway"><strong>Compare before you pay.</strong> Our <a href="/hospitals/">hospital directory</a> shows cash-pay rates, pricing transparency grades, and billing accuracy data so you can pick the best-value facility near you.</div>
 
-<div class="case-study">
-    <h3>Case 3: Patient discovers cash price is higher than in-network rate &mdash; and uses insurance instead</h3>
-    <p>A patient in Texas scheduled a chest X-ray (CPT 71046) and ER level 3 visit follow-up (CPT 99283) at a large regional hospital. The hospital&rsquo;s posted discounted cash price was $380 for the two services combined. Medicare&rsquo;s rates: $13 (71046) + $106 (99283) = $119 combined.</p>
-    <p>Before paying cash, she checked her insurer&rsquo;s price transparency tool and found her plan&rsquo;s negotiated rate at that hospital was $210 for the same two codes. The cash price of $380 was <strong>81% higher</strong> than her insured rate.</p>
-    <p>She ran the claim through insurance. Her out-of-pocket under the insured rate (applied to her remaining deductible) was $210 &mdash; $170 less than the cash price. The cash price was not a discount at all at this facility for these specific services.</p>
-    <p><strong>Posted cash price: $380. Actual insured out-of-pocket: $210. Choosing insurance saved: $170.</strong></p>
-    <p>This case illustrates why cash pricing is not automatically better &mdash; and why checking your insurer&rsquo;s negotiated rate for the same facility and codes is essential before opting out of insurance. BillKarma now flags hospitals where the posted cash price exceeds estimated in-network rates by more than 20%, based on transparency file data. Check your hospital&rsquo;s profile in our <a href="/hospitals/">directory</a> before your next procedure.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -303,8 +275,7 @@ register("hospital-cash-pay-self-pay-discount", {
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; Requirements including discounted cash price (2021, updated 2026)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Cash Prices vs. Negotiated Rates (2023)</a></li>
     <li><a href="https://www.kff.org/health-costs/report/2024-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: Employer Health Benefits Survey &mdash; High-Deductible Health Plan Enrollment Trends (2024)</a></li>
-    <li><a href="https://www.hfma.org/topics/hfma-s-patient-friendly-billing-project/self-pay-discount-benchmarks.html" target="_blank" rel="noopener">HFMA: Hospital Charity Care and Self-Pay Discount Benchmarks</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

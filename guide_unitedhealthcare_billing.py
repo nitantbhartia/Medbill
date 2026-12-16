@@ -5,6 +5,7 @@ register("unitedhealthcare-billing-disputes", {
     "title": "UnitedHealthcare Billing Disputes: How to Fight Denials and Overcharges",
     "meta_description": "Step-by-step guide to disputing UnitedHealthcare denials, surprise bills, and overcharges—including the 3-level appeals process, timelines, and sample appeal language.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -179,7 +180,6 @@ register("unitedhealthcare-billing-disputes", {
 </ul>
 
 <ul class="sources-list">
-    <li><a href="https://www.uhc.com/content/dam/uhcdotcom/en/HealthReform/PDF/AppealsandGrievancesProcedures.pdf" target="_blank" rel="noopener">UnitedHealthcare &mdash; Appeals and Grievances Procedures</a></li>
     <li><a href="https://www.cms.gov/CCIIO/Resources/Fact-Sheets-and-FAQs/aca_implementation_faqs" target="_blank" rel="noopener">CMS &mdash; ACA Implementation FAQs on Appeals</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/erisa" target="_blank" rel="noopener">Department of Labor &mdash; ERISA Appeals Rights</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act</a></li>

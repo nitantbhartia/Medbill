@@ -44,7 +44,6 @@ register("lasik-eye-surgery-cost", {
         <li><a href="#999-ads">How to decode the $999/eye LASIK ads</a></li>
         <li><a href="#enhancement-guarantee">What a lifetime enhancement guarantee really means</a></li>
         <li><a href="#choosing-surgeon">How to choose a surgeon: quality vs. price</a></li>
-        <li><a href="#case-study">Case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -127,7 +126,8 @@ register("lasik-eye-surgery-cost", {
 <p>Here is what a real LASIK pricing sheet looks like from a mid-tier center&mdash;annotated with what to watch for:</p>
 
 <div class="bill-example">
-    <div class="bill-header">LASIK Treatment Estimate &mdash; ClearVision Eye Center &mdash; Consultation: 04/01/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">LASIK Treatment Estimate &mdash; Sample Provider &mdash; Consultation: 04/01/2026</div>
     <div class="line-item"><span>Comprehensive pre-operative evaluation (corneal topography, pachymetry, wavefront scan)</span><span>Included</span></div>
     <div class="line-item flagged"><span>iLASIK &mdash; Custom Wavefront-Guided, both eyes &nbsp; &#9888; <em>Note: confirm &ldquo;both eyes&rdquo; means the per-eye rate is half this total</em></span><span>$4,400.00</span></div>
     <div class="line-item"><span>Post-operative visits: 1-day, 1-week, 1-month, 3-month, 12-month</span><span>Included</span></div>
@@ -203,16 +203,6 @@ register("lasik-eye-surgery-cost", {
     <strong>The $300 to $600 premium for an all-inclusive, high-volume LASIK center vs. a promotional center is the most defensible &ldquo;upgrade&rdquo; in healthcare</strong>. Unlike most upsells, it buys you a more experienced surgeon, better technology, and genuine long-term follow-up on a permanent procedure.
 </div>
 
-<h2 id="case-study">8. Case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>HSA strategy cuts $4,400 LASIK bill to $3,344 effective cost</h3>
-    <p>A 29-year-old project manager in Virginia had worn glasses since age 12 and had a stable &minus;3.25 prescription in both eyes. She was a strong LASIK candidate. She received three quotes: $1,800/eye (advertised) at a promotional center, $2,100/eye at a mid-tier all-inclusive center, and $2,400/eye at a premium academic medical center.</p>
-    <p>After visiting all three, she chose the $2,100/eye center ($4,200 total) because it included bladeless femtosecond LASIK, a 10-year enhancement guarantee, 12 months of post-op visits, and performed over 1,200 procedures per year. She confirmed LASIK is FSA-eligible and had accumulated <strong>$4,300 in her HSA</strong> over two years while enrolled in her employer&rsquo;s HDHP. She paid the full $4,200 from her HSA. At her 24% combined federal and state tax rate, the pre-tax funds represented <strong>$1,008 in tax savings</strong>.</p>
-    <p>Effective out-of-pocket cost: <strong>$3,192</strong>. She also saved approximately $380/year she had been spending on contact lenses and solution. At that rate, her investment breaks even in under nine years&mdash;well within the expected lifetime of the correction. <strong>10-year net financial benefit: approximately $2,760</strong> beyond the tax savings.</p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -244,8 +234,6 @@ register("lasik-eye-surgery-cost", {
     <li><a href="https://www.fda.gov/medical-devices/surgery-devices/lasik" target="_blank" rel="noopener">FDA: LASIK Eye Surgery &mdash; What You Should Know</a></li>
     <li><a href="https://www.aao.org/eye-health/treatments/lasik-surgery-overview" target="_blank" rel="noopener">American Academy of Ophthalmology: LASIK Surgery Overview</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses (LASIK FSA/HSA Eligibility)</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6020804/" target="_blank" rel="noopener">Journal of Cataract &amp; Refractive Surgery: LASIK Outcomes Meta-Analysis 10-Year Data</a></li>
-    <li><a href="https://www.aafp.org/pubs/afp/issues/2023/0700/lasik.html" target="_blank" rel="noopener">American Academy of Family Physicians: LASIK Patient Selection and Outcomes</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener">FAIR Health Consumer: Vision Procedure Cost Lookup</a></li>
 </ul>
 """,

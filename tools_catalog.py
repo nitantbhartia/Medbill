@@ -298,9 +298,21 @@ TOOLS: list[dict[str, Any]] = [
                 "primary_label": "Upload My Bill - Check for Errors",
                 "primary_url": "/scan",
             },
+            "unknown": {
+                "headline": "We need a state and a date of service.",
+                "body": "Meanwhile, you can check the bill itself for errors.",
+                "primary_label": "Upload My Bill - Check for Errors",
+                "primary_url": "/scan",
+            },
+            "depends": {
+                "headline": "The time limit depends on your debt.",
+                "body": "Ask the collector what you signed and when the clock started. Avoid paying until you know.",
+                "primary_label": "Send a Debt Validation Letter",
+                "primary_url": "/collection-notice",
+            },
             "expired": {
-                "headline": "Debt may be outside the statute of limitations.",
-                "body": "Collectors may still contact you, but legal options may be limited.",
+                "headline": "The time limit to sue may have passed.",
+                "body": "Collectors may still contact you. If you are sued, answer the court and raise the time limit.",
                 "primary_label": "Upload My Bill",
                 "primary_url": "/scan",
                 "secondary_label": "Download Cease & Desist Letter Template",
@@ -318,7 +330,7 @@ TOOLS: list[dict[str, Any]] = [
         "form_fields": [
             {"name": "state", "label": "State", "type": "text"},
             {"name": "in_collections", "label": "In collections?", "type": "select", "options": ["yes", "no", "unsure"]},
-            {"name": "first_notice_within_30_days", "label": "First collector notice within 30 days?", "type": "select", "options": ["yes", "no", "unsure"]},
+            {"name": "first_notice_within_30_days", "label": "Did you receive the collector's validation notice in the last 30 days?", "type": "select", "options": ["yes", "no", "unsure"]},
         ],
         "lead_magnet": {
             "key": "state_debt_guide",
@@ -341,7 +353,7 @@ TOOLS: list[dict[str, Any]] = [
         "category": "Debt and collections",
         "description": "Generate an FDCPA debt validation request letter.",
         "keywords": ["debt validation letter medical", "medical debt dispute letter"],
-        "inline_nudge": "Send within 30 days of first collection contact for strongest protections.",
+        "inline_nudge": "Send it within 30 days of receiving the collector's validation notice. The notice shows the end date. A written dispute in that time makes the collector pause.",
         "form_fields": [
             {"name": "patient_name", "label": "Your name", "type": "text"},
             {"name": "collector_name", "label": "Collection agency", "type": "text"},

@@ -156,10 +156,11 @@ register("good-faith-estimate-rights", {
 
 <h2 id="real-example">5. Example: GFE vs. actual bill for a knee MRI</h2>
 
-<p>Here&rsquo;s what a Good Faith Estimate dispute looks like in practice. This patient scheduled a knee MRI at a hospital outpatient imaging center as a self-pay patient and received a GFE before the procedure:</p>
+<p>Here&rsquo;s a made-up example. A self-pay patient schedules a knee MRI at a hospital outpatient imaging center and gets this estimate first:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Good Faith Estimate &mdash; Regional Medical Center &mdash; Knee MRI &mdash; Issued 03/01/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Good Faith Estimate &mdash; Sample Hospital &mdash; Knee MRI &mdash; Issued 03/01/2026</div>
     <div class="line-item">
         <span>73721 &mdash; MRI Knee w/o Contrast</span>
         <span>$1,350.00</span>
@@ -181,7 +182,8 @@ register("good-faith-estimate-rights", {
 <p>Four weeks later, the patient received the actual bill:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Actual Bill &mdash; Regional Medical Center &mdash; Date of Service: 03/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Actual Bill &mdash; Sample Hospital &mdash; Date of Service: 03/10/2026</div>
     <div class="line-item">
         <span>73721 &mdash; MRI Knee w/o Contrast</span>
         <span>$1,350.00</span>
@@ -210,12 +212,6 @@ register("good-faith-estimate-rights", {
 
 <p>The final bill exceeded the GFE by <strong>$630</strong> &mdash; well over the $400 dispute threshold. The two additional charges ($385 + $245 = $630) were not listed on the Good Faith Estimate. The patient had clear grounds to file a dispute.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>What happened next</h3>
-    <p>The patient filed a dispute through the HHS patient-provider dispute resolution process, submitting the GFE and the final bill as evidence. The independent reviewer determined the fluoroscopy guidance was not medically necessary for a standard knee MRI and the office visit was not a separately billable service. The reviewer set the final allowed charge at <strong>$2,100</strong> &mdash; $50 above the GFE to account for minor supply cost variation. <strong>Savings: $580.</strong></p>
-</div>
 
 <p>Want to check whether specific CPT codes on your GFE or bill are priced fairly? Look up each code:</p>
 
@@ -388,10 +384,10 @@ register("good-faith-estimate-rights", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises/consumers/uninsured-or-self-pay-patients" target="_blank" rel="noopener">CMS: Good Faith Estimates for Uninsured or Self-Pay Patients</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Overview and Consumer Resources</a></li>
-    <li><a href="https://www.hhs.gov/about/news/2021/12/27/hhs-kicks-off-new-year-with-new-protections-from-surprise-medical-bills.html" target="_blank" rel="noopener">HHS: Patient-Provider Dispute Resolution Process &mdash; Final Rule</a></li>
+    <li><a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights" target="_blank" rel="noopener">CMS: Medical Bill Rights</a></li>
     <li><a href="https://www.congress.gov/bill/116th-congress/house-bill/133" target="_blank" rel="noopener">No Surprises Act (Consolidated Appropriations Act, 2021) &mdash; Section 112: Good Faith Estimates</a></li>
     <li><a href="https://www.federalregister.gov/documents/2021/10/07/2021-21441/requirements-related-to-surprise-billing-part-i" target="_blank" rel="noopener">Federal Register: Requirements Related to Surprise Billing &mdash; Good Faith Estimate Provisions (45 CFR 149.610)</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation &mdash; What to Know</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/no-surprises-act-implementation-what-to-expect-in-2022/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation</a></li>
 </ul>
 """,
 })

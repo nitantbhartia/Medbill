@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("rhode-island-medical-billing", {
     "title": "Rhode Island Medical Billing Laws & Rights (2026)",
-    "meta_description": "Rhode Island has the longest medical debt SOL in the US at 10 years. OHIC bans surprise billing and HEALTH-002 requires charity care. Learn your rights as an RI patient.",
+    "meta_description": "Rhode Island hospitals must give free care to many uninsured people up to 200% FPL. State law also bars wage garnishment and credit reporting of medical debt.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,27 +12,27 @@ register("rhode-island-medical-billing", {
     "faqs": [
         {
             "q": "Does Rhode Island have surprise billing protections?",
-            "a": "Yes. The Office of the Health Insurance Commissioner (OHIC) enforces surprise billing regulations that prohibit out-of-network providers at in-network facilities from balance billing patients beyond their in-network cost-sharing. The federal No Surprises Act provides additional protections. File complaints with OHIC at ohic.ri.gov or call 401-462-9520.",
+            "a": "Yes, mainly under federal law. The No Surprises Act limits you to in-network cost-sharing for most emergency care and for most out-of-network care at in-network facilities. Rhode Island law also limits what state-regulated health plans can charge you for out-of-network emergency care. For help with a health plan, use the complaint page at ohic.ri.gov. For help with a surprise bill, call the federal help desk at 1-800-985-3059.",
         },
         {
             "q": "How do I apply for charity care at a Rhode Island hospital?",
-            "a": "Request a financial assistance application from the hospital's financial counseling office. Rhode Island's HEALTH-002 charity care regulation requires all licensed hospitals to provide free or discounted care based on income. You'll need proof of income and RI residency. Apply before making any payment to maximize your eligibility.",
+            "a": "Ask the hospital's financial counseling office for a financial aid application. State rules require all licensed hospitals to give free care to uninsured, low-income Rhode Island residents with income up to 200% of the Federal Poverty Level (FPL) who cannot get other coverage. Hospitals must give a partial discount from 200% to 300% FPL. A hospital may also look at your savings and other assets. It must decide within 14 days of getting a complete application.",
         },
         {
             "q": "What is the statute of limitations on medical debt in Rhode Island?",
-            "a": "Under RIGL §9-1-13, the statute of limitations on written contracts in Rhode Island is 10 years — the longest in the United States, tied with West Virginia. After 10 years from the date of last activity, a creditor cannot successfully sue you to collect the debt. Making any payment or written acknowledgment can restart this clock.",
+            "a": "Rhode Island gives creditors 10 years to sue on most debts under R.I. Gen. Laws § 9-1-13. We did not find a shorter limit for medical debt. After 10 years, you can raise the time limit as a defense. A payment or a written promise to pay may restart the clock, so check the dates before you pay an old bill.",
         },
         {
             "q": "Does Rhode Island have Medicaid expansion?",
-            "a": "Yes. Rhode Island expanded Medicaid under the ACA and covers adults ages 19–64 with household income at or below 138% of the federal poverty level — approximately $20,120 for a single person in 2026. Apply through the RI Executive Office of Health and Human Services at eohhs.ri.gov.",
+            "a": "Yes. Rhode Island expanded Medicaid under the ACA and covers adults ages 19–64 with household income at or below 138% of the federal poverty level — approximately $22,025 for a single person in 2026. Apply through the RI Executive Office of Health and Human Services at eohhs.ri.gov.",
         },
         {
             "q": "How much of my wages can be garnished for a medical debt in Rhode Island?",
-            "a": "Rhode Island follows the federal garnishment cap: creditors may garnish the lesser of 25% of your disposable earnings or the amount by which your weekly disposable income exceeds 30 times the federal minimum wage. Social Security benefits and certain other income are fully exempt from garnishment.",
+            "a": "None, if the judgment is based on medical debt. Since January 1, 2026, R.I. Gen. Laws § 10-5-8 bars wage garnishment for judgments based on medical debt. Another law that took effect the same day stops a creditor from enforcing a medical debt judgment against your main home. A creditor may still be able to reach other property, such as money in a bank account, so never ignore a lawsuit.",
         },
     ],
     "body": f"""
-<p class="lead">Rhode Island hospital list prices can be several times what Medicare pays. Rhode Island has the <strong>longest medical debt statute of limitations in the United States at 10 years</strong> under RIGL §9-1-13, OHIC enforces surprise billing protections, and the HEALTH-002 regulation requires charity care at every licensed hospital. Here&rsquo;s what every Rhode Island patient needs to know.</p>
+<p class="lead">Rhode Island hospital list prices can be several times what Medicare pays. But state law gives patients strong protection. Licensed hospitals must give <strong>free care</strong> to many uninsured residents with income up to 200% of the Federal Poverty Level. Wages cannot be garnished for medical debt, and medical debt cannot be put on your credit report. One thing to watch: creditors have <strong>10 years</strong> to sue.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -42,8 +42,7 @@ register("rhode-island-medical-billing", {
         <li><a href="#real-bill">Annotated Rhode Island hospital bill</a></li>
         <li><a href="#major-hospitals">RI hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Rhode Island</a></li>
-        <li><a href="#statute-of-limitations">Statute of limitations: 10-year warning for RI patients</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
+        <li><a href="#statute-of-limitations">Debt rules: 10-year limit, wages, credit and interest</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -51,37 +50,46 @@ register("rhode-island-medical-billing", {
 
 <h2 id="surprise-billing">1. Rhode Island surprise billing protections</h2>
 
-<p>Rhode Island&rsquo;s Office of the Health Insurance Commissioner (OHIC) has adopted surprise billing regulations that prohibit insurers from requiring enrollees to pay out-of-network cost-sharing amounts when care is received at an in-network facility from an out-of-network provider. The federal No Surprises Act (effective January 2022) reinforces these protections with additional nationwide standards.</p>
+<p>Your main protection is the federal No Surprises Act, which started in January 2022. We did not find a Rhode Island statute that bans balance billing by providers. State law does limit what <a href="https://webserver.rilegislature.gov/Statutes/TITLE27/27-18/27-18-76.htm" target="_blank" rel="noopener">state-regulated health plans</a> can charge you for out-of-network emergency care. They must use your in-network cost-sharing. The state&rsquo;s Office of the Health Insurance Commissioner (OHIC) handles complaints about health plans.</p>
 
-<p>Key protections for Rhode Island patients:</p>
+<p>Key federal protections for Rhode Island patients:</p>
 
 <ul>
-    <li><strong>Emergency services</strong>: No balance billing from any out-of-network provider for emergency care, regardless of facility network status.</li>
-    <li><strong>Non-emergency services at in-network facilities</strong>: Ancillary providers (anesthesiologists, assistants, lab services) cannot balance bill without your written advance consent and a good faith cost estimate.</li>
+    <li><strong>Emergency services</strong>: You pay only in-network cost-sharing for emergency care, even at an out-of-network hospital. Ground ambulances are not covered.</li>
+    <li><strong>Non-emergency services at in-network facilities</strong>: Ancillary providers, such as anesthesiologists, assistant surgeons and labs, cannot balance bill you. They cannot ask you to sign away this right.</li>
     <li><strong>Good Faith Estimates</strong>: Uninsured or self-pay patients must receive a written estimate before scheduled services under the No Surprises Act.</li>
     <li><strong>Independent Dispute Resolution</strong>: Payment disputes between payers and providers go to binding arbitration &mdash; not passed on to you.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>Received a surprise bill from a Rhode Island hospital?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we automatically flag balance billing violations and charges that exceed what RI law and federal rules allow.
+    <strong>Received a surprise bill from a Rhode Island hospital?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we automatically flag balance billing violations and charges that look too high.
 </div>
 
 <h2 id="charity-care">2. Charity care: who qualifies and how to apply</h2>
 
-<p>Rhode Island&rsquo;s HEALTH-002 regulation requires every licensed hospital to maintain a charity care program. Hospitals must publicize their financial assistance policies, notify patients of available programs, and provide free or discounted care on an income-based sliding scale. This applies to both nonprofit and for-profit licensed hospitals in Rhode Island.</p>
+<p>Rhode Island requires every licensed hospital, nonprofit or for-profit, to give charity care. The rules come from <a href="https://webserver.rilegislature.gov/Statutes/TITLE23/23-17.14/23-17.14-15.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 23-17.14-15</a> and <a href="https://rules.sos.ri.gov/regulations/part/216-40-10-23" target="_blank" rel="noopener">state health regulation 216-RICR-40-10-23</a>. They cover Rhode Island residents who are uninsured, have a low income, and cannot get other coverage.</p>
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>What the hospital must give</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $14,580</td><td>Under $30,000</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;138% FPL</td><td>$14,580&ndash;$20,120</td><td>$30,000&ndash;$41,400</td><td>100% (Medicaid eligible)</td></tr>
-        <tr><td>138&ndash;200% FPL</td><td>$20,120&ndash;$29,160</td><td>$41,400&ndash;$60,000</td><td>75&ndash;100% discount</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$29,160&ndash;$43,740</td><td>$60,000&ndash;$90,000</td><td>25&ndash;75% discount</td></tr>
-        <tr><td>Over 300% FPL</td><td>Over $43,740</td><td>Over $90,000</td><td>Varies by hospital policy</td></tr>
+        <tr><td>Up to 200% FPL</td><td>100% free care</td></tr>
+        <tr><td>Over 200% and up to 300% FPL</td><td>A partial discount on a sliding scale</td></tr>
+        <tr><td>Over 300% FPL</td><td>No state minimum. Ask about the hospital&rsquo;s own policy.</td></tr>
     </tbody>
 </table>
+
+<p>Other rules that help you:</p>
+
+<ul>
+    <li><strong>Asset test.</strong> A hospital may count savings and other assets above a set limit. Ask for the current limit.</li>
+    <li><strong>Notice.</strong> The hospital must post notice of free care and print it on bills.</li>
+    <li><strong>Fast answer.</strong> The hospital must decide within 14 days of a complete application.</li>
+    <li><strong>Appeal.</strong> The hospital must have an appeal process if you are denied.</li>
+</ul>
+
+<p>The <a href="https://health.ri.gov/hospitals/hospital-charity-care" target="_blank" rel="noopener">Rhode Island Department of Health</a> explains the program. If you have insurance but cannot pay your share, ask a nonprofit hospital for its federal financial assistance policy too.</p>
 
 <p><strong>How to apply:</strong> Contact the hospital&rsquo;s financial counseling or patient accounts office and ask for the &ldquo;Financial Assistance Application&rdquo; or &ldquo;Charity Care Application.&rdquo; You will need:</p>
 
@@ -92,14 +100,15 @@ register("rhode-island-medical-billing", {
     <li>Documentation of any additional household income</li>
 </ul>
 
-<p>Apply before making any payment. Under IRS 501(r) rules, nonprofit hospitals cannot report your account to collections or pursue legal action while a financial assistance application is pending. Most RI hospitals process applications within 10&ndash;14 business days.</p>
+<p>Apply before making any payment. Under <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">federal 501(r) rules</a>, nonprofit hospitals must pause lawsuits and similar steps once you send a complete application. You have at least 240 days from the first bill after discharge to apply.</p>
 
 <h2 id="real-bill">3. Annotated Rhode Island hospital bill</h2>
 
 <p>Here&rsquo;s a sample bill from a Providence-area hospital for an outpatient surgery. The patient had in-network coverage but received an unexpected bill from an out-of-network surgeon&rsquo;s assistant.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Lifespan / Rhode Island Hospital &mdash; Date of Service: 03/03/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 03/03/2026</div>
     <div class="line-item">
         <span>27447 &mdash; Total knee arthroplasty (facility fee)</span>
         <span>$18,400</span>
@@ -126,7 +135,7 @@ register("rhode-island-medical-billing", {
     </div>
 </div>
 
-<p>This bill has three issues: a potential balance billing violation from the out-of-network surgical assistant (protected under OHIC regulations and the federal No Surprises Act), a 89&times; markup on standard medical supplies, and a duplicate facility charge. Disputing all three could reduce this bill by $20,000&ndash;$22,000.</p>
+<p>This bill has three issues: a potential balance billing violation from the out-of-network surgical assistant (protected under the federal No Surprises Act), a 89&times; markup on standard medical supplies, and a duplicate facility charge. Disputing all three could reduce this bill by $20,000&ndash;$22,000.</p>
 
 {_embed(mode="markup", title="Is your Rhode Island hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
@@ -147,48 +156,42 @@ register("rhode-island-medical-billing", {
         <tr><th>Issue Type</th><th>Agency</th><th>Contact</th></tr>
     </thead>
     <tbody>
-        <tr><td>Surprise billing / balance billing</td><td>RI Office of the Health Insurance Commissioner</td><td>ohic.ri.gov &mdash; 401-462-9520</td></tr>
-        <tr><td>Insurance claim denial</td><td>RI OHIC</td><td>File online at ohic.ri.gov</td></tr>
-        <tr><td>Charity care denial</td><td>RI Dept. of Health</td><td>health.ri.gov &mdash; 401-222-2231</td></tr>
+        <tr><td>Surprise billing / balance billing</td><td>Federal No Surprises Help Desk</td><td>1-800-985-3059</td></tr>
+        <tr><td>Insurance claim denial</td><td>RI Office of the Health Insurance Commissioner (OHIC)</td><td><a href="https://ohic.ri.gov/consumer-protection/file-complaint" target="_blank" rel="noopener">OHIC complaint page</a></td></tr>
+        <tr><td>Charity care denial</td><td>RI Dept. of Health</td><td><a href="https://health.ri.gov/hospitals/hospital-charity-care" target="_blank" rel="noopener">Hospital charity care page</a></td></tr>
         <tr><td>Medicaid billing errors</td><td>RI Executive Office of Health &amp; Human Services</td><td>eohhs.ri.gov</td></tr>
         <tr><td>Hospital billing fraud</td><td>RI AG / HHS OIG</td><td>oig.hhs.gov/fraud/report-fraud</td></tr>
     </tbody>
 </table>
 
-<p>When filing a complaint, include your itemized bill, EOB (Explanation of Benefits), any correspondence with the hospital or insurer, and a clear written timeline of events. OHIC typically acknowledges complaints within 5 business days and resolves most cases within 45 days.</p>
+<p>When filing a complaint, include your itemized bill, EOB (Explanation of Benefits), any correspondence with the hospital or insurer, and a clear written timeline of events.</p>
 
-<h2 id="statute-of-limitations">6. Statute of limitations: 10-year warning for RI patients</h2>
+<h2 id="statute-of-limitations">6. Debt rules: 10-year limit, wages, credit and interest</h2>
 
-<p>Under RIGL §9-1-13, Rhode Island has a <strong>10-year statute of limitations</strong> on written contracts &mdash; tied for the longest in the United States along with West Virginia. This has two major implications for RI patients:</p>
-
-<p><strong>For patients who owe medical debt:</strong> Creditors have a full decade to file a lawsuit to collect. This is significantly longer than most states. A debt that feels &ldquo;old&rdquo; may still be legally collectible in Rhode Island.</p>
-
-<p><strong>Key points:</strong></p>
+<p><a href="https://webserver.rilegislature.gov/Statutes/TITLE9/9-1/9-1-13.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 9-1-13</a> gives creditors <strong>10 years</strong> to sue on most debts, unless another law sets a different limit. We did not find a shorter limit for medical debt. A bill that feels old may still lead to a lawsuit.</p>
 
 <ul>
-    <li>The SOL clock typically starts on the date of service or the date of last payment, whichever is later.</li>
-    <li>Any partial payment or written acknowledgment of the debt restarts the 10-year clock.</li>
-    <li>The debt remains collectible for a full decade &mdash; be cautious about making small payments on debts you plan to contest.</li>
-    <li>Medical debt under $500 cannot be reported to credit bureaus under new CFPB rules effective 2025, regardless of SOL.</li>
+    <li>The clock usually starts when the bill goes unpaid.</li>
+    <li>A payment or a written promise to pay may restart the clock. Check the dates before you pay an old bill.</li>
+    <li>After 10 years, you can raise the time limit as a defense if you are sued.</li>
 </ul>
 
+<p>Newer state laws limit what can happen with medical debt:</p>
+
+<table>
+    <thead>
+        <tr><th>Protection</th><th>What the law says</th><th>Started</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Wages</td><td><a href="https://webserver.rilegislature.gov/Statutes/TITLE10/10-5/10-5-8.htm" target="_blank" rel="noopener">No wage garnishment</a> for a judgment based on medical debt</td><td>January 1, 2026</td></tr>
+        <tr><td>Your home</td><td>A medical debt judgment <a href="https://webserver.rilegislature.gov/Statutes/TITLE9/9-25/9-25-3.htm" target="_blank" rel="noopener">cannot be enforced against your main home</a></td><td>January 1, 2026</td></tr>
+        <tr><td>Credit reports</td><td>Credit bureaus <a href="https://webserver.rilegislature.gov/Statutes/TITLE6/6-60/6-60-3.htm" target="_blank" rel="noopener">cannot report medical debt</a></td><td>January 1, 2025</td></tr>
+        <tr><td>Interest</td><td><a href="https://webserver.rilegislature.gov/Statutes/TITLE6/6-26/6-26-11.htm" target="_blank" rel="noopener">Interest on medical debt</a> is capped at a yearly rate between 1.5% and 4%, tied to Treasury rates</td><td>Medical debt from after June 26, 2025</td></tr>
+    </tbody>
+</table>
+
 <div class="key-takeaway">
-    <strong>Rhode Island&rsquo;s 10-year SOL is the longest in the US.</strong> If you have unresolved medical debt in RI, consult with a consumer law attorney before making any payments on old accounts. Any payment can reset the clock on a decade-long collection window.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Providence patient wins out-of-network surgical assistant dispute</h3>
-    <p>A Providence patient underwent scheduled knee surgery at an in-network hospital. She had pre-authorized the surgeon and anesthesiologist, but was later billed $3,150 by an out-of-network surgical assistant she had not consented to in writing. Under OHIC regulations and the federal No Surprises Act, this constituted an improper balance bill.</p>
-    <p>After filing a complaint with OHIC, the commissioner&rsquo;s office required the provider to write off the balance billing amount. <strong>Total savings: $3,150.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Uninsured Warwick resident qualifies for full charity care under HEALTH-002</h3>
-    <p>An uninsured Warwick resident earning $21,000/year (144% FPL) received a $12,600 bill after an emergency appendectomy. The hospital&rsquo;s financial counselor identified partial charity care eligibility under the HEALTH-002 sliding scale and also referred the patient to RI Medicaid for retroactive enrollment.</p>
-    <p>Medicaid covered the full procedure retroactively. <strong>Total bill eliminated: $12,600.</strong></p>
+    <strong>Never ignore a lawsuit.</strong> Your wages are protected, but a creditor with a judgment may still try to reach other property, such as a bank account. If you have old medical debt, talk to a consumer lawyer before you pay anything.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -196,32 +199,41 @@ register("rhode-island-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does Rhode Island have surprise billing protections?</h3>
-        <p>Yes. OHIC surprise billing regulations and the federal No Surprises Act prohibit out-of-network providers at in-network facilities from balance billing beyond your in-network cost-sharing. File complaints with OHIC at ohic.ri.gov or call 401-462-9520.</p>
+        <p>Yes, mainly under federal law. The No Surprises Act limits you to in-network cost-sharing for most emergency care and for most out-of-network care at in-network facilities. For a surprise bill, call 1-800-985-3059. For a problem with your health plan, use the complaint page at ohic.ri.gov.</p>
     </div>
     <div class="faq-item">
         <h3>How do I apply for charity care at a Rhode Island hospital?</h3>
-        <p>Contact the hospital&rsquo;s financial counseling office and request a financial assistance application. Rhode Island&rsquo;s HEALTH-002 regulation requires all licensed hospitals to provide charity care. Apply before making any payments.</p>
+        <p>Ask the hospital&rsquo;s financial counseling office for an application. State rules require all licensed hospitals to give free care to uninsured, low-income residents up to 200% FPL who cannot get other coverage, and a partial discount up to 300% FPL. An asset limit may apply. The hospital must decide within 14 days of a complete application.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Rhode Island?</h3>
-        <p>Under RIGL §9-1-13, the SOL is 10 years &mdash; the longest in the US. Creditors have a full decade to sue for collection. Any partial payment or written acknowledgment resets the clock. Be cautious about making payments on old debts you plan to contest.</p>
+        <p>It is 10 years for most debts under R.I. Gen. Laws &sect; 9-1-13. We did not find a shorter limit for medical debt. A payment or a written promise to pay may restart the clock.</p>
     </div>
     <div class="faq-item">
         <h3>Does Rhode Island have Medicaid expansion?</h3>
-        <p>Yes. Rhode Island expanded Medicaid under the ACA. Adults ages 19&ndash;64 with income at or below 138% FPL (approximately $20,120/year for a single person) qualify. Apply through RI EOHHS at eohhs.ri.gov.</p>
+        <p>Yes. Rhode Island expanded Medicaid under the ACA. <a href="https://webserver.rilegislature.gov/Statutes/TITLE40/40-8.12/40-8.12-2.htm" target="_blank" rel="noopener">State law</a> covers adults ages 19&ndash;64 with income at or below 138% FPL (approximately $22,025/year for a single person). Apply through RI EOHHS at eohhs.ri.gov.</p>
     </div>
     <div class="faq-item">
         <h3>How much can a creditor garnish from my wages in Rhode Island?</h3>
-        <p>Rhode Island follows the federal garnishment cap of 25% of disposable earnings or the amount exceeding 30 times the federal minimum wage per week, whichever is less. Social Security and certain other income is fully exempt from garnishment.</p>
+        <p>None, if the judgment is based on medical debt. Since January 1, 2026, R.I. Gen. Laws &sect; 10-5-8 bars wage garnishment for those judgments. A creditor may still try to reach other property, such as a bank account.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://law.justia.com/codes/rhode-island/title-9/chapter-9-1/section-9-1-13/" target="_blank" rel="noopener">RIGL §9-1-13: Statute of Limitations on Written Contracts (10 years)</a></li>
-    <li><a href="https://ohic.ri.gov/consumer-assistance/surprise-billing" target="_blank" rel="noopener">RI OHIC: Surprise Billing Consumer Resources</a></li>
-    <li><a href="https://health.ri.gov/licenses/detail.php?id=228" target="_blank" rel="noopener">RI Dept. of Health: HEALTH-002 Charity Care Regulation</a></li>
+    <li><a href="https://ohic.ri.gov/" target="_blank" rel="noopener">Rhode Island Office of the Health Insurance Commissioner</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE23/23-17.14/23-17.14-15.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 23-17.14-15: Hospital charity care</a></li>
+    <li><a href="https://rules.sos.ri.gov/regulations/part/216-40-10-23" target="_blank" rel="noopener">216-RICR-40-10-23: Hospital charity care standards</a></li>
+    <li><a href="https://health.ri.gov/hospitals/hospital-charity-care" target="_blank" rel="noopener">RI Department of Health: Hospital charity care</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE9/9-1/9-1-13.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 9-1-13: 10-year time limit</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE10/10-5/10-5-8.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 10-5-8: Wage garnishment</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE9/9-25/9-25-3.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 9-25-3: Medical debt and your home</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE6/6-60/6-60-3.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 6-60-3: Medical debt and credit reports</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE6/6-26/6-26-11.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 6-26-11: Interest on medical debt</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE27/27-18/27-18-76.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 27-18-76: Emergency services</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE40/40-8.12/40-8.12-2.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 40-8.12-2: Medicaid for adults</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and collection limits</a></li>
     <li><a href="https://eohhs.ri.gov/programs-and-services/medicaid" target="_blank" rel="noopener">RI EOHHS: Medicaid Program Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Consumer Resources</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>

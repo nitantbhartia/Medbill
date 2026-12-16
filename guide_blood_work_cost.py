@@ -164,7 +164,7 @@ register("blood-work-cost", {
     <li><strong>Share with your doctor</strong> as needed. You can download a PDF of results and bring it to your next appointment.</li>
 </ol>
 
-<p><strong>States with restrictions:</strong> New York, New Jersey, and Maryland currently restrict direct-access testing, requiring a physician order for most lab tests. Check your state&rsquo;s laws before ordering.</p>
+<p><strong>States with restrictions:</strong> <a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-58-1.7" target="_blank" rel="noopener">New York</a> and <a href="https://www.law.cornell.edu/regulations/maryland/COMAR-10-10-06-02" target="_blank" rel="noopener">Maryland</a> generally require an order from a doctor or other authorized person for most lab tests. Check your state&rsquo;s laws before ordering.</p>
 
 <h2 id="insurance-billing">6. How insurance bills for lab work</h2>
 
@@ -227,12 +227,12 @@ register("blood-work-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory" target="_blank" rel="noopener">CMS Clinical Laboratory Fee Schedule 2026</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs" target="_blank" rel="noopener">CMS: Clinical Laboratory Fee Schedule</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Pathology and Laboratory</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P" target="_blank" rel="noopener">U.S. Preventive Services Task Force: Current Grade A &amp; B Recommendations</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Benefits</a></li>
     <li><a href="https://www.kff.org/health-costs/" target="_blank" rel="noopener">KFF: Health Care Costs and Affordability</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
     <li><a href="https://healthcostinstitute.org/" target="_blank" rel="noopener">Health Care Cost Institute (HCCI): Spending and Utilization Data</a></li>
 </ul>
 """,

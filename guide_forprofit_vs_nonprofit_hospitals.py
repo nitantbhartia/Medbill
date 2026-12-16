@@ -47,7 +47,6 @@ register("for-profit-vs-nonprofit-hospital-billing", {
         <li><a href="#what-nonprofits-owe">What nonprofit hospitals owe you (federal law)</a></li>
         <li><a href="#government-hospitals">Government hospitals: the underrated option</a></li>
         <li><a href="#what-to-do">How to use ownership type when comparing hospitals</a></li>
-        <li><a href="#case-studies">Examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -168,7 +167,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     <li><strong>Emergency care without discrimination.</strong> The hospital cannot condition emergency care on ability to pay or require up-front payment in an emergency (this also applies under EMTALA to all hospitals, regardless of type).</li>
 </ol>
 
-<p>If you received a bill from a nonprofit hospital at full chargemaster rates without being screened for financial assistance, or were referred to collections before your eligibility was assessed, those are potential 501(r) violations. Report them to the IRS using <a href="https://www.irs.gov/pub/irs-pdf/f13909.pdf" target="_blank" rel="noopener">Form 13909</a> or contact your state attorney general&rsquo;s office, which enforces nonprofit hospital compliance under state law. Income thresholds for charity care eligibility vary by hospital &mdash; check the FAP on the hospital&rsquo;s website or its BillKarma profile before assuming you don&rsquo;t qualify.</p>
+<p>If you received a bill from a nonprofit hospital at full chargemaster rates without being screened for financial assistance, or were referred to collections before your eligibility was assessed, those are potential 501(r) violations. Report them to the IRS using <a href="https://www.irs.gov/charities-non-profits/irs-complaint-process-tax-exempt-organizations" target="_blank" rel="noopener">Form 13909</a> or contact your state attorney general&rsquo;s office, which enforces nonprofit hospital compliance under state law. Income thresholds for charity care eligibility vary by hospital &mdash; check the FAP on the hospital&rsquo;s website or its BillKarma profile before assuming you don&rsquo;t qualify.</p>
 
 <h2 id="government-hospitals">5. Government hospitals: the underrated option</h2>
 
@@ -208,27 +207,6 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     <strong>Got a bill from any type of hospital?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we flag overcharges against Medicare rates, identify whether you likely qualify for financial assistance, and show you the specific line items worth disputing.
 </div>
 
-<h2 id="case-studies">7. Examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>For-profit vs. government hospital: same colonoscopy, $1,200 difference</h3>
-    <p>A patient in Phoenix needed a screening colonoscopy (CPT 45380, Medicare rate $198). She had a high-deductible plan with 20% coinsurance. Her closest hospital was a for-profit regional chain facility with a D billing grade &mdash; gross charge $1,840. The county hospital 12 miles away, a government facility with an A billing grade, listed the same CPT code at $412. Both were in-network. Her coinsurance at the for-profit facility: $368. At the county hospital: $82.</p>
-    <p>She scheduled at the county hospital. <strong>Total savings: $286 in direct coinsurance, plus $1,428 less applied to her deductible.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Large nonprofit system, F grade: charity care unlocked $3,200 in relief</h3>
-    <p>A patient treated at a large regional nonprofit hospital (tax-exempt 501(c)(3), billing grade F, average markup 9.4x Medicare) received a $5,800 bill for an overnight observation stay. The patient&rsquo;s household income was 210% of the Federal Poverty Level. The hospital&rsquo;s financial assistance policy &mdash; which they had not been offered at discharge &mdash; covered patients up to 300% FPL at 100% discount.</p>
-    <p>After the patient requested the FAP application and submitted income documentation, the entire balance was written off. <strong>Total savings: $5,800 &mdash; available by law under 501(r), but never proactively offered.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Nonprofit vs. for-profit: same city, same procedure, different grades</h3>
-    <p>A patient in Nashville needed an MRI of the knee (CPT 73721, Medicare rate $107). Two in-network hospitals were nearby: a for-profit facility with a C grade (4.3x markup, gross charge $460) and a nonprofit academic medical center with a B grade (2.8x, gross charge $300). The nonprofit, despite its tax-exempt status, was the cheaper option &mdash; illustrating that ownership type alone doesn&rsquo;t determine price.</p>
-    <p>After insurance processed the claims, the patient&rsquo;s 25% coinsurance was $115 at the for-profit and $75 at the nonprofit. <strong>Savings: $40 &mdash; and the academic center had a higher CMS Star Rating.</strong></p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -263,10 +241,10 @@ register("for-profit-vs-nonprofit-hospital-billing", {
 <ul class="sources-list">
     <li><a href="https://www.kff.org/health-costs/the-estimated-value-of-tax-exemption-for-nonprofit-hospitals-was-about-28-billion-in-2020/" target="_blank" rel="noopener">KFF &mdash; Estimated Value of Tax Exemption for Nonprofit Hospitals</a></li>
     <li><a href="https://lownhospitalsindex.org/2023-fair-share-spending/" target="_blank" rel="noopener">Lown Institute: Fair Share Spending Report &mdash; Nonprofit Hospital Community Benefit Analysis (2023)</a></li>
-    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/section-501r-requirements-for-tax-exempt-hospitals" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Tax-Exempt Hospitals</a></li>
+    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Requirements for 501(c)(3) Hospitals, Section 501(r)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Prices Paid to U.S. Hospitals (2023)</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">KFF: Hospital Charity Care &mdash; How It Works and Why It Matters (2023)</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) 2026 Final Rule</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

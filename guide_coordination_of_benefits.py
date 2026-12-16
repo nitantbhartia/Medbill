@@ -133,6 +133,7 @@ register("coordination-of-benefits-dual-insurance", {
 <p>Understanding the math behind dual coverage shows why COB matters so much. Here&rsquo;s how a <strong>$5,000 medical bill</strong> flows through two insurance plans:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">COB Payment Flow &mdash; $5,000 Specialist Visit &mdash; Dual Coverage</div>
     <div class="line-item">
         <span>Provider billed amount</span>
@@ -293,12 +294,10 @@ register("coordination-of-benefits-dual-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://content.naic.org/cipr-topics/coordination-benefits" target="_blank" rel="noopener">NAIC: Coordination of Benefits Model Regulation</a></li>
-    <li><a href="https://www.cms.gov/medicare/coordination-benefits-recovery/coordination-benefits-recovery-overview" target="_blank" rel="noopener">CMS: Medicare Secondary Payer Overview</a></li>
-    <li><a href="https://www.cms.gov/medicare/coordination-benefits-recovery/who-pays-first" target="_blank" rel="noopener">CMS: Medicare &mdash; Who Pays First</a></li>
+    <li><a href="https://content.naic.org/sites/default/files/model-law-120.pdf" target="_blank" rel="noopener">NAIC: Coordination of Benefits Model Regulation</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/an-employees-guide-to-health-benefits-under-cobra" target="_blank" rel="noopener">U.S. Department of Labor: COBRA Continuation Coverage</a></li>
     <li><a href="https://www.healthcare.gov/health-care-law-protections/" target="_blank" rel="noopener">HealthCare.gov: Health Care Law Protections</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-medicaid-dual-eligible-beneficiaries/" target="_blank" rel="noopener">KFF: Medicare and Medicaid Dual-Eligible Beneficiaries</a></li>
+    <li><a href="https://www.macpac.gov/topic/dually-eligible-beneficiaries/" target="_blank" rel="noopener">MACPAC: Dually Eligible Beneficiaries</a></li>
 </ul>
 """,
 })

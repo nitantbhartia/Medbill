@@ -74,6 +74,7 @@ register("how-health-insurance-works", {
 <p>Let&rsquo;s trace how a <strong>$12,000 surgery</strong> gets paid on a plan with a $1,500 deductible, 20% coinsurance, and $6,000 out-of-pocket maximum. Assume the patient has already paid $500 toward the deductible this year.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Cost Breakdown &mdash; $12,000 Surgery &mdash; Plan: $1,500 Deductible / 20% Coinsurance / $6,000 OOP Max</div>
     <div class="line-item">
         <span>Hospital billed amount</span>
@@ -107,15 +108,6 @@ register("how-health-insurance-works", {
 
 <p><strong>What happened:</strong> The hospital charged $12,000, but the insurance-negotiated rate was only $8,400 (the &ldquo;allowed amount&rdquo;). The patient paid the remaining $1,000 deductible, then 20% coinsurance on the rest ($1,480). Total patient cost: <strong>$2,480</strong>. If this patient has more care this year, they only need to pay $3,020 more before hitting the $6,000 out-of-pocket max (they&rsquo;ve already paid $500 + $1,000 + $1,480 = $2,980). Use our <a href="/calculator">cost calculator</a> to look up the Medicare allowable rate for any procedure&mdash;it&rsquo;s a useful benchmark for what you should expect to pay.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Understanding your plan saves $4,200</h3>
-    <p><strong>Situation:</strong> David needed knee surgery. His in-network surgeon quoted $15,000 (allowed amount: $9,800). David had a $2,000 deductible (already met) and 20% coinsurance with a $7,000 out-of-pocket max. He had already paid $3,500 toward his OOP max earlier in the year.</p>
-    <p><strong>What he calculated:</strong> 20% of $9,800 = $1,960 in coinsurance. But wait&mdash;he had already paid $3,500 toward his $7,000 OOP max, meaning he only had $3,500 left before hitting it. Since $1,960 was less than $3,500, he&rsquo;d pay the full $1,960.</p>
-    <p><strong>If he had waited:</strong> David realized that if he had the surgery in January of the next year, his OOP max and deductible would reset, and he&rsquo;d owe $2,000 (deductible) + $1,560 (20% of remaining $7,800) = <strong>$3,560</strong>. By having the surgery in the current year after already accumulating $3,500 in costs, he paid only <strong>$1,960</strong>. <strong>Timing saved him $1,600.</strong></p>
-    <p>Additionally, David <a href="/scan">scanned his post-surgery bill</a> and found two duplicate charges totaling $2,600 that had inflated the billed amount. After correction, his coinsurance dropped further. <strong>Total savings from understanding his plan and auditing the bill: $4,200.</strong></p>
-</div>
 
 {_embed(mode="cost", cpt="27447", title="Look up surgery costs", subtitle="See what Medicare pays for common procedures.")}
 

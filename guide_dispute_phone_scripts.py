@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("medical-bill-dispute-phone-scripts", {
     "title": "Medical Bill Dispute Phone Scripts: Exactly What to Say",
-    "meta_description": "Word-for-word phone scripts for disputing medical bills with hospitals, insurers, and collectors. Tested against real billing scenarios. Just read and call.",
+    "meta_description": "Word-for-word phone scripts for disputing medical bills with hospitals, insurers, and collectors. Just read and call.",
     "published": "2026-02-28",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -28,15 +28,15 @@ register("medical-bill-dispute-phone-scripts", {
         },
         {
             "q": "How do I dispute a bill that has already gone to collections?",
-            "a": "Under the Fair Debt Collection Practices Act, you have 30 days from the first collection notice to request written debt validation. During that period, the collector must stop all collection activity. Use the debt validation script in this guide, send it via certified mail, and simultaneously contact the original hospital to dispute the underlying charges.",
+            "a": "Under the Fair Debt Collection Practices Act, you have 30 days after you receive the collector's validation notice to dispute the debt. The notice shows the end date. If you dispute in writing in that time, the collector must stop collecting until it sends verification. Use the debt validation script in this guide, send it via certified mail, and simultaneously contact the original hospital to dispute the underlying charges.",
         },
         {
             "q": "Do I need to pay the bill while I am disputing it?",
-            "a": "No. While a formal dispute is pending, the hospital should not send your account to collections. Say on the call: I am formally disputing this charge and request that collection activity be paused pending resolution. Follow up in writing. If the bill is already in collections, a written validation request legally pauses collection for 30 days.",
+            "a": "No. While a formal dispute is pending, the hospital should not send your account to collections. Say on the call: I am formally disputing this charge and request that collection activity be paused pending resolution. Follow up in writing. If the bill is already in collections, a written dispute sent within 30 days of receiving the collector's validation notice pauses collection until the collector sends verification.",
         },
     ],
     "body": f"""
-<p class="lead">Calling a hospital billing department to dispute a charge is intimidating. You&rsquo;re put on hold, transferred between departments, and expected to argue your case against people who do this for a living. These word-for-word phone scripts remove the guesswork&mdash;just read them when you call. Each script is tested against real billing department scenarios and designed to get results. Print this page, grab your bill, and start dialing.</p>
+<p class="lead">Calling a hospital billing department to dispute a charge is intimidating. You&rsquo;re put on hold, transferred between departments, and expected to argue your case against people who do this for a living. These word-for-word phone scripts remove the guesswork&mdash;just read them when you call. Each script names the charge, asks one clear question and gets a reference number. Print this page, grab your bill, and start dialing.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -81,7 +81,7 @@ register("medical-bill-dispute-phone-scripts", {
 
 <h2 id="script-itemized-bill">2. Script 1: Requesting an itemized bill</h2>
 
-<p>An itemized bill is the foundation of every dispute. Without CPT codes and individual charges, you&rsquo;re arguing in the dark. Under federal law, you have the right to an itemized statement&mdash;but most hospitals only send summary bills unless you ask.</p>
+<p>An itemized bill is the foundation of every dispute. Without CPT codes and individual charges, you&rsquo;re arguing in the dark. HIPAA gives you the right to copies of your billing records, and many states also require an itemized bill. Most hospitals only send a summary unless you ask.</p>
 
 <div class="bill-example">
     <div class="bill-header">SCRIPT: REQUESTING AN ITEMIZED BILL</div>
@@ -187,12 +187,6 @@ register("medical-bill-dispute-phone-scripts", {
 
 <p>Use the <a href="/calculator">BillKarma calculator</a> to look up the Medicare rate for any CPT code before making this call. Having the exact dollar figure turns a vague complaint into a specific, data-backed request.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Example: ER visit overcharge reduced by $1,840</h3>
-    <p>A patient in Ohio received a $2,890 charge for an ER visit coded as Level 4 (CPT 99284). Using BillKarma, she looked up the Medicare rate ($371) and called billing: &ldquo;My ER visit is coded at Level 4, but I was seen for a twisted ankle, had one X-ray, and was discharged in 45 minutes. The Medicare rate for a Level 4 ER visit is $371, and I believe my visit should be coded at Level 2 or 3 at most. Can you review the coding?&rdquo; The hospital reviewed the chart, downgraded to Level 3 (CPT 99283), and reduced the charge to $1,050. <strong>Savings: $1,840.</strong></p>
-</div>
 
 <h2 id="script-self-pay">4. Script 3: Asking for a self-pay or uninsured discount</h2>
 
@@ -396,7 +390,7 @@ register("medical-bill-dispute-phone-scripts", {
 
 <h2 id="script-collection-agency">7. Script 6: Responding to a collection agency</h2>
 
-<p>If a medical bill has been sent to a collection agency, you have powerful protections under the Fair Debt Collection Practices Act (FDCPA). The most important right: within 30 days of the first contact, you can demand written validation of the debt, and the collector must stop all collection activity until they provide it. Many collectors cannot produce adequate documentation&mdash;and debts they can&rsquo;t validate must be dropped.</p>
+<p>If a medical bill has been sent to a collection agency, you have powerful protections under the Fair Debt Collection Practices Act (FDCPA). The most important right: if you dispute the debt in writing within 30 days of receiving the collector&rsquo;s validation notice, the collector must stop collecting until it sends verification. The notice shows the end date. A phone call alone does not trigger that pause, so follow up in writing.</p>
 
 <div class="bill-example">
     <div class="bill-header">SCRIPT: RESPONDING TO A COLLECTION AGENCY (FDCPA-AWARE)</div>
@@ -429,7 +423,7 @@ register("medical-bill-dispute-phone-scripts", {
         <span>&nbsp;</span>
     </div>
     <div class="line-item">
-        <span>&ldquo;I understand you&rsquo;d like to resolve this today, but I&rsquo;m not making any payment until I receive written validation. Under the FDCPA, you are required to cease collection activity while the debt is being validated. I will review the documentation once I receive it and respond in writing. Please send the validation to [YOUR ADDRESS].&rdquo;</span>
+        <span>&ldquo;I understand you&rsquo;d like to resolve this today, but I&rsquo;m not making any payment until I receive written validation. I am also disputing this debt in writing. Under the FDCPA, once you receive a timely written dispute you must stop collecting until you send verification. I will review the documentation once I receive it and respond in writing. Please send the validation to [YOUR ADDRESS].&rdquo;</span>
         <span>&nbsp;</span>
     </div>
     <div class="line-item">
@@ -441,7 +435,7 @@ register("medical-bill-dispute-phone-scripts", {
         <span>&nbsp;</span>
     </div>
     <div class="line-item">
-        <span>&ldquo;I&rsquo;m aware that under the 2023 credit bureau rules, medical debt under $500 cannot be reported, and paid medical collections are removed from credit reports entirely. I&rsquo;m also aware that any threat of legal action on an unvalidated debt is a violation of the FDCPA. I&rsquo;m asking again: please send written validation within 30 days.&rdquo;</span>
+        <span>&ldquo;I&rsquo;m aware that under the 2023 credit bureau rules, medical debt under $500 cannot be reported, and paid medical collections are removed from credit reports entirely. I&rsquo;m disputing this debt in writing within 30 days of receiving your validation notice. Under the FDCPA, you must then stop collecting until you send me verification.&rdquo;</span>
         <span>&nbsp;</span>
     </div>
     <div class="line-item">
@@ -460,10 +454,6 @@ register("medical-bill-dispute-phone-scripts", {
 
 <p><strong>After the call:</strong> Send a written debt validation letter via certified mail the same day. For a ready-to-use template, see our <a href="/fight-debt">debt validation tools</a>. Also contact the original hospital&rsquo;s billing department to dispute the underlying charges&mdash;if the original bill was wrong, the collection amount is wrong too.</p>
 
-<div class="case-study">
-    <h3>Example: $3,200 collection dropped after validation request</h3>
-    <p>A patient in Florida received a call from a collection agency about a $3,200 hospital bill from 18 months earlier. She used this script to request written validation. The agency sent a one-page letter with only the total amount&mdash;no itemized statement, no CPT codes, no proof of assignment. She sent a follow-up letter noting the validation was insufficient under FDCPA Section 809. The agency ceased contact and the debt was removed from her credit report within 60 days. <strong>Result: $3,200 debt eliminated.</strong></p>
-</div>
 
 <h2 id="what-if-no">8. What to do if they say no</h2>
 
@@ -521,10 +511,6 @@ register("medical-bill-dispute-phone-scripts", {
 
 <p>Most hospitals with more than 100 beds have a patient advocate on staff. Their job is to resolve complaints before they become formal grievances or regulatory filings. They often have direct access to billing managers and can authorize adjustments that front-line staff cannot.</p>
 
-<div class="case-study">
-    <h3>Example: Escalation path saved $4,100</h3>
-    <p>A patient in Texas was billed $5,400 for outpatient surgery. She called billing, cited the Medicare rate of $1,300, and requested an adjustment. The representative said no. She asked for a supervisor, who offered a 10% discount ($540 off). She declined, sent a formal written dispute citing the Medicare rate and the hospital&rsquo;s own price transparency data showing lower negotiated rates. Two weeks later, the patient advocate called her directly and offered to reduce the bill to $1,300 (the Medicare rate). <strong>Savings: $4,100.</strong></p>
-</div>
 
 {_embed(mode="markup", title="Look up Medicare rates before you call", subtitle="Enter any CPT code to see the Medicare benchmark for your area.", height="420")}
 
@@ -553,24 +539,24 @@ register("medical-bill-dispute-phone-scripts", {
 
     <div class="faq-item">
         <h3>How do I dispute a bill that has already gone to collections?</h3>
-        <p>Send a written debt validation request within 30 days of the first collection notice. Under the FDCPA, the collector must stop all activity until they validate the debt. Simultaneously contact the original hospital to dispute the underlying charges. Use our <a href="/fight-debt">debt validation tools</a> for a ready-to-send template.</p>
+        <p>Dispute the debt in writing within 30 days of receiving the collector&rsquo;s validation notice. The notice shows the end date. Under the FDCPA, the collector must then stop collecting until it sends verification. Simultaneously contact the original hospital to dispute the underlying charges. Use our <a href="/fight-debt">debt validation tools</a> for a ready-to-send template.</p>
     </div>
 
     <div class="faq-item">
         <h3>Do I need to pay the bill while I am disputing it?</h3>
-        <p>No. Tell the billing department: &ldquo;I am formally disputing this charge and request that collection activity be paused pending resolution.&rdquo; Follow up in writing. If the bill is already in collections, a written validation request legally pauses collection for 30 days while the agency verifies the debt.</p>
+        <p>No. Tell the billing department: &ldquo;I am formally disputing this charge and request that collection activity be paused pending resolution.&rdquo; Follow up in writing. If the bill is already in collections, a written dispute sent within 30 days of receiving the collector&rsquo;s validation notice pauses collection until the agency sends verification.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act-text" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act &mdash; Full Text</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act &mdash; Full Text</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Patient Protections and Dispute Process</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">Kaiser Family Foundation: Claims Denials and Appeals in ACA Marketplace Plans</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Protections Report</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
+    <li><a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC: State Insurance Departments</a></li>
 </ul>
 """,
 })

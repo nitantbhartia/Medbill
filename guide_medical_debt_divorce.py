@@ -12,7 +12,7 @@ register("medical-debt-and-divorce", {
     "faqs": [
         {
             "q": "Am I responsible for my spouse's medical debt after divorce?",
-            "a": "It depends on your state. In the 9 community property states (AZ, CA, ID, LA, NV, NM, TX, WA, WI), medical debt incurred during the marriage is generally considered joint debt, meaning both spouses are liable. In the 41 equitable distribution states, courts divide debt based on fairness factors. However, even after divorce, creditors are not bound by the divorce decree\u2014if both names are on the account, they can pursue either spouse.",
+            "a": "It depends on your state. In the 9 community property states (AZ, CA, ID, LA, NV, NM, TX, WA, WI), medical debt from during the marriage is usually treated as a debt of the couple, though the split is not always equal. In the 41 equitable distribution states, courts divide debt based on fairness factors. However, even after divorce, creditors are not bound by the divorce decree\u2014if both names are on the account, they can pursue either spouse.",
         },
         {
             "q": "Can a hospital come after me for my ex-spouse's medical bills?",
@@ -20,7 +20,7 @@ register("medical-debt-and-divorce", {
         },
         {
             "q": "Does it matter if the medical debt was incurred before or during the marriage?",
-            "a": "Yes, significantly. Debt incurred before marriage is almost always the individual's responsibility, in both community property and equitable distribution states. Debt incurred during the marriage is more likely to be divided between spouses. Debt incurred after separation but before the divorce is final falls into a gray area that varies by state\u2014in California, for example, debts after separation are generally separate.",
+            "a": "Yes, a lot. Debt from before the marriage usually stays with the spouse who owed it. Debt from during the marriage is more likely to be divided. Debt after separation depends on the state. In California, a court assigns medical and other necessary bills from after separation based on each spouse's needs and ability to pay (Family Code § 2623). Your spouse's separate debts can still affect what you own together, so get advice for your state.",
         },
         {
             "q": "How do I protect myself from my spouse's medical debt during divorce?",
@@ -59,18 +59,18 @@ register("medical-debt-and-divorce", {
         <tr><th>System</th><th>States</th><th>How Medical Debt Is Treated</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>Community property</strong> (9 states)</td><td>AZ, CA, ID, LA, NV, NM, TX, WA, WI</td><td>Debt incurred during marriage is generally joint, split 50/50</td></tr>
+        <tr><td><strong>Community property</strong> (9 states)</td><td>AZ, CA, ID, LA, NV, NM, TX, WA, WI</td><td>Debt from during the marriage is usually a debt of the couple. Some states start from an equal split; others use a fairness test</td></tr>
         <tr><td><strong>Equitable distribution</strong> (41 states + DC)</td><td>All other states</td><td>Court divides debt &ldquo;fairly&rdquo; based on multiple factors (not necessarily 50/50)</td></tr>
     </tbody>
 </table>
 
 <div class="key-takeaway">
-    <strong>Alaska is a special case.</strong> Alaska allows couples to opt into community property via a written agreement. Without that agreement, Alaska follows equitable distribution rules.
+    <strong>A few other states let couples choose community property.</strong> The <a href="https://www.irs.gov/publications/p555" target="_blank" rel="noopener">IRS</a> points to Alaska, Tennessee and South Dakota. If you signed a community property agreement or trust there, ask a lawyer how it treats debts.
 </div>
 
 <h2 id="community-property">2. Community property states: how medical debt is split</h2>
 
-<p>In community property states, the general rule is simple: <strong>debt incurred during the marriage belongs to both spouses equally</strong>, regardless of who received the medical treatment or whose name is on the bill.</p>
+<p>In community property states, the starting point is that <strong>debt from during the marriage usually belongs to the couple</strong>, no matter who got the treatment. How a judge divides it differs by state.</p>
 
 <p>Here&rsquo;s how each community property state handles medical debt specifically:</p>
 
@@ -79,24 +79,18 @@ register("medical-debt-and-divorce", {
         <tr><th>State</th><th>Medical Debt Rules</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>Arizona</strong></td><td>Community debt split equally. Medical debt during marriage is community. Debt after service of divorce petition is separate.</td></tr>
-        <tr><td><strong>California</strong></td><td>Community debt divided equally. Medical debt after date of separation is separate. Strong necessities doctrine.</td></tr>
-        <tr><td><strong>Idaho</strong></td><td>Community debt split equally. Courts have discretion in &ldquo;compelling&rdquo; circumstances.</td></tr>
-        <tr><td><strong>Louisiana</strong></td><td>Community property regime. Medical debts during marriage are community obligations.</td></tr>
-        <tr><td><strong>Nevada</strong></td><td>Community debts split equally. Medical debt is community if incurred during marriage.</td></tr>
-        <tr><td><strong>New Mexico</strong></td><td>Community debt divided equally. &ldquo;Quasi-community&rdquo; rules may apply to debt from other states.</td></tr>
-        <tr><td><strong>Texas</strong></td><td>Community debt divided &ldquo;justly and right.&rdquo; Courts can deviate from 50/50 based on fault, earning capacity.</td></tr>
-        <tr><td><strong>Washington</strong></td><td>Community debt divided &ldquo;justly and equitably.&rdquo; Not strictly 50/50.</td></tr>
-        <tr><td><strong>Wisconsin</strong></td><td>Marital property state (similar to community property). Medical debt during marriage is presumed marital.</td></tr>
+        <tr><td><strong>Arizona</strong></td><td>The court divides community property <a href="https://www.azleg.gov/ars/25/00318.htm" target="_blank" rel="noopener">fairly, though not always exactly in half</a>. Property gained <a href="https://www.azleg.gov/ars/25/00211.htm" target="_blank" rel="noopener">after service of a divorce petition</a> is separate if the divorce goes through.</td></tr>
+        <tr><td><strong>California</strong></td><td>Community debts from marriage to separation are generally <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=2622" target="_blank" rel="noopener">divided equally</a>. Necessary bills after separation are assigned by <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=2623" target="_blank" rel="noopener">each spouse&rsquo;s needs and ability to pay</a>. A spouse can also be <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=914" target="_blank" rel="noopener">personally liable for the other&rsquo;s necessary care</a>.</td></tr>
+        <tr><td><strong>Idaho</strong></td><td>The split is <a href="https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH7/SECT32-712/" target="_blank" rel="noopener">substantially equal</a> unless there are compelling reasons. Judges look at each spouse&rsquo;s debts.</td></tr>
+        <tr><td><strong>Louisiana</strong></td><td>Debts from during the marriage are <a href="https://www.legis.la.gov/legis/Law.aspx?d=109435" target="_blank" rel="noopener">presumed to be community obligations</a>. After divorce, a creditor can still collect from <a href="https://www.legis.la.gov/legis/Law.aspx?d=109429" target="_blank" rel="noopener">former community property</a>.</td></tr>
+        <tr><td><strong>Nevada</strong></td><td>The court divides community property <a href="https://www.leg.state.nv.us/nrs/nrs-125.html" target="_blank" rel="noopener">equally, as far as practical</a>, unless it finds a compelling reason not to.</td></tr>
+        <tr><td><strong>New Mexico</strong></td><td>The court&rsquo;s divorce forms ask spouses to list and divide <a href="https://selfrepresentation.nmcourts.gov/wp-content/uploads/sites/62/2023/11/4A-100.pdf" target="_blank" rel="noopener">community debts</a>, as defined in state law (&sect; 40-3-9).</td></tr>
+        <tr><td><strong>Texas</strong></td><td>The court divides the couple&rsquo;s estate in a way that is <a href="https://tcss.legis.texas.gov/resources/FA/htm/FA.7.htm" target="_blank" rel="noopener">&ldquo;just and right&rdquo;</a>, which may not be 50/50. One spouse is liable for the other&rsquo;s debt only in <a href="https://tcss.legis.texas.gov/resources/FA/htm/FA.3.htm" target="_blank" rel="noopener">limited cases, such as necessaries</a>.</td></tr>
+        <tr><td><strong>Washington</strong></td><td>The court divides property and debts in a way that is <a href="https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080" target="_blank" rel="noopener">&ldquo;just and equitable&rdquo;</a>. Family expenses can be <a href="https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.205" target="_blank" rel="noopener">charged to both spouses</a>.</td></tr>
+        <tr><td><strong>Wisconsin</strong></td><td>Debts from during the marriage are <a href="https://docs.legis.wisconsin.gov/statutes/statutes/766/55" target="_blank" rel="noopener">presumed to be for the marriage or family</a>. Property is <a href="https://docs.legis.wisconsin.gov/statutes/statutes/767/vii/61" target="_blank" rel="noopener">presumed to be split equally</a>, but a court can change that.</td></tr>
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$87,000 cancer treatment bill in a community property state</h3>
-    <p>Sarah was diagnosed with breast cancer during her marriage in California. Treatment cost $87,000 after insurance. Two years later, the couple divorced. Because the debt was incurred during the marriage, the court treated it as community debt and split it $43,500 each&mdash;even though only Sarah received the treatment. Sarah&rsquo;s attorney successfully argued for a 60/40 split based on income disparity, reducing Sarah&rsquo;s share to <strong>$34,800</strong>.</p>
-</div>
 
 <h2 id="equitable-distribution">3. Equitable distribution states: how courts decide</h2>
 
@@ -138,16 +132,12 @@ register("medical-debt-and-divorce", {
     </thead>
     <tbody>
         <tr><td><strong>Before marriage</strong></td><td>Separate debt &mdash; belongs to the individual</td><td>Separate debt &mdash; belongs to the individual</td></tr>
-        <tr><td><strong>During marriage</strong></td><td>Community debt &mdash; generally split 50/50</td><td>Divided &ldquo;fairly&rdquo; based on court factors</td></tr>
-        <tr><td><strong>After separation, before divorce final</strong></td><td>Varies &mdash; CA treats as separate; others may not</td><td>Varies &mdash; courts weigh circumstances</td></tr>
+        <tr><td><strong>During marriage</strong></td><td>Usually a debt of the couple; the split depends on the state</td><td>Divided &ldquo;fairly&rdquo; based on court factors</td></tr>
+        <tr><td><strong>After separation, before divorce final</strong></td><td>Varies &mdash; in CA, necessary bills are assigned by need and ability to pay</td><td>Varies &mdash; courts weigh circumstances</td></tr>
         <tr><td><strong>After divorce</strong></td><td>Separate debt &mdash; belongs to the individual</td><td>Separate debt &mdash; belongs to the individual</td></tr>
     </tbody>
 </table>
 
-<div class="case-study">
-    <h3>Pre-marriage medical debt surprise</h3>
-    <p>Michael married Lisa, not knowing she had $34,000 in medical debt from a car accident before they met. During divorce proceedings in Ohio (equitable distribution), Michael&rsquo;s attorney successfully argued the debt was Lisa&rsquo;s separate pre-marital obligation. The court assigned 100% of the pre-marriage debt to Lisa. However, $8,200 in medical bills from during the marriage was split 60/40 based on income.</p>
-</div>
 
 <h2 id="protect-yourself">6. 5 ways to protect yourself</h2>
 
@@ -200,17 +190,13 @@ register("medical-debt-and-divorce", {
     <li><strong>Enforcement:</strong> Failure to pay court-ordered medical expenses is enforceable through contempt proceedings.</li>
 </ul>
 
-<div class="case-study">
-    <h3>$12,000 orthodontics dispute</h3>
-    <p>After divorce, a mother in Virginia started orthodontic treatment for their 13-year-old ($12,000 total) without consulting the father. The custody agreement required mutual consent for non-emergency expenses over $500. The father argued he shouldn&rsquo;t have to pay his 50% share ($6,000) because he wasn&rsquo;t consulted. The court ruled that orthodontics, while not an emergency, was a &ldquo;reasonable and necessary&rdquo; medical expense and ordered the father to pay&mdash;but also admonished the mother for not consulting him first.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">
         <h3>Am I responsible for my spouse&rsquo;s medical debt after divorce?</h3>
-        <p>It depends on your state. In 9 community property states, medical debt during marriage is generally joint. In 41 equitable distribution states, courts divide based on fairness. Either way, creditors can still pursue you if your name is on the account, regardless of the divorce decree.</p>
+        <p>It depends on your state. In 9 community property states, medical debt from during the marriage is usually treated as a debt of the couple, though the split is not always equal. In 41 equitable distribution states, courts divide based on fairness. Either way, creditors can still pursue you if your name is on the account, regardless of the divorce decree.</p>
     </div>
 
     <div class="faq-item">
@@ -220,7 +206,7 @@ register("medical-debt-and-divorce", {
 
     <div class="faq-item">
         <h3>Does it matter if the medical debt was incurred before or during marriage?</h3>
-        <p>Yes. Pre-marriage medical debt is almost always the individual&rsquo;s responsibility. Debt during marriage is more likely to be divided. Debt after separation is a gray area&mdash;California treats it as separate, but other states vary.</p>
+        <p>Yes, a lot. Debt from before the marriage usually stays with the spouse who owed it. Debt from during the marriage is more likely to be divided. Debt after separation depends on the state. In California, a court assigns medical and other necessary bills from after separation based on each spouse's needs and ability to pay (Family Code § 2623). Your spouse's separate debts can still affect what you own together, so get advice for your state.</p>
     </div>
 
     <div class="faq-item">
@@ -237,11 +223,20 @@ register("medical-debt-and-divorce", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.azleg.gov/ars/25/00318.htm" target="_blank" rel="noopener">Arizona Revised Statutes &sect; 25-318</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=2623" target="_blank" rel="noopener">California Family Code &sect; 2623: Debts After Separation</a></li>
+    <li><a href="https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH7/SECT32-712/" target="_blank" rel="noopener">Idaho Code &sect; 32-712</a></li>
+    <li><a href="https://www.legis.la.gov/legis/Law.aspx?d=109435" target="_blank" rel="noopener">Louisiana Civil Code art. 2361</a></li>
+    <li><a href="https://www.leg.state.nv.us/nrs/nrs-125.html" target="_blank" rel="noopener">Nevada Revised Statutes Chapter 125</a></li>
+    <li><a href="https://selfrepresentation.nmcourts.gov/wp-content/uploads/sites/62/2023/11/4A-100.pdf" target="_blank" rel="noopener">New Mexico Courts: Form 4A-100 Instructions</a></li>
+    <li><a href="https://tcss.legis.texas.gov/resources/FA/htm/FA.7.htm" target="_blank" rel="noopener">Texas Family Code Chapter 7</a></li>
+    <li><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080" target="_blank" rel="noopener">RCW 26.09.080</a></li>
+    <li><a href="https://docs.legis.wisconsin.gov/statutes/statutes/767/vii/61" target="_blank" rel="noopener">Wisconsin Stat. &sect; 767.61</a></li>
+    <li><a href="https://www.irs.gov/publications/p555" target="_blank" rel="noopener">IRS Publication 555: Community Property</a></li>
     <li><a href="https://www.nolo.com/legal-encyclopedia/community-property-states.html" target="_blank" rel="noopener noreferrer">Nolo: Community Property States Overview</a></li>
     <li><a href="https://www.americanbar.org/groups/family_law/" target="_blank" rel="noopener noreferrer">American Bar Association: Family Law Division &mdash; Debt Division Resources</a></li>
-    <li><a href="https://www.consumerfinance.gov/ask-cfpb/am-i-responsible-for-my-spouses-debts-en-1411/" target="_blank" rel="noopener noreferrer">CFPB: Spouse&rsquo;s Debts FAQ</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt/" target="_blank" rel="noopener noreferrer">KFF: The Burden of Medical Debt in the U.S.</a></li>
-    <li><a href="https://www.ncsl.org/human-services/medical-debt" target="_blank" rel="noopener noreferrer">NCSL: Medical Debt State Legislation Tracker</a></li>
+    <li><a href="https://www.consumerfinance.gov/ask-cfpb/am-i-responsible-for-my-spouses-debts-after-they-die-en-1467/" target="_blank" rel="noopener noreferrer">CFPB: Am I Responsible for My Spouse&rsquo;s Debts After They Die?</a></li>
+    <li><a href="https://www.kff.org/health-costs/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt in the U.S.</a></li>
 </ul>
 """,
 })

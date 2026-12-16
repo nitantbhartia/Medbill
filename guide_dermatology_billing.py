@@ -94,22 +94,14 @@ register("dermatology-billing", {
 
 <p><strong>Pathology:</strong> The Mohs surgeon typically performs their own pathology (examining the tissue margins), which is included in the Mohs CPT codes. However, if a separate dermatopathologist also examines the tissue, you may see an additional pathology charge (88305). Verify whether this second read was necessary or duplicative.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $6,200 mole removal that should have been $1,800</h3>
-    <p>A 55-year-old man had a suspicious mole on his back excised by a hospital-based dermatologist. The biopsy showed melanoma in situ (stage 0, the earliest stage). The dermatologist performed a wide local excision with 0.5cm margins&mdash;a straightforward procedure that takes about 30 minutes.</p>
-    <p>The bill: <strong>$6,200</strong>. It included an excision of a malignant lesion ($1,400), a facility fee ($1,800), pathology ($480), an E&amp;M office visit billed separately ($350), wound repair ($720), and "supplies" ($450). The Medicare-equivalent total for this procedure: approximately <strong>$580</strong>.</p>
-    <p>He <a href="/scan">uploaded his bill to BillKarma</a>, which flagged the facility fee as the largest overcharge and identified the separately billed office visit as likely bundled into the excision. He disputed the bill, got the office visit removed ($350), the supply charge reduced ($450 to $50), and negotiated the facility fee down to $600. <strong>Final cost: $3,100.</strong> Still expensive, but <strong>$3,100 less</strong> than the original bill. At an independent dermatologist without a facility fee, the total would have been approximately $1,800.</p>
-    <p><strong>Lesson:</strong> For non-emergency dermatology procedures, choose an independent (non-hospital-affiliated) dermatologist to avoid facility fees that double or triple the bill.</p>
-</div>
 
 <h2 id="real-bill">3. A real dermatology bill, annotated</h2>
 
 <p>Here is an actual bill from a Mohs surgery for basal cell carcinoma on the nose, performed at a hospital-affiliated dermatology clinic. The procedure required 2 stages and a flap repair.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; University Dermatology Associates &mdash; Date of Service: 11/08/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 11/08/2025</div>
     <div class="line-item">
         <span>17311 &mdash; Mohs surgery, first stage (including up to 5 blocks)</span>
         <span>$2,800.00</span>
@@ -183,19 +175,7 @@ register("dermatology-billing", {
     </tbody>
 </table>
 
-<div class="case-study">
-    <h3>Case study: $4,800 cryotherapy session disputed to $680</h3>
-    <p>A 67-year-old woman visited a hospital-affiliated dermatologist for treatment of 8 actinic keratoses (precancerous spots) on her face and arms. The dermatologist treated all 8 with liquid nitrogen cryotherapy in a 20-minute visit. Her bill: <strong>$4,800</strong>.</p>
-    <p>The bill included CPT 17000 ($800) for the first lesion, CPT 17003 ($380 each) for lesions 2&ndash;8 ($2,660 total), a facility fee ($1,100), and an E&amp;M visit ($240). Medicare rates for the same treatment: 17000 (~$90) plus 17003 (~$35 each for 7 additional = $245), totaling approximately <strong>$335</strong>.</p>
-    <p>She disputed the facility fee and the separately billed E&amp;M visit, citing CMS bundling guidelines. The hospital removed the E&amp;M charge and reduced the facility fee. She negotiated the remaining balance using Medicare rate comparisons from BillKarma. <strong>Final cost: $680.</strong> Savings: $4,120.</p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $420 saved after catching unbundled biopsy site prep</h3>
-    <p>A 44-year-old woman had a suspicious mole excised from her forearm at an independent dermatologist&rsquo;s office. The procedure was straightforward: local anesthesia, excision of the lesion with margins, and simple wound closure with sutures. Her bill totaled <strong>$1,680</strong> and included CPT 11602 (malignant excision, $780), 12001 (simple wound repair, $350), a separate line for &ldquo;surgical site preparation&rdquo; ($420), and pathology ($130).</p>
-    <p>She <a href="/scan">uploaded the bill to BillKarma</a>, which flagged the $420 site preparation charge. Prepping the biopsy site&mdash;cleaning, draping, and administering local anesthetic&mdash;is included in the excision code under CMS bundling rules and should never be billed separately. She contacted the office, cited the bundling rule, and the charge was removed. <strong>Final cost: $1,260. Savings: $420.</strong></p>
-    <p><strong>Lesson:</strong> Any charge labeled &ldquo;site preparation,&rdquo; &ldquo;surgical tray,&rdquo; or &ldquo;prep fee&rdquo; billed alongside an excision or biopsy is almost always bundled into the procedure code and should be disputed.</p>
-</div>
 
 <h2 id="how-to-dispute">6. How to dispute a dermatology bill</h2>
 
@@ -251,7 +231,7 @@ register("dermatology-billing", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.aad.org/" target="_blank" rel="noopener">American Academy of Dermatology: Practice Guidelines</a></li>
     <li><a href="https://www.skincancer.org/skin-cancer-information/mohs-surgery/" target="_blank" rel="noopener">Skin Cancer Foundation: Mohs Surgery Overview</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

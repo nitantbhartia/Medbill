@@ -103,6 +103,7 @@ register("why-you-owe-after-insurance-paid", {
 <p>Your Explanation of Benefits (EOB) is the document your insurance sends after processing a claim. It&rsquo;s the Rosetta Stone for understanding why you owe what you owe. Here&rsquo;s how to link the EOB to your bill with a side-by-side comparison:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Side-by-side: EOB vs. Medical Bill &mdash; Outpatient knee MRI</div>
     <div class="line-item" style="border-bottom: 2px solid #D1D5DB; padding-bottom: 8px;">
         <span><strong>Line</strong></span>
@@ -141,6 +142,7 @@ register("why-you-owe-after-insurance-paid", {
 <p>When the EOB and bill match, you can be reasonably confident the balance is correct. But here&rsquo;s what a mismatch looks like:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Mismatch example: EOB vs. Bill &mdash; same MRI</div>
     <div class="line-item">
         <span>EOB patient responsibility</span>
@@ -171,6 +173,7 @@ register("why-you-owe-after-insurance-paid", {
 <h3>Error 1: Insurance payment applied to billed amount instead of allowed amount</h3>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Error pattern: Wrong base amount &mdash; ER visit</div>
     <div class="line-item">
         <span>Provider billed (chargemaster price)</span>
@@ -203,6 +206,7 @@ register("why-you-owe-after-insurance-paid", {
 <h3>Error 2: Duplicate charges that insurance only paid once</h3>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Error pattern: Duplicate line item &mdash; lab work</div>
     <div class="line-item">
         <span>CBC (CPT 85025) &mdash; first charge</span>
@@ -231,6 +235,7 @@ register("why-you-owe-after-insurance-paid", {
 <h3>Error 3: Wrong CPT code changes your cost-sharing</h3>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Error pattern: Upcoded visit level &mdash; office visit</div>
     <div class="line-item error">
         <span>Billed: 99215 (Level 5 office visit) &nbsp; &#10060; <em>Highest-level visit for a routine follow-up</em></span>
@@ -270,13 +275,6 @@ register("why-you-owe-after-insurance-paid", {
 
 <p>In all of these cases, you can only be charged <strong>in-network cost-sharing rates</strong>. The provider and insurer must negotiate the rest between themselves &mdash; you are kept out of the middle.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Example: Anesthesiologist balance bill at in-network hospital</h3>
-    <p>A patient in Florida had shoulder surgery at an in-network hospital. The surgeon was in-network; the anesthesiologist was not. The anesthesiologist billed $6,200. Insurance paid $1,800 based on in-network rates. The anesthesiologist&rsquo;s office sent the patient a bill for $4,400 &mdash; the &ldquo;balance&rdquo; between their charge and the insurance payment.</p>
-    <p>Under the No Surprises Act, this is illegal. The patient should only owe in-network cost-sharing (in this case, a $150 copay). After filing a complaint with CMS, the $4,400 bill was withdrawn. <strong>Savings: $4,250.</strong></p>
-</div>
 
 <p><strong>How to file a No Surprises Act complaint:</strong></p>
 <ol>
@@ -304,7 +302,7 @@ register("why-you-owe-after-insurance-paid", {
 <p>If the provider insists the bill is correct but it doesn&rsquo;t match the EOB, escalate to your insurance company. Ask the insurer to send a corrected EOB or contact the provider directly to resolve the discrepancy.</p>
 
 <h3>Step 5: File a formal dispute or complaint</h3>
-<p>If neither the provider nor the insurer resolves it, file a written dispute. For No Surprises Act violations, file with CMS. For other billing errors, contact your <a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">state insurance commissioner</a>. For persistent issues, consider contacting a <a href="/guides/medical-billing-advocate/">medical billing advocate</a>.</p>
+<p>If neither the provider nor the insurer resolves it, file a written dispute. For No Surprises Act violations, file with CMS. For other billing errors, contact your <a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">state insurance commissioner</a>. For persistent issues, consider contacting a <a href="/guides/medical-billing-advocate/">medical billing advocate</a>.</p>
 
 <div class="key-takeaway">
     <strong>Document everything.</strong> Keep a log of every call (date, time, representative name, reference number, what was said). Written disputes carry more weight than phone calls &mdash; follow up every call with an email or letter summarizing what was agreed.
@@ -320,17 +318,13 @@ register("why-you-owe-after-insurance-paid", {
     </thead>
     <tbody>
         <tr><td><strong>Payment plan</strong></td><td>Most providers offer 0% interest plans spreading the balance over 6&ndash;24 months</td><td>Anyone &mdash; just ask</td></tr>
-        <tr><td><strong>Financial assistance / charity care</strong></td><td>Nonprofit hospitals are required by law to offer financial assistance. Discounts of 50&ndash;100% are common for patients under 400% of the federal poverty level.</td><td>Income-based &mdash; typically under $62,400/year for an individual (2026)</td></tr>
+        <tr><td><strong>Financial assistance / charity care</strong></td><td>Nonprofit hospitals are required by law to offer financial assistance. Discounts of 50&ndash;100% are common for patients under 400% of the federal poverty level.</td><td>Income-based &mdash; typically under $63,840/year for an individual (2026)</td></tr>
         <tr><td><strong>Hardship discount</strong></td><td>Even for-profit providers often offer 20&ndash;40% discounts for financial hardship. Ask for the &ldquo;prompt pay&rdquo; or &ldquo;uninsured&rdquo; discount even if you have insurance.</td><td>Anyone experiencing hardship</td></tr>
         <tr><td><strong>Negotiate the balance</strong></td><td>Offer to pay a lump sum that&rsquo;s less than the full balance. Providers often accept 40&ndash;60% of the bill to avoid sending it to collections.</td><td>Anyone &mdash; works best if the bill is 90+ days old</td></tr>
         <tr><td><strong>Medical credit card (use caution)</strong></td><td>Cards like CareCredit offer 0% intro periods, but deferred interest kicks in if not paid in full by the end of the promo period</td><td>Anyone approved &mdash; but read the terms carefully</td></tr>
     </tbody>
 </table>
 
-<div class="case-study">
-    <h3>Financial assistance reduced a $4,800 balance to $0</h3>
-    <p>A single mother in Illinois earning $38,000/year had a $4,800 patient balance after insurance paid for her son&rsquo;s emergency appendectomy. The nonprofit hospital&rsquo;s financial assistance policy covered 100% of the balance for patients under 250% of the federal poverty level. She applied, provided two pay stubs and a tax return, and the entire balance was written off within 3 weeks. <strong>Savings: $4,800.</strong></p>
-</div>
 
 <p>For a deeper guide on each of these options, see our guides on <a href="/guides/hospital-financial-assistance/">hospital financial assistance programs</a> and <a href="/guides/copay-vs-coinsurance-vs-deductible/">understanding your cost-sharing</a>.</p>
 
@@ -347,10 +341,6 @@ register("why-you-owe-after-insurance-paid", {
     <li><strong>Add up your payments manually.</strong> If the portal numbers don&rsquo;t seem right, tally every copay, coinsurance, and deductible payment from your EOBs for the year.</li>
 </ol>
 
-<div class="case-study">
-    <h3>Patient billed $1,400 after OOP max was met</h3>
-    <p>A patient in Pennsylvania undergoing chemotherapy hit her $8,000 out-of-pocket maximum in August. In September, she received a $1,400 bill for infusion services. Her insurer&rsquo;s accumulator confirmed the OOP max was met, but the oncology clinic&rsquo;s billing system hadn&rsquo;t synced. She sent the clinic a screenshot of her insurer&rsquo;s accumulator page and the bill was corrected to $0 within two weeks. <strong>Savings: $1,400.</strong></p>
-</div>
 
 <p>For a full breakdown of what counts (and what doesn&rsquo;t) toward your OOP max, see our <a href="/guides/out-of-pocket-maximum/">out-of-pocket maximum guide</a>.</p>
 
@@ -397,10 +387,10 @@ register("why-you-owe-after-insurance-paid", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey (2023)</a></li>
-    <li><a href="https://www.cms.gov/cciio/resources/data-resources/marketplace-puf" target="_blank" rel="noopener">CMS: 2026 ACA Out-of-Pocket Maximum Limits</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov: Out-of-Pocket Maximum/Limit</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">KFF: Claims Denials and Appeals in ACA Marketplace Plans</a></li>
-    <li><a href="https://www.healthcare.gov/health-care-law-protections/appeals/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Decision</a></li>
-    <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal an Insurance Company Decision</a></li>
+    <li><a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC: State Insurance Departments</a></li>
 </ul>
 """,
 })

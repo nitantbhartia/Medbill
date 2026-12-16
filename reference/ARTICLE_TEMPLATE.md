@@ -21,8 +21,9 @@ and re-score. Do not commit until every box is checked.**
       or dispute letter — annotated with `.line-item`, `.line-item.flagged`,
       and `.line-item.error` rows showing real dollar amounts. There is always
       a relevant document. Do not skip this.
-- [ ] **3+ case studies** — concrete examples with CPT codes, dollar amounts,
-      and outcomes (use `.case-study` markup)
+- [ ] **No patient stories** — never write a case study, testimonial, quote or
+      outcome unless it is a real one with a linked source. A worked example is
+      fine if it shows the math and has an `.example-label` inside the box
 - [ ] **2+ data tables** — comparisons, pricing breakdowns, or cost tables
 - [ ] **Calculator embed** — at least 1 `_embed()` call. If no CPT code is
       obvious, use `mode="markup"` with a generic title — it always applies.
@@ -210,12 +211,11 @@ service)."}</p>
     <strong>{Action hook.}</strong> Check our <a href="/hospitals/">hospital directory</a> &mdash; {one sentence on what they'll find there, specific to this article's context}.
 </div>
 
-<!-- CASE STUDY — use for real-world examples with dollar outcomes -->
+<!-- WORKED EXAMPLE — shows the math, never a patient's result -->
 <div class="case-study">
-    <h3>{Example title: brief description}</h3>
-    <p>{Setup: what happened, with CPT codes and dollar amounts.}</p>
-    <p>{Outcome with bold savings amount.}
-    <strong>Total savings: ${amount}.</strong></p>
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
+    <h3>{Example: what the math shows}</h3>
+    <p>{The calculation, step by step.}</p>
 </div>
 
 <!-- CALCULATOR EMBED — place where the reader would naturally want to look up -->
@@ -258,8 +258,8 @@ service)."}</p>
 | `lead` | `<p>` | Larger text, lime-green left border. Use for opening paragraph only. |
 | `toc` | `<nav>` | White card with rounded corners for table of contents. |
 | `key-takeaway` | `<div>` | Lime-green background callout box. Use for critical points. |
-| `case-study` | `<div>` | White card with lime-green left border. Use for examples with outcomes. |
-| `bill-example` | `<div>` | Monospace document mock-up. Use for annotated bills/EOBs. |
+| `case-study` | `<div>` | White card with lime-green left border. Use for worked examples; needs an `example-label`. |
+| `bill-example` | `<div>` | Monospace document mock-up. Use for annotated bills/EOBs; needs an `example-label` and no real hospital or patient names. |
 | `line-item` | `<div>` | Row inside `bill-example`. Flex layout with dotted border. |
 | `line-item flagged` | `<div>` | Yellow-highlighted row (warnings, markups). |
 | `line-item error` | `<div>` | Red-highlighted row (clear errors). |

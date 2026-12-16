@@ -44,7 +44,6 @@ register("colonoscopy-billing", {
         <li><a href="#bill-example">Annotated bill example</a></li>
         <li><a href="#dispute">How to dispute a wrongful reclassification</a></li>
         <li><a href="#pathology">Pathology: the separate bill you didn\u2019t expect</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -211,10 +210,11 @@ register("colonoscopy-billing", {
 
 <h2 id="bill-example">5. Annotated bill example</h2>
 
-<p>Here is an example of a colonoscopy billing scenario that resulted in an unexpected $1,140 bill. The patient scheduled a preventive colonoscopy and had two small polyps removed:</p>
+<p>Here is an example of a colonoscopy billing scenario that leads to an unexpected $1,140 bill. In it, a patient schedules a preventive colonoscopy and has two small polyps removed:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Patient Responsibility Summary &mdash; Riverside Endoscopy Center &mdash; Date of Service: 10/14/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Patient Responsibility Summary &mdash; Sample Provider &mdash; Date of Service: 10/14/2025</div>
 
     <div class="line-item">
         <span><strong>Facility charges (billed to insurer)</strong></span>
@@ -319,28 +319,7 @@ register("colonoscopy-billing", {
 
 {_embed(mode="cost", cpt="45378", title="Look up your colonoscopy CPT code", subtitle="See what Medicare pays for each code.")}
 
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: Preventive colonoscopy, two polyps removed &mdash; $1,400 bill reduced to $0</h3>
-    <p>A 54-year-old woman scheduled her first colonoscopy as a preventive screening. Her gastroenterologist found and removed two small polyps (CPT 45385). The facility and physician each reclassified the claim from preventive to diagnostic, applying her $800 deductible plus 20% coinsurance. She received a total bill of <strong>$1,400</strong>.</p>
-    <p>She checked her plan\u2019s SBC and confirmed it was not grandfathered. Her plan year began January 1, 2023 &mdash; after the May 31, 2022 effective date of the federal rule. She called her insurer\u2019s appeals department, cited 88 Fed. Reg. 23832, and provided her physician\u2019s written confirmation that the procedure was ordered as a preventive screening. The insurer reprocessed both the facility and physician claims as preventive care. <strong>Final bill: $0. Savings: $1,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: Man disputes reclassification, wins appeal after insurer initially denies</h3>
-    <p>A 61-year-old man had a colonoscopy (CPT 45380, biopsy) at an in-network hospital. His insurer initially reclassified the claim as diagnostic. After a phone call, a customer service representative told him the biopsy code &ldquo;disqualifies&rdquo; the preventive benefit. He accepted this and paid <strong>$680</strong>.</p>
-    <p>Six months later, after reading about the 2023 federal rule, he filed a formal written appeal citing the Federal Register rule and his plan\u2019s non-grandfathered status. The insurer initially denied the appeal. He escalated to an external independent review. The external reviewer found in his favor, ruling that the insurer\u2019s policy of automatically reclassifying preventive colonoscopies with any biopsy was inconsistent with the 2023 rule. The insurer was required to reimburse him <strong>$680</strong> within 30 days. External appeals are binding on the insurer. <strong>Outcome: full refund of $680.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: In-network colonoscopy, out-of-network pathologist &mdash; $540 dispute under No Surprises Act</h3>
-    <p>A 58-year-old patient had a colonoscopy at an in-network outpatient surgery center. Her gastroenterologist was in-network. A polyp was removed and sent to a pathology lab. Six weeks later, she received a bill for <strong>$540</strong> from a pathology group she had never heard of. Her EOB showed the pathologist was out-of-network, and the insurer had applied her out-of-network deductible.</p>
-    <p>She confirmed that the endoscopy center was in-network and that she had not chosen the pathologist &mdash; the physician\u2019s office had sent the specimen automatically. She cited the No Surprises Act (the pathologist was functioning as an ancillary provider at an in-network facility she had not independently selected). After contacting her insurer and filing a complaint with CMS, the claim was reprocessed at in-network rates. Her actual in-network cost-sharing for the pathology was <strong>$0</strong> (she had already met her deductible for the year). <strong>Savings: $540.</strong></p>
-</div>
-
-<h2 id="faq">9. Frequently asked questions</h2>
+<h2 id="faq">8. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">
@@ -369,14 +348,13 @@ register("colonoscopy-billing", {
     </div>
 </div>
 
-<h2 id="sources">10. Sources</h2>
+<h2 id="sources">9. Sources</h2>
 
 <ul class="sources-list">
     <li><a href="https://www.federalregister.gov/documents/2023/04/19/2023-07908/coverage-of-certain-preventive-services-under-the-affordable-care-act" target="_blank" rel="noopener">Federal Register (2023): Coverage of Certain Preventive Services Under the Affordable Care Act &mdash; Final Rule (88 Fed. Reg. 23832)</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/preventive-services-aca-colonoscopy-cost-sharing/" target="_blank" rel="noopener">KFF (2023): Preventive Services Under the ACA &mdash; Colonoscopy Cost-Sharing and the Polyp Loophole</a></li>
-    <li><a href="https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=35000" target="_blank" rel="noopener">CMS: Medicare Coverage of Colorectal Cancer Screenings</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/cancer-related-preventive-services-covered-by-the-aca/" target="_blank" rel="noopener">KFF: Cancer-Related Preventive Services Covered by the ACA</a></li>
     <li><a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB: Submit a Complaint About Medical Billing</a></li>
-    <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Health-Insurance-Market-Reforms/Preventive-Services" target="_blank" rel="noopener">CMS: Preventive Services Coverage Under the ACA &mdash; Plan Requirements and Patient Protections</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov: Preventive Health Services</a></li>
     <li><a href="https://www.kff.org/report-section/ehbs-2024-section-7-employee-cost-sharing/" target="_blank" rel="noopener">KFF: 2024 Employer Health Benefits Survey &mdash; Section 7, Employee Cost-Sharing and Grandfathered Plans</a></li>
 </ul>
 """,

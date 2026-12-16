@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block title %}{{ state.name }} Medical Billing Rights &amp; Protections | BillKarma{% endblock %}
 {% block head %}
-<meta name="description" content="Medical billing rights in {{ state.name }}: {{ state.sol_years }}-year statute of limitations, balance billing protections, charity care rules, and debt collection laws.">
+<meta name="description" content="Medical billing rights in {{ state.name }}: {{ state.sol_label }}-year time limit on debt lawsuits, balance billing protections, charity care rules, and debt collection laws.">
 <style>
     .rs-hero { background:#0E1726; border-radius:0 0 40px 40px; padding:56px 24px 52px; }
     .rs-hero-inner { max-width:672px; margin:0 auto; }
@@ -19,7 +19,7 @@
             "name": "What is the statute of limitations on medical debt in {{ state.name }}?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The statute of limitations on medical debt in {{ state.name }} is {{ state.sol_years }} years. After this period, creditors generally cannot sue to collect the debt, though they may still contact you."
+                "text": "{{ state.limit_text }} After it runs out, you can raise it as a defense if you are sued. Collectors may still contact you."
             }
         },
         {
@@ -59,7 +59,7 @@
     <!-- Key Stats -->
     <div class="grid grid-cols-3 gap-4 mb-8">
         <div class="text-center p-4 bg-accent-50 rounded-xl">
-            <p class="text-2xl font-bold text-accent-500">{{ state.sol_years }} yrs</p>
+            <p class="text-2xl font-bold text-accent-500">{{ state.sol_label }} yrs</p>
             <p class="text-xs text-gray-600 mt-1">Statute of Limitations</p>
         </div>
         <div class="text-center p-4 rounded-xl {% if state.balance_billing %}bg-green-50{% else %}bg-gray-50{% endif %}">
@@ -78,15 +78,14 @@
 
     <!-- Statute of Limitations -->
     <div class="bg-white border border-gray-200 rounded-xl p-6 mb-6">
-        <h2 class="font-bold text-gray-900 mb-3">Statute of Limitations: {{ state.sol_years }} Years</h2>
+        <h2 class="font-bold text-gray-900 mb-3">Time limit to sue: {{ state.sol_label }} years</h2>
         <p class="text-sm text-gray-700 mb-3">
-            In {{ state.name }}, creditors have <strong>{{ state.sol_years }} years</strong> to file a lawsuit to collect medical debt.
-            The clock typically starts from the date of your last payment or the original date of service, whichever is later.
+            {{ state.limit_text }}
+            State law: <a class="underline" href="{{ state.law_url }}" target="_blank" rel="noopener noreferrer">{{ state.law }}</a>.
         </p>
         <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-3">
             <p class="text-xs text-yellow-800">
-                <strong>Warning:</strong> Making even a small payment may restart the statute of limitations in some states.
-                Do not pay or acknowledge the debt without checking first.
+                <strong>Before you pay:</strong> {{ state.payment_text }}
             </p>
         </div>
         <a href="/statute-of-limitations" class="inline-block mt-3 text-sm font-semibold text-accent-500 hover:underline">Check your specific debt</a>
@@ -97,7 +96,7 @@
         <h2 class="font-bold text-gray-900 mb-3">Balance Billing Protections</h2>
         {% if state.balance_billing %}
         <div class="bg-green-50 border border-green-200 rounded-lg p-3 mb-3">
-            <p class="text-sm text-green-800">{{ state.name }} has state-level balance billing protections.</p>
+            <p class="text-sm text-green-800">{{ state.name }} has its own rules on out-of-network bills.</p>
         </div>
         <p class="text-sm text-gray-700">{{ state.balance_billing }}</p>
         {% else %}
@@ -117,14 +116,14 @@
         <h2 class="font-bold text-gray-900 mb-3">Charity Care &amp; Financial Assistance</h2>
         {% if state.charity_care %}
         <div class="bg-green-50 border border-green-200 rounded-lg p-3 mb-3">
-            <p class="text-sm text-green-800">{{ state.name }} has state-level charity care requirements.</p>
+            <p class="text-sm text-green-800">{{ state.name }} has its own hospital financial assistance rules.</p>
         </div>
         <p class="text-sm text-gray-700">{{ state.charity_care }}</p>
         {% else %}
         <p class="text-sm text-gray-700">
-            While {{ state.name }} does not have state-specific charity care legislation beyond federal rules,
-            all <strong>nonprofit hospitals</strong> must offer financial assistance under IRS Section 501(r).
-            This typically covers patients with income below 200&ndash;400% of the Federal Poverty Level.
+            We have not confirmed a {{ state.name }} charity care law that goes beyond federal rules.
+            All <strong>nonprofit hospitals</strong> must offer financial assistance under IRS Section 501(r).
+            Each hospital sets its own income limits.
         </p>
         {% endif %}
         <a href="/charity-care" class="inline-block mt-3 text-sm font-semibold text-accent-500 hover:underline">Check your eligibility</a>
@@ -141,12 +140,13 @@
             Consumer Financial Protection Bureau (CFPB) rules for medical debt collection protections.
         </p>
         {% endif %}
-        <p class="text-sm text-gray-700">Under federal law:</p>
+        <p class="text-sm text-gray-700 mb-3"><strong>Wage garnishment, after a court judgment:</strong> {{ state.garnishment }}.</p>
+        <p class="text-sm text-gray-700">In every state:</p>
         <ul class="mt-2 space-y-1.5 text-sm text-gray-600">
-            <li class="flex gap-2"><span class="text-green-600 font-bold">&check;</span> You can demand debt validation within 30 days of first contact</li>
-            <li class="flex gap-2"><span class="text-green-600 font-bold">&check;</span> Collectors must stop collection activity until they validate the debt</li>
-            <li class="flex gap-2"><span class="text-green-600 font-bold">&check;</span> Medical debt under $500 cannot appear on your credit report</li>
-            <li class="flex gap-2"><span class="text-green-600 font-bold">&check;</span> Medical debt cannot appear on credit reports for at least 12 months</li>
+            <li class="flex gap-2"><span class="text-green-600 font-bold">&check;</span> You have 30 days after you receive a collector&rsquo;s validation notice to dispute the debt in writing. The notice shows the end date</li>
+            <li class="flex gap-2"><span class="text-green-600 font-bold">&check;</span> If you dispute in time, the collector must stop collecting until it sends verification</li>
+            <li class="flex gap-2"><span class="text-green-600 font-bold">&check;</span> The three credit bureaus leave out paid medical debt and medical debt under $500, by their own policy</li>
+            <li class="flex gap-2"><span class="text-green-600 font-bold">&check;</span> They also wait 12 months before listing unpaid medical debt</li>
         </ul>
         <a href="/collection-notice" class="inline-block mt-3 text-sm font-semibold text-accent-500 hover:underline">Generate a debt validation letter</a>
     </div>
@@ -182,10 +182,9 @@
         <details class="bg-white border border-gray-200 rounded-xl p-5 group">
             <summary class="font-semibold text-gray-900 cursor-pointer">What is the statute of limitations on medical debt in {{ state.name }}?</summary>
             <p class="text-sm text-gray-600 mt-3">
-                The statute of limitations on medical debt in {{ state.name }} is {{ state.sol_years }} years.
-                After this period expires, creditors generally cannot file a lawsuit to collect the debt.
-                However, collectors may still contact you &mdash; they just cannot threaten legal action.
-                Making a partial payment may restart the clock in some cases.
+                {{ state.limit_text }}
+                After it runs out, you can raise it as a defense if you are sued. Collectors may still contact you.
+                {{ state.payment_text }}
             </p>
         </details>
 
@@ -210,7 +209,7 @@
     </div>
 
     <p class="text-xs text-gray-400 mt-10 text-center">
-        This is an informational resource, not legal advice. Laws change frequently. Consult an attorney for complex situations. Last updated March 2026.
+        This is an informational resource, not legal advice. Laws change frequently. Consult an attorney for complex situations. Last updated December 2026.
     </p>
 </div>
 {% endblock %}

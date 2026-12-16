@@ -122,7 +122,8 @@ register("hospice-billing", {
 <h2 id="billing-errors">4. Common hospice billing errors</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Statement from Valley Pharmacy &mdash; Patient: James R. &mdash; DOS: 01/05/2026&ndash;01/31/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Statement from Sample Pharmacy &mdash; Sample patient &mdash; DOS: 01/05/2026&ndash;01/31/2026</div>
     <div class="line-item error">
         <span>Morphine sulfate 15mg tabs (90ct) &nbsp; &#10060; <em>Pain medication for terminal illness should be provided by hospice agency, not billed to patient</em></span>
         <span>$285.00</span>
@@ -155,13 +156,6 @@ register("hospice-billing", {
     <li><strong>Attending physician billed at full fee:</strong> The patient&rsquo;s attending physician (not the hospice medical director) can bill Medicare Part B for visits, but only for the patient&rsquo;s portion of cost-sharing. If the attending physician bills the patient for the full visit charge, this is incorrect.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Family billed $12,000 for drugs that should have been covered under hospice benefit</h3>
-    <p>The family of a 78-year-old hospice patient with terminal pancreatic cancer received bills totaling <strong>$12,340</strong> from a retail pharmacy over a 4-month period. The bills were for pain medications (fentanyl patches, morphine liquid, gabapentin), anti-nausea drugs, and anxiolytics&mdash;all related to the terminal cancer diagnosis. The family had been paying out of pocket, not realizing these drugs were the hospice agency&rsquo;s responsibility.</p>
-    <p>After the patient&rsquo;s daughter contacted BillKarma and reviewed the hospice benefit, she called the hospice agency and provided the pharmacy receipts. The hospice agency acknowledged the error&mdash;their pharmacy coordinator had failed to set up the patient&rsquo;s prescriptions through the agency&rsquo;s contracted pharmacy. The agency reimbursed the family for all drug costs related to the terminal diagnosis: <strong>$11,280</strong> (after deducting the $5 copays the patient would have owed per prescription). The remaining $1,060 was for medications unrelated to the terminal illness, which were correctly billed to the patient&rsquo;s Medicare Part D plan.</p>
-</div>
 
 <p>If you suspect your family is being billed for services that should be covered by hospice, <a href="/scan">upload the bills to BillKarma</a> for a quick check against the Medicare Hospice Benefit coverage rules.</p>
 
@@ -190,18 +184,7 @@ register("hospice-billing", {
 
 <p><strong>Discharge vs. revocation:</strong> The hospice agency can discharge a patient if they no longer meet eligibility criteria (condition has improved), move outside the agency&rsquo;s service area, or exhibit behavior that makes care unsafe. Discharge is different from revocation&mdash;discharge is the agency&rsquo;s decision, revocation is the patient&rsquo;s.</p>
 
-<div class="case-study">
-    <h3>Case study: Hospice agency continued billing after patient revoked</h3>
-    <p>A family in Florida revoked their father&rsquo;s hospice benefit on March 1 so he could receive a clinical trial treatment for his lung cancer. The hospice agency continued billing Medicare for Routine Home Care through March 22&mdash;21 days after revocation. When the patient later needed to re-enroll in hospice (the trial was unsuccessful), the hospice agency claimed his benefit period had been &ldquo;used up&rdquo; because of the 21 extra billed days.</p>
-    <p>The family contacted Medicare and discovered the overbilling. Medicare recouped <strong>$4,578</strong> (21 days &times; $218/day) from the hospice agency and confirmed the patient was eligible for a new benefit period. The patient re-elected hospice with a different agency. <strong>Family savings: $4,578 in improperly billed days, plus restored benefit eligibility.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $4,800 overcharge for continuous home care days that were actually routine care</h3>
-    <p>The family of an 82-year-old hospice patient with end-stage COPD received a statement from the hospice agency showing 8 days billed to Medicare as Continuous Home Care ($63/hour, minimum 8 hours per day) during a single month. Continuous Home Care requires 8&ndash;24 hours of predominantly nursing care during a documented medical crisis. The family knew from their own daily logs that the patient had received only the standard 1&ndash;2 hour nursing visits on those days&mdash;no crisis, no extended nursing presence.</p>
-    <p>They contacted Medicare&rsquo;s hotline (1-800-MEDICARE) and reported the discrepancy. A Medicare auditor reviewed the clinical documentation and confirmed that the 8 days did not meet Continuous Home Care criteria&mdash;the nursing notes documented only routine visits with no crisis-level care. Medicare reclassified the 8 days from Continuous Home Care to Routine Home Care and recouped the difference from the hospice agency: <strong>$4,800</strong> ($600/day overbilled &times; 8 days). The family owed nothing additional. <strong>Overcharge reversed: $4,800.</strong></p>
-    <p><strong>Lesson:</strong> Keep a daily log of every hospice visit&mdash;who came, how long they stayed, and what care was provided. If your loved one&rsquo;s hospice bills show Continuous Home Care or General Inpatient Care days, verify that the level of care actually matched what was delivered.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

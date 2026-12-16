@@ -189,11 +189,9 @@ register("medicare-observation-status-billing", {
     <li><a href="https://www.medicare.gov/coverage/inpatient-hospital-care/inpatient-outpatient-status" target="_blank" rel="noopener">Medicare.gov &mdash; Inpatient or outpatient hospital status affects your costs</a></li>
     <li><a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change" target="_blank" rel="noopener">Medicare.gov &mdash; Appeal when a hospital changes your status</a></li>
     <li><a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener">CMS &mdash; 2027 Medicare Parts A &amp; B Premiums and Deductibles</a></li>
-    <li><a href="https://www.medicare.gov/coverage/hospital-observation-services" target="_blank" rel="noopener">Medicare.gov &mdash; Hospital Observation Services</a></li>
-    <li><a href="https://www.cms.gov/medicare/billing/outpatient-observation-services" target="_blank" rel="noopener">CMS &mdash; Outpatient Observation Services</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-the-observation-status-rule/" target="_blank" rel="noopener">KFF &mdash; Medicare Observation Status and the Two-Midnight Rule</a></li>
-    <li><a href="https://qioprogram.org" target="_blank" rel="noopener">QIO Program &mdash; Find Your State QIO</a></li>
-    <li><a href="https://www.medicareadvocacy.org/medicare-observation-status/" target="_blank" rel="noopener">Medicare Rights Center &mdash; Observation Status</a></li>
+    <li><a href="https://www.medicare.gov/coverage/inpatient-hospital-care/inpatient-outpatient-status" target="_blank" rel="noopener">Medicare.gov: Inpatient or Outpatient Hospital Status</a></li>
+    <li><a href="https://www.cms.gov/medicare/quality/quality-improvement-organizations/family-centered-care" target="_blank" rel="noopener">CMS: Beneficiary and Family Centered Care QIOs (discharge and quality appeals)</a></li>
+    <li><a href="https://medicareadvocacy.org/medicare-info/observation-status/" target="_blank" rel="noopener">Center for Medicare Advocacy: Outpatient Observation Status</a></li>
 </ul>
 </article>""",
 })

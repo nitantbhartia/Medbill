@@ -218,9 +218,8 @@ register("hospital-indemnity-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.naic.org/cipr-topics/topic-hospital-indemnity.htm" target="_blank" rel="noopener">NAIC: Hospital Indemnity Insurance Overview</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/aca-part-xvi" target="_blank" rel="noopener">DOL: Excepted Benefits and Supplemental Insurance Under ACA</a></li>
-    <li><a href="https://www.kff.org/private-insurance/report/employer-health-benefits-annual-survey/" target="_blank" rel="noopener">KFF: Employer Health Benefits Annual Survey — Voluntary Benefit Trends</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
     <li><a href="https://www.medicare.gov/supplements-other-insurance/whats-medicare-supplement-insurance-medigap" target="_blank" rel="noopener">Medicare.gov: Medicare Supplement vs. Indemnity Insurance</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS: Medicare Inpatient Prospective Payment System (IPPS) 2026</a></li>
 </ul>

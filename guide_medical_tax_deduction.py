@@ -119,10 +119,9 @@ register("medical-expenses-tax-deduction", {
 
 <p>Here&rsquo;s a worked example for a family of four with an AGI of $90,000:</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
 <div class="case-study">
-    <h3>Example: The Martinez family</h3>
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
+    <h3>Example: a family of four</h3>
     <p><strong>Adjusted Gross Income (AGI):</strong> $90,000</p>
     <p><strong>Qualifying medical expenses paid in 2026:</strong></p>
     <ul>
@@ -137,7 +136,7 @@ register("medical-expenses-tax-deduction", {
     <p><strong>Total qualifying expenses:</strong> $16,776</p>
     <p><strong>7.5% of AGI:</strong> $90,000 &times; 0.075 = $6,750</p>
     <p><strong>Deductible amount:</strong> $16,776 &minus; $6,750 = <strong>$10,026</strong></p>
-    <p>At a 22% marginal tax rate, this deduction saves the Martinez family <strong>$2,206</strong> in federal taxes.</p>
+    <p>At a 22% marginal tax rate, this deduction saves the family <strong>$2,206</strong> in federal taxes.</p>
 </div>
 
 <h3>Step-by-step instructions</h3>
@@ -249,10 +248,6 @@ register("medical-expenses-tax-deduction", {
     <strong>Pro tip:</strong> Create a folder (physical or digital) at the start of each year labeled &ldquo;Medical Expenses [Year].&rdquo; Drop every EOB, receipt, and pharmacy printout into it throughout the year. At tax time, you&rsquo;ll have everything in one place instead of scrambling to reconstruct 12 months of expenses.
 </div>
 
-<div class="case-study">
-    <h3>Example: recovering $3,400 in tax savings</h3>
-    <p>A 58-year-old teacher with an AGI of $72,000 had knee replacement surgery in 2025. Her out-of-pocket medical expenses totaled $19,200 (surgery co-pay $3,800, physical therapy $4,600, Medicare supplement premiums $3,200, prescriptions $2,100, dental implant $4,500, medical mileage $1,000). Her 7.5% threshold was $5,400. She deducted $13,800 ($19,200 &minus; $5,400) on Schedule A. At a 22% tax rate, this saved her <strong>$3,036</strong>. She also discovered she had been overpaying for her knee replacement by $1,400 after <a href="/scan">scanning the bill with BillKarma</a>&mdash;bringing her total savings to <strong>$4,436</strong>.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -290,7 +285,7 @@ register("medical-expenses-tax-deduction", {
     <li><a href="https://www.irs.gov/taxtopics/tc502" target="_blank" rel="noopener noreferrer">IRS Topic No. 502: Medical and Dental Expenses</a></li>
     <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/projected" target="_blank" rel="noopener noreferrer">CMS National Health Expenditure Projections</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener noreferrer">KFF: Americans&rsquo; Challenges with Health Care Costs</a></li>
-    <li><a href="https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-about-medical-expenses-related-to-nutrition" target="_blank" rel="noopener noreferrer">IRS FAQs: Medical Expenses</a></li>
+    <li><a href="https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health" target="_blank" rel="noopener">IRS: Medical Expenses Related to Nutrition, Wellness and General Health</a></li>
 </ul>
 """,
 })

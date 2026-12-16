@@ -44,7 +44,6 @@ register("medigap-medicare-supplement", {
         <li><a href="#medigap-vs-advantage">Medigap vs. Medicare Advantage comparison</a></li>
         <li><a href="#when-to-buy">When to buy: open enrollment rules</a></li>
         <li><a href="#billing-interactions">How Medigap interacts with your medical bills</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -205,7 +204,7 @@ register("medigap-medicare-supplement", {
     <li><strong>Open Enrollment Period (OEP):</strong> Begins the month you turn 65 and are enrolled in Medicare Part B. Lasts 6 months. During this window, you have guaranteed issue rights: no insurer can deny coverage or charge you more based on health history.</li>
     <li><strong>After OEP in most states:</strong> Insurers can use medical underwriting. Common conditions that trigger higher premiums or denial include diabetes, heart disease, COPD, stroke history, cancer, and obesity. In states without guaranteed issue protections, missing your OEP is a significant risk.</li>
     <li><strong>Guaranteed issue rights outside OEP:</strong> You have guaranteed issue rights if: your Medicare Advantage plan is leaving your area, you move out of the plan&rsquo;s service area, your employer coverage ends, or you are within 12 months of your first Medicare Advantage enrollment and want to return to Original Medicare.</li>
-    <li><strong>State protections:</strong> Several states&mdash;including California, Connecticut, Maine, Massachusetts, New York, Oregon, and Washington&mdash;require guaranteed issue or annual enrollment periods that give more flexibility than federal rules. If you live in one of these states, your switching options are broader.</li>
+    <li><strong>State protections:</strong> <a href="https://www.kff.org/medicare/issue-brief/medigap-enrollment-and-consumer-protections-vary-across-states/" target="_blank" rel="noopener">Connecticut, Maine, Massachusetts, and New York</a> let people 65 and older buy at least some Medigap plans all year or once a year, whatever their health. California gives you <a href="https://california.public.law/codes/insurance_code_section_10192.11" target="_blank" rel="noopener">a 60-day window around your birthday</a> to switch to a plan with equal or lesser benefits. <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.66.045" target="_blank" rel="noopener">Washington</a> limits health questions when you replace one Medigap plan with another. If you live in one of these states, your switching options are broader.</li>
 </ul>
 
 <div class="key-takeaway">
@@ -225,17 +224,6 @@ register("medigap-medicare-supplement", {
 </ol>
 
 <p><strong>When Medigap claims are denied:</strong> Medigap denial is rare, but it can occur if: (1) Medicare denies the underlying claim (Medigap cannot pay what Medicare refuses to cover), (2) the service is not covered by Medicare at all, or (3) there is a coordination of benefits error. If your Medigap claim is denied, request the denial in writing, confirm that Medicare did pay its share, and appeal using the insurer&rsquo;s grievance process.</p>
-
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Hip replacement &mdash; Plan G keeps out-of-pocket to $283 on a $42,000 procedure</h3>
-    <p>A 71-year-old retired nurse in Ohio enrolled in Medigap Plan G when she turned 65. In January 2026, she needed a total hip replacement. The hospital&rsquo;s charged amount: <strong>$42,000</strong>. Medicare&rsquo;s approved amount: <strong>$18,400</strong>.</p>
-    <p>Medicare paid 80% of the approved amount: <strong>$14,720</strong>. The remaining 20% coinsurance was <strong>$3,680</strong>. The hospital also billed the Part A inpatient deductible of <strong>$1,736</strong>. Total Medicare beneficiary liability before Medigap: <strong>$5,416</strong>.</p>
-    <p>Her Plan G paid the $3,680 coinsurance and the $1,736 Part A deductible in full. Her actual out-of-pocket cost for the entire hospitalization: <strong>$283</strong>&mdash;the annual Part B deductible she had already paid earlier in the year. She paid nothing additional.</p>
-    <p>Her Plan G premium was $185/month ($2,220/year). Against a single hospitalization saving her $5,416 in cost-sharing, Plan G returned more than two years of premiums in a single claim. She had also paid zero coinsurance on specialist visits and imaging throughout the year. <strong>After premiums, she came out about $3,196 ahead on this one hospitalization.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -269,9 +257,10 @@ register("medigap-medicare-supplement", {
     <li><a href="https://www.cms.gov/medicare/health-plans/medigap" target="_blank" rel="noopener">CMS: Medigap (Medicare Supplement Insurance) Regulations</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/medigap-enrollment-and-consumer-protections-vary-across-states/" target="_blank" rel="noopener">KFF: Medigap Enrollment and Consumer Protections by State</a></li>
     <li><a href="https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf" target="_blank" rel="noopener">CMS: Choosing a Medigap Policy &mdash; A Guide to Health Insurance for People with Medicare (2026)</a></li>
-    <li><a href="https://www.cms.gov/medicare/medicare-beneficiary-resources/medicare-costs" target="_blank" rel="noopener">CMS: Medicare Costs 2026 &mdash; Premiums, Deductibles, and Coinsurance</a></li>
-    <li><a href="https://www.ahip.org/resources/insurance-research" target="_blank" rel="noopener">AHIP: Health Insurance Research and Medigap Enrollment Data</a></li>
-    <li><a href="https://www.naic.org/consumer_medigap.htm" target="_blank" rel="noopener">NAIC: Medigap Consumer Resources and State Comparison</a></li>
+    <li><a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">Medicare.gov: Medicare Costs</a></li>
+    <li><a href="https://www.medicare.gov/health-drug-plans/medigap" target="_blank" rel="noopener">Medicare.gov: Medicare Supplement Insurance (Medigap)</a></li>
+    <li><a href="https://california.public.law/codes/insurance_code_section_10192.11" target="_blank" rel="noopener">California Insurance Code 10192.11</a></li>
+    <li><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.66.045" target="_blank" rel="noopener">Washington RCW 48.66.045</a></li>
 </ul>
 """,
 })

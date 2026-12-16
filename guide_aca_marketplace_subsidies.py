@@ -12,15 +12,15 @@ register("aca-marketplace-subsidies", {
     "faqs": [
         {
             "q": "How do ACA premium tax credits work in 2026?",
-            "a": "The premium tax credit (PTC) reduces your monthly health insurance premium on the ACA marketplace. The credit is calculated as the difference between the cost of the benchmark plan (the second-lowest-cost silver plan available to you) and your &ldquo;expected contribution&rdquo;&mdash;a percentage of your income that slides from 0% at 100% FPL to 8.5% at higher incomes. If the benchmark plan costs $600/month and your expected contribution is $100/month, your tax credit is $500/month. You can take it as an advance payment (APTC) reducing your monthly premium, or claim it on your tax return.",
+            "a": "The premium tax credit (PTC) reduces your monthly health insurance premium on the ACA marketplace. The credit is calculated as the difference between the cost of the benchmark plan (the second-lowest-cost silver plan available to you) and your &ldquo;expected contribution&rdquo;&mdash;a percentage of your income, from 2.10% to 9.96% in 2026. To qualify, your income generally must be between 100% and 400% of the poverty level (FPL). If the benchmark plan costs $600/month and your expected contribution is $100/month, your tax credit is $500/month. You can take it as an advance payment (APTC) reducing your monthly premium, or claim it on your tax return.",
         },
         {
             "q": "What are cost-sharing reductions (CSR) and how do I get them?",
-            "a": "Cost-sharing reductions (CSR) are additional subsidies that lower your deductible, copays, and out-of-pocket maximum on Silver plans. They are available only if your income is 100&ndash;250% of the federal poverty level AND you enroll in a Silver plan. At 200% FPL, CSR can reduce your deductible from $4,000 to under $400 and your out-of-pocket maximum from $9,450 to around $2,900. You do not need to separately apply for CSR&mdash;it is automatically applied when you select a Silver plan and your income qualifies.",
+            "a": "Cost-sharing reductions (CSR) are additional subsidies that lower your deductible, copays, and out-of-pocket maximum on Silver plans. They are available only if your income is 100&ndash;250% of the federal poverty level AND you enroll in a Silver plan. In 2026, the average Silver deductible is just over $5,300. At 150&ndash;200% FPL, CSR cuts it to about $800. You do not need to separately apply for CSR&mdash;it is automatically applied when you select a Silver plan and your income qualifies.",
         },
         {
             "q": "What happens if I earn more than expected and claimed too much in APTC?",
-            "a": "If you received Advance Premium Tax Credits (APTC) during the year but your actual income was higher than you estimated, you must repay part of the excess credit when you file your taxes (Form 8962). However, there are annual caps on how much you must repay, based on income. The repayment cap ranges from $375 (for income under 200% FPL) to $1,650 (for income 300&ndash;400% FPL) for individuals. If your income exceeds 400% FPL and you received APTC, you must repay the full excess amount. Updating your income estimate at healthcare.gov mid-year reduces this risk.",
+            "a": "If you received Advance Premium Tax Credits (APTC) during the year but your actual income was higher than you estimated, you must repay all of the extra when you file your taxes (Form 8962). For tax years after 2025, the IRS no longer limits how much you repay. Updating your income estimate at healthcare.gov mid-year reduces this risk.",
         },
         {
             "q": "Do ACA subsidies apply to all plan types (Bronze, Silver, Gold, Platinum)?",
@@ -32,10 +32,10 @@ register("aca-marketplace-subsidies", {
         },
     ],
     "body": f"""
-<p class="lead">There are two types of financial assistance: the Premium Tax Credit, which cuts your monthly premium, and Cost-Sharing Reductions, which slash your deductible and out-of-pocket maximum. Understanding how both work can mean the difference between $0 and $800 per month in premiums, and between a $9,450 and a $900 out-of-pocket maximum. This guide shows you exactly how to calculate and claim what you&rsquo;re owed.</p>
+<p class="lead">There are two types of financial assistance: the Premium Tax Credit, which cuts your monthly premium, and Cost-Sharing Reductions, which slash your deductible and out-of-pocket maximum. Understanding how both work can mean the difference between $0 and $800 per month in premiums. This guide shows you exactly how to calculate and claim what you&rsquo;re owed.</p>
 
 <div class="answer-box">
-    <strong>Quick answer:</strong> Two ACA subsidies: 1) Premium Tax Credit (PTC) &mdash; reduces monthly premium, available to households 100%&ndash;400%+ FPL. 2) Cost-Sharing Reductions (CSR) &mdash; lowers deductible/copays/OOP max, only on Silver plans, only for income 100&ndash;250% FPL. Choose Silver if you&rsquo;re in the CSR range. Apply at healthcare.gov.
+    <strong>Quick answer:</strong> Two ACA subsidies: 1) Premium Tax Credit (PTC) &mdash; reduces monthly premium, available to households at 100%&ndash;400% FPL. 2) Cost-Sharing Reductions (CSR) &mdash; lowers deductible/copays/OOP max, only on Silver plans, only for income 100&ndash;250% FPL. Choose Silver if you&rsquo;re in the CSR range. Apply at healthcare.gov.
 </div>
 
 <nav class="toc">
@@ -68,14 +68,12 @@ register("aca-marketplace-subsidies", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>Premium Tax Credit (PTC)</td><td>Reduces monthly premium</td><td>100%+ FPL (no cap with enhanced subsidies)</td><td>Any metal tier</td></tr>
+        <tr><td>Premium Tax Credit (PTC)</td><td>Reduces monthly premium</td><td>100&ndash;400% FPL</td><td>Any metal tier</td></tr>
         <tr><td>Cost-Sharing Reductions (CSR)</td><td>Lowers deductible, copays, OOP max</td><td>100&ndash;250% FPL only</td><td>Silver plans only</td></tr>
     </tbody>
 </table>
 
 <p>The key insight: if your income is 100&ndash;250% FPL, you should almost always choose a Silver plan. You&rsquo;ll receive both the premium tax credit AND cost-sharing reductions&mdash;giving you platinum-equivalent benefits at a silver (or lower) premium cost. Choosing a Bronze plan in this income range leaves significant CSR value on the table.</p>
-
-{_embed(mode="subsidy", title="Estimate your ACA subsidy", subtitle="See your premium tax credit and cost-sharing reduction eligibility for 2026.")}
 
 <h2 id="premium-tax-credit">2. How the Premium Tax Credit is calculated</h2>
 
@@ -83,12 +81,12 @@ register("aca-marketplace-subsidies", {
 
 <ol>
     <li><strong>Identify the benchmark plan:</strong> The second-lowest-cost Silver plan (SLCSP) available to you in your county. This is the reference point for all subsidy calculations.</li>
-    <li><strong>Calculate your expected contribution:</strong> Based on your household income as a percentage of FPL, the ACA sets a maximum percentage of your income you are expected to pay for the benchmark plan. This percentage ranges from 0% (at 100% FPL) to 8.5% (at higher incomes) under current law.</li>
+    <li><strong>Calculate your expected contribution:</strong> Based on your household income as a percentage of FPL, the ACA sets a maximum percentage of your income you are expected to pay for the benchmark plan. For 2026 it ranges from 2.10% to 9.96%, according to the <a href="https://www.irs.gov/irb/2025-32_IRB" target="_blank" rel="noopener">IRS</a>.</li>
     <li><strong>The tax credit equals the difference:</strong> If the benchmark plan costs $700/month and your expected contribution is $150/month, your tax credit is $550/month ($6,600/year).</li>
     <li><strong>Apply it to your chosen plan:</strong> You can apply the credit to any metal-tier plan. If you choose a plan cheaper than the benchmark, your out-of-pocket premium is lower (or even $0). If you choose a more expensive plan, you pay the difference above the credit.</li>
 </ol>
 
-<p><strong>Enhanced subsidies (current law):</strong> Under legislation extending enhanced subsidies, no one pays more than 8.5% of their income for the benchmark plan, regardless of income level. This means people above 400% FPL can now qualify for subsidies if the benchmark plan in their area is expensive relative to their income. Verify current subsidy rules at healthcare.gov, as these enhancements are subject to Congressional reauthorization.</p>
+<p><strong>The extra subsidies ended:</strong> From 2021 through 2025, no one paid more than 8.5% of income for the benchmark plan, and people above 400% FPL could get help. That ended on December 31, 2025. For 2026 and 2027 coverage, people above 400% FPL generally get no premium tax credit. See our guide to the <a href="/guides/aca-subsidy-cliff-2026/">ACA subsidy cliff</a>.</p>
 
 <h2 id="fpl-amounts">3. 2026 Federal Poverty Level amounts</h2>
 
@@ -114,31 +112,27 @@ register("aca-marketplace-subsidies", {
     </tbody>
 </table>
 
+<p><strong>Signing up for 2027?</strong> Marketplace savings use <a href="https://www.healthcare.gov/glossary/federal-poverty-level-fpl/" target="_blank" rel="noopener">the prior year&rsquo;s poverty level</a>, so 2027 plans use the 2026 figures: 100% FPL is $15,960 for one person and $33,000 for a family of four, and 400% FPL is $63,840 and $132,000. Medicaid already uses the 2026 figures, so the 138% limit is now $22,025 for one person and $45,540 for a family of four.</p>
+
 <p><strong>Alaska and Hawaii:</strong> FPL figures are higher in these states. Use healthcare.gov&rsquo;s calculator with your state to get the correct thresholds.</p>
 
 <p><strong>The Medicaid cliff in non-expansion states:</strong> In the 10 states that have not expanded Medicaid, adults with income below 100% FPL may fall into the &ldquo;coverage gap&rdquo;&mdash;too poor for marketplace subsidies (which start at 100% FPL) but not qualifying for Medicaid. If you are in a non-expansion state with income below $15,650 as an individual, check your state&rsquo;s Medicaid rules for any available categories you might qualify under.</p>
 
 <h2 id="csr">4. Cost-Sharing Reductions: the most underused benefit</h2>
 
-<p>Cost-Sharing Reductions (CSR) are an additional subsidy layered on top of the premium tax credit. They are available only for Silver plans and only for income between 100% and 250% FPL. The impact is dramatic:</p>
+<p>Cost-Sharing Reductions (CSR) are an additional subsidy layered on top of the premium tax credit. They are available only for Silver plans and only for income between 100% and 250% FPL. The table shows 2026 averages from <a href="https://www.kff.org/affordable-care-act/explaining-health-care-reform-questions-about-health-insurance-subsidies/" target="_blank" rel="noopener">KFF</a>:</p>
 
 <table>
     <thead>
-        <tr>
-            <th>Income Level</th>
-            <th>Standard Silver Plan</th>
-            <th>With CSR (Silver)</th>
-            <th>Equivalent Plan Value</th>
-        </tr>
+        <tr><th>Income level</th><th>Share of costs the plan pays</th><th>Average Silver deductible</th></tr>
     </thead>
     <tbody>
-        <tr><td>100&ndash;150% FPL</td><td>Deductible: ~$4,500, OOP max: ~$9,450</td><td>Deductible: ~$0&ndash;$325, OOP max: ~$1,400</td><td>Platinum+</td></tr>
-        <tr><td>150&ndash;200% FPL</td><td>Deductible: ~$4,500, OOP max: ~$9,450</td><td>Deductible: ~$700, OOP max: ~$2,900</td><td>Gold/Platinum</td></tr>
-        <tr><td>200&ndash;250% FPL</td><td>Deductible: ~$4,500, OOP max: ~$9,450</td><td>Deductible: ~$1,000&ndash;$2,500, OOP max: ~$5,700</td><td>Silver/Gold</td></tr>
+        <tr><td>100&ndash;150% FPL</td><td>94%</td><td>Close to a Platinum plan</td></tr>
+        <tr><td>150&ndash;200% FPL</td><td>87%</td><td>About $800</td></tr>
+        <tr><td>200&ndash;250% FPL</td><td>73%</td><td>About $3,700</td></tr>
+        <tr><td>Above 250% FPL (no CSR)</td><td>70%</td><td>Just over $5,300</td></tr>
     </tbody>
 </table>
-
-<p>Notice: at 150&ndash;200% FPL on a Silver plan with CSR, you get a deductible of roughly $700 and an out-of-pocket maximum of $2,900. A standard Gold plan has a deductible of $1,000&ndash;$2,000 and an OOP max of $4,000&ndash;$6,000&mdash;worse cost-sharing, and Gold plans have higher premiums. The CSR silver plan beats Gold at this income level in virtually every scenario.</p>
 
 <p><strong>You do not separately apply for CSR.</strong> When you apply at healthcare.gov, the system determines your income and automatically shows Silver plans with CSR applied. The cost-sharing reductions appear in the plan details showing the lower deductible and OOP max. If you choose a Bronze, Gold, or Platinum plan, the CSR does not apply.</p>
 
@@ -150,25 +144,9 @@ register("aca-marketplace-subsidies", {
 
 <p><strong>If your income was lower than estimated:</strong> You are entitled to a larger credit than you received. The difference is added to your tax refund or reduces what you owe.</p>
 
-<p><strong>If your income was higher than estimated:</strong> You received too much APTC and must repay the difference. However, repayment is capped:</p>
+<p><strong>If your income was higher than estimated:</strong> You received too much APTC and must repay all of it. For tax years after 2025, the <a href="https://www.irs.gov/tax-professionals/eitc-central/repayment-caps-eliminated-for-excess-advance-payments-of-the-premium-tax-credit" target="_blank" rel="noopener">IRS</a> no longer caps the amount at any income level.</p>
 
-<table>
-    <thead>
-        <tr>
-            <th>Income vs. FPL</th>
-            <th>Individual Repayment Cap</th>
-            <th>Family Repayment Cap</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr><td>100&ndash;200% FPL</td><td>$375</td><td>$750</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$950</td><td>$1,900</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$1,650</td><td>$3,300</td></tr>
-        <tr><td>Above 400% FPL</td><td>Full excess repayment (no cap)</td><td>Full excess repayment (no cap)</td></tr>
-    </tbody>
-</table>
-
-<p><strong>The income cliff trap:</strong> If you are near 400% FPL and your income edges over, you lose the repayment cap and must repay the full excess APTC. This can create an unexpected tax bill of thousands of dollars. For example, a single person at 401% FPL who received $6,000 in APTC might owe back the entire amount if the benchmark plan at their income level would have been unsubsidized. Plan ahead: if you know your income may exceed 400% FPL, reduce your APTC elections mid-year through healthcare.gov.</p>
+<p><strong>The income cliff trap:</strong> If you are near 400% FPL and your income edges over, you lose the credit for the year and must repay all the APTC you received. Someone who received $6,000 would owe back $6,000. Plan ahead: if you know your income may exceed 400% FPL, reduce your APTC elections mid-year through healthcare.gov.</p>
 
 <p><strong>How to update income mid-year:</strong> Log into healthcare.gov (or your state exchange), select &ldquo;report a life change,&rdquo; and update your projected annual income. Your monthly APTC will be recalculated immediately. Do this any time your income changes significantly&mdash;a new job, a raise, a freelance project, or a job loss.</p>
 
@@ -186,8 +164,8 @@ register("aca-marketplace-subsidies", {
     </thead>
     <tbody>
         <tr><td>Monthly premium</td><td>$0</td><td>Often $0&ndash;$50 with large APTC</td></tr>
-        <tr><td>Deductible</td><td>Usually $0</td><td>$0&ndash;$325 with CSR at lowest income tier</td></tr>
-        <tr><td>OOP maximum</td><td>Minimal or none</td><td>$1,400+ with CSR</td></tr>
+        <tr><td>Deductible</td><td>Usually $0</td><td>Low, with CSR at the lowest income tier</td></tr>
+        <tr><td>OOP maximum</td><td>Minimal or none</td><td>Lower with CSR</td></tr>
         <tr><td>Enrollment timing</td><td>Any time</td><td>Open enrollment or SEP only</td></tr>
         <tr><td>Network</td><td>May be limited to Medicaid providers</td><td>Typically broader; plan-dependent</td></tr>
     </tbody>
@@ -237,11 +215,11 @@ register("aca-marketplace-subsidies", {
     </div>
     <div class="faq-item">
         <h3>What are cost-sharing reductions (CSR) and how do I get them?</h3>
-        <p>CSRs lower your deductible, copays, and out-of-pocket maximum. They are available only on Silver plans for income 100&ndash;250% FPL. At 200% FPL, CSR can reduce your deductible from $4,000 to under $400. You get CSR automatically when you select a Silver plan at healthcare.gov and your income qualifies&mdash;no separate application needed.</p>
+        <p>CSRs lower your deductible, copays, and out-of-pocket maximum. They are available only on Silver plans for income 100&ndash;250% FPL. In 2026, the average Silver deductible is just over $5,300. At 150&ndash;200% FPL, CSR cuts it to about $800. You get CSR automatically when you select a Silver plan at healthcare.gov and your income qualifies&mdash;no separate application needed.</p>
     </div>
     <div class="faq-item">
         <h3>What happens if I earn more than expected and claimed too much in APTC?</h3>
-        <p>You repay the excess on Form 8962 at tax time. Repayment is capped by income tier: $375 for individuals at 100&ndash;200% FPL up to full repayment for income over 400% FPL. To avoid this, update your income estimate at healthcare.gov any time your earnings change significantly during the year.</p>
+        <p>You repay the excess on Form 8962 at tax time. For tax years after 2025 there is no limit: you repay all of the extra. To avoid this, update your income estimate at healthcare.gov any time your earnings change significantly during the year.</p>
     </div>
     <div class="faq-item">
         <h3>Do ACA subsidies apply to all plan types?</h3>
@@ -258,11 +236,11 @@ register("aca-marketplace-subsidies", {
 <ul class="sources-list">
     <li><a href="https://www.healthcare.gov/lower-costs/" target="_blank" rel="noopener">Healthcare.gov: Lower Your Costs &mdash; Subsidies and Cost-Sharing Reductions</a></li>
     <li><a href="https://www.kff.org/health-reform/issue-brief/explaining-health-care-reform-questions-about-health-insurance-subsidies/" target="_blank" rel="noopener">KFF: Explaining Health Insurance Subsidies</a></li>
-    <li><a href="https://www.cms.gov/marketplace/resources/data/enrollment" target="_blank" rel="noopener">CMS: ACA Marketplace Enrollment and Subsidy Data 2026</a></li>
+    <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/marketplace-products" target="_blank" rel="noopener">CMS: Marketplace Enrollment Data</a></li>
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Poverty Guidelines (FPL)</a></li>
-    <li><a href="https://www.irs.gov/affordable-care-act/individuals-and-families/premium-tax-credit-the-basics" target="_blank" rel="noopener">IRS: Premium Tax Credit &mdash; The Basics</a></li>
+    <li><a href="https://www.irs.gov/affordable-care-act/individuals-and-families/the-premium-tax-credit-the-basics" target="_blank" rel="noopener">IRS: The Premium Tax Credit &mdash; The Basics</a></li>
     <li><a href="https://www.irs.gov/forms-pubs/about-form-8962" target="_blank" rel="noopener">IRS: Form 8962 &mdash; Premium Tax Credit Reconciliation</a></li>
-    <li><a href="https://www.kff.org/health-reform/state-indicator/medicaid-expansion-status/" target="_blank" rel="noopener">KFF: Medicaid Expansion Status by State</a></li>
+    <li><a href="https://www.kff.org/medicaid/status-of-state-medicaid-expansion-decisions/" target="_blank" rel="noopener">KFF: Status of State Medicaid Expansion Decisions</a></li>
 </ul>
 
 <div class="cta-box">

@@ -43,7 +43,6 @@ register("pet-scan-cost", {
         <li><a href="#insurance-prior-auth">Insurance coverage and prior authorization</a></li>
         <li><a href="#medicare-coverage">Medicare PET scan coverage rules</a></li>
         <li><a href="#denial-appeal">How to appeal a PET scan denial</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -105,7 +104,8 @@ register("pet-scan-cost", {
 <p>PET scan bills are complex because they include a professional component (physician interpretation), a technical component (facility and equipment), and a separate tracer charge. Here is what a hospital outpatient bill typically looks like:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; St. Carmine Cancer Center Outpatient &mdash; Date of Service: 03/02/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 03/02/2026</div>
     <div class="line-item flagged"><span>78816 &mdash; PET Scan, whole body (Technical Component) &nbsp; &#9888; <em>Warning: markup 2.6x Medicare rate of $2,480</em></span><span>$6,450.00</span></div>
     <div class="line-item"><span>78816 &mdash; PET Scan, whole body (Professional / Nuclear Medicine Read)</span><span>$380.00</span></div>
     <div class="line-item flagged"><span>A9552 &mdash; FDG Tracer (Fluorodeoxyglucose F-18) &nbsp; &#9888; <em>Verify dose and units billed match order</em></span><span>$750.00</span></div>
@@ -170,20 +170,9 @@ register("pet-scan-cost", {
     <li><strong>Escalate to external review.</strong> If your internal appeal is denied, the ACA guarantees your right to an independent external review by a third-party organization.</li>
 </ol>
 
-<h2 id="case-study">7. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Lung cancer PET scan denied for wrong CPT code &mdash; appeal saves $6,450</h3>
-    <p>A 67-year-old retired teacher in Arizona was diagnosed with non-small cell lung cancer and her oncologist ordered a whole-body PET scan for staging (CPT 78816). Her oncologist&rsquo;s office obtained prior authorization&mdash;but accidentally listed CPT 78815 (skull base to mid-thigh) instead of CPT 78816 (whole body with limited area). The hospital performed the scan under CPT 78816 as ordered. The insurer denied the claim: &ldquo;Service billed does not match authorized service.&rdquo; Total denied: <strong>$6,450</strong>.</p>
-    <p>She uploaded the denial to BillKarma, which flagged the CPT code mismatch as the sole denial reason. Her oncologist&rsquo;s office filed a corrected PA for CPT 78816 and submitted a one-page appeal explaining the clerical error, citing the original clinical notes and NCCN staging guidelines. The insurer reversed the denial within 14 days. <strong>Amount recovered: $6,450.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Freestanding center saves $3,200 vs. hospital for cancer restaging PET</h3>
-    <p>A 58-year-old with lymphoma in Illinois needed a restaging PET scan (CPT 78816) three months after completing chemotherapy. His oncologist&rsquo;s scheduler booked the scan at the affiliated hospital cancer center. Pre-service cost estimate: $5,800 total charge, $2,900 patient responsibility after insurance.</p>
-    <p>After searching BillKarma&rsquo;s directory, he found a freestanding nuclear medicine center 8 miles away that was in-network with his plan. Their allowed amount for CPT 78816: <strong>$2,650</strong>. His patient responsibility: $1,325 (50% coinsurance, same plan). He rescheduled. <strong>Total savings: $1,575.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Got a PET scan denial or an inflated bill?</strong> <a href="/scan">Upload your EOB or itemized bill to BillKarma</a>&mdash;we identify denial reason codes, CPT code mismatches, and unbundled charges, and generate a customized appeal letter in minutes.
@@ -217,11 +206,11 @@ register("pet-scan-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/ncd" target="_blank" rel="noopener">CMS National Coverage Determinations: PET Scans (NCD 220.6)</a></li>
+    <li><a href="https://www.cms.gov/medicare-coverage-database/search.aspx" target="_blank" rel="noopener">CMS: Medicare Coverage Database</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Nuclear Medicine</a></li>
     <li><a href="https://www.nccn.org/guidelines/guidelines-detail" target="_blank" rel="noopener">NCCN Clinical Practice Guidelines: Imaging in Oncology</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/prior-authorization-in-medicare-advantage/" target="_blank" rel="noopener">KFF: Prior Authorization in Medicare Advantage</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
+    <li><a href="https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/" target="_blank" rel="noopener">KFF: Medicare Advantage Prior Authorization Determinations in 2024</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
 </ul>
 """,
 })

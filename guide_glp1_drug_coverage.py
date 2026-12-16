@@ -50,7 +50,6 @@ register("glp1-drug-coverage", {
     <li><a href="#how-to-appeal">How to appeal a GLP-1 denial &mdash; step by step</a></li>
     <li><a href="#documentation">Documentation you need for a successful appeal</a></li>
     <li><a href="#cost-reduction">Cost reduction: coupons, Part D plans, and alternatives</a></li>
-    <li><a href="#case-studies">Case studies</a></li>
     <li><a href="#faq">Frequently asked questions</a></li>
     <li><a href="#sources">Sources</a></li>
   </ol>
@@ -226,9 +225,10 @@ a denied Wegovy claim showing two common problems: a prior authorization hold an
 formulary exclusion.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <div class="bill-header">
-    Explanation of Benefits &mdash; Sample Patient: Jane M.<br>
-    Plan: BlueCross PPO Select &mdash; Employer Group Plan<br>
+    Explanation of Benefits &mdash; Sample Patient<br>
+    Plan: Sample PPO &mdash; Employer Group Plan<br>
     Date of Service: 2026-01-15 &nbsp;|&nbsp; Processed: 2026-01-22<br>
     Pharmacy: Central Pharmacy #1042
   </div>
@@ -452,8 +452,7 @@ them in-office), the facility fee and drug administration charge can vary enormo
 Use <a href="/hospitals/">BillKarma&rsquo;s hospital pricing data</a> to compare drug administration
 costs at facilities near you before committing to a specific clinic.</p>
 
-<h2 id="case-studies">9. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway">
   <strong>See what GLP-1 drug administration costs at hospitals near you.</strong>
@@ -462,59 +461,8 @@ costs at facilities near you before committing to a specific clinic.</p>
   price comparison tool</a> to find lower-cost providers in your area before your next appointment.
 </div>
 
-<div class="case-study">
-  <h3>Case Study 1: Diabetic patient denied Ozempic due to wrong NDC</h3>
-  <p>A 58-year-old patient with well-documented type 2 diabetes received a prescription for Ozempic
-  (semaglutide 1 mg) from her endocrinologist. Her pharmacy submitted the claim with NDC
-  <code>0169-4060-13</code> (the 1 mg pen). Her insurer processed the claim under a different
-  NDC prefix and returned a denial: &ldquo;NDC not on formulary.&rdquo; Her correct Ozempic
-  NDC was covered &mdash; the pharmacy had entered a transcription error from the package label.</p>
-  <p>Her pharmacist verified the NDC against the current Novo Nordisk NDC directory, corrected
-  the claim to <code>0169-4060-13</code>, and resubmitted. The corrected claim paid within
-  four days at a $45 specialty copay. <strong>Result: $936 monthly bill reduced to $45 copay.
-  No formal appeal required &mdash; just a corrected NDC resubmission.</strong></p>
-  <p><em>Key lesson: Always ask the pharmacy to verify the NDC on file against the physical
-  package before assuming a denial is coverage-related. Technical billing errors cause a
-  significant portion of GLP-1 denials.</em></p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study 2: Patient with obesity wins Wegovy appeal using BMI and comorbidity documentation</h3>
-  <p>A 44-year-old patient with a BMI of 31 and diagnosed hypertension was prescribed Wegovy by
-  her primary care physician. Her large employer&rsquo;s self-funded plan initially covered GLP-1
-  drugs for obesity, but her prior authorization was denied with the reason: &ldquo;Medical
-  necessity criteria not met &mdash; documentation insufficient.&rdquo; Her doctor&rsquo;s office
-  had submitted the request without attaching her blood pressure records or any documentation of
-  a prior weight-loss attempt.</p>
-  <p>She contacted her doctor&rsquo;s office and asked them to resubmit the appeal with: (1) a
-  clinical note documenting her BMI of 31 measured at the office visit, (2) blood pressure records
-  confirming her hypertension diagnosis, and (3) a letter from her doctor referencing the 12 months
-  of supervised diet modification she had attempted under the care of a registered dietitian.
-  The insurer&rsquo;s medical director approved the PA on peer-to-peer review.
-  <strong>Result: Wegovy approved. Monthly cost: $50 specialty copay versus $1,349 list price.</strong></p>
-  <p><em>Key lesson: Most GLP-1 medical necessity denials are won by documenting what the plan&rsquo;s
-  own criteria require &mdash; BMI, comorbidity, and prior treatment history. The clinical facts
-  were never in dispute; only the paperwork was missing.</em></p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study 3: Patient reduces cost by $900/month through a telehealth GLP-1 program</h3>
-  <p>A 39-year-old patient with a BMI of 33 and no diabetes diagnosis had his Wegovy PA denied
-  because his employer dropped GLP-1 obesity coverage effective January 2026. His internal appeal
-  was denied &mdash; the exclusion was a plan design decision, not a medical necessity determination,
-  and his employer&rsquo;s self-funded plan has broad discretion over formulary choices under ERISA.
-  External review was available but unlikely to succeed given the categorical exclusion.</p>
-  <p>He enrolled in a telehealth weight management platform that contracts directly with a
-  compounding pharmacy for tirzepatide (the active ingredient in Zepbound) at $349/month through
-  their program &mdash; compared to $1,069 list price at retail. He also applied for Eli Lilly&rsquo;s
-  direct patient savings program and qualified for a further discount. His net monthly cost dropped
-  to approximately $349 from $1,069.
-  <strong>Result: $720/month in savings through a cash-pay telehealth program after appeal failed.</strong></p>
-  <p><em>Key lesson: When a categorical plan exclusion blocks the appeal path, the cost-reduction
-  route &mdash; manufacturer savings programs, telehealth platforms, and transparent-pricing pharmacies
-  &mdash; can still produce significant savings. Always verify the current legal status of compounded
-  versions before use, as FDA policy continues to evolve.</em></p>
-</div>
 
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -579,9 +527,8 @@ costs at facilities near you before committing to a specific clinic.</p>
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-  <li><a href="https://www.fda.gov/drugs/new-drugs-fda-cders-new-molecular-entities-and-new-therapeutic-biological-products/drug-approvals-and-databases" target="_blank" rel="noopener">FDA: Drug Approvals Database &mdash; Ozempic (2017), Wegovy (2021), Mounjaro (2022), Zepbound (2023)</a></li>
-  <li><a href="https://www.cms.gov/medicare/coverage/prescription-drug-coverage/part-d-formulary" target="_blank" rel="noopener">CMS: Medicare Part D Formulary and Coverage Rules (2025&ndash;2026)</a></li>
-  <li><a href="https://www.kff.org/health-costs/press-release/most-large-employers-cover-glp-1s-for-diabetes-but-fewer-cover-them-for-weight-loss/" target="_blank" rel="noopener">KFF: Large Employer GLP-1 Coverage Survey (2024)</a></li>
+  <li><a href="https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover" target="_blank" rel="noopener">Medicare.gov: What Drug Plans Cover</a></li>
+  <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
   <li><a href="https://www.goodrx.com/ozempic" target="_blank" rel="noopener">GoodRx: Ozempic, Wegovy, Mounjaro, Zepbound Pricing (February 2026)</a></li>
   <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2032183" target="_blank" rel="noopener">NEJM: STEP 1 Trial &mdash; Semaglutide 2.4 mg for Obesity (Wilding et al., 2021)</a></li>
   <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2307563" target="_blank" rel="noopener">NEJM: SELECT Trial &mdash; Semaglutide and Cardiovascular Outcomes in Obesity (Lincoff et al., 2023)</a></li>

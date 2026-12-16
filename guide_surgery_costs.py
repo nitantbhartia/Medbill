@@ -44,10 +44,9 @@ register("how-much-does-surgery-cost", {
         <li><a href="#whats-on-a-surgery-bill">What&rsquo;s on a surgery bill (the 6 components)</a></li>
         <li><a href="#common-surgery-costs">Common outpatient surgery costs</a></li>
         <li><a href="#hospital-vs-asc">Hospital vs. ambulatory surgery center</a></li>
-        <li><a href="#real-surgery-bill">A real surgery bill, annotated</a></li>
+        <li><a href="#sample-surgery-bill">A sample surgery bill, annotated</a></li>
         <li><a href="#anesthesia-billing">Understanding anesthesia billing</a></li>
         <li><a href="#lower-your-cost">5 ways to lower your surgery cost</a></li>
-        <li><a href="#case-studies">Savings examples: 3 case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -126,12 +125,13 @@ register("how-much-does-surgery-cost", {
     <strong>Always ask your surgeon: &ldquo;Can this be done at an ambulatory surgery center?&rdquo;</strong> Many surgeons operate at both hospitals and ASCs. If the procedure can safely be performed at an ASC, switching locations could save you $5,000&ndash;$25,000 with no difference in the quality of care.
 </div>
 
-<h2 id="real-surgery-bill">4. A real surgery bill, annotated</h2>
+<h2 id="sample-surgery-bill">4. A sample surgery bill, annotated</h2>
 
-<p>Here&rsquo;s what an actual outpatient knee arthroscopy bill looks like at a hospital. This is an example bill structure with typical charges. We&rsquo;ve flagged the areas where costs are inflated.</p>
+<p>Here&rsquo;s what an outpatient knee arthroscopy bill can look like at a hospital. This is an example bill structure with typical charges. We&rsquo;ve flagged the areas where costs are inflated.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Summit Medical Center &mdash; Date of Service: 01/10/2026 &mdash; Outpatient Knee Arthroscopy</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/10/2026 &mdash; Outpatient Knee Arthroscopy</div>
     <div class="line-item flagged">
         <span>29881 &mdash; Arthroscopy, knee, surgical; meniscectomy (facility fee) &nbsp; &#9888; <em>Facility fee is 3.5x Medicare&rsquo;s facility rate</em></span>
         <span>$12,800.00</span>
@@ -200,13 +200,6 @@ register("how-much-does-surgery-cost", {
 
 <p><strong>Common anesthesia billing error:</strong> billing for more time units than the actual anesthesia duration. Anesthesia time starts when the anesthesiologist begins preparing the patient and ends when the patient is transferred to recovery. This is documented in the operative report.</p>
 
-<div class="case-study">
-    <h3>Case study: Overbilled anesthesia time</h3>
-    <p>A patient had outpatient knee arthroscopy and was billed for <strong>90 minutes of anesthesia</strong> (6 time units at $185 per unit = $1,110 in time charges). The surgical procedure lasted 45 minutes. The patient requested the operative report, which showed anesthesia start time of 10:15 AM and end time of 11:05 AM&mdash;<strong>50 minutes of actual anesthesia time</strong>, or 4 time units (rounding up the partial unit).</p>
-    <p><strong>Billed:</strong> 6 time units &times; $185 = $1,110 in time charges</p>
-    <p><strong>Correct:</strong> 4 time units &times; $185 = $740 in time charges</p>
-    <p><strong>Overcharge: $370.</strong> Combined with the base unit charges, the patient was overbilled by approximately <strong>$450</strong> total on anesthesia alone.</p>
-</div>
 
 <p><strong>How to verify your anesthesia charges:</strong></p>
 
@@ -245,36 +238,14 @@ register("how-much-does-surgery-cost", {
     <strong>Already received your surgery bill?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we scan every line item against Medicare rates and identify specific charges you can dispute to reduce what you owe.
 </div>
 
-<h2 id="case-studies">7. Savings examples: 3 case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway">
     <strong>Think your surgery bill might have errors?</strong> <a href="/scan">Scan your itemized bill with BillKarma</a> &mdash; patients who find billing errors save an average of $1,200 per disputed surgery claim.
 </div>
 
-<div class="case-study">
-    <h3>Case study 1: Gallbladder removal &mdash; hospital vs. ASC</h3>
-    <p><strong>Situation:</strong> Patient needed a laparoscopic gallbladder removal (CPT 47562). The surgeon&rsquo;s hospital quoted <strong>$38,000</strong> for the procedure.</p>
-    <p><strong>Action:</strong> The patient asked the surgeon if the procedure could be done at an ambulatory surgery center. The surgeon had privileges at an ASC 10 miles away.</p>
-    <p><strong>Result:</strong> Same surgeon, same procedure, at an ASC: <strong>$12,500</strong>. The surgery went smoothly, and the patient went home the same day&mdash;exactly as they would have from the hospital.</p>
-    <p><strong>Savings: $25,500.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study 2: Hernia repair &mdash; billing errors found</h3>
-    <p><strong>Situation:</strong> Patient received a bill for <strong>$28,000</strong> for an inguinal hernia repair (CPT 49505) at a hospital outpatient department.</p>
-    <p><strong>Action:</strong> The patient <a href="/scan">uploaded the bill to BillKarma</a>. The analysis found two issues: the facility fee was <strong>8x the Medicare facility rate</strong>, and the anesthesia was billed for 30 minutes more than the operative report supported.</p>
-    <p><strong>Result:</strong> The patient <a href="/guides/how-to-dispute-a-medical-bill/">filed a dispute</a> citing the anesthesia time discrepancy and requested a reduction in the facility fee based on Medicare benchmarks. After two rounds of communication, the bill was reduced to <strong>$18,200</strong>.</p>
-    <p><strong>Savings: $9,800.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study 3: Colonoscopy &mdash; uninsured patient negotiation</h3>
-    <p><strong>Situation:</strong> An uninsured patient was quoted <strong>$8,400</strong> for a colonoscopy with biopsy (CPT 45380) at a hospital outpatient department.</p>
-    <p><strong>Action:</strong> The patient asked for the self-pay discount and received 40% off, bringing the price to $5,040. They then researched the Medicare rate ($1,200) and called back to negotiate further, using the Medicare rate as an anchor point.</p>
-    <p><strong>Result:</strong> The hospital agreed to <strong>$3,200</strong>&mdash;approximately 2.7x the Medicare rate, which is within the range of what commercial insurance companies typically pay.</p>
-    <p><strong>Savings: $5,200.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -317,7 +288,6 @@ register("how-much-does-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS Ambulatory Surgical Center (ASC) Payment System &mdash; 2026 Final Rule</a></li>
     <li><a href="https://hcup-us.ahrq.gov/" target="_blank" rel="noopener">AHRQ Healthcare Cost and Utilization Project (HCUP) &mdash; Surgery Cost Statistics</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.asahq.org/standards-and-practice-parameters/statement-on-anesthesia-care-team" target="_blank" rel="noopener">American Society of Anesthesiologists: Anesthesia Billing and Base Unit Values</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Act &mdash; CMS</a></li>
 </ul>
 """,

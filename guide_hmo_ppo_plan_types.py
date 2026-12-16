@@ -159,6 +159,7 @@ register("hmo-ppo-epo-hdhp-plan-types", {
 <p>The key benefit: HDHPs pair with a <strong>Health Savings Account (HSA)</strong>. HSA contributions are pre-tax, grow tax-free, and are withdrawn tax-free for qualified medical expenses. For a person in the 22% federal tax bracket, the tax benefit alone on a $4,300 HSA contribution saves $946 per year.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">HDHP vs. PPO &mdash; Annual Cost Comparison (Individual, Moderate Health Use)</div>
     <div class="line-item">
         <span>PPO: monthly premium &times; 12</span>
@@ -216,14 +217,6 @@ register("hmo-ppo-epo-hdhp-plan-types", {
     </li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Checking in-network status saves $3,800</h3>
-    <p><strong>Situation:</strong> Priya was switching employers and comparing two plans during open enrollment. Plan A was an EPO with a $280/month premium. Plan B was a PPO with a $420/month premium ($1,680/year more expensive).</p>
-    <p><strong>Her research:</strong> She called her rheumatologist&rsquo;s office and confirmed the specialist did not participate in Plan A&rsquo;s EPO network. She sees this specialist four times per year at $650 per visit (allowed amount). On Plan A, those visits would cost $2,600 out of pocket with no coverage. On Plan B, after meeting a $1,500 deductible, the remaining three visits would be split 80/20 &mdash; costing her roughly $390 in coinsurance.</p>
-    <p><strong>Result:</strong> The PPO cost $1,680 more in premiums but saved her $2,210 in specialist costs, for a <strong>net savings of $530</strong>. The &ldquo;expensive&rdquo; plan was actually cheaper. She also <a href="/scan">scanned her specialist bills</a> and found one duplicate charge for $320 that was corrected before payment.</p>
-</div>
 
 <div class="key-takeaway">
     <strong>The premium is not the price of the plan.</strong> The true cost is (monthly premium &times; 12) + your expected cost-sharing. Always run this calculation for each plan you are comparing before enrolling. If your medical costs are hard to predict, estimate both a low-use year and a high-use year to see which plan performs better across scenarios.

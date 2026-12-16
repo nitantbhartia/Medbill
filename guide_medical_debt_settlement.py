@@ -20,7 +20,7 @@ register("settle-medical-debt-collections", {
         },
         {
             "q": "Will settling medical debt hurt my credit score?",
-            "a": "Since 2023, paid medical collections are automatically removed from credit reports. This means settling a medical debt will result in the tradeline being removed, which helps your credit. Settling is better for your credit than leaving the debt unpaid. The CFPB's 2025 rule goes further, removing most medical debt from credit reports entirely.",
+            "a": "Since 2023, paid medical collections are automatically removed from credit reports. This means settling a medical debt will result in the tradeline being removed, which helps your credit. Settling is better for your credit than leaving the debt unpaid. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025.",
         },
         {
             "q": "Should I settle medical debt or pay in full?",
@@ -43,7 +43,6 @@ register("settle-medical-debt-collections", {
         <li><a href="#settlement-letter">Settlement letter annotated</a></li>
         <li><a href="#negotiation-scripts">Negotiation scripts that work</a></li>
         <li><a href="#protecting-yourself">Protecting yourself during settlement</a></li>
-        <li><a href="#case-studies">Real settlement outcomes</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -193,27 +192,6 @@ register("settle-medical-debt-collections", {
     <strong>Research the original hospital.</strong> Our <a href="/hospitals/">hospital directory</a> shows billing grades, markups, and charity care details &mdash; if the hospital charges 4x Medicare rates, you can argue the original bill was inflated, which supports a lower settlement.
 </div>
 
-<h2 id="case-studies">7. Real settlement outcomes</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case 1: $6,200 ER collection — settled for $1,860 (30%)</h3>
-    <p>A patient's ER visit for chest pain (CPT 99285, 71046, 80053, 93010) was billed at $6,200 and sent to collections. They <a href="/scan">uploaded the original bill to BillKarma</a> and found the total Medicare value was $980. They sent a settlement letter offering $1,240 (20%), citing the Medicare comparison. The collector countered at $2,480. They agreed at $1,860 (30%).</p>
-    <p><strong>Total savings: $4,340 (70%). Paid via cashier's check after written agreement received.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case 2: $3,400 lab collection — settled for $680 (20%) near SOL</h3>
-    <p>A $3,400 lab bill from 2022 was in collections. The patient checked the <a href="/statute-of-limitations">SOL calculator</a> — the debt was 8 months from expiring in their state (California — 4 years on written contracts). They sent a settlement letter offering $510 (15%), citing the approaching SOL. The collector accepted $680 (20%).</p>
-    <p><strong>Total savings: $2,720 (80%). SOL leverage made the difference.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case 3: $8,900 surgery collection — charity care + settlement = $890 total</h3>
-    <p>A $8,900 surgery bill went to collections. The patient applied for <a href="/guides/hospital-financial-assistance-charity-care/">charity care</a> at the original nonprofit hospital. With a household income at 240% FPL, they received a 60% write-off, reducing the valid balance to $3,560. They then sent a settlement letter to the collector for the corrected amount, offering $890 (25% of $3,560). The collector accepted.</p>
-    <p><strong>Total paid: $890 on an $8,900 original collection. Total savings: $8,010 (90%).</strong></p>
-</div>
-
 {_embed(mode="cost", title="What does Medicare pay for your services?", subtitle="Enter a CPT code to see the fair rate.")}
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -231,7 +209,7 @@ register("settle-medical-debt-collections", {
 
     <div class="faq-item">
         <h3>Will settling medical debt hurt my credit score?</h3>
-        <p>Settling helps your credit. Since 2023, paid and settled medical collections are automatically removed from credit reports. There is no credit difference between paying in full and settling for less. The CFPB's 2025 rule removes most medical debt from reports entirely.</p>
+        <p>Settling helps your credit. Since 2023, paid and settled medical collections are automatically removed from credit reports. There is no credit difference between paying in full and settling for less. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025.</p>
     </div>
 
     <div class="faq-item">
@@ -248,10 +226,10 @@ register("settle-medical-debt-collections", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ftc.gov/reports/structure-and-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: Structure and Practices of the Debt Buying Industry — Purchase Prices</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Credit Reporting Changes</a></li>
+    <li><a href="https://www.ftc.gov/reports/structure-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: The Structure and Practices of the Debt Buying Industry</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt and Credit Score Changes (2023)</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (Full Text)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act (Full Text)</a></li>
     <li><a href="https://www.irs.gov/taxtopics/tc431" target="_blank" rel="noopener">IRS: Topic 431 — Canceled Debt and Form 1099-C</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
 </ul>

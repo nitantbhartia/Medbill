@@ -57,6 +57,7 @@ register("out-of-pocket-maximum", {
 <p>It protects you from catastrophic medical debt. Without an OOP max, a patient facing $250,000 in cancer treatment at 20% coinsurance would owe $50,000. With a $9,450 OOP max, their exposure is capped at $9,450 regardless of how much care they receive.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">How the OOP Max Works &mdash; Cancer Treatment Year &mdash; $3,000 Deductible / 20% Coinsurance / $9,450 OOP Max</div>
     <div class="line-item">
         <span>Total covered in-network treatment (allowed amounts)</span>
@@ -102,7 +103,7 @@ register("out-of-pocket-maximum", {
 
 <p>These are <strong>ceilings, not targets.</strong> Many plans set their OOP max below the ACA limit. Check your Summary of Benefits and Coverage for your plan&rsquo;s specific number. Out-of-network costs often have a <strong>separate, higher OOP max</strong> &mdash; or no cap at all &mdash; because they fall under different cost-sharing rules.</p>
 
-<p><strong>Medicare note:</strong> The standard Medicare Part D out-of-pocket cap for 2026 is <strong>$2,000</strong> under the Inflation Reduction Act. After $2,000 in out-of-pocket drug costs, Part D covers 100% for the rest of the year. Original Medicare Parts A and B have no unified OOP max without a Medigap supplement.</p>
+<p><strong>Medicare note:</strong> The standard Medicare Part D out-of-pocket cap for 2026 is <strong>$2,100</strong> under the Inflation Reduction Act. After $2,100 in out-of-pocket drug costs, Part D covers 100% for the rest of the year. Original Medicare Parts A and B have no unified OOP max without a Medigap supplement.</p>
 
 <h2 id="what-counts">3. What counts toward your OOP max</h2>
 
@@ -167,14 +168,6 @@ register("out-of-pocket-maximum", {
     <li><strong>Audit your bills before and after hitting OOP max.</strong> Billing errors can push you over your OOP max unnecessarily. <a href="/fight-debt">If you&rsquo;ve been overbilled, BillKarma can help you dispute the charges.</a></li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Strategic scheduling saves $4,100</h3>
-    <p><strong>Situation:</strong> James has Type 1 diabetes and reliably hits his $8,700 OOP max every year by August. He needs elective physical therapy for a knee injury (5 sessions at $400 each = $2,000) and a covered dental procedure ($800).</p>
-    <p><strong>His choice:</strong> He schedules both in September, after already hitting his OOP max. Both are covered at 100% &mdash; cost to James: $0 instead of $2,800. He also scanned his EOBs and found $1,300 in processing errors that had incorrectly counted OON charges toward his in-network OOP max, catching the error before it inflated future bills.</p>
-    <p><strong>Total savings from planning and auditing: $4,100.</strong></p>
-</div>
 
 <h2 id="tracking">8. How to track your OOP max progress</h2>
 

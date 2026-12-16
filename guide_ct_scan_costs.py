@@ -45,7 +45,6 @@ register("ct-scan-costs", {
         <li><a href="#er-ct-markups">How ER CT scans get marked up</a></li>
         <li><a href="#get-ct-cheaper">How to get a CT scan cheaper</a></li>
         <li><a href="#dispute-ct">Disputing inflated CT charges</a></li>
-        <li><a href="#case-studies">Illustrative case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -112,7 +111,8 @@ register("ct-scan-costs", {
 <p>CT scan bills from hospital outpatient departments commonly include three to five separate charges. Here&rsquo;s an annotated example of a hospital CT bill with common problem charges flagged:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Valley General Hospital Outpatient &mdash; Date of Service: 03/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 03/15/2026</div>
     <div class="line-item flagged"><span>74177 &mdash; CT Abdomen/Pelvis w/ Contrast (Technical Component) &nbsp; &#9888; <em>Warning: markup 12.7x Medicare rate of $267</em></span><span>$3,390.00</span></div>
     <div class="line-item"><span>74177 &mdash; CT Abdomen/Pelvis w/ Contrast (Professional/Radiology Read)</span><span>$280.00</span></div>
     <div class="line-item flagged"><span>Q9967 &mdash; Contrast Material, Low-Osmolar, per mL &nbsp; &#9888; <em>Warning: 120 mL billed; verify dose with nursing notes</em></span><span>$420.00</span></div>
@@ -191,26 +191,10 @@ register("ct-scan-costs", {
     <li><strong>Escalate to patient advocate or financial assistance.</strong> If the billing department won&rsquo;t negotiate, ask to speak with the hospital&rsquo;s patient financial advocate. Nonprofit hospitals must offer charity care and financial assistance programs. Our guide on <a href="/guides/how-to-get-medical-bills-reduced/">getting medical bills reduced</a> has the full script.</li>
 </ol>
 
-<h2 id="case-studies">9. Illustrative case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>ER CT scan dispute &mdash; E&amp;M level corrected, saving $1,800</h3>
-    <p>A 38-year-old man in Georgia went to the ER for abdominal pain. He received a CT abdomen/pelvis with contrast (CPT 74177). His itemized bill included a Level 5 E&amp;M code (99285) at $980, a facility fee of $1,150, and a technical CT fee of $3,200. Total charged: <strong>$5,970</strong>.</p>
-    <p>He uploaded the bill to BillKarma, which flagged the Level 5 E&amp;M as inconsistent with his documented visit (he was evaluated and discharged within two hours with no procedures). He submitted a written dispute citing that a Level 3 E&amp;M (99283) was more appropriate. The hospital agreed and reduced the E&amp;M to $380. Combined with a 25% reduction on the technical fee after citing Medicare rates, his final bill was <strong>$4,170</strong>. <strong>Total savings: $1,800.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>CT chest comparison shopping &mdash; $2,700 difference in same city</h3>
-    <p>A 55-year-old woman in Arizona was ordered a CT chest without contrast (CPT 71250) for a lung nodule follow-up. Her pulmonologist&rsquo;s office defaulted to the affiliated hospital. The hospital&rsquo;s cash price: <strong>$2,900</strong>. Her insurance&rsquo;s allowed amount: $1,400.</p>
-    <p>She used BillKarma&rsquo;s hospital pricing directory to find two freestanding imaging centers within 10 miles. Center A quoted $270 cash. Center B quoted $310 through her insurance. She chose Center B to keep the cost counting toward her deductible. <strong>Total savings vs. hospital: $1,090.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>CT insurance denial appeal &mdash; prior authorization overturned</h3>
-    <p>A 47-year-old man in Illinois had a CT abdomen/pelvis (CPT 74178) ordered after an ER visit. His insurer denied the claim, saying prior authorization had not been obtained. The hospital bill: <strong>$5,400</strong>.</p>
-    <p>Using our <a href="/guides/insurance-denial-appeal/">insurance denial appeal guide</a>, he submitted a Level 1 appeal with supporting documentation from his ER physician explaining the urgent nature of the scan. The insurer overturned the denial on appeal, processed the claim, and his final responsibility was his $500 deductible. <strong>Total savings: $4,900.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Unsure if your CT scan charges are fair?</strong> <a href="/calculator">Use the BillKarma calculator</a> &mdash; enter the CPT code and your charged amount to see exactly how your bill compares to what Medicare and other payers typically pay.
@@ -247,9 +231,9 @@ register("ct-scan-costs", {
     <li><a href="https://healthcostinstitute.org/" target="_blank" rel="noopener">Health Care Cost Institute (HCCI): Hospital Outpatient Spending Data</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Radiology</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) 2026</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/prices-paid-to-hospitals-by-private-health-plans/" target="_blank" rel="noopener">KFF: Prices Paid to Hospitals by Private Health Plans</a></li>
+    <li><a href="https://www.kff.org/health-costs/hospital-prices-have-risen-much-faster-for-private-insurance-than-medicare-since-2019/" target="_blank" rel="noopener">KFF: Hospital Prices for Private Insurance and Medicare</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: Healthcare Cost and Utilization Project (HCUP)</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule Enforcement</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
 </ul>
 """,
 })

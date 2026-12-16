@@ -210,10 +210,7 @@ register("hair-loss-treatment-cost", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.cms.gov/medicare/coverage/durable-medical-equipment-coverage/wig-hair-prosthesis" target="_blank" rel="noopener">CMS: Medicare Coverage for Cranial Prostheses (A9282)</a></li>
-    <li><a href="https://www.naaf.org/resource/insurance-coverage-for-alopecia-areata/" target="_blank" rel="noopener">National Alopecia Areata Foundation: Insurance Coverage Guide</a></li>
-    <li><a href="https://www.aad.org/public/diseases/hair-loss/treatment/alopecia-areata" target="_blank" rel="noopener">American Academy of Dermatology: Alopecia Areata Treatment Overview</a></li>
-    <li><a href="https://www.fda.gov/drugs/drug-approvals-and-databases/drug-approvals-alopecia-areata" target="_blank" rel="noopener">FDA: Drug Approvals for Alopecia Areata (baricitinib, ritlecitinib)</a></li>
+    <li><a href="https://www.aad.org/public/diseases/hair-loss/types/alopecia/treatment" target="_blank" rel="noopener">American Academy of Dermatology: Alopecia Areata Diagnosis and Treatment</a></li>
 </ul>
 """,
 })

@@ -43,7 +43,6 @@ register("hospital-payment-plans", {
         <li><a href="#payment-plan-example">Annotated payment plan agreement</a></li>
         <li><a href="#what-to-watch">What to watch for in the fine print</a></li>
         <li><a href="#reduce-first">Reduce the bill before setting up the plan</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -125,13 +124,14 @@ register("hospital-payment-plans", {
 <h2 id="payment-plan-example">4. Annotated payment plan agreement</h2>
 
 <div class="bill-example">
-    <div class="bill-header">PAYMENT PLAN AGREEMENT — Summit Health Medical Center</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">PAYMENT PLAN AGREEMENT — Sample Hospital</div>
     <div class="line-item">
         <span>Patient: [Your Name]</span>
         <span></span>
     </div>
     <div class="line-item">
-        <span>Account Number: SH-2026-10482</span>
+        <span>Account Number: [number]</span>
         <span></span>
     </div>
     <div class="line-item">
@@ -189,26 +189,10 @@ register("hospital-payment-plans", {
     <strong>Find out what your hospital offers.</strong> Our <a href="/hospitals/">hospital directory</a> lists each facility's nonprofit status, charity care income thresholds, and financial assistance policies &mdash; know what you qualify for before negotiating your payment plan.
 </div>
 
-<h2 id="case-studies">7. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $12,000 surgery bill — 60% charity care, $200/month on the rest</h3>
-    <p>A patient with a household income of $42,000 (family of three, ~270% FPL) received a $12,000 bill for gallbladder surgery at a nonprofit hospital. They applied for financial assistance and received a 60% write-off, reducing the balance to $4,800. They then set up a 24-month, zero-interest payment plan at $200/month.</p>
-    <p><strong>Total savings: $7,200 from charity care. Remaining $4,800 spread over 2 years at 0% interest.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $3,400 ER bill — billing errors corrected, then 12-month plan</h3>
-    <p>A patient <a href="/scan">ran their ER bill through BillKarma</a> and found $600 in duplicate charges (CPT 36415 venipuncture billed twice and a duplicate facility fee). After disputing, the corrected balance was $2,800. The patient set up a 12-month plan at $233/month, zero interest.</p>
-    <p><strong>Total savings: $600 from error correction. $2,800 paid over 12 months at 0%.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $6,800 imaging bill — negotiated to $3,400, then payment plan</h3>
-    <p>A patient's MRI and CT scan bill totaled $6,800. They looked up the Medicare rates (MRI CPT 70553: $482; CT CPT 74178: $310) and offered to pay 200% of Medicare ($1,584) as a lump sum. The hospital countered at $3,400 (50% of the original). The patient agreed and set up a 6-month plan at $567/month.</p>
-    <p><strong>Total savings: $3,400 (50%) through negotiation. Paid over 6 months at 0%.</strong></p>
-</div>
+
 
 {_embed(mode="cost", title="Look up Medicare rates for your bill", subtitle="Enter a CPT code to see what Medicare pays.")}
 
@@ -246,7 +230,7 @@ register("hospital-payment-plans", {
 <ul class="sources-list">
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Payment Plan and Financial Assistance Requirements</a></li>
     <li><a href="https://www.federalreserve.gov/publications/files/2023-report-economic-well-being-us-households-202405.pdf" target="_blank" rel="noopener">Federal Reserve: Report on the Economic Well-Being of U.S. Households (2023)</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Credit Reporting Changes</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — Medical Bill Payment Methods</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
 </ul>

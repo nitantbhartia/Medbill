@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("ohio-hospital-billing-rights", {
     "title": "Ohio Hospital Billing Rights: Charity Care",
-    "meta_description": "Ohio nonprofit hospitals must provide charity care under IRS rules, and your wages are partially protected from medical debt garnishment.",
+    "meta_description": "Ohio hospitals must give free basic care to residents at or below the poverty line. Learn the wage limits, 6-year debt limit and surprise bill rules.",
     "published": "2026-02-22",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,80 +12,86 @@ register("ohio-hospital-billing-rights", {
     "faqs": [
         {
             "q": "Do Ohio hospitals have to provide charity care?",
-            "a": "Ohio has no state law that sets mandatory income thresholds for hospital charity care. However, Ohio nonprofit hospitals must comply with IRS Section 501(r), which requires a written Financial Assistance Policy (FAP), limits on charges for qualifying low-income patients, and a 240-day window to apply after the first billing statement. Ohio nonprofit hospitals must also file IRS Form 990 Schedule H annually, reporting their charity care spending. The Ohio Attorney General has enforcement authority over hospital charitable obligations and can investigate hospitals that fail to comply with their charitable mission.",
+            "a": "Yes, for patients with very low income. Under Ohio Revised Code § 5168.14, hospitals that get state Hospital Care Assurance Program (HCAP) funds must give free basic, medically necessary hospital care to Ohio residents who are not on Medicaid and whose income is at or below the federal poverty line. If you earn more, tax-exempt hospitals must still have a written Financial Assistance Policy under federal section 501(r). You have 240 days from the first bill after you leave the hospital to apply.",
         },
         {
             "q": "Can Ohio hospitals garnish my wages for medical debt?",
-            "a": "Yes, but with limits. Under Ohio Revised Code § 2329.66, wage garnishment is permitted after a court judgment. The garnishment cannot exceed 25% of disposable income or the amount by which weekly disposable earnings exceed 30 times the federal minimum wage ($217.50/week), whichever is less. A court judgment is required before any garnishment can begin. Ohio also has a homestead exemption — your primary residence is protected from forced sale to satisfy most consumer judgments. Negotiate or apply for financial assistance before a lawsuit is filed to avoid reaching the judgment stage.",
+            "a": "Yes, but with limits. A creditor must win a court judgment first. Under Ohio Revised Code § 2329.66, garnishment cannot exceed 25% of disposable income or the amount by which weekly disposable earnings exceed 30 times the federal minimum wage ($217.50/week), whichever is less. Your home is also protected from a forced sale over a health care debt, though a lien can be collected when the home is sold. Negotiate or apply for financial assistance before a lawsuit is filed.",
         },
         {
             "q": "What is Ohio's statute of limitations on medical debt?",
-            "a": "Ohio applies a 6-year statute of limitations for open accounts (ORC § 2305.07) and an 8-year statute of limitations for written contracts. Most hospital bills involve a signed patient financial responsibility form, so the 8-year SOL typically applies. After the applicable period from the date of last payment or delinquency, the debt is time-barred and a collector cannot win a lawsuit if you raise the SOL defense. Making any payment or written acknowledgment of the debt can restart the clock.",
+            "a": "It is 6 years for most medical debt. Ohio gives a creditor 6 years to sue over a consumer transaction, whether or not it was in writing (ORC § 2305.07). Written contracts also have a 6-year limit (ORC § 2305.06). For consumer debt, the clock starts 30 days after your last charge or last payment, whichever is later. If you are sued after that, raise the time limit in your written answer.",
         },
         {
             "q": "How do I file a complaint about an Ohio hospital billing error?",
-            "a": "Start with a written dispute to the hospital's billing or patient financial services department. Under the Ohio Patients' Bill of Rights (ORC § 3702.30), you have the right to an itemized bill and to know charges in advance for non-emergency procedures. If the dispute is unresolved, file a complaint with the Ohio Department of Health for billing and patient rights violations. The Ohio Attorney General's office handles complaints about hospital charitable compliance and unfair collection practices. For insurance-related disputes, contact the Ohio Department of Insurance.",
+            "a": "Start with a written dispute to the hospital's billing or patient financial services department. Ask for an itemized bill and an explanation of each charge. For surprise bills and insurance disputes, contact the Ohio Department of Insurance. For unfair collection practices, contact the Ohio Attorney General. For federal surprise billing problems, call the No Surprises Help Desk at 1-800-985-3059.",
         },
         {
-            "q": "What is the Ohio Patients' Bill of Rights?",
-            "a": "The Ohio Patients' Bill of Rights (ORC § 3702.30) grants Ohio hospital patients several key billing and care rights: the right to receive an itemized statement of all services and charges; the right to be informed of charges for non-emergency procedures in advance; the right to have charges explained by a billing representative; the right to a formal grievance process; and the right to be treated with dignity and to receive interpreter services if needed. If a hospital violates these rights, you can file a complaint with the Ohio Department of Health.",
+            "q": "What billing rights do Ohio hospital patients have?",
+            "a": "Ohio hospitals must post their prices, including a list for common services or an online price estimator (ORC §§ 3727.32 to 3727.34). Ohio law also bans surprise bills above your in-network share for emergency care and for out-of-network care you did not choose at an in-network facility (ORC § 3902.51). If you are uninsured or paying on your own, federal law gives you a written good faith estimate for scheduled care.",
         },
     ],
     "body": f"""
-<p class="lead">Ohio&rsquo;s Patients&rsquo; Bill of Rights, IRS 501(r) requirements, and the Ohio Attorney General&rsquo;s oversight of charitable hospitals give you real tools to reduce your bill &mdash; if you know how to use them.</p>
+<p class="lead">Ohio law requires <a href="https://codes.ohio.gov/ohio-revised-code/section-5168.14" target="_blank" rel="noopener">free basic hospital care</a> for many residents at or below the poverty line. State and federal rules also limit surprise bills, wage garnishment and collection lawsuits. These rules can reduce your bill if you know how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
-        <li><a href="#charity-care">Ohio charity care: IRS rules and AG enforcement</a></li>
-        <li><a href="#patients-bill-of-rights">Ohio Patients&rsquo; Bill of Rights (ORC &sect; 3702.30)</a></li>
+        <li><a href="#charity-care">Ohio charity care: free care and federal rules</a></li>
+        <li><a href="#patients-bill-of-rights">Ohio billing rights: prices, estimates and surprise bills</a></li>
         <li><a href="#wage-garnishment">Ohio wage garnishment rules for medical debt</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on Ohio medical debt</a></li>
         <li><a href="#bill-example">Annotated Ohio outpatient surgery bill</a></li>
         <li><a href="#hopd-vs-asc">Hospital outpatient vs. ASC billing: a costly distinction</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
 </nav>
 
-<h2 id="charity-care">1. Ohio charity care: IRS rules and AG enforcement</h2>
+<h2 id="charity-care">1. Ohio charity care: free care and federal rules</h2>
 
-<p>Ohio does not have a state statute that sets mandatory charity care income thresholds equivalent to Pennsylvania&rsquo;s Act 169 or North Carolina&rsquo;s G.S. &sect; 131E-214.16. However, Ohio nonprofit hospitals are subject to two overlapping accountability frameworks that give patients meaningful rights:</p>
-
-<p><strong>IRS Section 501(r) requirements</strong> apply to all Ohio nonprofit hospitals and require:</p>
+<p><strong>Free care under state law.</strong> Ohio&rsquo;s Hospital Care Assurance Program (HCAP) pays hospitals that treat low-income patients. Under <a href="https://codes.ohio.gov/ohio-revised-code/section-5168.14" target="_blank" rel="noopener">ORC &sect; 5168.14</a>, a hospital that gets this money must give free basic, medically necessary hospital care to you if all of these are true:</p>
 
 <ul>
-    <li>A written <strong>Financial Assistance Policy (FAP)</strong> posted publicly and available on request</li>
+    <li>You live in Ohio</li>
+    <li>You are not on Medicaid</li>
+    <li>Your income is at or below the federal poverty line</li>
+</ul>
+
+<p>Your first bill and the first follow-up must tell you about this free care in writing. The hospital can ask you to apply for Medicaid first.</p>
+
+<p><strong>Federal section 501(r) rules</strong> can help if you earn more. They apply to tax-exempt hospitals and require:</p>
+
+<ul>
+    <li>A <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written Financial Assistance Policy (FAP)</a> that is widely publicized. The rule sets no income limit, so each hospital picks its own</li>
     <li>Charges to qualifying patients limited to the <strong>amounts generally billed (AGB)</strong> to insured patients &mdash; often 30&ndash;60% below chargemaster prices</li>
-    <li>Applications accepted for at least <strong>240 days</strong> after the first billing statement</li>
-    <li>No extraordinary collection actions (lawsuits, wage garnishment, liens) without first making reasonable notification efforts about financial assistance</li>
+    <li>Applications accepted for at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days</a> after the first bill sent once you leave the hospital</li>
+    <li>No extraordinary collection actions (lawsuits, wage garnishment, liens) for at least 120 days after that bill, and not before telling you about financial assistance</li>
     <li>Annual reporting of charity care spending on <strong>IRS Form 990 Schedule H</strong></li>
 </ul>
 
-<p><strong>Ohio Attorney General enforcement</strong> adds a state-level accountability layer. The Ohio AG has the authority to investigate nonprofit hospital systems for failures to maintain charitable care policies consistent with their charitable mission. Ohio hospitals that systematically fail to screen patients or advertise financial assistance programs can face AG enforcement action. This gives patients a meaningful escalation path beyond federal IRS complaints.</p>
+<p><strong>Ohio Attorney General.</strong> State law lets the Attorney General <a href="https://codes.ohio.gov/ohio-revised-code/section-109.24" target="_blank" rel="noopener">investigate how charitable trusts use their property</a>. This is general oversight of charities. It does not set billing rules or decide single bills.</p>
 
 <div class="key-takeaway">
-    <strong>Find out what your Ohio hospital is required to spend on charity care.</strong> IRS Form 990 Schedule H is a public document &mdash; search your hospital&rsquo;s name at <a href="/hospitals/">BillKarma&rsquo;s hospital directory</a> to see reported charity care figures and financial assistance policy details.
+    <strong>See how much charity care your Ohio hospital reports.</strong> IRS Form 990 Schedule H is a public document. Search your hospital&rsquo;s name at <a href="/hospitals/">BillKarma&rsquo;s hospital directory</a> to see reported charity care figures and financial assistance policy details.
 </div>
 
-<h2 id="patients-bill-of-rights">2. Ohio Patients&rsquo; Bill of Rights (ORC &sect; 3702.30)</h2>
+<h2 id="patients-bill-of-rights">2. Ohio billing rights: prices, estimates and surprise bills</h2>
 
-<p>Ohio&rsquo;s Patients&rsquo; Bill of Rights, codified at <strong>Ohio Revised Code &sect; 3702.30</strong>, grants Ohio hospital patients specific billing and care rights that hospitals are legally required to honor. Key billing-related rights include:</p>
+<p>Your billing rights in Ohio come from several laws:</p>
 
 <ul>
-    <li><strong>Right to an itemized bill</strong> &mdash; You can request a complete itemized statement of all services and charges; the hospital must provide it</li>
-    <li><strong>Right to advance notice</strong> &mdash; For non-emergency procedures, you have the right to know the charges before the procedure is performed</li>
-    <li><strong>Right to explanation</strong> &mdash; You have the right to have charges explained by a billing department representative</li>
-    <li><strong>Right to a formal grievance process</strong> &mdash; Ohio hospitals must maintain a patient grievance process and respond within a reasonable time</li>
-    <li><strong>Right to interpreter services</strong> &mdash; Ohio hospitals must provide language interpretation services at no charge</li>
+    <li><strong>Posted prices.</strong> Since April 3, 2025, <a href="https://codes.ohio.gov/ohio-revised-code/section-3727.32" target="_blank" rel="noopener">Ohio law (ORC &sect; 3727.32)</a> says hospitals must post a file with all standard charges. They must also post a consumer-friendly price list for common services or an online price estimator.</li>
+    <li><strong>No surprise bills.</strong> Under <a href="https://codes.ohio.gov/ohio-revised-code/section-3902.51" target="_blank" rel="noopener">ORC &sect; 3902.51</a>, you pay only in-network cost-sharing for emergency care. This includes out-of-network <strong>emergency ambulance</strong> care. The same limit applies to out-of-network care you did not choose at an in-network facility. These rules apply to state-regulated health plans.</li>
+    <li><strong>Federal protection.</strong> The No Surprises Act gives similar rights to people in self-funded employer plans. It does not cover ground ambulances.</li>
+    <li><strong>Estimates.</strong> If you are uninsured or paying on your own, federal law gives you a written good faith estimate before scheduled care.</li>
 </ul>
 
-<p>If a hospital denies you an itemized bill or refuses to explain charges, that is a violation of ORC &sect; 3702.30. Document the refusal in writing and file a complaint with the <strong>Ohio Department of Health</strong>.</p>
+<p>We did not find an Ohio statute that gives every hospital patient a right to an itemized bill. Ask for one anyway, in writing. If the problem is a surprise bill, contact the <a href="https://insurance.ohio.gov/consumers/surprise-billing" target="_blank" rel="noopener">Ohio Department of Insurance</a>.</p>
 
 <h2 id="wage-garnishment">3. Ohio wage garnishment rules for medical debt</h2>
 
-<p>Ohio allows wage garnishment for medical debt after a court judgment, subject to specific limits. Under <strong>ORC &sect; 2329.66</strong>, the maximum garnishment is the <em>lesser</em> of:</p>
+<p>Ohio allows wage garnishment for medical debt after a court judgment, subject to specific limits. Under <a href="https://codes.ohio.gov/ohio-revised-code/section-2329.66" target="_blank" rel="noopener">ORC &sect; 2329.66</a>, the maximum garnishment is the <em>lesser</em> of:</p>
 
 <ul>
     <li>25% of your disposable earnings per pay period, or</li>
@@ -105,20 +111,20 @@ register("ohio-hospital-billing-rights", {
     </tbody>
 </table>
 
-<p>Ohio also provides an important property protection: <strong>your primary residence (homestead) is exempt from forced sale</strong> to satisfy most consumer judgments, including medical debt judgments. Bank accounts and non-exempt property can still be levied, but collectors cannot force the sale of your home.</p>
+<p>Ohio also protects your home. <strong>Your home cannot be sold by force to pay a health care debt.</strong> But a creditor can get a lien, and the lien can be collected when the home is sold or transferred. Part of the home&rsquo;s value is protected then too. Bank accounts and other property that is not exempt can still be taken.</p>
 
 {_embed(mode="markup", title="How does your Ohio hospital bill compare to Medicare rates?", subtitle="Enter a CPT code and billed amount to see the Medicare benchmark and identify overcharges.")}
 
 <h2 id="statute-of-limitations">4. Statute of limitations on Ohio medical debt</h2>
 
-<p>Ohio applies different statutes of limitations depending on how the medical debt is classified:</p>
+<p>Ohio gives a creditor <strong>6 years</strong> to sue over most medical debt:</p>
 
 <ul>
-    <li><strong>Open account:</strong> <strong>6 years</strong> (ORC &sect; 2305.07)</li>
-    <li><strong>Written contract (signed patient financial responsibility agreement):</strong> <strong>8 years</strong></li>
+    <li><strong>Consumer transactions:</strong> 6 years, whether or not the deal was in writing (<a href="https://codes.ohio.gov/ohio-revised-code/section-2305.07" target="_blank" rel="noopener">ORC &sect; 2305.07</a>)</li>
+    <li><strong>Written contracts:</strong> 6 years (<a href="https://codes.ohio.gov/ohio-revised-code/section-2305.06" target="_blank" rel="noopener">ORC &sect; 2305.06</a>)</li>
 </ul>
 
-<p>Because most hospital admissions involve a signed patient financial responsibility form, the 8-year SOL typically governs. After 8 years from the date of last payment or delinquency, the debt is time-barred. If a collector sues on a time-barred Ohio medical debt, file a written Answer asserting the expired SOL as an affirmative defense.</p>
+<p>For consumer debt, the clock starts 30 days after your last charge or your last payment, whichever is later. That means a payment can move the start date. If a collector sues after the limit, file a written Answer and raise the time limit as a defense.</p>
 
 <div class="key-takeaway">
     <strong>Old Ohio medical debt in collections?</strong> Use our <a href="/calculator">free calculator</a> to verify whether the original charges were accurate before deciding whether to pay, negotiate, or assert the statute of limitations defense.
@@ -129,7 +135,8 @@ register("ohio-hospital-billing-rights", {
 <p>Ohio outpatient surgery bills frequently contain four categories of errors. Here is an annotated example from an Ohio hospital outpatient department (HOPD):</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Ohio Health System Outpatient Surgery Center &mdash; Date of Service: 02/03/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/03/2026</div>
     <div class="line-item flagged">
         <span>Facility Fee &mdash; Hospital Outpatient Department (HOPD) Rate &mdash; Revenue Code 0490 &nbsp; &#9888; <em>The procedure was performed in a freestanding ambulatory surgery center (ASC) that is billed under the hospital&rsquo;s license. ASC facility fees are substantially lower than HOPD rates &mdash; for this procedure, the Medicare ASC rate is $1,840 vs. the HOPD rate of $3,620. If the facility is truly a freestanding ASC, the HOPD rate may be incorrect.</em></span>
         <span>$3,620.00</span>
@@ -189,31 +196,7 @@ register("ohio-hospital-billing-rights", {
 </table>
 
 <div class="key-takeaway">
-    <strong>Ohio hospital bill with unexpected charges?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we identify HOPD vs. ASC billing discrepancies, unbundled supply charges, duplicate anesthesia, and No Surprises Act violations, then generate a dispute letter citing Ohio Patients&rsquo; Bill of Rights protections.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: $18,000 outpatient surgery bill reduced by $14,000 at Cleveland Clinic</h3>
-    <p><strong>Situation:</strong> An Ohio patient underwent elective gallbladder removal at Cleveland Clinic. Total billed: <strong>$18,000</strong>. The patient was self-employed with an income of $52,000 per year (a family of three, approximately 240% FPL). He had a high-deductible plan with a $6,500 deductible and owed the full surgical bill out of pocket.</p>
-    <p><strong>Action:</strong> The patient applied to Cleveland Clinic&rsquo;s financial assistance program. Cleveland Clinic&rsquo;s policy (publicly available on its website) offers discounts for patients up to 400% FPL on a sliding scale. At 240% FPL, the patient qualified for a 78% reduction.</p>
-    <p><strong>Outcome:</strong> Financial assistance applied a $14,040 reduction. <strong>Final bill: $3,960.</strong> Savings: $14,040.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: $2,400 HOPD facility fee disputed &mdash; procedure was performed at independent ASC</h3>
-    <p><strong>Situation:</strong> A Columbus patient had an outpatient knee procedure billed under a hospital outpatient department facility fee of $3,620. The procedure was physically performed at a facility located five miles from the main hospital campus, in a building not attached to the hospital.</p>
-    <p><strong>Action:</strong> The patient requested the facility&rsquo;s CMS certification number from the billing department and verified through the CMS Provider Enrollment lookup that the specific location was certified as an ASC, not as an HOPD. He submitted a written dispute citing the incorrect facility type and the Medicare ASC vs. HOPD rate differential.</p>
-    <p><strong>Outcome:</strong> The hospital corrected the billing to reflect the ASC rate. The facility fee was reduced from $3,620 to $1,220. <strong>Savings: $2,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: 8-year SOL defense dismissed $7,200 Ohio medical debt lawsuit</h3>
-    <p><strong>Situation:</strong> An Akron patient was sued by a medical debt collector for $7,200 on a hospital bill from January 2015. The collector filed the lawsuit in January 2025 &mdash; nine years after the original service date. The patient&rsquo;s last payment had been made in March 2016.</p>
-    <p><strong>Action:</strong> The patient filed a written Answer to the lawsuit, citing the Ohio 8-year statute of limitations for written contracts. The last payment was in March 2016; the lawsuit was filed in January 2025 &mdash; 8 years and 10 months after last payment. The SOL had expired in March 2024.</p>
-    <p><strong>Outcome:</strong> The collector did not contest the SOL defense. The court dismissed the case. <strong>Amount saved: $7,200.</strong></p>
+    <strong>Ohio hospital bill with unexpected charges?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we identify HOPD vs. ASC billing discrepancies, unbundled supply charges, duplicate anesthesia, and No Surprises Act violations, then generate a dispute letter citing the rules that apply.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -221,38 +204,43 @@ register("ohio-hospital-billing-rights", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Do Ohio hospitals have to provide charity care?</h3>
-        <p>Ohio has no state law mandating specific charity care income thresholds, but nonprofit Ohio hospitals must comply with IRS Section 501(r) &mdash; requiring a written FAP, limits on charges for qualifying patients, and a 240-day application window. The Ohio Attorney General enforces hospital charitable obligations and can investigate systems that fail to screen patients or publicize assistance programs. Major Ohio systems like Cleveland Clinic and OhioHealth extend assistance to patients up to 300&ndash;400% FPL under their own published policies.</p>
+        <p>Yes, for patients with very low income. Under <a href="https://codes.ohio.gov/ohio-revised-code/section-5168.14" target="_blank" rel="noopener">ORC &sect; 5168.14</a>, hospitals that get HCAP funds must give free basic, medically necessary care to Ohio residents at or below the poverty line who are not on Medicaid. If you earn more, tax-exempt hospitals must have a written financial assistance policy under federal rules. Each hospital sets its own income limits, and you have 240 days from the first bill after you leave to apply.</p>
     </div>
 
     <div class="faq-item">
         <h3>Can Ohio hospitals garnish my wages for medical debt?</h3>
-        <p>Yes, after a court judgment. Under ORC &sect; 2329.66, the maximum garnishment is the lesser of 25% of disposable income or the amount above 30 times the federal minimum wage ($217.50/week). A court judgment is required first &mdash; collectors cannot garnish wages without one. Your primary Ohio residence is protected from forced sale under the Ohio homestead exemption. Applying for financial assistance or negotiating a payment plan before a lawsuit is filed prevents reaching the judgment stage.</p>
+        <p>Yes, after a court judgment. Under ORC &sect; 2329.66, the maximum garnishment is the lesser of 25% of disposable income or the amount above 30 times the federal minimum wage ($217.50/week). A court judgment is required first &mdash; collectors cannot garnish wages without one. Your home is protected from forced sale over a health care debt, though a lien can be collected when you sell. Applying for financial assistance or negotiating a payment plan before a lawsuit is filed prevents reaching the judgment stage.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is Ohio&rsquo;s statute of limitations on medical debt?</h3>
-        <p>Ohio applies a 6-year SOL for open accounts (ORC &sect; 2305.07) and an 8-year SOL for written contracts. Most hospital bills involve a signed financial responsibility form, so the 8-year period typically applies. After expiration, a collector cannot win a lawsuit if you raise the SOL defense in a written response to the suit. Never ignore a lawsuit summons &mdash; a default judgment can be entered if you do not respond, regardless of whether the SOL has passed.</p>
+        <p>It is 6 years for most medical debt, under ORC &sect;&sect; 2305.06 and 2305.07. For consumer debt, the clock starts 30 days after your last charge or last payment, whichever is later. If you are sued after that, raise the time limit in your written response. Never ignore a lawsuit summons. A court can rule against you if you do not respond, even if the time limit has passed.</p>
     </div>
 
     <div class="faq-item">
         <h3>How do I file a complaint about an Ohio hospital billing error?</h3>
-        <p>Submit a written dispute to the hospital&rsquo;s billing department, citing the specific line items in error and supporting documentation. If unresolved, file with the Ohio Department of Health for patient rights violations (ORC &sect; 3702.30) or the Ohio Attorney General for charitable compliance failures. For insurance disputes, contact the Ohio Department of Insurance. Document every communication in writing and keep copies of all bills, letters, and responses.</p>
+        <p>Submit a written dispute to the hospital&rsquo;s billing department, citing the specific line items in error and supporting documentation. If unresolved, contact the Ohio Department of Insurance for surprise bills and insurance disputes, or the Ohio Attorney General for unfair collection practices. Document every communication in writing and keep copies of all bills, letters, and responses.</p>
     </div>
 
     <div class="faq-item">
-        <h3>What is the Ohio Patients&rsquo; Bill of Rights?</h3>
-        <p>The Ohio Patients&rsquo; Bill of Rights (ORC &sect; 3702.30) gives Ohio hospital patients the right to an itemized bill, the right to know charges in advance for non-emergency procedures, the right to have billing explained by a representative, a formal grievance process, and the right to interpreter services at no charge. Violations can be reported to the Ohio Department of Health. These rights apply to all Ohio licensed hospitals regardless of nonprofit or for-profit status.</p>
+        <h3>What billing rights do Ohio hospital patients have?</h3>
+        <p>Ohio hospitals must post their prices (ORC &sect; 3727.32). Surprise bills above your in-network share are banned for emergency care and for out-of-network care you did not choose at an in-network facility (ORC &sect; 3902.51). If you are uninsured, federal law gives you a written estimate before scheduled care. Residents at or below the poverty line may get free basic hospital care (ORC &sect; 5168.14).</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://codes.ohio.gov/ohio-revised-code/section-3702.30" target="_blank" rel="noopener">Ohio Revised Code &sect; 3702.30 &mdash; Patients&rsquo; Bill of Rights, Ohio Legislature</a></li>
-    <li><a href="https://www.ohioattorneygeneral.gov/Business/Services-for-Business/Charitable-Law-Section/Charitable-Hospitals" target="_blank" rel="noopener">Ohio Attorney General &mdash; Charitable Hospitals and Charity Care Enforcement</a></li>
-    <li><a href="https://codes.ohio.gov/ohio-revised-code/section-2305.07" target="_blank" rel="noopener">ORC &sect; 2305.07 &mdash; Ohio Statute of Limitations for Open Accounts</a></li>
+    <li><a href="https://codes.ohio.gov/ohio-revised-code/section-5168.14" target="_blank" rel="noopener">ORC &sect; 5168.14: Free Care for Residents at or Below the Poverty Line</a></li>
+    <li><a href="https://codes.ohio.gov/ohio-revised-code/section-3727.32" target="_blank" rel="noopener">ORC &sect; 3727.32: Hospital Price Lists</a></li>
+    <li><a href="https://codes.ohio.gov/ohio-revised-code/section-3902.51" target="_blank" rel="noopener">ORC &sect; 3902.51: Surprise Billing</a></li>
+    <li><a href="https://codes.ohio.gov/ohio-revised-code/section-2329.66" target="_blank" rel="noopener">ORC &sect; 2329.66: Wage and Home Exemptions</a></li>
+    <li><a href="https://codes.ohio.gov/ohio-revised-code/section-2305.06" target="_blank" rel="noopener">ORC &sect; 2305.06: Time Limit on Written Contracts</a></li>
+    <li><a href="https://charitable.ohioago.gov/" target="_blank" rel="noopener">Ohio Attorney General: Charitable Ohio</a></li>
+    <li><a href="https://codes.ohio.gov/ohio-revised-code/section-2305.07" target="_blank" rel="noopener">ORC &sect; 2305.07: Time Limit on Consumer Transactions</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital Financial Assistance Policies</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections for Patients</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Medical Debt Resources and Consumer Protections</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

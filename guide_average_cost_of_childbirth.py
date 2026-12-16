@@ -164,7 +164,8 @@ register("average-cost-of-childbirth-2026", {
 <p>A childbirth hospital bill is not one bill &mdash; it&rsquo;s typically four to six separate bills from different providers. Understanding what each charge covers is the first step to spotting errors. Here&rsquo;s a realistic itemized breakdown for an uncomplicated vaginal delivery with epidural:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Memorial General Hospital &mdash; Date of Service: 01/22/2026&ndash;01/23/2026 (Mother)</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/22/2026&ndash;01/23/2026 (Mother)</div>
     <div class="line-item">
         <span>59400 &mdash; Vaginal delivery with antepartum and postpartum care (OB global fee)</span>
         <span>$4,200.00</span>
@@ -267,23 +268,13 @@ register("average-cost-of-childbirth-2026", {
 
 <h3>e) Apply for financial assistance early</h3>
 
-<p>If your household income is below 300&ndash;400% of the federal poverty level ($93,600 for a family of four in 2026), you may qualify for hospital financial assistance that covers 50&ndash;100% of the bill. Apply before delivery &mdash; most hospitals have dedicated maternity financial counselors. See our <a href="/guides/hospital-financial-assistance-charity-care/">charity care guide</a> for eligibility details and application tips.</p>
+<p>If your household income is below 300% of the federal poverty level ($99,000 for a family of four in 2026), you may qualify for hospital financial assistance that covers 50&ndash;100% of the bill. Apply before delivery &mdash; most hospitals have dedicated maternity financial counselors. See our <a href="/guides/hospital-financial-assistance-charity-care/">charity care guide</a> for eligibility details and application tips.</p>
 
 <h3>f) Negotiate after delivery</h3>
 
 <p>Even after the bill arrives, you have leverage. Use our <a href="/calculator">calculator</a> to compare each charge against the Medicare rate. If the hospital is charging 3&ndash;5x the Medicare rate, call billing and ask for a &ldquo;fair rate adjustment&rdquo; or self-pay discount. For specific negotiation scripts and strategies, see our <a href="/guides/how-to-negotiate-medical-bills/">guide to negotiating medical bills</a>.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Birth center saved $14,200 over hospital delivery</h3>
-    <p>A couple in Portland, Oregon expecting their second child chose a freestanding birth center after their first child&rsquo;s hospital delivery cost $19,800 (vaginal, uncomplicated). The birth center&rsquo;s all-inclusive package &mdash; covering prenatal visits, delivery, midwife fees, and postpartum care &mdash; was $5,600. Their insurance covered the birth center as in-network, and their out-of-pocket cost was $1,100 after the deductible. <strong>Total savings compared to hospital: $14,200.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Bill audit recovered $6,800 in overcharges after C-section</h3>
-    <p>A first-time mother in Houston, Texas received a $34,500 bill for an unplanned C-section. After uploading the bill to BillKarma, the audit flagged: a $1,800 nursery charge (baby roomed in), a duplicate Pitocin charge ($420), a skin-to-skin fee ($85), an upcoded delivery from complicated to &ldquo;complex&rdquo; ($2,800 difference), and an operating room supply charge that appeared twice ($1,695). She submitted a written dispute with the itemized findings. The hospital removed $6,800 in charges within 21 days. <strong>Savings: $6,800.</strong></p>
-</div>
 
 <h2 id="audit-your-bill">7. How to audit your childbirth bill for errors</h2>
 
@@ -341,10 +332,10 @@ register("average-cost-of-childbirth-2026", {
 
 <ul class="sources-list">
     <li><a href="https://www.fairhealth.org/publications/cost-of-having-a-baby" target="_blank" rel="noopener">FAIR Health &mdash; The Cost of Having a Baby: National and State-Level Estimates</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/health-care-costs-for-childbirth/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Health Care Costs for Childbirth in the United States</a></li>
+    <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS &mdash; Acute Inpatient PPS: DRG Rates for Vaginal Delivery and Cesarean Section</a></li>
     <li><a href="https://www.who.int/publications/i/item/WHO-RHR-15.02" target="_blank" rel="noopener">World Health Organization &mdash; WHO Statement on Caesarean Section Rates</a></li>
-    <li><a href="https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2019/03/safe-prevention-of-the-primary-cesarean-delivery" target="_blank" rel="noopener">American College of Obstetricians and Gynecologists &mdash; Safe Prevention of the Primary Cesarean Delivery</a></li>
+    <li><a href="https://www.acog.org/womens-health/faqs/cesarean-birth" target="_blank" rel="noopener">ACOG: Cesarean Birth FAQ</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Good Faith Estimate and Patient-Provider Dispute Resolution</a></li>
     <li><a href="https://mchb.hrsa.gov/data-research" target="_blank" rel="noopener">HRSA Maternal &amp; Child Health Bureau &mdash; National Data on Maternity Care Costs and Outcomes</a></li>
 </ul>

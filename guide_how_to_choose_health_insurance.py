@@ -88,29 +88,6 @@ register("how-to-choose-health-insurance", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Worked example: PPO vs. HDHP for a family of 4</h3>
-    <p>The Garcias are comparing two employer plans:</p>
-    <table>
-        <thead>
-            <tr><th>Cost Component</th><th>PPO</th><th>HDHP + HSA</th></tr>
-        </thead>
-        <tbody>
-            <tr><td>Monthly premium</td><td>$650</td><td>$420</td></tr>
-            <tr><td>Annual premium</td><td>$7,800</td><td>$5,040</td></tr>
-            <tr><td>Deductible</td><td>$1,500</td><td>$5,000</td></tr>
-            <tr><td>Employer HSA contribution</td><td>$0</td><td>$1,500</td></tr>
-            <tr><td>Coinsurance after deductible</td><td>20%</td><td>20%</td></tr>
-            <tr><td>Out-of-pocket max</td><td>$8,000</td><td>$12,000</td></tr>
-        </tbody>
-    </table>
-    <p><strong>Healthy year:</strong> PPO = $7,800 + $300 copays = <strong>$8,100</strong>. HDHP = $5,040 &minus; $1,500 HSA = <strong>$3,540</strong>. HDHP saves $4,560.</p>
-    <p><strong>Major surgery year:</strong> PPO = $7,800 + $1,500 ded + $1,300 coinsurance = <strong>$10,600</strong>. HDHP = $5,040 + $5,000 ded + $1,400 coins &minus; $1,500 HSA = <strong>$9,940</strong>. HDHP still saves $660.</p>
-    <p><strong>Worst case (hit OOP max):</strong> PPO = $7,800 + $8,000 = <strong>$15,800</strong>. HDHP = $5,040 + $12,000 &minus; $1,500 = <strong>$15,540</strong>. Nearly identical.</p>
-    <p>In this case, the HDHP wins in every scenario because of the employer HSA contribution. Without the HSA contribution, the PPO would win in the surgery scenario.</p>
-</div>
 
 <h2 id="hdhp-hsa">3. When an HDHP + HSA saves money</h2>
 
@@ -225,7 +202,7 @@ register("how-to-choose-health-insurance", {
 
 <ul class="sources-list">
     <li><a href="https://www.healthcare.gov/choose-a-plan/" target="_blank" rel="noopener noreferrer">HealthCare.gov: How to Choose a Health Insurance Plan</a></li>
-    <li><a href="https://www.kff.org/health-costs/report/employer-health-benefits-annual-survey/" target="_blank" rel="noopener noreferrer">KFF: Employer Health Benefits Survey (2025)</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
     <li><a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener noreferrer">IRS Publication 969: HSA Contribution Limits (2026)</a></li>
     <li><a href="https://www.cms.gov/marketplace" target="_blank" rel="noopener noreferrer">CMS: Health Insurance Marketplace Information</a></li>
     <li><a href="https://www.kff.org/interactive/subsidy-calculator/" target="_blank" rel="noopener noreferrer">KFF: Health Insurance Marketplace Subsidy Calculator</a></li>

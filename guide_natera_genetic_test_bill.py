@@ -119,7 +119,7 @@ register("natera-genetic-test-bill", {
 
 <p>The patient in NPR&rsquo;s story got a notice that her bill would go to collections if unpaid. If you get one, call the lab before the date in the letter and ask for a hold while your cash-price or assistance request is reviewed. Follow up in writing.</p>
 
-<p>If the account has already moved to a collection agency, you can dispute it in writing within 30 days of the agency&rsquo;s first notice. The CFPB says the collector must then <a href="https://www.consumerfinance.gov/ask-cfpb/what-information-does-a-debt-collector-have-to-give-me-about-a-debt-theyre-trying-to-collect-from-me-en-331/" target="_blank" rel="noopener">pause collecting the disputed amount</a> until it responds. Our <a href="/guides/medical-debt-collections-rights/">collections rights guide</a> walks through it.</p>
+<p>If the account has already moved to a collection agency, you can dispute it in writing within 30 days of receiving the agency&rsquo;s validation notice. The CFPB says the collector must then <a href="https://www.consumerfinance.gov/ask-cfpb/what-information-does-a-debt-collector-have-to-give-me-about-a-debt-theyre-trying-to-collect-from-me-en-331/" target="_blank" rel="noopener">pause collecting the disputed amount</a> until it responds. Our <a href="/guides/medical-debt-collections-rights/">collections rights guide</a> walks through it.</p>
 
 <div class="key-takeaway">
     <h3>Insurer said no to the test itself?</h3>

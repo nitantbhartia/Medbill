@@ -194,6 +194,7 @@ register(
 </table>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <h3>Sample Medicare Inpatient Bill &mdash; Part A</h3>
   <div class="line-item">
     <span class="desc">Room &amp; Board &mdash; Semi-Private (4 days)</span>
@@ -250,37 +251,8 @@ register(
   </p>
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-  <h3>Error Type 1: Wrong Provider Participation Status</h3>
-  <p>
-    A provider who is &ldquo;non-participating&rdquo; billed a patient at 20% above the Medicare-approved amount
-    without disclosing this in advance. Under the limiting charge rule, non-participating providers
-    can charge up to 115% of the fee schedule, but must notify patients before delivering services.
-    The patient disputed the excess charge and recovered $340.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Error Type 2: Duplicate Claims</h3>
-  <p>
-    A hospital and the patient&rsquo;s attending physician both submitted claims for the same inpatient visit&mdash;
-    one under Part A (facility) and one under Part B (professional). Medicare paid both before its duplicate
-    detection system flagged the overlap. The patient received a retroactive bill for the Part B portion months later.
-    A BillKarma audit identified the overlap and had the Part B charge reversed.
-  </p>
-</div>
-
-<div class="case-study">
-  <h3>Error Type 3: Incorrect Diagnosis Code Driving Upcoding</h3>
-  <p>
-    A patient admitted for a hip replacement was billed under a DRG (Diagnosis Related Group) that included
-    a complication she never had. The wrong DRG increased the hospital&rsquo;s reimbursement by $3,200 and
-    increased the patient&rsquo;s coinsurance by $640. After requesting the medical records and comparing
-    the documented diagnosis codes against the bill, the error was corrected.
-  </p>
-</div>
 
 <h2 id="observation-status">5. The Observation Status Trap</h2>
 <p>
@@ -466,11 +438,11 @@ register(
 </div>
 
 <ul class="sources-list">
-  <li><a href="https://www.medicare.gov/your-medicare-costs/medicare-costs-at-a-glance" target="_blank" rel="noopener">Medicare.gov &mdash; 2026 Cost Overview</a></li>
+  <li><a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">Medicare.gov: Medicare Costs</a></li>
   <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS &mdash; Acute Inpatient Prospective Payment System</a></li>
-  <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-the-observation-status-rule/" target="_blank" rel="noopener">KFF &mdash; Medicare Observation Status Explainer</a></li>
+  <li><a href="https://www.medicare.gov/coverage/inpatient-hospital-care/inpatient-outpatient-status" target="_blank" rel="noopener">Medicare.gov: Inpatient or Outpatient Hospital Status</a></li>
   <li><a href="https://www.hhs.gov/about/agencies/omha/about/index.html" target="_blank" rel="noopener">HHS Office of Medicare Hearings and Appeals</a></li>
-  <li><a href="https://www.medicare.gov/claims-appeals/file-an-appeal" target="_blank" rel="noopener">Medicare.gov &mdash; How to File an Appeal</a></li>
+  <li><a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals" target="_blank" rel="noopener">Medicare.gov: Filing an Appeal</a></li>
 </ul>
 """,
     },

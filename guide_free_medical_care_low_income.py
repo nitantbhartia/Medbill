@@ -6,6 +6,7 @@ register("free-medical-care-low-income", {
     "title": "Free Medical Care for Low-Income Patients: 12 Programs (2026)",
     "meta_description": "12 programs that provide free or heavily discounted medical care to low-income patients in 2026 — including Medicaid, FQHCs, Hill-Burton hospitals, and charity care.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -23,7 +24,7 @@ register("free-medical-care-low-income", {
         },
         {
             "q": "What if I already received a bill — can these programs apply retroactively?",
-            "a": "For hospital charity care, yes — in most cases you can apply for financial assistance retroactively, even after receiving a bill. Nonprofit hospitals under IRS 501(r) must accept charity care applications until the bill is paid in full. For Medicaid, retroactive coverage up to 3 months before the application date is available in some states. Act quickly — hospitals must pause collections while a financial assistance application is under review.",
+            "a": "For hospital charity care, yes — in most cases you can apply for financial assistance retroactively, even after receiving a bill. Nonprofit hospitals under IRS 501(r) must accept charity care applications until the bill is paid in full. For Medicaid, retroactive coverage up to 3 months before the application date is available in many states. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others. Act quickly — hospitals must pause collections while a financial assistance application is under review.",
         },
         {
             "q": "Are free clinics the same as Federally Qualified Health Centers?",
@@ -73,11 +74,11 @@ register("free-medical-care-low-income", {
 <h2 id="medicaid-chip">2. Medicaid and CHIP</h2>
 
 <h3>1. Medicaid</h3>
-<p>Medicaid is the largest source of free health coverage in the US, serving over 80 million Americans. In the 40 states that expanded Medicaid under the ACA, adults with incomes up to <strong>138% of the federal poverty level</strong> ($20,780/year for an individual in 2026) qualify. Non-expansion states have narrower eligibility, often covering only pregnant women, children, and very low-income parents.</p>
+<p>Medicaid is the largest source of free health coverage in the US, serving over 80 million Americans. In the 40 states that expanded Medicaid under the ACA, adults with incomes up to <strong>138% of the federal poverty level</strong> ($22,025/year for an individual in 2026) qualify. Non-expansion states have narrower eligibility, often covering only pregnant women, children, and very low-income parents.</p>
 <ul>
     <li><strong>What it covers:</strong> Doctor visits, hospital care, prescriptions, mental health, substance use treatment, dental (in many states), and long-term care</li>
     <li><strong>Cost:</strong> Free for most recipients; small copays in some states</li>
-    <li><strong>Retroactive coverage:</strong> Some states cover up to 3 months before your application date</li>
+    <li><strong>Retroactive coverage:</strong> Many states cover up to 3 months before your application date. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others.</li>
     <li><strong>How to apply:</strong> Healthcare.gov or your state Medicaid agency (search "[your state] Medicaid apply")</li>
 </ul>
 
@@ -223,8 +224,8 @@ register("free-medical-care-low-income", {
 
 <ul class="sources-list">
     <li><a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA: Find a Health Center — FQHC Locator</a></li>
-    <li><a href="https://www.hrsa.gov/hill-burton/index.html" target="_blank" rel="noopener">HRSA: Hill-Burton Free and Reduced-Cost Health Care Program</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener">CMS: Medicaid Eligibility</a></li>
+    <li><a href="https://www.hrsa.gov/get-health-care/affordable/hill-burton" target="_blank" rel="noopener">HRSA: Hill-Burton Free and Reduced-Cost Health Care</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>
     <li><a href="https://www.insurekidsnow.gov/" target="_blank" rel="noopener">InsureKidsNow.gov: CHIP Enrollment</a></li>
     <li><a href="https://hab.hrsa.gov/about-ryan-white-hivaids-program" target="_blank" rel="noopener">HRSA: Ryan White HIV/AIDS Program</a></li>
     <li><a href="https://www.ihs.gov/" target="_blank" rel="noopener">Indian Health Service</a></li>

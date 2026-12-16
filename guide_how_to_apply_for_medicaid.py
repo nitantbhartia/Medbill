@@ -16,7 +16,7 @@ register("how-to-apply-for-medicaid", {
         },
         {
             "q": "What income is too high for Medicaid?",
-            "a": "In the 40 Medicaid expansion states (plus DC), adults can qualify with household income up to 138% of the Federal Poverty Level \u2014 $21,597 per year for a single person or $44,367 for a family of four in 2026. Children qualify at higher levels (typically 200\u2013300% FPL), and pregnant women often qualify up to 200% FPL. In the 10 non-expansion states, income limits for non-disabled adults are much lower and vary by state.",
+            "a": "In the 40 Medicaid expansion states (plus DC), adults can qualify with household income up to 138% of the Federal Poverty Level \u2014 $22,025 per year for a single person or $45,540 for a family of four in 2026. Children qualify at higher levels (typically 200\u2013300% FPL), and pregnant women often qualify up to 200% FPL. In the 10 non-expansion states, income limits for non-disabled adults are much lower and vary by state.",
         },
         {
             "q": "Can I get Medicaid if I have a job?",
@@ -28,13 +28,13 @@ register("how-to-apply-for-medicaid", {
         },
         {
             "q": "Can Medicaid cover bills I already received?",
-            "a": "Yes. Medicaid offers retroactive coverage for up to three months before your application date, as long as you would have been eligible during that period and had medical expenses. This means if you received a hospital bill two months ago and then enrolled in Medicaid, the program can pay for those services retroactively. Ask your caseworker about retroactive eligibility when you apply.",
+            "a": "Yes. Medicaid offers retroactive coverage for up to three months before your application date, as long as you would have been eligible during that period and had medical expenses. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others. This means if you received a hospital bill two months ago and then enrolled in Medicaid, the program can pay for those services retroactively. Ask your caseworker about retroactive eligibility when you apply.",
         },
     ],
     "body": f"""
-<p class="lead">More than <strong>90 million Americans</strong> are enrolled in Medicaid, making it the largest health insurance program in the country. Yet millions of eligible people never apply &mdash; often because they assume they won&rsquo;t qualify or don&rsquo;t know where to start. In expansion states, a single adult earning under <strong>$21,597 per year</strong> qualifies, and the application takes as little as 15 minutes online.</p>
+<p class="lead">More than <strong>90 million Americans</strong> are enrolled in Medicaid, making it the largest health insurance program in the country. Yet millions of eligible people never apply &mdash; often because they assume they won&rsquo;t qualify or don&rsquo;t know where to start. In expansion states, a single adult earning under <strong>$22,025 per year</strong> qualifies, and the application takes as little as 15 minutes online.</p>
 
-<div class="answer-box"><strong>Quick answer</strong>Apply online at Healthcare.gov or your state Medicaid portal, by phone, or in person at your local Medicaid office. Approval typically takes 45 days (90 days for disability cases). Coverage can be retroactive to 3 months before your application date.</div>
+<div class="answer-box"><strong>Quick answer</strong>Apply online at Healthcare.gov or your state Medicaid portal, by phone, or in person at your local Medicaid office. Approval typically takes 45 days (90 days for disability cases). Coverage can reach back up to 3 months before you apply, or 1 to 2 months if you apply on or after January 1, 2027.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -54,7 +54,7 @@ register("how-to-apply-for-medicaid", {
 
 <h2 id="who-qualifies">1. Who qualifies for Medicaid</h2>
 
-<p>Medicaid eligibility depends on three factors: <strong>income, household size, and what state you live in</strong>. After the Affordable Care Act, 40 states plus Washington, D.C. expanded Medicaid to cover all adults with income up to 138% of the Federal Poverty Level (FPL). The remaining 10 states have more restrictive eligibility rules.</p>
+<p>Medicaid eligibility depends on three factors: <strong>income, household size, and what state you live in</strong>. After the Affordable Care Act, <a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">40 states plus Washington, D.C.</a> expanded Medicaid to cover all adults with income up to 138% of the Federal Poverty Level (FPL). The remaining 10 states have more restrictive eligibility rules.</p>
 
 <p>In general, these groups may qualify for Medicaid regardless of state:</p>
 
@@ -80,18 +80,18 @@ register("how-to-apply-for-medicaid", {
         <tr><th>Household size</th><th>100% FPL (annual)</th><th>138% FPL &mdash; Medicaid limit</th><th>Monthly income limit</th></tr>
     </thead>
     <tbody>
-        <tr><td>1</td><td>$15,650</td><td>$21,597</td><td>$1,800</td></tr>
-        <tr><td>2</td><td>$21,150</td><td>$29,187</td><td>$2,432</td></tr>
-        <tr><td>3</td><td>$26,650</td><td>$36,777</td><td>$3,065</td></tr>
-        <tr><td>4</td><td>$32,150</td><td>$44,367</td><td>$3,697</td></tr>
-        <tr><td>5</td><td>$37,650</td><td>$51,957</td><td>$4,330</td></tr>
-        <tr><td>6</td><td>$43,150</td><td>$59,547</td><td>$4,962</td></tr>
-        <tr><td>7</td><td>$48,650</td><td>$67,137</td><td>$5,595</td></tr>
-        <tr><td>8</td><td>$54,150</td><td>$74,727</td><td>$6,227</td></tr>
+        <tr><td>1</td><td>$15,960</td><td>$22,025</td><td>$1,835</td></tr>
+        <tr><td>2</td><td>$21,640</td><td>$29,863</td><td>$2,489</td></tr>
+        <tr><td>3</td><td>$27,320</td><td>$37,702</td><td>$3,142</td></tr>
+        <tr><td>4</td><td>$33,000</td><td>$45,540</td><td>$3,795</td></tr>
+        <tr><td>5</td><td>$38,680</td><td>$53,378</td><td>$4,448</td></tr>
+        <tr><td>6</td><td>$44,360</td><td>$61,217</td><td>$5,101</td></tr>
+        <tr><td>7</td><td>$50,040</td><td>$69,055</td><td>$5,755</td></tr>
+        <tr><td>8</td><td>$55,720</td><td>$76,894</td><td>$6,408</td></tr>
     </tbody>
 </table>
 
-<p>For each additional person beyond 8, add $5,500 to the 100% FPL figure. Note: Medicaid uses <strong>Modified Adjusted Gross Income (MAGI)</strong>, which includes wages, self-employment income, Social Security benefits, and tax-exempt interest &mdash; but does <em>not</em> count asset values like your home or car.</p>
+<p>For each additional person beyond 8, add $5,680 to the 100% FPL figure. Note: Medicaid uses <strong>Modified Adjusted Gross Income (MAGI)</strong>, which includes wages, self-employment income, Social Security benefits, and tax-exempt interest &mdash; but does <em>not</em> count asset values like your home or car.</p>
 
 <div class="key-takeaway">
     <strong>Important:</strong> The 138% FPL threshold includes a built-in 5% income disregard. The statutory limit is 133% FPL, but the effective limit is 138% after the disregard is applied.
@@ -108,12 +108,12 @@ register("how-to-apply-for-medicaid", {
     <tbody>
         <tr>
             <td><strong>Expansion states (40 + D.C.)</strong></td>
-            <td>AK, AZ, AR, CA, CO, CT, DE, HI, ID, IL, IN, IA, KS, KY, LA, ME, MD, MA, MI, MN, MO, MT, NE, NV, NH, NJ, NM, NY, NC, ND, OH, OK, OR, PA, RI, SD, UT, VA, VT, WA, WV, D.C.</td>
-            <td>138% FPL ($21,597 for individual)</td>
+            <td>AK, AZ, AR, CA, CO, CT, DE, HI, ID, IL, IN, IA, KY, LA, ME, MD, MA, MI, MN, MO, MT, NE, NV, NH, NJ, NM, NY, NC, ND, OH, OK, OR, PA, RI, SD, UT, VA, VT, WA, WV, D.C.</td>
+            <td>138% FPL ($22,025 for individual)</td>
         </tr>
         <tr>
             <td><strong>Non-expansion states (10)</strong></td>
-            <td>AL, FL, GA, MS, SC, TN, TX, WI, WY</td>
+            <td>AL, FL, GA, KS, MS, SC, TN, TX, WI, WY</td>
             <td>Varies; many cover parents only below 50% FPL and do not cover childless adults</td>
         </tr>
     </tbody>
@@ -121,12 +121,6 @@ register("how-to-apply-for-medicaid", {
 
 <p>In non-expansion states, childless adults without a disability often fall into a &ldquo;coverage gap&rdquo; &mdash; they earn too much for traditional Medicaid but too little for Marketplace subsidies. If you are in this situation, check whether your state offers any limited benefit programs or <a href="/guides/uninsured-hospital-bill/">see our guide on managing hospital bills without insurance</a>.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Maria in Texas vs. Maria in California</h3>
-    <p>Maria is a 34-year-old single adult earning $18,000 per year as a part-time retail worker. In <strong>California</strong> (expansion state), she qualifies for Medi-Cal with zero premiums and zero copays. In <strong>Texas</strong> (non-expansion state), she does not qualify for Medicaid because Texas does not cover childless adults regardless of income. Her only option is a Marketplace plan &mdash; but at her income, she would qualify for substantial subsidies through the ACA. The difference in coverage access is entirely determined by which state she lives in.</p>
-</div>
 
 <h2 id="how-to-apply">4. Step-by-step application process</h2>
 
@@ -155,7 +149,7 @@ register("how-to-apply-for-medicaid", {
 <p>Download the paper application from your state Medicaid website or request one by phone. Fill it out, attach copies (not originals) of required documents, and mail to your state agency. This is the slowest method &mdash; allow extra time for postal delivery.</p>
 
 <div class="key-takeaway">
-    <strong>Tip:</strong> Apply as soon as possible. Medicaid can provide <strong>retroactive coverage for up to 3 months</strong> before your application date if you were eligible and had medical expenses during that period. If you already have unpaid bills, applying now could mean Medicaid covers them.
+    <strong>Tip:</strong> Apply as soon as possible. Medicaid can provide <strong>retroactive coverage for up to 3 months</strong> before your application date if you were eligible and had medical expenses during that period. If you already have unpaid bills, applying now could mean Medicaid covers them. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others.
 </div>
 
 <h2 id="documents">5. Documents you need</h2>
@@ -235,12 +229,8 @@ register("how-to-apply-for-medicaid", {
 
 <h3>Retroactive coverage</h3>
 
-<p>Medicaid can cover medical expenses from up to <strong>3 months before your application date</strong>, provided you would have been eligible during that time. This is critical if you have outstanding hospital bills. When you apply, tell your caseworker about any unpaid medical expenses from the prior 3 months so they can apply retroactive coverage.</p>
+<p>Medicaid can cover medical expenses from up to <strong>3 months before your application date</strong>, provided you would have been eligible during that time. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others. This is critical if you have outstanding hospital bills. When you apply, tell your caseworker about any unpaid medical expenses from before you applied so they can apply retroactive coverage.</p>
 
-<div class="case-study">
-    <h3>Case study: Retroactive coverage saves $14,200</h3>
-    <p>James, a 28-year-old in Ohio, was hospitalized after a car accident in January. He had no insurance and received a $14,200 bill. In March, a hospital financial counselor helped him apply for Medicaid. Because Ohio is an expansion state and James earned $19,000 per year, he qualified. Medicaid applied retroactive coverage to the January hospitalization, and the entire bill was covered. James paid $0 out of pocket.</p>
-</div>
 
 <h2 id="denied">8. What to do if you&rsquo;re denied</h2>
 
@@ -284,7 +274,7 @@ register("how-to-apply-for-medicaid", {
     </div>
     <div class="faq-item">
         <h3>What income is too high for Medicaid?</h3>
-        <p>In the 40 Medicaid expansion states (plus D.C.), adults can qualify with household income up to 138% of the Federal Poverty Level &mdash; <strong>$21,597 per year for a single person</strong> or $44,367 for a family of four in 2026. Children qualify at higher levels (typically 200&ndash;300% FPL), and pregnant women often qualify up to 200% FPL. In the 10 non-expansion states, income limits for non-disabled adults are much lower and vary by state.</p>
+        <p>In the 40 Medicaid expansion states (plus D.C.), adults can qualify with household income up to 138% of the Federal Poverty Level &mdash; <strong>$22,025 per year for a single person</strong> or $45,540 for a family of four in 2026. Children qualify at higher levels (typically 200&ndash;300% FPL), and pregnant women often qualify up to 200% FPL. In the 10 non-expansion states, income limits for non-disabled adults are much lower and vary by state.</p>
     </div>
     <div class="faq-item">
         <h3>Can I get Medicaid if I have a job?</h3>
@@ -296,18 +286,19 @@ register("how-to-apply-for-medicaid", {
     </div>
     <div class="faq-item">
         <h3>Can Medicaid cover bills I already received?</h3>
-        <p>Yes. Medicaid offers <strong>retroactive coverage for up to 3 months</strong> before your application date, as long as you would have been eligible during that period and had medical expenses. This means if you received a hospital bill two months ago and then enrolled in Medicaid, the program can pay for those services retroactively. Ask your caseworker about retroactive eligibility when you apply.</p>
+        <p>Yes. Medicaid offers <strong>retroactive coverage for up to 3 months</strong> before your application date, as long as you would have been eligible during that period and had medical expenses. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others. This means if you received a hospital bill two months ago and then enrolled in Medicaid, the program can pay for those services retroactively. Ask your caseworker about retroactive eligibility when you apply.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener noreferrer">Medicaid.gov &mdash; Eligibility</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener noreferrer">Medicaid.gov: Eligibility Policy</a></li>
     <li><a href="https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions/" target="_blank" rel="noopener noreferrer">Kaiser Family Foundation &mdash; Status of State Medicaid Expansion Decisions</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener noreferrer">HHS ASPE &mdash; Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
     <li><a href="https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/" target="_blank" rel="noopener noreferrer">HealthCare.gov &mdash; Getting Medicaid or CHIP Coverage</a></li>
-    <li><a href="https://www.cms.gov/medicaid/eligibility/modified-adjusted-gross-income" target="_blank" rel="noopener noreferrer">CMS &mdash; Modified Adjusted Gross Income (MAGI) Methodology</a></li>
+    <li><a href="https://www.healthcare.gov/income-and-household-information/income/" target="_blank" rel="noopener">HealthCare.gov: What&rsquo;s Included as Income</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">KFF &mdash; Status of state Medicaid expansion decisions</a></li>
 </ul>
 """,
 })

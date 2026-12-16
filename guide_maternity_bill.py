@@ -43,7 +43,6 @@ register("maternity-hospital-bill", {
         <li><a href="#common-errors">6 most common maternity billing errors</a></li>
         <li><a href="#baby-bill">Your baby&rsquo;s separate bill</a></li>
         <li><a href="#how-to-dispute">How to dispute maternity billing errors</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -96,6 +95,7 @@ register("maternity-hospital-bill", {
 <p>This is a facility bill for a straightforward vaginal delivery with a 2-night stay — no complications:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Hospital Itemized Statement &mdash; Labor &amp; Delivery &mdash; Date: 01/15/2026 &mdash; LOS: 2 nights</div>
     <div class="line-item">
         <span>Labor &amp; Delivery room charge &mdash; 18 hours active labor</span>
@@ -181,24 +181,6 @@ register("maternity-hospital-bill", {
     <strong>Need help writing the dispute letter?</strong> <a href="/scan">Upload your maternity bill to BillKarma</a> &mdash; we&rsquo;ll generate a pre-filled dispute letter citing the specific codes and errors, ready to send to the hospital billing department.
 </div>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Nursery charge and duplicate Pitocin: $2,340 recovered</h3>
-    <p>A first-time mother in Tennessee received a $13,400 facility bill after a routine vaginal delivery. Her baby roomed in for both nights. The bill included a $1,800 nursery room charge and two Pitocin administration charges ($270 each) despite receiving only one dose during induction. After requesting nursing notes and submitting a dispute letter, the hospital removed both errors. <strong>Savings: $2,340.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>OB double-billed global fee plus prenatal visits</h3>
-    <p>A patient in Illinois received separate bills for her 12 prenatal office visits (at $250 each = $3,000 total) AND a global delivery fee of $4,200 (CPT 59400). Since CPT 59400 already includes antepartum care, the prenatal visits were duplicates. Her insurer had paid both. After appealing to both her insurer and the OB&rsquo;s billing department, the prenatal visit charges were reversed. <strong>Patient savings: $600 in incorrectly applied deductible; insurer recovered $2,400 in overpayments.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Out-of-network neonatologist at in-network hospital: No Surprises Act applied</h3>
-    <p>A family in Michigan welcomed a premature baby who spent 6 days in the NICU. The hospital and their OB were in-network. The neonatologist was out-of-network, generating a $9,800 bill with out-of-network cost-sharing of $3,200 (vs. $800 in-network). The family filed a No Surprises Act dispute, limiting their cost-sharing to the in-network level. <strong>Savings: $2,400.</strong></p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -231,12 +213,9 @@ register("maternity-hospital-bill", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.fairhealth.org/article/what-does-it-cost-to-have-a-baby" target="_blank" rel="noopener">FAIR Health: Cost of Childbirth in the United States</a></li>
     <li><a href="https://www.kff.org/womens-health-policy/fact-sheet/womens-health-insurance-coverage/" target="_blank" rel="noopener">KFF: Women&rsquo;s Health Insurance Coverage (2025)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Physician Fee Schedule — Obstetric Codes</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/issue-briefs/2020/dec/high-cost-maternity-care" target="_blank" rel="noopener">Commonwealth Fund: The High Cost of Maternity Care (2020)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act — Out-of-Network Billing Protections</a></li>
-    <li><a href="https://www.acog.org/clinical/clinical-guidance/committee-statement/articles/2023/01/coding-for-obstetric-services" target="_blank" rel="noopener">ACOG: Coding for Obstetric Services</a></li>
 </ul>
 """,
 })

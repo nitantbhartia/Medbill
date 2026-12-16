@@ -20,15 +20,15 @@ register("how-long-to-pay-medical-bill", {
         },
         {
             "q": "Do medical bills have late fees or interest?",
-            "a": "It depends on your state and the hospital. Many states cap interest on medical debt at 0-8%, and several prohibit late fees on medical bills entirely. Nonprofit hospitals (about 60% of US hospitals) face additional restrictions under IRS Section 501(r). Always check your state laws before paying a late fee or interest charge on a medical bill.",
+            "a": "It depends on your state and the hospital. Arizona, Colorado, New Jersey and Virginia cap interest on medical debt at 3% a year. New York caps hospital payment plans at 2%. Always check your state laws before paying a late fee or interest charge on a medical bill.",
         },
         {
             "q": "How long does medical debt stay on your credit report?",
-            "a": "Since 2023, medical debt cannot appear on credit reports until at least 365 days after the first delinquency, and collections under $500 are excluded entirely. The CFPB finalized a rule in 2025 that goes further, removing medical debt from credit reports altogether. Paid medical collections are also automatically removed by all three major bureaus.",
+            "a": "Since 2023, medical debt cannot appear on credit reports until at least 365 days after the first delinquency, and collections under $500 are excluded entirely. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. Paid medical collections are also automatically removed by all three major bureaus.",
         },
         {
             "q": "What is the statute of limitations on medical bills?",
-            "a": "The statute of limitations (SOL) is the time window during which a creditor or collector can sue you for unpaid medical debt. It ranges from 3 to 10 years depending on your state and whether the debt is classified as an open account or written contract. After the SOL expires, the debt becomes time-barred and a collector cannot win a lawsuit against you if you raise the SOL as a defense.",
+            "a": "The statute of limitations (SOL) is the time window during which a creditor or collector can sue you for unpaid medical debt. It ranges from 2 to 10 years depending on your state and whether the debt is classified as an open account or written contract. After the SOL expires, the debt becomes time-barred and a collector cannot win a lawsuit against you if you raise the SOL as a defense.",
         },
         {
             "q": "Should I pay an old medical bill or wait for it to expire?",
@@ -69,8 +69,8 @@ register("how-long-to-pay-medical-bill", {
         <tr><td>Day 90&ndash;120</td><td>Pre-collection warning</td><td>Letter warning that the account will be sent to collections. Last chance to negotiate directly with the hospital.</td><td><strong>Moderate</strong> &mdash; hospital prefers settlement to selling debt</td></tr>
         <tr><td>Day 120&ndash;180</td><td>Sent to collections</td><td>Account transferred to external collection agency. Hospital receives 4&ndash;7 cents per dollar.</td><td><strong>Lower</strong> &mdash; now dealing with third party</td></tr>
         <tr><td>Day 180&ndash;365</td><td>Collections activity</td><td>Collector contacts you by phone and mail. Cannot report to credit bureaus until 365 days from first delinquency.</td><td><strong>Low but real</strong> &mdash; can validate and negotiate</td></tr>
-        <tr><td>Year 1+</td><td>Credit reporting eligible</td><td>Debt may appear on credit reports (if over $500 and still unpaid). CFPB 2025 rule further restricts reporting.</td><td><strong>Still negotiable</strong> &mdash; settlements remain possible</td></tr>
-        <tr><td>Year 3&ndash;10</td><td>Statute of limitations window</td><td>Collector can sue within SOL (state-dependent, typically 3&ndash;6 years). After SOL, debt is time-barred.</td><td><strong>Increases as SOL nears</strong> &mdash; collectors more willing to settle</td></tr>
+        <tr><td>Year 1+</td><td>Credit reporting eligible</td><td>Debt may appear on credit reports (if over $500 and still unpaid).</td><td><strong>Still negotiable</strong> &mdash; settlements remain possible</td></tr>
+        <tr><td>Year 2&ndash;10</td><td>Statute of limitations window</td><td>Collector can sue within SOL (state-dependent, often 3&ndash;6 years). After SOL, debt is time-barred.</td><td><strong>Increases as SOL nears</strong> &mdash; collectors more willing to settle</td></tr>
     </tbody>
 </table>
 
@@ -91,14 +91,13 @@ register("how-long-to-pay-medical-bill", {
 
 <p>The bottom line: a &ldquo;due on receipt&rdquo; stamp does not mean you must pay immediately. It means the billing clock has started &mdash; and you should use the time wisely to check the bill for errors, explore your options, and negotiate from a position of knowledge.</p>
 
-<h2 id="late-fees-interest">3. When late fees and interest can be charged</h2>
+<h2 id="late-fees-interest">2. When late fees and interest can be charged</h2>
 
-<p>Late fees and interest on medical bills are governed by state law, and the rules are more favorable to patients than most people realize. Many states severely restrict what hospitals can charge on overdue medical debt.</p>
+<p>Late fees and interest on medical bills are governed by state law, and the rules are more favorable to patients than most people realize. Some states limit what hospitals can charge on overdue medical debt.</p>
 
 <ul>
-    <li><strong>Several states prohibit or cap late fees on medical bills.</strong> For example, California prohibits interest on medical debt for patients who qualify for financial assistance, and New York&rsquo;s medical debt law restricts interest and fees on hospital bills for lower-income patients.</li>
-    <li><strong>Interest rate caps vary by state.</strong> Many states cap interest on medical debt between 0% and 8%. Some states use the general &ldquo;legal rate of interest&rdquo; (often 6&ndash;10%) as the ceiling for any debt, including medical bills.</li>
-    <li><strong>Nonprofit hospital rules under IRS 501(r):</strong> Nonprofit hospitals cannot charge interest above the applicable federal rate (AFR) &mdash; currently around 4&ndash;5% &mdash; on accounts eligible for financial assistance. In practice, most nonprofit hospitals charge 0% interest on payment plans because the administrative cost of calculating interest exceeds the revenue.</li>
+    <li><strong>Some states limit interest on medical bills.</strong> New York caps interest on a hospital payment plan at <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">2%</a>. In California, a hospital can only sell a bill to a debt buyer that agrees <a href="https://california.public.law/codes/health_and_safety_code_section_127425" target="_blank" rel="noopener">not to charge interest or fees</a>.</li>
+    <li><strong>Interest rate caps vary by state.</strong> Medical debt is capped at 3% a year in <a href="https://www.azleg.gov/ars/44/01201.htm" target="_blank" rel="noopener">Arizona</a>, <a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">Colorado</a>, <a href="https://pub.njleg.gov/bills/2024/PL24/48_.PDF" target="_blank" rel="noopener">New Jersey</a> and <a href="https://law.lis.virginia.gov/vacode/title59.1/section59.1-612/" target="_blank" rel="noopener">Virginia</a>. Virginia&rsquo;s cap covers large health facilities and debt buyers, and no interest can start until 90 days after the final invoice is due. Other states use their general interest law.</li>
     <li><strong>Late fees must be disclosed.</strong> If a hospital intends to charge late fees, the fee structure must be disclosed in the original patient financial responsibility agreement. If you never signed such an agreement, the hospital may not be able to add fees retroactively.</li>
 </ul>
 
@@ -108,7 +107,7 @@ register("how-long-to-pay-medical-bill", {
     <strong>Seeing late fees or interest on your bill?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we flag charges that may violate state rules, including improper late fees and interest on medical debt. You shouldn&rsquo;t pay penalties that aren&rsquo;t legally enforceable.
 </div>
 
-<h2 id="credit-reporting-buffer">4. The credit reporting buffer: 365 days and counting</h2>
+<h2 id="credit-reporting-buffer">3. The credit reporting buffer: 365 days and counting</h2>
 
 <p>One of the biggest changes in medical billing in recent years is how long you have before a medical bill can affect your credit. The rules have shifted dramatically in patients&rsquo; favor:</p>
 
@@ -116,12 +115,12 @@ register("how-long-to-pay-medical-bill", {
     <li><strong>365-day buffer:</strong> Since 2023, medical debt cannot appear on your credit report until at least 365 days after the date of first delinquency. This means you have a full year from when the bill first becomes overdue to resolve it without any credit impact.</li>
     <li><strong>Collections under $500 excluded entirely:</strong> Medical collections with a balance under $500 do not appear on credit reports at all, regardless of how long they&rsquo;ve been unpaid.</li>
     <li><strong>Paid medical collections removed:</strong> All three major credit bureaus (Experian, Equifax, TransUnion) automatically remove medical collections from your credit report once they&rsquo;re paid or settled.</li>
-    <li><strong>CFPB 2025 rule:</strong> The Consumer Financial Protection Bureau finalized a rule in January 2025 that goes further &mdash; removing medical debt from credit reports entirely and prohibiting its use in credit scoring decisions. This means even unpaid medical debt over $500 should no longer appear on credit reports under the new rule.</li>
+    <li><strong>No federal ban:</strong> A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</li>
 </ul>
 
-<p>What this means practically: <strong>medical debt no longer has the power to destroy your credit score</strong> the way it once did. This does not mean you can ignore it &mdash; collectors can still contact you and sue you within the statute of limitations &mdash; but the credit threat that collectors use as leverage has been largely defanged.</p>
+<p>What this means practically: <strong>you have about a year to fix a bill before it can reach your credit report</strong>. After that, unpaid medical debt over $500 can still appear. You can&rsquo;t ignore it &mdash; collectors can still contact you and sue you within the statute of limitations.</p>
 
-<h2 id="using-time">5. Using time strategically to save money</h2>
+<h2 id="using-time">4. Using time strategically to save money</h2>
 
 <p>Time is your most powerful tool when dealing with a medical bill. Each stage of the billing timeline creates a different opportunity to reduce what you owe. Here&rsquo;s how to use each window:</p>
 
@@ -149,24 +148,17 @@ register("how-long-to-pay-medical-bill", {
 
 <p>Once the bill is with a collector, your options change but don&rsquo;t disappear. See <a href="/guides/medical-debt-statute-of-limitations/">our full statute of limitations guide</a> for state-specific rules on how long collectors can pursue you.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Strategic timing: $7,200 ER bill resolved for $1,440</h3>
-    <p>A patient in Texas received a $7,200 ER bill. Within the first 30 days, she <a href="/scan">uploaded the bill to BillKarma</a> and found $1,100 in duplicate charges (a facility fee billed twice). She disputed the errors, reducing the balance to $6,100. She then applied for financial assistance at the nonprofit hospital &mdash; at 260% FPL, she qualified for a 50% discount, bringing the balance to $3,050. Finally, she offered a lump-sum payment of $1,440 (47% of the adjusted balance) on day 85, before the pre-collection deadline. The hospital accepted.</p>
-    <p><strong>Total paid: $1,440 on a $7,200 original bill. Savings: $5,760 (80%). All achieved within the first 90 days.</strong></p>
-</div>
-
-<h2 id="collections">6. What happens when it goes to collections</h2>
+<h2 id="collections">5. What happens when it goes to collections</h2>
 
 <p>When a hospital sends your account to collections, here&rsquo;s the typical sequence of events and your rights at each step:</p>
 
 <h3>Timeline of collection agency actions</h3>
 
 <ol>
-    <li><strong>Initial contact (Day 1):</strong> The collector sends a written notice with the amount owed, the original creditor, and a statement of your right to request debt validation within 30 days.</li>
-    <li><strong>Phone calls begin (Days 1&ndash;30):</strong> Collectors may start calling. Under the FDCPA, they cannot call before 8 a.m. or after 9 p.m., cannot call your workplace if you tell them not to, and cannot use threats or harassment.</li>
-    <li><strong>30-day validation window:</strong> You have 30 days from the first written notice to send a debt validation request. During this period, the collector must stop collection activity if you request validation. This is your most critical right &mdash; use it.</li>
+    <li><strong>First contact:</strong> In its first communication, or within five days after it, the collector must give you a validation notice. It shows the amount owed, the creditor, and the end date of your 30-day period to dispute.</li>
+    <li><strong>Phone calls begin:</strong> Collectors may start calling. Under the FDCPA, they cannot call before 8 a.m. or after 9 p.m., cannot call your workplace if you tell them not to, and cannot use threats or harassment.</li>
+    <li><strong>30-day validation window:</strong> You have 30 days after you receive the validation notice to dispute the debt. If you dispute in writing in that time, the collector must stop collecting until it sends verification. This is your most critical right &mdash; use it.</li>
     <li><strong>Ongoing collection attempts:</strong> If you don&rsquo;t respond, the collector continues calling and sending letters. They may offer settlement options (often 40&ndash;60% of the balance).</li>
     <li><strong>Potential lawsuit:</strong> If the debt is within the statute of limitations and the balance is large enough (typically over $3,000&ndash;$5,000), the collector may file a lawsuit. You must respond to any court summons &mdash; ignoring it results in a default judgment.</li>
 </ol>
@@ -174,7 +166,7 @@ register("how-long-to-pay-medical-bill", {
 <h3>Your rights under the FDCPA</h3>
 
 <ul>
-    <li><strong>30-day validation period:</strong> Request proof the debt is valid and the collector has authority to collect</li>
+    <li><strong>30-day validation period:</strong> Dispute the debt in writing before the end date on the validation notice, and the collector must pause until it sends verification</li>
     <li><strong>Written-only communication:</strong> You can demand all contact be in writing</li>
     <li><strong>No harassment:</strong> Repeated calls, threats, or abusive language are violations</li>
     <li><strong>Cease communication:</strong> You can send a cease-and-desist letter to stop all contact (the debt still exists, but they cannot contact you)</li>
@@ -182,7 +174,7 @@ register("how-long-to-pay-medical-bill", {
 
 <p>If a collector contacts you about an old medical bill, the first step is always to <a href="/fight-debt">validate the debt</a> before paying anything. Many collection accounts contain errors carried over from the original bill, or represent debts that were already paid, covered by insurance, or past the statute of limitations.</p>
 
-<h2 id="statute-of-limitations">7. Statute of limitations by state</h2>
+<h2 id="statute-of-limitations">6. Statute of limitations by state</h2>
 
 <p>The statute of limitations (SOL) is the time window during which a creditor or collector can sue you in court for unpaid medical debt. Once the SOL expires, the debt is &ldquo;time-barred&rdquo; &mdash; you may still technically owe the money, but a collector cannot successfully sue you if you raise the SOL as a defense. Medical debt is typically classified as a &ldquo;written contract&rdquo; if you signed a patient financial agreement, or an &ldquo;open account&rdquo; if you didn&rsquo;t. Use our <a href="/statute-of-limitations">statute of limitations calculator</a> to check your state.</p>
 
@@ -191,21 +183,21 @@ register("how-long-to-pay-medical-bill", {
         <tr><th>State</th><th>Written contract SOL</th><th>Notes</th></tr>
     </thead>
     <tbody>
-        <tr><td>California</td><td>4 years</td><td>2 years for open accounts. Short SOL favors patients.</td></tr>
-        <tr><td>Texas</td><td>4 years</td><td>Same for open accounts. No wage garnishment for medical debt.</td></tr>
-        <tr><td>Florida</td><td>5 years</td><td>Reduced from 6 years in 2023.</td></tr>
-        <tr><td>New York</td><td>6 years</td><td>3 years for open accounts.</td></tr>
-        <tr><td>Illinois</td><td>10 years</td><td>5 years for open accounts. One of the longest SOLs.</td></tr>
-        <tr><td>Pennsylvania</td><td>4 years</td><td>Same for open accounts.</td></tr>
-        <tr><td>Ohio</td><td>8 years</td><td>6 years for open accounts.</td></tr>
-        <tr><td>Georgia</td><td>6 years</td><td>4 years for open accounts.</td></tr>
-        <tr><td>North Carolina</td><td>3 years</td><td>Same for open accounts. Among the shortest SOLs.</td></tr>
-        <tr><td>Michigan</td><td>6 years</td><td>Same for open accounts.</td></tr>
-        <tr><td>New Jersey</td><td>6 years</td><td>Same for open accounts.</td></tr>
-        <tr><td>Virginia</td><td>5 years</td><td>3 years for open accounts.</td></tr>
-        <tr><td>Washington</td><td>6 years</td><td>3 years for open accounts.</td></tr>
-        <tr><td>Arizona</td><td>6 years</td><td>3 years for open accounts.</td></tr>
-        <tr><td>Colorado</td><td>6 years</td><td>3 years for open accounts.</td></tr>
+        <tr><td><a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California</a></td><td>4 years</td><td>2 years without a written contract, or 4 for a running &ldquo;book account.&rdquo;</td></tr>
+        <tr><td><a href="https://statutes.capitol.texas.gov/?tab=1&amp;code=CP&amp;chapter=CP.16&amp;artSec=16.004" target="_blank" rel="noopener">Texas</a></td><td>4 years</td><td>Same without a contract. <a href="https://texas.public.law/statutes/tex._prop._code_section_42.001" target="_blank" rel="noopener">Wages can&rsquo;t be garnished</a> for medical debt.</td></tr>
+        <tr><td><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0000-0099/0095/Sections/0095.11.html" target="_blank" rel="noopener">Florida</a></td><td>3 years for hospital bills</td><td>Counted from when the bill goes to an outside collector. Other bills: 4 years, or 5 with a written contract.</td></tr>
+        <tr><td><a href="https://www.nysenate.gov/legislation/laws/CVP/213-D" target="_blank" rel="noopener">New York</a></td><td>3 years</td><td>Medical bills: 3 years from treatment, with or without a contract.</td></tr>
+        <tr><td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/073500050K13-206.htm" target="_blank" rel="noopener">Illinois</a></td><td>10 years</td><td>5 years without a contract. One of the longest limits.</td></tr>
+        <tr><td><a href="https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.025.000..HTM" target="_blank" rel="noopener">Pennsylvania</a></td><td>4 years</td><td>Same without a contract.</td></tr>
+        <tr><td><a href="https://codes.ohio.gov/ohio-revised-code/section-2305.07" target="_blank" rel="noopener">Ohio</a></td><td>6 years</td><td>Consumer debts get 6 years, written or not.</td></tr>
+        <tr><td><a href="https://www.lexisnexis.com/hottopics/gacode/" target="_blank" rel="noopener">Georgia</a></td><td>6 years</td><td>4 years for open accounts.</td></tr>
+        <tr><td><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-52.html" target="_blank" rel="noopener">North Carolina</a></td><td>3 years</td><td>Same without a contract.</td></tr>
+        <tr><td><a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-5807" target="_blank" rel="noopener">Michigan</a></td><td>6 years</td><td>Same without a contract.</td></tr>
+        <tr><td><a href="https://www.njleg.state.nj.us/legislative-downloads?downloadType=Statutes" target="_blank" rel="noopener">New Jersey</a></td><td>6 years</td><td>Same without a contract.</td></tr>
+        <tr><td><a href="https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/" target="_blank" rel="noopener">Virginia</a></td><td>3 years</td><td>Medical bills: 3 years from the due date on the final invoice.</td></tr>
+        <tr><td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=4.16.040" target="_blank" rel="noopener">Washington</a></td><td>6 years</td><td>3 years without a contract, or 6 for an account receivable.</td></tr>
+        <tr><td><a href="https://www.azleg.gov/ars/12/00543.htm" target="_blank" rel="noopener">Arizona</a></td><td>6 years</td><td>3 years for open accounts.</td></tr>
+        <tr><td><a href="https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-13.pdf" target="_blank" rel="noopener">Colorado</a></td><td>3 years</td><td>6 years when the amount owed is fixed.</td></tr>
     </tbody>
 </table>
 
@@ -224,7 +216,7 @@ register("how-long-to-pay-medical-bill", {
 
 <p>Beware of &ldquo;zombie debt&rdquo; &mdash; old, time-barred debt that collectors purchase for pennies and try to collect by pressuring you into a payment that restarts the SOL. If you receive a collection letter for a debt you don&rsquo;t recognize or that seems very old, do not pay anything. Send a debt validation letter first and check the date against your state&rsquo;s SOL using our <a href="/statute-of-limitations">statute of limitations calculator</a>. Read more in our <a href="/guides/medical-debt-statute-of-limitations/">complete SOL guide</a>.</p>
 
-<h2 id="action-plan">8. Action plan based on where you are in the timeline</h2>
+<h2 id="action-plan">7. Action plan based on where you are in the timeline</h2>
 
 <p>Wherever you are in the billing timeline, there is a best next step. Find your situation below:</p>
 
@@ -250,7 +242,7 @@ register("how-long-to-pay-medical-bill", {
         </tr>
         <tr>
             <td><strong>Bill is 120+ days old (in collections)</strong></td>
-            <td><a href="/fight-debt">Validate the debt</a> within 30 days of first collection notice, check for errors, negotiate</td>
+            <td><a href="/fight-debt">Validate the debt</a> within 30 days of receiving the validation notice, check for errors, negotiate</td>
             <td>Settlements of 25&ndash;50% of balance are common with collection agencies</td>
         </tr>
         <tr>
@@ -285,17 +277,17 @@ register("how-long-to-pay-medical-bill", {
 
     <div class="faq-item">
         <h3>Do medical bills have late fees or interest?</h3>
-        <p>It depends on your state and the hospital. Many states cap interest on medical debt between 0% and 8%, and several prohibit late fees on medical bills entirely. Nonprofit hospitals face additional limits under IRS Section 501(r) and cannot charge interest above the applicable federal rate on financial assistance accounts. If you see a late fee, verify it is legal in your state before paying.</p>
+        <p>It depends on your state and the hospital. Arizona, Colorado, New Jersey and Virginia cap interest on medical debt at 3% a year. New York caps hospital payment plans at 2%. If you see a late fee, verify it is legal in your state before paying.</p>
     </div>
 
     <div class="faq-item">
         <h3>How long does medical debt stay on your credit report?</h3>
-        <p>Medical debt cannot appear on your credit report until at least 365 days after the first delinquency, and collections under $500 are excluded entirely. Paid medical collections are removed from all three bureaus. The CFPB&rsquo;s 2025 rule goes further, removing medical debt from credit reports altogether and prohibiting its use in credit scoring decisions.</p>
+        <p>Medical debt cannot appear on your credit report until at least 365 days after the first delinquency, and collections under $500 are excluded entirely. Paid medical collections are removed from all three bureaus. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is the statute of limitations on medical bills?</h3>
-        <p>The statute of limitations ranges from 3 to 10 years depending on your state. After it expires, the debt is &ldquo;time-barred&rdquo; and a collector cannot win a lawsuit against you if you raise the SOL as a defense. Use our <a href="/statute-of-limitations">statute of limitations calculator</a> to check your state&rsquo;s rules. Be careful not to reset the clock by making any payment on old debt.</p>
+        <p>The statute of limitations ranges from 2 to 10 years depending on your state. After it expires, the debt is &ldquo;time-barred&rdquo; and a collector cannot win a lawsuit against you if you raise the SOL as a defense. Use our <a href="/statute-of-limitations">statute of limitations calculator</a> to check your state&rsquo;s rules. Be careful not to reset the clock by making any payment on old debt.</p>
     </div>
 
     <div class="faq-item">
@@ -308,11 +300,12 @@ register("how-long-to-pay-medical-bill", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act" target="_blank" rel="noopener">CMS: Emergency Medical Treatment and Labor Act (EMTALA)</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener">CFPB: Final Rule Removing Medical Debt from Credit Reports (2025)</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance and Billing Requirements</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (FDCPA)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act (FDCPA)</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey &mdash; Medical Debt Prevalence and Impact (2024)</a></li>
-    <li><a href="https://www.nolo.com/legal-encyclopedia/statute-of-limitations-state-laws.html" target="_blank" rel="noopener">Nolo: Statute of Limitations on Debt by State (2026)</a></li>
+    <li>State time limits: linked in the <a href="#statute-of-limitations">table above</a></li>
+    <li>State interest caps: <a href="https://www.azleg.gov/ars/44/01201.htm" target="_blank" rel="noopener">Arizona 44-1201</a>, <a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">Colorado SB23-093</a>, <a href="https://pub.njleg.gov/bills/2024/PL24/48_.PDF" target="_blank" rel="noopener">New Jersey P.L.2024, c.48</a>, <a href="https://law.lis.virginia.gov/vacode/title59.1/section59.1-612/" target="_blank" rel="noopener">Virginia 59.1-612</a>, <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">New York Public Health Law 2807-k</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt and Credit Report Changes (2023)</a></li>
 </ul>
 """,

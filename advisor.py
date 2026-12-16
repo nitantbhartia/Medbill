@@ -12,8 +12,8 @@ from google.genai import types
 import config
 from analyzer import get_bill_results, compute_case_summary
 from db import get_db
+from debt_limits import describe_limit, describe_payment_rule
 from state_rights import (
-    STATE_SOL_YEARS,
     STATE_NAMES,
     BALANCE_BILLING_LAWS,
     CHARITY_CARE_LAWS,
@@ -119,9 +119,8 @@ def build_bill_context(bill_id: int) -> str | None:
     if state_code:
         state_name = STATE_NAMES.get(state_code, state_code)
         parts.append(f"\n=== STATE RIGHTS ({state_name}) ===")
-        sol = STATE_SOL_YEARS.get(state_code)
-        if sol:
-            parts.append(f"Statute of limitations on medical debt: {sol} years")
+        if state_code in STATE_NAMES:
+            parts.append(f"Statute of limitations: {describe_limit(state_code)} {describe_payment_rule(state_code)}")
         bb = BALANCE_BILLING_LAWS.get(state_code)
         if bb:
             parts.append(f"Balance billing protections: {bb}")

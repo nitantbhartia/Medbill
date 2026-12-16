@@ -138,7 +138,8 @@ register("weight-loss-surgery-billing", {
 <p>A bariatric surgery generates multiple bills from multiple providers, similar to any major surgery. Here is what a typical sleeve gastrectomy bill looks like when fully itemized:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Regional Medical Center &mdash; Bariatric Surgery Program &mdash; DOS: 01/20/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Sample Hospital &mdash; Bariatric Surgery Program &mdash; DOS: 01/20/2026</div>
     <div class="line-item">
         <span>43775 &mdash; Sleeve gastrectomy (surgeon fee)</span>
         <span>$6,200</span>
@@ -195,13 +196,6 @@ register("weight-loss-surgery-billing", {
     <li><strong>&ldquo;Not medically necessary&rdquo;</strong>&mdash;Ask your surgeon to write a detailed letter of medical necessity explaining why surgery is indicated and why conservative measures have failed despite documented attempts.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Denied bariatric surgery approved on appeal after documenting comorbidities</h3>
-    <p>A 48-year-old woman with a BMI of 38 was denied sleeve gastrectomy by her BCBS plan because the initial submission listed only hypertension as a comorbidity, and the insurer required two or more comorbidities for BMI 35&ndash;39.9 patients. Her surgeon&rsquo;s office had not included her sleep study results showing moderate obstructive sleep apnea (AHI of 18) or her endocrinologist&rsquo;s records showing pre-diabetes (HbA1c 6.3).</p>
-    <p>On appeal, the patient submitted the sleep study report, the endocrinology records, a 12-month weight history showing consistent BMI above 37, and an updated letter of medical necessity. The insurer approved the surgery within 21 days. The <strong>total surgery cost was $22,400</strong>; the patient&rsquo;s out-of-pocket after insurance was <strong>$3,200</strong> (her remaining deductible plus 20% coinsurance up to her out-of-pocket maximum). Without the successful appeal, she would have owed the full $22,400.</p>
-</div>
 
 <p>For a detailed walkthrough of the insurance appeal process, including letter templates, see our <a href="/guides/how-to-appeal-insurance-denial/">guide to appealing insurance denials</a>.</p>
 
@@ -211,18 +205,7 @@ register("weight-loss-surgery-billing", {
 
 <p>COE facilities often offer <strong>bundled pricing</strong>&mdash;a single all-inclusive price that covers the surgeon, anesthesiologist, hospital facility, and 90 days of follow-up care. This eliminates surprise bills from individual providers and makes costs predictable.</p>
 
-<div class="case-study">
-    <h3>Case study: Uninsured patient saves $11,000 with COE bundled pricing</h3>
-    <p>An uninsured 52-year-old man with BMI of 44 and type 2 diabetes received a quote of $28,000 for gastric bypass at his local community hospital (unbundled: $8,500 surgeon, $4,200 anesthesia, $15,300 facility). He contacted an MBSAQIP-accredited Center of Excellence 90 miles away, which offered a bundled cash-pay price of <strong>$17,000</strong> including surgeon, anesthesia, facility, pre-op testing, and 90-day follow-up.</p>
-    <p>The COE price also included a complication guarantee&mdash;if he needed readmission within 30 days for a surgery-related complication, it was covered at no additional charge. His local hospital offered no such guarantee. <strong>Total savings: $11,000 (39% reduction)</strong>, with a lower complication rate and better warranty.</p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $28,000 bill reduced to $16,800 with self-pay discount and payment plan</h3>
-    <p>A 41-year-old woman with a BMI of 43 and type 2 diabetes needed sleeve gastrectomy but had no bariatric surgery coverage under her employer&rsquo;s health plan. Her hospital quoted <strong>$28,000</strong> for the procedure (surgeon, anesthesia, facility, and one overnight stay).</p>
-    <p>Because her hospital was a nonprofit, she applied for their self-pay discount program and qualified for a 30% reduction based on her income. The hospital also offered a 12-month interest-free payment plan for balances under $20,000. With the 30% discount applied, her total dropped to <strong>$19,600</strong>. She negotiated an additional 14% prompt-pay reduction by offering to set up automatic monthly payments. <strong>Final cost: $16,800. Savings: $11,200 (40% off the original quote).</strong></p>
-    <p><strong>Lesson:</strong> Nonprofit hospitals are required to have financial assistance policies. Always ask about self-pay discounts, payment plans, and prompt-pay reductions before scheduling surgery. Combining multiple discount programs can cut a bariatric surgery bill by 30&ndash;50%.</p>
-</div>
 
 <div class="key-takeaway">
     <strong>Comparing bariatric surgery programs?</strong> Check facility pricing and quality grades in our <a href="/hospitals/">hospital directory</a>. Then <a href="/scan">upload any quotes or bills to BillKarma</a> to see how each facility&rsquo;s charges compare to Medicare benchmarks.
@@ -265,7 +248,7 @@ register("weight-loss-surgery-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/bariatric-surgery" target="_blank" rel="noopener">CMS: Medicare Coverage of Bariatric Surgery (2026)</a></li>
+    <li><a href="https://www.medicare.gov/coverage/bariatric-surgery" target="_blank" rel="noopener">Medicare.gov: Bariatric Surgery</a></li>
     <li><a href="https://asmbs.org/resources/estimate-of-bariatric-surgery-numbers" target="_blank" rel="noopener">American Society for Metabolic and Bariatric Surgery: National Procedure Estimates</a></li>
     <li><a href="https://www.facs.org/quality-programs/accreditation-and-verification/metabolic-and-bariatric-surgery-accreditation-and-quality-improvement-program/" target="_blank" rel="noopener">MBSAQIP: Metabolic and Bariatric Surgery Accreditation Standards</a></li>
     <li><a href="https://www.niddk.nih.gov/health-information/weight-management/bariatric-surgery" target="_blank" rel="noopener">NIH/NIDDK: Bariatric Surgery Procedures and Outcomes</a></li>

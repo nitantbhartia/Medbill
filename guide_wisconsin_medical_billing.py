@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("wisconsin-medical-billing", {
     "title": "Wisconsin Medical Billing Rights: What Patients Need to Know",
-    "meta_description": "Wisconsin patients have 7 key billing rights: charity care, itemized bills within 7 days, and surprise billing protections. Learn how to save thousands.",
+    "meta_description": "Learn how Wisconsin patients can use hospital charity care, BadgerCare Plus and federal surprise billing rules to lower a medical bill.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -16,15 +16,15 @@ register("wisconsin-medical-billing", {
         },
         {
             "q": "How long does a Wisconsin hospital have to provide an itemized bill?",
-            "a": "Wisconsin hospitals must provide a complete itemized bill within 7 business days of your request. The itemized statement must show every CPT code, service description, unit price, quantity, and total charge. Make your request in writing &mdash; by email or certified letter &mdash; so you have a dated record. If the hospital fails to comply, you can file a complaint with the Wisconsin Department of Health Services.",
+            "a": "We did not find a Wisconsin law that sets a deadline for an itemized bill. Ask anyway, in writing, and keep a copy. State consumer officials also tell patients to ask for one. Wisconsin law does let you ask a provider for its median billed charge for a service. It must answer within a reasonable time, at no cost to you (Wis. Stat. § 146.903).",
         },
         {
             "q": "Does Wisconsin have surprise billing protections beyond the federal No Surprises Act?",
-            "a": "Wisconsin does not have a state-specific surprise billing law that goes beyond the federal No Surprises Act (NSA), which took effect January 2022. The NSA prohibits out-of-network balance billing for emergency services and for non-emergency care at in-network facilities when you did not choose the out-of-network provider. Complaints can be filed with the Wisconsin Office of the Commissioner of Insurance or the federal CMS No Surprises Help Desk at 1-800-985-3059.",
+            "a": "We did not find a Wisconsin surprise billing law that goes beyond the federal No Surprises Act, which took effect in January 2022. The federal law bans out-of-network balance billing for emergency care and for most non-emergency care at in-network facilities. File complaints with the Wisconsin Office of the Commissioner of Insurance (1-800-236-8517) or the federal No Surprises Help Desk (1-800-985-3059).",
         },
         {
             "q": "What is BadgerCare Plus and who qualifies?",
-            "a": "BadgerCare Plus is Wisconsin&rsquo;s Medicaid program administered by the Wisconsin Department of Health Services. Wisconsin expanded Medicaid, so adults qualify at incomes up to 100% of the Federal Poverty Level (about $15,650 for a single person in 2026). Children qualify at much higher thresholds &mdash; up to 300% FPL. Apply online at access.wisconsin.gov or at a local DHS office. Coverage can be retroactive up to 3 months before the application date.",
+            "a": "BadgerCare Plus is Wisconsin's Medicaid program. Wisconsin has not adopted the ACA Medicaid expansion, which covers adults up to 138% of the Federal Poverty Level (FPL). But it does cover adults, including those without children, up to 100% FPL (about $15,960 for a single person in 2026). Children can qualify up to 306% FPL. Apply at access.wisconsin.gov. Coverage can reach back up to 3 months before the month you apply. For applications made on or after January 1, 2027, that drops to 2 months.",
         },
         {
             "q": "Where do I file a complaint about a Wisconsin hospital bill?",
@@ -32,19 +32,18 @@ register("wisconsin-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Nonprofit hospitals must provide charity care under federal IRS 501(r) rules, BadgerCare Plus covers adults up to 100% FPL and children up to 300% FPL, and the federal No Surprises Act shields patients from most balance billing. Knowing your rights can save thousands of dollars.</p>
+<p class="lead">Nonprofit hospitals must provide charity care under federal IRS 501(r) rules, BadgerCare Plus covers adults up to 100% FPL and children up to 306% FPL, and the federal No Surprises Act shields patients from most balance billing. Knowing your rights can save thousands of dollars.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
         <li><a href="#badgercare">BadgerCare Plus and Wisconsin Medicaid</a></li>
         <li><a href="#charity-care">Hospital charity care and financial assistance</a></li>
-        <li><a href="#itemized-bill">Your right to an itemized bill</a></li>
+        <li><a href="#itemized-bill">How to get an itemized bill</a></li>
         <li><a href="#surprise-billing">Surprise billing protections in Wisconsin</a></li>
         <li><a href="#pricing">Wisconsin hospital pricing</a></li>
         <li><a href="#rights-table">Wisconsin patient rights at a glance</a></li>
         <li><a href="#how-to-dispute">How to dispute a Wisconsin medical bill</a></li>
-        <li><a href="#case-studies">Case studies: Wisconsin patient results</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -52,9 +51,9 @@ register("wisconsin-medical-billing", {
 
 <h2 id="badgercare">1. BadgerCare Plus and Wisconsin Medicaid</h2>
 
-<p>Wisconsin expanded Medicaid under the ACA, and BadgerCare Plus is the result. Adults with household incomes up to <strong>100% of the Federal Poverty Level (FPL)</strong> qualify for full coverage &mdash; roughly $15,650 for a single person and $32,150 for a family of four in 2026. Children in Wisconsin qualify at far higher income levels, up to 300% FPL.</p>
+<p>Wisconsin <a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">has not adopted the ACA Medicaid expansion</a>, which covers adults up to 138% of the Federal Poverty Level (FPL). But its own program, BadgerCare Plus, covers parents and adults without children at a lower limit, so there is no gap below the poverty line. Adults with household incomes <a href="https://www.dhs.wisconsin.gov/badgercareplus/fpl.htm" target="_blank" rel="noopener">up to <strong>100% FPL</strong></a> qualify for full coverage &mdash; roughly $15,960 for a single person and $33,000 for a family of four in 2026. Children in Wisconsin qualify at far higher income levels, up to 306% FPL.</p>
 
-<p>If you have an unpaid hospital bill, apply for BadgerCare Plus immediately. Coverage can be retroactive up to 3 months before the application date, which may cover the visit that generated your current bill. Apply at <a href="https://access.wisconsin.gov" target="_blank" rel="noopener">access.wisconsin.gov</a> or ask the hospital&rsquo;s financial counselor to screen you.</p>
+<p>If you have an unpaid hospital bill, apply for BadgerCare Plus immediately. Coverage can <a href="https://www.emhandbooks.wisconsin.gov/bcplus/policyfiles/4/25/25.8.htm" target="_blank" rel="noopener">reach back up to 3 months</a> before the month you apply, which may cover the visit behind your current bill. <strong>For applications made on or after January 1, 2027, a <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 2 months.</strong> (The 1-month limit is only for adults in states that adopted the expansion.) Apply at <a href="https://access.wisconsin.gov" target="_blank" rel="noopener">access.wisconsin.gov</a> or ask the hospital&rsquo;s financial counselor to screen you.</p>
 
 <table>
     <caption>BadgerCare Plus eligibility &mdash; key income thresholds (2026)</caption>
@@ -62,10 +61,10 @@ register("wisconsin-medical-billing", {
         <tr><th>Group</th><th>Income limit (% FPL)</th><th>Single person annual limit</th><th>Family of 4 annual limit</th></tr>
     </thead>
     <tbody>
-        <tr><td>Adults (19&ndash;64)</td><td>100% FPL</td><td>$15,650</td><td>$32,150</td></tr>
-        <tr><td>Pregnant women</td><td>300% FPL</td><td>$46,950</td><td>$96,450</td></tr>
-        <tr><td>Children (0&ndash;18)</td><td>300% FPL</td><td>$46,950</td><td>$96,450</td></tr>
-        <tr><td>Infants (0&ndash;1)</td><td>300% FPL</td><td>$46,950</td><td>$96,450</td></tr>
+        <tr><td>Adults (19&ndash;64)</td><td>100% FPL</td><td>$15,960</td><td>$33,000</td></tr>
+        <tr><td>Pregnant women</td><td>306% FPL</td><td>$48,838</td><td>$100,980</td></tr>
+        <tr><td>Children (0&ndash;18)</td><td>306% FPL</td><td>$48,838</td><td>$100,980</td></tr>
+        <tr><td>Infants (0&ndash;1)</td><td>306% FPL</td><td>$48,838</td><td>$100,980</td></tr>
         <tr><td>Adults above 100% FPL</td><td>Not eligible (see ACA marketplace)</td><td>&mdash;</td><td>&mdash;</td></tr>
     </tbody>
 </table>
@@ -76,7 +75,7 @@ register("wisconsin-medical-billing", {
 
 <h2 id="charity-care">2. Hospital charity care and financial assistance</h2>
 
-<p>Wisconsin does not have a state-level charity care law with specific income thresholds (unlike California), but nonprofit hospitals must comply with federal IRS 501(r) rules and Wisconsin Act 37 (1999), which codified financial assistance requirements for Wisconsin nonprofit hospitals. Every nonprofit hospital in Wisconsin &mdash; including Froedtert, UW Health, Aspirus, SSM Health, and ThedaCare &mdash; must maintain a written Financial Assistance Policy (FAP).</p>
+<p>We did not find a Wisconsin law that sets income limits for charity care. But nonprofit hospitals must follow <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">federal section 501(r) rules</a>. You have at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill</a> to apply. Every nonprofit hospital in Wisconsin &mdash; including Froedtert, UW Health, Aspirus, SSM Health, and ThedaCare &mdash; must maintain a written Financial Assistance Policy (FAP).</p>
 
 <p>Under IRS 501(r), nonprofit hospitals must:</p>
 <ul>
@@ -108,9 +107,11 @@ register("wisconsin-medical-billing", {
     <strong>Think you might qualify for charity care?</strong> <a href="/scan">Upload your Wisconsin hospital bill to BillKarma</a> &mdash; we identify your likely eligibility based on the hospital&rsquo;s policy, flag charges above Medicare rates, and draft a charity care application letter with the right income documentation checklist.
 </div>
 
-<h2 id="itemized-bill">3. Your right to an itemized bill</h2>
+<h2 id="itemized-bill">3. How to get an itemized bill</h2>
 
-<p>Wisconsin patients have the right to receive a complete itemized bill within <strong>7 business days</strong> of requesting one. The itemized statement must break down every charge by CPT code, revenue code, service description, unit price, quantity, and total.</p>
+<p>We did not find a Wisconsin law that sets a deadline for an itemized bill, but <a href="https://datcp.wi.gov/Pages/Publications/MedicalBilling147.aspx" target="_blank" rel="noopener">state consumer officials</a> tell patients to ask for one. Ask for a statement that breaks down every charge by CPT code, revenue code, service description, unit price, quantity, and total.</p>
+
+<p>Wisconsin law also lets you ask for a provider&rsquo;s <a href="https://docs.legis.wisconsin.gov/statutes/statutes/146/903" target="_blank" rel="noopener">median billed charge</a> for a service, at no cost (Wis. Stat. &sect; 146.903).</p>
 
 <p>Request your itemized bill in writing &mdash; email or certified letter with return receipt requested. A sample request:</p>
 
@@ -119,7 +120,7 @@ register("wisconsin-medical-billing", {
     <p>Date: [Date]<br>
     To: [Hospital Name] Billing Department<br>
     Re: Account #[Your Account Number] &mdash; Date of Service: [Date]</p>
-    <p>Pursuant to Wisconsin patient billing rights and IRS 501(r) requirements, I request a complete itemized statement for the above account. The itemized bill should include each service, procedure code (CPT and revenue code), quantity billed, unit price, and total charge. Please provide this within 7 business days.</p>
+    <p>I request a complete itemized statement for the above account. The itemized bill should include each service, procedure code (CPT and revenue code), quantity billed, unit price, and total charge. Please also send your financial assistance policy and application.</p>
     <p>Name: [Your Name]<br>
     Date of birth: [DOB]<br>
     Signature: _______________________</p>
@@ -129,7 +130,7 @@ register("wisconsin-medical-billing", {
 
 <h2 id="surprise-billing">4. Surprise billing protections in Wisconsin</h2>
 
-<p>Wisconsin does not have its own state surprise billing law beyond the federal No Surprises Act (NSA), which took effect January 2022. The NSA covers all commercial health plans (employer-sponsored and ACA marketplace plans). Under the NSA:</p>
+<p>We did not find a Wisconsin surprise billing law that goes beyond the federal No Surprises Act (NSA), which took effect January 2022. The NSA covers all commercial health plans (employer-sponsored and ACA marketplace plans). Under the NSA:</p>
 
 <ul>
     <li><strong>Emergency care:</strong> Any out-of-network provider who treats you in an emergency cannot bill you more than your in-network cost-sharing. This applies regardless of whether the ER is in-network or out-of-network.</li>
@@ -156,11 +157,11 @@ register("wisconsin-medical-billing", {
         <tr><th>Right</th><th>Source</th><th>How to enforce</th></tr>
     </thead>
     <tbody>
-        <tr><td>Itemized bill within 7 business days of request</td><td>Wisconsin billing standards / DHS policy</td><td>Written request to billing dept.; escalate to DHS if denied</td></tr>
-        <tr><td>Charity care application at nonprofit hospitals</td><td>IRS 501(r) / Wisconsin Act 37</td><td>Request FAP from billing; file IRS Form 13909 if denied</td></tr>
+        <tr><td>Median billed charge for a service, on request</td><td>Wis. Stat. &sect; 146.903</td><td>Ask the provider; it must answer in a reasonable time at no cost</td></tr>
+        <tr><td>Charity care application at nonprofit hospitals</td><td>IRS 501(r)</td><td>Request FAP from billing; file IRS Form 13909 if denied</td></tr>
         <tr><td>No balance billing for emergency care (commercial plans)</td><td>Federal No Surprises Act (2022)</td><td>File with Wisconsin OCI or CMS Help Desk 1-800-985-3059</td></tr>
         <tr><td>No balance billing for non-emergency care at in-network facility (no consent)</td><td>Federal No Surprises Act (2022)</td><td>File with Wisconsin OCI or CMS Help Desk</td></tr>
-        <tr><td>BadgerCare Plus eligibility screening at hospitals</td><td>Wisconsin DHS Medicaid policy</td><td>Ask financial counselor; apply at access.wisconsin.gov</td></tr>
+        <tr><td>Backdated BadgerCare Plus (3 months; 2 months if you apply in 2027 or later)</td><td>Wisconsin DHS / federal Medicaid law</td><td>Ask financial counselor; apply at access.wisconsin.gov</td></tr>
         <tr><td>30-day notice before extraordinary collection actions</td><td>IRS 501(r)</td><td>Send cease collection letter; cite 501(r) violation to IRS</td></tr>
         <tr><td>Good Faith Estimate for scheduled care (uninsured)</td><td>Federal No Surprises Act (2022)</td><td>Request in writing at least 3 business days before service</td></tr>
     </tbody>
@@ -173,7 +174,7 @@ register("wisconsin-medical-billing", {
 <h2 id="how-to-dispute">7. How to dispute a Wisconsin medical bill</h2>
 
 <h3>Step 1: Request an itemized bill</h3>
-<p>Call the billing department and request the full itemized statement. Put the request in writing so you have proof of the date. Wisconsin hospitals must respond within 7 business days.</p>
+<p>Call the billing department and request the full itemized statement. Put the request in writing so you have proof of the date.</p>
 
 <h3>Step 2: Check each line item</h3>
 <p>Use our <a href="/calculator">Medicare rate calculator</a> to look up the Medicare rate for each CPT code. Flag any charge exceeding 4&times; the Medicare rate as a negotiation target. Also check for duplicate charges &mdash; the same CPT code billed twice &mdash; and charges for services not reflected in your medical records.</p>
@@ -198,36 +199,6 @@ register("wisconsin-medical-billing", {
     <strong>Found billing errors or a surprise balance bill?</strong> <a href="/hospitals/">Search our Wisconsin hospital directory</a> to check your hospital&rsquo;s pricing, charity care grade, and price transparency status &mdash; then use that data in your dispute letter.
 </div>
 
-<h2 id="case-studies">8. Case studies: Wisconsin patient results</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: Milwaukee charity care approval saves $18,400</h3>
-    <p><strong>Situation:</strong> A 28-year-old Milwaukee resident was admitted to Froedtert Hospital for an emergency appendectomy. Uninsured and working part-time, she received a bill for $18,400 &mdash; approximately 5.1&times; the Medicare rate for the procedure, anesthesia, and two-night stay.</p>
-    <p><strong>Patient profile:</strong> Single, annual income $17,200 (110% FPL). Eligible for BadgerCare Plus but had not applied.</p>
-    <p><strong>Action:</strong> The hospital&rsquo;s financial counselor screened her for BadgerCare Plus eligibility during admission. An application was submitted the next day. Because BadgerCare Plus allows retroactive coverage up to 3 months, the emergency appendectomy qualified for coverage under her newly approved enrollment.</p>
-    <p><strong>Result:</strong> BadgerCare Plus covered the entire $18,400 bill. Her out-of-pocket cost: $0. She remained enrolled in BadgerCare Plus for ongoing care.</p>
-    <p><strong>Savings: $18,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: Aurora balance bill dispute eliminates $4,100 charge</h3>
-    <p><strong>Situation:</strong> A Green Bay patient underwent a scheduled hip arthroscopy at an in-network Aurora Health Care facility. Her surgeon was in-network, but the anesthesiologist was out-of-network &mdash; a fact she was not informed of in advance. She received a $4,100 balance bill from the anesthesiology group after her insurance paid $1,200.</p>
-    <p><strong>Patient profile:</strong> Insured through employer-sponsored PPO. No written notice of out-of-network status was provided before the procedure.</p>
-    <p><strong>Action:</strong> She filed a written dispute with the anesthesiology billing group citing the federal No Surprises Act. She simultaneously filed a complaint with the Wisconsin OCI and the CMS No Surprises Help Desk. She attached documentation showing no advance written consent had been obtained.</p>
-    <p><strong>Result:</strong> The anesthesiology group withdrew the $4,100 balance bill within 18 days. Her total out-of-pocket was her in-network deductible contribution of $250. The insurer and provider entered the federal independent dispute resolution (IDR) process.</p>
-    <p><strong>Savings: $4,100.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: Froedtert itemized bill audit recovers $2,300 in duplicate charges</h3>
-    <p><strong>Situation:</strong> A Madison couple received a $22,600 hospital bill after a 3-day inpatient stay for a cardiac event. They suspected errors but did not know where to start. Both had Medicare supplement coverage, leaving $3,100 in patient responsibility after insurance.</p>
-    <p><strong>Patient profile:</strong> Retired couple, ages 68 and 71. Medicare primary with a Medigap supplement plan.</p>
-    <p><strong>Action:</strong> They used BillKarma to <a href="/scan">scan the itemized bill</a>. The tool flagged two duplicate daily room charges (billed 3 nights instead of 2), an ancillary supply charge for items the nursing notes showed were not used, and a physical therapy evaluation billed during a day when the patient&rsquo;s records showed no therapy session. Total disputed charges: $2,300. They submitted a written dispute with the specific line items and medical record references.</p>
-    <p><strong>Result:</strong> Froedtert removed $1,950 in duplicate and unsupported charges within 14 days of receiving the dispute. The remaining $350 in disputed supplies was resolved after a second review. Final patient responsibility was reduced from $3,100 to $850.</p>
-    <p><strong>Savings: $2,250.</strong></p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -238,17 +209,17 @@ register("wisconsin-medical-billing", {
 
     <div class="faq-item">
         <h3>How long does a Wisconsin hospital have to provide an itemized bill?</h3>
-        <p>Wisconsin hospitals must provide an itemized bill within 7 business days of your written request. The itemized statement must include every CPT code, revenue code, service description, unit price, quantity, and total charge. Send your request by certified mail or email with a read receipt so you have a dated record. Escalate to the Wisconsin DHS if the hospital fails to comply.</p>
+        <p>We did not find a Wisconsin law that sets a deadline for an itemized bill. Ask anyway, in writing, and keep a copy. <a href="https://datcp.wi.gov/Pages/Publications/MedicalBilling147.aspx" target="_blank" rel="noopener">State consumer officials</a> also tell patients to ask for one. Wisconsin law does let you ask a provider for its median billed charge for a service. It must answer within a reasonable time, at no cost to you (<a href="https://docs.legis.wisconsin.gov/statutes/statutes/146/903" target="_blank" rel="noopener">Wis. Stat. &sect; 146.903</a>).</p>
     </div>
 
     <div class="faq-item">
         <h3>Does Wisconsin have surprise billing protections beyond the federal No Surprises Act?</h3>
-        <p>Wisconsin does not have a state-specific surprise billing law stronger than the federal NSA. The NSA (effective January 2022) prohibits out-of-network balance billing for emergency services and for non-emergency care at in-network facilities when you did not choose the out-of-network provider. File complaints with the Wisconsin OCI (1-800-236-8517) or the CMS No Surprises Help Desk (1-800-985-3059).</p>
+        <p>We did not find a Wisconsin surprise billing law that goes beyond the federal No Surprises Act, which took effect in January 2022. The federal law bans out-of-network balance billing for emergency care and for most non-emergency care at in-network facilities. File complaints with the Wisconsin Office of the Commissioner of Insurance (1-800-236-8517) or the federal No Surprises Help Desk (1-800-985-3059).</p>
     </div>
 
     <div class="faq-item">
         <h3>What is BadgerCare Plus and who qualifies?</h3>
-        <p>BadgerCare Plus is Wisconsin&rsquo;s Medicaid program. Adults qualify at incomes up to 100% FPL (about $15,650 for a single person in 2026). Children qualify up to 300% FPL. Apply at <a href="https://access.wisconsin.gov" target="_blank" rel="noopener">access.wisconsin.gov</a> or through a hospital financial counselor. Coverage can be retroactive up to 3 months, which may cover your current bill.</p>
+        <p>BadgerCare Plus is Wisconsin&rsquo;s Medicaid program. Wisconsin has not adopted the ACA Medicaid expansion, which covers adults up to 138% of the Federal Poverty Level (FPL). But it does cover adults, including those without children, up to 100% FPL (about $15,960 for a single person in 2026). Children can qualify up to 306% FPL. Apply at access.wisconsin.gov. Coverage can reach back up to 3 months before the month you apply. For applications made on or after January 1, 2027, that drops to 2 months.</p>
     </div>
 
     <div class="faq-item">
@@ -261,12 +232,18 @@ register("wisconsin-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.dhs.wisconsin.gov/badgercareplus/index.htm" target="_blank" rel="noopener">Wisconsin Department of Health Services: BadgerCare Plus Program Overview</a></li>
-    <li><a href="https://oci.wi.gov/Pages/Consumers/ConsumerHome.aspx" target="_blank" rel="noopener">Wisconsin Office of the Commissioner of Insurance: Consumer Resources</a></li>
+    <li><a href="https://oci.wi.gov/Pages/Consumers/Filing-a-Complaint.aspx" target="_blank" rel="noopener">Wisconsin Office of the Commissioner of Insurance: Filing a Complaint</a></li>
     <li><a href="https://datcp.wi.gov/Pages/Programs_Services/ConsumerProtection.aspx" target="_blank" rel="noopener">Wisconsin Department of Agriculture, Trade and Consumer Protection: Consumer Protection</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Nonprofit Hospitals</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Patient Protections Overview</a></li>
-    <li><a href="https://docs.legis.wisconsin.gov/2001/related/acts/37" target="_blank" rel="noopener">Wisconsin Act 37 (1999): Financial Assistance Requirements for Nonprofit Hospitals</a></li>
-    <li><a href="https://www.kff.org/medicaid/state-indicator/medicaid-income-eligibility-limits-for-adults-at-application/" target="_blank" rel="noopener">KFF: Medicaid Income Eligibility Limits for Adults by State (2026)</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">KFF: Status of State Medicaid Expansion Decisions</a></li>
+    <li><a href="https://www.dhs.wisconsin.gov/badgercareplus/fpl.htm" target="_blank" rel="noopener">Wisconsin DHS: BadgerCare Plus Monthly Income Limits</a></li>
+    <li><a href="https://www.emhandbooks.wisconsin.gov/bcplus/policyfiles/4/25/25.8.htm" target="_blank" rel="noopener">Wisconsin DHS: BadgerCare Plus Handbook, Backdated Eligibility</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">42 U.S.C. &sect; 1396a: Medicaid Retroactive Coverage</a></li>
+    <li><a href="https://docs.legis.wisconsin.gov/statutes/statutes/146/903" target="_blank" rel="noopener">Wis. Stat. &sect; 146.903: Health Care Price Disclosures</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Financial Assistance Policies</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and Collection</a></li>
+    <li><a href="https://www.kff.org/medicaid/medicaid-and-chip-eligibility-enrollment-and-renewal-policies-as-states-prepare-for-major-medicaid-policy-changes/" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility, Enrollment, and Renewal Policies</a></li>
 </ul>
 """,
 })

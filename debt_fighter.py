@@ -8,6 +8,8 @@ import urllib.request
 from datetime import date
 
 import config
+from debt_limits import (DEBT_LIMITS, STATE_NAMES, add_years, describe_limit,
+                         describe_payment_rule, limit_status, years_label)
 
 log = logging.getLogger(__name__)
 
@@ -35,78 +37,6 @@ def _validate_amount(value: str) -> str:
     return f"{num:,.2f}"
 
 
-# ── SOL data ─────────────────────────────────────────────────────────────────
-SOL_BY_STATE = {
-    "AL": {"years": 6, "partial_resets_sol": True},
-    "AK": {"years": 3, "partial_resets_sol": False},
-    "AZ": {"years": 6, "partial_resets_sol": True},
-    "AR": {"years": 5, "partial_resets_sol": True},
-    "CA": {"years": 4, "partial_resets_sol": True},
-    "CO": {"years": 6, "partial_resets_sol": True},
-    "CT": {"years": 6, "partial_resets_sol": False},
-    "DE": {"years": 3, "partial_resets_sol": True},
-    "FL": {"years": 5, "partial_resets_sol": True},
-    "GA": {"years": 6, "partial_resets_sol": True},
-    "HI": {"years": 6, "partial_resets_sol": True},
-    "ID": {"years": 5, "partial_resets_sol": True},
-    "IL": {"years": 5, "partial_resets_sol": True},
-    "IN": {"years": 6, "partial_resets_sol": True},
-    "IA": {"years": 5, "partial_resets_sol": True},
-    "KS": {"years": 5, "partial_resets_sol": True},
-    "KY": {"years": 5, "partial_resets_sol": True},
-    "LA": {"years": 3, "partial_resets_sol": True},
-    "ME": {"years": 6, "partial_resets_sol": True},
-    "MD": {"years": 3, "partial_resets_sol": True},
-    "MA": {"years": 6, "partial_resets_sol": False},
-    "MI": {"years": 6, "partial_resets_sol": True},
-    "MN": {"years": 6, "partial_resets_sol": True},
-    "MS": {"years": 3, "partial_resets_sol": True},
-    "MO": {"years": 5, "partial_resets_sol": True},
-    "MT": {"years": 5, "partial_resets_sol": True},
-    "NE": {"years": 5, "partial_resets_sol": True},
-    "NV": {"years": 6, "partial_resets_sol": True},
-    "NH": {"years": 3, "partial_resets_sol": True},
-    "NJ": {"years": 6, "partial_resets_sol": True},
-    "NM": {"years": 6, "partial_resets_sol": True},
-    "NY": {"years": 6, "partial_resets_sol": True},
-    "NC": {"years": 3, "partial_resets_sol": True},
-    "ND": {"years": 6, "partial_resets_sol": True},
-    "OH": {"years": 6, "partial_resets_sol": True},
-    "OK": {"years": 5, "partial_resets_sol": True},
-    "OR": {"years": 6, "partial_resets_sol": True},
-    "PA": {"years": 4, "partial_resets_sol": True},
-    "RI": {"years": 10, "partial_resets_sol": True},
-    "SC": {"years": 3, "partial_resets_sol": True},
-    "SD": {"years": 6, "partial_resets_sol": True},
-    "TN": {"years": 6, "partial_resets_sol": True},
-    "TX": {"years": 4, "partial_resets_sol": True},
-    "UT": {"years": 6, "partial_resets_sol": True},
-    "VT": {"years": 6, "partial_resets_sol": True},
-    "VA": {"years": 5, "partial_resets_sol": True},
-    "WA": {"years": 6, "partial_resets_sol": True},
-    "WV": {"years": 10, "partial_resets_sol": True},
-    "WI": {"years": 6, "partial_resets_sol": True},
-    "WY": {"years": 8, "partial_resets_sol": True},
-    "DC": {"years": 3, "partial_resets_sol": True},
-}
-
-STATE_NAMES = {
-    "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",
-    "CA": "California", "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware",
-    "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho",
-    "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas",
-    "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MD": "Maryland",
-    "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi",
-    "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada",
-    "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York",
-    "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma",
-    "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina",
-    "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah",
-    "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia",
-    "WI": "Wisconsin", "WY": "Wyoming", "DC": "District of Columbia",
-}
-
-
 LEGAL_DISCLAIMER = (
     "This is a self-help document tool, not legal advice. "
     "BillKarma is not a law firm and does not provide legal representation. "
@@ -132,16 +62,16 @@ LETTER_TYPES = {
             "collector actually owns the debt."
         ),
         "what_happens": [
-            "The collector must stop all collection activity until they validate the debt.",
-            "They must provide proof they own the debt and the amount is correct.",
-            "If they cannot validate, they must stop collecting and remove any credit reporting.",
-            "If they continue collecting without validating, they violate federal law.",
+            "If you dispute in writing within 30 days of getting their notice, the collector must stop collecting until they send verification.",
+            "They have no deadline to answer. They just cannot collect until they do.",
+            "Not answering does not cancel the debt. They could verify it later and start collecting again.",
+            "If they keep collecting before they send verification, they violate federal law.",
         ],
         "timeline": [
             {"day": "Day 1", "event": "You send the letter via certified mail."},
             {"day": "Day 3-5", "event": "Collector receives your letter (keep tracking receipt)."},
-            {"day": "Day 5-35", "event": "Collector has 30 days from receipt to respond with validation."},
-            {"day": "Day 35+", "event": "If no response, the debt is likely not collectible. Save all records."},
+            {"day": "After receipt", "event": "If you sent it in time, collecting must stop until they send verification. The law sets no deadline for their answer."},
+            {"day": "No answer", "event": "They still may not collect until they verify the debt. Save all records."},
         ],
     },
     "cease_desist": {
@@ -204,7 +134,7 @@ LETTER_TYPES = {
 FDCPA_RIGHTS = [
     {
         "right": "Right to Validation",
-        "detail": "Within 5 days of first contact, a collector must send you a written notice with the debt amount, creditor name, and your right to dispute. You have 30 days to dispute in writing.",
+        "detail": "A collector must give you a validation notice in its first communication or within 5 days after it, with the debt amount, creditor name, and your right to dispute. You have 30 days after you receive the notice to dispute in writing. The notice shows the end date.",
     },
     {
         "right": "Right to Stop Contact",
@@ -344,9 +274,9 @@ CHARITY_CARE_PROCESS = [
 # ── SOL calculator ───────────────────────────────────────────────────────────
 
 def check_sol(state: str, start_date: str) -> dict:
-    """Check statute of limitations for a medical debt."""
+    """Check the time limit to sue. "expired" is true only past every limit that could apply."""
     code = state.upper().strip()
-    if code not in SOL_BY_STATE:
+    if code not in DEBT_LIMITS:
         return {"status": "error", "message": f"Unknown state: {state}"}
 
     try:
@@ -360,24 +290,27 @@ def check_sol(state: str, start_date: str) -> dict:
     if dt < _MIN_DATE:
         return {"status": "error", "message": "Date must be after 1990."}
 
-    info = SOL_BY_STATE[code]
-    sol_years = info["years"]
-    try:
-        expiry = date(dt.year + sol_years, dt.month, dt.day)
-    except ValueError:
-        expiry = date(dt.year + sol_years, dt.month, dt.day - 1)
-    expired = today >= expiry
-
+    limit = DEBT_LIMITS[code]
+    expiry = add_years(dt, limit["longest"])
+    result = limit_status(code, dt, today)
     return {
         "status": "ok",
         "state": code,
-        "state_name": STATE_NAMES.get(code, code),
-        "sol_years": sol_years,
+        "state_name": STATE_NAMES[code],
+        "result": result,
+        "sol_years": limit["longest"],
+        "sol_years_shortest": limit["shortest"],
+        "sol_years_label": years_label(code),
+        "limit_text": describe_limit(code),
+        "payment_text": describe_payment_rule(code),
+        "law": limit["law"],
+        "law_url": limit["url"],
         "start_date": start_date,
+        "earliest_expiry_date": add_years(dt, limit["shortest"]).isoformat(),
         "expiry_date": expiry.isoformat(),
-        "expired": expired,
+        "expired": result == "past",
         "days_remaining": max(0, (expiry - today).days),
-        "partial_resets_sol": info["partial_resets_sol"],
+        "partial_resets_sol": limit["payment_restarts"] is not False,
         "disclaimer": LEGAL_DISCLAIMER,
     }
 
@@ -520,9 +453,21 @@ Sent via USPS Certified Mail"""
 
 # ── Charity care ─────────────────────────────────────────────────────────────
 
-def get_fpl(household_size: int) -> int:
+def get_fpl(household_size: int, state: str | None = None) -> int:
     """Federal Poverty Level for a household size, from the guidelines in config.py."""
-    return config.FPL_ONE_PERSON + config.FPL_EACH_ADDITIONAL_PERSON * (max(household_size, 1) - 1)
+    one_person, each_additional = config.FPL_BY_STATE.get(
+        state, (config.FPL_ONE_PERSON, config.FPL_EACH_ADDITIONAL_PERSON))
+    return one_person + each_additional * (max(household_size, 1) - 1)
+
+
+def fpl_state_from_zip(zip_code: str) -> str | None:
+    """AK or HI for a ZIP code there, else None: every other state shares one guideline."""
+    return config.FPL_STATE_ZIP_PREFIXES.get(zip_code[:3])
+
+
+def fpl_name(state: str | None) -> str:
+    """The guideline's name in a letter, so the hospital can check the percentage against the right table."""
+    return f"{config.FPL_YEAR} Federal Poverty Level" + (f" for {STATE_NAMES[state]}" if state in config.FPL_BY_STATE else "")
 
 
 def check_charity_care(income: float, household_size: int) -> dict:
@@ -532,9 +477,9 @@ def check_charity_care(income: float, household_size: int) -> dict:
     return {**charity_care_for_percent(fpl_pct, household_size), "income": income}
 
 
-def charity_care_for_percent(fpl_pct: int, household_size: int) -> dict:
+def charity_care_for_percent(fpl_pct: int, household_size: int, state: str | None = None) -> dict:
     """Eligibility from a poverty-level percentage, so the app can keep income on the phone."""
-    fpl = get_fpl(household_size)
+    fpl = get_fpl(household_size, state)
 
     if fpl_pct <= 200:
         eligibility = "likely_full"
@@ -723,8 +668,9 @@ def generate_charity_care_letter(
     bill_amount = _validate_amount(bill_amount)
     date_of_service = _sanitize_text(date_of_service) if date_of_service else ""
 
-    fpl = get_fpl(household_size)
-    fpl_pct = round(income / fpl * 100)
+    zip_code = re.search(r"\b(\d{5})(?:-\d{4})?\s*$", user_address)
+    state = fpl_state_from_zip(zip_code[1]) if zip_code else None
+    fpl_pct = round(income / get_fpl(household_size, state) * 100)
     today_str = date.today().strftime("%B %d, %Y")
     service_ref = f" for services on {date_of_service}" if date_of_service else ""
 
@@ -756,7 +702,7 @@ Dear Financial Assistance Department:
 
 I am writing to request consideration under your hospital's Financial Assistance Program (FAP) for the balance of ${bill_amount} on the above-referenced account{service_ref}.
 
-My household consists of {household_size} person{"s" if household_size > 1 else ""} with an annual household income of ${income:,.0f}. This represents approximately {fpl_pct}% of the {config.FPL_YEAR} Federal Poverty Level for my household size.
+My household consists of {household_size} person{"s" if household_size > 1 else ""} with an annual household income of ${income:,.0f}. This represents approximately {fpl_pct}% of the {fpl_name(state)} for my household size.
 
 I am unable to pay this bill in full and respectfully request that you review my application for financial assistance under your hospital's policy, as required by IRS Section 501(r) for tax-exempt hospitals.
 
@@ -987,7 +933,7 @@ Sincerely,
         "disclaimer": LEGAL_DISCLAIMER,
         "warnings": [
             "Do NOT send payment until you have written confirmation of the agreement.",
-            "Making any payment may reset the statute of limitations in your state. Check the SOL calculator first.",
+            "A payment can restart the time limit to sue in many states. Check the time limit tool first.",
             "'Pay for delete' is not guaranteed enforceable. Some collectors will agree, others will not.",
         ],
     }

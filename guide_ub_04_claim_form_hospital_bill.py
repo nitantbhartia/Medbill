@@ -6,7 +6,7 @@ register("ub-04-claim-form-hospital-bill", {
     "title": "UB-04 Form: How to Get the Most Detailed Hospital Bill",
     "meta_description": "The UB-04 is the claim a hospital sends your insurer, with codes, units and dates for every charge. Here is how to ask for it and what to check.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -282,7 +282,7 @@ Account number: [number] &nbsp; Dates of service: [dates]</p>
     <li><a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c25.pdf" target="_blank" rel="noopener">CMS &mdash; Medicare Claims Processing Manual, Chapter 25: Completing and Processing the Form CMS-1450 Data Set</a></li>
     <li><a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.501" target="_blank" rel="noopener">eCFR &mdash; 45 CFR 164.501, Definitions (designated record set)</a></li>
     <li><a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.524" target="_blank" rel="noopener">eCFR &mdash; 45 CFR 164.524, Access of individuals to protected health information</a></li>
-    <li><a href="https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html" target="_blank" rel="noopener">HHS Office for Civil Rights &mdash; Individuals&rsquo; Right under HIPAA to Access their Health Information</a></li>
+    <li><a href="https://www.hhs.gov/hipaa/for-individuals/right-to-access/index.html" target="_blank" rel="noopener">HHS: Your Right to Access Your Health Information Under HIPAA</a></li>
 </ul>
 """,
 })

@@ -16,7 +16,7 @@ register("ivf-cost", {
         },
         {
             "q": "Does insurance cover IVF?",
-            "a": "It depends on your state and employer. Twenty states have enacted fertility insurance mandates&mdash;including Illinois, Massachusetts, New Jersey, Connecticut, Maryland, New York, Rhode Island, and Washington&mdash;that require varying levels of IVF coverage. Even in mandate states, plan design details vary widely. Many large employers, especially in tech, offer fertility benefits of $20,000 or more regardless of state law.",
+            "a": "It depends on your state and employer. About 25 states have fertility insurance laws&mdash;including Illinois, Massachusetts, New Jersey, Connecticut, Maryland, New York, and Rhode Island&mdash;that require varying levels of IVF coverage. Even in mandate states, plan design details vary widely. Many large employers, especially in tech, offer fertility benefits of $20,000 or more regardless of state law.",
         },
         {
             "q": "What CPT codes are used for IVF billing?",
@@ -32,7 +32,7 @@ register("ivf-cost", {
         },
     ],
     "body": f"""
-<p class="lead">A single IVF cycle costs <strong>$12,000 to $25,000</strong> without insurance&mdash;and that number climbs quickly once you add medications ($3,000&ndash;$7,000), genetic testing ($3,000&ndash;$6,000), and frozen embryo transfers ($3,000&ndash;$5,000 each). Twenty states now mandate some level of fertility coverage, and major employers have stepped up with generous benefits. But even when coverage exists, fertility billing is among the most error-prone in all of medicine. This guide breaks down every cost, explains what your insurance should pay, and shows you how to catch billing mistakes on your Explanation of Benefits.</p>
+<p class="lead">A single IVF cycle costs <strong>$12,000 to $25,000</strong> without insurance&mdash;and that number climbs quickly once you add medications ($3,000&ndash;$7,000), genetic testing ($3,000&ndash;$6,000), and frozen embryo transfers ($3,000&ndash;$5,000 each). About 25 states now have some kind of fertility insurance law, and major employers have stepped up with generous benefits. But even when coverage exists, fertility billing is among the most error-prone in all of medicine. This guide breaks down every cost, explains what your insurance should pay, and shows you how to catch billing mistakes on your Explanation of Benefits.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:16px 20px;margin:24px 0;border-radius:4px;">
     <strong>Quick answer:</strong> One IVF cycle averages $15,000&ndash;$20,000 all-in without insurance. With a state mandate or employer benefit, your out-of-pocket can drop to $2,000&ndash;$6,000. Success rates fall sharply with age&mdash;from ~55% under 35 to ~12% over 40&mdash;so understanding your realistic number of cycles matters as much as the per-cycle price.
@@ -107,7 +107,7 @@ register("ivf-cost", {
 
 <h2 id="insurance-coverage">3. What insurance covers: state mandates and employer benefits</h2>
 
-<p>As of 2026, <strong>20 states</strong> have enacted fertility insurance mandates. Coverage depth varies: some mandate coverage of diagnosis only, others require full IVF coverage. Key mandate states include Illinois, Massachusetts, New Jersey, Connecticut, Maryland, New York, Rhode Island, and Washington. States added most recently include Colorado and Maine.</p>
+<p>As of 2026, about <a href="https://resolve.org/learn/financial-resources/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener"><strong>25 states</strong></a> have fertility insurance laws, and 15 require IVF coverage. Coverage depth varies: some mandate coverage of diagnosis only, others require full IVF coverage. Key mandate states include <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356m.htm" target="_blank" rel="noopener">Illinois</a>, <a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter175/Section47H" target="_blank" rel="noopener">Massachusetts</a>, <a href="https://www.njleg.state.nj.us/legislative-downloads?downloadType=Statutes" target="_blank" rel="noopener">New Jersey</a>, <a href="https://www.cga.ct.gov/current/pub/chap_700c.htm" target="_blank" rel="noopener">Connecticut</a>, <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&amp;section=15-810&amp;enactments=false" target="_blank" rel="noopener">Maryland</a>, <a href="https://newyork.public.law/laws/n.y._insurance_law_section_3221" target="_blank" rel="noopener">New York</a>, and <a href="https://webserver.rilegislature.gov/Statutes/TITLE27/27-18/27-18-30.htm" target="_blank" rel="noopener">Rhode Island</a>. Newer laws include <a href="https://colorado.public.law/statutes/crs_10-16-104" target="_blank" rel="noopener">Colorado</a>, <a href="https://legislature.maine.gov/statutes/24-A/title24-Asec4320-U.html" target="_blank" rel="noopener">Maine</a>, and <a href="https://california.public.law/codes/health_and_safety_code_section_1374.55" target="_blank" rel="noopener">California</a>.</p>
 
 <p>Even in mandate states, self-insured employer plans (governed by ERISA) are exempt from state mandates. <a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF</a> found that 71% of covered workers in 2026 were in self-insured plans&mdash;so your employer&rsquo;s voluntary fertility benefit policy matters as much as your state law.</p>
 
@@ -239,7 +239,7 @@ register("ivf-cost", {
     </div>
     <div class="faq-item">
         <h3>Does insurance cover IVF?</h3>
-        <p>It depends on your state and employer. Twenty states have enacted fertility insurance mandates&mdash;including Illinois, Massachusetts, New Jersey, Connecticut, Maryland, New York, Rhode Island, and Washington&mdash;that require varying levels of IVF coverage. Even in mandate states, plan design details vary widely. Many large employers, especially in tech, offer fertility benefits of $20,000 or more regardless of state law.</p>
+        <p>It depends on your state and employer. About 25 states have fertility insurance laws&mdash;including Illinois, Massachusetts, New Jersey, Connecticut, Maryland, New York, and Rhode Island&mdash;that require varying levels of IVF coverage. Even in mandate states, plan design details vary widely. Many large employers, especially in tech, offer fertility benefits of $20,000 or more regardless of state law.</p>
     </div>
     <div class="faq-item">
         <h3>What CPT codes are used for IVF billing?</h3>
@@ -258,12 +258,12 @@ register("ivf-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cdc.gov/art/reports/index.html" target="_blank" rel="noopener">CDC: Assisted Reproductive Technology National Summary Report 2024</a></li>
+    <li><a href="https://www.cdc.gov/art/php/national-summary/index.html" target="_blank" rel="noopener">CDC: National ART Summary</a></li>
     <li><a href="https://www.sart.org/patients/a-patients-guide-to-assisted-reproductive-technology/" target="_blank" rel="noopener">Society for Assisted Reproductive Technology (SART): Patient Guide to ART</a></li>
-    <li><a href="https://www.kff.org/womens-health-policy/issue-brief/infertility-treatment-coverage-laws/" target="_blank" rel="noopener">KFF: State Laws Related to Insurance Coverage for Infertility Treatment</a></li>
+    <li><a href="https://www.kff.org/state-health-policy-data/state-indicator/infertility-coverage/" target="_blank" rel="noopener">KFF: Mandated Coverage of Infertility Treatment</a></li>
     <li><a href="https://www.resolve.org/learn/financial-resources-for-family-building/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE: The National Infertility Association &mdash; Insurance Coverage by State</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/aca-implementation-part-xlix" target="_blank" rel="noopener">DOL: ERISA and State Fertility Mandate Exemptions</a></li>
+    <li><a href="https://resolve.org/learn/financial-resources/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE &mdash; Insurance coverage by state</a></li>
 </ul>
 """,
 })

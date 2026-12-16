@@ -145,7 +145,7 @@ register("patient-rights-emergency-room", {
 
 <h3>What state laws add</h3>
 
-<p>Many states go further. California, New York, Texas, and others require hospitals to provide itemized bills either automatically or upon request, often within a specific timeline (typically 30 days). Some states mandate that the itemized bill include CPT codes, quantities, and unit prices for every charge.</p>
+<p>Many states go further. Texas providers <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_185.002" target="_blank" rel="noopener">must send a plain-language itemized bill</a> when they ask you to pay, and within 30 days after they get an insurer&rsquo;s final payment. Florida hospitals <a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.301.html" target="_blank" rel="noopener">must give you an itemized statement</a> within 7 days of discharge or of your request. New York hospital patients <a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-405.7" target="_blank" rel="noopener">have the right to an itemized bill</a>.</p>
 
 <h3>What your itemized bill should include</h3>
 
@@ -232,12 +232,6 @@ register("patient-rights-emergency-room", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: ER demanded insurance card before treating chest pain</h3>
-    <p>A 54-year-old patient arrived at a hospital ER with chest pain and shortness of breath. The registration desk told him he needed to provide his insurance card before being seen. He waited 25 minutes at the desk while staff processed his insurance information before a nurse began his screening exam. Under EMTALA, the hospital was required to begin the medical screening exam promptly regardless of insurance status. The patient filed a complaint with his CMS regional office, and the hospital was investigated and required to implement corrective measures. <strong>If this happens to you, insist on being seen immediately and document the delay&mdash;it is an EMTALA violation.</strong></p>
-</div>
 
 <h2 id="hospitals-can-do">6. What hospitals CAN do that surprises patients</h2>
 
@@ -371,9 +365,11 @@ register("patient-rights-emergency-room", {
     <li><a href="https://www.cms.gov/regulations-and-guidance/legislation/emtala" target="_blank" rel="noopener">CMS: EMTALA Overview, Enforcement, and Guidance</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Information for Consumers and Providers</a></li>
     <li><a href="https://www.congress.gov/bill/116th-congress/house-bill/133" target="_blank" rel="noopener">Consolidated Appropriations Act, 2021 (No Surprises Act &mdash; Division BB, Title I)</a></li>
-    <li><a href="https://www.cms.gov/Medicare/Provider-Enrollment-and-Certification/SurveyCertificationGenInfo/Downloads/Survey-and-Cert-Letter-07-17.pdf" target="_blank" rel="noopener">CMS Survey &amp; Certification Letter: EMTALA Compliance and Enforcement</a></li>
     <li><a href="https://www.patientadvocate.org/" target="_blank" rel="noopener">Patient Advocate Foundation: Patient Rights and Financial Assistance Resources</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Nonprofit Hospitals</a></li>
+    <li><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_185.002" target="_blank" rel="noopener">Texas Health and Safety Code 185.002</a></li>
+    <li><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.301.html" target="_blank" rel="noopener">Florida Statutes 395.301</a></li>
+    <li><a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-405.7" target="_blank" rel="noopener">New York 10 NYCRR 405.7 &mdash; Patients&rsquo; rights</a></li>
 </ul>
 """,
 })

@@ -178,7 +178,7 @@ register("ambulance-bill", {
     <li><strong>Private ambulance companies:</strong> Negotiate directly. Ask for their hardship application or propose a settlement.</li>
 </ul>
 
-<p><strong>If your bill has been sent to collections:</strong> You still have rights. Dispute the debt in writing within 30 days of the first collection notice (under the Fair Debt Collection Practices Act). Request verification of the debt, including the itemized bill and documentation of the level of service. A collection agency cannot verify HCPCS codes or patient care reports&mdash;which often leads to a settlement at a significant discount.</p>
+<p><strong>If your bill has been sent to collections:</strong> You still have rights. Dispute the debt in writing within 30 days of receiving the collector&rsquo;s validation notice (under the Fair Debt Collection Practices Act). The notice shows the end date. Request verification of the debt, including the itemized bill and documentation of the level of service. A collection agency cannot verify HCPCS codes or patient care reports&mdash;which often leads to a settlement at a significant discount.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -210,10 +210,10 @@ register("ambulance-bill", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Resources &mdash; Air Ambulance Provisions</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/ambulance" target="_blank" rel="noopener">CMS Medicare Ambulance Fee Schedule 2026</a></li>
-    <li><a href="https://www.gao.gov/products/gao-22-104783" target="_blank" rel="noopener">GAO: Air Ambulance: Available Data Show Continued High Charges and Fees</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation &mdash; Ground Ambulance Provisions</a></li>
+    <li><a href="https://www.gao.gov/products/gao-19-292" target="_blank" rel="noopener">GAO: Air Ambulance: Available Data Show Privately-Insured Patients Are at Financial Risk (2019)</a></li>
+    <li><a href="https://www.kff.org/private-insurance/ground-ambulance-rides-and-potential-for-surprise-billing/" target="_blank" rel="noopener">KFF: Ground Ambulance Rides and Potential for Surprise Billing</a></li>
     <li><a href="https://www.naemsp.org/" target="_blank" rel="noopener">National Association of EMS Physicians: EMS Billing Standards</a></li>
-    <li><a href="https://www.aambulance.org/" target="_blank" rel="noopener">American Ambulance Association: Cost of EMS Services</a></li>
+    <li><a href="https://ambulance.org/" target="_blank" rel="noopener">American Ambulance Association</a></li>
 </ul>
 """,
 })

@@ -20,7 +20,7 @@ register("uninsured-hospital-bill", {
         },
         {
             "q": "Can an uninsured patient apply for hospital charity care?",
-            "a": "Yes — uninsured patients are the primary beneficiaries of hospital charity care programs. At nonprofit hospitals (60% of all US hospitals), financial assistance under IRS Section 501(r) is designed specifically for patients who cannot afford to pay. Income thresholds are generous: many hospitals offer 100% free care for patients under 200% FPL ($31,200 individual / $64,400 family of four) and partial discounts up to 300-400% FPL.",
+            "a": "Yes — uninsured patients are the primary beneficiaries of hospital charity care programs. At nonprofit hospitals (60% of all US hospitals), financial assistance under IRS Section 501(r) is designed specifically for patients who cannot afford to pay. Income thresholds are generous: many hospitals offer 100% free care for patients under 200% FPL ($31,920 individual / $66,000 family of four) and partial discounts up to 300-400% FPL.",
         },
         {
             "q": "What is a good faith estimate under the No Surprises Act?",
@@ -43,7 +43,6 @@ register("uninsured-hospital-bill", {
         <li><a href="#charity-care">Financial assistance for uninsured patients</a></li>
         <li><a href="#good-faith">Your right to a good faith estimate</a></li>
         <li><a href="#negotiate">How to negotiate an uninsured hospital bill</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -82,7 +81,8 @@ register("uninsured-hospital-bill", {
 <h2 id="bill-example">3. Annotated bill: uninsured vs. fair rate</h2>
 
 <div class="bill-example">
-    <div class="bill-header">ITEMIZED BILL — Riverside General Hospital (Uninsured Patient)</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">ITEMIZED BILL — Sample Hospital</div>
     <div class="line-item flagged">
         <span>99285 — ER Visit Level 5 &nbsp; &#9888; <em>Medicare pays $684. Markup: 5.5x</em></span>
         <span>$3,780</span>
@@ -178,26 +178,10 @@ register("uninsured-hospital-bill", {
     <strong>Check your hospital's pricing grade.</strong> Our <a href="/hospitals/">hospital directory</a> shows markup ratios, billing accuracy grades, and charity care details for hospitals near you &mdash; some hospitals routinely charge 5x Medicare while others charge 2x. Know where yours falls.
 </div>
 
-<h2 id="case-studies">7. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $14,200 appendectomy — charity care reduced to $0</h3>
-    <p>An uninsured patient earning $24,000/year had emergency appendix surgery billed at $14,200 (chargemaster rate). They applied for charity care at the nonprofit hospital. At ~154% FPL, they qualified for 100% free care. The entire bill was written off. They also applied for Medicaid retroactively to cover potential follow-up visits.</p>
-    <p><strong>Total savings: $14,200 (100%).</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $6,800 ER visit — negotiated to $1,800 using Medicare rates</h3>
-    <p>An uninsured patient received a $6,800 ER bill. They <a href="/scan">uploaded it to BillKarma</a>, which showed the total Medicare value was $890. They called billing, cited the Medicare rates, and offered $1,780 (200% of Medicare) as a lump sum. The hospital accepted $1,800 after brief negotiation.</p>
-    <p><strong>Total savings: $5,000 (74%). One phone call plus data.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $3,200 imaging bill — self-pay discount plus payment plan</h3>
-    <p>An uninsured patient's MRI was billed at $3,200. They asked for the self-pay discount (40% at this hospital), reducing the bill to $1,920. They then set up a 12-month, zero-interest <a href="/guides/hospital-payment-plans/">payment plan</a> at $160/month.</p>
-    <p><strong>Total savings: $1,280 (40%) from self-pay discount alone. Manageable payments on the rest.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="What would Medicare pay for your charges?", subtitle="Enter a CPT code and amount to see the markup.", height="420")}
 
@@ -236,7 +220,7 @@ register("uninsured-hospital-bill", {
     <li><a href="https://www.kff.org/uninsured/issue-brief/key-facts-about-the-uninsured-population/" target="_blank" rel="noopener">KFF: Key Facts About the Uninsured Population (2024)</a></li>
     <li><a href="https://www.cms.gov/nosurprises/consumers/uninsured-and-self-pay-patients" target="_blank" rel="noopener">CMS: No Surprises Act — Protections for Uninsured and Self-Pay Patients</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Report — Uninsured Patient Billing Practices</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-1.html" target="_blank" rel="noopener">RAND: Hospital Prices Relative to Medicare — What Private Insurers Pay</a></li>
 </ul>

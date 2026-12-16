@@ -44,7 +44,6 @@ register("ultrasound-costs", {
         <li><a href="#annotated-bill">Annotated ultrasound bill example</a></li>
         <li><a href="#get-cheaper">How to get a cheaper ultrasound</a></li>
         <li><a href="#dispute-charges">How to dispute inflated ultrasound charges</a></li>
-        <li><a href="#case-studies">Illustrative case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -148,10 +147,11 @@ register("ultrasound-costs", {
 
 <h2 id="annotated-bill">5. Annotated ultrasound bill example</h2>
 
-<p>Here is a real-world example of a hospital outpatient ultrasound bill with problem charges flagged:</p>
+<p>Here is a made-up example of a hospital outpatient ultrasound bill with problem charges flagged:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Northside Medical Center Outpatient &mdash; Date of Service: 03/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 03/15/2026</div>
     <div class="line-item flagged"><span>76700 &mdash; Ultrasound Abdomen Complete (Technical Component) &nbsp; &#9888; <em>Warning: markup 8.4x Medicare rate of $131</em></span><span>$1,100.00</span></div>
     <div class="line-item"><span>76700 &mdash; Ultrasound Abdomen Complete (Professional/Radiology Read)</span><span>$140.00</span></div>
     <div class="line-item flagged"><span>76705 &mdash; Ultrasound Abdomen Limited &nbsp; &#9888; <em>Warning: limited exam also billed on same date &mdash; verify both were performed</em></span><span>$620.00</span></div>
@@ -203,27 +203,6 @@ register("ultrasound-costs", {
     <li><strong>For insurance denials,</strong> file a formal appeal citing the medical necessity documentation from your ordering physician. Most ultrasound denials are overturned on first appeal when clinical notes are included. Our <a href="/guides/appeal-denial/">insurance denial guide</a> has templates.</li>
 </ol>
 
-<h2 id="case-studies">8. Illustrative case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Pregnancy ultrasound overcharge &mdash; duplicate codes caught</h3>
-    <p>A 29-year-old woman in Colorado received a first-trimester ultrasound (CPT 76801) at her hospital-affiliated OB clinic. Her itemized bill included <strong>both CPT 76801 and CPT 76856 (non-OB pelvis ultrasound)</strong> on the same date, totaling $1,840. She had one scan, not two.</p>
-    <p>She uploaded the bill to BillKarma, which flagged the CPT 76856 as a Correct Coding Initiative (CCI) edit violation&mdash;it should not be billed alongside an obstetric ultrasound code on the same date. She submitted a written dispute citing the CCI edit. The hospital removed the $920 duplicate charge within three weeks. <strong>Total savings: $920.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Echocardiogram dispute &mdash; complete billed instead of limited</h3>
-    <p>A 67-year-old man in Michigan with a known heart condition had a follow-up echocardiogram. His cardiologist ordered a limited echo (CPT 93308, Medicare rate $198) to check a single valve. His bill listed CPT 93306 (complete echo, Medicare rate $332) at a hospital charge of <strong>$4,200</strong>.</p>
-    <p>He obtained his clinical notes, which documented a &ldquo;limited echocardiogram&mdash;left ventricular function assessment only.&rdquo; He submitted a dispute citing the clinical documentation and the correct CPT code. The hospital corrected the code to 93308 and reduced the bill to $1,650. <strong>Total savings: $2,550.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Abdominal ultrasound &mdash; imaging center comparison saves $1,400</h3>
-    <p>A 52-year-old woman in North Carolina was referred for an abdominal ultrasound (CPT 76700) to evaluate gallbladder symptoms. Her gastroenterologist&rsquo;s office scheduled her at the hospital outpatient department. Hospital charge: <strong>$1,680</strong>. Her insurance&rsquo;s allowed amount: $820. With $1,100 left on her deductible, she owed $820.</p>
-    <p>She searched BillKarma&rsquo;s imaging directory, found an in-network freestanding radiology center two miles away, and rescheduled. The imaging center&rsquo;s allowed amount: <strong>$285</strong>. Same deductible applied; she owed $285. The report was sent to her gastroenterologist within 24 hours. <strong>Total savings: $535</strong> on this scan alone&mdash;and $535 more of her deductible preserved for later in the year.</p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -255,9 +234,9 @@ register("ultrasound-costs", {
     <li><a href="https://healthcostinstitute.org/" target="_blank" rel="noopener">Health Care Cost Institute (HCCI): Outpatient Imaging Spending Data</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Ultrasound and Echocardiography</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) 2026</a></li>
-    <li><a href="https://www.kff.org/womens-health-policy/issue-brief/coverage-and-use-of-maternity-care/" target="_blank" rel="noopener">KFF: Coverage and Use of Maternity Care Services</a></li>
+    <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: Healthcare Cost and Utilization Project &mdash; Outpatient Data</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/medicare-correct-coding-initiative-ncci" target="_blank" rel="noopener">CMS: Medicare Correct Coding Initiative (NCCI) Edits</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
 </ul>
 """,
 })

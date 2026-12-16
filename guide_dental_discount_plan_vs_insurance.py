@@ -6,6 +6,7 @@ register("dental-discount-plan-vs-insurance", {
     "title": "Dental Discount Plan vs Insurance: Which Saves More?",
     "meta_description": "Dental discount plans cost $100–$200/yr with no waiting periods or annual caps. See a real $3,000 crown cost comparison and learn when each option wins.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -43,7 +44,6 @@ register("dental-discount-plan-vs-insurance", {
         <li><a href="#when-insurance-wins">When insurance saves more</a></li>
         <li><a href="#stacking-both">Using both simultaneously (legal in most states)</a></li>
         <li><a href="#top-providers">Top discount plan providers compared</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -106,6 +106,7 @@ register("dental-discount-plan-vs-insurance", {
 <p>A porcelain-fused-to-zirconia crown on a molar with a root canal costs approximately $3,000 at a typical general dentist in a mid-size city. Here is exactly what you would pay under each option in year one:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Crown + Root Canal Cost Analysis &mdash; $3,000 Total Dentist Fee</div>
     <div class="line-item"><span><strong>Option A: Individual dental insurance</strong> (no employer subsidy, $1,500 annual max)</span><span></span></div>
     <div class="line-item"><span>&nbsp;&nbsp;&nbsp;Annual premium paid</span><span>$480</span></div>
@@ -179,15 +180,8 @@ register("dental-discount-plan-vs-insurance", {
 
 <p>Always verify your specific dentist&rsquo;s participation before purchasing any plan. Network directories can be outdated; call the dental office directly and confirm they accept the specific plan you&rsquo;re considering.</p>
 
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Self-employed consultant switches to discount plan and saves $740 in year one</h3>
-    <p>A 42-year-old freelance graphic designer in Colorado had been paying $44/month ($528/year) for an individual dental PPO with a $1,500 annual maximum and a 12-month waiting period for major work. After two years of only needing cleanings and one filling, she calculated she had paid $1,056 in premiums while receiving about $220 in benefits.</p>
-    <p>In year three, she needed a crown. She enrolled in a Careington 500 Series discount plan ($110/year) and found the same dentist was in-network. The crown that would have cost $700 after insurance (50% of $1,400 allowed) cost her $840 at 40% off the $1,400 fee. But she also stopped paying the $528 annual premium. Net result: <strong>$740 total savings in year one</strong> compared to continuing her insurance coverage.</p>
-    <p>She now uses the discount plan year-round for preventive care and major work, and keeps her premium savings in an HSA for true emergencies.</p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>The right answer depends on your employer, your dental needs, and your premium cost.</strong> Run the numbers for your specific situation: take your annual premium, add your expected out-of-pocket costs under insurance, and compare that to the discount plan membership fee plus discounted procedure costs.
@@ -221,12 +215,9 @@ register("dental-discount-plan-vs-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ada.org/resources/research/health-policy-institute/dental-benefits" target="_blank" rel="noopener">American Dental Association: Dental Benefits and Coverage Research</a></li>
-    <li><a href="https://www.naic.org/documents/consumer_alert_dental_coverage.pdf" target="_blank" rel="noopener">NAIC Consumer Alert: Dental Discount Plans vs. Insurance</a></li>
-    <li><a href="https://www.kff.org/other/state-indicator/dental-care/" target="_blank" rel="noopener">KFF: Dental Care Coverage and Affordability</a></li>
-    <li><a href="https://www.ftc.gov/tips-advice/business-center/guidance/dental-plans-discount-cards" target="_blank" rel="noopener">FTC: Dental Plans and Discount Cards Consumer Guide</a></li>
-    <li><a href="https://www.healthcare.gov/dental-coverage/" target="_blank" rel="noopener">HealthCare.gov: Understanding Dental Coverage Options</a></li>
-    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-dental-insurance-en-2061/" target="_blank" rel="noopener">CFPB: What Is Dental Insurance?</a></li>
+    <li><a href="https://www.ada.org/resources/research/health-policy-institute" target="_blank" rel="noopener">American Dental Association: Health Policy Institute</a></li>
+    <li><a href="https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">KFF: Americans&rsquo; Challenges with Health Care Costs</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/dental-coverage/" target="_blank" rel="noopener">HealthCare.gov: Dental Coverage in the Marketplace</a></li>
 </ul>
 """,
 })

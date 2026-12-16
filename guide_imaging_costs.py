@@ -46,7 +46,6 @@ register("how-much-does-mri-ct-scan-cost", {
         <li><a href="#ct-costs">Common CT scan costs</a></li>
         <li><a href="#real-bill">An actual imaging bill, annotated</a></li>
         <li><a href="#pay-less">5 ways to pay less for imaging</a></li>
-        <li><a href="#case-studies">Illustrative case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -131,7 +130,8 @@ register("how-much-does-mri-ct-scan-cost", {
 <p>Here&rsquo;s an example bill for a patient who got a knee MRI at a <strong>hospital outpatient department</strong>. We&rsquo;ve flagged the key cost drivers:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Metro General Hospital Outpatient &mdash; Date of Service: 01/08/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/08/2026</div>
     <div class="line-item flagged">
         <span>73721 &mdash; MRI Knee w/o Contrast (Technical Component) &nbsp; &#9888; <em>Hospital facility fee &mdash; biggest cost driver</em></span>
         <span>$2,450.00</span>
@@ -202,34 +202,6 @@ register("how-much-does-mri-ct-scan-cost", {
     <strong>Already have an imaging bill you think is too high?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we&rsquo;ll flag every overcharge and show you exactly which line items to dispute.
 </div>
 
-<h2 id="case-studies">6. Illustrative case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: Knee MRI &mdash; hospital vs. imaging center</h3>
-    <p>A patient was referred for a knee MRI (CPT 73721) after a sports injury. Their orthopedist&rsquo;s office scheduled the scan at the hospital outpatient department by default.</p>
-    <p><strong>Hospital bill:</strong> $3,200 (13x the Medicare rate of $245).</p>
-    <p>The patient hadn&rsquo;t met their $3,000 deductible, so they owed the full insurer-negotiated rate of $1,850 out of pocket.</p>
-    <p>A freestanding imaging center <strong>5 miles away</strong> offered the same scan for <strong>$475 cash</strong>.</p>
-    <p><strong>Savings: $2,725</strong> by choosing the imaging center over the hospital. The scan quality was identical&mdash;same type of MRI machine, images read by a board-certified radiologist.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: CT abdomen &mdash; negotiating with Medicare rate data</h3>
-    <p>A patient received a CT abdomen with contrast (CPT 74178) at a hospital. The bill: <strong>$4,800</strong>&mdash;that&rsquo;s 19x the Medicare rate of $248.</p>
-    <p>The patient called the billing department with a clear request: &ldquo;Medicare pays $248 for this scan. I&rsquo;m being charged $4,800. I&rsquo;d like to discuss a reduction to something closer to what insurance companies pay.&rdquo;</p>
-    <p>After two calls and a written follow-up citing the Medicare rate, the hospital reduced the bill to <strong>$1,200</strong> (about 5x Medicare).</p>
-    <p><strong>Savings: $3,600.</strong> The patient used our <a href="/calculator">cost calculator</a> to get the Medicare rate and our <a href="/guides/how-to-negotiate-medical-bills/">negotiation guide</a> for the script.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: Brain MRI &mdash; insurance deductible trap</h3>
-    <p>A patient got a brain MRI with contrast (CPT 70553) at a hospital outpatient department without asking about cost. The bill: <strong>$4,500</strong>.</p>
-    <p>Their insurance processed the claim. The insurer&rsquo;s allowed amount (the negotiated rate) was <strong>$650</strong>. But the patient hadn&rsquo;t met their deductible, so they owed the full $650 out of pocket.</p>
-    <p>A freestanding imaging center nearby offered the same brain MRI for <strong>$500 cash</strong>. If the patient had gone there instead, they would have saved <strong>$150</strong> on the scan AND the $650 would not have counted against their insurance deductible&mdash;preserving that deductible space for future care.</p>
-    <p><strong>Lesson:</strong> When you haven&rsquo;t met your deductible, compare the imaging center&rsquo;s cash price against what your insurer would make you pay at the hospital. The cash route is often cheaper.</p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -272,7 +244,7 @@ register("how-much-does-mri-ct-scan-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://www.kff.org/health-costs/" target="_blank" rel="noopener">KFF: Health Care Costs and Affordability</a></li>
     <li><a href="https://www.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria" target="_blank" rel="noopener">American College of Radiology: Appropriateness Criteria</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Requirements</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
 </ul>
 """,
 })

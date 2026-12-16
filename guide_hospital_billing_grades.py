@@ -48,7 +48,6 @@ register("hospital-billing-grades-explained", {
         <li><a href="#real-dollar-impact">The real dollar impact by grade</a></li>
         <li><a href="#how-to-use">How to use a hospital&rsquo;s grade</a></li>
         <li><a href="#stuck-bad-grade">What to do when you&rsquo;re stuck with a bad-grade hospital</a></li>
-        <li><a href="#case-studies">Examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -124,6 +123,7 @@ register("hospital-billing-grades-explained", {
 <p>Here&rsquo;s the same four procedures at hospitals in each grade tier, using Medicare rates from the 2026 Outpatient Prospective Payment System:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">MRI Lumbar Spine (CPT 72148) &mdash; Medicare rate: $97</div>
     <div class="line-item">
         <span>A-grade hospital (2.0x markup)</span>
@@ -154,6 +154,7 @@ register("hospital-billing-grades-explained", {
 <p>Scale that to a knee replacement (CPT 27447, Medicare rate: $1,576) and the gap is dramatic:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Total Knee Replacement (CPT 27447) &mdash; Medicare rate: $1,576</div>
     <div class="line-item">
         <span>A-grade hospital (2.0x)</span>
@@ -221,27 +222,6 @@ register("hospital-billing-grades-explained", {
     <strong>Already got the bill?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we&rsquo;ll cross-check every line item against Medicare rates, flag charges above the hospital&rsquo;s own grade tier, and identify any coding errors worth disputing.
 </div>
 
-<h2 id="case-studies">8. Examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Planned MRI: Choosing by grade saved $740</h3>
-    <p>A patient in suburban Ohio needed an MRI of the lumbar spine (CPT 72148) ordered by her primary care doctor. Her nearest hospital was a D-grade facility that listed the procedure at $874. She checked the BillKarma directory and found a B-grade hospital 8 miles away listing the same code at $134 &mdash; both in her insurance network. She scheduled at the B-grade facility.</p>
-    <p>After insurance processed both facilities&rsquo; estimates, her estimated out-of-pocket at the D-grade hospital was $812 (her plan used gross charges to calculate coinsurance). At the B-grade hospital, her out-of-pocket was $72. <strong>Total savings: $740 on one imaging study.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>ER visit at F-grade hospital: line-item dispute recovered $1,100</h3>
-    <p>After a weekend ER visit at a hospital BillKarma grades F (average markup 9.2x Medicare), a patient received a $3,840 bill for a Level 4 ER visit (CPT 99284), chest X-ray (CPT 71046), and basic metabolic panel (CPT 80048). The Medicare rates for those three codes total $361. The hospital&rsquo;s bill implied markups of 8&ndash;12x across individual line items, with the chest X-ray billed at $420 against a Medicare rate of $13.</p>
-    <p>The patient disputed the chest X-ray and lab charges specifically, citing Medicare rates. The hospital adjusted both down to their median negotiated rate. <strong>Total recovered: $1,100 off the final bill.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Knee replacement: grade research before scheduling saved $4,800</h3>
-    <p>A patient in Texas with a high-deductible insurance plan needed a total knee replacement (CPT 27447). His surgeon had privileges at three hospitals: an F-grade facility (average markup 10.2x, gross charge $16,100), a C-grade facility (4.8x, gross charge $7,576), and a B-grade facility (2.6x, gross charge $4,098). All three were in-network. Medicare&rsquo;s facility rate is $1,576.</p>
-    <p>His plan applied 20% coinsurance after deductible. Choosing the B-grade over the F-grade hospital reduced his coinsurance by $2,400 and reduced the amount applying toward his deductible by $12,002. <strong>Total savings on out-of-pocket costs: approximately $4,800.</strong></p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -276,7 +256,7 @@ register("hospital-billing-grades-explained", {
 <ul class="sources-list">
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Prices Paid to U.S. Hospitals (2023)</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; Requirements and Enforcement (2026)</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
     <li><a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noopener">Medicare Care Compare: Hospital Quality Star Ratings</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/how-much-more-than-medicare-do-private-insurers-pay-a-review-of-the-literature/" target="_blank" rel="noopener">KFF: How Much More Than Medicare Do Private Insurers Pay? (2023)</a></li>
 </ul>

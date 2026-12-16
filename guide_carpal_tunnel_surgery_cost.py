@@ -44,7 +44,6 @@ register("carpal-tunnel-surgery-cost", {
         <li><a href="#postop-pt">Post-op physical therapy billing risks</a></li>
         <li><a href="#five-ways">5 ways to lower your carpal tunnel surgery cost</a></li>
         <li><a href="#how-to-dispute">How to dispute inflated charges</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -108,7 +107,8 @@ register("carpal-tunnel-surgery-cost", {
 <p>A carpal tunnel surgery episode typically generates multiple bills from multiple providers. Here is what a hospital outpatient bill often looks like and where errors commonly appear:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Valley Orthopedic Hospital Outpatient &mdash; Date of Service: 02/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/10/2026</div>
     <div class="line-item flagged"><span>64721 &mdash; Carpal tunnel release, open (Facility Fee) &nbsp; &#9888; <em>Warning: markup 5.8x Medicare rate of $650</em></span><span>$3,770.00</span></div>
     <div class="line-item"><span>64721 &mdash; Carpal tunnel release, open (Surgeon Professional Fee)</span><span>$780.00</span></div>
     <div class="line-item flagged"><span>00400 &mdash; Anesthesia, upper extremity &nbsp; &#9888; <em>Warning: verify units billed match actual procedure time</em></span><span>$920.00</span></div>
@@ -172,15 +172,8 @@ register("carpal-tunnel-surgery-cost", {
     <li><strong>File a written dispute</strong> if the phone call does not resolve the issue. Use our <a href="/guides/dispute-bill/">dispute letter template</a>. Include the Medicare rate printout and your itemized bill.</li>
 </ol>
 
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Carpal tunnel surgery at a hospital vs. ASC &mdash; $3,100 saved by asking one question</h3>
-    <p>A 52-year-old office manager in Georgia was diagnosed with severe carpal tunnel syndrome and referred to a hand surgeon affiliated with a regional hospital system. The surgeon&rsquo;s scheduler automatically booked the open release (CPT 64721) at the hospital outpatient department. The pre-surgery cost estimate showed a facility fee of <strong>$4,200</strong> plus $780 surgeon fee. With a $2,000 deductible remaining, she would owe approximately $2,780.</p>
-    <p>After reading BillKarma&rsquo;s guide, she called the surgeon&rsquo;s office and asked: &ldquo;Do you also operate at an ASC?&rdquo; The answer was yes&mdash;the surgeon had privileges at a nearby ASC that charged a bundled cash price of $1,680 for the same procedure, covering facility, surgeon, and anesthesia. She rescheduled. Her total out-of-pocket: <strong>$1,680</strong>. <strong>Total savings vs. hospital: $1,100 in cost-sharing, plus $1,320 preserved deductible balance.</strong></p>
-    <p>Post-operatively, her bill included a separate $1,400 charge for an EMG that had been ordered but not yet performed. She called her surgeon, confirmed the EMG was no longer needed after the successful surgery, and the charge was voided. <strong>Additional savings: $1,400.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Already have a carpal tunnel surgery bill?</strong> <a href="/scan">Upload it to BillKarma</a>&mdash;we check every CPT code against the Medicare rate, flag global period violations, and identify duplicate charges across all your providers&rsquo; bills automatically.
@@ -215,9 +208,9 @@ register("carpal-tunnel-surgery-cost", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Surgery and Neurology</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgery-center" target="_blank" rel="noopener">CMS Ambulatory Surgery Center Payment System 2026</a></li>
-    <li><a href="https://www.aaos.org/diseases--conditions/diseases--conditions/carpal-tunnel-syndrome/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: Carpal Tunnel Syndrome</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS: Ambulatory Surgical Center Payment</a></li>
+    <li><a href="https://www.orthoinfo.org/bodypart/hand-wrist/carpal-tunnel-syndrome/" target="_blank" rel="noopener">AAOS OrthoInfo: Carpal Tunnel Syndrome</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician/pfs-relative-value-files" target="_blank" rel="noopener">CMS: Physician Fee Schedule Relative Value Files 2026</a></li>
 </ul>
 """,

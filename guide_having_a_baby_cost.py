@@ -110,7 +110,8 @@ register("how-much-does-it-cost-to-have-a-baby", {
 <p>The hospital bill for delivery typically includes multiple separate charges&mdash;and often multiple separate bills from different providers. Here is what a typical vaginal delivery bill looks like:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Valley General Hospital &mdash; Date of Service: 04/01/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 04/01/2026</div>
     <div class="line-item"><span>59400 &mdash; Vaginal delivery, global (OB professional fee)</span><span>$4,200.00</span></div>
     <div class="line-item"><span>Facility fee &mdash; Labor &amp; Delivery room, nursing care (2 days)</span><span>$12,500.00</span></div>
     <div class="line-item flagged"><span>Nursery fee &mdash; Newborn well-baby observation &nbsp; &#9888; <em>Often billed separately; verify not already included in facility fee</em></span><span>$850.00</span></div>
@@ -240,11 +241,11 @@ register("how-much-does-it-cost-to-have-a-baby", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Obstetrics</a></li>
-    <li><a href="https://www.kff.org/womens-health-policy/issue-brief/maternity-care-in-the-united-states/" target="_blank" rel="noopener">KFF: Maternity Care in the United States</a></li>
+    <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Patient Protections</a></li>
-    <li><a href="https://www.marchofdimes.org/research/peristats.aspx" target="_blank" rel="noopener">March of Dimes: Peristats &mdash; Preterm Birth and NICU Data</a></li>
+    <li><a href="https://www.marchofdimes.org/peristats/" target="_blank" rel="noopener">March of Dimes: PeriStats</a></li>
     <li><a href="https://healthcostinstitute.org/" target="_blank" rel="noopener">Health Care Cost Institute: Maternity Care Spending Report</a></li>
-    <li><a href="https://www.healthcare.gov/have-job-based-coverage/special-enrollment-periods/" target="_blank" rel="noopener">Healthcare.gov: Special Enrollment Periods</a></li>
+    <li><a href="https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/" target="_blank" rel="noopener">HealthCare.gov: Coverage Outside Open Enrollment</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: National Healthcare Quality and Disparities Report</a></li>
 </ul>
 

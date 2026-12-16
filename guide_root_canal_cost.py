@@ -42,7 +42,6 @@ register("root-canal-cost", {
         <li><a href="#anatomy-of-bill">Anatomy of a root canal bill</a></li>
         <li><a href="#upcoding">Common upcoding: D3310 billed as D3330</a></li>
         <li><a href="#how-to-dispute">How to dispute a root canal bill</a></li>
-        <li><a href="#case-study">Case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -108,7 +107,8 @@ register("root-canal-cost", {
 <p>Here is what a molar root canal billing statement typically looks like&mdash;and what to check on each line:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Treatment Summary &mdash; Riverside Dental Group &mdash; Date of Service: 03/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Treatment Summary &mdash; Sample Provider &mdash; Date of Service: 03/22/2026</div>
     <div class="line-item flagged"><span>D3330 &mdash; Root Canal Therapy, Molar &nbsp; &#9888; <em>Warning: verify tooth number matches a molar (tooth #s 1&ndash;3, 14&ndash;16, 17&ndash;19, 30&ndash;32)</em></span><span>$1,540.00</span></div>
     <div class="line-item"><span>D0220 &mdash; Periapical X-ray (1 image)</span><span>$35.00</span></div>
     <div class="line-item flagged"><span>D9930 &mdash; Treatment of complications &nbsp; &#9888; <em>Warning: vague code; request documentation of what complication was treated</em></span><span>$175.00</span></div>
@@ -157,15 +157,6 @@ register("root-canal-cost", {
     <li><strong>Escalate if needed.</strong> If the practice does not correct the claim within 30 days, file a complaint with your state dental board and the state insurance commissioner.</li>
 </ol>
 
-<h2 id="case-study">6. Case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Front-tooth root canal billed as molar&mdash;$420 recovered</h3>
-    <p>A 38-year-old teacher in North Carolina needed a root canal on tooth #9 (upper left central incisor&mdash;a front tooth). Her dentist billed CDT code D3330 (molar root canal, $1,540) instead of D3310 (anterior root canal, $820). Her dental plan covered 60%, so she was charged her 40% share of $1,540 = <strong>$616</strong> instead of her correct share of $820 = <strong>$328</strong>.</p>
-    <p>She uploaded her EOB to BillKarma, which flagged the D3330 code against tooth number #9. She called the billing office, pointed out the mismatch, and the office submitted a corrected claim the same day. Her insurer reprocessed it at the D3310 rate and applied a <strong>$288 credit</strong> to her account. The correction also freed up $720 more of her annual maximum for a crown later that year. <strong>Total benefit: $1,008</strong> in savings and preserved benefits.</p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -197,9 +188,8 @@ register("root-canal-cost", {
     <li><a href="https://www.ada.org/publications/cdt" target="_blank" rel="noopener">American Dental Association: Current Dental Terminology (CDT) Code Reference</a></li>
     <li><a href="https://www.aae.org/patients/dental-procedures/root-canals/root-canal-treatment-faqs/" target="_blank" rel="noopener">American Association of Endodontists: Root Canal Treatment FAQs</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener">FAIR Health Consumer: Dental Cost Lookup Tool</a></li>
-    <li><a href="https://www.kff.org/medicaid/issue-brief/dental-coverage-and-costs-for-adults-in-medicaid/" target="_blank" rel="noopener">KFF: Dental Coverage and Costs for Adults in Medicaid</a></li>
     <li><a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA: Find a Health Center (Federally Qualified Health Centers)</a></li>
-    <li><a href="https://www.cms.gov/files/document/dental-coverage-overview.pdf" target="_blank" rel="noopener">CMS: Dental Coverage Overview &mdash; Medicare and Medicaid</a></li>
+    <li><a href="https://www.cms.gov/medicare/coverage/dental" target="_blank" rel="noopener">CMS: Medicare Dental Coverage</a></li>
 </ul>
 """,
 })

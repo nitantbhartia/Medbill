@@ -54,7 +54,7 @@ register("hearing-aids-billing", {
         <li><a href="#otc-options">OTC hearing aids: how they compare</a></li>
         <li><a href="#where-to-buy">Where to buy: audiologist vs. Costco vs. online</a></li>
         <li><a href="#state-mandates">State mandates and VA benefits</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
+        <li><a href="#sample-bill">A sample hearing aid bill</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -313,17 +313,18 @@ register("hearing-aids-billing", {
 </p>
 
 <p>
-    <strong>Children's mandates:</strong> Approximately 23 states require commercial insurers to cover
-    hearing aids for children under 18. Coverage varies from $1,000 per ear every 3 years to full coverage
-    with no dollar cap. These mandates apply only to fully-insured plans regulated by the state and do not
+    <strong>Children's mandates:</strong> Many states require commercial insurers to cover
+    hearing aids for children. Amounts and age limits vary, so check with your state insurance department. These mandates apply only to fully-insured plans regulated by the state and do not
     apply to self-insured employer plans (which cover 71% of workers with employer-sponsored
     insurance).
 </p>
 
 <p>
-    <strong>Adult mandates:</strong> As of 2026, approximately 8 states (including Arkansas, Connecticut,
-    Illinois, New Hampshire, and Rhode Island) mandate some level of hearing aid coverage for adults in
-    commercial insurance plans. Benefits are typically capped at $1,000 to $3,000 per ear every 3 to 5 years.
+    <strong>Adult mandates:</strong> Some states require coverage for adults in state-regulated plans.
+    <a href="https://www.cga.ct.gov/current/pub/chap_700c.htm" target="_blank" rel="noopener">Connecticut</a> covers hearing aids in group plans, and plans may limit it to one per ear every 24 months.
+    <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.30.htm" target="_blank" rel="noopener">Illinois</a> covers one per ear every 36 months. <a href="https://www.revisor.mn.gov/statutes/cite/62Q.675" target="_blank" rel="noopener">Minnesota</a> covers one per ear every three years.
+    <a href="https://gc.nh.gov/rsa/html/XXXVII/415/415-6-p.htm" target="_blank" rel="noopener">New Hampshire</a> sets a minimum of $1,500 per aid every 60 months, and <a href="https://webserver.rilegislature.gov/Statutes/TITLE27/27-18/27-18-60.htm" target="_blank" rel="noopener">Rhode Island</a> sets
+    $1,750 per aid. <a href="https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2009%2FPublic%2FACT1179.pdf" target="_blank" rel="noopener">Arkansas</a> plans must offer at least $1,400 per ear every three years.
 </p>
 
 <p>
@@ -336,65 +337,13 @@ register("hearing-aids-billing", {
     to verify the charges are correct and your coverage was applied properly.
 </p>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+<h2 id="sample-bill">7. A sample hearing aid bill</h2>
 
-<div class="case-study">
-    <h3>$11,200 hearing aids from audiologist vs. $1,600 OTC alternative</h3>
-    <p>
-        A 72-year-old retired accountant in Arizona was told by her audiologist that she had mild to moderate
-        sensorineural hearing loss and needed bilateral hearing aids. The audiologist recommended a premium
-        Phonak Lumity L90 receiver-in-canal pair at $5,600 per ear ($11,200 total). Her Medicare coverage
-        paid nothing toward the devices. She had no supplemental hearing benefit.
-    </p>
-    <p>
-        Before purchasing, her daughter researched OTC options and identified the Jabra Enhance Plus at
-        $799 per pair, designed for mild to moderate loss. The patient tried the OTC devices using the 60-day
-        return policy. After self-calibration using the smartphone app, she reported comparable improvement in
-        conversation clarity, TV listening, and restaurant environments. She kept the OTC devices.
-    </p>
-    <p>
-        <strong>Savings: $9,600</strong> ($11,200 minus $1,600 for two OTC devices, including a backup pair).
-        She plans to revisit a prescription fitting if her hearing loss progresses to moderate-severe, at
-        which point OTC devices would no longer be appropriate.
-    </p>
-</div>
 
-<div class="case-study">
-    <h3>Costco vs. private audiologist saves $3,800 for the same brand</h3>
-    <p>
-        A 65-year-old teacher in Ohio was quoted $6,800 for a pair of Phonak Audeo Paradise hearing aids at
-        a private audiologist's office. The quote included the devices, fitting, and 2 years of follow-up
-        adjustments. Before purchasing, he visited his local Costco hearing center.
-    </p>
-    <p>
-        Costco offered the Phonak Audeo Paradise (same model, same technology level) for $2,998 per pair,
-        including fitting by a licensed hearing instrument specialist and unlimited follow-up adjustments.
-        The total savings: <strong>$3,802</strong> for the same manufacturer's device with comparable
-        professional support. His hearing instrument specialist performed real-ear measurements and programmed
-        the devices using the same Phonak fitting software used by private audiologists.
-    </p>
-</div>
 
-<div class="case-study">
-    <h3>Medicare patient billed $340 for hearing aid evaluation that should have been a covered diagnostic visit</h3>
-    <p>
-        A 78-year-old Medicare beneficiary visited an audiologist after her primary care physician
-        referred her for evaluation of progressive hearing difficulty. The audiologist performed a
-        comprehensive audiological evaluation and billed it under CPT 92590 (hearing aid evaluation)
-        at <strong>$340</strong>&mdash;a code Medicare does not cover. The patient was billed the full amount.
-    </p>
-    <p>
-        The patient&rsquo;s son reviewed the bill and realized the visit was physician-referred and
-        diagnostic in nature, which should have been billed under CPT 92557 (comprehensive audiometry),
-        a code Medicare Part B does cover. He contacted the audiologist&rsquo;s office and requested the
-        claim be recoded to reflect the diagnostic purpose of the visit. The office resubmitted under
-        the correct code, Medicare covered the visit, and the <strong>$340 charge was refunded</strong>
-        in full.
-    </p>
-</div>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="line-item">Diagnostic audiometry &mdash; 92557 | $185</div>
     <div class="line-item">Tympanometry &mdash; 92567 | $65</div>
     <div class="line-item flagged">Hearing aid evaluation &mdash; 92590 | $225 <span class="flag-reason">Not covered by Medicare. If billed to Medicare, this is an improper charge. Patient should have been notified in advance via ABN.</span></div>
@@ -445,6 +394,10 @@ register("hearing-aids-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.fda.gov/medical-devices/consumer-products/hearing-aids" target="_blank" rel="noopener">FDA &mdash; Hearing aids</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.30.htm" target="_blank" rel="noopener">Illinois Insurance Code 356z.30</a></li>
+    <li><a href="https://www.revisor.mn.gov/statutes/cite/62Q.675" target="_blank" rel="noopener">Minnesota Statutes 62Q.675</a></li>
+    <li><a href="https://gc.nh.gov/rsa/html/XXXVII/415/415-6-p.htm" target="_blank" rel="noopener">New Hampshire RSA 415:6-p</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE27/27-18/27-18-60.htm" target="_blank" rel="noopener">Rhode Island General Laws 27-18-60</a></li>
 </ul>
 """,
 })

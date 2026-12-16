@@ -100,12 +100,6 @@ register("acl-surgery-cost", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>College athlete saves $14,000 by choosing an ASC</h3>
-    <p>A 20-year-old college soccer player in Texas tore her ACL. Her parents&rsquo; high-deductible insurance plan had a $5,000 deductible. The hospital quoted $36,000; a sports medicine ASC quoted $18,500 for the same surgeon. At the hospital, she&rsquo;d pay $5,000 deductible + 20% of $31,000 = ~$11,200. At the ASC, she paid $5,000 deductible + 20% of $13,500 = ~$7,700. <strong>Savings: $3,500</strong> out of pocket, and her insurer saved $17,500.</p>
-</div>
 
 <h2 id="hospital-vs-asc">4. Hospital vs. surgery center</h2>
 
@@ -190,7 +184,7 @@ register("acl-surgery-cost", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (CPT 29888)</a></li>
-    <li><a href="https://www.aaos.org/quality/quality-programs/acl-reconstruction/" target="_blank" rel="noopener noreferrer">AAOS: ACL Reconstruction Clinical Practice Guidelines</a></li>
+    <li><a href="https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/" target="_blank" rel="noopener">AAOS OrthoInfo: ACL Injuries</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs for Knee Procedures</a></li>
     <li><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">PubMed: Autograft vs. Allograft ACL Outcomes Meta-analyses</a></li>
     <li><a href="https://www.apta.org/" target="_blank" rel="noopener noreferrer">APTA: Physical Therapy Guidelines for ACL Rehabilitation</a></li>

@@ -239,12 +239,11 @@ register("managing-diabetes-costs", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.diabetes.org/advocacy/news-events/cost-of-diabetes" target="_blank" rel="noopener">American Diabetes Association: Economic Costs of Diabetes in the U.S.</a></li>
-    <li><a href="https://www.cms.gov/medicare/coverage/durable-medical-equipment-coverage/glucose-monitors" target="_blank" rel="noopener">CMS: Medicare Coverage of Continuous Glucose Monitors (2024 Expansion)</a></li>
-    <li><a href="https://www.fda.gov/drugs/biosimilars/biosimilar-and-interchangeable-products" target="_blank" rel="noopener">FDA: Biosimilar and Interchangeable Insulin Products</a></li>
-    <li><a href="https://www.cdc.gov/diabetes/prevention/index.html" target="_blank" rel="noopener">CDC: National Diabetes Prevention Program</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/how-the-inflation-reduction-act-lowers-insulin-costs-for-medicare-beneficiaries/" target="_blank" rel="noopener">KFF: How the IRA Lowers Insulin Costs for Medicare Beneficiaries</a></li>
-    <li><a href="https://pubmed.ncbi.nlm.nih.gov/32198508/" target="_blank" rel="noopener">JAMA: Annual Expenditures for Diabetes Management by Treatment Type</a></li>
+    <li><a href="https://diabetes.org/newsroom/press-releases/new-american-diabetes-association-report-finds-annual-costs-diabetes-be" target="_blank" rel="noopener">American Diabetes Association: Annual Costs of Diabetes</a></li>
+    <li><a href="https://www.medicare.gov/coverage/continuous-glucose-monitors" target="_blank" rel="noopener">Medicare.gov: Continuous Glucose Monitors</a></li>
+    <li><a href="https://www.fda.gov/drugs/biosimilars/biosimilars-basics-patients" target="_blank" rel="noopener">FDA: Biosimilars Basics for Patients</a></li>
+    <li><a href="https://www.cdc.gov/diabetes-prevention/index.html" target="_blank" rel="noopener">CDC: National Diabetes Prevention Program</a></li>
+    <li><a href="https://www.kff.org/medicare/out-of-pocket-costs-for-insulin-among-people-with-medicare-decreased-by-half-between-2020-and-2024/" target="_blank" rel="noopener">KFF: Out-of-Pocket Insulin Costs for People with Medicare</a></li>
     <li><a href="https://findahealthcenter.hrsa.gov" target="_blank" rel="noopener">HRSA: Find a Health Center (FQHC Locator)</a></li>
 </ul>
 """,

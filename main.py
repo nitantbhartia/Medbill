@@ -1088,8 +1088,8 @@ _CATEGORY_META = {
         "stat": {"value": "51", "label": "states covered"},
         "faqs": [
             {"question": "Do state laws protect me from surprise medical bills?", "answer": "The federal No Surprises Act (2022) covers most out-of-network situations, but many states have additional protections. Some states cap what providers can charge, require more charity care, or limit medical debt collection."},
-            {"question": "What state has the best medical billing protections?", "answer": "California, New York, and Colorado consistently rank highest for patient billing protections, with strong charity care laws, low statute of limitations on medical debt, and robust surprise billing rules."},
-            {"question": "Can a hospital sue me for an unpaid medical bill?", "answer": "Yes, but the statute of limitations varies by state — from 2 years (some states) to 10+ years. Many states also prohibit wage garnishment for medical debt. Check your state's guide for specifics."},
+            {"question": "What state has the best medical billing protections?", "answer": "There is no official ranking. California, New York, Illinois, Maryland and Washington all require hospitals to offer free or discounted care based on income, and keep medical debt off credit reports. Check your state's guide for the details."},
+            {"question": "Can a hospital sue me for an unpaid medical bill?", "answer": "Yes, but the statute of limitations varies by state — from 2 to 10 years, and in many states it depends on whether you signed a contract. Some states also bar wage garnishment for medical debt. Check your state's guide for specifics."},
         ],
     },
     "insurance-coverage": {
@@ -1117,7 +1117,7 @@ _CATEGORY_META = {
         "intro": "Medical bills are among the most confusing documents Americans receive. Studies show 1 in 5 contains errors. These guides teach you to read an itemized bill, spot overcharges, and understand the codes that determine what you owe.",
         "stat": {"value": "1 in 5", "label": "medical bills contains an error"},
         "faqs": [
-            {"question": "How do I get an itemized medical bill?", "answer": "You have the legal right to an itemized bill. Call the hospital billing department and request one specifically — the summary bill you receive by default doesn't show individual charges. Review each line item and CPT code."},
+            {"question": "How do I get an itemized medical bill?", "answer": "Ask the hospital billing department for one in writing. Federal privacy law (HIPAA) gives you a right to copies of your billing records, and some states also require an itemized bill. The summary bill you receive by default doesn't show individual charges. Review each line item and CPT code."},
             {"question": "What are CPT codes?", "answer": "CPT (Current Procedural Terminology) codes are 5-digit numbers that identify every medical service. Each code has a Medicare-set price. If you're billed for a CPT code you don't recognize, look it up — you may have been charged for a service you didn't receive."},
             {"question": "What is upcoding?", "answer": "Upcoding is when a provider bills for a more expensive service than was actually performed. For example, billing a Level 5 ER visit when only a Level 3 was warranted. It's one of the most common billing errors and is worth disputing."},
         ],
@@ -1129,7 +1129,7 @@ _CATEGORY_META = {
         "faqs": [
             {"question": "How do I dispute a medical bill?", "answer": "Start by getting an itemized bill and comparing each charge to the Medicare rate. For errors, write a formal dispute letter to the billing department citing the specific codes and discrepancies. Follow up in writing and keep copies of everything."},
             {"question": "How long do I have to dispute a medical bill?", "answer": "There's no federal deadline for disputing billing errors, but do it quickly — ideally within 30–60 days of receiving the bill. Your insurer typically has 30-day deadlines for claim appeals from the date of denial."},
-            {"question": "Can I dispute a bill that's already in collections?", "answer": "Yes. Under the Fair Debt Collection Practices Act, you can request debt validation within 30 days of first contact from a collector. You can also dispute billing errors with the original provider even after the account has been sent to collections."},
+            {"question": "Can I dispute a bill that's already in collections?", "answer": "Yes. Under the Fair Debt Collection Practices Act, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. Use the end date printed on the notice. If you dispute in time, the collector must stop collecting until it sends verification. You can also dispute billing errors with the original provider even after the account has been sent to collections."},
         ],
     },
     "medical-debt": {
@@ -1164,7 +1164,7 @@ _CATEGORY_META = {
     },
     "patient-rights": {
         "icon": "🛡️",
-        "intro": "Patients have more legal rights than most realize — from the right to an itemized bill, to protections against balance billing, to the right to appeal any insurance denial. These guides document exactly what you're entitled to under federal and state law.",
+        "intro": "Patients have more legal rights than most realize — from the right to copies of your billing records, to protections against balance billing, to the right to appeal any insurance denial. These guides document exactly what you're entitled to under federal and state law.",
         "stat": {"value": "80%", "label": "of patients don't know their full billing rights"},
         "faqs": [
             {"question": "What are my rights under the No Surprises Act?", "answer": "The No Surprises Act (2022) protects you from unexpected out-of-network bills for emergency care and from certain providers at in-network facilities. Your cost share can't exceed your in-network rate. Disputes go to independent arbitration."},
@@ -1735,175 +1735,27 @@ async def tool_detail(request: Request, slug: str):
     )
 
 
-# Extra SOL context: (partial_payment_resets, contract_type, garnish_note)
-_SOL_EXTRA = {
-    "AL": (True,  "Written contract", "25% of disposable income"),
-    "AK": (True,  "Written contract", "25% of disposable income"),
-    "AZ": (True,  "Written contract", "25% of disposable income"),
-    "AR": (True,  "Written contract", "25% of disposable income"),
-    "CA": (True,  "Written contract", "25% of disposable income; 180-day collections delay"),
-    "CO": (True,  "Written contract", "25% of disposable income"),
-    "CT": (True,  "Written contract", "25% of disposable income; facility fee ban"),
-    "DE": (True,  "Written contract", "15% of disposable income — lower than most states"),
-    "FL": (True,  "Written contract", "Wages exempt for heads of household"),
-    "GA": (True,  "Written contract", "25% of disposable income"),
-    "HI": (True,  "Written contract", "Only 5% of disposable income — best in US"),
-    "ID": (True,  "Written contract", "25% of disposable income"),
-    "IL": (True,  "Written contract", "15% of disposable income"),
-    "IN": (True,  "Written contract", "25% of disposable income"),
-    "IA": (True,  "Written contract", "25% of disposable income"),
-    "KS": (True,  "Written contract", "25% of disposable income"),
-    "KY": (True,  "Written contract", "25% of disposable income"),
-    "LA": (True,  "Prescriptive period", "25% of disposable income"),
-    "ME": (True,  "Written contract", "25% of disposable income"),
-    "MD": (True,  "Written contract", "25% of disposable income; all-payer rate system"),
-    "MA": (True,  "Written contract", "25% of disposable income"),
-    "MI": (True,  "Written contract", "25% of disposable income"),
-    "MN": (True,  "Written contract", "25% of disposable income"),
-    "MS": (True,  "Written contract", "25% of disposable income"),
-    "MO": (True,  "Written contract", "25% of disposable income"),
-    "MT": (True,  "Written contract", "25% of disposable income"),
-    "NE": (True,  "Written contract", "25% of disposable income"),
-    "NV": (True,  "Written contract", "25% of disposable income"),
-    "NH": (True,  "Written contract", "25% of disposable income"),
-    "NJ": (True,  "Written contract", "Only 10% of disposable income"),
-    "NM": (True,  "Written contract", "25% of disposable income; credit report ban"),
-    "NY": (True,  "Written contract", "Only 10% of disposable income; 180-day protection"),
-    "NC": (True,  "Written contract", "NO wage garnishment for consumer debt — huge win"),
-    "ND": (True,  "Written contract", "25% of disposable income"),
-    "OH": (True,  "Written contract", "25% of disposable income"),
-    "OK": (True,  "Written contract", "25% of disposable income"),
-    "OR": (True,  "Written contract", "25% of disposable income; free patient advocates"),
-    "PA": (True,  "Written contract", "NO wage garnishment for most consumer debt"),
-    "RI": (True,  "Written contract", "25% of disposable income"),
-    "SC": (True,  "Written contract", "25% of disposable income"),
-    "SD": (True,  "Written contract", "20% of disposable income"),
-    "TN": (True,  "Written contract", "25% of disposable income"),
-    "TX": (True,  "Written contract", "NO wage garnishment for most consumer debt"),
-    "UT": (True,  "Written contract", "25% of disposable income"),
-    "VT": (True,  "Written contract", "15% of disposable income"),
-    "VA": (True,  "Written contract", "25% of disposable income"),
-    "WA": (True,  "Written contract", "25% of disposable income; BBPA strongest surprise billing law"),
-    "WV": (True,  "Written contract", "20% of disposable income"),
-    "WI": (True,  "Written contract", "20% of disposable income"),
-    "WY": (True,  "Written contract", "25% of disposable income"),
-    "DC": (True,  "Written contract", "25% of disposable income"),
-}
-
-_SOL_DATA = {
-    "AL": (6, "AL Code § 6-2-34"), "AK": (3, "AS § 09.10.053"),
-    "AZ": (6, "ARS § 12-548"), "AR": (5, "Ark. Code § 16-56-111"),
-    "CA": (4, "CCP § 337"), "CO": (6, "CRS § 13-80-103.5"),
-    "CT": (6, "CGS § 52-576"), "DE": (3, "10 Del. C. § 8106"),
-    "FL": (5, "Fla. Stat. § 95.11"), "GA": (6, "OCGA § 9-3-24"),
-    "HI": (6, "HRS § 657-1"), "ID": (5, "Idaho Code § 5-216"),
-    "IL": (5, "735 ILCS 5/13-206"), "IN": (6, "IC 34-11-2-9"),
-    "IA": (5, "Iowa Code § 614.1"), "KS": (5, "KSA § 60-512"),
-    "KY": (5, "KRS § 413.120"), "LA": (3, "LA Civ. Code Art. 3494"),
-    "ME": (6, "14 MRS § 752"), "MD": (3, "Md. Code § 5-101"),
-    "MA": (6, "MGL c. 260 § 2"), "MI": (6, "MCL § 600.5807"),
-    "MN": (6, "Minn. Stat. § 541.05"), "MS": (3, "Miss. Code § 15-1-29"),
-    "MO": (5, "RSMo § 516.120"), "MT": (8, "MCA § 27-2-202"),
-    "NE": (5, "Neb. Rev. Stat. § 25-205"), "NV": (6, "NRS § 11.190"),
-    "NH": (3, "RSA 508:4"), "NJ": (6, "NJSA 2A:14-1"),
-    "NM": (6, "NMSA § 37-1-3"), "NY": (6, "CPLR § 213"),
-    "NC": (3, "NCGS § 1-52"), "ND": (6, "NDCC § 28-01-16"),
-    "OH": (6, "ORC § 2305.07"), "OK": (5, "12 Okla. Stat. § 95"),
-    "OR": (6, "ORS § 12.080"), "PA": (4, "42 Pa.C.S. § 5525"),
-    "RI": (10, "RIGL § 9-1-13"), "SC": (3, "SC Code § 15-3-530"),
-    "SD": (6, "SDCL § 15-2-13"), "TN": (6, "TCA § 28-3-109"),
-    "TX": (4, "Tex. Civ. Prac. § 16.004"), "UT": (6, "UCA § 78B-2-309"),
-    "VT": (6, "12 VSA § 511"), "VA": (5, "Va. Code § 8.01-246"),
-    "WA": (6, "RCW 4.16.040"), "WV": (10, "WV Code § 55-2-6"),
-    "WI": (6, "Wis. Stat. § 893.43"), "WY": (8, "Wyo. Stat. § 1-3-105"),
-    "DC": (3, "DC Code § 12-301"),
-}
-
-_STATE_NAMES = {
-    "AL":"Alabama","AK":"Alaska","AZ":"Arizona","AR":"Arkansas","CA":"California",
-    "CO":"Colorado","CT":"Connecticut","DE":"Delaware","FL":"Florida","GA":"Georgia",
-    "HI":"Hawaii","ID":"Idaho","IL":"Illinois","IN":"Indiana","IA":"Iowa","KS":"Kansas",
-    "KY":"Kentucky","LA":"Louisiana","ME":"Maine","MD":"Maryland","MA":"Massachusetts",
-    "MI":"Michigan","MN":"Minnesota","MS":"Mississippi","MO":"Missouri","MT":"Montana",
-    "NE":"Nebraska","NV":"Nevada","NH":"New Hampshire","NJ":"New Jersey","NM":"New Mexico",
-    "NY":"New York","NC":"North Carolina","ND":"North Dakota","OH":"Ohio","OK":"Oklahoma",
-    "OR":"Oregon","PA":"Pennsylvania","RI":"Rhode Island","SC":"South Carolina",
-    "SD":"South Dakota","TN":"Tennessee","TX":"Texas","UT":"Utah","VT":"Vermont",
-    "VA":"Virginia","WA":"Washington","WV":"West Virginia","WI":"Wisconsin",
-    "WY":"Wyoming","DC":"Washington D.C.",
-}
-
-_FPL_BASE = 15650   # 2026 federal poverty level, 1 person
-_FPL_ADD  =  5380   # each additional person
-
-# State billing protection scores for the interactive map
-# Score 0-100 based on: Medicaid expansion, surprise billing law, charity care FPL, debt protections, garnishment
-_STATE_SCORES = {
-    "AL": {"score": 22, "grade": "F", "medicaid": False, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 6, "garnish": "25%", "highlight": "No Medicaid expansion. Voluntary charity care. Few state protections beyond federal law."},
-    "AK": {"score": 38, "grade": "D", "medicaid": True, "surprise": "Federal only", "charity_fpl": "Voluntary", "sol": 3, "garnish": "25%", "highlight": "Medicaid expanded but no state surprise billing law. Highest healthcare costs in the US."},
-    "AZ": {"score": 44, "grade": "D+", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 6, "garnish": "25%", "highlight": "Medicaid expanded. Limited state billing protections beyond federal baseline."},
-    "AR": {"score": 46, "grade": "C-", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 5, "garnish": "25%", "highlight": "ARHOME Medicaid expansion. ACE Act adds some debt collection limits."},
-    "CA": {"score": 95, "grade": "A+", "medicaid": True, "surprise": "Strong (AB 72)", "charity_fpl": "350%", "sol": 4, "garnish": "25%", "highlight": "Best patient protections in the US. AB 1020 free care to 250% FPL, discounts to 350%. 180-day billing delay before collections."},
-    "CO": {"score": 72, "grade": "B+", "medicaid": True, "surprise": "Strong", "charity_fpl": "250%", "sol": 6, "garnish": "25%", "highlight": "Strong Medicaid and surprise billing protections. Charity care up to 250% FPL."},
-    "CT": {"score": 78, "grade": "A-", "medicaid": True, "surprise": "Strong", "charity_fpl": "300%", "sol": 6, "garnish": "25%", "highlight": "Charity care up to 300% FPL. Bans facility fees at hospital-owned offices. Strong consumer protections."},
-    "DE": {"score": 65, "grade": "B", "medicaid": True, "surprise": "SB 125", "charity_fpl": "~200%", "sol": 3, "garnish": "15%", "highlight": "Lower garnishment limit (15%) than most states. Medicaid expanded. SB 125 surprise billing protections."},
-    "FL": {"score": 30, "grade": "D-", "medicaid": False, "surprise": "Federal only", "charity_fpl": "Voluntary", "sol": 5, "garnish": "Exempt*", "highlight": "Did not expand Medicaid. No state surprise billing law. Voluntary charity care only. Head-of-household wage garnishment exemption."},
-    "GA": {"score": 28, "grade": "F", "medicaid": False, "surprise": "Federal only", "charity_fpl": "Voluntary", "sol": 6, "garnish": "25%", "highlight": "Did not fully expand Medicaid (limited waiver). Voluntary charity care. Weak state protections."},
-    "HI": {"score": 88, "grade": "A", "medicaid": True, "surprise": "HRS 432E", "charity_fpl": "~200%", "sol": 6, "garnish": "5%", "highlight": "Near-universal coverage via employer mandate (Prepaid Health Care Act). Very low garnishment limit (5%). Medicaid expanded."},
-    "ID": {"score": 42, "grade": "D+", "medicaid": True, "surprise": "Federal only", "charity_fpl": "Voluntary", "sol": 5, "garnish": "25%", "highlight": "Expanded Medicaid in 2020. No state surprise billing law. Voluntary charity care."},
-    "IL": {"score": 82, "grade": "A-", "medicaid": True, "surprise": "Strong", "charity_fpl": "600%", "sol": 5, "garnish": "15%", "highlight": "Most generous charity care law in the US — free care up to 600% FPL. Lower garnishment limit. Strong surprise billing law."},
-    "IN": {"score": 48, "grade": "C", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 6, "garnish": "25%", "highlight": "HB 1004 bans certain facility fees. Medicaid expanded (HIP 2.0). Limited state surprise billing protections."},
-    "IA": {"score": 55, "grade": "C+", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 5, "garnish": "25%", "highlight": "Medicaid expanded. Iowa Consumer Credit Code provides some debt protections. No state surprise billing law."},
-    "KS": {"score": 25, "grade": "F", "medicaid": False, "surprise": "Federal only", "charity_fpl": "Voluntary", "sol": 5, "garnish": "25%", "highlight": "Did not expand Medicaid. Voluntary charity care. Few state protections."},
-    "KY": {"score": 60, "grade": "B-", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 5, "garnish": "25%", "highlight": "Full Medicaid expansion via kynect (1.6M enrolled). No state surprise billing law. KRS 311.372 charity care."},
-    "LA": {"score": 52, "grade": "C", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 3, "garnish": "25%", "highlight": "Medicaid expanded. Charity hospital legacy system. Short 3-year SOL (Louisiana uses prescriptive periods)."},
-    "ME": {"score": 62, "grade": "B-", "medicaid": True, "surprise": "LD 1472", "charity_fpl": "~200%", "sol": 6, "garnish": "25%", "highlight": "Medicaid expanded in 2019. LD 1472 surprise billing protections. DHHS charity care rules."},
-    "MD": {"score": 70, "grade": "B+", "medicaid": True, "surprise": "Strong", "charity_fpl": "300%", "sol": 3, "garnish": "25%", "highlight": "Charity care to 300% FPL. Strong surprise billing law. All-payer rate setting system keeps hospital prices lower."},
-    "MA": {"score": 85, "grade": "A", "medicaid": True, "surprise": "Strong (Ch. 288)", "charity_fpl": "400%", "sol": 6, "garnish": "25%", "highlight": "Near-universal coverage since 2006. Charity care up to 400% FPL. Strong surprise billing protections."},
-    "MI": {"score": 58, "grade": "C+", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 6, "garnish": "25%", "highlight": "Medicaid expanded (Healthy Michigan). No state surprise billing law. Federal NSA applies."},
-    "MN": {"score": 75, "grade": "A-", "medicaid": True, "surprise": "62Q.556", "charity_fpl": "300%", "sol": 6, "garnish": "25%", "highlight": "Charity care up to 300% FPL. Strong surprise billing law (62Q.556). Medical Assistance (Medicaid) well-funded."},
-    "MS": {"score": 18, "grade": "F", "medicaid": False, "surprise": "Federal only", "charity_fpl": "Voluntary", "sol": 3, "garnish": "25%", "highlight": "Did not expand Medicaid. Highest uninsured rate in US. Voluntary charity care only. Weakest state protections in the nation."},
-    "MO": {"score": 45, "grade": "C-", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 5, "garnish": "25%", "highlight": "Medicaid expansion passed 2021 (Amendment 2). Hospitals charge 5.2× Medicare rates on average. No state surprise billing law."},
-    "MT": {"score": 58, "grade": "C+", "medicaid": True, "surprise": "MCA 33-22-2001", "charity_fpl": "~200%", "sol": 8, "garnish": "25%", "highlight": "Medicaid expanded (HELP Act). State surprise billing law. Longest SOL among expanded states (8 years)."},
-    "NE": {"score": 50, "grade": "C", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 5, "garnish": "25%", "highlight": "Medicaid expanded in 2020 (Initiative 427). LB 1105 limits collection practices. No state surprise billing law."},
-    "NV": {"score": 72, "grade": "B+", "medicaid": True, "surprise": "NRS 695B", "charity_fpl": "300%", "sol": 6, "garnish": "25%", "highlight": "Charity care up to 300% FPL. Strong surprise billing law. Medicaid expanded. Good consumer protections."},
-    "NH": {"score": 60, "grade": "B-", "medicaid": True, "surprise": "RSA 420-J", "charity_fpl": "~200%", "sol": 3, "garnish": "25%", "highlight": "Medicaid expanded (Granite Advantage). RSA 420-J surprise billing protections. Short 3-year SOL."},
-    "NJ": {"score": 74, "grade": "B+", "medicaid": True, "surprise": "Strong", "charity_fpl": "~200%", "sol": 6, "garnish": "10%", "highlight": "Very low garnishment limit (10%). Medicaid expanded. Strong surprise billing protections. Good consumer laws."},
-    "NM": {"score": 80, "grade": "A-", "medicaid": True, "surprise": "Federal+", "charity_fpl": "~200%", "sol": 6, "garnish": "25%", "highlight": "HB 372 (2023) bans medical debt from credit reports — one of only a few states. High Medicaid enrollment (~40% of population)."},
-    "NY": {"score": 88, "grade": "A", "medicaid": True, "surprise": "Strong (PHL 24)", "charity_fpl": "400%", "sol": 6, "garnish": "10%", "highlight": "Charity care up to 400% FPL. Very low garnishment limit (10%). Strongest surprise billing law in US alongside CA. 180-day billing protection."},
-    "NC": {"score": 48, "grade": "C", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 3, "garnish": "No wage garnishment for consumer debt", "highlight": "Expanded Medicaid 2023. North Carolina is one of very few states with NO wage garnishment for consumer medical debt — huge protection."},
-    "ND": {"score": 58, "grade": "C+", "medicaid": True, "surprise": "NDCC 26.1-36", "charity_fpl": "~200%", "sol": 6, "garnish": "25%", "highlight": "Medicaid expanded. State surprise billing law (NDCC 26.1-36). Required hospital charity care."},
-    "OH": {"score": 52, "grade": "C", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 6, "garnish": "25%", "highlight": "Medicaid expanded. No state surprise billing law. Federal NSA applies. ORC § 2305.07 SOL."},
-    "OK": {"score": 45, "grade": "C-", "medicaid": True, "surprise": "HB 2846", "charity_fpl": "Voluntary", "sol": 5, "garnish": "25%", "highlight": "Medicaid expanded in 2021 (SQ 802). HB 2846 surprise billing. Voluntary charity care only — no state mandate."},
-    "OR": {"score": 82, "grade": "A-", "medicaid": True, "surprise": "ORS 743B", "charity_fpl": "400%", "sol": 6, "garnish": "25%", "highlight": "Charity care up to 400% FPL. Strong surprise billing law. Free patient advocates. Medicaid covers ~25% of population."},
-    "PA": {"score": 62, "grade": "B-", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 4, "garnish": "No wage garnishment*", "highlight": "Pennsylvania does not allow wage garnishment for most consumer debt — major protection. Medicaid expanded. 4-year SOL."},
-    "RI": {"score": 68, "grade": "B", "medicaid": True, "surprise": "OHIC regs", "charity_fpl": "~200%", "sol": 10, "garnish": "25%", "highlight": "Longest SOL in US (10 years). Medicaid expanded. OHIC surprise billing regulations. Required charity care."},
-    "SC": {"score": 40, "grade": "D+", "medicaid": True, "surprise": "SB 1072", "charity_fpl": "~200%", "sol": 3, "garnish": "25%", "highlight": "Medicaid expanded. SB 1072 surprise billing. Charity care required under § 44-7-3410. Short 3-year SOL."},
-    "SD": {"score": 35, "grade": "D", "medicaid": True, "surprise": "Federal only", "charity_fpl": "Voluntary", "sol": 6, "garnish": "20%", "highlight": "Medicaid expanded 2023 (Amendment D). No state surprise billing law. Voluntary charity care. Late Medicaid expansion."},
-    "TN": {"score": 28, "grade": "F", "medicaid": False, "surprise": "Federal only", "charity_fpl": "~200%*", "sol": 6, "garnish": "25%", "highlight": "Did not expand Medicaid (300,000+ uninsured). Nonprofit hospitals must provide charity care. No state surprise billing law."},
-    "TX": {"score": 25, "grade": "F", "medicaid": False, "surprise": "Federal only", "charity_fpl": "Voluntary", "sol": 4, "garnish": "No wage garnishment*", "highlight": "Largest uninsured population in US. Did not expand Medicaid. Voluntary charity care. Texas does not allow wage garnishment for most consumer debt — one bright spot."},
-    "UT": {"score": 52, "grade": "C", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 6, "garnish": "25%", "highlight": "Medicaid expanded. UT Code § 26B-2-224 charity care (covers for-profit hospitals too). HB 228 debt protections. No state surprise billing law."},
-    "VT": {"score": 80, "grade": "A-", "medicaid": True, "surprise": "8 V.S.A. 4089h", "charity_fpl": "~200%", "sol": 6, "garnish": "15%", "highlight": "Near-universal coverage via Green Mountain Care. Very low garnishment limit (15%). Strong surprise billing law. Medicaid well-funded."},
-    "VA": {"score": 65, "grade": "B", "medicaid": True, "surprise": "HB 1251", "charity_fpl": "~200%", "sol": 5, "garnish": "25%", "highlight": "Medicaid expanded 2019. HB 1251 bans surprise balance bills. VHHA charity care standards."},
-    "WA": {"score": 90, "grade": "A+", "medicaid": True, "surprise": "Strong (BBPA)", "charity_fpl": "400%", "sol": 6, "garnish": "25%", "highlight": "Second best patient protections in US after CA. Charity care up to 400% FPL. BBPA is strongest surprise billing law in US. Medicaid covers ~20% of population."},
-    "WV": {"score": 45, "grade": "C-", "medicaid": True, "surprise": "WV Code 33-25A", "charity_fpl": "~200%", "sol": 10, "garnish": "20%", "highlight": "Longest SOL in US (10 years, tied with RI). Medicaid expanded. Highest medical debt burden in US despite some state protections."},
-    "WI": {"score": 55, "grade": "C+", "medicaid": True, "surprise": "Federal only", "charity_fpl": "~200%", "sol": 6, "garnish": "20%", "highlight": "Medicaid expanded (BadgerCare+). 7 key patient billing rights. No state surprise billing law. 20% garnishment limit."},
-    "WY": {"score": 20, "grade": "F", "medicaid": False, "surprise": "Federal only", "charity_fpl": "Voluntary", "sol": 8, "garnish": "25%", "highlight": "Did not expand Medicaid. Voluntary charity care only. Highest hospital charge-to-Medicare ratio in rural US. No state consumer protections."},
-    "DC": {"score": 85, "grade": "A", "medicaid": True, "surprise": "Strong", "charity_fpl": "400%", "sol": 3, "garnish": "25%", "highlight": "Near-universal coverage. Charity care up to 400% FPL. Strong surprise billing protections. DC Health Benefit Exchange."},
-}
-
-
 @app.get("/map/", response_class=HTMLResponse)
 async def state_protections_map(request: Request):
     canonical_url = f"{config.APP_URL.rstrip('/')}/map/"
     import json
+    from state_grades import CATEGORIES, CHECKED_ON_TEXT, CUTOFFS, EXTRA_SOURCES, JUDGMENT_CALLS, all_grades
+    from state_rights import get_map_facts
+    grades = all_grades()
+    states = {code: {**facts, **grades[code]} for code, facts in get_map_facts().items()}
     return templates.TemplateResponse("state_map.html", {
         "request": request,
         "canonical_url": canonical_url,
         "og_title": "Interactive Medical Billing Protections Map by State | BillKarma",
-        "meta_description": "See how your state ranks on medical billing protections — charity care, surprise billing laws, Medicaid expansion, and debt limits. Color-coded for all 50 states.",
+        "meta_description": "See what your state does on medical billing: charity care, surprise billing laws, Medicaid expansion, wage garnishment and time limits on debt lawsuits.",
         "meta_robots": "index, follow",
-        "state_data_json": json.dumps(_STATE_SCORES),
+        "state_data_json": json.dumps(states),
+        "categories": CATEGORIES,
+        "cutoffs": CUTOFFS,
+        "judgment_calls": JUDGMENT_CALLS,
+        "sources": EXTRA_SOURCES,
+        "checked_on": CHECKED_ON_TEXT,
+        "not_graded": [s for s in states.values() if s["grade"] is None],
     })
 
 
@@ -1928,34 +1780,6 @@ async def annual_report_2026(request: Request):
     })
 
 
-async def sol_lookup(request: Request):
-    canonical_url = f"{config.APP_URL.rstrip('/')}/tools/sol-lookup/"
-    rows = []
-    for abbr, (years, statute) in sorted(_SOL_DATA.items(), key=lambda x: _STATE_NAMES[x[0]]):
-        extra = _SOL_EXTRA.get(abbr, (True, "Written contract", "25% of disposable income"))
-        score_data = _STATE_SCORES.get(abbr, {})
-        rows.append({
-            "abbr": abbr,
-            "name": _STATE_NAMES[abbr],
-            "years": years,
-            "statute": statute,
-            "resets": extra[0],
-            "contract_type": extra[1],
-            "garnish": extra[2],
-            "surprise": score_data.get("surprise", "Federal only"),
-            "charity_fpl": score_data.get("charity_fpl", "~200%"),
-            "medicaid": score_data.get("medicaid", False),
-        })
-    return templates.TemplateResponse("sol_lookup.html", {
-        "request": request,
-        "canonical_url": canonical_url,
-        "og_title": "Medical Debt Statute of Limitations by State (2026) | BillKarma",
-        "meta_description": "Look up your state's medical debt statute of limitations. Most states are 3–6 years. After the deadline, collectors can't win a lawsuit against you.",
-        "meta_robots": "index, follow",
-        "sol_rows": rows,
-    })
-
-
 @app.get("/tools/charity-care/", response_class=HTMLResponse)
 async def charity_care_tool(request: Request):
     canonical_url = f"{config.APP_URL.rstrip('/')}/tools/charity-care/"
@@ -1965,8 +1789,8 @@ async def charity_care_tool(request: Request):
         "og_title": "Charity Care Eligibility Checker — Free Hospital Care (2026) | BillKarma",
         "meta_description": "Find out if you qualify for free or reduced hospital care. Enter your state, household size, and income to check your charity care eligibility instantly.",
         "meta_robots": "index, follow",
-        "fpl_base": _FPL_BASE,
-        "fpl_add": _FPL_ADD,
+        "fpl_base": config.FPL_ONE_PERSON,
+        "fpl_add": config.FPL_EACH_ADDITIONAL_PERSON,
     })
 
 
@@ -3211,7 +3035,7 @@ async def fight_debt_page(request: Request):
 
 @app.get("/statute-of-limitations", response_class=HTMLResponse)
 async def sol_page(request: Request):
-    from debt_fighter import SOL_BY_STATE, STATE_NAMES
+    from debt_fighter import STATE_NAMES
     states = [{"code": k, "name": STATE_NAMES[k]} for k in sorted(STATE_NAMES.keys())]
     canonical_url = f"{config.APP_URL.rstrip('/')}/statute-of-limitations"
     return templates.TemplateResponse(
@@ -3535,7 +3359,7 @@ async def rights_state_page(request: Request, state_slug: str):
             "state": state,
             "canonical_url": canonical_url,
             "og_title": f"{state['name']} Medical Billing Rights & Protections | BillKarma",
-            "og_description": f"Medical billing rights in {state['name']}: {state['sol_years']}-year statute of limitations, balance billing protections, charity care rules, and more.",
+            "og_description": f"Medical billing rights in {state['name']}: {state['sol_label']}-year time limit on debt lawsuits, balance billing protections, charity care rules, and more.",
             "meta_robots": "index, follow",
         },
     )

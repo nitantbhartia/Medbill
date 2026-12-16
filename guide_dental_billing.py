@@ -121,7 +121,8 @@ register("understanding-dental-billing", {
 <p>Here&rsquo;s an actual dental bill for a patient who went in for a routine cleaning and was told they needed additional work:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Bright Smile Dental &mdash; Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item">
         <span>D0120 &mdash; Periodic oral evaluation</span>
         <span>$75.00</span>
@@ -148,13 +149,6 @@ register("understanding-dental-billing", {
     </div>
 </div>
 
-<div class="case-study">
-    <h3>Case study: Routine cleaning turns into $1,725 bill</h3>
-    <p><strong>Situation:</strong> Maria went in for a routine cleaning expecting to pay nothing (preventive tier, 100% covered). The dentist diagnosed periodontal disease and performed scaling on all four quadrants plus antimicrobial treatment&mdash;without clearly explaining the added cost upfront.</p>
-    <p><strong>The problem:</strong> The cleaning ($145) was covered at 100%, but scaling (D4341) falls under the basic tier at 80% coverage. The antimicrobial delivery (D4381) was only covered at 50%. Maria&rsquo;s out-of-pocket: <strong>$224 for scaling + $150 for antimicrobial = $374</strong>&mdash;when she expected to pay $0.</p>
-    <p><strong>What she did:</strong> Maria got a second opinion from another dentist, who found that only two quadrants (not four) showed clinical signs of periodontal disease. She disputed the bill with the original office, and they agreed to remove two quadrants of scaling and all four antimicrobial treatments. <strong>Revised bill: $865. Savings: $860.</strong></p>
-    <p><strong>Lesson:</strong> Always <a href="/scan">scan your dental bill</a> before paying&mdash;flagging questionable charges early gives you leverage to dispute.</p>
-</div>
 
 {_embed(mode="markup", title="Check your dental charges", subtitle="See how your dental bill compares to fair market rates.", height="420")}
 

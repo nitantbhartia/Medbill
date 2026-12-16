@@ -48,7 +48,6 @@ register("prior-authorization", {
         <li><a href="#how-to-appeal">How to appeal a prior authorization denial</a></li>
         <li><a href="#expedited">Expedited appeals and urgent care situations</a></li>
         <li><a href="#new-rules">New PA rules in 2024&ndash;2026</a></li>
-        <li><a href="#case-studies">Case studies: PA denials reversed</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -213,26 +212,10 @@ register("prior-authorization", {
     </tbody>
 </table>
 
-<h2 id="case-studies">8. Case studies: PA denials reversed</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case Study 1: Humira denied for rheumatoid arthritis — reversed on appeal</h3>
-    <p>A patient with rheumatoid arthritis was prescribed Humira (adalimumab) by her rheumatologist. Her insurer denied the PA, citing step therapy requirements: she needed to try and fail two less expensive DMARDs (disease-modifying antirheumatic drugs) first, specifically methotrexate and hydroxychloroquine. The patient had tried methotrexate three years earlier with a previous insurer, but the new insurer had no record of it.</p>
-    <p>Her rheumatologist obtained her prior treatment records and submitted them with a peer-to-peer review request, showing the documented methotrexate failure and intolerance to hydroxychloroquine. The medical director reversed the denial the same day. <strong>Result: Humira approved, no disruption in care.</strong></p>
-    <p>Key lesson: Bring your treatment history to every PA request. Prior insurer records count toward step therapy requirements.</p>
-</div>
 
-<div class="case-study">
-    <h3>Case Study 2: Lumbar MRI denied, appeal overturned — $1,800 claim covered</h3>
-    <p>A patient with six weeks of lower back pain and leg numbness was referred for an MRI (CPT 72148). Her Medicare Advantage plan denied the PA, citing that &ldquo;conservative therapy had not been exhausted.&rdquo; She had completed eight sessions of physical therapy, which were documented in the chart.</p>
-    <p>The denial letter cited the wrong clinical criteria &mdash; it referenced criteria for patients with fewer than six weeks of symptoms, but her symptoms had lasted six weeks. She filed a written internal appeal attaching her PT records and the denial letter&rsquo;s own criteria language, pointing out the discrepancy. The plan reversed the denial within five days. <strong>MRI approved; $1,800 imaging bill covered.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case Study 3: Mental health inpatient, PA withdrawn mid-stay — expedited appeal</h3>
-    <p>A patient admitted to a psychiatric facility for severe depression received notice on day four that her insurer was terminating authorization for further inpatient care. Her treatment team filed an expedited internal appeal, submitting documentation that she remained at risk for self-harm and did not meet discharge criteria. The plan was required to respond within 72 hours. The plan reversed the termination and authorized an additional three days of inpatient care. <strong>Coverage restored; $4,200 in additional inpatient charges covered.</strong></p>
-</div>
+
 
 {_embed(mode="cost", title="Look up the CPT code for your procedure", subtitle="Enter your procedure or service to see the billing code and Medicare rate.")}
 
@@ -274,11 +257,10 @@ register("prior-authorization", {
 
 <ul class="sources-list">
     <li><a href="https://oig.hhs.gov/oei/reports/OEI-09-18-00260.asp" target="_blank" rel="noopener">HHS OIG: Medicare Advantage Prior Authorization Denials (2022)</a></li>
-    <li><a href="https://www.ama-assn.org/practice-management/prior-authorization/prior-authorization-and-the-physician" target="_blank" rel="noopener">AMA: 2022 Prior Authorization Physician Survey</a></li>
+    <li><a href="https://www.ama-assn.org/practice-management/prior-authorization" target="_blank" rel="noopener">AMA: Prior Authorization</a></li>
     <li><a href="https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f" target="_blank" rel="noopener">CMS: Interoperability and Prior Authorization Final Rule (2024)</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/prior-authorization-in-medicare-advantage/" target="_blank" rel="noopener">KFF: Prior Authorization in Medicare Advantage (2023)</a></li>
+    <li><a href="https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/" target="_blank" rel="noopener">KFF: Medicare Advantage Prior Authorization Determinations in 2024</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/bp102c04.pdf" target="_blank" rel="noopener">CMS: Medicare Managed Care Manual — Appeals and Grievances</a></li>
-    <li><a href="https://www.ncsl.org/health/prior-authorization-state-laws" target="_blank" rel="noopener">NCSL: State Prior Authorization Laws (2025)</a></li>
 </ul>
 """,
 })

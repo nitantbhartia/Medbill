@@ -91,7 +91,8 @@ register("understanding-explanation-of-benefits", {
 <p>Here&rsquo;s what an actual EOB looks like for an ER visit. We&rsquo;ve highlighted the key numbers and where errors commonly appear:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Explanation of Benefits &mdash; BlueCross BlueShield &mdash; Claim #2026-0122-4891</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Explanation of Benefits &mdash; Sample Health Plan &mdash; Claim #2026-0122-4891</div>
     <div class="line-item">
         <span><strong>Provider:</strong> Regional Medical Center (In-Network)</span>
         <span><strong>Date:</strong> 01/22/2026</span>
@@ -179,13 +180,6 @@ register("understanding-explanation-of-benefits", {
     <strong>Wondering if your patient responsibility is correct?</strong> Use the <a href="/calculator">BillKarma calculator</a> to check whether your deductible, coinsurance, and copay math lines up with what your EOB says you owe.
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Common scenario: bill doesn&rsquo;t match EOB</h3>
-    <p>A patient&rsquo;s EOB shows patient responsibility of <strong>$196</strong>. The hospital sends a bill for <strong>$1,847</strong>. What happened? The hospital applied the insurance payment ($783) to the billed amount ($4,847) instead of the allowed amount ($979). Result: the patient is being asked to pay $1,847 more than they owe.</p>
-    <p><strong>Fix:</strong> Call billing with your EOB in hand. Say: &ldquo;My EOB shows patient responsibility of $196 for this claim. Your bill shows $1,847. Can you recheck the insurance payment application on this account?&rdquo;</p>
-</div>
 
 <h2 id="common-errors">6. Common EOB errors and what to do</h2>
 
@@ -194,20 +188,12 @@ register("understanding-explanation-of-benefits", {
 <p><strong>Impact:</strong> Your cost-sharing is calculated at the much higher out-of-network rate. Instead of a $40 copay, you might owe $800+ in coinsurance.</p>
 <p><strong>Fix:</strong> Call your insurance company. Provide the provider&rsquo;s NPI (National Provider Identifier) and ask them to verify network status and reprocess the claim.</p>
 
-<div class="case-study">
-    <h3>Example: In-network lab processed as out-of-network</h3>
-    <p>A patient had routine blood work (CPT 80053, 85025) at an in-network lab after a physical. The EOB showed the claim processed as out-of-network, with patient responsibility of <strong>$487</strong> instead of the expected $12 copay. The lab was verified as in-network&mdash;the claim had been submitted with an old Tax ID number. After calling the insurer and requesting reprocessing, the patient&rsquo;s cost dropped to <strong>$12</strong>. <strong>Savings: $475.</strong></p>
-</div>
 
 <h3>b) Service denied as &ldquo;not medically necessary&rdquo;</h3>
 
 <p><strong>Impact:</strong> Insurance pays $0. You&rsquo;re responsible for the full billed amount.</p>
 <p><strong>Fix:</strong> Ask your doctor&rsquo;s office to submit clinical notes supporting the medical necessity. Then file an appeal with your insurance company.</p>
 
-<div class="case-study">
-    <h3>Example: MRI denied, then approved on appeal</h3>
-    <p>A patient&rsquo;s MRI of the knee (CPT 73721) was denied as &ldquo;not medically necessary.&rdquo; The EOB showed patient responsibility of <strong>$2,100</strong> (the full billed amount). The patient&rsquo;s orthopedist submitted a letter of medical necessity with clinical notes documenting failed physical therapy and persistent symptoms. On first appeal, the insurer approved the claim. The allowed amount was $410, and the patient owed a <strong>$60</strong> copay. <strong>Savings: $2,040.</strong></p>
-</div>
 
 <h3>c) Duplicate claim denial</h3>
 
@@ -267,10 +253,10 @@ register("understanding-explanation-of-benefits", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.healthcare.gov/health-care-law-protections/appeals/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Decision</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal an Insurance Company Decision</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Act &mdash; CMS</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">KFF: Claims Denials and Appeals Data</a></li>
-    <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
+    <li><a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC: State Insurance Departments</a></li>
 </ul>
 """,
 })

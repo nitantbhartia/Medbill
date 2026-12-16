@@ -49,7 +49,6 @@ register("how-to-appeal-insurance-denial-and-win", {
         <li><a href="#three-level-process">The 3-level appeal process</a></li>
         <li><a href="#winning-letter">How to write a winning appeal letter</a></li>
         <li><a href="#expedited-appeals">Expedited appeals for urgent care</a></li>
-        <li><a href="#real-wins">5 example appeals</a></li>
         <li><a href="#when-to-escalate">When to escalate beyond appeals</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
@@ -168,7 +167,7 @@ register("how-to-appeal-insurance-denial-and-win", {
 
 <h3>State insurance department complaints</h3>
 
-<p>Regardless of plan type, you can file a complaint with your <a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">state insurance department</a>. State regulators investigate complaints and can pressure insurers to reverse decisions. This is a powerful tool, especially when combined with a formal appeal.</p>
+<p>Regardless of plan type, you can file a complaint with your <a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">state insurance department</a>. State regulators investigate complaints and can pressure insurers to reverse decisions. This is a powerful tool, especially when combined with a formal appeal.</p>
 
 <h2 id="three-level-process">4. The 3-level appeal process</h2>
 
@@ -259,27 +258,6 @@ register("how-to-appeal-insurance-denial-and-win", {
 
 <h3>Sample appeal letter template</h3>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Appeal letter &mdash; &ldquo;not medically necessary&rdquo; denial</h3>
-    <p><em>[Your Name]<br>[Your Address]<br>[City, State, ZIP]<br>[Date]</em></p>
-    <p><em>[Insurance Company] Appeals Department<br>[Address from denial notice]</em></p>
-    <p><strong>RE: Appeal of Claim Denial<br>Member ID: [YOUR MEMBER ID]<br>Claim Number: [CLAIM NUMBER]<br>Date of Service: [DATE]<br>Denied Service: [SERVICE DESCRIPTION] (CPT [CODE])<br>Denial Reason: [REASON AND CODE FROM DENIAL NOTICE]</strong></p>
-    <p>Dear Appeals Department,</p>
-    <p>I am writing to appeal the denial of claim [CLAIM NUMBER] for [service description] (CPT [code]) performed on [date]. The claim was denied as &ldquo;[denial reason]&rdquo; (denial code [code]). I believe this denial should be overturned based on the following clinical evidence.</p>
-    <p><strong>Clinical history:</strong> [2&ndash;3 sentences describing your condition, when symptoms began, and what you&rsquo;ve already tried. Be specific: dates, number of visits, specific treatments.]</p>
-    <p><strong>Why this service is medically necessary:</strong> [2&ndash;3 sentences directly addressing the denial reason. Cite clinical guidelines by name. Reference your doctor&rsquo;s letter of medical necessity. Explain why the denied service is the appropriate next step given your treatment history.]</p>
-    <p><strong>Enclosed documentation:</strong></p>
-    <ol>
-        <li>Letter of medical necessity from Dr. [NAME], [specialty]</li>
-        <li>Office visit notes from [DATES]</li>
-        <li>[Other treatment records: physical therapy notes, lab results, imaging, etc.]</li>
-        <li>[Peer-reviewed guidelines or studies, if applicable]</li>
-    </ol>
-    <p>I respectfully request that you reverse the denial of this claim and authorize coverage for [service]. Please contact me at [phone] or [email] if you need additional information.</p>
-    <p><em>Sincerely,<br>[Your Name]</em></p>
-</div>
 
 <p><strong>Tips for a strong appeal:</strong></p>
 <ul>
@@ -319,51 +297,16 @@ register("how-to-appeal-insurance-denial-and-win", {
 
 <p>For a step-by-step walkthrough of the standard appeal process with additional letter templates, see our companion <a href="/guides/how-to-appeal-insurance-denial/">insurance denial appeal guide</a>.</p>
 
-<h2 id="real-wins">7. 5 example appeals</h2>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: Prior authorization denial overturned &mdash; $23,000 surgery</h3>
-    <p>A 58-year-old patient was scheduled for a laparoscopic cholecystectomy (gallbladder removal) after repeated gallstone attacks. The surgeon&rsquo;s office submitted a prior authorization request, but the insurer denied it, stating that &ldquo;conservative management has not been exhausted.&rdquo; The patient had already been to the ER twice for acute attacks and had been on a restricted diet for four months with no improvement.</p>
-    <p>The surgeon submitted a peer-to-peer appeal with the insurer&rsquo;s medical director, presenting the two ER visits, ultrasound results showing multiple gallstones, and the American College of Surgeons guideline recommending cholecystectomy after recurrent symptomatic gallstones. The medical director reversed the denial on the phone call.</p>
-    <p><strong>Billed:</strong> $23,000 &rarr; <strong>Patient owed after insurance:</strong> $1,800 (in-network deductible/coinsurance) &rarr; <strong>Savings: $21,200</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: &ldquo;Not medically necessary&rdquo; MRI reversed &mdash; $8,500</h3>
-    <p>A 45-year-old patient was referred for a brain MRI (CPT 70553) after six weeks of persistent headaches, visual disturbances, and a neurological exam showing papilledema. The insurer denied the MRI as &ldquo;not medically necessary,&rdquo; citing its internal guideline that imaging for headaches requires failure of at least 8 weeks of conservative treatment.</p>
-    <p>The patient&rsquo;s neurologist wrote a letter of medical necessity explaining that papilledema (swelling of the optic nerve) is a clinical emergency sign that requires immediate imaging to rule out intracranial mass or elevated intracranial pressure. The letter cited the American Academy of Neurology guidelines, which state that imaging is &ldquo;immediately indicated&rdquo; for headaches with abnormal neurological exam findings. The appeal was approved in 12 days.</p>
-    <p><strong>Billed:</strong> $8,500 &rarr; <strong>Patient owed after insurance:</strong> $250 (copay) &rarr; <strong>Savings: $8,250</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: Out-of-network emergency reversed &mdash; $14,000 ER bill</h3>
-    <p>A patient on vacation had a severe asthma attack and was taken by ambulance to the nearest ER, which was out-of-network. The ER visit included CPT 99285 (Level 5 ER visit), a chest X-ray, arterial blood gas, nebulizer treatments, and overnight observation. The insurer processed the entire visit as out-of-network, applying a $5,000 out-of-network deductible and paying only 50% of the &ldquo;reasonable and customary&rdquo; amount. The patient received a bill for $14,000.</p>
-    <p>The patient appealed citing the <a href="/guides/no-surprises-act-explained/">No Surprises Act</a>, which requires emergency services to be covered at in-network cost-sharing rates regardless of network status. The insurer reprocessed the claim at in-network rates, applying the patient&rsquo;s $1,500 in-network deductible and 80/20 coinsurance.</p>
-    <p><strong>Original patient responsibility:</strong> $14,000 &rarr; <strong>After appeal:</strong> $2,100 (deductible + coinsurance at in-network rates) &rarr; <strong>Savings: $11,900</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 4: Coding error corrected on appeal &mdash; $3,200</h3>
-    <p>A patient received an outpatient procedure and the claim was denied because the diagnosis code (ICD-10) submitted did not support the procedure code (CPT). The provider had submitted ICD-10 code M54.5 (low back pain) with CPT 62323 (lumbar epidural steroid injection), but the insurer&rsquo;s system required a more specific radiculopathy code (M54.16 or M54.17) to authorize the injection.</p>
-    <p>The patient requested the claim details from both the insurer and the provider. After identifying the mismatch, the provider resubmitted with the correct, more specific ICD-10 code that matched the clinical documentation. The claim was processed and paid within 10 days of resubmission.</p>
-    <p><strong>Originally denied:</strong> $3,200 &rarr; <strong>After code correction:</strong> $480 (patient coinsurance) &rarr; <strong>Savings: $2,720</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 5: External review win after two internal denials &mdash; $45,000 cancer treatment</h3>
-    <p>A patient with stage III colorectal cancer was prescribed a targeted therapy (cetuximab) in combination with chemotherapy after genetic testing showed the tumor was KRAS wild-type&mdash;meaning it was likely to respond to the targeted drug. The insurer denied coverage, calling the combination &ldquo;experimental&rdquo; for the patient&rsquo;s specific staging, despite NCCN (National Comprehensive Cancer Network) guidelines listing it as a recommended regimen.</p>
-    <p>The patient&rsquo;s oncologist filed a first internal appeal with the NCCN guidelines, three peer-reviewed clinical trials, and a letter explaining the genetic testing rationale. Denied. A second internal appeal was filed with additional supporting literature and a letter from a second oncologist at an academic medical center. Denied again.</p>
-    <p>The patient then requested an external review. The independent reviewer&mdash;a board-certified oncologist&mdash;examined the case, agreed with the treating oncologist&rsquo;s clinical reasoning, and overturned the denial, citing the NCCN guidelines and the tumor&rsquo;s genetic profile. The decision was binding.</p>
-    <p><strong>Treatment cost:</strong> $45,000 &rarr; <strong>Patient owed with coverage:</strong> $4,500 (out-of-pocket max) &rarr; <strong>Savings: $40,500</strong></p>
-</div>
 
-<div class="key-takeaway">
-    <strong>Notice the pattern:</strong> In every case, the patient won by combining (1) specific clinical documentation with (2) recognized medical guidelines and (3) persistence through the process. Case 5 shows why you should never stop at the internal appeal&mdash;the external review exists precisely for situations where the insurer&rsquo;s own reviewers get it wrong.
-</div>
+<p>A strong appeal combines specific clinical documentation, recognized medical guidelines and follow-through. If the internal appeal fails and your plan qualifies, ask for the external review, where someone outside the insurer decides.</p>
 
-<h2 id="when-to-escalate">8. When to escalate beyond appeals</h2>
+<h2 id="when-to-escalate">7. When to escalate beyond appeals</h2>
 
 <p>If you&rsquo;ve exhausted the appeal process&mdash;or if the insurer isn&rsquo;t following the rules&mdash;you have additional options:</p>
 
@@ -373,7 +316,7 @@ register("how-to-appeal-insurance-denial-and-win", {
 
 <ul>
     <li><strong>When to file:</strong> If the insurer missed response deadlines, didn&rsquo;t provide required information, or upheld a denial you believe violates state law</li>
-    <li><strong>How to file:</strong> Visit your state insurance department website or use the <a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC directory</a> to find your state&rsquo;s complaint portal</li>
+    <li><strong>How to file:</strong> Visit your state insurance department website or use the <a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC directory</a> to find your state&rsquo;s complaint portal</li>
     <li><strong>What to include:</strong> Denial letters, appeal correspondence, supporting documentation, and a clear description of the issue</li>
 </ul>
 
@@ -445,11 +388,11 @@ register("how-to-appeal-insurance-denial-and-win", {
     <li><a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">KFF &mdash; Claims Denials and Appeals in ACA Marketplace Plans in 2024</a></li>
     <li><a href="https://oig.hhs.gov/reports/all/2018/medicare-advantage-appeal-outcomes-and-audit-findings-raise-concerns-about-service-and-payment-denials/" target="_blank" rel="noopener">HHS OIG &mdash; Medicare Advantage Appeal Outcomes and Audit Findings (2018)</a></li>
     <li><a href="https://oig.hhs.gov/reports/all/2022/some-medicare-advantage-organization-denials-of-prior-authorization-requests-raise-concerns-about-beneficiary-access-to-medically-necessary-care/" target="_blank" rel="noopener">HHS OIG &mdash; Medicare Advantage Prior Authorization Denials (2022)</a></li>
-    <li><a href="https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/publications/your-rights-after-a-claim-is-denied.pdf" target="_blank" rel="noopener">U.S. Department of Labor: Your Rights After a Health Insurance Claim Is Denied (ERISA)</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/filing-a-claim-for-your-health-benefits" target="_blank" rel="noopener">U.S. Department of Labor: Filing a Claim for Your Health Benefits</a></li>
     <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/appeals/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Company Decision</a></li>
     <li><a href="https://www.cms.gov/cciio/resources/consumer-assistance-grants" target="_blank" rel="noopener">CMS: Consumer Assistance Program &mdash; Appeals and External Review</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections</a></li>
-    <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
+    <li><a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC: State Insurance Departments</a></li>
 </ul>
 """,
 })

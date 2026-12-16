@@ -157,15 +157,6 @@ register("what-preventive-care-is-free", {
     <li><strong>If you were charged cost-sharing on the preventive code itself</strong> (not the E&M), that is always a billing error and should be disputed.</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $180 charge on a free annual physical</h3>
-    <p><strong>Situation:</strong> Maria went in for her annual preventive exam. While there, she mentioned her knee had been bothering her. The provider examined the knee and recommended an X-ray. Maria received a bill for $180 afterward.</p>
-    <p><strong>What happened:</strong> The provider billed CPT 99395 (preventive visit, covered at $0) and CPT 99213 (office visit for knee complaint, subject to her $1,500 deductible). The $180 represented the allowed amount for the E&M visit, applied to her unmet deductible.</p>
-    <p><strong>What she could have done:</strong> Asked the provider to schedule a separate visit for the knee complaint. The preventive visit would remain $0. The knee visit would still apply to her deductible, but she would have had the choice to delay it.</p>
-    <p><strong>Lesson:</strong> Keep your preventive visit clean. Save non-urgent concerns for a separate appointment, or at least understand upfront that addressing them will trigger cost-sharing.</p>
-</div>
 
 <h2 id="dispute">7. How to dispute a wrongful charge for preventive care</h2>
 

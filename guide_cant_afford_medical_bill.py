@@ -24,7 +24,7 @@ register("cant-afford-medical-bill", {
         },
         {
             "q": "Can the hospital sue me if I can't pay?",
-            "a": "Hospitals rarely sue patients directly for medical debt. They are more likely to send the bill to collections. However, collection agencies can and do file lawsuits, especially for balances over $5,000. Each state has a statute of limitations on medical debt (typically 3-6 years). You can avoid this by addressing the bill early through financial assistance, negotiation, or payment plans.",
+            "a": "Hospitals rarely sue patients directly for medical debt. They are more likely to send the bill to collections. However, collection agencies can and do file lawsuits, especially for balances over $5,000. Each state has a statute of limitations on medical debt (3 to 6 years in most states, and 2 to 10 overall). You can avoid this by addressing the bill early through financial assistance, negotiation, or payment plans.",
         },
         {
             "q": "What is the best way to pay off medical debt?",
@@ -42,7 +42,6 @@ register("cant-afford-medical-bill", {
         <li><a href="#bill-example">Annotated bill: where the savings are</a></li>
         <li><a href="#decision-tree">Which option is right for you?</a></li>
         <li><a href="#phone-scripts">What to say when you call billing</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -91,9 +90,9 @@ register("cant-afford-medical-bill", {
         <tr><th>Income level (% of Federal Poverty Level)</th><th>Individual income</th><th>Family of 4</th><th>Typical benefit</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 200% FPL</td><td>Under $31,200</td><td>Under $64,400</td><td>100% free care</td></tr>
-        <tr><td>200-300% FPL</td><td>$31,200-$46,800</td><td>$64,400-$96,600</td><td>50-80% discount</td></tr>
-        <tr><td>300-400% FPL</td><td>$46,800-$62,400</td><td>$96,600-$128,800</td><td>25-50% discount</td></tr>
+        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% free care</td></tr>
+        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td><td>50-80% discount</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% discount</td></tr>
     </tbody>
 </table>
 
@@ -136,17 +135,17 @@ register("cant-afford-medical-bill", {
 
 <h3>Option 6: Ask about Medicaid retroactive coverage</h3>
 
-<p>In most states, Medicaid can cover medical bills up to <strong>3 months before your application date</strong>. If your income is low enough to qualify for Medicaid now, it may cover bills you already received. This is one of the most underused programs available.</p>
+<p>In most states, Medicaid can cover medical bills up to <strong>3 months before your application date</strong>. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others. If your income is low enough to qualify for Medicaid now, it may cover bills you already received. This is one of the most underused programs available.</p>
 
 <h3>Option 7: Explore state-specific assistance programs</h3>
 
 <p>Many states have programs beyond federal requirements:</p>
 
 <ul>
-    <li><strong>California</strong> — AB 1020 limits hospital bills to the amount you would have paid under Medi-Cal if you're under 400% FPL</li>
-    <li><strong>New York</strong> — Hospital Financial Assistance Law covers uninsured patients earning up to 300% FPL</li>
-    <li><strong>Illinois</strong> — Hospital Uninsured Patient Discount Act requires discounts for patients under 600% FPL</li>
-    <li><strong>Colorado</strong> — Hospital Discounted Care program with income-based sliding scale</li>
+    <li><strong>California</strong> — The Hospital Fair Pricing Act <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">limits discounted bills to what Medicare or Medi-Cal would pay</a>, whichever is greater, for uninsured and high-cost patients up to 400% FPL</li>
+    <li><strong>New York</strong> — Hospitals must <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">waive charges below 200% FPL</a> and give discounts up to 400% FPL</li>
+    <li><strong>Illinois</strong> — The <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">Hospital Uninsured Patient Discount Act</a> requires free care up to 200% FPL and discounts up to 600% FPL for uninsured patients at most hospitals</li>
+    <li><strong>Colorado</strong> — <a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">Hospital Discounted Care</a> covers patients up to 250% FPL and caps hospital payments at <a href="https://colorado.public.law/statutes/crs_25.5-3-503" target="_blank" rel="noopener">4% of monthly income</a></li>
 </ul>
 
 <p>Check our <a href="/hospitals/">hospital directory</a> for facility-specific financial assistance details and state law summaries.</p>
@@ -154,7 +153,8 @@ register("cant-afford-medical-bill", {
 <h2 id="bill-example">3. Annotated bill: where the savings are</h2>
 
 <div class="bill-example">
-    <div class="bill-header">ITEMIZED BILL — Summit Health Medical Center</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">ITEMIZED BILL — Sample Hospital</div>
     <div class="line-item">
         <span>99284 — ER Visit Level 4</span>
         <span>$2,847</span>
@@ -204,7 +204,7 @@ register("cant-afford-medical-bill", {
         <tr><th>Your situation</th><th>Best first step</th><th>Expected savings</th></tr>
     </thead>
     <tbody>
-        <tr><td>Income under $64,400 (family of 4)</td><td>Apply for <a href="/charity-care">charity care</a> first</td><td>50-100% of the bill</td></tr>
+        <tr><td>Income under $66,000 (family of 4)</td><td>Apply for <a href="/charity-care">charity care</a> first</td><td>50-100% of the bill</td></tr>
         <tr><td>You suspect billing errors</td><td><a href="/scan">Scan your bill</a> for errors</td><td>10-30% on average</td></tr>
         <tr><td>Insurance denied coverage</td><td><a href="/guides/how-to-appeal-insurance-denial/">Appeal the denial</a></td><td>Varies by plan and denial reason</td></tr>
         <tr><td>Can pay something, just not full price</td><td>Negotiate using <a href="/calculator">Medicare rates</a></td><td>30-60% reduction</td></tr>
@@ -231,26 +231,10 @@ register("cant-afford-medical-bill", {
     <strong>Check your hospital's charity care policy before you call.</strong> Our <a href="/hospitals/">hospital directory</a> shows each hospital's nonprofit status, financial assistance thresholds, and billing grade &mdash; go in with the facts so you know exactly what to ask for.
 </div>
 
-<h2 id="case-studies">6. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $8,200 ER bill reduced to $0 via charity care</h3>
-    <p>A patient with a household income of $28,000 (single, no dependents) received an $8,200 ER bill for a kidney stone (CPT 50590 lithotripsy, 99285 ER level 5, labs, and imaging). They applied for financial assistance at the nonprofit hospital. At 180% FPL, they qualified for 100% charity care. The entire bill was written off.</p>
-    <p><strong>Total savings: $8,200 (100%). Time to resolution: 3 weeks.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $5,400 surgery bill — negotiated to $2,100</h3>
-    <p>A patient with insurance had a $5,400 patient responsibility after an outpatient procedure (CPT 29881 — arthroscopic meniscectomy). They looked up the Medicare rate ($1,080) and called billing offering to pay $2,160 (200% of Medicare) as a lump sum. After a brief negotiation, billing accepted $2,100.</p>
-    <p><strong>Total savings: $3,300 (61%). One phone call.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $3,100 lab bill — billing error reduced it to $1,900, then payment plan</h3>
-    <p>A patient <a href="/scan">uploaded their lab bill to BillKarma</a> and found $1,200 in unbundled charges — component tests billed separately that should have been billed as a panel. After disputing with the hospital, the corrected bill was $1,900. The patient set up a 12-month, zero-interest payment plan at $158/month.</p>
-    <p><strong>Total savings: $1,200 from error correction. Manageable payments on the rest.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="How much is your hospital charging vs. Medicare?",  subtitle="Enter a CPT code and charged amount to see the markup.", height="420")}
 
@@ -274,7 +258,7 @@ register("cant-afford-medical-bill", {
 
     <div class="faq-item">
         <h3>Can the hospital sue me if I can't pay?</h3>
-        <p>Hospitals rarely sue patients directly. They are more likely to send the bill to a collection agency. Collection agencies can file lawsuits, but it is uncommon for balances under $5,000. Each state has a <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> on medical debt (3-6 years). Address the bill early through financial assistance, negotiation, or a payment plan to avoid this entirely.</p>
+        <p>Hospitals rarely sue patients directly. They are more likely to send the bill to a collection agency. Collection agencies can file lawsuits, but it is uncommon for balances under $5,000. Each state has a <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> on medical debt (3 to 6 years in most states). Address the bill early through financial assistance, negotiation, or a payment plan to avoid this entirely.</p>
     </div>
 
     <div class="faq-item">
@@ -288,9 +272,9 @@ register("cant-afford-medical-bill", {
 <ul class="sources-list">
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 41% of Adults Carry Medical Debt (2022)</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Credit Reporting Changes</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/surveys/2023/oct/paying-for-it-costs-debt-americans-sicker-poorer" target="_blank" rel="noopener">Commonwealth Fund: Medical Debt and Health Outcomes Survey (2023)</a></li>
+    <li>State laws: <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California Health &amp; Safety Code 127405</a>, <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">New York Public Health Law 2807-k</a>, <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">Illinois 210 ILCS 89/10</a>, <a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">Colorado C.R.S. 25.5-3-501</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt Credit Reporting Changes (2023)</a></li>
 </ul>
 """,

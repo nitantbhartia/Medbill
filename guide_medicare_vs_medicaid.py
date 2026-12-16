@@ -28,7 +28,7 @@ register("medicare-vs-medicaid-explained", {
         },
         {
             "q": "What income level qualifies for Medicaid?",
-            "a": "In the 40 states that expanded Medicaid, adults with income up to 138% of the federal poverty level ($20,783 for an individual, $42,900 for a family of 4 in 2026) qualify. In the 10 non-expansion states, eligibility is much more restrictive\u2014often limited to pregnant women, children, and people with disabilities. Check your state's specific limits.",
+            "a": "In the 40 states that expanded Medicaid, adults with income up to 138% of the federal poverty level ($22,025 for an individual, $45,540 for a family of 4 in 2026) qualify. In the 10 non-expansion states, eligibility is much more restrictive\u2014often limited to pregnant women, children, and people with disabilities. Check your state's specific limits.",
         },
     ],
     "body": """
@@ -87,7 +87,7 @@ register("medicare-vs-medicaid-explained", {
 <p>Private insurance plans that bundle Parts A, B, and usually D. Often include dental, vision, and hearing. May have lower out-of-pocket costs but restrict you to a provider network. About 54% of Medicare beneficiaries now choose Medicare Advantage. See our <a href="/guides/medicare-advantage-billing/">Medicare Advantage billing guide</a> for details on how MA plans bill differently.</p>
 
 <h3>Part D &mdash; Prescription drugs</h3>
-<p>Covers prescription medications through private plans. Premiums average $35&ndash;55/month. The 2026 out-of-pocket cap is <strong>$2,000/year</strong> thanks to the Inflation Reduction Act.</p>
+<p>Covers prescription medications through private plans. Premiums average $35&ndash;55/month. The 2026 out-of-pocket cap is <strong>$2,100/year</strong> thanks to the Inflation Reduction Act.</p>
 
 <div class="key-takeaway">
     <strong>Medicare&rsquo;s biggest gap:</strong> Original Medicare (Parts A + B) has <strong>no out-of-pocket maximum</strong>. A serious illness can result in unlimited cost-sharing. That&rsquo;s why most beneficiaries add Medigap or choose Medicare Advantage.
@@ -104,10 +104,10 @@ register("medicare-vs-medicaid-explained", {
         <tr><th>Household Size</th><th>Expansion States (138% FPL)</th><th>Non-Expansion States (typical)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$20,783/year</td><td>Varies; often no coverage for childless adults</td></tr>
-        <tr><td>2 people</td><td>$28,208/year</td><td>Varies by state</td></tr>
-        <tr><td>3 people</td><td>$35,633/year</td><td>Varies by state</td></tr>
-        <tr><td>4 people</td><td>$42,900/year</td><td>Varies by state</td></tr>
+        <tr><td>1 person</td><td>$22,025/year</td><td>Varies; often no coverage for childless adults</td></tr>
+        <tr><td>2 people</td><td>$29,863/year</td><td>Varies by state</td></tr>
+        <tr><td>3 people</td><td>$37,702/year</td><td>Varies by state</td></tr>
+        <tr><td>4 people</td><td>$45,540/year</td><td>Varies by state</td></tr>
     </tbody>
 </table>
 
@@ -159,18 +159,6 @@ register("medicare-vs-medicaid-explained", {
 <h3>Medicaid billing</h3>
 <p>Medicaid reimburses hospitals at the lowest rates of any major payer&mdash;typically <strong>60&ndash;70% of what Medicare pays</strong>. Patients owe little to nothing. However, not all providers accept Medicaid due to the low reimbursement rates. In some areas, finding a Medicaid-accepting specialist can be challenging.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Same hospital stay, different programs</h3>
-    <p>A 3-day hospital stay for pneumonia at a community hospital in Ohio:</p>
-    <ul>
-        <li><strong>Medicare patient:</strong> Hospital receives ~$7,200 from Medicare. Patient owes $1,736 deductible (2026) = <strong>$1,736 out of pocket</strong>.</li>
-        <li><strong>Medicaid patient:</strong> Hospital receives ~$4,800 from Medicaid. Patient owes $0&ndash;$3 copay = <strong>~$0 out of pocket</strong>.</li>
-        <li><strong>Dual eligible:</strong> Medicare pays ~$7,200, Medicaid covers the $1,736 deductible = <strong>$0 out of pocket</strong>.</li>
-        <li><strong>Uninsured:</strong> Hospital chargemaster price = <strong>$22,000+</strong>.</li>
-    </ul>
-</div>
 
 <h2 id="common-billing-issues">6. Common billing problems by program</h2>
 
@@ -182,7 +170,7 @@ register("medicare-vs-medicaid-explained", {
     <tbody>
         <tr><td>Observation status surprise</td><td>Stay billed as outpatient; higher copays, no SNF coverage</td><td>Ask admission status within 24 hours; appeal if misclassified</td></tr>
         <tr><td>Excess charges from non-participating providers</td><td>Provider charges up to 15% above Medicare rate</td><td>Confirm provider participation before procedures</td></tr>
-        <tr><td>Part D coverage gap</td><td>Drug costs in the &ldquo;donut hole&rdquo; phase</td><td>2026 cap is $2,000; use manufacturer discounts</td></tr>
+        <tr><td>Part D coverage gap</td><td>Drug costs in the &ldquo;donut hole&rdquo; phase</td><td>2026 cap is $2,100; use manufacturer discounts</td></tr>
         <tr><td>Denied skilled nursing after observation</td><td>Medicare requires 3-day inpatient stay for SNF coverage</td><td><a href="/guides/hospital-changed-inpatient-to-observation-appeal/">Fast appeal</a>, if you were admitted and then switched to observation</td></tr>
     </tbody>
 </table>
@@ -195,7 +183,7 @@ register("medicare-vs-medicaid-explained", {
     <tbody>
         <tr><td>Balance billing</td><td>Provider bills you for amount above Medicaid rate</td><td>Illegal in all states; report to your state Medicaid office</td></tr>
         <tr><td>Provider won&rsquo;t accept Medicaid</td><td>Limited access to specialists</td><td>Contact your Medicaid managed care plan for referrals</td></tr>
-        <tr><td>Retroactive eligibility not applied</td><td>Bills from before your Medicaid start date</td><td>Medicaid covers 3 months retroactively; resubmit claims</td></tr>
+        <tr><td>Retroactive eligibility not applied</td><td>Bills from before your Medicaid start date</td><td>Medicaid can reach back up to 3 months (1 or 2 months if you apply from January 1, 2027); resubmit claims</td></tr>
         <tr><td>Wrongful copay charges</td><td>Charged copays above Medicaid limits</td><td>Medicaid copays cannot exceed $4 for most services</td></tr>
     </tbody>
 </table>
@@ -260,7 +248,7 @@ register("medicare-vs-medicaid-explained", {
 
     <div class="faq-item">
         <h3>What income level qualifies for Medicaid?</h3>
-        <p>In the 40 expansion states, adults earning up to 138% of the federal poverty level qualify ($20,783/year for an individual in 2026). In the 10 non-expansion states, eligibility is much more restrictive. Children qualify at higher income levels in all states through Medicaid and CHIP.</p>
+        <p>In the 40 expansion states, adults earning up to 138% of the federal poverty level qualify ($22,025/year for an individual in 2026). In the 10 non-expansion states, eligibility is much more restrictive. Children qualify at higher income levels in all states through Medicaid and CHIP.</p>
     </div>
 </div>
 
@@ -268,10 +256,10 @@ register("medicare-vs-medicaid-explained", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/cms-fast-facts" target="_blank" rel="noopener noreferrer">CMS Fast Facts: Medicare &amp; Medicaid Enrollment Data</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-advantage-in-2025/" target="_blank" rel="noopener noreferrer">KFF: Medicare Advantage Enrollment and Trends</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener noreferrer">Medicaid.gov: Eligibility Requirements</a></li>
-    <li><a href="https://www.cms.gov/medicare/costs-coverage" target="_blank" rel="noopener noreferrer">CMS: Medicare Costs and Coverage (2026)</a></li>
-    <li><a href="https://www.macpac.gov/topics/dual-eligible-beneficiaries/" target="_blank" rel="noopener noreferrer">MACPAC: Dual Eligible Beneficiaries Data</a></li>
+    <li><a href="https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/" target="_blank" rel="noopener">KFF: Medicare Advantage in 2026: Enrollment Update and Key Trends</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener noreferrer">Medicaid.gov: Eligibility Policy</a></li>
+    <li><a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">Medicare.gov: Medicare Costs</a></li>
+    <li><a href="https://www.macpac.gov/topic/dually-eligible-beneficiaries/" target="_blank" rel="noopener">MACPAC: Dually Eligible Beneficiaries</a></li>
 </ul>
 """,
 })

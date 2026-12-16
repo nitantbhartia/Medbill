@@ -195,12 +195,6 @@ register("physical-therapy-cost-per-session", {
     <li><strong>Wrong date of service:</strong> Billing on a day the patient was not seen (common in high-volume clinics).</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$1,200 PT overcharge caught with an itemized bill</h3>
-    <p>A patient recovering from a rotator cuff repair received a PT bill for 24 sessions. After requesting an itemized statement with CPT codes, she found that 18 of 24 sessions billed 4 timed units, but her appointment records confirmed sessions were 45 minutes&mdash;not 60. At 4 units each, the clinic had overbilled by roughly 1 unit per session. After disputing with the billing office and her insurer, <strong>$1,200 was credited back</strong> to her account.</p>
-</div>
 
 <div class="cta-box">
     <h3>Is your PT bill accurate?</h3>
@@ -250,8 +244,7 @@ register("physical-therapy-cost-per-session", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (PT CPT codes)</a></li>
     <li><a href="https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/bp102c15.pdf" target="_blank" rel="noopener noreferrer">CMS: Medicare Benefit Policy Manual &mdash; Chapter 15, Covered Medical and Other Health Services (PT)</a></li>
-    <li><a href="https://www.apta.org/patient-care/public-health-population-care/physical-therapy-outcomes-registry" target="_blank" rel="noopener noreferrer">APTA: Physical Therapy Outcomes Registry</a></li>
-    <li><a href="https://www.hhs.gov/opa/no-surprises/index.html" target="_blank" rel="noopener noreferrer">HHS: No Surprises Act &mdash; Good Faith Estimates</a></li>
+    <li><a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights" target="_blank" rel="noopener noreferrer">CMS: Medical Bill Rights</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs by Procedure</a></li>
 </ul>
 """,

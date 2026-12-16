@@ -191,7 +191,7 @@ register("emergency-dental-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ada.org/resources/research/health-policy-institute/coverage-access-outcomes/dental-emergency-visits" target="_blank" rel="noopener">American Dental Association: Emergency Dental Visits — Health Policy Institute</a></li>
+    <li><a href="https://www.ada.org/resources/research/health-policy-institute" target="_blank" rel="noopener">American Dental Association: Health Policy Institute</a></li>
     <li><a href="https://www.hrsa.gov/opa/eligibility-and-registration/health-centers/fqhc" target="_blank" rel="noopener">HRSA: Federally Qualified Health Centers</a></li>
     <li><a href="https://findahealthcenter.hrsa.gov" target="_blank" rel="noopener">HRSA: Find a Health Center (FQHC Locator)</a></li>
     <li><a href="https://dentallifeline.org" target="_blank" rel="noopener">Dental Lifeline Network: Free Care for Vulnerable Populations</a></li>

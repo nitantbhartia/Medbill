@@ -244,8 +244,8 @@ register("prescription-drug-cost-without-insurance", {
 
 <ul class="sources-list">
     <li><a href="https://www.fda.gov/drugs/generic-drugs/generic-drug-facts" target="_blank" rel="noopener">FDA: Generic Drug Facts &mdash; Bioequivalence and Safety</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/cost-related-nonadherence-to-medications/" target="_blank" rel="noopener">KFF: Cost-Related Medication Nonadherence in the United States</a></li>
-    <li><a href="https://www.cms.gov/medicare/part-d/costs/low-income-subsidy" target="_blank" rel="noopener">CMS: Medicare Extra Help (Low Income Subsidy) Program</a></li>
+    <li><a href="https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/" target="_blank" rel="noopener">KFF: Public Opinion on Prescription Drugs and Their Prices</a></li>
+    <li><a href="https://www.medicare.gov/basics/costs/help/drug-costs" target="_blank" rel="noopener">Medicare.gov: Help With Drug Costs</a></li>
     <li><a href="https://costplusdrugs.com" target="_blank" rel="noopener">Mark Cuban Cost Plus Drug Company &mdash; Pricing Methodology</a></li>
     <li><a href="https://www.needymeds.org" target="_blank" rel="noopener">NeedyMeds: Patient Assistance Program Database</a></li>
     <li><a href="https://www.congress.gov/bill/117th-congress/house-bill/5376" target="_blank" rel="noopener">Inflation Reduction Act of 2022 &mdash; Medicare Drug Price Negotiation and Insulin Cap</a></li>

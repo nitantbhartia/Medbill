@@ -44,7 +44,6 @@ register("short-term-health-insurance", {
         <li><a href="#when-it-makes-sense">When a short-term plan actually makes sense</a></li>
         <li><a href="#alternatives">Alternatives to short-term health insurance</a></li>
         <li><a href="#claim-denied">What to do if your claim is denied</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -107,7 +106,8 @@ register("short-term-health-insurance", {
 <p><strong>Benefit limits:</strong> Many short-term plans cap total coverage at $250,000 to $1 million per year. A serious hospitalization&mdash;a cardiac event, a major accident, a cancer diagnosis&mdash;can easily exceed these limits, leaving you responsible for hundreds of thousands of dollars.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Short-Term Plan Claim Denial &mdash; Actual EOB Example (anonymized) &mdash; 2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Short-Term Plan Claim Denial &mdash; Sample EOB</div>
     <div class="line-item error"><span>ER Visit: Chest Pain &mdash; Admitted for observation &nbsp; &#10060; <em>Denied: Pre-existing condition (hypertension documented 2022)</em></span><span>$8,400.00 denied</span></div>
     <div class="line-item error"><span>Cardiologist Consult &mdash; Inpatient &nbsp; &#10060; <em>Denied: Related to excluded pre-existing condition</em></span><span>$1,200.00 denied</span></div>
     <div class="line-item flagged"><span>Balance bill from out-of-network ER physician group &nbsp; &#9888; <em>Balance billing not prohibited under short-term plan</em></span><span>$2,200.00 owed</span></div>
@@ -163,15 +163,8 @@ register("short-term-health-insurance", {
     <li><strong>Consult a patient advocate or attorney.</strong> If the denied amount is large ($5,000+), a patient advocate or insurance bad-faith attorney can review whether the denial has a legal basis. Many work on contingency.</li>
 </ol>
 
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Short-term plan denies $22,000 appendectomy &mdash; appeals process and state complaint recover $18,400</h3>
-    <p>A 31-year-old teacher in Tennessee left her job in August and bought a short-term health plan for $148/month while she looked for a new teaching position. In September, she was rushed to the ER with acute appendicitis and underwent an emergency appendectomy. Hospital bill: <strong>$22,800</strong>.</p>
-    <p>The short-term insurer denied the claim, citing a pre-existing condition: a prior ER visit for abdominal pain two years earlier that was ultimately diagnosed as a muscle strain. The insurer characterized this as evidence of &ldquo;pre-existing gastrointestinal symptoms.&rdquo;</p>
-    <p>She filed an internal appeal with a letter from her surgeon explaining that appendicitis is an acute, unpredictable event with no relationship to prior abdominal pain episodes. The insurer denied the appeal. She filed a complaint with the Tennessee Department of Commerce and Insurance, citing bad faith claims handling. The state opened an investigation. After 60 days, the insurer agreed to pay <strong>$18,400</strong> of the $22,800 claim. She negotiated the remaining $4,400 balance directly with the hospital to $1,200. <strong>Total recovered through appeals and negotiation: $21,600.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Got a denied claim from a short-term plan?</strong> <a href="/scan">Upload your denial letter to BillKarma</a>&mdash;we review the specific exclusion cited, identify whether the denial has a valid contractual basis, and help you prepare an appeal or state complaint.
@@ -186,7 +179,7 @@ register("short-term-health-insurance", {
     </div>
     <div class="faq-item">
         <h3>How long can a short-term health plan last in 2026?</h3>
-        <p>Under the 2024 Biden administration rule, short-term plans are limited to an initial term of no more than 3 months, with a maximum total duration of 4 months including renewals. Some states ban short-term plans entirely, including California and New York.</p>
+        <p>Under the 2024 Biden administration rule, short-term plans are limited to an initial term of no more than 3 months, with a maximum total duration of 4 months including renewals. Some states ban short-term plans entirely, including <a href="https://california.public.law/codes/insurance_code_section_10123.61" target="_blank" rel="noopener">California</a> and <a href="https://info.nystateofhealth.ny.gov/sites/default/files/NYStateofHealthComment_ShortTermInsuranceProposedRegulation.pdf" target="_blank" rel="noopener">New York</a>.</p>
     </div>
     <div class="faq-item">
         <h3>Do short-term health plans cover pre-existing conditions?</h3>
@@ -205,11 +198,13 @@ register("short-term-health-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/short-term-limited-duration-health-insurance/" target="_blank" rel="noopener">KFF: Short-Term Limited Duration Health Insurance</a></li>
+    <li><a href="https://www.kff.org/patient-consumer-protections/examining-short-term-limited-duration-health-plans-in-2026/" target="_blank" rel="noopener">KFF: Examining Short-Term Limited-Duration Health Plans in 2026</a></li>
     <li><a href="https://www.federalregister.gov/documents/2024/04/03/2024-06566/short-term-limited-duration-insurance" target="_blank" rel="noopener">Federal Register: 2024 Rule Limiting Short-Term Plan Duration</a></li>
-    <li><a href="https://www.cms.gov/marketplace/technical-assistance-resources/special-enrollment-periods" target="_blank" rel="noopener">CMS: ACA Marketplace Special Enrollment Periods</a></li>
+    <li><a href="https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/" target="_blank" rel="noopener">HealthCare.gov: Coverage Outside Open Enrollment</a></li>
     <li><a href="https://www.healthcare.gov/glossary/minimum-essential-coverage/" target="_blank" rel="noopener">HealthCare.gov: Minimum Essential Coverage</a></li>
     <li><a href="https://www.dol.gov/general/topic/health-plans/cobra" target="_blank" rel="noopener">U.S. Department of Labor: COBRA Continuation Coverage</a></li>
+    <li><a href="https://california.public.law/codes/insurance_code_section_10123.61" target="_blank" rel="noopener">California Insurance Code 10123.61</a></li>
+    <li><a href="https://info.nystateofhealth.ny.gov/sites/default/files/NYStateofHealthComment_ShortTermInsuranceProposedRegulation.pdf" target="_blank" rel="noopener">NY State of Health &mdash; Comments on short-term plans</a></li>
 </ul>
 """,
 })

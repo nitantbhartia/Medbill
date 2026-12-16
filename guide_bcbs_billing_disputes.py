@@ -5,6 +5,7 @@ register("blue-cross-blue-shield-billing-disputes", {
     "title": "Blue Cross Blue Shield Billing Disputes: How to Appeal and Win",
     "meta_description": "Learn how to dispute Blue Cross Blue Shield billing denials, navigate BCBS's state-by-state federation structure, handle BlueCard out-of-network claims, and find your plan's appeal process.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -159,8 +160,8 @@ register("blue-cross-blue-shield-billing-disputes", {
 
 <ul class="sources-list">
     <li><a href="https://www.bcbs.com" target="_blank" rel="noopener">BCBS Association &mdash; Find Your Local Plan</a></li>
-    <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Health-Insurance-Market-Reforms/External-Appeals" target="_blank" rel="noopener">CMS &mdash; External Appeals Under the ACA</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/filing-a-claim-for-your-health-or-disability-benefits" target="_blank" rel="noopener">Department of Labor &mdash; Filing a Health Benefit Claim</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">HealthCare.gov: External Review</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/filing-a-claim-for-your-health-benefits" target="_blank" rel="noopener">U.S. Department of Labor: Filing a Claim for Your Health Benefits</a></li>
     <li><a href="https://www.hhs.gov/healthcare/about-the-aca/index.html" target="_blank" rel="noopener">HHS &mdash; ACA Consumer Protections</a></li>
 </ul>
 </article>""",

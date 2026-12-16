@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from db import get_db
-from tools_engine import FPL_2026
+from debt_fighter import get_fpl
 
 
 def estimate_savings(
@@ -87,9 +87,7 @@ def _check_charity_care(
     if not income or household_size < 1:
         return None
 
-    size = min(household_size, 8)
-    fpl_base = FPL_2026.get(size, FPL_2026[8] + ((size - 8) * 5500))
-    fpl_pct = (income / fpl_base) * 100 if fpl_base else 0
+    fpl_pct = income / get_fpl(household_size, hospital.get("state") if hospital else None) * 100
 
     is_nonprofit = False
     if hospital:

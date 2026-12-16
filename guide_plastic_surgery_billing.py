@@ -50,7 +50,6 @@ register("plastic-surgery-billing", {
     <li><a href="#prior-auth">Prior Authorization Requirements</a></li>
     <li><a href="#bill-example">Annotated Bill Example</a></li>
     <li><a href="#how-to-appeal">How to Appeal a Cosmetic Denial</a></li>
-    <li><a href="#case-studies">Case Studies</a></li>
     <li><a href="#faq">Frequently Asked Questions</a></li>
     <li><a href="#sources">Sources</a></li>
   </ol>
@@ -283,6 +282,7 @@ register("plastic-surgery-billing", {
 </p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <div class="line-item error">
     <span class="code">19318</span>
     <span class="desc">Breast reduction, bilateral &mdash; DENIED: cosmetic (initial determination)</span>
@@ -344,59 +344,10 @@ register("plastic-surgery-billing", {
   templates, and state-specific escalation contacts.
 </p>
 
-<h2 id="case-studies">8. Case Studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-  <h3>Case Study 1: Breast Reduction Approved After Appeal &mdash; Chronic Rash Documentation</h3>
-  <p>
-    A 44-year-old woman in Texas was denied coverage for bilateral breast reduction (CPT 19318)
-    after her insurer classified the procedure as cosmetic. Her original prior auth submission
-    included only a letter stating she had back pain. On appeal, her physician submitted a
-    comprehensive documentation package including 18 months of dermatology records treating a
-    recurrent inframammary candidal rash, physical therapy records showing 16 sessions with
-    documented failure to relieve cervical radiculopathy, and photographs of shoulder grooving.
-  </p>
-  <p>
-    The first-level appeal was approved. Her insurer covered the $14,200 facility and professional
-    fee under her plan&rsquo;s surgical benefit, leaving her with a $2,400 post-deductible cost
-    rather than the $14,200 full bill she had been quoted.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study 2: Functional Rhinoplasty Approved &mdash; Septal Deviation Documented</h3>
-  <p>
-    A 31-year-old man in Illinois sought coverage for rhinoplasty to address a deviated septum
-    causing chronic nasal obstruction and sleep disruption. His first prior auth was denied as
-    cosmetic. On appeal, his ENT submitted CT imaging showing 40% obstruction of the right nasal
-    airway, nasal endoscopy findings, and an objective peak nasal inspiratory flow measurement
-    showing 35% reduction from normal.
-  </p>
-  <p>
-    The insurer approved CPT 30400 (rhinoplasty for breathing) as medically necessary. The
-    functional portion of the surgery &mdash; the septal repair &mdash; was covered at $4,200.
-    The cosmetic component requested by the patient (external tip refinement) was separated into
-    a distinct CPT code and paid out of pocket for $2,800, a clean split that avoided a blanket
-    cosmetic denial for the full procedure.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study 3: Blepharoplasty Denial Reversed &mdash; Visual Field Testing</h3>
-  <p>
-    A 67-year-old woman in Florida was denied coverage for upper eyelid blepharoplasty (CPT 15823),
-    with her insurer citing lack of functional impairment documentation. Her original submission
-    had included only a photograph and her ophthalmologist&rsquo;s clinical note.
-  </p>
-  <p>
-    On appeal, her ophthalmologist performed a formal Humphrey visual field test with the lids
-    in the natural position and again with the lids manually elevated. The taped-lid test showed
-    a 22-point improvement in the superior visual field on each side, meeting the insurer&rsquo;s
-    stated coverage threshold of 12-point improvement. The appeal was approved within 18 days.
-    Her out-of-pocket cost dropped from $5,800 (full denial) to $1,100 (in-network cost-sharing).
-  </p>
-</div>
+
 
 {_embed(mode="cost", cpt="19318", title="Breast Reduction Cost Lookup", subtitle="Compare Medicare rates to hospital charges for breast reduction surgery")}
 

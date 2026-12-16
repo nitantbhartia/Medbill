@@ -53,7 +53,6 @@ register("hospital-price-transparency", {
         <li><a href="#how-billkarma-uses">How BillKarma uses transparency files</a></li>
         <li><a href="#find-use-files">How to find and use hospital price files yourself</a></li>
         <li><a href="#when-hospital-wont-post">What to do when a hospital won&rsquo;t post prices</a></li>
-        <li><a href="#case-studies">Examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -178,6 +177,7 @@ register("hospital-price-transparency", {
 <p>Here is what a compliant price transparency file entry looks like for a single procedure:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Sample: Compliant price file entry &mdash; MRI Lumbar Spine (CPT 72148)</div>
     <div class="line-item">
         <span>Gross charge (chargemaster list price)</span>
@@ -239,27 +239,6 @@ register("hospital-price-transparency", {
 
 <p><strong>Contact your state insurance commissioner.</strong> Some states have adopted their own all-payer claims databases and price transparency laws that go beyond CMS requirements. Your state insurance commissioner may have enforcement authority over hospitals that aren&rsquo;t meeting state-level disclosure requirements.</p>
 
-<h2 id="case-studies">7. Examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Patient finds $4,100 discrepancy using transparency file before scheduled surgery</h3>
-    <p>A patient in Pennsylvania was scheduled for a laparoscopic cholecystectomy (gallbladder removal, CPT 47562) at a regional medical center. Her insurer quoted a pre-authorization estimate of $14,200 for her portion after deductible. Before her surgery date, she downloaded the hospital&rsquo;s price transparency file and located the payer-specific negotiated rate for her insurance plan: $6,840.</p>
-    <p>After verifying the rate in the file, she called the billing department and provided the specific line from the hospital&rsquo;s own posted file. The billing coordinator confirmed the posted rate and reissued the pre-authorization estimate based on that figure. Her final bill reflected the correct negotiated rate. <strong>Difference caught before surgery: $4,100 in overbilled pre-authorization estimate.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Hospital with no BillKarma grade: incomplete file revealed by user inquiry</h3>
-    <p>A patient preparing for knee replacement surgery checked BillKarma&rsquo;s hospital directory and found that her local hospital &mdash; a 280-bed regional facility &mdash; had no billing grade. She searched the hospital&rsquo;s website and found a price transparency file that, on closer inspection, contained only gross charges and discounted cash prices. Payer-specific negotiated rates &mdash; the most useful data element &mdash; were entirely absent.</p>
-    <p>The patient reported the hospital to CMS using the online complaint form and contacted the hospital billing department directly to request her payer&rsquo;s negotiated rate for CPT 27447. After some back-and-forth, the billing department provided a written quote for the negotiated rate, which she used to calculate her expected out-of-pocket before scheduling. She also compared the hospital&rsquo;s gross charge of $38,000 to Medicare&rsquo;s facility rate of $1,576 &mdash; a markup of 24x &mdash; and asked her surgeon about an equivalent facility with better pricing. <strong>She ultimately chose a different hospital and saved approximately $6,200 in out-of-pocket costs.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Uninsured patient uses posted cash price to negotiate below billed charges</h3>
-    <p>An uninsured patient in Texas received emergency care that included a CT scan of the abdomen and pelvis with contrast (CPT 74178). The hospital billed the gross chargemaster rate of $6,400. The patient, aware of the price transparency rule, visited the hospital&rsquo;s website, downloaded their price file, and found the discounted cash price for the same CPT code: $1,280.</p>
-    <p>When she called the billing department, the representative initially offered a 20% self-pay discount off the gross charge ($5,120). She cited the specific line item from the hospital&rsquo;s own posted transparency file showing the $1,280 cash price and asked why she was being quoted a different amount. After escalating to a supervisor, the hospital applied the posted cash price. Medicare&rsquo;s rate for CPT 74178 is $176, making even the $1,280 cash price a 7.3x markup &mdash; but it was far better than the $6,400 chargemaster rate. <strong>Amount saved by knowing the posted cash price: $5,120.</strong></p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -300,7 +279,7 @@ register("hospital-price-transparency", {
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency &mdash; Requirements, enforcement actions, and civil monetary penalties</a></li>
     <li><a href="https://www.healthcaredive.com/news/Hospital-price-transparency-compliance-improves-but-lags-at-49/883586/" target="_blank" rel="noopener">Healthcare Dive &mdash; Hospital price transparency compliance improves, but lags at 49% (2026)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Prices Paid to U.S. Hospitals (2023)</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule (Medicare rate benchmarks)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

@@ -185,7 +185,7 @@ register("medigap-medicare-supplement-guide", {
     <li><a href="https://www.medicare.gov/supplements-other-insurance/whats-medicare-supplement-insurance-medigap" target="_blank" rel="noopener">Medicare.gov &mdash; What Is Medigap?</a></li>
     <li><a href="https://www.cms.gov/medicare/health-plans/medigap" target="_blank" rel="noopener">CMS &mdash; Medigap Policies</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/medigap-enrollment-and-consumer-protections-vary-across-states/" target="_blank" rel="noopener">KFF &mdash; Medigap Enrollment and Consumer Protections</a></li>
-    <li><a href="https://www.naic.org/documents/topics_plain_language_medigap.pdf" target="_blank" rel="noopener">NAIC &mdash; Medigap Shopper's Guide</a></li>
+    <li><a href="https://www.medicare.gov/health-drug-plans/medigap" target="_blank" rel="noopener">Medicare.gov: Medicare Supplement Insurance (Medigap)</a></li>
 </ul>
 </article>""",
 })

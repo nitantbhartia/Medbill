@@ -125,7 +125,7 @@ register("hearing-aid-cost", {
 
 <p><strong>VA Benefits:</strong> The Department of Veterans Affairs provides hearing aids at no cost to eligible veterans with service-connected hearing loss or tinnitus. VA hearing aid benefits are among the most comprehensive available, covering premium prescription devices and batteries. Veterans with any VA disability rating should check their eligibility through the VA audiology program.</p>
 
-<p><strong>State mandates for children:</strong> Arkansas, Minnesota, and several other states mandate insurance coverage for hearing aids specifically for children. Coverage typically runs $1,400&ndash;$3,000 per aid for minors. Check your state insurance commissioner&rsquo;s website for current mandate status.</p>
+<p><strong>State mandates:</strong> Some states have hearing aid laws for state-regulated plans. Minnesota <a href="https://www.revisor.mn.gov/statutes/cite/62Q.675" target="_blank" rel="noopener">requires coverage</a> of one hearing aid per ear every three years, for all ages. Arkansas <a href="https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2009%2FPublic%2FACT1179.pdf" target="_blank" rel="noopener">requires plans to offer</a> at least $1,400 per ear every three years. Check your state insurance commissioner&rsquo;s website for current mandate status.</p>
 
 <h2 id="assistance-programs">5. Assistance programs for low-income patients</h2>
 
@@ -241,13 +241,13 @@ register("hearing-aid-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.medicaid.gov/medicaid/benefits" target="_blank" rel="noopener">Medicaid.gov: Benefits</a></li>
     <li><a href="https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know" target="_blank" rel="noopener">FDA: Over-the-Counter Hearing Aids: What You Should Know</a></li>
-    <li><a href="https://www.cms.gov/medicare/coverage/hearing-eye-dental-care" target="_blank" rel="noopener">CMS Medicare: Hearing, Eye, and Dental Care Coverage</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-hearing-coverage/" target="_blank" rel="noopener">KFF: Medicare and Hearing Coverage</a></li>
-    <li><a href="https://oig.hhs.gov/fraud/consumer-alerts/hearing-aids/" target="_blank" rel="noopener">HHS Office of Inspector General: Hearing Aid Fraud Alert</a></li>
+    <li><a href="https://www.medicare.gov/coverage/hearing-aids" target="_blank" rel="noopener">Medicare.gov: Hearing Aids</a></li>
+    <li><a href="https://oig.hhs.gov/fraud/consumer-alerts/" target="_blank" rel="noopener">HHS Office of Inspector General: Consumer Alerts</a></li>
     <li><a href="https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing" target="_blank" rel="noopener">NIDCD: Quick Statistics About Hearing</a></li>
-    <li><a href="https://www.va.gov/health-care/about-va-health-benefits/hearing-aid-and-prosthetic-limb-benefits/" target="_blank" rel="noopener">VA: Hearing Aid and Prosthetic Limb Benefits</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/benefits/index.html" target="_blank" rel="noopener">CMS Medicaid: Benefits Information by State</a></li>
+    <li><a href="https://www.revisor.mn.gov/statutes/cite/62Q.675" target="_blank" rel="noopener">Minnesota Statutes 62Q.675</a></li>
+    <li><a href="https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2009%2FPublic%2FACT1179.pdf" target="_blank" rel="noopener">Arkansas Act 1179 of 2009</a></li>
 </ul>
 """,
 })

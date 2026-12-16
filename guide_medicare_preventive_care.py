@@ -6,6 +6,7 @@ register("medicare-free-preventive-care", {
     "title": "Medicare Free Preventive Care: What's Covered and How to Avoid Surprise Bills",
     "meta_description": "Medicare covers many preventive services at no cost. Learn which screenings are free, the AWV vs regular physical trap, and how to avoid being billed when your 'free' visit isn't.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -170,9 +171,9 @@ register("medicare-free-preventive-care", {
 
 <ul class="sources-list">
     <li><a href="https://www.medicare.gov/coverage/preventive-screening-services" target="_blank" rel="noopener">Medicare.gov &mdash; Preventive &amp; Screening Services</a></li>
-    <li><a href="https://www.cms.gov/medicare/prevention" target="_blank" rel="noopener">CMS &mdash; Medicare Prevention</a></li>
+    <li><a href="https://www.medicare.gov/coverage/preventive-screening-services" target="_blank" rel="noopener">Medicare.gov: Preventive and Screening Services</a></li>
     <li><a href="https://www.medicare.gov/coverage/yearly-wellness-visits" target="_blank" rel="noopener">Medicare.gov &mdash; Annual Wellness Visits</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/preventive-services-covered-by-private-health-plans-under-the-aca/" target="_blank" rel="noopener">KFF &mdash; Preventive Services Coverage</a></li>
+    <li><a href="https://www.kff.org/womens-health-policy/preventive-services-covered-by-private-health-plans/" target="_blank" rel="noopener">KFF: Preventive Services Covered by Private Health Plans</a></li>
 </ul>
 </article>""",
 })

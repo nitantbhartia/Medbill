@@ -190,14 +190,6 @@ register("surprise-medical-bills-after-surgery", {
     <li>If the NSA does not apply, negotiate using the Medicare rate as a benchmark</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$3,200 anesthesia surprise bill eliminated after knee replacement</h3>
-    <p>A 62-year-old patient in Ohio had a scheduled total knee replacement at an in-network hospital. Her surgeon was in-network. Four weeks after surgery, she received a $3,200 bill from &ldquo;Midwest Anesthesia Partners&rdquo; &mdash; a group she had never heard of. The anesthesiologist who administered her spinal block and sedation was out-of-network with her insurer.</p>
-    <p>She contacted her insurer and cited the No Surprises Act: the surgery was scheduled, the facility was in-network, and she never signed a consent form specifically agreeing to out-of-network anesthesia services. The insurer reprocessed the claim at in-network rates. The allowed amount was recalculated at $780 (12 units at an in-network conversion factor of $65/unit). Her 20% coinsurance on the in-network amount: <strong>$156</strong>. The $3,200 bill was reduced to $156 &mdash; a savings of <strong>$3,044</strong>.</p>
-    <p><a href="/scan">Upload your anesthesia bill to BillKarma</a> to check whether the No Surprises Act applies and compare your charges to Medicare benchmarks.</p>
-</div>
 
 <h2 id="assistant-surgeon">4. Assistant surgeon surprise bills</h2>
 
@@ -260,7 +252,8 @@ register("surprise-medical-bills-after-surgery", {
 </ul>
 
 <div class="bill-example">
-    <div class="bill-header">Surgical Bill &mdash; Example of Unbundling &mdash; Dr. Smith Orthopedics &mdash; DOS: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Surgical Bill &mdash; Example of Unbundling &mdash; Sample Provider &mdash; DOS: 01/15/2026</div>
     <div class="line-item">
         <span>99214 &mdash; Office visit, established patient (pre-op eval) &nbsp; &#9888; <em>Should be included in global surgical package</em></span>
         <span>$285.00</span>
@@ -319,17 +312,6 @@ register("surprise-medical-bills-after-surgery", {
     </li>
 </ol>
 
-<div class="case-study">
-    <h3>Patient fights $11,400 in surprise bills after spinal fusion &mdash; saves $9,700</h3>
-    <p>A 55-year-old patient in Florida had a scheduled two-level lumbar spinal fusion at an in-network hospital. The primary surgeon was in-network. After surgery, the patient received four separate bills totaling $11,400 beyond what insurance covered:</p>
-    <ul>
-        <li>$4,200 from an out-of-network assistant surgeon (modifier 80)</li>
-        <li>$3,800 from an out-of-network anesthesiology group</li>
-        <li>$1,900 from an out-of-network pathology lab</li>
-        <li>$1,500 from the surgeon&rsquo;s office for two post-op visits billed outside the global surgical period</li>
-    </ul>
-    <p>The patient disputed each bill systematically. The assistant surgeon, anesthesiologist, and pathology lab bills were all covered by the No Surprises Act because the facility was in-network and the patient never signed specific OON consent forms. The insurer reprocessed all three claims at in-network rates, reducing the patient&rsquo;s combined responsibility from $9,900 to $1,200 in cost-sharing. The two post-op visits (at 2 weeks and 6 weeks) fell within the 90-day global surgical period for the spinal fusion CPT code &mdash; the surgeon&rsquo;s office removed both charges after the patient cited the global package rule. <strong>Total saved: $9,700.</strong></p>
-</div>
 
 {_embed(mode="markup", title="Check your surgical bill for overcharges", subtitle="Upload your bill to compare every line item against Medicare rates.", height="420")}
 
@@ -390,9 +372,8 @@ register("surprise-medical-bills-after-surgery", {
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections and Complaint Process</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">KFF: Surprise Medical Bills &mdash; Prevalence and Patient Impact Analysis</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule &mdash; Global Surgery Indicators and Rates</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/medicare-correct-coding-initiative-ncci" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) &mdash; Procedure-to-Procedure Edits</a></li>
-    <li><a href="https://www.ama-assn.org/practice-management/cpt/global-surgery-package" target="_blank" rel="noopener">American Medical Association: Global Surgical Package and Post-Operative Period Guidelines</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/issue-briefs/2024/no-surprises-act-impact" target="_blank" rel="noopener">Commonwealth Fund: No Surprises Act Impact on Out-of-Network Billing Rates (2024)</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
+    <li><a href="https://www.ama-assn.org/practice-management/cpt" target="_blank" rel="noopener">AMA: CPT</a></li>
 </ul>
 """,
 })

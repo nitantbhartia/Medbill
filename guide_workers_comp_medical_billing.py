@@ -165,7 +165,7 @@ register("workers-comp-medical-billing", {
     <li>You need to file a formal appeal of a denial</li>
 </ul>
 
-<p>Find your state's board at <a href="https://www.dol.gov/agencies/owcp/dfec/regs/compliance/wc.htm" target="_blank" rel="noopener">DOL.gov workers' comp state directory</a>.</p>
+<p>Find your state's board at <a href="https://www.dol.gov/agencies/owcp/wc" target="_blank" rel="noopener">DOL.gov workers' comp state directory</a>.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -199,11 +199,10 @@ register("workers-comp-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://content.naic.org/sites/default/files/model-law-120.pdf" target="_blank" rel="noopener">NAIC: Coordination of Benefits Model Regulation</a></li>
     <li><a href="https://www.dol.gov/agencies/owcp" target="_blank" rel="noopener">U.S. Department of Labor: Office of Workers' Compensation Programs</a></li>
-    <li><a href="https://www.dol.gov/agencies/owcp/dfec/regs/compliance/wc.htm" target="_blank" rel="noopener">DOL: State Workers' Compensation Officials Directory</a></li>
-    <li><a href="https://www.ncci.com/Articles/Pages/Insights-Workers-Compensation-System-Overview.aspx" target="_blank" rel="noopener">NCCI: Workers' Compensation System Overview</a></li>
+    <li><a href="https://www.dol.gov/agencies/owcp/wc" target="_blank" rel="noopener">U.S. Department of Labor: State Workers&rsquo; Compensation Officials</a></li>
     <li><a href="https://www.osha.gov/recordkeeping" target="_blank" rel="noopener">OSHA: Recordkeeping and Reporting Requirements</a></li>
-    <li><a href="https://www.cms.gov/medicare/coordination-benefits-recovery/workers-compensation-medicare-set-aside-arrangements" target="_blank" rel="noopener">CMS: Workers' Compensation Medicare Set-Aside Arrangements</a></li>
 </ul>
 """,
 })

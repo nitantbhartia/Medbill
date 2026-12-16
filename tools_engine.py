@@ -2,10 +2,13 @@ from __future__ import annotations
 
 import hashlib
 import json
-from datetime import date, datetime
+from datetime import date
 from typing import Any
 
 from db import get_db
+from debt_fighter import get_fpl
+from debt_limits import (CHECKED_ON, DEBT_LIMITS, STATE_NAMES, describe_limit,
+                         describe_payment_rule, limit_status, years_label)
 from tools_catalog import get_tool
 from tools_deadlines import run_financial_assistance_deadline, run_medicaid_retro_checker
 from validators.benchmarks import get_benchmark
@@ -15,39 +18,7 @@ from validators.pricing import get_medicare_rate, get_opps_rate
 from validators.unbundling import check_unbundling
 
 
-FPL_2026 = {
-    1: 15650,
-    2: 21150,
-    3: 26650,
-    4: 32150,
-    5: 37650,
-    6: 43150,
-    7: 48650,
-    8: 54150,
-}
-
-STATE_SOL_YEARS = {
-    "AL": 6, "AK": 3, "AZ": 6, "AR": 5, "CA": 4, "CO": 6, "CT": 6, "DE": 3,
-    "FL": 5, "GA": 6, "HI": 6, "ID": 5, "IL": 5, "IN": 6, "IA": 10, "KS": 5,
-    "KY": 5, "LA": 3, "ME": 6, "MD": 3, "MA": 6, "MI": 6, "MN": 6, "MS": 3,
-    "MO": 10, "MT": 8, "NE": 5, "NV": 6, "NH": 3, "NJ": 6, "NM": 6, "NY": 6,
-    "NC": 3, "ND": 6, "OH": 6, "OK": 5, "OR": 6, "PA": 4, "RI": 10, "SC": 3,
-    "SD": 6, "TN": 6, "TX": 4, "UT": 6, "VT": 6, "VA": 5, "WA": 6, "WV": 5,
-    "WI": 6, "WY": 10,
-}
-
-STATE_CODES = {
-    "ALABAMA": "AL", "ALASKA": "AK", "ARIZONA": "AZ", "ARKANSAS": "AR", "CALIFORNIA": "CA",
-    "COLORADO": "CO", "CONNECTICUT": "CT", "DELAWARE": "DE", "FLORIDA": "FL", "GEORGIA": "GA",
-    "HAWAII": "HI", "IDAHO": "ID", "ILLINOIS": "IL", "INDIANA": "IN", "IOWA": "IA",
-    "KANSAS": "KS", "KENTUCKY": "KY", "LOUISIANA": "LA", "MAINE": "ME", "MARYLAND": "MD",
-    "MASSACHUSETTS": "MA", "MICHIGAN": "MI", "MINNESOTA": "MN", "MISSISSIPPI": "MS", "MISSOURI": "MO",
-    "MONTANA": "MT", "NEBRASKA": "NE", "NEVADA": "NV", "NEW HAMPSHIRE": "NH", "NEW JERSEY": "NJ",
-    "NEW MEXICO": "NM", "NEW YORK": "NY", "NORTH CAROLINA": "NC", "NORTH DAKOTA": "ND", "OHIO": "OH",
-    "OKLAHOMA": "OK", "OREGON": "OR", "PENNSYLVANIA": "PA", "RHODE ISLAND": "RI", "SOUTH CAROLINA": "SC",
-    "SOUTH DAKOTA": "SD", "TENNESSEE": "TN", "TEXAS": "TX", "UTAH": "UT", "VERMONT": "VT",
-    "VIRGINIA": "VA", "WASHINGTON": "WA", "WEST VIRGINIA": "WV", "WISCONSIN": "WI", "WYOMING": "WY",
-}
+STATE_CODES = {name.upper(): code for code, name in STATE_NAMES.items()}
 
 DENIAL_REASON_MAP = {
     "CO-16": "Missing or incomplete information. Request claim reprocessing after corrections.",
@@ -107,7 +78,7 @@ def _resolve_state_code(state: str) -> str | None:
     if not state:
         return None
     t = state.strip().upper()
-    if len(t) == 2 and t in STATE_SOL_YEARS:
+    if t in DEBT_LIMITS:
         return t
     return STATE_CODES.get(t)
 
@@ -134,7 +105,7 @@ def _hospital_by_name(name: str) -> dict[str, Any] | None:
     with get_db() as db:
         row = db.execute(
             """
-            SELECT h.facility_id, h.name, h.ownership, h.is_nonprofit,
+            SELECT h.facility_id, h.name, h.state, h.ownership, h.is_nonprofit,
                    COALESCE(fbm.billing_grade, bm.billing_grade) AS billing_grade,
                    COALESCE(fbm.avg_markup, bm.avg_markup_vs_medicare) AS avg_markup
             FROM hospitals h
@@ -279,8 +250,7 @@ def _run_financial_assistance(payload: dict[str, Any]) -> tuple[str, str, dict[s
     hospital_name = (payload.get("hospital_name") or "").strip()
     hospital = _hospital_by_name(hospital_name)
 
-    base = FPL_2026.get(household_size, FPL_2026[8] + ((household_size - 8) * 5500))
-    ratio = (income / base * 100) if base else 0.0
+    ratio = income / get_fpl(household_size, hospital.get("state") if hospital else None) * 100
     likely_discount = "50-100%" if ratio <= 300 else "0-40%" if ratio <= 400 else "unlikely"
 
     is_nonprofit = None
@@ -416,31 +386,31 @@ def _run_good_faith_estimator(payload: dict[str, Any]) -> tuple[str, str, dict[s
 def _run_debt_sol_checker(payload: dict[str, Any]) -> tuple[str, str, dict[str, Any]]:
     st = _resolve_state_code((payload.get("state") or "").strip())
     dos = (payload.get("date_of_service") or "").strip()
-    if not st or st not in STATE_SOL_YEARS:
-        return ("within_window", "State not recognized. Please enter a valid U.S. state.", {"state": payload.get("state")})
-
-    years = STATE_SOL_YEARS[st]
+    if not st:
+        return ("unknown", "State not recognized. Please enter a valid U.S. state.", {"state": payload.get("state")})
     try:
-        service_date = datetime.strptime(dos, "%Y-%m-%d").date()
-    except Exception:
-        service_date = date.today()
+        service_date = date.fromisoformat(dos)
+    except ValueError:
+        return ("unknown", f"Enter the date of service to compare it with the limit. {describe_limit(st)}", {"state": st})
 
-    elapsed_years = (date.today() - service_date).days / 365.25
-    state_key = "expired" if elapsed_years > years else "within_window"
-    summary = (
-        f"In {st}, statute of limitations is typically {years} years; debt appears beyond that window."
-        if state_key == "expired"
-        else f"In {st}, statute of limitations is typically {years} years; debt appears within that window."
-    )
+    state_key = {"within": "within_window", "depends": "depends", "past": "expired"}[limit_status(st, service_date)]
+    verdict = {
+        "within_window": "This debt appears to be within that limit.",
+        "depends": "The date alone cannot show whether time is up for this debt.",
+        "expired": "This date is older than that limit, but a payment or a paused clock can extend it.",
+    }[state_key]
     details = {
         "state": st,
-        "statute_years": years,
+        "statute_years": years_label(st),
+        "law": DEBT_LIMITS[st]["law"],
+        "law_url": DEBT_LIMITS[st]["url"],
+        "payment_rule": describe_payment_rule(st),
         "date_of_service": service_date.isoformat(),
-        "elapsed_years": round(elapsed_years, 2),
+        "elapsed_years": round((date.today() - service_date).days / 365.25, 2),
         "legal_disclaimer": "Informational only, not legal advice.",
-        "last_updated": "2026-02-21",
+        "last_updated": CHECKED_ON,
     }
-    return (state_key, summary, details)
+    return (state_key, f"{describe_limit(st)} {verdict}", details)
 
 
 def _run_debt_rights_checker(payload: dict[str, Any]) -> tuple[str, str, dict[str, Any]]:
@@ -449,14 +419,16 @@ def _run_debt_rights_checker(payload: dict[str, Any]) -> tuple[str, str, dict[st
     in_30 = (payload.get("first_notice_within_30_days") or "unsure").strip().lower()
 
     rights = [
-        "You can request debt validation within 30 days of first collector notice.",
-        "Collectors must stop collection activity until validation is provided after timely request.",
+        "You have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date.",
+        "If you dispute in writing in that time, the collector must stop collecting until it sends verification.",
         "Medical collections under current federal rules are typically not reported until at least 1 year old.",
     ]
     if in_collections == "yes":
         rights.append("You can send written cease-communication instructions under FDCPA limits.")
     if in_30 == "yes":
-        rights.append("You are in the strongest validation request window right now.")
+        rights.append("Your dispute window may still be open. Check the end date on the notice and send your written dispute before then.")
+    if in_30 == "no":
+        rights.append("You can still dispute the debt, but the collector does not have to pause for a late dispute.")
     rights.append(f"State selected: {st}. Check state-specific SOL before acknowledging debt.")
 
     return ("rights_summary", "Rights summary generated from your answers.", {"rights": rights, "state": st, "last_updated": "2026-02-21"})
@@ -471,7 +443,7 @@ def _run_debt_validation_generator(payload: dict[str, Any]) -> tuple[str, str, d
         f"{date.today().isoformat()}\n\n"
         f"To: {collector}\n"
         f"Re: Debt Validation Request, Account {account}\n\n"
-        f"I am writing in response to your notice dated {notice}. Under 15 U.S.C. § 1692g, I request full validation of this debt, including itemized statements, chain of assignment, and proof this account is legally collectible.\n"
+        f"I am writing in response to your notice dated {notice}. I dispute this debt. Under 15 U.S.C. § 1692g, I request full validation of it, including itemized statements, chain of assignment, and proof this account is legally collectible.\n"
         "Please cease collection activity until validation is provided.\n\n"
         f"Sincerely,\n{patient}\n"
     )

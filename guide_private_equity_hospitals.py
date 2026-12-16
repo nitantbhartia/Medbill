@@ -48,7 +48,6 @@ register("private-equity-hospital-billing", {
         <li><a href="#exit-cycle">The 3&ndash;7 year exit cycle and what it means for prices</a></li>
         <li><a href="#how-to-identify">How to tell if your hospital is PE-owned</a></li>
         <li><a href="#what-to-do">What to do if you&rsquo;re at a PE-owned hospital</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -196,57 +195,14 @@ register("private-equity-hospital-billing", {
 
 <p><strong>File a price transparency complaint:</strong> If the hospital&rsquo;s posted price transparency file is incomplete, non-machine-readable, or missing required data, you can file a complaint with CMS. Hospitals face fines of up to $300 per day for non-compliance. CMS has escalated enforcement since 2023.</p>
 
-<h2 id="case-studies">6. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway">
     <strong>Unsure whether your charges are typical for a PE-owned hospital?</strong> Use our <a href="/calculator">Medicare rate calculator</a> &mdash; enter any CPT code from your bill to see the 2026 Medicare benchmark and calculate the markup you&rsquo;re being charged.
 </div>
 
-<div class="case-study">
-    <h3>Emergency department visit: PE hospital charged 11x Medicare for chest X-ray</h3>
-    <p>A patient in rural Tennessee visited the emergency department of a hospital owned by a PE-backed regional system (BillKarma grade: F, average markup 9.4x Medicare) after chest pain. The visit included a Level 5 ED evaluation (CPT 99285), a two-view chest X-ray (CPT 71046), and a troponin lab test (CPT 84484). Her insurance applied a $3,500 deductible before covering anything.</p>
-    <div class="bill-example">
-        <div class="bill-header">Emergency Department Bill &mdash; PE-owned hospital (F grade)</div>
-        <div class="line-item error">
-            <span>99285 &mdash; ED Level 5 evaluation &nbsp; &#10060; <em>Medicare rate: $227 &mdash; billed: $2,380 (10.5x)</em></span>
-            <span>$2,380</span>
-        </div>
-        <div class="line-item error">
-            <span>71046 &mdash; Chest X-ray, 2 views &nbsp; &#10060; <em>Medicare rate: $13 &mdash; billed: $143 (11.0x)</em></span>
-            <span>$143</span>
-        </div>
-        <div class="line-item flagged">
-            <span>84484 &mdash; Troponin lab test &nbsp; &#9888; <em>Medicare rate: $14 &mdash; billed: $98 (7.0x)</em></span>
-            <span>$98</span>
-        </div>
-        <div class="line-total">
-            <span>Total billed</span>
-            <span>$2,621</span>
-        </div>
-        <div class="line-total">
-            <span>Total at 3x Medicare (reasonable benchmark)</span>
-            <span>$762</span>
-        </div>
-        <div class="line-total">
-            <span>Overcharge vs. 3x Medicare benchmark</span>
-            <span>$1,859</span>
-        </div>
-    </div>
-    <p>The patient uploaded her bill to BillKarma, which flagged all three line items. She contacted the billing department citing Medicare rates for each CPT code and requested an adjustment. The hospital reduced the ED evaluation charge to $1,200 and wrote off the X-ray charge entirely. <strong>Total recovered: $1,323 off the final balance.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Knee replacement: researching PE ownership before scheduling saved $5,200</h3>
-    <p>A patient in Florida needed a total knee replacement (CPT 27447, Medicare facility rate: $1,576) and had three in-network hospitals available. His orthopedic surgeon had privileges at all three. Using BillKarma&rsquo;s hospital directory, he found that the closest facility was PE-owned (LifePoint Health, Apollo Global Management) and carried a D billing grade with an average markup of 7.1x Medicare. The second hospital was a nonprofit with a C grade (4.3x). The third was a community hospital with a B grade (2.8x).</p>
-    <p>His plan applied 20% coinsurance after a $2,000 deductible. The PE-owned hospital listed CPT 27447 at $11,190 (7.1x Medicare). The B-grade community hospital listed the same procedure at $4,413 (2.8x Medicare). His coinsurance difference between the two facilities was $1,355, plus the remaining deductible impact. Scheduling at the B-grade hospital rather than the PE-owned D-grade facility saved him approximately $2,600 in direct out-of-pocket costs &mdash; and reduced the total amount billed to his insurer by $6,777. <strong>Estimated total savings accounting for premium and cost-sharing impact: $5,200.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Post-acquisition billing surge: same hospital, two different bills two years apart</h3>
-    <p>A patient in Ohio had a CT scan of the abdomen and pelvis with contrast (CPT 74177, Medicare rate: $187) at a regional community hospital in 2021 and again at the same facility in 2023. Between those two visits, the hospital was acquired by a PE-backed system. In 2021, the gross charge for CPT 74177 was $1,840 (9.8x Medicare). In 2023, the same CPT code at the same facility showed a gross charge of $2,640 (14.1x Medicare) &mdash; a 43% increase in gross charges over two years, during a period when the hospital&rsquo;s name, location, and medical staff were largely unchanged.</p>
-    <p>The patient&rsquo;s insurance plan had also changed to a higher-deductible design over the same period. Her 2021 cost-sharing for the scan: $184. Her 2023 cost-sharing for the identical scan at the same facility: $412. <strong>A 124% increase in out-of-pocket cost for the same procedure at the same location.</strong> She successfully negotiated the 2023 bill down by $280 by requesting the hospital&rsquo;s &ldquo;self-pay discount&rdquo; rate applied to her cost-sharing obligation.</p>
-</div>
 
 {_pe_embed}
 
@@ -284,10 +240,9 @@ register("private-equity-hospital-billing", {
 <ul class="sources-list">
     <li><a href="https://pubmed.ncbi.nlm.nih.gov/38147093/" target="_blank" rel="noopener">JAMA &mdash; Hospital adverse events after private equity acquisition (2023)</a></li>
     <li><a href="https://www.bmj.com/content/382/bmj-2023-075814" target="_blank" rel="noopener">BMJ (2023): PE ownership associated with increased adverse events and higher patient charges &mdash; systematic review.</a></li>
-    <li><a href="https://www.healthsystemtracker.org/brief/private-equity-and-hospitals/" target="_blank" rel="noopener">KFF/Peterson-KFF Health System Tracker: Tracking PE hospital acquisitions &mdash; 450+ since 2010.</a></li>
-    <li><a href="https://pestakeholder.org/reports/private-equity-hospitals/" target="_blank" rel="noopener">Private Equity Stakeholder Project: PE Hospital Acquisition Tracker &mdash; staff cuts, service line closures, and financial outcomes.</a></li>
+    <li><a href="https://pestakeholder.org/private-equity-hospital-tracker/" target="_blank" rel="noopener">Private Equity Stakeholder Project: Private Equity Hospital Tracker</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; requirements and enforcement data showing PE hospital markups.</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule (source for Medicare benchmark rates).</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

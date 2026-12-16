@@ -119,7 +119,8 @@ register("why-lab-test-bills-are-so-high", {
 <h2 id="common-errors">4. Common lab billing errors to look for</h2>
 
 <div class="bill-example">
-    <div class="bill-header">City General Hospital Lab — Date of Service: 01/20/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Sample Hospital — Date of Service: 01/20/2026</div>
     <div class="line-item error">
         <span>85025 — CBC &nbsp; &#10060; <em>Billed twice — duplicate on same date</em></span>
         <span>$180 × 2 = $360</span>
@@ -171,12 +172,6 @@ register("why-lab-test-bills-are-so-high", {
     <strong>Think your lab billed individual tests instead of a panel?</strong> <a href="/scan">Scan your bill with BillKarma</a> &mdash; we automatically detect unbundling violations and calculate the dollar amount you're owed back.
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Real unbundling example: $487 billed instead of $14</h3>
-    <p>A patient's hospital lab bill included eight separate line items for individual chemistry tests (sodium, potassium, chloride, CO2, glucose, BUN, creatinine, calcium)—all performed on the same date. Each was billed at $40–$80 individually, totaling $487. All eight are included in CPT 80048 (Basic Metabolic Panel), which Medicare reimburses at $14. The patient cited the NCCI bundling rules in a dispute letter. The hospital replaced the eight individual codes with CPT 80048. <strong>Total reduction: $473.</strong></p>
-</div>
 
 <p>To check for unbundling: look at your itemized bill for individual chemistry tests (sodium, potassium, glucose, etc.) billed on the same date. If you see 4 or more individual chemistry components, they should likely have been billed as a panel. Compare against our <a href="/calculator">cost calculator</a> to confirm.</p>
 
@@ -245,10 +240,9 @@ register("why-lab-test-bills-are-so-high", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory" target="_blank" rel="noopener">CMS Clinical Laboratory Fee Schedule (2026)</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-edits" target="_blank" rel="noopener">CMS National Correct Coding Initiative (NCCI) Edits</a></li>
-    <li><a href="https://kffhealthnews.org/news/article/hospital-outpatient-lab-tests-expensive/" target="_blank" rel="noopener">KFF Health News: Hospital Outpatient Labs Among the Priciest for Tests</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/hospital-chargemaster" target="_blank" rel="noopener">CMS Hospital Chargemaster Data and Price Transparency</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs" target="_blank" rel="noopener">CMS: Clinical Laboratory Fee Schedule</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
 </ul>
 """,
 })

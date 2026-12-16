@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("income-based-medical-bill-discounts", {
     "title": "Income-Based Medical Bill Discounts: Do You Qualify",
-    "meta_description": "Earn under $62,400? You may qualify for 25-100% off hospital bills through income-based discounts. Learn the FPL thresholds, how to apply, and what to expect.",
+    "meta_description": "Earn under $63,840? You may qualify for 25-100% off hospital bills through income-based discounts. Learn the FPL thresholds, how to apply, and what to expect.",
     "published": "2026-02-24",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,11 +12,11 @@ register("income-based-medical-bill-discounts", {
     "faqs": [
         {
             "q": "What income qualifies for hospital bill discounts?",
-            "a": "Income thresholds are based on the Federal Poverty Level (FPL) and vary by hospital. Most nonprofit hospitals offer 100% free care for incomes under 200% FPL ($31,200 individual / $64,400 family of four in 2026), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some hospitals extend partial discounts up to 500% FPL ($78,000 individual). Use BillKarma's charity care checker to see your specific hospital's thresholds.",
+            "a": "Income thresholds are based on the Federal Poverty Level (FPL) and vary by hospital. Most nonprofit hospitals offer 100% free care for incomes under 200% FPL ($31,920 individual / $66,000 family of four in 2026), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some hospitals extend partial discounts up to 500% FPL ($79,800 individual). Use BillKarma's charity care checker to see your specific hospital's thresholds.",
         },
         {
             "q": "What is the Federal Poverty Level and how is it calculated?",
-            "a": "The Federal Poverty Level (FPL) is an income measure set annually by the Department of Health and Human Services. For 2026, 100% FPL is approximately $15,600 for an individual and $32,200 for a family of four, with about $5,500 added for each additional family member. Hospital financial assistance thresholds are expressed as multiples of the FPL — for example, 200% FPL means twice the poverty level.",
+            "a": "The Federal Poverty Level (FPL) is an income measure set annually by the Department of Health and Human Services. For 2026, 100% FPL is approximately $15,960 for an individual and $33,000 for a family of four, with $5,680 added for each additional family member. Hospital financial assistance thresholds are expressed as multiples of the FPL — for example, 200% FPL means twice the poverty level.",
         },
         {
             "q": "Can I get a medical bill discount if I have health insurance?",
@@ -43,7 +43,6 @@ register("income-based-medical-bill-discounts", {
         <li><a href="#application-example">Annotated financial assistance application</a></li>
         <li><a href="#how-to-apply">How to apply — step by step</a></li>
         <li><a href="#insured-patients">Discounts for insured patients (yes, you qualify too)</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -60,16 +59,16 @@ register("income-based-medical-bill-discounts", {
         <tr><th>Household size</th><th>100% FPL</th><th>200% FPL</th><th>300% FPL</th><th>400% FPL</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,600</td><td>$31,200</td><td>$46,800</td><td>$62,400</td></tr>
-        <tr><td>2 people</td><td>$21,100</td><td>$42,200</td><td>$63,300</td><td>$84,400</td></tr>
-        <tr><td>3 people</td><td>$26,600</td><td>$53,200</td><td>$79,800</td><td>$106,400</td></tr>
-        <tr><td>4 people</td><td>$32,200</td><td>$64,400</td><td>$96,600</td><td>$128,800</td></tr>
-        <tr><td>5 people</td><td>$37,700</td><td>$75,400</td><td>$113,100</td><td>$150,800</td></tr>
-        <tr><td>6 people</td><td>$43,200</td><td>$86,400</td><td>$129,600</td><td>$172,800</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$31,920</td><td>$47,880</td><td>$63,840</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$43,280</td><td>$64,920</td><td>$86,560</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$54,640</td><td>$81,960</td><td>$109,280</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$66,000</td><td>$99,000</td><td>$132,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$77,360</td><td>$116,040</td><td>$154,720</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$88,720</td><td>$133,080</td><td>$177,440</td></tr>
     </tbody>
 </table>
 
-<p><strong>Key point:</strong> Household size matters as much as income. A single person earning $35,000 is at 224% FPL — above the free-care threshold at most hospitals. But that same person with two dependents (household of 3) is at 132% FPL — well within the range for 100% free care at most facilities.</p>
+<p><strong>Key point:</strong> Household size matters as much as income. A single person earning $35,000 is at 219% FPL — above the free-care threshold at most hospitals. But that same person with two dependents (household of 3) is at 128% FPL — well within the range for 100% free care at most facilities.</p>
 
 <h2 id="income-table">2. Income thresholds for medical bill discounts (2026)</h2>
 
@@ -80,12 +79,12 @@ register("income-based-medical-bill-discounts", {
         <tr><th>Income tier</th><th>Individual</th><th>Family of 4</th><th>Typical discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 150% FPL</td><td>Under $23,400</td><td>Under $48,300</td><td>100% free care</td></tr>
-        <tr><td>150-200% FPL</td><td>$23,400-$31,200</td><td>$48,300-$64,400</td><td>100% free care</td></tr>
-        <tr><td>200-250% FPL</td><td>$31,200-$39,000</td><td>$64,400-$80,500</td><td>75-100% discount</td></tr>
-        <tr><td>250-300% FPL</td><td>$39,000-$46,800</td><td>$80,500-$96,600</td><td>50-75% discount</td></tr>
-        <tr><td>300-400% FPL</td><td>$46,800-$62,400</td><td>$96,600-$128,800</td><td>25-50% discount</td></tr>
-        <tr><td>400-500% FPL</td><td>$62,400-$78,000</td><td>$128,800-$161,000</td><td>10-25% discount</td></tr>
+        <tr><td>Under 150% FPL</td><td>Under $23,940</td><td>Under $49,500</td><td>100% free care</td></tr>
+        <tr><td>150-200% FPL</td><td>$23,940-$31,920</td><td>$49,500-$66,000</td><td>100% free care</td></tr>
+        <tr><td>200-250% FPL</td><td>$31,920-$39,900</td><td>$66,000-$82,500</td><td>75-100% discount</td></tr>
+        <tr><td>250-300% FPL</td><td>$39,900-$47,880</td><td>$82,500-$99,000</td><td>50-75% discount</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% discount</td></tr>
+        <tr><td>400-500% FPL</td><td>$63,840-$79,800</td><td>$132,000-$165,000</td><td>10-25% discount</td></tr>
     </tbody>
 </table>
 
@@ -110,6 +109,7 @@ register("income-based-medical-bill-discounts", {
 <h2 id="application-example">4. Annotated financial assistance application</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">FINANCIAL ASSISTANCE APPLICATION — Key Sections</div>
     <div class="line-item">
         <span>Section 1: Patient Information (name, DOB, address)</span>
@@ -182,26 +182,10 @@ register("income-based-medical-bill-discounts", {
     <strong>Research your hospital's financial policies.</strong> Our <a href="/hospitals/">hospital directory</a> shows each facility's nonprofit status, income thresholds for discounts, and whether they extend assistance to insured patients' out-of-pocket costs.
 </div>
 
-<h2 id="case-studies">7. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: Family of 4 earning $58,000 — 50% discount on $9,200 surgery bill</h3>
-    <p>A family of four with a household income of $58,000 (~180% FPL) received a $9,200 bill for a child's tonsillectomy (CPT 42826). They applied for financial assistance at the nonprofit hospital. At under 200% FPL, they qualified for a 100% write-off under most policies, but this hospital's threshold was 150% for full free care and 200% for 50%. They received a <strong>50% discount</strong>, reducing the bill to $4,600, which they paid over 18 months at 0% interest.</p>
-    <p><strong>Total savings: $4,600 (50%).</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: Single person earning $27,000 — 100% free care on $16,400 ER bill</h3>
-    <p>An uninsured single person earning $27,000/year (~173% FPL) had a medical emergency resulting in a 2-day hospital stay billed at $16,400. They applied for charity care. At under 200% FPL, they qualified for 100% free care. The entire $16,400 was written off within 3 weeks of submitting the application.</p>
-    <p><strong>Total savings: $16,400 (100%).</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: Insured patient — 75% discount on $4,200 deductible</h3>
-    <p>An insured patient's surgery was covered by insurance, but they owed $4,200 in deductible and coinsurance. Their income was $38,000 (single, ~244% FPL). They applied for financial assistance on the patient-responsibility amount. The hospital granted a 75% discount, reducing the out-of-pocket cost to $1,050.</p>
-    <p><strong>Total savings: $3,150 (75%) on patient responsibility. Insurance had already paid its share.</strong></p>
-</div>
+
 
 {_embed(mode="cost", title="Look up what Medicare pays", subtitle="Enter a CPT code to see the fair rate for any service.")}
 
@@ -210,12 +194,12 @@ register("income-based-medical-bill-discounts", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What income qualifies for hospital bill discounts?</h3>
-        <p>Most nonprofit hospitals offer 100% free care under 200% FPL ($31,200 individual / $64,400 family of four), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some extend partial discounts to 500% FPL. Use our <a href="/charity-care">charity care checker</a> to see your specific hospital's thresholds.</p>
+        <p>Most nonprofit hospitals offer 100% free care under 200% FPL ($31,920 individual / $66,000 family of four), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some extend partial discounts to 500% FPL. Use our <a href="/charity-care">charity care checker</a> to see your specific hospital's thresholds.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is the Federal Poverty Level and how is it calculated?</h3>
-        <p>The FPL is an income measure set annually by HHS. For 2026, 100% FPL is ~$15,600 for an individual and ~$32,200 for a family of four. Hospital discount thresholds use multiples of the FPL. Household size matters — a family of 4 earning $60,000 is at ~186% FPL and likely qualifies for 100% free care.</p>
+        <p>The FPL is an income measure set annually by HHS. For 2026, 100% FPL is ~$15,960 for an individual and ~$33,000 for a family of four. Hospital discount thresholds use multiples of the FPL. Household size matters — a family of 4 earning $60,000 is at ~182% FPL and likely qualifies for 100% free care.</p>
     </div>
 
     <div class="faq-item">
@@ -237,12 +221,12 @@ register("income-based-medical-bill-discounts", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.aha.org/statistics/2024-01-04-fast-facts-us-hospitals-2024" target="_blank" rel="noopener">American Hospital Association: Fast Facts — US Hospitals and Charity Care (2024)</a></li>
+    <li><a href="https://www.aha.org/statistics/fast-facts-us-hospitals" target="_blank" rel="noopener">American Hospital Association: Fast Facts on U.S. Hospitals</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Financial Assistance Policy Requirements for Nonprofit Hospitals</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey (2024)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Financial Protection</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
 </ul>
 """,
 })

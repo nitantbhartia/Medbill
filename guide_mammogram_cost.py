@@ -44,7 +44,6 @@ register("mammogram-cost", {
         <li><a href="#3d-tomosynthesis">3D mammogram (tomosynthesis) cost</a></li>
         <li><a href="#insurance-coverage">How insurance covers mammograms</a></li>
         <li><a href="#dispute-charges">How to dispute unexpected mammogram charges</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -117,7 +116,8 @@ register("mammogram-cost", {
 <p>A mammogram bill from a hospital outpatient center typically includes two separate charges&mdash;a technical component (the facility and equipment fee) and a professional component (the radiologist&rsquo;s reading fee). Here is what a miscoded screening bill looks like:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; St. Catherine&rsquo;s Women&rsquo;s Imaging Center &mdash; Date of Service: 02/14/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 02/14/2026</div>
     <div class="line-item error"><span>77066 &mdash; Diagnostic Mammography, Bilateral &nbsp; &#10060; <em>Error: patient had no symptoms; was scheduled for routine annual screening</em></span><span>$485.00</span></div>
     <div class="line-item"><span>77063 &mdash; Screening Tomosynthesis, Bilateral (3D add-on)</span><span>$180.00</span></div>
     <div class="line-item"><span>Radiologist Professional Read &mdash; Dr. M. Chen, MD (Radiology Group, LLC)</span><span>$95.00</span></div>
@@ -183,17 +183,6 @@ register("mammogram-cost", {
     <strong>Document everything in writing.</strong> When you call the billing department or your insurer, follow up every phone call with a written summary sent via certified mail or patient portal message. A paper trail is your strongest tool if the dispute escalates to your state insurance commissioner or a formal grievance.
 </div>
 
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Annual screening billed as diagnostic &mdash; $485 dispute resolved in 3 weeks</h3>
-    <p>A 48-year-old marketing director in North Carolina scheduled her annual mammogram through her OB-GYN&rsquo;s affiliated imaging center. She had no symptoms. The radiologist noticed a small asymmetry and requested one additional angle during the same visit&mdash;a common occurrence. The facility re-coded the entire exam as a diagnostic bilateral mammogram (CPT 77066) and submitted the claim to her insurer for $485.</p>
-    <p>Her EOB showed a patient responsibility of <strong>$312</strong>&mdash;the amount applied to her deductible. She uploaded her EOB to BillKarma, which flagged the screening-to-diagnostic recode and generated a dispute letter citing ACA Section 2713 and her plan&rsquo;s preventive benefit language.</p>
-    <p>She submitted the letter to her insurer&rsquo;s appeals department. Three weeks later, the claim was reprocessed as a screening mammogram under CPT 77067, and her patient responsibility was reduced to <strong>$0</strong>. <strong>Total savings: $312.</strong></p>
-    <p>The insurer noted in its determination that the additional views taken during a scheduled screening do not, by themselves, convert a screening mammogram to a diagnostic one under ACA guidelines&mdash;consistent with guidance from the Department of Labor.</p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -222,12 +211,12 @@ register("mammogram-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers" target="_blank" rel="noopener">U.S. Department of Labor: Affordable Care Act Guidance for Plans</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">Healthcare.gov: Preventive Care Benefits for Women</a></li>
-    <li><a href="https://www.cms.gov/medicare/coverage/preventive-and-screening-services/mammography-screening" target="_blank" rel="noopener">CMS Medicare: Mammography Screening Coverage</a></li>
+    <li><a href="https://www.medicare.gov/coverage/mammograms" target="_blank" rel="noopener">Medicare.gov: Mammograms</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening" target="_blank" rel="noopener">USPSTF: Breast Cancer Screening Recommendation (2024)</a></li>
     <li><a href="https://pubmed.ncbi.nlm.nih.gov/25058084/" target="_blank" rel="noopener">JAMA: Breast Cancer Screening Using Tomosynthesis in Combination With Digital Mammography (2014)</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers/preventive-services" target="_blank" rel="noopener">U.S. Department of Labor: ACA Preventive Services Requirements</a></li>
-    <li><a href="https://www.kff.org/womens-health-policy/issue-brief/coverage-of-breast-cancer-screening-under-the-aca/" target="_blank" rel="noopener">KFF: Coverage of Breast Cancer Screening Under the ACA</a></li>
+    <li><a href="https://www.kff.org/womens-health-policy/coverage-of-breast-cancer-screening-and-prevention-services/" target="_blank" rel="noopener">KFF: Coverage of Breast Cancer Screening and Prevention Services</a></li>
     <li><a href="https://www.cdc.gov/cancer/nbccedp/" target="_blank" rel="noopener">CDC: National Breast and Cervical Cancer Early Detection Program</a></li>
 </ul>
 """,

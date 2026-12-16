@@ -225,11 +225,10 @@ register("psychiatric-hospital-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Other-Insurance-Protections/mhpaea_factsheet" target="_blank" rel="noopener">CMS: Mental Health Parity and Addiction Equity Act (MHPAEA) Overview</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">Department of Labor: ERISA Mental Health Parity Enforcement</a></li>
-    <li><a href="https://www.kff.org/mental-health/issue-brief/insurance-coverage-and-access-to-mental-health-care/" target="_blank" rel="noopener">KFF: Insurance Coverage and Access to Mental Health Care</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health and Substance Use Disorder Parity</a></li>
+    <li><a href="https://www.kff.org/mental-health/health-policy-101-mental-health-and-substance-use-disorders/" target="_blank" rel="noopener">KFF: Mental Health and Substance Use Disorders</a></li>
     <li><a href="https://www.samhsa.gov/data/" target="_blank" rel="noopener">SAMHSA: Behavioral Health Spending and Utilization Data</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.hhs.gov/about/news/2023/07/25/hhs-releases-report-mental-health-parity-protections.html" target="_blank" rel="noopener">HHS: Report on Mental Health Parity Protections (2023)</a></li>
 </ul>
 """,
 })

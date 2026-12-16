@@ -70,6 +70,7 @@ register("out-of-network-emergency-room-bill", {
 <p>Here is a concrete example of how the NSA works when you visit an out-of-network ER:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Example: Out-of-Network ER Visit &mdash; Post-NSA Calculation</div>
     <div class="line-item">
         <span>ER facility billed amount</span>
@@ -146,12 +147,12 @@ register("out-of-network-emergency-room-bill", {
         <tr><th>State</th><th>Key Protection Beyond Federal NSA</th></tr>
     </thead>
     <tbody>
-        <tr><td>California</td><td>Covers ground ambulance balance billing; applies to non-grandfathered plans not covered by ERISA</td></tr>
-        <tr><td>New York</td><td>Applies to out-of-network bills from non-emergency procedures at in-network facilities; state IDR process</td></tr>
-        <tr><td>Texas</td><td>State IDR process for non-emergency out-of-network care at in-network facilities</td></tr>
-        <tr><td>Illinois</td><td>Covers non-emergency air and ground ambulance balance billing</td></tr>
-        <tr><td>Washington</td><td>Strong ground ambulance protections; applies to state-regulated plans</td></tr>
-        <tr><td>Florida</td><td>Requires arbitration for out-of-network non-emergency care disputes</td></tr>
+        <tr><td>California</td><td><a href="https://california.public.law/codes/health_and_safety_code_section_1371.56" target="_blank" rel="noopener">Covers ground ambulance bills</a> in state-regulated plans</td></tr>
+        <tr><td>New York</td><td><a href="https://newyork.public.law/laws/n.y._financial_services_law_section_606" target="_blank" rel="noopener">Covers emergency care and surprise bills</a>; also <a href="https://newyork.public.law/laws/n.y._insurance_law_section_3216" target="_blank" rel="noopener">limits emergency ambulance bills</a></td></tr>
+        <tr><td>Texas</td><td><a href="https://statutes.capitol.texas.gov/Docs/IN/htm/IN.1467.htm" target="_blank" rel="noopener">State mediation and arbitration</a> between providers and plans; <a href="https://statutes.capitol.texas.gov/Docs/IN/htm/IN.1271.htm" target="_blank" rel="noopener">ground ambulance protection</a> until September 1, 2027</td></tr>
+        <tr><td>Illinois</td><td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.3a.htm" target="_blank" rel="noopener">Ground ambulance protection</a> starts January 1, 2027</td></tr>
+        <tr><td>Washington</td><td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.49.200" target="_blank" rel="noopener">Bars ground ambulance balance bills</a> in state-regulated plans</td></tr>
+        <tr><td>Florida</td><td><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0600-0699/0627/Sections/0627.64194.html" target="_blank" rel="noopener">Protects insured patients</a> from balance bills for emergency care and some non-emergency care at in-network facilities</td></tr>
     </tbody>
 </table>
 
@@ -210,6 +211,10 @@ register("out-of-network-emergency-room-bill", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1371.56" target="_blank" rel="noopener">California Health and Safety Code 1371.56</a></li>
+    <li><a href="https://newyork.public.law/laws/n.y._financial_services_law_section_606" target="_blank" rel="noopener">New York Financial Services Law 606</a></li>
+    <li><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.49.200" target="_blank" rel="noopener">Washington RCW 48.49.200</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.3a.htm" target="_blank" rel="noopener">Illinois Insurance Code 356z.3a</a></li>
 </ul>
 """,
 })

@@ -27,6 +27,7 @@ CALIFORNIA_RULE = (
     "400% of the federal poverty level, you are eligible to apply for the hospital's charity care or discount payment policy."
 )
 CALIFORNIA_LIMIT = 400
+NO_ZIP = "00000"  # what a scan stores when the patient gave no ZIP code
 OTHER_STATES_NOTE = "Each hospital sets its own limits."
 RURAL_CA_NOTE = "Starting July 1, 2027, rural California hospitals may set lower income limits."
 
@@ -56,6 +57,19 @@ def _household(payload: dict) -> tuple[int, int]:
     return percent, size
 
 
+def _fpl_state(bill_id: int) -> str | None:
+    """Whose poverty guideline applies: where the patient lives by ZIP code, else the hospital's state."""
+    with get_db() as db:
+        row = db.execute("SELECT zip_code FROM bills WHERE id = ?", (bill_id,)).fetchone()
+    zip_code = (row["zip_code"] if row else None) or NO_ZIP
+    return _bill_state(bill_id) if zip_code == NO_ZIP else debt_fighter.fpl_state_from_zip(zip_code)
+
+
+def _percent_for_state(percent: int, size: int, state: str | None) -> int:
+    """The phone works out its percentage from the mainland guideline; restate it for Alaska or Hawaii."""
+    return round(percent * debt_fighter.get_fpl(size) / debt_fighter.get_fpl(size, state))
+
+
 @router.get("/assistance/guidelines")
 async def guidelines(device_id: str = Depends(mobile_auth.device_from_request)):
     return ok({"year": config.FPL_YEAR, "one_person": config.FPL_ONE_PERSON,
@@ -66,7 +80,9 @@ async def guidelines(device_id: str = Depends(mobile_auth.device_from_request)):
 async def assistance_check(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     mobile_auth.require_device_bill_access(device_id, bill_id)
     percent, size = _household(payload)
-    result = debt_fighter.charity_care_for_percent(percent, size)
+    state = _fpl_state(bill_id)
+    percent = _percent_for_state(percent, size, state)
+    result = debt_fighter.charity_care_for_percent(percent, size, state)
     in_california = _bill_state(bill_id) == "CA"
     state_rule = CALIFORNIA_RULE if in_california and percent <= CALIFORNIA_LIMIT else None
     note = f"{OTHER_STATES_NOTE} {RURAL_CA_NOTE}" if in_california else OTHER_STATES_NOTE
@@ -78,6 +94,8 @@ async def assistance_check(bill_id: int, payload: dict, device_id: str = Depends
 async def assistance_letter(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     mobile_auth.require_device_bill_access(device_id, bill_id)
     percent, size = _household(payload)
+    state = _fpl_state(bill_id)
+    percent = _percent_for_state(percent, size, state)
     name = str(payload.get("name") or "[Your Name]")[: config.MAX_NAME_LEN]
     address = str(payload.get("address") or "[Your Address]")[: config.MAX_ADDRESS_LEN]
     account = str(payload.get("account_number") or "[Account Number]")[: config.MAX_ACCOUNT_NUMBER_LEN]
@@ -102,7 +120,7 @@ Dear Financial Assistance Department:
 
 I am requesting consideration under your hospital's Financial Assistance Program for the balance of ${owed:,.2f} on the account above{f" for services on {bill['bill_date']}" if bill["bill_date"] else ""}.
 
-My household has {people}, and our income is approximately {percent}% of the {config.FPL_YEAR} Federal Poverty Level. I can provide proof of income on request.
+My household has {people}, and our income is approximately {percent}% of the {debt_fighter.fpl_name(state)}. I can provide proof of income on request.
 
 Please send me your Financial Assistance Application and a list of the documents you require. I ask that collection activity on this account be paused while my application is under review.
 

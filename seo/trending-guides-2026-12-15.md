@@ -75,9 +75,15 @@ Still open:
 - Marketplace deadlines in `going-uninsured-2027-hospital-bills`, `missed-open-enrollment-health-insurance-options`, `year-end-medical-bill-checklist`, `how-to-get-health-insurance`, `new-insurance-january-hospital-billed-old-plan`, `open-enrollment-health-insurance`, `how-to-choose-health-insurance`: change only when HealthCare.gov posts the extension.
 - Done the same day: statistics credited to BillKarma's own data were removed from about 215 guides. The live site had 19 scanned bills, 0 recorded dispute outcomes and 141 graded hospitals, so none could be reproduced. `tests/test_guide_claims.py` blocks new ones and `href="#"` links.
 - Done the same day: statistics credited to other organizations were checked; each now matches a page we opened and links to it, or was removed. Nearly all Health Affairs article links were false (the DOI did not exist or was another article) and were removed. The test blocks them.
-- 371 other source links return 404 across 244 guides (before the journal links were removed): `seo/dead-source-links-2026-12-15.md`. Replace or remove each, and check the claim it supports.
-- About 12 guides say the CFPB's 2025 rule removed medical debt from credit reports. A court vacated that rule on July 11, 2025.
-- Part D out-of-pocket cap is shown as $2,000 for 2026 in `medicare_part_d_explained`, `medicare_part_d_formulary`, `drug_formulary_tiers`, `medicare_vs_medicaid`: confirm the 2026 figure on Medicare.gov.
-- `aca_marketplace_subsidies` presents the expired enhanced subsidies as current.
+- Done the same day: dead source links were replaced with a page we opened, or removed. A second pass in a real browser found more dead or wrong-topic links on sites that block scripts (CFPB, DOL, HHS, Medicaid.gov, GAO, PubMed Central and others). Sites that show a bot check (nolo.com, difi.az.gov) could not be checked.
+- Done the same day: every state law, bill and regulation named in the guides was checked against an official page we opened (1,238 claim checks: 424 confirmed, 677 corrected, 137 removed). `tests/test_guide_claims.py` blocks the disproved citations.
+- Done the same day: invented patient stories were removed from 227 guides. Sample bills now say inside the box that they are made up. `tests/test_guide_claims.py` blocks new stories and unlabelled sample bills.
+- Not checked: HSA and FSA limits in `hsa-fsa-medical-bills`, `open-enrollment-guide`, `deductible-explained`, `how-to-choose-health-insurance` and `ivf-cost` may be 2025 figures labelled 2026.
+- Done later on 2026-12-15: every tool, page and the map now read time limits from `debt_limits.py`. State facts for `/rights/` and `/map/` live in `state_rights.py`. The hand-set April 2026 map grades were removed, because the published weights cannot reproduce them.
+- Not done: poverty-level dollars. The official 2026 figure is $15,960 for one person and $5,680 for each extra person. Many guides, `main.py` and `tools_engine.py` use $15,650 or $14,580.
+- Recheck in January 2027: Medicaid look-back wording (changes January 1, 2027), Delaware charity care rules, Illinois home-lien ban, South Carolina itemized bill rule, West Virginia ground ambulance law.
+- Done the same day: guides now say the CFPB's 2025 medical debt rule was vacated on July 11, 2025.
+- Done the same day: Part D cap is $2,100 for 2026 and $2,400 for 2027.
+- Done the same day: ACA subsidy guides use the 2026 rules (no credit above 400% of the poverty level).
 - HIPAA 30-day records guides: the limit is due to drop to 15 calendar days by July 19, 2027.
 - January 2027: switch 2026 Medicare amounts to 2027.

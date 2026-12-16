@@ -6,7 +6,7 @@ register("ai-chatbot-read-hospital-bill", {
     "title": "Using an AI Chatbot on Your Hospital Bill: Do’s and Don’ts",
     "meta_description": "An AI chatbot can explain your hospital bill and draft letters, but it can invent codes, prices and laws. Redact first and verify before you act.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -253,7 +253,7 @@ or my state's insurance department), and mark any you are not confident about.</
 
 <ul class="sources-list">
     <li><a href="https://www.thestar.com.my/tech/tech-news/2026/04/09/patients-are-using-chatbots-to-fight-medical-bills-with-mixed-results" target="_blank" rel="noopener">The New York Times (republished by The Star) &mdash; Patients Are Using Chatbots to Fight Medical Bills, With Mixed Results (April 2026)</a></li>
-    <li><a href="https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access-right-health-apps-apis/index.html" target="_blank" rel="noopener">HHS Office for Civil Rights &mdash; The access right, health apps, &amp; APIs</a></li>
+    <li><a href="https://www.hhs.gov/hipaa/for-individuals/right-to-access/index.html" target="_blank" rel="noopener">HHS: Your Right to Access Your Health Information Under HIPAA</a></li>
     <li><a href="https://www.ftc.gov/business-guidance/resources/complying-ftcs-health-breach-notification-rule-0" target="_blank" rel="noopener">Federal Trade Commission &mdash; Complying with FTC&rsquo;s Health Breach Notification Rule</a></li>
     <li><a href="https://www.ftc.gov/news-events/news/press-releases/2024/04/ftc-finalizes-changes-health-breach-notification-rule" target="_blank" rel="noopener">Federal Trade Commission &mdash; FTC Finalizes Changes to the Health Breach Notification Rule (April 26, 2024)</a></li>
     <li><a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-318" target="_blank" rel="noopener">eCFR &mdash; 16 CFR Part 318, Health Breach Notification Rule</a></li>

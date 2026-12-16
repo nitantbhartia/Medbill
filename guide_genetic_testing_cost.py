@@ -216,15 +216,6 @@ register("genetic-testing-cost", {
 
 <p><strong>Billing preventive BRCA testing as diagnostic:</strong> If BRCA testing qualifies for the ACA no-cost-sharing preventive mandate but is billed under a diagnostic code, you will be charged cost-sharing that should not apply. The diagnosis code and billing context must identify the service as preventive (Z-code diagnosis) to trigger the no-cost-sharing benefit.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Preventive BRCA test billed as diagnostic</h3>
-    <p><strong>Situation:</strong> Diane, 42, had a strong family history of BRCA-related breast cancer and qualified for free BRCA testing under the ACA preventive mandate. Her genetic counselor ordered the test and it was performed through a hospital-affiliated genetics center. Diane received a bill for $847.</p>
-    <p><strong>The problem:</strong> The hospital lab billed the BRCA test under a diagnostic code (Z15.01, genetic susceptibility to malignant neoplasm) rather than as a preventive service (Z13.88, encounter for screening for disorder). This triggered Diane&rsquo;s $1,500 deductible, of which $847 had not yet been met.</p>
-    <p><strong>What she did:</strong> Diane <a href="/fight-debt">filed a dispute through BillKarma</a>. We identified that her testing met the USPSTF criteria for no-cost-sharing preventive coverage and that the diagnostic billing code was incorrect for her clinical situation. We requested the lab resubmit under the correct preventive code with a letter documenting her USPSTF qualifying criteria.</p>
-    <p><strong>Result:</strong> The claim was reprocessed as preventive. Diane&rsquo;s bill was reduced to $0. <strong>Savings: $847.</strong></p>
-</div>
 
 <p>Genetic testing billing errors require specific expertise to identify and correct.</p>
 

@@ -24,7 +24,7 @@ register("freestanding-er-billing", {
         },
         {
             "q": "Can I dispute a freestanding ER bill?",
-            "a": "Yes. Request an itemized bill with CPT codes and compare charges to Medicare rates using BillKarma. Challenge the ER visit level if your condition was minor. If the freestanding ER was out-of-network, the No Surprises Act may protect you from balance billing. In states like Texas and Colorado that regulate freestanding ERs, you may have additional protections against surprise billing.",
+            "a": "Yes. Request an itemized bill with CPT codes and compare charges to Medicare rates using BillKarma. Challenge the ER visit level if your condition was minor. If the freestanding ER was out-of-network, the No Surprises Act may protect you from balance billing. States like Texas and Colorado also make freestanding ERs give you notices about fees and networks.",
         },
         {
             "q": "How can I tell if a facility is a freestanding ER or an urgent care?",
@@ -43,7 +43,7 @@ register("freestanding-er-billing", {
     <ol>
         <li><a href="#what-are-freestanding-ers">What are freestanding ERs?</a></li>
         <li><a href="#why-bills-are-higher">Why freestanding ER bills are so much higher</a></li>
-        <li><a href="#real-bill-breakdown">A real freestanding ER bill, annotated</a></li>
+        <li><a href="#sample-bill">A sample freestanding ER bill, annotated</a></li>
         <li><a href="#state-regulations">States that regulate freestanding ERs</a></li>
         <li><a href="#how-to-dispute">How to dispute a freestanding ER bill</a></li>
         <li><a href="#alternatives">Alternatives: urgent care vs. freestanding ER</a></li>
@@ -88,12 +88,13 @@ register("freestanding-er-billing", {
 
 <p>Check how facilities in your area compare using our <a href="/hospitals/">hospital pricing directory</a>.</p>
 
-<h2 id="real-bill-breakdown">3. A real freestanding ER bill, annotated</h2>
+<h2 id="sample-bill">3. A sample freestanding ER bill, annotated</h2>
 
-<p>Here is an actual bill from a patient who visited a freestanding ER in suburban Texas for a <strong>sprained ankle</strong>. Total time in the facility: 90 minutes. Treatment: X-ray, ice pack, ACE bandage, prescription for ibuprofen.</p>
+<p>Here is what a bill can look like after a freestanding ER visit for a <strong>sprained ankle</strong>. Total time in the facility: 90 minutes. Treatment: X-ray, ice pack, ACE bandage, prescription for ibuprofen.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Premier Emergency Center &mdash; Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item flagged">
         <span>99284 &mdash; ER Visit Level 4 &nbsp; &#9888; <em>Sprained ankle is typically Level 2&ndash;3; Level 4 adds ~$1,500 to this bill</em></span>
         <span>$4,200.00</span>
@@ -122,14 +123,6 @@ register("freestanding-er-billing", {
 
 <p>Compare this to what the same visit would cost at urgent care: an office visit ($150&ndash;$250), ankle X-ray ($75&ndash;$150), and bandage (included). <strong>Total at urgent care: $225&ndash;$400.</strong> The freestanding ER billed <strong>18&ndash;32 times more</strong> for identical clinical care.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $8,400 sprained ankle at a freestanding ER</h3>
-    <p>A 34-year-old woman twisted her ankle playing soccer and drove to the nearest facility with an "Emergency" sign. She did not realize it was a freestanding ER rather than a hospital-affiliated urgent care. After a 90-minute visit involving an X-ray (no fracture), an ACE bandage, and a prescription for naproxen, she received a bill for <strong>$8,400</strong>.</p>
-    <p>The bill included a Level 4 ER visit ($4,200), a trauma activation fee ($1,800), an ankle X-ray ($890), and supply charges ($310). She requested an itemized bill, compared it against Medicare rates, and found the Medicare-equivalent cost was <strong>$340</strong>. She disputed the ER level (downgraded to Level 2), got the trauma fee removed entirely, and negotiated the remaining balance. <strong>Final payment: $1,200.</strong> Savings: $7,200.</p>
-    <p>Had she driven two miles further to an urgent care clinic, the entire visit would have cost <strong>$280</strong>.</p>
-</div>
 
 <div class="key-takeaway">
     <strong>Have your bill handy?</strong> <a href="/scan">Scan it with BillKarma</a>&mdash;we flag facility fee overcharges, upcoded ER levels, and bogus trauma fees in seconds.
@@ -144,16 +137,14 @@ register("freestanding-er-billing", {
         <tr><th>State</th><th># of Freestanding ERs</th><th>Key Regulations</th></tr>
     </thead>
     <tbody>
-        <tr><td>Texas</td><td>200+</td><td>Must post prices for 25 common services; must disclose they are not an urgent care; surprise billing protections since 2019</td></tr>
-        <tr><td>Colorado</td><td>60+</td><td>Must display pricing for common ER services; cannot balance bill for emergency care; must disclose facility type</td></tr>
-        <tr><td>Ohio</td><td>30+</td><td>Must be licensed as an ER; limited billing transparency requirements</td></tr>
-        <tr><td>Florida</td><td>20+</td><td>Freestanding ERs must be hospital-affiliated; out-of-network protections for emergency care</td></tr>
-        <tr><td>Oregon</td><td>5+</td><td>Banned freestanding ERs not affiliated with a hospital; strong consumer protections</td></tr>
+        <tr><td>Texas</td><td>200+</td><td><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.155" target="_blank" rel="noopener">Must post notice</a> that they charge rates comparable to a hospital ER, may charge a facility fee, and may be out of network; <a href="https://texas.public.law/statutes/tex._ins._code_section_1271.155" target="_blank" rel="noopener">state law limits balance billing</a> for emergency care in state-regulated plans</td></tr>
+        <tr><td>Colorado</td><td>60+</td><td><a href="https://colorado.public.law/statutes/crs_25-3-119" target="_blank" rel="noopener">Must tell you in writing</a> that it is an emergency facility, and after screening give you prices for its 25 most common services and the networks it is in</td></tr>
+        <tr><td>Florida</td><td>20+</td><td>Off-campus ERs run by hospitals <a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.1041.html" target="_blank" rel="noopener">must post signs</a> saying hospital ER rates apply; <a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0600-0699/0627/Sections/0627.64194.html" target="_blank" rel="noopener">state law protects</a> insured patients from out-of-network emergency bills</td></tr>
         <tr><td>Federal (all states)</td><td>&mdash;</td><td>No Surprises Act prevents balance billing for emergency services at out-of-network freestanding ERs</td></tr>
     </tbody>
 </table>
 
-<p>If you received care at a freestanding ER in Texas, the facility was required to post its prices and disclose that it is not an urgent care clinic. If it failed to do so, you may have grounds for a complaint with the Texas Department of Insurance. Learn more about the No Surprises Act protections in our <a href="/guides/no-surprises-act-explained/">No Surprises Act guide</a>.</p>
+<p>If you received care at a freestanding ER in Texas, the facility was required to post a notice about its fees and networks and <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.156" target="_blank" rel="noopener">give you a written disclosure</a> listing its facility fees. If it failed to do so, you can <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.154" target="_blank" rel="noopener">file a complaint</a> with the state health agency that licenses it. Learn more about the No Surprises Act protections in our <a href="/guides/no-surprises-act-explained/">No Surprises Act guide</a>.</p>
 
 <h2 id="how-to-dispute">5. How to dispute a freestanding ER bill</h2>
 
@@ -169,18 +160,7 @@ register("freestanding-er-billing", {
 
 <p><strong>Step 5: File an insurance appeal.</strong> If your insurance paid based on ER rates but your condition did not require emergency care, appeal to have the claim reprocessed at urgent care rates.</p>
 
-<div class="case-study">
-    <h3>Case study: $5,600 strep throat visit reduced to $350</h3>
-    <p>A father brought his 12-year-old son to a freestanding ER in Colorado for a sore throat and fever. The visit lasted 45 minutes. A rapid strep test was positive. The doctor prescribed amoxicillin. The bill: <strong>$5,600</strong>&mdash;including a Level 3 ER visit ($2,400), facility fee ($1,800), rapid strep test ($380), and supply charges ($220).</p>
-    <p>The father <a href="/scan">uploaded the bill to BillKarma</a>, which flagged the facility fee as 8x the Medicare rate and identified the supply charges as inflated. He filed a dispute citing Medicare rate comparisons and requested downgrading to urgent care&ndash;equivalent coding. After two rounds of negotiation, the facility accepted <strong>$350</strong> as payment in full. <strong>Savings: $5,250.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $12,500 chest pain visit at a freestanding ER&mdash;then transferred to a hospital anyway</h3>
-    <p>A 58-year-old man experiencing mild chest tightness drove to the nearest open facility at 10 PM, which turned out to be a freestanding ER in suburban Houston. After an EKG, basic blood work, and a chest X-ray, the physician determined he needed a cardiac catheterization and transferred him by ambulance to a hospital ER 12 miles away. Total time at the freestanding ER: 75 minutes.</p>
-    <p>The freestanding ER billed <strong>$12,500</strong> for a Level 5 ER visit, EKG, troponin labs, and a chest X-ray. The hospital ER then billed an additional <strong>$3,700</strong> for the receiving evaluation before admitting him for the catheterization. His combined ER charges totaled <strong>$16,200</strong>&mdash;with the freestanding ER accounting for 77% of that amount despite providing no definitive treatment. After filing a dispute and citing Medicare rate comparisons, he got the freestanding ER bill reduced to <strong>$3,800</strong>. <strong>Savings: $8,700.</strong></p>
-    <p>Had he driven directly to the hospital ER, he would have avoided the freestanding ER charges entirely.</p>
-</div>
 
 {_embed(mode="markup", title="Compare your freestanding ER charges", subtitle="Enter the CPT code from your bill to see Medicare rates vs. what you were charged.", height="420")}
 
@@ -251,7 +231,10 @@ register("freestanding-er-billing", {
     <li><a href="https://www.tdi.texas.gov/" target="_blank" rel="noopener">Texas Department of Insurance: Freestanding ER Regulations</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Implementation</a></li>
     <li><a href="https://www.acep.org/" target="_blank" rel="noopener">American College of Emergency Physicians: Emergency Department Coding Guidelines</a></li>
-    <li><a href="https://www.annals.org/" target="_blank" rel="noopener">Annals of Emergency Medicine: Freestanding ED Utilization Patterns</a></li>
+    <li><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.155" target="_blank" rel="noopener">Texas Health and Safety Code 254.155</a></li>
+    <li><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_254.156" target="_blank" rel="noopener">Texas Health and Safety Code 254.156</a></li>
+    <li><a href="https://colorado.public.law/statutes/crs_25-3-119" target="_blank" rel="noopener">Colorado Revised Statutes 25-3-119</a></li>
+    <li><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.1041.html" target="_blank" rel="noopener">Florida Statutes 395.1041</a></li>
 </ul>
 """,
 })

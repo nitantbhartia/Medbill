@@ -47,7 +47,6 @@ register("fdcpa-rights-medical-debt-collectors", {
         <li><a href="#how-to-respond">How to respond when a collector breaks the rules</a></li>
         <li><a href="#filing-complaints">Filing complaints and lawsuits</a></li>
         <li><a href="#protect-yourself">How to protect yourself from the start</a></li>
-        <li><a href="#case-studies">Examples of FDCPA violations</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -100,7 +99,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 
 <h3>7. Continue collecting after you request validation</h3>
 
-<p>If you send a written debt validation request within 30 days of the first contact, the collector must <strong>stop all collection activity</strong> until they provide written proof that the debt is valid and they have authority to collect it. Continuing to call, send letters, or report to credit bureaus during this period is a violation.</p>
+<p>If you dispute the debt in writing within 30 days of receiving the collector's validation notice, the collector must <strong>stop all collection activity</strong> until they provide written proof that the debt is valid and they have authority to collect it. Continuing to try to collect before it sends that proof is a violation.</p>
 
 <h3>8. Threaten lawsuits they don't intend to file</h3>
 
@@ -117,7 +116,7 @@ register("fdcpa-rights-medical-debt-collectors", {
         <tr><td>Inflated balance</td><td>§ 1692e(2)(A)</td><td>Compare collection notice to original bill</td></tr>
         <tr><td>Disclosing to third parties</td><td>§ 1692c(b)</td><td>Witness statements, written records</td></tr>
         <tr><td>Contacting at work after objection</td><td>§ 1692c(a)(3)</td><td>Written objection copy, continued call records</td></tr>
-        <tr><td>Collecting during validation period</td><td>§ 1692g(b)</td><td>Certified mail receipt for validation letter, continued activity records</td></tr>
+        <tr><td>Collecting after a timely written dispute, before sending verification</td><td>§ 1692g(b)</td><td>Certified mail receipt for validation letter, continued activity records</td></tr>
         <tr><td>Threatening lawsuit on time-barred debt</td><td>§ 1692e(5)</td><td>Collection letter or voicemail, SOL calculation for your state</td></tr>
     </tbody>
 </table>
@@ -131,6 +130,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 <p>Here is a typical medical debt collection notice with potential violations flagged:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">COLLECTION NOTICE — Allied Recovery Services, Inc.</div>
     <div class="line-item">
         <span>Original Creditor: Lakeside Regional Medical Center</span>
@@ -177,7 +177,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 
 <h3>Step 2: Send a debt validation letter within 30 days</h3>
 
-<p>Under FDCPA § 1692g, you have 30 days from the first contact to demand written validation. This forces the collector to prove the debt is yours, the amount is correct, and they have authority to collect. Use our <a href="/collection-notice">debt validation letter generator</a> to create and send a legally correct letter via certified mail.</p>
+<p>Under FDCPA § 1692g, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The collector must give you that notice in its first communication or within 5 days after it, and the notice shows the end date. A timely dispute pauses collection and forces the collector to prove the debt is yours, the amount is correct, and they have authority to collect. Use our <a href="/collection-notice">debt validation letter generator</a> to create and send a legally correct letter via certified mail.</p>
 
 <h3>Step 3: Send a cease-and-desist letter if calls are harassing</h3>
 
@@ -225,7 +225,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 <h2 id="protect-yourself">6. How to protect yourself from the start</h2>
 
 <ol>
-    <li><strong>Send a validation letter within 30 days of first contact.</strong> This is the single most important step. It pauses collection activity and forces the collector to prove their case. Use our <a href="/collection-notice">letter generator</a> to send one via certified mail.</li>
+    <li><strong>Send a validation letter within 30 days of receiving the validation notice.</strong> This is the single most important step. Check the end date on the notice. A timely written dispute pauses collection activity and forces the collector to prove their case. Use our <a href="/collection-notice">letter generator</a> to send one via certified mail.</li>
     <li><strong>Never acknowledge the debt verbally.</strong> Don't say "I know I owe this" or "I can't pay right now." Acknowledgment can be used against you and may reset the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> in some states.</li>
     <li><strong>Request all communication in writing.</strong> This creates a paper trail and reduces opportunities for verbal harassment or misrepresentation.</li>
     <li><strong>Check the original bill for errors.</strong> Errors in the original bill mean errors in the collection amount.</li>
@@ -237,29 +237,10 @@ register("fdcpa-rights-medical-debt-collectors", {
     <strong>Check your hospital's billing track record.</strong> Our <a href="/hospitals/">hospital directory</a> shows billing accuracy grades, markup data, and charity care policies for facilities near you &mdash; useful context when deciding whether to dispute or negotiate a collection amount.
 </div>
 
-<h2 id="case-studies">7. Examples of FDCPA violations</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: Inflated balance — $1,200 in unauthorized fees</h3>
-    <p>A patient received a collection notice for <strong>$5,847</strong> on an ER visit originally billed at $4,620. The collector had added $1,227 in "administrative fees" and "processing charges" not authorized by the original hospital agreement or state law. The patient sent a validation letter, compared the collection amount to the original bill, and filed a CFPB complaint.</p>
-    <p>The collector could not justify the added fees. The patient negotiated a settlement at 35% of the original bill amount ($1,617) and filed a state court claim for the FDCPA violation.</p>
-    <p><strong>Total savings: $4,230 off the inflated balance. The collector also paid $1,000 in statutory damages.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: Calls at illegal hours — harassment documented</h3>
-    <p>A collector called a patient 14 times in one week about a $2,300 medical bill, including three calls after 9 p.m. local time and two calls to the patient's workplace after being told to stop. The patient documented every call with screenshots and filed complaints with both the CFPB and state attorney general.</p>
-    <p>A consumer attorney took the case on contingency. The collector settled for $3,500 — $1,000 in statutory damages plus $2,500 in actual damages for documented emotional distress and lost work time.</p>
-    <p><strong>The patient received $3,500 and the underlying $2,300 debt was included in the settlement agreement.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: Lawsuit threat on time-barred debt</h3>
-    <p>A patient received a collection letter threatening a lawsuit for a $3,100 hospital bill from 2019. The patient checked the <a href="/statute-of-limitations">statute of limitations</a> for their state (California — 4 years for written contracts) and confirmed the debt was time-barred. The collection letter threatening legal action on a time-barred debt was a clear FDCPA § 1692e(5) violation.</p>
-    <p>The patient's attorney sent a demand letter citing the violation. The collector withdrew the claim, ceased all contact, and paid $1,000 in statutory damages plus attorney fees.</p>
-    <p><strong>Result: $3,100 debt dropped, $1,000 statutory damages received.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="Is your collection amount too high?", subtitle="Enter the CPT code and amount charged to see what Medicare pays.", height="420")}
 
@@ -300,12 +281,13 @@ register("fdcpa-rights-medical-debt-collectors", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act — Full Text (15 U.S.C. § 1692)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act — Full Text (15 U.S.C. § 1692)</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F — Debt Collection Practices Final Rule (2021)</a></li>
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/consumer-response-annual-report-2024/" target="_blank" rel="noopener">CFPB: Consumer Response Annual Report — Debt Collection Complaints</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Financial Protection</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.nclc.org/issue/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection Resources</a></li>
+    <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>
+    <li><a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California Code of Civil Procedure &mdash; Time limit on written contracts</a></li>
 </ul>
 """,
 })

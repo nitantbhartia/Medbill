@@ -97,12 +97,6 @@ register("stent-surgery-cost", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Emergency stent: $68,000 bill, $9,200 patient cost</h3>
-    <p>A 61-year-old teacher in Ohio had an emergency single-vessel PCI after a heart attack. The hospital&rsquo;s total charges were $68,000. His PPO paid the contracted rate of roughly $32,000, and his responsibility was his annual out-of-pocket maximum of $9,200&mdash;which he hit entirely on this one event. His deductible had not been met prior to this emergency.</p>
-</div>
 
 <h2 id="medicare-coverage">3. Medicare coverage and rates</h2>
 
@@ -225,7 +219,6 @@ register("stent-surgery-cost", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener noreferrer">CMS: Acute Inpatient PPS &mdash; DRG Rates (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (CPT 92928, 92929)</a></li>
-    <li><a href="https://www.acc.org/latest-in-cardiology/articles/2021/07/14/14/55/percutaneous-coronary-intervention" target="_blank" rel="noopener noreferrer">American College of Cardiology: PCI Clinical Guidelines</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs by Procedure</a></li>
     <li><a href="https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdId=33944" target="_blank" rel="noopener noreferrer">CMS: LCD for Percutaneous Coronary Intervention</a></li>
 </ul>

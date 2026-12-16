@@ -6,20 +6,21 @@ register("federal-poverty-level-medical-bills-2026", {
     "title": "Federal Poverty Level (FPL) and Medical Bills: What the Thresholds Mean for You",
     "meta_description": "2026 FPL income tables by family size. See how 100%, 138%, 200%, 250%, and 400% FPL thresholds affect Medicaid, ACA subsidies, and hospital charity care eligibility.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
         {
             "q": "What is the Federal Poverty Level for 2026?",
-            "a": "The 2026 Federal Poverty Level (FPL) for the 48 contiguous states and D.C. is $15,650 for a single person. Each additional household member adds $5,500. Alaska has higher thresholds (multiply by approximately 1.25), and Hawaii also has higher thresholds (multiply by approximately 1.15). The FPL is updated annually by the U.S. Department of Health and Human Services and is used to determine eligibility for dozens of federal and state assistance programs.",
+            "a": "The 2026 Federal Poverty Level (FPL) for the 48 contiguous states and D.C. is $15,960 for a single person. Each additional household member adds $5,680. Alaska ($19,950 for one person) and Hawaii ($18,360) have higher figures. The FPL is updated annually by the U.S. Department of Health and Human Services and is used to determine eligibility for dozens of federal and state assistance programs.",
         },
         {
             "q": "What does 138% FPL mean for Medicaid?",
-            "a": "138% FPL is the income threshold for Medicaid eligibility in states that have adopted the ACA&rsquo;s Medicaid expansion (41 states plus D.C. as of 2026). If your household income is at or below 138% FPL, you generally qualify for Medicaid, which covers medical care at little or no cost to you. In non-expansion states, Medicaid eligibility thresholds are typically much lower&mdash;often below 100% FPL for adults without children.",
+            "a": "138% FPL is the income threshold for Medicaid eligibility in states that have adopted the ACA&rsquo;s Medicaid expansion (40 states plus D.C. as of 2026). If your household income is at or below 138% FPL, you generally qualify for Medicaid, which covers medical care at little or no cost to you. In non-expansion states, Medicaid eligibility thresholds are typically much lower&mdash;often below 100% FPL for adults without children.",
         },
         {
             "q": "How does FPL affect ACA marketplace subsidies?",
-            "a": "Premium tax credits (subsidies) for ACA marketplace health insurance are available to households earning between 100% and 400% FPL. Enhanced subsidies introduced by the American Rescue Plan Act of 2021 (extended through 2025) cap premiums at a percentage of income for all subsidy-eligible enrollees and provide additional savings for people below 150% FPL. Cost-sharing reductions (lower deductibles and copays on Silver plans) are available for people at 100&ndash;250% FPL.",
+            "a": "Premium tax credits (subsidies) for ACA marketplace health insurance are available to households earning between 100% and 400% FPL. Extra subsidies that also helped people above 400% FPL ended on December 31, 2025. Cost-sharing reductions (lower deductibles and copays on Silver plans) are available for people at 100&ndash;250% FPL.",
         },
         {
             "q": "How does the FPL affect hospital charity care?",
@@ -33,7 +34,7 @@ register("federal-poverty-level-medical-bills-2026", {
     "body": f"""<article>
 
 <div class="answer-box" style="border-left: 4px solid #22c55e; padding: 1rem 1.25rem; background: #f0fdf4; margin-bottom: 1.5rem;">
-    <strong>Quick Answer:</strong> The 2026 Federal Poverty Level is $15,650 for one person ($32,150 for a family of four). This single number determines whether you qualify for Medicaid (138% FPL), ACA subsidies (100&ndash;400% FPL), and hospital charity care (typically 200&ndash;400% FPL). Knowing your FPL percentage is the first step in understanding every financial assistance option available to you.
+    <strong>Quick Answer:</strong> The 2026 Federal Poverty Level is $15,960 for one person ($33,000 for a family of four). This single number determines whether you qualify for Medicaid (138% FPL), ACA subsidies (100&ndash;400% FPL), and hospital charity care (typically 200&ndash;400% FPL). Knowing your FPL percentage is the first step in understanding every financial assistance option available to you.
 </div>
 
 <p class="lead">The Federal Poverty Level is not just an abstract statistic&mdash;it is the benchmark that determines your eligibility for Medicaid, ACA health insurance subsidies, hospital charity care, Medicare cost-sharing assistance, and dozens of other programs. A household earning slightly different amounts relative to the FPL can face dramatically different healthcare costs. This guide gives you the 2026 numbers, explains what each percentage threshold unlocks, and shows you how to use them to lower your medical bills.</p>
@@ -84,80 +85,80 @@ register("federal-poverty-level-medical-bills-2026", {
     <tbody>
         <tr>
             <td>1 person</td>
-            <td>$15,650</td>
-            <td>$21,597</td>
-            <td>$23,475</td>
-            <td>$31,300</td>
-            <td>$39,125</td>
-            <td>$62,600</td>
+            <td>$15,960</td>
+            <td>$22,025</td>
+            <td>$23,940</td>
+            <td>$31,920</td>
+            <td>$39,900</td>
+            <td>$63,840</td>
         </tr>
         <tr>
             <td>2 people</td>
-            <td>$21,150</td>
-            <td>$29,187</td>
-            <td>$31,725</td>
-            <td>$42,300</td>
-            <td>$52,875</td>
-            <td>$84,600</td>
+            <td>$21,640</td>
+            <td>$29,863</td>
+            <td>$32,460</td>
+            <td>$43,280</td>
+            <td>$54,100</td>
+            <td>$86,560</td>
         </tr>
         <tr>
             <td>3 people</td>
-            <td>$26,650</td>
-            <td>$36,777</td>
-            <td>$39,975</td>
-            <td>$53,300</td>
-            <td>$66,625</td>
-            <td>$106,600</td>
+            <td>$27,320</td>
+            <td>$37,702</td>
+            <td>$40,980</td>
+            <td>$54,640</td>
+            <td>$68,300</td>
+            <td>$109,280</td>
         </tr>
         <tr>
             <td>4 people</td>
-            <td>$32,150</td>
-            <td>$44,367</td>
-            <td>$48,225</td>
-            <td>$64,300</td>
-            <td>$80,375</td>
-            <td>$128,600</td>
+            <td>$33,000</td>
+            <td>$45,540</td>
+            <td>$49,500</td>
+            <td>$66,000</td>
+            <td>$82,500</td>
+            <td>$132,000</td>
         </tr>
         <tr>
             <td>5 people</td>
-            <td>$37,650</td>
-            <td>$51,957</td>
-            <td>$56,475</td>
-            <td>$75,300</td>
-            <td>$94,125</td>
-            <td>$150,600</td>
+            <td>$38,680</td>
+            <td>$53,378</td>
+            <td>$58,020</td>
+            <td>$77,360</td>
+            <td>$96,700</td>
+            <td>$154,720</td>
         </tr>
         <tr>
             <td>6 people</td>
-            <td>$43,150</td>
-            <td>$59,547</td>
-            <td>$64,725</td>
-            <td>$86,300</td>
-            <td>$107,875</td>
-            <td>$172,600</td>
+            <td>$44,360</td>
+            <td>$61,217</td>
+            <td>$66,540</td>
+            <td>$88,720</td>
+            <td>$110,900</td>
+            <td>$177,440</td>
         </tr>
         <tr>
             <td>7 people</td>
-            <td>$48,650</td>
-            <td>$67,137</td>
-            <td>$72,975</td>
-            <td>$97,300</td>
-            <td>$121,625</td>
-            <td>$194,600</td>
+            <td>$50,040</td>
+            <td>$69,055</td>
+            <td>$75,060</td>
+            <td>$100,080</td>
+            <td>$125,100</td>
+            <td>$200,160</td>
         </tr>
         <tr>
             <td>8 people</td>
-            <td>$54,150</td>
-            <td>$74,727</td>
-            <td>$81,225</td>
-            <td>$108,300</td>
-            <td>$135,375</td>
-            <td>$216,600</td>
+            <td>$55,720</td>
+            <td>$76,894</td>
+            <td>$83,580</td>
+            <td>$111,440</td>
+            <td>$139,300</td>
+            <td>$222,880</td>
         </tr>
     </tbody>
 </table>
 
-<p><em>For each additional person beyond 8, add $5,500 to the 100% FPL figure and apply the percentage multiplier. These are the 2026 guidelines for the 48 contiguous states and D.C. Source: <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE Poverty Guidelines</a>.</em></p>
+<p><em>Medicaid uses these 2026 figures now. Marketplace savings <a href="https://www.healthcare.gov/glossary/federal-poverty-level-fpl/" target="_blank" rel="noopener">use the prior year&rsquo;s figures</a>, so plans for 2027 use this table and plans for 2026 used the 2025 figures ($15,650 for one person). For each additional person beyond 8, add $5,680 to the 100% FPL figure and apply the percentage multiplier. These are the 2026 guidelines for the 48 contiguous states and D.C. Source: <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE Poverty Guidelines</a>.</em></p>
 
 { _embed(mode="cost", cpt="99285", title="See what your hospital billed vs. what Medicare pays", subtitle="Enter a procedure code to compare your bill to the Medicare benchmark.") }
 
@@ -169,10 +170,10 @@ register("federal-poverty-level-medical-bills-2026", {
 <p>At this income level, Medicaid is typically available (in expansion states). If you live in a non-expansion state, you may fall in the &ldquo;coverage gap&rdquo;&mdash;earning too much for traditional Medicaid but below the ACA marketplace subsidy floor. Hospital charity care is almost universally available at 100% FPL, typically at no cost.</p>
 
 <h3>138% FPL</h3>
-<p>This is the upper boundary of Medicaid expansion eligibility in the 41 states (plus D.C.) that have expanded Medicaid under the ACA. If your income is below this threshold in an expansion state, you qualify for Medicaid regardless of whether you have children. Medicaid covers most medical costs at zero or very low cost.</p>
+<p>This is the upper boundary of Medicaid expansion eligibility in the 40 states (plus D.C.) that have expanded Medicaid under the ACA. If your income is below this threshold in an expansion state, you qualify for Medicaid regardless of whether you have children. Medicaid covers most medical costs at zero or very low cost.</p>
 
 <h3>150% FPL</h3>
-<p>The threshold for the highest ACA marketplace subsidies. At 150% FPL, benchmark Silver plan premiums are capped at 0% of income (effectively free for the premium). Cost-sharing reductions (lower deductibles and out-of-pocket maximums) are available at their most generous level.</p>
+<p>Below this level, ACA marketplace help is at its most generous. The extra subsidies that made benchmark Silver plans free at 150% FPL <a href="/guides/aca-subsidy-cliff-2026/">ended on December 31, 2025</a>, so most people now pay part of the premium. Cost-sharing reductions (lower deductibles and out-of-pocket maximums) are available at their most generous level.</p>
 
 <h3>200% FPL</h3>
 <p>The typical threshold for full (100%) charity care at most nonprofit hospitals. If your income is below 200% FPL, you can generally have your hospital bill eliminated entirely by applying for financial assistance. Also the threshold where cost-sharing reductions on ACA Silver plans are still significant.</p>
@@ -181,13 +182,13 @@ register("federal-poverty-level-medical-bills-2026", {
 <p>The upper limit for cost-sharing reductions on ACA marketplace plans. Above this income, you can still get premium subsidies but won&rsquo;t qualify for reduced deductibles and copays within the plan. Some hospitals use 250% FPL as an intermediate charity care tier.</p>
 
 <h3>400% FPL</h3>
-<p>Historically the upper limit for ACA premium tax credits (the &ldquo;subsidy cliff&rdquo;), though enhanced subsidies have extended eligibility beyond 400% FPL through 2025. This is also the typical upper boundary for hospital financial assistance programs&mdash;above this level, most hospitals offer no income-based discount, though the self-pay rate may still apply.</p>
+<p>The upper limit for ACA premium tax credits (the &ldquo;subsidy cliff&rdquo;). It was lifted from 2021 through 2025 and returned in 2026. This is also the typical upper boundary for hospital financial assistance programs&mdash;above this level, most hospitals offer no income-based discount, though the self-pay rate may still apply.</p>
 
 <h2 id="medicaid">138% FPL: Medicaid eligibility</h2>
 
-<p>Medicaid expansion under the ACA extended eligibility to nearly all adults below 138% FPL in participating states. As of 2026, 41 states plus D.C. have expanded Medicaid. In these states, a single adult earning less than $21,597 qualifies for Medicaid.</p>
+<p>Medicaid expansion under the ACA extended eligibility to nearly all adults below 138% FPL in participating states. As of 2026, 40 states plus D.C. have expanded Medicaid. In these states, a single adult earning less than $22,025 qualifies for Medicaid.</p>
 
-<p>If you received medical care and later determine you were Medicaid-eligible at the time of service, you may be able to apply retroactively for Medicaid coverage in many states. Retroactive Medicaid coverage can pay outstanding hospital bills from up to three months before your application date in some programs. Contact your state Medicaid office to check retroactive eligibility rules.</p>
+<p>If you received medical care and later determine you were Medicaid-eligible at the time of service, you may be able to apply retroactively for Medicaid coverage in many states. Retroactive Medicaid coverage can pay outstanding hospital bills from up to three months before your application date in some programs. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others. Contact your state Medicaid office to check retroactive eligibility rules.</p>
 
 <h2 id="aca-subsidies">100&ndash;400% FPL: ACA marketplace subsidies</h2>
 
@@ -203,7 +204,7 @@ register("federal-poverty-level-medical-bills-2026", {
 
 <h2 id="alaska-hawaii">Alaska and Hawaii: higher thresholds</h2>
 
-<p>The HHS poverty guidelines recognize that the cost of living in Alaska and Hawaii is significantly higher than in the contiguous U.S. The standard practice: multiply the contiguous U.S. FPL by approximately 1.25 for Alaska and 1.15 for Hawaii to estimate the applicable figures. Always verify current year thresholds on the <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE website</a>.</p>
+<p>The HHS poverty guidelines recognize that the cost of living in Alaska and Hawaii is significantly higher than in the contiguous U.S. For 2026, Alaska&rsquo;s figure is $19,950 for one person plus $7,100 for each additional person. Hawaii&rsquo;s is $18,360 plus $6,530 for each additional person. See the full tables on the <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE website</a>.</p>
 
 <h2 id="how-to-calculate">How to calculate your FPL percentage</h2>
 
@@ -215,7 +216,7 @@ register("federal-poverty-level-medical-bills-2026", {
     <li><strong>Divide your annual income by the 100% FPL for your household size.</strong> Then multiply by 100 to get your percentage.</li>
 </ol>
 
-<p><strong>Example:</strong> A household of 3 with $40,000 annual income: $40,000 &divide; $26,650 = 1.50 &times; 100 = <strong>150% FPL</strong>. This household qualifies for ACA cost-sharing reductions and likely for hospital charity care up to the hospital&rsquo;s threshold (typically 200&ndash;400% FPL).</p>
+<p><strong>Example:</strong> A household of 3 with $40,000 annual income: $40,000 &divide; $27,320 = 1.46 &times; 100 = <strong>146% FPL</strong>. This household qualifies for ACA cost-sharing reductions and likely for hospital charity care up to the hospital&rsquo;s threshold (typically 200&ndash;400% FPL).</p>
 
 <h2 id="sources">Sources</h2>
 

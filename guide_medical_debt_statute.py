@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("medical-debt-statute-of-limitations", {
     "title": "Medical Debt Statute of Limitations by State (2026)",
-    "meta_description": "Can they still sue you? Look up your state's exact deadline. Most are 3-6 years. Free 50-state table with timeframes, exceptions, and what resets the clock.",
+    "meta_description": "Can they still sue you? Look up your state's exact deadline. Most are 3 to 6 years. Free 50-state table with the law behind each one.",
     "published": "2026-02-22",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -23,8 +23,8 @@ register("medical-debt-statute-of-limitations", {
             "a": "Collectors can sue you — courts won't automatically dismiss an expired debt. But you can raise the expired statute of limitations as a legal defense ('affirmative defense') in your response to the lawsuit. If you do not respond to a lawsuit, the collector will likely win a default judgment even on time-barred debt. Never ignore a lawsuit summons. File a response asserting the SOL defense and consider consulting a consumer attorney.",
         },
         {
-            "q": "How does the new CFPB medical debt rule affect collections?",
-            "a": "In January 2025, the CFPB finalized a rule removing medical debt from credit reports. As of the effective date, credit bureaus must remove existing medical debt tradelines and cannot add new ones. This means medical debt no longer appears on credit reports and cannot be used in credit scoring decisions. However, this does not eliminate the underlying debt — collectors can still contact you and sue within the statute of limitations.",
+            "q": "Does the CFPB medical debt rule protect me?",
+            "a": "No. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old. Collectors can still contact you and sue within the statute of limitations.",
         },
         {
             "q": "What is 'zombie debt' and should I be worried about it?",
@@ -40,11 +40,10 @@ register("medical-debt-statute-of-limitations", {
         <li><a href="#what-is-sol">What is the statute of limitations on medical debt?</a></li>
         <li><a href="#state-table">State-by-state statute of limitations (2026)</a></li>
         <li><a href="#clock">What starts and resets the clock?</a></li>
-        <li><a href="#cfpb-rule">The 2025 CFPB medical debt credit report rule</a></li>
+        <li><a href="#cfpb-rule">Medical debt and your credit report</a></li>
         <li><a href="#zombie-debt">Zombie debt: what to watch for</a></li>
         <li><a href="#sued">What to do if you&rsquo;re sued for old medical debt</a></li>
         <li><a href="#your-options">Your options when facing medical debt</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -66,63 +65,73 @@ register("medical-debt-statute-of-limitations", {
 
 <table>
     <thead>
-        <tr><th>State</th><th>Open Account SOL</th><th>Written Contract SOL</th></tr>
+        <tr><th>State</th><th>Open Account SOL</th><th>Written Contract SOL</th><th>Law</th></tr>
     </thead>
     <tbody>
-        <tr><td>Alabama</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Alaska</td><td>3 years</td><td>3 years</td></tr>
-        <tr><td>Arizona</td><td>3 years</td><td>6 years</td></tr>
-        <tr><td>Arkansas</td><td>3 years</td><td>5 years</td></tr>
-        <tr><td>California</td><td>2 years</td><td>4 years</td></tr>
-        <tr><td>Colorado</td><td>3 years</td><td>6 years</td></tr>
-        <tr><td>Connecticut</td><td>3 years</td><td>6 years</td></tr>
-        <tr><td>Delaware</td><td>3 years</td><td>3 years</td></tr>
-        <tr><td>Florida</td><td>4 years</td><td>5 years</td></tr>
-        <tr><td>Georgia</td><td>4 years</td><td>6 years</td></tr>
-        <tr><td>Hawaii</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Idaho</td><td>4 years</td><td>5 years</td></tr>
-        <tr><td>Illinois</td><td>5 years</td><td>10 years</td></tr>
-        <tr><td>Indiana</td><td>6 years</td><td>10 years</td></tr>
-        <tr><td>Iowa</td><td>5 years</td><td>10 years</td></tr>
-        <tr><td>Kansas</td><td>3 years</td><td>5 years</td></tr>
-        <tr><td>Kentucky</td><td>5 years</td><td>10 years</td></tr>
-        <tr><td>Louisiana</td><td>3 years</td><td>3 years</td></tr>
-        <tr><td>Maine</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Maryland</td><td>3 years</td><td>3 years</td></tr>
-        <tr><td>Massachusetts</td><td>3 years</td><td>6 years</td></tr>
-        <tr><td>Michigan</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Minnesota</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Mississippi</td><td>3 years</td><td>3 years</td></tr>
-        <tr><td>Missouri</td><td>5 years</td><td>10 years</td></tr>
-        <tr><td>Montana</td><td>5 years</td><td>8 years</td></tr>
-        <tr><td>Nebraska</td><td>4 years</td><td>5 years</td></tr>
-        <tr><td>Nevada</td><td>4 years</td><td>6 years</td></tr>
-        <tr><td>New Hampshire</td><td>3 years</td><td>3 years</td></tr>
-        <tr><td>New Jersey</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>New Mexico</td><td>4 years</td><td>6 years</td></tr>
-        <tr><td>New York</td><td>3 years</td><td>6 years</td></tr>
-        <tr><td>North Carolina</td><td>3 years</td><td>3 years</td></tr>
-        <tr><td>North Dakota</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Ohio</td><td>6 years</td><td>8 years</td></tr>
-        <tr><td>Oklahoma</td><td>3 years</td><td>5 years</td></tr>
-        <tr><td>Oregon</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Pennsylvania</td><td>4 years</td><td>4 years</td></tr>
-        <tr><td>Rhode Island</td><td>3 years</td><td>10 years</td></tr>
-        <tr><td>South Carolina</td><td>3 years</td><td>3 years</td></tr>
-        <tr><td>South Dakota</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Tennessee</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Texas</td><td>4 years</td><td>4 years</td></tr>
-        <tr><td>Utah</td><td>4 years</td><td>6 years</td></tr>
-        <tr><td>Vermont</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Virginia</td><td>3 years</td><td>5 years</td></tr>
-        <tr><td>Washington</td><td>3 years</td><td>6 years</td></tr>
-        <tr><td>West Virginia</td><td>2 years</td><td>10 years</td></tr>
-        <tr><td>Wisconsin</td><td>6 years</td><td>6 years</td></tr>
-        <tr><td>Wyoming</td><td>8 years</td><td>10 years</td></tr>
+        <tr><td>Alabama</td><td>3 years</td><td>6 years</td><td><a href="https://alaleg.gov/code-of-alabama?section=6-2-37" target="_blank" rel="noopener">Ala. Code 6-2-37, 6-2-34</a></td></tr>
+        <tr><td>Alaska</td><td>3 years</td><td>3 years</td><td><a href="https://www.akleg.gov/basis/statutes.asp?media=print&amp;secStart=09.10.053&amp;secEnd=09.10.053" target="_blank" rel="noopener">AS 09.10.053</a></td></tr>
+        <tr><td>Arizona</td><td>3 years</td><td>6 years</td><td><a href="https://www.azleg.gov/ars/12/00543.htm" target="_blank" rel="noopener">A.R.S. 12-543, 12-548</a></td></tr>
+        <tr><td>Arkansas</td><td>2 years</td><td>2 years</td><td><a href="https://www.lexisnexis.com/hottopics/arcode/" target="_blank" rel="noopener">Ark. Code 16-56-106</a></td></tr>
+        <tr><td>California</td><td>2 years (4 for a running &ldquo;book account&rdquo;)</td><td>4 years</td><td><a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">Code Civ. Proc. 337, 339</a></td></tr>
+        <tr><td>Colorado</td><td>3 years (6 for a fixed amount owed)</td><td>3 years (6 for a fixed amount owed)</td><td><a href="https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-13.pdf" target="_blank" rel="noopener">C.R.S. 13-80-101, 13-80-103.5</a></td></tr>
+        <tr><td>Connecticut</td><td>6 years (3 for a spoken agreement)</td><td>6 years</td><td><a href="https://www.cga.ct.gov/current/pub/chap_926.htm" target="_blank" rel="noopener">Conn. Gen. Stat. 52-576, 52-581</a></td></tr>
+        <tr><td>Delaware</td><td>3 years</td><td>3 years</td><td><a href="https://delcode.delaware.gov/title10/c081/index.html" target="_blank" rel="noopener">10 Del. C. 8106</a></td></tr>
+        <tr><td>Florida</td><td>4 years (3 for hospital debt*)</td><td>5 years (3 for hospital debt*)</td><td><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0000-0099/0095/Sections/0095.11.html" target="_blank" rel="noopener">Fla. Stat. 95.11</a></td></tr>
+        <tr><td>Georgia</td><td>4 years</td><td>6 years</td><td><a href="https://www.lexisnexis.com/hottopics/gacode/" target="_blank" rel="noopener">O.C.G.A. 9-3-25, 9-3-24</a></td></tr>
+        <tr><td>Hawaii</td><td>6 years</td><td>6 years</td><td><a href="https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0657/HRS_0657-0001.htm" target="_blank" rel="noopener">HRS 657-1</a></td></tr>
+        <tr><td>Idaho</td><td>4 years</td><td>5 years</td><td><a href="https://legislature.idaho.gov/statutesrules/idstat/title5/t5ch2/sect5-217/" target="_blank" rel="noopener">Idaho Code 5-217, 5-216</a></td></tr>
+        <tr><td>Illinois</td><td>5 years</td><td>10 years</td><td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/073500050K13-206.htm" target="_blank" rel="noopener">735 ILCS 5/13-205, 13-206</a></td></tr>
+        <tr><td>Indiana</td><td>6 years</td><td>6 years</td><td><a href="https://iga.in.gov/ic/2025/Title_34/Article_11/Chapter_2.pdf" target="_blank" rel="noopener">Ind. Code 34-11-2-7, 34-11-2-9</a></td></tr>
+        <tr><td>Iowa</td><td>5 years</td><td>10 years</td><td><a href="https://www.legis.iowa.gov/docs/code/614.1.pdf" target="_blank" rel="noopener">Iowa Code 614.1</a></td></tr>
+        <tr><td>Kansas</td><td>3 years</td><td>5 years</td><td><a href="https://www.ksrevisor.org/statutes/chapters/ch60/060_005_0012.html" target="_blank" rel="noopener">K.S.A. 60-512, 60-511</a></td></tr>
+        <tr><td>Kentucky</td><td>5 years</td><td>10 years</td><td><a href="https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43544" target="_blank" rel="noopener">KRS 413.120, 413.160</a></td></tr>
+        <tr><td>Louisiana</td><td>3 years</td><td>10 years</td><td><a href="https://www.legis.la.gov/legis/Law.aspx?d=110518" target="_blank" rel="noopener">La. Civ. Code 3494, 3499</a></td></tr>
+        <tr><td>Maine</td><td>6 years</td><td>6 years</td><td><a href="https://legislature.maine.gov/statutes/14/title14sec752.html" target="_blank" rel="noopener">14 M.R.S. 752</a></td></tr>
+        <tr><td>Maryland</td><td>3 years</td><td>3 years</td><td><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&amp;section=5-101&amp;enactments=false" target="_blank" rel="noopener">Cts. &amp; Jud. Proc. 5-101</a></td></tr>
+        <tr><td>Massachusetts</td><td>6 years</td><td>6 years</td><td><a href="https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleV/Chapter260/Section2" target="_blank" rel="noopener">M.G.L. c. 260, sec. 2</a></td></tr>
+        <tr><td>Michigan</td><td>6 years</td><td>6 years</td><td><a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-5807" target="_blank" rel="noopener">MCL 600.5807</a></td></tr>
+        <tr><td>Minnesota</td><td>6 years</td><td>6 years</td><td><a href="https://www.revisor.mn.gov/statutes/cite/541.05" target="_blank" rel="noopener">Minn. Stat. 541.05</a></td></tr>
+        <tr><td>Mississippi</td><td>3 years</td><td>3 years</td><td><a href="https://www.lexisnexis.com/hottopics/mscode/" target="_blank" rel="noopener">Miss. Code 15-1-29, 15-1-49</a></td></tr>
+        <tr><td>Missouri</td><td>5 years</td><td>10 years</td><td><a href="https://revisor.mo.gov/main/OneSection.aspx?section=516.120" target="_blank" rel="noopener">Mo. Rev. Stat. 516.120, 516.110</a></td></tr>
+        <tr><td>Montana</td><td>5 years</td><td>6 years</td><td><a href="https://archive.legmt.gov/bills/mca/title_0270/chapter_0020/part_0020/section_0020/0270-0020-0020-0020.html" target="_blank" rel="noopener">Mont. Code 27-2-202</a></td></tr>
+        <tr><td>Nebraska</td><td>4 years</td><td>5 years</td><td><a href="https://nebraskalegislature.gov/laws/statutes.php?statute=25-206" target="_blank" rel="noopener">Neb. Rev. Stat. 25-206, 25-205</a></td></tr>
+        <tr><td>Nevada</td><td>4 years</td><td>4 years for hospital bills (6 for other written contracts)</td><td><a href="https://www.leg.state.nv.us/nrs/nrs-011.html" target="_blank" rel="noopener">NRS 11.2095, 11.190</a></td></tr>
+        <tr><td>New Hampshire</td><td>3 years</td><td>3 years</td><td><a href="https://gc.nh.gov/rsa/html/LII/508/508-4.htm" target="_blank" rel="noopener">RSA 508:4</a></td></tr>
+        <tr><td>New Jersey</td><td>6 years</td><td>6 years</td><td><a href="https://www.njleg.state.nj.us/legislative-downloads?downloadType=Statutes" target="_blank" rel="noopener">N.J.S.A. 2A:14-1</a></td></tr>
+        <tr><td>New Mexico</td><td>4 years</td><td>6 years</td><td><a href="https://www.govinfo.gov/content/pkg/USCOURTS-nmd-2_15-cv-00196/pdf/USCOURTS-nmd-2_15-cv-00196-1.pdf" target="_blank" rel="noopener">NMSA 37-1-4, 37-1-3</a></td></tr>
+        <tr><td>New York</td><td>3 years</td><td>3 years</td><td><a href="https://www.nysenate.gov/legislation/laws/CVP/213-D" target="_blank" rel="noopener">CPLR 213-d</a></td></tr>
+        <tr><td>North Carolina</td><td>3 years</td><td>3 years</td><td><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-52.html" target="_blank" rel="noopener">N.C.G.S. 1-52</a></td></tr>
+        <tr><td>North Dakota</td><td>6 years</td><td>6 years</td><td><a href="https://ndlegis.gov/cencode/t28c01.pdf" target="_blank" rel="noopener">N.D.C.C. 28-01-16</a></td></tr>
+        <tr><td>Ohio</td><td>6 years</td><td>6 years</td><td><a href="https://codes.ohio.gov/ohio-revised-code/section-2305.07" target="_blank" rel="noopener">R.C. 2305.07, 2305.06</a></td></tr>
+        <tr><td>Oklahoma</td><td>3 years</td><td>5 years</td><td><a href="https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=439150" target="_blank" rel="noopener">12 O.S. 95</a></td></tr>
+        <tr><td>Oregon</td><td>6 years</td><td>6 years</td><td><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors012.html" target="_blank" rel="noopener">ORS 12.080</a></td></tr>
+        <tr><td>Pennsylvania</td><td>4 years</td><td>4 years</td><td><a href="https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.025.000..HTM" target="_blank" rel="noopener">42 Pa.C.S. 5525</a></td></tr>
+        <tr><td>Rhode Island</td><td>10 years</td><td>10 years</td><td><a href="https://webserver.rilegislature.gov/Statutes/TITLE9/9-1/9-1-13.htm" target="_blank" rel="noopener">R.I. Gen. Laws 9-1-13</a></td></tr>
+        <tr><td>South Carolina</td><td>3 years</td><td>3 years</td><td><a href="https://www.scstatehouse.gov/code/t15c003.php" target="_blank" rel="noopener">S.C. Code 15-3-530</a></td></tr>
+        <tr><td>South Dakota</td><td>6 years</td><td>6 years</td><td><a href="https://sdlegislature.gov/Statutes/15-2-13" target="_blank" rel="noopener">SDCL 15-2-13</a></td></tr>
+        <tr><td>Tennessee</td><td>6 years</td><td>6 years</td><td><a href="https://www.lexisnexis.com/hottopics/tncode/" target="_blank" rel="noopener">Tenn. Code 28-3-109</a></td></tr>
+        <tr><td>Texas</td><td>4 years</td><td>4 years</td><td><a href="https://statutes.capitol.texas.gov/?tab=1&amp;code=CP&amp;chapter=CP.16&amp;artSec=16.004" target="_blank" rel="noopener">Civ. Prac. &amp; Rem. Code 16.004, 16.051</a></td></tr>
+        <tr><td>Utah</td><td>4 years</td><td>6 years</td><td><a href="https://le.utah.gov/xcode/Title78B/Chapter2/C78B-2-S307_2023050320230503.html" target="_blank" rel="noopener">Utah Code 78B-2-307, 78B-2-309</a></td></tr>
+        <tr><td>Vermont</td><td>6 years</td><td>6 years</td><td><a href="https://legislature.vermont.gov/statutes/section/12/023/00511" target="_blank" rel="noopener">12 V.S.A. 511</a></td></tr>
+        <tr><td>Virginia</td><td>3 years</td><td>3 years</td><td><a href="https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/" target="_blank" rel="noopener">Va. Code 8.01-246</a></td></tr>
+        <tr><td>Washington</td><td>3 years (6 for an account receivable)</td><td>6 years</td><td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=4.16.040" target="_blank" rel="noopener">RCW 4.16.080, 4.16.040</a></td></tr>
+        <tr><td>West Virginia</td><td>5 years</td><td>10 years</td><td><a href="https://code.wvlegislature.gov/55-2-6/" target="_blank" rel="noopener">W. Va. Code 55-2-6</a></td></tr>
+        <tr><td>Wisconsin</td><td>6 years</td><td>6 years</td><td><a href="https://docs.legis.wisconsin.gov/statutes/statutes/893/iv/43" target="_blank" rel="noopener">Wis. Stat. 893.43</a></td></tr>
+        <tr><td>Wyoming</td><td>8 years</td><td>10 years</td><td><a href="https://wyoleg.gov/statutes/compress/title01.pdf" target="_blank" rel="noopener">Wyo. Stat. 1-3-105</a></td></tr>
     </tbody>
 </table>
 
-<p><em>Note: SOL rules are complex and subject to change by legislation. This table reflects general statutes as of 2026. Consult a consumer attorney in your state for specific advice on your situation.</em></p>
+<p><strong>Some states have a special rule for medical debt:</strong></p>
+<ul>
+    <li><strong>Arkansas:</strong> 2 years from the date of service or the last partial payment, whichever is later.</li>
+    <li><strong>Florida*:</strong> 3 years for bills from hospitals and other licensed facilities. The clock starts when the bill is sent to an outside collector.</li>
+    <li><strong>Nevada:</strong> 4 years for hospital bills. The clock stops while an insurer or public program decides on coverage, and while you make payments.</li>
+    <li><strong>New York:</strong> 3 years from treatment when a hospital or licensed health professional sues.</li>
+    <li><strong>Ohio:</strong> 6 years for consumer debts, written or not.</li>
+    <li><strong>Virginia:</strong> 3 years from the due date on the final invoice, or from the day a payment plan is broken.</li>
+</ul>
+
+<p><em>Note: Checked against each state&rsquo;s law in December 2026. The time limits can change, and older debts may fall under an older rule. New Mexico&rsquo;s limits come from a court opinion that applies the statute. Talk to a consumer attorney in your state about your situation.</em></p>
 
 <h2 id="clock">3. What starts and resets the clock?</h2>
 
@@ -136,6 +145,8 @@ register("medical-debt-statute-of-limitations", {
     <li><strong>Entering a new payment arrangement</strong></li>
 </ul>
 
+<p>These rules differ by state. In <a href="https://www.leg.state.nv.us/nrs/nrs-011.html" target="_blank" rel="noopener">Nevada</a>, a payment made after the deadline does not bring the right to sue back. In <a href="https://texas.public.law/statutes/tex._fin._code_section_392.307" target="_blank" rel="noopener">Texas</a>, a payment does not revive an expired consumer debt that a debt buyer is collecting.</p>
+
 <p><strong>What does NOT reset the clock:</strong></p>
 <ul>
     <li>Receiving a collection letter or phone call</li>
@@ -148,25 +159,13 @@ register("medical-debt-statute-of-limitations", {
     <strong>Collectors contacting you about an old bill?</strong> <a href="/scan">Upload the original bill to BillKarma</a> &mdash; we&rsquo;ll check whether the underlying charges were accurate before you decide to pay, dispute, or assert the SOL. Even $1 paid on a time-barred debt can restart the clock.
 </div>
 
-<h2 id="cfpb-rule">4. The 2025 CFPB medical debt credit report rule</h2>
+<h2 id="cfpb-rule">4. Medical debt and your credit report</h2>
 
-<p>In January 2025, the Consumer Financial Protection Bureau (CFPB) finalized a rule with major consequences for medical debt:</p>
+<p><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">The three credit bureaus choose not to report</a> paid medical collections, medical collections under $500, or unpaid ones less than a year old. Unpaid medical debt over $500 can still appear after a year, unless your state bans it.</p>
 
-<ul>
-    <li><strong>Medical debt removed from credit reports:</strong> The three major credit bureaus (Experian, Equifax, TransUnion) must remove all medical debt tradelines from consumer credit reports</li>
-    <li><strong>No new medical debt reporting:</strong> Creditors and collectors cannot add new medical debt collections to credit reports</li>
-    <li><strong>Credit score impact eliminated:</strong> Since medical debt no longer appears on reports, it cannot affect your credit score</li>
-</ul>
+<p>A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
-<p>What the rule does <em>not</em> do:</p>
-<ul>
-    <li>It does not cancel the underlying debt — you still legally owe the money within the SOL</li>
-    <li>It does not prevent collectors from calling you or sending letters</li>
-    <li>It does not prevent collectors from suing you within the SOL</li>
-    <li>It does not apply to other types of debt (credit cards, auto loans, etc.)</li>
-</ul>
-
-<p>The practical effect: medical debt can no longer be used to deny you a credit card, mortgage, or auto loan. But it can still result in a lawsuit, wage garnishment, or bank account levy if a collector sues and wins before the SOL expires.</p>
+<p>Leaving a debt off your credit report does not cancel it. Collectors can still contact you, and they can sue before the SOL expires. A judgment can lead to wage garnishment or a bank levy.</p>
 
 <h2 id="zombie-debt">5. Zombie debt: what to watch for</h2>
 
@@ -184,6 +183,7 @@ register("medical-debt-statute-of-limitations", {
 <p>Here is an example of a zombie debt collection notice with the red flags an informed consumer should catch:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">NOTICE OF DEBT &mdash; ACME COLLECTIONS LLC &mdash; Account #: 7724918</div>
     <div class="line-item flagged">
         <span>Original creditor: &ldquo;City Medical Group&rdquo; &nbsp; &#9888; <em>Third-party debt buyer — not the original provider. Verify the original creditor name.</em></span>
@@ -210,7 +210,7 @@ register("medical-debt-statute-of-limitations", {
 <p><strong>What to do with a zombie debt collection letter:</strong></p>
 <ol>
     <li>Do not pay anything — even a token amount can reset the SOL</li>
-    <li>Send a debt validation letter via certified mail within 30 days (required under the Fair Debt Collection Practices Act)</li>
+    <li>Send a debt validation letter via certified mail within 30 days of receiving the validation notice. The notice shows the end date. A timely written dispute makes the collector pause until it sends verification</li>
     <li>Once validated, compare the debt date to your state&rsquo;s SOL</li>
     <li>If time-barred, send a cease-and-desist letter if you wish to stop contact</li>
     <li>If the collector sues anyway, respond to the lawsuit citing the SOL defense</li>
@@ -249,24 +249,6 @@ register("medical-debt-statute-of-limitations", {
     <strong>Facing a large medical debt?</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare actually pays for the services on your bill — if the original charges were inflated, that&rsquo;s leverage for negotiation even after the bill goes to collections.
 </div>
 
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Time-barred debt lawsuit dismissed: $4,800 saved</h3>
-    <p>A patient in California received a lawsuit summons for a $4,800 medical debt from a 2019 hospitalization. California&rsquo;s SOL for open accounts is 2 years. The last payment on the account was in 2020, making the debt time-barred as of 2022. The patient filed a written Answer citing the expired SOL. The collector did not contest it, and the case was dismissed. <strong>Outcome: $0 paid on a $4,800 debt.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Zombie debt validation reveals debt already paid: $1,200 saved</h3>
-    <p>A patient in Texas received a letter from a debt collector for $1,200 in hospital services from 2021. He did not recognize the collector. He sent a debt validation letter by certified mail within 30 days. The collector&rsquo;s validation showed an account number. Cross-referencing his own records, he found the original account had been paid in full by his insurer — the debt buyer had purchased erroneous account data. The collector withdrew the claim. <strong>Outcome: $0 paid; potential credit harassment avoided.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Settlement on $9,000 collections debt: 35 cents on the dollar</h3>
-    <p>A patient in Florida had a $9,000 hospital bill from 2022 go to collections. The debt was within the SOL. Unable to pay the full amount, she contacted the collections agency and offered a lump-sum settlement. After two rounds of negotiation, the agency accepted $3,150 (35% of the balance) as payment in full. The agreement was put in writing before payment was sent. <strong>Recovery: $5,850 below the original balance.</strong></p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -286,24 +268,24 @@ register("medical-debt-statute-of-limitations", {
     </div>
 
     <div class="faq-item">
-        <h3>How does the 2025 CFPB medical debt rule affect my credit?</h3>
-        <p>The CFPB rule, finalized in January 2025, removes medical debt from all consumer credit reports. Medical debt collections can no longer appear on Experian, Equifax, or TransUnion reports and cannot affect your credit score. This means a medical debt cannot be used to deny you a loan or credit card. However, the underlying debt still exists — collectors can still contact you and sue within the SOL.</p>
+        <h3>Does the CFPB medical debt rule protect me?</h3>
+        <p>No. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old. Collectors can still contact you and sue within the SOL.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is zombie debt and how do I handle it?</h3>
-        <p>Zombie debt is old debt — often past the SOL — purchased by debt buyers who contact you hoping you&rsquo;ll pay without realizing you&rsquo;re not legally obligated to do so (or that a payment will reset the SOL). If you receive a collection letter for old, unfamiliar debt: don&rsquo;t pay anything, send a debt validation letter by certified mail within 30 days, then check the debt date against your state&rsquo;s SOL before taking any further action.</p>
+        <p>Zombie debt is old debt — often past the SOL — purchased by debt buyers who contact you hoping you&rsquo;ll pay without realizing you&rsquo;re not legally obligated to do so (or that a payment will reset the SOL). If you receive a collection letter for old, unfamiliar debt: don&rsquo;t pay anything, send a debt validation letter by certified mail within 30 days of receiving the validation notice, then check the debt date against your state&rsquo;s SOL before taking any further action.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cfpb.gov/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener">CFPB: Final Rule Removing Medical Debt from Credit Reports (2025)</a></li>
-    <li><a href="https://www.ftc.gov/business-guidance/resources/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (FDCPA)</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 100 Million Americans Carrying Medical Debt (2022)</a></li>
-    <li><a href="https://www.nolo.com/legal-encyclopedia/statute-of-limitations-state-laws.html" target="_blank" rel="noopener">Nolo: Statute of Limitations on Debt by State</a></li>
-    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-statute-of-limitations-on-a-debt/" target="_blank" rel="noopener">CFPB: What is a Statute of Limitations on a Debt?</a></li>
+    <li><a href="https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/" target="_blank" rel="noopener">CFPB: Can Debt Collectors Collect a Debt That&rsquo;s Several Years Old?</a></li>
+    <li>State laws: linked row by row in the <a href="#state-table">state table</a></li>
 </ul>
 """,
 })

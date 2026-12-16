@@ -12,11 +12,11 @@ register("medical-debt-forgiveness-programs", {
     "faqs": [
         {
             "q": "Is medical debt forgiveness real?",
-            "a": "Yes. Medical debt forgiveness exists through multiple channels: hospital charity care programs (required at nonprofit hospitals by law), nonprofit debt-buying organizations like RIP Medical Debt that purchase and forgive medical debt in bulk, state-funded forgiveness programs, and the CFPB's 2025 rule that removes medical debt from credit reports.",
+            "a": "Yes. Medical debt forgiveness exists through multiple channels: hospital charity care programs (required at nonprofit hospitals by law), nonprofit debt-buying organizations like RIP Medical Debt that purchase and forgive medical debt in bulk, and state-funded forgiveness programs.",
         },
         {
             "q": "How do I get my medical debt forgiven?",
-            "a": "The most accessible path is hospital financial assistance (charity care). If the hospital is nonprofit (60% of US hospitals), they are legally required to offer it. Apply through the hospital's patient financial services department. You'll need your tax return, pay stubs, and household information. If your income is under 200% of the Federal Poverty Level ($31,200 individual), you likely qualify for 100% forgiveness. If your income is under 400% FPL ($62,400 individual), you may qualify for 25-80% forgiveness.",
+            "a": "The most accessible path is hospital financial assistance (charity care). If the hospital is nonprofit (60% of US hospitals), they are legally required to offer it. Apply through the hospital's patient financial services department. You'll need your tax return, pay stubs, and household information. If your income is under 200% of the Federal Poverty Level ($31,920 individual), you likely qualify for 100% forgiveness. If your income is under 400% FPL ($63,840 individual), you may qualify for 25-80% forgiveness.",
         },
         {
             "q": "Does RIP Medical Debt forgive all medical debt?",
@@ -32,7 +32,7 @@ register("medical-debt-forgiveness-programs", {
         },
         {
             "q": "What is the CFPB medical debt rule and how does it help?",
-            "a": "In January 2025, the CFPB finalized a rule that removes medical debt from credit reports. Credit bureaus must remove existing medical debt tradelines and cannot add new ones. This doesn't erase the underlying debt, but it eliminates the credit score damage. Combined with the 2023 rules (paid collections removed, debt under $500 not reported), medical debt's impact on creditworthiness is largely eliminated.",
+            "a": "It is not in effect. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old.",
         },
     ],
     "body": f"""
@@ -46,9 +46,8 @@ register("medical-debt-forgiveness-programs", {
         <li><a href="#nonprofit-buyback">Nonprofit debt buyback programs</a></li>
         <li><a href="#application-example">Annotated charity care application</a></li>
         <li><a href="#state-programs">State and local forgiveness programs</a></li>
-        <li><a href="#credit-changes">2025-2026 credit reporting changes</a></li>
+        <li><a href="#credit-changes">Credit reporting changes</a></li>
         <li><a href="#step-by-step">How to get your debt forgiven — step by step</a></li>
-        <li><a href="#case-studies">Real forgiveness stories</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -67,7 +66,6 @@ register("medical-debt-forgiveness-programs", {
         <tr><td><strong>State forgiveness programs</strong></td><td>Varies by state</td><td>25-100%</td><td>State program or hospital</td></tr>
         <tr><td><strong>Debt settlement</strong></td><td>Anyone with debt in collections</td><td>50-80% (you pay the rest)</td><td>Negotiate directly with collector</td></tr>
         <tr><td><strong>Billing error correction</strong></td><td>Anyone with an incorrect bill</td><td>Varies — avg 10-30%</td><td><a href="/scan">BillKarma bill scan</a></td></tr>
-        <tr><td><strong>Credit report removal</strong> (CFPB 2025 rule)</td><td>All consumers</td><td>Removes credit impact (debt still exists)</td><td>Automatic</td></tr>
     </tbody>
 </table>
 
@@ -82,9 +80,9 @@ register("medical-debt-forgiveness-programs", {
         <tr><th>Income tier (% of FPL)</th><th>Individual income</th><th>Family of 4</th><th>Typical forgiveness</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 200% FPL</td><td>Under $31,200</td><td>Under $64,400</td><td>100% — entire bill forgiven</td></tr>
-        <tr><td>200-300% FPL</td><td>$31,200-$46,800</td><td>$64,400-$96,600</td><td>50-80% forgiven</td></tr>
-        <tr><td>300-400% FPL</td><td>$46,800-$62,400</td><td>$96,600-$128,800</td><td>25-50% forgiven</td></tr>
+        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% — entire bill forgiven</td></tr>
+        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td><td>50-80% forgiven</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% forgiven</td></tr>
     </tbody>
 </table>
 
@@ -128,6 +126,7 @@ register("medical-debt-forgiveness-programs", {
 <h2 id="application-example">4. Annotated charity care application</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">FINANCIAL ASSISTANCE APPLICATION — Key Sections</div>
     <div class="line-item">
         <span>Patient Name, DOB, Address, Phone</span>
@@ -168,14 +167,14 @@ register("medical-debt-forgiveness-programs", {
         <tr><th>State/City</th><th>Program</th><th>Details</th></tr>
     </thead>
     <tbody>
-        <tr><td>Arizona (Maricopa County)</td><td>Medical debt relief fund</td><td>Partnered with Undue Medical Debt to forgive $1.5B in medical debt</td></tr>
-        <tr><td>California</td><td>AB 1020 Hospital Fair Pricing</td><td>Limits hospital bills to Medi-Cal rates for patients under 400% FPL</td></tr>
-        <tr><td>Connecticut</td><td>Medical Debt Settlement Program</td><td>State-funded program to buy and forgive medical debt</td></tr>
-        <tr><td>Illinois (Cook County)</td><td>County debt relief program</td><td>$12M allocated to purchase and forgive medical debt countywide</td></tr>
-        <tr><td>New Jersey</td><td>Statewide charity care</td><td>Free care under 200% FPL, sliding scale to 300% FPL at all hospitals</td></tr>
-        <tr><td>New York</td><td>Hospital Financial Assistance Law</td><td>Mandatory discounts for uninsured under 300% FPL</td></tr>
-        <tr><td>Ohio (Toledo/Columbus)</td><td>City medical debt relief</td><td>City-funded debt purchases and forgiveness via Undue Medical Debt</td></tr>
-        <tr><td>Oregon</td><td>Hospital financial assistance + collections limits</td><td>Restricts hospital collections if patient qualifies for aid</td></tr>
+        <tr><td>Arizona</td><td>Statewide debt relief with Undue Medical Debt</td><td><a href="https://azgovernor.gov/office-arizona-governor/news/2026/08/governor-hobbs-erases-historic-1-billion-medical-debt-arizonans" target="_blank" rel="noopener">More than $1 billion erased</a> as of August 2026. No application; letters come by mail</td></tr>
+        <tr><td>California</td><td>Hospital Fair Pricing Act</td><td>Discounted bills for uninsured and high-cost patients up to 400% FPL are <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">limited to what Medicare or Medi-Cal would pay</a>, whichever is greater</td></tr>
+        <tr><td>Connecticut</td><td>State debt relief with Undue Medical Debt</td><td><a href="https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-announces-completion-of-historic-medical-debt-relief-initiative" target="_blank" rel="noopener">$637 million erased for 326,000 residents</a>. The program finished in December 2026</td></tr>
+        <tr><td>Illinois (Cook County)</td><td>Medical Debt Relief Initiative</td><td><a href="https://www.cookcountyil.gov/news/loyola-medicine-cook-county-and-undue-medical-debt-partner-abolish-more-112-million-medical" target="_blank" rel="noopener">More than $382 million erased</a> for over 213,000 residents as of July 2024</td></tr>
+        <tr><td>New Jersey</td><td>Hospital charity care</td><td><a href="https://www.njleg.state.nj.us/legislative-downloads?downloadType=Statutes" target="_blank" rel="noopener">Free or reduced-charge hospital care up to 300% FPL</a> (N.J.S.A. 26:2H-18.60), with asset limits</td></tr>
+        <tr><td>New York</td><td>Hospital Financial Assistance Law</td><td><a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">Free care below 200% FPL and discounts up to 400% FPL</a></td></tr>
+        <tr><td>Ohio (Toledo and Columbus)</td><td>City medical debt relief</td><td><a href="https://toledo.oh.gov/medical-debt-forgiveness" target="_blank" rel="noopener">Toledo: more than $230 million erased</a> with Undue Medical Debt. <a href="https://www.columbus.gov/News-articles/City-Leaders-Announce-335-Million-in-Medical-Debt-Relief" target="_blank" rel="noopener">Columbus: $335 million forgiven</a> through area hospitals, announced in 2023</td></tr>
+        <tr><td>Oregon</td><td>Hospital financial assistance</td><td><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">Free care up to 200% FPL and discounts to 400%</a> at nonprofit hospitals</td></tr>
     </tbody>
 </table>
 
@@ -185,9 +184,9 @@ register("medical-debt-forgiveness-programs", {
     <strong>Look up what Medicare pays for your charges.</strong> Use our <a href="/calculator">free calculator</a> to see the Medicare rate for any CPT code &mdash; if your hospital charges 4x Medicare, there's $3 of markup for every $1 of actual cost. That's forgiveness waiting to happen through charity care or negotiation.
 </div>
 
-<h2 id="credit-changes">6. 2025-2026 credit reporting changes</h2>
+<h2 id="credit-changes">6. Credit reporting changes</h2>
 
-<p>Even if the underlying debt is not forgiven, recent rules have eliminated most of its credit impact:</p>
+<p>Even if the underlying debt is not forgiven, the credit bureaus&rsquo; own policies limit its credit impact:</p>
 
 <table>
     <thead>
@@ -197,11 +196,11 @@ register("medical-debt-forgiveness-programs", {
         <tr><td>Medical debt under $500 not reported</td><td>2023</td><td>Removed from all credit reports regardless of payment status</td></tr>
         <tr><td>Paid medical collections removed</td><td>2023</td><td>Paying or settling any medical collection removes it from reports</td></tr>
         <tr><td>12-month waiting period</td><td>2023</td><td>New medical collections can't appear for 12 months</td></tr>
-        <tr><td>CFPB medical debt rule</td><td>2025</td><td>Removes medical debt from credit reports broadly; credit scores can't use medical debt</td></tr>
+        <tr><td>CFPB medical debt rule</td><td>Never</td><td>A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</td></tr>
     </tbody>
 </table>
 
-<p>These rules don't eliminate the debt itself — collectors can still call and, within the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a>, sue. But they remove the credit damage that made medical debt so devastating. Combined with charity care and settlement options, patients now have a realistic path to resolving medical debt without lasting financial harm.</p>
+<p>These rules don't eliminate the debt itself — collectors can still call and, within the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a>, sue. Unpaid debt over $500 can also still hurt your credit after a year. Combined with charity care and settlement options, these policies give patients time to resolve a bill.</p>
 
 <h2 id="step-by-step">7. How to get your debt forgiven — step by step</h2>
 
@@ -209,8 +208,8 @@ register("medical-debt-forgiveness-programs", {
     <li><strong>Check your bill for errors.</strong> <a href="/scan">Upload to BillKarma</a>. Correct any errors first — don't seek forgiveness for charges that shouldn't be there.</li>
     <li><strong>Check your eligibility for charity care.</strong> Use our <a href="/charity-care">eligibility checker</a>. If you qualify, this is the fastest path to 50-100% forgiveness.</li>
     <li><strong>Apply for financial assistance.</strong> Gather your tax return, pay stubs, and household information. Submit a complete application to patient financial services. Request an account hold while it's processed.</li>
-    <li><strong>Check for Medicaid eligibility.</strong> If your income is under 138% FPL in an expansion state, Medicaid may cover the bill retroactively (up to 3 months back).</li>
-    <li><strong>If already in collections: send a validation letter.</strong> Use our <a href="/collection-notice">letter generator</a> within 30 days of the first collection notice.</li>
+    <li><strong>Check for Medicaid eligibility.</strong> If your income is under 138% FPL in an expansion state, Medicaid may cover the bill retroactively (up to 3 months back, or 1 to 2 months if you apply from January 1, 2027).</li>
+    <li><strong>If already in collections: send a validation letter.</strong> Use our <a href="/collection-notice">letter generator</a> within 30 days of receiving the collector&rsquo;s validation notice. The notice shows the end date.</li>
     <li><strong>Negotiate a settlement on any remaining balance.</strong> Offer 25-40% as a lump sum. Use our <a href="/settle-debt">settlement letter tool</a>.</li>
     <li><strong>Monitor your credit reports.</strong> Verify that paid or forgiven debts are removed from all three bureaus.</li>
 </ol>
@@ -219,26 +218,10 @@ register("medical-debt-forgiveness-programs", {
     <strong>Research your hospital before applying.</strong> Our <a href="/hospitals/">hospital directory</a> shows each hospital's nonprofit status, charity care thresholds, billing grades, and financial assistance contact information &mdash; go in prepared.
 </div>
 
-<h2 id="case-studies">8. Real forgiveness stories</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $34,000 in medical debt — 100% forgiven through charity care</h3>
-    <p>An uninsured patient accumulated $34,000 in bills across three hospital visits over 8 months (ER visit, outpatient surgery, follow-up imaging). Their annual income was $22,000 (single, ~141% FPL). They applied for financial assistance at the nonprofit hospital system. At under 150% FPL, they qualified for 100% free care. All three accounts — totaling $34,000 — were written off within 4 weeks.</p>
-    <p><strong>Total forgiveness: $34,000 (100%). Not taxable. One application covered all accounts.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $8,700 ER bill — Undue Medical Debt forgiveness</h3>
-    <p>A patient had an $8,700 ER bill that went to collections. Two years later, they received a letter from Undue Medical Debt informing them that the debt had been purchased and forgiven. Their income qualified (under 4x FPL) and the debt exceeded 5% of their annual income. No action was required — the debt simply disappeared.</p>
-    <p><strong>Total forgiveness: $8,700 (100%). No application. No tax consequence.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $12,500 surgery bill — errors corrected, then charity care, then settlement</h3>
-    <p>A patient's $12,500 surgery bill was in collections. They <a href="/scan">uploaded the original bill to BillKarma</a> and found $2,800 in billing errors (duplicate anesthesia charges and unbundled surgical supplies). The corrected amount was $9,700. They applied for charity care at the nonprofit hospital (household income $44,000, family of three, ~165% FPL) and received 100% forgiveness on the corrected balance. The hospital recalled the debt from collections.</p>
-    <p><strong>Total forgiveness: $12,500 — $2,800 from error correction + $9,700 from charity care.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="How much is your hospital marking up?", subtitle="Enter a CPT code and amount to see the markup vs. Medicare.", height="420")}
 
@@ -247,7 +230,7 @@ register("medical-debt-forgiveness-programs", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Is medical debt forgiveness real?</h3>
-        <p>Yes. Undue Medical Debt has forgiven over $40 billion. The CFPB's 2025 rule removes medical debt from credit reports. Multiple state and local programs purchase and forgive medical debt for residents. The options are real — most people just don't know about them.</p>
+        <p>Yes. Undue Medical Debt has forgiven over $40 billion. Multiple state and local programs purchase and forgive medical debt for residents. The options are real — most people just don't know about them.</p>
     </div>
 
     <div class="faq-item">
@@ -272,17 +255,20 @@ register("medical-debt-forgiveness-programs", {
 
     <div class="faq-item">
         <h3>What is the CFPB medical debt rule and how does it help?</h3>
-        <p>The CFPB's 2025 rule removes medical debt from credit reports and prevents it from being used in credit scoring. This doesn't erase the debt itself, but eliminates the credit damage. Combined with charity care and <a href="/guides/settle-medical-debt-collections/">settlement options</a>, patients can now resolve medical debt without lasting credit harm.</p>
+        <p>It is not in effect. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old. See <a href="/guides/settle-medical-debt-collections/">settlement options</a>.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 100 Million Americans With Medical Debt (2022)</a></li>
+    <li>Debt relief programs: <a href="https://azgovernor.gov/office-arizona-governor/news/2026/08/governor-hobbs-erases-historic-1-billion-medical-debt-arizonans" target="_blank" rel="noopener">Arizona</a>, <a href="https://portal.ct.gov/governor/news/press-releases/2026/12-2026/governor-lamont-announces-completion-of-historic-medical-debt-relief-initiative" target="_blank" rel="noopener">Connecticut</a>, <a href="https://www.cookcountyil.gov/news/loyola-medicine-cook-county-and-undue-medical-debt-partner-abolish-more-112-million-medical" target="_blank" rel="noopener">Cook County</a>, <a href="https://toledo.oh.gov/medical-debt-forgiveness" target="_blank" rel="noopener">Toledo</a>, <a href="https://www.columbus.gov/News-articles/City-Leaders-Announce-335-Million-in-Medical-Debt-Relief" target="_blank" rel="noopener">Columbus</a></li>
+    <li>State charity care laws: <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California</a>, <a href="https://www.njleg.state.nj.us/legislative-downloads?downloadType=Statutes" target="_blank" rel="noopener">New Jersey</a>, <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">New York</a>, <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">Oregon</a></li>
     <li><a href="https://www.unduemedicaldebt.org/" target="_blank" rel="noopener">Undue Medical Debt (formerly RIP Medical Debt): About and Impact</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Rule — Credit Reporting Changes (2025)</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
 </ul>
 """,

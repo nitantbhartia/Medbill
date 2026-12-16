@@ -20,7 +20,7 @@ register("hospital-facility-fees-explained", {
         },
         {
             "q": "Are facility fees legal?",
-            "a": "Yes, facility fees are legal when billed by a hospital outpatient department that meets CMS provider-based billing requirements. However, facility fees become questionable when a hospital acquires a physician practice, changes nothing about the office location or staff, and begins adding facility fees to every visit. Several states including Colorado, Connecticut, Indiana, Maine, and Ohio have passed laws restricting or requiring disclosure of facility fees in certain outpatient settings.",
+            "a": "Yes, facility fees are legal when billed by a hospital outpatient department that meets CMS provider-based billing requirements. However, facility fees become questionable when a hospital acquires a physician practice, changes nothing about the office location or staff, and begins adding facility fees to every visit. Several states, including Colorado, Connecticut, Maine, New York, and Ohio, limit facility fees or require disclosure in certain outpatient settings.",
         },
         {
             "q": "How can I avoid paying a facility fee?",
@@ -117,7 +117,7 @@ register("hospital-facility-fees-explained", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>State laws are catching up.</strong> Colorado, Connecticut, Indiana, Maine, New York, Ohio, Oregon, and Texas have passed laws requiring hospitals to disclose facility fees before scheduled visits or restricting facility fee billing for off-campus offices. Check whether your state has protections by searching your state name plus &ldquo;facility fee law&rdquo; at your state legislature&rsquo;s website.
+    <strong>State laws are catching up.</strong> <a href="https://www.cga.ct.gov/current/pub/chap_368v.htm" target="_blank" rel="noopener">Connecticut</a> bans facility fees for many clinic visits and requires written notice. <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2830*2" target="_blank" rel="noopener">New York</a> requires notice before the visit for a fee your insurance won&rsquo;t cover. <a href="https://leg.colorado.gov/bills/hb23-1215" target="_blank" rel="noopener">Colorado</a> bars billing you a facility fee for many preventive services. <a href="https://codes.ohio.gov/ohio-revised-code/section-4743.09" target="_blank" rel="noopener">Ohio</a> bars them for telehealth. <a href="https://legislature.maine.gov/statutes/22/title22sec1718-B.html" target="_blank" rel="noopener">Maine</a> requires health care offices to say whether they charge one. <a href="https://www.in.gov/health/cshcr/acute-and-continuing-care/hospital-site-of-service-billing-disputes" target="_blank" rel="noopener">Indiana</a> makes certain hospital-owned offices bill on the claim form doctors use. See our <a href="/guides/facility-fee-laws-by-state/">facility fee laws by state</a> guide. Check whether your state has protections by searching your state name plus &ldquo;facility fee law&rdquo; at your state legislature&rsquo;s website.
 </div>
 
 <h2 id="real-bill-example">4. Example bill: a cardiology visit with a facility fee</h2>
@@ -125,7 +125,8 @@ register("hospital-facility-fees-explained", {
 <p>Here&rsquo;s what a follow-up cardiology visit looks like when it&rsquo;s billed through a hospital outpatient department vs. what the same visit would cost at an independent cardiologist&rsquo;s office.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; St. Luke&rsquo;s Heart Center (Hospital Outpatient Dept.) &mdash; Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item">
         <span>99214 &mdash; Office visit, established patient, Level 4 (Professional fee &mdash; billed by cardiologist)</span>
         <span>$285.00</span>
@@ -238,18 +239,7 @@ register("hospital-facility-fees-explained", {
     <li>Report the billing practice to CMS if you believe the hospital does not meet provider-based billing requirements</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Facility fee removed after pre-visit disclosure failure</h3>
-    <p>A 45-year-old patient in Connecticut visited a dermatologist for a routine skin check. The office had been acquired by a hospital system six months earlier. She received a $180 professional fee from the dermatologist and a $540 facility fee from the hospital &mdash; for a 10-minute visit in the same office she&rsquo;d visited for years as an independent practice.</p>
-    <p>Connecticut law requires hospitals to provide written notice of facility fees before a scheduled outpatient visit. The patient had received no notice. She submitted a written dispute citing the state law, and the hospital waived the $540 facility fee entirely. <strong>Savings: $540.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Facility fee reduced by 60% using Medicare comparison</h3>
-    <p>A 62-year-old man in Texas received a $925 facility fee for a follow-up visit with his pulmonologist at a hospital-owned clinic (CPT 99213, Level 3 established patient visit). The Medicare facility rate for 99213 is approximately $115. He called the billing department, cited the Medicare rate, and asked for a &ldquo;fair rate adjustment.&rdquo; The hospital reduced the facility fee to $370, a 60% reduction. <strong>Savings: $555.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -266,7 +256,7 @@ register("hospital-facility-fees-explained", {
 
     <div class="faq-item">
         <h3>Are facility fees legal?</h3>
-        <p>Yes, facility fees are legal when billed by a hospital outpatient department that meets CMS provider-based billing requirements. However, facility fees become questionable when a hospital acquires a physician practice, changes nothing about the office, and begins adding facility fees to every visit. Several states &mdash; including Colorado, Connecticut, Indiana, Maine, and Ohio &mdash; have passed laws restricting or requiring disclosure of facility fees.</p>
+        <p>Yes, facility fees are legal when billed by a hospital outpatient department that meets CMS provider-based billing requirements. However, facility fees become questionable when a hospital acquires a physician practice, changes nothing about the office, and begins adding facility fees to every visit. Several states &mdash; including Colorado, Connecticut, Maine, New York, and Ohio &mdash; limit facility fees or require disclosure.</p>
     </div>
 
     <div class="faq-item">
@@ -290,9 +280,14 @@ register("hospital-facility-fees-explained", {
 <ul class="sources-list">
     <li><a href="https://www.medpac.gov/document/march-2023-report-to-the-congress-medicare-payment-policy/" target="_blank" rel="noopener">MedPAC &mdash; March 2023 Report to Congress: Medicare Payment Policy (Chapter on Hospital Outpatient Payment)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS &mdash; Hospital Outpatient Prospective Payment System (OPPS) Overview and Rate Tables</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/understanding-facility-fees-in-health-care/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Understanding Facility Fees in Health Care</a></li>
+    <li><a href="https://www.kff.org/medicare/five-things-to-know-about-medicare-site-neutral-payment-reforms/" target="_blank" rel="noopener">KFF: Five Things to Know About Medicare Site-Neutral Payment Reforms</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Good Faith Estimate and Patient-Provider Dispute Resolution</a></li>
-    <li><a href="https://www.physicianadvocacyinstitute.org/PAI-Research/Physician-Employment-Trends" target="_blank" rel="noopener">Physicians Advocacy Institute &mdash; Physician Employment Trends and Hospital Consolidation Data</a></li>
+    <li><a href="https://www.cga.ct.gov/current/pub/chap_368v.htm" target="_blank" rel="noopener">Connecticut General Statutes 19a-508c</a></li>
+    <li><a href="https://newyork.public.law/laws/n.y._public_health_law_section_2830*2" target="_blank" rel="noopener">New York Public Health Law 2830</a></li>
+    <li><a href="https://leg.colorado.gov/bills/hb23-1215" target="_blank" rel="noopener">Colorado HB23-1215 &mdash; Hospital facility fees</a></li>
+    <li><a href="https://codes.ohio.gov/ohio-revised-code/section-4743.09" target="_blank" rel="noopener">Ohio Revised Code 4743.09</a></li>
+    <li><a href="https://legislature.maine.gov/statutes/22/title22sec1718-B.html" target="_blank" rel="noopener">Maine Title 22, section 1718-B</a></li>
+    <li><a href="https://www.in.gov/health/cshcr/acute-and-continuing-care/hospital-site-of-service-billing-disputes" target="_blank" rel="noopener">Indiana Department of Health &mdash; Site-of-service billing disputes</a></li>
 </ul>
 """,
 })

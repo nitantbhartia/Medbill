@@ -28,7 +28,7 @@ register("how-much-does-blood-test-cost", {
         },
         {
             "q": "Can I order blood tests without a doctor?",
-            "a": "Yes, in most states. Direct-to-consumer lab services like Walk-In Lab, Ulta Lab Tests, and Request A Test let you order blood work online, visit a local draw site, and receive results in 1-3 days. Prices are typically 50-80% less than hospital pricing. Some states (New York, New Jersey, Rhode Island) restrict direct-to-consumer lab ordering and require a physician's order.",
+            "a": "Yes, in most states. Direct-to-consumer lab services like Walk-In Lab, Ulta Lab Tests, and Request A Test let you order blood work online, visit a local draw site, and receive results in 1-3 days. Prices are typically 50-80% less than hospital pricing. Some states, such as New York and Maryland, generally require an order from a doctor or other authorized person.",
         },
     ],
     "body": f"""
@@ -43,7 +43,6 @@ register("how-much-does-blood-test-cost", {
         <li><a href="#insurance-coverage">Insurance coverage and preventive screening rules</a></li>
         <li><a href="#free-tests">When blood tests are free under the ACA</a></li>
         <li><a href="#save-money">5 ways to save on blood work</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -115,15 +114,6 @@ register("how-much-does-blood-test-cost", {
 
 <p><strong>Volume economics.</strong> Quest Diagnostics processes over <strong>500 million tests per year</strong> across dedicated lab facilities optimized for throughput. Their cost per test is a fraction of a hospital lab that processes a few hundred tests daily alongside patient care. This scale advantage gets passed to consumers in the form of lower pricing.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Same test, 17x price difference</h3>
-    <p><strong>Situation:</strong> Maria needed a comprehensive metabolic panel (CPT 80053) and CBC (CPT 85025) as part of an annual physical. Her doctor&rsquo;s office sent the order to the affiliated hospital outpatient lab without asking her preference.</p>
-    <p><strong>Hospital bill:</strong> CMP: $420. CBC: $185. Total: <strong>$605</strong>.</p>
-    <p><strong>What she would have paid at Quest (self-pay):</strong> CMP: $29. CBC: $17. Total: <strong>$46</strong>.</p>
-    <p><strong>Difference: $559</strong>&mdash;for identical tests processed on the same type of analyzer. Maria called the hospital, asked for the self-pay rate, and negotiated the bill down to $180. She now asks her doctor to route all lab orders to Quest. <strong>Annual savings: $1,200+.</strong></p>
-</div>
 
 <h2 id="insurance-coverage">4. Insurance coverage and preventive screening rules</h2>
 
@@ -162,12 +152,6 @@ register("how-much-does-blood-test-cost", {
 
 <p>If you were charged for a preventive blood test, the problem is usually one of two things: the visit was coded as diagnostic instead of preventive, or the lab is out-of-network. Both are fixable. Call your doctor&rsquo;s billing office to request a coding correction, or call your insurer to dispute the charge.</p>
 
-<div class="case-study">
-    <h3>Case study: Preventive lab work billed as diagnostic&mdash;$340 overcharge</h3>
-    <p><strong>Situation:</strong> James, age 50, went for his annual physical. His doctor ordered routine blood work including a CBC, CMP, and lipid panel as part of the preventive exam. Three weeks later, James received a bill for $340.</p>
-    <p><strong>What went wrong:</strong> The doctor&rsquo;s office coded the visit as a diagnostic visit (ICD-10 code R73.09, &ldquo;abnormal glucose&rdquo;) instead of a preventive visit (Z00.00) because James had borderline glucose on his previous labs. This turned the entire panel from preventive (free) to diagnostic (subject to his $2,500 deductible).</p>
-    <p><strong>Resolution:</strong> James called the doctor&rsquo;s office and asked them to recode the visit as a preventive exam with incidental findings. The office resubmitted the claim with the preventive diagnosis code. Insurance reprocessed it as preventive screening. <strong>New patient cost: $0. Savings: $340.</strong></p>
-</div>
 
 <h2 id="save-money">6. Five ways to save on blood work</h2>
 
@@ -183,13 +167,6 @@ register("how-much-does-blood-test-cost", {
     <strong>Bottom line:</strong> The biggest single savings move is switching from a hospital outpatient lab to an independent lab. For a patient who gets blood work twice a year, this change alone saves $500&ndash;$2,000 annually&mdash;with zero difference in test quality or accuracy.
 </div>
 
-<div class="case-study">
-    <h3>Case study: $2,800 lab bill reduced to $90</h3>
-    <p><strong>Situation:</strong> Priya, uninsured, visited an urgent care clinic for fatigue. The doctor ordered a battery of blood tests: CBC, CMP, lipid panel, TSH, free T4, vitamin D, ferritin, and hemoglobin A1C. The urgent care sent the labs to a hospital outpatient facility.</p>
-    <p><strong>Total bill: $2,800</strong> for eight tests. The Medicare rate for all eight tests combined: <strong>$163</strong>.</p>
-    <p><strong>What Priya did:</strong> She called the hospital billing department and requested the self-pay discount. They offered 50% off: $1,400. She then cited the Medicare rates for each test and asked to pay the Medicare rate plus a 50% margin. The hospital agreed to <strong>$245</strong>. Finally, she set up the same tests through Walk-In Lab for future monitoring at <strong>$90 total</strong>.</p>
-    <p><strong>Lesson:</strong> Never accept the first number on a hospital lab bill. The Chargemaster price has no relationship to the actual cost of the test. Negotiate using Medicare rates as your benchmark.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -216,18 +193,18 @@ register("how-much-does-blood-test-cost", {
 
     <div class="faq-item">
         <h3>Can I order blood tests without a doctor?</h3>
-        <p>Yes, in most states. Direct-to-consumer services like Walk-In Lab, Ulta Lab Tests, and Request A Test let you order blood work online at pre-negotiated cash prices. You visit a local Quest or LabCorp draw site and receive results in 1&ndash;3 days. Prices are 50&ndash;80% below hospital rates. Note: New York, New Jersey, and Rhode Island restrict direct-to-consumer ordering and require a physician&rsquo;s order.</p>
+        <p>Yes, in most states. Direct-to-consumer services like Walk-In Lab, Ulta Lab Tests, and Request A Test let you order blood work online at pre-negotiated cash prices. You visit a local Quest or LabCorp draw site and receive results in 1&ndash;3 days. Prices are 50&ndash;80% below hospital rates. Note: <a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-58-1.7" target="_blank" rel="noopener">New York</a> and <a href="https://www.law.cornell.edu/regulations/maryland/COMAR-10-10-06-02" target="_blank" rel="noopener">Maryland</a> generally require an order from a doctor or other authorized person.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory" target="_blank" rel="noopener noreferrer">CMS Clinical Laboratory Fee Schedule (2026)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs" target="_blank" rel="noopener">CMS: Clinical Laboratory Fee Schedule</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener noreferrer">HealthCare.gov: Preventive Care Benefits</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics" target="_blank" rel="noopener noreferrer">U.S. Preventive Services Task Force: Recommended Screenings</a></li>
-    <li><a href="https://www.gao.gov/products/gao-14-131" target="_blank" rel="noopener noreferrer">GAO: Medicare Lab Test Payment Rates</a></li>
-    <li><a href="https://kffhealthnews.org/news/article/hospital-outpatient-lab-tests-expensive/" target="_blank" rel="noopener noreferrer">KFF Health News: Hospital Outpatient Labs Among the Priciest</a></li>
+    <li><a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-58-1.7" target="_blank" rel="noopener">New York 10 NYCRR 58-1.7</a></li>
+    <li><a href="https://www.law.cornell.edu/regulations/maryland/COMAR-10-10-06-02" target="_blank" rel="noopener">Maryland COMAR 10.10.06.02</a></li>
 </ul>
 """,
 })

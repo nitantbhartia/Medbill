@@ -200,43 +200,9 @@ register("medical-billing-errors-statistics-2026", {
 
 <h2 id="financial-impact">5. What an error can cost</h2>
 
-<p>The cost depends on the line that is wrong. A duplicate lab test may add a small amount, while a wrong surgery or visit code can change the bill by hundreds or thousands of dollars. These examples show how that works.</p>
+<p>The cost depends on the line that is wrong. A duplicate lab test may add a small amount, while a wrong surgery or visit code can change the bill by hundreds or thousands of dollars.</p>
 
-<h3>Case study: ER visit for a child&rsquo;s broken arm</h3>
-
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>The Carter family &mdash; Austin, Texas</h3>
-    <p>Their 8-year-old fell off a swing and broke her forearm. The ER visit included an X-ray (CPT 73060), a splint application (CPT 29125), and a prescription for ibuprofen. Time in the ER: 2 hours. Clinical complexity: straightforward, no surgery needed.</p>
-    <p><strong>Billed:</strong> CPT 99285 (Level 5 ER visit) at $4,200, plus X-ray at $380 and splint at $520. <strong>Total: $5,100.</strong></p>
-    <p><strong>What it should have been:</strong> A simple fracture with an X-ray and a splint is consistent with a Level 3 ER visit (CPT 99283). At the hospital&rsquo;s own pricing, Level 3 would have been $1,400 instead of $4,200.</p>
-    <p><strong>After dispute:</strong> The family requested a coding review citing the clinical complexity criteria. The hospital downgraded to Level 4 (CPT 99284, $2,800). <strong>Savings: $1,400 on the ER visit charge alone.</strong> Their out-of-pocket share dropped from $1,530 to $1,110 after insurance adjustments.</p>
-</div>
-
-<h3>Case study: knee surgery with duplicate charges</h3>
-
-<div class="case-study">
-    <h3>Maria S. &mdash; Columbus, Ohio</h3>
-    <p>Maria had an arthroscopic knee surgery (CPT 29881, Medicare rate: $458) at an in-network surgery center. The total bill was $18,400. When she requested an itemized statement, she found:</p>
-    <ul>
-        <li>The surgical procedure was billed twice on the same date &mdash; <strong>duplicate charge of $3,200</strong></li>
-        <li>IV ketorolac was billed for 6 units when her medical record showed 2 were administered &mdash; <strong>overcharge of $340</strong></li>
-        <li>A cardiology consultation appeared on the bill, but Maria has no cardiac history and no cardiologist visited her &mdash; <strong>phantom charge of $580</strong></li>
-    </ul>
-    <p><strong>Total errors: $4,120.</strong> Maria called the billing department with each item listed by date and CPT code. The duplicate and phantom charges were removed immediately. The medication quantity was corrected. Her out-of-pocket responsibility dropped from <strong>$4,600 to $2,980</strong>.</p>
-</div>
-
-<h3>Case study: lab bills after a routine physical</h3>
-
-<div class="case-study">
-    <h3>James T. &mdash; Denver, Colorado</h3>
-    <p>James had an annual physical with routine bloodwork: a comprehensive metabolic panel (CPT 80053) and a lipid panel (CPT 80061). Both are standard preventive screenings covered at 100% under the ACA with no patient cost-sharing.</p>
-    <p><strong>Billed:</strong> The lab coded the visit as a diagnostic visit (ICD-10 code R73.09, abnormal glucose) rather than a preventive visit (ICD-10 Z00.00, routine exam). This caused his insurance to apply the charges to his deductible instead of covering them at 100%. <strong>Result: a $480 bill for tests that should have cost $0.</strong></p>
-    <p><strong>After dispute:</strong> James called the lab and asked for the diagnosis code to be corrected to the preventive code. The claim was reprocessed, and his bill was <strong>reduced to $0</strong>.</p>
-</div>
-
-<p>In each example, the fix started with one specific line on an itemized bill. Use our <a href="/calculator">calculator</a> to check the Medicare rate for any CPT code on your bill.</p>
+<p>A dispute works best when it names one specific line on an itemized bill. Use our <a href="/calculator">calculator</a> to check the Medicare rate for any CPT code on your bill.</p>
 
 {_embed(mode="cost", title="Look up any procedure cost", subtitle="Enter a CPT code to see what Medicare pays in your area.", height="380")}
 
@@ -248,7 +214,7 @@ register("medical-billing-errors-statistics-2026", {
 
 <p>Call the billing department and request an itemized bill with CPT codes. A summary showing only &ldquo;Lab Services: $1,200&rdquo; is not enough. You need every individual charge on its own line with the CPT or HCPCS code, date, description, quantity, and dollar amount.</p>
 
-<div class="key-takeaway"><strong>Federal law gives you the right</strong> to an itemized statement. If the billing department resists, cite the No Surprises Act requirement for good-faith estimates and itemized billing. For a full walkthrough, see our guide on <a href="/guides/how-to-read-your-medical-bill/">how to read your medical bill</a>.</div>
+<div class="key-takeaway"><strong>Ask for an itemized statement.</strong> HIPAA gives you the right to copies of your billing records, and many states also require an itemized bill. For a full walkthrough, see our guide on <a href="/guides/how-to-read-your-medical-bill/">how to read your medical bill</a>.</div>
 
 <h3>Step 2: Compare to your Explanation of Benefits</h3>
 

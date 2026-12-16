@@ -6,7 +6,7 @@ register("wrong-info-hospital-bill-claim-denied", {
     "title": "Claim Denied for a Typo? Fix Wrong Name, DOB or Member ID",
     "meta_description": "A wrong name, birth date or member ID can stop an insurance claim cold. See where the error hides, who fixes it, and what to say to get it resubmitted.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -313,7 +313,6 @@ May I have your name and a reference number for this call?
     <li><a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c01.pdf" target="_blank" rel="noopener">CMS &mdash; Medicare Claims Processing Manual, Chapter 1: General Billing Requirements (incomplete or invalid claims, section 80.3)</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c25.pdf" target="_blank" rel="noopener">CMS &mdash; Medicare Claims Processing Manual, Chapter 25: Completing and Processing the Form CMS-1450 (UB-04)</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c26pdf.pdf" target="_blank" rel="noopener">CMS &mdash; Medicare Claims Processing Manual, Chapter 26: Completing and Processing Form CMS-1500</a></li>
-    <li><a href="https://www.cms.gov/outreach-and-education/mln/wbt/mln4462429-mln-wbt-1500/1500/lesson04/15/index.html" target="_blank" rel="noopener">CMS MLN &mdash; CMS-1500: Key Patient and Claim Information</a></li>
     <li><a href="https://med.noridianmedicare.com/web/jeb/topics/claim-submission/instructions-02-12" target="_blank" rel="noopener">Noridian Medicare (JE Part B) &mdash; CMS-1500 Claim Form Instructions</a></li>
     <li><a href="https://x12.org/codes/claim-adjustment-reason-codes" target="_blank" rel="noopener">X12 &mdash; Claim Adjustment Reason Codes</a></li>
     <li><a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/subpart-C/section-424.44" target="_blank" rel="noopener">eCFR &mdash; 42 CFR 424.44, Time limits for filing claims</a></li>

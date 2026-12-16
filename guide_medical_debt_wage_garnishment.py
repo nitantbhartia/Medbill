@@ -16,7 +16,7 @@ register("medical-debt-wage-garnishment", {
         },
         {
             "q": "How much of my paycheck can be garnished for medical debt?",
-            "a": "Federal law (the Consumer Credit Protection Act) limits wage garnishment to the lesser of 25% of your disposable earnings or the amount by which your weekly disposable earnings exceed 30 times the federal minimum wage ($7.25/hour, so $217.50/week). Many states set lower limits. For example, Texas and Pennsylvania generally prohibit wage garnishment for medical debt entirely. Your employer will receive the garnishment order and withhold the amount automatically from your paycheck.",
+            "a": "Federal law limits wage garnishment to the lesser of 25% of your disposable earnings or the amount of your weekly disposable earnings over 30 times the federal minimum wage ($217.50 a week). If you take home $217.50 a week or less, nothing can be taken. Many states protect more. Texas and Pennsylvania do not allow wage garnishment for medical bills. New York does not allow it when a hospital or licensed health professional won the judgment.",
         },
         {
             "q": "Can they garnish my Social Security or disability payments?",
@@ -24,11 +24,11 @@ register("medical-debt-wage-garnishment", {
         },
         {
             "q": "What states don&rsquo;t allow wage garnishment for medical debt?",
-            "a": "Texas, Pennsylvania, North Carolina, and South Carolina have the strongest protections and generally prohibit or severely limit wage garnishment for consumer debts like medical bills. Several other states including New York, Florida, and California have exemptions that protect low-income earners from garnishment even when a judgment exists. Check your state&rsquo;s specific laws, as protections vary in scope and application.",
+            "a": "Texas, Pennsylvania and South Carolina protect wages from garnishment for ordinary debts, including most medical bills. North Carolina courts generally do not order it either, with an exception for some public ambulance bills. Maine bars it for medical debt. Delaware bars it for hospitals and their collectors, and New York bars it on judgments won by hospitals and health professionals. New Jersey bars it for medical debt if your income is below 600% of the federal poverty level. Other states, such as California, Florida, Illinois and Washington, protect more than federal law does.",
         },
         {
             "q": "How long does it take for a hospital to garnish my wages?",
-            "a": "The process from first unpaid bill to actual wage garnishment typically takes 6 to 18 months. The hospital usually waits 90&ndash;180 days before sending the debt to collections, then the collector may attempt to collect for several more months before filing a lawsuit. After the lawsuit is filed, you have 20&ndash;30 days to respond. If a judgment is entered, the creditor must then obtain a separate garnishment order. Each step takes time, giving you opportunities to negotiate, settle, or raise defenses.",
+            "a": "The process from first unpaid bill to actual wage garnishment typically takes 6 to 18 months. The hospital usually waits 90&ndash;180 days before sending the debt to collections, then the collector may attempt to collect for several more months before filing a lawsuit. After you are served with a lawsuit, you usually have 14 to 30 days to respond. The summons gives your deadline. If a judgment is entered, the creditor must then obtain a separate garnishment order. Each step takes time, giving you opportunities to negotiate, settle, or raise defenses.",
         },
         {
             "q": "Can I stop a wage garnishment that has already started?",
@@ -64,7 +64,7 @@ register("medical-debt-wage-garnishment", {
     <li><strong>Unpaid bill (Day 0).</strong> You receive a hospital bill and don&rsquo;t pay it &mdash; or pay only part of it. The hospital&rsquo;s billing department typically sends 2&ndash;3 notices over 60&ndash;90 days.</li>
     <li><strong>Sent to collections (Day 90&ndash;180).</strong> The hospital either assigns the debt to a collection agency or sells it to a debt buyer. The collector begins calling and sending letters.</li>
     <li><strong>Lawsuit filed (Month 6&ndash;12).</strong> If the collector cannot resolve the debt through calls and letters, they may file a lawsuit in civil court. You are served with a summons and complaint.</li>
-    <li><strong>Judgment entered (Month 7&ndash;14).</strong> If you don&rsquo;t respond within 20&ndash;30 days, the court enters a <strong>default judgment</strong>. If you do respond, the case proceeds to trial or settlement.</li>
+    <li><strong>Judgment entered (Month 7&ndash;14).</strong> If you don&rsquo;t respond by the deadline on the summons (often 14&ndash;30 days), the court enters a <strong>default judgment</strong>. If you do respond, the case proceeds to trial or settlement.</li>
     <li><strong>Garnishment order issued (Month 8&ndash;18).</strong> With a judgment in hand, the creditor petitions the court for a wage garnishment order. The order is sent directly to your employer.</li>
     <li><strong>Wages garnished.</strong> Your employer withholds the court-ordered amount from each paycheck and sends it to the creditor until the judgment is satisfied.</li>
 </ol>
@@ -75,7 +75,7 @@ register("medical-debt-wage-garnishment", {
 
 <h2 id="federal-limits">2. Federal limits on wage garnishment</h2>
 
-<p>The <strong>Consumer Credit Protection Act (CCPA), Title III</strong>, sets the maximum amount that can be garnished from your wages for any consumer debt, including medical bills. These are federal minimums &mdash; your state may offer more protection.</p>
+<p>The <strong>Consumer Credit Protection Act (CCPA), Title III</strong>, sets the maximum amount that can be garnished from your wages for any consumer debt, including medical bills. This is the federal limit (<a href="https://www.law.cornell.edu/uscode/text/15/1673" target="_blank" rel="noopener">15 U.S.C. &sect; 1673</a>). Your state may protect more.</p>
 
 <p><strong>The federal formula:</strong></p>
 
@@ -110,29 +110,34 @@ register("medical-debt-wage-garnishment", {
 
 <h2 id="state-protections">3. State-by-state protections</h2>
 
-<p>Many states offer protections that go beyond the federal minimum. Some states prohibit wage garnishment for consumer debts like medical bills entirely, while others set lower garnishment limits or higher income exemptions.</p>
+<p>Many states offer protections that go beyond the federal minimum. Some states do not allow wage garnishment for medical bills at all, while others set lower garnishment limits or higher income exemptions.</p>
 
 <table>
     <thead>
         <tr><th>State</th><th>Wage garnishment rule for medical debt</th><th>Protection level</th></tr>
     </thead>
     <tbody>
-        <tr><td>Texas</td><td>Wages <strong>cannot be garnished</strong> for consumer debts including medical bills (Texas Constitution, Art. 16, &sect;28)</td><td>Strong</td></tr>
-        <tr><td>Pennsylvania</td><td>Wages <strong>cannot be garnished</strong> for most consumer debts; exceptions for taxes, child support, student loans, and landlord judgments only</td><td>Strong</td></tr>
-        <tr><td>South Carolina</td><td>Wages <strong>cannot be garnished</strong> for consumer debts (S.C. Code &sect;37-5-104)</td><td>Strong</td></tr>
-        <tr><td>North Carolina</td><td>Wages <strong>cannot be garnished</strong> for consumer debts (N.C. Gen. Stat. &sect;1-362)</td><td>Strong</td></tr>
-        <tr><td>Florida</td><td>Head of household earning $750/week or less is <strong>fully exempt</strong>; others limited to 25% under federal rules</td><td>Moderate</td></tr>
-        <tr><td>New York</td><td>Garnishment limited to 10% of gross wages or 25% of disposable earnings minus 30&times; minimum wage, whichever is less; income below $450/week ($487.50 in NYC) fully exempt</td><td>Moderate</td></tr>
-        <tr><td>California</td><td>Garnishment limited to lesser of 25% of disposable earnings or amount above 40&times; state minimum wage ($16.50/hr &times; 40 = $660/week); lower-income earners are exempt</td><td>Moderate</td></tr>
-        <tr><td>Illinois</td><td>Garnishment limited to lesser of 15% of gross wages or amount by which disposable earnings exceed 45&times; state minimum wage</td><td>Moderate</td></tr>
-        <tr><td>Ohio</td><td>Federal limits apply (25% of disposable earnings); minimum wage earners are exempt</td><td>Standard</td></tr>
-        <tr><td>Georgia</td><td>Garnishment limited to 25% of disposable earnings; no additional state protections beyond federal law</td><td>Standard</td></tr>
+        <tr><td>Texas</td><td>Wages <strong>cannot be garnished</strong> for medical bills. The exceptions are court-ordered child support and spousal maintenance (<a href="https://tcss.legis.texas.gov/resources/CN/htm/CN.16.htm" target="_blank" rel="noopener">Texas Constitution, Art. 16, &sect; 28</a>)</td><td>Strong</td></tr>
+        <tr><td>Pennsylvania</td><td>Wages <strong>cannot be garnished</strong> for medical bills while your employer holds them. There is a short list of exceptions, such as support and some landlord judgments (<a href="https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/42/00.081.027.000..HTM" target="_blank" rel="noopener">42 Pa.C.S. &sect; 8127</a>)</td><td>Strong</td></tr>
+        <tr><td>South Carolina</td><td>Pay for your personal work <strong>cannot be taken</strong> to satisfy a judgment (<a href="https://www.scstatehouse.gov/code/t15c039.php" target="_blank" rel="noopener">S.C. Code &sect; 15-39-410</a>)</td><td>Strong</td></tr>
+        <tr><td>North Carolina</td><td>Courts generally <strong>do not order wage withholding</strong> for <a href="https://www.labor.nc.gov/workplace-rights/employee-rights-regarding-time-worked-and-wages-earned/garnishments-north-carolina" target="_blank" rel="noopener">personal debts</a>; some public ambulance bills are an exception. You can ask the court to protect pay from the last 60 days that your family needs (<a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-362.html" target="_blank" rel="noopener">N.C. Gen. Stat. &sect; 1-362</a>)</td><td>Strong</td></tr>
+        <tr><td>New York</td><td><strong>No wage garnishment</strong> on a medical debt judgment won by a hospital or licensed health professional (<a href="https://www.nysenate.gov/legislation/laws/CVP/5231" target="_blank" rel="noopener">CPLR 5231</a>). Other creditors face limits of 10% of gross pay or 25% of disposable pay</td><td>Strong</td></tr>
+        <tr><td>Maine</td><td><strong>No wage garnishment</strong> for medical debt (<a href="https://legislature.maine.gov/statutes/9-A/title9-Asec5-116-A.html" target="_blank" rel="noopener">9-A M.R.S. &sect; 5-116-A</a>)</td><td>Strong</td></tr>
+        <tr><td>Delaware</td><td>Hospitals and other large health facilities, and their collectors, <strong>cannot garnish wages</strong> (<a href="https://delcode.delaware.gov/title6/c025j/index.html" target="_blank" rel="noopener">6 Del. C. ch. 25J</a>)</td><td>Strong</td></tr>
+        <tr><td>New Jersey</td><td><strong>No wage garnishment</strong> for medical debt if your income is below 600% of the federal poverty level (<a href="https://pub.njleg.gov/Bills/2024/PL24/48_.HTM" target="_blank" rel="noopener">P.L. 2024, c. 48</a>)</td><td>Strong</td></tr>
+        <tr><td>Virginia</td><td>None if you <a href="https://law.lis.virginia.gov/vacode/59.1-612/" target="_blank" rel="noopener">qualify for the hospital&rsquo;s financial aid</a>. Otherwise the lesser of 25% of disposable pay or the amount over 40&times; the state or federal minimum wage, whichever is higher (<a href="https://law.lis.virginia.gov/vacode/34-29/" target="_blank" rel="noopener">Va. Code &sect; 34-29</a>)</td><td>Moderate</td></tr>
+        <tr><td>Florida</td><td>A head of family keeps all pay up to $750 a week, and pay above that unless they agreed to garnishment in writing (<a href="https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0222/Sections/0222.11.html" target="_blank" rel="noopener">Fla. Stat. &sect; 222.11</a>). Others follow the federal limit</td><td>Moderate</td></tr>
+        <tr><td>California</td><td>Lesser of 20% of disposable pay or 40% of the amount over 48&times; the state or local minimum wage (<a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=706.050" target="_blank" rel="noopener">Code Civ. Proc. &sect; 706.050</a>)</td><td>Moderate</td></tr>
+        <tr><td>Washington</td><td>The greater of 80% of disposable pay or 35&times; the state minimum wage is safe from consumer debt (<a href="https://app.leg.wa.gov/RCW/default.aspx?cite=6.27.150" target="_blank" rel="noopener">RCW 6.27.150</a>)</td><td>Moderate</td></tr>
+        <tr><td>Illinois</td><td>Lesser of 15% of gross pay or the amount of disposable pay over 45&times; the state or federal minimum wage, whichever is higher (<a href="https://www.ilga.gov/Documents/legislation/ilcs/documents/073500050K12-803.htm" target="_blank" rel="noopener">735 ILCS 5/12-803</a>)</td><td>Moderate</td></tr>
+        <tr><td>Ohio</td><td>Same as federal: 75% of disposable pay or 30&times; the federal minimum wage is protected, whichever is more (<a href="https://codes.ohio.gov/ohio-revised-code/section-2329.66" target="_blank" rel="noopener">ORC &sect; 2329.66</a>)</td><td>Standard</td></tr>
+        <tr><td>Georgia</td><td>Same as federal for most debts: lesser of 25% of disposable pay or the amount over $217.50 a week (<a href="https://gov.georgia.gov/document/2020-signed-legislation/sb-443/download" target="_blank" rel="noopener">O.C.G.A. &sect; 18-4-5</a>)</td><td>Standard</td></tr>
     </tbody>
 </table>
 
 <p><em>Note: State garnishment laws are subject to legislative changes. Check your state&rsquo;s current statutes or consult a consumer attorney for specific advice.</em></p>
 
-<p><strong>If you live in Texas, Pennsylvania, South Carolina, or North Carolina:</strong> Your wages generally cannot be garnished for medical debt. However, a judgment creditor may still be able to levy your bank account or place a lien on your property (rules vary by state). Having judgment-proof income does not mean the collector won&rsquo;t file a lawsuit &mdash; it means they have limited ability to enforce the judgment through wage garnishment.</p>
+<p><strong>If your state bars wage garnishment for medical debt:</strong> You may still be sued. However, a judgment creditor may still be able to levy your bank account or place a lien on your property (rules vary by state). Having judgment-proof income does not mean the collector won&rsquo;t file a lawsuit &mdash; it means they have limited ability to enforce the judgment through wage garnishment.</p>
 
 <h2 id="timeline">4. Timeline: from first bill to garnishment</h2>
 
@@ -165,7 +170,7 @@ register("medical-debt-wage-garnishment", {
             <td>Lawsuit filed</td>
             <td>6&ndash;12 months</td>
             <td>Summons and complaint delivered to your home</td>
-            <td><strong>File an Answer within 20&ndash;30 days</strong> &mdash; do not ignore. See <a href="/guides/sued-for-medical-debt/">how to respond</a></td>
+            <td><strong>File an Answer by the deadline on the summons</strong> &mdash; do not ignore. See <a href="/guides/sued-for-medical-debt/">how to respond</a></td>
         </tr>
         <tr>
             <td>Judgment entered</td>
@@ -190,7 +195,7 @@ register("medical-debt-wage-garnishment", {
 
 <h2 id="respond-to-lawsuit">5. How to respond to a medical debt lawsuit</h2>
 
-<p>If you receive a summons, your response in the next 20&ndash;30 days determines whether a judgment is entered against you. Many medical debt lawsuits end in default judgment because the patient never responds. Do not be one of them.</p>
+<p>If you receive a summons, your response by the deadline (often 14&ndash;30 days) determines whether a judgment is entered against you. Many medical debt lawsuits end in default judgment because the patient never responds. Do not be one of them.</p>
 
 <h3>Step 1: Read the summons and complaint carefully</h3>
 
@@ -226,7 +231,7 @@ register("medical-debt-wage-garnishment", {
 
 <h3>2. File a hardship exemption</h3>
 
-<p>Even after a judgment is entered, most states allow you to claim a hardship exemption if garnishment would leave you unable to pay for basic necessities (rent, food, utilities, medical care). File a claim of exemption with the court and provide documentation of your income and essential expenses. A judge will decide whether to reduce or eliminate the garnishment.</p>
+<p>Even after a judgment, some states let you claim a hardship exemption if garnishment would leave you unable to pay for basic necessities (rent, food, utilities, medical care). File a claim of exemption with the court and provide documentation of your income and essential expenses. A judge will decide whether to reduce or eliminate the garnishment.</p>
 
 <h3>3. Settle the judgment</h3>
 
@@ -276,7 +281,7 @@ register("medical-debt-wage-garnishment", {
 
 <p>You can file a claim of exemption with the court at any time during garnishment. Common grounds include:</p>
 <ul>
-    <li><strong>Head of household exemption</strong> &mdash; many states protect the primary earner who supports dependents</li>
+    <li><strong>Head of household exemption</strong> &mdash; some states, such as Florida, protect the main earner who supports dependents</li>
     <li><strong>Low income exemption</strong> &mdash; if your income is at or near the minimum wage, all or most of it may be exempt</li>
     <li><strong>Undue hardship</strong> &mdash; if garnishment prevents you from meeting basic needs (rent, food, utilities, medical care for you or your family)</li>
 </ul>
@@ -316,7 +321,7 @@ register("medical-debt-wage-garnishment", {
 
     <div class="faq-item">
         <h3>How much of my paycheck can be garnished for medical debt?</h3>
-        <p>Under federal law, the maximum is the lesser of 25% of your disposable earnings or the amount exceeding 30 times the federal minimum wage ($217.50/week). If you earn $217.50/week or less in disposable income, your wages cannot be garnished at all. Many states set lower limits &mdash; Texas, Pennsylvania, South Carolina, and North Carolina generally prohibit wage garnishment for medical debt entirely.</p>
+        <p>Federal law limits wage garnishment to the lesser of 25% of your disposable earnings or the amount of your weekly disposable earnings over 30 times the federal minimum wage ($217.50 a week). If you take home $217.50 a week or less, nothing can be taken. Many states protect more. Texas and Pennsylvania do not allow wage garnishment for medical bills. New York does not allow it when a hospital or licensed health professional won the judgment.</p>
     </div>
 
     <div class="faq-item">
@@ -326,7 +331,7 @@ register("medical-debt-wage-garnishment", {
 
     <div class="faq-item">
         <h3>What states don&rsquo;t allow wage garnishment for medical debt?</h3>
-        <p>Texas, Pennsylvania, South Carolina, and North Carolina generally prohibit wage garnishment for consumer debts including medical bills. Other states like Florida (head of household exemption), New York (higher income thresholds), California (40&times; state minimum wage floor), and Illinois (15% cap) provide significantly stronger protections than the federal minimum. See the state-by-state table above.</p>
+        <p>Texas, Pennsylvania and South Carolina protect wages from garnishment for ordinary debts, including most medical bills. North Carolina courts generally do not order it either, with an exception for some public ambulance bills. Maine bars it for medical debt. Delaware bars it for hospitals and their collectors, and New York bars it on judgments won by hospitals and health professionals. New Jersey bars it for medical debt if your income is below 600% of the federal poverty level. Other states, such as California, Florida, Illinois and Washington, protect more than federal law does.</p>
     </div>
 
     <div class="faq-item">
@@ -343,11 +348,16 @@ register("medical-debt-wage-garnishment", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.dol.gov/agencies/whd/garnishment" target="_blank" rel="noopener">U.S. Department of Labor: Consumer Credit Protection Act &mdash; Wage Garnishment (Title III)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/1673" target="_blank" rel="noopener">15 U.S.C. &sect; 1673: Federal Wage Garnishment Limit</a></li>
+    <li><a href="https://www.nysenate.gov/legislation/laws/CVP/5231" target="_blank" rel="noopener">New York CPLR 5231: Income Execution</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&sectionNum=706.050" target="_blank" rel="noopener">California Code of Civil Procedure &sect; 706.050</a></li>
+    <li><a href="https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/42/00.081.027.000..HTM" target="_blank" rel="noopener">Pennsylvania 42 Pa.C.S. &sect; 8127</a></li>
+    <li><a href="https://legislature.maine.gov/statutes/9-A/title9-Asec5-116-A.html" target="_blank" rel="noopener">Maine 9-A M.R.S. &sect; 5-116-A: Medical Debt</a></li>
+    <li><a href="https://www.dol.gov/agencies/whd/wage-garnishment" target="_blank" rel="noopener">U.S. Department of Labor: Wage Garnishment</a></li>
     <li><a href="https://www.consumerfinance.gov/ask-cfpb/can-a-debt-collector-garnish-my-bank-account-or-my-wages-en-1439/" target="_blank" rel="noopener">CFPB: Can a Debt Collector Garnish My Bank Account or My Wages?</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (FDCPA) &mdash; Full Text</a></li>
-    <li><a href="https://www.ssa.gov/deposit/GN-02410.htm" target="_blank" rel="noopener">Social Security Administration: Protection of Benefits from Garnishment and Levy</a></li>
-    <li><a href="https://www.nclc.org/issue/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection and Wage Garnishment Resources</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act (FDCPA) &mdash; Full Text</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/31/part-212" target="_blank" rel="noopener">31 CFR Part 212: Garnishment of Accounts Containing Federal Benefit Payments</a></li>
+    <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F &mdash; Debt Collection Final Rule</a></li>
 </ul>
 """,

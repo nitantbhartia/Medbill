@@ -36,7 +36,7 @@ register("hospital-financial-assistance-charity-care", {
         },
     ],
     "body": f"""
-<p class="lead">Every nonprofit hospital must have a written financial assistance policy, and many patients don&rsquo;t know they can apply. If you earn under $62,400 as an individual or $128,800 as a family of four, you may qualify for free or deeply discounted hospital care&mdash;even after you&rsquo;ve already received the bill. Financial assistance is a legal right at most hospitals, not a handout. Here&rsquo;s how to claim it.</p>
+<p class="lead">Every nonprofit hospital must have a written financial assistance policy, and many patients don&rsquo;t know they can apply. If you earn under $63,840 as an individual or $132,000 as a family of four, you may qualify for free or deeply discounted hospital care&mdash;even after you&rsquo;ve already received the bill. Financial assistance is a legal right at most hospitals, not a handout. Here&rsquo;s how to claim it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -47,7 +47,6 @@ register("hospital-financial-assistance-charity-care", {
         <li><a href="#how-to-apply">How to apply &mdash; step by step</a></li>
         <li><a href="#annotated-example">Annotated example: what a successful application looks like</a></li>
         <li><a href="#what-hospitals-dont-tell-you">What hospitals don&rsquo;t want you to know</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -83,9 +82,9 @@ register("hospital-financial-assistance-charity-care", {
         <tr><th>Income Level (% of FPL)</th><th>Individual Income (2026)</th><th>Family of 4 Income (2026)</th><th>Typical Assistance</th></tr>
     </thead>
     <tbody>
-        <tr><td>Below 200% FPL</td><td>Under $31,200</td><td>Under $64,400</td><td>100% free care &mdash; entire bill written off</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,200&ndash;$46,800</td><td>$64,400&ndash;$96,600</td><td>50&ndash;80% discount</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$46,800&ndash;$62,400</td><td>$96,600&ndash;$128,800</td><td>25&ndash;50% discount</td></tr>
+        <tr><td>Below 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% free care &mdash; entire bill written off</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>50&ndash;80% discount</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>25&ndash;50% discount</td></tr>
     </tbody>
 </table>
 
@@ -186,10 +185,11 @@ register("hospital-financial-assistance-charity-care", {
 
 <h2 id="annotated-example">5. Annotated example: what a successful application looks like</h2>
 
-<p>Here&rsquo;s a real-world example of how financial assistance works from start to finish. A patient had an emergency appendectomy (surgical removal of the appendix) and received this bill:</p>
+<p>Here&rsquo;s a made-up example of how financial assistance can work from start to finish. Say a patient has an emergency appendectomy (surgical removal of the appendix) and gets this bill:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Community Medical Center &mdash; Date of Service: 12/08/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 12/08/2025</div>
     <div class="line-item">
         <span>44960 &mdash; Appendectomy</span>
         <span>$18,400.00</span>
@@ -258,7 +258,7 @@ register("hospital-financial-assistance-charity-care", {
     <li>Payment plan: $467/month for 24 months, zero interest</li>
 </ul>
 
-<p>The patient saved <strong>$20,800</strong> by filling out a single application. The entire process took 22 days from submission to approval.</p>
+<p>In this made-up example, one application takes <strong>$20,800</strong> off the bill. Real discounts depend on the hospital&rsquo;s written policy.</p>
 
 <p>Want to see how your bill compares to Medicare rates before you apply? <a href="/scan">Upload your bill to BillKarma</a> for an instant audit.</p>
 
@@ -286,39 +286,14 @@ register("hospital-financial-assistance-charity-care", {
 
 <p>A denial is not the final answer. You can appeal with additional documentation, escalate to the patient advocate, or file a complaint with your state attorney general&rsquo;s consumer protection division. Hospitals take state AG inquiries seriously because they can trigger broader investigations into billing practices.</p>
 
-<h2 id="case-studies">7. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway">
     <strong>Want to know your hospital&rsquo;s track record before you apply?</strong> Our <a href="/hospitals/">hospital directory</a> includes transparency grades, average charity care spending, and reported income thresholds so you can walk into the process knowing what to expect.
 </div>
 
-<div class="case-study">
-    <h3>Case study 1: $45,000 hospital stay reduced to $9,000</h3>
-    <p><strong>Situation:</strong> A patient was hospitalized for 5 days with severe pneumonia, including 2 days in the ICU. Total bill: <strong>$45,000</strong>.</p>
-    <p><strong>Patient profile:</strong> Single individual earning $35,000/year (225% of FPL). Uninsured.</p>
-    <p><strong>Action:</strong> Applied for financial assistance at the nonprofit hospital. Income fell in the 200&ndash;300% FPL range, qualifying for an 80% discount under this hospital&rsquo;s policy.</p>
-    <p><strong>Result:</strong> Hospital wrote off $36,000 (80%). Remaining balance: $9,000, set up on a 24-month zero-interest payment plan ($375/month).</p>
-    <p><strong>Savings: $36,000.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study 2: $4,000 deductible reduced to $1,600 (insured patient)</h3>
-    <p><strong>Situation:</strong> A patient visited the ER for chest pain. Total bill: <strong>$8,200</strong>. Insurance covered $4,200, leaving the patient responsible for a $4,000 deductible.</p>
-    <p><strong>Patient profile:</strong> Married with two children, household income $52,000/year (335% of FPL). Had insurance through employer but with a $4,000 deductible.</p>
-    <p><strong>Action:</strong> Applied for financial assistance on the patient responsibility portion ($4,000). The hospital&rsquo;s policy offered a 60% discount for patients at 300&ndash;400% FPL.</p>
-    <p><strong>Result:</strong> Patient responsibility reduced from $4,000 to $1,600.</p>
-    <p><strong>Savings: $2,400.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study 3: $12,500 surgery bill completely eliminated</h3>
-    <p><strong>Situation:</strong> A patient needed outpatient surgery to repair a hernia. Total bill: <strong>$12,500</strong>.</p>
-    <p><strong>Patient profile:</strong> Single individual earning $24,000/year (154% of FPL). Uninsured.</p>
-    <p><strong>Action:</strong> Applied for financial assistance. Income was well below the hospital&rsquo;s 200% FPL threshold for free care.</p>
-    <p><strong>Result:</strong> Entire bill written off as charity care. Patient owed $0.</p>
-    <p><strong>Savings: $12,500.</strong></p>
-</div>
 
 <p>Think you might qualify? Start by <a href="/scan">uploading your bill to BillKarma</a> for a free audit, then check your hospital&rsquo;s financial assistance policy in our <a href="/hospitals/">hospital directory</a>.</p>
 
@@ -361,10 +336,10 @@ register("hospital-financial-assistance-charity-care", {
 <ul class="sources-list">
     <li><a href="https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4" target="_blank" rel="noopener">IRS Section 501(r)(4): Financial Assistance Policy Requirements for Charitable Hospitals</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/charitable-hospitals-financial-assistance-and-community-benefits/" target="_blank" rel="noopener">KFF: Charitable Hospital Financial Assistance and Community Benefits</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">ASPE/HHS Federal Poverty Level Guidelines (2026)</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Credit Reporting Changes</a></li>
-    <li><a href="https://oag.ca.gov/consumers/general/hospital-fair-pricing" target="_blank" rel="noopener">California Attorney General: Hospital Fair Pricing Policies (example of state enforcement)</a></li>
+    <li><a href="https://www.kff.org/health-costs/key-facts-about-hospitals/" target="_blank" rel="noopener">KFF: Key Facts About Hospitals</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
+    <li><a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">California HCAI: Hospital Fair Billing Program</a></li>
 </ul>
 """,
 })

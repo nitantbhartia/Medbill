@@ -95,6 +95,7 @@ register("vision-insurance-explained", {
 <p>Vision insurance is essentially a pre-payment plan for predictable expenses. Whether it saves money depends on what you actually buy and how often you use it:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Break-Even Analysis &mdash; Standalone Vision Plan ($15/month premium)</div>
     <div class="line-item">
         <span>Annual premium cost</span>

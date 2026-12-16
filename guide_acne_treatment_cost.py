@@ -218,7 +218,6 @@ register("acne-treatment-insurance-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.goodrx.com/tretinoin" target="_blank" rel="noopener">GoodRx: Tretinoin Pricing and Coupons</a></li>
     <li><a href="https://costplusdrugs.com" target="_blank" rel="noopener">Cost Plus Drugs: Generic Medication Pricing</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531785/" target="_blank" rel="noopener">NIH: Acne Treatment Guidelines and Step Therapy Evidence</a></li>
 </ul>
 """,
 })

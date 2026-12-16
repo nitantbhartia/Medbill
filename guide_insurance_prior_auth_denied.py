@@ -5,6 +5,7 @@ register("insurance-prior-authorization-denied", {
     "title": "Prior Authorization Denied: How to Appeal and Get Your Procedure Covered",
     "meta_description": "What to do when insurance denies prior authorization—peer-to-peer review, the internal and IRO appeals ladder, No Surprises Act timelines, and how to escalate to your state insurance commissioner.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -189,9 +190,8 @@ register("insurance-prior-authorization-denied", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act (Prior Auth Rules)</a></li>
-    <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Health-Insurance-Market-Reforms/External-Appeals" target="_blank" rel="noopener">CMS &mdash; ACA External Review Requirements</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">HealthCare.gov: External Review</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/erisa" target="_blank" rel="noopener">Department of Labor &mdash; ERISA Appeals Rights</a></li>
-    <li><a href="https://www.ncsl.org/health/state-prior-authorization-laws" target="_blank" rel="noopener">NCSL &mdash; State Prior Authorization Laws</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">KFF &mdash; Claims Denials and Appeals in ACA Plans</a></li>
 </ul>
 </article>""",

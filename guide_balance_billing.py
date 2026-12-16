@@ -54,6 +54,7 @@ register("balance-billing", {
 <p>Balance billing is the practice of charging a patient the gap between a provider&rsquo;s full billed rate and the amount the insurance company paid. It happens almost exclusively with out-of-network providers, because in-network providers have signed contracts agreeing to accept the insurance-allowed amount as payment in full.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Balance Billing Example &mdash; Out-of-Network Anesthesiologist</div>
     <div class="line-item">
         <span>Anesthesiologist billed amount</span>
@@ -146,12 +147,6 @@ register("balance-billing", {
     <li><strong>Use BillKarma.</strong> <a href="/fight-debt">Upload your bill</a> to generate a customized dispute letter and get guidance specific to your state.</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Dispute letter template for an illegal balance bill</h3>
-    <p><em>&ldquo;I am writing to dispute the balance of $[AMOUNT] on account [ACCOUNT NUMBER]. Under the No Surprises Act (42 U.S.C. &sect; 300gg-111), I am entitled to pay only my in-network cost-sharing amount for [emergency care / services provided by an out-of-network provider at an in-network facility]. My Explanation of Benefits from [INSURER NAME] shows my patient responsibility is $[EOB AMOUNT]. I did not sign an NSA consent waiver authorizing out-of-network billing. I request that you correct this bill to $[EOB AMOUNT] within 30 days. If unresolved, I will file a complaint with CMS and the [STATE] Department of Insurance.&rdquo;</em></p>
-</div>
 
 {_embed(mode="scan", title="Is your balance bill legal?", subtitle="Upload your bill and EOB to BillKarma for a free review.")}
 
@@ -162,11 +157,11 @@ register("balance-billing", {
         <tr><th>State</th><th>Key Protection Beyond NSA</th><th>Ground Ambulance</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>New York</strong></td><td>NSA-style protections for fully-insured state-regulated plans; additional arbitration rights</td><td>Protected</td></tr>
-        <tr><td><strong>California</strong></td><td>AB 72 protects against OON billing at in-network facilities; comprehensive since 2017</td><td>Partially protected</td></tr>
-        <tr><td><strong>Texas</strong></td><td>SB 1264 provides strong protections for state-regulated plans</td><td>Partially protected</td></tr>
-        <tr><td><strong>Illinois</strong></td><td>State surprise billing law for state-regulated plans, aligned with NSA</td><td>Not protected</td></tr>
-        <tr><td><strong>All other states</strong></td><td>Federal NSA applies; no additional state protections</td><td>Generally not protected</td></tr>
+        <tr><td><strong>New York</strong></td><td><a href="https://newyork.public.law/laws/n.y._financial_services_law_section_606" target="_blank" rel="noopener">Bars surprise and emergency balance bills</a> in state-regulated plans</td><td><a href="https://newyork.public.law/laws/n.y._insurance_law_section_3216" target="_blank" rel="noopener">Protected</a> for emergencies</td></tr>
+        <tr><td><strong>California</strong></td><td><a href="https://california.public.law/codes/health_and_safety_code_section_1371.9" target="_blank" rel="noopener">AB 72</a> protects against out-of-network bills at in-network facilities</td><td><a href="https://california.public.law/codes/health_and_safety_code_section_1371.56" target="_blank" rel="noopener">Protected</a> in state-regulated plans</td></tr>
+        <tr><td><strong>Texas</strong></td><td><a href="https://texas.public.law/statutes/tex._ins._code_section_1271.155" target="_blank" rel="noopener">State law</a> bars balance bills for emergency care in state-regulated plans</td><td><a href="https://statutes.capitol.texas.gov/Docs/IN/htm/IN.1271.htm" target="_blank" rel="noopener">Protected</a> until September 1, 2027</td></tr>
+        <tr><td><strong>Illinois</strong></td><td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.3a.htm" target="_blank" rel="noopener">State surprise billing law</a> for state-regulated plans</td><td>Protected from January 1, 2027</td></tr>
+        <tr><td><strong>All other states</strong></td><td>Federal NSA applies; some states add their own protections</td><td>Varies; <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.49.200" target="_blank" rel="noopener">Washington</a> bars these bills</td></tr>
     </tbody>
 </table>
 
@@ -206,6 +201,9 @@ register("balance-billing", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
     
+    <li><a href="https://newyork.public.law/laws/n.y._financial_services_law_section_606" target="_blank" rel="noopener">New York Financial Services Law 606</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1371.9" target="_blank" rel="noopener">California Health and Safety Code 1371.9</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.3a.htm" target="_blank" rel="noopener">Illinois Insurance Code 356z.3a</a></li>
 </ul>
 """,
 })

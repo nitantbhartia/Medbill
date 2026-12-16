@@ -12,11 +12,11 @@ register("how-to-negotiate-medical-bill-to-zero", {
     "faqs": [
         {
             "q": "Can you really negotiate a hospital bill to zero?",
-            "a": "Yes, for patients who qualify for charity care at a nonprofit hospital. If your household income is below 200% of the Federal Poverty Level (about $31,300 for a single person in 2026), most nonprofit hospitals will eliminate the bill entirely or reduce it to a nominal amount. Even above that threshold, combinations of the self-pay discount, financial assistance, and lump-sum settlement can often eliminate 60&ndash;90% of the original bill.",
+            "a": "Yes, for patients who qualify for charity care at a nonprofit hospital. If your household income is below 200% of the Federal Poverty Level (about $31,920 for a single person in 2026), most nonprofit hospitals will eliminate the bill entirely or reduce it to a nominal amount. Even above that threshold, combinations of the self-pay discount, financial assistance, and lump-sum settlement can often eliminate 60&ndash;90% of the original bill.",
         },
         {
             "q": "What is a self-pay discount and how do I get it?",
-            "a": "A self-pay discount (also called an uninsured discount) is a reduction that hospitals apply to patients who are paying out of pocket rather than through an insurer. It requires no income verification and can be requested by simply saying &ldquo;I would like the self-pay discount.&rdquo; At most hospitals, self-pay rates are 40&ndash;60% off the chargemaster (list price). Some states, like California, require nonprofit hospitals to charge uninsured patients no more than the lowest negotiated rate with any insurer.",
+            "a": "A self-pay discount (also called an uninsured discount) is a reduction that hospitals apply to patients who are paying out of pocket rather than through an insurer. It requires no income verification and can be requested by simply saying &ldquo;I would like the self-pay discount.&rdquo; At most hospitals, self-pay rates are 40&ndash;60% off the chargemaster (list price). California limits a discounted hospital bill to what Medicare or Medi-Cal would pay, whichever is greater, for uninsured patients up to 400% of the Federal Poverty Level.",
         },
         {
             "q": "What is a reasonable lump-sum settlement offer for a hospital bill?",
@@ -37,7 +37,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
     <strong>Quick Answer:</strong> Most patients who fight their medical bills get them reduced significantly. The sequence that produces the best result: (1) request the itemized bill and find errors, (2) request the self-pay/uninsured discount, (3) apply for charity care or financial assistance, (4) offer a lump-sum settlement at 20&ndash;40 cents on the dollar. Each step is independent&mdash;you may get a complete resolution at step 2 or 3 without needing to go further.
 </div>
 
-<p class="lead">A $15,000 hospital bill is not a final number. It is an opening position. The &ldquo;chargemaster&rdquo; rate&mdash;the list price hospitals charge uninsured patients&mdash;is on average 2.5 to 4 times what Medicare pays for the same service, and often 2 to 3 times what commercial insurers negotiate. Most patients don&rsquo;t know they can access those lower rates too. This guide walks through the exact sequence to negotiate your bill down to as little as zero&mdash;with a real dollar example at each step.</p>
+<p class="lead">A $15,000 hospital bill is not a final number. It is an opening position. The &ldquo;chargemaster&rdquo; rate&mdash;the list price hospitals charge uninsured patients&mdash;is on average 2.5 to 4 times what Medicare pays for the same service, and often 2 to 3 times what commercial insurers negotiate. Most patients don&rsquo;t know they can access those lower rates too. This guide walks through the exact sequence to negotiate your bill down to as little as zero&mdash;with a made-up dollar example.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -46,7 +46,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
         <li><a href="#step2-self-pay">Step 2: Request the self-pay / uninsured discount</a></li>
         <li><a href="#step3-charity-care">Step 3: Apply for charity care or financial assistance</a></li>
         <li><a href="#step4-settlement">Step 4: Offer a lump-sum settlement</a></li>
-        <li><a href="#real-example">Real dollar example: $18,000 ER bill</a></li>
+        <li><a href="#made-up-example">Made-up example: $18,000 ER bill</a></li>
         <li><a href="#what-not-to-do">What not to do</a></li>
         <li><a href="#results-table">Results by negotiation strategy</a></li>
     </ol>
@@ -54,7 +54,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
 
 <h2 id="step1-itemized">Step 1: Request the itemized bill and find errors</h2>
 
-<p>Before negotiating, you need to know exactly what you&rsquo;re being charged for. Request an itemized statement&mdash;not the summary bill&mdash;from the hospital billing department. You are entitled to this under federal law and most state laws.</p>
+<p>Before negotiating, you need to know exactly what you&rsquo;re being charged for. Request an itemized statement&mdash;not the summary bill&mdash;from the hospital billing department. <a href="https://www.law.cornell.edu/cfr/text/45/164.524" target="_blank" rel="noopener">Federal privacy law (HIPAA)</a> also lets you get copies of your billing records.</p>
 
 <p>Common billing errors to look for:</p>
 
@@ -112,9 +112,9 @@ register("how-to-negotiate-medical-bill-to-zero", {
     <li><strong>Do not make a partial payment without a signed agreement.</strong> An unconfirmed partial payment does not guarantee the rest will be forgiven and may restart collection timelines in some states.</li>
 </ol>
 
-<h2 id="real-example">Real dollar example: $18,000 ER bill</h2>
+<h2 id="made-up-example">Made-up example: $18,000 ER bill</h2>
 
-<p>Here is how the negotiation sequence plays out on a hypothetical $18,000 emergency room bill for an uninsured patient with a household income of $42,000 (about 270% of the 2026 FPL for a single person):</p>
+<p>Here is how the negotiation sequence plays out on a hypothetical $18,000 emergency room bill for an uninsured patient with a household income of $42,000 (about 263% of the 2026 FPL for a single person):</p>
 
 <table>
     <thead>
@@ -226,8 +226,9 @@ register("how-to-negotiate-medical-bill-to-zero", {
 <ul class="sources-list">
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/new-requirements-for-501c3-hospitals-under-the-affordable-care-act" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Tax-Exempt Hospitals</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">KFF: Hospital Charity Care&mdash;How It Works and Why It Matters</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California Health &amp; Safety Code 127405: limit on discounted hospital bills</a></li>
     <li><a href="https://www.healthcarepricingproject.org" target="_blank" rel="noopener">Health Care Pricing Project: Hospital Pricing Research</a></li>
-    <li><a href="https://www.consumerfinance.gov/consumer-tools/medical-billing/" target="_blank" rel="noopener">CFPB: Medical Billing and Debt Collection Resources</a></li>
+    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-surprise-medical-bill-and-what-should-i-know-about-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB: What Is a Surprise Medical Bill and What Should I Know About the No Surprises Act?</a></li>
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE: Federal Poverty Level Guidelines 2026</a></li>
 </ul>
 

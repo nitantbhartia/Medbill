@@ -112,21 +112,12 @@ register("preventive-care-billing", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $340 bill for a &ldquo;free&rdquo; annual physical</h3>
-    <p><strong>Situation:</strong> Jennifer scheduled her annual wellness exam, which should be covered at 100%. During the visit, she mentioned occasional lower back pain. Her doctor spent 5 minutes discussing it and suggested stretches.</p>
-    <p><strong>The bill:</strong> The office billed both a preventive visit (99395, $0 to Jennifer) and a separate office visit (99213, $185 physician fee + $155 facility fee = <strong>$340</strong>) for addressing the back pain complaint. Jennifer&rsquo;s deductible had not been met, so she owed the full $340.</p>
-    <p><strong>What she did:</strong> Jennifer called the billing department and asked them to rebill the visit under the preventive code only, since the back pain discussion was brief and no separate workup was ordered. The office refused. She then filed an appeal with her insurance company, citing that the back pain was discussed incidentally and did not constitute a separate evaluation. <strong>The insurer agreed and reprocessed the claim as preventive only. Jennifer&rsquo;s bill: $0. Savings: $340.</strong></p>
-    <p><a href="/scan">Scan your bill with BillKarma</a> to quickly check whether your preventive visit was coded correctly or split into a diagnostic charge.</p>
-</div>
 
 {_embed(mode="cost", cpt="99395", title="Look up preventive visit costs", subtitle="See what Medicare pays for wellness exam codes.")}
 
 <h2 id="common-traps">4. Common billing traps with preventive care</h2>
 
-<p><strong>The &ldquo;dual visit&rdquo; split bill:</strong> As in Jennifer&rsquo;s case, mentioning any symptom or health concern during a preventive visit can trigger a second, diagnostic visit code. Suddenly your $0 wellness visit has a $150&ndash;$400 diagnostic charge attached to it. Some providers do this routinely.</p>
+<p><strong>The &ldquo;dual visit&rdquo; split bill:</strong> Mentioning any symptom or health concern during a preventive visit can trigger a second, diagnostic visit code. Suddenly your $0 wellness visit has a $150&ndash;$400 diagnostic charge attached to it. Some providers do this routinely.</p>
 
 <p><strong>Lab work coded as diagnostic:</strong> Blood work ordered during your annual wellness exam should be coded as screening (preventive). But if the lab or provider codes it as diagnostic&mdash;for example, a lipid panel coded under a diagnostic ICD-10 code instead of a screening code&mdash;it hits your deductible. Always check the diagnosis code (ICD-10) on your lab results, not just the procedure code.</p>
 

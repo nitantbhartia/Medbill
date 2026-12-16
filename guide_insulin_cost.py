@@ -178,10 +178,10 @@ register("insulin-cost", {
 <p>Several states have enacted insulin cost caps for state-regulated insurance plans:</p>
 
 <ul>
-    <li><strong>California:</strong> $35/month cap on insulin cost-sharing for state-regulated health plans</li>
-    <li><strong>Colorado:</strong> $35/month cap on insulin for state-regulated plans; also limits testing supply copays</li>
-    <li><strong>New York:</strong> $100/month cap on insulin for state-regulated plans</li>
-    <li><strong>Maine, New Hampshire, Illinois, Virginia, and others:</strong> Various caps and cost-sharing limits — check your state insurance commissioner's website</li>
+    <li><strong>California:</strong> <a href="https://california.public.law/codes/health_and_safety_code_section_1367.51" target="_blank" rel="noopener">$35 cap for a 30-day supply</a> of an insulin drug in state-regulated health plans</li>
+    <li><strong>Colorado:</strong> <a href="https://colorado.public.law/statutes/crs_10-16-151" target="_blank" rel="noopener">$100 cap on all your covered insulin</a> for a 30-day supply</li>
+    <li><strong>New York:</strong> <a href="https://newyork.public.law/laws/n.y._insurance_law_section_3216" target="_blank" rel="noopener">no copay, deductible or coinsurance</a> for covered insulin in state-regulated plans</li>
+    <li><strong>Illinois, Maine, New Hampshire, and Virginia:</strong> 30-day caps of <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.41.htm" target="_blank" rel="noopener">$35 in Illinois</a> (adjusted each year for inflation), <a href="https://legislature.maine.gov/statutes/24-A/title24-Asec4317-C.html" target="_blank" rel="noopener">$35 per prescription in Maine</a>, <a href="https://gc.nh.gov/rsa/html/XXXVII/415/415-6-e.htm" target="_blank" rel="noopener">$30 per prescription in New Hampshire</a>, and <a href="https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3407.15:5/" target="_blank" rel="noopener">$35 in total in Virginia</a></li>
 </ul>
 
 <p>Note: These state laws apply to <em>state-regulated</em> insurance plans — primarily individual and small group plans sold in the state. They do not apply to self-insured employer plans (which are regulated by federal ERISA law, not state law), which cover 71% of insured workers (KFF, 2026).</p>
@@ -234,14 +234,19 @@ register("insulin-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/files/document/medicare-drug-price-negotiation-fact-sheet.pdf" target="_blank" rel="noopener">CMS: Inflation Reduction Act Insulin Copay Cap for Medicare Part D</a></li>
+    <li><a href="https://www.kff.org/medicare/out-of-pocket-costs-for-insulin-among-people-with-medicare-decreased-by-half-between-2020-and-2024/" target="_blank" rel="noopener">KFF: Out-of-Pocket Insulin Costs for People with Medicare</a></li>
     <li><a href="https://www.fda.gov/drugs/biosimilars/biosimilar-product-information" target="_blank" rel="noopener">FDA: Biosimilar Product Information — Insulin Products</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/insulin-costs-and-coverage/" target="_blank" rel="noopener">KFF: Insulin Costs and Coverage in 2026</a></li>
     <li><a href="https://insulinaffordability.com/" target="_blank" rel="noopener">Eli Lilly: Insulin Value Program</a></li>
-    <li><a href="https://www.novonordisk-us.com/patients/patient-assistance.html" target="_blank" rel="noopener">Novo Nordisk: Patient Assistance Program</a></li>
+    <li><a href="https://www.novocare.com/" target="_blank" rel="noopener">Novo Nordisk: NovoCare</a></li>
     <li><a href="https://insulinsvalyou.com/" target="_blank" rel="noopener">Sanofi: Insulins Valyou Savings Program</a></li>
-    <li><a href="https://www.goodrx.com/conditions/diabetes/insulin-prices" target="_blank" rel="noopener">GoodRx: Insulin Price Comparison (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1367.51" target="_blank" rel="noopener">California Health and Safety Code 1367.51</a></li>
+    <li><a href="https://colorado.public.law/statutes/crs_10-16-151" target="_blank" rel="noopener">Colorado Revised Statutes 10-16-151</a></li>
+    <li><a href="https://newyork.public.law/laws/n.y._insurance_law_section_3216" target="_blank" rel="noopener">New York Insurance Law 3216</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.41.htm" target="_blank" rel="noopener">Illinois Insurance Code 356z.41</a></li>
+    <li><a href="https://legislature.maine.gov/statutes/24-A/title24-Asec4317-C.html" target="_blank" rel="noopener">Maine Title 24-A, section 4317-C</a></li>
+    <li><a href="https://gc.nh.gov/rsa/html/XXXVII/415/415-6-e.htm" target="_blank" rel="noopener">New Hampshire RSA 415:6-e</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3407.15:5/" target="_blank" rel="noopener">Code of Virginia 38.2-3407.15:5</a></li>
 </ul>
 """,
 })

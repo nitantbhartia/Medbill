@@ -24,7 +24,7 @@ register("medical-billing-scams", {
         },
         {
             "q": "Can scammers send me to collections for a fake medical bill?",
-            "a": "Scammers cannot send legitimate collection actions, but they may impersonate collection agencies to pressure you into paying. Under the FDCPA, you have the right to request debt validation within 30 days of first contact. A legitimate collector must provide the original creditor name, amount owed, and your right to dispute. If a collector cannot validate the debt, they must stop all collection activity.",
+            "a": "Scammers cannot send legitimate collection actions, but they may impersonate collection agencies to pressure you into paying. Under the FDCPA, you have 30 days after you receive a collector's validation notice to dispute the debt in writing. A legitimate collector must provide the original creditor name, amount owed, and your right to dispute. If a collector cannot validate the debt, they must stop all collection activity.",
         },
         {
             "q": "How do I protect myself from medical billing identity theft?",
@@ -84,7 +84,7 @@ register("medical-billing-scams", {
         <tr>
             <td>2</td>
             <td><strong>No itemized breakdown available</strong></td>
-            <td>Legitimate providers must provide an itemized bill upon request. A refusal or inability to produce one is a major red flag.</td>
+            <td>Legitimate providers can give you an itemized bill when you ask. A refusal or inability to produce one is a major red flag.</td>
             <td>Request an <a href="/guides/how-to-get-itemized-hospital-bill/">itemized bill</a> in writing. If they can&rsquo;t produce one, it&rsquo;s likely fake.</td>
         </tr>
         <tr>
@@ -149,12 +149,6 @@ register("medical-billing-scams", {
 <h3>Step 5: Upload the bill for analysis</h3>
 <p>Use <a href="/scan">BillKarma&rsquo;s free bill scanner</a> to analyze the charges against Medicare rates and flag common billing errors. While our tool catches billing errors rather than outright scams, charges that are wildly out of range can indicate fraud.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: The phantom surgery bill</h3>
-    <p>Maria, a 54-year-old in Houston, received a $14,800 bill from &ldquo;Southwest Surgical Associates&rdquo; for an outpatient knee procedure she never had. The bill included a real-looking CPT code (29881 &ndash; knee arthroscopy) and a plausible facility fee. But Maria hadn&rsquo;t had any knee problems. When she checked her insurance portal, there was no matching EOB. She called the number on the bill and got a voicemail that never called back. She filed a report with the FTC and placed a fraud alert on her credit. It turned out her insurance information had been stolen in a data breach six months earlier and was being used to generate fake bills targeting patients directly.</p>
-</div>
 
 <h2 id="scam-types">4. Common medical billing scam types</h2>
 
@@ -168,7 +162,7 @@ register("medical-billing-scams", {
 <p>This straddles the line between scam and <a href="/guides/common-hospital-billing-errors/">billing error</a>. A real provider you actually visited bills for more expensive procedures than what was performed (upcoding), adds charges for services that weren&rsquo;t provided, or bills for longer visit times than actually occurred. While sometimes an honest mistake, systematic upcoding is fraud.</p>
 
 <h3>Fake collection calls</h3>
-<p>Scammers call claiming to be a collection agency for an old medical debt. They create urgency by threatening credit damage or legal action. Under the <a href="/guides/medical-bill-collections-rights/">FDCPA</a>, you have the right to demand written validation of any debt within 30 days.</p>
+<p>Scammers call claiming to be a collection agency for an old medical debt. They create urgency by threatening credit damage or legal action. Under the <a href="/guides/medical-bill-collections-rights/">FDCPA</a>, a real collector must give you a validation notice in its first communication or within five days after it. You then have 30 days after you receive it to dispute the debt in writing.</p>
 
 <h3>Insurance impersonation scams</h3>
 <p>Callers pose as your insurance company, claiming you owe a balance or need to &ldquo;verify your account&rdquo; by providing your Social Security number or payment. Legitimate insurers communicate billing issues in writing through your member portal.</p>
@@ -246,10 +240,6 @@ register("medical-billing-scams", {
 <h3>Step 6: Check your medical records</h3>
 <p>Request your medical records from any provider named in the fraudulent bill. If someone used your identity to receive care, those false records need to be corrected to avoid dangerous medical errors in your future care.</p>
 
-<div class="case-study">
-    <h3>Case study: Catching a fake collection call</h3>
-    <p>James, a 38-year-old in Chicago, received a call from &ldquo;National Medical Recovery&rdquo; demanding $3,200 for an unpaid ER visit from 2024. The caller threatened to report the debt to credit bureaus within 48 hours and offered a &ldquo;settlement&rdquo; of $1,600 if he paid by Zelle immediately. James knew his rights: he asked for written debt validation, which the caller refused to provide. He hung up, checked his credit reports (no medical collections), called his insurance company (no matching claim), and reported the call to the FTC. The phone number was linked to dozens of similar complaints across five states.</p>
-</div>
 
 <h2 id="protect-yourself">7. How to protect yourself going forward</h2>
 
@@ -260,7 +250,7 @@ register("medical-billing-scams", {
     <li><strong>Keep a log of every medical visit.</strong> A simple note in your phone&mdash;date, provider, reason for visit&mdash;gives you a reference to check bills against.</li>
     <li><strong>Never give insurance information over the phone</strong> unless you initiated the call to a number you trust.</li>
     <li><strong>Shred medical paperwork</strong> before discarding. EOBs, bills, and insurance cards all contain information scammers can use.</li>
-    <li><strong>Monitor your credit reports.</strong> Check <a href="https://www.annualcreditreport.com/" target="_blank" rel="noopener noreferrer">AnnualCreditReport.com</a> at least annually. Medical debts over $500 can still appear on credit reports after the 2023 CFPB rule changes.</li>
+    <li><strong>Monitor your credit reports.</strong> Check <a href="https://www.annualcreditreport.com/" target="_blank" rel="noopener noreferrer">AnnualCreditReport.com</a> at least annually. Medical debts over $500 can still appear on credit reports once they are a year old.</li>
     <li><strong>Use your insurance portal.</strong> Most insurers let you see claims in real-time. Check it monthly to catch unauthorized use of your benefits early.</li>
     <li><strong>Request an annual summary</strong> from your primary care provider listing all visits and referrals. Compare it against your insurance claims to spot discrepancies.</li>
 </ul>
@@ -289,7 +279,7 @@ register("medical-billing-scams", {
 
     <div class="faq-item">
         <h3>Can scammers send me to collections for a fake medical bill?</h3>
-        <p>Scammers cannot send legitimate collection actions, but they may impersonate collection agencies to pressure you into paying. Under the FDCPA, you have the right to request <a href="/guides/medical-bill-collections-rights/">debt validation</a> within 30 days of first contact. A legitimate collector must provide the original creditor name, amount owed, and your right to dispute.</p>
+        <p>Scammers cannot send legitimate collection actions, but they may impersonate collection agencies to pressure you into paying. Under the FDCPA, you have 30 days after you receive a collector's <a href="/guides/medical-bill-collections-rights/">validation notice</a> to dispute the debt in writing. A legitimate collector must provide the original creditor name, amount owed, and your right to dispute.</p>
     </div>
 
     <div class="faq-item">
@@ -301,11 +291,10 @@ register("medical-billing-scams", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ftc.gov/reports/consumer-sentinel-network" target="_blank" rel="noopener noreferrer">FTC Consumer Sentinel Network Data Book (2025)</a></li>
     <li><a href="https://www.fbi.gov/investigate/white-collar-crime/health-care-fraud" target="_blank" rel="noopener noreferrer">FBI: Health Care Fraud Overview and Statistics</a></li>
     <li><a href="https://www.hhs.gov/hipaa/for-professionals/breach-notification/breach-reporting/index.html" target="_blank" rel="noopener noreferrer">HHS Breach Portal: Healthcare Data Breach Reports</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-kicks-off-rulemaking-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener noreferrer">CFPB: Medical Debt and Credit Reporting Rule (2023)</a></li>
-    <li><a href="https://oig.hhs.gov/reports-and-publications/featured-topics/health-care-fraud/" target="_blank" rel="noopener noreferrer">HHS Office of Inspector General: Health Care Fraud Reports</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
 </ul>
 """,
 })

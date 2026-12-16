@@ -126,14 +126,6 @@ register("birth-control-insurance-coverage", {
     <li>If the IUD is being used to treat a non-contraceptive condition (e.g., endometriosis, heavy periods), the claim may be coded as a treatment rather than preventive contraception, triggering cost-sharing. Ask your provider which diagnosis code they will use on the claim.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $1,100 IUD charge reversed</h3>
-    <p><strong>Situation:</strong> Sarah had a Paragard copper IUD inserted at her OB-GYN&rsquo;s office. She received a bill for $1,100: $850 for the device and $250 for the insertion procedure. Her plan had a $2,500 deductible and the insurer applied the charges against her deductible.</p>
-    <p><strong>What went wrong:</strong> The claim was coded as a diagnostic procedure rather than a preventive contraceptive service. The provider&rsquo;s billing department used an incorrect diagnosis code that triggered Sarah&rsquo;s deductible.</p>
-    <p><strong>What Sarah did:</strong> She called her insurer, cited the ACA contraception mandate, and asked for the claim to be reviewed. The insurer requested a corrected claim from the provider&rsquo;s office. The provider resubmitted with the correct preventive care code. <strong>The $1,100 bill was zeroed out.</strong></p>
-</div>
 
 <h2 id="otc-contraception">5. Over-the-counter contraception (Opill and Plan B)</h2>
 
@@ -179,9 +171,8 @@ register("birth-control-insurance-coverage", {
 <p>Several states have enacted contraception coverage mandates that are stronger than the federal ACA requirement:</p>
 
 <ul>
-    <li><strong>Expanded OTC coverage:</strong> California, Colorado, Illinois, and several other states require insurers to cover OTC contraception at $0 without a prescription, going beyond the federal requirement.</li>
-    <li><strong>Coverage for all brands:</strong> Some states prohibit &ldquo;reasonable medical management&rdquo; requirements for contraception, meaning insurers must cover any FDA-approved contraceptive the patient and doctor choose at $0, not just a preferred generic.</li>
-    <li><strong>12-month supply at once:</strong> California, Oregon, Washington, and other states require insurers to dispense up to a 12-month supply of contraception at one time, eliminating monthly copay exposure.</li>
+    <li><strong>Expanded OTC coverage:</strong> <a href="https://california.public.law/codes/health_and_safety_code_section_1367.25" target="_blank" rel="noopener">California</a> and <a href="https://colorado.public.law/statutes/crs_10-16-104.2" target="_blank" rel="noopener">Colorado</a> require state-regulated plans to cover over-the-counter contraception without a prescription. <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.4.htm" target="_blank" rel="noopener">Illinois</a> also requires coverage of over-the-counter contraceptives.</li>
+    <li><strong>12-month supply at once:</strong> <a href="https://california.public.law/codes/health_and_safety_code_section_1367.25" target="_blank" rel="noopener">California</a>, <a href="https://colorado.public.law/statutes/crs_10-16-104.2" target="_blank" rel="noopener">Colorado</a>, <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.4.htm" target="_blank" rel="noopener">Illinois</a> and <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.43.195" target="_blank" rel="noopener">Washington</a> require plans to cover a 12-month supply at one time. <a href="https://oregon.public.law/statutes/ors_743a.066" target="_blank" rel="noopener">Oregon</a> requires 3 months the first time, then 12 months.</li>
     <li><strong>Self-insured employer plans:</strong> Note that state laws generally do not apply to self-insured employer plans, which are governed by federal ERISA law. Only federal ACA rules apply to self-insured plans.</li>
 </ul>
 
@@ -226,6 +217,11 @@ register("birth-control-insurance-coverage", {
     <li><a href="https://www.healthcare.gov/preventive-care-women/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive care benefits for women</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive health services</a></li>
     <li><a href="https://www.healthcare.gov/coverage/birth-control-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Birth control benefits</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1367.25" target="_blank" rel="noopener">California Health and Safety Code 1367.25</a></li>
+    <li><a href="https://colorado.public.law/statutes/crs_10-16-104.2" target="_blank" rel="noopener">Colorado Revised Statutes 10-16-104.2</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.4.htm" target="_blank" rel="noopener">Illinois Insurance Code 356z.4</a></li>
+    <li><a href="https://oregon.public.law/statutes/ors_743a.066" target="_blank" rel="noopener">Oregon Revised Statutes 743A.066</a></li>
+    <li><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.43.195" target="_blank" rel="noopener">Washington RCW 48.43.195</a></li>
 </ul>
 """,
 })

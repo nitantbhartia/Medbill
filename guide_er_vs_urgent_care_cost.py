@@ -112,12 +112,6 @@ register("emergency-room-vs-urgent-care-cost", {
     <li>COVID-19 testing and treatment</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>UTI: urgent care vs. ER cost comparison</h3>
-    <p>A patient with classic UTI symptoms (frequency, burning, no fever, no back pain) went to the ER because it was late on a Sunday. Her bill: $2,340 facility fee + $280 physician fee = $2,620 before insurance. Her copay was $300. The same condition treated at an urgent care center down the street would have cost $140 total, with a $40 copay. <strong>Cost of going to the wrong setting: $260 in extra out-of-pocket and $2,480 in extra system cost.</strong></p>
-</div>
 
 <h2 id="freestanding-er">4. Freestanding ERs: the most expensive trap</h2>
 
@@ -244,7 +238,6 @@ register("emergency-room-vs-urgent-care-cost", {
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener noreferrer">CMS: No Surprises Act &mdash; Patient Protections</a></li>
     <li><a href="https://www.cms.gov/Regulations-and-Guidance/Legislation/EMTALA" target="_blank" rel="noopener noreferrer">CMS: Emergency Medical Treatment &amp; Labor Act (EMTALA)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (ER E&M codes 99281&ndash;99285)</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/cost-differences-in-freestanding-emergency-departments-vs-hospital-emergency-departments/" target="_blank" rel="noopener noreferrer">KFF: Cost Differences: Freestanding ERs vs. Hospital ERs</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1275-1.html" target="_blank" rel="noopener noreferrer">RAND: Freestanding Emergency Department Cost Analysis</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Emergency Department Utilization and Cost Data</a></li>
 </ul>

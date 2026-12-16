@@ -305,6 +305,7 @@ register("cancer-treatment-billing", {
 
 <h2 id="bill-example">6. Reading a Chemotherapy Bill</h2>
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <div class="line-item">Facility fee &mdash; hospital outpatient | $2,800</div>
   <div class="line-item flagged">J9355 &mdash; Trastuzumab 440mg (44 units &times; $390) | $17,160 <span class="flag-reason">Medicare rate: $76/10mg = $3,344 for this dose. Hospital markup: 413%.</span></div>
   <div class="line-item flagged">96413 &mdash; Chemo infusion initial 1hr | $2,100 <span class="flag-reason">Medicare hospital outpatient rate: $148. Charged 14x Medicare.</span></div>
@@ -314,26 +315,7 @@ register("cancer-treatment-billing", {
   <div class="line-total">Total Billed: $23,300 | Medicare-equivalent: $4,832 | Overcharge identified: $5,220</div>
 </div>
 
-<h2 id="case-studies">7. Case Studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-<div class="case-study">
-  <h3>$12,000 Drug Billing Error Caught: Wrong Dosage Billed</h3>
-  <p>
-    A 58-year-old breast cancer patient received trastuzumab (Herceptin) every three weeks. Her oncologist prescribed
-    440mg per cycle based on her weight. The hospital&rsquo;s billing department coded her first three infusions at
-    600mg (the next standard vial size), generating J9355 charges for 60 units instead of 44 units each visit.
-  </p>
-  <p>
-    She requested an itemized bill after her insurer sent an EOB showing charges 36% higher than she expected.
-    Comparing the J-code unit counts against her treatment records (which specified 440mg), she identified the
-    discrepancy. The hospital corrected all three claims, reducing charges by $12,480. Her resulting coinsurance
-    obligation dropped by $2,496.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Always compare J-code unit counts on your bill against the dose documented in your
-    treatment summary. Dosage in milligrams divided by 10 should equal the number of units billed.
-  </p>
-</div>
+
 
 <div class="key-takeaway">
   <strong>Key Takeaway 3:</strong> If you cannot afford your cancer treatment costs, apply for manufacturer patient
@@ -342,46 +324,9 @@ register("cancer-treatment-billing", {
   Check our <a href="/hospitals/">hospital directory</a> to see which hospitals in your area offer charity care, what their income thresholds are, and how their overall billing transparency scores compare.
 </div>
 
-<div class="case-study">
-  <h3>Copay Accumulator Trap: Patient Owed $8,400 More Than Expected</h3>
-  <p>
-    A lung cancer patient enrolled in a new employer plan in January. His oncologist prescribed pembrolizumab
-    (Keytruda). The manufacturer&rsquo;s copay card covered up to $25,000 per year. He assumed his $7,500 deductible
-    would be met quickly as the card paid his cost-sharing.
-  </p>
-  <p>
-    In August, his copay card was exhausted. His insurer notified him that his deductible was still $0 credited
-    &mdash; the plan used a copay accumulator program, and no manufacturer payments had counted. He owed $7,500
-    in deductible plus ongoing coinsurance for the rest of the year: a total of $8,400 he had not budgeted for.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Before starting any specialty drug, call your insurer and ask explicitly whether your
-    plan uses a copay accumulator or maximizer program. If it does, plan your cash flow accordingly and discuss
-    alternatives with your pharmacist.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Manufacturer Assistance Saves $24,000/Year on Immunotherapy</h3>
-  <p>
-    A 64-year-old melanoma patient (not yet Medicare-eligible) was prescribed nivolumab (Opdivo) at $14,000 per
-    infusion every four weeks. His insurance coinsurance was 20%, creating a $2,800/infusion obligation &mdash;
-    $33,600 per year. He could not afford to continue treatment.
-  </p>
-  <p>
-    His oncology nurse navigator helped him apply for Bristol-Myers Squibb&rsquo;s patient assistance program.
-    He qualified based on income (under 500% FPL). The program covered his entire coinsurance obligation, reducing
-    his annual out-of-pocket from $33,600 to under $2,400 (covering only incidental costs). He continued treatment
-    uninterrupted for 14 months.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Ask your oncologist&rsquo;s office if they have a nurse navigator or financial
-    counselor. These specialists know manufacturer assistance programs and can navigate the application process
-    while you focus on treatment.
-  </p>
-</div>
 
-<h2 id="340b-pricing">8. 340B Drug Pricing</h2>
+<h2 id="340b-pricing">7. 340B Drug Pricing</h2>
 <p>
   The 340B Drug Pricing Program was created in 1992 to stretch limited federal resources for safety-net providers.
   It requires drug manufacturers to sell medications to qualifying hospitals and clinics at a 20&ndash;50% discount.
@@ -403,7 +348,7 @@ register("cancer-treatment-billing", {
   has 340B transparency legislation in effect.
 </p>
 
-<h2 id="clinical-trials">9. Clinical Trials and Cost Savings</h2>
+<h2 id="clinical-trials">8. Clinical Trials and Cost Savings</h2>
 <p>
   Participating in a clinical trial can significantly reduce treatment costs. Under the Affordable Care Act, health
   insurers are required to cover &ldquo;routine costs&rdquo; of clinical trial participation for qualifying trials.
@@ -447,7 +392,7 @@ register("cancer-treatment-billing", {
 </div>
 
 <ul class="sources-list">
-  <li><a href="https://www.cancer.org/support-programs-and-services/patient-support/managing-costs.html" rel="nofollow">American Cancer Society &mdash; Managing Cancer Care Costs</a></li>
+  <li><a href="https://www.cancer.org/cancer/financial-insurance-matters.html" target="_blank" rel="noopener">American Cancer Society: Financial and Insurance Matters</a></li>
   <li><a href="https://www.hrsa.gov/opa/index.html" rel="nofollow">HRSA 340B Drug Pricing Program Overview</a></li>
   <li><a href="https://www.cancercare.org/financial_assistance" rel="nofollow">CancerCare Co-Payment Assistance Foundation</a></li>
   <li><a href="https://www.patientadvocate.org/connect-with-services/copay-relief/" rel="nofollow">Patient Advocate Foundation Co-Pay Relief Program</a></li>

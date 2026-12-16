@@ -6,6 +6,7 @@ register("hospital-revenue-codes-explained", {
     "title": "Hospital Revenue Codes: How to Read Your Itemized Bill",
     "meta_description": "The 4-digit revenue code on a hospital bill names the department that charged you. What 0450, 0250, 0360 and 0636 mean and which lines to question.",
     "published": "2026-11-11",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -139,7 +140,6 @@ register("hospital-revenue-codes-explained", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/Outreach-and-Education/MLN/WBT/MLN7388180-MLN-WBT-1450/1450/lesson05/13/index.html" target="_blank" rel="noopener">CMS Medicare Learning Network: Form CMS-1450 revenue codes (0450 emergency room, 0636 drugs requiring detailed coding)</a></li>
     <li><a href="https://www.findacode.com/ub04-revenue/ub04-revenue-cms-1450-codes-04-group.html" target="_blank" rel="noopener">FindACode: UB-04 revenue codes, 045x emergency room family</a></li>
     <li><a href="https://www.findacode.com/ub04-revenue/ub04-revenue-cms-1450-codes-06-group.html" target="_blank" rel="noopener">FindACode: UB-04 revenue codes, 063x pharmacy extension</a></li>
     <li><a href="https://etactics.com/blog/what-is-a-revenue-code" target="_blank" rel="noopener">Etactics: what a revenue code is; UB-04 fields 42&ndash;49</a></li>

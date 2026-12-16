@@ -48,7 +48,6 @@ register("prescription-drug-billing-errors", {
     <li><a href="#common-errors">Common Billing Errors</a></li>
     <li><a href="#mail-vs-retail">Mail-Order vs. Retail Billing</a></li>
     <li><a href="#bill-example">Reading a Pharmacy Receipt</a></li>
-    <li><a href="#case-studies">Case Studies</a></li>
     <li><a href="#insulin-pricing">Insulin Pricing Changes</a></li>
     <li><a href="#audit-eob">How to Audit Your Pharmacy EOB</a></li>
     <li><a href="#specialty-drugs">Specialty Drug Billing</a></li>
@@ -289,6 +288,7 @@ register("prescription-drug-billing-errors", {
 
 <h2 id="bill-example">6. Reading a Pharmacy Receipt</h2>
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <div class="line-item error">Atorvastatin 40mg &mdash; 30-day supply | DAW: 1 | Patient paid: $87 <span class="flag-reason">Generic available. DAW-1 forces brand-tier copay. GoodRx generic price at same pharmacy: $6. Prescriber should update to DAW-0. Annual overpayment at current rate: $972.</span></div>
   <div class="line-item flagged">Metformin 1000mg &mdash; 30-day supply (billed) / 90-day dispensed | Patient paid: $45 <span class="flag-reason">Days supply mismatch. 90 tablets dispensed but 30 days billed. You paid 3 copays&rsquo; worth when 1 would apply. Request corrected claim for 90-day supply: $15 copay.</span></div>
   <div class="line-item">Lisinopril 10mg &mdash; 30-day supply | DAW: 0 | Patient paid: $7</div>
@@ -296,75 +296,17 @@ register("prescription-drug-billing-errors", {
   <div class="line-total">Total paid this visit: $211 | Correctable errors identified: $126 | Annual impact: $1,512</div>
 </div>
 
-<h2 id="case-studies">7. Case Studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="key-takeaway">
   <strong>Key Takeaway 3:</strong> Audit your pharmacy EOB every quarter. Match the days supply on each claim
   against what was actually dispensed. A 90-day fill billed as 30 days means you paid three copays for one fill
   &mdash; a refund that most insurers will issue if you catch and report it.
   <a href="/hospitals/">Learn how to read every section of an EOB.</a>
 </div>
-<div class="case-study">
-  <h3>DAW-1 Code Error Costs Patient $1,200/Year Extra</h3>
-  <p>
-    A 47-year-old office manager had been taking rosuvastatin (Crestor) for three years. When the generic became
-    available, her prescriber switched her verbally to the generic, but the DAW code on her electronic prescription
-    was never updated from DAW-1. Her pharmacy continued billing her insurer with DAW-1, and she continued paying
-    the $89 brand-tier copay instead of the $14 generic copay.
-  </p>
-  <p>
-    She noticed the price discrepancy when a friend mentioned paying $12 for the same drug. She asked the pharmacist
-    to print her claims history and confirmed 14 months of DAW-1 fills. The pharmacist contacted her prescriber,
-    who confirmed generic was appropriate. The prescription was updated to DAW-0, reducing her monthly cost by
-    $75. For the months within the insurer&rsquo;s correction window, she received a credit of $450.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Check the DAW code on every prescription for a drug that has a generic equivalent.
-    If it shows DAW-1 and your doctor hasn&rsquo;t specified brand-only, ask the pharmacist to clarify with
-    the prescriber.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>90-Day vs. 30-Day Supply Billing Saves $840/Year</h3>
-  <p>
-    A 52-year-old teacher took four maintenance medications: metformin, lisinopril, atorvastatin, and levothyroxine.
-    She refilled all four monthly at a retail pharmacy, paying four copays per month totaling $68/month ($816/year
-    in copays for these drugs alone).
-  </p>
-  <p>
-    Her insurer&rsquo;s mail-order program offered 90-day supplies at 2x the copay (not 3x). Switching all four
-    medications to mail-order changed her copay pattern from $68/month to $46/quarter per drug cycle &mdash; $184/year
-    total for all four. Combined savings: $632/year. Processing was automatic. The switch took one phone call.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Call your PBM and ask for a list of your current maintenance medications and what
-    the copay comparison is between retail 30-day and mail-order 90-day fills. For most patients on multiple
-    chronic medications, the savings are substantial.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>GoodRx Cash Price Beats Insurance by $94/Month</h3>
-  <p>
-    A 38-year-old freelance graphic designer had a high-deductible health plan with a $4,000 deductible. She was
-    prescribed duloxetine 60mg for generalized anxiety. Her pharmacy quoted her $187/month on her insurance (the
-    full deductible-phase cost). Before paying, she checked GoodRx on her phone while standing at the counter.
-  </p>
-  <p>
-    GoodRx showed a cash price of $28 at the same pharmacy for the same drug and dose. She paid with the GoodRx
-    card and saved $159 that fill. She was aware that the cash payment wouldn&rsquo;t apply to her deductible,
-    and calculated that using GoodRx for the full year ($336 total) would cost less than meeting her deductible
-    through insurance ($4,000). For her specific situation, GoodRx was clearly the right choice.
-  </p>
-  <p>
-    <strong>Lesson:</strong> For patients with high deductibles on drugs they take long-term, compare GoodRx
-    cash prices against insurance before every fill. Always calculate whether deductible accumulation is worth
-    the higher in-deductible price for your specific annual drug costs.
-  </p>
-</div>
 
-<h2 id="insulin-pricing">8. Insulin Pricing Changes</h2>
+<h2 id="insulin-pricing">7. Insulin Pricing Changes</h2>
 <p>
   The Inflation Reduction Act of 2022 capped Medicare Part D out-of-pocket costs for insulin at $35/month per
   covered insulin product, effective January 2023. This applies only to Medicare beneficiaries &mdash; not
@@ -383,7 +325,7 @@ register("prescription-drug-billing-errors", {
   Program each provide $35/month caps for eligible patients.
 </p>
 
-<h2 id="audit-eob">9. How to Audit Your Pharmacy Explanation of Benefits</h2>
+<h2 id="audit-eob">8. How to Audit Your Pharmacy Explanation of Benefits</h2>
 <p>
   Your insurer sends an Explanation of Benefits (EOB) for every prescription fill processed through your insurance.
   Most insurers provide pharmacy EOBs monthly or quarterly via their patient portal. Here&rsquo;s how to audit them.
@@ -414,7 +356,7 @@ register("prescription-drug-billing-errors", {
   <a href="/calculator">Use our drug cost calculator to compare annual costs across payment methods.</a>
 </div>
 
-<h2 id="specialty-drugs">10. Specialty Drug Billing</h2>
+<h2 id="specialty-drugs">9. Specialty Drug Billing</h2>
 <p>
   Specialty drugs (biologics, gene therapies, high-cost infusibles) are subject to a separate set of billing
   rules. Most are handled through specialty pharmacies rather than retail pharmacies, and they require prior
@@ -462,12 +404,8 @@ register("prescription-drug-billing-errors", {
 </div>
 
 <ul class="sources-list">
-  <li><a href="https://www.cms.gov/medicare/prescription-drug-coverage/prescriptiondrugcovcontra/downloads/r4_daw.pdf" rel="nofollow">CMS &mdash; DAW Code Reference and Definitions</a></li>
-  <li><a href="https://www.goodrx.com/healthcare-access/research/drug-pricing-transparency" rel="nofollow">GoodRx Research &mdash; Drug Pricing Transparency</a></li>
-  <li><a href="https://www.kff.org/health-costs/issue-brief/price-setting-and-cost-sharing-for-prescription-drugs/" rel="nofollow">KFF &mdash; Prescription Drug Pricing and Cost-Sharing</a></li>
-  <li><a href="https://www.fda.gov/patients/generic-drugs/generic-drug-facts" rel="nofollow">FDA &mdash; Generic Drug Facts</a></li>
-  <li><a href="https://www.needymeds.org/daw" rel="nofollow">NeedyMeds &mdash; Understanding DAW Codes</a></li>
-  <li><a href="https://www.hhs.gov/about/news/2023/01/10/hhs-welcomes-announcement-leading-insulin-manufacturers-cap-patients-out-of-pocket-costs-35-month.html" rel="nofollow">HHS &mdash; Insulin Out-of-Pocket Cost Caps Announcement</a></li>
+  <li><a href="https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/" target="_blank" rel="noopener">KFF: Public Opinion on Prescription Drugs and Their Prices</a></li>
+  <li><a href="https://www.fda.gov/drugs/generic-drugs/generic-drug-facts" target="_blank" rel="noopener">FDA: Generic Drug Facts</a></li>
 </ul>
 """
 })

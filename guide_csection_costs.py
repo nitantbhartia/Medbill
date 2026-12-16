@@ -89,12 +89,6 @@ register("how-much-does-c-section-cost", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Example bill: planned C-section at a suburban hospital</h3>
-    <p>A mother in suburban Texas had a planned C-section at 39 weeks with no complications. Her itemized bill totaled <strong>$24,870</strong>: surgeon $4,200, anesthesia $2,800, OR and facility $6,100, room and board (3 nights) $5,900, labs and meds $2,870, newborn care $2,200, and supplies $800. After her insurance negotiated rate, the allowed amount was <strong>$14,300</strong>. She owed <strong>$3,800</strong> after her $2,000 deductible and 20% coinsurance.</p>
-</div>
 
 <div class="key-takeaway">
     <strong>You will receive multiple bills.</strong> The hospital sends a facility bill, and the OB-GYN, anesthesiologist, and pediatrician each send separate professional bills. Request an itemized statement from each provider and <a href="/scan">upload them to BillKarma</a> for a complete audit.
@@ -143,10 +137,6 @@ register("how-much-does-c-section-cost", {
     </tbody>
 </table>
 
-<div class="case-study">
-    <h3>Example bill: emergency C-section after failed induction</h3>
-    <p>A first-time mother in Ohio was induced at 41 weeks. After 18 hours of labor, fetal distress led to an emergency C-section. Her total bill: <strong>$37,400</strong>&mdash;including $6,800 for the extended labor and delivery room time, $4,200 for the emergency OR, $3,800 for anesthesia (converted from epidural to general), and $4,500 for two days of NICU observation for the baby. With insurance, she paid <strong>$5,200</strong> toward her family out-of-pocket maximum. She later <a href="/scan">uploaded her bill to BillKarma</a> and found $1,800 in duplicate pharmacy charges, which the hospital removed.</p>
-</div>
 
 <h2 id="insurance-coverage">5. How insurance covers a C-section</h2>
 
@@ -187,10 +177,6 @@ register("how-much-does-c-section-cost", {
 
 <p>The biggest cost drivers are the operating room fee and the longer hospital stay. A vaginal delivery with a 1&ndash;2 night stay simply uses fewer resources than major abdominal surgery with a 3&ndash;4 night recovery. For a detailed breakdown of all childbirth costs, see our <a href="/guides/average-cost-of-childbirth-2026/">average cost of childbirth guide</a>.</p>
 
-<div class="case-study">
-    <h3>Same hospital, different delivery method</h3>
-    <p>Two patients delivered at the same hospital in Charlotte, NC within the same week. Patient A had an uncomplicated vaginal delivery (1 night stay): total billed <strong>$16,200</strong>. Patient B had a planned C-section (3 night stay): total billed <strong>$25,800</strong>. After insurance, Patient A owed <strong>$2,900</strong> and Patient B owed <strong>$4,700</strong>&mdash;a difference of <strong>$1,800</strong> in out-of-pocket cost.</p>
-</div>
 
 <h2 id="lower-your-bill">7. 5 ways to lower your C-section bill</h2>
 
@@ -218,7 +204,7 @@ register("how-much-does-c-section-cost", {
 
 <h3>d) Apply for financial assistance</h3>
 
-<p>All nonprofit hospitals (about 60% of U.S. hospitals) are required by the IRS to offer financial assistance programs. If your household income is below 200&ndash;400% of the federal poverty level ($62,400&ndash;$124,800 for a family of four in 2026), you may qualify for free or reduced-cost care. You can apply even after the bill has been issued. Check your hospital&rsquo;s policy in our <a href="/hospitals/">hospital directory</a> or see our <a href="/guides/hospital-financial-assistance-programs/">financial assistance guide</a>.</p>
+<p>All nonprofit hospitals (about 60% of U.S. hospitals) are required by the IRS to offer financial assistance programs. If your household income is below 200&ndash;400% of the federal poverty level ($66,000&ndash;$132,000 for a family of four in 2026), you may qualify for free or reduced-cost care. You can apply even after the bill has been issued. Check your hospital&rsquo;s policy in our <a href="/hospitals/">hospital directory</a> or see our <a href="/guides/hospital-financial-assistance-programs/">financial assistance guide</a>.</p>
 
 <h3>e) Set up a zero-interest payment plan</h3>
 
@@ -260,10 +246,9 @@ register("how-much-does-c-section-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.kff.org/health-costs/issue-brief/health-care-costs-for-childbirth/" target="_blank" rel="noopener noreferrer">KFF: Health Care Costs for Childbirth in the United States</a></li>
+    <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://hcup-us.ahrq.gov/reports/statbriefs/sb298-Deliveries-Hospital-Costs-2020.jsp" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs for Childbirth Deliveries</a></li>
-    <li><a href="https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2019/03/cesarean-delivery-on-maternal-request" target="_blank" rel="noopener noreferrer">ACOG: Cesarean Delivery Clinical Guidelines</a></li>
+    <li><a href="https://www.acog.org/clinical/guidance/committee-opinion/2019/01/cesarean-delivery-on-maternal-request/" target="_blank" rel="noopener">ACOG: Cesarean Delivery on Maternal Request</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener noreferrer">CMS: No Surprises Act &amp; Good Faith Estimate Requirements</a></li>
 </ul>
 """,

@@ -97,12 +97,6 @@ register("epidural-cost-during-labor", {
 
 <p>This is why two patients at the same hospital can receive wildly different epidural bills. A fast labor with 3 hours of epidural coverage might cost $1,200 in anesthesia fees, while a prolonged labor lasting 14 hours could generate $4,000+ in charges.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Why one epidural cost $1,400 and another cost $4,200</h3>
-    <p>Two patients delivered at the same Chicago hospital in March 2026. Patient A had a quick labor&mdash;the epidural was placed at 4 cm dilation, and she delivered 3 hours later. Her anesthesia bill was $1,400 (5 base units + 12 time units at $50/unit). Patient B had a prolonged labor&mdash;the epidural was placed at 3 cm, and she labored for 11 hours before delivering. Her anesthesia bill was $4,200 (5 base units + 44 time units at $56/unit). Both received the same procedure, same catheter, same medications. The only difference was time. Patient B <a href="/scan">uploaded her bill to BillKarma</a> and confirmed the time units were calculated correctly&mdash;but she also discovered a duplicate charge for the epidural kit supplies ($380) that she successfully disputed.</p>
-</div>
 
 <h2 id="cpt-codes">3. CPT codes on your epidural bill</h2>
 
@@ -163,10 +157,6 @@ register("epidural-cost-during-labor", {
     <li><strong>The anesthesiologist and your insurer work out the payment between themselves</strong>&mdash;you&rsquo;re not in the middle.</li>
 </ul>
 
-<div class="case-study">
-    <h3>Case study: $3,800 surprise anesthesia bill eliminated</h3>
-    <p>Maria delivered at an in-network hospital in Houston in January 2026. Three weeks later, she received a $3,800 bill from the anesthesia group, which was out-of-network. Her insurer had paid $650, and the anesthesia group billed her for the $3,150 balance. Maria filed a complaint citing the No Surprises Act. The anesthesia group withdrew the balance bill within 10 days. Her final out-of-pocket cost for the epidural: $220 (her in-network coinsurance amount). If you receive a surprise anesthesia bill, <a href="/scan">upload it to BillKarma</a>&mdash;we&rsquo;ll flag No Surprises Act violations automatically.</p>
-</div>
 
 <h2 id="planned-vs-unplanned">6. Planned vs. unplanned epidural</h2>
 
@@ -284,7 +274,6 @@ register("epidural-cost-during-labor", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.asahq.org/standards-and-practice-parameters/statement-on-anesthesia-care-team" target="_blank" rel="noopener noreferrer">American Society of Anesthesiologists: Standards for Anesthesia Care</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener noreferrer">CMS: No Surprises Act Implementation and Guidance</a></li>
     <li><a href="https://www.acog.org/womens-health/faqs/medications-for-pain-relief-during-labor-and-delivery" target="_blank" rel="noopener noreferrer">ACOG: Pain Relief During Labor and Delivery</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener noreferrer">FAIR Health Consumer: Anesthesia Cost Estimates</a></li>

@@ -5,6 +5,7 @@ register("medicaid-managed-care-billing-disputes", {
     "title": "Medicaid Managed Care Billing Disputes: Your Rights with MCOs",
     "meta_description": "How to dispute billing denials with Medicaid Managed Care Organizations (MCOs), use your state fair hearing rights, meet the 90-day appeal deadline, and request formulary exceptions.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -159,15 +160,13 @@ register("medicaid-managed-care-billing-disputes", {
 <ul>
     <li><strong>Your MCO Member Services:</strong> Number on your Medicaid insurance card</li>
     <li><strong>Your state Medicaid agency:</strong> Search "[your state] Medicaid agency" or visit medicaid.gov/state-overviews for contact links</li>
-    <li><strong>Medicaid.gov:</strong> medicaid.gov/medicaid/beneficiary-protections for federal beneficiary rights information</li>
+    <li><strong>Medicaid.gov:</strong> medicaid.gov/medicaid/managed-care for federal managed care rules</li>
     <li><strong>CMS Helpline:</strong> 1-877-267-2323</li>
 </ul>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicaid.gov/medicaid/managed-care/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Managed Care Overview</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/beneficiary-protections/appeals/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Beneficiary Appeals Rights</a></li>
-    <li><a href="https://www.cms.gov/Medicare-Medicaid-Coordination/Medicare-and-Medicaid-Coordination/Medicare-Medicaid-Coordination-Office/Files/MCOFairHearingFactSheet.pdf" target="_blank" rel="noopener">CMS &mdash; Managed Care Fair Hearing Rights</a></li>
-    <li><a href="https://www.healthlaw.org/resource/medicaid-managed-care-appeals-guide/" target="_blank" rel="noopener">National Health Law Program &mdash; Medicaid MCO Appeals Guide</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/managed-care" target="_blank" rel="noopener">Medicaid.gov: Managed Care</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/42/part-438/subpart-F" target="_blank" rel="noopener">42 CFR Part 438, Subpart F: Grievance and Appeal System</a></li>
 </ul>
 </article>""",
 })

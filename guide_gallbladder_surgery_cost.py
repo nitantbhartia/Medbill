@@ -234,9 +234,7 @@ register("gallbladder-removal-cost", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS: Inpatient Prospective Payment System &mdash; DRG 418/419 Rates 2026</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; General Surgery</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgery-center" target="_blank" rel="noopener">CMS: Ambulatory Surgery Center Payment System 2026</a></li>
-    <li><a href="https://www.facs.org/quality-programs/accreditation-and-verification/ambulatory-surgical-center-accreditation/" target="_blank" rel="noopener">American College of Surgeons: Ambulatory Surgery Center Accreditation</a></li>
-    <li><a href="https://journals.lww.com/journalacs" target="_blank" rel="noopener">Journal of the American College of Surgeons: Cholecystectomy Outcomes at ASCs vs. Hospitals</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS: Ambulatory Surgical Center Payment</a></li>
     <li><a href="https://oig.hhs.gov/reports-and-publications/workplan/index.asp" target="_blank" rel="noopener">HHS OIG: Intraoperative Cholangiography Billing Audit Work Plan</a></li>
     <li><a href="https://www.kff.org/health-costs/" target="_blank" rel="noopener">KFF: Health Care Costs and Affordability</a></li>
 </ul>

@@ -34,10 +34,10 @@ register("medical-debt-collections-rights", {
 <h2>Your Rights Under the FDCPA</h2>
 <p>The Fair Debt Collection Practices Act applies to third-party collectors—not to the original hospital billing department. Key rights include:</p>
 <ul>
-  <li><strong>Debt validation:</strong> Within 30 days of first contact you can demand written verification of the debt. The collector must pause all collection activity until they provide it.</li>
+  <li><strong>Debt validation:</strong> You have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date. If you dispute in time, the collector must stop collecting until it sends verification.</li>
   <li><strong>Cease communication:</strong> A written letter telling the collector to stop contacting you legally binds them to do so. They may only contact you one final time to confirm or to notify you of a specific action such as a lawsuit.</li>
   <li><strong>No harassment:</strong> Collectors cannot call before 8 a.m. or after 9 p.m., threaten violence, use obscene language, or misrepresent the amount owed.</li>
-  <li><strong>Right to dispute:</strong> You can dispute the debt's accuracy in writing at any time, and the collector must stop collecting until the dispute is resolved.</li>
+  <li><strong>Right to dispute:</strong> You can still dispute the debt after the 30 days, but the collector does not have to pause for a late dispute. Don't wait.</li>
 </ul>
 
 <h2>Send a Debt Validation Letter First</h2>

@@ -43,7 +43,6 @@ register("physical-therapy-billing", {
         <li><a href="#hospital-vs-clinic">Hospital-based PT vs. clinic PT: the cost difference</a></li>
         <li><a href="#common-errors">7 physical therapy billing errors to catch</a></li>
         <li><a href="#how-to-dispute">How to dispute a PT billing error</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -102,6 +101,7 @@ register("physical-therapy-billing", {
 <p>This is a bill for a 60-minute PT session for a knee injury (post-surgery rehabilitation):</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Physical Therapy Itemized Bill &mdash; 02/05/2026 &mdash; Session duration: 60 minutes</div>
     <div class="line-item">
         <span>97110 &mdash; Therapeutic exercise &times; 3 units (45 min)</span>
@@ -187,24 +187,6 @@ register("physical-therapy-billing", {
     <li><strong>File an insurance appeal if the insurer processed an inflated claim:</strong> Your insurer may have already paid based on the incorrect claim. Notify them of the overbilling so they can recover the overpayment and adjust your cost-sharing accordingly.</li>
 </ol>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Unit count error across 18 PT sessions: $612 recovered</h3>
-    <p>A patient in Minnesota had 18 PT sessions after a rotator cuff repair. Each session was 60 minutes. The clinic billed 5 timed units per session (75 minutes of timed services) when session notes consistently showed 4 units (52&ndash;58 minutes). The extra unit per session at $34 each: <strong>$612 in total overbilling</strong>. After submitting a written dispute with session time calculations, the clinic issued a corrected claim and refunded the overpayment.</p>
-</div>
-
-<div class="case-study">
-    <h3>Hospital-affiliated PT facility fee: $2,800 surprise charge</h3>
-    <p>A patient in Florida was referred by her orthopedist to a physical therapy clinic in the same medical building. She assumed it was an independent clinic — but it was a hospital outpatient department. Over 14 sessions, she received separate facility fee charges of $200 per visit ($2,800 total) that she hadn&rsquo;t been informed about. The clinic hadn&rsquo;t given her an Advanced Beneficiary Notice (ABN). After filing a complaint with her state insurance commissioner, the facility agreed to waive the facility fees. <strong>Savings: $2,800.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Wrong diagnosis code caused wrongful denial</h3>
-    <p>A patient receiving PT for a herniated disc (ICD-10: M51.16 — lumbar region) had their 12 sessions denied by her insurer as &ldquo;not medically necessary.&rdquo; The PT clinic had accidentally billed using a cervical spine code (M50.12) instead of the lumbar code. After the PT corrected the diagnosis code and resubmitted, all sessions were approved. <strong>Patient cost reduction: $1,440 (12 sessions at $120 coinsurance each).</strong></p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -237,11 +219,10 @@ register("physical-therapy-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://oig.hhs.gov/oei/reports/OEI-02-19-00101.asp" target="_blank" rel="noopener">HHS Office of Inspector General: Medicare Physical Therapy Billing Errors (2022)</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/therapy-services" target="_blank" rel="noopener">CMS: Medicare Therapy Services Coverage and Payment</a></li>
-    <li><a href="https://www.apta.org/your-practice/coding-billing-and-payment" target="_blank" rel="noopener">American Physical Therapy Association: Coding and Billing</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/therapy-services" target="_blank" rel="noopener">CMS: Therapy Services</a></li>
+    <li><a href="https://www.apta.org/your-practice/payment" target="_blank" rel="noopener">APTA: Payment</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment — Facility Fees</a></li>
-    <li><a href="https://www.cms.gov/files/document/8-minute-rule.pdf" target="_blank" rel="noopener">CMS: The 8-Minute Rule for Outpatient Therapy</a></li>
 </ul>
 """,
 })

@@ -44,7 +44,6 @@ register("dental-implant-alternatives", {
         <li><a href="#implant-denture">Implant-supported dentures &amp; All-on-4</a></li>
         <li><a href="#insurance-coverage">Insurance coverage differences by option</a></li>
         <li><a href="#clinical-comparison">Clinical comparison: longevity, bone, and function</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -86,7 +85,8 @@ register("dental-implant-alternatives", {
 <p><strong>CDT codes and insurance:</strong> A 3-unit bridge is billed as three separate units: D6751 (or similar) for each crown abutment and D6240 (or similar) for the pontic. Insurance covers each unit as a major restorative service (typically 50%), but your annual maximum is consumed by all three units simultaneously. A $4,500 bridge exhausts a $2,000 annual maximum in one claim, leaving $2,250 as your patient responsibility before the maximum is hit.</p>
 
 <div class="bill-example">
-    <div class="bill-header">3-Unit Bridge &mdash; Patient: Marcus T. &mdash; Annual Maximum: $2,000</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">3-Unit Bridge &mdash; Sample patient &mdash; Annual Maximum: $2,000</div>
     <div class="line-item"><span>D6751 &mdash; Crown abutment, porcelain fused to high noble metal (tooth #28)</span><span>$1,650 billed</span></div>
     <div class="line-item"><span>D6240 &mdash; Pontic, porcelain fused to high noble metal (tooth #29, missing)</span><span>$1,450 billed</span></div>
     <div class="line-item"><span>D6751 &mdash; Crown abutment, porcelain fused to high noble metal (tooth #30)</span><span>$1,650 billed</span></div>
@@ -194,17 +194,6 @@ register("dental-implant-alternatives", {
     </tbody>
 </table>
 
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Bridge vs. implant: the 12-year total cost comparison</h3>
-    <p>A 44-year-old teacher in North Carolina lost tooth #19 (lower left first molar) to an abscess. Her dentist offered two options: a 3-unit bridge for $3,800 (50% covered by insurance: $1,900 out of pocket) or a single implant for $4,400 (not covered by insurance: $4,400 out of pocket).</p>
-    <p>She chose the bridge to minimize upfront cost. At year 8, the bridge failed when one abutment (a previously healthy tooth) developed a crack under the crown. She needed a root canal on that tooth ($1,100) and a new bridge ($4,200, not covered due to frequency limit). Total 8-year cost: $1,900 + $1,100 + $4,200 = <strong>$7,200</strong>.</p>
-    <p>Her colleague in the same situation chose the implant at year one for $4,400. At year 12, the implant remains intact with no additional costs beyond normal cleaning. <strong>12-year total: $4,400 vs. $7,200+.</strong> The implant has already saved $2,800&mdash;and counting.</p>
-    
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -233,12 +222,9 @@ register("dental-implant-alternatives", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ada.org/resources/research/health-policy-institute/dental-benefits" target="_blank" rel="noopener">American Dental Association: Dental Procedure Cost Research</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6010487/" target="_blank" rel="noopener">Journal of Prosthodontics: 10-Year Survival Rates for Dental Bridges</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3886234/" target="_blank" rel="noopener">International Journal of Oral and Maxillofacial Implants: Long-Term Implant Survival Data</a></li>
-    <li><a href="https://www.cms.gov/Medicare/Coverage/DeterminationProcess/Downloads/6566.pdf" target="_blank" rel="noopener">CMS: Dental Services Coverage Policy</a></li>
-    <li><a href="https://www.kff.org/medicaid/issue-brief/dental-coverage-for-adults-in-medicaid/" target="_blank" rel="noopener">KFF: Dental Coverage for Adults in Medicaid</a></li>
-    <li><a href="https://www.aaoinfo.org/oral-health/dental-implants/" target="_blank" rel="noopener">American Academy of Oral and Maxillofacial Surgery: Dental Implant Patient Guide</a></li>
+    <li><a href="https://www.ada.org/resources/research/health-policy-institute" target="_blank" rel="noopener">American Dental Association: Health Policy Institute</a></li>
+    <li><a href="https://www.cms.gov/medicare/coverage/dental" target="_blank" rel="noopener">CMS: Medicare Dental Coverage</a></li>
+    <li><a href="https://myoms.org/what-we-do/dental-implant-surgery/" target="_blank" rel="noopener">AAOMS: Dental Implant Surgery</a></li>
 </ul>
 """,
 })

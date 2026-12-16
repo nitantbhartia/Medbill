@@ -136,12 +136,12 @@ register("how-drug-formulary-tiers-work", {
         <tr><td><strong>6 Protected Drug Classes</strong></td><td>Plans must cover &ldquo;all or substantially all&rdquo; drugs in: immunosuppressants, antidepressants, antipsychotics, anticonvulsants, antiretrovirals, antineoplastics</td></tr>
         <tr><td><strong>2 drugs per category minimum</strong></td><td>Most non-protected categories require at least 2 drugs covered per class</td></tr>
         <tr><td><strong>Formulary changes mid-year</strong></td><td>Plans generally cannot remove drugs or increase tiers mid-year for current enrollees (exceptions for safety issues)</td></tr>
-        <tr><td><strong>Coverage Gap (Donut Hole)</strong></td><td>Effectively eliminated for 2026 under the IRA; $2,000 out-of-pocket cap on Part D drug costs per year</td></tr>
+        <tr><td><strong>Coverage Gap (Donut Hole)</strong></td><td>Effectively eliminated for 2026 under the IRA; $2,100 out-of-pocket cap on Part D drug costs per year</td></tr>
         <tr><td><strong>Extra Help (LIS)</strong></td><td>Low-income subsidy reduces Part D cost-sharing to near $0 for qualifying beneficiaries</td></tr>
     </tbody>
 </table>
 
-<p>The Inflation Reduction Act (IRA) capped annual Medicare Part D out-of-pocket drug costs at <strong>$2,000 in 2025</strong>, eliminating the old donut hole coverage gap. If you take expensive specialty drugs under Medicare, your annual out-of-pocket cost is now capped regardless of tier placement.</p>
+<p>The Inflation Reduction Act (IRA) capped annual Medicare Part D out-of-pocket drug costs at $2,000 in 2025 ($2,100 in 2026 and $2,400 in 2027), eliminating the old donut hole coverage gap. If you take expensive specialty drugs under Medicare, your annual out-of-pocket cost is now capped regardless of tier placement.</p>
 
 <h2 id="manufacturer-assistance">6. Manufacturer copay cards and accumulator programs</h2>
 
@@ -153,7 +153,7 @@ register("how-drug-formulary-tiers-work", {
 <ul>
     <li>Call your insurer before using a manufacturer copay card and ask specifically: &ldquo;Does your plan use an accumulator adjustment program?&rdquo;</li>
     <li>If your plan has an accumulator, look for manufacturer patient assistance programs (PAPs) instead, which provide the drug directly rather than through insurance and have no accumulator interaction.</li>
-    <li>Several states (including California, Virginia, and others) have passed laws restricting accumulator programs. Check your state&rsquo;s rules.</li>
+    <li>Several states, including <a href="https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3407.20/" target="_blank" rel="noopener">Virginia</a>, <a href="https://newyork.public.law/laws/n.y._insurance_law_section_3221" target="_blank" rel="noopener">New York</a> and <a href="https://colorado.public.law/statutes/crs_10-16-161" target="_blank" rel="noopener">Colorado</a>, make state-regulated plans count some or all third-party help toward your costs. Check your state&rsquo;s rules.</li>
     <li>For Medicare patients: manufacturer copay cards generally cannot be used for Part D drugs (anti-kickback statute). Use Medicare&rsquo;s Extra Help program or manufacturer PAPs instead.</li>
 </ul>
 
@@ -175,14 +175,6 @@ register("how-drug-formulary-tiers-work", {
     <li>You are close to your out-of-pocket maximum and every dollar of drug spend counts</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $4,800/year saved by switching tiers at open enrollment</h3>
-    <p><strong>Situation:</strong> James takes a Tier 5 specialty biologic for rheumatoid arthritis, costing him $650/month in coinsurance. His insurer uses an accumulator program, so the manufacturer&rsquo;s copay card had no effect on his OOP max.</p>
-    <p><strong>What he did:</strong> During open enrollment, he used the Medicare Plan Finder equivalent (his employer plan&rsquo;s formulary comparison tool) and found that a competing employer plan placed the same drug on Tier 4 with a $150/month copay cap. He switched plans during open enrollment.</p>
-    <p><strong>Result:</strong> $650 &rarr; $150 per month. <strong>Annual savings: $6,000.</strong> He also found the new plan had no accumulator program, so his manufacturer copay card now counted toward his OOP max. Total benefit: over $8,000/year.</p>
-</div>
 
 <h2 id="medicare-extra-help">8. Medicare Extra Help for low-income beneficiaries</h2>
 
@@ -221,7 +213,7 @@ register("how-drug-formulary-tiers-work", {
 
     <div class="faq-item">
         <h3>Does Medicare Part D have formulary tiers?</h3>
-        <p>Yes. Medicare Part D uses a similar 5-tier structure but has special protections: plans must cover all or substantially all drugs in six protected classes (including antidepressants, anticonvulsants, and antiretrovirals). The IRA also capped annual Part D out-of-pocket costs at $2,000.</p>
+        <p>Yes. Medicare Part D uses a similar 5-tier structure but has special protections: plans must cover all or substantially all drugs in six protected classes (including antidepressants, anticonvulsants, and antiretrovirals). The IRA also capped annual Part D out-of-pocket costs at $2,100 for 2026.</p>
     </div>
 </div>
 
@@ -229,6 +221,8 @@ register("how-drug-formulary-tiers-work", {
 
 <ul class="sources-list">
     <li><a href="https://www.medicare.gov/health-drug-plans/part-d" target="_blank" rel="noopener">Medicare.gov &mdash; Medicare drug coverage (Part D)</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3407.20/" target="_blank" rel="noopener">Code of Virginia 38.2-3407.20</a></li>
+    <li><a href="https://colorado.public.law/statutes/crs_10-16-161" target="_blank" rel="noopener">Colorado Revised Statutes 10-16-161</a></li>
 </ul>
 """,
 })

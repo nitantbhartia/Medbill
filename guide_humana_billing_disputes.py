@@ -5,6 +5,7 @@ register("humana-billing-disputes-guide", {
     "title": "Humana Billing Disputes: Medicare Advantage, Denials, and Appeals",
     "meta_description": "How to dispute Humana Medicare Advantage billing denials, file grievances vs. appeals, request expedited appeals for urgent care, and navigate prior auth for Part C benefits.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -181,10 +182,9 @@ register("humana-billing-disputes-guide", {
 </ul>
 
 <ul class="sources-list">
-    <li><a href="https://www.humana.com/member-services/appeals-and-grievances" target="_blank" rel="noopener">Humana &mdash; Appeals and Grievances</a></li>
-    <li><a href="https://www.cms.gov/Medicare/Appeals-and-Grievances/MedPrescDrugApplGriev" target="_blank" rel="noopener">CMS &mdash; Medicare Advantage Appeals and Grievances</a></li>
-    <li><a href="https://www.medicare.gov/claims-appeals/file-an-appeal" target="_blank" rel="noopener">Medicare.gov &mdash; File a Medicare Appeal</a></li>
-    <li><a href="https://qioprogram.org" target="_blank" rel="noopener">QIO Program &mdash; Fast-Track Discharge Appeals</a></li>
+    <li><a href="https://www.cms.gov/medicare/appeals-grievances/managed-care" target="_blank" rel="noopener">CMS: Medicare Managed Care Appeals and Grievances</a></li>
+    <li><a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals" target="_blank" rel="noopener">Medicare.gov: Filing an Appeal</a></li>
+    <li><a href="https://www.cms.gov/medicare/quality/quality-improvement-organizations/family-centered-care" target="_blank" rel="noopener">CMS: Beneficiary and Family Centered Care QIOs (discharge and quality appeals)</a></li>
 </ul>
 </article>""",
 })

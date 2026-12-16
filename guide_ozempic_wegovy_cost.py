@@ -222,12 +222,11 @@ register("ozempic-wegovy-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.fda.gov/drugs/drug-safety-and-availability/fda-updates-semaglutide-shortage-status" target="_blank" rel="noopener">FDA: Semaglutide Shortage Status Updates</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/coverage-of-obesity-drugs/" target="_blank" rel="noopener">KFF: Coverage of GLP-1 Obesity Drugs by Employer Plans</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
     <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2032183" target="_blank" rel="noopener">NEJM: STEP-1 Trial &mdash; Semaglutide for Obesity (Wegovy)</a></li>
     <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2307563" target="_blank" rel="noopener">NEJM: SELECT Trial &mdash; Semaglutide Cardiovascular Outcomes</a></li>
     <li><a href="https://www.cms.gov/medicare/coverage/prescription-drug-coverage" target="_blank" rel="noopener">CMS: Medicare Part D Drug Coverage</a></li>
-    <li><a href="https://www.novonordisk-us.com/patients/patient-support.html" target="_blank" rel="noopener">Novo Nordisk Patient Support Programs</a></li>
+    <li><a href="https://www.novocare.com/" target="_blank" rel="noopener">Novo Nordisk: NovoCare</a></li>
     <li><a href="https://www.lillycares.com/" target="_blank" rel="noopener">Eli Lilly: Lilly Cares Foundation Patient Assistance</a></li>
 </ul>
 

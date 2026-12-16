@@ -158,9 +158,10 @@ register("prior-authorization-for-medication", {
 <p><strong>States with gold carding laws (as of 2026):</strong></p>
 
 <ul>
-    <li><strong>Texas</strong> &mdash; requires health plans to exempt physicians with a 90%+ approval rate from PA requirements for specific services or drugs</li>
-    <li><strong>Louisiana</strong> &mdash; 90% approval rate threshold; applies to Medicaid managed care and commercial plans</li>
-    <li><strong>Arkansas, West Virginia, Virginia</strong> &mdash; enacted gold carding laws requiring insurer compliance</li>
+    <li><strong>Texas</strong> &mdash; state-regulated plans <a href="https://texas.public.law/statutes/tex._ins._code_section_4201.653" target="_blank" rel="noopener">must exempt doctors</a> with a 90%+ approval rate for a service over the review period</li>
+    <li><strong>Louisiana</strong> &mdash; health insurers <a href="https://www.legis.la.gov/legis/Law.aspx?d=1296611" target="_blank" rel="noopener">must run a program</a> that eases PA for providers based on their record. Each insurer sets its own rules</li>
+    <li><strong>Arkansas</strong> &mdash; <a href="https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2F&amp;file=575.pdf&amp;ddBienniumSession=2023%2F2023R" target="_blank" rel="noopener">exempts providers</a> with a 90%+ approval rate for a service</li>
+    <li><strong>West Virginia</strong> &mdash; <a href="https://code.wvlegislature.gov/33-15-4s/" target="_blank" rel="noopener">exempts practitioners</a> who do at least 30 of a procedure a year and reach a 90% approval rate over six months</li>
     <li><strong>CMS</strong> &mdash; developing a gold carding framework for Medicare Advantage plans; expected finalization in 2026</li>
 </ul>
 
@@ -212,5 +213,13 @@ register("prior-authorization-for-medication", {
     </div>
 </div>
 
+<h2 id="sources">Sources</h2>
+
+<ul class="sources-list">
+    <li><a href="https://texas.public.law/statutes/tex._ins._code_section_4201.653" target="_blank" rel="noopener">Texas Insurance Code 4201.653</a></li>
+    <li><a href="https://www.legis.la.gov/legis/Law.aspx?d=1296611" target="_blank" rel="noopener">Louisiana R.S. 22:1020.61</a></li>
+    <li><a href="https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2F&amp;file=575.pdf&amp;ddBienniumSession=2023%2F2023R" target="_blank" rel="noopener">Arkansas Act 575 of 2023</a></li>
+    <li><a href="https://code.wvlegislature.gov/33-15-4s/" target="_blank" rel="noopener">West Virginia Code 33-15-4s</a></li>
+</ul>
 """,
 })

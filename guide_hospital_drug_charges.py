@@ -51,7 +51,6 @@ register("hospital-drug-charges", {
         <li><a href="#j-codes">J-codes and HCPCS drug codes explained</a></li>
         <li><a href="#340b">The 340B program: what it means for your bill</a></li>
         <li><a href="#how-to-dispute">How to dispute drug charges</a></li>
-        <li><a href="#case-studies">Case studies: illustrative disputes and outcomes</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -107,7 +106,8 @@ register("hospital-drug-charges", {
 <p>Here&rsquo;s a real drug section from an itemized hospital bill for a patient who had a same-day endoscopy. The entire procedure took about 45 minutes.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Valley Health System &mdash; Date of Service: 01/14/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/14/2026</div>
     <div class="line-item">
         <span>J2250 &mdash; Midazolam (Versed) 5mg IV &mdash; Sedation</span>
         <span>$87.00</span>
@@ -201,27 +201,6 @@ register("hospital-drug-charges", {
     <strong>Skip the manual math.</strong> <a href="/scan">Scan your bill with BillKarma</a> and we&rsquo;ll identify every inflated drug charge automatically, along with the specific Medicare rate and a ready-to-use dispute script.
 </div>
 
-<h2 id="case-studies">7. Case studies: illustrative disputes and outcomes</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: IV saline and &ldquo;pharmacy fees&rdquo; — $680 reduced to $90</h3>
-    <p>A patient who had outpatient hand surgery received a bill with $680 in drug charges, including $240 for two bags of saline, $180 for IV acetaminophen, and $260 in combined administration fees. She requested the itemized bill with J-codes, looked up each drug on the CMS ASP lookup tool, and found that the total Medicare-allowable rate for those drugs was under $40.</p>
-    <p>She called the billing department, cited the specific J-codes and CMS rates, and asked to have the charges reviewed. The billing department reduced the saline charges to $60 total and the IV acetaminophen to $30. The administration fees were unchanged. <strong>Total reduction: $590. Final drug bill: $90.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: Unrecognized J3490 charge — $310 removed</h3>
-    <p>A patient&rsquo;s itemized bill showed two J3490 charges totaling $310 labeled &ldquo;miscellaneous injectable.&rdquo; He asked the billing department to identify the specific drugs. After several days, the billing department confirmed that one charge ($155) was for a drug that was drawn up but never administered when the procedure was modified. The second $155 charge was for ketorolac (an anti-inflammatory), which was legitimately given.</p>
-    <p>The hospital removed the charge for the drug that was not administered. <strong>Total savings: $155.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: Oral vs. IV substitution — $170 dispute partially upheld</h3>
-    <p>A patient was charged $182 for IV acetaminophen post-surgery. She pointed out that she had been awake and tolerating oral fluids within an hour of the procedure, and that oral acetaminophen would have been clinically equivalent. The hospital declined to remove the charge, citing that IV acetaminophen was standard protocol for their post-anesthesia unit. However, they offered a 40% reduction as a &ldquo;billing courtesy.&rdquo; <strong>Savings: $73.</strong></p>
-    <p>This case illustrates an important point: some drug substitution arguments require clinical backing to succeed. The easiest disputes target clear markup issues and unrecognized charges, not medical necessity questions.</p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -259,11 +238,10 @@ register("hospital-drug-charges", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.gao.gov/products/gao-15-434" target="_blank" rel="noopener">U.S. GAO: Drug Pricing — Research on Savings from Lower-Cost Medications (2015)</a></li>
     <li><a href="https://www.cms.gov/medicare/medicare-fee-for-service-part-b-drugs/mcrpartbdrugavgsalesprice" target="_blank" rel="noopener">CMS: Part B Drug Average Sales Price Lookup</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://340bopais.hrsa.gov" target="_blank" rel="noopener">HRSA: 340B OPAIS Database (Participating Entities)</a></li>
-    <li><a href="https://oig.hhs.gov/oei/reports/OEI-03-19-00240.asp" target="_blank" rel="noopener">HHS OIG: 340B Program Oversight and Drug Acquisition Discounts</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
 </ul>
 """,
 })

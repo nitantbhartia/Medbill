@@ -24,7 +24,7 @@ register("medical-debt-forgiveness", {
         },
         {
             "q": "Which states have passed laws specifically targeting medical debt relief?",
-            "a": "New York, Colorado, California, and Washington have the most significant state-level medical debt protections as of 2026. New York has a strong mandatory charity care law and enacted the Medical Debt Protection Act limiting collections. Colorado&rsquo;s 2022 Medical Debt Fairness Act expanded charity care eligibility and restricted extraordinary collection actions. California&rsquo;s Hospital Fair Pricing Act requires discounts up to 350% FPL. Washington mandates charity care at all hospitals, including for-profit systems.",
+            "a": "New York, Colorado, California, and Washington have the most significant state-level medical debt protections as of 2026. New York hospitals must waive charges below 200% FPL and discount bills up to 400% FPL, and a 2023 law stops them from reporting medical debt to credit bureaus. Colorado requires hospitals to screen uninsured patients for discounts, and a 2023 law (HB23-1126) keeps medical debt off credit reports. California&rsquo;s Hospital Fair Pricing Act requires charity care or discounts up to 400% FPL for uninsured and high-cost patients. Washington sets charity care minimums for all licensed hospitals.",
         },
         {
             "q": "What should I do proactively to get my medical debt forgiven before it goes to collections?",
@@ -58,7 +58,7 @@ register("medical-debt-forgiveness", {
 <p>What forgiveness looks like under 501(r):</p>
 
 <ul>
-    <li><strong>Full forgiveness (charity care):</strong> For patients below 200% of the Federal Poverty Level (about $31,300 for a single person in 2026), most nonprofit hospitals will reduce the bill to zero or to a nominal administrative fee.</li>
+    <li><strong>Full forgiveness (charity care):</strong> For patients below 200% of the Federal Poverty Level (about $31,920 for a single person in 2026), most nonprofit hospitals will reduce the bill to zero or to a nominal administrative fee.</li>
     <li><strong>Partial forgiveness (sliding-scale discount):</strong> For patients at 200&ndash;400% FPL, hospitals typically offer 25&ndash;75% discounts. Charges are also capped at the &ldquo;amounts generally billed&rdquo; (AGB) rate&mdash;what Medicare or Medicaid would pay&mdash;which is usually 20&ndash;40% of the chargemaster price.</li>
     <li><strong>Insurance balance forgiveness:</strong> Many patients with insurance qualify for assistance on their remaining balance (deductibles and coinsurance) after their insurer pays. Income, not insurance status, is the eligibility factor.</li>
 </ul>
@@ -86,16 +86,16 @@ register("medical-debt-forgiveness", {
 <p>Several states have enacted laws that go beyond the federal 501(r) baseline, creating mandatory forgiveness thresholds, limiting collections on medical debt, or establishing public relief funds.</p>
 
 <h3>New York</h3>
-<p>New York&rsquo;s Public Health Law &sect;2807-k mandates charity care at all nonprofit hospitals. The 2022 Medical Debt Protection Act (MDPA) prohibits hospitals and collection agencies from reporting medical debt under $3,000 to credit bureaus, restricts lawsuits for medical debt, and limits wage garnishment. Patients at or below 200% FPL are entitled to free care; the sliding scale extends to 300% FPL.</p>
+<p>New York&rsquo;s Public Health Law &sect;2807-k requires hospitals to <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">waive all charges below 200% FPL</a>, with a sliding scale up to 400% FPL. The Fair Medical Debt Reporting Act (2023) <a href="https://newyork.public.law/laws/n.y._public_health_law_section_4926" target="_blank" rel="noopener">bars hospitals and health professionals from reporting medical debt</a> to credit bureaus. They have <a href="https://www.nysenate.gov/legislation/laws/CVP/213-D" target="_blank" rel="noopener">3 years from treatment to sue</a>, and <a href="https://newyork.public.law/laws/n.y._civil_practice_law_and_rules_section_5231" target="_blank" rel="noopener">cannot garnish wages</a> for a medical debt judgment.</p>
 
 <h3>Colorado</h3>
-<p>The 2022 Medical Debt Fairness Act requires all hospitals (including for-profit) to offer charity care to patients below 200% FPL and prohibits extraordinary collection actions against patients below 400% FPL without a court determination of ability to pay. Hospitals must proactively screen all patients for eligibility.</p>
+<p>Colorado&rsquo;s <a href="https://hcpf.colorado.gov/hospital-discounted-care" target="_blank" rel="noopener">Hospital Discounted Care</a> program requires hospitals to screen uninsured patients and to limit what patients with income up to 250% FPL pay. <a href="https://leg.colorado.gov/bills/hb23-1126" target="_blank" rel="noopener">HB23-1126</a> (2023) bars credit bureaus from including medical debt in consumer reports.</p>
 
 <h3>California</h3>
-<p>The Hospital Fair Pricing Act (Health &amp; Safety Code &sect;127400) requires nonprofit and district hospitals to offer discounts to uninsured or underinsured patients below 350% FPL, with free care for those below 200% FPL. California also enacted AB 1020 in 2023, expanding protections and limiting medical debt credit reporting.</p>
+<p>The <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">Hospital Fair Pricing Act</a> (Health &amp; Safety Code &sect;127400 and after) requires hospitals to have charity care or discounts for uninsured patients, and patients with high medical costs, up to 400% FPL. Each hospital decides who gets free care. A separate law, SB 1061, <a href="https://california.public.law/codes/civil_code_section_1785.27" target="_blank" rel="noopener">bars reporting medical debt to credit bureaus</a>.</p>
 
 <h3>Washington</h3>
-<p>RCW 70.170.060 requires all hospitals in Washington&mdash;including for-profit facilities&mdash;to offer charity care to patients below 200% FPL and sliding-scale discounts to 400% FPL. Washington is unusual in that its mandate applies to for-profit hospitals, not just nonprofits.</p>
+<p><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=70.170.060" target="_blank" rel="noopener">RCW 70.170.060</a> sets charity care minimums for all licensed hospitals. Large hospitals must give free care up to 300% FPL and discounts up to 400%. Other hospitals must give free care up to 200% FPL and discounts up to 300%. A 2025 law <a href="https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5480-S.SL.pdf" target="_blank" rel="noopener">bars reporting medical debt to credit bureaus</a>.</p>
 
 <h2 id="state-table">State program comparison table</h2>
 
@@ -103,7 +103,7 @@ register("medical-debt-forgiveness", {
     <thead>
         <tr>
             <th>State</th>
-            <th>Applies to For-Profit Hospitals?</th>
+            <th>Charity Care Law</th>
             <th>Free Care Threshold</th>
             <th>Discount Threshold</th>
             <th>Credit Reporting Restriction</th>
@@ -112,45 +112,45 @@ register("medical-debt-forgiveness", {
     <tbody>
         <tr>
             <td>New York</td>
-            <td>No (nonprofits only)</td>
-            <td>200% FPL</td>
-            <td>Up to 300% FPL</td>
-            <td>Yes&mdash;debts under $3,000</td>
+            <td><a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">Public Health Law 2807-k</a></td>
+            <td>Below 200% FPL</td>
+            <td>Up to 400% FPL</td>
+            <td><a href="https://newyork.public.law/laws/n.y._public_health_law_section_4926" target="_blank" rel="noopener">Yes (2023 law)</a></td>
         </tr>
         <tr>
             <td>Colorado</td>
-            <td>Yes</td>
-            <td>200% FPL</td>
-            <td>Up to 400% FPL</td>
-            <td>Restricted (2022 law)</td>
+            <td><a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">C.R.S. 25.5-3-501</a></td>
+            <td>Set by hospital</td>
+            <td>Up to 250% FPL</td>
+            <td><a href="https://leg.colorado.gov/bills/hb23-1126" target="_blank" rel="noopener">Yes (2023 law)</a></td>
         </tr>
         <tr>
             <td>California</td>
-            <td>No (nonprofits &amp; district)</td>
-            <td>200% FPL</td>
-            <td>Up to 350% FPL</td>
-            <td>Yes (AB 1020, 2023)</td>
+            <td><a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">Health &amp; Safety Code 127405</a></td>
+            <td>Set by hospital</td>
+            <td>Up to 400% FPL</td>
+            <td><a href="https://california.public.law/codes/civil_code_section_1785.27" target="_blank" rel="noopener">Yes (SB 1061)</a></td>
         </tr>
         <tr>
             <td>Washington</td>
-            <td>Yes</td>
-            <td>200% FPL</td>
-            <td>Up to 400% FPL</td>
-            <td>Limited restrictions</td>
+            <td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=70.170.060" target="_blank" rel="noopener">RCW 70.170.060</a></td>
+            <td>300% FPL at large hospitals, 200% at others</td>
+            <td>Up to 400% FPL at large hospitals, 300% at others</td>
+            <td><a href="https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5480-S.SL.pdf" target="_blank" rel="noopener">Yes (2025 law)</a></td>
         </tr>
         <tr>
             <td>Illinois</td>
-            <td>No (nonprofits only)</td>
-            <td>200% FPL</td>
+            <td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">210 ILCS 89/10</a></td>
+            <td>200% FPL, uninsured patients</td>
             <td>Up to 600% FPL</td>
-            <td>No specific restriction</td>
+            <td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/081505050K2EEEE.htm" target="_blank" rel="noopener">Yes (since January 2025)</a></td>
         </tr>
         <tr>
             <td>Massachusetts</td>
-            <td>No (nonprofits only)</td>
-            <td>300% FPL</td>
-            <td>Up to 400% FPL</td>
-            <td>No specific restriction</td>
+            <td><a href="https://www.law.cornell.edu/regulations/massachusetts/101-CMR-613-04" target="_blank" rel="noopener">101 CMR 613.04</a></td>
+            <td>150% FPL</td>
+            <td>Up to 300% FPL</td>
+            <td>None confirmed</td>
         </tr>
     </tbody>
 </table>
@@ -192,8 +192,11 @@ register("medical-debt-forgiveness", {
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/new-requirements-for-501c3-hospitals-under-the-affordable-care-act" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Tax-Exempt Hospitals</a></li>
     <li><a href="https://ripmedicaldebt.org" target="_blank" rel="noopener">RIP Medical Debt: About the Organization</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt-in-the-united-states/" target="_blank" rel="noopener">KFF: The Burden of Medical Debt in the United States</a></li>
-    <li><a href="https://legislature.colorado.gov/bills/sb22-189" target="_blank" rel="noopener">Colorado SB22-189: Medical Debt Fairness Act</a></li>
-    <li><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1020" target="_blank" rel="noopener">California AB 1020 (2023): Medical Debt Credit Reporting</a></li>
+    <li><a href="https://leg.colorado.gov/bills/hb23-1126" target="_blank" rel="noopener">Colorado HB23-1126: Medical debt and consumer reports</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California Health &amp; Safety Code 127405</a> and <a href="https://california.public.law/codes/civil_code_section_1785.27" target="_blank" rel="noopener">Civil Code 1785.27 (SB 1061)</a></li>
+    <li><a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">New York Public Health Law 2807-k</a>, <a href="https://newyork.public.law/laws/n.y._public_health_law_section_4926" target="_blank" rel="noopener">Public Health Law 4926</a>, <a href="https://www.nysenate.gov/legislation/laws/CVP/213-D" target="_blank" rel="noopener">CPLR 213-d</a> and <a href="https://newyork.public.law/laws/n.y._civil_practice_law_and_rules_section_5231" target="_blank" rel="noopener">CPLR 5231</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">Illinois Hospital Uninsured Patient Discount Act, 210 ILCS 89/10</a></li>
+    <li><a href="https://www.law.cornell.edu/regulations/massachusetts/101-CMR-613-04" target="_blank" rel="noopener">Massachusetts Health Safety Net, 101 CMR 613.04</a></li>
     <li><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=70.170.060" target="_blank" rel="noopener">Washington RCW 70.170.060: Charity Care Requirements</a></li>
 </ul>
 

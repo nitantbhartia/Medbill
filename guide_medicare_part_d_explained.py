@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("medicare-part-d-explained", {
     "title": "Medicare Part D Explained: Drug Coverage in 2026",
-    "meta_description": "Medicare Part D caps out-of-pocket drug costs at $2,000 in 2026. Learn formulary tiers, the late enrollment penalty, Extra Help, and how to appeal a denial.",
+    "meta_description": "Medicare Part D caps out-of-pocket drug costs at $2,100 in 2026. Learn formulary tiers, the late enrollment penalty, Extra Help, and how to appeal a denial.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -16,11 +16,11 @@ register("medicare-part-d-explained", {
         },
         {
             "q": "What is the Part D out-of-pocket cap in 2026?",
-            "a": "In 2026, the Medicare Part D out-of-pocket cap is <strong>$2,000</strong> per calendar year. This is a landmark change enacted by the Inflation Reduction Act of 2022. Once you have spent $2,000 in true out-of-pocket drug costs (copays and coinsurance), your plan pays 100% of covered drug costs for the rest of the year. The cap does not include your monthly premium, and it only counts costs for covered drugs on your plan&rsquo;s formulary.",
+            "a": "In 2026, the Medicare Part D out-of-pocket cap is $2,100. It rises to $2,400 in 2027. This is a landmark change enacted by the Inflation Reduction Act of 2022. Once you have spent $2,100 in true out-of-pocket drug costs (copays and coinsurance), your plan pays 100% of covered drug costs for the rest of the year. The cap does not include your monthly premium, and it only counts costs for covered drugs on your plan&rsquo;s formulary.",
         },
         {
             "q": "What is the Medicare Part D coverage gap (donut hole)?",
-            "a": "The coverage gap&mdash;commonly called the &ldquo;donut hole&rdquo;&mdash;was a phase of Part D where beneficiaries paid a higher percentage of drug costs after their total drug spending exceeded an initial coverage limit. The Inflation Reduction Act eliminated the donut hole effective January 1, 2025. In 2026, there is no gap phase&mdash;cost sharing moves directly from the initial coverage phase to the catastrophic phase (where the $2,000 cap applies).",
+            "a": "The coverage gap&mdash;commonly called the &ldquo;donut hole&rdquo;&mdash;was a phase of Part D where beneficiaries paid a higher percentage of drug costs after their total drug spending exceeded an initial coverage limit. The Inflation Reduction Act eliminated the donut hole effective January 1, 2025. In 2026, there is no gap phase&mdash;cost sharing moves directly from the initial coverage phase to the catastrophic phase (where the $2,100 cap applies).",
         },
         {
             "q": "What is the Medicare Part D late enrollment penalty?",
@@ -32,20 +32,19 @@ register("medicare-part-d-explained", {
         },
     ],
     "body": f"""
-<p class="lead">Medicare Part D&rsquo;s most important change in decades took effect in 2025: the <strong>$2,000 annual out-of-pocket cap</strong> on prescription drug costs, enacted by the Inflation Reduction Act. For the 51 million Americans enrolled in Part D, this cap&mdash;combined with the elimination of the &ldquo;donut hole&rdquo;&mdash;fundamentally changes how drug costs work. This guide explains how Part D works in 2026, how to compare plans, how to appeal a formulary denial, and what to do if step therapy or biosimilar substitution affects your coverage.</p>
+<p class="lead">Medicare Part D&rsquo;s most important change in decades took effect in 2025: a yearly limit on what you pay for covered drugs. The limit is <strong>$2,100 in 2026</strong> and $2,400 in 2027, according to <a href="https://www.medicare.gov/health-drug-plans/part-d/basics/costs" target="_blank" rel="noopener">Medicare.gov</a>. For the 51 million Americans enrolled in Part D, this cap&mdash;combined with the elimination of the &ldquo;donut hole&rdquo;&mdash;fundamentally changes how drug costs work. This guide explains how Part D works in 2026, how to compare plans, how to appeal a formulary denial, and what to do if step therapy or biosimilar substitution affects your coverage.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
         <li><a href="#how-part-d-works">How Medicare Part D works in 2026</a></li>
-        <li><a href="#oop-cap">The $2,000 out-of-pocket cap explained</a></li>
+        <li><a href="#oop-cap">The $2,100 out-of-pocket cap explained</a></li>
         <li><a href="#formulary-tiers">Formulary tiers and what you pay</a></li>
         <li><a href="#late-penalty">Late enrollment penalty</a></li>
         <li><a href="#compare-plans">How to compare Part D plans</a></li>
         <li><a href="#extra-help">Extra Help (Low Income Subsidy) program</a></li>
         <li><a href="#formulary-appeals">How to appeal a formulary denial</a></li>
         <li><a href="#step-therapy">Step therapy and biosimilar substitution</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -66,37 +65,38 @@ register("medicare-part-d-explained", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>Annual deductible (maximum)</td><td>$590</td><td>Many plans waive deductible for Tier 1&ndash;2 drugs</td></tr>
-        <tr><td>Out-of-pocket cap</td><td>$2,000</td><td>Inflation Reduction Act; eliminates donut hole</td></tr>
-        <tr><td>Average monthly premium</td><td>$40&ndash;$80</td><td>Does not count toward $2,000 OOP cap</td></tr>
+        <tr><td>Annual deductible (maximum)</td><td>$615</td><td>Many plans waive deductible for Tier 1&ndash;2 drugs</td></tr>
+        <tr><td>Out-of-pocket cap</td><td>$2,100</td><td>Inflation Reduction Act; eliminates donut hole</td></tr>
+        <tr><td>Average monthly premium</td><td>$40&ndash;$80</td><td>Does not count toward $2,100 OOP cap</td></tr>
         <tr><td>Late enrollment penalty</td><td>1% per uncovered month</td><td>Permanent, added to premium for life</td></tr>
         <tr><td>Extra Help (LIS) income limit</td><td>~150% FPL</td><td>Eliminates premium and reduces cost sharing</td></tr>
     </tbody>
 </table>
 
-<h2 id="oop-cap">2. The $2,000 out-of-pocket cap explained</h2>
+<h2 id="oop-cap">2. The $2,100 out-of-pocket cap explained</h2>
 
-<p>The $2,000 cap is the most consequential change to Medicare drug coverage since the program launched in 2006. Here is exactly how it works:</p>
+<p>The $2,100 cap is the most consequential change to Medicare drug coverage since the program launched in 2006. Here is exactly how it works:</p>
 
 <ul>
-    <li><strong>What counts toward the cap:</strong> Your copays and coinsurance for covered drugs. The deductible counts. Drug manufacturer discounts (under the Medicare Drug Discount Program) also count toward your $2,000 limit.</li>
+    <li><strong>What counts toward the cap:</strong> Your copays and coinsurance for covered drugs. The deductible counts.</li>
     <li><strong>What does not count:</strong> Your monthly premium. Costs for drugs not on your plan&rsquo;s formulary. Costs for drugs purchased outside your plan&rsquo;s pharmacy network.</li>
-    <li><strong>After you hit $2,000:</strong> Your plan pays 100% of covered drug costs. You owe $0 in cost sharing for the remainder of the calendar year.</li>
+    <li><strong>After you hit $2,100:</strong> Your plan pays 100% of covered drug costs. You owe $0 in cost sharing for the remainder of the calendar year.</li>
     <li><strong>Monthly Installment Option:</strong> The Medicare Prescription Payment Plan (M3P) lets you pay your Part D cost sharing in equal monthly installments throughout the year rather than a large lump sum when a high-cost drug is filled.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>The $2,000 cap resets every January 1.</strong> If you take expensive brand-name medications, plan high-cost fills strategically early in the plan year to hit your cap sooner and get the rest of the year at $0 cost sharing.
+    <strong>The $2,100 cap resets every January 1.</strong> If you take expensive brand-name medications, plan high-cost fills strategically early in the plan year to hit your cap sooner and get the rest of the year at $0 cost sharing.
 </div>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Sample Part D Cost Tracking &mdash; Beneficiary on Eliquis (Tier 3) &mdash; Plan Year 2026</div>
-    <div class="line-item"><span>January: $590 deductible met (first fill of Eliquis)</span><span>OOP: $590</span></div>
+    <div class="line-item"><span>January: $615 deductible met (first fill of Eliquis)</span><span>OOP: $615</span></div>
     <div class="line-item"><span>February&ndash;May: Tier 3 coinsurance ~$106/mo x 4 months</span><span>OOP: $424</span></div>
-    <div class="line-item flagged"><span>June: Total OOP reaches $1,014 &mdash; approaching cap at current rate</span><span>Cumulative: $1,014</span></div>
-    <div class="line-item"><span>July&ndash;November: continued fills ~$106/mo x 5 months</span><span>OOP: $530</span></div>
-    <div class="line-item error"><span>November: Cumulative OOP hits $2,000 &mdash; cap reached &#10004;</span><span>Cumulative: $2,000</span></div>
-    <div class="line-total"><span>December fill: $0 out of pocket (cap protection active)</span><span>Savings vs. pre-IRA: ~$1,200+</span></div>
+    <div class="line-item flagged"><span>June: Total OOP reaches $1,039 &mdash; about halfway to the cap</span><span>Cumulative: $1,039</span></div>
+    <div class="line-item"><span>July&ndash;November: continued fills plus a new Tier 4 drug</span><span>OOP: $1,061</span></div>
+    <div class="line-item error"><span>November: Cumulative OOP hits $2,100 &mdash; cap reached &#10004;</span><span>Cumulative: $2,100</span></div>
+    <div class="line-total"><span>December fill: $0 out of pocket (cap protection active)</span><span>$0</span></div>
 </div>
 
 <h2 id="formulary-tiers">3. Formulary tiers and what you pay</h2>
@@ -158,8 +158,7 @@ register("medicare-part-d-explained", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>Full Extra Help</td><td>~135% FPL (~$20,700 individual)</td><td>$0 premium (benchmark plan), $0 deductible, $1&ndash;$4 copays</td></tr>
-        <tr><td>Partial Extra Help</td><td>~150% FPL (~$23,000 individual)</td><td>Reduced premium, reduced deductible, lower copays</td></tr>
+        <tr><td>Extra Help</td><td>Up to 150% FPL ($23,940 individual, $32,460 married couple; <a href="https://www.medicare.gov/basics/costs/help/drug-costs" target="_blank" rel="noopener">Medicare</a>)</td><td>$0 plan premium, $0 deductible, and a small fixed copay for each drug</td></tr>
     </tbody>
 </table>
 
@@ -184,9 +183,9 @@ register("medicare-part-d-explained", {
 <p><strong>Biosimilar substitution</strong> is an increasingly common formulary practice. When a biosimilar (a near-identical copy of a biologic drug) becomes available, plans may move the reference biologic to a higher tier or remove it from the formulary entirely, forcing a switch. As of 2026, biosimilars are available for adalimumab (Humira), etanercept (Enbrel), and insulin products, among others. In most states, pharmacists can substitute an interchangeable biosimilar without physician consent unless the prescriber has indicated otherwise. Know your rights: you can ask your prescriber to mark &ldquo;dispense as written&rdquo; to prevent automatic substitution.</p>
 
 <div class="case-study">
-    <h3>Step therapy exception saves $8,400/year for rheumatoid arthritis patient</h3>
-    <p>A 71-year-old retired nurse in Michigan was diagnosed with rheumatoid arthritis and prescribed Humira (adalimumab) by her rheumatologist after two other DMARDs failed. Her new Part D plan required step therapy: she would need to try a biosimilar (Hadlima) for 90 days before the plan would cover Humira. Her rheumatologist had already documented the failures of methotrexate and leflunomide in prior years.</p>
-    <p>BillKarma helped her file a step therapy exception request, including her rheumatologist&rsquo;s clinical notes documenting prior DMARD failures. The plan approved the exception within 48 hours. Her Humira coverage at Tier 5: 25% coinsurance, capped at <strong>$2,000 OOP total</strong> for the year under the IRA cap. Without the exception, she would have faced three months of inadequate treatment while completing step therapy requirements. <strong>Estimated treatment interruption avoided: 90 days.</strong></p>
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
+    <h3>Example: asking for a step therapy exception</h3>
+    <p>A doctor can ask the plan for an exception and include notes showing which drugs have already failed. Plans must answer an expedited request within 24 hours and a standard one within 72 hours. Once the exception is approved, the yearly cap still applies: no more than $2,100 in 2026 for covered drugs.</p>
 </div>
 
 <div class="key-takeaway">
@@ -202,11 +201,11 @@ register("medicare-part-d-explained", {
     </div>
     <div class="faq-item">
         <h3>What is the Part D out-of-pocket cap in 2026?</h3>
-        <p>In 2026, the Medicare Part D out-of-pocket cap is $2,000 per calendar year. This landmark change was enacted by the Inflation Reduction Act of 2022. Once you have spent $2,000 in true out-of-pocket drug costs, your plan pays 100% of covered drug costs for the rest of the year.</p>
+        <p>In 2026, the Medicare Part D out-of-pocket cap is $2,100. It rises to $2,400 in 2027. This landmark change was enacted by the Inflation Reduction Act of 2022. Once you have spent $2,100 in true out-of-pocket drug costs, your plan pays 100% of covered drug costs for the rest of the year.</p>
     </div>
     <div class="faq-item">
         <h3>What is the Medicare Part D coverage gap (donut hole)?</h3>
-        <p>The donut hole was a phase where beneficiaries paid higher drug cost-sharing after their total spending exceeded an initial limit. The Inflation Reduction Act eliminated the donut hole effective January 1, 2025. In 2026, there is no gap phase&mdash;you move directly from initial coverage to the $2,000 cap.</p>
+        <p>The donut hole was a phase where beneficiaries paid higher drug cost-sharing after their total spending exceeded an initial limit. The Inflation Reduction Act eliminated the donut hole effective January 1, 2025. In 2026, there is no gap phase&mdash;you move directly from initial coverage to the $2,100 cap.</p>
     </div>
     <div class="faq-item">
         <h3>What is the Medicare Part D late enrollment penalty?</h3>
@@ -223,9 +222,9 @@ register("medicare-part-d-explained", {
 <ul class="sources-list">
     <li><a href="https://www.medicare.gov/drug-coverage-part-d" target="_blank" rel="noopener">Medicare.gov: Drug Coverage (Part D)</a></li>
     <li><a href="https://www.cms.gov/medicare/prescription-drug-coverage/prescriptiondrugcovgenin" target="_blank" rel="noopener">CMS: Medicare Prescription Drug Benefit</a></li>
-    <li><a href="https://www.kff.org/medicare/fact-sheet/medicare-part-d-a-first-look-at-medicare-prescription-drug-plans-in-2026/" target="_blank" rel="noopener">KFF: Medicare Part D Plans in 2026</a></li>
+    <li><a href="https://www.kff.org/medicare/medicare-part-d-enrollment-premiums-and-cost-sharing-in-2026/" target="_blank" rel="noopener">KFF: Medicare Part D Enrollment, Premiums, and Cost Sharing in 2026</a></li>
     <li><a href="https://www.congress.gov/bill/117th-congress/house-bill/5376" target="_blank" rel="noopener">Inflation Reduction Act of 2022 &mdash; Medicare Drug Pricing Provisions</a></li>
-    <li><a href="https://www.ssa.gov/medicare/part-d/extra-help" target="_blank" rel="noopener">Social Security Administration: Extra Help with Medicare Prescription Drug Costs</a></li>
+    <li><a href="https://www.ssa.gov/medicare/part-d-extra-help" target="_blank" rel="noopener">Social Security Administration: Apply for Medicare Part D Extra Help</a></li>
 </ul>
 """,
 })

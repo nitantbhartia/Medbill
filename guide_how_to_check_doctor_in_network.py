@@ -171,12 +171,6 @@ register("how-to-check-doctor-in-network", {
     <li><strong>Know your No Surprises Act protections.</strong> For non-emergency services at an in-network facility, if an out-of-network provider treats you without your advance consent, the <a href="/guides/no-surprises-act-explained/">No Surprises Act</a> generally requires that you only pay in-network cost-sharing amounts.</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: surprise anesthesiologist bill after knee surgery</h3>
-    <p>A 38-year-old woman in Virginia scheduled knee arthroscopy at an in-network surgery center with an in-network orthopedic surgeon. She verified both the surgeon and the facility before her procedure. Six weeks later, she received a $4,200 bill from the anesthesiologist, who was an independent contractor and out-of-network. Her insurer paid $800 toward the anesthesia charge, leaving her with $3,400. She filed a complaint under the No Surprises Act because the anesthesiologist was assigned to her case at an in-network facility without her choice. The bill was re-processed at in-network rates, and her final responsibility dropped to $350 &mdash; her in-network coinsurance. <strong>Savings: $3,850.</strong></p>
-</div>
 
 {_embed(mode="cost", cpt="00740", title="Look up anesthesia and procedure costs", subtitle="Enter the CPT code from your bill to see what Medicare pays.")}
 
@@ -230,10 +224,6 @@ register("how-to-check-doctor-in-network", {
 
 <p>If you believe you received a surprise out-of-network bill that should be covered under the No Surprises Act, you can file a complaint with the federal No Surprises Help Desk at 1-800-985-3059 or through <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a>. For a deeper dive, read our <a href="/guides/no-surprises-act-explained/">complete No Surprises Act guide</a>.</p>
 
-<div class="case-study">
-    <h3>Case study: emergency room visit with out-of-network ER physician</h3>
-    <p>A 52-year-old man in Ohio went to his nearest emergency room &mdash; an in-network hospital &mdash; for chest pain. He was treated by an ER physician, received lab work, and had a CT scan. Two months later, he received a $6,800 bill from the ER physician group, which was out-of-network. His insurer had paid the facility charges at in-network rates but processed the physician&rsquo;s bill at out-of-network rates. He filed a No Surprises Act complaint. The bill was reprocessed: he owed only his $250 ER copay instead of $6,800. <strong>Savings: $6,550.</strong></p>
-</div>
 
 <h2 id="accidentally-out-of-network">7. What to do if you accidentally see an out-of-network provider</h2>
 
@@ -294,9 +284,7 @@ register("how-to-check-doctor-in-network", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Overview, Protections, and Complaint Process</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Surprise Medical Bills: Prevalence and Impact on Consumers</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/issue-briefs/2023/provider-directory-accuracy" target="_blank" rel="noopener">Commonwealth Fund &mdash; Provider Directory Accuracy and Its Impact on Out-of-Network Billing</a></li>
-    <li><a href="https://www.cms.gov/cciio/resources/regulations-and-guidance/continuity-of-care" target="_blank" rel="noopener">CMS &mdash; Continuity of Care and Network Adequacy Requirements</a></li>
-    <li><a href="https://www.naic.org/cipr-topics/topic-network-adequacy.htm" target="_blank" rel="noopener">National Association of Insurance Commissioners &mdash; Network Adequacy and Provider Directory Standards</a></li>
+    <li><a href="https://content.naic.org/insurance-topics/network-adequacy" target="_blank" rel="noopener">NAIC: Network Adequacy</a></li>
 </ul>
 """,
 })

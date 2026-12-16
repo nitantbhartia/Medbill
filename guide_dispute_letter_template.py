@@ -24,7 +24,7 @@ register("medical-bill-dispute-letter", {
         },
         {
             "q": "Can I dispute a medical bill that's already been sent to collections?",
-            "a": "Yes. Under the Fair Debt Collection Practices Act (FDCPA), you have the right to dispute a debt within 30 days of the first collection notice. The collector must pause collection activities while they verify the debt. You can also dispute the underlying billing error directly with the original hospital — collection agencies typically return accounts to the original creditor when a valid dispute is filed.",
+            "a": "Yes. Under the Fair Debt Collection Practices Act (FDCPA), you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date. If you dispute in time, the collector must pause until it sends verification. You can also dispute the underlying billing error directly with the original hospital — collection agencies typically return accounts to the original creditor when a valid dispute is filed.",
         },
         {
             "q": "How long does a hospital have to respond to a dispute letter?",
@@ -44,7 +44,6 @@ register("medical-bill-dispute-letter", {
         <li><a href="#where-to-send">Where and how to send the letter</a></li>
         <li><a href="#after-sending">What happens after you send it</a></li>
         <li><a href="#escalation">How to escalate if the hospital ignores you</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -204,24 +203,6 @@ Example: &ldquo;Line item: CPT 99284 (Emergency Department Visit, Level 4) bille
 
 <div class="key-takeaway"><strong>See what's on your bill first.</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we flag every charge that exceeds the Medicare rate and show exact savings before you write the letter.</div>
 
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>ER upcoding: $1,490 recovered with a single letter</h3>
-    <p>A patient in Georgia received a $3,200 ER bill for 4 stitches on his finger, coded at Level 4 (CPT 99284). He uploaded the bill to BillKarma, which identified the upcoding and generated a dispute letter citing the CMS ER level guidelines and the Medicare rate for CPT 99283 ($221 vs. $371). After sending via certified mail, the hospital adjusted the level to 3 within 18 days. <strong>Savings: $1,490.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Duplicate lab charges: $380 refunded after letter</h3>
-    <p>A patient in Colorado noticed two identical charges for a complete metabolic panel (CPT 80053, $240 each) on a hospital bill — run on the same date. Her dispute letter included the itemized bill showing both charges and a note from her doctor confirming only one blood draw occurred. The hospital issued a $240 credit within 3 weeks. <strong>Savings: $240 (plus $140 in avoided coinsurance).</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>No Surprises Act violation: $2,400 reversed</h3>
-    <p>A patient in Texas had knee surgery at an in-network hospital. His anesthesiologist was out-of-network and billed $2,800, applying out-of-network coinsurance of $2,400. His dispute letter cited the No Surprises Act (42 U.S.C. 300gg-111) and attached his EOB showing the anesthesiologist was the only out-of-network provider at an otherwise in-network facility. The insurer reclassified the bill at in-network cost-sharing ($200 coinsurance). <strong>Savings: $2,200.</strong></p>
-</div>
-
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
@@ -242,7 +223,7 @@ Example: &ldquo;Line item: CPT 99284 (Emergency Department Visit, Level 4) bille
 
     <div class="faq-item">
         <h3>Can I dispute a medical bill that&rsquo;s already in collections?</h3>
-        <p>Yes. Under the FDCPA, you have 30 days from first contact by the collector to dispute. Dispute both with the collector (in writing) and with the original hospital. Many states also prohibit medical debt from being reported to credit agencies for 180 days after the bill is issued, giving you time to resolve the dispute first.</p>
+        <p>Yes. Under the FDCPA, you have 30 days after you receive the collector's validation notice to dispute in writing and make it pause. The notice shows the end date. Dispute both with the collector (in writing) and with the original hospital. Many states also prohibit medical debt from being reported to credit agencies for 180 days after the bill is issued, giving you time to resolve the dispute first.</p>
     </div>
 
     <div class="faq-item">
@@ -258,7 +239,7 @@ Example: &ldquo;Line item: CPT 99284 (Emergency Department Visit, Level 4) bille
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act — Independent Dispute Resolution</a></li>
     <li><a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB: Submit a Complaint About a Medical Bill</a></li>
     <li><a href="https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html" target="_blank" rel="noopener">HHS: HIPAA Right to Access Medical Records</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act-text" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act</a></li>
     <li><a href="https://www.naag.org/issues/consumer-protection/" target="_blank" rel="noopener">National Association of Attorneys General: Consumer Protection Resources</a></li>
 </ul>
 """,

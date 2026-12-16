@@ -219,10 +219,8 @@ register("aba-therapy-insurance-coverage", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener noreferrer">U.S. Department of Labor: Mental Health Parity and Addiction Equity Act (MHPAEA)</a></li>
-    <li><a href="https://www.autism-society.org/living-with-autism/insurance/" target="_blank" rel="noopener noreferrer">Autism Society of America: Insurance Coverage for ABA</a></li>
-    <li><a href="https://www.bacb.com/bacb-certificant-registry/" target="_blank" rel="noopener noreferrer">Behavior Analyst Certification Board (BACB): BCBA Registry</a></li>
-    <li><a href="https://www.cms.gov/medicare-medicaid-coordination/fraud-prevention/medicaid-integrity-education/downloads/aba-bill-infographic.pdf" target="_blank" rel="noopener noreferrer">CMS: ABA Therapy Billing Integrity Guidance</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity" target="_blank" rel="noopener noreferrer">U.S. Department of Labor: Mental Health and Substance Use Disorder Parity</a></li>
+    <li><a href="https://services.bacb.com/o.php?page=101135" target="_blank" rel="noopener">BACB: Certificant Registry</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (CPT 97151&ndash;97158)</a></li>
     <li><a href="https://www.autismspeaks.org/insurance-coverage-autism-and-aba-therapy" target="_blank" rel="noopener noreferrer">Autism Speaks: Insurance Coverage for ABA Therapy by State</a></li>
 </ul>

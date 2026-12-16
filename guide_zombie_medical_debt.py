@@ -16,7 +16,7 @@ register("zombie-medical-debt", {
         },
         {
             "q": "Can a debt collector sue me for zombie medical debt?",
-            "a": "If the statute of limitations has expired, the debt is time-barred and cannot be successfully enforced through a lawsuit — but only if you raise the SOL as a defense. Some collectors file lawsuits on time-barred debt hoping you won't respond. Never ignore a lawsuit summons, even for old debt. File an Answer asserting the expired SOL defense. In some states, threatening to sue on time-barred debt is itself an FDCPA violation.",
+            "a": "If the statute of limitations has expired, the debt is time-barred and cannot be successfully enforced through a lawsuit — but only if you raise the SOL as a defense. Some collectors file lawsuits on time-barred debt hoping you won't respond. Never ignore a lawsuit summons, even for old debt. File an Answer asserting the expired SOL defense. Federal rules bar debt collectors from suing, or threatening to sue, on time-barred debt.",
         },
         {
             "q": "Does paying zombie medical debt reset the statute of limitations?",
@@ -24,7 +24,7 @@ register("zombie-medical-debt", {
         },
         {
             "q": "Can zombie medical debt appear on my credit report?",
-            "a": "As of 2023, medical debt under $500 no longer appears on credit reports regardless of age. Paid medical collections are removed entirely. Additionally, the CFPB's 2025 rule removes all medical debt from credit reports. Even before these rules, debts could only appear for 7 years from the date of first delinquency under the Fair Credit Reporting Act — which is separate from and shorter than the SOL in many states.",
+            "a": "As of 2023, medical debt under $500 no longer appears on credit reports regardless of age. Paid medical collections are removed entirely. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. Debts can only appear for 7 years from the date of first delinquency under the Fair Credit Reporting Act — which is separate from and shorter than the SOL in many states.",
         },
         {
             "q": "How do I know if medical debt is a zombie debt?",
@@ -43,7 +43,6 @@ register("zombie-medical-debt", {
         <li><a href="#annotated-notice">Annotated zombie debt collection notice</a></li>
         <li><a href="#what-to-do">What to do when zombie debt appears</a></li>
         <li><a href="#dont-do">What NOT to do (common traps)</a></li>
-        <li><a href="#case-studies">Real zombie debt cases</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -65,7 +64,7 @@ register("zombie-medical-debt", {
         <tr><td>Documentation</td><td>Some account records available</td><td>Often just a spreadsheet — no itemized bills or signed agreements</td></tr>
         <tr><td>Statute of limitations</td><td>Usually active</td><td>Often expired</td></tr>
         <tr><td>Can they sue?</td><td>Yes</td><td>Legally questionable — time-barred in many cases</td></tr>
-        <tr><td>Credit reporting</td><td>May appear after 12 months</td><td>Generally cannot appear (7-year FCRA limit or CFPB 2025 rule)</td></tr>
+        <tr><td>Credit reporting</td><td>May appear after 12 months</td><td>Generally cannot appear (7-year FCRA limit)</td></tr>
     </tbody>
 </table>
 
@@ -103,6 +102,7 @@ register("zombie-medical-debt", {
 <h2 id="annotated-notice">4. Annotated zombie debt collection notice</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">COLLECTION NOTICE — Pacific Asset Recovery Group</div>
     <div class="line-item flagged">
         <span>Original Creditor: "Regional Medical Providers" &nbsp; &#9888; <em>Vague name — not a specific hospital. Which provider?</em></span>
@@ -152,7 +152,7 @@ register("zombie-medical-debt", {
 
 <h3>Step 3: Send a debt validation letter within 30 days</h3>
 
-<p>Even for zombie debt, send a <a href="/guides/debt-validation-letter-medical-debt/">validation letter</a> via certified mail within 30 days of the first notice. This forces the collector to prove the debt is yours, the amount is correct, and they own it. Zombie debt buyers rarely have this documentation. Use our <a href="/collection-notice">letter generator</a> to create and mail the letter.</p>
+<p>Even for zombie debt, send a <a href="/guides/debt-validation-letter-medical-debt/">validation letter</a> via certified mail within 30 days of receiving the validation notice. The notice shows the end date. A timely written dispute makes the collector pause, and it forces the collector to prove the debt is yours, the amount is correct, and they own it. Zombie debt buyers rarely have this documentation. Use our <a href="/collection-notice">letter generator</a> to create and mail the letter.</p>
 
 <h3>Step 4: Verify the original charges</h3>
 
@@ -160,7 +160,7 @@ register("zombie-medical-debt", {
 
 <h3>Step 5: Dispute with credit bureaus if reported</h3>
 
-<p>Medical debt under $500 no longer appears on credit reports. Under the CFPB's 2025 rule, most medical debt is being removed entirely. If zombie debt appears on your report despite these rules, file a dispute directly with each credit bureau.</p>
+<p>Medical debt under $500 no longer appears on credit reports. Older debts drop off seven years after the first missed payment. If zombie debt appears on your report anyway, file a dispute directly with each credit bureau.</p>
 
 <h2 id="dont-do">6. What NOT to do (common traps)</h2>
 
@@ -181,30 +181,6 @@ register("zombie-medical-debt", {
     <strong>Know your hospital's billing history.</strong> Check our <a href="/hospitals/">hospital directory</a> for pricing grades, markup data, and charity care policies &mdash; if the original hospital was a nonprofit, you may have been eligible for financial assistance that could have prevented the debt from ever reaching collections.
 </div>
 
-<h2 id="case-studies">7. Real zombie debt cases</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case 1: 7-year-old ER bill — time-barred, collector couldn't validate</h3>
-    <p>A patient received a collection notice for <strong>$2,900</strong> from an ER visit in 2019. The collection agency (a small firm they'd never heard of) demanded immediate payment. The patient checked the <a href="/statute-of-limitations">SOL calculator</a> and confirmed the debt was past the 4-year statute in their state (Arizona — 3 years for open accounts).</p>
-    <p>They sent a validation letter via certified mail. The collector responded with a one-page summary showing only a name and dollar amount — no itemized charges, no signed agreement, no chain of ownership. The patient sent a follow-up letter noting inadequate validation and the expired SOL.</p>
-    <p><strong>Result: Collector ceased all contact. $2,900 debt effectively dropped.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case 2: Debt from 2018 — partial payment almost reset the clock</h3>
-    <p>A collector called about a <strong>$1,800</strong> hospital bill from 2018 and offered to settle for $500 "if you pay today." The patient nearly agreed but first checked the statute of limitations (Maryland — 3 years). The debt was time-barred. If the patient had sent $500, it would have reset the SOL, giving the collector 3 more years to sue for the remaining $1,300.</p>
-    <p>Instead, the patient sent a validation letter and a cease-and-desist. The collector never responded.</p>
-    <p><strong>Result: $1,800 debt avoided entirely. No payment made.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case 3: Zombie buyer sued on time-barred debt — case dismissed</h3>
-    <p>A debt buyer filed a lawsuit for <strong>$4,100</strong> on a hospital bill from 2020. The patient was served in January 2026 — more than 5 years after the date of last activity. Their state (Georgia) has a 4-year SOL on open accounts. The patient filed an Answer raising the expired SOL as an affirmative defense.</p>
-    <p>The debt buyer's attorney reviewed the Answer and moved to dismiss the case rather than litigate a losing SOL defense.</p>
-    <p><strong>Result: $4,100 lawsuit dismissed. Filing fee: $50.</strong></p>
-</div>
-
 {_embed(mode="markup", title="Was your original bill overpriced?", subtitle="Enter a CPT code and amount to see the markup vs. Medicare.", height="420")}
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -217,7 +193,7 @@ register("zombie-medical-debt", {
 
     <div class="faq-item">
         <h3>Can a debt collector sue me for zombie medical debt?</h3>
-        <p>If the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> has expired, you can raise it as a defense and the lawsuit should be dismissed. But you must respond — ignoring a lawsuit summons results in a default judgment even on time-barred debt. In some states, threatening to sue on time-barred debt is itself an FDCPA violation. Always <a href="/guides/sued-for-medical-debt/">file an Answer</a> within the deadline.</p>
+        <p>If the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> has expired, you can raise it as a defense and the lawsuit should be dismissed. But you must respond — ignoring a lawsuit summons results in a default judgment even on time-barred debt. Federal rules bar debt collectors from suing, or threatening to sue, on time-barred debt. Always <a href="/guides/sued-for-medical-debt/">file an Answer</a> within the deadline.</p>
     </div>
 
     <div class="faq-item">
@@ -227,7 +203,7 @@ register("zombie-medical-debt", {
 
     <div class="faq-item">
         <h3>Can zombie medical debt appear on my credit report?</h3>
-        <p>Under the Fair Credit Reporting Act, debts can only appear for 7 years from the date of first delinquency. Medical debt under $500 no longer appears at all (2023 rule), and the CFPB's 2025 rule removes most medical debt from credit reports entirely. If zombie debt appears despite these protections, file a dispute with the credit bureaus immediately.</p>
+        <p>Under the Fair Credit Reporting Act, debts can only appear for 7 years from the date of first delinquency. Medical debt under $500 no longer appears at all (2023 bureau policy). If zombie debt appears despite these protections, file a dispute with the credit bureaus immediately.</p>
     </div>
 
     <div class="faq-item">
@@ -239,11 +215,13 @@ register("zombie-medical-debt", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Protection Report</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (15 U.S.C. § 1692)</a></li>
-    <li><a href="https://www.ftc.gov/reports/structure-and-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: Structure and Practices of the Debt Buying Industry</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/12/1006.26" target="_blank" rel="noopener">12 CFR 1006.26: no lawsuits or threats on time-barred debt</a></li>
+    <li>State time limits: <a href="https://www.azleg.gov/ars/12/00543.htm" target="_blank" rel="noopener">Arizona 12-543</a>, <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&amp;section=5-101&amp;enactments=false" target="_blank" rel="noopener">Maryland 5-101</a>, <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&amp;section=5-1202&amp;enactments=false" target="_blank" rel="noopener">Maryland 5-1202</a>, <a href="https://www.lexisnexis.com/hottopics/gacode/" target="_blank" rel="noopener">Georgia 9-3-25</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act (15 U.S.C. § 1692)</a></li>
+    <li><a href="https://www.ftc.gov/reports/structure-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: The Structure and Practices of the Debt Buying Industry</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F — Debt Collection Final Rule</a></li>
-    <li><a href="https://www.nclc.org/issue/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Zombie Debt and Time-Barred Collections</a></li>
+    <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
 </ul>
 """,

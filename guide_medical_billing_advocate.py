@@ -101,6 +101,7 @@ register("medical-billing-advocate", {
 <p><strong>Flat fee ($300&ndash;$1,500):</strong> Appropriate for specific, bounded services like reviewing a single bill, drafting one appeal letter, or advising on a denial. Good for simpler situations where you want a professional second opinion but don&rsquo;t need full representation.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Cost-Benefit Analysis &mdash; Hiring an Advocate at 30% Contingency</div>
     <div class="line-item">
         <span>Original hospital bill</span>
@@ -203,14 +204,6 @@ register("medical-billing-advocate", {
     <li><strong>BillKarma:</strong> Identifies billing errors, checks for coding issues, and generates dispute letters at no cost. The right first step before deciding whether to hire a professional.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $28,000 post-surgery bill cut to $8,400</h3>
-    <p><strong>Situation:</strong> Robert, 58, had a spinal fusion surgery and received a $28,000 balance after insurance. The bill included duplicate implant charges, anesthesia time units billed at 2&times; the actual case duration, and a room classification error (ICU rate applied for a step-down unit stay). His insurer had already processed the claim and he believed nothing could be done.</p>
-    <p><strong>What he did:</strong> He hired a BCPA-certified independent advocate found through the PACB directory. The advocate identified $11,200 in billing errors and negotiated an additional $8,400 reduction citing a financial hardship declaration. Advocate fee at 30% of $19,600 savings: $5,880.</p>
-    <p><strong>Result:</strong> Robert paid $8,400 instead of $28,000. <strong>Net savings after advocate fee: $13,720.</strong></p>
-</div>
 
 <div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;padding:1.25rem 1.5rem;margin:2rem 0;border-radius:6px;">
     <strong>Before you pay an advocate, start here for free.</strong> <a href="/fight-debt">Upload your bill to BillKarma</a> and we&rsquo;ll identify errors, check CPT codes, flag overcharges, and generate dispute letters. Many patients resolve their billing issues without ever needing a paid advocate.

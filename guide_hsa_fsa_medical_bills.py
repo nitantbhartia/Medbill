@@ -294,6 +294,7 @@ register(
 </div>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <h3>Sample $4,800 Hospital Bill Paid via HSA</h3>
   <div class="line-item">
     <span class="desc">Outpatient Surgery Facility Fee (CPT 27447)</span>
@@ -349,40 +350,8 @@ register(
   </p>
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-  <h3>Case Study: HSA Triple Tax Advantage vs. Credit Card</h3>
-  <p>
-    Two patients each owed $4,300 after a knee surgery. Patient A paid with a credit card at 22% APR and
-    took 14 months to pay off the balance, paying $706 in interest. Patient B maxed out her HSA ($4,300),
-    paid the bill with HSA funds, and saved $1,032 in federal and state income taxes (24% combined rate).
-    Patient B&rsquo;s effective cost was $3,268. Patient A&rsquo;s effective cost was $5,006&mdash;
-    a $1,738 difference for the exact same medical care.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study: FSA Use-It-or-Lose-It Mistake</h3>
-  <p>
-    A user elected $2,800 into his FSA in January. By November, he had only spent $1,100. With no grace period
-    and no rollover option in his plan, he had six weeks to spend $1,700 on eligible expenses.
-    He scrambled to buy prescription eyeglasses, stock up on eligible OTC medications, and prepay a dental
-    appointment. He spent $1,650 and forfeited $50. Planning his election amount based on expected expenses
-    in the following year would have prevented the entire problem.
-  </p>
-</div>
-
-<div class="case-study">
-  <h3>Case Study: Reimbursing Three Years Later</h3>
-  <p>
-    A user paid $6,400 in out-of-pocket medical costs in 2023 while contributing to and investing her HSA.
-    She kept all receipts and EOBs. In 2026, she withdrew $6,400 from her HSA&mdash;now grown to $8,100&mdash;
-    to reimburse herself for 2023 expenses. The withdrawal was entirely tax-free. The $1,700 in investment
-    gains she withdrew above her original expenses was also tax-free because the reimbursement qualified.
-    Effectively, she converted stock market gains into tax-free cash.
-  </p>
-</div>
 
 <h2 id="fsa-pitfalls">6. FSA Use-It-or-Lose-It Pitfalls</h2>
 <p>
@@ -468,9 +437,8 @@ register(
 <ul class="sources-list">
   <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502 &mdash; Medical and Dental Expenses</a></li>
   <li><a href="https://www.irs.gov/pub/irs-drop/rp-25-19.pdf" target="_blank" rel="noopener">IRS Revenue Procedure 2025-19 &mdash; HSA Limits for 2026</a></li>
-  <li><a href="https://www.healthcare.gov/have-job-based-coverage/hsa-eligible-plan/" target="_blank" rel="noopener">HealthCare.gov &mdash; HSA-Eligible Plans Explained</a></li>
-  <li><a href="https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/fsa-and-flexible-benefits.pdf" target="_blank" rel="noopener">DOL &mdash; FSA Frequently Asked Questions</a></li>
-  <li><a href="https://www.kff.org/health-costs/issue-brief/health-savings-accounts-hsas-and-high-deductible-health-plans-hdhps/" target="_blank" rel="noopener">KFF &mdash; HSAs and HDHPs: A Primer</a></li>
+  <li><a href="https://www.healthcare.gov/high-deductible-health-plan/" target="_blank" rel="noopener">HealthCare.gov: Health Savings Account-Eligible Plans</a></li>
+  <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
 </ul>
 """,
     },

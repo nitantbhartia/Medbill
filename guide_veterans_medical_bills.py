@@ -95,12 +95,6 @@ register("veterans-medical-bill-rights", {
 
 <p><small>*Group 7 veterans do not pay inpatient copays for the first 90 days; they pay a small daily rate thereafter. Annual medication copay cap for Groups 7&ndash;8 is $700.</small></p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: VA vs. private insurance costs</h3>
-    <p>Robert, a 58-year-old Army veteran with a 20% service-connected disability (Priority Group 3), needed knee replacement surgery. At a private hospital with his employer&rsquo;s insurance, his estimated out-of-pocket cost was <strong>$6,800</strong> (deductible plus coinsurance). Through the VA, the surgery was performed at no cost &mdash; <strong>$0 copay</strong>. For veterans in higher priority groups, even the copay amounts pale in comparison to private insurance costs.</p>
-</div>
 
 <h2 id="coverage">3. What the VA covers vs. doesn&rsquo;t cover</h2>
 
@@ -206,10 +200,6 @@ register("veterans-medical-bill-rights", {
     <strong>Action step:</strong> If you served in Iraq, Afghanistan, or other toxic exposure locations and have not enrolled in VA healthcare, <a href="https://www.va.gov/health-care/apply/application/introduction" target="_blank" rel="noopener noreferrer">apply now through the VA website</a>. The PACT Act removed the 10-year enrollment window for post-9/11 combat veterans, meaning you can enroll at any time.
 </div>
 
-<div class="case-study">
-    <h3>Case study: PACT Act coverage saves $47,000</h3>
-    <p>David, an Army veteran who served in Iraq from 2005 to 2007, was diagnosed with kidney cancer at age 42. His private insurance quoted him <strong>$47,000 in out-of-pocket costs</strong> for surgery and treatment. A veterans service organization helped David enroll in VA healthcare under the PACT Act. Because kidney cancer is a presumptive condition for burn pit exposure, the VA covered <strong>100% of his treatment at zero cost</strong> and approved a service-connected disability rating that provides monthly compensation.</p>
-</div>
 
 <h2 id="billing-problems">6. Common billing problems and how to fight them</h2>
 
@@ -294,10 +284,6 @@ register("veterans-medical-bill-rights", {
 
 <p>If you don&rsquo;t qualify for a waiver but cannot pay the full amount, the VA offers repayment plans with no interest. Contact the VA Health Resource Center at <strong>1-866-400-1238</strong> to set one up. The VA cannot send your debt to collections if you are on an active repayment plan.</p>
 
-<div class="case-study">
-    <h3>Case study: Copay waiver approved after job loss</h3>
-    <p>Linda, a Navy veteran in Priority Group 7, had accumulated <strong>$1,850 in VA copays</strong> after a series of specialty visits. When she lost her job, she submitted VA Form 5655 documenting her reduced income and increased expenses. The VA approved a full copay waiver within 60 days, reducing her balance to <strong>$0</strong>. She was also reassigned to Priority Group 5 (low income), eliminating future copays until her income increased.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

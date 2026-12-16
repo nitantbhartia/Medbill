@@ -167,8 +167,8 @@ register("medicare-part-b-coverage-explained", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener">CMS &mdash; 2027 Medicare Parts A &amp; B Premiums and Deductibles</a></li>
     <li><a href="https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener">CMS &mdash; 2026 Medicare Parts A &amp; B Premiums and Deductibles</a></li>
-    <li><a href="https://www.medicare.gov/your-medicare-costs/part-b-costs" target="_blank" rel="noopener">Medicare.gov &mdash; Part B Costs</a></li>
-    <li><a href="https://www.cms.gov/medicare/enrollment-renewal/part-b" target="_blank" rel="noopener">CMS &mdash; Medicare Part B Enrollment</a></li>
+    <li><a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">Medicare.gov: Medicare Costs</a></li>
+    <li><a href="https://www.medicare.gov/basics/get-started-with-medicare/sign-up" target="_blank" rel="noopener">Medicare.gov: Prepare to Sign Up</a></li>
     <li><a href="https://www.ssa.gov/forms/ssa-44.pdf" target="_blank" rel="noopener">SSA Form SSA-44 &mdash; IRMAA Life-Changing Event Request</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/an-overview-of-medicare/" target="_blank" rel="noopener">KFF &mdash; Overview of Medicare Coverage</a></li>
 </ul>

@@ -60,10 +60,9 @@ register("medicare-advantage-billing", {
 <ul class="sources-list">
     <li><a href="https://oig.hhs.gov/oei/reports/OEI-09-18-00260.asp" target="_blank" rel="noopener">HHS OIG: Medicare Advantage Prior Authorization Denials (2022)</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/medicare-advantage-in-2024-enrollment-update-and-key-trends/" target="_blank" rel="noopener">KFF: Medicare Advantage Enrollment Update and Key Trends (2024)</a></li>
-    <li><a href="https://www.cms.gov/medicare/health-drug-plans/managed-care-marketing/regulations-guidance" target="_blank" rel="noopener">CMS: Medicare Advantage Regulations and Guidance</a></li>
-    <li><a href="https://www.cms.gov/newsroom/fact-sheets/contract-year-2024-medicare-advantage-and-part-d-final-rule-cms-4201-f" target="_blank" rel="noopener">CMS: CY2024 Medicare Advantage and Part D Final Rule — Prior Authorization Requirements</a></li>
+    <li><a href="https://www.cms.gov/medicare/appeals-grievances/managed-care" target="_blank" rel="noopener">CMS: Medicare Managed Care Appeals and Grievances</a></li>
     <li><a href="https://www.medpac.gov/publication/march-2024-report-to-the-congress-medicare-payment-policy/" target="_blank" rel="noopener">MedPAC: March 2024 Report to Congress — Medicare Advantage Payment Policy</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/prior-authorization-in-medicare-advantage/" target="_blank" rel="noopener">KFF: Prior Authorization in Medicare Advantage — How It Affects Patients (2023)</a></li>
+    <li><a href="https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/" target="_blank" rel="noopener">KFF: Medicare Advantage Prior Authorization Determinations in 2024</a></li>
 </ul>
 """,
 })
