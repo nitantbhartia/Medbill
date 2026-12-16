@@ -71,7 +71,7 @@ CHARITY_LEVELS = {
     "NJ": (200, 300), "NY": (200, 400), "OK": (0, 300), "OR": (200, 400), "RI": (200, 300), "VT": (250, 400),
     "WA": (200, 300),
 }
-CHARITY_SOME = set("CO CT DE GA IA MI MN NH NV OH SC TN TX WY".split())
+CHARITY_SOME = set("AR CO CT DE GA IA LA MI MN MS NH NV OH SC TN TX WY".split())
 CHARITY_PROCESS = set("FL IN MT NC NE NM PA VA".split())
 
 AMBULANCE_UNCONFIRMED = (
@@ -96,6 +96,8 @@ JUDGMENT_CALLS = [
     "Maryland gets 15 for surprise billing. HMO members are fully covered, but PPO members only in part.",
     "Hospital aid counts only if the law requires it. North Carolina's larger aid program is voluntary, so it does not count.",
     "Aid rules written into law for hospitals in a state program count, as in Georgia, Michigan, Ohio and Pennsylvania.",
+    "Laws that cover only state teaching or state-run hospitals count as aid at some hospitals, as in Arkansas, Louisiana and Mississippi. "
+    "A law that only names care for poor patients as part of a hospital's mission does not count.",
     "State rules that stop only in-network providers from billing you extra get 5 for surprise billing. Many of them cover only HMO members.",
     "Alaska gets 5 for surprise billing because an estimate must say if a provider is out of network. You have to ask for the estimate.",
     "Where the time limit depends on the bill, we use the one for a hospital bill with no signed contract. "
@@ -105,6 +107,7 @@ JUDGMENT_CALLS = [
 
 EXTRA_SOURCES = [
     ("Alaska: estimates and network status (18.23.400)", "https://www.akleg.gov/basis/statutes.asp#18.23.400"),
+    ("Arkansas: patients who cannot pay at the State Medical Center (6-64-504)", "https://codes.findlaw.com/ar/title-6-education/ar-code-sect-6-64-504/"),
     ("Connecticut: hospital charges for uninsured patients (19a-673)", "https://www.cga.ct.gov/current/pub/chap_368z.htm"),
     ("D.C.: HMO providers (31-3412)", "https://code.dccouncil.gov/us/dc/council/code/sections/31-3412"),
     ("D.C.: hospital financial assistance (44-425)", "https://code.dccouncil.gov/us/dc/council/code/sections/44-425"),
@@ -114,8 +117,11 @@ EXTRA_SOURCES = [
     ("Iowa: free care at county hospitals (347.16)", "https://www.legis.iowa.gov/docs/code/347.16.pdf"),
     ("Kansas: provider charges for service corporation members (40-2,117)", "https://ksrevisor.gov/statutes/chapters/ch40/040_002_0117.html"),
     ("Kentucky: in-network providers (304.17A-527)", "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17432"),
+    ("Louisiana: patients at state-run hospitals (46:6)", "https://www.legis.la.gov/legis/Law.aspx?d=100969"),
+    ("Louisiana: charges at state-run hospitals (17:1519.4)", "https://www.legis.la.gov/legis/Law.aspx?d=79873"),
     ("Michigan: hospital charges for uninsured patients (400.105d)", "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-400-105d.pdf"),
     ("Minnesota: hospital charges for uninsured patients (144.589)", "https://www.revisor.mn.gov/statutes/cite/144.589"),
+    ("Mississippi: free work at the state teaching hospital (37-115-31, quoted in HB 1452 of 2016)", "https://billstatus.ls.state.ms.us/documents/2016/html/HB/1400-1499/HB1452IN.htm"),
     ("Missouri: county hospital patients (205.270)", "https://revisor.mo.gov/main/OneSection.aspx?section=205.270"),
     ("Nebraska: county hospital boards (23-3505)", "https://nebraskalegislature.gov/laws/statutes.php?statute=23-3505"),
     ("New Hampshire: hospital rates for self-pay patients (151:12-b)", "https://gc.nh.gov/rsa/html/XI/151/151-12-b.htm"),

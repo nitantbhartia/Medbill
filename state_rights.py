@@ -66,6 +66,7 @@ BALANCE_BILLING_LAWS = {
 
 # State charity care rules beyond the federal 501(r) policy requirement. FPL is the federal poverty level.
 CHARITY_CARE_LAWS = {
+    "AR": "The state's teaching hospital (UAMS) treats patients a county or city certifies as unable to pay, up to a set quota. They pay only the part they can afford.",
     "CA": "Hospitals must offer charity care or discounts up to 400% FPL if you are uninsured or have high medical costs.",
     "CO": "Hospitals must discount care up to 250% FPL, with payments capped by income.",
     "CT": "Hospitals cannot charge uninsured patients at or below 250% FPL more than the cost of care, if they do not qualify for Medicaid.",
@@ -77,12 +78,14 @@ CHARITY_CARE_LAWS = {
     "ID": "Most nonprofit hospitals must have an aid policy and limit charges for patients who qualify, to keep a property tax exemption. Each hospital sets its own income levels.",
     "IL": "Most hospitals must give uninsured patients free care up to 200% FPL and discounts to 600% FPL. Rural hospitals have lower limits.",
     "IN": "Hospitals must give written notice of payment assistance. Each hospital sets its own income levels.",
+    "LA": "State-run hospitals must treat residents who need care. Above 200% FPL, they can refuse non-emergency care if you will not pay reasonable charges.",
     "MA": "The Health Safety Net helps pay for care up to 300% FPL.",
     "MD": "Hospitals must give free care up to 200% FPL and discounts to 300% FPL, or 500% FPL for hardship.",
     "ME": "Hospitals must give free care at or below 200% FPL.",
     "MI": "Hospitals that take Medicaid must accept 115% of Medicare rates as full payment from uninsured patients up to 250% FPL.",
     "MN": "Hospitals must check whether uninsured patients qualify for help before collections. The law also limits what they charge patients with income below $125,000.",
     "MO": "At some county hospitals, patients must pay unless they are paupers. The law does not clearly say that care for them must be free.",
+    "MS": "The state's teaching hospital (UMMC) must do some free work. At least half its beds must be for indigent patients or people on Medicaid.",
     "MT": "Nonprofit hospitals must have, follow and publish a charity care policy.",
     "NC": "Hospitals in the state debt program discount bills by 50% to 100% up to 300% FPL.",
     "NE": "County hospital boards must set a charity care policy. The law sets no income level.",
