@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("mississippi-medical-billing", {
     "title": "Mississippi Medical Billing Laws & Rights (2026)",
-    "meta_description": "Mississippi has the highest uninsured rate in the US at 18%+ and did not expand Medicaid. Learn charity care options, the 3-year SOL, and how to dispute MS hospital bills at 5.1× Medicare.",
+    "meta_description": "Mississippi has the highest uninsured rate in the US at 18%+ and did not expand Medicaid. Learn charity care options, the 3-year SOL, and how to dispute a Mississippi hospital bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("mississippi-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Mississippi hospitals charge a median <strong>5.1&times; the Medicare rate</strong> according to BillKarma&rsquo;s analysis of 94 Mississippi hospitals. The state has the <strong>highest uninsured rate in the United States at over 18%</strong> and has not expanded Medicaid, leaving a large share of residents with no coverage and little protection from high hospital charges. Charity hospitals &mdash; especially UMMC &mdash; provide critical safety-net care, and the federal No Surprises Act offers the primary protection against surprise billing. Here&rsquo;s what Mississippi patients need to know.</p>
+<p class="lead">The state has the <strong>highest uninsured rate in the United States at over 18%</strong> and has not expanded Medicaid, leaving a large share of residents with no coverage and little protection from high hospital charges. Charity hospitals &mdash; especially UMMC &mdash; provide critical safety-net care, and the federal No Surprises Act offers the primary protection against surprise billing. Here&rsquo;s what Mississippi patients need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +41,7 @@ register("mississippi-medical-billing", {
         <li><a href="#surprise-billing">Surprise billing: federal protections that apply in Mississippi</a></li>
         <li><a href="#charity-care">Charity care and safety-net hospitals in Mississippi</a></li>
         <li><a href="#real-bill">Annotated Mississippi hospital bill</a></li>
-        <li><a href="#major-hospitals">Mississippi hospital systems and billing grades</a></li>
+        <li><a href="#major-hospitals">Mississippi hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Mississippi</a></li>
         <li><a href="#sol">Statute of limitations and debt collection</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -137,21 +138,9 @@ register("mississippi-medical-billing", {
 
 {_embed(mode="markup", title="Is your Mississippi hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">5. Mississippi hospital systems and billing grades</h2>
+<h2 id="major-hospitals">5. Mississippi hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care / Indigent Care</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>University of Mississippi Medical Center (UMMC)</td><td>Jackson</td><td>3.8&times;</td><td>Indigent Care Program &mdash; broad eligibility</td></tr>
-        <tr><td>Merit Health Central</td><td>Jackson</td><td>5.3&times;</td><td>200% FPL (free), varies</td></tr>
-        <tr><td>Baptist Memorial Hospital</td><td>Jackson / Oxford</td><td>4.9&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Singing River Health System</td><td>Gulf Coast</td><td>5.0&times;</td><td>200% FPL (free), sliding scale</td></tr>
-        <tr><td>Forrest General Hospital</td><td>Hattiesburg</td><td>5.4&times;</td><td>200% FPL (free), limited sliding</td></tr>
-        <tr><td>North Mississippi Medical Center</td><td>Tupelo</td><td>4.7&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Facing a large Mississippi hospital bill?</strong> UMMC has the most accessible charity care program in the state. If you received care elsewhere, use our <a href="/hospitals/">hospital directory</a> to compare all 94 Mississippi hospitals&rsquo; financial assistance policies.

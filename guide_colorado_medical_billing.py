@@ -6,6 +6,7 @@ register("colorado-medical-billing-laws", {
     "title": "Colorado Medical Billing Laws: Facility Fee Bans",
     "meta_description": "Colorado bans facility fees at off-campus clinics and requires charity care up to 350% FPL. Learn your rights under HB 22-1285, surprise billing protections.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("colorado-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Colorado has enacted some of the nation&rsquo;s strongest medical billing protections, including a first-of-its-kind <strong>facility fee ban</strong> at off-campus outpatient clinics under HB 22-1285 and a robust charity care program covering patients up to 350% of the Federal Poverty Level. Despite these protections, BillKarma&rsquo;s analysis of 500+ Colorado hospitals found that the median markup over Medicare is <strong>3.8&times;</strong> &mdash; and that facility fees continue to appear on bills from off-campus clinics in violation of state law. This guide explains every protection available to Colorado patients and how to use them.</p>
+<p class="lead">Colorado has enacted some of the nation&rsquo;s strongest medical billing protections, including a first-of-its-kind <strong>facility fee ban</strong> at off-campus outpatient clinics under HB 22-1285 and a robust charity care program covering patients up to 350% of the Federal Poverty Level. This guide explains every protection available to Colorado patients and how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -187,7 +188,7 @@ register("colorado-medical-billing-laws", {
 <p>Look for any charge labeled &ldquo;facility fee,&rdquo; &ldquo;hospital outpatient department fee,&rdquo; or revenue codes 0510&ndash;0529. If the service was provided at an off-campus location, this charge likely violates HB 22-1285. Even for on-campus visits, verify that the hospital provided written notice of the facility fee before your appointment.</p>
 
 <h3>Step 3: Compare charges to Medicare rates</h3>
-<p>Use our <a href="/calculator">free calculator</a> to look up the Medicare benchmark for each CPT code on your bill. Any charge above 5&times; the Medicare rate is a significant red flag. Colorado hospitals average 3.8&times; Medicare &mdash; charges well above that deserve scrutiny.</p>
+<p>Use our <a href="/calculator">free calculator</a> to look up the Medicare benchmark for each CPT code on your bill. Any charge above 5&times; the Medicare rate is a significant red flag.</p>
 
 <h3>Step 4: Apply for HDCP charity care if eligible</h3>
 <p>If your household income is at or below 350% FPL, apply for the Hospital Discounted Care Program. Ask the billing department for the HDCP application &mdash; every Colorado hospital is required to have one available. Submit income documentation (pay stubs, tax return, bank statements) with your application.</p>

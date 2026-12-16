@@ -6,6 +6,7 @@ register("oklahoma-medical-billing", {
     "title": "Oklahoma Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Oklahoma expanded Medicaid in 2021 (SQ 802) and enacted HB 2846 surprise billing protections. Learn the 5-year debt SOL and how to cut your hospital bill. Free scan.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("oklahoma-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Oklahoma voters approved Medicaid expansion through State Question 802 in 2020, covering approximately <strong>200,000 previously uninsured Oklahomans</strong> starting July 2021. Despite this, BillKarma&rsquo;s analysis of billing data from 100+ Oklahoma hospitals found a median markup of <strong>4.5&times; Medicare rates</strong> for self-pay patients, with some facilities exceeding 10&times; Medicare for common procedures. Unlike many states, Oklahoma has no state law mandating charity care for nonprofit hospitals &mdash; making it critical to understand your rights under the federal No Surprises Act, HB 2846, and Oklahoma&rsquo;s 5-year statute of limitations on medical debt.</p>
+<p class="lead">Oklahoma voters approved Medicaid expansion through State Question 802 in 2020, covering approximately <strong>200,000 previously uninsured Oklahomans</strong> starting July 2021. Unlike many states, Oklahoma has no state law mandating charity care for nonprofit hospitals &mdash; making it critical to understand your rights under the federal No Surprises Act, HB 2846, and Oklahoma&rsquo;s 5-year statute of limitations on medical debt.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -183,7 +184,7 @@ register("oklahoma-medical-billing", {
         <span>$2,100.00</span>
     </div>
     <div class="line-item flagged">
-        <span>74177 &mdash; CT Abdomen &amp; Pelvis with contrast &nbsp; &#9888; <em>Medicare pays approximately $280 for this code. At $3,400 billed, this is 12.1&times; Medicare — significantly above the Oklahoma hospital average of 4.5&times;. Use this markup in your charity care application or negotiation.</em></span>
+        <span>74177 &mdash; CT Abdomen &amp; Pelvis with contrast &nbsp; &#9888; <em>Medicare pays approximately $280 for this code. At $3,400 billed, this is 12.1&times; Medicare. Use this markup in your charity care application or negotiation.</em></span>
         <span>$3,400.00</span>
     </div>
     <div class="line-item">

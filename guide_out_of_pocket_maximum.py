@@ -6,6 +6,7 @@ register("out-of-pocket-maximum", {
     "title": "Out-of-Pocket Maximum Explained: The Most Important Number in Your Plan",
     "meta_description": "Your out-of-pocket maximum is the most you'll pay in a year for covered in-network care. Learn the 2026 ACA limits, what counts, what doesn't, and how to use it.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("out-of-pocket-maximum", {
         },
     ],
     "body": f"""
-<p class="lead">Your out-of-pocket maximum is the single most important number in your health insurance plan &mdash; yet most people only discover it after a major diagnosis or hospitalization. It is the <strong>absolute most you will pay in a year</strong> for covered in-network services. After you hit it, insurance pays 100% for the rest of the year. In 2026, the ACA caps this at <strong>$9,450 for individuals and $18,900 for families</strong>. But billing errors can push patients past their legitimate maximum &mdash; BillKarma data shows patients who reach their OOP max still face an average of <strong>$1,100 in billing errors</strong> on top of what they actually owe.</p>
+<p class="lead">Your out-of-pocket maximum is the single most important number in your health insurance plan &mdash; yet most people only discover it after a major diagnosis or hospitalization. It is the <strong>absolute most you will pay in a year</strong> for covered in-network services. After you hit it, insurance pays 100% for the rest of the year. In 2026, the ACA caps this at <strong>$9,450 for individuals and $18,900 for families</strong>. But billing errors can push patients past their legitimate maximum.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -166,6 +167,8 @@ register("out-of-pocket-maximum", {
     <li><strong>Audit your bills before and after hitting OOP max.</strong> Billing errors can push you over your OOP max unnecessarily. <a href="/fight-debt">If you&rsquo;ve been overbilled, BillKarma can help you dispute the charges.</a></li>
 </ol>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: Strategic scheduling saves $4,100</h3>
     <p><strong>Situation:</strong> James has Type 1 diabetes and reliably hits his $8,700 OOP max every year by August. He needs elective physical therapy for a knee injury (5 sessions at $400 each = $2,000) and a covered dental procedure ($800).</p>
@@ -215,11 +218,10 @@ register("out-of-pocket-maximum", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: 2026 Out-of-Pocket Limits</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Out-of-Pocket Maximum/Limit</a></li>
-    <li><a href="#" target="_blank" rel="noopener">IRS Revenue Procedure 2025-19: HSA Contribution and HDHP Limits</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Employer Health Benefits Survey (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Inflation Reduction Act: Medicare Part D Out-of-Pocket Cap Summary</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum</a></li>
+    <li><a href="https://www.irs.gov/pub/irs-drop/rp-25-19.pdf" target="_blank" rel="noopener">IRS &mdash; Revenue Procedure 2025-19</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2026 Employer Health Benefits Survey</a></li>
+    <li><a href="https://www.medicare.gov/health-drug-plans/part-d" target="_blank" rel="noopener">Medicare.gov &mdash; Medicare drug coverage (Part D)</a></li>
 </ul>
 """,
 })

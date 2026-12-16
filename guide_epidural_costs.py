@@ -6,6 +6,7 @@ register("epidural-cost-during-labor", {
     "title": "Epidural Cost During Labor: What to Expect (2026)",
     "meta_description": "An epidural during labor costs $2,000-$5,000. Most insurance covers it. See what the anesthesiologist charges, how billing works, and what to watch for.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -95,6 +96,8 @@ register("epidural-cost-during-labor", {
 </table>
 
 <p>This is why two patients at the same hospital can receive wildly different epidural bills. A fast labor with 3 hours of epidural coverage might cost $1,200 in anesthesia fees, while a prolonged labor lasting 14 hours could generate $4,000+ in charges.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Why one epidural cost $1,400 and another cost $4,200</h3>

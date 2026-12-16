@@ -6,6 +6,7 @@ register("good-faith-estimate-rights", {
     "title": "Good Faith Estimate: Know Your Costs Before Treatment (2026)",
     "meta_description": "Under the No Surprises Act, providers must give you a cost estimate before care. Learn GFE rights, how to request one, and what to do if your bill is higher.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -208,6 +209,8 @@ register("good-faith-estimate-rights", {
 </div>
 
 <p>The final bill exceeded the GFE by <strong>$630</strong> &mdash; well over the $400 dispute threshold. The two additional charges ($385 + $245 = $630) were not listed on the Good Faith Estimate. The patient had clear grounds to file a dispute.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>What happened next</h3>

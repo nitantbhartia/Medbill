@@ -6,6 +6,7 @@ register("ct-scan-costs", {
     "title": "How Much Does a CT Scan Cost? (2026 Price Guide)",
     "meta_description": "CT scans average $3,275 at hospitals but only $270 at imaging centers. See 2026 Medicare rates for 5 common CPT codes and how to dispute inflated bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -19,7 +20,7 @@ register("ct-scan-costs", {
         },
         {
             "q": "Why does a CT scan cost so much more in the ER?",
-            "a": "Emergency room CT scans are dramatically more expensive for three reasons: the hospital adds a high facility fee for ER overhead, the ER charges an evaluation and management (E&amp;M) code on top of the scan, and hospitals set their ER prices far above those of outpatient departments. BillKarma data shows CT scan charges in hospital ERs average 7.2x the Medicare-allowed amount. If your condition is not an emergency, getting a CT at an outpatient imaging center is far cheaper.",
+            "a": "Emergency room CT scans are dramatically more expensive for three reasons: the hospital adds a high facility fee for ER overhead, the ER charges an evaluation and management (E&amp;M) code on top of the scan, and hospitals set their ER prices far above those of outpatient departments. If your condition is not an emergency, getting a CT at an outpatient imaging center is far cheaper.",
         },
         {
             "q": "What does contrast dye add to the cost of a CT scan?",
@@ -74,7 +75,7 @@ register("ct-scan-costs", {
     </tbody>
 </table>
 
-<p>BillKarma data shows CT scan charges in hospital ERs average <strong>7.2x the Medicare-allowed amount</strong>&mdash;higher than almost any other imaging service. Even at hospital outpatient departments (not ERs), CT charges average 5.4x the Medicare rate. At freestanding imaging centers, the average drops to 2.3x.</p>
+
 
 <p>Enter any CT scan CPT code to see the 2026 Medicare rate:</p>
 
@@ -228,7 +229,7 @@ register("ct-scan-costs", {
     </div>
     <div class="faq-item">
         <h3>Why does a CT scan cost so much more in the ER?</h3>
-        <p>Emergency room CT scans are dramatically more expensive because the hospital stacks an ER facility fee, an E&amp;M physician visit charge, and sometimes after-hours surcharges on top of the scan itself. BillKarma data shows CT scan charges in hospital ERs average 7.2x the Medicare-allowed amount. If your condition is not an emergency, getting a CT at an outpatient imaging center is far cheaper.</p>
+        <p>Emergency room CT scans are dramatically more expensive because the hospital stacks an ER facility fee, an E&amp;M physician visit charge, and sometimes after-hours surcharges on top of the scan itself. If your condition is not an emergency, getting a CT at an outpatient imaging center is far cheaper.</p>
     </div>
     <div class="faq-item">
         <h3>What does contrast dye add to the cost of a CT scan?</h3>

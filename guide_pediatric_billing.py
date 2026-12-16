@@ -6,6 +6,7 @@ register("pediatric-billing", {
     "title": "Children's Hospital Bills: Pediatric Billing",
     "meta_description": "Children's hospitals charge 2-3x more than adult facilities. Learn CHIP eligibility, NICU billing, vaccine coverage under the ACA, and how to dispute.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -49,7 +50,7 @@ register("pediatric-billing", {
 
 <h2 id="why-childrens-hospitals-cost-more">1. Why children&rsquo;s hospitals cost more</h2>
 
-<p>Parents are often shocked to learn that children&rsquo;s hospitals charge significantly more than adult facilities for comparable services. BillKarma's analysis of children's hospital pricing shows the average markup at pediatric facilities is 4.1x Medicare rates, compared to 3.4x at general hospitals. An appendectomy at a children&rsquo;s hospital averages $18,000&ndash;$28,000, compared to $12,000&ndash;$18,000 at a general hospital. The reasons are structural:</p>
+<p>Parents are often shocked to learn that children&rsquo;s hospitals charge significantly more than adult facilities for comparable services. An appendectomy at a children&rsquo;s hospital averages $18,000&ndash;$28,000, compared to $12,000&ndash;$18,000 at a general hospital. The reasons are structural:</p>
 
 <ul>
     <li><strong>Specialized staffing:</strong> Every nurse, respiratory therapist, and pharmacist is pediatric-trained. Pediatric anesthesiologists command higher salaries than general anesthesiologists.</li>
@@ -136,6 +137,8 @@ register("pediatric-billing", {
 <h2 id="nicu-costs">4. NICU costs and how to audit them</h2>
 
 <p>Neonatal Intensive Care Unit (NICU) bills are among the highest in all of healthcare. The average NICU stay costs <strong>$3,000&ndash;$12,000 per day</strong> depending on the level of care, and stays can last days to months. Even a brief 3-day NICU admission can produce a $45,000 bill.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $45,000 NICU bill for 3-day stay reduced to $4,500 through financial assistance</h3>

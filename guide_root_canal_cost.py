@@ -6,6 +6,7 @@ register("root-canal-cost", {
     "title": "Root Canal Cost: What to Expect in 2026",
     "meta_description": "Front-tooth root canals average $700–$900; molars run $1,200–$1,800. See CDT codes, insurance limits, and how to dispute upcoded dental bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -71,7 +72,7 @@ register("root-canal-cost", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s review of 1,800+ dental claims found that <strong>11% of root canal bills contained a CDT code mismatch</strong>&mdash;most commonly D3330 (molar rate) billed for an anterior or premolar tooth. That single error adds an average of $380 to the patient&rsquo;s out-of-pocket cost.</p>
+
 
 {_embed(mode="cost", cpt="D3330", title="Look up your root canal cost", subtitle="See typical fees for your CDT code and tooth type.")}
 

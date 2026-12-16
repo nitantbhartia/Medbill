@@ -6,6 +6,7 @@ register("new-hampshire-medical-billing", {
     "title": "New Hampshire Medical Billing Laws & Rights (2026)",
     "meta_description": "NH RSA 420-J bans surprise billing and DHHS requires charity care. Learn your rights, how to apply for Granite Advantage Medicaid, and how to dispute inflated bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("new-hampshire-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">New Hampshire hospital charges average <strong>4.3&times; the Medicare rate</strong> &mdash; and BillKarma&rsquo;s analysis of 28 NH hospitals shows that patients armed with the right knowledge can significantly reduce their bills. RSA 420-J bans surprise balance billing, the Granite Advantage program covers adults up to 138% FPL, and DHHS requires nonprofit hospitals to offer charity care. Here&rsquo;s everything NH patients need to know.</p>
+<p class="lead">New Hampshire hospital list prices can be several times what Medicare pays. RSA 420-J bans surprise balance billing, the Granite Advantage program covers adults up to 138% FPL, and DHHS requires nonprofit hospitals to offer charity care. Here&rsquo;s everything NH patients need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -39,7 +40,7 @@ register("new-hampshire-medical-billing", {
         <li><a href="#surprise-billing">New Hampshire surprise billing protections</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated New Hampshire hospital bill</a></li>
-        <li><a href="#major-hospitals">NH hospital systems and their billing grades</a></li>
+        <li><a href="#major-hospitals">NH hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in New Hampshire</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -129,21 +130,9 @@ register("new-hampshire-medical-billing", {
 
 {_embed(mode="markup", title="Is your New Hampshire hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">4. NH hospital systems and their billing grades</h2>
+<h2 id="major-hospitals">4. NH hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>Dartmouth Health (DHMC)</td><td>Lebanon</td><td>3.8&times;</td><td>200% FPL (free), sliding to 400%</td></tr>
-        <tr><td>Concord Hospital</td><td>Concord</td><td>4.1&times;</td><td>200% FPL (free)</td></tr>
-        <tr><td>Catholic Medical Center</td><td>Manchester</td><td>4.4&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Elliot Health System</td><td>Manchester</td><td>4.6&times;</td><td>200% FPL (free)</td></tr>
-        <tr><td>Portsmouth Regional Hospital (HCA)</td><td>Portsmouth</td><td>5.2&times;</td><td>200% FPL (free)</td></tr>
-        <tr><td>Southern NH Medical Center</td><td>Nashua</td><td>4.3&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Comparing NH hospitals?</strong> Use our <a href="/hospitals/">hospital directory</a> to see billing transparency grades, markup levels, and charity care availability for every New Hampshire hospital before you schedule a procedure.

@@ -6,6 +6,7 @@ register("allergy-testing-billing", {
     "title": "Allergy Testing Costs: What Insurance Covers",
     "meta_description": "A blood allergy panel can cost $4,200 when a $380 skin prick test is appropriate. Learn allergy test CPT codes, insurance rules, and how to dispute.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -152,8 +153,7 @@ register("allergy-testing-billing", {
     The cost difference is stark: a 60-allergen skin prick panel at Medicare rates costs approximately
     $240 ($4 per allergen). The same 60 allergens tested via blood IgE at a hospital lab's chargemaster
     rate can cost $3,600 ($60 per allergen) &mdash; <strong>15 times more expensive</strong> for a test
-    that is generally less sensitive than skin testing. BillKarma data shows that allergy testing bills are among the most frequently disputed lab charges, with 34% of comprehensive panels exceeding 5x Medicare rates.
-</p>
+    that is generally less sensitive than skin testing.</p>
 
 <div class="key-takeaway">
     <strong>Key point:</strong> Skin prick testing is the clinical gold standard for most allergy evaluations
@@ -425,12 +425,8 @@ register("allergy-testing-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">AAAAI: Allergy Diagnostic Testing Practice Parameter &mdash; 2024 Update</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare Clinical Laboratory Fee Schedule &mdash; CPT 86003 Rates by Locality (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule &mdash; CPT 95004, 95024 Rates (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">JACI: Food Allergy Testing &mdash; Choosing Wisely Recommendations</a></li>
-    <li><a href="#" target="_blank" rel="noopener">No Surprises Act &mdash; Protections Against Surprise Out-of-Network Laboratory Bills</a></li>
-    <li><a href="#" target="_blank" rel="noopener">GAO: Clinical Laboratory Pricing Variation and Consumer Impact</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS &mdash; Physician Fee Schedule</a></li>
+    <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
 </ul>
 """,
 })

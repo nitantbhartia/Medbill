@@ -6,6 +6,7 @@ register("how-to-check-doctor-in-network", {
     "title": "How to Check If Your Doctor Is In-Network Before Your Visit",
     "meta_description": "Don't get surprise out-of-network bills. Learn 5 ways to verify your doctor is in-network before your appointment and what to do if you're billed anyway.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -169,6 +170,8 @@ register("how-to-check-doctor-in-network", {
     <li><strong>Request in writing</strong> that only in-network providers be assigned to your case. While this is not always possible (especially in emergencies), making the request creates a paper trail if a surprise bill arises.</li>
     <li><strong>Know your No Surprises Act protections.</strong> For non-emergency services at an in-network facility, if an out-of-network provider treats you without your advance consent, the <a href="/guides/no-surprises-act-explained/">No Surprises Act</a> generally requires that you only pay in-network cost-sharing amounts.</li>
 </ol>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: surprise anesthesiologist bill after knee surgery</h3>

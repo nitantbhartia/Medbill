@@ -6,6 +6,7 @@ register("medical-debt-wage-garnishment", {
     "title": "Can Hospitals Garnish Your Wages for Medical Debt? (2026)",
     "meta_description": "Hospitals can garnish wages for medical debt only after a court judgment. Federal law caps garnishment at 25%. Learn state protections and how to prevent it.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -35,7 +36,7 @@ register("medical-debt-wage-garnishment", {
         },
     ],
     "body": f"""
-<p class="lead">Yes, hospitals and collection agencies <strong>can</strong> garnish your wages for medical debt &mdash; but only after getting a court judgment, and federal law limits what they can take. According to the American Hospital Association, hospitals file hundreds of thousands of collection lawsuits each year, and wage garnishment is one of the most common enforcement tools. But BillKarma&rsquo;s analysis found that <strong>over 70% of patients who faced garnishment never responded to the original lawsuit</strong> &mdash; meaning they never had a chance to dispute the amount, raise defenses, or negotiate. Here&rsquo;s how to protect yourself at every stage of the process.</p>
+<p class="lead">Yes, hospitals and collection agencies <strong>can</strong> garnish your wages for medical debt &mdash; but only after getting a court judgment, and federal law limits what they can take. According to the American Hospital Association, hospitals file hundreds of thousands of collection lawsuits each year, and wage garnishment is one of the most common enforcement tools. Here&rsquo;s how to protect yourself at every stage of the process.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -189,7 +190,7 @@ register("medical-debt-wage-garnishment", {
 
 <h2 id="respond-to-lawsuit">5. How to respond to a medical debt lawsuit</h2>
 
-<p>If you receive a summons, your response in the next 20&ndash;30 days determines whether a judgment is entered against you. Over 70% of medical debt lawsuits end in default judgment because the patient never responds. Do not be one of them.</p>
+<p>If you receive a summons, your response in the next 20&ndash;30 days determines whether a judgment is entered against you. Many medical debt lawsuits end in default judgment because the patient never responds. Do not be one of them.</p>
 
 <h3>Step 1: Read the summons and complaint carefully</h3>
 

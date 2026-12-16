@@ -59,8 +59,7 @@ register("ambulance-bill", {
 
 <p>Air ambulance costs are even more extreme. A helicopter transport involves aircraft maintenance, aviation fuel, a flight crew with specialized training, and a medical crew&mdash;all for a transport that may cover only 50 to 100 miles. Operating costs for a single helicopter transport average $10,000 to $15,000, which is why list prices of $20,000 to $50,000 are common.</p>
 
-<div class="key-takeaway">
-    <strong>BillKarma found billing errors in 37% of ambulance claims reviewed</strong>&mdash;the most common being ALS billed when BLS was provided. <a href="/scan">Upload your ambulance bill</a> to see if yours has errors.
+<div class="key-takeaway"><a href="/scan">Upload your ambulance bill</a> to see if yours has errors.
 </div>
 
 <h2 id="hcpcs-codes">2. HCPCS codes on your ambulance bill</h2>
@@ -125,7 +124,7 @@ register("ambulance-bill", {
 
 <h2 id="common-errors">5. Common ambulance billing errors</h2>
 
-<p>BillKarma\u2019s analysis of ambulance claims found errors in 37% of reviewed bills. The most common and financially significant errors are:</p>
+<p>The most common and financially significant errors are:</p>
 
 <table>
     <thead>

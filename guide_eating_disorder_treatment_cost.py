@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("eating-disorder-treatment-insurance", {
     "title": "Eating Disorder Treatment: Insurance Coverage & Cost (2026)",
-    "meta_description": "Eating disorder residential treatment costs $1,000–$2,000/day. Learn how mental health parity law protects you, how to appeal a premature discharge denial, and why 61% of appeals succeed.",
+    "meta_description": "Eating disorder residential treatment costs $1,000–$2,000/day. Learn how mental health parity law protects you, how to appeal a premature discharge denial.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -19,7 +20,7 @@ register("eating-disorder-treatment-insurance", {
         },
         {
             "q": "How can I appeal if insurance denies residential eating disorder treatment?",
-            "a": "A strong appeal includes: (1) a letter from the treating clinician or treatment team stating specific clinical reasons why the denied level of care is medically necessary, referencing specific criteria such as weight, labs, vital signs, and functional impairment; (2) citation of the specific MHPAEA and state parity law provisions; (3) a request for the insurer's medical necessity criteria and proof that they are not more restrictive than criteria for comparable medical conditions; (4) if the patient is a minor, note any state laws requiring coverage for minors with life-threatening conditions. BillKarma data shows eating disorder insurance appeals have a 61% overturn rate when properly documented.",
+            "a": "A strong appeal includes: (1) a letter from the treating clinician or treatment team stating specific clinical reasons why the denied level of care is medically necessary, referencing specific criteria such as weight, labs, vital signs, and functional impairment; (2) citation of the specific MHPAEA and state parity law provisions; (3) a request for the insurer's medical necessity criteria and proof that they are not more restrictive than criteria for comparable medical conditions; (4) if the patient is a minor, note any state laws requiring coverage for minors with life-threatening conditions.",
         },
         {
             "q": "What happens if insurance steps me down from residential treatment before my team says I'm ready?",
@@ -31,7 +32,7 @@ register("eating-disorder-treatment-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">Eating disorder treatment is among the most expensive mental health care in existence — and among the most aggressively denied by insurance. Residential treatment alone averages <strong>$1,000–$2,000 per day</strong>, with typical stays of 30–90 days producing bills of <strong>$30,000–$180,000</strong>. Yet the law is clearly on patients' sides: eating disorders are covered under mental health parity, and <strong>BillKarma data shows eating disorder insurance appeals have a 61% overturn rate</strong> when properly documented — the highest of any mental health category we track. Here is how to fight for coverage effectively.</p>
+<p class="lead">Eating disorder treatment is among the most expensive mental health care in existence — and among the most aggressively denied by insurance. Residential treatment alone averages <strong>$1,000–$2,000 per day</strong>, with typical stays of 30–90 days producing bills of <strong>$30,000–$180,000</strong>. Yet the law is clearly on patients' sides: eating disorders are covered under mental health parity. Here is how to fight for coverage effectively.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -71,7 +72,7 @@ register("eating-disorder-treatment-insurance", {
 <p><strong>A note on the PHP/residential distinction:</strong> PHP (partial hospitalization) and residential treatment are often confused but bill differently. PHP is billed as outpatient (typically per diem H0035 or per-service codes). Residential treatment centers are not hospitals — they bill under H0017 or H0018 and are subject to more variable insurance coverage and utilization review.</p>
 
 <div class="key-takeaway">
-    <strong>Facing a denial for eating disorder treatment?</strong> <a href="/fight-debt">Start with BillKarma</a> &mdash; eating disorder appeals have a 61% overturn rate when properly documented. We help prepare the clinical and parity-based documentation package.
+    <strong>Facing a denial for eating disorder treatment?</strong> <a href="/fight-debt">Start with BillKarma</a> &mdash; we can help you check the bill and prepare a dispute. We help prepare the clinical and parity-based documentation package.
 </div>
 
 <h2 id="insurance-rights">2. Your insurance rights: parity and EHB</h2>
@@ -139,7 +140,7 @@ register("eating-disorder-treatment-insurance", {
 
 <h2 id="appeals">6. How to appeal a denial or premature discharge</h2>
 
-<p>BillKarma data: eating disorder insurance appeals have a <strong>61% overturn rate</strong> when properly documented — the highest of any mental health category. Here is the process:</p>
+<p>Here is the process:</p>
 
 <ol>
     <li><strong>Get the denial in writing immediately.</strong> Request the specific medical necessity criteria used and the reason for denial. The insurer must provide this under ERISA and ACA rules.</li>
@@ -196,7 +197,7 @@ register("eating-disorder-treatment-insurance", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does insurance have to cover eating disorder treatment?</h3>
-        <p>Yes. MHPAEA requires equivalent coverage, and ACA requires marketplace plans to cover mental health as an EHB. Eating disorders also sometimes trigger medical benefits due to physical complications. Denials happen frequently but are frequently overturned — 61% overturn rate on properly documented appeals in BillKarma's data.</p>
+        <p>Yes. MHPAEA requires equivalent coverage, and ACA requires marketplace plans to cover mental health as an EHB. Eating disorders also sometimes trigger medical benefits due to physical complications.</p>
     </div>
 
     <div class="faq-item">
@@ -206,7 +207,7 @@ register("eating-disorder-treatment-insurance", {
 
     <div class="faq-item">
         <h3>How can I appeal if insurance denies residential eating disorder treatment?</h3>
-        <p>Get the denial in writing, request a peer-to-peer review immediately, gather specific clinical documentation (weight history, labs, vitals, behavioral observations), cite MHPAEA and request the insurer's NQTL comparative analysis, and file a Level 1 appeal. If Level 1 fails, request external review. BillKarma data shows 61% of these appeals succeed when properly documented.</p>
+        <p>Get the denial in writing, request a peer-to-peer review immediately, gather specific clinical documentation (weight history, labs, vitals, behavioral observations), cite MHPAEA and request the insurer's NQTL comparative analysis, and file a Level 1 appeal. If Level 1 fails, request external review.</p>
     </div>
 
     <div class="faq-item">

@@ -6,6 +6,7 @@ register("out-of-network-emergency-room-bill", {
     "title": "Got an Out-of-Network ER Bill? Your Rights & Options (2026)",
     "meta_description": "The No Surprises Act protects you from out-of-network ER balance bills. Learn your rights, how to dispute illegal charges, and what exceptions apply in 2026.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -31,7 +32,7 @@ register("out-of-network-emergency-room-bill", {
         },
     ],
     "body": f"""
-<p class="lead">A <strong>BillKarma analysis found that 1 in 7 ER patients received an illegal balance bill before No Surprises Act enforcement tightened in 2024</strong>. If you&rsquo;ve received a large bill after an emergency room visit and the ER was out of your insurance network, you likely have strong legal protections. Here is what you need to know.</p>
+<p class="lead">If you&rsquo;ve received a large bill after an emergency room visit and the ER was out of your insurance network, you likely have strong legal protections. Here is what you need to know.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1.25rem 1.5rem;margin:1.5rem 0;border-radius:4px;">
     <strong>Direct answer:</strong> The No Surprises Act (effective January 1, 2022) means you only pay your in-network cost-sharing for emergency care&mdash;even at an out-of-network ER. If you received a bill for more than your in-network deductible, copay, or coinsurance for emergency care, it is almost certainly an illegal balance bill that you can dispute and refuse to pay.
@@ -208,11 +209,7 @@ register("out-of-network-emergency-room-bill", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: No Surprises Act Consumer Information</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: The No Surprises Act: New Federal Protections Against Surprise Medical Bills (2022)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Federal Independent Dispute Resolution Process</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CFPB: Medical Billing and Collections Consumer Resources</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Academy for State Health Policy: Balance Billing Protections by State (2025)</a></li>
+    <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
 </ul>
 """,
 })

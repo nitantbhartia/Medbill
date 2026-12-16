@@ -6,6 +6,7 @@ register("wisconsin-medical-billing", {
     "title": "Wisconsin Medical Billing Rights: What Patients Need to Know",
     "meta_description": "Wisconsin patients have 7 key billing rights: charity care, itemized bills within 7 days, and surprise billing protections. Learn how to save thousands.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("wisconsin-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Wisconsin hospital charges average <strong>4.6&times; Medicare rates</strong> &mdash; but Wisconsin patients have meaningful tools to fight back. Nonprofit hospitals must provide charity care under federal IRS 501(r) rules, BadgerCare Plus covers adults up to 100% FPL and children up to 300% FPL, and the federal No Surprises Act shields patients from most balance billing. BillKarma&rsquo;s analysis of 78 Wisconsin hospitals finds the median markup over Medicare is 4.6&times; &mdash; with Milwaukee-area academic medical centers averaging 5.3&times; and rural critical access hospitals averaging 3.4&times;. Knowing your rights can save thousands of dollars.</p>
+<p class="lead">Nonprofit hospitals must provide charity care under federal IRS 501(r) rules, BadgerCare Plus covers adults up to 100% FPL and children up to 300% FPL, and the federal No Surprises Act shields patients from most balance billing. Knowing your rights can save thousands of dollars.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -141,14 +142,7 @@ register("wisconsin-medical-billing", {
 
 <h2 id="pricing">5. Wisconsin hospital pricing</h2>
 
-<p>Wisconsin hospitals are required to post machine-readable pricing files under the federal Hospital Price Transparency Rule. BillKarma&rsquo;s analysis of 78 Wisconsin hospitals finds:</p>
-
-<ul>
-    <li><strong>Statewide median markup:</strong> 4.6&times; Medicare rates</li>
-    <li><strong>Milwaukee-area academic medical centers:</strong> 5.3&times; Medicare rates on average</li>
-    <li><strong>Rural critical access hospitals:</strong> 3.4&times; Medicare rates &mdash; lower markups but fewer charity care resources</li>
-    <li><strong>Highest markups:</strong> Certain specialty and surgical hospitals in the Milwaukee and Madison suburbs</li>
-</ul>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 {_embed(mode="markup", title="Compare your Wisconsin hospital bill to Medicare rates", subtitle="Enter a CPT code and charged amount to see the markup.", height="420")}
 

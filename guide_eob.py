@@ -6,6 +6,7 @@ register("understanding-explanation-of-benefits", {
     "title": "How to Read Your EOB: Explanation of Benefits Decoded (2026)",
     "meta_description": "Confused by your Explanation of Benefits? Learn what every field means, how to spot errors, and what to do when your EOB doesn't match your bill.",
     "published": "2026-02-18",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -177,6 +178,8 @@ register("understanding-explanation-of-benefits", {
 <div class="key-takeaway">
     <strong>Wondering if your patient responsibility is correct?</strong> Use the <a href="/calculator">BillKarma calculator</a> to check whether your deductible, coinsurance, and copay math lines up with what your EOB says you owe.
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Common scenario: bill doesn&rsquo;t match EOB</h3>

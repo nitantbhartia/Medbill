@@ -6,6 +6,7 @@ register("kentucky-medical-billing", {
     "title": "Kentucky Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Kentucky expanded Medicaid via kynect and requires charity care under KRS 311.372. Learn the 5-year debt SOL, surprise billing rights, and how to cut your bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("kentucky-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Kentucky has embraced Medicaid expansion more fully than almost any other state &mdash; over <strong>1.6 million Kentuckians</strong> were enrolled in Medicaid as of 2025, representing roughly 36% of the state population. Despite this, BillKarma&rsquo;s analysis of 110+ Kentucky hospitals found a median markup of <strong>4.2&times; Medicare rates</strong> for uninsured and out-of-network patients. KRS 311.372 requires hospitals to offer charity care, and Kentucky&rsquo;s 5-year statute of limitations on medical debt gives patients significant protection. This guide explains every tool available to Kentucky patients.</p>
+<p class="lead">Kentucky has embraced Medicaid expansion more fully than almost any other state &mdash; over <strong>1.6 million Kentuckians</strong> were enrolled in Medicaid as of 2025, representing roughly 36% of the state population. KRS 311.372 requires hospitals to offer charity care, and Kentucky&rsquo;s 5-year statute of limitations on medical debt gives patients significant protection. This guide explains every tool available to Kentucky patients.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -113,7 +114,7 @@ register("kentucky-medical-billing", {
 </ul>
 
 <div class="guide-cta-inline">
-    <p><strong>Got a surprise bill from an out-of-network provider in Kentucky?</strong> BillKarma identifies NSA violations and generates a dispute letter with the correct legal citations. <a href="/scan">Scan your bill free.</a></p>
+    <p><strong>Got a surprise bill from an out-of-network provider in Kentucky?</strong> <a href="/scan">Scan your bill free.</a></p>
 </div>
 
 <h2 id="statute-of-limitations">4. Statute of limitations on medical debt in Kentucky (5 years)</h2>

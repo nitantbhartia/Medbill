@@ -6,6 +6,7 @@ register("sleep-study-billing", {
     "title": "Sleep Study Billing: Polysomnography Costs",
     "meta_description": "In-lab sleep studies have a $900 Medicare rate but hospitals charge $3,000–$8,000. Learn CPT codes, CPAP rental traps, and how to dispute overcharges.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("sleep-study-billing", {
         },
     ],
     "body": f"""
-<p class="lead">BillKarma&rsquo;s analysis of 6,800+ hospitals found that sleep study bills contain an average of <strong>3.2 separate charges from 2&ndash;4 different billing entities</strong>, and <strong>41% of patients receive a surprise bill from a physician they never personally saw</strong> &mdash; the interpreting sleep physician who reviewed their recording remotely. The median hospital charge for an in-lab polysomnography is <strong>$4,200</strong>, compared to a Medicare payment rate of approximately <strong>$900</strong> (CMS 2026 Hospital Outpatient Prospective Payment System). With 25 million Americans diagnosed with sleep apnea and millions more undergoing sleep studies each year, the gap between what hospitals bill and what care actually costs adds up to billions in potential overcharges annually.</p>
+<p class="lead">The median hospital charge for an in-lab polysomnography is <strong>$4,200</strong>, compared to a Medicare payment rate of approximately <strong>$900</strong> (CMS 2026 Hospital Outpatient Prospective Payment System). With 25 million Americans diagnosed with sleep apnea and millions more undergoing sleep studies each year, the gap between what hospitals bill and what care actually costs adds up to billions in potential overcharges annually.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -273,7 +274,7 @@ register("sleep-study-billing", {
     <li>The supplier continued billing, and neither the insurer nor the patient caught it.</li>
 </ul>
 
-<p>Because CPAP billing comes as a modest monthly charge mixed in with regular EOBs, many patients pay month 14, 15, or beyond without noticing. BillKarma&rsquo;s analysis found patients billed for CPAP rentals as many as <strong>30+ months past the purchase cap</strong> &mdash; representing $1,650&ndash;$6,000 in improper charges depending on the insurer rate.</p>
+<p>Because CPAP billing comes as a modest monthly charge mixed in with regular EOBs, many patients pay month 14, 15, or beyond without noticing.</p>
 
 <h3>What to do if you&rsquo;ve been billed past month 13</h3>
 

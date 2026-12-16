@@ -6,6 +6,7 @@ register("nicu-bills-explained", {
     "title": "NICU Bills Explained: Why They're High & How to Lower Them",
     "meta_description": "NICU stays average $3,000-$10,000+ per day. Understand every line item, spot common billing errors, and find financial assistance for your baby's care.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -40,9 +41,7 @@ register("nicu-bills-explained", {
   <strong>$3,000 per day</strong> and often totaling <strong>$50,000 to $500,000+</strong>.
   For parents already dealing with the stress of a sick newborn, the bills can be devastating.
   But NICU bills are also among the most error-prone in hospital billing, and there are more
-  financial protections available than most families realize. BillKarma&rsquo;s analysis of
-  NICU claims finds disputable charges in nearly 1 in 3 bills, with average potential savings
-  of $4,200. This guide walks you through every component of a NICU bill, shows you how to
+  financial protections available than most families realize. This guide walks you through every component of a NICU bill, shows you how to
   spot the most common errors, and connects you with the financial resources that can help.
 </p>
 
@@ -186,6 +185,8 @@ register("nicu-bills-explained", {
   enrollment for newborns up to 60 days after birth, backdated to the date of delivery.
 </p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
   <h3>Case Study: Missed Insurance Enrollment &mdash; $127,000 NICU Bill</h3>
   <p>
@@ -204,10 +205,7 @@ register("nicu-bills-explained", {
 
 <h2 id="common-errors">3. The 5 most common NICU billing errors</h2>
 <p>
-  NICU billing is among the most complex in hospital medicine, and complexity breeds errors.
-  BillKarma&rsquo;s analysis of thousands of NICU claims identifies these five errors most
-  frequently.
-</p>
+  NICU billing is among the most complex in hospital medicine, and complexity breeds errors.</p>
 <p>
   <strong>a) Duplicate daily charges:</strong> Hospital billing systems sometimes enter the
   admission day twice, creating a duplicate room-and-board charge on day one. At $2,500&ndash;$5,000
@@ -218,9 +216,8 @@ register("nicu-bills-explained", {
 <p>
   <strong>b) Charges continuing after discharge or transfer:</strong> When a baby is stepped down
   from Level III to Level II care, or discharged from the NICU entirely, the billing system should
-  reflect the lower rate (or stop charges altogether) on the transfer or discharge date. In practice,
-  BillKarma frequently finds 1&ndash;3 extra days billed at the higher NICU rate after the medical
-  record shows the baby was moved or sent home.
+  reflect the lower rate (or stop charges altogether) on the transfer or discharge date. Compare those dates with the medical
+  record, because extra days at the higher rate add up quickly.
 </p>
 <p>
   <strong>c) Unbundled lab panels:</strong> A complete blood count (CBC) and basic metabolic panel

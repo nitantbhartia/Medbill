@@ -6,6 +6,7 @@ register("prescription-drug-billing-errors", {
     "title": "Prescription Drug Billing Errors: How Pharmacies Overcharge",
     "meta_description": "Pharmacy billing errors cost Americans billions annually. A generic drug that costs $4 can be billed at $80. Learn the most common prescription billing.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -33,9 +34,7 @@ register("prescription-drug-billing-errors", {
     "body": f"""
 <p class="lead">
   Pharmacy billing operates through a pricing system that most patients never see &mdash; and that system contains
-  more opportunities for overcharging than almost any other area of healthcare billing. BillKarma&rsquo;s analysis
-  of 6,800+ hospitals and their affiliated pharmacy networks found that the same 90-day supply of a common
-  generic drug varies from $12 to $340 depending on where it&rsquo;s filled and how it&rsquo;s billed. A single
+  more opportunities for overcharging than almost any other area of healthcare billing. A single
   wrong DAW code can cost a patient $1,200 more per year. This guide explains how pharmacy billing actually works,
   the most common errors, and exactly what to do about each one.
 </p>

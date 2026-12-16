@@ -6,6 +6,7 @@ register("dermatologist-cost", {
     "title": "Dermatologist Cost in 2026: Office Visit, Procedures & Insurance",
     "meta_description": "How much does a dermatologist cost in 2026? Office visits run $150–$350 without insurance. Learn what insurance covers, common procedure costs, CPT codes, and how to spot billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,11 +28,11 @@ register("dermatologist-cost", {
         },
         {
             "q": "What is the most common billing error on dermatology claims?",
-            "a": "The most frequent error is using the wrong lesion removal code based on lesion size or type. CPT codes 11300–11313 for shave excision are selected based on lesion diameter and body location. Billing a code for a larger lesion than what was actually removed, or using an excision code (11600 series) when a shave removal was performed, inflates the bill. BillKarma data shows dermatology billing errors affect 26% of claims.",
+            "a": "The most frequent error is using the wrong lesion removal code based on lesion size or type. CPT codes 11300–11313 for shave excision are selected based on lesion diameter and body location. Billing a code for a larger lesion than what was actually removed, or using an excision code (11600 series) when a shave removal was performed, inflates the bill.",
         },
     ],
     "body": f"""
-<p class="lead">A dermatologist visit can cost anywhere from <strong>$30 with insurance</strong> to <strong>$500+ without it</strong>&mdash;depending on what&rsquo;s done, where you go, and whether your condition qualifies as medical or cosmetic. Understanding these distinctions before your appointment can prevent unexpected bills. BillKarma data shows dermatology billing errors affect <strong>26% of claims</strong>, mostly from lesion removal code mismatches.</p>
+<p class="lead">A dermatologist visit can cost anywhere from <strong>$30 with insurance</strong> to <strong>$500+ without it</strong>&mdash;depending on what&rsquo;s done, where you go, and whether your condition qualifies as medical or cosmetic. Understanding these distinctions before your appointment can prevent unexpected bills.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -145,6 +146,8 @@ register("dermatologist-cost", {
     <li><strong>Appeal a denial.</strong> PA denials for biologics can often be overturned on appeal when your dermatologist submits additional clinical documentation. If you receive a denial, <a href="/fight-debt">BillKarma can help you build the appeal</a>.</li>
 </ol>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: Dupixent prior auth denial overturned</h3>
     <p><strong>Situation:</strong> A 34-year-old patient with severe atopic dermatitis received a denial for Dupixent. The insurer claimed she had not demonstrated failure of conventional therapy.</p>
@@ -215,19 +218,14 @@ register("dermatologist-cost", {
 
     <div class="faq-item">
         <h3>What is the most common billing error on dermatology claims?</h3>
-        <p>The most frequent error is using the wrong lesion removal CPT code based on lesion size. Billing a code for a larger lesion than was actually removed inflates the bill. BillKarma data shows dermatology billing errors affect 26% of claims.</p>
+        <p>The most frequent error is using the wrong lesion removal CPT code based on lesion size. Billing a code for a larger lesion than was actually removed inflates the bill.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American Academy of Dermatology: Skin Cancer Statistics (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Society for Dermatologic Surgery: Procedure Cost Survey (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: CPT Code Lookup &mdash; Dermatology Codes 11300&ndash;17999</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Psoriasis Foundation: Insurance and Prior Authorization Guide</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Journal of the American Academy of Dermatology: Teledermatology Outcomes (2024)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS &mdash; Physician Fee Schedule</a></li>
 </ul>
 """,
 })

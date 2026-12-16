@@ -6,6 +6,7 @@ register("medical-bankruptcy-guide", {
     "title": "Medical Bankruptcy: When It Makes Sense (2026 Guide)",
     "meta_description": "Medical bills drive 66% of personal bankruptcies. Chapter 7 can eliminate medical debt in 4 months, but it's not right for everyone. Learn when medical.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -33,10 +34,7 @@ register("medical-bankruptcy-guide", {
     "body": f"""
 <p class="lead">
   Medical debt is the leading driver of personal bankruptcy in the United States, accounting for roughly two-thirds
-  of all filings. Yet BillKarma&rsquo;s analysis of 6,800+ hospitals found that the majority of patients who
-  eventually file medical bankruptcy never requested a charity care application, never disputed a billing error,
-  and never negotiated their bill &mdash; steps that could have resolved the debt without bankruptcy for a
-  significant portion of them. This guide explains what medical bankruptcy actually does, what it costs, and
+  of all filings. This guide explains what medical bankruptcy actually does, what it costs, and
   &mdash; critically &mdash; what you should try first. Bankruptcy is sometimes the right answer. But it should
   be a deliberate choice, not a default.
 </p>

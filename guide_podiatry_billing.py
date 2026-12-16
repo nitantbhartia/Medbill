@@ -6,6 +6,7 @@ register("podiatry-billing", {
     "title": "Podiatry Billing: Costs, Codes & Medicare Rules (2026)",
     "meta_description": "Medicare denies routine foot care but covers podiatry for diabetics. Learn 9 common CPT codes, Medicare rates vs. hospital charges, and how to dispute denials.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -34,9 +35,7 @@ register("podiatry-billing", {
 <p class="lead">
   Podiatry visits average $250&ndash;$400 without insurance, but surgical procedures like hammertoe
   repair can cost $3,000&ndash;$8,000. Medicare has strict rules about what foot care it covers &mdash;
-  and billing errors are rampant. <strong>BillKarma&rsquo;s analysis of podiatry claims finds that nail
-  debridement (CPT 11720/11721) is the most commonly disputed code, billed to Medicare without the
-  required qualifying systemic condition in approximately 1 in 5 reviewed claims.</strong> Understanding
+  and billing errors are rampant. Understanding
   podiatry billing can save you from paying for services Medicare should cover &mdash; or from being
   surprised by bills for services it won&rsquo;t.
 </p>
@@ -246,7 +245,7 @@ register("podiatry-billing", {
 
 <h2 id="billing-errors">4. Common Podiatry Billing Errors</h2>
 <p>
-  Based on BillKarma&rsquo;s review of podiatry claims, these errors appear most frequently:
+  Look for these errors:
 </p>
 <ul>
   <li><strong>Routine nail care billed as covered:</strong> CPT 11720 or 11721 submitted to Medicare without a qualifying systemic condition documented in the claim or medical record.</li>

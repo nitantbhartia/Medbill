@@ -6,6 +6,7 @@ register("arkansas-medical-billing", {
     "title": "Arkansas Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "AR Code § 20-9-1501 requires charity care at Arkansas hospitals. Learn ARHOME Medicaid, 5-year SOL, and how to cut your hospital bill. Free analysis.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("arkansas-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Arkansas is a predominantly rural state with <strong>over 85 licensed hospitals</strong>, many of them critical access facilities serving low-income populations. BillKarma&rsquo;s analysis of Arkansas hospital billing data found a median markup of <strong>4.8&times; Medicare rates</strong> for uninsured patients &mdash; one of the higher markups in the region. Arkansas expanded Medicaid through its ARHOME program and requires nonprofit hospitals to offer charity care under AR Code &sect;&nbsp;20-9-1501. Arkansas&rsquo;s 5-year statute of limitations on medical debt and a 25% wage garnishment cap provide additional patient protections. This guide explains every tool available.</p>
+<p class="lead">Arkansas is a predominantly rural state with <strong>over 85 licensed hospitals</strong>, many of them critical access facilities serving low-income populations. Arkansas expanded Medicaid through its ARHOME program and requires nonprofit hospitals to offer charity care under AR Code &sect;&nbsp;20-9-1501. Arkansas&rsquo;s 5-year statute of limitations on medical debt and a 25% wage garnishment cap provide additional patient protections. This guide explains every tool available.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -109,7 +110,7 @@ register("arkansas-medical-billing", {
 <p>Report NSA violations to the <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> at 1-800-985-3059 or to the <a href="https://www.insurance.arkansas.gov/consumers/file-complaint" target="_blank" rel="noopener">Arkansas Insurance Department</a>.</p>
 
 <div class="guide-cta-inline">
-    <p><strong>Did you receive a surprise bill in Arkansas?</strong> BillKarma identifies NSA violations automatically and generates a dispute letter ready to send. <a href="/scan">Scan your bill free &mdash; takes under 2 minutes.</a></p>
+    <p><strong>Did you receive a surprise bill in Arkansas?</strong> <a href="/scan">Scan your bill free &mdash; takes under 2 minutes.</a></p>
 </div>
 
 <h2 id="statute-of-limitations">4. Statute of limitations on medical debt in Arkansas (5 years)</h2>
@@ -159,7 +160,7 @@ register("arkansas-medical-billing", {
 <p>If you don&rsquo;t qualify for Medicaid, apply for financial assistance. Gather pay stubs, prior-year tax return, and bank statements. Submit with certified mail and keep copies of everything.</p>
 
 <h3>Step 4: Benchmark charges and dispute errors</h3>
-<p>Use our <a href="/calculator">Medicare rate calculator</a> to identify inflated charges. BillKarma analysis found Arkansas hospitals charge an average of 4.8&times; Medicare for outpatient services &mdash; use this benchmark in your negotiation or charity care application.</p>
+<p>Use our <a href="/calculator">Medicare rate calculator</a> to identify inflated charges.</p>
 
 <h3>Step 5: File complaints if needed</h3>
 <ul>

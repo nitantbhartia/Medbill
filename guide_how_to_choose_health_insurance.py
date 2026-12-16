@@ -6,6 +6,7 @@ register("how-to-choose-health-insurance", {
     "title": "How to Choose Health Insurance: A 2026 Guide",
     "meta_description": "Choosing the wrong plan costs the average family $2,000+/year. Compare HMO vs PPO vs HDHP, estimate total costs, and pick the best plan for your situation.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -86,6 +87,8 @@ register("how-to-choose-health-insurance", {
         <tr><td><strong>Worst case</strong></td><td>Premium + out-of-pocket maximum (this is your ceiling)</td></tr>
     </tbody>
 </table>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Worked example: PPO vs. HDHP for a family of 4</h3>

@@ -6,6 +6,7 @@ register("medical-billing-advocate", {
     "title": "Medical Billing Advocates: Are They Worth It? (2026 Guide)",
     "meta_description": "Medical billing advocates review bills, negotiate with hospitals, and file appeals. Learn what they cost, when to hire one, how to find a certified advocate, and when BillKarma can do it for free.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiating Bills",
     "faqs": [
@@ -202,6 +203,8 @@ register("medical-billing-advocate", {
     <li><strong>BillKarma:</strong> Identifies billing errors, checks for coding issues, and generates dispute letters at no cost. The right first step before deciding whether to hire a professional.</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $28,000 post-surgery bill cut to $8,400</h3>
     <p><strong>Situation:</strong> Robert, 58, had a spinal fusion surgery and received a $28,000 balance after insurance. The bill included duplicate implant charges, anesthesia time units billed at 2&times; the actual case duration, and a room classification error (ICU rate applied for a step-down unit stay). His insurer had already processed the claim and he believed nothing could be done.</p>
@@ -242,15 +245,5 @@ register("medical-billing-advocate", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Patient Advocate Certification Board (PACB): BCPA Certification Standards</a></li>
-    <li><a href="#" target="_blank" rel="noopener">ALLIANCE of Professional Health Advocates: Member Directory and Ethics Standards</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Medical Billing Advocates of America: Medical Billing Error Rate Research</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Patient Advocate Foundation: Case Management Services</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: State Consumer Assistance Programs</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Medical Debt and Billing Disputes in America (2025)</a></li>
-</ul>
 """,
 })

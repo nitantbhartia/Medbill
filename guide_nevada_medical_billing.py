@@ -6,6 +6,7 @@ register("nevada-medical-billing", {
     "title": "Nevada Medical Billing Rights: What Patients Can Do",
     "meta_description": "Nevada bans surprise billing and requires charity care under 300% FPL. Learn your rights, how to apply for assistance, and how to dispute inflated bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("nevada-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Nevada hospital charges average <strong>4.8&times; the Medicare rate</strong> &mdash; and Las Vegas&ndash;area hospitals average 5.6&times; according to BillKarma&rsquo;s analysis of 47 Nevada hospitals. But Nevada patients have real legal tools: <a href="https://doi.nv.gov" target="_blank" rel="noopener">Nevada SB 375</a> bans surprise balance billing, nonprofit hospitals must provide free care to patients under 200% of the federal poverty level, and the state runs dedicated complaint channels for billing disputes. Here&rsquo;s what every Nevada patient needs to know.</p>
+<p class="lead">Nevada hospital list prices can be several times what Medicare pays. But Nevada patients have real legal tools: <a href="https://doi.nv.gov" target="_blank" rel="noopener">Nevada SB 375</a> bans surprise balance billing, nonprofit hospitals must provide free care to patients under 200% of the federal poverty level, and the state runs dedicated complaint channels for billing disputes. Here&rsquo;s what every Nevada patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -39,7 +40,7 @@ register("nevada-medical-billing", {
         <li><a href="#surprise-billing">Nevada surprise billing protections</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated Nevada hospital bill</a></li>
-        <li><a href="#major-hospitals">Nevada hospital systems and their billing grades</a></li>
+        <li><a href="#major-hospitals">Nevada hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Nevada</a></li>
         <li><a href="#payment-plans">Payment plans and financial assistance</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -128,21 +129,9 @@ register("nevada-medical-billing", {
 
 {_embed(mode="markup", title="Is your Nevada hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">4. Nevada hospital systems and their billing grades</h2>
+<h2 id="major-hospitals">4. Nevada hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>University Medical Center (UMC)</td><td>Las Vegas</td><td>3.2&times;</td><td>200% FPL (free)</td></tr>
-        <tr><td>Dignity Health &mdash; St. Rose</td><td>Las Vegas</td><td>4.6&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Sunrise Health System (HCA)</td><td>Las Vegas</td><td>5.8&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Valley Health System</td><td>Las Vegas</td><td>5.4&times;</td><td>200% FPL (free)</td></tr>
-        <tr><td>Renown Health</td><td>Reno</td><td>4.1&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>Northern Nevada Medical Center</td><td>Reno/Sparks</td><td>4.3&times;</td><td>200% FPL (free)</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Choosing a Nevada hospital?</strong> Check our <a href="/hospitals/">hospital directory</a> &mdash; it shows billing transparency grades, markup levels, and charity care availability for every Nevada hospital so you can compare before you schedule.

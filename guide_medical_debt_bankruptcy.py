@@ -6,6 +6,7 @@ register("medical-debt-bankruptcy", {
     "title": "Medical Debt & Bankruptcy: When It Makes Sense (2026 Guide)",
     "meta_description": "Medical debt is the #1 cause of US bankruptcies. Learn when Chapter 7 or Chapter 13 makes sense, what it costs, alternatives that may eliminate debt without filing, and free legal resources.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -178,6 +179,8 @@ register("medical-debt-bankruptcy", {
     <li><strong>Medical billing audit.</strong> <a href="/fight-debt">Upload your bill to BillKarma</a> for a free audit. Billing errors are present in up to 80% of medical bills. A corrected bill can reduce your debt significantly before you make any payment or negotiation attempt.</li>
 </ol>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $34,000 in medical debt avoided bankruptcy through charity care</h3>
     <p><strong>Situation:</strong> A patient with a household income of $48,000 (roughly 280% of the federal poverty level for a family of two) accumulated $34,000 in hospital bills after a two-day inpatient stay following complications from outpatient surgery. A debt collection agency had purchased the balance and was calling daily. The patient was considering Chapter 7 bankruptcy.</p>
@@ -232,13 +235,9 @@ register("medical-debt-bankruptcy", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American Bankruptcy Institute: Consumer Bankruptcy Statistics (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Consumer Financial Protection Bureau: Medical Debt Credit Reporting Rule (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">United States Courts: Chapter 7 Bankruptcy Basics</a></li>
-    <li><a href="#" target="_blank" rel="noopener">United States Courts: Chapter 13 Bankruptcy Basics</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Medical Debt in the United States (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Legal Aid Society: Free Bankruptcy Assistance Resources</a></li>
-    <li><a href="#" target="_blank" rel="noopener">BillKarma Internal Data: Medical Debt Charity Care Utilization Analysis (2026)</a></li>
+    <li><a href="https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics" target="_blank" rel="noopener">U.S. Courts &mdash; Chapter 7 Bankruptcy Basics</a></li>
+    <li><a href="https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics" target="_blank" rel="noopener">U.S. Courts &mdash; Chapter 13 Bankruptcy Basics</a></li>
+    
 </ul>
 """,
 })

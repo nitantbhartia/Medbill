@@ -6,6 +6,7 @@ register("dialysis-cost", {
     "title": "Dialysis Cost in 2026: What Medicare Covers & Your Options",
     "meta_description": "In-center hemodialysis costs $90,000–$120,000 per year. Medicare covers dialysis for all ESRD patients regardless of age. Here is exactly what Medicare pays, what you owe, and how to reduce your costs.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("dialysis-cost", {
         },
     ],
     "body": f"""
-<p class="lead">In-center hemodialysis costs <strong>$90,000&ndash;$120,000 per year</strong> without insurance. For the 800,000+ Americans with End-Stage Renal Disease (ESRD), Medicare provides a unique lifeline: coverage for dialysis regardless of age &mdash; one of the only Medicare provisions based on medical condition rather than age. Yet BillKarma data shows that <strong>dialysis billing errors affect 24% of ESRD claims</strong>, most often from incorrect session counts or EPO dosing errors. Understanding what Medicare covers, what you still owe, and how to protect your financial situation is essential for every dialysis patient and caregiver.</p>
+<p class="lead">In-center hemodialysis costs <strong>$90,000&ndash;$120,000 per year</strong> without insurance. For the 800,000+ Americans with End-Stage Renal Disease (ESRD), Medicare provides a unique lifeline: coverage for dialysis regardless of age &mdash; one of the only Medicare provisions based on medical condition rather than age. Understanding what Medicare covers, what you still owe, and how to protect your financial situation is essential for every dialysis patient and caregiver.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -169,7 +170,7 @@ register("dialysis-cost", {
 
 <h2 id="billing-errors">8. Common billing errors and how to dispute them</h2>
 
-<p>Dialysis billing is highly complex &mdash; the composite rate bundles dozens of individual services, and errors in session counts, medication dosing records, and lab billing are common. BillKarma data shows dialysis billing errors affect 24% of ESRD claims. The most frequent patterns:</p>
+<p>Dialysis billing is highly complex &mdash; the composite rate bundles dozens of individual services, and errors in session counts, medication dosing records, and lab billing are common. The most frequent patterns:</p>
 
 <ol>
     <li><strong>Incorrect session count.</strong> If the dialysis facility bills for more sessions than were actually performed in a month, the Medicare composite rate payment is inflated. Your 20% coinsurance is calculated on the total &mdash; extra sessions mean extra cost-sharing for you. Review your Medicare Summary Notice (MSN) monthly and compare session counts to your actual attendance records.</li>
@@ -188,8 +189,7 @@ register("dialysis-cost", {
     <li><a href="/fight-debt">Use BillKarma</a> to review your dialysis billing for errors and generate a dispute letter.</li>
 </ol>
 
-<div class="key-takeaway">
-    <strong>BillKarma finding:</strong> Dialysis billing errors affect 24% of ESRD claims, primarily from incorrect session counts and EPO dosing discrepancies. Because you pay 20% coinsurance on all composite rate charges, even small overbilling errors result in meaningful overcharges to you. Review your Medicare Summary Notice every month. <a href="/fight-debt">Upload your dialysis bills to BillKarma for a free audit.</a>
+<div class="key-takeaway">Because you pay 20% coinsurance on all composite rate charges, even small overbilling errors result in meaningful overcharges to you. Review your Medicare Summary Notice every month. <a href="/fight-debt">Upload your dialysis bills to BillKarma for a free audit.</a>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -224,13 +224,7 @@ register("dialysis-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicare Coverage of Kidney Dialysis and Kidney Transplant Services (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">United States Renal Data System (USRDS): Annual Data Report (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Kidney Foundation: Understanding Your Kidney Disease Treatment Options</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Kidney Fund: Health Insurance Premium Program</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Medicare.gov: Dialysis Facility Compare</a></li>
-    <li><a href="#" target="_blank" rel="noopener">UNOS: National Kidney Transplant Waiting List Data (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Immuno Advocacy: Medicare Immunosuppressant Coverage Campaign</a></li>
+    <li><a href="https://www.medicare.gov/coverage/dialysis-services-supplies" target="_blank" rel="noopener">Medicare.gov &mdash; Dialysis services and supplies</a></li>
 </ul>
 """,
 })

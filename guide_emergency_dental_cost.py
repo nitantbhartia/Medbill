@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("emergency-dental-cost", {
     "title": "Emergency Dental Care Cost in 2026: ER vs. Dentist",
-    "meta_description": "ER dental visits average $2,100 for care a dentist could provide for $300. Here's what dental emergencies cost, when to go to the ER vs. dentist, and how to find affordable care.",
+    "meta_description": "An ER visit for a toothache can cost far more than seeing a dentist. Here's what dental emergencies cost, when to go to the ER vs. dentist, and how to find affordable care.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("emergency-dental-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Dental emergencies are one of the most common — and most expensive — reasons Americans go to the emergency room. <strong>BillKarma data shows that ER dental visits cost an average of $2,100 for care that a dentist could have provided for approximately $300.</strong> That gap exists because the ER cannot actually treat the underlying dental problem. They provide pain medication, antibiotics, and a referral — then you still need a dentist. Knowing where to go and what it will cost can save you thousands.</p>
+<p class="lead">Dental emergencies are one of the most common — and most expensive — reasons Americans go to the emergency room. The ER usually cannot treat the underlying dental problem. They provide pain medication, antibiotics, and a referral — then you still need a dentist. Knowing where to go and what it will cost can save you thousands.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Go to the ER only for spreading infection (neck/jaw swelling, trouble swallowing, high fever). For all other dental emergencies, an emergency dentist or dental urgent care clinic is faster, treats the actual problem, and costs 80–90% less.
@@ -92,8 +93,7 @@ register("emergency-dental-cost", {
 <p>Reimplantation (if within 1 hour of avulsion): $500–$1,500 for the reimplantation procedure, plus possible root canal and splinting ($800–$1,500 additional). If reimplantation fails, dental implant: $3,000–$5,000. Speed matters enormously — outcomes drop sharply after 60 minutes.</p>
 
 <div class="key-takeaway">
-    <strong>Got an ER dental bill you couldn't avoid?</strong> <a href="/scan">Upload it to BillKarma</a> — ER bills for dental emergencies frequently contain duplicate charges and upcharges. BillKarma's review finds errors in the majority of ER bills over $1,500.
-</div>
+    <strong>Got an ER dental bill you couldn't avoid?</strong> <a href="/scan">Upload it to BillKarma</a> — ER bills for dental emergencies frequently contain duplicate charges and upcharges.</div>
 
 <h2 id="dental-insurance">3. What dental insurance covers in an emergency</h2>
 

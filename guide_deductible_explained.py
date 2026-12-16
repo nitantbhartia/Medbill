@@ -6,6 +6,7 @@ register("what-is-a-deductible", {
     "title": "What Is a Health Insurance Deductible? (Plain-English Guide)",
     "meta_description": "A deductible is the amount you pay before insurance kicks in. Learn how deductibles work, individual vs. family deductibles, HDHPs, and what counts toward yours.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("what-is-a-deductible", {
         },
     ],
     "body": f"""
-<p class="lead">Your deductible is the amount you pay out of pocket for covered medical services before your insurance company starts sharing costs. A <strong>$3,000 deductible</strong> means you pay the first $3,000 of covered care each year — then insurance kicks in. It sounds simple, but the details trip up millions of Americans every year. According to BillKarma data, <strong>68% of Americans don&rsquo;t know their exact deductible amount</strong> — which is the leading cause of unexpected medical bills.</p>
+<p class="lead">Your deductible is the amount you pay out of pocket for covered medical services before your insurance company starts sharing costs. A <strong>$3,000 deductible</strong> means you pay the first $3,000 of covered care each year — then insurance kicks in. It sounds simple, but the details trip up millions of Americans every year.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -186,6 +187,8 @@ register("what-is-a-deductible", {
     <li><strong>Out-of-pocket max phase:</strong> Once your total payments (deductible + coinsurance + copays) reach your OOP max, insurance covers 100% for the rest of the year.</li>
 </ol>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: High-cost year on a $3,000 deductible / 20% coinsurance / $8,000 OOP max plan</h3>
     <p><strong>Situation:</strong> Maria has a cancer diagnosis in March. She has a $3,000 deductible, 20% coinsurance, and an $8,000 out-of-pocket maximum. She has $0 applied toward any of these at the start of the year.</p>
@@ -207,8 +210,7 @@ register("what-is-a-deductible", {
     <li><strong>Check your HSA account (if applicable).</strong> Many HSA administrators track your deductible alongside your HSA balance.</li>
 </ol>
 
-<div class="key-takeaway">
-    <strong>BillKarma finding:</strong> 68% of Americans don&rsquo;t know their exact deductible amount. The consequence is real: when you don&rsquo;t know your deductible has been met, you may overpay a provider who bills you as if it hasn&rsquo;t. Always verify your current deductible status before paying any medical bill. If you receive a bill that seems higher than your EOB says you owe, <a href="/scan">scan it with BillKarma</a> to check for errors.
+<div class="key-takeaway">The consequence is real: when you don&rsquo;t know your deductible has been met, you may overpay a provider who bills you as if it hasn&rsquo;t. Always verify your current deductible status before paying any medical bill. If you receive a bill that seems higher than your EOB says you owe, <a href="/scan">scan it with BillKarma</a> to check for errors.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -247,11 +249,9 @@ register("what-is-a-deductible", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">IRS Revenue Procedure 2025-19: HSA and HDHP Limits for 2026</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Deductibles, Copayments, and Coinsurance</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Employer Health Benefits Survey (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Glossary of Health Coverage Terms</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Consumer Financial Protection Bureau: Medical Billing and Insurance Survey (2025)</a></li>
+    <li><a href="https://www.irs.gov/pub/irs-drop/rp-25-19.pdf" target="_blank" rel="noopener">IRS &mdash; Revenue Procedure 2025-19</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/deductible/" target="_blank" rel="noopener">HealthCare.gov &mdash; Deductible</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2026 Employer Health Benefits Survey</a></li>
 </ul>
 """,
 })

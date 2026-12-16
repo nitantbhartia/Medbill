@@ -119,6 +119,8 @@ register("medical-expenses-tax-deduction", {
 
 <p>Here&rsquo;s a worked example for a family of four with an AGI of $90,000:</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Example: The Martinez family</h3>
     <p><strong>Adjusted Gross Income (AGI):</strong> $90,000</p>

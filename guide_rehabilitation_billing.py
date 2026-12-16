@@ -147,7 +147,7 @@ register("rehabilitation-billing", {
 <p>
     <strong>The 3-hour rule.</strong> You must be able to tolerate and benefit from at least 3 hours of therapy
     per day, at least 5 days per week. The therapy must involve at least two different disciplines (physical
-    therapy, occupational therapy, or speech-language pathology). BillKarma's analysis of inpatient rehab claims found that 26% of denied stays cited failure to meet the 3-hour therapy threshold, often because therapy logs did not match billed hours. If you cannot sustain this intensity due to
+    therapy, occupational therapy, or speech-language pathology). If you cannot sustain this intensity due to
     medical fragility, fatigue, or cognitive impairment, Medicare considers you more appropriate for a SNF
     setting. This is the single most common reason for coverage denials and early discharge.
 </p>
@@ -444,12 +444,7 @@ register("rehabilitation-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">CMS: Inpatient Rehabilitation Facility Prospective Payment System &mdash; FY 2026 Final Rule</a></li>
-    <li><a href="#" target="_blank" rel="noopener">MedPAC: Report to Congress &mdash; Inpatient Rehabilitation Facility Services, March 2025</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: IRF Classification Requirements &mdash; The 60 Percent Rule Compliance Criteria</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HHS Office of Inspector General: Medicare Advantage Prior Authorization Denials for Post-Acute Care</a></li>
-    <li><a href="#" target="_blank" rel="noopener">AHRQ: Comparative Effectiveness of Inpatient Rehabilitation vs. Skilled Nursing Facilities for Hip Fracture</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS Medicare Claims Processing Manual, Chapter 3 &mdash; Inpatient Hospital Billing</a></li>
+    <li><a href="https://www.medicare.gov/coverage/inpatient-rehabilitation-care" target="_blank" rel="noopener">Medicare.gov &mdash; Inpatient rehabilitation care</a></li>
 </ul>
 """,
 })

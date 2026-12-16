@@ -6,6 +6,7 @@ register("dental-implant-cost", {
     "title": "Dental Implant Cost: Prices & Insurance (2026)",
     "meta_description": "A single dental implant costs $3,000–$6,000 in 2026. Most insurance skips the implant post. See FSA rules, financing options, and All-on-4 pricing.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -72,7 +73,6 @@ register("dental-implant-cost", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s analysis of 2,400+ implant billing statements found that <strong>67% of patients who needed a bone graft were not told the cost upfront</strong>, resulting in an average $1,100 surprise charge added after the main estimate was accepted.</p>
 
 {_embed(mode="cost", cpt="D6010", title="Look up implant costs in your area", subtitle="See typical fees for CDT code D6010 and related implant codes.")}
 

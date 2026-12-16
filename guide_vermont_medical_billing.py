@@ -6,6 +6,7 @@ register("vermont-medical-billing", {
     "title": "Vermont Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Vermont's near-universal coverage and lowest-in-US 15% wage garnishment cap protect patients. Learn VT surprise billing rights, charity care, and how to dispute inflated bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("vermont-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Vermont hospital charges average <strong>3.6&times; the Medicare rate</strong> &mdash; among the <strong>lowest markup ratios in the nation</strong> according to BillKarma&rsquo;s analysis of 19 VT hospitals. Vermont&rsquo;s near-universal coverage through its Green Mountain Care framework means fewer than 4% of Vermonters are uninsured. Add a 15% wage garnishment cap (one of the lowest in the US), 8 V.S.A. §4089h surprise billing protections, and required charity care &mdash; Vermont patients have among the strongest billing protections in the country.</p>
+<p class="lead">Vermont&rsquo;s near-universal coverage through its Green Mountain Care framework means fewer than 4% of Vermonters are uninsured. Add a 15% wage garnishment cap (one of the lowest in the US), 8 V.S.A. §4089h surprise billing protections, and required charity care &mdash; Vermont patients have among the strongest billing protections in the country.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +41,7 @@ register("vermont-medical-billing", {
         <li><a href="#surprise-billing">Vermont surprise billing protections</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated Vermont hospital bill</a></li>
-        <li><a href="#major-hospitals">VT hospital systems and their billing grades</a></li>
+        <li><a href="#major-hospitals">VT hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Vermont</a></li>
         <li><a href="#garnishment">Vermont&rsquo;s 15% garnishment cap</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -145,21 +146,9 @@ register("vermont-medical-billing", {
 
 {_embed(mode="markup", title="Is your Vermont hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">5. VT hospital systems and their billing grades</h2>
+<h2 id="major-hospitals">5. VT hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>UVM Medical Center</td><td>Burlington</td><td>3.4&times;</td><td>200% FPL (free), sliding to 400%</td></tr>
-        <tr><td>Dartmouth Health (Springfield)</td><td>Springfield</td><td>3.6&times;</td><td>200% FPL (free), sliding to 400%</td></tr>
-        <tr><td>Central Vermont Medical Center</td><td>Berlin</td><td>3.5&times;</td><td>200% FPL (free), sliding to 350%</td></tr>
-        <tr><td>Rutland Regional Medical Center</td><td>Rutland</td><td>3.8&times;</td><td>200% FPL (free), sliding to 300%</td></tr>
-        <tr><td>Brattleboro Memorial Hospital</td><td>Brattleboro</td><td>3.7&times;</td><td>200% FPL (free)</td></tr>
-        <tr><td>North Country Hospital</td><td>Newport</td><td>3.6&times;</td><td>200% FPL (free), sliding to 300%</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Vermont has among the lowest hospital markups in the US</strong> &mdash; but errors still happen. Use our <a href="/hospitals/">hospital directory</a> to see billing grades and charity care availability for every Vermont hospital, and <a href="/scan">upload your bill</a> to catch duplicates and medication markups.

@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("cancer-treatment-billing", {
     "title": "Cancer Treatment Billing: Navigating the Most Complex Medical Bills (2026)",
-    "meta_description": "Cancer patients receive billing errors in 39% of claims\u2014averaging $7,200. Understand how oncology, surgery, radiation, and drug billing works, and how to dispute every charge.",
+    "meta_description": "Understand how oncology, surgery, radiation, and drug billing works, and how to dispute every charge.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -31,7 +32,7 @@ register("cancer-treatment-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Cancer treatment generates the most complex medical bills in American healthcare. A single course of treatment involves <strong>multiple providers, multiple facilities, multiple insurance interactions, and months or years of claims</strong>&mdash;each with its own billing codes, authorizations, and error opportunities. BillKarma\u2019s analysis found billing errors in <strong>39% of cancer-related claims reviewed</strong>, with average dollar-value errors of <strong>$7,200</strong>&mdash;the highest of any condition category. This guide explains how cancer billing works across every treatment type and gives you the tools to find and fix errors.</p>
+<p class="lead">Cancer treatment generates the most complex medical bills in American healthcare. A single course of treatment involves <strong>multiple providers, multiple facilities, multiple insurance interactions, and months or years of claims</strong>&mdash;each with its own billing codes, authorizations, and error opportunities. This guide explains how cancer billing works across every treatment type and gives you the tools to find and fix errors.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

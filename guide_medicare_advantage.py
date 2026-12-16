@@ -216,6 +216,8 @@ register("medicare-advantage-billing", {
 <h3>Check that your providers are in-network in the new plan</h3>
 <p>Never assume a provider who was in your previous plan&rsquo;s network is in your new plan&rsquo;s network. Verify every regular provider &mdash; primary care physician, specialists, hospital, pharmacy &mdash; with the new plan before enrolling. Use the <a href="/hospitals/">BillKarma hospital directory</a> to check hospital transparency data and compare facilities in your area.</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case Study 1: MA plan denied SNF care — appeal overturned $12,400 in charges</h3>
     <p>A 78-year-old MA enrollee was hospitalized for a hip fracture for four days and needed 21 days of skilled nursing facility rehabilitation. Her MA plan denied the SNF stay after day 5, citing that she was &ldquo;making satisfactory progress and could continue therapy in an outpatient setting.&rdquo; This is a classic improper denial &mdash; Medicare coverage rules allow SNF coverage when a beneficiary requires skilled nursing or therapy services that cannot be safely provided at home or on an outpatient basis.</p>

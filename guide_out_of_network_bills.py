@@ -6,6 +6,7 @@ register("out-of-network-medical-bills", {
     "title": "Out-of-Network Medical Bills: Your Rights",
     "meta_description": "Out-of-network bills can cost 2-5x more. Learn your No Surprises Act rights, how insurance calculates OON reimbursement, and 7 ways to reduce your bill.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -276,6 +277,8 @@ register("out-of-network-medical-bills", {
 
 <h3>Step 7: File a complaint</h3>
 <p>If the provider refuses to negotiate or is violating the No Surprises Act, file a complaint with CMS at <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a> (federal) and with your state insurance commissioner. If you&rsquo;re being pursued for debt you don&rsquo;t owe, visit our <a href="/fight-debt">fight debt resources</a> for tools to protect yourself.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Fighting a $14,200 out-of-network surgery bill</h3>

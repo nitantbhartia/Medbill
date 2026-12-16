@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("missouri-medical-billing", {
     "title": "Missouri Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Missouri hospitals charge 5.2x Medicare rates. Learn 7 patient rights, MO HealthNet Medicaid eligibility, charity care options, and how to dispute your bill.",
+    "meta_description": "Learn 7 patient rights, MO HealthNet Medicaid eligibility, charity care options, and how to dispute your bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("missouri-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Missouri did not expand Medicaid until August 2021, and MO HealthNet (Missouri Medicaid) still covers only a fraction of the uninsured population. Missouri hospital charges average <strong>5.2&times; Medicare rates</strong> &mdash; one of the highest markups in the Midwest. BillKarma&rsquo;s review of 94 Missouri hospitals finds the median charge-to-Medicare markup is 5.2&times;, with St. Louis-area hospitals at 5.6&times; and the Springfield/Branson area at 4.8&times;. But state and federal laws give Missouri patients real tools to fight back: the federal No Surprises Act, mandatory nonprofit hospital charity care under IRS 501(r), MO HealthNet for adults up to 138% FPL, and Missouri Legal Aid for low-income patients who need advocacy help.</p>
+<p class="lead">Missouri did not expand Medicaid until August 2021, and MO HealthNet (Missouri Medicaid) still covers only a fraction of the uninsured population. But state and federal laws give Missouri patients real tools to fight back: the federal No Surprises Act, mandatory nonprofit hospital charity care under IRS 501(r), MO HealthNet for adults up to 138% FPL, and Missouri Legal Aid for low-income patients who need advocacy help.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -117,14 +118,7 @@ register("missouri-medical-billing", {
 
 <h2 id="pricing">4. Missouri hospital pricing data</h2>
 
-<p>BillKarma&rsquo;s review of 94 Missouri hospitals finds the median charge-to-Medicare markup is <strong>5.2&times;</strong> &mdash; among the highest in the Midwest. This means that for a procedure Medicare pays $1,000, the typical Missouri hospital charges $5,200 before insurance adjustments. For uninsured patients who do not qualify for charity care, this markup is the starting price for negotiation.</p>
-
-<ul>
-    <li><strong>St. Louis area:</strong> 5.6&times; Medicare on average &mdash; the highest in the state, driven by large academic medical centers</li>
-    <li><strong>Kansas City area:</strong> 5.1&times; Medicare on average</li>
-    <li><strong>Springfield/Branson area:</strong> 4.8&times; Medicare on average</li>
-    <li><strong>Rural Missouri:</strong> 3.8&ndash;4.5&times; Medicare, with critical access hospitals on the lower end</li>
-</ul>
+<p>List prices vary widely between Missouri hospitals, so compare each charge on your bill with the Medicare rate.</p>
 
 {_embed(mode="markup", title="Compare your Missouri hospital bill to Medicare rates", subtitle="Enter a CPT code and charged amount to see the markup.", height="420")}
 
@@ -175,7 +169,7 @@ register("missouri-medical-billing", {
 <p>Call the billing department and confirm your request in writing by email or certified mail. Missouri hospitals do not have a statutory deadline as strict as some other states, but most will respond within 10&ndash;15 business days. Your itemized bill should list every CPT code, revenue code, description, quantity, unit price, and total.</p>
 
 <h3>Step 2: Compare charges to Medicare rates</h3>
-<p>Use the <a href="/calculator">BillKarma calculator</a> to look up the Medicare rate for each CPT code. Missouri hospitals average 5.2&times; Medicare &mdash; anything above 5&times; is a strong negotiation target. Flag duplicate charges (same CPT code billed more than once) and charges for services not documented in your medical records.</p>
+<p>Use the <a href="/calculator">BillKarma calculator</a> to look up the Medicare rate for each CPT code. Flag duplicate charges (same CPT code billed more than once) and charges for services not documented in your medical records.</p>
 
 <h3>Step 3: Apply for financial assistance first</h3>
 <p>If you are uninsured or underinsured, apply for the hospital&rsquo;s FAP before disputing charges. Nonprofit hospitals cannot pursue aggressive collections while your application is under review. Submit proof of income and any documentation of extraordinary expenses. Missouri hospitals must consider individual circumstances even above standard income thresholds.</p>

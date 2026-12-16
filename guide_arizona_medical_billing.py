@@ -6,6 +6,7 @@ register("arizona-medical-billing-laws", {
     "title": "Arizona Medical Billing Laws: Patient Rights",
     "meta_description": "Arizona patients have surprise billing protections under ARS 20-3102, AHCCCS Medicaid coverage, and charity care options.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("arizona-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Arizona has the 3rd-highest uninsured rate in the nation at roughly 10.4% of the population &mdash; over 740,000 residents without coverage. For those patients, hospital charges in the Phoenix metro area average <strong>4.8&times; over Medicare rates</strong>, among the highest markups in the western US. Arizona&rsquo;s surprise billing law (ARS 20-3102, effective 2019) protects patients from out-of-network balance billing in emergencies, and AHCCCS (Arizona&rsquo;s Medicaid program) covers adults up to 138% FPL. But many Arizonans who qualify for financial help never apply. BillKarma&rsquo;s analysis of 130+ Arizona hospitals found that fewer than 1 in 8 eligible patients used charity care or AHCCCS enrollment assistance at the hospital. This guide explains every protection available to you and how to use them.</p>
+<p class="lead">Arizona has the 3rd-highest uninsured rate in the nation at roughly 10.4% of the population &mdash; over 740,000 residents without coverage. Arizona&rsquo;s surprise billing law (ARS 20-3102, effective 2019) protects patients from out-of-network balance billing in emergencies, and AHCCCS (Arizona&rsquo;s Medicaid program) covers adults up to 138% FPL. But many Arizonans who qualify for financial help never apply. This guide explains every protection available to you and how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -166,14 +167,7 @@ register("arizona-medical-billing-laws", {
 
 <h2 id="hospital-pricing">5. Hospital pricing in Arizona</h2>
 
-<p>Arizona hospital markups are among the highest in the western United States. BillKarma&rsquo;s analysis of machine-readable pricing files from 130+ Arizona hospitals found:</p>
-
-<ul>
-    <li><strong>Median markup over Medicare:</strong> 4.8&times; statewide, with Phoenix metro hospitals averaging 5.2&times;</li>
-    <li><strong>Highest markups:</strong> For-profit hospitals in the east Valley (Mesa, Gilbert, Chandler) and Scottsdale regularly post chargemaster rates exceeding 6&times; Medicare</li>
-    <li><strong>Border communities:</strong> Hospitals in Yuma, Nogales, and Sierra Vista face unique pricing dynamics &mdash; they serve large uninsured populations (many of whom cross from Mexico for emergency care) and often set high chargemaster rates to offset uncompensated care</li>
-    <li><strong>Price transparency compliance:</strong> As of early 2026, roughly 72% of Arizona hospitals have posted machine-readable pricing files as required by the Hospital Price Transparency Rule. Compliance lags behind the national average, particularly among smaller rural and critical access hospitals</li>
-</ul>
+<p>List prices at Arizona hospitals can run well above what Medicare pays.</p>
 
 {_embed(mode="markup", title="Compare your Arizona hospital bill to Medicare rates", subtitle="Enter a CPT code and charged amount to see the markup over Medicare.", height="420")}
 
@@ -215,7 +209,7 @@ register("arizona-medical-billing-laws", {
 <p>Call the hospital billing department and request a full itemized statement showing every CPT code, revenue code, quantity, unit price, and total charge. Arizona law does not specify a delivery deadline the way California&rsquo;s SB 1419 does, but hospitals must provide itemized statements upon request. Put your request in writing (email or certified letter) so you have a dated record.</p>
 
 <h3>Step 2: Compare each charge to Medicare rates</h3>
-<p>Use our <a href="/calculator">free calculator</a> to look up the Medicare rate for each CPT code on your bill. Any charge exceeding 3&ndash;5&times; the Medicare rate is a strong negotiation point. For Arizona hospitals, a 4.8&times; markup is the statewide median &mdash; anything above that is an outlier.</p>
+<p>Use our <a href="/calculator">free calculator</a> to look up the Medicare rate for each CPT code on your bill. Any charge exceeding 3&ndash;5&times; the Medicare rate is a strong negotiation point.</p>
 
 <h3>Step 3: Check for billing errors</h3>
 <p>Common errors on Arizona hospital bills include: duplicate charges for the same service, upcoded room classifications (ICU vs. step-down vs. standard room), unbundled charges that should be billed as a single procedure, and charges for services documented in medical records as not performed. Request your medical records and compare them line-by-line to your itemized bill.</p>

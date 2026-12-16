@@ -6,6 +6,7 @@ register("medical-billing-scams", {
     "title": "Medical Billing Scams: How to Spot Fake Bills in 2026",
     "meta_description": "Medical billing scams cost Americans $2.7B per year. Learn 8 red flags of a fake medical bill, how to verify any bill is real, and what to do if targeted.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -147,6 +148,8 @@ register("medical-billing-scams", {
 
 <h3>Step 5: Upload the bill for analysis</h3>
 <p>Use <a href="/scan">BillKarma&rsquo;s free bill scanner</a> to analyze the charges against Medicare rates and flag common billing errors. While our tool catches billing errors rather than outright scams, charges that are wildly out of range can indicate fraud.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: The phantom surgery bill</h3>

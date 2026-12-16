@@ -6,6 +6,7 @@ register("weight-loss-surgery-billing", {
     "title": "Bariatric Surgery Costs: Insurance Requirements",
     "meta_description": "Bariatric surgery costs $15,000-$35,000. Learn insurance BMI requirements, the 6-month diet rule, how to appeal denials, and Centers of Excellence discounts.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -194,6 +195,8 @@ register("weight-loss-surgery-billing", {
     <li><strong>&ldquo;Not medically necessary&rdquo;</strong>&mdash;Ask your surgeon to write a detailed letter of medical necessity explaining why surgery is indicated and why conservative measures have failed despite documented attempts.</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: Denied bariatric surgery approved on appeal after documenting comorbidities</h3>
     <p>A 48-year-old woman with a BMI of 38 was denied sleeve gastrectomy by her BCBS plan because the initial submission listed only hypertension as a comorbidity, and the insurer required two or more comorbidities for BMI 35&ndash;39.9 patients. Her surgeon&rsquo;s office had not included her sleep study results showing moderate obstructive sleep apnea (AHI of 18) or her endocrinologist&rsquo;s records showing pre-diabetes (HbA1c 6.3).</p>
@@ -216,7 +219,7 @@ register("weight-loss-surgery-billing", {
 
 <div class="case-study">
     <h3>Case study: $28,000 bill reduced to $16,800 with self-pay discount and payment plan</h3>
-    <p>A 41-year-old woman with a BMI of 43 and type 2 diabetes needed sleeve gastrectomy but had no bariatric surgery coverage under her employer&rsquo;s health plan. Her hospital quoted <strong>$28,000</strong> for the procedure (surgeon, anesthesia, facility, and one overnight stay). According to BillKarma data, bariatric surgery charges at nonprofit hospitals average 2.8x Medicare rates, compared to 4.2x at for-profit facilities.</p>
+    <p>A 41-year-old woman with a BMI of 43 and type 2 diabetes needed sleeve gastrectomy but had no bariatric surgery coverage under her employer&rsquo;s health plan. Her hospital quoted <strong>$28,000</strong> for the procedure (surgeon, anesthesia, facility, and one overnight stay).</p>
     <p>Because her hospital was a nonprofit, she applied for their self-pay discount program and qualified for a 30% reduction based on her income. The hospital also offered a 12-month interest-free payment plan for balances under $20,000. With the 30% discount applied, her total dropped to <strong>$19,600</strong>. She negotiated an additional 14% prompt-pay reduction by offering to set up automatic monthly payments. <strong>Final cost: $16,800. Savings: $11,200 (40% off the original quote).</strong></p>
     <p><strong>Lesson:</strong> Nonprofit hospitals are required to have financial assistance policies. Always ask about self-pay discounts, payment plans, and prompt-pay reductions before scheduling surgery. Combining multiple discount programs can cut a bariatric surgery bill by 30&ndash;50%.</p>
 </div>

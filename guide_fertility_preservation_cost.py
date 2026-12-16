@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("fertility-preservation-cost", {
     "title": "Egg Freezing & Fertility Preservation Cost in 2026",
-    "meta_description": "Egg freezing averages $10,000–$20,000 per cycle. Here's what's included, what insurance covers, how employer benefits help, and why 35% of fertility billing claims contain errors.",
+    "meta_description": "Egg freezing averages $10,000–$20,000 per cycle. Here's what's included, what insurance covers, how employer benefits help, and what to check on the bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("fertility-preservation-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Egg freezing and fertility preservation have shifted from a niche procedure to a mainstream family planning tool — and the bills that follow are among the most error-prone in medicine. BillKarma's analysis found that <strong>fertility billing errors affect 35% of claims, driven by complex multi-procedure billing across multiple cycles</strong>. Here is what each type of preservation costs, what insurance and employers cover, and how to avoid overpaying.</p>
+<p class="lead">Egg freezing and fertility preservation have shifted from a niche procedure to a mainstream family planning tool — and the bills that follow are among the most error-prone in medicine. Here is what each type of preservation costs, what insurance and employers cover, and how to avoid overpaying.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:16px 20px;margin:24px 0;border-radius:4px;">
     <strong>Quick answer:</strong> Egg freezing averages $10,000–$20,000 per cycle including monitoring, retrieval, and first-year storage. Annual storage runs $500–$1,000/year afterward. Insurance coverage varies widely — medical necessity (cancer, chemotherapy) dramatically increases coverage likelihood. Major employers like Apple, Google, and Salesforce offer $20,000–$40,000 in fertility benefits.
@@ -167,7 +168,7 @@ register("fertility-preservation-cost", {
 
 <h2 id="billing-errors">8. Billing errors and how to catch them</h2>
 
-<p>Fertility treatment generates unusually complex bills because a single cycle involves dozens of services across multiple dates, multiple providers (reproductive endocrinologist, anesthesiologist, embryology lab), and sometimes multiple facilities. BillKarma finds billing errors in <strong>35% of fertility claims</strong> — the highest error rate of any category we track.</p>
+<p>Fertility treatment generates unusually complex bills because a single cycle involves dozens of services across multiple dates, multiple providers (reproductive endocrinologist, anesthesiologist, embryology lab), and sometimes multiple facilities.</p>
 
 <p>The most common errors:</p>
 
@@ -184,8 +185,7 @@ register("fertility-preservation-cost", {
     </tbody>
 </table>
 
-<div class="key-takeaway">
-    <strong>BillKarma finding:</strong> Fertility billing errors affect 35% of claims due to complex multi-procedure billing over multiple cycles. <a href="/scan">Upload your fertility bills to BillKarma</a> — we cross-check every charge against your EOB and clinic financial agreement.
+<div class="key-takeaway"><a href="/scan">Upload your fertility bills to BillKarma</a> — we cross-check every charge against your EOB and clinic financial agreement.
 </div>
 
 {_embed(mode="scan", title="Review your fertility treatment bills", subtitle="Upload your itemized bill to catch the duplicate charges and unbundled fees common in fertility billing.")}

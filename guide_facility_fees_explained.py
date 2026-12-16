@@ -6,6 +6,7 @@ register("hospital-facility-fees-explained", {
     "title": "Hospital Facility Fees Explained: Why You’re Billed Twice",
     "meta_description": "Facility fees add $350–$1,500 to routine doctor visits at hospital-owned offices. Learn what facility fees are, when they’re legal, and how to avoid or.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -236,6 +237,8 @@ register("hospital-facility-fees-explained", {
     <li>Contact the hospital&rsquo;s patient advocate or ombudsman</li>
     <li>Report the billing practice to CMS if you believe the hospital does not meet provider-based billing requirements</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Facility fee removed after pre-visit disclosure failure</h3>

@@ -157,6 +157,8 @@ register("what-preventive-care-is-free", {
     <li><strong>If you were charged cost-sharing on the preventive code itself</strong> (not the E&M), that is always a billing error and should be disputed.</li>
 </ol>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $180 charge on a free annual physical</h3>
     <p><strong>Situation:</strong> Maria went in for her annual preventive exam. While there, she mentioned her knee had been bothering her. The provider examined the knee and recommended an X-ray. Maria received a bill for $180 afterward.</p>
@@ -214,13 +216,10 @@ register("what-preventive-care-is-free", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">U.S. Preventive Services Task Force: A and B Recommendations (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Benefits for Adults</a></li>
-    <li><a href="#" target="_blank" rel="noopener">ACA Section 2713: Coverage of Preventive Health Services</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Disease Control and Prevention: ACIP Vaccine Recommendations</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HRSA: Women&rsquo;s Preventive Services Guidelines</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Braidwood Management, Inc. v. Becerra, 5th Circuit Court of Appeals</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Preventive Services Coverage Under the ACA (2025)</a></li>
+    <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations" target="_blank" rel="noopener">USPSTF &mdash; A and B Recommendations</a></li>
+    <li><a href="https://www.healthcare.gov/preventive-care-adults/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive care benefits for adults</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive health services</a></li>
+    <li><a href="https://www.healthcare.gov/preventive-care-women/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive care benefits for women</a></li>
 </ul>
 """,
 })

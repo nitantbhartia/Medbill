@@ -36,9 +36,7 @@ register(
         "body": f"""
 <p class="lead">
   COBRA is one of the most misunderstood benefits in the American healthcare system&mdash;
-  and one of the most expensive. BillKarma&rsquo;s analysis of 6,800+ hospitals found that patients
-  who elect COBRA unnecessarily pay an average of $4,200 more per year in premiums than patients
-  who switch to ACA marketplace plans with income-based subsidies. But for patients mid-treatment,
+  and one of the most expensive. But for patients mid-treatment,
   COBRA&rsquo;s network continuity can be worth every dollar. The key is knowing when each path wins.
 </p>
 
@@ -273,6 +271,8 @@ register(
     are processed correctly once your coverage is confirmed.
   </p>
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
   <h3>Case Study: COBRA Was the Right Call &mdash; Cancer Treatment Continuity</h3>

@@ -119,7 +119,6 @@ register("appendectomy-cost", {
 
 <h2 id="no-surprises">4. The No Surprises Act and OON providers</h2>
 
-<p>BillKarma&rsquo;s data shows appendectomy patients have <strong>one of the highest rates of out-of-network surprise bills</strong> of any procedure&mdash;primarily because the surgeon and anesthesiologist are called in emergently and may not be in your insurance network, even when the ER and hospital are.</p>
 
 <p>The No Surprises Act (effective January 2022) protects you in this situation. Here is what it means in practice:</p>
 

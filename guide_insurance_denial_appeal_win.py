@@ -6,6 +6,7 @@ register("how-to-appeal-insurance-denial-and-win", {
     "title": "How to Appeal a Denied Insurance Claim (And Win) (2026)",
     "meta_description": "Under 1% of denied claims are appealed, yet 44-80% of appeals succeed. Learn the step-by-step process to write a winning appeal letter.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -262,6 +263,8 @@ register("how-to-appeal-insurance-denial-and-win", {
 </ul>
 
 <h3>Sample appeal letter template</h3>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Appeal letter &mdash; &ldquo;not medically necessary&rdquo; denial</h3>

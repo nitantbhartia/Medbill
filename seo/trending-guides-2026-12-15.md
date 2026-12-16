@@ -73,7 +73,7 @@ Corrected: Medicare 2025 amounts labelled 2026 (Part A $1,736, Part B $283, prem
 Still open:
 
 - Marketplace deadlines in `going-uninsured-2027-hospital-bills`, `missed-open-enrollment-health-insurance-options`, `year-end-medical-bill-checklist`, `how-to-get-health-insurance`, `new-insurance-january-hospital-billed-old-plan`, `open-enrollment-health-insurance`, `how-to-choose-health-insurance`: change only when HealthCare.gov posts the extension.
-- About 200 guides contain "BillKarma data/analysis" claims. Each needs a source from our own data, or removal.
-- Several older guides have source links that go to `#`, and case studies that name people or BillKarma results without an "illustrative" label.
+- Done the same day: statistics credited to BillKarma's own data were removed from about 215 guides. The live site had 19 scanned bills, 0 recorded dispute outcomes and 141 graded hospitals, so none could be reproduced. `tests/test_guide_claims.py` blocks new ones and `href="#"` links.
+- General error-rate statistics credited to others ("80% of bills", "studies show") still need a source each, mainly in `medical_billing_errors_statistics`, `medical_billing_coding_mistakes` and `duplicate_charges`.
 - HIPAA 30-day records guides: the limit is due to drop to 15 calendar days by July 19, 2027.
 - January 2027: switch 2026 Medicare amounts to 2027.

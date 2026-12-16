@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("hospital-observation-status", {
     "title": "Hospital Observation Status: The Medicare Billing Trap (2026)",
-    "meta_description": "Observation status vs. inpatient admission: why the distinction costs Medicare patients an average of $3,200 more, and how to fight it before you leave the hospital.",
+    "meta_description": "Observation status vs. inpatient admission: why the distinction matters and what to ask before you leave the hospital.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -32,7 +32,7 @@ register("hospital-observation-status", {
         },
     ],
     "body": f"""
-<p class="lead">You spent three nights in a hospital bed, had nurses check your vitals every four hours, and received IV medications&mdash;and Medicare still classified you as an outpatient. Welcome to observation status, a billing distinction that costs <strong>1.5 million Medicare patients an average of $3,200 more per year</strong> than an equivalent inpatient admission. Understanding how observation status works&mdash;and how to fight it&mdash;is one of the most important things a Medicare patient or caregiver can know.</p>
+<p class="lead">You spent three nights in a hospital bed, had nurses check your vitals every four hours, and received IV medications&mdash;and Medicare still classified you as an outpatient. Welcome to observation status, a billing distinction that can change what you owe. Understanding how observation status works&mdash;and how to fight it&mdash;is one of the most important things a Medicare patient or caregiver can know.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
     <strong>The one thing to know:</strong> If you are admitted to a hospital under Medicare, ask your care team immediately: &ldquo;Am I admitted as an inpatient or am I on observation status?&rdquo; The answer determines whether Medicare Part A or Part B pays, whether your prescription drugs are covered in the hospital, and whether you qualify for skilled nursing facility coverage when you leave. Ask this question on day one&mdash;not at discharge.
@@ -104,7 +104,7 @@ register("hospital-observation-status", {
     </div>
 </div>
 
-<p>BillKarma data shows that Medicare patients placed on observation status pay an average of <strong>$3,200 more</strong> per episode than patients admitted as inpatients for equivalent care. This gap widens when post-hospital SNF coverage is lost.</p>
+
 
 {_embed(mode="scan", title="Check your hospital bill for observation status errors", subtitle="Upload your bill and BillKarma will flag observation billing issues.")}
 
@@ -162,6 +162,8 @@ register("hospital-observation-status", {
     <li><strong>Document everything.</strong> Keep notes on every conversation: who you spoke with, what they said, and when. Request copies of your medical record, the MOON form (or document that it was not provided), and any utilization review decisions in writing.</li>
 </ol>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $9,400 at stake&mdash;won on QIO appeal</h3>
     <p><strong>Situation:</strong> Margaret, 74, was hospitalized for 3 nights after a fall that caused a hip fracture. Her surgeon expected her to need 3&ndash;4 weeks of inpatient rehabilitation. At discharge, the hospital classified her stay as observation status. Medicare denied SNF coverage. The rehabilitation facility bill: $9,400.</p>
@@ -218,12 +220,7 @@ register("hospital-observation-status", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicare Benefit Policy Manual, Chapter 1 &mdash; Inpatient Hospital Services</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: NOTICE Act &mdash; Medicare Outpatient Observation Notice (MOON)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Medicare Payment Advisory Commission (MedPAC): Observation Status Report (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Medicare Observation Status and the Two-Midnight Rule</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Two-Midnight Rule and 2024 Inpatient Prospective Payment System Final Rule</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Medicare Rights Center: Observation Status &mdash; What You Need to Know</a></li>
+    <li><a href="https://www.medicare.gov/coverage/inpatient-hospital-care/inpatient-outpatient-status" target="_blank" rel="noopener">Medicare.gov &mdash; Inpatient or outpatient hospital status</a></li>
 </ul>
 """,
 })

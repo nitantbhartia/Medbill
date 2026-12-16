@@ -6,6 +6,7 @@ register("insurance-claim-denied-what-to-do", {
     "title": "Insurance Claim Denied? Here's Exactly What to Do (2026)",
     "meta_description": "Insurance denied your claim? Learn the most common denial reasons, your ACA appeal rights, how to write an effective appeal, and why 39% of appealed denials are overturned.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Appeals & Disputes",
     "faqs": [
@@ -211,11 +212,7 @@ register("insurance-claim-denied-what-to-do", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Decision</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: Claims and Appeals: An Overview of ACA-Required Protections (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">U.S. Department of Labor: ERISA Claims and Appeals Procedures</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: External Review of Health Plan Decisions</a></li>
-    <li><a href="#" target="_blank" rel="noopener">NAIC: Consumer Insurance Resources by State</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/" target="_blank" rel="noopener">HealthCare.gov &mdash; How to appeal an insurance company decision</a></li>
 </ul>
 """,
 })

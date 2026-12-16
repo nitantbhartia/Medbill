@@ -6,6 +6,7 @@ register("why-emergency-room-bills-are-so-high", {
     "title": "Why Emergency Room Bills Are So High (And How to Lower Them)",
     "meta_description": "The average ER visit costs $2,200 before insurance. Learn why ER bills are so expensive, what each charge actually covers, and 6 proven ways to reduce your.",
     "published": "2026-02-18",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -153,6 +154,8 @@ register("why-emergency-room-bills-are-so-high", {
 <div class="key-takeaway">
     <strong>Think you were upcoded?</strong> <a href="/scan">Scan your ER bill</a> &mdash; BillKarma compares your visit level against the clinical complexity documented in your bill and flags if the coding doesn&rsquo;t add up.
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Sprained ankle billed as Level 4</h3>

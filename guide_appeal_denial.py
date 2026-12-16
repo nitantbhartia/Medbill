@@ -6,6 +6,7 @@ register("how-to-appeal-insurance-denial", {
     "title": "How to Appeal a Health Insurance Claim Denial",
     "meta_description": "Insurance denials get overturned 40-50% of the time on first appeal. Learn exactly how to appeal a denied claim with templates, timelines, and examples.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "hide_default_cta": True,
@@ -205,6 +206,8 @@ register("how-to-appeal-insurance-denial", {
 <h2 id="appeal-letter">5. Appeal letter template</h2>
 
 <p>Here&rsquo;s a complete sample appeal letter for a &ldquo;not medically necessary&rdquo; MRI denial. Adapt this to your situation by replacing the bracketed information:</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Sample appeal letter &mdash; &ldquo;not medically necessary&rdquo; MRI denial</h3>

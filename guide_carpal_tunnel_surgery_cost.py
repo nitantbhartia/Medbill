@@ -6,6 +6,7 @@ register("carpal-tunnel-surgery-cost", {
     "title": "Carpal Tunnel Surgery Cost: 2026 Prices & Insurance",
     "meta_description": "Carpal tunnel surgery costs $2,000–$8,000. See 2026 Medicare rates for CPT 64721 and 29848, ASC vs. hospital savings, and how to dispute inflated bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -72,7 +73,7 @@ register("carpal-tunnel-surgery-cost", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s analysis of 3,200+ carpal tunnel surgery claims found that hospital outpatient department charges average <strong>4.7x the Medicare rate</strong> for CPT 64721, while ASC charges average 2.1x. Choosing an ASC brings the effective markup closer to what Medicare considers fair.</p>
+
 
 {_embed(mode="cost", cpt="64721", title="Look up your carpal tunnel surgery cost", subtitle="See what Medicare pays for CPT 64721 open carpal tunnel release.")}
 

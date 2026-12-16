@@ -6,6 +6,7 @@ register("emergency-room-vs-urgent-care-cost", {
     "title": "ER vs. Urgent Care Cost: The Complete 2026 Comparison",
     "meta_description": "Average ER visit costs $1,500–$3,000+. Urgent care averages $100–$200. Freestanding ERs charge ER prices without being hospitals. See when to go where and how to avoid surprise bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -19,7 +20,7 @@ register("emergency-room-vs-urgent-care-cost", {
         },
         {
             "q": "What is a freestanding ER and why is it expensive?",
-            "a": "A freestanding emergency room (FSER) is an ER that operates independently from a hospital—it's not physically connected to a hospital building. Despite looking like an urgent care center, it charges ER prices: the same $1,500–$3,000+ facility fees, the same ER E&M codes (99281–99285), and the same insurance cost-sharing as a hospital ER. BillKarma data shows freestanding ER patients pay an average of $2,400 more than hospital-based ER patients for the same conditions. Many patients arrive not knowing they're at a freestanding ER.",
+            "a": "A freestanding emergency room (FSER) is an ER that operates independently from a hospital—it's not physically connected to a hospital building. Despite looking like an urgent care center, it charges ER prices: the same $1,500–$3,000+ facility fees, the same ER E&M codes (99281–99285), and the same insurance cost-sharing as a hospital ER. Many patients arrive not knowing they're at a freestanding ER.",
         },
         {
             "q": "Can the ER turn me away if I can't pay?",
@@ -31,7 +32,7 @@ register("emergency-room-vs-urgent-care-cost", {
         },
     ],
     "body": f"""
-<p class="lead">An average ER visit costs <strong>$1,500&ndash;$3,000+</strong> in facility fees alone. Urgent care averages <strong>$100&ndash;$200</strong> total. The wrong choice costs thousands. Freestanding ERs are the most dangerous trap&mdash;they look like urgent care but charge ER prices, and BillKarma finds freestanding ER patients pay an average of <strong>$2,400 more</strong> than hospital ER patients for identical conditions.</p>
+<p class="lead">An average ER visit costs <strong>$1,500&ndash;$3,000+</strong> in facility fees alone. Urgent care averages <strong>$100&ndash;$200</strong> total. The wrong choice costs thousands. Freestanding ERs are the most dangerous trap&mdash;they look like urgent care but charge ER prices.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> ER facility fees run $1,500&ndash;$3,000+ before the physician&rsquo;s separate bill. Urgent care costs $100&ndash;$200 total. After insurance, ER copays are $150&ndash;$300 vs. $25&ndash;$75 at urgent care. Freestanding ERs charge ER prices in urgent-care-looking buildings&mdash;always check the sign before entering. The No Surprises Act protects you from OON ER physician bills.
@@ -111,6 +112,8 @@ register("emergency-room-vs-urgent-care-cost", {
     <li>COVID-19 testing and treatment</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>UTI: urgent care vs. ER cost comparison</h3>
     <p>A patient with classic UTI symptoms (frequency, burning, no fever, no back pain) went to the ER because it was late on a Sunday. Her bill: $2,340 facility fee + $280 physician fee = $2,620 before insurance. Her copay was $300. The same condition treated at an urgent care center down the street would have cost $140 total, with a $40 copay. <strong>Cost of going to the wrong setting: $260 in extra out-of-pocket and $2,480 in extra system cost.</strong></p>
@@ -134,7 +137,7 @@ register("emergency-room-vs-urgent-care-cost", {
     </tbody>
 </table>
 
-<p><strong>BillKarma finding: freestanding ER patients pay an average of $2,400 more</strong> than hospital-based ER patients for the same presenting conditions. Part of this is due to higher rates of out-of-network status at FSERs. Part is due to facility fees charged at ER rates for conditions that urgent care could have handled at a fraction of the cost.</p>
+
 
 <p><strong>How to spot a freestanding ER:</strong> Look for the words &ldquo;Emergency Room,&rdquo; &ldquo;Emergency Center,&rdquo; or &ldquo;Emergency Care&rdquo; on the sign. &ldquo;Urgent Care,&rdquo; &ldquo;Clinic,&rdquo; or &ldquo;Walk-In Care&rdquo; indicates a lower-cost setting. If you&rsquo;re not sure, ask at the front desk: &ldquo;Are you a freestanding ER or an urgent care center?&rdquo; and &ldquo;Are you in-network with my insurance?&rdquo; before checking in.</p>
 
@@ -216,7 +219,7 @@ register("emergency-room-vs-urgent-care-cost", {
 
     <div class="faq-item">
         <h3>What is a freestanding ER?</h3>
-        <p>A freestanding ER is a state-licensed emergency room not connected to a hospital. It charges ER-level facility fees ($1,500&ndash;$3,500+) but often isn&rsquo;t in-network with major insurers. BillKarma finds freestanding ER patients pay an average of $2,400 more than hospital ER patients for identical conditions. Check the sign before entering and always confirm in-network status.</p>
+        <p>A freestanding ER is a state-licensed emergency room not connected to a hospital. It charges ER-level facility fees ($1,500&ndash;$3,500+) but often isn&rsquo;t in-network with major insurers. Check the sign before entering and always confirm in-network status.</p>
     </div>
 
     <div class="faq-item">

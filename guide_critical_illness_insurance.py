@@ -6,6 +6,7 @@ register("critical-illness-insurance", {
     "title": "Critical Illness Insurance: Is It Worth It in 2026?",
     "meta_description": "Critical illness insurance pays you a lump sum when you're diagnosed with a serious illness. Here is what it covers, what it costs, when it makes sense, and when it doesn't.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -31,7 +32,7 @@ register("critical-illness-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">A cancer diagnosis or heart attack can easily trigger <strong>$5,000&ndash;$20,000 in out-of-pocket medical costs</strong> even with good health insurance &mdash; on top of lost wages, travel for treatment, and the thousand other expenses that health insurance does not cover. Critical illness insurance pays a lump-sum cash benefit directly to you when diagnosed with a serious condition. BillKarma data shows cancer patients face an average of <strong>$5,500 in non-covered costs</strong> where a critical illness payout would directly apply. Whether the coverage is worth the premium depends entirely on your situation.</p>
+<p class="lead">A cancer diagnosis or heart attack can easily trigger <strong>$5,000&ndash;$20,000 in out-of-pocket medical costs</strong> even with good health insurance &mdash; on top of lost wages, travel for treatment, and the thousand other expenses that health insurance does not cover. Critical illness insurance pays a lump-sum cash benefit directly to you when diagnosed with a serious condition. Whether the coverage is worth the premium depends entirely on your situation.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -101,6 +102,8 @@ register("critical-illness-insurance", {
     <li>Non-invasive cancers in many policies (read the cancer definition carefully &mdash; some exclude Stage 0 or in-situ diagnoses)</li>
     <li>Self-inflicted conditions</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $45,000 breast cancer treatment &mdash; $5,800 in uncovered costs</h3>
@@ -181,9 +184,7 @@ register("critical-illness-insurance", {
     <li><strong>Choose a benefit amount that covers your deductible plus 3&ndash;6 months of expenses.</strong> A $25,000 benefit is a reasonable floor for most people with an HDHP. Higher-income earners with larger income replacement needs may want $50,000&ndash;$100,000.</li>
 </ol>
 
-<div class="key-takeaway">
-    <strong>BillKarma finding:</strong> Cancer patients face an average of $5,500 in costs that health insurance does not cover &mdash; travel, lost income, non-covered services, and out-of-pocket maximums combined. A $25,000 critical illness policy at $30&ndash;$40/month resolves this gap with room to spare. <a href="/fight-debt">If you are already dealing with a large medical bill from a serious illness, BillKarma can help you reduce what you owe.</a>
-</div>
+<div class="key-takeaway"><a href="/fight-debt">If you are already dealing with a large medical bill from a serious illness, BillKarma can help you reduce what you owe.</a></div>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -214,15 +215,5 @@ register("critical-illness-insurance", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American Cancer Society: Cancer Treatment Costs and Financial Toxicity (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Employer Health Benefits Survey &mdash; Supplemental Benefits (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Association of Insurance Commissioners (NAIC): Critical Illness Insurance Model Act</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Aflac: Critical Illness Insurance Policy Specifications (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">MetLife: Supplemental Health Insurance Overview (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Heart Association: Heart Disease and Stroke Statistics (2025)</a></li>
-</ul>
 """,
 })

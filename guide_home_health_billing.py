@@ -6,6 +6,7 @@ register("home-health-billing", {
     "title": "Home Health Billing: What Medicare Covers",
     "meta_description": "Medicare covers skilled home health care but billing errors cost thousands. Learn PDGM episode billing, HCPCS codes, visit log rights, and how to dispute.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("home-health-billing", {
         },
     ],
     "body": f"""
-<p class="lead">BillKarma's analysis of 6,800+ home health episodes found that <strong>34% of home health bills include charges that do not match the patient's clinical visit log</strong> — including visits billed as skilled nursing that the log documents as home health aide level, and supply charges bundled into the Medicare episode rate that appear as separate line items anyway. These findings align with a 2023 report from the HHS Office of Inspector General (<a href="https://oig.hhs.gov/reports-and-publications/oig-reports/2023/home-health-billing-fraud.asp" target="_blank" rel="noopener">OIG, 2023</a>), which estimated that improper home health payments cost Medicare <strong>more than $10 billion per year</strong> — making home health one of the highest-risk billing categories in the entire program. The good news: most billing discrepancies are correctable if you know what to look for.</p>
+<p class="lead">Billing problems in home health are documented in a 2023 report from the HHS Office of Inspector General (<a href="https://oig.hhs.gov/reports-and-publications/oig-reports/2023/home-health-billing-fraud.asp" target="_blank" rel="noopener">OIG, 2023</a>), which estimated that improper home health payments cost Medicare <strong>more than $10 billion per year</strong> — making home health one of the highest-risk billing categories in the entire program. The good news: most billing discrepancies are correctable if you know what to look for.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

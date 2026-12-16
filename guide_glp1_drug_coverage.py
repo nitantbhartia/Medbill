@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("glp1-drug-coverage", {
     "title": "GLP-1 Drug Coverage: Why Insurance Denies Ozempic",
-    "meta_description": "BillKarma data shows 68% of Wegovy prior auth requests are denied initially. Learn why insurers cover Ozempic for diabetes but deny the same drug for obesity.",
+    "meta_description": "Learn why insurers cover Ozempic for diabetes but deny the same drug for obesity.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -31,10 +32,7 @@ register("glp1-drug-coverage", {
         },
     ],
     "body": f"""
-<p class="lead">
-  BillKarma data shows that <strong>68% of Wegovy (semaglutide for obesity) prior authorization requests are
-  initially denied</strong>, generating appeals that take an average of <strong>5.2 weeks</strong> to resolve
-  &mdash; weeks during which patients either pay out of pocket or stop the medication. The financial stakes
+<p class="lead">The financial stakes
   are significant: Wegovy lists at <strong>$1,349/month</strong> without insurance, according to GoodRx
   (February 2026), and Mounjaro (tirzepatide) lists at <strong>$1,069/month</strong>. For patients who are
   denied, that math quickly adds up to more than $15,000 per year in uninsured drug costs. This guide

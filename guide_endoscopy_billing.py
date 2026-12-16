@@ -6,6 +6,7 @@ register("endoscopy-billing", {
     "title": "Endoscopy Billing: Costs, Codes & Common Errors (2026)",
     "meta_description": "Upper endoscopy costs $800\u2013$8,000 depending on facility. See 2026 CPT codes, Medicare rates, and how to dispute the preventive-to-diagnostic billing trap.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -19,7 +20,7 @@ register("endoscopy-billing", {
         },
         {
             "q": "Why did my preventive endoscopy turn into a diagnostic procedure?",
-            "a": "If your EGD was ordered as a screening and a biopsy was taken during the procedure, your insurer may reclassify the procedure from preventive to diagnostic. This reclassification can eliminate your preventive care coverage (which is often 100%) and apply your deductible and coinsurance instead. BillKarma\u2019s review of endoscopy bills found that 1 in 3 contains this type of preventive-to-diagnostic conversion, resulting in unexpected bills for patients who expected zero cost-sharing.",
+            "a": "If your EGD was ordered as a screening and a biopsy was taken during the procedure, your insurer may reclassify the procedure from preventive to diagnostic. This reclassification can eliminate your preventive care coverage (which is often 100%) and apply your deductible and coinsurance instead.",
         },
         {
             "q": "Will I get a separate bill from an anesthesiologist for my endoscopy?",
@@ -31,7 +32,7 @@ register("endoscopy-billing", {
         },
     ],
     "body": f"""
-<p class="lead">An upper endoscopy (EGD) costs an average of <strong>$2,750</strong> at hospitals, but ranges from <strong>$800</strong> at surgery centers to <strong>$8,000</strong> in hospital outpatient departments for the same procedure. Billing errors are especially common when a biopsy is taken or polyps are found &mdash; a routine screening can be reclassified as a diagnostic procedure, unexpectedly wiping out a patient&rsquo;s 100% preventive care coverage. BillKarma&rsquo;s review of endoscopy bills found that <strong>1 in 3</strong> contains a preventive-to-diagnostic billing conversion that patients were never warned about.</p>
+<p class="lead">An upper endoscopy (EGD) costs an average of <strong>$2,750</strong> at hospitals, but ranges from <strong>$800</strong> at surgery centers to <strong>$8,000</strong> in hospital outpatient departments for the same procedure. Billing errors are especially common when a biopsy is taken or polyps are found &mdash; a routine screening can be reclassified as a diagnostic procedure, unexpectedly wiping out a patient&rsquo;s 100% preventive care coverage.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -143,7 +144,6 @@ register("endoscopy-billing", {
     <li>You owe your full deductible and coinsurance &mdash; a bill you were never warned might arrive.</li>
 </ol>
 
-<p>BillKarma&rsquo;s analysis of endoscopy bills at 6,000+ hospitals found that <strong>1 in 3 endoscopy bills</strong> contains a preventive-to-diagnostic billing conversion &mdash; where a routine screening is reclassified as diagnostic after a biopsy, unexpectedly eliminating the patient&rsquo;s 100% preventive care coverage.</p>
 
 <p>Unlike colonoscopy, there is no federal rule mandating that insurers cover endoscopy-related biopsies under preventive care. Your dispute strategy must rely on your plan&rsquo;s specific language. Check your plan&rsquo;s Summary of Benefits and Coverage for how it defines &ldquo;preventive&rdquo; endoscopy and whether biopsy-triggered reclassification is addressed.</p>
 
@@ -213,7 +213,7 @@ register("endoscopy-billing", {
 <p>Before scheduling, ask your gastroenterologist: &ldquo;Can this be done at a surgery center?&rdquo; Also confirm the ASC is in your insurance network. Use the <a href="/calculator">BillKarma cost calculator</a> to compare estimated out-of-pocket costs at specific facilities near you before booking.</p>
 
 <div class="key-takeaway">
-    <strong>Comparing endoscopy costs near you?</strong> <a href="/hospitals/">Search BillKarma&rsquo;s database of 6,000+ hospitals and surgery centers</a> to see real price data for CPT 43239 at facilities in your zip code.
+    <strong>Comparing endoscopy costs near you?</strong> <a href="/hospitals/">Search BillKarma&rsquo;s hospital directory</a> to see whether your hospital has posted prices.
 </div>
 
 <h2 id="bill-example">8. Annotated bill example</h2>

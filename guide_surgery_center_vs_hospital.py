@@ -6,6 +6,7 @@ register("surgery-center-vs-hospital-cost", {
     "title": "Surgery Center vs Hospital: Cost Comparison (2026)",
     "meta_description": "Ambulatory surgery centers cost 40-60% less than hospitals for the same procedure. Compare costs for 10 common surgeries and see if an ASC is right for you.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -100,6 +101,8 @@ register("surgery-center-vs-hospital-cost", {
 
 <h3>d) Better implant pricing</h3>
 <p>High-volume ASCs negotiate directly with implant and device manufacturers. A knee implant that costs a hospital $8,000 might cost a specialized orthopedic ASC $4,500 due to volume discounts and competitive bidding.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Colonoscopy: $4,200 at a hospital vs. $1,400 at an ASC</h3>

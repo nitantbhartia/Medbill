@@ -6,6 +6,7 @@ register("invisalign-braces-cost", {
     "title": "Invisalign & Braces Cost: 2026 Insurance Guide",
     "meta_description": "Invisalign costs $3,000–$8,000 in 2026; braces run $2,500–$7,500. See insurance lifetime maximums, FSA rules, and how to negotiate orthodontic fees.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -73,7 +74,6 @@ register("invisalign-braces-cost", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s review of orthodontic contracts in 22 states found that the <strong>same Invisalign Full treatment varies by an average of $1,850 between the lowest and highest-priced orthodontist in the same metro area</strong>&mdash;more than enough to justify getting multiple quotes before committing.</p>
 
 {_embed(mode="cost", cpt="D8080", title="Look up orthodontic costs in your area", subtitle="See typical fees for comprehensive orthodontic treatment (CDT D8080).")}
 
@@ -167,8 +167,7 @@ register("invisalign-braces-cost", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>The single most valuable action before signing an orthodontic contract</strong> is getting a second quote. BillKarma users who get at least two orthodontic quotes save an average of $920 compared to those who sign with the first orthodontist they consult.
-</div>
+    <strong>The single most valuable action before signing an orthodontic contract</strong> is getting a second quote.</div>
 
 <h2 id="aligner-alternatives">6. Monthly aligner services as alternatives</h2>
 

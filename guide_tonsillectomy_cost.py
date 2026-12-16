@@ -6,6 +6,7 @@ register("tonsillectomy-cost", {
     "title": "Tonsillectomy Cost in 2026: For Adults & Children",
     "meta_description": "Tonsillectomy costs $4,000–$12,000 without insurance. With insurance: $500–$2,000. See CPT codes 42820–42826, prior auth requirements, and how to avoid OON anesthesia bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,11 +28,11 @@ register("tonsillectomy-cost", {
         },
         {
             "q": "How do I avoid an out-of-network anesthesia bill for tonsillectomy?",
-            "a": "Anesthesia for tonsillectomy is always general and always billed separately by a separate anesthesia group. Before scheduling, call both the surgery center and your insurance company to confirm the specific anesthesiology group that covers that facility is in your network. Do not assume&mdash;ask by name. If the anesthesiologist turns out to be OON after your procedure, the No Surprises Act protects you: dispute the balance bill and file a complaint with CMS. BillKarma&rsquo;s data shows 28% of pediatric surgery claims contain OON ancillary provider charges.",
+            "a": "Anesthesia for tonsillectomy is always general and always billed separately by a separate anesthesia group. Before scheduling, call both the surgery center and your insurance company to confirm the specific anesthesiology group that covers that facility is in your network. Do not assume&mdash;ask by name. If the anesthesiologist turns out to be OON after your procedure, the No Surprises Act protects you: dispute the balance bill and file a complaint with CMS.",
         },
     ],
     "body": f"""
-<p class="lead">Tonsillectomy is one of the most common surgical procedures in the United States, particularly for children. Without insurance, costs run <strong>$4,000 to $12,000</strong>. With insurance, most families pay <strong>$500 to $2,000</strong> after deductible and coinsurance. The biggest cost driver is where the surgery is done: ambulatory surgery centers charge 30 to 40 percent less than hospital outpatient departments for the same procedure. BillKarma&rsquo;s data shows <strong>28% of pediatric surgery claims contain billing errors</strong>, most often from out-of-network ancillary providers&mdash;especially anesthesiologists. Here is everything you need to know before scheduling a tonsillectomy for yourself or your child.</p>
+<p class="lead">Tonsillectomy is one of the most common surgical procedures in the United States, particularly for children. Without insurance, costs run <strong>$4,000 to $12,000</strong>. With insurance, most families pay <strong>$500 to $2,000</strong> after deductible and coinsurance. The biggest cost driver is where the surgery is done: ambulatory surgery centers charge 30 to 40 percent less than hospital outpatient departments for the same procedure. Here is everything you need to know before scheduling a tonsillectomy for yourself or your child.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Tonsillectomy (alone) costs <strong>$4,000&ndash;$12,000</strong> without insurance. T&amp;A (with adenoids) adds <strong>$1,000&ndash;$2,000</strong>. Prior auth is almost always required. Confirm anesthesia is in-network before your surgery date&mdash;it is the most common source of surprise bills after pediatric surgery.
@@ -161,7 +162,7 @@ register("tonsillectomy-cost", {
 
 <h2 id="anesthesia">6. Anesthesia: always separate, always a risk for surprise bills</h2>
 
-<p>General anesthesia is required for every tonsillectomy. The anesthesiologist is always billed separately from the surgeon and the facility. In BillKarma&rsquo;s data, out-of-network anesthesia is the <strong>most common source of surprise bills</strong> in pediatric tonsillectomy cases.</p>
+<p>General anesthesia is required for every tonsillectomy. The anesthesiologist is always billed separately from the surgeon and the facility.</p>
 
 <p>How to protect yourself before surgery:</p>
 <ol>
@@ -218,7 +219,7 @@ register("tonsillectomy-cost", {
     </div>
     <div class="faq-item">
         <h3>How do I avoid an out-of-network anesthesia bill for tonsillectomy?</h3>
-        <p>Anesthesia for tonsillectomy is always general and always billed separately by a separate anesthesia group. Before scheduling, call both the surgery center and your insurance company to confirm the specific anesthesiology group that covers that facility is in your network. Do not assume&mdash;ask by name. If the anesthesiologist turns out to be OON after your procedure, the No Surprises Act protects you: dispute the balance bill and file a complaint with CMS. BillKarma&rsquo;s data shows 28% of pediatric surgery claims contain OON ancillary provider charges.</p>
+        <p>Anesthesia for tonsillectomy is always general and always billed separately by a separate anesthesia group. Before scheduling, call both the surgery center and your insurance company to confirm the specific anesthesiology group that covers that facility is in your network. Do not assume&mdash;ask by name. If the anesthesiologist turns out to be OON after your procedure, the No Surprises Act protects you: dispute the balance bill and file a complaint with CMS.</p>
     </div>
 </div>
 

@@ -4,14 +4,15 @@ from guides import register, _embed
 
 register("dental-implant-alternatives", {
     "title": "Dental Implant Alternatives: Bridges, Dentures & Cost",
-    "meta_description": "Implants cost $3,000–$6,000 per tooth. Bridges seem cheaper upfront—but BillKarma found 43% required replacement within 10 years, costing more long-term.",
+    "meta_description": "Implants cost $3,000–$6,000 per tooth.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
         {
             "q": "How much does a dental bridge cost compared to an implant?",
-            "a": "A 3-unit dental bridge (two crowns anchoring a false tooth in between) costs $2,500 to $6,000 depending on material and region. A single dental implant with crown costs $3,000 to $6,000. While the upfront cost is similar, the bridge requires grinding down two healthy adjacent teeth to serve as anchors&mdash;and BillKarma found 43% of patients who chose a bridge over an implant required a replacement bridge within 10 years, often costing more long-term. A second bridge plus potential crown work on the anchor teeth can run $3,000 to $8,000.",
+            "a": "A 3-unit dental bridge (two crowns anchoring a false tooth in between) costs $2,500 to $6,000 depending on material and region. A single dental implant with crown costs $3,000 to $6,000. While the upfront cost is similar, the bridge requires grinding down two healthy adjacent teeth to serve as anchors. A second bridge plus potential crown work on the anchor teeth can run $3,000 to $8,000.",
         },
         {
             "q": "Does dental insurance cover implants?",
@@ -31,7 +32,7 @@ register("dental-implant-alternatives", {
         },
     ],
     "body": f"""
-<p class="lead">A single dental implant costs <strong>$3,000 to $6,000</strong>&mdash;but that&rsquo;s not the whole story. <strong>BillKarma found that 43% of patients who chose a dental bridge over an implant required a replacement bridge within 10 years, often costing more long-term.</strong> This guide compares every tooth replacement option on cost, longevity, and clinical performance so you can make the right financial and dental decision for your situation.</p>
+<p class="lead">A single dental implant costs <strong>$3,000 to $6,000</strong>&mdash;but that&rsquo;s not the whole story. This guide compares every tooth replacement option on cost, longevity, and clinical performance so you can make the right financial and dental decision for your situation.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -201,7 +202,7 @@ register("dental-implant-alternatives", {
     <p>A 44-year-old teacher in North Carolina lost tooth #19 (lower left first molar) to an abscess. Her dentist offered two options: a 3-unit bridge for $3,800 (50% covered by insurance: $1,900 out of pocket) or a single implant for $4,400 (not covered by insurance: $4,400 out of pocket).</p>
     <p>She chose the bridge to minimize upfront cost. At year 8, the bridge failed when one abutment (a previously healthy tooth) developed a crack under the crown. She needed a root canal on that tooth ($1,100) and a new bridge ($4,200, not covered due to frequency limit). Total 8-year cost: $1,900 + $1,100 + $4,200 = <strong>$7,200</strong>.</p>
     <p>Her colleague in the same situation chose the implant at year one for $4,400. At year 12, the implant remains intact with no additional costs beyond normal cleaning. <strong>12-year total: $4,400 vs. $7,200+.</strong> The implant has already saved $2,800&mdash;and counting.</p>
-    <p>BillKarma analysis of thousands of bridge and implant claims confirms this pattern: patients who chose bridges over implants on back teeth required replacement within 10 years at a 43% rate, erasing the initial cost advantage.</p>
+    
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -209,7 +210,7 @@ register("dental-implant-alternatives", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does a dental bridge cost compared to an implant?</h3>
-        <p>A 3-unit dental bridge (two crowns anchoring a false tooth in between) costs $2,500 to $6,000 depending on material and region. A single dental implant with crown costs $3,000 to $6,000. While the upfront cost is similar, the bridge requires grinding down two healthy adjacent teeth to serve as anchors&mdash;and BillKarma found 43% of patients who chose a bridge over an implant required a replacement bridge within 10 years, often costing more long-term.</p>
+        <p>A 3-unit dental bridge (two crowns anchoring a false tooth in between) costs $2,500 to $6,000 depending on material and region. A single dental implant with crown costs $3,000 to $6,000. While the upfront cost is similar, the bridge requires grinding down two healthy adjacent teeth to serve as anchors.</p>
     </div>
     <div class="faq-item">
         <h3>Does dental insurance cover implants?</h3>

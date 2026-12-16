@@ -6,6 +6,7 @@ register("understanding-dental-billing", {
     "title": "Dental Billing: Codes, Insurance & How to Save (2026)",
     "meta_description": "Dental bills use CDT codes, not CPT codes. Learn how dental billing works, what common procedures cost, insurance coverage tiers, and how to fight.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -221,14 +222,5 @@ register("understanding-dental-billing", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American Dental Association: CDT Code Reference Guide (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Association of Dental Plans: Dental Benefits Report (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">U.S. Bureau of Labor Statistics: Dental Services Consumer Price Index</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Agency for Healthcare Research and Quality: Dental Care Utilization and Expenditures</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Dental Education Association: Dental School Clinic Directory</a></li>
-</ul>
 """,
 })

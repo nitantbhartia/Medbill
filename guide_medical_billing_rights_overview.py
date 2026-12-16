@@ -6,6 +6,7 @@ register("medical-billing-rights-overview", {
     "title": "Your Medical Billing Rights: A State-by-State Overview",
     "meta_description": "Know your medical billing rights. Federal and state laws protect you from surprise bills, require itemized statements, and limit debt collection. Full.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -197,6 +198,8 @@ register("medical-billing-rights-overview", {
 
 <p>If you receive a bill that seems unreasonably old, check both deadlines. A bill that arrives three years after service may violate your state's timely billing requirement even if it falls within the statute of limitations for lawsuits. See our <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations guide</a> for state-by-state details.</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $8,400 ER bill arrives 14 months late in California</h3>
     <p>A patient in California received an $8,400 emergency room bill 14 months after the date of service. The patient had been insured at the time of the visit, but the hospital had failed to bill the insurance company within the insurer's timely filing window (typically 90 to 180 days). Under California law (Health and Safety Code Section 127425), hospitals cannot bill insured patients more than 365 days after service. The patient sent a written response citing the law and noting the bill arrived outside the 365-day window. The hospital withdrew the bill entirely. <strong>Result: $8,400 bill eliminated.</strong></p>
@@ -263,13 +266,8 @@ register("medical-billing-rights-overview", {
 <h2 id="sources">9. Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Overview and Consumer Resources</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Federal Trade Commission: Fair Debt Collection Practices Act &mdash; Full Text and Compliance Guide</a></li>
-    <li><a href="#" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Charitable Hospital Organizations</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; Requirements and Enforcement Updates (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Consumer Financial Protection Bureau: Medical Debt and Credit Reporting &mdash; 2023 Policy Changes</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: State Balance Billing Protections &mdash; Survey of State Laws and Regulations</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Consumer Law Center: Medical Debt Collection by State &mdash; Statute of Limitations and Consumer Protections</a></li>
+    <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
+    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS &mdash; Section 501(r) requirements for hospitals</a></li>
 </ul>
 """,
 })

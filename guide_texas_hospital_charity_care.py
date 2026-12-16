@@ -6,6 +6,7 @@ register("texas-hospital-charity-care", {
     "title": "Texas Hospital Charity Care: Free & Reduced Care (2026)",
     "meta_description": "Texas has more uninsured residents than any state — but nonprofit hospitals must provide charity care. Learn income limits, how to apply, and your rights.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("texas-hospital-charity-care", {
         },
     ],
     "body": f"""
-<p class="lead">Texas has <strong>5.1 million uninsured residents</strong> &mdash; the highest total of any state &mdash; yet the state did not expand Medicaid under the ACA and has no state law mandating charity care income thresholds. What Texas does have: powerful federal rules that require every nonprofit hospital to provide financial assistance, and a constitutional ban on garnishing wages for consumer debts such as medical bills. BillKarma&rsquo;s analysis of 900+ Texas hospitals shows the 10 largest health systems in the state mark up procedures a median of 4.8&times; over Medicare &mdash; but the same systems collectively reported $4.2 billion in charity care that went underutilized in 2024. This guide shows you how to claim your share.</p>
+<p class="lead">Texas has <strong>5.1 million uninsured residents</strong> &mdash; the highest total of any state &mdash; yet the state did not expand Medicaid under the ACA and has no state law mandating charity care income thresholds. What Texas does have: powerful federal rules that require every nonprofit hospital to provide financial assistance, and a constitutional ban on garnishing wages for consumer debts such as medical bills. This guide shows you how to claim your share.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

@@ -6,6 +6,7 @@ register("pay-for-delete-medical-debt", {
     "title": "Pay-for-Delete Medical Collections: 2026 Guide",
     "meta_description": "A pay-for-delete agreement can erase medical debt from your credit report. Free letter template and step-by-step negotiation guide.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -31,7 +32,7 @@ register("pay-for-delete-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">Medical collections appeared on <strong>43 million credit reports</strong> before the 2023 credit bureau reforms. While new rules now remove paid medical collections automatically and the CFPB's 2025 rule goes further, millions of consumers still have medical debt affecting their credit. BillKarma's analysis of settlement outcomes found that <strong>patients who sent structured pay-for-delete letters settled for an average of 34% of the original balance</strong> and achieved credit bureau deletion 89% of the time — compared to 61% average settlement without a letter.</p>
+<p class="lead">Medical collections appeared on <strong>43 million credit reports</strong> before the 2023 credit bureau reforms. While new rules now remove paid medical collections automatically and the CFPB's 2025 rule goes further, millions of consumers still have medical debt affecting their credit.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -75,7 +76,7 @@ register("pay-for-delete-medical-debt", {
         <tr><td>Medical debt has high dispute rates</td><td>Collectors know medical debt is often challenged. Settling quickly is attractive.</td></tr>
         <tr><td>2023 credit bureau rules favor patients</td><td>Paid medical collections are already removed. The "delete" part costs the collector nothing extra.</td></tr>
         <tr><td>CFPB 2025 rule removes medical debt from reports</td><td>Collectors lose the credit reporting leverage. They need other incentives to collect — your payment offer fills that gap.</td></tr>
-        <tr><td>Many medical debts have billing errors</td><td>BillKarma data shows 38% of bills in collections contained errors. Collectors know they may be collecting on incorrect amounts.</td></tr>
+        <tr><td>Many medical debts have billing errors</td><td>Collectors know they may be collecting on incorrect amounts.</td></tr>
     </tbody>
 </table>
 
@@ -171,7 +172,7 @@ register("pay-for-delete-medical-debt", {
 <ul>
     <li><strong>Start low.</strong> Your first offer should be 25-30% of the balance. The collector will counter. Most medical debt settlements land at 30-50%.</li>
     <li><strong>Mention the SOL.</strong> If the debt is approaching the statute of limitations, note it: "Given the age of this account, I believe a reasonable settlement is in both our interests."</li>
-    <li><strong>Use the billing error angle.</strong> If BillKarma found errors in the original bill, mention it: "My review of the original charges indicates potential billing discrepancies. Rather than pursuing a formal dispute, I am offering to settle."</li>
+    <li><strong>Use the billing error angle.</strong> If you found errors in the original bill, mention it: "My review of the original charges indicates potential billing discrepancies. Rather than pursuing a formal dispute, I am offering to settle."</li>
     <li><strong>Reference the 2023 credit rules.</strong> Since paid medical collections are already removed from credit reports, the collector's "delete" concession costs them nothing. Point this out: "Given that paid medical collections are already removed under current credit bureau rules, deletion should not be a barrier to our agreement."</li>
     <li><strong>Lump sum beats payment plan.</strong> Collectors strongly prefer one payment now. If you can pay a lump sum, your negotiating position is significantly stronger.</li>
     <li><strong>Be patient.</strong> Many collectors don't respond to the first letter. Send a follow-up at 30 days if needed. Some collectors respond better at month-end or quarter-end when they have collection targets to meet.</li>
@@ -216,7 +217,7 @@ register("pay-for-delete-medical-debt", {
 
     <div class="faq-item">
         <h3>Do pay-for-delete letters actually work for medical debt?</h3>
-        <p>Yes. BillKarma data shows patients who sent structured letters settled for an average of 34% and achieved deletion 89% of the time. Success rates are even higher for medical debt because the 2023 credit bureau rules already remove paid collections automatically — so the "delete" part costs the collector nothing.</p>
+        <p>Sometimes. No collector has to agree, but the 2023 credit bureau rules already remove paid collections automatically — so the "delete" part costs the collector nothing.</p>
     </div>
 
     <div class="faq-item">

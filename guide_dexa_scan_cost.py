@@ -6,6 +6,7 @@ register("dexa-scan-cost", {
     "title": "DEXA Scan Cost: Bone Density Test Pricing in 2026",
     "meta_description": "DEXA scans average $125 at Medicare rates but hospitals charge up to $600. See who gets it free in 2026, CPT codes 77080\u201377085, and how to dispute overbilling.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("dexa-scan-cost", {
         },
     ],
     "body": f"""
-<p class="lead">A DEXA bone density scan should cost <strong>$0 out of pocket</strong> for millions of women who qualify for free preventive coverage&mdash;but hospitals regularly bill <strong>$400 to $600</strong> for a procedure that Medicare values at just <strong>$125</strong>. BillKarma&rsquo;s review of DEXA scan claims finds that <strong>22% include charges for the vertebral fracture assessment add-on (CPT 77085) without documented clinical justification</strong>, adding $80 to $250 in unnecessary costs. This guide covers who gets a DEXA scan free, what each CPT code costs, and how to challenge overbilling.</p>
+<p class="lead">A DEXA bone density scan should cost <strong>$0 out of pocket</strong> for millions of women who qualify for free preventive coverage&mdash;but hospitals regularly bill <strong>$400 to $600</strong> for a procedure that Medicare values at just <strong>$125</strong>. This guide covers who gets a DEXA scan free, what each CPT code costs, and how to challenge overbilling.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

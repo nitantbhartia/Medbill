@@ -6,6 +6,7 @@ register("west-virginia-medical-billing", {
     "title": "West Virginia Medical Billing Laws & Rights (2026)",
     "meta_description": "WV has the longest medical debt SOL in the US (10 yr) and the highest medical debt burden. WV Code §33-25A-8e bans surprise billing. Learn your rights as a WV patient.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -27,11 +28,11 @@ register("west-virginia-medical-billing", {
         },
         {
             "q": "Why does West Virginia have the highest medical debt burden in the US?",
-            "a": "West Virginia consistently ranks last or near-last in national health outcomes due to a combination of factors: high rates of chronic disease, low median household income, a large rural population with limited access to in-network providers, and historically high hospital markup ratios averaging 5.3× Medicare. BillKarma's analysis shows WV patients are among the most likely to face balance bills, collection actions, and wage garnishment from medical debt.",
+            "a": "West Virginia consistently ranks last or near-last in national health outcomes due to a combination of factors: high rates of chronic disease, low median household income, and a large rural population with limited access to in-network providers.",
         },
     ],
     "body": f"""
-<p class="lead">West Virginia faces a medical billing crisis. Hospital charges average <strong>5.3&times; the Medicare rate</strong> &mdash; and BillKarma&rsquo;s analysis of 52 WV hospitals shows that the state carries the <strong>highest medical debt burden in the United States</strong>. At the same time, WV has a 10-year statute of limitations on medical debt (tied for longest in the US), WV Code §33-25A-8e surprise billing protections, Medicaid expansion since 2014, and required charity care. Here&rsquo;s what every West Virginia patient must know.</p>
+<p class="lead">West Virginia faces a medical billing crisis. At the same time, WV has a 10-year statute of limitations on medical debt (tied for longest in the US), WV Code §33-25A-8e surprise billing protections, Medicaid expansion since 2014, and required charity care. Here&rsquo;s what every West Virginia patient must know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +41,7 @@ register("west-virginia-medical-billing", {
         <li><a href="#surprise-billing">West Virginia surprise billing protections</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated West Virginia hospital bill</a></li>
-        <li><a href="#major-hospitals">WV hospital systems and their billing grades</a></li>
+        <li><a href="#major-hospitals">WV hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in West Virginia</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations: 10-year risk for WV patients</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -55,7 +56,7 @@ register("west-virginia-medical-billing", {
 
 <ul>
     <li>Highest percentage of residents with medical debt in collections of any US state</li>
-    <li>Hospital markup ratios averaging 5.3&times; Medicare &mdash; well above the national median</li>
+    
     <li>High rates of chronic conditions (diabetes, COPD, heart disease) driving frequent hospitalizations</li>
     <li>Large rural population with limited in-network provider access, leading to higher out-of-network exposure</li>
     <li>Median household income below the national average, limiting ability to absorb high bills</li>
@@ -146,21 +147,9 @@ register("west-virginia-medical-billing", {
 
 {_embed(mode="markup", title="Is your West Virginia hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">5. WV hospital systems and their billing grades</h2>
+<h2 id="major-hospitals">5. WV hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>WVU Medicine (Ruby Memorial)</td><td>Morgantown</td><td>4.6&times;</td><td>200% FPL (free), sliding to 400%</td></tr>
-        <tr><td>CAMC (Charleston Area Medical)</td><td>Charleston</td><td>5.1&times;</td><td>200% FPL (free), sliding to 300%</td></tr>
-        <tr><td>Thomas Health System</td><td>Charleston</td><td>5.4&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Wheeling Hospital (WVU Medicine)</td><td>Wheeling</td><td>4.9&times;</td><td>200% FPL (free), sliding to 350%</td></tr>
-        <tr><td>Raleigh General Hospital</td><td>Beckley</td><td>5.8&times;</td><td>200% FPL (free)</td></tr>
-        <tr><td>Bluefield Regional Medical Center</td><td>Bluefield</td><td>5.6&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>WV hospitals in southern and eastern regions tend to have the highest markups.</strong> Use our <a href="/hospitals/">hospital directory</a> to compare billing grades, markup levels, and charity care availability for every West Virginia hospital before scheduling non-emergency care.
@@ -239,7 +228,7 @@ register("west-virginia-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Why does West Virginia have the highest medical debt in the US?</h3>
-        <p>West Virginia combines high rates of chronic disease, low median household income, large rural populations with limited in-network access, and hospital markup ratios averaging 5.3&times; Medicare. These factors make WV patients among the most financially vulnerable to large medical bills. The 10-year SOL extends this vulnerability for a full decade.</p>
+        <p>These factors make WV patients among the most financially vulnerable to large medical bills. The 10-year SOL extends this vulnerability for a full decade.</p>
     </div>
 </div>
 

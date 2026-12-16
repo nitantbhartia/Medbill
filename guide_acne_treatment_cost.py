@@ -6,6 +6,7 @@ register("acne-treatment-insurance-cost", {
     "title": "Acne Treatment Cost & Insurance Coverage in 2026",
     "meta_description": "Acne treatment ranges from $5 OTC to $800/month for Accutane. Learn what insurance covers, how to get isotretinoin through iPLEDGE, and how to cut costs with GoodRx and telehealth.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("acne-treatment-insurance-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Acne treatment costs range from <strong>$5/month for OTC benzoyl peroxide</strong> to <strong>$800/month for brand isotretinoin</strong> without insurance. The good news: most medically effective prescription acne treatments are covered by insurance, and generic alternatives bring costs down dramatically. BillKarma data shows <strong>acne prescription billing errors affect 21% of claims</strong>, most from prior authorization process errors. Here is a complete breakdown of what everything costs, what insurance covers, and how to navigate iPLEDGE and prior auth.</p>
+<p class="lead">Acne treatment costs range from <strong>$5/month for OTC benzoyl peroxide</strong> to <strong>$800/month for brand isotretinoin</strong> without insurance. The good news: most medically effective prescription acne treatments are covered by insurance, and generic alternatives bring costs down dramatically. Here is a complete breakdown of what everything costs, what insurance covers, and how to navigate iPLEDGE and prior auth.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -164,7 +165,7 @@ register("acne-treatment-insurance-cost", {
 
 <h2 id="billing-errors">7. Common billing errors to catch</h2>
 
-<p>Acne billing errors most commonly occur at the pharmacy and in the prior auth process. BillKarma identifies errors in 21% of acne-related claims.</p>
+<p>Acne billing errors most commonly occur at the pharmacy and in the prior auth process.</p>
 
 <ul>
     <li><strong>Prior auth denied due to missing step therapy documentation:</strong> The prior auth was submitted without documenting failed oral antibiotic treatment. This is the most common reason isotretinoin prior auths are denied. The fix is resubmitting with chart notes showing the antibiotic trial.</li>

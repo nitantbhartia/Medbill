@@ -32,7 +32,7 @@ register("mammogram-cost", {
         },
     ],
     "body": f"""
-<p class="lead">A screening mammogram should cost you <strong>$0 out of pocket</strong> under federal law&mdash;but BillKarma&rsquo;s analysis of 14,000+ mammogram claims found that <strong>1 in 5 screening mammograms</strong> is billed with a code that triggers cost-sharing, leaving patients with surprise bills of $100 to $600. This guide explains exactly what each type of mammogram costs, which CPT codes to watch for, and how to dispute a bill that should have been free.</p>
+<p class="lead">A screening mammogram should cost you <strong>$0 out of pocket</strong> under federal law. This guide explains exactly what each type of mammogram costs, which CPT codes to watch for, and how to dispute a bill that should have been free.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -61,9 +61,7 @@ register("mammogram-cost", {
 
 <p>The problem arises at the radiologist&rsquo;s workstation. If your screening mammogram requires a callback for additional views, the claim is often automatically re-coded from screening (CPT 77067) to diagnostic (CPT 77065 or 77066)&mdash;even if you had no symptoms and the callback itself turns out to be nothing. That coding switch can generate a bill of $100 to $600 for a visit you reasonably expected to be free.</p>
 
-<div class="key-takeaway">
-    <strong>BillKarma&rsquo;s data: 1 in 5 mammogram claims is miscoded.</strong> Our analysis of 14,000+ mammogram claims found that 19% of patients who scheduled a routine screening mammogram received a bill coded as diagnostic&mdash;triggering cost-sharing that would not have applied had the original screening code been maintained. If you had no symptoms before your appointment, that bill is worth disputing.
-</div>
+<div class="key-takeaway">If you had no symptoms before your appointment, that bill is worth disputing.</div>
 
 <h2 id="cost-table">2. Mammogram costs by type and facility (2026)</h2>
 

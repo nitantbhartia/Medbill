@@ -6,6 +6,7 @@ register("endoscopy-cost", {
     "title": "Endoscopy Cost in 2026: Upper GI, Lower GI & What Insurance Pays",
     "meta_description": "Upper endoscopy costs $1,500–$6,000; colonoscopy $2,000–$4,500. Learn what insurance covers, how to verify anesthesia is in-network, and common GI billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("endoscopy-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Endoscopy is among the most common outpatient procedures in the US&mdash;more than 75 million are performed annually. Yet billing errors affect <strong>29% of endoscopy claims</strong>, according to BillKarma&rsquo;s analysis, most commonly from out-of-network anesthesia charges that patients did not expect. Here is what endoscopy costs with and without insurance in 2026, what your insurance should pay, and how to avoid the most common billing pitfalls.</p>
+<p class="lead">Endoscopy is among the most common outpatient procedures in the US&mdash;more than 75 million are performed annually. Here is what endoscopy costs with and without insurance in 2026, what your insurance should pay, and how to avoid the most common billing pitfalls.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -138,7 +139,7 @@ register("endoscopy-cost", {
 
 <h2 id="billing-errors">5. Common endoscopy billing errors</h2>
 
-<p>BillKarma identifies billing errors in 29% of endoscopy claims. The most frequent errors:</p>
+<p>The most frequent errors:</p>
 
 <ol>
     <li><strong>Out-of-network anesthesia at an in-network facility.</strong> The most common error. Dispute under the No Surprises Act if you did not choose the anesthesia provider. See <a href="/guides/balance-billing/">our balance billing guide</a> for the dispute process.</li>
@@ -214,12 +215,9 @@ register("endoscopy-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American Society for Gastrointestinal Endoscopy: Procedure Cost Data (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Physician Fee Schedule 2026</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Cancer Society: Colorectal Cancer Screening Guidelines (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Coverage &mdash; ACA Requirements</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Ambulatory Surgery Center Payment Rates (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">BillKarma Internal Data: GI Procedure Billing Error Analysis (2026)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS &mdash; Physician Fee Schedule</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive health services</a></li>
+    
 </ul>
 """,
 })

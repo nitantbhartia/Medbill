@@ -6,6 +6,7 @@ register("botox-covered-by-insurance", {
     "title": "When Is Botox Covered by Insurance? Medical vs. Cosmetic (2026)",
     "meta_description": "Cosmetic Botox is never covered by insurance, but medical Botox for chronic migraine, cervical dystonia, spasticity, and other conditions often is. Learn which CPT codes apply, prior auth requirements, and how to appeal a denial.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -23,7 +24,7 @@ register("botox-covered-by-insurance", {
         },
         {
             "q": "What if my Botox claim is denied?",
-            "a": "Appeal the denial with documentation. The most common denial reasons are insufficient evidence of failed first-line treatments, lack of a specialist visit, or incorrect billing codes. A well-documented appeal has a 68% success rate for medical Botox claims, according to BillKarma data. Include specialist notes, a list of failed medications with dates, and a letter of medical necessity.",
+            "a": "Appeal the denial with documentation. The most common denial reasons are insufficient evidence of failed first-line treatments, lack of a specialist visit, or incorrect billing codes. Include specialist notes, a list of failed medications with dates, and a letter of medical necessity.",
         },
         {
             "q": "Does Medicare cover Botox injections?",
@@ -31,7 +32,7 @@ register("botox-covered-by-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">Botox is one of the most misunderstood items in health insurance. The short answer: <strong>cosmetic Botox is never covered</strong>. Medical Botox&mdash;used for chronic migraine, muscle disorders, and several other FDA-approved conditions&mdash;<strong>is frequently covered</strong>, but requires prior authorization and careful documentation. BillKarma data shows that <strong>41% of medical Botox claims are initially denied</strong> due to documentation issues, yet <strong>68% of those appeals succeed</strong> when properly supported. Here is everything you need to know.</p>
+<p class="lead">Botox is one of the most misunderstood items in health insurance. The short answer: <strong>cosmetic Botox is never covered</strong>. Medical Botox&mdash;used for chronic migraine, muscle disorders, and several other FDA-approved conditions&mdash;<strong>is frequently covered</strong>, but requires prior authorization and careful documentation. Here is everything you need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -128,8 +129,7 @@ register("botox-covered-by-insurance", {
     <li>Functional impairment statement explaining how the condition limits daily activities</li>
 </ul>
 
-<div class="key-takeaway">
-    <strong>BillKarma finding:</strong> 41% of medical Botox claims are initially denied. The top reason is inadequate documentation of failed first-line treatments. Insurers want to see specific drug names, dosages, dates of use, and why each was stopped. A vague note saying &ldquo;patient tried medications without success&rdquo; is not sufficient.
+<div class="key-takeaway">The top reason is inadequate documentation of failed first-line treatments. Insurers want to see specific drug names, dosages, dates of use, and why each was stopped. A vague note saying &ldquo;patient tried medications without success&rdquo; is not sufficient.
 </div>
 
 <h2 id="cost-comparison">5. Cost with and without insurance</h2>
@@ -173,6 +173,8 @@ register("botox-covered-by-insurance", {
     <li><strong>Missing modifier or diagnosis code.</strong> Some payers require modifier 22 (increased complexity) for extensive sessions or specific ICD-10 diagnosis codes. Missing these causes rejections.</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: Overturning a denied migraine Botox claim</h3>
     <p><strong>Situation:</strong> Maria, 38, had been diagnosed with chronic migraine by her neurologist. Her insurer denied her Botox prior authorization, claiming insufficient documentation of failed preventive medications.</p>
@@ -181,7 +183,7 @@ register("botox-covered-by-insurance", {
     <p><strong>Result:</strong> The denial was overturned within 8 days. Maria&rsquo;s Botox sessions are now covered every 12 weeks, with a $45 specialist copay per visit. <strong>Annual savings: approximately $2,100.</strong></p>
 </div>
 
-<p>If you have received a Botox-related medical bill that was denied or seems incorrect, <a href="/fight-debt">let BillKarma review it</a>. Our team identifies billing errors and helps you build appeals backed by medical billing expertise.</p>
+<p>Our team identifies billing errors and helps you build appeals backed by medical billing expertise.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -203,7 +205,7 @@ register("botox-covered-by-insurance", {
 
     <div class="faq-item">
         <h3>What if my Botox claim is denied?</h3>
-        <p>Appeal with detailed documentation of failed first-line treatments, specialist notes, and a letter of medical necessity. Request a peer-to-peer review between your specialist and the insurer&rsquo;s medical director. 68% of medical Botox appeals succeed with proper documentation, per BillKarma data.</p>
+        <p>Appeal with detailed documentation of failed first-line treatments, specialist notes, and a letter of medical necessity. Request a peer-to-peer review between your specialist and the insurer&rsquo;s medical director.</p>
     </div>
 
     <div class="faq-item">
@@ -212,14 +214,5 @@ register("botox-covered-by-insurance", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">FDA: Botulinum Toxin Type A (Botox) Approved Indications</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Headache Society: Botulinum Toxin for Chronic Migraine</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: HCPCS Code J0585</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Allergan: Botox Patient Savings Program</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Academy of Neurology: Chemodenervation Billing Guidelines</a></li>
-</ul>
 """,
 })

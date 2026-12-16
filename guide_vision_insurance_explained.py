@@ -6,6 +6,7 @@ register("vision-insurance-explained", {
     "title": "Vision Insurance Explained: What It Covers & Is It Worth It (2026)",
     "meta_description": "Learn how vision insurance works, what VSP, EyeMed, and Spectera cover, what they don't cover, and whether a standalone vision plan is worth the cost.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -31,7 +32,7 @@ register("vision-insurance-explained", {
         },
     ],
     "body": f"""
-<p class="lead">Vision insurance sounds simple&mdash;until you get two bills from the same eye doctor appointment or discover your frame allowance barely covers the cheapest pair in the display case. A <strong>BillKarma analysis found that 43% of patients who get vision exams are surprised by unexpected charges</strong>, most commonly from dual medical and vision billing in a single visit. Here is exactly how vision insurance works, what it pays for, and whether it is worth buying.</p>
+<p class="lead">Vision insurance sounds simple&mdash;until you get two bills from the same eye doctor appointment or discover your frame allowance barely covers the cheapest pair in the display case. Here is exactly how vision insurance works, what it pays for, and whether it is worth buying.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -216,12 +217,9 @@ register("vision-insurance-explained", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">VSP Vision Care: How VSP Works</a></li>
-    <li><a href="#" target="_blank" rel="noopener">EyeMed Vision Care: Plan Benefits Overview</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Essential Health Benefits &mdash; Pediatric Vision</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Optometric Association: CPT Coding for Eye Exams (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Vision Services Coverage</a></li>
-    <li><a href="#" target="_blank" rel="noopener">BillKarma Internal Data: Vision Billing Surprise Analysis (2026)</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/essential-health-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Essential health benefits</a></li>
+    <li><a href="https://www.medicare.gov/coverage/eye-exams-routine" target="_blank" rel="noopener">Medicare.gov &mdash; Eye exams (routine)</a></li>
+    
 </ul>
 """,
 })

@@ -6,6 +6,7 @@ register("hpv-vaccine-cost", {
     "title": "HPV Vaccine Cost in 2026: Free Under Insurance & What to Do If Uninsured",
     "meta_description": "Gardasil 9 costs $280 per dose without insurance. Here is how to get the HPV vaccine free or low-cost, whether you have insurance, are uninsured, or are between ages 27 and 45.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("hpv-vaccine-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Gardasil 9, the only HPV vaccine available in the U.S., has a list price of <strong>$280 per dose</strong> &mdash; meaning a full series costs $560 to $840 before insurance. HPV causes more than 36,000 cancers every year in the United States, including cervical, throat, anal, and penile cancers. The vaccine is one of the most effective cancer-prevention tools in medicine. BillKarma data shows that <strong>HPV vaccine billing errors affect 29% of eligible patients</strong> &mdash; most of whom should have paid $0. Here is what you should actually pay and how to get the vaccine for free if you are uninsured.</p>
+<p class="lead">Gardasil 9, the only HPV vaccine available in the U.S., has a list price of <strong>$280 per dose</strong> &mdash; meaning a full series costs $560 to $840 before insurance. HPV causes more than 36,000 cancers every year in the United States, including cervical, throat, anal, and penile cancers. The vaccine is one of the most effective cancer-prevention tools in medicine. Here is what you should actually pay and how to get the vaccine for free if you are uninsured.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -165,9 +166,7 @@ register("hpv-vaccine-cost", {
     <li>If unresolved, <a href="/fight-debt">use BillKarma</a> to generate a formal dispute letter with the correct citations.</li>
 </ol>
 
-<div class="key-takeaway">
-    <strong>BillKarma finding:</strong> HPV vaccine billing errors affect 29% of claims for eligible patients. Most involve cost-sharing applied to patients under 26 who should pay $0. A single appeal call resolves the majority of these errors within two weeks. <a href="/fight-debt">Upload your bill to check for errors.</a>
-</div>
+<div class="key-takeaway">A single appeal call resolves the majority of these errors within two weeks. <a href="/fight-debt">Upload your bill to check for errors.</a></div>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -201,13 +200,10 @@ register("hpv-vaccine-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">CDC: HPV Vaccination Recommendations (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">USPSTF: Human Papillomavirus (HPV) Vaccination Recommendation</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Merck: Gardasil 9 Prescribing Information and Pricing</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HRSA: Find a Health Center (findahealthcenter.hrsa.gov)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CDC: Vaccines for Children (VFC) Program</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Benefits Under the ACA</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Cancer Institute: HPV and Cancer (2025)</a></li>
+    <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations" target="_blank" rel="noopener">USPSTF &mdash; A and B Recommendations</a></li>
+    <li><a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA &mdash; Find a Health Center</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive health services</a></li>
+    <li><a href="https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-and-cancer" target="_blank" rel="noopener">National Cancer Institute &mdash; HPV and Cancer</a></li>
 </ul>
 """,
 })

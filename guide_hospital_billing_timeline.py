@@ -6,6 +6,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
     "title": "How Long Before a Medical Bill Goes to Collections? (2026)",
     "meta_description": "Most hospitals wait 90–180 days before sending bills to collections. Here's the exact timeline, your rights under ACA and CFPB rules, and how to stop it.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -31,7 +32,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
         },
     ],
     "body": f"""
-<p class="lead">A hospital doesn't send your bill to collections the moment it's overdue. There is a defined timeline — and knowing it gives you a window to act. Under IRS Section 501(r), <strong>nonprofit hospitals must wait at least 120 days before taking any collection action</strong>, and most hospitals wait 90–180 days. BillKarma's analysis found that <strong>68% of patients who engage the billing department before the 90-day mark reach a payment agreement</strong> — before collections ever enters the picture.</p>
+<p class="lead">A hospital doesn't send your bill to collections the moment it's overdue. There is a defined timeline — and knowing it gives you a window to act. Under IRS Section 501(r), <strong>nonprofit hospitals must wait at least 120 days before taking any collection action</strong>, and most hospitals wait 90–180 days.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -150,7 +151,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
     <li><strong>Check for billing errors first.</strong> <a href="/scan">Upload your bill to BillKarma</a>. Paying the wrong amount — even on a payment plan — is a waste. Correct errors before negotiating the balance.</li>
     <li><strong>Ask about charity care.</strong> If your income is below 200–400% of the federal poverty level, you may qualify for a significant discount or full write-off. Ask the billing department directly: "Do you have a financial assistance or charity care program, and how do I apply?"</li>
     <li><strong>Request a self-pay or prompt-pay discount.</strong> Even if you have insurance, once your deductible is exhausted you are paying out of pocket. Ask: "What is your self-pay rate?" — discounts of 20–50% are common.</li>
-    <li><strong>Set up a payment plan on the corrected amount.</strong> BillKarma's data shows that <strong>68% of patients who engage billing departments before the 90-day mark reach a payment agreement</strong>, stopping collections before it starts.</li>
+    <li><strong>Set up a payment plan on the corrected amount.</strong></li>
 </ol>
 
 {_embed(mode="cost", title="Look up what your procedure should cost", subtitle="Enter a CPT code to see Medicare rates and fair-price benchmarks.")}

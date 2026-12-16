@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("hospital-vs-asc-cost", {
     "title": "Hospital vs Surgery Center Cost Comparison (2026)",
-    "meta_description": "ASCs cost 40–60% less than hospitals for the same procedure. BillKarma found patients saved an average of $4,200 by choosing a surgery center.",
+    "meta_description": "ASCs cost 40–60% less than hospitals for the same procedure.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("hospital-vs-asc-cost", {
         },
     ],
     "body": f"""
-<p class="lead">The same knee arthroscopy costs <strong>$3,100 at a surgery center and $6,500 at a hospital</strong>&mdash;a difference of $3,400 for an identical procedure. <strong>BillKarma analysis found patients who chose an ASC over a hospital for the same procedure saved an average of $4,200.</strong> This guide shows you exactly which procedures offer the biggest savings, why hospitals cost more, and the one hidden trap to avoid before you schedule.</p>
+<p class="lead">The same knee arthroscopy costs <strong>$3,100 at a surgery center and $6,500 at a hospital</strong>&mdash;a difference of $3,400 for an identical procedure. This guide shows you exactly which procedures offer the biggest savings, why hospitals cost more, and the one hidden trap to avoid before you schedule.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

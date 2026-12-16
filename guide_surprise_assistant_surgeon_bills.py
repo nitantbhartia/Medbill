@@ -6,6 +6,7 @@ register("surprise-assistant-surgeon-bills", {
     "title": "Surprise Bills from Assistant Surgeons: Your Rights",
     "meta_description": "Got an unexpected bill from an assistant surgeon you never chose? Learn how modifier 80/82 billing works, your No Surprises Act rights, and how to dispute.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("surprise-assistant-surgeon-bills", {
         },
     ],
     "body": f"""
-<p class="lead">Every year, thousands of patients receive surprise bills from assistant surgeons they never met, never chose, and never consented to. The assistant surgeon — a second physician who helps the primary surgeon during an operation — bills separately, and when they are out-of-network, the charges can be staggering. BillKarma's analysis of surgical bills found that <strong>assistant surgeon charges average $2,000 to $6,000</strong>, with some exceeding $10,000 for complex procedures. The good news: federal law now protects most patients from the worst of these surprise charges.</p>
+<p class="lead">Every year, thousands of patients receive surprise bills from assistant surgeons they never met, never chose, and never consented to. The assistant surgeon — a second physician who helps the primary surgeon during an operation — bills separately, and when they are out-of-network, the charges can be staggering. The good news: federal law now protects most patients from the worst of these surprise charges.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -230,11 +231,8 @@ register("surprise-assistant-surgeon-bills", {
 <h2 id="sources">9. Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule &mdash; Assistant Surgeon Indicators and Reimbursement Rates</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections for Out-of-Network Billing</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American College of Surgeons: Guidelines on Assistant Surgeon Services and Documentation Requirements</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: Surprise Medical Bills &mdash; Prevalence, Cost, and No Surprises Act Impact Analysis</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HHS Office of Inspector General: Billing Patterns for Assistant Surgeon Services in Medicare Fee-for-Service</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS &mdash; Physician Fee Schedule</a></li>
+    <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
 </ul>
 """,
 })

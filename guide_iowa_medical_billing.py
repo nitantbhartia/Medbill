@@ -6,6 +6,7 @@ register("iowa-medical-billing", {
     "title": "Iowa Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "IA Code § 135.71 requires charity care at Iowa hospitals. Learn IHAWP Medicaid, Iowa Consumer Credit Code, 5-year SOL, and how to cut your bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("iowa-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Iowa is home to <strong>over 100 licensed hospitals</strong>, many of them critical access facilities in rural communities. BillKarma&rsquo;s analysis of Iowa hospital billing data found a median markup of <strong>3.6&times; Medicare rates</strong> for self-pay patients &mdash; below the national average, but still significant on a typical bill. Iowa Code &sect;&nbsp;135.71 requires hospitals to offer charity care, Iowa expanded Medicaid through the Iowa Health and Wellness Plan, and the Iowa Consumer Credit Code provides meaningful debt collection protections. Iowa&rsquo;s 5-year statute of limitations on medical debt rounds out a strong set of patient rights.</p>
+<p class="lead">Iowa is home to <strong>over 100 licensed hospitals</strong>, many of them critical access facilities in rural communities. Iowa Code &sect;&nbsp;135.71 requires hospitals to offer charity care, Iowa expanded Medicaid through the Iowa Health and Wellness Plan, and the Iowa Consumer Credit Code provides meaningful debt collection protections. Iowa&rsquo;s 5-year statute of limitations on medical debt rounds out a strong set of patient rights.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -112,7 +113,7 @@ register("iowa-medical-billing", {
 <p>Report NSA violations to <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS</a> at 1-800-985-3059 or file with the <a href="https://iid.iowa.gov/consumers" target="_blank" rel="noopener">Iowa Insurance Division</a>.</p>
 
 <div class="guide-cta-inline">
-    <p><strong>Got a surprise bill in Iowa?</strong> BillKarma identifies No Surprises Act violations and generates a ready-to-mail dispute letter. <a href="/scan">Scan your bill free &mdash; takes under 2 minutes.</a></p>
+    <p><strong>Got a surprise bill in Iowa?</strong> <a href="/scan">Scan your bill free &mdash; takes under 2 minutes.</a></p>
 </div>
 
 <h2 id="statute-of-limitations">4. Statute of limitations on medical debt in Iowa (5 years)</h2>
