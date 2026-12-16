@@ -169,7 +169,7 @@ register("texas-hospital-charity-care", {
 <ul>
     <li><strong>E&M upcoding (Level 5 vs. Level 3):</strong> Request your medical records and the ER physician&rsquo;s note for the visit. Under CPT guidelines, Level 5 requires &ldquo;high medical decision making&rdquo; &mdash; a laceration repair with no complicating factors does not qualify. Submit a written dispute citing the medical documentation.</li>
     <li><strong>Supply charge inflation:</strong> Request the hospital&rsquo;s supply charge schedule (available under CMS price transparency rules). A $45/pair charge for exam gloves is indefensible. Dispute with a written request for reduction to a reasonable cost-plus amount.</li>
-    <li><strong>Out-of-network ER physician balance bill:</strong> Send a written dispute citing the No Surprises Act (42 U.S.C. § 300gg-111). File a complaint with the <a href="https://www.tdi.texas.gov/consumer/cmplaint.html" target="_blank" rel="noopener">Texas Department of Insurance</a> and the CMS No Surprises Help Desk at 1-800-985-3059.</li>
+    <li><strong>Out-of-network ER physician balance bill:</strong> Send a written dispute citing the No Surprises Act (42 U.S.C. § 300gg-111). File a complaint with the <a href="https://www.tdi.texas.gov/consumer/get-help-with-an-insurance-complaint.html" target="_blank" rel="noopener">Texas Department of Insurance</a> and the CMS No Surprises Help Desk at 1-800-985-3059.</li>
 </ul>
 
 <h2 id="collections-rights">5. Your rights before and during collections</h2>
@@ -274,9 +274,8 @@ register("texas-hospital-charity-care", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.dshs.texas.gov/indigent-health-care" target="_blank" rel="noopener">Texas DSHS: Indigent Health Care Act Overview and County Programs</a></li>
-    <li><a href="https://www.tdi.texas.gov/consumer/cmplaint.html" target="_blank" rel="noopener">Texas Department of Insurance: File a Consumer Complaint</a></li>
-    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/section-501r-new-requirements-for-charitable-hospitals" target="_blank" rel="noopener">IRS Section 501(r): Financial Assistance Requirements for Charitable Hospitals</a></li>
+    <li><a href="https://www.tdi.texas.gov/consumer/get-help-with-an-insurance-complaint.html" target="_blank" rel="noopener">Texas Department of Insurance: Get Help With a Complaint</a></li>
+    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Requirements for 501(c)(3) Hospitals, Section 501(r)</a></li>
     <li><a href="https://statutes.capitol.texas.gov/Docs/CP/htm/CP.16.htm" target="_blank" rel="noopener">Texas Civil Practice and Remedies Code § 16.004: Statute of Limitations</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
 </ul>

@@ -118,7 +118,7 @@ register("washington-state-medical-billing-laws", {
     </tbody>
 </table>
 
-<p><em>Note: FPL figures are updated annually each February by HHS. The numbers above reflect the 2026 federal poverty guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
+<p><em>Note: FPL figures are updated annually each February by HHS. The numbers above reflect the 2026 federal poverty guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
 
 <div class="key-takeaway">
     <strong>Washington&rsquo;s charity care income threshold is higher than most states.</strong> Free care at 300% FPL means a single person earning up to $46,950 or a family of four earning up to $96,450 qualifies for a <strong>100% write-off</strong>. Check if you qualify using our <a href="/charity-care">charity care eligibility guide</a>, then look up your hospital&rsquo;s charity care record in our <a href="/hospitals/">hospital directory</a>.
@@ -336,7 +336,7 @@ register("washington-state-medical-billing-laws", {
     <li><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=70.170" target="_blank" rel="noopener">RCW 70.170: Washington Charity Care Act</a></li>
     <li><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=19.86" target="_blank" rel="noopener">RCW 19.86: Washington Consumer Protection Act</a></li>
     <li><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=6.27" target="_blank" rel="noopener">RCW 6.27: Washington Wage Garnishment Exemptions</a></li>
-    <li><a href="https://www.insurance.wa.gov/what-you-need-know-about-balance-billing-protection-act" target="_blank" rel="noopener">WA Office of the Insurance Commissioner: Balance Billing Protection Act</a></li>
+    <li><a href="https://www.insurance.wa.gov/" target="_blank" rel="noopener">Washington Office of the Insurance Commissioner</a></li>
     <li><a href="https://www.insurance.wa.gov/file-complaint-or-check-your-complaint-status" target="_blank" rel="noopener">WA OIC: File a Complaint</a></li>
     <li><a href="https://www.hca.wa.gov/free-or-low-cost-health-care/apple-health-medicaid-coverage" target="_blank" rel="noopener">Washington Health Care Authority: Apple Health (Medicaid)</a></li>
     <li><a href="https://doh.wa.gov/data-and-statistical-reports/healthcare-washington/hospital-and-patient-data/hospital-financial-data" target="_blank" rel="noopener">WA Department of Health: Hospital Financial Data and Charity Care Reports</a></li>

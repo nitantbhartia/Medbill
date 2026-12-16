@@ -217,11 +217,11 @@ register("pet-scan-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/ncd" target="_blank" rel="noopener">CMS National Coverage Determinations: PET Scans (NCD 220.6)</a></li>
+    <li><a href="https://www.cms.gov/medicare-coverage-database/search.aspx" target="_blank" rel="noopener">CMS: Medicare Coverage Database</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Nuclear Medicine</a></li>
     <li><a href="https://www.nccn.org/guidelines/guidelines-detail" target="_blank" rel="noopener">NCCN Clinical Practice Guidelines: Imaging in Oncology</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/prior-authorization-in-medicare-advantage/" target="_blank" rel="noopener">KFF: Prior Authorization in Medicare Advantage</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
+    <li><a href="https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/" target="_blank" rel="noopener">KFF: Medicare Advantage Prior Authorization Determinations in 2024</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
 </ul>
 """,
 })

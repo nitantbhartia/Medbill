@@ -95,7 +95,7 @@ register("colorado-medical-billing-laws", {
     </tbody>
 </table>
 
-<p><em>Note: FPL figures are updated annually each February. The numbers above reflect 2026 HHS guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
+<p><em>Note: FPL figures are updated annually each February. The numbers above reflect 2026 HHS guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
 
 <p>Not sure if you qualify? Check your hospital&rsquo;s charity care policy and markup rate in our <a href="/hospitals/">Colorado hospital directory</a> &mdash; find your Colorado hospital&rsquo;s billing grade and see how their charges compare to Medicare.</p>
 
@@ -199,7 +199,7 @@ register("colorado-medical-billing-laws", {
 <h3>Step 6: File a complaint if the dispute is ignored</h3>
 <p>If the hospital does not respond within 30 days or refuses to correct an error:</p>
 <ul>
-    <li><strong>Facility fee violations or surprise billing:</strong> File a complaint with the <a href="https://doi.colorado.gov/insurance-products/health-insurance/file-a-complaint" target="_blank" rel="noopener">Colorado Division of Insurance</a></li>
+    <li><strong>Facility fee violations or surprise billing:</strong> File a complaint with the <a href="https://doi.colorado.gov/for-consumers/file-a-complaint" target="_blank" rel="noopener">Colorado Division of Insurance</a></li>
     <li><strong>Deceptive billing practices:</strong> File a complaint with the <a href="https://coag.gov/file-complaint/" target="_blank" rel="noopener">Colorado Attorney General</a></li>
     <li><strong>No Surprises Act violations:</strong> File with the <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> (1-800-985-3059)</li>
     <li><strong>HDCP charity care denial:</strong> Contact the <a href="https://hcpf.colorado.gov/" target="_blank" rel="noopener">Colorado HCPF</a> to report the hospital&rsquo;s failure to comply with the HDCP</li>
@@ -297,7 +297,7 @@ register("colorado-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>Does Colorado protect patients from surprise medical bills?</h3>
-        <p>Yes. Colorado&rsquo;s Out-of-Network Consumer Protection Act (2019) prohibits balance billing for emergency services and for non-emergency services at in-network facilities when the patient had no meaningful choice of provider. The federal No Surprises Act provides additional coverage for self-funded employer plans and air ambulance services. If you receive a surprise bill, file a complaint with the <a href="https://doi.colorado.gov/insurance-products/health-insurance/file-a-complaint" target="_blank" rel="noopener">Colorado Division of Insurance</a>.</p>
+        <p>Yes. Colorado&rsquo;s Out-of-Network Consumer Protection Act (2019) prohibits balance billing for emergency services and for non-emergency services at in-network facilities when the patient had no meaningful choice of provider. The federal No Surprises Act provides additional coverage for self-funded employer plans and air ambulance services. If you receive a surprise bill, file a complaint with the <a href="https://doi.colorado.gov/for-consumers/file-a-complaint" target="_blank" rel="noopener">Colorado Division of Insurance</a>.</p>
     </div>
 
     <div class="faq-item">
@@ -311,10 +311,10 @@ register("colorado-medical-billing-laws", {
 <ul class="sources-list">
     <li><a href="https://leg.colorado.gov/bills/hb22-1285" target="_blank" rel="noopener">Colorado HB 22-1285: Facility Fee Transparency and Restrictions</a></li>
     <li><a href="https://hcpf.colorado.gov/hospital-discounted-care" target="_blank" rel="noopener">Colorado HCPF: Hospital Discounted Care Program (HDCP)</a></li>
-    <li><a href="https://doi.colorado.gov/insurance-products/health-insurance/file-a-complaint" target="_blank" rel="noopener">Colorado Division of Insurance: File a Health Insurance Complaint</a></li>
+    <li><a href="https://doi.colorado.gov/for-consumers/file-a-complaint" target="_blank" rel="noopener">Colorado Division of Insurance: File a Complaint</a></li>
     <li><a href="https://coag.gov/file-complaint/" target="_blank" rel="noopener">Colorado Attorney General: File a Consumer Complaint</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
     <li><a href="https://leg.colorado.gov/sites/default/files/2019a_1174_signed.pdf" target="_blank" rel="noopener">Colorado Out-of-Network Consumer Protection Act (HB 19-1174)</a></li>
 </ul>
 """,

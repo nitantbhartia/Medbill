@@ -225,11 +225,11 @@ register("addiction-treatment-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health Parity and Addiction Equity Act</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health and Substance Use Disorder Parity</a></li>
     <li><a href="https://www.samhsa.gov/find-help/national-helpline" target="_blank" rel="noopener">SAMHSA National Helpline: Treatment Referral and Information (1-800-662-4357)</a></li>
     <li><a href="https://www.asam.org/asam-criteria/about" target="_blank" rel="noopener">American Society of Addiction Medicine: The ASAM Criteria</a></li>
-    <li><a href="https://www.cms.gov/marketplace/health-plans/essential-health-benefits" target="_blank" rel="noopener">CMS: Essential Health Benefits &mdash; Mental Health and Substance Use Disorders</a></li>
-    <li><a href="https://www.kff.org/mental-health/issue-brief/mental-health-and-substance-use-coverage-parity/" target="_blank" rel="noopener">KFF: Mental Health and Substance Use Coverage Parity</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/what-marketplace-plans-cover/" target="_blank" rel="noopener">HealthCare.gov: What Marketplace Plans Cover</a></li>
+    <li><a href="https://www.kff.org/mental-health/mental-health-parity-at-a-crossroads/" target="_blank" rel="noopener">KFF: Mental Health Parity at a Crossroads</a></li>
     <li><a href="https://www.federalregister.gov/documents/2024/09/09/2024-19455/requirements-related-to-the-mental-health-parity-and-addiction-equity-act" target="_blank" rel="noopener">Federal Register: 2024 MHPAEA Final Rules</a></li>
 </ul>
 """,

@@ -206,12 +206,10 @@ register("getting-a-medical-second-opinion", {
 
 <ul class="sources-list">
     <li><a href="https://pubmed.ncbi.nlm.nih.gov/28374457/" target="_blank" rel="noopener">Van Such et al. &mdash; Extent of diagnostic agreement among medical referrals (2017)</a></li>
-    <li><a href="https://www.cms.gov/medicare/coverage/surgeries/second-surgical-opinions" target="_blank" rel="noopener">CMS Medicare: Coverage of Second Surgical Opinions</a></li>
+    <li><a href="https://www.cms.gov/medicare-coverage-database/search.aspx" target="_blank" rel="noopener">CMS: Medicare Coverage Database</a></li>
     <li><a href="https://www.cancer.gov/research/nci-role/cancer-centers/find" target="_blank" rel="noopener">NCI: Find an NCI-Designated Cancer Center</a></li>
-    <li><a href="https://www.rarediseases.org/for-patients-and-families/find-an-expert/" target="_blank" rel="noopener">NORD: Rare Disease Specialist Directory</a></li>
-    <li><a href="https://rarediseases.info.nih.gov/about/programs/udp" target="_blank" rel="noopener">NIH: Undiagnosed Diseases Program</a></li>
+    <li><a href="https://www.genome.gov/Current-NHGRI-Clinical-Studies/NIH-Undiagnosed-Diseases-Program" target="_blank" rel="noopener">NIH: Undiagnosed Diseases Program</a></li>
     <li><a href="https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html" target="_blank" rel="noopener">HHS HIPAA: Your Right to Access Medical Records for Second Opinions</a></li>
-    <li><a href="https://www.kff.org/private-insurance/poll-finding/second-opinions-and-medical-decision-making/" target="_blank" rel="noopener">KFF: Patient Survey — Second Opinions and Medical Decision-Making</a></li>
 </ul>
 """,
 })

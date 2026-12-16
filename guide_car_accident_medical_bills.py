@@ -218,10 +218,9 @@ register("car-accident-medical-bills", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.iii.org/article/auto-insurance-basics-personal-injury-protection" target="_blank" rel="noopener">Insurance Information Institute: Personal Injury Protection (PIP)</a></li>
-    <li><a href="https://www.iii.org/article/auto-insurance-basics-medical-payments-coverage" target="_blank" rel="noopener">Insurance Information Institute: Medical Payments Coverage (MedPay)</a></li>
+    <li><a href="https://www.iii.org/article/auto-insurance-basics-understanding-your-coverage" target="_blank" rel="noopener">Insurance Information Institute: Understanding Your Auto Coverage</a></li>
     <li><a href="https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars" target="_blank" rel="noopener">NHTSA: Motor Vehicle Crash and Injury Data</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/surprise-billing-and-the-no-surprises-act/" target="_blank" rel="noopener">KFF: No Surprises Act and Balance Billing</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/no-surprises-act-implementation-what-to-expect-in-2022/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/cobra" target="_blank" rel="noopener">Department of Labor: ERISA Subrogation and Reimbursement Rights</a></li>
 </ul>

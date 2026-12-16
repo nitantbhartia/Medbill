@@ -221,7 +221,7 @@ register("hospital-charity-care-by-state", {
     <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">KFF: Hospital Charity Care&mdash;How It Works and Why It Matters</a></li>
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE: Federal Poverty Level Guidelines 2026</a></li>
     <li><a href="https://apps.irs.gov/app/eos/" target="_blank" rel="noopener">IRS: Tax Exempt Organization Search</a></li>
-    <li><a href="https://www.consumerfinance.gov/consumer-tools/medical-billing/" target="_blank" rel="noopener">CFPB: Medical Billing and Debt Collection Resources</a></li>
+    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-surprise-medical-bill-and-what-should-i-know-about-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB: What Is a Surprise Medical Bill and What Should I Know About the No Surprises Act?</a></li>
 </ul>
 
 </article>""",

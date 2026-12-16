@@ -317,8 +317,7 @@ register("hospital-chargemaster-explained", {
     <li><a href="https://www.aha.org/statistics/fast-facts-us-hospitals" target="_blank" rel="noopener">American Hospital Association (AHA): Fast Facts on U.S. Hospitals &mdash; Hospital industry overview and chargemaster context</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; Requirements, compliance, and enforcement (2021, updated 2026)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html" target="_blank" rel="noopener">RAND &mdash; Prices Paid to Hospitals by Private Health Plans (2022 prices)</a></li>
-    <li><a href="https://www.patientrightsadvocate.org/compliance" target="_blank" rel="noopener">Patient Rights Advocate: Hospital Price Transparency Compliance Report &mdash; Quarterly audit of hospital compliance rates (Q4 2024)</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule and Medicare rate benchmarks</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

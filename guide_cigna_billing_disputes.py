@@ -5,6 +5,7 @@ register("cigna-billing-disputes-guide", {
     "title": "Cigna Billing Disputes: Denials, Medical Necessity Appeals, and EOB Errors",
     "meta_description": "How to dispute Cigna insurance denials using the myCigna portal, appeal medical necessity decisions, resolve EOB errors, and navigate Cigna's behavioral health billing differences.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -157,10 +158,8 @@ register("cigna-billing-disputes-guide", {
 </ul>
 
 <ul class="sources-list">
-    <li><a href="https://www.cigna.com/individuals-families/member-guide/appeals-and-disputes" target="_blank" rel="noopener">Cigna &mdash; Appeals and Disputes</a></li>
-    <li><a href="https://www.cigna.com/legal/coverage-policies" target="_blank" rel="noopener">Cigna &mdash; Medical Coverage Policies</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">Department of Labor &mdash; Mental Health Parity (MHPAEA)</a></li>
-    <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Health-Insurance-Market-Reforms/External-Appeals" target="_blank" rel="noopener">CMS &mdash; ACA External Review Requirements</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health and Substance Use Disorder Parity</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">HealthCare.gov: External Review</a></li>
 </ul>
 </article>""",
 })

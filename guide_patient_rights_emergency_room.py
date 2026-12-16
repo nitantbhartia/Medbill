@@ -371,7 +371,6 @@ register("patient-rights-emergency-room", {
     <li><a href="https://www.cms.gov/regulations-and-guidance/legislation/emtala" target="_blank" rel="noopener">CMS: EMTALA Overview, Enforcement, and Guidance</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Information for Consumers and Providers</a></li>
     <li><a href="https://www.congress.gov/bill/116th-congress/house-bill/133" target="_blank" rel="noopener">Consolidated Appropriations Act, 2021 (No Surprises Act &mdash; Division BB, Title I)</a></li>
-    <li><a href="https://www.cms.gov/Medicare/Provider-Enrollment-and-Certification/SurveyCertificationGenInfo/Downloads/Survey-and-Cert-Letter-07-17.pdf" target="_blank" rel="noopener">CMS Survey &amp; Certification Letter: EMTALA Compliance and Enforcement</a></li>
     <li><a href="https://www.patientadvocate.org/" target="_blank" rel="noopener">Patient Advocate Foundation: Patient Rights and Financial Assistance Resources</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Nonprofit Hospitals</a></li>
 </ul>

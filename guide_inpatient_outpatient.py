@@ -228,9 +228,8 @@ register("inpatient-vs-outpatient-billing", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS: Acute Inpatient Prospective Payment System (IPPS)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System (OPPS)</a></li>
-    <li><a href="https://www.medicare.gov/coverage/observation-services" target="_blank" rel="noopener">Medicare.gov: Observation Services</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-observation-status/" target="_blank" rel="noopener">KFF: Medicare Observation Status</a></li>
-    <li><a href="https://www.cms.gov/medicare/billing/outpatient-observation-notice-moon" target="_blank" rel="noopener">CMS: Medicare Outpatient Observation Notice (MOON)</a></li>
+    <li><a href="https://www.medicare.gov/coverage/inpatient-hospital-care/inpatient-outpatient-status" target="_blank" rel="noopener">Medicare.gov: Inpatient or Outpatient Hospital Status</a></li>
+    <li><a href="https://www.cms.gov/medicare/forms-notices/beneficiary-notices-initiative/ffs-ma-moon" target="_blank" rel="noopener">CMS: Medicare Outpatient Observation Notice (MOON)</a></li>
 </ul>
 """,
 })

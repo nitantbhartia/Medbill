@@ -244,7 +244,6 @@ register("emergency-room-vs-urgent-care-cost", {
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener noreferrer">CMS: No Surprises Act &mdash; Patient Protections</a></li>
     <li><a href="https://www.cms.gov/Regulations-and-Guidance/Legislation/EMTALA" target="_blank" rel="noopener noreferrer">CMS: Emergency Medical Treatment &amp; Labor Act (EMTALA)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (ER E&M codes 99281&ndash;99285)</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/cost-differences-in-freestanding-emergency-departments-vs-hospital-emergency-departments/" target="_blank" rel="noopener noreferrer">KFF: Cost Differences: Freestanding ERs vs. Hospital ERs</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1275-1.html" target="_blank" rel="noopener noreferrer">RAND: Freestanding Emergency Department Cost Analysis</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Emergency Department Utilization and Cost Data</a></li>
 </ul>

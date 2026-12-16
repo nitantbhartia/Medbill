@@ -286,9 +286,6 @@ register("hospital-liens-explained", {
 <ul class="sources-list">
     <li><a href="https://www.americanbar.org/groups/tort_trial_insurance_practice/publications/the_brief/2019-20/spring/hospital-liens-personal-injury-cases/" target="_blank" rel="noopener">American Bar Association &mdash; Hospital Liens in Personal Injury Cases: A State-by-State Overview</a></li>
     <li><a href="https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/HospitalOutpatientPPS" target="_blank" rel="noopener">CMS &mdash; Hospital Outpatient Prospective Payment System Rate Tables (Medicare Benchmarks)</a></li>
-    <li><a href="https://www.naic.org/cipr-topics/topic-hospital-liens.htm" target="_blank" rel="noopener">National Association of Insurance Commissioners &mdash; Hospital Liens and Third-Party Liability Claims</a></li>
-    <li><a href="https://www.ncsl.org/health/hospital-lien-laws-and-medical-debt-protections" target="_blank" rel="noopener">National Conference of State Legislatures &mdash; Hospital Lien Laws and Medical Debt Protections by State</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-pricing-and-the-uninsured/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Hospital Pricing and the Uninsured: Billed Charges vs. Actual Costs</a></li>
 </ul>
 """,
 })

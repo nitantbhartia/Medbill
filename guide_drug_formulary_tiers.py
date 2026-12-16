@@ -136,12 +136,12 @@ register("how-drug-formulary-tiers-work", {
         <tr><td><strong>6 Protected Drug Classes</strong></td><td>Plans must cover &ldquo;all or substantially all&rdquo; drugs in: immunosuppressants, antidepressants, antipsychotics, anticonvulsants, antiretrovirals, antineoplastics</td></tr>
         <tr><td><strong>2 drugs per category minimum</strong></td><td>Most non-protected categories require at least 2 drugs covered per class</td></tr>
         <tr><td><strong>Formulary changes mid-year</strong></td><td>Plans generally cannot remove drugs or increase tiers mid-year for current enrollees (exceptions for safety issues)</td></tr>
-        <tr><td><strong>Coverage Gap (Donut Hole)</strong></td><td>Effectively eliminated for 2026 under the IRA; $2,000 out-of-pocket cap on Part D drug costs per year</td></tr>
+        <tr><td><strong>Coverage Gap (Donut Hole)</strong></td><td>Effectively eliminated for 2026 under the IRA; $2,100 out-of-pocket cap on Part D drug costs per year</td></tr>
         <tr><td><strong>Extra Help (LIS)</strong></td><td>Low-income subsidy reduces Part D cost-sharing to near $0 for qualifying beneficiaries</td></tr>
     </tbody>
 </table>
 
-<p>The Inflation Reduction Act (IRA) capped annual Medicare Part D out-of-pocket drug costs at <strong>$2,000 in 2025</strong>, eliminating the old donut hole coverage gap. If you take expensive specialty drugs under Medicare, your annual out-of-pocket cost is now capped regardless of tier placement.</p>
+<p>The Inflation Reduction Act (IRA) capped annual Medicare Part D out-of-pocket drug costs at $2,000 in 2025 ($2,100 in 2026 and $2,400 in 2027), eliminating the old donut hole coverage gap. If you take expensive specialty drugs under Medicare, your annual out-of-pocket cost is now capped regardless of tier placement.</p>
 
 <h2 id="manufacturer-assistance">6. Manufacturer copay cards and accumulator programs</h2>
 
@@ -221,7 +221,7 @@ register("how-drug-formulary-tiers-work", {
 
     <div class="faq-item">
         <h3>Does Medicare Part D have formulary tiers?</h3>
-        <p>Yes. Medicare Part D uses a similar 5-tier structure but has special protections: plans must cover all or substantially all drugs in six protected classes (including antidepressants, anticonvulsants, and antiretrovirals). The IRA also capped annual Part D out-of-pocket costs at $2,000.</p>
+        <p>Yes. Medicare Part D uses a similar 5-tier structure but has special protections: plans must cover all or substantially all drugs in six protected classes (including antidepressants, anticonvulsants, and antiretrovirals). The IRA also capped annual Part D out-of-pocket costs at $2,100 for 2026.</p>
     </div>
 </div>
 

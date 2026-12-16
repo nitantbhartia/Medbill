@@ -249,10 +249,10 @@ register("ohio-hospital-billing-rights", {
 
 <ul class="sources-list">
     <li><a href="https://codes.ohio.gov/ohio-revised-code/section-3702.30" target="_blank" rel="noopener">Ohio Revised Code &sect; 3702.30 &mdash; Patients&rsquo; Bill of Rights, Ohio Legislature</a></li>
-    <li><a href="https://www.ohioattorneygeneral.gov/Business/Services-for-Business/Charitable-Law-Section/Charitable-Hospitals" target="_blank" rel="noopener">Ohio Attorney General &mdash; Charitable Hospitals and Charity Care Enforcement</a></li>
+    <li><a href="https://charitable.ohioago.gov/" target="_blank" rel="noopener">Ohio Attorney General: Charitable Ohio</a></li>
     <li><a href="https://codes.ohio.gov/ohio-revised-code/section-2305.07" target="_blank" rel="noopener">ORC &sect; 2305.07 &mdash; Ohio Statute of Limitations for Open Accounts</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections for Patients</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Medical Debt Resources and Consumer Protections</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

@@ -5,6 +5,7 @@ register("kaiser-permanente-billing-disputes", {
     "title": "Kaiser Permanente Billing Disputes: How to Fight Charges and Denials",
     "meta_description": "How to dispute Kaiser Permanente billing denials and charges when Kaiser is both your insurer and provider—including California's IMR process and other states' external review options.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -171,10 +172,9 @@ register("kaiser-permanente-billing-disputes", {
 </ul>
 
 <ul class="sources-list">
-    <li><a href="https://healthy.kaiserpermanente.org/health-wellness/legal-notices/appeals-grievances" target="_blank" rel="noopener">Kaiser Permanente &mdash; Grievances and Appeals</a></li>
-    <li><a href="https://www.dmhc.ca.gov/complaints-help/file-an-imr.aspx" target="_blank" rel="noopener">California DMHC &mdash; File an Independent Medical Review</a></li>
+    <li><a href="https://www.dmhc.ca.gov/FileaComplaint.aspx" target="_blank" rel="noopener">California DMHC: How to File a Complaint</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa" target="_blank" rel="noopener">Department of Labor &mdash; EBSA (ERISA Plans)</a></li>
-    <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Health-Insurance-Market-Reforms/External-Appeals" target="_blank" rel="noopener">CMS &mdash; ACA External Review Requirements</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">HealthCare.gov: External Review</a></li>
 </ul>
 </article>""",
 })

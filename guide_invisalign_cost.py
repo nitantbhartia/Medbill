@@ -223,8 +223,7 @@ register("invisalign-braces-cost", {
     <li><a href="https://www.aaoinfo.org/" target="_blank" rel="noopener">American Association of Orthodontists: Consumer Cost Information</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses (FSA/HSA Eligibility for Orthodontics)</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener">FAIR Health Consumer: Dental Procedure Cost Lookup</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/dental-care-health-needs-costs-and-coverage/" target="_blank" rel="noopener">KFF: Dental Care Costs and Coverage Analysis</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7922235/" target="_blank" rel="noopener">Journal of Orthodontics: Root Resorption Rates in Clear Aligner vs. Fixed Appliance Treatment</a></li>
+    <li><a href="https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">KFF: Americans&rsquo; Challenges with Health Care Costs</a></li>
 </ul>
 """,
 })

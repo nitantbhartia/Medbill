@@ -6,7 +6,7 @@ register("iv-infusion-charges-er-bill", {
     "title": "IV Charges on an ER Bill: Hydration, Push and Infusion Codes",
     "meta_description": "IV charges on an ER bill use codes 96360 to 96376. Learn what hydration, push and infusion codes mean, Medicare’s time rules, and how to spot errors.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -221,7 +221,6 @@ register("iv-infusion-charges-er-bill", {
     <li><a href="https://www.cms.gov/medicare-coverage-database/view/article.aspx?articleId=53778" target="_blank" rel="noopener">Palmetto GBA (CMS Medicare Coverage Database) &mdash; Billing and Coding: Infusion, Injection and Hydration Services (A53778)</a></li>
     <li><a href="https://med.noridianmedicare.com/web/jea/topics/drugs-biologicals-injections/hydration" target="_blank" rel="noopener">Noridian Medicare JE Part A &mdash; Hydration</a></li>
     <li><a href="https://med.noridianmedicare.com/web/jeb/topics/drugs-biologicals-injections/chemotherapy-and-nonchemotherapy-bundling-and-unbundling-of-services-and-supplies" target="_blank" rel="noopener">Noridian Medicare JE Part B &mdash; Chemotherapy and Nonchemotherapy: Bundling and Unbundling of Services and Supplies</a></li>
-    <li><a href="https://www.cms.gov/Outreach-and-Education/MLN/WBT/MLN7388180-MLN-WBT-1450/1450/lesson05/13/index.html" target="_blank" rel="noopener">CMS MLN &mdash; Medicare Billing: CMS-1450 and 837I, Revenue Codes</a></li>
     <li><a href="https://www.hca.wa.gov/assets/billers-and-providers/hca-rev-grid-20250103.pdf" target="_blank" rel="noopener">Washington State Health Care Authority &mdash; Revenue Code Grid (UB-04 revenue code descriptions)</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/guidance/transmittals/2017downloads/r237bp.pdf" target="_blank" rel="noopener">CMS &mdash; Transmittal 237, Pub. 100-02 (HCPCS J7030 descriptor)</a></li>
     <li><a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.524" target="_blank" rel="noopener">eCFR &mdash; 45 CFR 164.524, Access of individuals to protected health information</a></li>

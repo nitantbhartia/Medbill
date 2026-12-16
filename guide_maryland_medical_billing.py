@@ -122,19 +122,19 @@ register("maryland-medical-billing-laws", {
     </tbody>
 </table>
 
-<p><em>FPL figures based on 2026 HHS poverty guidelines. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
+<p><em>FPL figures based on 2026 HHS poverty guidelines. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
 
 <p>To apply, contact the hospital&rsquo;s patient financial services department and request the financial assistance application. Bring proof of income (recent pay stubs, most recent tax return), household size documentation, and any evidence of financial hardship. For more details on the application process, see our <a href="/charity-care">complete charity care guide</a>.</p>
 
 <h2 id="surprise-billing">4. Maryland surprise billing protections</h2>
 
-<p>Maryland enacted HB 1122 (updated in 2021) to protect patients from surprise out-of-network bills. Combined with the HSCRC rate-setting system, Maryland patients have some of the strongest surprise billing protections in the nation:</p>
+<p>Maryland patients are protected by state insurance law, the federal No Surprises Act and the state&rsquo;s hospital rate-setting system:</p>
 
 <ul>
-    <li><strong>Emergency services:</strong> Out-of-network providers rendering emergency care at Maryland hospitals cannot balance bill the patient. The patient pays only in-network cost-sharing amounts, and the insurer pays the provider based on the HSCRC-approved rate.</li>
-    <li><strong>Non-emergency at in-network facilities:</strong> If you receive care from an out-of-network provider at an in-network hospital (such as an out-of-network anesthesiologist or assistant surgeon), the provider cannot balance bill you without providing advance written notice and obtaining your informed consent. The notice must be provided at least 72 hours before a scheduled procedure.</li>
-    <li><strong>HSCRC rate as floor:</strong> Because all hospital charges in Maryland are HSCRC-regulated, the dispute over &ldquo;reasonable charges&rdquo; that plagues surprise billing in other states is largely eliminated. The HSCRC rate <em>is</em> the rate &mdash; there is no ambiguity about what a hospital service should cost.</li>
-    <li><strong>Federal No Surprises Act:</strong> The federal NSA applies in addition to Maryland law, covering self-funded employer plans (ERISA plans) not subject to state insurance regulation.</li>
+    <li><strong>On-call and hospital-based physicians:</strong> <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=14-205.2&enactments=false" target="_blank" rel="noopener">Insurance Article &sect; 14-205.2</a> says doctors who accept assignment of benefits cannot collect from you money that your insurer owes for covered services.</li>
+    <li><strong>HMO members:</strong> <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=19-710&enactments=false" target="_blank" rel="noopener">Health-General Article &sect; 19-710(p)</a> says you are generally not liable to a provider for covered services.</li>
+    <li><strong>Federal No Surprises Act:</strong> For emergency care, and for most out-of-network care at in-network facilities, you owe only in-network cost-sharing. This includes self-funded employer plans. Anesthesiologists, radiologists and other ancillary providers cannot ask you to waive it.</li>
+    <li><strong>Hospital rates:</strong> The HSCRC sets hospital charges in Maryland, so a hospital cannot bill its own list price. Separate doctor bills are not covered by those rates.</li>
 </ul>
 
 <p>The combination of HSCRC rate-setting and surprise billing protections means Maryland has significantly lower surprise billing risk than other states. In states without rate regulation, a single out-of-network ER visit can produce a bill 5&times;&ndash;10&times; the in-network rate. In Maryland, the rate is the rate regardless of network status for hospital services.</p>
@@ -299,11 +299,11 @@ register("maryland-medical-billing-laws", {
     <li><a href="https://hscrc.maryland.gov" target="_blank" rel="noopener">Maryland Health Services Cost Review Commission (HSCRC): Official Site and Rate Schedules</a></li>
     <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=19-201" target="_blank" rel="noopener">Maryland Health-General Article &sect; 19-201 et seq.: HSCRC Enabling Statute</a></li>
     <li><a href="https://dsd.maryland.gov/Pages/COMARSearch.aspx" target="_blank" rel="noopener">COMAR 10.37.10: Hospital Financial Assistance Regulations</a></li>
-    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1122" target="_blank" rel="noopener">Maryland HB 1122: Surprise Billing Protections</a></li>
+    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=14-205.2&enactments=false" target="_blank" rel="noopener">Md. Code, Insurance § 14-205.2: On-call and hospital-based physicians</a></li>
     <li><a href="https://insurance.maryland.gov" target="_blank" rel="noopener">Maryland Insurance Administration: Consumer Complaints and External Review</a></li>
     <li><a href="https://www.marylandattorneygeneral.gov/Pages/CPD/" target="_blank" rel="noopener">Maryland Attorney General: Consumer Protection Division</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Federal Patient Rights</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

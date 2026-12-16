@@ -304,7 +304,7 @@ register("why-you-owe-after-insurance-paid", {
 <p>If the provider insists the bill is correct but it doesn&rsquo;t match the EOB, escalate to your insurance company. Ask the insurer to send a corrected EOB or contact the provider directly to resolve the discrepancy.</p>
 
 <h3>Step 5: File a formal dispute or complaint</h3>
-<p>If neither the provider nor the insurer resolves it, file a written dispute. For No Surprises Act violations, file with CMS. For other billing errors, contact your <a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">state insurance commissioner</a>. For persistent issues, consider contacting a <a href="/guides/medical-billing-advocate/">medical billing advocate</a>.</p>
+<p>If neither the provider nor the insurer resolves it, file a written dispute. For No Surprises Act violations, file with CMS. For other billing errors, contact your <a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">state insurance commissioner</a>. For persistent issues, consider contacting a <a href="/guides/medical-billing-advocate/">medical billing advocate</a>.</p>
 
 <div class="key-takeaway">
     <strong>Document everything.</strong> Keep a log of every call (date, time, representative name, reference number, what was said). Written disputes carry more weight than phone calls &mdash; follow up every call with an email or letter summarizing what was agreed.
@@ -397,10 +397,10 @@ register("why-you-owe-after-insurance-paid", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey (2023)</a></li>
-    <li><a href="https://www.cms.gov/cciio/resources/data-resources/marketplace-puf" target="_blank" rel="noopener">CMS: 2026 ACA Out-of-Pocket Maximum Limits</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov: Out-of-Pocket Maximum/Limit</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">KFF: Claims Denials and Appeals in ACA Marketplace Plans</a></li>
-    <li><a href="https://www.healthcare.gov/health-care-law-protections/appeals/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Decision</a></li>
-    <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal an Insurance Company Decision</a></li>
+    <li><a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC: State Insurance Departments</a></li>
 </ul>
 """,
 })

@@ -267,10 +267,10 @@ register("understanding-explanation-of-benefits", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.healthcare.gov/health-care-law-protections/appeals/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Decision</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal an Insurance Company Decision</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Act &mdash; CMS</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">KFF: Claims Denials and Appeals Data</a></li>
-    <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
+    <li><a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC: State Insurance Departments</a></li>
 </ul>
 """,
 })

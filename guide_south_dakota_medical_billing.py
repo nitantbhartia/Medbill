@@ -178,7 +178,7 @@ register("south-dakota-medical-billing", {
     <li>The SOL clock typically starts on the date of service or the date of last payment, whichever is later.</li>
     <li>Making any partial payment or acknowledging the debt in writing can restart the 6-year period.</li>
     <li>After the SOL expires, collectors can still contact you &mdash; they simply cannot win a court judgment.</li>
-    <li>Medical debt under $500 cannot be reported to credit bureaus under new CFPB rules effective 2025.</li>
+    <li>The three credit bureaus do not report medical collections under $500. This is their own policy, not a federal rule.</li>
 </ul>
 
 <h2 id="case-studies">8. Case studies</h2>
@@ -224,11 +224,11 @@ register("south-dakota-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://dss.sd.gov/medicaid/" target="_blank" rel="noopener">South Dakota Department of Social Services: Medicaid</a></li>
     <li><a href="https://sdlegislature.gov/Statutes/15-2-13" target="_blank" rel="noopener">SDCL §15-2-13: Statute of Limitations on Written Contracts (6 years)</a></li>
-    <li><a href="https://dss.sd.gov/medicaid/generalinfo.aspx" target="_blank" rel="noopener">SD Dept. of Social Services: Medicaid Expansion Information</a></li>
-    <li><a href="https://dlr.sd.gov/insurance/consumers/health_insurance.aspx" target="_blank" rel="noopener">SD Division of Insurance: Health Insurance Consumer Resources</a></li>
+    <li><a href="https://dlr.sd.gov/insurance/consumers.aspx" target="_blank" rel="noopener">South Dakota Division of Insurance: Consumer Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act (Federal Surprise Billing Protections)</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
 </ul>
 """,

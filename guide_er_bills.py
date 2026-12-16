@@ -263,7 +263,7 @@ register("why-emergency-room-bills-are-so-high", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/legislation/emtala" target="_blank" rel="noopener">CMS: EMTALA (Emergency Medical Treatment and Labor Act)</a></li>
-    <li><a href="https://www.acep.org/patient-care/policy-statements/emergency-department-facility-fees" target="_blank" rel="noopener">ACEP: Emergency Department Coding Guidelines</a></li>
+    <li><a href="https://www.acep.org/administration/reimbursement/ed-facility-level-coding-guidelines" target="_blank" rel="noopener">ACEP: ED Facility Level Coding Guidelines</a></li>
 </ul>
 """,
 })

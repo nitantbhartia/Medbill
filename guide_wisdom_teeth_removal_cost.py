@@ -216,11 +216,11 @@ register("wisdom-teeth-removal-cost", {
 
 <ul class="sources-list">
     <li><a href="https://www.ada.org/publications/cdt" target="_blank" rel="noopener">American Dental Association: Current Dental Terminology (CDT) Code Reference</a></li>
-    <li><a href="https://www.aaoms.org/conditions-and-treatments/wisdom-teeth" target="_blank" rel="noopener">American Association of Oral and Maxillofacial Surgeons: Wisdom Teeth Information</a></li>
+    <li><a href="https://myoms.org/what-we-do/wisdom-teeth-management/" target="_blank" rel="noopener">AAOMS: Wisdom Teeth Management</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener">FAIR Health Consumer: Dental Procedure Cost Lookup</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses (FSA/HSA Eligibility)</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/dental-care-health-needs-costs-and-coverage/" target="_blank" rel="noopener">KFF: Dental Care Health Needs, Costs, and Coverage</a></li>
-    <li><a href="https://www.cms.gov/files/document/dental-coverage-overview.pdf" target="_blank" rel="noopener">CMS: Dental and Medical Coverage Coordination Overview</a></li>
+    <li><a href="https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">KFF: Americans&rsquo; Challenges with Health Care Costs</a></li>
+    <li><a href="https://www.cms.gov/medicare/coverage/dental" target="_blank" rel="noopener">CMS: Medicare Dental Coverage</a></li>
 </ul>
 """,
 })

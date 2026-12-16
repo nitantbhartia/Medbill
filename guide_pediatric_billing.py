@@ -263,11 +263,10 @@ register("pediatric-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicaid.gov/chip/index.html" target="_blank" rel="noopener">CMS: Children&rsquo;s Health Insurance Program (CHIP) Overview</a></li>
-    <li><a href="https://www.childrenshospitals.org/issues-and-advocacy/graduate-medical-education/fact-sheets/childrens-hospitals-graduate-medical-education-fact-sheet" target="_blank" rel="noopener">Children&rsquo;s Hospital Association: Fact Sheet on Children&rsquo;s Hospital Financing</a></li>
-    <li><a href="https://www.kff.org/medicaid/fact-sheet/medicaid-and-chip-coverage-for-children/" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility and Enrollment Data</a></li>
+    <li><a href="https://www.medicaid.gov/chip" target="_blank" rel="noopener">Medicaid.gov: Children&rsquo;s Health Insurance Program (CHIP)</a></li>
+    <li><a href="https://www.kff.org/medicaid/medicaid-and-chip-eligibility-enrollment-and-renewal-policies-as-states-prepare-for-major-medicaid-policy-changes/" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility, Enrollment, and Renewal Policies</a></li>
     <li><a href="https://www.healthcare.gov/preventive-care-children/" target="_blank" rel="noopener">Healthcare.gov: Preventive Care Benefits for Children</a></li>
-    <li><a href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-hospital-inpatient-prospective-payment-system" target="_blank" rel="noopener">CMS: Hospital Inpatient Prospective Payment System (NICU DRG Rates)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS: Acute Inpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

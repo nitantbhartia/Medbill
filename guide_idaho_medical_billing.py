@@ -218,11 +218,11 @@ register("idaho-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://legislature.idaho.gov/statutesrules/idstat/title5/t5ch2/sect5-216/" target="_blank" rel="noopener">Idaho Code §5-216: Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://healthandwelfare.idaho.gov/services-programs/medicaid" target="_blank" rel="noopener">Idaho IDHW: Medicaid Program &mdash; Including Expansion Information</a></li>
+    <li><a href="https://healthandwelfare.idaho.gov/services-programs/medicaid-health" target="_blank" rel="noopener">Idaho Department of Health and Welfare: Medicaid and Health</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Federal Surprise Billing Protections</a></li>
     <li><a href="https://doi.idaho.gov/consumers/health-insurance/" target="_blank" rel="noopener">Idaho Department of Insurance: Health Insurance Consumer Assistance</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
 </ul>
 """,
 })

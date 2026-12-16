@@ -16,7 +16,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
         },
         {
             "q": "Will a medical bill in collections hurt my credit score?",
-            "a": "Less than it used to. Under CFPB rules effective January 2025, medical debt under $500 cannot appear on credit reports at all. Medical debt between $500 and any amount must be at least one year old before it can be reported. Many major credit bureaus (Equifax, Experian, TransUnion) had already voluntarily stopped reporting paid medical collections as of 2023. A medical collection can still hurt your score, but the damage is lower than it was under older FICO models.",
+            "a": "Less than it used to. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old. Unpaid medical debt over $500 can still appear after a year, unless your state bans it. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025.",
         },
         {
             "q": "Can I still negotiate after a bill goes to collections?",
@@ -39,7 +39,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
     <ol>
         <li><a href="#timeline">The full medical billing timeline</a></li>
         <li><a href="#nonprofit-rules">ACA and IRS 501(r) rules for nonprofit hospitals</a></li>
-        <li><a href="#cfpb-rules">New CFPB credit reporting rules (2025)</a></li>
+        <li><a href="#cfpb-rules">Credit reporting rules for medical debt</a></li>
         <li><a href="#internal-vs-third-party">Internal collections vs. third-party debt collectors</a></li>
         <li><a href="#collections-notice">What to do if you receive a collections notice</a></li>
         <li><a href="#negotiate-early">How to negotiate before 90 days</a></li>
@@ -63,7 +63,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
         <tr><td><strong>Day 60–90</strong></td><td>Second billing notice (reminder). Account may be flagged as "overdue" internally.</td><td>Call billing. Ask about financial assistance, payment plans, or self-pay discounts.</td></tr>
         <tr><td><strong>Day 90–120</strong></td><td>Final notice before escalation. Some hospitals transfer to internal collections team. Nonprofit hospitals begin their 120-day IRS clock.</td><td>Last best window to negotiate directly with hospital billing.</td></tr>
         <tr><td><strong>Day 120–180</strong></td><td>Nonprofit hospitals have met IRS minimum. Many hospitals refer accounts to third-party collection agencies at this stage.</td><td>If contacted by a collector, send a debt validation letter within 30 days.</td></tr>
-        <tr><td><strong>Day 180+</strong></td><td>Account sold to or assigned to third-party collector. Potential credit bureau reporting (subject to CFPB rules).</td><td>Negotiate settlement. Get agreement in writing before paying anything.</td></tr>
+        <tr><td><strong>Day 180+</strong></td><td>Account sold to or assigned to third-party collector. Potential credit bureau reporting (after one year, if over $500).</td><td>Negotiate settlement. Get agreement in writing before paying anything.</td></tr>
     </tbody>
 </table>
 
@@ -85,9 +85,9 @@ register("how-long-before-medical-bill-goes-to-collections", {
 
 <p>If you believe a nonprofit hospital violated any of these rules, you can file a complaint with the IRS (Form 13909) or your state attorney general's charitable trust division. Violations can affect the hospital's tax-exempt status.</p>
 
-<h2 id="cfpb-rules">3. New CFPB credit reporting rules (2025)</h2>
+<h2 id="cfpb-rules">3. Credit reporting rules for medical debt</h2>
 
-<p>The Consumer Financial Protection Bureau issued a final rule effective January 2025 that significantly changed how medical debt appears on credit reports:</p>
+<p>These limits come from the credit bureaus&rsquo; own policies, not from federal law. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
 <table>
     <thead>
@@ -158,17 +158,17 @@ register("how-long-before-medical-bill-goes-to-collections", {
 
 <h2 id="credit-report">7. How long medical debt stays on your credit report</h2>
 
-<p>Even after the new CFPB rules, medical debt that does appear on your credit report follows specific timelines:</p>
+<p>Medical debt that does appear on your credit report follows specific timelines:</p>
 
 <ul>
     <li><strong>7 years</strong> — maximum time any collection account (including medical) can remain on your credit report under the Fair Credit Reporting Act (FCRA), starting from the date of first delinquency</li>
-    <li><strong>Under $500</strong> — cannot appear on credit reports at all under the 2025 CFPB rule</li>
+    <li><strong>Under $500</strong> — not reported under the credit bureaus&rsquo; own policy</li>
     <li><strong>Paid in full</strong> — the three major bureaus voluntarily remove paid medical collections immediately</li>
     <li><strong>Settled</strong> — settled accounts (paid for less than the full amount) may remain for up to 7 years but are weighted less in newer scoring models</li>
     <li><strong>Disputed</strong> — accounts under dispute must be marked as such and are often excluded from scoring calculations during the dispute period</li>
 </ul>
 
-<p>If you see a medical collection on your credit report that should not be there under the new rules — for example, a collection under $500 or a paid collection — you can dispute it directly with the credit bureau online, by mail, or by phone. The bureau has 30 days to investigate and remove inaccurate items.</p>
+<p>If you see a medical collection on your credit report that should not be there under these policies — for example, a collection under $500 or a paid collection — you can dispute it directly with the credit bureau online, by mail, or by phone. The bureau has 30 days to investigate and remove inaccurate items.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -180,7 +180,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
 
     <div class="faq-item">
         <h3>Will a medical bill in collections hurt my credit?</h3>
-        <p>Less than before. Under CFPB rules effective January 2025, medical debt under $500 cannot appear on credit reports. Medical debt must be at least one year old before reporting. Paid medical collections are removed by all three major bureaus. If a medical collection does appear, it has less weight in newer scoring models like FICO 10 and VantageScore 4.0.</p>
+        <p>Less than before. <a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">The three credit bureaus choose not to report</a> paid medical collections, medical collections under $500, or unpaid ones less than a year old. Unpaid medical debt over $500 can still appear after a year, unless your state bans it. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
     </div>
 
     <div class="faq-item">
@@ -190,7 +190,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
 
     <div class="faq-item">
         <h3>What happens if I ignore a medical collections notice?</h3>
-        <p>The collector can continue contacting you, report the debt to credit bureaus (subject to CFPB rules), and in some states file a lawsuit to obtain a judgment. A judgment can lead to wage garnishment or bank levies depending on your state's laws. Ignoring it does not make it go away — respond with a debt validation request within 30 days.</p>
+        <p>The collector can continue contacting you, report the debt to credit bureaus (after one year, if over $500), and in some states file a lawsuit to obtain a judgment. A judgment can lead to wage garnishment or bank levies depending on your state's laws. Ignoring it does not make it go away — respond with a debt validation request within 30 days.</p>
     </div>
 
     <div class="faq-item">
@@ -203,11 +203,11 @@ register("how-long-before-medical-bill-goes-to-collections", {
 
 <ul class="sources-list">
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Requirements Including Extraordinary Collection Actions</a></li>
-    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information/" target="_blank" rel="noopener">CFPB Final Rule: Medical Debt Credit Reporting Prohibition (2025)</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
     <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act-text" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (FDCPA)</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt-in-the-united-states/" target="_blank" rel="noopener">KFF: The Burden of Medical Debt in the United States</a></li>
     <li><a href="https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/" target="_blank" rel="noopener">CFPB: Credit Reports and Scores — Medical Debt</a></li>
-    <li><a href="https://www.cms.gov/files/document/501r-final-regulations-summary.pdf" target="_blank" rel="noopener">CMS Summary of IRS 501(r) Final Regulations for Tax-Exempt Hospitals</a></li>
+    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Requirements for 501(c)(3) Hospitals, Section 501(r)</a></li>
 </ul>
 """,
 })

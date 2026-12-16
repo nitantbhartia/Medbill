@@ -6,6 +6,7 @@ register("federal-poverty-level-medical-bills-2026", {
     "title": "Federal Poverty Level (FPL) and Medical Bills: What the Thresholds Mean for You",
     "meta_description": "2026 FPL income tables by family size. See how 100%, 138%, 200%, 250%, and 400% FPL thresholds affect Medicaid, ACA subsidies, and hospital charity care eligibility.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -19,7 +20,7 @@ register("federal-poverty-level-medical-bills-2026", {
         },
         {
             "q": "How does FPL affect ACA marketplace subsidies?",
-            "a": "Premium tax credits (subsidies) for ACA marketplace health insurance are available to households earning between 100% and 400% FPL. Enhanced subsidies introduced by the American Rescue Plan Act of 2021 (extended through 2025) cap premiums at a percentage of income for all subsidy-eligible enrollees and provide additional savings for people below 150% FPL. Cost-sharing reductions (lower deductibles and copays on Silver plans) are available for people at 100&ndash;250% FPL.",
+            "a": "Premium tax credits (subsidies) for ACA marketplace health insurance are available to households earning between 100% and 400% FPL. Extra subsidies that also helped people above 400% FPL ended on December 31, 2025. Cost-sharing reductions (lower deductibles and copays on Silver plans) are available for people at 100&ndash;250% FPL.",
         },
         {
             "q": "How does the FPL affect hospital charity care?",
@@ -181,7 +182,7 @@ register("federal-poverty-level-medical-bills-2026", {
 <p>The upper limit for cost-sharing reductions on ACA marketplace plans. Above this income, you can still get premium subsidies but won&rsquo;t qualify for reduced deductibles and copays within the plan. Some hospitals use 250% FPL as an intermediate charity care tier.</p>
 
 <h3>400% FPL</h3>
-<p>Historically the upper limit for ACA premium tax credits (the &ldquo;subsidy cliff&rdquo;), though enhanced subsidies have extended eligibility beyond 400% FPL through 2025. This is also the typical upper boundary for hospital financial assistance programs&mdash;above this level, most hospitals offer no income-based discount, though the self-pay rate may still apply.</p>
+<p>The upper limit for ACA premium tax credits (the &ldquo;subsidy cliff&rdquo;). It was lifted from 2021 through 2025 and returned in 2026. This is also the typical upper boundary for hospital financial assistance programs&mdash;above this level, most hospitals offer no income-based discount, though the self-pay rate may still apply.</p>
 
 <h2 id="medicaid">138% FPL: Medicaid eligibility</h2>
 

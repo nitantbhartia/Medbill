@@ -303,9 +303,9 @@ register("fdcpa-rights-medical-debt-collectors", {
     <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act — Full Text (15 U.S.C. § 1692)</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F — Debt Collection Practices Final Rule (2021)</a></li>
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/consumer-response-annual-report-2024/" target="_blank" rel="noopener">CFPB: Consumer Response Annual Report — Debt Collection Complaints</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Financial Protection</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.nclc.org/issue/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection Resources</a></li>
+    <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>
 </ul>
 """,
 })

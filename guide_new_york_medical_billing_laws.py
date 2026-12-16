@@ -85,7 +85,7 @@ register("new-york-medical-billing-laws", {
     </tbody>
 </table>
 
-<p><em>FPL figures based on 2026 HHS poverty guidelines. Verify current thresholds before applying at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
+<p><em>FPL figures based on 2026 HHS poverty guidelines. Verify current thresholds before applying at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
 
 <p>The sliding scale between 250% and 400% FPL is determined by the hospital and must be disclosed in its financial assistance policy. Most New York hospitals use a formula based on the bill size as a percentage of annual income &mdash; for example, charging no more than 10% of annual income for patients at 300% FPL. If your bill exceeds 10% of your annual income and you earn under 400% FPL, press the billing department for the full sliding-scale calculation.</p>
 
@@ -102,7 +102,7 @@ register("new-york-medical-billing-laws", {
     <li><strong>Out-of-network emergency providers:</strong> Cannot balance bill. Patient pays in-network cost-sharing amounts only, and the insurer must pay the out-of-network provider independently.</li>
     <li><strong>Out-of-network providers at in-network facilities:</strong> Cannot balance bill without written consent provided <em>before</em> the service with a 72-hour advance notice requirement for scheduled procedures.</li>
     <li><strong>Independent dispute resolution:</strong> New York has its own IDR process through the DFS for resolving out-of-network payment disputes between providers and insurers.</li>
-    <li><strong>Enforcement:</strong> The New York Department of Financial Services (DFS) enforces balance billing violations for state-regulated plans. File complaints at <a href="https://www.dfs.ny.gov/consumers/health_insurance/surprise_bills" target="_blank" rel="noopener">dfs.ny.gov</a>.</li>
+    <li><strong>Enforcement:</strong> The New York Department of Financial Services (DFS) enforces balance billing violations for state-regulated plans. File complaints at <a href="https://www.dfs.ny.gov/consumers/health_insurance/surprise_medical_bills" target="_blank" rel="noopener">dfs.ny.gov/consumers/health_insurance/surprise_medical_bills</a>.</li>
 </ul>
 
 <table>
@@ -255,7 +255,7 @@ register("new-york-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>How does New York&rsquo;s balance billing law protect me?</h3>
-        <p>NY Insurance Law Article 49 bans balance billing entirely for in-network providers and prohibits surprise out-of-network bills at in-network facilities without advance written consent. The NY DFS enforces this law for state-regulated plans. File a complaint at <a href="https://www.dfs.ny.gov/consumers/health_insurance/surprise_bills" target="_blank" rel="noopener">dfs.ny.gov</a>. For self-funded employer plans, the federal No Surprises Act applies through CMS.</p>
+        <p>NY Insurance Law Article 49 bans balance billing entirely for in-network providers and prohibits surprise out-of-network bills at in-network facilities without advance written consent. The NY DFS enforces this law for state-regulated plans. File a complaint at <a href="https://www.dfs.ny.gov/consumers/health_insurance/surprise_medical_bills" target="_blank" rel="noopener">dfs.ny.gov/consumers/health_insurance/surprise_medical_bills</a>. For self-funded employer plans, the federal No Surprises Act applies through CMS.</p>
     </div>
 
     <div class="faq-item">
@@ -268,10 +268,10 @@ register("new-york-medical-billing-laws", {
 
 <ul class="sources-list">
     <li><a href="https://www.nysenate.gov/legislation/laws/PBH/2807-k" target="_blank" rel="noopener">New York Public Health Law &sect; 2807-k: Hospital Financial Hardship Assistance</a></li>
-    <li><a href="https://www.dfs.ny.gov/consumers/health_insurance/surprise_bills" target="_blank" rel="noopener">New York DFS: Surprise Medical Bills &mdash; Consumer Rights and Complaint Filing</a></li>
+    <li><a href="https://www.dfs.ny.gov/consumers/health_insurance/surprise_medical_bills" target="_blank" rel="noopener">New York DFS: Surprise Medical Bills</a></li>
     <li><a href="https://www.health.ny.gov/health_care/medicaid/" target="_blank" rel="noopener">New York DOH: Medicaid and Health Coverage Assistance</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Federal Patient Rights</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

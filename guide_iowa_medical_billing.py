@@ -16,7 +16,7 @@ register("iowa-medical-billing", {
         },
         {
             "q": "Does Iowa have Medicaid expansion?",
-            "a": "Yes. Iowa expanded Medicaid under the ACA through its Iowa Health and Wellness Plan (IHAWP), covering adults earning up to 138% of the Federal Poverty Level — approximately $20,783 for a single person in 2026. Iowa implemented expansion through a private managed care model. Apply at dhs.iowa.gov or call 1-800-338-8366. Coverage can be retroactive for up to 3 months.",
+            "a": "Yes. Iowa expanded Medicaid under the ACA through its Iowa Health and Wellness Plan (IHAWP), covering adults earning up to 138% of the Federal Poverty Level — approximately $20,783 for a single person in 2026. Iowa implemented expansion through a private managed care model. Apply at hhs.iowa.gov or call 1-800-338-8366. Coverage can be retroactive for up to 3 months.",
         },
         {
             "q": "What is the statute of limitations on medical debt in Iowa?",
@@ -77,7 +77,7 @@ register("iowa-medical-billing", {
     </tbody>
 </table>
 
-<p><em>FPL figures reflect 2026 HHS guidelines. Individual hospital policies vary. Confirm thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
+<p><em>FPL figures reflect 2026 HHS guidelines. Individual hospital policies vary. Confirm thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
 
 <div class="key-takeaway">
     <strong>Iowa hospitals must screen you for charity care before sending to collections.</strong> If a hospital sends your account to collections without first offering you a financial assistance application, that may violate Iowa Code &sect;&nbsp;135.71. Document the timeline and file a complaint with the Iowa DIAL if necessary. <a href="/charity-care">Check your eligibility now.</a>
@@ -93,7 +93,7 @@ register("iowa-medical-billing", {
     <li><strong>Retroactive coverage:</strong> Iowa Medicaid can cover claims retroactively for up to 3 months before the application date. Apply immediately after a hospital visit if you were uninsured.</li>
     <li><strong>Managed care organizations (MCOs):</strong> Iowa Medicaid is administered through private managed care plans including AmeriHealth Caritas and Iowa Total Care. Ask the hospital&rsquo;s billing department which MCO accepts Iowa Medicaid.</li>
     <li><strong>Children (Hawk-I CHIP):</strong> Iowa&rsquo;s Hawk-I program covers children in households up to 302% FPL.</li>
-    <li><strong>Apply:</strong> <a href="https://dhs.iowa.gov/ime/members/medicaid-a-to-z/IHAWP" target="_blank" rel="noopener">dhs.iowa.gov</a> or call 1-800-338-8366.</li>
+    <li><strong>Apply:</strong> <a href="https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan" target="_blank" rel="noopener">hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan</a> or call 1-800-338-8366.</li>
 </ul>
 
 {_embed(mode="markup", title="Compare your Iowa hospital bill to Medicare rates", subtitle="Enter a CPT code and charged amount to see the markup over Medicare.", height="420")}
@@ -163,7 +163,7 @@ register("iowa-medical-billing", {
 <p>Request a fully itemized statement listing every CPT code, revenue code, service description, date, quantity, and unit price. Put the request in writing by certified mail.</p>
 
 <h3>Step 2: Check Iowa Medicaid (IHAWP) eligibility</h3>
-<p>If your income is under 138% FPL, apply for Medicaid at <a href="https://dhs.iowa.gov" target="_blank" rel="noopener">dhs.iowa.gov</a> immediately. Retroactive coverage for the past 3 months can eliminate the entire bill.</p>
+<p>If your income is under 138% FPL, apply for Medicaid at <a href="https://hhs.iowa.gov/medicaid/plans-programs/hawki" target="_blank" rel="noopener">hhs.iowa.gov/medicaid/plans-programs/hawki</a> immediately. Retroactive coverage for the past 3 months can eliminate the entire bill.</p>
 
 <h3>Step 3: Apply for charity care under Iowa Code &sect; 135.71</h3>
 <p>Gather income documentation and apply for the hospital&rsquo;s financial assistance program. Submit by certified mail, keep copies. The hospital must screen you for eligibility before sending your account to external collections.</p>
@@ -173,7 +173,7 @@ register("iowa-medical-billing", {
 
 <h3>Step 5: File complaints if needed</h3>
 <ul>
-    <li><strong>Hospital licensing and charity care:</strong> <a href="https://dial.iowa.gov/health-facilities" target="_blank" rel="noopener">Iowa Department of Inspections, Appeals, and Licensing</a></li>
+    <li><strong>Hospital licensing and charity care:</strong> <a href="https://dial.iowa.gov/" target="_blank" rel="noopener">Iowa Department of Inspections, Appeals, and Licensing</a></li>
     <li><strong>Consumer credit code violations:</strong> <a href="https://www.iowaattorneygeneral.gov/for-consumers" target="_blank" rel="noopener">Iowa Attorney General Consumer Protection</a></li>
     <li><strong>Insurance and surprise billing:</strong> <a href="https://iid.iowa.gov/consumers" target="_blank" rel="noopener">Iowa Insurance Division</a></li>
     <li><strong>No Surprises Act:</strong> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS Help Desk</a> (1-800-985-3059)</li>
@@ -220,7 +220,7 @@ register("iowa-medical-billing", {
     <h3>Case study: $14,800 hospital bill eliminated via retroactive Iowa Medicaid &mdash; Des Moines</h3>
     <p><strong>Situation:</strong> An uninsured Des Moines warehouse worker was hospitalized for pneumonia for 3 days at UnityPoint Health &ndash; Iowa Methodist Medical Center. Total bill: $14,800.</p>
     <p><strong>Patient profile:</strong> Single adult, annual income $19,800 &mdash; approximately 127% FPL. Under Iowa&rsquo;s 138% Medicaid limit.</p>
-    <p><strong>Action:</strong> BillKarma identified IHAWP Medicaid eligibility and helped the patient apply at dhs.iowa.gov within 30 days of discharge.</p>
+    <p><strong>Action:</strong> BillKarma identified IHAWP Medicaid eligibility and helped the patient apply at hhs.iowa.gov within 30 days of discharge.</p>
     <p><strong>Result:</strong> Iowa Medicaid approved retroactive coverage for the month of hospitalization. The hospital wrote off the patient&rsquo;s balance.</p>
     <p><strong>Savings: $14,800.</strong></p>
 </div>
@@ -254,7 +254,7 @@ register("iowa-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Iowa have Medicaid expansion?</h3>
-        <p>Yes. Iowa expanded Medicaid through the Iowa Health and Wellness Plan (IHAWP), covering adults earning up to 138% FPL (approximately $20,783 for a single person in 2026). Apply at <a href="https://dhs.iowa.gov" target="_blank" rel="noopener">dhs.iowa.gov</a> or call 1-800-338-8366. Coverage can be retroactive for up to 3 months, potentially covering a recent hospital bill.</p>
+        <p>Yes. Iowa expanded Medicaid through the Iowa Health and Wellness Plan (IHAWP), covering adults earning up to 138% FPL (approximately $20,783 for a single person in 2026). Apply at <a href="https://hhs.iowa.gov/medicaid/plans-programs/hawki" target="_blank" rel="noopener">hhs.iowa.gov/medicaid/plans-programs/hawki</a> or call 1-800-338-8366. Coverage can be retroactive for up to 3 months, potentially covering a recent hospital bill.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Iowa?</h3>
@@ -274,12 +274,12 @@ register("iowa-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.legis.iowa.gov/law/iowaCode/sections?codeChapter=135&session=91" target="_blank" rel="noopener">Iowa Code § 135.71: Hospital Charity Care Requirements</a></li>
-    <li><a href="https://dhs.iowa.gov/ime/members/medicaid-a-to-z/IHAWP" target="_blank" rel="noopener">Iowa DHS: Iowa Health and Wellness Plan (Medicaid Expansion)</a></li>
+    <li><a href="https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-wellness-plan" target="_blank" rel="noopener">Iowa HHS: Iowa Health &amp; Wellness Plan</a></li>
     <li><a href="https://www.legis.iowa.gov/law/iowaCode/sections?codeChapter=614&session=91" target="_blank" rel="noopener">Iowa Code § 614.1: Statute of Limitations</a></li>
     <li><a href="https://www.iowaattorneygeneral.gov/for-consumers" target="_blank" rel="noopener">Iowa Attorney General: Consumer Protection Division</a></li>
     <li><a href="https://iid.iowa.gov/consumers" target="_blank" rel="noopener">Iowa Insurance Division: Consumer Resources</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

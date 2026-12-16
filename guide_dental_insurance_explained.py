@@ -249,12 +249,9 @@ register("dental-insurance-explained", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ada.org/resources/research/health-policy-institute/dental-benefits" target="_blank" rel="noopener">American Dental Association: Dental Benefits Research</a></li>
-    <li><a href="https://www.cms.gov/medicare-medicaid-coordination/fraud-prevention/medicaid-integrity-education/downloads/dental-cms-2114-dental-terminology.pdf" target="_blank" rel="noopener">ADA CDT Code Reference &mdash; Current Dental Terminology</a></li>
-    <li><a href="https://www.kff.org/other/state-indicator/dental-care/" target="_blank" rel="noopener">KFF: Dental Care Coverage and Access</a></li>
-    <li><a href="https://www.naic.org/documents/consumer_alert_dental_coverage.pdf" target="_blank" rel="noopener">NAIC Consumer Alert: Understanding Your Dental Coverage</a></li>
-    <li><a href="https://www.healthcare.gov/dental-coverage/" target="_blank" rel="noopener">HealthCare.gov: Dental Coverage Basics</a></li>
-    <li><a href="https://www.ncsl.org/health/dental-coverage-in-medicaid" target="_blank" rel="noopener">National Conference of State Legislatures: Dental Coverage in Medicaid</a></li>
+    <li><a href="https://www.ada.org/resources/research/health-policy-institute" target="_blank" rel="noopener">American Dental Association: Health Policy Institute</a></li>
+    <li><a href="https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">KFF: Americans&rsquo; Challenges with Health Care Costs</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/dental-coverage/" target="_blank" rel="noopener">HealthCare.gov: Dental Coverage in the Marketplace</a></li>
 </ul>
 """,
 })

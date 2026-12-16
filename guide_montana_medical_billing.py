@@ -243,10 +243,9 @@ register("montana-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://leg.mt.gov/bills/mca/title_0270/chapter_0020/part_0020/section_0020/0270-0020-0020-0020.html" target="_blank" rel="noopener">MCA §27-2-202: Montana Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://csimt.gov/consumers/health-insurance/surprise-billing/" target="_blank" rel="noopener">Montana Commissioner of Securities &amp; Insurance: Surprise Billing Consumer Guide</a></li>
+    <li><a href="https://csimt.gov/your-insurance/" target="_blank" rel="noopener">Montana Commissioner of Securities and Insurance: Your Insurance</a></li>
     <li><a href="https://dphhs.mt.gov/MontanaHealthcarePrograms/medicaid" target="_blank" rel="noopener">Montana DPHHS: Medicaid and HELP Act Expansion Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Federal Surprise Billing Protections</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/critical-access-hospitals" target="_blank" rel="noopener">CMS: Critical Access Hospital Medicare Payment Overview</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
 </ul>
 """,

@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("arkansas-medical-billing", {
     "title": "Arkansas Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "AR Code § 20-9-1501 requires charity care at Arkansas hospitals. Learn ARHOME Medicaid, 5-year SOL, and how to cut your hospital bill. Free analysis.",
+    "meta_description": "Nonprofit Arkansas hospitals must have a charity care policy under federal law. Learn ARHOME Medicaid, 5-year SOL, and how to cut your hospital bill. Free analysis.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,7 +12,7 @@ register("arkansas-medical-billing", {
     "faqs": [
         {
             "q": "Are Arkansas hospitals required to offer charity care?",
-            "a": "Yes. Arkansas Code § 20-9-1501 requires nonprofit hospitals to adopt and maintain a charity care policy. The law requires hospitals to publicize their financial assistance policies and to screen uninsured patients for eligibility. Arkansas law does not specify a minimum income threshold — each hospital sets its own. Most Arkansas nonprofit hospitals provide free care up to 200% FPL and sliding-scale discounts up to 250–300% FPL. Apply within 240 days of your first billing statement.",
+            "a": "Yes, for nonprofit hospitals, under federal law. Section 501(r) of the tax code requires every tax-exempt hospital to have a written financial assistance policy and to publicize it. We did not find an Arkansas statute that adds its own requirement. Each hospital sets its own income limit. You can apply up to 240 days after your first bill.",
         },
         {
             "q": "What is Arkansas Works and does Arkansas have Medicaid expansion?",
@@ -32,12 +32,12 @@ register("arkansas-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Arkansas is a predominantly rural state with <strong>over 85 licensed hospitals</strong>, many of them critical access facilities serving low-income populations. Arkansas expanded Medicaid through its ARHOME program and requires nonprofit hospitals to offer charity care under AR Code &sect;&nbsp;20-9-1501. Arkansas&rsquo;s 5-year statute of limitations on medical debt and a 25% wage garnishment cap provide additional patient protections. This guide explains every tool available.</p>
+<p class="lead">Arkansas is a predominantly rural state with <strong>over 85 licensed hospitals</strong>, many of them critical access facilities serving low-income populations. Arkansas expanded Medicaid through its ARHOME program and federal law requires its nonprofit hospitals to have a charity care policy. Arkansas&rsquo;s 5-year statute of limitations on medical debt and a 25% wage garnishment cap provide additional patient protections. This guide explains every tool available.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
-        <li><a href="#charity-care">Charity care under AR Code &sect; 20-9-1501</a></li>
+        <li><a href="#charity-care">Charity care at Arkansas nonprofit hospitals</a></li>
         <li><a href="#medicaid">Arkansas Medicaid expansion (ARHOME)</a></li>
         <li><a href="#surprise-billing">Surprise billing protections (No Surprises Act)</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt (5 years)</a></li>
@@ -50,15 +50,15 @@ register("arkansas-medical-billing", {
     </ol>
 </nav>
 
-<h2 id="charity-care">1. Charity care under AR Code &sect; 20-9-1501</h2>
+<h2 id="charity-care">1. Charity care at Arkansas nonprofit hospitals</h2>
 
-<p>Arkansas Code &sect;&nbsp;20-9-1501 requires every <strong>nonprofit hospital</strong> in Arkansas to adopt and maintain a written charity care policy. The Arkansas Department of Health (ADH) oversees hospital licensing and compliance. Key requirements:</p>
+<p>We did not find an Arkansas statute that requires hospitals to offer charity care. The duty comes from <strong>federal tax law</strong>: section 501(r) applies to every tax-exempt (nonprofit) hospital in Arkansas. <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">The federal rules</a> require:</p>
 
 <ul>
-    <li><strong>Written policy required.</strong> Every nonprofit hospital must have a formal charity care policy defining eligibility criteria, application procedures, and types of assistance available.</li>
-    <li><strong>Public posting.</strong> Hospitals must post their charity care policies and inform patients of financial assistance options at or before the time of billing.</li>
-    <li><strong>Screening before collections.</strong> Hospitals must screen uninsured patients for charity care eligibility before referring accounts to external debt collectors.</li>
-    <li><strong>No state minimum threshold.</strong> Arkansas law does not mandate a specific income threshold. Most hospitals use 200% FPL for free care and 250&ndash;300% FPL for discounts &mdash; but always verify your specific hospital&rsquo;s policy.</li>
+    <li><strong>A written policy.</strong> It must say who qualifies, whether care is free or discounted, and how to apply.</li>
+    <li><strong>Public notice.</strong> The policy, a plain-language summary and the application must be free on the hospital&rsquo;s website and on paper if you ask.</li>
+    <li><strong>Time to apply.</strong> You have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill after discharge</a>. The hospital must wait at least 120 days before steps such as suing you or reporting the debt to a credit bureau.</li>
+    <li><strong>No set income limit.</strong> Each hospital chooses its own cutoff, so read your hospital&rsquo;s policy.</li>
 </ul>
 
 <table>
@@ -75,10 +75,10 @@ register("arkansas-medical-billing", {
     </tbody>
 </table>
 
-<p><em>FPL figures reflect 2026 HHS guidelines. Verify at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>. Individual hospital thresholds vary &mdash; always request the specific hospital&rsquo;s policy.</em></p>
+<p><em>FPL figures reflect 2026 HHS guidelines. Verify at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>. Individual hospital thresholds vary &mdash; always request the specific hospital&rsquo;s policy.</em></p>
 
 <div class="key-takeaway">
-    <strong>Always ask for the charity care application first.</strong> Under AR Code &sect;&nbsp;20-9-1501, every Arkansas nonprofit hospital must have one available. <a href="/charity-care">Use BillKarma&rsquo;s free eligibility tool</a> to check your household&rsquo;s status and get a pre-filled application.
+    <strong>Always ask for the charity care application first.</strong> Under federal law, every nonprofit hospital must have one available. <a href="/charity-care">Use BillKarma&rsquo;s free eligibility tool</a> to check your household&rsquo;s status and get a pre-filled application.
 </div>
 
 <h2 id="medicaid">2. Arkansas Medicaid expansion (ARHOME)</h2>
@@ -107,7 +107,7 @@ register("arkansas-medical-billing", {
     <li><strong>Air ambulance:</strong> No balance billing for out-of-network air ambulance services.</li>
 </ul>
 
-<p>Report NSA violations to the <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> at 1-800-985-3059 or to the <a href="https://www.insurance.arkansas.gov/consumers/file-complaint" target="_blank" rel="noopener">Arkansas Insurance Department</a>.</p>
+<p>Report NSA violations to the <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> at 1-800-985-3059 or to the <a href="https://insurance.arkansas.gov/consumers/" target="_blank" rel="noopener">Arkansas Insurance Department</a>.</p>
 
 <div class="guide-cta-inline">
     <p><strong>Did you receive a surprise bill in Arkansas?</strong> <a href="/scan">Scan your bill free &mdash; takes under 2 minutes.</a></p>
@@ -156,7 +156,7 @@ register("arkansas-medical-billing", {
 <h3>Step 2: Check ARHOME Medicaid eligibility</h3>
 <p>Before paying anything, check whether you qualify for ARHOME (up to 138% FPL). Apply at <a href="https://access.arkansas.gov" target="_blank" rel="noopener">access.arkansas.gov</a>. Retroactive coverage can eliminate recent bills entirely.</p>
 
-<h3>Step 3: Apply for charity care under AR Code &sect; 20-9-1501</h3>
+<h3>Step 3: Apply for charity care</h3>
 <p>If you don&rsquo;t qualify for Medicaid, apply for financial assistance. Gather pay stubs, prior-year tax return, and bank statements. Submit with certified mail and keep copies of everything.</p>
 
 <h3>Step 4: Benchmark charges and dispute errors</h3>
@@ -165,9 +165,9 @@ register("arkansas-medical-billing", {
 <h3>Step 5: File complaints if needed</h3>
 <ul>
     <li><strong>Hospital licensing complaints:</strong> <a href="https://www.healthy.arkansas.gov/programs-services/topics/health-facility-services" target="_blank" rel="noopener">Arkansas Department of Health, Health Facility Services</a></li>
-    <li><strong>Insurance and surprise billing:</strong> <a href="https://www.insurance.arkansas.gov/consumers/file-complaint" target="_blank" rel="noopener">Arkansas Insurance Department</a></li>
+    <li><strong>Insurance and surprise billing:</strong> <a href="https://insurance.arkansas.gov/consumers/" target="_blank" rel="noopener">Arkansas Insurance Department</a></li>
     <li><strong>No Surprises Act:</strong> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS Help Desk</a> (1-800-985-3059)</li>
-    <li><strong>Debt collection abuse:</strong> <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a> or <a href="https://www.arkansasag.gov/consumer-protection/" target="_blank" rel="noopener">Arkansas Attorney General Consumer Protection</a></li>
+    <li><strong>Debt collection abuse:</strong> <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a> or <a href="https://arkansasag.gov/divisions/public-protection/" target="_blank" rel="noopener">Arkansas Attorney General Consumer Protection</a></li>
 </ul>
 
 <div class="key-takeaway">
@@ -227,7 +227,7 @@ register("arkansas-medical-billing", {
 <div class="case-study">
     <h3>Case study: $7,600 charity care approval for self-pay surgery &mdash; Fayetteville</h3>
     <p><strong>Situation:</strong> A self-pay Fayetteville resident earning $44,000/year (single adult, 281% FPL) received a $7,600 bill for outpatient knee surgery at a Washington Regional nonprofit hospital.</p>
-    <p><strong>Action:</strong> Applied for charity care under AR Code &sect;&nbsp;20-9-1501. Income of 281% FPL qualified for a 40% discount under the hospital&rsquo;s sliding-scale policy.</p>
+    <p><strong>Action:</strong> Applied for charity care under the hospital&rsquo;s policy. Income of 281% FPL qualified for a 40% discount under the hospital&rsquo;s sliding-scale policy.</p>
     <p><strong>Result:</strong> Hospital approved $3,040 discount, reducing the balance to $4,560. A 12-month, 0% interest payment plan was arranged.</p>
     <p><strong>Savings: $3,040.</strong></p>
 </div>
@@ -241,7 +241,7 @@ register("arkansas-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Are Arkansas hospitals required to offer charity care?</h3>
-        <p>Yes &mdash; nonprofit hospitals are required under AR Code &sect;&nbsp;20-9-1501 to maintain a written charity care policy and screen uninsured patients for eligibility before sending accounts to collections. Income thresholds vary by hospital. Always ask the billing department for the financial assistance application immediately after receiving your first bill.</p>
+        <p>Yes &mdash; nonprofit hospitals are required by federal law (section 501(r)) to have a written charity care policy and to make reasonable efforts to check eligibility before serious collection steps such as a lawsuit. Income thresholds vary by hospital. Always ask the billing department for the financial assistance application immediately after receiving your first bill.</p>
     </div>
     <div class="faq-item">
         <h3>What is Arkansas Works / ARHOME and who qualifies?</h3>
@@ -257,20 +257,21 @@ register("arkansas-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Arkansas protect patients from surprise medical bills?</h3>
-        <p>Arkansas patients rely on the federal No Surprises Act for surprise billing protection. Under the NSA, you cannot be balance-billed for emergency services or for non-emergency care from out-of-network ancillary providers at in-network facilities without advance consent. File complaints with CMS at 1-800-985-3059 or the <a href="https://www.insurance.arkansas.gov/consumers/file-complaint" target="_blank" rel="noopener">Arkansas Insurance Department</a>.</p>
+        <p>Arkansas patients rely on the federal No Surprises Act for surprise billing protection. Under the NSA, you cannot be balance-billed for emergency services or for non-emergency care from out-of-network ancillary providers at in-network facilities without advance consent. File complaints with CMS at 1-800-985-3059 or the <a href="https://insurance.arkansas.gov/consumers/" target="_blank" rel="noopener">Arkansas Insurance Department</a>.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://codes.arkansas.gov/ark-code/title-20/subtitle-2/chapter-9/subchapter-15/section-20-9-1501" target="_blank" rel="noopener">AR Code § 20-9-1501: Nonprofit Hospital Charity Care Requirements</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital financial assistance policies</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and collection limits</a></li>
+    <li><a href="https://law.justia.com/codes/arkansas/title-16/subtitle-5/chapter-56/subchapter-1/section-16-56-111/" target="_blank" rel="noopener">Arkansas Code &sect; 16-56-111: Five-year limit on written obligations</a></li>
     <li><a href="https://access.arkansas.gov" target="_blank" rel="noopener">Arkansas Benefits Portal: Apply for ARHOME Medicaid</a></li>
-    <li><a href="https://codes.arkansas.gov/ark-code/title-16/subtitle-5/chapter-56/subchapter-1/section-16-56-111" target="_blank" rel="noopener">AR Code § 16-56-111: Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://www.insurance.arkansas.gov/consumers/file-complaint" target="_blank" rel="noopener">Arkansas Insurance Department: File a Consumer Complaint</a></li>
+    <li><a href="https://insurance.arkansas.gov/consumers/" target="_blank" rel="noopener">Arkansas Insurance Department</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
     <li><a href="https://www.healthy.arkansas.gov/programs-services/topics/health-facility-services" target="_blank" rel="noopener">Arkansas Department of Health: Health Facility Services</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

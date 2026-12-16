@@ -220,9 +220,7 @@ register("pain-management-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://oig.hhs.gov/oei/reports/oei-07-15-00250.asp" target="_blank" rel="noopener">OIG: Billing for Urine Drug Testing in Medicare (HHS Office of Inspector General)</a></li>
-    <li><a href="https://www.cms.gov/medicare/fraud-prevention/medicarefraudabuse/downloads/pain-management.pdf" target="_blank" rel="noopener">CMS: Pain Management Billing Compliance Guidance</a></li>
-    <li><a href="https://www.spine-health.com/treatment/injections/epidural-steroid-injection-types" target="_blank" rel="noopener">Spine-health: Types of Epidural Steroid Injections</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/nhqdr22/index.html" target="_blank" rel="noopener">AHRQ: National Healthcare Quality and Disparities Report</a></li>
 </ul>
 """,

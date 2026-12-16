@@ -223,11 +223,9 @@ register("how-much-does-blood-test-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory" target="_blank" rel="noopener noreferrer">CMS Clinical Laboratory Fee Schedule (2026)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs" target="_blank" rel="noopener">CMS: Clinical Laboratory Fee Schedule</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener noreferrer">HealthCare.gov: Preventive Care Benefits</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics" target="_blank" rel="noopener noreferrer">U.S. Preventive Services Task Force: Recommended Screenings</a></li>
-    <li><a href="https://www.gao.gov/products/gao-14-131" target="_blank" rel="noopener noreferrer">GAO: Medicare Lab Test Payment Rates</a></li>
-    <li><a href="https://kffhealthnews.org/news/article/hospital-outpatient-lab-tests-expensive/" target="_blank" rel="noopener noreferrer">KFF Health News: Hospital Outpatient Labs Among the Priciest</a></li>
 </ul>
 """,
 })

@@ -234,9 +234,9 @@ register("hip-replacement-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS Acute Inpatient PPS: DRG Rates and Weights 2026</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS ASC Payment System: Covered Procedures 2026</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Orthopedics</a></li>
-    <li><a href="https://www.aaos.org/research/research-and-quality/musculoskeletal-outcomes-data/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: THA Outcomes Data</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency &mdash; Orthopedics</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-observation-status/" target="_blank" rel="noopener">KFF: Medicare Observation Status and Cost Implications</a></li>
+    <li><a href="https://www.orthoinfo.org/bodypart/hip-thigh/total-hip-replacement/" target="_blank" rel="noopener">AAOS OrthoInfo: Total Hip Replacement</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
+    <li><a href="https://www.medicare.gov/coverage/inpatient-hospital-care/inpatient-outpatient-status" target="_blank" rel="noopener">Medicare.gov: Inpatient or Outpatient Hospital Status</a></li>
 </ul>
 """,
 })

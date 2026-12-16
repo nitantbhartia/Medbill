@@ -263,10 +263,9 @@ register("north-carolina-medical-debt-laws", {
 
 <ul class="sources-list">
     <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_1/GS_1-362.pdf" target="_blank" rel="noopener">NC Gen. Stat. &sect; 1-362 &mdash; North Carolina Wage Garnishment Prohibition for Private Creditors</a></li>
-    <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_131E/GS_131E-214.16.pdf" target="_blank" rel="noopener">NC G.S. &sect; 131E-214.16 &mdash; Hospital Financial Assistance and Medicaid Screening Requirements</a></li>
     <li><a href="https://medicaid.ncdhhs.gov/" target="_blank" rel="noopener">NC DHHS &mdash; North Carolina Medicaid Program and Expansion Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections for Patients</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Medical Debt Resources and Consumer Protections</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

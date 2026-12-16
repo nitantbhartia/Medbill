@@ -91,7 +91,7 @@ register("massachusetts-medical-billing-laws", {
     </tbody>
 </table>
 
-<p><em>Note: FPL figures are based on 2026 HHS poverty guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
+<p><em>Note: FPL figures are based on 2026 HHS poverty guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
 
 <p>How HSN differs from charity care in other states:</p>
 
@@ -207,8 +207,8 @@ register("massachusetts-medical-billing-laws", {
 <ul>
     <li><strong>AG Consumer Protection Division.</strong> File a complaint with the Massachusetts Attorney General&rsquo;s office under Chapter 93A. The AG&rsquo;s office has authority to investigate unfair billing practices and can bring enforcement actions. File at <a href="https://www.mass.gov/how-to/file-a-consumer-complaint" target="_blank" rel="noopener">mass.gov/how-to/file-a-consumer-complaint</a>.</li>
     <li><strong>Division of Insurance (DOI).</strong> For insurance-related billing disputes (claim denials, balance billing violations, surprise bills), file with the MA DOI at <a href="https://www.mass.gov/orgs/division-of-insurance" target="_blank" rel="noopener">mass.gov/orgs/division-of-insurance</a>.</li>
-    <li><strong>Health Safety Net Office.</strong> If your HSN application was denied or you were not informed of HSN eligibility, contact the Health Safety Net Office directly through <a href="https://www.mass.gov/health-safety-net" target="_blank" rel="noopener">mass.gov/health-safety-net</a>.</li>
-    <li><strong>Health Policy Commission.</strong> For concerns about excessive hospital pricing or cost growth, file with the HPC at <a href="https://www.mass.gov/orgs/health-policy-commission" target="_blank" rel="noopener">mass.gov/orgs/health-policy-commission</a>.</li>
+    <li><strong>Health Safety Net Office.</strong> If your HSN application was denied or you were not informed of HSN eligibility, contact the Health Safety Net Office directly through <a href="https://www.mass.gov/info-details/health-safety-net-for-patients" target="_blank" rel="noopener">mass.gov/info-details/health-safety-net-for-patients</a>.</li>
+    <li><strong>Health Policy Commission.</strong> For concerns about excessive hospital pricing or cost growth, file with the HPC at <a href="https://masshpc.gov/" target="_blank" rel="noopener">masshpc.gov</a>.</li>
 </ul>
 
 <div class="key-takeaway">
@@ -248,7 +248,7 @@ register("massachusetts-medical-billing-laws", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the Health Safety Net in Massachusetts and who qualifies?</h3>
-        <p>The Health Safety Net (HSN) is a statewide program covering medically necessary hospital and community health center care for uninsured and underinsured Massachusetts residents. Full HSN (no cost-sharing) is available at or below 150% FPL ($23,475 single / $48,225 family of four in 2026). Partial HSN (with a deductible) covers residents from 150% to 300% FPL ($46,950 single / $96,450 family of four). Apply through the hospital&rsquo;s financial counseling office or contact <a href="https://www.mass.gov/health-safety-net" target="_blank" rel="noopener">mass.gov/health-safety-net</a>.</p>
+        <p>The Health Safety Net (HSN) is a statewide program covering medically necessary hospital and community health center care for uninsured and underinsured Massachusetts residents. Full HSN (no cost-sharing) is available at or below 150% FPL ($23,475 single / $48,225 family of four in 2026). Partial HSN (with a deductible) covers residents from 150% to 300% FPL ($46,950 single / $96,450 family of four). Apply through the hospital&rsquo;s financial counseling office or contact <a href="https://www.mass.gov/info-details/health-safety-net-for-patients" target="_blank" rel="noopener">mass.gov/info-details/health-safety-net-for-patients</a>.</p>
     </div>
 
     <div class="faq-item">
@@ -275,15 +275,15 @@ register("massachusetts-medical-billing-laws", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.mass.gov/health-safety-net" target="_blank" rel="noopener">Massachusetts Health Safety Net: Eligibility and Application Information</a></li>
+    <li><a href="https://www.mass.gov/info-details/health-safety-net-for-patients" target="_blank" rel="noopener">Mass.gov: Health Safety Net for Patients</a></li>
     <li><a href="https://www.mass.gov/masshealth" target="_blank" rel="noopener">MassHealth (Massachusetts Medicaid): Coverage and Enrollment</a></li>
     <li><a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93A" target="_blank" rel="noopener">MGL Chapter 93A: Massachusetts Consumer Protection Act</a></li>
     <li><a href="https://www.chiamass.gov" target="_blank" rel="noopener">Center for Health Information and Analysis (CHIA): Hospital Cost and Pricing Data</a></li>
-    <li><a href="https://www.mass.gov/orgs/health-policy-commission" target="_blank" rel="noopener">Massachusetts Health Policy Commission: Cost Growth Benchmark</a></li>
+    <li><a href="https://masshpc.gov/" target="_blank" rel="noopener">Massachusetts Health Policy Commission</a></li>
     <li><a href="https://www.mass.gov/how-to/file-a-consumer-complaint" target="_blank" rel="noopener">Massachusetts Attorney General: File a Consumer Complaint (Chapter 93A)</a></li>
     <li><a href="https://www.mass.gov/orgs/division-of-insurance" target="_blank" rel="noopener">Massachusetts Division of Insurance: File a Billing Complaint</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

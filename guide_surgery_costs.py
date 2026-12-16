@@ -317,7 +317,6 @@ register("how-much-does-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS Ambulatory Surgical Center (ASC) Payment System &mdash; 2026 Final Rule</a></li>
     <li><a href="https://hcup-us.ahrq.gov/" target="_blank" rel="noopener">AHRQ Healthcare Cost and Utilization Project (HCUP) &mdash; Surgery Cost Statistics</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.asahq.org/standards-and-practice-parameters/statement-on-anesthesia-care-team" target="_blank" rel="noopener">American Society of Anesthesiologists: Anesthesia Billing and Base Unit Values</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Act &mdash; CMS</a></li>
 </ul>
 """,

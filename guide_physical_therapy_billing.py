@@ -237,11 +237,10 @@ register("physical-therapy-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://oig.hhs.gov/oei/reports/OEI-02-19-00101.asp" target="_blank" rel="noopener">HHS Office of Inspector General: Medicare Physical Therapy Billing Errors (2022)</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/therapy-services" target="_blank" rel="noopener">CMS: Medicare Therapy Services Coverage and Payment</a></li>
-    <li><a href="https://www.apta.org/your-practice/coding-billing-and-payment" target="_blank" rel="noopener">American Physical Therapy Association: Coding and Billing</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/therapy-services" target="_blank" rel="noopener">CMS: Therapy Services</a></li>
+    <li><a href="https://www.apta.org/your-practice/payment" target="_blank" rel="noopener">APTA: Payment</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment — Facility Fees</a></li>
-    <li><a href="https://www.cms.gov/files/document/8-minute-rule.pdf" target="_blank" rel="noopener">CMS: The 8-Minute Rule for Outpatient Therapy</a></li>
 </ul>
 """,
 })

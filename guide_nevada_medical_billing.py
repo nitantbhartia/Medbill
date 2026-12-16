@@ -12,7 +12,7 @@ register("nevada-medical-billing", {
     "faqs": [
         {
             "q": "Does Nevada have surprise billing protections?",
-            "a": "Yes. Nevada SB 375 (2021) bans balance billing by out-of-network providers at in-network facilities for emergency and non-emergency services. If you receive a surprise bill that violates this law, file a complaint with the Nevada Division of Insurance at doi.nv.gov.",
+            "a": "Yes. A 2019 Nevada law (NRS 439B.745) says out-of-network providers cannot collect more than your in-network cost-sharing for medically necessary emergency care. The federal No Surprises Act adds protection for most out-of-network care at in-network facilities. File complaints with the Nevada Division of Insurance at doi.nv.gov.",
         },
         {
             "q": "How do I apply for charity care at a Nevada hospital?",
@@ -32,7 +32,7 @@ register("nevada-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Nevada hospital list prices can be several times what Medicare pays. But Nevada patients have real legal tools: <a href="https://doi.nv.gov" target="_blank" rel="noopener">Nevada SB 375</a> bans surprise balance billing, nonprofit hospitals must provide free care to patients under 200% of the federal poverty level, and the state runs dedicated complaint channels for billing disputes. Here&rsquo;s what every Nevada patient needs to know.</p>
+<p class="lead">Nevada hospital list prices can be several times what Medicare pays. But Nevada patients have real legal tools: <a href="https://www.leg.state.nv.us/nrs/nrs-439b.html" target="_blank" rel="noopener">Nevada law</a> bans surprise bills for emergency care, nonprofit hospitals must provide free care to patients under 200% of the federal poverty level, and the state runs dedicated complaint channels for billing disputes. Here&rsquo;s what every Nevada patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -51,15 +51,15 @@ register("nevada-medical-billing", {
 
 <h2 id="surprise-billing">1. Nevada surprise billing protections</h2>
 
-<p>Nevada enacted SB 375 in 2021, ahead of the federal No Surprises Act. The law prohibits out-of-network providers from billing patients more than their in-network cost-sharing amount when services are provided at an in-network facility. This covers both emergency and non-emergency care.</p>
+<p>Nevada passed its surprise billing law in 2019, ahead of the federal No Surprises Act. <a href="https://www.leg.state.nv.us/nrs/nrs-439b.html" target="_blank" rel="noopener">NRS 439B.745</a> says an out-of-network provider cannot collect more than your in-network copay, coinsurance or deductible for medically necessary emergency services.</p>
 
-<p>Key protections under Nevada SB 375:</p>
+<p>How state and federal protections fit together:</p>
 
 <ul>
-    <li><strong>Emergency services</strong>: No balance billing from any out-of-network provider for emergency care, regardless of facility network status.</li>
-    <li><strong>Non-emergency services</strong>: Out-of-network providers at in-network facilities cannot balance bill without your written consent and a cost estimate in advance.</li>
-    <li><strong>Dispute resolution</strong>: If a payer and provider disagree on payment, they must go through binding arbitration &mdash; not pass the cost to you.</li>
-    <li><strong>Good Faith Estimates</strong>: Uninsured patients must receive a written cost estimate before scheduled services.</li>
+    <li><strong>Emergency services (Nevada law)</strong>: No balance billing. The state law does not apply at critical access hospitals or to policies sold outside Nevada, but the federal act still can.</li>
+    <li><strong>Non-emergency services (federal law)</strong>: At an in-network facility, the No Surprises Act limits most out-of-network bills. Anesthesiologists, radiologists and other ancillary providers cannot ask you to waive it.</li>
+    <li><strong>Payment disputes</strong>: If a provider and insurer disagree, Nevada law sends them to arbitration (NRS 439B.754). The cost does not pass to you.</li>
+    <li><strong>Good faith estimates (federal law)</strong>: Uninsured and self-pay patients must get a written estimate before scheduled care.</li>
 </ul>
 
 <div class="key-takeaway">
@@ -125,7 +125,7 @@ register("nevada-medical-billing", {
     </div>
 </div>
 
-<p>This bill has three issues: a potential balance billing violation from the out-of-network anesthesiologist (protected under Nevada SB 375), a 81&times; markup on a common pain medication, and a duplicate ER facility charge. Disputing all three could reduce this bill by $5,000&ndash;$6,500.</p>
+<p>This bill has three issues: a potential balance billing violation from the out-of-network anesthesiologist (limited by the No Surprises Act), a 81&times; markup on a common pain medication, and a duplicate ER facility charge. Disputing all three could reduce this bill by $5,000&ndash;$6,500.</p>
 
 {_embed(mode="markup", title="Is your Nevada hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
@@ -170,8 +170,8 @@ register("nevada-medical-billing", {
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
-    <h3>Las Vegas ER balance bill overturned under SB 375</h3>
-    <p>A patient treated at a Las Vegas in-network hospital received a $2,800 bill from an out-of-network emergency physician. Under Nevada SB 375, out-of-network providers at in-network facilities cannot balance bill beyond the patient&rsquo;s in-network cost-sharing. The patient filed a complaint with the Nevada Division of Insurance.</p>
+    <h3>Las Vegas ER balance bill overturned under Nevada law</h3>
+    <p>A patient treated at a Las Vegas in-network hospital received a $2,800 bill from an out-of-network emergency physician. Under NRS 439B.745, out-of-network providers of emergency care cannot bill beyond the patient&rsquo;s in-network cost-sharing. The patient filed a complaint with the Nevada Division of Insurance.</p>
     <p>The DOI confirmed the violation and required the provider to reprocess the claim at the in-network rate. <strong>Total savings: $2,400.</strong></p>
 </div>
 
@@ -183,7 +183,7 @@ register("nevada-medical-billing", {
 
 <div class="case-study">
     <h3>Surprise anesthesia bill resolved through arbitration</h3>
-    <p>A Las Vegas patient received a scheduled knee surgery at an in-network facility. The anesthesiologist was out-of-network and billed $4,100 beyond the patient&rsquo;s in-network cost-sharing. The patient&rsquo;s insurer and the anesthesiologist were required to go through Nevada&rsquo;s Independent Dispute Resolution process under SB 375.</p>
+    <p>A Las Vegas patient received a scheduled knee surgery at an in-network facility. The anesthesiologist was out-of-network and billed $4,100 beyond the patient&rsquo;s in-network cost-sharing. The patient&rsquo;s insurer and the anesthesiologist were required to settle the payment through the federal independent dispute resolution process.</p>
     <p>The arbitrator sided with the insurer&rsquo;s payment rate. <strong>Patient liability reduced to in-network copay: savings of $3,650.</strong></p>
 </div>
 
@@ -192,7 +192,7 @@ register("nevada-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does Nevada have surprise billing protections?</h3>
-        <p>Yes. Nevada SB 375 (2021) bans balance billing by out-of-network providers at in-network facilities for both emergency and non-emergency services. The federal No Surprises Act provides an additional layer of protection. File complaints with the Nevada Division of Insurance at doi.nv.gov.</p>
+        <p>Yes. A 2019 Nevada law (NRS 439B.745) says out-of-network providers cannot collect more than your in-network cost-sharing for medically necessary emergency care. The federal No Surprises Act adds protection for most out-of-network care at in-network facilities. File complaints with the Nevada Division of Insurance at doi.nv.gov.</p>
     </div>
     <div class="faq-item">
         <h3>How do I apply for charity care at a Nevada hospital?</h3>
@@ -215,11 +215,11 @@ register("nevada-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.leg.state.nv.us/App/NELIS/REL/81st2021/Bill/7946/Text" target="_blank" rel="noopener">Nevada SB 375 (2021): Surprise Billing Protections</a></li>
-    <li><a href="https://doi.nv.gov/Consumers/Health_Insurance/Surprise_Billing/" target="_blank" rel="noopener">Nevada Division of Insurance: Surprise Billing Consumer Guide</a></li>
+    <li><a href="https://www.leg.state.nv.us/nrs/nrs-439b.html" target="_blank" rel="noopener">NRS 439B.700 to 439B.760: Nevada limits on out-of-network emergency billing</a></li>
+    <li><a href="https://doi.nv.gov/Consumers/" target="_blank" rel="noopener">Nevada Division of Insurance: Consumers</a></li>
     <li><a href="https://dhcfp.nv.gov/" target="_blank" rel="noopener">Nevada Division of Health Care Financing and Policy (Medicaid)</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule (2021)</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills-new-protections-for-consumers-in-effect-in-2022/" target="_blank" rel="noopener">KFF: Surprise Medical Bill Protections (2022)</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
+    <li><a href="https://www.kff.org/private-insurance/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/" target="_blank" rel="noopener">KFF: Surprise Medical Bills: New Protections for Consumers</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
 </ul>
 """,

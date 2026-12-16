@@ -294,13 +294,13 @@ register("connecticut-medical-billing-laws", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cga.ct.gov/2015/act/pa/pdf/2015PA-00146-R00HB-06581-PA.pdf" target="_blank" rel="noopener">Connecticut Public Act 15-146: An Act Concerning Out-of-Network Healthcare Services and Facility Fees</a></li>
+    <li><a href="https://www.cga.ct.gov/2015/act/pa/pdf/2015PA-00146-R00SB-00811-PA.pdf" target="_blank" rel="noopener">Connecticut Public Act 15-146</a></li>
     <li><a href="https://www.cga.ct.gov/2023/act/pa/pdf/2023PA-00171-R00HB-06669-PA.pdf" target="_blank" rel="noopener">Connecticut Public Act 23-171: An Act Concerning Facility Fees</a></li>
     <li><a href="https://portal.ct.gov/ohs" target="_blank" rel="noopener">Connecticut Office of Health Strategy: Hospital Cost and Pricing Data</a></li>
     <li><a href="https://portal.ct.gov/cid" target="_blank" rel="noopener">Connecticut Insurance Department: Consumer Complaints and External Review</a></li>
-    <li><a href="https://portal.ct.gov/dss/Health-And-Home-Care/HUSKY-Health" target="_blank" rel="noopener">CT Department of Social Services: HUSKY Health (Connecticut Medicaid)</a></li>
+    <li><a href="https://portal.ct.gov/husky" target="_blank" rel="noopener">Connecticut HUSKY Health</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Federal Patient Rights</a></li>
-    <li><a href="https://portal.ct.gov/ag/Departments/Consumer-Protection" target="_blank" rel="noopener">CT Attorney General: Consumer Protection and CUTPA Complaints</a></li>
+    <li><a href="https://portal.ct.gov/ag/common/complaint-form-landing-page" target="_blank" rel="noopener">Connecticut Attorney General: File a Complaint</a></li>
     <li><a href="https://www.cga.ct.gov/current/pub/chap_926.htm#sec_52-576" target="_blank" rel="noopener">CT General Statutes &sect; 52-576: Limitation of Actions for Debts</a></li>
 </ul>
 """,

@@ -258,12 +258,11 @@ register("ivf-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cdc.gov/art/reports/index.html" target="_blank" rel="noopener">CDC: Assisted Reproductive Technology National Summary Report 2024</a></li>
+    <li><a href="https://www.cdc.gov/art/php/national-summary/index.html" target="_blank" rel="noopener">CDC: National ART Summary</a></li>
     <li><a href="https://www.sart.org/patients/a-patients-guide-to-assisted-reproductive-technology/" target="_blank" rel="noopener">Society for Assisted Reproductive Technology (SART): Patient Guide to ART</a></li>
-    <li><a href="https://www.kff.org/womens-health-policy/issue-brief/infertility-treatment-coverage-laws/" target="_blank" rel="noopener">KFF: State Laws Related to Insurance Coverage for Infertility Treatment</a></li>
+    <li><a href="https://www.kff.org/state-health-policy-data/state-indicator/infertility-coverage/" target="_blank" rel="noopener">KFF: Mandated Coverage of Infertility Treatment</a></li>
     <li><a href="https://www.resolve.org/learn/financial-resources-for-family-building/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE: The National Infertility Association &mdash; Insurance Coverage by State</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/aca-implementation-part-xlix" target="_blank" rel="noopener">DOL: ERISA and State Fertility Mandate Exemptions</a></li>
 </ul>
 """,
 })

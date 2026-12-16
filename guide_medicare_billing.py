@@ -466,11 +466,11 @@ register(
 </div>
 
 <ul class="sources-list">
-  <li><a href="https://www.medicare.gov/your-medicare-costs/medicare-costs-at-a-glance" target="_blank" rel="noopener">Medicare.gov &mdash; 2026 Cost Overview</a></li>
+  <li><a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">Medicare.gov: Medicare Costs</a></li>
   <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS &mdash; Acute Inpatient Prospective Payment System</a></li>
-  <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-the-observation-status-rule/" target="_blank" rel="noopener">KFF &mdash; Medicare Observation Status Explainer</a></li>
+  <li><a href="https://www.medicare.gov/coverage/inpatient-hospital-care/inpatient-outpatient-status" target="_blank" rel="noopener">Medicare.gov: Inpatient or Outpatient Hospital Status</a></li>
   <li><a href="https://www.hhs.gov/about/agencies/omha/about/index.html" target="_blank" rel="noopener">HHS Office of Medicare Hearings and Appeals</a></li>
-  <li><a href="https://www.medicare.gov/claims-appeals/file-an-appeal" target="_blank" rel="noopener">Medicare.gov &mdash; How to File an Appeal</a></li>
+  <li><a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals" target="_blank" rel="noopener">Medicare.gov: Filing an Appeal</a></li>
 </ul>
 """,
     },

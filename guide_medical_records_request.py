@@ -222,10 +222,9 @@ register("how-to-request-medical-records", {
 
 <ul class="sources-list">
     <li><a href="https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html" target="_blank" rel="noopener">HHS: Your Health Information Rights under HIPAA</a></li>
-    <li><a href="https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html" target="_blank" rel="noopener">HHS OCR: HIPAA Right of Access — Guidance and FAQs</a></li>
+    <li><a href="https://www.hhs.gov/hipaa/for-individuals/right-to-access/index.html" target="_blank" rel="noopener">HHS: Your Right to Access Your Health Information Under HIPAA</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/guidance/interoperability/index" target="_blank" rel="noopener">CMS: 2021 Interoperability and Patient Access Final Rule (FHIR API)</a></li>
     <li><a href="https://www.hhs.gov/ocr/complaints/index.html" target="_blank" rel="noopener">HHS Office for Civil Rights: File a HIPAA Complaint</a></li>
-    <li><a href="https://www.healthit.gov/topic/patient-access-information" target="_blank" rel="noopener">HealthIT.gov: Patient Access to Health Information</a></li>
 </ul>
 """,
 })

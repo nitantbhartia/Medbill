@@ -300,7 +300,7 @@ register("hospital-price-transparency", {
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency &mdash; Requirements, enforcement actions, and civil monetary penalties</a></li>
     <li><a href="https://www.healthcaredive.com/news/Hospital-price-transparency-compliance-improves-but-lags-at-49/883586/" target="_blank" rel="noopener">Healthcare Dive &mdash; Hospital price transparency compliance improves, but lags at 49% (2026)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Prices Paid to U.S. Hospitals (2023)</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule (Medicare rate benchmarks)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

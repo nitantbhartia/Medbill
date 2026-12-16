@@ -215,9 +215,9 @@ register("carpal-tunnel-surgery-cost", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Surgery and Neurology</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgery-center" target="_blank" rel="noopener">CMS Ambulatory Surgery Center Payment System 2026</a></li>
-    <li><a href="https://www.aaos.org/diseases--conditions/diseases--conditions/carpal-tunnel-syndrome/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: Carpal Tunnel Syndrome</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS: Ambulatory Surgical Center Payment</a></li>
+    <li><a href="https://www.orthoinfo.org/bodypart/hand-wrist/carpal-tunnel-syndrome/" target="_blank" rel="noopener">AAOS OrthoInfo: Carpal Tunnel Syndrome</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician/pfs-relative-value-files" target="_blank" rel="noopener">CMS: Physician Fee Schedule Relative Value Files 2026</a></li>
 </ul>
 """,

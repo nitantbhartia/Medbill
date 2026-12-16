@@ -165,7 +165,7 @@ register("cpap-machine-cost", {
     <li><strong>You still need a prescription:</strong> CPAP devices are FDA Class II medical devices and require a physician prescription to purchase, even online.</li>
     <li><strong>Online retailers are significantly cheaper:</strong> The same ResMed AirSense 11 that a hospital DME department might charge $1,400 for retails at $900 to $1,050 on direct-to-consumer sites.</li>
     <li><strong>FSA and HSA funds are eligible:</strong> CPAP equipment and supplies qualify as medical expenses under IRS rules. Pay with your FSA or HSA card to use pre-tax dollars.</li>
-    <li><strong>ResMed and Philips recall:</strong> Philips DreamStation 1 (first-generation) devices were recalled in 2021 due to foam degradation concerns. If you are using an affected device, check the recall status at cpaprecall.philips.com. Replacement devices are available. Avoid purchasing first-generation DreamStation units on the secondary market.</li>
+    <li><strong>ResMed and Philips recall:</strong> Philips DreamStation 1 (first-generation) devices were recalled in 2021 due to foam degradation concerns. If you are using an affected device, check the recall status on Philips&rsquo;s recall page (linked in Sources). Replacement devices are available. Avoid purchasing first-generation DreamStation units on the secondary market.</li>
 </ul>
 
 <h2 id="hcpcs-codes">7. CPAP billing codes (HCPCS) explained</h2>
@@ -235,10 +235,7 @@ register("cpap-machine-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/durable-medical-equipment-dme-coverage" target="_blank" rel="noopener">CMS: Medicare Durable Medical Equipment Coverage</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/durable-medical-equipment" target="_blank" rel="noopener">CMS: DME Fee Schedule 2026</a></li>
-    <li><a href="https://www.aasm.org/clinical-resources/coding-reimbursement/" target="_blank" rel="noopener">American Academy of Sleep Medicine: Coding and Reimbursement Resources</a></li>
-    <li><a href="https://cpaprecall.philips.com/" target="_blank" rel="noopener">Philips CPAP Recall Information</a></li>
+    <li><a href="https://www.usa.philips.com/sleep-respiratory-care/news/business-updates/june-2021-foam-recall" target="_blank" rel="noopener">Philips: June 2021 Sleep and Respiratory Recall</a></li>
     <li><a href="https://www.sleepfoundation.org/sleep-apnea/cpap" target="_blank" rel="noopener">Sleep Foundation: CPAP Therapy Guide</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses (FSA/HSA eligibility)</a></li>
 </ul>

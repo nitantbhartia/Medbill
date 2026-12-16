@@ -239,9 +239,8 @@ register("medical-debt-and-divorce", {
 <ul class="sources-list">
     <li><a href="https://www.nolo.com/legal-encyclopedia/community-property-states.html" target="_blank" rel="noopener noreferrer">Nolo: Community Property States Overview</a></li>
     <li><a href="https://www.americanbar.org/groups/family_law/" target="_blank" rel="noopener noreferrer">American Bar Association: Family Law Division &mdash; Debt Division Resources</a></li>
-    <li><a href="https://www.consumerfinance.gov/ask-cfpb/am-i-responsible-for-my-spouses-debts-en-1411/" target="_blank" rel="noopener noreferrer">CFPB: Spouse&rsquo;s Debts FAQ</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt/" target="_blank" rel="noopener noreferrer">KFF: The Burden of Medical Debt in the U.S.</a></li>
-    <li><a href="https://www.ncsl.org/human-services/medical-debt" target="_blank" rel="noopener noreferrer">NCSL: Medical Debt State Legislation Tracker</a></li>
+    <li><a href="https://www.consumerfinance.gov/ask-cfpb/am-i-responsible-for-my-spouses-debts-after-they-die-en-1467/" target="_blank" rel="noopener noreferrer">CFPB: Am I Responsible for My Spouse&rsquo;s Debts After They Die?</a></li>
+    <li><a href="https://www.kff.org/health-costs/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt in the U.S.</a></li>
 </ul>
 """,
 })

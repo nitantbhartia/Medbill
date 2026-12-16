@@ -447,7 +447,7 @@ register("cancer-treatment-billing", {
 </div>
 
 <ul class="sources-list">
-  <li><a href="https://www.cancer.org/support-programs-and-services/patient-support/managing-costs.html" rel="nofollow">American Cancer Society &mdash; Managing Cancer Care Costs</a></li>
+  <li><a href="https://www.cancer.org/cancer/financial-insurance-matters.html" target="_blank" rel="noopener">American Cancer Society: Financial and Insurance Matters</a></li>
   <li><a href="https://www.hrsa.gov/opa/index.html" rel="nofollow">HRSA 340B Drug Pricing Program Overview</a></li>
   <li><a href="https://www.cancercare.org/financial_assistance" rel="nofollow">CancerCare Co-Payment Assistance Foundation</a></li>
   <li><a href="https://www.patientadvocate.org/connect-with-services/copay-relief/" rel="nofollow">Patient Advocate Foundation Co-Pay Relief Program</a></li>

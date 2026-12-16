@@ -123,8 +123,8 @@ Medical debt laws — including how long a collector can sue you and whether the
 <h3>Right to Debt Validation</h3>
 <p>Within 30 days of a collector's first contact, you can send a debt validation letter demanding they prove the debt is yours and that the amount is correct. They must stop collection activity until they provide this validation. <a href="/guides/debt-validation-letter-medical-debt/">Free debt validation letter template →</a></p>
 
-<h3>CFPB Medical Debt Rule (2025)</h3>
-<p>The Consumer Financial Protection Bureau finalized a rule in 2025 banning medical debt from credit reports nationwide, effective for all new and existing medical debt. This rule is subject to potential regulatory changes — check our state guides for the latest status in your state.</p>
+<h3>Credit reports</h3>
+<p><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">The three credit bureaus choose not to report</a> paid medical collections, medical collections under $500, or unpaid ones less than a year old. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
 <h3>No Surprises Act</h3>
 <p>Federal law bans surprise bills from out-of-network providers at in-network facilities for emergency care and certain non-emergency services. This applies in all 50 states. <a href="/guides/no-surprises-act-explained/">Full No Surprises Act guide →</a></p>
@@ -144,13 +144,13 @@ register(_SLUG, {
     "title": "Medical Debt Laws by State: A Complete 2026 Guide (Statute of Limitations, Garnishment & Rights)",
     "meta_description": "Look up medical debt laws in your state: statute of limitations, wage garnishment rules, credit reporting protections, and recent 2023–2026 law changes. 25 states covered.",
     "published": "2026-04-16",
-    "reviewed_on": "2026-04-16",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
         {"q": "What is the statute of limitations on medical debt?", "a": "The statute of limitations on medical debt varies by state, ranging from 3 years (New York, Maryland, North Carolina) to 6 years (California, Michigan, Ohio, Washington). After the SOL expires, a collector can no longer successfully sue you to collect the debt, though they may still attempt to contact you."},
         {"q": "Can my wages be garnished for medical debt?", "a": "It depends on your state. Texas bans wage garnishment for consumer debts entirely. Florida protects heads of household. North Carolina bans garnishment for consumer debts. Other states cap garnishment at 10–25% of disposable income. Federal law caps it at 25% nationwide, and states can only be stricter."},
-        {"q": "Does medical debt affect my credit score?", "a": "Recent rule changes have reduced medical debt's impact on credit. Since 2023, the three major credit bureaus no longer report medical debt under $500. California, Colorado, Nevada, and New York now bar medical debt from credit reports entirely. A 2025 CFPB rule aims to ban it nationwide, though this is subject to legal challenges."},
+        {"q": "Does medical debt affect my credit score?", "a": "Recent rule changes have reduced medical debt's impact on credit. Since 2023, the three major credit bureaus no longer report medical debt under $500. California, Colorado, Nevada, and New York now bar medical debt from credit reports entirely. A federal court struck down a nationwide ban in July 2025."},
         {"q": "What should I do if a debt collector contacts me about medical debt?", "a": "First, send a debt validation letter within 30 days to make the collector prove the debt is valid. Then check whether the statute of limitations has expired in your state. Apply for hospital charity care if you haven't already. Consider negotiating a lump-sum settlement for 20–50 cents on the dollar."},
     ],
     "body": _BODY,

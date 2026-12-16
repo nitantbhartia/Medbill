@@ -12,7 +12,7 @@ register("medical-debt-forgiveness-programs", {
     "faqs": [
         {
             "q": "Is medical debt forgiveness real?",
-            "a": "Yes. Medical debt forgiveness exists through multiple channels: hospital charity care programs (required at nonprofit hospitals by law), nonprofit debt-buying organizations like RIP Medical Debt that purchase and forgive medical debt in bulk, state-funded forgiveness programs, and the CFPB's 2025 rule that removes medical debt from credit reports.",
+            "a": "Yes. Medical debt forgiveness exists through multiple channels: hospital charity care programs (required at nonprofit hospitals by law), nonprofit debt-buying organizations like RIP Medical Debt that purchase and forgive medical debt in bulk, and state-funded forgiveness programs.",
         },
         {
             "q": "How do I get my medical debt forgiven?",
@@ -32,7 +32,7 @@ register("medical-debt-forgiveness-programs", {
         },
         {
             "q": "What is the CFPB medical debt rule and how does it help?",
-            "a": "In January 2025, the CFPB finalized a rule that removes medical debt from credit reports. Credit bureaus must remove existing medical debt tradelines and cannot add new ones. This doesn't erase the underlying debt, but it eliminates the credit score damage. Combined with the 2023 rules (paid collections removed, debt under $500 not reported), medical debt's impact on creditworthiness is largely eliminated.",
+            "a": "It is not in effect. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old.",
         },
     ],
     "body": f"""
@@ -46,7 +46,7 @@ register("medical-debt-forgiveness-programs", {
         <li><a href="#nonprofit-buyback">Nonprofit debt buyback programs</a></li>
         <li><a href="#application-example">Annotated charity care application</a></li>
         <li><a href="#state-programs">State and local forgiveness programs</a></li>
-        <li><a href="#credit-changes">2025-2026 credit reporting changes</a></li>
+        <li><a href="#credit-changes">Credit reporting changes</a></li>
         <li><a href="#step-by-step">How to get your debt forgiven — step by step</a></li>
         <li><a href="#case-studies">Real forgiveness stories</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
@@ -67,7 +67,6 @@ register("medical-debt-forgiveness-programs", {
         <tr><td><strong>State forgiveness programs</strong></td><td>Varies by state</td><td>25-100%</td><td>State program or hospital</td></tr>
         <tr><td><strong>Debt settlement</strong></td><td>Anyone with debt in collections</td><td>50-80% (you pay the rest)</td><td>Negotiate directly with collector</td></tr>
         <tr><td><strong>Billing error correction</strong></td><td>Anyone with an incorrect bill</td><td>Varies — avg 10-30%</td><td><a href="/scan">BillKarma bill scan</a></td></tr>
-        <tr><td><strong>Credit report removal</strong> (CFPB 2025 rule)</td><td>All consumers</td><td>Removes credit impact (debt still exists)</td><td>Automatic</td></tr>
     </tbody>
 </table>
 
@@ -185,9 +184,9 @@ register("medical-debt-forgiveness-programs", {
     <strong>Look up what Medicare pays for your charges.</strong> Use our <a href="/calculator">free calculator</a> to see the Medicare rate for any CPT code &mdash; if your hospital charges 4x Medicare, there's $3 of markup for every $1 of actual cost. That's forgiveness waiting to happen through charity care or negotiation.
 </div>
 
-<h2 id="credit-changes">6. 2025-2026 credit reporting changes</h2>
+<h2 id="credit-changes">6. Credit reporting changes</h2>
 
-<p>Even if the underlying debt is not forgiven, recent rules have eliminated most of its credit impact:</p>
+<p>Even if the underlying debt is not forgiven, the credit bureaus&rsquo; own policies limit its credit impact:</p>
 
 <table>
     <thead>
@@ -197,11 +196,11 @@ register("medical-debt-forgiveness-programs", {
         <tr><td>Medical debt under $500 not reported</td><td>2023</td><td>Removed from all credit reports regardless of payment status</td></tr>
         <tr><td>Paid medical collections removed</td><td>2023</td><td>Paying or settling any medical collection removes it from reports</td></tr>
         <tr><td>12-month waiting period</td><td>2023</td><td>New medical collections can't appear for 12 months</td></tr>
-        <tr><td>CFPB medical debt rule</td><td>2025</td><td>Removes medical debt from credit reports broadly; credit scores can't use medical debt</td></tr>
+        <tr><td>CFPB medical debt rule</td><td>Never</td><td>A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</td></tr>
     </tbody>
 </table>
 
-<p>These rules don't eliminate the debt itself — collectors can still call and, within the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a>, sue. But they remove the credit damage that made medical debt so devastating. Combined with charity care and settlement options, patients now have a realistic path to resolving medical debt without lasting financial harm.</p>
+<p>These rules don't eliminate the debt itself — collectors can still call and, within the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a>, sue. Unpaid debt over $500 can also still hurt your credit after a year. Combined with charity care and settlement options, these policies give patients time to resolve a bill.</p>
 
 <h2 id="step-by-step">7. How to get your debt forgiven — step by step</h2>
 
@@ -247,7 +246,7 @@ register("medical-debt-forgiveness-programs", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Is medical debt forgiveness real?</h3>
-        <p>Yes. Undue Medical Debt has forgiven over $40 billion. The CFPB's 2025 rule removes medical debt from credit reports. Multiple state and local programs purchase and forgive medical debt for residents. The options are real — most people just don't know about them.</p>
+        <p>Yes. Undue Medical Debt has forgiven over $40 billion. Multiple state and local programs purchase and forgive medical debt for residents. The options are real — most people just don't know about them.</p>
     </div>
 
     <div class="faq-item">
@@ -272,17 +271,18 @@ register("medical-debt-forgiveness-programs", {
 
     <div class="faq-item">
         <h3>What is the CFPB medical debt rule and how does it help?</h3>
-        <p>The CFPB's 2025 rule removes medical debt from credit reports and prevents it from being used in credit scoring. This doesn't erase the debt itself, but eliminates the credit damage. Combined with charity care and <a href="/guides/settle-medical-debt-collections/">settlement options</a>, patients can now resolve medical debt without lasting credit harm.</p>
+        <p>It is not in effect. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old. See <a href="/guides/settle-medical-debt-collections/">settlement options</a>.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 100 Million Americans With Medical Debt (2022)</a></li>
     <li><a href="https://www.unduemedicaldebt.org/" target="_blank" rel="noopener">Undue Medical Debt (formerly RIP Medical Debt): About and Impact</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Rule — Credit Reporting Changes (2025)</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
 </ul>
 """,

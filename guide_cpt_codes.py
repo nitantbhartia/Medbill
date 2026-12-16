@@ -256,7 +256,7 @@ register("what-are-cpt-codes", {
 
 <ul class="sources-list">
     <li>American Medical Association. <em>CPT&reg; — Current Procedural Terminology.</em> 2026 Edition.</li>
-    <li>Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov" target="_blank" rel="noopener">Medicare Physician Fee Schedule Look-Up Tool.</a> 2026.</li>
+    <li>Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/medicare/physician-fee-schedule/search/overview" target="_blank" rel="noopener">Medicare Physician Fee Schedule Look-Up Tool.</a> 2026.</li>
     <li>CMS. <em>National Correct Coding Initiative (NCCI) Policy Manual for Medicare Services.</em> 2026.</li>
     <li>HHS Office of Inspector General. <em>Inappropriate Payments for Evaluation and Management Services.</em> OEI-04-10-00181. 2014.</li>
     <li>CMS. <em>No Surprises Act: Good Faith Estimates and Itemized Bills.</em> 2022.</li>

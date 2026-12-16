@@ -231,12 +231,9 @@ register("maternity-hospital-bill", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.fairhealth.org/article/what-does-it-cost-to-have-a-baby" target="_blank" rel="noopener">FAIR Health: Cost of Childbirth in the United States</a></li>
     <li><a href="https://www.kff.org/womens-health-policy/fact-sheet/womens-health-insurance-coverage/" target="_blank" rel="noopener">KFF: Women&rsquo;s Health Insurance Coverage (2025)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Physician Fee Schedule — Obstetric Codes</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/issue-briefs/2020/dec/high-cost-maternity-care" target="_blank" rel="noopener">Commonwealth Fund: The High Cost of Maternity Care (2020)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act — Out-of-Network Billing Protections</a></li>
-    <li><a href="https://www.acog.org/clinical/clinical-guidance/committee-statement/articles/2023/01/coding-for-obstetric-services" target="_blank" rel="noopener">ACOG: Coding for Obstetric Services</a></li>
 </ul>
 """,
 })

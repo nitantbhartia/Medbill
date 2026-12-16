@@ -87,7 +87,7 @@ register("medicare-vs-medicaid-explained", {
 <p>Private insurance plans that bundle Parts A, B, and usually D. Often include dental, vision, and hearing. May have lower out-of-pocket costs but restrict you to a provider network. About 54% of Medicare beneficiaries now choose Medicare Advantage. See our <a href="/guides/medicare-advantage-billing/">Medicare Advantage billing guide</a> for details on how MA plans bill differently.</p>
 
 <h3>Part D &mdash; Prescription drugs</h3>
-<p>Covers prescription medications through private plans. Premiums average $35&ndash;55/month. The 2026 out-of-pocket cap is <strong>$2,000/year</strong> thanks to the Inflation Reduction Act.</p>
+<p>Covers prescription medications through private plans. Premiums average $35&ndash;55/month. The 2026 out-of-pocket cap is <strong>$2,100/year</strong> thanks to the Inflation Reduction Act.</p>
 
 <div class="key-takeaway">
     <strong>Medicare&rsquo;s biggest gap:</strong> Original Medicare (Parts A + B) has <strong>no out-of-pocket maximum</strong>. A serious illness can result in unlimited cost-sharing. That&rsquo;s why most beneficiaries add Medigap or choose Medicare Advantage.
@@ -182,7 +182,7 @@ register("medicare-vs-medicaid-explained", {
     <tbody>
         <tr><td>Observation status surprise</td><td>Stay billed as outpatient; higher copays, no SNF coverage</td><td>Ask admission status within 24 hours; appeal if misclassified</td></tr>
         <tr><td>Excess charges from non-participating providers</td><td>Provider charges up to 15% above Medicare rate</td><td>Confirm provider participation before procedures</td></tr>
-        <tr><td>Part D coverage gap</td><td>Drug costs in the &ldquo;donut hole&rdquo; phase</td><td>2026 cap is $2,000; use manufacturer discounts</td></tr>
+        <tr><td>Part D coverage gap</td><td>Drug costs in the &ldquo;donut hole&rdquo; phase</td><td>2026 cap is $2,100; use manufacturer discounts</td></tr>
         <tr><td>Denied skilled nursing after observation</td><td>Medicare requires 3-day inpatient stay for SNF coverage</td><td><a href="/guides/hospital-changed-inpatient-to-observation-appeal/">Fast appeal</a>, if you were admitted and then switched to observation</td></tr>
     </tbody>
 </table>
@@ -268,10 +268,10 @@ register("medicare-vs-medicaid-explained", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/cms-fast-facts" target="_blank" rel="noopener noreferrer">CMS Fast Facts: Medicare &amp; Medicaid Enrollment Data</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-advantage-in-2025/" target="_blank" rel="noopener noreferrer">KFF: Medicare Advantage Enrollment and Trends</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener noreferrer">Medicaid.gov: Eligibility Requirements</a></li>
-    <li><a href="https://www.cms.gov/medicare/costs-coverage" target="_blank" rel="noopener noreferrer">CMS: Medicare Costs and Coverage (2026)</a></li>
-    <li><a href="https://www.macpac.gov/topics/dual-eligible-beneficiaries/" target="_blank" rel="noopener noreferrer">MACPAC: Dual Eligible Beneficiaries Data</a></li>
+    <li><a href="https://www.kff.org/medicare/medicare-advantage-in-2026-enrollment-update-and-key-trends/" target="_blank" rel="noopener">KFF: Medicare Advantage in 2026: Enrollment Update and Key Trends</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener noreferrer">Medicaid.gov: Eligibility Policy</a></li>
+    <li><a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">Medicare.gov: Medicare Costs</a></li>
+    <li><a href="https://www.macpac.gov/topic/dually-eligible-beneficiaries/" target="_blank" rel="noopener">MACPAC: Dually Eligible Beneficiaries</a></li>
 </ul>
 """,
 })

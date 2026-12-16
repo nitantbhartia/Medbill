@@ -251,7 +251,7 @@ register("dermatology-billing", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.aad.org/" target="_blank" rel="noopener">American Academy of Dermatology: Practice Guidelines</a></li>
     <li><a href="https://www.skincancer.org/skin-cancer-information/mohs-surgery/" target="_blank" rel="noopener">Skin Cancer Foundation: Mohs Surgery Overview</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

@@ -208,8 +208,8 @@ register("hawaii-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0675/HRS0657/HRS_0657-0001.htm" target="_blank" rel="noopener">HRS §657-1: Hawaii Statute of Limitations on Contracts</a></li>
-    <li><a href="https://cca.hawaii.gov/ins/consumers/health-insurance/surprise-billing/" target="_blank" rel="noopener">Hawaii Insurance Division: Surprise Billing Consumer Guide</a></li>
-    <li><a href="https://labor.hawaii.gov/wsd/phca/" target="_blank" rel="noopener">Hawaii DLIR: Prepaid Health Care Act Overview</a></li>
+    <li><a href="https://cca.hawaii.gov/ins/" target="_blank" rel="noopener">Hawaii Insurance Division</a></li>
+    <li><a href="https://labor.hawaii.gov/dcd/home/about-phc/" target="_blank" rel="noopener">Hawaii DLIR: About Prepaid Health Care</a></li>
     <li><a href="https://medquest.hawaii.gov/" target="_blank" rel="noopener">Hawaii Med-QUEST: Medicaid Program Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Federal Surprise Billing Protections</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>

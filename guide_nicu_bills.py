@@ -616,8 +616,8 @@ register("nicu-bills-explained", {
   <li><a href="https://www.marchofdimes.org/peristats/data?top=8" target="_blank" rel="noopener">March of Dimes &mdash; Perinatal Data Center: NICU Admissions and Length of Stay</a></li>
   <li><a href="https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/AcuteInpatientPPS" target="_blank" rel="noopener">CMS &mdash; Acute Inpatient PPS: DRG Payments for Neonatal Care</a></li>
   <li><a href="https://publications.aap.org/pediatrics/article/149/1/e2021052641/183898" target="_blank" rel="noopener">American Academy of Pediatrics &mdash; Levels of Neonatal Care (Policy Statement)</a></li>
-  <li><a href="https://www.kff.org/womens-health-policy/fact-sheet/coverage-and-costs-of-maternity-care/" target="_blank" rel="noopener">KFF &mdash; Coverage and Costs of Maternity and Newborn Care</a></li>
-  <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Eligibility for Newborns and Children</a></li>
+  <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
+  <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>
   <li><a href="https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4" target="_blank" rel="noopener">IRS &mdash; Section 501(r): Financial Assistance Policy Requirements for Nonprofit Hospitals</a></li>
 </ul>
 """,

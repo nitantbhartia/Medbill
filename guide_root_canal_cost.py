@@ -197,9 +197,8 @@ register("root-canal-cost", {
     <li><a href="https://www.ada.org/publications/cdt" target="_blank" rel="noopener">American Dental Association: Current Dental Terminology (CDT) Code Reference</a></li>
     <li><a href="https://www.aae.org/patients/dental-procedures/root-canals/root-canal-treatment-faqs/" target="_blank" rel="noopener">American Association of Endodontists: Root Canal Treatment FAQs</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener">FAIR Health Consumer: Dental Cost Lookup Tool</a></li>
-    <li><a href="https://www.kff.org/medicaid/issue-brief/dental-coverage-and-costs-for-adults-in-medicaid/" target="_blank" rel="noopener">KFF: Dental Coverage and Costs for Adults in Medicaid</a></li>
     <li><a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA: Find a Health Center (Federally Qualified Health Centers)</a></li>
-    <li><a href="https://www.cms.gov/files/document/dental-coverage-overview.pdf" target="_blank" rel="noopener">CMS: Dental Coverage Overview &mdash; Medicare and Medicaid</a></li>
+    <li><a href="https://www.cms.gov/medicare/coverage/dental" target="_blank" rel="noopener">CMS: Medicare Dental Coverage</a></li>
 </ul>
 """,
 })

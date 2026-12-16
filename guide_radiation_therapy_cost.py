@@ -262,7 +262,7 @@ register("radiation-therapy-cost", {
     <li><a href="https://rtanswers.org/" target="_blank" rel="noopener">RTAnswers.org: ASTRO Radiation Therapy Patient Resource</a></li>
     <li><a href="https://www.nccn.org/guidelines/category_1" target="_blank" rel="noopener">NCCN Clinical Practice Guidelines in Oncology</a></li>
     <li><a href="https://cancer.org/treatment/support-programs-and-services/patient-lodging/hope-lodge.html" target="_blank" rel="noopener">American Cancer Society: Hope Lodge Program</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/prior-authorization-in-medicare-advantage/" target="_blank" rel="noopener">KFF: Prior Authorization in Medicare Advantage</a></li>
+    <li><a href="https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/" target="_blank" rel="noopener">KFF: Medicare Advantage Prior Authorization Determinations in 2024</a></li>
 </ul>
 """,
 })

@@ -265,9 +265,9 @@ register("georgia-hospital-billing-rights", {
 <ul class="sources-list">
     <li><a href="https://dch.georgia.gov/" target="_blank" rel="noopener">Georgia Department of Community Health &mdash; Hospital Regulation and Licensing</a></li>
     <li><a href="https://advance.lexis.com/documentpage/?pdmfid=1000516&amp;crid=&amp;pddocfullpath=%2Fshared%2Fdocument%2Fstatutes-legislation%2Furn%3AcontentItem%3A5YXD-5971-F30T-B378-00000-00" target="_blank" rel="noopener">O.C.G.A. &sect; 18-4-6 &mdash; Georgia Wage Garnishment Statute</a></li>
-    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/section-501r-new-requirements-for-charitable-hospitals" target="_blank" rel="noopener">IRS Section 501(r) &mdash; Financial Assistance Requirements for Nonprofit Hospitals</a></li>
+    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Requirements for 501(c)(3) Hospitals, Section 501(r)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Medical Debt Resources and Protections</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

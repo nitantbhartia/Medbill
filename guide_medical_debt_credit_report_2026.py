@@ -445,9 +445,9 @@ register("medical-debt-credit-report-2026", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-finalizes-rule-to-remove-medical-debt-from-credit-reports/" target="_blank" rel="noopener">CFPB &mdash; Final Rule to Remove Medical Debt from Credit Reports (January 2025)</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB &mdash; Medical Debt Burden in the United States (Research Report)</a></li>
-    <li><a href="https://www.equifax.com/newsroom/all-news/equifax-experian-transunion-support-consumers-with-changes-to-medical-collection-debt-reporting/" target="_blank" rel="noopener">Equifax, Experian, TransUnion &mdash; Joint Announcement on Medical Collection Reporting Changes (2022)</a></li>
+    <li><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">CFPB: Medical Debt and Your Credit Report</a></li>
     <li><a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com &mdash; Free Weekly Credit Reports</a></li>
     <li><a href="https://www.myfico.com/credit-education/credit-scores/fico-score-versions" target="_blank" rel="noopener">myFICO &mdash; FICO Score Versions and How They Treat Medical Debt</a></li>
     <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-credit-reporting-act" target="_blank" rel="noopener">FTC &mdash; Fair Credit Reporting Act (FCRA) Full Text</a></li>

@@ -83,7 +83,7 @@ register("illinois-hospital-charity-care", {
     </tbody>
 </table>
 
-<p><em>FPL figures based on 2026 HHS poverty guidelines. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
+<p><em>FPL figures based on 2026 HHS poverty guidelines. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
 
 <p>The sliding-scale discount structure between 200% and 600% FPL varies by hospital. A typical Illinois hospital sliding scale looks like this:</p>
 
@@ -294,9 +294,9 @@ register("illinois-hospital-charity-care", {
 <ul class="sources-list">
     <li><a href="https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1264&ChapterID=21" target="_blank" rel="noopener">Illinois Charitable Health Care Act (210 ILCS 86): Full Text</a></li>
     <li><a href="https://dph.illinois.gov/topics-services/health-care-regulation/hospitals.html" target="_blank" rel="noopener">Illinois Department of Public Health (IDPH): Hospital Oversight and Patient Rights</a></li>
-    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/section-501r-new-requirements-for-charitable-hospitals" target="_blank" rel="noopener">IRS Section 501(r): Federal Charity Care Requirements for Nonprofit Hospitals</a></li>
+    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Requirements for 501(c)(3) Hospitals, Section 501(r)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Federal Patient Rights</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

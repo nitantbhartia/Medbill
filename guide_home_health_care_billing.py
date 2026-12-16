@@ -237,10 +237,8 @@ register("home-health-care-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.medicare.gov/coverage/home-health-services" target="_blank" rel="noopener">Medicare.gov: Home Health Services Coverage</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/home-health-agency-pdgm" target="_blank" rel="noopener">CMS: Patient-Driven Groupings Model (PDGM)</a></li>
-    <li><a href="https://www.cms.gov/files/document/pdgm-fact-sheet.pdf" target="_blank" rel="noopener">CMS: PDGM Fact Sheet</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/home-health/home-health-patient-driven-groupings-model" target="_blank" rel="noopener">CMS: Home Health Patient-Driven Groupings Model</a></li>
     <li><a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noopener">Medicare Care Compare: Find Medicare-Certified Home Health Agencies</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/home-health-care-and-medicares-oasis-assessment/" target="_blank" rel="noopener">KFF: Medicare Home Health Coverage and OASIS Assessment</a></li>
     <li><a href="https://www.genworth.com/aging-and-you/finances/cost-of-care.html" target="_blank" rel="noopener">Genworth Cost of Care Survey (2025)</a></li>
 </ul>
 """,

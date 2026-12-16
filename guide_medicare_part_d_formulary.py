@@ -6,6 +6,7 @@ register("medicare-part-d-drug-coverage", {
     "title": "Medicare Part D Drug Coverage: Formulary Tiers, the Donut Hole, and Extra Help",
     "meta_description": "Medicare Part D drug coverage explained: formulary tiers 1-5, coverage gap status, catastrophic threshold, formulary exceptions, Extra Help LIS program, and comparing Part D plans in 2026.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -15,7 +16,7 @@ register("medicare-part-d-drug-coverage", {
         },
         {
             "q": "Is the Medicare donut hole still in effect in 2026?",
-            "a": "The coverage gap (donut hole) was largely eliminated by the Inflation Reduction Act. In 2026, once you spend $2,000 out-of-pocket on Part D drugs (the catastrophic threshold), your cost-sharing drops to $0 for the rest of the year. The traditional donut hole structure no longer creates a period of dramatically increased drug costs the way it did before 2024.",
+            "a": "The coverage gap (donut hole) was largely eliminated by the Inflation Reduction Act. In 2026, once you spend $2,100 out-of-pocket on Part D drugs (the catastrophic threshold), your cost-sharing drops to $0 for the rest of the year. The traditional donut hole structure no longer creates a period of dramatically increased drug costs the way it did before 2024.",
         },
         {
             "q": "What is the Extra Help program for Medicare Part D?",
@@ -31,7 +32,7 @@ register("medicare-part-d-drug-coverage", {
         },
     ],
     "body": f"""<article>
-<div class="answer-box"><strong>Quick Answer:</strong> Medicare Part D covers outpatient prescription drugs through private plans using a tiered formulary system. In 2026, your out-of-pocket drug costs are capped at $2,000/year after which you pay nothing. If you have low income, the Extra Help program can save you $5,000+ per year. Comparing Part D plans annually during open enrollment is essential because formularies change every year.</div>
+<div class="answer-box"><strong>Quick Answer:</strong> Medicare Part D covers outpatient prescription drugs through private plans using a tiered formulary system. In 2026, your out-of-pocket drug costs are capped at $2,100/year after which you pay nothing. If you have low income, the Extra Help program can save you $5,000+ per year. Comparing Part D plans annually during open enrollment is essential because formularies change every year.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -63,8 +64,8 @@ register("medicare-part-d-drug-coverage", {
         <tr><th>Parameter</th><th>2026 Standard</th></tr>
     </thead>
     <tbody>
-        <tr><td>Annual Deductible (standard maximum)</td><td>$590</td></tr>
-        <tr><td>Out-of-Pocket Cap (catastrophic threshold)</td><td>$2,000</td></tr>
+        <tr><td>Annual Deductible (standard maximum)</td><td>$615</td></tr>
+        <tr><td>Out-of-Pocket Cap (catastrophic threshold)</td><td>$2,100</td></tr>
         <tr><td>Standard Monthly Premium (national average)</td><td>~$46/month</td></tr>
         <tr><td>Late Enrollment Penalty</td><td>1% per month without coverage</td></tr>
     </tbody>
@@ -96,23 +97,23 @@ register("medicare-part-d-drug-coverage", {
 
 <p>The "donut hole" was the original Part D coverage gap: after spending a certain amount on drugs, you entered a coverage gap where you paid significantly more out-of-pocket until you reached catastrophic coverage. This structure was phased out by the Affordable Care Act and fully transformed by the Inflation Reduction Act (IRA) of 2022.</p>
 
-<p>The IRA fundamentally changed Part D starting in 2024:</p>
+<p>The IRA changed Part D:</p>
 <ul>
-    <li>The catastrophic out-of-pocket cap was set at <strong>$2,000 in 2026</strong>. Once you spend $2,000 out-of-pocket on covered Part D drugs, you pay <strong>$0</strong> for the rest of the year.</li>
+    <li>The catastrophic out-of-pocket cap is <strong>$2,100 in 2026</strong> and $2,400 in 2027. Once you spend $2,100 out-of-pocket on covered Part D drugs, you pay <strong>$0</strong> for the rest of the year.</li>
     <li>The traditional "donut hole" gap is gone. There is no longer a period where you suddenly pay 25&ndash;100% of drug costs after reaching a certain spending threshold.</li>
-    <li>Manufacturers of brand-name drugs are required to provide discounts that count toward your out-of-pocket total, reducing how quickly you hit the $2,000 cap.</li>
-    <li>For beneficiaries on expensive specialty drugs (e.g., cancer medications, MS drugs, biologics), the $2,000 cap provides enormous protection compared to the previous system.</li>
+    <li>Manufacturers of brand-name drugs are required to provide discounts that count toward your out-of-pocket total, so you reach the $2,100 cap sooner.</li>
+    <li>For beneficiaries on expensive specialty drugs (e.g., cancer medications, MS drugs, biologics), the $2,100 cap provides enormous protection compared to the previous system.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>The $2,000 out-of-pocket cap is one of the most significant Medicare improvements in decades.</strong> Before 2024, there was no catastrophic limit on Part D drug costs. A $100,000/year specialty drug could cost a beneficiary $10,000+ annually in Part D. In 2026, the maximum you pay for covered Part D drugs is $2,000.
+    <strong>The $2,100 out-of-pocket cap is one of the most significant Medicare improvements in decades.</strong> Before 2024, there was no catastrophic limit on Part D drug costs. A $100,000/year specialty drug could cost a beneficiary $10,000+ annually in Part D. In 2026, the maximum you pay for covered Part D drugs is $2,100.
 </div>
 
 <h2 id="catastrophic">Catastrophic Coverage Threshold</h2>
 
-<p>In 2026, once you've paid <strong>$2,000 out-of-pocket</strong> in covered Part D drugs, you enter the "catastrophic coverage" phase where your cost-sharing drops to $0 for the rest of the plan year.</p>
+<p>In 2026, once you've paid <strong>$2,100 out-of-pocket</strong> in covered Part D drugs, you enter the "catastrophic coverage" phase where your cost-sharing drops to $0 for the rest of the plan year.</p>
 
-<p>What counts toward the $2,000 out-of-pocket:</p>
+<p>What counts toward the $2,100 out-of-pocket:</p>
 <ul>
     <li>Your actual copays and coinsurance for covered drugs</li>
     <li>Your annual deductible payments</li>
@@ -209,7 +210,7 @@ register("medicare-part-d-drug-coverage", {
     <li><a href="https://www.medicare.gov/drug-coverage-part-d" target="_blank" rel="noopener">Medicare.gov &mdash; Drug Coverage (Part D)</a></li>
     <li><a href="https://www.cms.gov/medicare/coverage/prescription-drug-coverage" target="_blank" rel="noopener">CMS &mdash; Prescription Drug Coverage</a></li>
     <li><a href="https://www.ssa.gov/medicare/part-d-extra-help" target="_blank" rel="noopener">SSA &mdash; Extra Help with Part D Costs</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/the-inflation-reduction-acts-medicare-drug-price-negotiation-program/" target="_blank" rel="noopener">KFF &mdash; IRA Medicare Drug Price Changes</a></li>
+    <li><a href="https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/" target="_blank" rel="noopener">KFF: Key Facts About Medicare Drug Price Negotiation</a></li>
 </ul>
 </article>""",
 })

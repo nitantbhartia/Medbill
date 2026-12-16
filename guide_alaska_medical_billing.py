@@ -20,7 +20,7 @@ register("alaska-medical-billing", {
         },
         {
             "q": "Does Alaska have Medicaid expansion?",
-            "a": "Yes. Alaska expanded Medicaid in September 2015 under the ACA, covering adults up to 138% of the federal poverty level. In 2026, that is $20,783 for a single person. Alaska Medicaid is administered by the Division of Health Care Services. Apply at mybenefits.alaska.gov or call 1-800-478-7778.",
+            "a": "Yes. Alaska expanded Medicaid in September 2015 under the ACA, covering adults up to 138% of the federal poverty level. In 2026, that is $20,783 for a single person. Alaska Medicaid is administered by the Division of Health Care Services. Apply through the Division of Public Assistance at health.alaska.gov or call 1-800-478-7778.",
         },
         {
             "q": "Why are Alaska hospital bills so much higher than other states?",
@@ -132,12 +132,12 @@ register("alaska-medical-billing", {
 
 <h2 id="medicaid">5. Alaska Medicaid and coverage options</h2>
 
-<p>Alaska expanded Medicaid in 2015, covering adults up to 138% FPL. In 2026, that is approximately $20,783 for a single person or $35,633 for a family of three (Alaska guidelines). Apply through the Division of Public Assistance at mybenefits.alaska.gov.</p>
+<p>Alaska expanded Medicaid in 2015, covering adults up to 138% FPL. In 2026, that is approximately $20,783 for a single person or $35,633 for a family of three (Alaska guidelines). Apply through the Division of Public Assistance at health.alaska.gov.</p>
 
 <p>Alaska also has the <strong>Denali KidCare</strong> program (CHIP) covering children and pregnant women at higher income levels. For individuals above Medicaid limits, the federal marketplace at healthcare.gov offers subsidized plans; Alaska historically has high premiums but also high federal subsidies.</p>
 
 <div class="key-takeaway">
-    <strong>Uninsured in Alaska?</strong> If your income is under 138% FPL ($20,783 for a single person in 2026), you likely qualify for Alaska Medicaid, which can eliminate past medical debt for ongoing care. Apply at <a href="https://mybenefits.alaska.gov" target="_blank" rel="noopener">mybenefits.alaska.gov</a>.
+    <strong>Uninsured in Alaska?</strong> If your income is under 138% FPL ($20,783 for a single person in 2026), you likely qualify for Alaska Medicaid, which can eliminate past medical debt for ongoing care. Apply at <a href="https://health.alaska.gov/en/division-of-public-assistance/" target="_blank" rel="noopener">health.alaska.gov/en/division-of-public-assistance</a>.
 </div>
 
 <h2 id="complaints">6. How to file a complaint in Alaska</h2>
@@ -197,7 +197,7 @@ register("alaska-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Alaska have Medicaid expansion?</h3>
-        <p>Yes. Alaska expanded Medicaid in 2015, covering adults up to 138% FPL &mdash; approximately $20,783 for a single person in 2026. Apply at mybenefits.alaska.gov or call 1-800-478-7778.</p>
+        <p>Yes. Alaska expanded Medicaid in 2015, covering adults up to 138% FPL &mdash; approximately $20,783 for a single person in 2026. Apply through the Division of Public Assistance at health.alaska.gov or call 1-800-478-7778.</p>
     </div>
     <div class="faq-item">
         <h3>Why are Alaska hospital bills so much higher than other states?</h3>
@@ -217,7 +217,7 @@ register("alaska-medical-billing", {
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Federal Surprise Billing Protections</a></li>
     <li><a href="https://commerce.alaska.gov/web/ins/" target="_blank" rel="noopener">Alaska Division of Insurance: Consumer Assistance</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
 </ul>
 """,
 })

@@ -213,12 +213,11 @@ register("sleep-study-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/sleep-disorders" target="_blank" rel="noopener">CMS Medicare Coverage: Sleep Studies and CPAP</a></li>
+    <li><a href="https://www.medicare.gov/coverage/sleep-studies" target="_blank" rel="noopener">Medicare.gov: Sleep Studies</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Sleep Medicine</a></li>
     <li><a href="https://aasm.org/clinical-resources/practice-standards/" target="_blank" rel="noopener">American Academy of Sleep Medicine: Clinical Practice Guidelines</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient PPS 2026 &mdash; Sleep Lab Facility Fees</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-coverage-of-dme/" target="_blank" rel="noopener">KFF: Medicare Coverage of Durable Medical Equipment (CPAP)</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6226278/" target="_blank" rel="noopener">NCBI: Home Sleep Testing vs. PSG Comparative Effectiveness</a></li>
+    <li><a href="https://www.nhlbi.nih.gov/health/sleep-studies" target="_blank" rel="noopener">NHLBI: Sleep Studies</a></li>
 </ul>
 """,
 })

@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("alabama-medical-billing", {
     "title": "Alabama Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Alabama hospitals must provide charity care under AL Code § 22-21-8. Learn the 6-year debt SOL, wage garnishment limits, and how to fight your bill. Free scan.",
+    "meta_description": "Nonprofit Alabama hospitals must have a charity care policy under federal law. Learn the 6-year debt SOL, wage garnishment limits, and how to fight your bill. Free scan.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,7 +12,7 @@ register("alabama-medical-billing", {
     "faqs": [
         {
             "q": "Are Alabama hospitals required to provide charity care?",
-            "a": "Yes, for nonprofit hospitals. Alabama Code § 22-21-8 requires nonprofit hospitals to maintain a charity care policy and provide free or discounted services to patients who cannot afford to pay. For-profit hospitals are not covered by this statute but many voluntarily offer financial assistance. Ask the billing department for a financial assistance or charity care application at your first contact with the billing office — every nonprofit hospital must provide one.",
+            "a": "Yes, for nonprofit hospitals, under federal law. Section 501(r) of the tax code requires every tax-exempt hospital to have a written financial assistance policy and to publicize it. We did not find an Alabama statute that adds its own requirement. For-profit hospitals are not covered, but many offer discounts. Ask the billing office for the financial assistance application as soon as you get a bill.",
         },
         {
             "q": "What is the statute of limitations on medical debt in Alabama?",
@@ -32,12 +32,12 @@ register("alabama-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Alabama has one of the highest rates of uninsured residents in the nation &mdash; approximately <strong>11.5% of Alabamians lacked health coverage in 2025</strong> &mdash; and the state has not expanded Medicaid, leaving a significant coverage gap. Despite AL Code &sect;&nbsp;22-21-8 requiring nonprofit hospitals to offer charity care, most patients never apply. This guide covers every protection available to Alabama patients.</p>
+<p class="lead">Alabama has one of the highest rates of uninsured residents in the nation &mdash; approximately <strong>11.5% of Alabamians lacked health coverage in 2025</strong> &mdash; and the state has not expanded Medicaid, leaving a significant coverage gap. Federal law requires nonprofit hospitals to have a charity care policy, but you usually have to ask and apply. This guide covers every protection available to Alabama patients.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
-        <li><a href="#charity-care">Charity care under AL Code &sect; 22-21-8</a></li>
+        <li><a href="#charity-care">Charity care at Alabama nonprofit hospitals</a></li>
         <li><a href="#medicaid">Alabama Medicaid: who qualifies</a></li>
         <li><a href="#surprise-billing">Surprise billing protections (No Surprises Act)</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
@@ -50,15 +50,15 @@ register("alabama-medical-billing", {
     </ol>
 </nav>
 
-<h2 id="charity-care">1. Charity care under AL Code &sect; 22-21-8</h2>
+<h2 id="charity-care">1. Charity care at Alabama nonprofit hospitals</h2>
 
-<p>Alabama Code &sect;&nbsp;22-21-8 requires every <strong>nonprofit hospital</strong> licensed in Alabama to adopt and implement a charity care policy. The Alabama Department of Public Health (ADPH) oversees hospital licensing. Key requirements include:</p>
+<p>We did not find an Alabama statute that requires hospitals to offer charity care. The duty comes from <strong>federal tax law</strong>: section 501(r) applies to every tax-exempt (nonprofit) hospital in Alabama. <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">The federal rules</a> require:</p>
 
 <ul>
-    <li><strong>Written policy required.</strong> Every nonprofit hospital must have a written financial assistance policy. Hospitals are required to make this policy available to patients on request.</li>
-    <li><strong>Screening obligation.</strong> Hospitals must screen uninsured and underinsured patients for charity care eligibility before sending accounts to collections.</li>
-    <li><strong>No mandatory threshold.</strong> Alabama law does not specify a minimum income threshold &mdash; each hospital sets its own. Most Alabama nonprofit hospitals provide free care up to 200% FPL and discounts up to 300% FPL, but you must check your specific hospital&rsquo;s policy.</li>
-    <li><strong>Application timing.</strong> Most hospitals allow applications up to 240 days after the first billing statement. Apply as early as possible.</li>
+    <li><strong>A written policy.</strong> It must say who qualifies, whether care is free or discounted, and how to apply.</li>
+    <li><strong>Public notice.</strong> The policy, a plain-language summary and the application must be free on the hospital&rsquo;s website and on paper if you ask.</li>
+    <li><strong>Time to apply.</strong> You have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill after discharge</a>. The hospital must wait at least 120 days before steps such as suing you or reporting the debt to a credit bureau.</li>
+    <li><strong>No set income limit.</strong> Each hospital chooses its own cutoff, so read your hospital&rsquo;s policy.</li>
 </ul>
 
 <table>
@@ -153,7 +153,7 @@ register("alabama-medical-billing", {
 <h3>Step 2: Verify each charge against Medicare rates</h3>
 <p>Use our <a href="/calculator">Medicare rate calculator</a> to benchmark each charge.</p>
 
-<h3>Step 3: Apply for charity care under AL Code &sect; 22-21-8</h3>
+<h3>Step 3: Apply for charity care</h3>
 <p>Request the financial assistance application from the billing department. Gather income documentation: recent pay stubs, last year&rsquo;s tax return, and bank statements. Submit by certified mail and keep a copy of everything.</p>
 
 <h3>Step 4: Negotiate a settlement if you don&rsquo;t qualify for full charity care</h3>
@@ -161,9 +161,9 @@ register("alabama-medical-billing", {
 
 <h3>Step 5: File complaints if the hospital refuses to cooperate</h3>
 <ul>
-    <li><strong>Charity care denial:</strong> <a href="https://www.alabamapublichealth.gov/hfd/index.html" target="_blank" rel="noopener">Alabama Department of Public Health, Health Facility Division</a></li>
+    <li><strong>Charity care denial:</strong> <a href="https://www.alabamapublichealth.gov/providerstandards/complaints.html" target="_blank" rel="noopener">Alabama Department of Public Health, Health Facility Division</a></li>
     <li><strong>No Surprises Act violation:</strong> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> (1-800-985-3059)</li>
-    <li><strong>Debt collection abuse:</strong> <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a> or <a href="https://www.alabamaag.gov/consumers/" target="_blank" rel="noopener">Alabama Attorney General Consumer Protection</a></li>
+    <li><strong>Debt collection abuse:</strong> <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a> or <a href="https://www.alabamaag.gov/consumer-complaint/" target="_blank" rel="noopener">Alabama Attorney General Consumer Protection</a></li>
 </ul>
 
 <div class="key-takeaway">
@@ -202,7 +202,7 @@ register("alabama-medical-billing", {
 <ul>
     <li><strong>Upcoded DRG ($28,400):</strong> Request your complete medical record and Discharge Summary. Compare documented diagnoses to the DRG billed. If a major complication is not clearly documented, dispute the DRG with supporting medical records. Consider consulting a medical billing advocate.</li>
     <li><strong>Duplicate CBC charges ($585):</strong> Request nursing notes and physician orders for each blood draw. If orders were not separately documented for each test, dispute the duplicates.</li>
-    <li><strong>Charity care eligibility:</strong> With a $31,425 bill, any patient earning under 200&ndash;300% FPL should immediately apply for AL Code &sect;&nbsp;22-21-8 charity care. This bill could be reduced to zero for qualifying patients.</li>
+    <li><strong>Charity care eligibility:</strong> With a $31,425 bill, any patient earning under 200&ndash;300% FPL should ask for the hospital&rsquo;s financial assistance application. A patient who qualifies could owe little or nothing.</li>
 </ul>
 
 <h2 id="case-study">8. Illustrative examples</h2>
@@ -212,7 +212,7 @@ register("alabama-medical-billing", {
     <h3>Case study: $18,700 hospital bill reduced by 85% in Birmingham</h3>
     <p><strong>Situation:</strong> An uninsured Birmingham resident was hospitalized for pneumonia for 3 days at a UAB-affiliated nonprofit hospital. The total bill was $18,700, including room charges, IV antibiotics, chest X-rays, and multiple lab panels.</p>
     <p><strong>Patient profile:</strong> Single adult, annual income $24,000 &mdash; approximately 153% FPL. Below the hospital&rsquo;s 200% FPL charity care threshold.</p>
-    <p><strong>Action:</strong> The patient uploaded the bill to BillKarma, which identified duplicate lab charges and confirmed charity care eligibility under AL Code &sect;&nbsp;22-21-8. BillKarma generated both a charity care application and a dispute letter for the duplicate charges.</p>
+    <p><strong>Action:</strong> The patient uploaded the bill to BillKarma, which identified duplicate lab charges and confirmed charity care eligibility under the hospital&rsquo;s policy. BillKarma generated both a charity care application and a dispute letter for the duplicate charges.</p>
     <p><strong>Result:</strong> The hospital approved the charity care application and wrote off $16,000. The duplicate lab charges ($700) were removed following the dispute. The patient owed $2,000, which was set up as a no-interest payment plan of $50/month.</p>
     <p><strong>Savings: $16,700.</strong></p>
 </div>
@@ -234,7 +234,7 @@ register("alabama-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Are Alabama hospitals required to provide charity care?</h3>
-        <p>Yes &mdash; nonprofit hospitals are required under AL Code &sect;&nbsp;22-21-8 to maintain a written charity care policy. The law does not set a minimum income threshold, so policies vary by hospital. Always ask for the financial assistance application directly. For-profit hospitals are not covered by this mandate but many voluntarily offer discounts for self-pay patients.</p>
+        <p>Yes &mdash; nonprofit hospitals are required by federal law (section 501(r)) to have a written charity care policy. The law does not set a minimum income threshold, so policies vary by hospital. Always ask for the financial assistance application directly. For-profit hospitals are not covered by this mandate but many voluntarily offer discounts for self-pay patients.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Alabama?</h3>
@@ -257,13 +257,14 @@ register("alabama-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://codes.alabama.gov/docs/Code/Code_of_Alabama_1975_VOLUME_7_TITLE_22.pdf" target="_blank" rel="noopener">Alabama Code &sect; 22-21-8: Hospital Charity Care Requirements</a></li>
-    <li><a href="https://codes.alabama.gov/docs/Code/Code_of_Alabama_1975_VOLUME_2A_TITLE_6.pdf" target="_blank" rel="noopener">Alabama Code &sect; 6-2-34: Statute of Limitations on Civil Actions</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital financial assistance policies</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and collection limits</a></li>
+    <li><a href="https://law.justia.com/codes/alabama/title-6/chapter-2/article-2/section-6-2-34/" target="_blank" rel="noopener">Alabama Code &sect; 6-2-34: Six-year limit on contract claims</a></li>
     <li><a href="https://medicaid.alabama.gov/" target="_blank" rel="noopener">Alabama Medicaid Agency: Eligibility and Enrollment</a></li>
-    <li><a href="https://www.alabamapublichealth.gov/hfd/index.html" target="_blank" rel="noopener">Alabama Department of Public Health: Health Facility Division</a></li>
+    <li><a href="https://www.alabamapublichealth.gov/providerstandards/complaints.html" target="_blank" rel="noopener">Alabama Department of Public Health: Filing Complaints</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://www.consumerfinance.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

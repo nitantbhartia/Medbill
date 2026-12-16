@@ -332,8 +332,8 @@ register("medical-billing-codes-explained", {
     <li><a href="https://www.cms.gov/medicare/coding-billing/icd-10-codes" target="_blank" rel="noopener">CMS &mdash; ICD-10 Code Sets and Classification System</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system" target="_blank" rel="noopener">CMS &mdash; Healthcare Common Procedure Coding System (HCPCS)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS &mdash; Acute Inpatient PPS: Diagnosis-Related Groups (DRGs)</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative" target="_blank" rel="noopener">CMS &mdash; National Correct Coding Initiative (NCCI) Edits</a></li>
-    <li><a href="https://oig.hhs.gov/reports-and-publications/featured-topics/upcoding/" target="_blank" rel="noopener">HHS Office of Inspector General &mdash; Reports on Upcoding in Medicare Claims</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
     <li><a href="https://www.medpac.gov/document/march-2024-report-to-the-congress/" target="_blank" rel="noopener">MedPAC &mdash; March 2024 Report to Congress: Hospital Payment and Coding Practices</a></li>
 </ul>
 """,

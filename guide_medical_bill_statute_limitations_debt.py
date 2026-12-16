@@ -6,6 +6,7 @@ register("when-medical-debt-expires-statute-of-limitations", {
     "title": "When Does Medical Debt Expire? Statute of Limitations by State",
     "meta_description": "Medical debt has two clocks: the legal statute of limitations (varies by state, 3-10 years) and the 7-year credit reporting period. Learn when each clock resets and what never to do.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -161,7 +162,7 @@ register("when-medical-debt-expires-statute-of-limitations", {
     <li>Medical collection accounts under $500 (regardless of payment status)</li>
 </ul>
 
-<p>These changes were adopted voluntarily by the bureaus in 2022&ndash;2023 after CFPB pressure, and were reinforced by CFPB rulemaking in 2024. As of 2025, the CFPB finalized a rule banning medical debt from credit reports entirely, though this rule faced legal challenges. Verify the current status with the CFPB website.</p>
+<p>These are the bureaus&rsquo; own policies, not federal law. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
 <p>Key distinction: the 7-year reporting period is not reset by payments. Paying a collection account removes it from your report immediately under current bureau policies, but it would have been removed at the 7-year mark regardless. The SOL clock, by contrast, <em>is</em> reset by payment.</p>
 
@@ -190,11 +191,11 @@ register("when-medical-debt-expires-statute-of-limitations", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.consumerfinance.gov/consumer-tools/medical-billing/" target="_blank" rel="noopener">CFPB: Medical Billing and Debt Collection Resources</a></li>
-    <li><a href="https://www.ftc.gov/system/files/ftc_gov/pdf/fair-debt-collection-practices-act.pdf" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (FDCPA)</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener">CFPB: Final Rule to Remove Medical Bills from Credit Reports (2024)</a></li>
+    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-surprise-medical-bill-and-what-should-i-know-about-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB: What Is a Surprise Medical Bill and What Should I Know About the No Surprises Act?</a></li>
+    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt-in-the-united-states/" target="_blank" rel="noopener">KFF: The Burden of Medical Debt in the United States</a></li>
-    <li><a href="https://www.nclc.org/resources/fair-debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Fair Debt Collection</a></li>
+    <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>
 </ul>
 
 </article>""",

@@ -249,7 +249,7 @@ register("knee-replacement-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener noreferrer">CMS: Acute Inpatient PPS &mdash; DRG Rates (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (CPT 27447)</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-pricing.html" target="_blank" rel="noopener noreferrer">RAND Corporation: Hospital Price Transparency Analysis</a></li>
-    <li><a href="https://www.aaos.org/quality/quality-programs/knee-replacement/" target="_blank" rel="noopener noreferrer">AAOS: Knee Replacement Clinical Guidelines</a></li>
+    <li><a href="https://www.orthoinfo.org/bodypart/kneelower-leg/total-knee-replacement/" target="_blank" rel="noopener">AAOS OrthoInfo: Total Knee Replacement</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs by Procedure</a></li>
 </ul>
 """,

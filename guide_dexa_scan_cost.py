@@ -222,9 +222,9 @@ register("dexa-scan-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/preventive-and-screening-services/bone-density-studies" target="_blank" rel="noopener">CMS Medicare: Bone Density Studies Coverage</a></li>
+    <li><a href="https://www.medicare.gov/coverage/bone-mass-measurements" target="_blank" rel="noopener">Medicare.gov: Bone Mass Measurements</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening" target="_blank" rel="noopener">USPSTF: Osteoporosis Screening Recommendation (2018)</a></li>
-    <li><a href="https://www.iscd.org/official-positions/2019-iscd-official-positions-adult/" target="_blank" rel="noopener">ISCD: 2019 Official Positions for Vertebral Fracture Assessment</a></li>
+    <li><a href="https://iscd.org/official-positions-2023/" target="_blank" rel="noopener">ISCD: Official Adult Positions</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Radiology</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">Healthcare.gov: ACA Preventive Care Benefits for Women</a></li>
     <li><a href="https://www.iofbonehealth.org/facts-statistics" target="_blank" rel="noopener">International Osteoporosis Foundation: Facts and Statistics</a></li>

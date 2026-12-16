@@ -419,9 +419,7 @@ register("workers-compensation-medical-billing", {
   <li><a href="https://www.dol.gov/agencies/owcp/dfec" rel="nofollow">U.S. Department of Labor &mdash; Office of Workers&rsquo; Compensation Programs</a></li>
   <li><a href="https://www.nasi.org/research/workers-compensation/" rel="nofollow">National Academy of Social Insurance &mdash; Workers&rsquo; Comp Research</a></li>
   <li><a href="https://www.iaiabc.org/" rel="nofollow">International Association of Industrial Accident Boards and Commissions</a></li>
-  <li><a href="https://www.wcri.org/" rel="nofollow">Workers Compensation Research Institute &mdash; State Fee Schedule Comparisons</a></li>
-  <li><a href="https://www.dol.gov/agencies/owcp/energy/regs/compliance/FeeSchedule" rel="nofollow">OWCP Medical Fee Schedule Reference</a></li>
-  <li><a href="https://www.nolo.com/legal-encyclopedia/workers-compensation.html" rel="nofollow">Nolo &mdash; Workers&rsquo; Compensation Law Overview by State</a></li>
+  <li><a href="https://www.dol.gov/agencies/owcp/regs/feeschedule/fee" rel="nofollow">U.S. Department of Labor: OWCP Fee Schedules Overview</a></li>
 </ul>
 """
 })

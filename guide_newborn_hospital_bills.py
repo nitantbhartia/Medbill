@@ -477,10 +477,8 @@ register(
 </div>
 
 <ul class="sources-list">
-  <li><a href="https://www.kff.org/womens-health-policy/fact-sheet/coverage-and-costs-of-maternity-care/" target="_blank" rel="noopener">KFF &mdash; Coverage and Costs of Maternity Care</a></li>
-  <li><a href="https://www.cms.gov/newsroom/fact-sheets/newborns-and-mothers-health-protection-act" target="_blank" rel="noopener">CMS &mdash; Newborns&rsquo; and Mothers&rsquo; Health Protection Act Fact Sheet</a></li>
-  <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Eligibility for Newborns and Children</a></li>
-  <li><a href="https://www.acog.org/womens-health/faqs/hospital-billing" target="_blank" rel="noopener">ACOG &mdash; Understanding Your Hospital Bill After Delivery</a></li>
+  <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
+  <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>
 </ul>
 """,
     },

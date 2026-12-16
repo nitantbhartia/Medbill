@@ -388,10 +388,10 @@ register("good-faith-estimate-rights", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises/consumers/uninsured-or-self-pay-patients" target="_blank" rel="noopener">CMS: Good Faith Estimates for Uninsured or Self-Pay Patients</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Overview and Consumer Resources</a></li>
-    <li><a href="https://www.hhs.gov/about/news/2021/12/27/hhs-kicks-off-new-year-with-new-protections-from-surprise-medical-bills.html" target="_blank" rel="noopener">HHS: Patient-Provider Dispute Resolution Process &mdash; Final Rule</a></li>
+    <li><a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights" target="_blank" rel="noopener">CMS: Medical Bill Rights</a></li>
     <li><a href="https://www.congress.gov/bill/116th-congress/house-bill/133" target="_blank" rel="noopener">No Surprises Act (Consolidated Appropriations Act, 2021) &mdash; Section 112: Good Faith Estimates</a></li>
     <li><a href="https://www.federalregister.gov/documents/2021/10/07/2021-21441/requirements-related-to-surprise-billing-part-i" target="_blank" rel="noopener">Federal Register: Requirements Related to Surprise Billing &mdash; Good Faith Estimate Provisions (45 CFR 149.610)</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation &mdash; What to Know</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/no-surprises-act-implementation-what-to-expect-in-2022/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation</a></li>
 </ul>
 """,
 })

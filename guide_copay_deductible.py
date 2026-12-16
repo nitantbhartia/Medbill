@@ -255,11 +255,10 @@ register("copay-vs-coinsurance-vs-deductible", {
 
 <ul class="sources-list">
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey (2023)</a></li>
-    <li><a href="https://www.cms.gov/cciio/resources/data-resources/marketplace-puf" target="_blank" rel="noopener">CMS: 2026 Out-of-Pocket Maximum Limits</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov: Out-of-Pocket Maximum/Limit</a></li>
     <li><a href="https://www.healthcare.gov/glossary/deductible/" target="_blank" rel="noopener">HealthCare.gov: Deductible Definition</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers/out-of-pocket-limits" target="_blank" rel="noopener">DOL: ACA Out-of-Pocket Limit Rules</a></li>
     <li><a href="https://www.kff.org/employer-health-benefits/report/2025-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2025 Employer Health Benefits Survey</a></li>
-    <li><a href="https://www.consumerfinance.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

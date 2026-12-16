@@ -24,7 +24,7 @@ register("open-enrollment-health-insurance", {
         },
         {
             "q": "If I lose my job, should I choose COBRA or a marketplace plan?",
-            "a": "Compare three numbers: (1) your COBRA monthly premium (employer + employee share, plus 2% admin fee); (2) the marketplace silver plan premium after your subsidy (use HealthCare.gov&rsquo;s estimator with your projected income); and (3) how much care you actually expect to use in the coming months. COBRA is often faster to activate and preserves your in-network relationships. Marketplace plans often cost less after subsidies if your income dropped significantly. If your income is under 150% of the federal poverty level, you qualify for a zero-premium silver plan through enhanced subsidies.",
+            "a": "Compare three numbers: (1) your COBRA monthly premium (employer + employee share, plus 2% admin fee); (2) the marketplace silver plan premium after your subsidy (use HealthCare.gov&rsquo;s estimator with your projected income); and (3) how much care you actually expect to use in the coming months. COBRA is often faster to activate and preserves your in-network relationships. Marketplace plans often cost less after subsidies if your income dropped significantly. The extra subsidies that made many plans free ended on December 31, 2025.",
         },
         {
             "q": "What is the most common open enrollment mistake?",
@@ -71,7 +71,7 @@ register("open-enrollment-health-insurance", {
     </tbody>
 </table>
 
-<p><strong>2026-specific changes to watch for:</strong> The enhanced ACA subsidies that began under the Inflation Reduction Act continue through 2026, holding premium tax credits at elevated levels for households up to 400% of the federal poverty level (and adding subsidies above 400% for the first time). If your income changed significantly this year, recalculate your subsidy eligibility before auto-renewing.</p>
+<p><strong>What changed in 2026:</strong> The extra ACA subsidies ended on December 31, 2025. People above 400% of the federal poverty level no longer get a premium tax credit, and most others get a smaller one. If your income changed significantly this year, recalculate your subsidy eligibility before auto-renewing.</p>
 
 <div class="key-takeaway">
     <strong>Mark your calendar now.</strong> Employer open enrollment windows are typically only 2&ndash;4 weeks long, and missing them locks you into your current plan for another year (or forces you to wait for a qualifying life event). Set a reminder for October 25 to check your HR portal.
@@ -194,7 +194,7 @@ register("open-enrollment-health-insurance", {
 <p>The ACA marketplace offers two types of financial assistance:</p>
 
 <ul>
-    <li><strong>Premium tax credits (PTCs):</strong> Available to households with income 100&ndash;400% of the federal poverty level (FPL)&mdash;and extended above 400% FPL under enhanced subsidies still in effect for 2026. In 2026, a single person with $30,000 income may qualify for a $200&ndash;$500/month subsidy reducing a silver plan to near zero.</li>
+    <li><strong>Premium tax credits (PTCs):</strong> Available to households with income 100&ndash;400% of the federal poverty level (FPL). People above 400% FPL get no credit in 2026.</li>
     <li><strong>Cost-sharing reductions (CSRs):</strong> Available to households with income 100&ndash;250% FPL who enroll in a silver plan. CSRs reduce deductibles, copays, and out-of-pocket maximums significantly&mdash;a silver plan at 150% FPL can have a $300 deductible instead of $1,500.</li>
 </ul>
 
@@ -276,8 +276,7 @@ register("open-enrollment-health-insurance", {
     <li><a href="https://www.healthcare.gov/choose-a-plan/plans-categories/" target="_blank" rel="noopener">HealthCare.gov: Plan Types Explained (HMO, PPO, HDHP, EPO)</a></li>
     <li><a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener">IRS Publication 969: Health Savings Accounts and Other Tax-Favored Health Plans</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/2025-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2025 Employer Health Benefits Survey</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-coverage" target="_blank" rel="noopener">U.S. Department of Labor: COBRA Continuation Coverage FAQs</a></li>
-    <li><a href="https://www.cms.gov/CCIIO/Resources/Files/Downloads/market-rating-reforms-value-based-insurance-design.pdf" target="_blank" rel="noopener">CMS: ACA Marketplace Plan Design and Value-Based Insurance</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers" target="_blank" rel="noopener">U.S. Department of Labor: COBRA FAQs for Workers</a></li>
 </ul>
 """,
 })

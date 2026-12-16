@@ -6,6 +6,7 @@ register("no-surprises-act-explained", {
     "title": "The No Surprises Act: What It Covers and What It Doesn't",
     "meta_description": "The No Surprises Act bans most surprise medical bills, but has important gaps. Learn what's covered, what isn't, and what to do if you're balance billed illegally.",
     "published": "2026-04-06",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -148,10 +149,10 @@ register("no-surprises-act-explained", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Resources and Consumer Tools</a></li>
-    <li><a href="https://www.hhs.gov/sites/default/files/surprise-billing-consumer-protections.pdf" target="_blank" rel="noopener">HHS: No Surprises Act Consumer Protections Fact Sheet</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation and Consumer Impact (2024)</a></li>
+    <li><a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights" target="_blank" rel="noopener">CMS: Medical Bill Rights</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/no-surprises-act-implementation-what-to-expect-in-2022/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/no-surprises-act" target="_blank" rel="noopener">DOL: No Surprises Act &mdash; Group Health Plan Requirements</a></li>
-    <li><a href="https://www.cms.gov/files/document/idr-process-overview.pdf" target="_blank" rel="noopener">CMS: Independent Dispute Resolution Process Overview</a></li>
+    <li><a href="https://www.cms.gov/initiatives/no-surprise-billing/overview/engaging-idr" target="_blank" rel="noopener">CMS: Independent Dispute Resolution</a></li>
 </ul>
 
 </article>""",

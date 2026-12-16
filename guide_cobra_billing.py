@@ -447,8 +447,7 @@ register(
   <li><a href="https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-coverage.pdf" target="_blank" rel="noopener">DOL &mdash; COBRA Continuation Coverage FAQ</a></li>
   <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2026 Employer Health Benefits Survey</a></li>
   <li><a href="https://www.healthcare.gov/unemployed/cobra-coverage/" target="_blank" rel="noopener">HealthCare.gov &mdash; COBRA and Marketplace Coverage After Job Loss</a></li>
-  <li><a href="https://www.irs.gov/affordable-care-act/individuals-and-families/aca-premium-tax-credit-and-cobra" target="_blank" rel="noopener">IRS &mdash; Premium Tax Credit vs. COBRA</a></li>
-  <li><a href="https://www.ncsl.org/health/state-continuation-health-insurance-laws-mini-cobra" target="_blank" rel="noopener">NCSL &mdash; State Mini-COBRA Laws by State</a></li>
+  <li><a href="https://www.irs.gov/affordable-care-act/individuals-and-families/the-premium-tax-credit-the-basics" target="_blank" rel="noopener">IRS: The Premium Tax Credit &mdash; The Basics</a></li>
 </ul>
 """,
     },

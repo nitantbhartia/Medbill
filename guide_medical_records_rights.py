@@ -246,10 +246,7 @@ register("medical-records-rights", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html" target="_blank" rel="noopener">HHS: Individuals&rsquo; Right under HIPAA to Access their Health Information (45 CFR 164.524)</a></li>
-    <li><a href="https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/right-of-access/index.html" target="_blank" rel="noopener">HHS OCR: HIPAA Right of Access Enforcement Actions</a></li>
-    <li><a href="https://www.healthit.gov/topic/health-it-and-health-information-exchange-basics/what-is-an-electronic-health-record-ehr" target="_blank" rel="noopener">ONC: Electronic Health Records and Patient Access</a></li>
-    <li><a href="https://www.cms.gov/priorities/key-initiatives/burden-reduction/interoperability/patient-access" target="_blank" rel="noopener">CMS: Patient Access and Interoperability Rules</a></li>
+    <li><a href="https://www.hhs.gov/hipaa/for-individuals/right-to-access/index.html" target="_blank" rel="noopener">HHS: Your Right to Access Your Health Information Under HIPAA</a></li>
     <li><a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.524" target="_blank" rel="noopener">45 CFR 164.524: Access of Individuals to Protected Health Information</a></li>
 </ul>
 """,

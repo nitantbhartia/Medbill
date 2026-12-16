@@ -284,10 +284,9 @@ register("private-equity-hospital-billing", {
 <ul class="sources-list">
     <li><a href="https://pubmed.ncbi.nlm.nih.gov/38147093/" target="_blank" rel="noopener">JAMA &mdash; Hospital adverse events after private equity acquisition (2023)</a></li>
     <li><a href="https://www.bmj.com/content/382/bmj-2023-075814" target="_blank" rel="noopener">BMJ (2023): PE ownership associated with increased adverse events and higher patient charges &mdash; systematic review.</a></li>
-    <li><a href="https://www.healthsystemtracker.org/brief/private-equity-and-hospitals/" target="_blank" rel="noopener">KFF/Peterson-KFF Health System Tracker: Tracking PE hospital acquisitions &mdash; 450+ since 2010.</a></li>
-    <li><a href="https://pestakeholder.org/reports/private-equity-hospitals/" target="_blank" rel="noopener">Private Equity Stakeholder Project: PE Hospital Acquisition Tracker &mdash; staff cuts, service line closures, and financial outcomes.</a></li>
+    <li><a href="https://pestakeholder.org/private-equity-hospital-tracker/" target="_blank" rel="noopener">Private Equity Stakeholder Project: Private Equity Hospital Tracker</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; requirements and enforcement data showing PE hospital markups.</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule (source for Medicare benchmark rates).</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

@@ -320,9 +320,8 @@ register("what-is-a-superbill", {
     <li><a href="https://www.cms.gov/medicare/coding-billing/place-of-service-codes" target="_blank" rel="noopener">CMS &mdash; Place of Service Codes for Professional Claims</a></li>
     <li><a href="https://npiregistry.cms.hhs.gov/" target="_blank" rel="noopener">CMS &mdash; NPPES NPI Registry (Provider NPI Lookup)</a></li>
     <li><a href="https://www.cms.gov/medicare/physician-fee-schedule/search" target="_blank" rel="noopener">CMS &mdash; Medicare Physician Fee Schedule (UCR Rate Reference)</a></li>
-    <li><a href="https://www.cms.gov/cciici" target="_blank" rel="noopener">CMS &mdash; ICD-10 Code Sets and Guidelines</a></li>
-    <li><a href="https://www.samhsa.gov/about-us/who-we-are/laws-regulations/mental-health-parity" target="_blank" rel="noopener">SAMHSA &mdash; Mental Health Parity and Addiction Equity Act (MHPAEA)</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/understanding-health-insurance-out-of-network-charges/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Understanding Out-of-Network Charges and Balance Billing</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/icd-10-codes" target="_blank" rel="noopener">CMS: ICD-10 Codes</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/no-surprises-act-implementation-what-to-expect-in-2022/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation</a></li>
     <li><a href="https://www.ama-assn.org/practice-management/cpt/cpt-overview-and-code-approval" target="_blank" rel="noopener">American Medical Association &mdash; CPT Code Overview and Usage</a></li>
 </ul>
 """,

@@ -240,10 +240,9 @@ register("chiropractic-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/chiropractic-services" target="_blank" rel="noopener">CMS: Medicare Coverage of Chiropractic Services</a></li>
-    <li><a href="https://oig.hhs.gov/oei/reports/OEI-07-19-00380.asp" target="_blank" rel="noopener">HHS OIG: Audit of Medicare Chiropractic Services&mdash;Questionable Billing (2024)</a></li>
+    <li><a href="https://www.medicare.gov/coverage/chiropractic-services" target="_blank" rel="noopener">Medicare.gov: Chiropractic Services</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Physician Fee Schedule&mdash;Chiropractic CPT Code Rates (2026)</a></li>
-    <li><a href="https://www.acatoday.org/patients/what-does-a-chiropractor-cost/" target="_blank" rel="noopener">American Chiropractic Association: Chiropractic Cost and Insurance Information</a></li>
     <li><a href="https://www.nccih.nih.gov/health/chiropractic-in-depth" target="_blank" rel="noopener">NIH National Center for Complementary and Integrative Health: Chiropractic Overview</a></li>
 </ul>
 """,

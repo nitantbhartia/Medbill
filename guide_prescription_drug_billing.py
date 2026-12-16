@@ -462,12 +462,8 @@ register("prescription-drug-billing-errors", {
 </div>
 
 <ul class="sources-list">
-  <li><a href="https://www.cms.gov/medicare/prescription-drug-coverage/prescriptiondrugcovcontra/downloads/r4_daw.pdf" rel="nofollow">CMS &mdash; DAW Code Reference and Definitions</a></li>
-  <li><a href="https://www.goodrx.com/healthcare-access/research/drug-pricing-transparency" rel="nofollow">GoodRx Research &mdash; Drug Pricing Transparency</a></li>
-  <li><a href="https://www.kff.org/health-costs/issue-brief/price-setting-and-cost-sharing-for-prescription-drugs/" rel="nofollow">KFF &mdash; Prescription Drug Pricing and Cost-Sharing</a></li>
-  <li><a href="https://www.fda.gov/patients/generic-drugs/generic-drug-facts" rel="nofollow">FDA &mdash; Generic Drug Facts</a></li>
-  <li><a href="https://www.needymeds.org/daw" rel="nofollow">NeedyMeds &mdash; Understanding DAW Codes</a></li>
-  <li><a href="https://www.hhs.gov/about/news/2023/01/10/hhs-welcomes-announcement-leading-insulin-manufacturers-cap-patients-out-of-pocket-costs-35-month.html" rel="nofollow">HHS &mdash; Insulin Out-of-Pocket Cost Caps Announcement</a></li>
+  <li><a href="https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/" target="_blank" rel="noopener">KFF: Public Opinion on Prescription Drugs and Their Prices</a></li>
+  <li><a href="https://www.fda.gov/drugs/generic-drugs/generic-drug-facts" target="_blank" rel="noopener">FDA: Generic Drug Facts</a></li>
 </ul>
 """
 })

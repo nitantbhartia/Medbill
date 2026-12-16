@@ -233,12 +233,9 @@ register("dental-implant-alternatives", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ada.org/resources/research/health-policy-institute/dental-benefits" target="_blank" rel="noopener">American Dental Association: Dental Procedure Cost Research</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6010487/" target="_blank" rel="noopener">Journal of Prosthodontics: 10-Year Survival Rates for Dental Bridges</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3886234/" target="_blank" rel="noopener">International Journal of Oral and Maxillofacial Implants: Long-Term Implant Survival Data</a></li>
-    <li><a href="https://www.cms.gov/Medicare/Coverage/DeterminationProcess/Downloads/6566.pdf" target="_blank" rel="noopener">CMS: Dental Services Coverage Policy</a></li>
-    <li><a href="https://www.kff.org/medicaid/issue-brief/dental-coverage-for-adults-in-medicaid/" target="_blank" rel="noopener">KFF: Dental Coverage for Adults in Medicaid</a></li>
-    <li><a href="https://www.aaoinfo.org/oral-health/dental-implants/" target="_blank" rel="noopener">American Academy of Oral and Maxillofacial Surgery: Dental Implant Patient Guide</a></li>
+    <li><a href="https://www.ada.org/resources/research/health-policy-institute" target="_blank" rel="noopener">American Dental Association: Health Policy Institute</a></li>
+    <li><a href="https://www.cms.gov/medicare/coverage/dental" target="_blank" rel="noopener">CMS: Medicare Dental Coverage</a></li>
+    <li><a href="https://myoms.org/what-we-do/dental-implant-surgery/" target="_blank" rel="noopener">AAOMS: Dental Implant Surgery</a></li>
 </ul>
 """,
 })

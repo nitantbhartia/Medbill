@@ -211,8 +211,8 @@ register("oregon-medical-billing", {
     <li><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html" target="_blank" rel="noopener">Oregon Revised Statutes 743B.524: Surprise Billing Ban</a></li>
     <li><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors441.html" target="_blank" rel="noopener">Oregon Revised Statutes 441.025: Hospital Financial Assistance</a></li>
     <li><a href="https://oregonhealthcare.gov/cap" target="_blank" rel="noopener">Oregon Health Authority: Consumer Assistance Program</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills-new-protections-for-consumers-in-effect-in-2022/" target="_blank" rel="noopener">KFF: Surprise Medical Bill Protections</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
+    <li><a href="https://www.kff.org/private-insurance/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/" target="_blank" rel="noopener">KFF: Surprise Medical Bills: New Protections for Consumers</a></li>
     <li><a href="https://www.healthcare.gov/glossary/federal-poverty-level-fpl/" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
 </ul>
 """,

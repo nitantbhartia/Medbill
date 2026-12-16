@@ -390,9 +390,8 @@ register("surprise-medical-bills-after-surgery", {
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections and Complaint Process</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">KFF: Surprise Medical Bills &mdash; Prevalence and Patient Impact Analysis</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule &mdash; Global Surgery Indicators and Rates</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/medicare-correct-coding-initiative-ncci" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) &mdash; Procedure-to-Procedure Edits</a></li>
-    <li><a href="https://www.ama-assn.org/practice-management/cpt/global-surgery-package" target="_blank" rel="noopener">American Medical Association: Global Surgical Package and Post-Operative Period Guidelines</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/issue-briefs/2024/no-surprises-act-impact" target="_blank" rel="noopener">Commonwealth Fund: No Surprises Act Impact on Out-of-Network Billing Rates (2024)</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
+    <li><a href="https://www.ama-assn.org/practice-management/cpt" target="_blank" rel="noopener">AMA: CPT</a></li>
 </ul>
 """,
 })

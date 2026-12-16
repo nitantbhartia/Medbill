@@ -222,12 +222,9 @@ register("fertility-preservation-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.sart.org/patients/fertility-topics/fertility-preservation/" target="_blank" rel="noopener">Society for Assisted Reproductive Technology (SART): Fertility Preservation</a></li>
-    <li><a href="https://www.asrm.org/topics/topics-index/fertility-preservation/" target="_blank" rel="noopener">American Society for Reproductive Medicine (ASRM): Fertility Preservation Guidelines</a></li>
     <li><a href="https://www.asco.org/practice-patients/cancer-survivorship/fertility-issues/fertility-preservation" target="_blank" rel="noopener">ASCO: Fertility Preservation in Patients with Cancer</a></li>
-    <li><a href="https://resolve.org/what-are-my-options/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE: State Fertility Insurance Mandate Map</a></li>
+    <li><a href="https://resolve.org/learn/financial-resources/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE: Insurance Coverage by State</a></li>
     <li><a href="https://www.livestrong.org/we-can-help/livestrong-fertility/" target="_blank" rel="noopener">LIVESTRONG Fertility: Discounted Services for Cancer Patients</a></li>
-    <li><a href="https://www.hhs.gov/civil-rights/for-individuals/section-1557/index.html" target="_blank" rel="noopener">HHS: ACA Section 1557 Non-Discrimination in Health Programs</a></li>
 </ul>
 """,
 })

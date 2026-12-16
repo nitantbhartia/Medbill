@@ -332,8 +332,6 @@ register("how-to-get-medical-bills-reduced", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS &mdash; Hospital Outpatient Prospective Payment System (OPPS) Rate Tables</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Patient Protections and Dispute Resolution</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-hospitals-general-requirements-for-tax-exemption-under-section-501c3" target="_blank" rel="noopener">IRS &mdash; Section 501(r): Requirements for Tax-Exempt Hospitals, Including Financial Assistance Policies</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/surveys/2023/oct/paying-for-it-costs-debt-americans-sicker-poorer" target="_blank" rel="noopener">Commonwealth Fund &mdash; Paying for It: How Health Care Costs and Medical Debt Are Making Americans Sicker and Poorer (2023)</a></li>
-    <li><a href="https://www.nber.org/papers/w29414" target="_blank" rel="noopener">National Bureau of Economic Research &mdash; The Effect of Hospital Financial Assistance Policies on Medical Debt and Health Outcomes</a></li>
 </ul>
 """,
 })

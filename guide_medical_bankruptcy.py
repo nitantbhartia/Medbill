@@ -484,9 +484,8 @@ register("medical-bankruptcy-guide", {
   <li><a href="https://www.uscourts.gov/services-forms/bankruptcy" rel="nofollow">U.S. Courts &mdash; Bankruptcy Official Information and Forms</a></li>
   <li><a href="https://www.justice.gov/ust/means-testing" rel="nofollow">U.S. Trustee Program &mdash; Means Test Data by State</a></li>
   <li><a href="https://www.nacba.org/find-an-attorney" rel="nofollow">National Association of Consumer Bankruptcy Attorneys &mdash; Attorney Directory</a></li>
-  <li><a href="https://www.lawhelp.org/find-legal-help" rel="nofollow">LawHelp.org &mdash; Find Free Legal Aid by State</a></li>
+  <li><a href="https://www.lawhelp.org/" target="_blank" rel="noopener">LawHelp.org: Find Free Legal Help</a></li>
   <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" rel="nofollow">KFF &mdash; Health Care Debt Survey (Medical Bankruptcy Data)</a></li>
-  <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-bankruptcy-en-648/" rel="nofollow">CFPB &mdash; What Is Bankruptcy?</a></li>
   <li><a href="https://www.nclc.org/issues/medical-debt.html" rel="nofollow">National Consumer Law Center &mdash; Medical Debt Resources</a></li>
 </ul>
 """

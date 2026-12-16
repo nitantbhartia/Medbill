@@ -16,7 +16,7 @@ register("pay-for-delete-medical-debt", {
         },
         {
             "q": "Do pay-for-delete letters actually work for medical debt?",
-            "a": "Yes, though success rates vary. For medical debt specifically, the 2025 CFPB rule removing medical debt from credit reports makes pay-for-delete less critical, but it remains useful for debts reported before the rule takes full effect.",
+            "a": "Yes, though success rates vary. It matters most for unpaid medical debt over $500, because the credit bureaus already drop paid and smaller medical collections.",
         },
         {
             "q": "Is pay-for-delete legal?",
@@ -32,7 +32,7 @@ register("pay-for-delete-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">While new rules now remove paid medical collections automatically and the CFPB's 2025 rule goes further, millions of consumers still have medical debt affecting their credit.</p>
+<p class="lead">The credit bureaus remove medical collections once they are paid, but millions of consumers still have medical debt affecting their credit.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -75,7 +75,6 @@ register("pay-for-delete-medical-debt", {
         <tr><td>Collectors buy medical debt for 4-7¢ per dollar</td><td>A $3,000 debt cost the collector $120-$210. Any payment above that is profit.</td></tr>
         <tr><td>Medical debt has high dispute rates</td><td>Collectors know medical debt is often challenged. Settling quickly is attractive.</td></tr>
         <tr><td>2023 credit bureau rules favor patients</td><td>Paid medical collections are already removed. The "delete" part costs the collector nothing extra.</td></tr>
-        <tr><td>CFPB 2025 rule removes medical debt from reports</td><td>Collectors lose the credit reporting leverage. They need other incentives to collect — your payment offer fills that gap.</td></tr>
         <tr><td>Many medical debts have billing errors</td><td>Collectors know they may be collecting on incorrect amounts.</td></tr>
     </tbody>
 </table>
@@ -96,7 +95,7 @@ register("pay-for-delete-medical-debt", {
         <tr><td>Medical debt under $500 not reported</td><td>Since 2023 — regardless of payment status</td><td>No — already off your report</td></tr>
         <tr><td>Paid medical collections removed</td><td>Since 2023 — paying or settling removes it</td><td>Less critical — paying automatically removes</td></tr>
         <tr><td>12-month waiting period</td><td>Unpaid medical debt over $500 can't appear for 12 months</td><td>Yes — gives you time to negotiate</td></tr>
-        <tr><td>CFPB 2025 rule</td><td>Removes medical debt from credit reports broadly</td><td>Depends on implementation timeline</td></tr>
+        <tr><td>CFPB 2025 rule</td><td>Struck down by a court in July 2025, so it gives no protection</td><td>Yes</td></tr>
     </tbody>
 </table>
 
@@ -239,10 +238,10 @@ register("pay-for-delete-medical-debt", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Credit Reporting — Rule Changes and Consumer Impact</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt Credit Reporting Changes (2023)</a></li>
     <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (15 U.S.C. § 1692)</a></li>
-    <li><a href="https://www.ftc.gov/reports/structure-and-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: Structure and Practices of the Debt Buying Industry</a></li>
+    <li><a href="https://www.ftc.gov/reports/structure-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: The Structure and Practices of the Debt Buying Industry</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F — Debt Collection Practices</a></li>
 </ul>

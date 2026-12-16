@@ -170,9 +170,7 @@ register("medicare-advantage-billing-problems", {
 <p><strong>Warning:</strong> If you switch from MA back to Original Medicare after age 65, you may face medical underwriting for Medigap plans. In most states, insurers can deny or surcharge you based on health history outside open enrollment. Check your state's Medigap guaranteed issue rights before switching.</p>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicare.gov/sign-up-change-plans/types-of-medicare-health-plans/medicare-advantage-plans" target="_blank" rel="noopener">Medicare.gov &mdash; Medicare Advantage Plans</a></li>
-    <li><a href="https://www.cms.gov/medicare/health-plans/medicare-advantage" target="_blank" rel="noopener">CMS &mdash; Medicare Advantage</a></li>
-    <li><a href="https://www.finance.senate.gov/imo/media/doc/2022-10-07_medicare_advantage_investigation.pdf" target="_blank" rel="noopener">Senate Finance Committee &mdash; MA Prior Authorization Investigation (2022)</a></li>
+    <li><a href="https://www.medicare.gov/health-drug-plans/health-plans/your-health-plan-options" target="_blank" rel="noopener">Medicare.gov: Your Health Plan Options</a></li>
     <li><a href="https://oig.hhs.gov/oei/reports/OEI-09-18-00260.asp" target="_blank" rel="noopener">HHS OIG &mdash; Medicare Advantage Audit Report</a></li>
 </ul>
 </article>""",

@@ -24,7 +24,7 @@ register("what-is-coinsurance", {
         },
         {
             "q": "What does 80/20 coinsurance mean?",
-            "a": "80/20 coinsurance means your insurance pays 80% of covered costs and you pay 20%, after your deductible is met. On a $10,000 hospital bill with a $3,000 deductible already paid, you would owe 20% of the remaining $10,000 = $2,000. Your insurance pays $8,000.",
+            "a": "80/20 coinsurance means your insurance pays 80% of covered costs and you pay 20%, after your deductible is met. On a $10,000 hospital bill with a $3,000 deductible already paid, you would owe 20% of the remaining $10,000 = $2,100. Your insurance pays $8,000.",
         },
         {
             "q": "When does coinsurance stop?",
@@ -68,7 +68,7 @@ register("what-is-coinsurance", {
     </div>
     <div class="line-item">
         <span>Your coinsurance: 20% of $10,000</span>
-        <span>$2,000.00</span>
+        <span>$2,100.00</span>
     </div>
     <div class="line-item">
         <span>Insurance pays: 80% of $10,000</span>
@@ -76,7 +76,7 @@ register("what-is-coinsurance", {
     </div>
     <div class="line-total">
         <span>YOU OWE</span>
-        <span>$2,000.00</span>
+        <span>$2,100.00</span>
     </div>
 </div>
 
@@ -107,7 +107,7 @@ register("what-is-coinsurance", {
 </div>
 
 <div class="key-takeaway">
-    <strong>The coinsurance percentage applies to the allowed amount, not the billed amount.</strong> If a hospital bills $25,000 but the insurance-allowed rate is $10,000, your 20% applies to $10,000 ($2,000), not $25,000 ($5,000). This is why in-network care is significantly cheaper. See <a href="/guides/explanation-of-benefits-eob/">our EOB guide</a> to understand how allowed amounts appear on your statement.
+    <strong>The coinsurance percentage applies to the allowed amount, not the billed amount.</strong> If a hospital bills $25,000 but the insurance-allowed rate is $10,000, your 20% applies to $10,000 ($2,100), not $25,000 ($5,000). This is why in-network care is significantly cheaper. See <a href="/guides/explanation-of-benefits-eob/">our EOB guide</a> to understand how allowed amounts appear on your statement.
 </div>
 
 {_embed(mode="markup", title="Check if your charge is reasonable", subtitle="Enter a CPT code and billed amount to compare against Medicare&rsquo;s allowed rate.", height="420")}
@@ -173,7 +173,7 @@ register("what-is-coinsurance", {
         <tr><th>Plan Coinsurance Split</th><th>You Pay</th><th>Insurance Pays</th><th>Your Cost on $10,000 Service</th><th>Plan Premium Level</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>80/20</strong></td><td>20%</td><td>80%</td><td>$2,000</td><td>Mid to high premium</td></tr>
+        <tr><td><strong>80/20</strong></td><td>20%</td><td>80%</td><td>$2,100</td><td>Mid to high premium</td></tr>
         <tr><td><strong>70/30</strong></td><td>30%</td><td>70%</td><td>$3,000</td><td>Mid premium</td></tr>
         <tr><td><strong>60/40</strong></td><td>40%</td><td>60%</td><td>$4,000</td><td>Lower premium</td></tr>
         <tr><td><strong>100/0 (after deductible)</strong></td><td>0%</td><td>100%</td><td>$0</td><td>Highest premium (rare)</td></tr>
@@ -207,7 +207,7 @@ register("what-is-coinsurance", {
     </tbody>
 </table>
 
-<p>On a PPO plan, going out of network for a $10,000 procedure at 40% coinsurance costs you $4,000 vs. $2,000 in-network &mdash; a $2,000 difference on just one procedure. Additionally, out-of-network providers can balance bill you for the difference between their charge and the insurance allowed amount, a protection you don&rsquo;t have in-network. Always verify network status before receiving care. See <a href="/guides/hmo-ppo-epo-hdhp-plan-types/">our plan type comparison</a> for how network types affect your coinsurance exposure.</p>
+<p>On a PPO plan, going out of network for a $10,000 procedure at 40% coinsurance costs you $4,000 vs. $2,100 in-network &mdash; a $2,100 difference on just one procedure. Additionally, out-of-network providers can balance bill you for the difference between their charge and the insurance allowed amount, a protection you don&rsquo;t have in-network. Always verify network status before receiving care. See <a href="/guides/hmo-ppo-epo-hdhp-plan-types/">our plan type comparison</a> for how network types affect your coinsurance exposure.</p>
 
 <h2 id="prescriptions">6. Coinsurance for prescriptions</h2>
 
@@ -217,7 +217,7 @@ register("what-is-coinsurance", {
     <li><strong>Tier 1 (generic drugs):</strong> Typically $5&ndash;$15 flat copay</li>
     <li><strong>Tier 2 (preferred brand):</strong> Typically $30&ndash;$60 flat copay</li>
     <li><strong>Tier 3 (non-preferred brand):</strong> Typically $60&ndash;$100 flat copay</li>
-    <li><strong>Tier 4&ndash;5 (specialty drugs):</strong> Often <strong>25&ndash;33% coinsurance</strong> instead of a flat copay. A specialty biologic drug costing $8,000/month at 25% coinsurance = $2,000/month out of pocket before hitting your OOP max.</li>
+    <li><strong>Tier 4&ndash;5 (specialty drugs):</strong> Often <strong>25&ndash;33% coinsurance</strong> instead of a flat copay. A specialty biologic drug costing $8,000/month at 25% coinsurance = $2,100/month out of pocket before hitting your OOP max.</li>
 </ul>
 
 <p>Specialty drug coinsurance is one of the fastest paths to hitting your out-of-pocket maximum. If you take specialty medications, calculate whether your annual specialty drug coinsurance alone will push you toward your OOP max &mdash; if so, plan other care accordingly.</p>
@@ -241,7 +241,7 @@ register("what-is-coinsurance", {
         </tr>
         <tr>
             <td><strong>Part D (Drugs)</strong></td>
-            <td>Varies by drug tier and plan. 2026 OOP cap of $2,000 after which coverage is 100%.</td>
+            <td>Varies by drug tier and plan. 2026 OOP cap of $2,100 after which coverage is 100%.</td>
         </tr>
     </tbody>
 </table>
@@ -298,7 +298,7 @@ register("what-is-coinsurance", {
 
     <div class="faq-item">
         <h3>What does 80/20 coinsurance mean?</h3>
-        <p>Your insurance pays 80% of the allowed amount and you pay 20% after your deductible is met. On a $10,000 allowed service, you pay $2,000 and insurance pays $8,000.</p>
+        <p>Your insurance pays 80% of the allowed amount and you pay 20% after your deductible is met. On a $10,000 allowed service, you pay $2,100 and insurance pays $8,000.</p>
     </div>
 
     <div class="faq-item">

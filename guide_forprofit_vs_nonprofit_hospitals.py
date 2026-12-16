@@ -168,7 +168,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     <li><strong>Emergency care without discrimination.</strong> The hospital cannot condition emergency care on ability to pay or require up-front payment in an emergency (this also applies under EMTALA to all hospitals, regardless of type).</li>
 </ol>
 
-<p>If you received a bill from a nonprofit hospital at full chargemaster rates without being screened for financial assistance, or were referred to collections before your eligibility was assessed, those are potential 501(r) violations. Report them to the IRS using <a href="https://www.irs.gov/pub/irs-pdf/f13909.pdf" target="_blank" rel="noopener">Form 13909</a> or contact your state attorney general&rsquo;s office, which enforces nonprofit hospital compliance under state law. Income thresholds for charity care eligibility vary by hospital &mdash; check the FAP on the hospital&rsquo;s website or its BillKarma profile before assuming you don&rsquo;t qualify.</p>
+<p>If you received a bill from a nonprofit hospital at full chargemaster rates without being screened for financial assistance, or were referred to collections before your eligibility was assessed, those are potential 501(r) violations. Report them to the IRS using <a href="https://www.irs.gov/charities-non-profits/irs-complaint-process-tax-exempt-organizations" target="_blank" rel="noopener">Form 13909</a> or contact your state attorney general&rsquo;s office, which enforces nonprofit hospital compliance under state law. Income thresholds for charity care eligibility vary by hospital &mdash; check the FAP on the hospital&rsquo;s website or its BillKarma profile before assuming you don&rsquo;t qualify.</p>
 
 <h2 id="government-hospitals">5. Government hospitals: the underrated option</h2>
 
@@ -263,10 +263,10 @@ register("for-profit-vs-nonprofit-hospital-billing", {
 <ul class="sources-list">
     <li><a href="https://www.kff.org/health-costs/the-estimated-value-of-tax-exemption-for-nonprofit-hospitals-was-about-28-billion-in-2020/" target="_blank" rel="noopener">KFF &mdash; Estimated Value of Tax Exemption for Nonprofit Hospitals</a></li>
     <li><a href="https://lownhospitalsindex.org/2023-fair-share-spending/" target="_blank" rel="noopener">Lown Institute: Fair Share Spending Report &mdash; Nonprofit Hospital Community Benefit Analysis (2023)</a></li>
-    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/section-501r-requirements-for-tax-exempt-hospitals" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Tax-Exempt Hospitals</a></li>
+    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Requirements for 501(c)(3) Hospitals, Section 501(r)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Prices Paid to U.S. Hospitals (2023)</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">KFF: Hospital Charity Care &mdash; How It Works and Why It Matters (2023)</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) 2026 Final Rule</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

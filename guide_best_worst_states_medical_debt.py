@@ -24,7 +24,7 @@ register("best-worst-states-medical-debt", {
         },
         {
             "q": "Can medical debt still go on my credit report in 2026?",
-            "a": "Federal rules changed in 2025: medical debt under $500 can no longer appear on credit reports from the three major bureaus. Medical debt paid off before collection cannot be reported. However, unpaid medical debts above $500 can still appear on credit reports in most states. States like California, Colorado, and New York have enacted additional state-level bans or restrictions on medical debt credit reporting that go beyond federal minimums.",
+            "a": "The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. However, unpaid medical debts above $500 can still appear on credit reports in most states. States like California, Colorado, and New York have enacted additional state-level bans or restrictions on medical debt credit reporting of their own.",
         },
         {
             "q": "What can I do if I live in a low-protection state?",
@@ -201,7 +201,7 @@ register("best-worst-states-medical-debt", {
     </div>
     <div class="faq-item">
         <h3>Can medical debt still go on my credit report in 2026?</h3>
-        <p>Federal rules changed in 2025: medical debt under $500 can no longer appear on credit reports from the three major bureaus. Medical debt paid off before collection cannot be reported. However, unpaid medical debts above $500 can still appear on credit reports in most states. States like California, Colorado, and New York have enacted additional state-level bans or restrictions on medical debt credit reporting that go beyond federal minimums.</p>
+        <p>The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. However, unpaid medical debts above $500 can still appear on credit reports in most states. States like California, Colorado, and New York have enacted additional state-level bans or restrictions on medical debt credit reporting of their own.</p>
     </div>
     <div class="faq-item">
         <h3>What can I do if I live in a low-protection state?</h3>
@@ -214,10 +214,7 @@ register("best-worst-states-medical-debt", {
 <ul class="sources-list">
     <li><a href="https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions-interactive-map/" target="_blank" rel="noopener">KFF: Status of State Medicaid Expansion Decisions</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Implementation</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener">CFPB: Final Rule to Remove Medical Bills from Credit Reports (2025)</a></li>
-    <li><a href="https://www.urban.org/research/publication/medical-debt-united-states" target="_blank" rel="noopener">Urban Institute: Medical Debt in the United States</a></li>
-    <li><a href="https://www.ncsl.org/health/medical-debt-state-laws" target="_blank" rel="noopener">NCSL: State Medical Debt Laws</a></li>
-    <li><a href="https://www.rwjf.org/en/insights/our-research/2023/03/medical-debt-in-the-us-a-state-by-state-look.html" target="_blank" rel="noopener">Robert Wood Johnson Foundation: Medical Debt State-by-State Analysis</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
 </ul>
 """,
 })

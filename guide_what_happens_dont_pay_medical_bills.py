@@ -113,7 +113,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     </tbody>
 </table>
 
-<p>These changes, implemented by Equifax, Experian, and TransUnion in coordination with the Consumer Financial Protection Bureau (CFPB), removed many medical collections from credit reports. The CFPB also proposed a rule in 2024 to ban medical debt from credit reports entirely, though that rule&rsquo;s implementation status depends on regulatory proceedings.</p>
+<p>These changes, implemented by Equifax, Experian, and TransUnion in coordination with the Consumer Financial Protection Bureau (CFPB), removed many medical collections from credit reports. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
 <h3>What this means in practice</h3>
 
@@ -326,10 +326,10 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-kicks-off-rulemaking-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Rulemaking to Remove Medical Bills from Credit Reports (2024)</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt-in-the-united-states/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; The Burden of Medical Debt in the United States</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/legislation/emtala" target="_blank" rel="noopener">CMS &mdash; Emergency Medical Treatment and Labor Act (EMTALA) Overview</a></li>
-    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals" target="_blank" rel="noopener">IRS &mdash; Requirements for 501(c)(3) Hospitals: Financial Assistance and Community Benefit</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act" target="_blank" rel="noopener">Federal Trade Commission &mdash; Fair Debt Collection Practices Act (FDCPA)</a></li>
-    <li><a href="https://www.equifax.com/newsroom/all-news/equifax-experian-transunion-support-us-consumers-medical-debt/" target="_blank" rel="noopener">Equifax, Experian, TransUnion &mdash; Joint Statement on Medical Debt Credit Reporting Changes (2023)</a></li>
-    <li><a href="https://www.dol.gov/agencies/whd/garnishment" target="_blank" rel="noopener">U.S. Department of Labor &mdash; Wage Garnishment: Federal Limits and Employee Protections</a></li>
+    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Requirements for 501(c)(3) Hospitals, Section 501(r)</a></li>
+    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act</a></li>
+    <li><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">CFPB: Medical Debt and Your Credit Report</a></li>
+    <li><a href="https://www.dol.gov/agencies/whd/wage-garnishment" target="_blank" rel="noopener">U.S. Department of Labor: Wage Garnishment</a></li>
 </ul>
 """,
 })

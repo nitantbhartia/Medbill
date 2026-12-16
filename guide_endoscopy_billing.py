@@ -325,7 +325,7 @@ register("endoscopy-billing", {
     <li>Centers for Medicare &amp; Medicaid Services. <em>2026 Medicare Physician Fee Schedule &mdash; CPT 43235, 43239, 43251, 43270, 43247.</em> <a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">cms.gov</a></li>
     <li>American Society for Gastrointestinal Endoscopy (ASGE). <em>Understanding Endoscopy Bills.</em> <a href="https://www.asge.org" target="_blank" rel="noopener">asge.org</a></li>
     <li>Centers for Medicare &amp; Medicaid Services. <em>No Surprises Act: Overview and Patient Protections.</em> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a></li>
-    <li>Agency for Healthcare Research and Quality (AHRQ). <em>HCUPnet: Upper Endoscopy Utilization Statistics.</em> <a href="https://hcupnet.ahrq.gov" target="_blank" rel="noopener">hcupnet.ahrq.gov</a></li>
+    <li><a href="https://hcup-us.ahrq.gov/" target="_blank" rel="noopener">AHRQ: Healthcare Cost and Utilization Project (HCUP)</a></li>
 </ul>
 """,
 })

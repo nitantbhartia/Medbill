@@ -12,7 +12,7 @@ register("aca-subsidy-cliff-2026", {
     "faqs": [
         {
             "q": "Why did my ACA marketplace premium double in 2026?",
-            "a": "The enhanced premium subsidies created by the American Rescue Plan Act (2021) and extended by the Inflation Reduction Act (2022) expired on December 31, 2025. These subsidies capped premiums at 8.5% of household income for all marketplace enrollees. Without them, the old subsidy formula returned: people earning over 400% of the federal poverty level ($124,800 for a family of four) get zero subsidies, and those below 400% FPL get smaller subsidies than before. The result is an average premium increase of $1,016 per year across all marketplace enrollees.",
+            "a": "The enhanced premium subsidies created by the American Rescue Plan Act (2021) and extended by the Inflation Reduction Act (2022) expired on December 31, 2025. These subsidies capped premiums at 8.5% of household income for all marketplace enrollees. Without them, the old subsidy formula returned: people earning over 400% of the federal poverty level ($128,600 for a family of four) get zero subsidies, and those below 400% FPL get smaller subsidies than before. The result is an average premium increase of $1,016 per year across all marketplace enrollees.",
         },
         {
             "q": "How many people are affected by the ACA subsidy cliff in 2026?",
@@ -20,7 +20,7 @@ register("aca-subsidy-cliff-2026", {
         },
         {
             "q": "Can I still get subsidies on the ACA marketplace in 2026?",
-            "a": "Yes, but they are smaller. If your household income is below 400% of the federal poverty level ($62,400 individual / $124,800 family of four), you still qualify for premium tax credits under the original ACA formula. However, the credits are less generous than the enhanced subsidies. If your income exceeds 400% FPL, you no longer receive any subsidy\u2014this is the \u2018subsidy cliff\u2019 that the enhanced subsidies had eliminated.",
+            "a": "Yes, but they are smaller. If your household income is below 400% of the federal poverty level ($62,600 individual / $128,600 family of four), you still qualify for premium tax credits under the original ACA formula. However, the credits are less generous than the enhanced subsidies. If your income exceeds 400% FPL, you no longer receive any subsidy\u2014this is the \u2018subsidy cliff\u2019 that the enhanced subsidies had eliminated.",
         },
         {
             "q": "What are my options if I can\u2019t afford my new ACA premium?",
@@ -32,7 +32,7 @@ register("aca-subsidy-cliff-2026", {
         },
         {
             "q": "Will Congress renew the enhanced ACA subsidies?",
-            "a": "As of February 2026, multiple bills have been introduced to restore the enhanced subsidies, but none have passed. The political landscape is uncertain. Bipartisan negotiations are ongoing but no timeline has been set. In the meantime, focus on the options available to you today.",
+            "a": "As of December 2026, they have not been renewed. The original subsidy rules apply to 2027 coverage, so plan around them.",
         },
     ],
     "body": f"""
@@ -65,40 +65,44 @@ register("aca-subsidy-cliff-2026", {
 
 <p>When those provisions expired on January 1, 2026, the original ACA subsidy formula returned. People earning above 400% of the federal poverty level lost all subsidies. Those below 400% FPL saw their subsidies shrink. The result: <strong>premiums surged</strong>.</p>
 
+<p>The table shows the share of income you are expected to pay for the benchmark Silver plan. The 2026 figures come from the <a href="https://www.irs.gov/irb/2025-32_IRB" target="_blank" rel="noopener">IRS</a>:</p>
+
 <table>
     <thead>
-        <tr><th>Household Income (Family of 4)</th><th>2025 Premium (Enhanced Subsidies)</th><th>2026 Premium (Original Formula)</th><th>Annual Increase</th></tr>
+        <tr><th>Household income</th><th>2025 (extra subsidies)</th><th>2026</th></tr>
     </thead>
     <tbody>
-        <tr><td>$30,000 (96% FPL)</td><td>$0/month ($0/year)</td><td>$0/month ($0/year)</td><td>$0 &mdash; Medicaid eligible</td></tr>
-        <tr><td>$50,000 (160% FPL)</td><td>$58/month ($696/year)</td><td>$142/month ($1,704/year)</td><td><strong>+$1,008/year</strong></td></tr>
-        <tr><td>$75,000 (240% FPL)</td><td>$148/month ($1,776/year)</td><td>$318/month ($3,816/year)</td><td><strong>+$2,040/year</strong></td></tr>
-        <tr><td>$100,000 (321% FPL)</td><td>$246/month ($2,952/year)</td><td>$486/month ($5,832/year)</td><td><strong>+$2,880/year</strong></td></tr>
-        <tr><td>$125,000 (401% FPL)</td><td>$312/month ($3,744/year)</td><td>$890/month ($10,680/year)</td><td><strong>+$6,936/year</strong> &mdash; no subsidy</td></tr>
+        <tr><td>Under 133% FPL</td><td>0%</td><td>2.10%</td></tr>
+        <tr><td>133&ndash;150% FPL</td><td>0%</td><td>3.14%&ndash;4.19%</td></tr>
+        <tr><td>150&ndash;200% FPL</td><td>0%&ndash;2%</td><td>4.19%&ndash;6.60%</td></tr>
+        <tr><td>200&ndash;250% FPL</td><td>2%&ndash;4%</td><td>6.60%&ndash;8.44%</td></tr>
+        <tr><td>250&ndash;300% FPL</td><td>4%&ndash;6%</td><td>8.44%&ndash;9.96%</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>6%&ndash;8.5%</td><td>9.96%</td></tr>
+        <tr><td>Above 400% FPL</td><td>8.5%</td><td>No limit; no subsidy</td></tr>
     </tbody>
 </table>
 
 <div class="key-takeaway">
-    <strong>The biggest hit:</strong> Families earning just above 400% FPL ($124,800 for a family of four) went from paying capped premiums to paying the <strong>full unsubsidized cost</strong>. A family at $125,000 saw their annual premium jump from $3,744 to $10,680&mdash;an increase of nearly $7,000 per year.
+    <strong>The biggest hit:</strong> Families earning just above 400% FPL ($128,600 for a family of four) went from paying at most 8.5% of income to paying the <strong>full unsubsidized cost</strong>.
 </div>
 
 <h2 id="who-affected">2. Who&rsquo;s affected most</h2>
 
 <p>The subsidy cliff doesn&rsquo;t hit everyone equally. Three groups face the most severe impact:</p>
 
-<p><strong>People earning 150&ndash;400% FPL ($22,000&ndash;$62,400 individual / $45,000&ndash;$124,800 family of four).</strong> This group received the largest enhanced subsidies and now sees the biggest reductions. Many are middle-income workers without employer-sponsored insurance&mdash;self-employed individuals, gig workers, small business owners, and early retirees. Their premiums have roughly doubled.</p>
+<p><strong>People earning 150&ndash;400% FPL ($23,475&ndash;$62,600 individual / $48,225&ndash;$128,600 family of four).</strong> This group received the largest enhanced subsidies and now sees the biggest reductions. Many are middle-income workers without employer-sponsored insurance&mdash;self-employed individuals, gig workers, small business owners, and early retirees. Their premiums have roughly doubled.</p>
 
-<p><strong>People just above 400% FPL.</strong> This is the true &ldquo;cliff.&rdquo; A single person earning $62,401 gets zero premium subsidies, while someone earning $62,399 still qualifies. The enhanced subsidies had smoothed this cliff away. Now it&rsquo;s back, and a $2 difference in income can mean $3,000+ per year in premium costs.</p>
+<p><strong>People just above 400% FPL.</strong> This is the true &ldquo;cliff.&rdquo; A single person earning $62,601 gets zero premium subsidies, while someone earning $62,600 still qualifies. The enhanced subsidies had smoothed this cliff away. Now it&rsquo;s back, and a $1 difference in income can mean $3,000+ per year in premium costs.</p>
 
-<p><strong>Older enrollees (50&ndash;64).</strong> ACA premiums are age-rated: insurers can charge older adults up to 3x more than younger adults. A 60-year-old earning $60,000 may face a benchmark Silver plan premium of $1,200/month before subsidies. Under the enhanced formula, that premium was capped at about $425/month. Under the original formula, the subsidy drops significantly, potentially leaving a premium of $700&ndash;$900/month.</p>
+<p><strong>Older enrollees (50&ndash;64).</strong> ACA premiums are age-rated: insurers can charge older adults up to 3x more than younger adults. A 60-year-old earning $60,000 may face a benchmark Silver plan premium of $1,200/month before subsidies. Under the extra subsidies, they paid about $415 a month. In 2026 they pay about $498 (9.96% of income). If they earned just over $62,600, they would pay the full $1,200.</p>
 
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
-    <h3>Case study: Self-employed couple loses $4,800/year in subsidies</h3>
-    <p><strong>Situation:</strong> Maria and James, both 55, run a small consulting business in Colorado. Their household income is $95,000 (305% FPL for a family of two). In 2025, their benchmark Silver plan cost $298/month ($3,576/year) after enhanced subsidies.</p>
-    <p><strong>What changed:</strong> In 2026, their subsidy shrank under the original formula. Their new monthly premium: $698/month ($8,376/year). That&rsquo;s an increase of <strong>$4,800 per year</strong>&mdash;$400/month they hadn&rsquo;t budgeted for.</p>
-    <p><strong>What they did:</strong> They switched from a Silver plan to a Bronze plan, reducing their premium to $410/month. The trade-off: a higher deductible ($7,000 vs. $3,000) and no copays before the deductible. They also <a href="/scan">scanned their recent medical bills</a> to make sure they weren&rsquo;t overpaying on existing charges, and found a $340 billing error on a lab panel.</p>
+    <h3>Example: a self-employed couple pays $1,600 more a year</h3>
+    <p><strong>2025:</strong> A couple earns $80,000, which is 378% FPL for two people. With the extra subsidies, their share of the benchmark Silver plan was about 7.96% of income, or $531 a month.</p>
+    <p><strong>2026:</strong> Their share is 9.96% of income, or $664 a month. That is about $1,600 more a year.</p>
+    <p><strong>If they earn more than $84,600:</strong> They pass 400% FPL and pay the full price of the plan.</p>
 </div>
 
 <h2 id="options">3. Your options if you can&rsquo;t afford the new premium</h2>
@@ -270,15 +274,11 @@ register("aca-subsidy-cliff-2026", {
 
 <h2 id="political-outlook">8. The political outlook: will subsidies be renewed?</h2>
 
-<p>The enhanced ACA subsidies have become one of the most debated health policy issues in Congress. Here is where things stand as of February 2026:</p>
-
-<p><strong>Bills introduced.</strong> Multiple bills have been introduced in both chambers to restore the enhanced subsidies, including the Affordable Health Coverage for All Act and the Premium Stability Act. Bipartisan support exists in principle.</p>
-
-<p><strong>Budget reconciliation.</strong> Some lawmakers are pushing to include subsidy restoration in a broader budget reconciliation package, which would require only a simple majority in the Senate. However, competing budget priorities have delayed progress.</p>
+<p>The enhanced ACA subsidies have become one of the most debated health policy issues in Congress. As of December 2026, they have not been renewed, and the original rules apply to 2027 coverage.</p>
 
 <p><strong>State-level action.</strong> Several states&mdash;including Colorado, Washington, and Massachusetts&mdash;have passed or are considering state-funded premium assistance to partially offset the federal subsidy loss. These programs vary in scope and eligibility.</p>
 
-<p><strong>What to do in the meantime.</strong> Don&rsquo;t wait for Congress. Make decisions based on today&rsquo;s reality. If subsidies are restored retroactively (which some proposals include), you may be able to recoup overpayments. But planning around potential legislation is risky. Focus on the options available now:</p>
+<p><strong>What to do in the meantime.</strong> Don&rsquo;t wait for Congress. Make decisions based on today&rsquo;s reality. Focus on the options available now:</p>
 
 <ul>
     <li><a href="/scan">Scan your medical bills</a> to catch errors and overcharges</li>
@@ -302,7 +302,7 @@ register("aca-subsidy-cliff-2026", {
 
     <div class="faq-item">
         <h3>Can I still get subsidies on the ACA marketplace in 2026?</h3>
-        <p>Yes, if your income is below 400% FPL ($62,400 individual / $124,800 family of four). However, subsidies are less generous than the enhanced version. If your income exceeds 400% FPL, you receive no subsidy at all&mdash;this is the &ldquo;cliff.&rdquo; Check your specific subsidy amount at <a href="https://www.healthcare.gov/" target="_blank" rel="noopener">HealthCare.gov</a>.</p>
+        <p>Yes, if your income is below 400% FPL ($62,600 individual / $128,600 family of four). However, subsidies are less generous than the enhanced version. If your income exceeds 400% FPL, you receive no subsidy at all&mdash;this is the &ldquo;cliff.&rdquo; Check your specific subsidy amount at <a href="https://www.healthcare.gov/" target="_blank" rel="noopener">HealthCare.gov</a>.</p>
     </div>
 
     <div class="faq-item">
@@ -317,17 +317,15 @@ register("aca-subsidy-cliff-2026", {
 
     <div class="faq-item">
         <h3>Will Congress restore the enhanced ACA subsidies?</h3>
-        <p>As of February 2026, multiple bills have been introduced but none have passed. Bipartisan support exists but competing budget priorities have slowed progress. Some states have passed their own premium assistance programs. Don&rsquo;t wait for federal action&mdash;make decisions based on current options.</p>
+        <p>As of December 2026, they have not been renewed. The original subsidy rules apply to 2027 coverage, so plan around them.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.kff.org/health-reform/issue-brief/what-happens-if-the-enhanced-aca-subsidies-expire/" target="_blank" rel="noopener">KFF: What Happens if the Enhanced ACA Subsidies Expire (2025)</a></li>
-    <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/marketplace-products/marketplace-enrollment" target="_blank" rel="noopener">CMS: Marketplace Enrollment Data (2026)</a></li>
-    <li><a href="https://www.cnbc.com/2025/12/30/aca-enhanced-subsidies-expire-health-insurance-premiums.html" target="_blank" rel="noopener">CNBC: ACA Enhanced Subsidies Expire, Leaving Millions Facing Higher Premiums</a></li>
-    <li><a href="https://www.ajmc.com/view/enhanced-aca-subsidies-expiration-impact" target="_blank" rel="noopener">AJMC: Impact of Enhanced ACA Subsidy Expiration on Marketplace Enrollment</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/what-we-know-so-far-about-2026-aca-marketplace-enrollment-premiums-and-deductibles/" target="_blank" rel="noopener">KFF: 2026 ACA Marketplace Enrollment, Premiums, and Deductibles</a></li>
+    <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/marketplace-products" target="_blank" rel="noopener">CMS: Marketplace Enrollment Data</a></li>
     <li><a href="https://www.healthcare.gov/lower-costs/" target="_blank" rel="noopener">HealthCare.gov: How to Lower Your Marketplace Insurance Costs</a></li>
     <li><a href="https://www.cbo.gov/publication/59890" target="_blank" rel="noopener">Congressional Budget Office: Budgetary Effects of Extending Enhanced ACA Subsidies</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Protections for Uninsured and Self-Pay Patients</a></li>

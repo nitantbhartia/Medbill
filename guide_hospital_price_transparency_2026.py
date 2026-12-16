@@ -401,10 +401,8 @@ register("hospital-price-transparency-rules-2026", {
 <ul class="sources-list">
     <li><a href="https://www.ecfr.gov/current/title-45/part-180" target="_blank" rel="noopener">CMS: 45 CFR Part 180 &mdash; Hospital Price Transparency Final Rule (effective January 1, 2021)</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency &mdash; Requirements, enforcement actions, and civil monetary penalty structure</a></li>
-    <li><a href="https://www.cms.gov/healthplan-price-transparency" target="_blank" rel="noopener">CMS: Transparency in Coverage Rule &mdash; Insurer requirements for publishing negotiated rates and price comparison tools</a></li>
-    <li><a href="https://www.patientrightsadvocate.org/compliance" target="_blank" rel="noopener">Patient Rights Advocate: Hospital Price Transparency Compliance Report (quarterly audits, 2022&ndash;2025)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Prices Paid to Hospitals by Private Health Plans &mdash; Hospital Price Transparency Analysis</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule (Medicare rate benchmarks)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
     <li><a href="https://www.federalregister.gov/documents/2020/11/12/2020-24591/transparency-in-coverage" target="_blank" rel="noopener">Federal Register: Transparency in Coverage Final Rule (85 FR 72158) &mdash; insurer machine-readable file and price comparison tool requirements</a></li>
 </ul>
 """,

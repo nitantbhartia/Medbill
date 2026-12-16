@@ -6,6 +6,7 @@ register("dental-discount-plan-vs-insurance", {
     "title": "Dental Discount Plan vs Insurance: Which Saves More?",
     "meta_description": "Dental discount plans cost $100–$200/yr with no waiting periods or annual caps. See a real $3,000 crown cost comparison and learn when each option wins.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -221,12 +222,9 @@ register("dental-discount-plan-vs-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ada.org/resources/research/health-policy-institute/dental-benefits" target="_blank" rel="noopener">American Dental Association: Dental Benefits and Coverage Research</a></li>
-    <li><a href="https://www.naic.org/documents/consumer_alert_dental_coverage.pdf" target="_blank" rel="noopener">NAIC Consumer Alert: Dental Discount Plans vs. Insurance</a></li>
-    <li><a href="https://www.kff.org/other/state-indicator/dental-care/" target="_blank" rel="noopener">KFF: Dental Care Coverage and Affordability</a></li>
-    <li><a href="https://www.ftc.gov/tips-advice/business-center/guidance/dental-plans-discount-cards" target="_blank" rel="noopener">FTC: Dental Plans and Discount Cards Consumer Guide</a></li>
-    <li><a href="https://www.healthcare.gov/dental-coverage/" target="_blank" rel="noopener">HealthCare.gov: Understanding Dental Coverage Options</a></li>
-    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-dental-insurance-en-2061/" target="_blank" rel="noopener">CFPB: What Is Dental Insurance?</a></li>
+    <li><a href="https://www.ada.org/resources/research/health-policy-institute" target="_blank" rel="noopener">American Dental Association: Health Policy Institute</a></li>
+    <li><a href="https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">KFF: Americans&rsquo; Challenges with Health Care Costs</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/dental-coverage/" target="_blank" rel="noopener">HealthCare.gov: Dental Coverage in the Marketplace</a></li>
 </ul>
 """,
 })

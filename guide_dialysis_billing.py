@@ -248,11 +248,10 @@ register("dialysis-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/end-stage-renal-disease-esrd" target="_blank" rel="noopener">CMS: ESRD Prospective Payment System</a></li>
-    <li><a href="https://www.usrds.org/" target="_blank" rel="noopener">United States Renal Data System (USRDS) Annual Data Report</a></li>
+    <li><a href="https://usrds-adr.niddk.nih.gov/" target="_blank" rel="noopener">USRDS: Annual Data Report</a></li>
     <li><a href="https://www.medicare.gov/coverage/dialysis-services-supplies" target="_blank" rel="noopener">Medicare.gov: Dialysis Services and Supplies Coverage</a></li>
     <li><a href="https://www.kidney.org/" target="_blank" rel="noopener">National Kidney Foundation: Dialysis Patient Resources</a></li>
     <li><a href="https://www.kidneyfund.org/" target="_blank" rel="noopener">American Kidney Fund: Financial Assistance Programs</a></li>
-    <li><a href="https://www.gao.gov/products/gao-21-291" target="_blank" rel="noopener">GAO: Medicare ESRD Program Oversight Report</a></li>
 </ul>
 """,
 })

@@ -339,7 +339,7 @@ register("how-to-appeal-insurance-denial", {
 
     <div class="faq-item">
         <h3>What if my external review is also denied?</h3>
-        <p>You still have options. File a complaint with your <a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">state insurance commissioner</a>. Ask your doctor about alternative treatments that achieve the same goal. For large amounts, consider consulting a healthcare attorney. You can also ask your doctor to resubmit a new prior authorization with different or additional clinical documentation.</p>
+        <p>You still have options. File a complaint with your <a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">state insurance commissioner</a>. Ask your doctor about alternative treatments that achieve the same goal. For large amounts, consider consulting a healthcare attorney. You can also ask your doctor to resubmit a new prior authorization with different or additional clinical documentation.</p>
     </div>
 
     <div class="faq-item">
@@ -360,9 +360,8 @@ register("how-to-appeal-insurance-denial", {
     <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/appeals/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Company Decision</a></li>
     <li><a href="https://www.cms.gov/cciio/resources/consumer-assistance-grants" target="_blank" rel="noopener">CMS: Consumer Assistance Program &mdash; Appeals and External Review</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections</a></li>
-    <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
-    <li><a href="https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/publications/your-rights-after-a-claim-is-denied.pdf" target="_blank" rel="noopener">U.S. Department of Labor: Your Rights After a Health Insurance Claim Is Denied</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/issue-briefs/2023/feb/health-insurance-claim-denials" target="_blank" rel="noopener">Commonwealth Fund: Understanding Health Insurance Claim Denials</a></li>
+    <li><a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC: State Insurance Departments</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/filing-a-claim-for-your-health-benefits" target="_blank" rel="noopener">U.S. Department of Labor: Filing a Claim for Your Health Benefits</a></li>
 </ul>
 
 <div class="guide-cta-inline">
