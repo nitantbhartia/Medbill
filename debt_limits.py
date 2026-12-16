@@ -238,6 +238,15 @@ DEBT_LIMITS = {
 LATER_CLOCK_STATES = {"FL", "VA"}
 
 
+# States where an ordinary hospital bill without a signed contract does not get the shortest limit.
+ORDINARY_BILL_YEARS = {"CA": 4, "CO": 6, "CT": 6, "FL": 4, "WA": 6}
+
+
+def ordinary_bill_years(state: str) -> int:
+    """Limit for a hospital bill with no signed contract, the longer one where facts decide it."""
+    return ORDINARY_BILL_YEARS.get(state, DEBT_LIMITS[state]["shortest"])
+
+
 def years_label(state: str) -> str:
     limit = DEBT_LIMITS[state]
     if limit["shortest"] == limit["longest"]:
