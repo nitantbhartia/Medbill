@@ -229,7 +229,6 @@ register("colonoscopy-cost", {
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening" target="_blank" rel="noopener">USPSTF: Colorectal Cancer Screening Recommendation (Grade A)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Patient Protections</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">KFF: Surprise Medical Bills and the No Surprises Act</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.00612" target="_blank" rel="noopener">Health Affairs: ACA Preventive Services and Cost-Sharing Reclassification</a></li>
 </ul>
 """,
 })

@@ -287,7 +287,7 @@ register("average-cost-of-childbirth-2026", {
 
 <h2 id="audit-your-bill">7. How to audit your childbirth bill for errors</h2>
 
-<p>Maternity bills have a higher error rate than almost any other hospital bill because they involve multiple providers, separate mother and baby accounts, and dozens of line items across a 24&ndash;96 hour stay. Follow these steps to audit yours. For a comprehensive approach, see our <a href="/guides/how-to-get-itemized-hospital-bill/">itemized bill guide</a>.</p>
+<p>Maternity bills are complex. They involve multiple providers, separate mother and baby accounts, and dozens of line items across a 24&ndash;96 hour stay. Follow these steps to audit yours. For a comprehensive approach, see our <a href="/guides/how-to-get-itemized-hospital-bill/">itemized bill guide</a>.</p>
 
 <p><strong>Step 1 &mdash; Get all your bills in one place.</strong> You will receive separate bills from: the hospital (facility), your OB or midwife, the anesthesiologist, the baby&rsquo;s pediatrician, the lab, and any specialists. Request itemized statements from each one. Don&rsquo;t start auditing until you have them all.</p>
 
@@ -346,7 +346,6 @@ register("average-cost-of-childbirth-2026", {
     <li><a href="https://www.who.int/publications/i/item/WHO-RHR-15.02" target="_blank" rel="noopener">World Health Organization &mdash; WHO Statement on Caesarean Section Rates</a></li>
     <li><a href="https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2019/03/safe-prevention-of-the-primary-cesarean-delivery" target="_blank" rel="noopener">American College of Obstetricians and Gynecologists &mdash; Safe Prevention of the Primary Cesarean Delivery</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Good Faith Estimate and Patient-Provider Dispute Resolution</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs &mdash; Variation in Hospital Facility Charges for Childbirth Across the United States</a></li>
     <li><a href="https://mchb.hrsa.gov/data-research" target="_blank" rel="noopener">HRSA Maternal &amp; Child Health Bureau &mdash; National Data on Maternity Care Costs and Outcomes</a></li>
 </ul>
 """,

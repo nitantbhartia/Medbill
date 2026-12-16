@@ -390,7 +390,6 @@ register("out-of-network-medical-bills", {
     <li><a href="https://www.kff.org/private-insurance/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">Kaiser Family Foundation: No Surprises Act Implementation &mdash; What to Know</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">Kaiser Family Foundation: Surprise Medical Bills &mdash; Data and Analysis</a></li>
     <li><a href="https://www.cms.gov/files/document/federal-independent-dispute-resolution-idr-process-guidance-disputes.pdf" target="_blank" rel="noopener">CMS: Federal Independent Dispute Resolution (IDR) Process Guidance</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01451" target="_blank" rel="noopener">Health Affairs: Prevalence and Magnitude of Surprise Out-of-Network Bills</a></li>
 </ul>
 """,
 })

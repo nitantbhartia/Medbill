@@ -6,6 +6,7 @@ register("hospital-chargemaster-explained", {
     "title": "Hospital Chargemaster Explained",
     "meta_description": "Every hospital has a chargemaster with 10,000&ndash;50,000 items at wildly inflated prices. Learn how it works, who pays full price, and how to use it to.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -19,7 +20,7 @@ register("hospital-chargemaster-explained", {
         },
         {
             "q": "Why are chargemaster prices so high?",
-            "a": "Chargemaster prices are inflated because they serve as the starting point for negotiations with insurers. Hospitals set high list prices so that even after giving insurers a 40\u201360% discount, they still receive a profitable rate. Over decades, this negotiation dynamic has driven chargemaster prices to levels that average 3.4 times the actual cost of providing care, according to the American Hospital Directory\u2019s charge-to-cost ratio data.",
+            "a": "Chargemaster prices are inflated because they serve as the starting point for negotiations with insurers. Hospitals set high list prices so that even after giving insurers a 40\u201360% discount, they still receive a profitable rate.",
         },
         {
             "q": "How can I find my hospital\u2019s chargemaster?",
@@ -98,7 +99,7 @@ register("hospital-chargemaster-explained", {
 
 <p>These markups look extreme, and they are. But hospitals argue that the price of individual supplies is not meant to reflect the cost of the supply itself &mdash; it also includes overhead: nursing time, facility costs, electronic health record systems, regulatory compliance, and the cost of uncompensated care. That argument has some validity, but a 1,000x markup on a Tylenol tablet cannot be explained by overhead alone. The primary driver is the negotiation dynamic with insurers.</p>
 
-<p>A 2022 JAMA study found that the average hospital&rsquo;s charges were <strong>3.4 times the actual cost</strong> of providing the care, and that some hospitals exceeded a charge-to-cost ratio of 10x. The hospitals with the highest markups tended to be for-profit facilities in markets with limited competition.</p>
+
 
 {_embed(mode="cost", title="Look up what Medicare actually pays", subtitle="Enter a CPT code to see the Medicare rate &mdash; the federal benchmark for what a procedure should cost.", height="380")}
 
@@ -106,7 +107,7 @@ register("hospital-chargemaster-explained", {
 
 <p>The short answer: almost nobody pays the full chargemaster price. But the people who come closest to paying it are the ones who can least afford it.</p>
 
-<p><strong>Insurance companies</strong> negotiate rates with hospitals that are 20&ndash;60% below chargemaster prices. Large insurers with significant market share negotiate the deepest discounts. The negotiated rate is what appears in price transparency files as the &ldquo;payer-specific negotiated rate.&rdquo; A RAND Corporation study found that private insurers paid an average of 224% of Medicare rates in 2022 &mdash; well above Medicare but well below chargemaster prices.</p>
+<p><strong>Insurance companies</strong> negotiate rates with hospitals that are 20&ndash;60% below chargemaster prices. Large insurers with significant market share negotiate the deepest discounts. The negotiated rate is what appears in price transparency files as the &ldquo;payer-specific negotiated rate.&rdquo; RAND found that employers and private insurers paid hospitals <a href="https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html" target="_blank" rel="noopener">254% of what Medicare would have paid</a> in 2022.</p>
 
 <p><strong>Medicare</strong> does not use the chargemaster at all. Medicare pays hospitals based on its own fee schedule &mdash; the Outpatient Prospective Payment System (OPPS) for outpatient services and the Inpatient Prospective Payment System (IPPS) based on Diagnosis-Related Groups (DRGs) for inpatient admissions. These rates are calculated by CMS based on cost data submitted by hospitals. The chargemaster is irrelevant to what Medicare pays.</p>
 
@@ -214,7 +215,7 @@ register("hospital-chargemaster-explained", {
     <li>Alternatively, use the <a href="/hospitals/">BillKarma hospital directory</a>, which parses these files and displays the pricing data in a readable format alongside Medicare rate comparisons.</li>
 </ol>
 
-<p><strong>Current compliance:</strong> As of late 2024, approximately 70% of hospitals are substantially compliant with the rule, posting machine-readable files with all five required data elements. About 15% post partial files (typically missing payer-specific negotiated rates), and 15% remain non-compliant. CMS can levy fines of up to $5,500 per day for non-compliance at hospitals with 30 or more beds.</p>
+<p><strong>Current compliance:</strong> In its <a href="https://www.healthcaredive.com/news/Hospital-price-transparency-compliance-improves-but-lags-at-49/883586/" target="_blank" rel="noopener">2026 report</a>, the advocacy group Patient Rights Advocate found that 49% of the 2,000 hospitals it reviewed fully complied, up from 21% about two years earlier. Hospitals dispute the group&rsquo;s methods. CMS can levy fines of up to $5,500 per day for non-compliance at hospitals with 30 or more beds.</p>
 
 <h2 id="negotiate-with-data">6. How to use chargemaster data to negotiate</h2>
 
@@ -294,7 +295,7 @@ register("hospital-chargemaster-explained", {
     </div>
     <div class="faq-item">
         <h3>Why are chargemaster prices so high?</h3>
-        <p>Chargemaster prices are inflated because they serve as the starting point for negotiations with insurers. Hospitals set high list prices so that even after giving insurers a 40&ndash;60% discount, they still receive a profitable rate. Over decades, this negotiation dynamic has driven chargemaster prices to levels that average 3.4 times the actual cost of providing care. For-profit hospitals and those in low-competition markets tend to have the highest markups.</p>
+        <p>Chargemaster prices are inflated because they serve as the starting point for negotiations with insurers. Hospitals set high list prices so that even after giving insurers a 40&ndash;60% discount, they still receive a profitable rate. For-profit hospitals and those in low-competition markets tend to have the highest markups.</p>
     </div>
     <div class="faq-item">
         <h3>How can I find my hospital&rsquo;s chargemaster?</h3>
@@ -315,9 +316,7 @@ register("hospital-chargemaster-explained", {
 <ul class="sources-list">
     <li><a href="https://www.aha.org/statistics/fast-facts-us-hospitals" target="_blank" rel="noopener">American Hospital Association (AHA): Fast Facts on U.S. Hospitals &mdash; Hospital industry overview and chargemaster context</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; Requirements, compliance, and enforcement (2021, updated 2026)</a></li>
-    <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Prices Paid to Hospitals by Private Health Plans &mdash; Average of 224% of Medicare rates (2023)</a></li>
-    <li><a href="https://jamanetwork.com/journals/jama-health-forum/fullarticle/2792221" target="_blank" rel="noopener">JAMA Health Forum: Hospital Charge-to-Cost Ratios &mdash; Variation in hospital markup patterns across U.S. facilities (2022)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.00732" target="_blank" rel="noopener">Health Affairs: Analysis of Hospital Price Transparency Compliance and Impact on Consumer Decision-Making (2022)</a></li>
+    <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html" target="_blank" rel="noopener">RAND &mdash; Prices Paid to Hospitals by Private Health Plans (2022 prices)</a></li>
     <li><a href="https://www.patientrightsadvocate.org/compliance" target="_blank" rel="noopener">Patient Rights Advocate: Hospital Price Transparency Compliance Report &mdash; Quarterly audit of hospital compliance rates (Q4 2024)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule and Medicare rate benchmarks</a></li>
 </ul>

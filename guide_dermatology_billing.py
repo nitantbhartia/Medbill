@@ -252,8 +252,6 @@ register("dermatology-billing", {
     <li><a href="https://www.aad.org/" target="_blank" rel="noopener">American Academy of Dermatology: Practice Guidelines</a></li>
     <li><a href="https://www.skincancer.org/skin-cancer-information/mohs-surgery/" target="_blank" rel="noopener">Skin Cancer Foundation: Mohs Surgery Overview</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS)</a></li>
-    <li><a href="https://jamanetwork.com/journals/jamadermatology" target="_blank" rel="noopener">JAMA Dermatology: Trends in Dermatology Procedure Billing</a></li>
-    <li><a href="https://www.healthaffairs.org/" target="_blank" rel="noopener">Health Affairs: Hospital Acquisition of Physician Practices and Pricing Impact</a></li>
 </ul>
 """,
 })

@@ -221,7 +221,6 @@ register("cataract-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/coverage/cataract" target="_blank" rel="noopener">CMS Medicare Coverage: Cataract Surgery and Intraocular Lenses</a></li>
     <li><a href="https://www.aao.org/eye-health/diseases/what-is-cataract" target="_blank" rel="noopener">American Academy of Ophthalmology: Cataract Overview</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-outpatient-prescription-drugs/" target="_blank" rel="noopener">KFF: Medicare Beneficiary Cost-Sharing and Medigap</a></li>
-    <li><a href="https://www.healthaffairs.org/" target="_blank" rel="noopener">Health Affairs: Outpatient Surgical Facility Cost Differentials</a></li>
 </ul>
 """,
 })

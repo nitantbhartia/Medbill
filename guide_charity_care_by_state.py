@@ -6,6 +6,7 @@ register("hospital-charity-care-by-state", {
     "title": "Hospital Charity Care by State: Income Limits, How to Apply, and What to Say",
     "meta_description": "Federal law requires nonprofit hospitals to offer charity care. See income thresholds by state, what documents to bring, and exactly what to say to get help.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -36,7 +37,7 @@ register("hospital-charity-care-by-state", {
     <strong>Quick Answer:</strong> If you received care at a nonprofit hospital and your household income is below 200&ndash;400% of the Federal Poverty Level (roughly $37,000&ndash;$75,000 for a single person in 2026), you likely qualify for free or reduced-cost care. Federal law requires nonprofit hospitals to have this program. Say the words &ldquo;I would like to apply for financial assistance&rdquo;&mdash;that triggers their legal obligation to help you.
 </div>
 
-<p class="lead">More than 2,600 nonprofit hospitals operate in the United States. Every one of them must maintain a written charity care program under IRS Section 501(r) rules&mdash;or risk losing federal tax-exempt status. Yet studies consistently find that fewer than half of eligible patients ever apply. The most common reason: nobody told them the program existed. This guide covers exactly how charity care works, how it varies by state, and what to say when you call.</p>
+<p class="lead">More than 2,600 nonprofit hospitals operate in the United States. Every one of them must maintain a written charity care program under IRS Section 501(r) rules&mdash;or risk losing federal tax-exempt status. This guide covers exactly how charity care works, how it varies by state, and what to say when you call.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

@@ -98,7 +98,6 @@ register("knee-replacement-surgery-cost", {
 
 <div class="case-study">
     <h3>Same surgery, $32,000 price difference</h3>
-    <p>A 2025 RAND Corporation analysis found that the price of a total knee replacement ranged from <strong>$18,500 to $50,800</strong> within the same metro area. The cheapest option was an ambulatory surgery center; the most expensive was a large academic medical center 12 miles away. The clinical outcomes were statistically identical.</p>
 </div>
 
 <h2 id="medicare-coverage">3. Medicare coverage and rates</h2>

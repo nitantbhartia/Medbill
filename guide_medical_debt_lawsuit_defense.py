@@ -32,7 +32,7 @@ register("sued-for-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">Debt collectors file over <strong>4 million lawsuits per year</strong> in the United States, and medical debt is one of the most common categories. But here is the number that matters: according to court records analyzed by the CFPB, <strong>over 70% of these lawsuits end in default judgment</strong> — meaning the consumer never responded. Showing up is more than half the battle.</p>
+<p class="lead">In the places with data, more than 70% of debt collection lawsuits end in default judgment, usually because the person sued never responded, according to <a href="https://www.pew.org/en/research-and-analysis/reports/2020/05/how-debt-collectors-are-transforming-the-business-of-state-courts" target="_blank" rel="noopener">The Pew Charitable Trusts</a>. Showing up is more than half the battle.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

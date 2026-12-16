@@ -16,7 +16,7 @@ register("nursing-home-billing", {
         },
         {
             "q": "What is therapy upcoding in nursing home billing?",
-            "a": "Therapy upcoding means billing Medicare for more therapy minutes than were actually provided or documented. Under the PDPM (Patient-Driven Payment Model) system, SNFs are paid based on patient characteristics and documented therapy needs. The HHS Office of Inspector General has found therapy upcoding in SNF claims at rates exceeding 25% in some audits. Request the MDS (Minimum Data Set) assessment to verify what therapy was documented.",
+            "a": "Therapy upcoding means billing Medicare for more therapy minutes than were actually provided or documented. Under the PDPM (Patient-Driven Payment Model) system, SNFs are paid based on patient characteristics and documented therapy needs. Request the MDS (Minimum Data Set) assessment to verify what therapy was documented.",
         },
         {
             "q": "What are ancillary charges on a nursing home bill?",
@@ -32,7 +32,7 @@ register("nursing-home-billing", {
         },
     ],
     "body": f"""
-<p class="lead">The average nursing home costs <strong>$8,929/month</strong> for a semi-private room and $10,025/month for a private room (Genworth 2025 Cost of Care Survey). Medicare covers only the first 100 days per benefit period &mdash; and only if you received a qualifying 3-day hospital inpatient stay (not observation status). Billing errors in nursing home statements are extremely common: the HHS Office of Inspector General has flagged therapy upcoding in SNF claims at rates exceeding 25% in federal audits. This guide explains how nursing home billing works and how to catch the most common errors.</p>
+<p class="lead">The average nursing home costs <strong>$8,929/month</strong> for a semi-private room and $10,025/month for a private room (Genworth 2025 Cost of Care Survey). Medicare covers only the first 100 days per benefit period &mdash; and only if you received a qualifying 3-day hospital inpatient stay (not observation status). This guide explains how nursing home billing works and how to catch the most common errors.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -195,7 +195,7 @@ register("nursing-home-billing", {
     </div>
     <div class="faq-item">
         <h3>What is therapy upcoding in nursing home billing?</h3>
-        <p>Therapy upcoding means billing Medicare for more therapy minutes than were actually provided or documented. The HHS Office of Inspector General has found therapy upcoding in SNF claims at rates exceeding 25% in some audits. Request the MDS assessment and daily therapy logs to verify what was documented vs. what was billed.</p>
+        <p>Therapy upcoding means billing Medicare for more therapy minutes than were actually provided or documented. Request the MDS assessment and daily therapy logs to verify what was documented vs. what was billed.</p>
     </div>
     <div class="faq-item">
         <h3>What are ancillary charges on a nursing home bill?</h3>

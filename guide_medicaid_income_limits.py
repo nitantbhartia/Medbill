@@ -103,7 +103,7 @@ register("medicaid-income-limits-2026", {
     <li><strong>Non-disabled, childless adults</strong> &mdash; generally ineligible regardless of income in non-expansion states</li>
 </ul>
 
-<p>The result is the <strong>&ldquo;coverage gap&rdquo;</strong>: adults in non-expansion states who earn too much for traditional Medicaid but too little to qualify for marketplace subsidies (which start at 100% FPL) fall into a gap with no affordable coverage options. An estimated 2.8 million people were in this gap as of 2025.</p>
+<p>The result is the <strong>&ldquo;coverage gap&rdquo;</strong>: adults in non-expansion states who earn too much for traditional Medicaid but too little to qualify for marketplace subsidies (which start at 100% FPL) fall into a gap with no affordable coverage options.</p>
 
 <h2 id="magi-vs-asset">4. MAGI vs. asset-based Medicaid</h2>
 

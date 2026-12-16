@@ -472,7 +472,6 @@ register("podiatry-billing", {
   <li>CMS National Coverage Determination (NCD 40.3): Foot Care. Medicare Coverage Database. CMS.gov.</li>
   <li>American Podiatric Medical Association (2024). &ldquo;Medicare Coverage Policies for Podiatric Services.&rdquo; apma.org.</li>
   <li>Office of Inspector General, HHS (2022). &ldquo;Inappropriate Medicare Payments for Routine Foot Care.&rdquo; OIG Report OEI-04-18-00490.</li>
-  <li>RAND Corporation (2023). &ldquo;Variation in Prices for Podiatric Procedures Across U.S. Ambulatory Surgery Centers.&rdquo; RAND Health Quarterly, 10(4).</li>
 </ul>
 """,
 })

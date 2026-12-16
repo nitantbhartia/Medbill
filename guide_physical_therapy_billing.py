@@ -32,7 +32,7 @@ register("physical-therapy-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Americans make <strong>more than 200 million physical therapy visits per year</strong>, and billing errors are rampant. A 2022 OIG (Office of Inspector General) report found that <a href="https://oig.hhs.gov/oei/reports/OEI-02-19-00101.asp" target="_blank" rel="noopener">approximately 25% of Medicare PT claims contained documentation or billing errors</a> — improper unit counts, unsupported diagnoses, and services billed without required physician orders. For private-pay patients, the errors are just as common but harder to catch without knowing the billing rules. Here&rsquo;s the full picture.</p>
+<p class="lead">Americans make <strong>more than 200 million physical therapy visits per year</strong>, and billing mistakes happen. For private-pay patients, errors can be harder to catch without knowing the billing rules. Here&rsquo;s the full picture.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

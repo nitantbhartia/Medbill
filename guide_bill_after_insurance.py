@@ -20,7 +20,7 @@ register("why-you-owe-after-insurance-paid", {
         },
         {
             "q": "Can I dispute the amount I owe after insurance?",
-            "a": "Yes. Start by comparing your bill to your EOB. If they don't match, call the provider's billing department with your EOB. If you suspect a coding error, request an itemized bill. If you're being balance billed by an out-of-network provider at an in-network facility, file a complaint under the No Surprises Act. About 40-50% of billing disputes result in a reduction.",
+            "a": "Yes. Start by comparing your bill to your EOB. If they don't match, call the provider's billing department with your EOB. If you suspect a coding error, request an itemized bill. If you're being balance billed by an out-of-network provider at an in-network facility, file a complaint under the No Surprises Act.",
         },
         {
             "q": "What is balance billing and is it legal?",
@@ -36,7 +36,7 @@ register("why-you-owe-after-insurance-paid", {
         },
     ],
     "body": f"""
-<p class="lead">You had insurance, you went to an in-network doctor, and your insurer paid &mdash; so why is there still a balance? The answer usually comes down to one of 7 specific reasons, and at least 3 of them may be billing errors you can fight. A 2023 <a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF survey</a> found that 67% of adults with medical debt were surprised by bills they thought their insurance would cover. This guide walks you through every reason you might still owe, how to tell whether the balance is legitimate, and exactly what to do about it.</p>
+<p class="lead">You had insurance, you went to an in-network doctor, and your insurer paid &mdash; so why is there still a balance? The answer usually comes down to one of 7 specific reasons, and at least 3 of them may be billing errors you can fight. This guide walks you through every reason you might still owe, how to tell whether the balance is legitimate, and exactly what to do about it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -373,7 +373,7 @@ register("why-you-owe-after-insurance-paid", {
 
     <div class="faq-item">
         <h3>Can I dispute the amount I owe after insurance?</h3>
-        <p>Yes. Start by comparing your bill to your EOB. If they don&rsquo;t match, call the provider&rsquo;s billing department with your EOB claim number. If you suspect a coding error, request an itemized bill. If you&rsquo;re being balance billed by an out-of-network provider at an in-network facility, file a complaint under the <a href="/guides/no-surprises-act-explained/">No Surprises Act</a>. About 40&ndash;50% of billing disputes result in a reduction.</p>
+        <p>Yes. Start by comparing your bill to your EOB. If they don&rsquo;t match, call the provider&rsquo;s billing department with your EOB claim number. If you suspect a coding error, request an itemized bill. If you&rsquo;re being balance billed by an out-of-network provider at an in-network facility, file a complaint under the <a href="/guides/no-surprises-act-explained/">No Surprises Act</a>.</p>
     </div>
 
     <div class="faq-item">

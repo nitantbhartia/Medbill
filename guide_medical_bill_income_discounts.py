@@ -32,7 +32,7 @@ register("income-based-medical-bill-discounts", {
         },
     ],
     "body": f"""
-<p class="lead">Nonprofit hospitals provided <strong>$28 billion in charity care in 2022</strong>, according to the American Hospital Association — but independent estimates suggest that <strong>$8-12 billion more goes unclaimed annually</strong> because eligible patients never apply. The programs exist at nearly every facility. The problem is that no one tells you about them.</p>
+<p class="lead">Every nonprofit hospital must have a written financial assistance policy. The programs exist at nearly every facility. The problem is that no one tells you about them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -73,19 +73,19 @@ register("income-based-medical-bill-discounts", {
 
 <h2 id="income-table">2. Income thresholds for medical bill discounts (2026)</h2>
 
-<p>Here is what most nonprofit hospitals offer at each FPL tier:</p>
+<p>Policies differ by hospital. This table shows how income tiers often work, so check your hospital&rsquo;s own policy:</p>
 
 <table>
     <thead>
-        <tr><th>Income tier</th><th>Individual</th><th>Family of 4</th><th>Typical discount</th><th>% of hospitals offering this</th></tr>
+        <tr><th>Income tier</th><th>Individual</th><th>Family of 4</th><th>Typical discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 150% FPL</td><td>Under $23,400</td><td>Under $48,300</td><td>100% free care</td><td>92% of nonprofits</td></tr>
-        <tr><td>150-200% FPL</td><td>$23,400-$31,200</td><td>$48,300-$64,400</td><td>100% free care</td><td>78% of nonprofits</td></tr>
-        <tr><td>200-250% FPL</td><td>$31,200-$39,000</td><td>$64,400-$80,500</td><td>75-100% discount</td><td>72% of nonprofits</td></tr>
-        <tr><td>250-300% FPL</td><td>$39,000-$46,800</td><td>$80,500-$96,600</td><td>50-75% discount</td><td>65% of nonprofits</td></tr>
-        <tr><td>300-400% FPL</td><td>$46,800-$62,400</td><td>$96,600-$128,800</td><td>25-50% discount</td><td>48% of nonprofits</td></tr>
-        <tr><td>400-500% FPL</td><td>$62,400-$78,000</td><td>$128,800-$161,000</td><td>10-25% discount</td><td>18% of nonprofits</td></tr>
+        <tr><td>Under 150% FPL</td><td>Under $23,400</td><td>Under $48,300</td><td>100% free care</td></tr>
+        <tr><td>150-200% FPL</td><td>$23,400-$31,200</td><td>$48,300-$64,400</td><td>100% free care</td></tr>
+        <tr><td>200-250% FPL</td><td>$31,200-$39,000</td><td>$64,400-$80,500</td><td>75-100% discount</td></tr>
+        <tr><td>250-300% FPL</td><td>$39,000-$46,800</td><td>$80,500-$96,600</td><td>50-75% discount</td></tr>
+        <tr><td>300-400% FPL</td><td>$46,800-$62,400</td><td>$96,600-$128,800</td><td>25-50% discount</td></tr>
+        <tr><td>400-500% FPL</td><td>$62,400-$78,000</td><td>$128,800-$161,000</td><td>10-25% discount</td></tr>
     </tbody>
 </table>
 

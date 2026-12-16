@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("cardiac-billing", {
     "title": "Cardiac Procedure Billing: Stents",
-    "meta_description": "Cardiac bills have the highest error rate of any procedure. A stent billed at $78,000 may cost Medicare $2,800. Learn what to look for and how to dispute.",
+    "meta_description": "A stent billed at $78,000 may cost Medicare $2,800. Learn what to look for and how to dispute.",
     "published": "2026-02-23",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -32,12 +32,8 @@ register("cardiac-billing", {
 <p class="lead">
   Cardiac procedures are the most expensive &mdash; and the most error-prone &mdash; bills in American medicine.
   A coronary stent that Medicare prices at $2,800 is routinely billed at $30,000&ndash;$80,000.
-  A pacemaker insertion priced at $4,600 by Medicare draws hospital bills of $60,000&ndash;$120,000. According to
-  the Health Care Cost Institute, heart disease accounts for more than $230 billion in U.S. healthcare spending
-  annually, and a significant portion of that cost falls on patients through cost-sharing tied to inflated
-  billed charges. This guide explains every component of a cardiac bill, shows you where the errors concentrate,
-  and gives you the exact steps to dispute potential overcharges.
-</p>
+  A pacemaker insertion priced at $4,600 by Medicare draws hospital bills of $60,000&ndash;$120,000. This guide explains every component of a cardiac bill, shows you where the errors concentrate,
+  and gives you the exact steps to dispute potential overcharges.</p>
 
 <nav class="toc">
   <strong>In this guide</strong>
@@ -544,7 +540,6 @@ register("cardiac-billing", {
   <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" rel="nofollow">CMS &mdash; Medicare Physician Fee Schedule (CPT rates including 93454, 92928, 33206)</a></li>
   <li><a href="https://www.rand.org/pubs/research_reports/RRA1145-2.html" rel="nofollow">RAND Corporation &mdash; Hospital Price Variation Study: Cardiac Procedure Price Spread Across Hospitals</a></li>
   <li><a href="https://www.acc.org/latest-in-cardiology/articles/2021/09/14/14/42/cost-of-cardiovascular-care" rel="nofollow">American College of Cardiology &mdash; Cost of Cardiovascular Care in the United States</a></li>
-  <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01165" rel="nofollow">Health Affairs &mdash; Price Variation for Cardiac Procedures Among Commercially Insured Patients</a></li>
   <li><a href="https://www.cms.gov/nosurprises" rel="nofollow">CMS &mdash; No Surprises Act: Patient Protections Against Surprise Medical Bills</a></li>
   <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" rel="nofollow">CMS &mdash; National Correct Coding Initiative (NCCI) Edits for Cardiac Bundling Rules</a></li>
 </ul>

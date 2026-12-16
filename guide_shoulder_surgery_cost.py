@@ -101,7 +101,7 @@ register("shoulder-surgery-cost", {
     </tbody>
 </table>
 
-<p>A 2022 RAND Corporation analysis found that shoulder arthroscopy performed at ASCs costs an average of <strong>47% less</strong> than the same procedure at a hospital outpatient department. For a rotator cuff repair, that gap can represent $5,000 to $10,000 in lower facility charges&mdash;which reduces your coinsurance obligation proportionally.</p>
+<p>For a rotator cuff repair, the lower facility fee at a surgery center also reduces your coinsurance share.</p>
 
 <div class="key-takeaway">
     <strong>Ask your surgeon specifically: &ldquo;Can this procedure be done at your surgery center?&rdquo;</strong> Many orthopedic surgeons operate in both hospital and ASC settings. Surgeons often default to the hospital if you don&rsquo;t ask, because their schedule is simpler to coordinate there. Requesting the ASC can save you thousands.
@@ -218,7 +218,6 @@ register("shoulder-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
     <li><a href="https://www.aaos.org/research/stats-facts/musculoskeletal-conditions/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: Musculoskeletal Conditions Statistics</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/" target="_blank" rel="noopener">KFF: Surprise Billing Protections and Out-of-Pocket Costs</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital vs. ASC Cost Differentials for Orthopedic Procedures</a></li>
 </ul>
 """,
 })

@@ -6,6 +6,7 @@ register("mental-health-parity-billing", {
     "title": "Mental Health Parity: Making Insurers Cover Therapy & Psychiatry (2026)",
     "meta_description": "The Mental Health Parity law requires insurers to cover therapy and psychiatry as well as physical care — but violations are common. Here's how to identify them and fight back.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -204,7 +205,6 @@ register("mental-health-parity-billing", {
     <li><a href="https://www.federalregister.gov/documents/2024/09/09/2024-19170/requirements-related-to-the-mental-health-parity-and-addiction-equity-act" target="_blank" rel="noopener">Federal Register: MHPAEA Final Rule (2024)</a></li>
     <li><a href="https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/mhpaea_factsheet" target="_blank" rel="noopener">CMS: Mental Health Parity Fact Sheet</a></li>
     <li><a href="https://www.kff.org/mental-health/issue-brief/mental-health-parity-at-a-crossroads/" target="_blank" rel="noopener">KFF: Mental Health Parity at a Crossroads</a></li>
-    <li><a href="https://www.healthaffairs.org/content/forefront/mental-health-parity-compliance-whats-really-happening" target="_blank" rel="noopener">Health Affairs: Mental Health Parity Compliance — What's Really Happening</a></li>
     <li><a href="https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/publications/mhpaea-self-compliance-tool.pdf" target="_blank" rel="noopener">DOL: MHPAEA Self-Compliance Tool for Patients and Employers</a></li>
 </ul>
 """,

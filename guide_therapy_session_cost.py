@@ -214,7 +214,7 @@ register("therapy-cost-per-session", {
 
 <h2 id="find-therapist">8. How to find an in-network therapist</h2>
 
-<p>Finding an in-network therapist takes more effort than finding an in-network physician, because mental health provider directories are notoriously inaccurate. Studies show that up to 45% of directory listings are outdated. Follow these steps to avoid surprise bills:</p>
+<p>Finding an in-network therapist takes more effort than finding an in-network physician, because mental health provider directories are notoriously inaccurate. Follow these steps to avoid surprise bills:</p>
 
 <ol>
     <li><strong>Start with your insurer&rsquo;s online directory.</strong> Filter by specialty (e.g., licensed clinical social worker, psychologist), location, and whether they are accepting new patients.</li>
@@ -262,7 +262,6 @@ register("therapy-cost-per-session", {
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health Parity and Addiction Equity Act</a></li>
     <li><a href="https://openpathcollective.org/" target="_blank" rel="noopener">Open Path Collective: Affordable Therapy Network</a></li>
     <li><a href="https://www.kff.org/mental-health/issue-brief/mental-health-care-costs-and-coverage/" target="_blank" rel="noopener">KFF: Mental Health Care Costs and Coverage</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2023.00337" target="_blank" rel="noopener">Health Affairs: Mental Health Provider Directory Accuracy</a></li>
     <li><a href="https://findtreatment.gov/" target="_blank" rel="noopener">SAMHSA: Find Treatment Facility Locator</a></li>
 </ul>
 """,

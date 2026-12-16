@@ -36,7 +36,7 @@ register("weight-loss-surgery-billing", {
         },
     ],
     "body": f"""
-<p class="lead">More than <strong>42% of American adults</strong> meet the clinical definition of obesity, yet fewer than 1% of eligible patients undergo bariatric surgery each year&mdash;largely because of cost and insurance barriers. The average bariatric procedure costs <strong>$15,000&ndash;$35,000</strong> depending on the surgery type, and insurers impose months of pre-authorization requirements that trip up even well-prepared patients. Here is how bariatric surgery billing works, what your insurance actually requires, and how to save thousands whether you have coverage or not.</p>
+<p class="lead">More than <strong>42% of American adults</strong> meet the clinical definition of obesity, but many who qualify never have bariatric surgery, often because of cost and insurance barriers. The average bariatric procedure costs <strong>$15,000&ndash;$35,000</strong> depending on the surgery type, and insurers impose months of pre-authorization requirements that trip up even well-prepared patients. Here is how bariatric surgery billing works, what your insurance actually requires, and how to save thousands whether you have coverage or not.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -184,7 +184,7 @@ register("weight-loss-surgery-billing", {
 
 <h2 id="appeals">5. How to appeal a bariatric surgery denial</h2>
 
-<p>If your insurer denies bariatric surgery coverage, you have the right to appeal. The appeal process for bariatric surgery is well-established, and success rates are meaningful: roughly <strong>40&ndash;50% of bariatric surgery denials are overturned</strong> on first or second appeal when properly documented.</p>
+<p>If your insurer denies bariatric surgery coverage, you have the right to appeal. The appeal process for bariatric surgery is well-established, and good documentation matters.</p>
 
 <h3>Common denial reasons and how to counter them</h3>
 
@@ -248,7 +248,7 @@ register("weight-loss-surgery-billing", {
 
     <div class="faq-item">
         <h3>Can I appeal a bariatric surgery denial?</h3>
-        <p>Yes. About 40&ndash;50% of bariatric surgery denials are overturned on appeal. The strongest appeals include complete supervised diet records, specialist documentation of every comorbidity, updated BMI measurements, and a detailed letter of medical necessity from the surgeon. For step-by-step appeal instructions, see our <a href="/guides/how-to-appeal-insurance-denial/">insurance appeal guide</a>.</p>
+        <p>Yes. The strongest appeals include complete supervised diet records, specialist documentation of every comorbidity, updated BMI measurements, and a detailed letter of medical necessity from the surgeon. For step-by-step appeal instructions, see our <a href="/guides/how-to-appeal-insurance-denial/">insurance appeal guide</a>.</p>
     </div>
 
     <div class="faq-item">

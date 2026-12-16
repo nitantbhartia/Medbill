@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("prior-authorization", {
     "title": "Prior Authorization",
-    "meta_description": "Insurance plans improperly denied 13% of valid prior auth requests, yet 75% of appeals succeed. Learn what triggers PA requirements, why requests get denied.",
+    "meta_description": "Some prior authorization denials are wrong and can be overturned. Learn what triggers PA requirements, why requests get denied.",
     "published": "2026-02-19",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -36,7 +36,7 @@ register("prior-authorization", {
         },
     ],
     "body": f"""
-<p class="lead">In 2022, the American Medical Association found that <strong>94% of physicians</strong> reported that prior authorization had delayed necessary patient care, and 33% said PA had led to a serious adverse event for a patient. Prior authorization requests now take doctors&rsquo; offices an average of <strong>14 hours per week</strong> to process &mdash; and patients often absorb those delays in the form of postponed procedures, lapses in medication, and unexpected bills when the process fails. Here&rsquo;s how prior authorization actually works, why it gets denied, and what you can do about it.</p>
+<p class="lead">In a <a href="https://www.ama-assn.org/system/files/prior-authorization-survey.pdf" target="_blank" rel="noopener">2025 American Medical Association survey</a>, 26% of physicians said prior authorization had led to a serious adverse event for a patient. Here&rsquo;s how prior authorization actually works, why it gets denied, and what you can do about it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -93,8 +93,7 @@ register("prior-authorization", {
     </tbody>
 </table>
 
-<div class="key-takeaway">
-    <strong>75% of appealed PA denials are overturned.</strong> If your PA was denied, appeal it &mdash; especially if the service is genuinely medically necessary. Most initial denials are not final decisions. See our <a href="/guides/how-to-appeal-an-insurance-denial/">insurance denial appeal guide</a> for a step-by-step process.
+<div class="key-takeaway">In Medicare Advantage, plans overturned 75% of their own denials that were appealed in 2014 to 2016, according to the <a href="https://oig.hhs.gov/reports/all/2018/medicare-advantage-appeal-outcomes-and-audit-findings-raise-concerns-about-service-and-payment-denials/" target="_blank" rel="noopener">HHS Inspector General</a>. If your PA was denied, appeal it &mdash; especially if the service is genuinely medically necessary. Most initial denials are not final decisions. See our <a href="/guides/how-to-appeal-an-insurance-denial/">insurance denial appeal guide</a> for a step-by-step process.
 </div>
 
 <p><strong>How to check before you schedule:</strong> Call the member services number on your insurance card and ask: &ldquo;Does procedure code [CPT code] require prior authorization under my plan?&rdquo; Your doctor&rsquo;s office should also check as a routine step, but verifying yourself prevents surprises. Use our <a href="/calculator">calculator</a> to look up CPT codes if you don&rsquo;t have the code handy.</p>
@@ -141,7 +140,7 @@ register("prior-authorization", {
 
 <h2 id="why-denied">4. Why PA requests get denied</h2>
 
-<p>A 2022 HHS Office of Inspector General report found that Medicare Advantage plans denied <strong>13% of prior authorization requests</strong> for services that met Medicare coverage rules &mdash; meaning they were denying care that should have been approved. Of those denied claims that were appealed, <strong>75% were ultimately overturned.</strong> That gap between initial denials and appeal reversals reveals the most important truth about PA: many denials are wrong, and many patients don&rsquo;t know to fight them.</p>
+<p>Of the prior authorization requests that Medicare Advantage plans denied, 13% met Medicare coverage rules, according to a <a href="https://oig.hhs.gov/reports/all/2022/some-medicare-advantage-organization-denials-of-prior-authorization-requests-raise-concerns-about-beneficiary-access-to-medically-necessary-care/" target="_blank" rel="noopener">2022 HHS Inspector General report</a>. That gap between initial denials and appeal reversals reveals the most important truth about PA: many denials are wrong, and many patients don&rsquo;t know to fight them.</p>
 
 <p>The most common reasons for denial:</p>
 
@@ -184,7 +183,7 @@ register("prior-authorization", {
 <p>Your doctor can request a peer-to-peer review &mdash; a direct conversation between your physician and the insurer&rsquo;s medical director who issued the denial. This is often the fastest way to get a denial reversed. During the call, your doctor makes the clinical case directly to the reviewer. Peer-to-peer success rates are higher than written appeals for complex cases.</p>
 
 <h3>Step 5: External appeal</h3>
-<p>If the internal appeal is denied and the amount in dispute is significant, you have the right to an external independent review. An independent organization (not your insurer) reviews the denial. Under federal law, plans must cover the service if the external reviewer approves it. External appeals for medical necessity are upheld in the patient&rsquo;s favor approximately 40&ndash;45% of the time.</p>
+<p>If the internal appeal is denied and the amount in dispute is significant, you have the right to an external independent review. An independent organization (not your insurer) reviews the denial. Under federal law, plans must cover the service if the external reviewer approves it.</p>
 
 <h2 id="expedited">6. Expedited appeals and urgent care situations</h2>
 
@@ -252,7 +251,7 @@ register("prior-authorization", {
 
     <div class="faq-item">
         <h3>What are the most common reasons prior authorization is denied?</h3>
-        <p>The most common reasons are: missing documentation of medical necessity, step therapy requirements not yet met, incorrect codes submitted in the request, or service not covered under the plan. Many denials are administrative errors &mdash; a 2022 OIG report found 75% of appealed PA denials were overturned. Always appeal a denial before accepting it.</p>
+        <p>The most common reasons are: missing documentation of medical necessity, step therapy requirements not yet met, incorrect codes submitted in the request, or service not covered under the plan. Always appeal a denial before accepting it.</p>
     </div>
 
     <div class="faq-item">

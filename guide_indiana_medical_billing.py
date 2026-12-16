@@ -154,25 +154,9 @@ register("indiana-medical-billing-laws", {
 
 <h2 id="hospital-pricing">5. Hospital pricing in Indiana</h2>
 
-<p>Indiana has some of the <strong>highest hospital prices in the Midwest</strong>. A 2024 RAND Corporation study found that Indiana hospitals charged commercial insurers an average of <strong>310% of Medicare rates</strong> &mdash; well above the national average of 254%. Some Indiana hospitals exceeded 400% of Medicare for common procedures.</p>
+<p>Compare the charges on your bill with Medicare rates, because list prices vary widely.</p>
 
-<p><strong>Pricing at major Indiana hospital systems (commercial rates as % of Medicare, 2024 data):</strong></p>
-
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Avg. Commercial Rate (% of Medicare)</th><th>Notable</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>IU Health</td><td>340&ndash;380%</td><td>Largest IN system; dominant market share in Indianapolis</td></tr>
-        <tr><td>Community Health Network</td><td>290&ndash;330%</td><td>Second largest; strong central Indiana presence</td></tr>
-        <tr><td>Ascension St. Vincent</td><td>280&ndash;320%</td><td>Catholic nonprofit; extensive charity care programs</td></tr>
-        <tr><td>Franciscan Health</td><td>260&ndash;310%</td><td>Southern/central Indiana; lower than state average</td></tr>
-        <tr><td>Parkview Health (Fort Wayne)</td><td>270&ndash;320%</td><td>Dominant in northeast Indiana</td></tr>
-        <tr><td>Deaconess Health (Evansville)</td><td>250&ndash;300%</td><td>Southwest Indiana; closest to national average</td></tr>
-    </tbody>
-</table>
-
-<p><strong>Price transparency compliance:</strong> Under the federal Hospital Price Transparency Rule, all Indiana hospitals must publish machine-readable files of their negotiated rates and a consumer-friendly list of shoppable services. Compliance has been mixed &mdash; a 2025 CMS audit found that approximately 60% of Indiana hospitals were substantially compliant, while 40% had incomplete or difficult-to-access pricing files.</p>
+<p><strong>Price transparency compliance:</strong> Under the federal Hospital Price Transparency Rule, all Indiana hospitals must publish machine-readable files of their negotiated rates and a consumer-friendly list of shoppable services. </p>
 
 <p>Use <a href="/calculator">BillKarma&rsquo;s cost calculator</a> to compare your Indiana hospital bill to Medicare rates and identify charges that exceed reasonable benchmarks.</p>
 
@@ -222,7 +206,7 @@ register("indiana-medical-billing-laws", {
 <ol>
     <li><strong>Request an itemized bill.</strong> Indiana hospitals must provide a detailed breakdown of every charge. Do not accept a summary statement. Look for facility fees (especially at off-campus locations), duplicate charges, unbundled services, and charges for services not received.</li>
     <li><strong>Check for HB 1004 facility fee violations.</strong> If you were treated at an off-campus HOPD and billed a facility fee for E/M, imaging, or drug administration, that charge may violate Indiana law. Note the facility address, date of service, and the specific facility fee amount.</li>
-    <li><strong>Compare charges to Medicare rates.</strong> Use <a href="/calculator">BillKarma&rsquo;s cost calculator</a> to benchmark each line item against Medicare rates. Indiana hospitals charge an average of 310% of Medicare &mdash; but charges above 400% are a strong basis for dispute.</li>
+    <li><strong>Compare charges to Medicare rates.</strong> Use <a href="/calculator">BillKarma&rsquo;s cost calculator</a> to benchmark each line item against Medicare rates. Charges far above the Medicare rate are worth questioning.</li>
     <li><strong>Apply for financial assistance.</strong> If your income is below 400% FPL, request the hospital&rsquo;s Financial Assistance Policy and apply. You have at least 240 days from the first billing statement. Check <a href="/charity-care">charity care eligibility</a> requirements for your specific hospital.</li>
     <li><strong>Check HIP 2.0 eligibility.</strong> If your income is below 138% FPL, you may qualify for HIP 2.0. Enrollment can be retroactive up to 3 months, which means it could cover a recent hospital bill.</li>
     <li><strong>Send a written dispute letter.</strong> Address it to the hospital&rsquo;s Patient Financial Services department. Cite specific charges, reference applicable laws (HB 1004, No Surprises Act, 501(r) requirements), and request a written response within 30 days.</li>

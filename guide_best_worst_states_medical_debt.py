@@ -164,7 +164,7 @@ register("best-worst-states-medical-debt", {
 <ol>
     <li><strong>Apply for the hospital&rsquo;s voluntary charity care program.</strong> Even in states with no mandate, most nonprofit hospitals have financial assistance programs. Ask the billing department for an application and submit it before paying anything.</li>
     <li><strong>Invoke federal No Surprises Act protections.</strong> For out-of-network surprise bills at in-network facilities, federal law limits your liability to your in-network cost-sharing amount. This applies in every state.</li>
-    <li><strong>Request an itemized bill and dispute errors.</strong> Billing error rates are high&mdash;auditing your bill for duplicate charges, wrong codes, and unbundled services can reduce the total regardless of state protections. <a href="/scan">BillKarma can audit your bill automatically.</a></li>
+    <li><strong>Request an itemized bill and dispute errors.</strong> Auditing your bill for duplicate charges, wrong codes, and unbundled services can reduce the total regardless of state protections. <a href="/scan">BillKarma can audit your bill automatically.</a></li>
     <li><strong>Negotiate directly.</strong> Hospitals routinely settle unpaid bills for 20&ndash;60% of the original charge. Reference the Medicare rate for each CPT code on your bill as your negotiating benchmark.</li>
     <li><strong>Know your wage garnishment exemptions.</strong> Even in states with weak protections, federal law exempts Social Security income from garnishment. Some states also exempt retirement income, disability payments, or specific head-of-household wages&mdash;check your state&rsquo;s exemption schedule.</li>
 </ol>
@@ -215,7 +215,6 @@ register("best-worst-states-medical-debt", {
     <li><a href="https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions-interactive-map/" target="_blank" rel="noopener">KFF: Status of State Medicaid Expansion Decisions</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Implementation</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener">CFPB: Final Rule to Remove Medical Bills from Credit Reports (2025)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2023.01041" target="_blank" rel="noopener">Health Affairs: Medical Debt and State Protections</a></li>
     <li><a href="https://www.urban.org/research/publication/medical-debt-united-states" target="_blank" rel="noopener">Urban Institute: Medical Debt in the United States</a></li>
     <li><a href="https://www.ncsl.org/health/medical-debt-state-laws" target="_blank" rel="noopener">NCSL: State Medical Debt Laws</a></li>
     <li><a href="https://www.rwjf.org/en/insights/our-research/2023/03/medical-debt-in-the-us-a-state-by-state-look.html" target="_blank" rel="noopener">Robert Wood Johnson Foundation: Medical Debt State-by-State Analysis</a></li>

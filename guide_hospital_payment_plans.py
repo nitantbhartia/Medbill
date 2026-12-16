@@ -32,7 +32,7 @@ register("hospital-payment-plans", {
         },
     ],
     "body": f"""
-<p class="lead">Hospital payment plans are one of the most underused tools in medical billing. They are almost always <strong>0% interest</strong>, yet a Federal Reserve survey found that <strong>37% of Americans who couldn't pay a medical bill put it on a credit card</strong> — paying 20-30% APR on debt that could have been interest-free. Here is how to negotiate the best terms.</p>
+<p class="lead">Hospital payment plans are one of the most underused tools in medical billing. Here is how to negotiate the best terms.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

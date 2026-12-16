@@ -330,7 +330,7 @@ register("medical-bill-dispute-phone-scripts", {
 
 <h2 id="script-insurance-denial">6. Script 5: Calling your insurance company about a denial</h2>
 
-<p>If your insurance company denied a claim, you have the right to appeal. The first appeal is usually handled by phone, but you should follow up in writing. The magic words are &ldquo;formal appeal&rdquo; and &ldquo;medical necessity.&rdquo; Insurance companies deny claims hoping you won&rsquo;t fight back&mdash;according to the Kaiser Family Foundation, fewer than 1 in 500 in-network denials are appealed, yet roughly half of all appeals succeed.</p>
+<p>If your insurance company denied a claim, you have the right to appeal. The first appeal is usually handled by phone, but you should follow up in writing. The magic words are &ldquo;formal appeal&rdquo; and &ldquo;medical necessity.&rdquo; On HealthCare.gov plans in 2024, insurers reversed their decision in about one in three internal appeals, according to <a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">KFF</a>. Fewer than 1% of denied claims were appealed.</p>
 
 <div class="bill-example">
     <div class="bill-header">SCRIPT: APPEALING AN INSURANCE CLAIM DENIAL</div>
@@ -570,7 +570,6 @@ register("medical-bill-dispute-phone-scripts", {
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">Kaiser Family Foundation: Claims Denials and Appeals in ACA Marketplace Plans</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Protections Report</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios and Pricing Variability</a></li>
     <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
 </ul>
 """,

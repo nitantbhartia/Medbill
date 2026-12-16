@@ -6,6 +6,7 @@ register("urgent-care-billing", {
     "title": "Urgent Care Billing: Facility Fees",
     "meta_description": "Urgent care bills often include surprise facility fees, wrong CPT codes, and ER-level charges. Learn billing rules and how to dispute inflated charges.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("urgent-care-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Urgent care visits should be fast and affordable — that&rsquo;s the whole point. But <strong>43% of urgent care bills reviewed by BillKarma</strong> contained at least one billing error, most commonly upcoding (charging for a more complex visit than occurred) and unexpected facility fees at hospital-owned clinics. Here&rsquo;s what to look for before you pay.</p>
+<p class="lead">Urgent care visits should be fast and affordable — that&rsquo;s the whole point. But a bill can include a more complex visit than you had, or a facility fee from a hospital-owned clinic. Here&rsquo;s what to look for before you pay.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

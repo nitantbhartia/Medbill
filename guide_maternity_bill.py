@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("maternity-hospital-bill", {
     "title": "Maternity Hospital Bill: What Every Charge Means",
-    "meta_description": "The average vaginal delivery costs $14,768 — and maternity bills are among the most error-prone. Learn what every charge means and how to dispute common.",
+    "meta_description": "A vaginal delivery costs a median of $15,728 with insurance. Learn what every charge means and how to dispute mistakes.",
     "published": "2026-02-22",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,7 +12,7 @@ register("maternity-hospital-bill", {
     "faqs": [
         {
             "q": "How much does a hospital birth cost in the United States?",
-            "a": "The average vaginal delivery costs $14,768 total (facility plus physician), according to FAIR Health data. A C-section averages $26,280. Out-of-pocket costs depend on your insurance — with typical employer coverage, patients pay $3,000-$6,000. Without insurance, you face the full chargemaster price, which can exceed $30,000 for a complicated delivery.",
+            "a": "The national median in-network cost is $15,728 for a vaginal delivery and $19,911 for a C-section, according to FAIR Health (June 2026). That is the total your insurer and you pay together. Out-of-pocket costs depend on your insurance — with typical employer coverage, patients pay $3,000-$6,000. Without insurance, you face the full chargemaster price, which can exceed $30,000 for a complicated delivery.",
         },
         {
             "q": "What are the most common billing errors on a maternity bill?",
@@ -32,7 +32,7 @@ register("maternity-hospital-bill", {
         },
     ],
     "body": f"""
-<p class="lead">The average hospital birth in the United States costs <strong>$14,768</strong> for a vaginal delivery and <strong>$26,280</strong> for a C-section before insurance, according to <a href="https://www.fairhealth.org" target="_blank" rel="noopener">FAIR Health</a>. More than half of those bills contain at least one disputable charge. Maternity bills are uniquely complex: they combine your care, the baby&rsquo;s care, multiple providers, and sometimes days of inpatient stay — creating more opportunities for errors than almost any other hospital event.</p>
+<p class="lead">The national median in-network cost of a birth is <strong>$15,728</strong> for a vaginal delivery and <strong>$19,911</strong> for a C-section, according to <a href="https://www.fairhealth.org/press-release/national-median-cost-for-c-section-covered-by-commercial-insurance-is-nearly-20000" target="_blank" rel="noopener">FAIR Health</a> (June 2026). Maternity bills are uniquely complex: they combine your care, the baby&rsquo;s care, multiple providers, and sometimes days of inpatient stay — creating more opportunities for errors than almost any other hospital event.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -204,7 +204,7 @@ register("maternity-hospital-bill", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does a hospital birth cost in the United States?</h3>
-        <p>The average vaginal delivery costs $14,768 total (facility plus physician). A C-section averages $26,280. Out-of-pocket with typical employer insurance runs $3,000&ndash;$6,000. Without insurance, you face the chargemaster price, which can exceed $30,000 for complicated deliveries. Use our <a href="/hospitals/">hospital directory</a> to compare maternity costs at facilities near you.</p>
+        <p>The national median in-network cost is $15,728 for a vaginal delivery and $19,911 for a C-section, according to FAIR Health (June 2026). That is the total your insurer and you pay together. Out-of-pocket with typical employer insurance runs $3,000&ndash;$6,000. Without insurance, you face the chargemaster price, which can exceed $30,000 for complicated deliveries. Use our <a href="/hospitals/">hospital directory</a> to compare maternity costs at facilities near you.</p>
     </div>
 
     <div class="faq-item">

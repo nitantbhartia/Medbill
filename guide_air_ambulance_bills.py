@@ -70,7 +70,7 @@ register("air-ambulance-bills", {
     </tbody>
 </table>
 
-<p>A 2022 GAO report found the median air ambulance charge for privately insured patients was <strong>$36,400</strong> for a helicopter transport. Bills exceeding $100,000 are not uncommon for long-distance fixed-wing transfers or flights requiring specialty medical teams. By comparison, a ground ambulance ride averages $1,200&ndash;$2,500.</p>
+<p>A <a href="https://www.aha.org/news/headline/2019-03-21-gao-most-air-ambulance-providers-out-network-privately-insured" target="_blank" rel="noopener">2019 GAO report</a> found the median price charged to privately insured patients in 2017 was <strong>$36,400</strong> for a helicopter and $40,600 for a plane. Bills exceeding $100,000 are not uncommon for long-distance fixed-wing transfers or flights requiring specialty medical teams. By comparison, a ground ambulance ride averages $1,200&ndash;$2,500.</p>
 
 <table>
     <thead>
@@ -106,7 +106,7 @@ register("air-ambulance-bills", {
 
 <h3>Out-of-network billing as a business model</h3>
 
-<p>Before the No Surprises Act, many air ambulance companies deliberately remained out-of-network with most insurers. By staying out-of-network, they could bill patients directly for the difference between their full charge and whatever the insurer paid &mdash; a practice known as balance billing. A 2019 Yale study found that <strong>77% of air ambulance transports</strong> were out-of-network, and the average balance bill was $21,698.</p>
+<p>Before the No Surprises Act, many air ambulance companies deliberately remained out-of-network with most insurers. By staying out-of-network, they could bill patients directly for the difference between their full charge and whatever the insurer paid &mdash; a practice known as balance billing. A <a href="https://pubmed.ncbi.nlm.nih.gov/32293925/" target="_blank" rel="noopener">study in Health Affairs</a> of one large insurer&rsquo;s members found a median potential surprise bill of $21,698 for air ambulance trips in 2013 to 2017.</p>
 
 <div class="key-takeaway">
     <strong>Why didn&rsquo;t competition bring prices down?</strong> You cannot shop for an air ambulance during an emergency. Providers know this. Combined with federal preemption blocking state price regulation and deliberate out-of-network strategies, air ambulance companies operated in a market with zero price discipline &mdash; until the No Surprises Act changed the rules in 2022.
@@ -331,7 +331,6 @@ register("air-ambulance-bills", {
     <li><a href="https://www.gao.gov/products/gao-22-105078" target="_blank" rel="noopener">GAO &mdash; Air Ambulance: Available Data Show Privately-Insured Patients Are at Financial Risk (2022)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Air Ambulance Protections and Complaint Process</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/ambulance" target="_blank" rel="noopener">CMS &mdash; Medicare Ambulance Fee Schedule (2026)</a></li>
-    <li><a href="https://jamanetwork.com/journals/jama/article-abstract/2730520" target="_blank" rel="noopener">JAMA &mdash; Air Ambulance Billing and Out-of-Network Charges (2019 Yale Study)</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/air-ambulance-services/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Air Ambulance Services: Understanding the Charges and Protections</a></li>
     <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB &mdash; What Is the No Surprises Act?</a></li>
     <li><a href="https://kffhealthnews.org/news/article/air-ambulance-bills-no-surprises-act-balance-billing/" target="_blank" rel="noopener">KFF Health News &mdash; Air Ambulance Bills and the No Surprises Act</a></li>

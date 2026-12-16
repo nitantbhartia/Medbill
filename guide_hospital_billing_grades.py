@@ -6,6 +6,7 @@ register("hospital-billing-grades-explained", {
     "title": "Hospital Billing Grades Explained: What A Through F Means",
     "meta_description": "BillKarma grades every hospital A–F based on how much they charge vs. Medicare. Learn what each grade means, how it's calculated, and how to use it before.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -274,7 +275,6 @@ register("hospital-billing-grades-explained", {
 
 <ul class="sources-list">
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Prices Paid to U.S. Hospitals (2023)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios, 2020&ndash;2022 (2022)</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; Requirements and Enforcement (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule</a></li>
     <li><a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noopener">Medicare Care Compare: Hospital Quality Star Ratings</a></li>

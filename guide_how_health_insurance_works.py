@@ -32,7 +32,7 @@ register("how-health-insurance-works", {
         },
     ],
     "body": f"""
-<p class="lead">Health insurance is the single biggest factor in what you actually pay for medical care&mdash;yet most Americans don&rsquo;t fully understand how it works. A 2024 survey found that <strong>56% of insured adults</strong> could not correctly define basic terms like deductible and coinsurance. That confusion costs real money: people who don&rsquo;t understand their coverage overpay on bills, skip preventive care, and choose plans that don&rsquo;t match their needs. Here&rsquo;s how health insurance actually works, in plain language.</p>
+<p class="lead">Health insurance is the single biggest factor in what you actually pay for medical care&mdash;yet most Americans don&rsquo;t fully understand how it works. Here&rsquo;s how health insurance actually works, in plain language.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

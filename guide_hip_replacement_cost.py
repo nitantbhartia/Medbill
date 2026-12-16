@@ -237,7 +237,6 @@ register("hip-replacement-cost", {
     <li><a href="https://www.aaos.org/research/research-and-quality/musculoskeletal-outcomes-data/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: THA Outcomes Data</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency &mdash; Orthopedics</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/medicare-observation-status/" target="_blank" rel="noopener">KFF: Medicare Observation Status and Cost Implications</a></li>
-    <li><a href="https://www.healthaffairs.org/" target="_blank" rel="noopener">Health Affairs: Bundled Payment Models and Orthopedic Surgery</a></li>
 </ul>
 """,
 })

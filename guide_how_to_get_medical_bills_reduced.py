@@ -16,7 +16,7 @@ register("how-to-get-medical-bills-reduced", {
         },
         {
             "q": "What percentage of medical bills contain errors?",
-            "a": "Studies consistently find that 30&ndash;80% of medical bills contain at least one error. Common errors include duplicate charges for the same service, incorrect CPT codes that inflate the price (upcoding), charges for services never rendered, and billing for individual supplies that should be bundled into a procedure fee. An itemized bill is essential for catching these errors &mdash; the summary statement most hospitals send by default does not show enough detail.",
+            "a": "No one has a reliable national figure, and we could not find a study behind the often-quoted 80%. Common errors include duplicate charges for the same service, incorrect CPT codes that inflate the price (upcoding), charges for services never rendered, and billing for individual supplies that should be bundled into a procedure fee. An itemized bill is essential for catching these errors &mdash; the summary statement most hospitals send by default does not show enough detail.",
         },
         {
             "q": "How much can you realistically get a medical bill reduced?",
@@ -70,7 +70,7 @@ register("how-to-get-medical-bills-reduced", {
 
 <h2 id="get-itemized-bill">2. Step 1: Get an itemized bill and check for errors</h2>
 
-<p>The single most important step is requesting an itemized bill. The summary statement hospitals send by default shows a lump-sum total without line-item detail. An itemized bill shows every charge with its CPT code, description, quantity, and price. Research from Medical Billing Advocates of America found that <strong>30&ndash;80% of medical bills contain at least one error</strong>, and errors almost always favor the provider, not the patient.</p>
+<p>The single most important step is requesting an itemized bill. The summary statement hospitals send by default shows a lump-sum total without line-item detail. An itemized bill shows every charge with its CPT code, description, quantity, and price. In a <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey</a>, 74% of people who contacted a billing office about a mistake said it was corrected.</p>
 
 <p>Call the hospital billing department and say: &ldquo;I&rsquo;d like a fully itemized statement with CPT codes for every charge on my account.&rdquo; They are legally required to provide this. For a detailed walkthrough, see our <a href="/guides/how-to-get-itemized-hospital-bill/">guide to getting an itemized hospital bill</a>.</p>
 
@@ -193,7 +193,7 @@ register("how-to-get-medical-bills-reduced", {
 
 <h2 id="appeal-insurance">7. Step 6: Appeal your insurance company&rsquo;s payment decision</h2>
 
-<p>If your insurance company denied part of the claim, paid less than expected, or applied charges to your deductible that you believe should have been covered, you have the right to appeal. Insurance appeals are successful more often than most patients think &mdash; internal appeals are overturned approximately 40&ndash;50% of the time, according to data from state insurance departments.</p>
+<p>If your insurance company denied part of the claim, paid less than expected, or applied charges to your deductible that you believe should have been covered, you have the right to appeal. On HealthCare.gov plans in 2024, insurers reversed their decision in about one in three internal appeals, according to <a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">KFF</a>.</p>
 
 <h3>Common reasons to appeal</h3>
 
@@ -301,7 +301,7 @@ register("how-to-get-medical-bills-reduced", {
 
     <div class="faq-item">
         <h3>What percentage of medical bills contain errors?</h3>
-        <p>Studies consistently find that 30&ndash;80% of medical bills contain at least one error. Common errors include duplicate charges for the same service, incorrect CPT codes that inflate the price (upcoding), charges for services never rendered, and billing for individual supplies that should be bundled into a procedure fee. An itemized bill is essential for catching these errors &mdash; the summary statement most hospitals send by default does not show enough detail.</p>
+        <p>No one has a reliable national figure, and we could not find a study behind the often-quoted 80%. Common errors include duplicate charges for the same service, incorrect CPT codes that inflate the price (upcoding), charges for services never rendered, and billing for individual supplies that should be bundled into a procedure fee. An itemized bill is essential for catching these errors &mdash; the summary statement most hospitals send by default does not show enough detail.</p>
     </div>
 
     <div class="faq-item">
@@ -330,7 +330,6 @@ register("how-to-get-medical-bills-reduced", {
 <ul class="sources-list">
     <li><a href="https://www.kff.org/health-costs/issue-brief/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Americans&rsquo; Challenges with Health Care Costs (2024)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS &mdash; Hospital Outpatient Prospective Payment System (OPPS) Rate Tables</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.00354" target="_blank" rel="noopener">Health Affairs &mdash; The Prevalence and Cost of Medical Billing Errors in the United States</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Patient Protections and Dispute Resolution</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-hospitals-general-requirements-for-tax-exemption-under-section-501c3" target="_blank" rel="noopener">IRS &mdash; Section 501(r): Requirements for Tax-Exempt Hospitals, Including Financial Assistance Policies</a></li>
     <li><a href="https://www.commonwealthfund.org/publications/surveys/2023/oct/paying-for-it-costs-debt-americans-sicker-poorer" target="_blank" rel="noopener">Commonwealth Fund &mdash; Paying for It: How Health Care Costs and Medical Debt Are Making Americans Sicker and Poorer (2023)</a></li>

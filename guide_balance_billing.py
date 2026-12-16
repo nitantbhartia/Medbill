@@ -32,7 +32,7 @@ register("balance-billing", {
         },
     ],
     "body": f"""
-<p class="lead">You went to an in-network hospital. You followed all the rules. Then a bill arrived from an anesthesiologist, radiologist, or ER doctor you never chose&mdash;for thousands of dollars your insurance refuses to pay in full. This is balance billing, and it has been one of the most common and damaging medical billing abuses in the US. <strong>NSA violations resulted in an estimated $1.2 billion in illegal charges intercepted in 2025.</strong> Here is exactly what balance billing is, when it is illegal under the No Surprises Act, and how to fight it step by step.</p>
+<p class="lead">You went to an in-network hospital. You followed all the rules. Then a bill arrived from an anesthesiologist, radiologist, or ER doctor you never chose&mdash;for thousands of dollars your insurance refuses to pay in full. This is balance billing, and it has been one of the most common and damaging medical billing abuses in the US. Here is exactly what balance billing is, when it is illegal under the No Surprises Act, and how to fight it step by step.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

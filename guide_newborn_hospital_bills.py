@@ -480,7 +480,6 @@ register(
   <li><a href="https://www.kff.org/womens-health-policy/fact-sheet/coverage-and-costs-of-maternity-care/" target="_blank" rel="noopener">KFF &mdash; Coverage and Costs of Maternity Care</a></li>
   <li><a href="https://www.cms.gov/newsroom/fact-sheets/newborns-and-mothers-health-protection-act" target="_blank" rel="noopener">CMS &mdash; Newborns&rsquo; and Mothers&rsquo; Health Protection Act Fact Sheet</a></li>
   <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Eligibility for Newborns and Children</a></li>
-  <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00010" target="_blank" rel="noopener">Health Affairs &mdash; The Cost of Maternity Care in the United States</a></li>
   <li><a href="https://www.acog.org/womens-health/faqs/hospital-billing" target="_blank" rel="noopener">ACOG &mdash; Understanding Your Hospital Bill After Delivery</a></li>
 </ul>
 """,

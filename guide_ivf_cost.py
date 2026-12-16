@@ -109,7 +109,7 @@ register("ivf-cost", {
 
 <p>As of 2026, <strong>20 states</strong> have enacted fertility insurance mandates. Coverage depth varies: some mandate coverage of diagnosis only, others require full IVF coverage. Key mandate states include Illinois, Massachusetts, New Jersey, Connecticut, Maryland, New York, Rhode Island, and Washington. States added most recently include Colorado and Maine.</p>
 
-<p>Even in mandate states, self-insured employer plans (governed by ERISA) are exempt from state mandates. Approximately 60% of covered workers are in self-insured plans&mdash;so your employer&rsquo;s voluntary fertility benefit policy matters as much as your state law.</p>
+<p>Even in mandate states, self-insured employer plans (governed by ERISA) are exempt from state mandates. <a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF</a> found that 71% of covered workers in 2026 were in self-insured plans&mdash;so your employer&rsquo;s voluntary fertility benefit policy matters as much as your state law.</p>
 
 <p>Leading employers in fertility benefits as of 2026:</p>
 
@@ -263,7 +263,6 @@ register("ivf-cost", {
     <li><a href="https://www.kff.org/womens-health-policy/issue-brief/infertility-treatment-coverage-laws/" target="_blank" rel="noopener">KFF: State Laws Related to Insurance Coverage for Infertility Treatment</a></li>
     <li><a href="https://www.resolve.org/learn/financial-resources-for-family-building/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE: The National Infertility Association &mdash; Insurance Coverage by State</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.01408" target="_blank" rel="noopener">Health Affairs: Fertility Treatment Costs and Insurance Coverage</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/aca-implementation-part-xlix" target="_blank" rel="noopener">DOL: ERISA and State Fertility Mandate Exemptions</a></li>
 </ul>
 """,

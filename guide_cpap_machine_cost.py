@@ -241,7 +241,6 @@ register("cpap-machine-cost", {
     <li><a href="https://cpaprecall.philips.com/" target="_blank" rel="noopener">Philips CPAP Recall Information</a></li>
     <li><a href="https://www.sleepfoundation.org/sleep-apnea/cpap" target="_blank" rel="noopener">Sleep Foundation: CPAP Therapy Guide</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses (FSA/HSA eligibility)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2024.00145" target="_blank" rel="noopener">Health Affairs: DME Billing Accuracy in Sleep Therapy</a></li>
 </ul>
 """,
 })

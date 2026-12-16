@@ -67,7 +67,7 @@ register("inpatient-vs-outpatient-billing", {
 
 <h2 id="observation">2. The observation status trap</h2>
 
-<p>Observation status is one of the most consequential — and least-explained — billing classifications in healthcare. CMS data shows that observation stays have grown <strong>88% over the past decade</strong> while inpatient admissions have declined.</p>
+<p>Observation status is one of the most consequential — and least-explained — billing classifications in healthcare.</p>
 
 <p>Under observation status:</p>
 <ul>
@@ -229,7 +229,6 @@ register("inpatient-vs-outpatient-billing", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS: Acute Inpatient Prospective Payment System (IPPS)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://www.medicare.gov/coverage/observation-services" target="_blank" rel="noopener">Medicare.gov: Observation Services</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.00426" target="_blank" rel="noopener">Health Affairs: Growth in Hospital Observation Status (2022)</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/medicare-observation-status/" target="_blank" rel="noopener">KFF: Medicare Observation Status</a></li>
     <li><a href="https://www.cms.gov/medicare/billing/outpatient-observation-notice-moon" target="_blank" rel="noopener">CMS: Medicare Outpatient Observation Notice (MOON)</a></li>
 </ul>

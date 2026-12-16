@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("prescription-drug-cost-without-insurance", {
     "title": "How to Pay Less for Prescription Drugs in 2026",
-    "meta_description": "130 million Americans take at least one prescription drug. Learn 11 proven strategies\u2014from GoodRx to Cost Plus Drugs\u2014that can cut your drug costs by 50\u201390%.",
+    "meta_description": "Learn 11 proven strategies\u2014from GoodRx to Cost Plus Drugs\u2014that can cut your drug costs by 50\u201390%.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("prescription-drug-cost-without-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">An estimated <strong>130 million Americans</strong> take at least one prescription drug, and 29% report not filling a prescription in the past year because of cost&mdash;most without knowing the alternatives available to them. Generic strategies, discount programs, and direct-to-consumer pharmacies can cut typical drug costs by <strong>50 to 90%</strong>. This guide covers every major strategy, who it works for, and how to use it.</p>
+<p class="lead">About 4 in 10 adults say they have skipped doses, not filled a prescription or taken other steps to save money on medicine, according to a <a href="https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/" target="_blank" rel="noopener">2026 KFF poll</a>. Generic strategies, discount programs, and direct-to-consumer pharmacies can cut typical drug costs by <strong>50 to 90%</strong>. This guide covers every major strategy, who it works for, and how to use it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -53,7 +54,7 @@ register("prescription-drug-cost-without-insurance", {
 
 <p>Generic drugs contain the same active ingredient, strength, dosage form, and route of administration as their brand-name counterparts. The FDA requires generics to be bioequivalent&mdash;meaning they are absorbed into the bloodstream at the same rate and to the same extent as the original. They are not inferior medications. The price difference is purely the result of economics: brand manufacturers recover research and development costs during their patent exclusivity period, after which any manufacturer can produce the generic.</p>
 
-<p>Generics cost <strong>80 to 85% less</strong> than brand-name drugs on average, according to the FDA. The practical impact for patients is enormous:</p>
+<p>Here is how prices compare:</p>
 
 <table>
     <thead>
@@ -176,7 +177,7 @@ register("prescription-drug-cost-without-insurance", {
 
 <h2 id="government-programs">7. Government programs: Medicare Extra Help, SPAP, insulin cap</h2>
 
-<p><strong>Medicare Extra Help (Low Income Subsidy):</strong> Medicare beneficiaries with limited income and assets may qualify for the Extra Help program, which significantly reduces Part D premiums, deductibles, and copays. In 2026, eligible beneficiaries pay $0 to $11 per prescription. An estimated 3 million Medicare beneficiaries who qualify for Extra Help have not enrolled. Apply through SSA.gov or your State Health Insurance Assistance Program (SHIP).</p>
+<p><strong>Medicare Extra Help (Low Income Subsidy):</strong> Medicare beneficiaries with limited income and assets may qualify for the Extra Help program, which significantly reduces Part D premiums, deductibles, and copays. In 2026, eligible beneficiaries pay $0 to $11 per prescription. Apply through SSA.gov or your State Health Insurance Assistance Program (SHIP).</p>
 
 <p><strong>State Pharmaceutical Assistance Programs (SPAPs):</strong> Many states operate their own drug assistance programs for residents who fall into the gap between Medicaid and full Medicare coverage. Eligibility and benefits vary by state. The Medicare Rights Center maintains a directory of SPAP programs at medicarerights.org.</p>
 
@@ -185,7 +186,7 @@ register("prescription-drug-cost-without-insurance", {
 <p><strong>Medicaid and CHIP:</strong> If your income is at or below 138% of the federal poverty level, you likely qualify for Medicaid, which covers most medications at minimal or no cost. Use <a href="https://www.healthcare.gov" target="_blank" rel="noopener">healthcare.gov</a> to check eligibility.</p>
 
 <div class="key-takeaway">
-    <strong>29% of Americans report not filling a prescription due to cost</strong>&mdash;most without knowing about Cost Plus Drugs, patient assistance programs, or discount cards that could bring their cost to near zero. <a href="/fight-debt">Let BillKarma help you find savings</a> on your current medications.
+    Discount cards, Cost Plus Drugs and patient assistance programs may lower what you pay. <a href="/fight-debt">Let BillKarma help you find savings</a> on your current medications.
 </div>
 
 <h2 id="comparison-table">8. Strategy comparison table</h2>
@@ -248,7 +249,6 @@ register("prescription-drug-cost-without-insurance", {
     <li><a href="https://costplusdrugs.com" target="_blank" rel="noopener">Mark Cuban Cost Plus Drug Company &mdash; Pricing Methodology</a></li>
     <li><a href="https://www.needymeds.org" target="_blank" rel="noopener">NeedyMeds: Patient Assistance Program Database</a></li>
     <li><a href="https://www.congress.gov/bill/117th-congress/house-bill/5376" target="_blank" rel="noopener">Inflation Reduction Act of 2022 &mdash; Medicare Drug Price Negotiation and Insulin Cap</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2023.00589" target="_blank" rel="noopener">Health Affairs: Impact of Cost Plus Drugs on Prescription Drug Affordability</a></li>
 </ul>
 """,
 })

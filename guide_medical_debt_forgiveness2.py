@@ -6,12 +6,13 @@ register("medical-debt-forgiveness", {
     "title": "Medical Debt Forgiveness: Hospital Programs, RIP Medical Debt, and State Initiatives",
     "meta_description": "Nonprofit charity care, RIP Medical Debt, state relief programs in NY, CO, CA, and WA. Learn how to request debt forgiveness before collectors come calling.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
         {
             "q": "What is RIP Medical Debt and how does it work?",
-            "a": "RIP Medical Debt is a nonprofit organization that purchases portfolios of medical debt at a fraction of face value&mdash;typically for about 1 cent per dollar&mdash;and then forgives the debt entirely. People whose debt is purchased receive a letter saying the debt has been abolished with no tax consequence. You cannot apply directly; RIP selects portfolios based on geographic region and income criteria (generally under 400% FPL or with debt that exceeds 5% of annual income). As of 2025, the organization has abolished over $10 billion in medical debt.",
+            "a": "RIP Medical Debt is a nonprofit organization that purchases portfolios of medical debt at a fraction of face value&mdash;typically for about 1 cent per dollar&mdash;and then forgives the debt entirely. People whose debt is purchased receive a letter saying the debt has been abolished with no tax consequence. You cannot apply directly; RIP selects portfolios based on geographic region and income criteria (generally under 400% FPL or with debt that exceeds 5% of annual income). As of March 2026, the organization says it has cancelled over $40 billion for more than 27 million people.",
         },
         {
             "q": "Will forgiven medical debt count as taxable income?",
@@ -73,7 +74,7 @@ register("medical-debt-forgiveness", {
 <ul>
     <li><strong>You cannot apply directly.</strong> RIP selects debt portfolios by geographic area and income criteria, then purchases them in bulk. Eligibility is generally individuals with income below 400% FPL or whose medical debt exceeds 5% of annual income.</li>
     <li><strong>Tax treatment:</strong> Under federal law, debt forgiven by RIP Medical Debt is not treated as taxable income to the patient.</li>
-    <li><strong>Scale:</strong> As of early 2026, RIP has abolished more than $10 billion in medical debt, affecting roughly 4 million patients.</li>
+    <li><strong>Scale:</strong> As of March 2026, the organization says it has cancelled <a href="https://unduemedicaldebt.org/wp-content/uploads/2026/06/PULSE_SURVEY_2026.pdf" target="_blank" rel="noopener">over $40 billion</a> in medical debt for more than 27 million people.</li>
     <li><strong>Funding:</strong> The organization is funded by donations, government partnerships, and hospital system contributions. Several state and local governments (including Cook County, IL and New Orleans, LA) have partnered with RIP to use public funds to purchase and forgive debt for residents.</li>
     <li><strong>How to stay informed:</strong> Register your contact information at <a href="https://ripmedicaldebt.org" target="_blank" rel="noopener">ripmedicaldebt.org</a> to be notified if your debt is part of a relief campaign targeting your area.</li>
 </ul>

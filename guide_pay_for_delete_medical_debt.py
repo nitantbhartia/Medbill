@@ -16,7 +16,7 @@ register("pay-for-delete-medical-debt", {
         },
         {
             "q": "Do pay-for-delete letters actually work for medical debt?",
-            "a": "Yes, though success rates vary. Industry estimates suggest 30-50% of collectors agree to pay-for-delete arrangements, with higher success rates for medical debt specifically because of the 2023 credit bureau changes (paid medical collections are already removed). For medical debt specifically, the 2025 CFPB rule removing medical debt from credit reports makes pay-for-delete less critical, but it remains useful for debts reported before the rule takes full effect.",
+            "a": "Yes, though success rates vary. For medical debt specifically, the 2025 CFPB rule removing medical debt from credit reports makes pay-for-delete less critical, but it remains useful for debts reported before the rule takes full effect.",
         },
         {
             "q": "Is pay-for-delete legal?",
@@ -32,7 +32,7 @@ register("pay-for-delete-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">Medical collections appeared on <strong>43 million credit reports</strong> before the 2023 credit bureau reforms. While new rules now remove paid medical collections automatically and the CFPB's 2025 rule goes further, millions of consumers still have medical debt affecting their credit.</p>
+<p class="lead">While new rules now remove paid medical collections automatically and the CFPB's 2025 rule goes further, millions of consumers still have medical debt affecting their credit.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

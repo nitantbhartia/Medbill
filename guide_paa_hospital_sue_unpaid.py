@@ -4,7 +4,7 @@ GUIDE = {
     "meta_description": "Yes — hospitals can and do sue patients for unpaid medical bills, but most won't if you communicate. Here's what actually happens and how to protect yourself.",
     "category": "Medical Debt",
     "published": "2026-04-15",
-    "reviewed_on": "2026-04-15",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "faqs": [
         {"q": "Can a hospital take you to court over a medical bill?", "a": "Yes. Hospitals can file a civil lawsuit to collect unpaid medical debt. If they win, a court can issue a judgment allowing wage garnishment (up to 25% of disposable income in most states), bank account levies, or liens on property. However, most hospitals prefer to negotiate payment plans or sell the debt to collections rather than litigate."},
@@ -47,5 +47,5 @@ GUIDE = {
 <h2>What happens to your credit</h2>
 <p>As of 2023, medical debt under $500 was removed from credit reports by the three major bureaus. Debt over $500 can still be reported but only after 12 months of delinquency — giving you a year to resolve it before credit damage occurs.</p>
 
-<div class="key-takeaway"><strong>Bottom line:</strong> Hospitals can sue — but rarely jump straight to litigation. Audit your bill first (errors exist in nearly half of all bills), apply for financial assistance, and communicate. A phone call to billing prevents 90% of worst-case outcomes.</div>""",
+<div class="key-takeaway"><strong>Bottom line:</strong> Hospitals can sue — but rarely jump straight to litigation. Audit your bill first, apply for financial assistance, and communicate.</div>""",
 }

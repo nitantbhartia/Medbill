@@ -76,3 +76,4 @@ Not fixed, needs a person (details in the audit report): unsourced statistics an
 - Next: in late January, check Search Console impressions for these slugs and fold any that compete with older guides.
 - Same day: corrected outdated or unsourced facts in older guides (list and open items in the file above). Guides now carry `reviewed_on` when edited, and the guides sitemap uses it as lastmod.
 - Same day: removed unsupported "BillKarma data" statistics and invented per-hospital markup tables from about 215 guides, replaced or removed dead source links, and labelled case studies as illustrative in 93 more guides.
+- Same day: checked statistics credited to other organizations (appeal success, billing error rates, charity care, price transparency, and others) in about 155 guides; corrected with a link or removed, and removed false journal citations.

@@ -4,6 +4,7 @@ register("medical-debt-collections-rights", {
     "title": "Medical Debt in Collections: Your Rights and How to Respond",
     "meta_description": "Know your FDCPA rights when medical debt goes to collections. Learn how to send a validation letter, dispute errors, and use new 2023 credit bureau rules.",
     "published": "2026-04-06",
+    "reviewed_on": "2026-12-15",
     "category": "Medical Debt",
     "faqs": [
         {
@@ -67,7 +68,7 @@ register("medical-debt-collections-rights", {
   <li><strong>Original provider:</strong> More flexible on payment plans, financial assistance, and charity care. They want to preserve the patient relationship and prefer to resolve internally. Always ask about financial hardship programs before the account leaves their hands.</li>
   <li><strong>Collection agency:</strong> Bought the debt cheap. They have real room to settle for far less than the face value. A single lump-sum payment is far more persuasive than a payment plan offer—use it as leverage.</li>
 </ul>
-<p>If a collection agency cannot produce your original itemized bill, treat that as a red flag. Medical bills contain errors at a high rate; you cannot catch them without the line-by-line breakdown.</p>
+<p>If a collection agency cannot produce your original itemized bill, treat that as a red flag. Medical bills can contain errors, and you cannot catch them without the line-by-line breakdown.</p>
 
 <h2>How to Dispute Errors</h2>
 <ol>

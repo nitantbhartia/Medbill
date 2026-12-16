@@ -32,7 +32,7 @@ register("debt-validation-letter-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">According to the CFPB, <strong>1 in 5 consumers who dispute a debt with a collector get the debt reduced or eliminated</strong> — and it starts with a single letter. The debt validation letter is the most powerful tool in the FDCPA, yet fewer than 10% of consumers use it.</p>
+<p class="lead">If a debt collector contacts you about a medical bill, you can ask it to prove the debt. Send a debt validation letter within 30 days of the collector&rsquo;s notice, and it must pause collection until it answers.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

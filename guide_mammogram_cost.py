@@ -225,7 +225,7 @@ register("mammogram-cost", {
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">Healthcare.gov: Preventive Care Benefits for Women</a></li>
     <li><a href="https://www.cms.gov/medicare/coverage/preventive-and-screening-services/mammography-screening" target="_blank" rel="noopener">CMS Medicare: Mammography Screening Coverage</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening" target="_blank" rel="noopener">USPSTF: Breast Cancer Screening Recommendation (2024)</a></li>
-    <li><a href="https://jamanetwork.com/journals/jama/fullarticle/2319286" target="_blank" rel="noopener">JAMA: Tomosynthesis vs. Digital Mammography for Breast Cancer Screening</a></li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/25058084/" target="_blank" rel="noopener">JAMA: Breast Cancer Screening Using Tomosynthesis in Combination With Digital Mammography (2014)</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers/preventive-services" target="_blank" rel="noopener">U.S. Department of Labor: ACA Preventive Services Requirements</a></li>
     <li><a href="https://www.kff.org/womens-health-policy/issue-brief/coverage-of-breast-cancer-screening-under-the-aca/" target="_blank" rel="noopener">KFF: Coverage of Breast Cancer Screening Under the ACA</a></li>
     <li><a href="https://www.cdc.gov/cancer/nbccedp/" target="_blank" rel="noopener">CDC: National Breast and Cervical Cancer Early Detection Program</a></li>

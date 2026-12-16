@@ -6,6 +6,7 @@ register("lasik-eye-surgery-cost", {
     "title": "LASIK Eye Surgery Cost: 2026 Pricing Guide",
     "meta_description": "LASIK averages $2,200 per eye ($4,400 total) in 2026. See what's included vs. excluded, FSA eligibility, and how to evaluate $999/eye ads before you buy.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -173,7 +174,7 @@ register("lasik-eye-surgery-cost", {
     <li><strong>Enhancement policy:</strong> Low-price packages typically offer a 1-year or 3-year enhancement window, not lifetime. Enhancement surgery itself costs $500 to $1,500 per eye if not covered.</li>
 </ul>
 
-<p>A 2025 independent mystery shopper study found that patients quoted $999/eye at promotional LASIK centers paid an average of $1,760/eye after all recommended upgrades and one year of post-op care. Compare that to $2,200/eye at a premium all-inclusive center&mdash;a $440/eye difference for a meaningfully more comprehensive package.</p>
+
 
 <h2 id="enhancement-guarantee">6. What a lifetime enhancement guarantee really means</h2>
 

@@ -35,8 +35,7 @@ register("prior-authorization-for-medication", {
 <p class="lead">Prior authorization for medication is one of the biggest sources of treatment delay in U.S. healthcare. Physicians report spending an average of 14 hours per week on PA paperwork. Patients face an average delay of <strong>6.4 days</strong> to access approved medications. Here is how to navigate the process and get your medication approved.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1.25rem 1.5rem;margin:1.5rem 0;border-radius:4px;">
-    <strong>Direct answer:</strong> Prior authorization requires your doctor to get insurer approval before your plan will cover a medication. If denied, appeal immediately&mdash;one-third of denials are overturned. Your doctor can also request a peer-to-peer review, which resolves many denials quickly. For ongoing issues, check if your prescriber qualifies for gold card exemption or whether a manufacturer patient assistance program can bridge coverage during disputes.
-</div>
+    <strong>Direct answer:</strong> Prior authorization requires your doctor to get insurer approval before your plan will cover a medication. Your doctor can also request a peer-to-peer review, which resolves many denials quickly. For ongoing issues, check if your prescriber qualifies for gold card exemption or whether a manufacturer patient assistance program can bridge coverage during disputes.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>

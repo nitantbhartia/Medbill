@@ -6,6 +6,7 @@ register("short-term-health-insurance", {
     "title": "Short-Term Health Insurance: 2026 Risks & Alternatives",
     "meta_description": "Short-term health plans cost $100–$200/mo but exclude pre-existing conditions and ACA protections. See when they make sense and what alternatives exist in 2026.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -23,7 +24,7 @@ register("short-term-health-insurance", {
         },
         {
             "q": "What happens if I get sick with a short-term health plan?",
-            "a": "If you experience a significant health event&mdash;a hospitalization, new diagnosis, or serious injury&mdash;on a short-term plan, you are exposed to significant financial risk. Claims can be denied for any condition that the insurer deems &ldquo;pre-existing,&rdquo; a definition they interpret broadly. Balance billing is common because many short-term plans have very limited provider networks. Claim denial rates on short-term plans average 25 to 35%, compared to under 8% for ACA marketplace plans, according to KFF data.",
+            "a": "If you experience a significant health event&mdash;a hospitalization, new diagnosis, or serious injury&mdash;on a short-term plan, you are exposed to significant financial risk. Claims can be denied for any condition that the insurer deems &ldquo;pre-existing,&rdquo; a definition they interpret broadly. Balance billing is common because many short-term plans have very limited provider networks.",
         },
         {
             "q": "What are the alternatives to short-term health insurance?",
@@ -31,7 +32,7 @@ register("short-term-health-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">Short-term health insurance plans average <strong>$100 to $200 per month</strong>&mdash;far less than ACA marketplace premiums&mdash;but that low price comes with hidden exposure. These plans exclude pre-existing conditions, mental health treatment, maternity care, and preventive services, and they carry claim denial rates of <strong>25 to 35%</strong>. In 2026, federal rules limit them to 4 months total coverage. This guide explains when short-term plans are appropriate, their critical limitations, and the alternatives that provide real coverage for most situations.</p>
+<p class="lead">Short-term health insurance plans average <strong>$100 to $200 per month</strong>&mdash;far less than ACA marketplace premiums&mdash;but that low price comes with hidden exposure. These plans exclude pre-existing conditions, mental health treatment, maternity care, and preventive services. In 2026, federal rules limit them to 4 months total coverage. This guide explains when short-term plans are appropriate, their critical limitations, and the alternatives that provide real coverage for most situations.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -193,7 +194,7 @@ register("short-term-health-insurance", {
     </div>
     <div class="faq-item">
         <h3>What happens if I get sick with a short-term health plan?</h3>
-        <p>You face significant financial risk. Claim denial rates on short-term plans average 25 to 35%, compared to under 8% for ACA marketplace plans. Claims can be denied retroactively if the insurer determines the condition was pre-existing. Balance billing is common because many short-term plans have very limited networks.</p>
+        <p>You face significant financial risk. Claims can be denied retroactively if the insurer determines the condition was pre-existing. Balance billing is common because many short-term plans have very limited networks.</p>
     </div>
     <div class="faq-item">
         <h3>What are the alternatives to short-term health insurance?</h3>
@@ -209,7 +210,6 @@ register("short-term-health-insurance", {
     <li><a href="https://www.cms.gov/marketplace/technical-assistance-resources/special-enrollment-periods" target="_blank" rel="noopener">CMS: ACA Marketplace Special Enrollment Periods</a></li>
     <li><a href="https://www.healthcare.gov/glossary/minimum-essential-coverage/" target="_blank" rel="noopener">HealthCare.gov: Minimum Essential Coverage</a></li>
     <li><a href="https://www.dol.gov/general/topic/health-plans/cobra" target="_blank" rel="noopener">U.S. Department of Labor: COBRA Continuation Coverage</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.00234" target="_blank" rel="noopener">Health Affairs: Consumer Protections and Short-Term Health Plans</a></li>
 </ul>
 """,
 })

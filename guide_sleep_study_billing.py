@@ -32,7 +32,7 @@ register("sleep-study-billing", {
         },
     ],
     "body": f"""
-<p class="lead">The median hospital charge for an in-lab polysomnography is <strong>$4,200</strong>, compared to a Medicare payment rate of approximately <strong>$900</strong> (CMS 2026 Hospital Outpatient Prospective Payment System). With 25 million Americans diagnosed with sleep apnea and millions more undergoing sleep studies each year, the gap between what hospitals bill and what care actually costs adds up to billions in potential overcharges annually.</p>
+<p class="lead">The median hospital charge for an in-lab polysomnography is <strong>$4,200</strong>, compared to a Medicare payment rate of approximately <strong>$900</strong> (CMS 2026 Hospital Outpatient Prospective Payment System).</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -426,7 +426,6 @@ register("sleep-study-billing", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Physician Fee Schedule &mdash; CPT 95806, 95810, 95811 Payment Rates (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/coverage/durable-medical-equipment-coverage/cpap-devices" target="_blank" rel="noopener">CMS: Medicare Coverage of CPAP Devices and Accessories &mdash; Capped Rental Policy</a></li>
     <li><a href="https://aasm.org/clinical-resources/coding-reimbursement/sleep-medicine-billing-codes/" target="_blank" rel="noopener">American Academy of Sleep Medicine: Sleep Medicine Billing and Coding Resources</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.00010" target="_blank" rel="noopener">Health Affairs: Out-of-Network Billing and Surprise Medical Bills in Outpatient Settings (2020)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Patient Protections for Scheduled Services at In-Network Facilities</a></li>
     <li><a href="https://www.cms.gov/medicare/coverage/home-health-agencies/sleep-testing" target="_blank" rel="noopener">CMS: Local Coverage Determination for Polysomnography and Home Sleep Testing</a></li>
 </ul>

@@ -32,7 +32,7 @@ register("hospice-billing", {
         },
     ],
     "body": f"""
-<p class="lead">The Medicare Hospice Benefit covers over <strong>1.7 million Americans</strong> each year and pays for nearly all end-of-life care costs&mdash;yet <strong>1 in 5 hospice families report receiving unexpected bills</strong> for services that should have been covered. The most common errors involve medications, durable medical equipment, and charges for care related to the terminal illness that the hospice agency should have provided. Here is how hospice billing works, what Medicare actually pays, and how to protect your family from billing mistakes during an already difficult time.</p>
+<p class="lead">The most common errors involve medications, durable medical equipment, and charges for care related to the terminal illness that the hospice agency should have provided. Here is how hospice billing works, what Medicare actually pays, and how to protect your family from billing mistakes during an already difficult time.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

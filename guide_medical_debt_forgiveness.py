@@ -12,7 +12,7 @@ register("medical-debt-forgiveness-programs", {
     "faqs": [
         {
             "q": "Is medical debt forgiveness real?",
-            "a": "Yes. Medical debt forgiveness exists through multiple channels: hospital charity care programs (required at nonprofit hospitals by law), nonprofit debt-buying organizations like RIP Medical Debt that purchase and forgive medical debt in bulk, state-funded forgiveness programs, and the CFPB's 2025 rule that removes medical debt from credit reports. In 2023 alone, nonprofit hospitals provided $28 billion in charity care, and RIP Medical Debt forgave over $10 billion in medical debt since its founding.",
+            "a": "Yes. Medical debt forgiveness exists through multiple channels: hospital charity care programs (required at nonprofit hospitals by law), nonprofit debt-buying organizations like RIP Medical Debt that purchase and forgive medical debt in bulk, state-funded forgiveness programs, and the CFPB's 2025 rule that removes medical debt from credit reports.",
         },
         {
             "q": "How do I get my medical debt forgiven?",
@@ -36,7 +36,7 @@ register("medical-debt-forgiveness-programs", {
         },
     ],
     "body": f"""
-<p class="lead">"Medical debt forgiveness" is one of the most searched health finance terms in the United States, and for good reason: <strong>100 million Americans carry medical debt</strong>, and the options for relief have never been better. In 2023, nonprofit hospitals provided <strong>$28 billion in charity care</strong>. The nonprofit Undue Medical Debt (formerly RIP Medical Debt) has forgiven over <strong>$10 billion</strong> in medical debt since its founding.</p>
+<p class="lead">"Medical debt forgiveness" is one of the most searched health finance terms in the United States, and for good reason: <strong>100 million Americans carry medical debt</strong>, and the options for relief have never been better. The nonprofit Undue Medical Debt (formerly RIP Medical Debt) has forgiven over <strong>$40 billion</strong> in medical debt since its founding.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -107,7 +107,7 @@ register("medical-debt-forgiveness-programs", {
 
 <h3>Undue Medical Debt (formerly RIP Medical Debt)</h3>
 
-<p><a href="https://www.unduemedicaldebt.org/" target="_blank" rel="noopener">Undue Medical Debt</a> is a nonprofit that buys medical debt portfolios at pennies on the dollar — just like commercial debt buyers — but instead of collecting, they forgive the debt entirely. Since 2014, they have abolished over <strong>$10 billion</strong> in medical debt for millions of patients.</p>
+<p><a href="https://www.unduemedicaldebt.org/" target="_blank" rel="noopener">Undue Medical Debt</a> is a nonprofit that buys medical debt portfolios at pennies on the dollar — just like commercial debt buyers — but instead of collecting, they forgive the debt entirely. As of March 2026, it had cancelled <a href="https://unduemedicaldebt.org/wp-content/uploads/2026/06/PULSE_SURVEY_2026.pdf" target="_blank" rel="noopener">over $40 billion</a> in medical debt for more than 27 million people.</p>
 
 <p>How it works:</p>
 
@@ -247,7 +247,7 @@ register("medical-debt-forgiveness-programs", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Is medical debt forgiveness real?</h3>
-        <p>Yes. Hospital charity care programs provided $28 billion in forgiveness in 2023 alone. Undue Medical Debt has forgiven over $10 billion. The CFPB's 2025 rule removes medical debt from credit reports. Multiple state and local programs purchase and forgive medical debt for residents. The options are real — most people just don't know about them.</p>
+        <p>Yes. Undue Medical Debt has forgiven over $40 billion. The CFPB's 2025 rule removes medical debt from credit reports. Multiple state and local programs purchase and forgive medical debt for residents. The options are real — most people just don't know about them.</p>
     </div>
 
     <div class="faq-item">
@@ -279,8 +279,7 @@ register("medical-debt-forgiveness-programs", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 100 Million Americans With Medical Debt (2024)</a></li>
-    <li><a href="https://www.aha.org/statistics/2024-01-04-fast-facts-us-hospitals-2024" target="_blank" rel="noopener">American Hospital Association: Hospital Charity Care — $28 Billion in 2022</a></li>
+    <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 100 Million Americans With Medical Debt (2022)</a></li>
     <li><a href="https://www.unduemedicaldebt.org/" target="_blank" rel="noopener">Undue Medical Debt (formerly RIP Medical Debt): About and Impact</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Rule — Credit Reporting Changes (2025)</a></li>

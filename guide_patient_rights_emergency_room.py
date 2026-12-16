@@ -318,7 +318,7 @@ register("patient-rights-emergency-room", {
 
 <h3>f) Upload your bill for a free audit</h3>
 
-<p>Once you receive your ER bill, <a href="/scan">upload it to BillKarma</a> to check for upcoding, duplicate charges, and excessive markups. ER bills are among the most error-prone bills in healthcare&mdash;studies suggest that up to 80% contain at least one billing error.</p>
+<p>Once you receive your ER bill, <a href="/scan">upload it to BillKarma</a> to check for upcoding, duplicate charges, and excessive markups.</p>
 
 <div class="key-takeaway">
     <strong>Got your ER bill?</strong> <a href="/scan">Upload it to BillKarma</a> to check for upcoding, duplicate charges, and excessive markups. We compare every line item against Medicare rates and flag the charges most likely to be reduced on appeal.

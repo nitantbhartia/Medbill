@@ -24,7 +24,7 @@ register("cancer-treatment-billing", {
         },
         {
             "q": "What is financial toxicity and how do I address it?",
-            "a": "Financial toxicity refers to the financial harm caused by the cost of cancer treatment, including medical bills, lost income, and out-of-pocket expenses that push patients into debt or bankruptcy. Studies show that cancer patients average $5,000 to $11,000 in out-of-pocket costs per year even with insurance, and financial stress has been linked to worse clinical outcomes. Addressing financial toxicity starts with asking your oncology team for a referral to an oncology social worker and financial counselor, who can connect you with copay assistance foundations, manufacturer programs, and hospital charity care before bills accumulate.",
+            "a": "Financial toxicity refers to the financial harm caused by the cost of cancer treatment, including medical bills, lost income, and out-of-pocket expenses that push patients into debt or bankruptcy. Addressing financial toxicity starts with asking your oncology team for a referral to an oncology social worker and financial counselor, who can connect you with copay assistance foundations, manufacturer programs, and hospital charity care before bills accumulate.",
         },
         {
             "q": "Can I qualify for Medicare disability if I have cancer?",

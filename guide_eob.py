@@ -202,7 +202,7 @@ register("understanding-explanation-of-benefits", {
 <h3>b) Service denied as &ldquo;not medically necessary&rdquo;</h3>
 
 <p><strong>Impact:</strong> Insurance pays $0. You&rsquo;re responsible for the full billed amount.</p>
-<p><strong>Fix:</strong> Ask your doctor&rsquo;s office to submit clinical notes supporting the medical necessity. Then file an appeal with your insurance company. First-level appeals succeed about 40&ndash;50% of the time.</p>
+<p><strong>Fix:</strong> Ask your doctor&rsquo;s office to submit clinical notes supporting the medical necessity. Then file an appeal with your insurance company.</p>
 
 <div class="case-study">
     <h3>Example: MRI denied, then approved on appeal</h3>
@@ -230,8 +230,7 @@ register("understanding-explanation-of-benefits", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>Don&rsquo;t accept the first &ldquo;no.&rdquo;</strong> Studies show that 40&ndash;50% of first-level insurance appeals are successful, and external reviews overturn denials about 40% of the time. Many patients never appeal&mdash;insurance companies count on this.
-</div>
+    <strong>Don&rsquo;t accept the first &ldquo;no.&rdquo;</strong> Many patients never appeal&mdash;insurance companies count on this.</div>
 
 <p>If your EOB shows a denied claim or unexpected charges, <a href="/scan">upload your bill to BillKarma</a> to identify errors automatically and get help with the dispute process.</p>
 
@@ -255,7 +254,7 @@ register("understanding-explanation-of-benefits", {
 
     <div class="faq-item">
         <h3>Why does my EOB say &ldquo;not covered&rdquo; for a service?</h3>
-        <p>Common reasons: the service requires prior authorization that wasn&rsquo;t obtained, the service is excluded from your plan, or the claim was submitted with incorrect coding. You have the right to appeal&mdash;40&ndash;50% of first-level appeals succeed.</p>
+        <p>Common reasons: the service requires prior authorization that wasn&rsquo;t obtained, the service is excluded from your plan, or the claim was submitted with incorrect coding. You have the right to appeal.</p>
     </div>
 
     <div class="faq-item">

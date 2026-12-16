@@ -28,14 +28,14 @@ register("knee-arthroscopy-cost", {
         },
         {
             "q": "What are the most common knee arthroscopy billing errors?",
-            "a": "Orthopedic billing has a 36% error rate—one of the highest in medicine. Common knee arthroscopy errors include: billing CPT 29881 (meniscectomy) when a less extensive 29870 (diagnostic only) was performed; unbundling separate charges for the arthroscope, irrigation, and closure that should be bundled into the procedure code; duplicate facility and professional fees; and upcoding a partial meniscectomy (29881) to a meniscus repair (29882/29883), which pays more.",
+            "a": "Common knee arthroscopy errors include: billing CPT 29881 (meniscectomy) when a less extensive 29870 (diagnostic only) was performed; unbundling separate charges for the arthroscope, irrigation, and closure that should be bundled into the procedure code; duplicate facility and professional fees; and upcoding a partial meniscectomy (29881) to a meniscus repair (29882/29883), which pays more.",
         },
     ],
     "body": f"""
-<p class="lead">Knee arthroscopy costs <strong>$5,000&ndash;$25,000+</strong> without insurance. At an ambulatory surgery center, the same procedure costs <strong>40&ndash;60% less</strong> than at a hospital. With insurance, most patients pay <strong>$1,500&ndash;$6,000</strong> out of pocket. Orthopedic billing has a 36% error rate&mdash;the highest of any specialty. Here&rsquo;s the full breakdown.</p>
+<p class="lead">Knee arthroscopy costs <strong>$5,000&ndash;$25,000+</strong> without insurance. At an ambulatory surgery center, the same procedure costs <strong>40&ndash;60% less</strong> than at a hospital. With insurance, most patients pay <strong>$1,500&ndash;$6,000</strong> out of pocket. Here&rsquo;s the full breakdown.</p>
 
 <div class="answer-box">
-    <strong>Quick answer:</strong> Knee arthroscopy costs $5,000&ndash;$25,000+ without insurance depending on what&rsquo;s done. Surgery centers charge 40&ndash;60% less than hospitals for identical procedures. Medicare covers it when medically necessary, but not for osteoarthritis alone. Request an itemized bill with CPT codes&mdash;36% of orthopedic bills contain errors.
+    <strong>Quick answer:</strong> Knee arthroscopy costs $5,000&ndash;$25,000+ without insurance depending on what&rsquo;s done. Surgery centers charge 40&ndash;60% less than hospitals for identical procedures. Medicare covers it when medically necessary, but not for osteoarthritis alone. Request an itemized bill with CPT codes and check it.
 </div>
 
 <nav class="toc">
@@ -169,7 +169,7 @@ register("knee-arthroscopy-cost", {
 
 <h2 id="billing-errors">7. Common billing errors</h2>
 
-<p>Orthopedic billing has a <strong>36% error rate</strong>&mdash;among the highest of any medical specialty. For knee arthroscopy specifically:</p>
+<p>Errors to check for on a knee arthroscopy bill:</p>
 
 <ul>
     <li><strong>Upcoding the procedure:</strong> Billing a meniscus repair (29882, higher RVU) when a meniscectomy (29881) was actually performed. Repair pays more, but requires different surgical technique documented in the operative report.</li>

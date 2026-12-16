@@ -32,7 +32,7 @@ register("explanation-of-benefits-eob", {
         },
     ],
     "body": f"""
-<p class="lead">Every time your insurance processes a medical claim, they send you an Explanation of Benefits (EOB). Most Americans throw it away assuming it&rsquo;s junk mail. That is a mistake. <strong>31% of patients who compare their EOB to their provider bill find a discrepancy</strong> &mdash; and the EOB is the document that proves what you actually owe. Here is how to read it, line by line.</p>
+<p class="lead">Every time your insurance processes a medical claim, they send you an Explanation of Benefits (EOB). Most Americans throw it away assuming it&rsquo;s junk mail. That is a mistake. Here is how to read it, line by line.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

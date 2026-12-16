@@ -32,7 +32,7 @@ register("medical-debt-and-divorce", {
         },
     ],
     "body": """
-<p class="lead">Americans carry over <strong>$220 billion in medical debt</strong>, and when a marriage ends, that debt doesn&rsquo;t just disappear. Who pays depends on your state&rsquo;s laws, when the debt was incurred, and what your divorce decree says&mdash;but here&rsquo;s the catch: <strong>creditors aren&rsquo;t bound by your divorce agreement</strong>. If both names are on the account, they can come after either of you. Here&rsquo;s how to protect yourself.</p>
+<p class="lead">Who pays depends on your state&rsquo;s laws, when the debt was incurred, and what your divorce decree says&mdash;but here&rsquo;s the catch: <strong>creditors aren&rsquo;t bound by your divorce agreement</strong>. If both names are on the account, they can come after either of you. Here&rsquo;s how to protect yourself.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

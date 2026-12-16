@@ -32,7 +32,7 @@ register("ohio-hospital-billing-rights", {
         },
     ],
     "body": f"""
-<p class="lead">Ohio&rsquo;s 20 largest nonprofit hospital systems reported <strong>$2.8 billion in charity care in 2024</strong>. Ohio&rsquo;s Patients&rsquo; Bill of Rights, IRS 501(r) requirements, and the Ohio Attorney General&rsquo;s oversight of charitable hospitals give you real tools to reduce your bill &mdash; if you know how to use them.</p>
+<p class="lead">Ohio&rsquo;s Patients&rsquo; Bill of Rights, IRS 501(r) requirements, and the Ohio Attorney General&rsquo;s oversight of charitable hospitals give you real tools to reduce your bill &mdash; if you know how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

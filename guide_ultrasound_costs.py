@@ -256,7 +256,6 @@ register("ultrasound-costs", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Ultrasound and Echocardiography</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) 2026</a></li>
     <li><a href="https://www.kff.org/womens-health-policy/issue-brief/coverage-and-use-of-maternity-care/" target="_blank" rel="noopener">KFF: Coverage and Use of Maternity Care Services</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.00611" target="_blank" rel="noopener">Health Affairs: Facility Fee Variation in Outpatient Settings</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: Healthcare Cost and Utilization Project &mdash; Outpatient Data</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/medicare-correct-coding-initiative-ncci" target="_blank" rel="noopener">CMS: Medicare Correct Coding Initiative (NCCI) Edits</a></li>
 </ul>

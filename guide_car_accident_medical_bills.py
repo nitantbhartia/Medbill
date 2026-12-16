@@ -224,7 +224,6 @@ register("car-accident-medical-bills", {
     <li><a href="https://www.kff.org/private-insurance/issue-brief/surprise-billing-and-the-no-surprises-act/" target="_blank" rel="noopener">KFF: No Surprises Act and Balance Billing</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/cobra" target="_blank" rel="noopener">Department of Labor: ERISA Subrogation and Reimbursement Rights</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2021.01313" target="_blank" rel="noopener">Health Affairs: Medical Billing in Personal Injury Cases</a></li>
 </ul>
 
 <div class="cta-box">

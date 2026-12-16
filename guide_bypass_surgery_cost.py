@@ -220,7 +220,6 @@ register("heart-bypass-surgery-cost", {
     <li><a href="https://www.heart.org/en/health-topics/heart-attack/treatment-of-a-heart-attack/cardiac-procedures-and-surgeries" target="_blank" rel="noopener">American Heart Association: Cardiac Procedures and Surgeries</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation and Patient Protections</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.01363" target="_blank" rel="noopener">Health Affairs: Cardiac Surgery Billing Accuracy and Error Rates</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Resources for Patients</a></li>
 </ul>
 """,

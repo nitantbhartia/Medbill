@@ -16,7 +16,7 @@ register("medical-bill-audit-checklist", {
         },
         {
             "q": "How common are medical billing errors?",
-            "a": "Very common. The HHS Office of Inspector General finds Medicare improper payment rates around 7% in annual audits. Errors range from simple duplicates and data entry mistakes to upcoding and unbundling that can add hundreds or thousands of dollars to your bill. The more complex the care (surgery, multi-day stays, ER visits), the more likely the bill contains errors."
+            "a": "No one has a reliable national count of errors on patients&rsquo; bills. CMS estimated that 6.55% of Original Medicare payments were improper in fiscal year 2025, which includes payments with missing paperwork. Errors range from simple duplicates and data entry mistakes to upcoding and unbundling that can add hundreds or thousands of dollars to your bill. The more complex the care (surgery, multi-day stays, ER visits), the more likely the bill contains errors."
         },
         {
             "q": "What is the difference between an itemized bill and an Explanation of Benefits?",
@@ -291,7 +291,7 @@ register("medical-bill-audit-checklist", {
 
     <div class="faq-item">
         <h3>How common are medical billing errors?</h3>
-        <p>Very common. The HHS OIG finds Medicare improper payment rates around 7% annually. Errors are more common on complex bills — multi-day stays, surgeries, and ER visits. See our <a href="/guides/common-hospital-billing-errors/">billing errors guide</a> for the 7 most common types.</p>
+        <p>No one has a reliable national count of errors on patients&rsquo; bills. <a href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2025-improper-payments-fact-sheet" target="_blank" rel="noopener">CMS</a> estimated that 6.55% of Original Medicare payments were improper in fiscal year 2025, which includes payments with missing paperwork. Errors are more common on complex bills — multi-day stays, surgeries, and ER visits. See our <a href="/guides/common-hospital-billing-errors/">billing errors guide</a> for the 7 most common types.</p>
     </div>
 
     <div class="faq-item">

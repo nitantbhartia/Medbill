@@ -32,7 +32,7 @@ register("stop-medical-debt-collector-calls", {
         },
     ],
     "body": f"""
-<p class="lead">Americans received an estimated <strong>3.2 billion debt collection calls in 2024</strong>, and medical debt drove more CFPB complaints than any other debt category. The law is on your side. Here is exactly how to make the calls stop.</p>
+<p class="lead">The law is on your side. Here is exactly how to make the calls stop.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

@@ -32,7 +32,7 @@ register("hernia-surgery-costs", {
         },
     ],
     "body": f"""
-<p class="lead">The average hernia repair costs <strong>$7,750</strong> at a hospital outpatient center, according to the Health Care Cost Institute (HCCI), but total bills range from <strong>$3,500 to $15,000</strong> depending on hernia type, surgical approach, and the facility where the procedure is performed. Laparoscopic repairs cost more than open procedures, and hospital outpatient departments charge dramatically more than ambulatory surgery centers for identical CPT codes. Understanding what drives these numbers &mdash; and what you can challenge &mdash; can save thousands.</p>
+<p class="lead">Hernia repair bills often range from <strong>$3,500 to $15,000</strong> depending on hernia type, surgical approach, and the facility where the procedure is performed. Laparoscopic repairs cost more than open procedures, and hospital outpatient departments charge dramatically more than ambulatory surgery centers for identical CPT codes. Understanding what drives these numbers &mdash; and what you can challenge &mdash; can save thousands.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

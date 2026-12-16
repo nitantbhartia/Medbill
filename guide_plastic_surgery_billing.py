@@ -336,7 +336,7 @@ register("plastic-surgery-billing", {
   <li><strong>Gather your documentation package</strong> (letter of medical necessity, objective findings, conservative treatment records, specialist notes) as described above.</li>
   <li><strong>Write your appeal letter.</strong> Address each denial criterion point by point, citing specific page numbers in your supporting documentation. Use our <a href="/guides/dispute-letter-template/">letter template</a> as a starting point.</li>
   <li><strong>Submit by certified mail</strong> and keep a copy of everything you send. Note the date of submission &mdash; insurers are required to respond within 30 days for non-urgent appeals.</li>
-  <li><strong>If the internal appeal fails</strong>, request an independent external review. This is a federal right under the ACA for most plans. An independent physician reviews the clinical evidence without deference to your insurer&rsquo;s decision. External review overturns internal denials approximately 40% of the time.</li>
+  <li><strong>If the internal appeal fails</strong>, request an independent external review. This is a federal right under the ACA for most plans. An independent physician reviews the clinical evidence without deference to your insurer&rsquo;s decision.</li>
 </ol>
 <p>
   You can also escalate to your state insurance commissioner if you believe the denial was improper.

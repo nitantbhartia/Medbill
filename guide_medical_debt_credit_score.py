@@ -35,8 +35,7 @@ register(
         ],
         "body": f"""
 <p class="lead">
-  Medical debt is the leading cause of personal bankruptcy in the United States, affecting an estimated
-  100 million Americans. The 2025 CFPB rule changed the
+  About 100 million Americans have debt from medical or dental bills, according to KFF. The 2025 CFPB rule changed the
   landscape significantly, but millions of Americans still have inaccurate medical collections damaging
   their credit right now.
 </p>
