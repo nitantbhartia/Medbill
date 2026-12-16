@@ -62,16 +62,16 @@ LETTER_TYPES = {
             "collector actually owns the debt."
         ),
         "what_happens": [
-            "The collector must stop all collection activity until they validate the debt.",
-            "They must provide proof they own the debt and the amount is correct.",
-            "If they cannot validate, they must stop collecting and remove any credit reporting.",
-            "If they continue collecting without validating, they violate federal law.",
+            "If you dispute in writing within 30 days of getting their notice, the collector must stop collecting until they send verification.",
+            "They have no deadline to answer. They just cannot collect until they do.",
+            "Not answering does not cancel the debt. They could verify it later and start collecting again.",
+            "If they keep collecting before they send verification, they violate federal law.",
         ],
         "timeline": [
             {"day": "Day 1", "event": "You send the letter via certified mail."},
             {"day": "Day 3-5", "event": "Collector receives your letter (keep tracking receipt)."},
-            {"day": "Day 5-35", "event": "Collector has 30 days from receipt to respond with validation."},
-            {"day": "Day 35+", "event": "If no response, they still may not collect until they verify the debt. Save all records."},
+            {"day": "After receipt", "event": "If you sent it in time, collecting must stop until they send verification. The law sets no deadline for their answer."},
+            {"day": "No answer", "event": "They still may not collect until they verify the debt. Save all records."},
         ],
     },
     "cease_desist": {
