@@ -67,7 +67,7 @@ register("hospital-facility-fees-explained", {
     </tbody>
 </table>
 
-<p>At an independent, freestanding doctor&rsquo;s office, you pay one bill that covers everything. At a hospital-owned outpatient office, the same visit generates two bills &mdash; and the total is almost always higher. A 2023 MedPAC report to Congress found that hospital outpatient departments charge <strong>two to three times more</strong> than independent physician offices for the same services.</p>
+<p>At an independent, freestanding doctor&rsquo;s office, you pay one bill that covers everything. At a hospital-owned outpatient office, the same visit generates two bills &mdash; and the total is almost always higher.</p>
 
 <div class="key-takeaway">
     <strong>The core issue:</strong> Facility fees aren&rsquo;t for extra services. You see the same doctor, in the same exam room, for the same amount of time. The only difference is that the office is now owned by a hospital, which unlocks a second billing stream. Use our <a href="/calculator">free calculator</a> to compare the Medicare rate for your visit against what you were charged.
@@ -77,7 +77,7 @@ register("hospital-facility-fees-explained", {
 
 <p>Facility fees were originally designed for hospital-based settings like emergency departments and outpatient surgery centers, where the hospital genuinely maintains expensive infrastructure &mdash; operating rooms, imaging equipment, ICU beds, and round-the-clock nursing. In those settings, a facility fee pays for overhead that an independent doctor&rsquo;s office doesn&rsquo;t have.</p>
 
-<p>The problem arose as hospitals began acquiring private physician practices at scale. Between 2012 and 2024, the share of physicians employed by hospitals or health systems rose from 25% to over 52%, according to Physicians Advocacy Institute data. When a hospital acquires an independent cardiology practice, it can reclassify the office as a hospital outpatient department (HOPD) and begin billing facility fees on every visit &mdash; even if nothing about the office changes.</p>
+<p>The problem arose as hospitals began acquiring private physician practices at scale. When a hospital acquires an independent cardiology practice, it can reclassify the office as a hospital outpatient department (HOPD) and begin billing facility fees on every visit &mdash; even if nothing about the office changes.</p>
 
 <h3>Hospital outpatient department vs. independent office</h3>
 
@@ -292,7 +292,6 @@ register("hospital-facility-fees-explained", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS &mdash; Hospital Outpatient Prospective Payment System (OPPS) Overview and Rate Tables</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/understanding-facility-fees-in-health-care/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Understanding Facility Fees in Health Care</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Good Faith Estimate and Patient-Provider Dispute Resolution</a></li>
-    <li><a href="https://www.healthaffairs.org/do/10.1377/forefront.20200304.925785/" target="_blank" rel="noopener">Health Affairs &mdash; Hospital Acquisition of Physician Practices and the Impact on Pricing</a></li>
     <li><a href="https://www.physicianadvocacyinstitute.org/PAI-Research/Physician-Employment-Trends" target="_blank" rel="noopener">Physicians Advocacy Institute &mdash; Physician Employment Trends and Hospital Consolidation Data</a></li>
 </ul>
 """,

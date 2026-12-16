@@ -6,6 +6,7 @@ register("hospital-financial-assistance-charity-care", {
     "title": "Hospital Charity Care: Do You Qualify? (2026 Guide)",
     "meta_description": "Most nonprofit hospitals must offer free or reduced-cost care by law. Check income limits, get the application steps, and see what your hospital offers.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -35,7 +36,7 @@ register("hospital-financial-assistance-charity-care", {
         },
     ],
     "body": f"""
-<p class="lead">Nonprofit hospitals in the United States provided <strong>$28 billion</strong> in charity care in 2022, but billions more go unclaimed every year because patients don&rsquo;t know they can apply. If you earn under $62,400 as an individual or $128,800 as a family of four, you may qualify for free or deeply discounted hospital care&mdash;even after you&rsquo;ve already received the bill. Financial assistance is a legal right at most hospitals, not a handout. Here&rsquo;s how to claim it.</p>
+<p class="lead">Every nonprofit hospital must have a written financial assistance policy, and many patients don&rsquo;t know they can apply. If you earn under $62,400 as an individual or $128,800 as a family of four, you may qualify for free or deeply discounted hospital care&mdash;even after you&rsquo;ve already received the bill. Financial assistance is a legal right at most hospitals, not a handout. Here&rsquo;s how to claim it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -364,7 +365,6 @@ register("hospital-financial-assistance-charity-care", {
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">ASPE/HHS Federal Poverty Level Guidelines (2026)</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Credit Reporting Changes</a></li>
     <li><a href="https://oag.ca.gov/consumers/general/hospital-fair-pricing" target="_blank" rel="noopener">California Attorney General: Hospital Fair Pricing Policies (example of state enforcement)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios and Charity Care Spending (2022)</a></li>
 </ul>
 """,
 })

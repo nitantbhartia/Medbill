@@ -618,7 +618,6 @@ register("nicu-bills-explained", {
   <li><a href="https://publications.aap.org/pediatrics/article/149/1/e2021052641/183898" target="_blank" rel="noopener">American Academy of Pediatrics &mdash; Levels of Neonatal Care (Policy Statement)</a></li>
   <li><a href="https://www.kff.org/womens-health-policy/fact-sheet/coverage-and-costs-of-maternity-care/" target="_blank" rel="noopener">KFF &mdash; Coverage and Costs of Maternity and Newborn Care</a></li>
   <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Eligibility for Newborns and Children</a></li>
-  <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.00789" target="_blank" rel="noopener">Health Affairs &mdash; The Cost of Prematurity and Complicated Deliveries in the U.S.</a></li>
   <li><a href="https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4" target="_blank" rel="noopener">IRS &mdash; Section 501(r): Financial Assistance Policy Requirements for Nonprofit Hospitals</a></li>
 </ul>
 """,

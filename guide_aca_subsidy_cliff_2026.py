@@ -16,7 +16,7 @@ register("aca-subsidy-cliff-2026", {
         },
         {
             "q": "How many people are affected by the ACA subsidy cliff in 2026?",
-            "a": "The Kaiser Family Foundation estimates that 22.8 million marketplace enrollees face higher premiums, with 7.3 million expected to drop coverage entirely. Of those, approximately 5 million will become uninsured. CMS data from January and February 2026 shows 1.5 million have already left the marketplace. People earning 150\u2013400% of the federal poverty level are hit hardest.",
+            "a": "Paid-up marketplace enrollment fell from 22.1 million people in 2025 to 19.2 million in February 2026, according to KFF. People earning 150\u2013400% of the federal poverty level are hit hardest.",
         },
         {
             "q": "Can I still get subsidies on the ACA marketplace in 2026?",
@@ -32,11 +32,11 @@ register("aca-subsidy-cliff-2026", {
         },
         {
             "q": "Will Congress renew the enhanced ACA subsidies?",
-            "a": "As of February 2026, multiple bills have been introduced to restore the enhanced subsidies, but none have passed. The political landscape is uncertain. The Congressional Budget Office projects that restoring the subsidies would cost approximately $335 billion over 10 years. Bipartisan negotiations are ongoing but no timeline has been set. In the meantime, focus on the options available to you today.",
+            "a": "As of February 2026, multiple bills have been introduced to restore the enhanced subsidies, but none have passed. The political landscape is uncertain. Bipartisan negotiations are ongoing but no timeline has been set. In the meantime, focus on the options available to you today.",
         },
     ],
     "body": f"""
-<p class="lead">On January 1, 2026, enhanced ACA premium subsidies expired. For <strong>22 million marketplace enrollees</strong>, premiums more than doubled overnight&mdash;from an average of $888 per year to $1,904 per year. The Kaiser Family Foundation estimates <strong>7.3 million people will leave the marketplace</strong>, with 5 million becoming completely uninsured. CMS data already shows 1.5 million have dropped coverage in the first two months. If your health insurance just became unaffordable, here are your options for managing medical costs.</p>
+<p class="lead">On January 1, 2026, enhanced ACA premium subsidies expired. For <strong>22 million marketplace enrollees</strong>, premiums more than doubled overnight&mdash;from an average of $888 per year to $1,904 per year. Paid-up marketplace enrollment fell from 22.1 million people in 2025 to 19.2 million in February 2026, according to <a href="https://www.kff.org/quick-insights/aca-marketplace-enrollment-is-down-by-3-million-after-big-jump-in-premium-payments/" target="_blank" rel="noopener">KFF</a>. If your health insurance just became unaffordable, here are your options for managing medical costs.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -184,7 +184,7 @@ register("aca-subsidy-cliff-2026", {
     <li><strong>Use hospital price transparency data.</strong> Federal rules require hospitals to publish their prices online. Check our <a href="/hospitals/">hospital pricing directory</a> to compare prices across facilities in your area before scheduling care.</li>
     <li><strong>Apply for charity care.</strong> <a href="/charity-care">Check your eligibility</a> at every hospital where you receive care. Apply before you pay anything&mdash;most hospitals will not refund payments already made if you later qualify for financial assistance.</li>
     <li><strong>Reference Medicare rates.</strong> Use our <a href="/calculator">cost calculator</a> to look up what Medicare pays for every CPT code on your bill. Offering 150&ndash;200% of the Medicare rate as a lump sum is a fair deal that hospitals frequently accept from self-pay patients.</li>
-    <li><strong>Scan every bill for errors.</strong> Billing errors affect an estimated 30&ndash;40% of hospital bills. When you&rsquo;re paying out of pocket, every error costs you directly. <a href="/scan">Upload your bill to BillKarma</a> to check for duplicate charges, upcoding, and inflated markups.</li>
+    <li><strong>Scan every bill for errors.</strong> When you&rsquo;re paying out of pocket, every error costs you directly. <a href="/scan">Upload your bill to BillKarma</a> to check for duplicate charges, upcoding, and inflated markups.</li>
     <li><strong>Request a payment plan.</strong> If you can&rsquo;t pay the negotiated amount upfront, ask for a zero-interest payment plan. Most hospitals offer plans of 6&ndash;24 months at 0% interest.</li>
 </ol>
 
@@ -272,7 +272,7 @@ register("aca-subsidy-cliff-2026", {
 
 <p>The enhanced ACA subsidies have become one of the most debated health policy issues in Congress. Here is where things stand as of February 2026:</p>
 
-<p><strong>Bills introduced.</strong> Multiple bills have been introduced in both chambers to restore the enhanced subsidies, including the Affordable Health Coverage for All Act and the Premium Stability Act. Bipartisan support exists in principle, but the $335 billion ten-year cost estimate (per CBO) has made passage difficult.</p>
+<p><strong>Bills introduced.</strong> Multiple bills have been introduced in both chambers to restore the enhanced subsidies, including the Affordable Health Coverage for All Act and the Premium Stability Act. Bipartisan support exists in principle.</p>
 
 <p><strong>Budget reconciliation.</strong> Some lawmakers are pushing to include subsidy restoration in a broader budget reconciliation package, which would require only a simple majority in the Senate. However, competing budget priorities have delayed progress.</p>
 
@@ -297,7 +297,7 @@ register("aca-subsidy-cliff-2026", {
 
     <div class="faq-item">
         <h3>How many people are affected by the ACA subsidy cliff?</h3>
-        <p>KFF estimates 22.8 million marketplace enrollees face higher premiums, with 7.3 million expected to drop coverage. Of those, approximately 5 million will become uninsured. CMS data shows 1.5 million have already left the marketplace as of February 2026. People earning 150&ndash;400% FPL are hit hardest, along with older adults (50&ndash;64) whose age-rated premiums are highest.</p>
+        <p>Paid-up marketplace enrollment fell from 22.1 million people in 2025 to 19.2 million in February 2026, according to <a href="https://www.kff.org/quick-insights/aca-marketplace-enrollment-is-down-by-3-million-after-big-jump-in-premium-payments/" target="_blank" rel="noopener">KFF</a>. People earning 150&ndash;400% FPL are hit hardest, along with older adults (50&ndash;64) whose age-rated premiums are highest.</p>
     </div>
 
     <div class="faq-item">
@@ -317,7 +317,7 @@ register("aca-subsidy-cliff-2026", {
 
     <div class="faq-item">
         <h3>Will Congress restore the enhanced ACA subsidies?</h3>
-        <p>As of February 2026, multiple bills have been introduced but none have passed. The CBO estimates restoration would cost $335 billion over 10 years. Bipartisan support exists but competing budget priorities have slowed progress. Some states have passed their own premium assistance programs. Don&rsquo;t wait for federal action&mdash;make decisions based on current options.</p>
+        <p>As of February 2026, multiple bills have been introduced but none have passed. Bipartisan support exists but competing budget priorities have slowed progress. Some states have passed their own premium assistance programs. Don&rsquo;t wait for federal action&mdash;make decisions based on current options.</p>
     </div>
 </div>
 

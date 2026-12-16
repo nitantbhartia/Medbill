@@ -4,14 +4,15 @@ from guides import register, _embed
 
 register("duplicate-charges-hospital-bills", {
     "title": "Double Billing and Duplicate Charges on Hospital Bills",
-    "meta_description": "Duplicate charges appear on up to 30% of hospital bills. Learn the 8 types of double billing, how to spot them on your itemized bill, and how to get your.",
+    "meta_description": "Learn the 8 types of double billing, how to spot them on your itemized bill, and how to get your money back.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "How common are duplicate charges on hospital bills?",
-            "a": "Very common. The Medical Billing Advocates of America estimates that 80% of hospital bills contain errors, and duplicate charges are the single most frequent error type. Industry data suggests duplicates appear on roughly 30% of hospital bills, particularly on multi-day inpatient stays where billing systems log charges from multiple departments independently.",
+            "a": "No one has a reliable national count. They are more likely on multi-day inpatient stays, where several departments log charges separately.",
         },
         {
             "q": "What is the difference between a duplicate charge and a legitimate repeat service?",
@@ -35,7 +36,7 @@ register("duplicate-charges-hospital-bills", {
         },
     ],
     "body": f"""
-<p class="lead">Duplicate charges are one of the most common and easiest-to-fix billing errors on hospital bills. Studies show they appear on up to <strong>30% of hospital bills</strong>, and the Medical Billing Advocates of America estimates that 80% of bills contain at least one error &mdash; with duplicates leading the list. Unlike complex coding disputes, duplicates are objective: the same charge appears twice, and the hospital can&rsquo;t argue otherwise. Here&rsquo;s how to find them and get your money back.</p>
+<p class="lead">Duplicate charges are one of the most common and easiest-to-fix billing errors on hospital bills. Unlike complex coding disputes, duplicates are objective: the same charge appears twice, and the hospital can&rsquo;t argue otherwise. Here&rsquo;s how to find them and get your money back.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -55,7 +56,7 @@ register("duplicate-charges-hospital-bills", {
 
 <h2 id="how-common">1. How common are duplicate charges?</h2>
 
-<p>Duplicate charges are not a rare glitch &mdash; they are a structural feature of hospital billing systems. The Medical Billing Advocates of America has consistently reported that <strong>80% of hospital bills contain errors</strong>, and duplicate charges rank as the <strong>#1 error type</strong> by frequency. The HHS Office of Inspector General finds Medicare improper payment rates around 7% in annual audits, and duplicates represent a significant share of those improper payments.</p>
+<p>Duplicate charges are not a rare glitch &mdash; they are a structural feature of hospital billing systems. They can happen when two departments log the same item, or when a cancelled order is billed anyway.</p>
 
 <p>Why do duplicates happen so often? Hospital billing is not a single system &mdash; it&rsquo;s a patchwork of department-level charge capture that feeds into a central billing engine. Each point of handoff creates an opportunity for duplication:</p>
 
@@ -332,7 +333,7 @@ register("duplicate-charges-hospital-bills", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How common are duplicate charges on hospital bills?</h3>
-        <p>Very common. The Medical Billing Advocates of America estimates that 80% of hospital bills contain errors, and duplicate charges are the single most frequent error type. Industry data suggests duplicates appear on roughly 30% of hospital bills, particularly on multi-day inpatient stays where billing systems log charges from multiple departments independently.</p>
+        <p>No one has a reliable national count. They are more likely on multi-day inpatient stays, where several departments log charges separately.</p>
     </div>
 
     <div class="faq-item">
@@ -364,7 +365,6 @@ register("duplicate-charges-hospital-bills", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicalbillingadvocatesofamerica.com/" target="_blank" rel="noopener">Medical Billing Advocates of America: Billing Error Rates and Most Common Error Types</a></li>
     <li><a href="https://oig.hhs.gov/reports-and-publications/medicare-and-medicaid-fraud-waste-and-abuse/" target="_blank" rel="noopener">HHS Office of Inspector General: Medicare Improper Payment Reporting and Audit Results</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/improper-payments" target="_blank" rel="noopener">CMS: Medicare Fee-for-Service Improper Payment Rate Reporting</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) &mdash; Correct Coding and Duplicate Billing Prevention</a></li>

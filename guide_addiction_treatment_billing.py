@@ -231,7 +231,6 @@ register("addiction-treatment-billing", {
     <li><a href="https://www.cms.gov/marketplace/health-plans/essential-health-benefits" target="_blank" rel="noopener">CMS: Essential Health Benefits &mdash; Mental Health and Substance Use Disorders</a></li>
     <li><a href="https://www.kff.org/mental-health/issue-brief/mental-health-and-substance-use-coverage-parity/" target="_blank" rel="noopener">KFF: Mental Health and Substance Use Coverage Parity</a></li>
     <li><a href="https://www.federalregister.gov/documents/2024/09/09/2024-19455/requirements-related-to-the-mental-health-parity-and-addiction-equity-act" target="_blank" rel="noopener">Federal Register: 2024 MHPAEA Final Rules</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.01018" target="_blank" rel="noopener">Health Affairs: Insurance Coverage and Access to Addiction Treatment</a></li>
 </ul>
 """,
 })

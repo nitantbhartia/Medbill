@@ -208,7 +208,7 @@ register("stroke-treatment-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/inpatient-rehabilitation-facility" target="_blank" rel="noopener">CMS: Inpatient Rehabilitation Facility Prospective Payment System (IRF PPS)</a></li>
     <li><a href="https://www.cms.gov/medicare/billing/outpatientvsobservation" target="_blank" rel="noopener">CMS: Outpatient vs. Observation Status — What Medicare Beneficiaries Should Know</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000375" target="_blank" rel="noopener">American Heart Association: Heart Disease and Stroke Statistics — 2023 Update</a></li>
+    <li><a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000375" target="_blank" rel="noopener">American Heart Association: 2021 Guideline for the Prevention of Stroke</a></li>
     <li><a href="https://www.medicare.gov/coverage/inpatient-rehabilitation-care" target="_blank" rel="noopener">Medicare.gov: Inpatient Rehabilitation Care Coverage</a></li>
 </ul>
 """,

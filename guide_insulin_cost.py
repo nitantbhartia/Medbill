@@ -184,7 +184,7 @@ register("insulin-cost", {
     <li><strong>Maine, New Hampshire, Illinois, Virginia, and others:</strong> Various caps and cost-sharing limits — check your state insurance commissioner's website</li>
 </ul>
 
-<p>Note: These state laws apply to <em>state-regulated</em> insurance plans — primarily individual and small group plans sold in the state. They do not apply to self-insured employer plans (which are regulated by federal ERISA law, not state law), which cover roughly 60% of insured workers.</p>
+<p>Note: These state laws apply to <em>state-regulated</em> insurance plans — primarily individual and small group plans sold in the state. They do not apply to self-insured employer plans (which are regulated by federal ERISA law, not state law), which cover 71% of insured workers (KFF, 2026).</p>
 
 <h2 id="fighting-denials">8. How to fight an insurance denial for insulin</h2>
 

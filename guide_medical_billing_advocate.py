@@ -59,7 +59,7 @@ register("medical-billing-advocate", {
 <p>A medical billing advocate&rsquo;s core work covers four areas:</p>
 
 <ol>
-    <li><strong>Bill auditing.</strong> They review your itemized bill line by line, checking CPT codes against what was actually performed, looking for duplicate charges, upcoding, unbundling violations, and charges for services you did not receive. Medical billing errors appear in an estimated 80% of bills, according to the Medical Billing Advocates of America.</li>
+    <li><strong>Bill auditing.</strong> They review your itemized bill line by line, checking CPT codes against what was actually performed, looking for duplicate charges, upcoding, unbundling violations, and charges for services you did not receive.</li>
     <li><strong>Insurance claim appeals.</strong> When a claim is denied or processed incorrectly, advocates write and submit appeals using clinical and policy arguments. They understand payer-specific appeal requirements, deadlines, and escalation paths that most patients do not.</li>
     <li><strong>Hospital negotiation.</strong> For uninsured patients or balances after insurance, advocates negotiate directly with hospital financial departments, often leveraging knowledge of the hospital&rsquo;s charity care policies, financial assistance thresholds, and what the hospital would accept from Medicare or Medicaid for the same service.</li>
     <li><strong>Ongoing billing management.</strong> For patients with chronic illness generating continuous billing activity (oncology, dialysis, complex surgeries), advocates can manage the full billing cycle: tracking EOBs, catching errors in real time, and managing financial assistance renewals.</li>

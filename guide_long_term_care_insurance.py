@@ -6,6 +6,7 @@ register("long-term-care-insurance", {
     "title": "Long-Term Care Insurance: What It Covers & Is It Worth It (2026)",
     "meta_description": "Medicare does not cover nursing home or home care costs. Long-term care insurance does. Here's what it covers, what it costs, and how to decide if you need it.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -19,7 +20,7 @@ register("long-term-care-insurance", {
         },
         {
             "q": "When is the best time to buy long-term care insurance?",
-            "a": "The ideal window is ages 50–65. Buying before 50 means you'll pay premiums for many years before you might need benefits. Waiting past 65 means significantly higher premiums, and health changes may make you uninsurable. Roughly 30% of applicants over 70 are declined due to health history. If you're in that 50–65 window and in good health, now is the time to apply.",
+            "a": "The ideal window is ages 50–65. Buying before 50 means you'll pay premiums for many years before you might need benefits. Waiting past 65 means significantly higher premiums, and health changes may make you uninsurable. If you're in that 50–65 window and in good health, now is the time to apply.",
         },
         {
             "q": "What is the difference between traditional LTC insurance and a hybrid policy?",
@@ -190,7 +191,7 @@ register("long-term-care-insurance", {
 
     <div class="faq-item">
         <h3>When is the best time to buy long-term care insurance?</h3>
-        <p>Ages 50–65, while you are healthy and before premiums increase significantly. Roughly 30% of applicants over 70 are declined for health reasons. Buying earlier means lower premiums locked in for the life of the policy, and you won't be turned down for a health change that develops later.</p>
+        <p>Ages 50–65, while you are healthy and before premiums increase significantly. Buying earlier means lower premiums locked in for the life of the policy, and you won't be turned down for a health change that develops later.</p>
     </div>
 
     <div class="faq-item">

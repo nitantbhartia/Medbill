@@ -176,7 +176,7 @@ register("kidney-stone-treatment-cost", {
 
 <p><strong>Stone analysis:</strong> When a stone is retrieved during ureteroscopy or PCNL (or caught by straining urine), it should be sent for compositional analysis. The composition (calcium oxalate, uric acid, struvite, cystine) determines the specific prevention strategy. Stone analysis typically costs $100&ndash;$300 and is covered by insurance as part of the treatment episode.</p>
 
-<p><strong>The cost of prevention vs. recurrence:</strong> Kidney stones recur in roughly 50% of patients within 10 years without prevention. A $400 urine test and $20/month potassium citrate or thiazide diuretic is dramatically cheaper than another ER visit and procedure. Follow through with your urologist&rsquo;s recommended prevention workup&mdash;it is both medically and financially the right decision.</p>
+<p><strong>The cost of prevention vs. recurrence:</strong> If you have had one kidney stone, you are more likely to have another. A $400 urine test and $20/month potassium citrate or thiazide diuretic is dramatically cheaper than another ER visit and procedure. Follow through with your urologist&rsquo;s recommended prevention workup&mdash;it is both medically and financially the right decision.</p>
 
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 

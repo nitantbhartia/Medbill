@@ -218,8 +218,6 @@ register("carpal-tunnel-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgery-center" target="_blank" rel="noopener">CMS Ambulatory Surgery Center Payment System 2026</a></li>
     <li><a href="https://www.aaos.org/diseases--conditions/diseases--conditions/carpal-tunnel-syndrome/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: Carpal Tunnel Syndrome</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios and Markup</a></li>
-    <li><a href="https://jamanetwork.com/journals/jama/fullarticle/2786171" target="_blank" rel="noopener">JAMA: Surgical vs. Nonsurgical Treatment for Carpal Tunnel Syndrome</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician/pfs-relative-value-files" target="_blank" rel="noopener">CMS: Physician Fee Schedule Relative Value Files 2026</a></li>
 </ul>
 """,

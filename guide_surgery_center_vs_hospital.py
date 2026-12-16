@@ -227,7 +227,6 @@ register("surgery-center-vs-hospital-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener noreferrer">CMS: Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://www.ascassociation.org/research" target="_blank" rel="noopener noreferrer">ASC Association: Cost and Quality Research</a></li>
     <li><a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noopener noreferrer">Medicare Care Compare: Find ASCs Near You</a></li>
-    <li><a href="https://jamanetwork.com/journals/jamasurgery" target="_blank" rel="noopener noreferrer">JAMA Surgery: ASC vs. Hospital Outcomes Research</a></li>
 </ul>
 """,
 })

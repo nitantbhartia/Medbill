@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("getting-a-medical-second-opinion", {
     "title": "Getting a Medical Second Opinion: Costs, Rights & How to Pay for It (2026)",
-    "meta_description": "Studies show 21% of second opinions produce a different diagnosis. Here's when to get one, what it costs, and how insurance and employer benefits cover it.",
+    "meta_description": "A second opinion can confirm or change a diagnosis. Here's when to get one, what it costs, and how insurance and employer benefits cover it.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -32,7 +32,7 @@ register("getting-a-medical-second-opinion", {
         },
     ],
     "body": f"""
-<p class="lead">A second medical opinion is one of the most valuable — and underused — tools available to patients. A landmark Mayo Clinic study found that <strong>21% of patients who sought a second opinion received a different or refined diagnosis</strong>. Here is when to get one, what it costs, and how to pay for it.</p>
+<p class="lead">A second medical opinion is one of the most valuable — and underused — tools available to patients. In a <a href="https://pubmed.ncbi.nlm.nih.gov/28374457/" target="_blank" rel="noopener">Mayo Clinic study</a> of 286 patients referred for a second look, 21% got a distinctly different diagnosis and 66% got a more precise one. Here is when to get one, what it costs, and how to pay for it.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:16px 20px;margin:24px 0;border-radius:4px;">
     <strong>Quick answer:</strong> Most insurance covers second opinions at your standard specialist copay. You don't need your doctor's permission. For major diagnoses, request your records under HIPAA, bring all imaging and pathology, and book at an NCI cancer center, university medical center, or through your employer's Centers of Excellence program.
@@ -205,7 +205,7 @@ register("getting-a-medical-second-opinion", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.mayoclinicproceedings.org/article/S0025-6196(17)30491-4/fulltext" target="_blank" rel="noopener">Mayo Clinic Proceedings: Referred Outpatient Second Opinion Examination — 21% Changed Diagnosis Study</a></li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/28374457/" target="_blank" rel="noopener">Van Such et al. &mdash; Extent of diagnostic agreement among medical referrals (2017)</a></li>
     <li><a href="https://www.cms.gov/medicare/coverage/surgeries/second-surgical-opinions" target="_blank" rel="noopener">CMS Medicare: Coverage of Second Surgical Opinions</a></li>
     <li><a href="https://www.cancer.gov/research/nci-role/cancer-centers/find" target="_blank" rel="noopener">NCI: Find an NCI-Designated Cancer Center</a></li>
     <li><a href="https://www.rarediseases.org/for-patients-and-families/find-an-expert/" target="_blank" rel="noopener">NORD: Rare Disease Specialist Directory</a></li>

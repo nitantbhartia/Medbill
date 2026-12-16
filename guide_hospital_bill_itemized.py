@@ -6,6 +6,7 @@ register("how-to-get-itemized-hospital-bill", {
     "title": "How to Get an Itemized Hospital Bill (And Why You Must)",
     "meta_description": "You have a legal right to an itemized hospital bill. Learn how to request one, what errors to look for, and how to compare charges to Medicare rates.",
     "published": "2026-04-06",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -25,7 +26,7 @@ register("how-to-get-itemized-hospital-bill", {
     "body": f"""<article>
 
 <div class="answer-box" style="border-left: 4px solid #22c55e; padding: 1rem 1.25rem; background: #f0fdf4; margin-bottom: 1.5rem;">
-    <strong>The short answer:</strong> Call the hospital billing department and say: &ldquo;I am requesting a complete itemized statement of all charges for my stay, including CPT codes and revenue codes for every line item.&rdquo; They are legally required to provide it. Studies consistently find billing errors in 80% or more of hospital bills&mdash;the average error adds hundreds or thousands of dollars to your balance.
+    <strong>The short answer:</strong> Call the hospital billing department and say: &ldquo;I am requesting a complete itemized statement of all charges for my stay, including CPT codes and revenue codes for every line item.&rdquo; They are legally required to provide it. In a <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey</a>, 74% of people who contacted a billing office about a mistake said it was corrected.
 </div>
 
 <p class="lead">Your hospital probably didn&rsquo;t give you an itemized bill. They sent you a summary: a single page showing a total charge of $18,400 or $52,000 or whatever the number is. That summary is nearly useless for catching errors. The itemized bill&mdash;the one showing every single charge, line by line, with procedure codes&mdash;is the document you need. Here is how to get it and what to do with it.</p>
@@ -86,7 +87,7 @@ register("how-to-get-itemized-hospital-bill", {
 
 <h2 id="common-errors">Common billing errors that cost patients money</h2>
 
-<p>Studies by the Government Accountability Office, medical billing advocacy organizations, and insurer audits consistently find significant error rates in hospital bills. The errors are almost never in the patient&rsquo;s favor. Here are the most common ones:</p>
+<p>Errors can happen at any step, from data entry to coding. Here are the most common ones:</p>
 
 <h3>Duplicate charges</h3>
 <p>The same service, supply, or procedure billed twice on the same date or on consecutive dates. This is the most common error. Look for two identical line items with the same description and date. Also watch for the same drug billed under two different revenue codes.</p>

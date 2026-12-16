@@ -42,7 +42,7 @@ register("hospital-price-transparency", {
         },
     ],
     "body": f"""
-<p class="lead">As of January 1, 2021, federal law requires every U.S. hospital to publicly post a machine-readable file listing what they charge for every service they provide. Three years into enforcement, approximately <strong>30% of hospitals remain non-compliant or post incomplete files</strong> — according to Patient Rights Advocate&rsquo;s Q4 2024 compliance report. If your hospital doesn&rsquo;t have a grade on BillKarma, this is usually why: their price file was too incomplete or improperly formatted to compute one.</p>
+<p class="lead">As of January 1, 2021, federal law requires every U.S. hospital to publicly post a machine-readable file listing what they charge for every service they provide. In its <a href="https://www.healthcaredive.com/news/Hospital-price-transparency-compliance-improves-but-lags-at-49/883586/" target="_blank" rel="noopener">2026 report</a>, the advocacy group Patient Rights Advocate found that 49% of the 2,000 hospitals it reviewed fully complied, up from 21% about two years earlier. If your hospital doesn&rsquo;t have a grade on BillKarma, this is usually why: their price file was too incomplete or improperly formatted to compute one.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -115,34 +115,9 @@ register("hospital-price-transparency", {
 
 <h2 id="who-complying">2. Who is complying &mdash; and who isn&rsquo;t</h2>
 
-<p>Patient Rights Advocate (PRA), a nonprofit that audits hospital compliance quarterly, published its Q4 2024 compliance report covering a national sample of hospitals. Their methodology checks whether each hospital&rsquo;s posted file actually contains all five required data elements in a machine-readable format.</p>
+<p>In its <a href="https://www.healthcaredive.com/news/Hospital-price-transparency-compliance-improves-but-lags-at-49/883586/" target="_blank" rel="noopener">2026 report</a>, the advocacy group Patient Rights Advocate found that 49% of the 2,000 hospitals it reviewed fully complied, up from 21% about two years earlier. Hospital groups dispute its methods and say more hospitals comply.</p>
 
-<table>
-    <thead>
-        <tr>
-            <th>Compliance status</th>
-            <th>Share of hospitals (Q4 2024)</th>
-            <th>Description</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td><strong>Substantially compliant</strong></td>
-            <td>~70%</td>
-            <td>Machine-readable file present with all five required data elements and payer-specific rates</td>
-        </tr>
-        <tr>
-            <td><strong>Partially compliant</strong></td>
-            <td>~15%</td>
-            <td>File posted but missing one or more required elements (often payer-specific rates)</td>
-        </tr>
-        <tr>
-            <td><strong>Non-compliant</strong></td>
-            <td>~15%</td>
-            <td>No file posted, or file is in PDF/non-machine-readable format, or file is not findable</td>
-        </tr>
-    </tbody>
-</table>
+<p>A file can fall short in three main ways: it is missing, it is not machine-readable, or it leaves out required data such as payer-specific rates.</p>
 
 <p>Compliance varies significantly by hospital type. Large health systems and academic medical centers tend to have the resources to maintain compliant files. Independent community hospitals and some rural hospitals lag behind. Notably, compliance does not correlate with pricing fairness &mdash; some of the most aggressively priced hospital systems post technically compliant files.</p>
 
@@ -323,8 +298,7 @@ register("hospital-price-transparency", {
 <ul class="sources-list">
     <li><a href="https://www.ecfr.gov/current/title-45/part-180" target="_blank" rel="noopener">CMS: 45 CFR Part 180 &mdash; Hospital Price Transparency Rule, effective January 1, 2021</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency &mdash; Requirements, enforcement actions, and civil monetary penalties</a></li>
-    <li><a href="https://www.patientrightsadvocate.org/compliance" target="_blank" rel="noopener">Patient Rights Advocate: Hospital Price Transparency Compliance Report, Q4 2024 &mdash; approximately 70% of hospitals substantially compliant</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.00732" target="_blank" rel="noopener">Health Affairs: Analysis of Hospital Price Transparency Compliance (2022)</a></li>
+    <li><a href="https://www.healthcaredive.com/news/Hospital-price-transparency-compliance-improves-but-lags-at-49/883586/" target="_blank" rel="noopener">Healthcare Dive &mdash; Hospital price transparency compliance improves, but lags at 49% (2026)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Prices Paid to U.S. Hospitals (2023)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule (Medicare rate benchmarks)</a></li>
 </ul>

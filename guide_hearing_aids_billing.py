@@ -316,7 +316,7 @@ register("hearing-aids-billing", {
     <strong>Children's mandates:</strong> Approximately 23 states require commercial insurers to cover
     hearing aids for children under 18. Coverage varies from $1,000 per ear every 3 years to full coverage
     with no dollar cap. These mandates apply only to fully-insured plans regulated by the state and do not
-    apply to self-insured employer plans (which cover approximately 60% of workers with employer-sponsored
+    apply to self-insured employer plans (which cover 71% of workers with employer-sponsored
     insurance).
 </p>
 

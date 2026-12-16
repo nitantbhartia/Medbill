@@ -32,7 +32,7 @@ register("zombie-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">The debt buying industry purchased over <strong>$200 billion in face-value consumer debt in 2023</strong>, and medical debt is the most commonly sold category. A growing subset of this market is "zombie debt" — old, often time-barred medical bills resold for as little as <strong>1-3 cents per dollar</strong>. These collectors are counting on fear and confusion. Here is how to fight back.</p>
+<p class="lead">A growing subset of this market is "zombie debt" — old, often time-barred medical bills resold for as little as <strong>1-3 cents per dollar</strong>. These collectors are counting on fear and confusion. Here is how to fight back.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

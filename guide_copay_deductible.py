@@ -36,7 +36,7 @@ register("copay-vs-coinsurance-vs-deductible", {
         },
     ],
     "body": f"""
-<p class="lead">Most Americans can&rsquo;t correctly define all three cost-sharing terms on their insurance card. That confusion costs real money: a 2023 <a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF survey</a> found that 67% of adults with medical debt were surprised by bills they thought their insurance would cover. Understanding the difference between a copay, a coinsurance, and a deductible — and how they stack together — is the single most effective way to predict and dispute what you owe.</p>
+<p class="lead">Most Americans can&rsquo;t correctly define all three cost-sharing terms on their insurance card. Understanding the difference between a copay, a coinsurance, and a deductible — and how they stack together — is the single most effective way to predict and dispute what you owe.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

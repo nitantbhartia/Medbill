@@ -9,6 +9,7 @@ register("hospital-price-transparency-rules-2026", {
     "title": "Hospital Price Transparency in 2026",
     "meta_description": "Hospitals must publish all prices online or face $2M+ fines. Learn how to find, read, and use hospital price data to negotiate your medical bill down.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -38,7 +39,7 @@ register("hospital-price-transparency-rules-2026", {
         },
     ],
     "body": f"""
-<p class="lead">Since January 2021, every hospital in America has been required to publish its prices online. Since 2025, CMS can fine hospitals up to <strong>$2 million per year</strong> for non-compliance. Compliance rates have climbed &mdash; roughly 70% of hospitals now post substantially complete files &mdash; but most patients still have no idea this data exists or how to use it. Here&rsquo;s how to actually use hospital price transparency data to negotiate your bill down.</p>
+<p class="lead">Since January 2021, every hospital in America has been required to publish its prices online. Since 2025, CMS can fine hospitals up to <strong>$2 million per year</strong> for non-compliance. Many patients still have no idea this data exists or how to use it. Here&rsquo;s how to actually use hospital price transparency data to negotiate your bill down.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -84,7 +85,7 @@ register("hospital-price-transparency-rules-2026", {
 
 <p><strong>Increased penalties and enforcement.</strong> CMS raised the maximum penalty to $5,500 per day for hospitals with 30 or more beds, translating to a maximum of <strong>$2,007,500 per year</strong>. More importantly, CMS has moved beyond warning letters to issuing actual civil monetary penalty notices. Multiple hospital systems have received penalty assessments, and several high-profile cases have been publicized to deter non-compliance.</p>
 
-<p><strong>Higher compliance rates.</strong> Patient Rights Advocate&rsquo;s audits show compliance climbing from roughly 36% in 2022 to approximately 70% substantial compliance by late 2024. The remaining 30% are split between partial compliance (file posted but missing key data like payer-specific rates) and outright non-compliance (no file, or a PDF that doesn&rsquo;t meet the machine-readable requirement).</p>
+<p><strong>Higher compliance rates.</strong> In its <a href="https://www.healthcaredive.com/news/Hospital-price-transparency-compliance-improves-but-lags-at-49/883586/" target="_blank" rel="noopener">2026 report</a>, the advocacy group Patient Rights Advocate found that 49% of the 2,000 hospitals it reviewed fully complied, up from 21% about two years earlier. Hospital groups dispute its methods.</p>
 
 <p><strong>CMS enforcement actions.</strong> CMS has issued corrective action requests to hundreds of hospitals, requiring them to post compliant files within a specified timeframe or face escalating penalties. The agency also published a public list of hospitals that received warning letters, creating reputational pressure beyond the financial penalty.</p>
 
@@ -250,24 +251,20 @@ register("hospital-price-transparency-rules-2026", {
     <thead>
         <tr>
             <th>Compliance status</th>
-            <th>Share of hospitals (2025&ndash;2026)</th>
             <th>What it means for patients</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td><strong>Fully compliant</strong></td>
-            <td>~70%</td>
             <td>File posted with all five data elements, payer-specific rates, and annual updates</td>
         </tr>
         <tr>
             <td><strong>Partially compliant</strong></td>
-            <td>~15%</td>
             <td>File posted but missing payer-specific rates or using incomplete procedure lists</td>
         </tr>
         <tr>
             <td><strong>Non-compliant</strong></td>
-            <td>~15%</td>
             <td>No file posted, file is a PDF, file is hidden behind login, or file contains placeholder data</td>
         </tr>
     </tbody>
@@ -407,7 +404,6 @@ register("hospital-price-transparency-rules-2026", {
     <li><a href="https://www.cms.gov/healthplan-price-transparency" target="_blank" rel="noopener">CMS: Transparency in Coverage Rule &mdash; Insurer requirements for publishing negotiated rates and price comparison tools</a></li>
     <li><a href="https://www.patientrightsadvocate.org/compliance" target="_blank" rel="noopener">Patient Rights Advocate: Hospital Price Transparency Compliance Report (quarterly audits, 2022&ndash;2025)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Prices Paid to Hospitals by Private Health Plans &mdash; Hospital Price Transparency Analysis</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.00732" target="_blank" rel="noopener">Health Affairs: Hospital Price Transparency Compliance and Data Quality Analysis (2022&ndash;2024)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule (Medicare rate benchmarks)</a></li>
     <li><a href="https://www.federalregister.gov/documents/2020/11/12/2020-24591/transparency-in-coverage" target="_blank" rel="noopener">Federal Register: Transparency in Coverage Final Rule (85 FR 72158) &mdash; insurer machine-readable file and price comparison tool requirements</a></li>
 </ul>

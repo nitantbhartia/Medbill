@@ -201,7 +201,6 @@ register("hospital-vs-asc-cost", {
     <li><a href="https://www.medicare.gov/care-compare" target="_blank" rel="noopener">CMS Care Compare: Find Certified ASCs</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital and ASC Price Research</a></li>
     <li><a href="https://www.aaahc.org/accreditation/ambulatory-surgery-centers/" target="_blank" rel="noopener">AAAHC: ASC Accreditation Standards</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01175" target="_blank" rel="noopener">Health Affairs: ASC vs. Hospital Outpatient Price Differentials</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Out-of-Network Provider Protections</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/how-much-more-than-medicare-do-private-insurers-pay/" target="_blank" rel="noopener">KFF: Private Insurer vs. Medicare Payment Rates</a></li>
 </ul>

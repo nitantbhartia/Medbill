@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("medical-bankruptcy-guide", {
     "title": "Medical Bankruptcy: When It Makes Sense (2026 Guide)",
-    "meta_description": "Medical bills drive 66% of personal bankruptcies. Chapter 7 can eliminate medical debt in 4 months, but it's not right for everyone. Learn when medical.",
+    "meta_description": "Chapter 7 can eliminate medical debt in 4 months, but it's not right for everyone. Learn when it makes sense.",
     "published": "2026-02-23",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -33,8 +33,7 @@ register("medical-bankruptcy-guide", {
     ],
     "body": f"""
 <p class="lead">
-  Medical debt is the leading driver of personal bankruptcy in the United States, accounting for roughly two-thirds
-  of all filings. This guide explains what medical bankruptcy actually does, what it costs, and
+  Medical bills push some families toward bankruptcy. This guide explains what medical bankruptcy actually does, what it costs, and
   &mdash; critically &mdash; what you should try first. Bankruptcy is sometimes the right answer. But it should
   be a deliberate choice, not a default.
 </p>
@@ -279,8 +278,7 @@ register("medical-bankruptcy-guide", {
   the bill without bankruptcy.
 </p>
 <p>
-  <strong>2. Dispute billing errors.</strong> Studies consistently find that 30&ndash;80% of medical bills contain
-  errors. Request an itemized bill and compare it to your Explanation of Benefits. Overcharges, duplicate billing,
+  <strong>2. Dispute billing errors.</strong> Check each line before you file. Request an itemized bill and compare it to your Explanation of Benefits. Overcharges, duplicate billing,
   and unbundling errors are common and can reduce your bill substantially before any negotiation.
 </p>
 <p>

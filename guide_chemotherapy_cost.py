@@ -125,7 +125,7 @@ register("chemotherapy-cost", {
     </tbody>
 </table>
 
-<p>A 2024 study in JAMA Oncology found that patients receiving chemotherapy at hospital outpatient departments paid an average of $1,800 more per infusion visit than patients treated at physician offices for the same drugs and regimens. Over a 6-cycle treatment course, that difference totals over $10,000. If your oncologist treats patients at both a hospital and a private infusion suite, ask which setting will minimize your facility fees.</p>
+<p>Hospital outpatient departments often charge a facility fee for each infusion that a physician&rsquo;s office does not. If your oncologist treats patients at both a hospital and a private infusion suite, ask which setting will minimize your facility fees.</p>
 
 <h2 id="medicare-coverage">4. Medicare coverage for chemotherapy</h2>
 
@@ -256,7 +256,6 @@ register("chemotherapy-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Oncology</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient PPS 2026 &mdash; Chemotherapy Administration</a></li>
     <li><a href="https://www.hrsa.gov/opa/index.html" target="_blank" rel="noopener">HRSA: 340B Drug Pricing Program</a></li>
-    <li><a href="https://jamanetwork.com/journals/jamaoncology" target="_blank" rel="noopener">JAMA Oncology: Site of Care Cost Differentials in Chemotherapy</a></li>
     <li><a href="https://cancercare.org" target="_blank" rel="noopener">CancerCare: Financial Assistance for Cancer Patients</a></li>
     <li><a href="https://copays.org" target="_blank" rel="noopener">Patient Advocate Foundation: Co-Pay Relief Program</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/explaining-the-prescription-drug-provisions-in-the-inflation-reduction-act/" target="_blank" rel="noopener">KFF: Medicare Drug Price Provisions in the Inflation Reduction Act</a></li>

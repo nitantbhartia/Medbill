@@ -123,8 +123,7 @@ register("radiation-therapy-cost", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>A denied prior authorization for radiation therapy is not the final word.</strong> Appeals succeed in approximately 40% of radiation therapy cases when supported by NCCN guideline citations and peer-to-peer physician review.
-</div>
+    <strong>A denied prior authorization for radiation therapy is not the final word.</strong></div>
 
 <h2 id="medicare-coverage">4. Medicare Part B radiation coverage</h2>
 
@@ -246,7 +245,7 @@ register("radiation-therapy-cost", {
     </div>
     <div class="faq-item">
         <h3>Is proton therapy covered by insurance?</h3>
-        <p>Proton therapy coverage is inconsistent. Medicare covers it for specific indications including pediatric cancers, ocular melanoma, and base-of-skull tumors. Commercial insurer coverage for prostate cancer and other sites varies and frequently requires prior authorization and peer-to-peer review. Appeals succeed in approximately 40% of denied proton therapy cases when supported by ASTRO and NCCN clinical guideline citations.</p>
+        <p>Proton therapy coverage is inconsistent. Medicare covers it for specific indications including pediatric cancers, ocular melanoma, and base-of-skull tumors. Commercial insurer coverage for prostate cancer and other sites varies and frequently requires prior authorization and peer-to-peer review.</p>
     </div>
     <div class="faq-item">
         <h3>How many radiation therapy sessions will I need?</h3>

@@ -6,6 +6,7 @@ register("hospital-drug-charges", {
     "title": "Hospital Drug Markups: What a $30 Tylenol Really Costs",
     "meta_description": "A hospital bills $15–$50 for one Tylenol tablet and $180+ for an IV dose, up to 2,500x its cost. See chargemaster prices and how to dispute them.",
     "published": "2026-02-19",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -39,7 +40,7 @@ register("hospital-drug-charges", {
         },
     ],
     "body": f"""
-<p class="lead">A 2022 study in <em>Health Affairs</em> found that the average U.S. hospital charges <strong>3.4 times</strong> its actual costs across all services &mdash; but for individual drugs, the markup is far higher. A bag of IV saline that costs $1 to manufacture can appear on your bill at $100&ndash;$500. A single Tylenol tablet that costs under $0.10 gets billed at $15&ndash;$50. These aren&rsquo;t mistakes &mdash; they&rsquo;re standard hospital pricing. Here&rsquo;s how it works and what you can do about it.</p>
+<p class="lead">Hospital list prices for drugs can be many times what the drug costs. A bag of IV saline that costs $1 to manufacture can appear on your bill at $100&ndash;$500. A single Tylenol tablet that costs under $0.10 gets billed at $15&ndash;$50. These aren&rsquo;t mistakes &mdash; they&rsquo;re standard hospital pricing. Here&rsquo;s how it works and what you can do about it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -262,7 +263,6 @@ register("hospital-drug-charges", {
     <li><a href="https://www.cms.gov/medicare/medicare-fee-for-service-part-b-drugs/mcrpartbdrugavgsalesprice" target="_blank" rel="noopener">CMS: Part B Drug Average Sales Price Lookup</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://340bopais.hrsa.gov" target="_blank" rel="noopener">HRSA: 340B OPAIS Database (Participating Entities)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios (2022)</a></li>
     <li><a href="https://oig.hhs.gov/oei/reports/OEI-03-19-00240.asp" target="_blank" rel="noopener">HHS OIG: 340B Program Oversight and Drug Acquisition Discounts</a></li>
 </ul>
 """,

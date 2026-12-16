@@ -28,7 +28,7 @@ register("managing-diabetes-costs", {
         },
         {
             "q": "What triggers a prior authorization for a CGM or insulin pump?",
-            "a": "Most commercial insurers and Medicare require prior authorization for CGMs and insulin pumps. Common requirements for CGM prior auth include: a diabetes diagnosis, current insulin use (or documented hypoglycemia history for Medicare), a physician order, and sometimes a 30-day log of blood glucose readings. For insulin pumps, insurers typically require: multiple daily injections for at least 6 months, documented A1C and glucose variability, and a statement from the provider that the patient can manage pump therapy. If your prior auth is denied, appeal with clinical documentation&mdash;approval rates on first appeal exceed 50% for CGMs.",
+            "a": "Most commercial insurers and Medicare require prior authorization for CGMs and insulin pumps. Common requirements for CGM prior auth include: a diabetes diagnosis, current insulin use (or documented hypoglycemia history for Medicare), a physician order, and sometimes a 30-day log of blood glucose readings. For insulin pumps, insurers typically require: multiple daily injections for at least 6 months, documented A1C and glucose variability, and a statement from the provider that the patient can manage pump therapy.",
         },
     ],
     "body": f"""
@@ -232,7 +232,7 @@ register("managing-diabetes-costs", {
     </div>
     <div class="faq-item">
         <h3>What triggers a prior authorization for a CGM or insulin pump?</h3>
-        <p>Most commercial insurers and Medicare require prior authorization for CGMs and insulin pumps. Common requirements for CGM prior auth include a diabetes diagnosis, current insulin use (or documented hypoglycemia history for Medicare), a physician order, and sometimes a 30-day log of blood glucose readings. For insulin pumps, insurers typically require multiple daily injections for at least 6 months, documented A1C and glucose variability, and a statement from the provider that the patient can manage pump therapy. Approval rates on first appeal exceed 50% for CGMs.</p>
+        <p>Most commercial insurers and Medicare require prior authorization for CGMs and insulin pumps. Common requirements for CGM prior auth include a diabetes diagnosis, current insulin use (or documented hypoglycemia history for Medicare), a physician order, and sometimes a 30-day log of blood glucose readings. For insulin pumps, insurers typically require multiple daily injections for at least 6 months, documented A1C and glucose variability, and a statement from the provider that the patient can manage pump therapy.</p>
     </div>
 </div>
 

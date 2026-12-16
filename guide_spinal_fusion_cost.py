@@ -32,10 +32,10 @@ register("spinal-fusion-surgery-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Spinal fusion is one of the most expensive elective surgeries performed in the United States, with total charges ranging from <strong>$50,000 to over $200,000</strong>. Yet Medicare pays only $15,000 to $25,000 for the same procedure&mdash;a gap that exposes the extraordinary markup in hospital spinal surgery billing. Up to 30% of recommended spinal fusions may not meet clinical necessity guidelines. This guide gives you the full cost breakdown, explains what to expect from insurance, and arms you with the specific questions to ask before you consent to surgery.</p>
+<p class="lead">Spinal fusion is one of the most expensive elective surgeries performed in the United States, with total charges ranging from <strong>$50,000 to over $200,000</strong>. Yet Medicare pays only $15,000 to $25,000 for the same procedure&mdash;a gap that exposes the extraordinary markup in hospital spinal surgery billing. This guide gives you the full cost breakdown, explains what to expect from insurance, and arms you with the specific questions to ask before you consent to surgery.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:16px 20px;margin:24px 0;border-radius:4px;">
-    <strong>Quick answer:</strong> A one-level lumbar fusion runs $60,000&ndash;$110,000 in hospital charges. With insurance, your out-of-pocket is typically $5,000&ndash;$10,000 (coinsurance plus deductible), capped by your plan&rsquo;s out-of-pocket maximum. Always get a second opinion&mdash;30% of recommended fusions may not meet clinical guidelines&mdash;and request an itemized implant cost estimate before surgery.
+    <strong>Quick answer:</strong> A one-level lumbar fusion runs $60,000&ndash;$110,000 in hospital charges. With insurance, your out-of-pocket is typically $5,000&ndash;$10,000 (coinsurance plus deductible), capped by your plan&rsquo;s out-of-pocket maximum. Always get a second opinion, and request an itemized implant cost estimate before surgery.
 </div>
 
 <nav class="toc">
@@ -134,11 +134,11 @@ register("spinal-fusion-surgery-cost", {
     <li><strong>Operative plan:</strong> Surgeon&rsquo;s written plan stating the levels to be fused and the approach, enabling the insurer to assign the correct DRG or CPT authorization.</li>
 </ul>
 
-<p>Prior authorization denial is common on first submission if conservative treatment documentation is incomplete. Work with your surgeon&rsquo;s office to compile a comprehensive pre-auth package before submitting. If denied, the peer-to-peer review process (your surgeon speaks directly with the insurer&rsquo;s medical director) overturns approximately 40% of initial denials.</p>
+<p>Prior authorization denial is common on first submission if conservative treatment documentation is incomplete. Work with your surgeon&rsquo;s office to compile a comprehensive pre-auth package before submitting. If denied, the peer-to-peer review process (your surgeon speaks directly with the insurer&rsquo;s medical director) can overturn a denial.</p>
 
 <h2 id="second-opinion">5. When to get a second opinion</h2>
 
-<p>A 2022 study published in Spine found that approximately <strong>30% of recommended lumbar spinal fusions</strong> did not meet evidence-based clinical criteria. Fusion is irreversible; getting a second opinion from a spine specialist at a different institution is one of the most important steps you can take:</p>
+<p>The <a href="https://www.axios.com/2025/10/09/unneeded-back-surgery-medicare" target="_blank" rel="noopener">Lown Institute</a> estimated in 2025 that about 13% of spinal fusions and laminectomies in older adults met its criteria for overuse. Hospital groups dispute its methods. Fusion is irreversible; getting a second opinion from a spine specialist at a different institution is one of the most important steps you can take:</p>
 
 <ul>
     <li>If your primary diagnosis is degenerative disc disease without instability or spondylolisthesis, ask whether fusion is superior to a decompression-only procedure (laminectomy or microdiscectomy), which costs $20,000 to $50,000 less.</li>
@@ -240,7 +240,6 @@ register("spinal-fusion-surgery-cost", {
     <li><a href="https://journals.lww.com/spinejournal/fulltext" target="_blank" rel="noopener">Spine Journal: Clinical Criteria for Lumbar Spinal Fusion</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
     <li><a href="https://oig.hhs.gov/reports-and-publications/workplan/index.asp" target="_blank" rel="noopener">HHS OIG: Spinal Surgery Billing and Implant Overcharges Work Plan</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.00020" target="_blank" rel="noopener">Health Affairs: Variation in Spinal Fusion Rates and Costs</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: National Healthcare Quality and Disparities Report</a></li>
 </ul>
 """,

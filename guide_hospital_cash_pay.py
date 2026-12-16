@@ -204,7 +204,7 @@ register("hospital-cash-pay-self-pay-discount", {
 
 <p>Under the CMS price transparency rule, hospitals must post their discounted cash price, but the rule does not require it to be lower than all negotiated insurance rates. Some hospitals &mdash; particularly those with highly favorable commercial contracts &mdash; have negotiated rates from major insurers that are actually lower than the posted cash price.</p>
 
-<p>According to a 2022 Health Affairs analysis, a meaningful percentage of uninsured patients at certain hospitals pay more than insured patients for the same services, because the hospital does not aggressively discount for self-pay patients. BillKarma flags this on hospital profiles when the posted cash price exceeds the estimated in-network rate range.</p>
+<p>At some hospitals, uninsured patients can pay more than insured patients for the same services, because the hospital does not aggressively discount for self-pay patients. BillKarma flags this on hospital profiles when the posted cash price exceeds the estimated in-network rate range.</p>
 
 <h3>Trap 2: Cash payments don&rsquo;t count toward your deductible</h3>
 
@@ -302,7 +302,6 @@ register("hospital-cash-pay-self-pay-discount", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; Requirements including discounted cash price (2021, updated 2026)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Cash Prices vs. Negotiated Rates (2023)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2021.01420" target="_blank" rel="noopener">Health Affairs: Uninsured Patients and Hospital Pricing &mdash; When Self-Pay Costs More (2022)</a></li>
     <li><a href="https://www.kff.org/health-costs/report/2024-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: Employer Health Benefits Survey &mdash; High-Deductible Health Plan Enrollment Trends (2024)</a></li>
     <li><a href="https://www.hfma.org/topics/hfma-s-patient-friendly-billing-project/self-pay-discount-benchmarks.html" target="_blank" rel="noopener">HFMA: Hospital Charity Care and Self-Pay Discount Benchmarks</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule</a></li>

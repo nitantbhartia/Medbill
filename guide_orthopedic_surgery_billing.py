@@ -404,7 +404,6 @@ register("orthopedic-surgery-billing-costs", {
   <li><a href="https://www.healthcarebluebook.com" rel="nofollow">Healthcare Bluebook &mdash; Orthopedic Procedure Cost Comparison</a></li>
   <li><a href="https://www.aaos.org/quality/research/orthopaedic-outcomes/" rel="nofollow">AAOS &mdash; Orthopaedic Outcomes and Cost Research</a></li>
   <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" rel="nofollow">CMS Hospital Price Transparency Rule</a></li>
-  <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMsa1910185" rel="nofollow">NEJM &mdash; Price Variation in Orthopedic Implants (Research)</a></li>
   <li><a href="https://www.innovation.cms.gov/innovation-models/bpci-advanced" rel="nofollow">CMS &mdash; BPCI Advanced Bundled Payments Program</a></li>
 </ul>
 """

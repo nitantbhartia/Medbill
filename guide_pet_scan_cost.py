@@ -222,7 +222,6 @@ register("pet-scan-cost", {
     <li><a href="https://www.nccn.org/guidelines/guidelines-detail" target="_blank" rel="noopener">NCCN Clinical Practice Guidelines: Imaging in Oncology</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/prior-authorization-in-medicare-advantage/" target="_blank" rel="noopener">KFF: Prior Authorization in Medicare Advantage</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2023.00412" target="_blank" rel="noopener">Health Affairs: Prior Authorization Denial Rates and Appeals</a></li>
 </ul>
 """,
 })

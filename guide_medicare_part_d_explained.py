@@ -147,7 +147,7 @@ register("medicare-part-d-explained", {
 
 <h2 id="extra-help">6. Extra Help (Low Income Subsidy) program</h2>
 
-<p>Extra Help&mdash;also called the Low Income Subsidy (LIS)&mdash;is a federal program that pays most or all of Part D costs for Medicare beneficiaries with limited income and resources. In 2026, approximately 14 million people qualify for Extra Help but only about 11 million are enrolled&mdash;meaning roughly 3 million eligible people are missing out on the benefit.</p>
+<p>Extra Help&mdash;also called the Low Income Subsidy (LIS)&mdash;is a federal program that pays most or all of Part D costs for Medicare beneficiaries with limited income and resources.</p>
 
 <table>
     <thead>
@@ -226,7 +226,6 @@ register("medicare-part-d-explained", {
     <li><a href="https://www.kff.org/medicare/fact-sheet/medicare-part-d-a-first-look-at-medicare-prescription-drug-plans-in-2026/" target="_blank" rel="noopener">KFF: Medicare Part D Plans in 2026</a></li>
     <li><a href="https://www.congress.gov/bill/117th-congress/house-bill/5376" target="_blank" rel="noopener">Inflation Reduction Act of 2022 &mdash; Medicare Drug Pricing Provisions</a></li>
     <li><a href="https://www.ssa.gov/medicare/part-d/extra-help" target="_blank" rel="noopener">Social Security Administration: Extra Help with Medicare Prescription Drug Costs</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2024.00127" target="_blank" rel="noopener">Health Affairs: Impact of the IRA $2,000 Cap on Medicare Beneficiaries</a></li>
 </ul>
 """,
 })

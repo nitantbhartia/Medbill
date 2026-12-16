@@ -32,7 +32,7 @@ register("medical-records-rights", {
         },
     ],
     "body": f"""
-<p class="lead">The HHS Office for Civil Rights has imposed over <strong>$2.3 million in penalties</strong> against providers who failed to give patients their medical records on time&mdash;yet one in four record requests still takes longer than the legal 30-day deadline, and some patients are charged <strong>$200 or more</strong> for records that should cost under $20. HIPAA gives you an unconditional right to your health information. Here is exactly how to exercise it, what you should pay, and what to do when a provider stonewalls.</p>
+<p class="lead">HIPAA gives you an unconditional right to your health information. Here is exactly how to exercise it, what you should pay, and what to do when a provider stonewalls.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

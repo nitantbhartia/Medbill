@@ -6,6 +6,7 @@ register("how-to-read-your-medical-bill", {
     "title": "How to Read Your Medical Bill and Spot Overcharges",
     "meta_description": "Learn how to decode every line on a medical bill. Understand CPT codes, Medicare rates, and how to identify billing errors that could save you hundreds.",
     "published": "2026-02-18",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("how-to-read-your-medical-bill", {
         },
     ],
     "body": f"""
-<p class="lead">Four out of five medical bills contain errors, according to industry estimates. But most patients pay without questioning because the bills are deliberately hard to read. This guide breaks down every section of a medical bill, explains the codes, and shows you exactly how to spot the most common overcharges&mdash;with a real annotated bill example you can compare against your own.</p>
+<p class="lead">Medical bills can contain errors. But most patients pay without questioning because the bills are deliberately hard to read. This guide breaks down every section of a medical bill, explains the codes, and shows you exactly how to spot the most common overcharges&mdash;with a real annotated bill example you can compare against your own.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -146,7 +147,7 @@ register("how-to-read-your-medical-bill", {
 
 <h3>a) Price markup beyond reasonable rates</h3>
 
-<p>Hospitals set their own prices (the &ldquo;chargemaster&rdquo;), which can be 3x to 10x what Medicare pays for the same service. While some markup is expected, charges above 3&ndash;5x Medicare rates are a red flag. A 2022 study in <em>Health Affairs</em> found that the average hospital charges <a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">3.4x their costs</a>.</p>
+<p>Hospitals set their own prices (the &ldquo;chargemaster&rdquo;), which can be 3x to 10x what Medicare pays for the same service. While some markup is expected, charges above 3&ndash;5x Medicare rates are a red flag.</p>
 
 <div class="key-takeaway">
     <strong>Think your bill has errors?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we flag every charge that doesn&rsquo;t match Medicare rates and show you where to push back.
@@ -279,7 +280,6 @@ register("how-to-read-your-medical-bill", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-edits" target="_blank" rel="noopener">CMS National Correct Coding Initiative (NCCI) Edits</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios (2022)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Act &mdash; CMS</a></li>
     <li><a href="https://www.ama-assn.org/practice-management/cpt" target="_blank" rel="noopener">AMA CPT Code Information</a></li>
 </ul>

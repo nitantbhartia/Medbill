@@ -36,7 +36,7 @@ register("genetic-testing-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Genetic testing has become one of the fastest-growing categories in medical billing&mdash;and one of the most confusing. A <strong>2024 study</strong> found that <strong>1 in 4 patients</strong> who received genetic testing were hit with a surprise bill, with the average unexpected charge exceeding <strong>$1,400</strong>. The problem: tests that cost labs $200&ndash;$500 to run are routinely billed at $5,000&ndash;$10,000, insurance pre-authorization rules are opaque, and bills often come from labs patients have never heard of. This guide explains every type of genetic test, what it should cost, and how to fight back when the bill arrives.</p>
+<p class="lead">Genetic testing has become one of the fastest-growing categories in medical billing&mdash;and one of the most confusing. The problem: tests that cost labs $200&ndash;$500 to run are routinely billed at $5,000&ndash;$10,000, insurance pre-authorization rules are opaque, and bills often come from labs patients have never heard of. This guide explains every type of genetic test, what it should cost, and how to fight back when the bill arrives.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

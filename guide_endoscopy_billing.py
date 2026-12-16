@@ -326,7 +326,6 @@ register("endoscopy-billing", {
     <li>American Society for Gastrointestinal Endoscopy (ASGE). <em>Understanding Endoscopy Bills.</em> <a href="https://www.asge.org" target="_blank" rel="noopener">asge.org</a></li>
     <li>Centers for Medicare &amp; Medicaid Services. <em>No Surprises Act: Overview and Patient Protections.</em> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a></li>
     <li>Agency for Healthcare Research and Quality (AHRQ). <em>HCUPnet: Upper Endoscopy Utilization Statistics.</em> <a href="https://hcupnet.ahrq.gov" target="_blank" rel="noopener">hcupnet.ahrq.gov</a></li>
-    <li>Health Affairs. <em>Billing Practices for Endoscopy in Outpatient Settings.</em> <a href="https://www.healthaffairs.org" target="_blank" rel="noopener">healthaffairs.org</a></li>
 </ul>
 """,
 })

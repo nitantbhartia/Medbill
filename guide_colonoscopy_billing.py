@@ -32,7 +32,7 @@ register("colonoscopy-billing", {
         },
     ],
     "body": f"""
-<p class="lead">A preventive colonoscopy can be billed as diagnostic when a polyp is removed. A 2023 federal rule was designed to close this gap, but enforcement remains uneven: a <a href="https://www.kff.org/private-insurance/issue-brief/preventive-services-aca-colonoscopy-cost-sharing/" target="_blank" rel="noopener">2023 KFF analysis</a> found that millions of Americans on grandfathered or self-insured plans are still unprotected. Here\u2019s exactly how the colonoscopy loophole works, who it hits hardest, and what you can do about a bill that shouldn\u2019t have arrived in the first place.</p>
+<p class="lead">A preventive colonoscopy can be billed as diagnostic when a polyp is removed. A 2023 federal rule was designed to close this gap, but some plans, such as grandfathered ones, are exempt. Here\u2019s exactly how the colonoscopy loophole works, who it hits hardest, and what you can do about a bill that shouldn\u2019t have arrived in the first place.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -60,7 +60,7 @@ register("colonoscopy-billing", {
 
 <p>The cruel irony: the patients who did exactly what their doctors recommended (got screened, had polyps caught early) were the ones hit with the largest bills. Patients whose colonoscopies found nothing paid $0. Patients whose colonoscopies found and removed a precancerous polyp owed hundreds of dollars.</p>
 
-<p>This is the colonoscopy loophole. It was not hypothetical or rare. According to a <a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2018.05166" target="_blank" rel="noopener">Health Affairs study</a>, insurer practices around colonoscopy cost-sharing varied dramatically: some plans covered polyp removal with no cost-sharing; others applied full cost-sharing. Patients had no reliable way to know in advance which category their plan fell into.</p>
+<p>This is the colonoscopy loophole. It was not hypothetical or rare. Insurers handled it differently: some plans covered polyp removal with no cost-sharing; others applied full cost-sharing. Patients had no reliable way to know in advance which category their plan fell into.</p>
 
 <h3>Why polyp removal changes the billing code</h3>
 
@@ -175,7 +175,7 @@ register("colonoscopy-billing", {
         <tr>
             <td>Today (2026)</td>
             <td>Rule in effect; grandfathered plan exemption remains</td>
-            <td>Most employer-sponsored plans and marketplace plans must provide zero cost-sharing for polyp removal during preventive screenings. But approximately 15&ndash;17% of covered workers are on grandfathered plans (KFF 2024 Employer Health Benefits Survey) and remain unprotected by this rule.</td>
+            <td>Most employer-sponsored plans and marketplace plans must provide zero cost-sharing for polyp removal during preventive screenings. Workers on grandfathered plans are not protected by this rule.</td>
         </tr>
     </tbody>
 </table>
@@ -375,7 +375,6 @@ register("colonoscopy-billing", {
     <li><a href="https://www.federalregister.gov/documents/2023/04/19/2023-07908/coverage-of-certain-preventive-services-under-the-affordable-care-act" target="_blank" rel="noopener">Federal Register (2023): Coverage of Certain Preventive Services Under the Affordable Care Act &mdash; Final Rule (88 Fed. Reg. 23832)</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/preventive-services-aca-colonoscopy-cost-sharing/" target="_blank" rel="noopener">KFF (2023): Preventive Services Under the ACA &mdash; Colonoscopy Cost-Sharing and the Polyp Loophole</a></li>
     <li><a href="https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=35000" target="_blank" rel="noopener">CMS: Medicare Coverage of Colorectal Cancer Screenings</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2018.05166" target="_blank" rel="noopener">Health Affairs: Variation in Cost-Sharing for Colonoscopy Procedures Across Health Plans (2019)</a></li>
     <li><a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB: Submit a Complaint About Medical Billing</a></li>
     <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Health-Insurance-Market-Reforms/Preventive-Services" target="_blank" rel="noopener">CMS: Preventive Services Coverage Under the ACA &mdash; Plan Requirements and Patient Protections</a></li>
     <li><a href="https://www.kff.org/report-section/ehbs-2024-section-7-employee-cost-sharing/" target="_blank" rel="noopener">KFF: 2024 Employer Health Benefits Survey &mdash; Section 7, Employee Cost-Sharing and Grandfathered Plans</a></li>

@@ -6,6 +6,7 @@ register("medical-bill-negotiation-script", {
     "title": "Medical Bill Negotiation Script: Word-for-Word What to Say",
     "meta_description": "Exact phone scripts for negotiating your medical bill. How to open the call, reference Medicare rates, request charity care, and escalate when the first rep says no.",
     "published": "2026-04-06",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiating Bills",
     "faqs": [
@@ -168,7 +169,6 @@ register("medical-bill-negotiation-script", {
     <li><a href="https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc" target="_blank" rel="noopener">CMS: Medicare Conditions of Participation &mdash; Patient Rights</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/new-requirements-for-501c3-hospitals-under-the-affordable-care-act" target="_blank" rel="noopener">IRS: 501(r) Requirements for Nonprofit Hospitals</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt in the United States &mdash; Survey Findings</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01378" target="_blank" rel="noopener">Health Affairs: Medical Bill Negotiation Outcomes and Patient Advocacy</a></li>
 </ul>
 
 </article>""",

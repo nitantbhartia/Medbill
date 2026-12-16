@@ -32,7 +32,7 @@ register("hysterectomy-costs", {
         },
     ],
     "body": f"""
-<p class="lead">The average hysterectomy costs <strong>$12,000&ndash;$15,000</strong> total, but robotic-assisted procedures can exceed <strong>$35,000</strong>, according to FAIR Health data. Your out-of-pocket cost depends heavily on your insurance plan, the surgical approach used, and whether the procedure is performed inpatient or outpatient. Billing errors are common, particularly wrong CPT codes for the surgical approach and improperly unbundled charges for related procedures like oophorectomy.</p>
+<p class="lead">What a hysterectomy costs varies widely by hospital, and robotic-assisted procedures usually cost more. Your out-of-pocket cost depends heavily on your insurance plan, the surgical approach used, and whether the procedure is performed inpatient or outpatient. Billing errors are common, particularly wrong CPT codes for the surgical approach and improperly unbundled charges for related procedures like oophorectomy.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -190,7 +190,7 @@ register("hysterectomy-costs", {
 
 <h2 id="billing-errors">7. Common billing errors</h2>
 
-<p>Hysterectomy bills have a higher-than-average error rate because the procedure involves multiple CPT codes, often multiple surgeons, and sometimes multiple facilities. Look for these errors:</p>
+<p>Look for these errors:</p>
 
 <ul>
     <li><strong>Wrong CPT code for approach:</strong> An abdominal hysterectomy (CPT 58150) billed when a laparoscopic procedure (CPT 58571) was performed, or vice versa. This can cause a billing difference of $300+ in the professional fee and thousands in the facility fee.</li>
@@ -316,7 +316,6 @@ register("hysterectomy-costs", {
     <li>American College of Obstetricians and Gynecologists (ACOG). <em>Hysterectomy: Patient FAQ.</em> <a href="https://www.acog.org" target="_blank" rel="noopener">acog.org</a></li>
     <li>Agency for Healthcare Research and Quality (AHRQ). <em>HCUPnet: Hysterectomy Statistics.</em> <a href="https://hcupnet.ahrq.gov" target="_blank" rel="noopener">hcupnet.ahrq.gov</a></li>
     <li>Intuitive Surgical. <em>da Vinci System Overview and Published Studies.</em> <a href="https://www.intuitive.com" target="_blank" rel="noopener">intuitive.com</a></li>
-    <li>Health Affairs. <em>Robotic Surgery Cost and Outcomes Comparative Studies.</em> <a href="https://www.healthaffairs.org" target="_blank" rel="noopener">healthaffairs.org</a></li>
 </ul>
 """,
 })

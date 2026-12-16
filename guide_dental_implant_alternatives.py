@@ -96,7 +96,7 @@ register("dental-implant-alternatives", {
     <div class="line-total"><span>Total patient cost</span><span>$2,750</span></div>
 </div>
 
-<p><strong>The hidden downside&mdash;grinding healthy teeth:</strong> Preparing abutment teeth requires removing 60&ndash;70% of their structure. Studies show that 20&ndash;30% of abutment teeth that are healthy before bridge placement develop pulpitis (nerve inflammation) or require root canals within 10 years. When the bridge eventually fails, you may need root canals on both anchor teeth plus a new bridge or implants&mdash;compounding the original cost significantly.</p>
+<p><strong>The hidden downside&mdash;grinding healthy teeth:</strong> Preparing abutment teeth requires removing 60&ndash;70% of their structure. When the bridge eventually fails, you may need root canals on both anchor teeth plus a new bridge or implants&mdash;compounding the original cost significantly.</p>
 
 <h2 id="partial-denture">3. Removable partial dentures: cost &amp; best use cases</h2>
 

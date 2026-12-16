@@ -6,6 +6,7 @@ register("coordination-of-benefits-dual-insurance", {
     "title": "Coordination of Benefits",
     "meta_description": "Coordination of benefits errors cause thousands in surprise bills. Learn how primary vs secondary insurance works, common COB mistakes, and how to fix them.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -35,7 +36,7 @@ register("coordination-of-benefits-dual-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">If you have two health insurance plans&mdash;through a spouse, parent, employer, or Medicare&mdash;you might think you&rsquo;re doubly protected. But coordination of benefits (COB) errors are one of the biggest sources of unexpected medical bills. Claims get denied because the wrong plan was billed first, or neither plan thinks they&rsquo;re primary. A 2024 NAIC report found that <strong>COB-related issues account for nearly 30% of all claim processing delays</strong>. Here&rsquo;s how dual insurance actually works and how to fix it when it goes wrong.</p>
+<p class="lead">If you have two health insurance plans&mdash;through a spouse, parent, employer, or Medicare&mdash;you might think you&rsquo;re doubly protected. But coordination of benefits (COB) errors are one of the biggest sources of unexpected medical bills. Claims get denied because the wrong plan was billed first, or neither plan thinks they&rsquo;re primary. Here&rsquo;s how dual insurance actually works and how to fix it when it goes wrong.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

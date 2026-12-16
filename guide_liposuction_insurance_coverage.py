@@ -185,7 +185,6 @@ register("liposuction-covered-by-insurance", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://lipedema.org/insurance-coverage/" target="_blank" rel="noopener">Lipedema Foundation: Insurance Coverage Resources</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2021.01809" target="_blank" rel="noopener">Health Affairs: Lipedema Recognition and Insurance Coverage Trends</a></li>
     <li><a href="https://www.acog.org/" target="_blank" rel="noopener">American College of Obstetricians and Gynecologists: Lipedema Clinical Guidelines</a></li>
     <li><a href="https://www.plasticsurgery.org/documents/medical-professionals/health-policy/insurance-coverage-criteria/gynecomastia.pdf" target="_blank" rel="noopener">American Society of Plastic Surgeons: Gynecomastia Coverage Criteria</a></li>
 </ul>

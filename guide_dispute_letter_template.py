@@ -6,12 +6,13 @@ register("medical-bill-dispute-letter", {
     "title": "Medical Bill Dispute Letter: Free Templates (2026)",
     "meta_description": "Download free dispute letter templates for overcharges, billing errors, and insurance denials. Step-by-step guide to writing a letter that gets results.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
         {
             "q": "Does writing a medical bill dispute letter actually work?",
-            "a": "Yes. According to the Medical Billing Advocates of America, written disputes result in bill reductions in approximately 67% of cases. Hospitals respond more favorably to written disputes than phone calls because a letter creates a paper trail, cites specific errors, and signals that the patient knows their rights. The key is citing the specific CPT code, the specific error, and a dollar amount — vague complaints rarely succeed.",
+            "a": "Often. In a 2023 national survey, 74% of people who contacted a billing office about a mistake said it was corrected. Hospitals respond more favorably to written disputes than phone calls because a letter creates a paper trail, cites specific errors, and signals that the patient knows their rights. The key is citing the specific CPT code, the specific error, and a dollar amount — vague complaints rarely succeed.",
         },
         {
             "q": "Where do I send a medical bill dispute letter?",
@@ -31,7 +32,7 @@ register("medical-bill-dispute-letter", {
         },
     ],
     "body": f"""
-<p class="lead">A written dispute letter is the single most effective tool for reducing a medical bill. According to the <a href="https://billadvocates.com" target="_blank" rel="noopener">Medical Billing Advocates of America</a>, written disputes reduce bills in approximately <strong>67% of cases</strong>. Phone calls are forgotten; letters create a paper trail that hospitals&rsquo; legal and compliance teams take seriously. Here&rsquo;s exactly what to write, where to send it, and what evidence to include.</p>
+<p class="lead">A written dispute letter is the single most effective tool for reducing a medical bill. In a <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey</a>, 74% of people who contacted a billing office about a mistake said it was corrected. Phone calls are forgotten; letters create a paper trail that hospitals&rsquo; legal and compliance teams take seriously. Here&rsquo;s exactly what to write, where to send it, and what evidence to include.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -226,7 +227,7 @@ Example: &ldquo;Line item: CPT 99284 (Emergency Department Visit, Level 4) bille
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does writing a medical bill dispute letter actually work?</h3>
-        <p>Yes — written disputes succeed in approximately 67% of cases according to the Medical Billing Advocates of America. The key is specificity: cite the CPT code, the error, the dollar amount, and attach supporting evidence. Vague complaints rarely succeed. Use our <a href="/scan">free bill scanner</a> to identify specific errors before writing.</p>
+        <p>In a <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey</a>, 74% of people who contacted a billing office about a mistake said it was corrected. The key is specificity: cite the CPT code, the error, the dollar amount, and attach supporting evidence. Vague complaints rarely succeed. Use our <a href="/scan">free bill scanner</a> to identify specific errors before writing.</p>
     </div>
 
     <div class="faq-item">
@@ -253,7 +254,7 @@ Example: &ldquo;Line item: CPT 99284 (Emergency Department Visit, Level 4) bille
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://billadvocates.com" target="_blank" rel="noopener">Medical Billing Advocates of America: Dispute Success Rates</a></li>
+    <li><a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">USC Schaeffer Center &mdash; It&rsquo;s Worth Challenging That Troubling Medical Bill (2024)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act — Independent Dispute Resolution</a></li>
     <li><a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB: Submit a Complaint About a Medical Bill</a></li>
     <li><a href="https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html" target="_blank" rel="noopener">HHS: HIPAA Right to Access Medical Records</a></li>

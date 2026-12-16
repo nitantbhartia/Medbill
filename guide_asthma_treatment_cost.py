@@ -176,7 +176,7 @@ register("asthma-treatment-cost", {
     <li><strong>Get an asthma action plan.</strong> Work with your provider to create a written asthma action plan that specifies when to increase controller medication, when to use rescue medication, and when to seek emergency care. Patients with written action plans have significantly fewer ER visits.</li>
     <li><strong>Check your formulary before filling prescriptions.</strong> The same drug on Tier 3 at one pharmacy may be Tier 2 at another within your plan&rsquo;s network. Use your insurer&rsquo;s formulary tool to find the lowest-tier equivalent.</li>
     <li><strong>Use GoodRx or Mark Cuban Cost Plus Drugs</strong> for controller medications when generic options are available. Generic montelukast, generic fluticasone, and generic budesonide are available for $10&ndash;$40/month through discount programs.</li>
-    <li><strong>Appeal biologic denials with biomarker documentation.</strong> See the section above. More than half of denied biologic prior auths are overturned on appeal when the right documentation is submitted.</li>
+    <li><strong>Appeal biologic denials with biomarker documentation.</strong> See the section above.</li>
 </ol>
 
 <h2 id="prior-auth-appeals">7. How to appeal a biologic prior auth denial</h2>

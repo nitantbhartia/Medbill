@@ -214,7 +214,6 @@ register("ambulance-bill", {
     <li><a href="https://www.kff.org/health-costs/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation &mdash; Ground Ambulance Provisions</a></li>
     <li><a href="https://www.naemsp.org/" target="_blank" rel="noopener">National Association of EMS Physicians: EMS Billing Standards</a></li>
     <li><a href="https://www.aambulance.org/" target="_blank" rel="noopener">American Ambulance Association: Cost of EMS Services</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.01227" target="_blank" rel="noopener">Health Affairs: Surprise Billing and Air Ambulance Costs</a></li>
 </ul>
 """,
 })

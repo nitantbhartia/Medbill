@@ -28,11 +28,11 @@ register("medical-debt-bankruptcy", {
         },
         {
             "q": "Are there alternatives to bankruptcy for medical debt?",
-            "a": "Yes, and they should be explored first. Hospital charity care (financial assistance programs) can eliminate 100% of your debt if your income qualifies&mdash;70% of patients with large medical debts don&rsquo;t know they may qualify. Medical debt negotiation can reduce balances 40&ndash;60%. Payment plan arrangements stop collection activity. CFPB complaints against aggressive collectors are effective. The 2025 CFPB rule removed most medical debt from credit reports, reducing one of the key reasons patients felt pressured to file bankruptcy for medical debt specifically.",
+            "a": "Yes, and they should be explored first. Hospital charity care (financial assistance programs) can eliminate 100% of your debt if your income qualifies. Medical debt negotiation can reduce balances 40&ndash;60%. Payment plan arrangements stop collection activity. CFPB complaints against aggressive collectors are effective. The 2025 CFPB rule removed most medical debt from credit reports, reducing one of the key reasons patients felt pressured to file bankruptcy for medical debt specifically.",
         },
     ],
     "body": f"""
-<p class="lead">Medical debt is now the number one cause of personal bankruptcy in the United States, accounting for an estimated 60&ndash;66% of all personal bankruptcies filed. Yet <strong>70% of patients with $10,000 or more in medical debt do not know they may qualify for hospital charity care that could eliminate the debt entirely</strong>&mdash;making bankruptcy unnecessary. Before you consider filing, here is exactly what bankruptcy does, what it costs, when it makes sense, and what alternatives exist that you may not have tried.</p>
+<p class="lead">Hospital charity care may reduce or erase a medical debt, which can make bankruptcy unnecessary. Before you consider filing, here is exactly what bankruptcy does, what it costs, when it makes sense, and what alternatives exist that you may not have tried.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -176,7 +176,7 @@ register("medical-debt-bankruptcy", {
     <li><strong>Interest-free payment plans.</strong> Most hospitals are required to offer interest-free payment plans for patients who cannot pay in full. Even small monthly payments ($25&ndash;$50) typically prevent the account from going to collections.</li>
     <li><strong>CFPB complaints against collectors.</strong> If a medical debt has been sold to a collection agency, file a CFPB complaint at consumerfinance.gov/complaint if the collector is using illegal collection tactics. Many collection agencies will resolve disputed accounts rather than face regulatory scrutiny.</li>
     <li><strong>State patient protection programs.</strong> Several states have enacted laws capping medical debt interest, extending charity care eligibility, or creating state-funded medical debt relief programs. Check your state health department&rsquo;s website.</li>
-    <li><strong>Medical billing audit.</strong> <a href="/fight-debt">Upload your bill to BillKarma</a> for a free audit. Billing errors are present in up to 80% of medical bills. A corrected bill can reduce your debt significantly before you make any payment or negotiation attempt.</li>
+    <li><strong>Medical billing audit.</strong> <a href="/fight-debt">Upload your bill to BillKarma</a> for a free audit. A corrected bill can reduce your debt significantly before you make any payment or negotiation attempt.</li>
 </ol>
 
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
@@ -194,7 +194,7 @@ register("medical-debt-bankruptcy", {
 
 <ol>
     <li><strong>Apply for charity care first.</strong> If you have not done this, do it now before anything else. You may qualify and eliminate the debt entirely.</li>
-    <li><strong>Audit your bills for errors.</strong> Up to 80% of medical bills contain errors. A corrected bill may be substantially lower.</li>
+    <li><strong>Audit your bills for errors.</strong> A corrected bill may be substantially lower.</li>
     <li><strong>Negotiate a settlement.</strong> If charity care does not fully cover the debt, try to settle for 25&ndash;40 cents on the dollar before involving a bankruptcy attorney.</li>
     <li><strong>Assess your total debt picture.</strong> Bankruptcy makes the most sense when medical debt is part of a larger debt crisis (credit card debt, personal loans) and you need a comprehensive fresh start. If medical debt is your only problem, targeted solutions are usually better.</li>
     <li><strong>Check the means test.</strong> Use a free online means test calculator to determine if you qualify for Chapter 7 before paying an attorney consultation fee.</li>
@@ -228,7 +228,7 @@ register("medical-debt-bankruptcy", {
 
     <div class="faq-item">
         <h3>Are there alternatives to bankruptcy for medical debt?</h3>
-        <p>Yes. Hospital charity care can eliminate 100% of your debt if your income qualifies&mdash;yet 70% of patients who could qualify never apply. Medical debt negotiation, interest-free payment plans, CFPB complaints, and the 2025 rule removing most medical debt from credit reports all reduce the pressure to file. Try these options before paying an attorney and accepting a 7&ndash;10 year credit impact.</p>
+        <p>Yes. Hospital charity care can eliminate 100% of your debt if your income qualifies. Medical debt negotiation, interest-free payment plans, CFPB complaints, and the 2025 rule removing most medical debt from credit reports all reduce the pressure to file. Try these options before paying an attorney and accepting a 7&ndash;10 year credit impact.</p>
     </div>
 </div>
 

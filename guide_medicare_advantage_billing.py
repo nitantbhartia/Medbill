@@ -12,7 +12,7 @@ register("medicare-advantage-billing-problems", {
     "faqs": [
         {
             "q": "Why does my Medicare Advantage plan require prior authorization when Original Medicare does not?",
-            "a": "Medicare Advantage plans are run by private insurers who use prior authorization as a cost-control tool. Original Medicare rarely requires prior auth because CMS reimburses based on national fee schedules without requiring pre-approval. A 2022 Senate Finance Committee report found that 93% of physicians say prior authorization requirements delay medically necessary care.",
+            "a": "Medicare Advantage plans are run by private insurers who use prior authorization as a cost-control tool. Original Medicare rarely requires prior auth because CMS reimburses based on national fee schedules without requiring pre-approval. In a 2025 American Medical Association survey, 26% of physicians said prior authorization had led to a serious adverse event for a patient.",
         },
         {
             "q": "Can a Medicare Advantage plan deny a claim that Original Medicare would cover?",
@@ -70,9 +70,9 @@ register("medicare-advantage-billing-problems", {
 <p>The scale of the problem is documented:</p>
 <ul>
     <li>A 2022 Senate Finance Committee investigation found that MA plans denied <strong>1 in 7 prior authorization requests</strong> that would have been covered by Original Medicare</li>
-    <li>93% of physicians in an AMA survey reported that prior authorization delays necessary care</li>
-    <li>A 2023 CMS audit of large MA plans found a 13% improper denial rate on prior authorization requests</li>
-    <li>Of MA prior auth denials that were appealed, over 75% were ultimately overturned</li>
+    <li>In a <a href="https://www.ama-assn.org/system/files/prior-authorization-survey.pdf" target="_blank" rel="noopener">2025 AMA survey</a>, 26% of physicians said prior authorization had led to a serious adverse event for a patient</li>
+    <li>Of the prior authorization requests that Medicare Advantage plans denied, 13% met Medicare coverage rules, according to a <a href="https://oig.hhs.gov/reports/all/2022/some-medicare-advantage-organization-denials-of-prior-authorization-requests-raise-concerns-about-beneficiary-access-to-medically-necessary-care/" target="_blank" rel="noopener">2022 HHS Inspector General report</a>.</li>
+    <li>Plans overturned 75% of their own denials that were appealed in 2014 to 2016, according to a <a href="https://oig.hhs.gov/reports/all/2018/medicare-advantage-appeal-outcomes-and-audit-findings-raise-concerns-about-service-and-payment-denials/" target="_blank" rel="noopener">2018 HHS Inspector General report</a></li>
 </ul>
 
 <p>This last statistic is the most important: <strong>most prior auth denials that are appealed are reversed.</strong> Filing an appeal is not futile&mdash;it is the expected path to getting covered care.</p>

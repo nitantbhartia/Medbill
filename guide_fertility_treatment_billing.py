@@ -16,7 +16,7 @@ register("fertility-treatment-billing", {
         },
         {
             "q": "Does insurance cover IVF?",
-            "a": "It depends on your state and employer. Twenty states have fertility insurance mandates, but coverage varies widely. Some mandate only diagnostic testing, not treatment. Some cover IUI but not IVF. Even in mandate states, self-insured employer plans (which cover about 60% of insured workers) are exempt from state mandates. Always call your insurer and ask specifically what fertility treatments are covered under your plan.",
+            "a": "It depends on your state and employer. Twenty states have fertility insurance mandates, but coverage varies widely. Some mandate only diagnostic testing, not treatment. Some cover IUI but not IVF. Even in mandate states, self-insured employer plans (which cover 71% of insured workers, per KFF in 2026) are exempt from state mandates. Always call your insurer and ask specifically what fertility treatments are covered under your plan.",
         },
         {
             "q": "What is a multi-cycle IVF discount?",
@@ -24,7 +24,7 @@ register("fertility-treatment-billing", {
         },
         {
             "q": "Can I appeal an insurance denial for fertility treatment?",
-            "a": "Yes, and you should. First-level appeals succeed about 40-50% of the time for fertility treatment denials. Request the specific denial reason in writing, obtain a letter of medical necessity from your reproductive endocrinologist, and cite your state's fertility mandate if applicable. If the first appeal fails, request an external review by an independent third party, which is your right under the ACA.",
+            "a": "Yes, and you should. Request the specific denial reason in writing, obtain a letter of medical necessity from your reproductive endocrinologist, and cite your state's fertility mandate if applicable. If the first appeal fails, request an external review by an independent third party, which is your right under the ACA.",
         },
         {
             "q": "How can I save money on IVF medications?",
@@ -103,7 +103,7 @@ register("fertility-treatment-billing", {
     </tbody>
 </table>
 
-<p><strong>Critical caveat:</strong> Self-insured employer plans (ERISA plans) are exempt from state mandates. Approximately 60% of workers with employer-sponsored insurance are in self-insured plans. Even in Massachusetts, with the strongest mandate in the country, workers at large self-insured employers may have zero fertility coverage.</p>
+<p><strong>Critical caveat:</strong> Self-insured employer plans (ERISA plans) are exempt from state mandates. About 71% of workers with employer-sponsored insurance are in self-insured plans. Even in Massachusetts, with the strongest mandate in the country, workers at large self-insured employers may have zero fertility coverage.</p>
 
 <p>Check your specific plan documents or call the number on the back of your insurance card and ask: "Does my plan include coverage for in vitro fertilization, and if so, what are the limits?"</p>
 
@@ -229,7 +229,7 @@ register("fertility-treatment-billing", {
 
     <div class="faq-item">
         <h3>Does insurance cover IVF?</h3>
-        <p>Twenty states have fertility mandates, but coverage varies widely. Self-insured employer plans (about 60% of workers) are exempt from state mandates. Call your insurer directly and ask: "Does my plan cover IVF, and what are the limits?" Learn more about insurance basics in our <a href="/guides/how-health-insurance-works/">health insurance guide</a>.</p>
+        <p>Twenty states have fertility mandates, but coverage varies widely. Self-insured employer plans (71% of covered workers) are exempt from state mandates. Call your insurer directly and ask: "Does my plan cover IVF, and what are the limits?" Learn more about insurance basics in our <a href="/guides/how-health-insurance-works/">health insurance guide</a>.</p>
     </div>
 
     <div class="faq-item">
@@ -239,7 +239,7 @@ register("fertility-treatment-billing", {
 
     <div class="faq-item">
         <h3>Can I appeal an insurance denial for fertility treatment?</h3>
-        <p>Yes. First-level appeals succeed 40&ndash;50% of the time. Include your diagnosis, treatment history, letter of medical necessity, and state mandate citation. If denied again, request an external review&mdash;your right under the ACA. See our <a href="/guides/how-to-appeal-a-medical-bill-denial/">appeal guide</a> for step-by-step instructions.</p>
+        <p>Yes. Include your diagnosis, treatment history, letter of medical necessity, and state mandate citation. If denied again, request an external review&mdash;your right under the ACA. See our <a href="/guides/how-to-appeal-a-medical-bill-denial/">appeal guide</a> for step-by-step instructions.</p>
     </div>
 
     <div class="faq-item">

@@ -32,7 +32,7 @@ register("chiropractic-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Americans spend over <strong>$18 billion annually</strong> on chiropractic care, making it the most commonly used form of complementary healthcare in the country. Yet chiropractic billing is riddled with confusion: Medicare covers only one specific service, most insurers cap visits at <strong>20&ndash;30 per year</strong>, and a 2024 OIG audit found that <strong>46% of Medicare chiropractic claims did not meet coverage requirements</strong>. Here is how chiropractic billing works, what your insurance actually covers, and how to avoid paying for services you should not owe.</p>
+<p class="lead">Americans spend over <strong>$18 billion annually</strong> on chiropractic care, making it the most commonly used form of complementary healthcare in the country. Yet chiropractic billing is riddled with confusion: Medicare covers only one specific service, most insurers cap visits at <strong>20&ndash;30 per year</strong>, and a <a href="https://oig.hhs.gov/reports/all/2016/hundreds-of-millions-in-medicare-payments-for-chiropractic-services-did-not-comply-with-medicare-requirements" target="_blank" rel="noopener">2016 HHS Inspector General audit</a> estimated that 82% of Medicare payments for chiropractic care in its review did not meet Medicare requirements. Here is how chiropractic billing works, what your insurance actually covers, and how to avoid paying for services you should not owe.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -113,7 +113,7 @@ register("chiropractic-billing", {
     <li>Medicare pays 80% of the approved amount for the manipulation after the Part B deductible ($283 in 2026, $292 in 2027)</li>
 </ul>
 
-<p>A common and serious billing error occurs when chiropractors bill Medicare for non-covered services using modifier codes that make them appear covered. The HHS Office of Inspector General has repeatedly flagged this practice, finding that <strong>46% of Medicare chiropractic claims in their most recent audit</strong> either did not meet coverage criteria or were for non-covered services.</p>
+<p>A common and serious billing error occurs when chiropractors bill Medicare for non-covered services using modifier codes that make them appear covered. The HHS Inspector General&rsquo;s 2016 audit found that most of the services it sampled were not medically necessary under Medicare rules.</p>
 
 <div class="key-takeaway">
     <strong>Medicare patients:</strong> Before starting chiropractic care, ask the chiropractor to clearly separate covered services (spinal manipulation only) from non-covered services on every bill. Get a written estimate of your out-of-pocket costs for non-covered services before your first visit. Use our <a href="/calculator">cost calculator</a> to verify the Medicare-approved amount for your manipulation code.

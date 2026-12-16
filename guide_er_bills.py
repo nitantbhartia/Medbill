@@ -116,7 +116,7 @@ register("why-emergency-room-bills-are-so-high", {
 
 <h3>a) The chargemaster markup</h3>
 
-<p>Hospitals maintain a &ldquo;chargemaster&rdquo;&mdash;an internal price list with tens of thousands of items. These prices have no connection to what services actually cost. A 2022 <em>Health Affairs</em> study found that the average hospital charges <a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">3.4x their actual costs</a>. ER departments tend to have even higher markups because of the &ldquo;emergency premium.&rdquo;</p>
+<p>Hospitals maintain a &ldquo;chargemaster&rdquo;&mdash;an internal price list with tens of thousands of items. These prices have no connection to what services actually cost. ER departments tend to have even higher markups because of the &ldquo;emergency premium.&rdquo;</p>
 
 <p>Check how your hospital&rsquo;s pricing compares in our <a href="/hospitals/">hospital pricing directory</a>.</p>
 
@@ -126,7 +126,7 @@ register("why-emergency-room-bills-are-so-high", {
 
 <h3>c) ER visit level inflation</h3>
 
-<p>Hospitals assign an ER visit level (1&ndash;5) based on the resources used during your visit. Higher levels = higher bills. A 2023 analysis found that Level 4 and 5 visits now account for over <strong>70% of all ER visits</strong>, up from 50% a decade ago. Patients aren&rsquo;t getting sicker&mdash;coding practices are getting more aggressive.</p>
+<p>Hospitals assign an ER visit level (1&ndash;5) based on the resources used during your visit. Higher levels = higher bills.</p>
 
 <h3>d) Cross-subsidization</h3>
 
@@ -262,7 +262,6 @@ register("why-emergency-room-bills-are-so-high", {
     <li><a href="https://healthcostinstitute.org/" target="_blank" rel="noopener">Health Care Cost Institute: ER Visit Cost Data</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios (2022)</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/legislation/emtala" target="_blank" rel="noopener">CMS: EMTALA (Emergency Medical Treatment and Labor Act)</a></li>
     <li><a href="https://www.acep.org/patient-care/policy-statements/emergency-department-facility-fees" target="_blank" rel="noopener">ACEP: Emergency Department Coding Guidelines</a></li>
 </ul>

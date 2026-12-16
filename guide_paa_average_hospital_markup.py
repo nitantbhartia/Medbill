@@ -4,13 +4,13 @@ GUIDE = {
     "meta_description": "The average US hospital charges 4–5x the Medicare rate. Private equity-owned hospitals average 7–12x. Learn what markup means for your bill and when to dispute.",
     "category": "Billing Basics",
     "published": "2026-04-15",
-    "reviewed_on": "2026-04-15",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "faqs": [
         {"q": "What is the average hospital markup over Medicare?", "a": "The national average hospital chargemaster price is approximately 4.4x the Medicare rate, according to CMS data analysis. This varies significantly by procedure, hospital type, and state. Surgical procedures typically have higher markups (5–10x) than diagnostic tests (2–4x)."},
         {"q": "Which procedures have the highest markups?", "a": "Spinal surgeries, joint replacements, and cardiac procedures tend to have the highest markups — often 8–15x Medicare. Lab tests and basic imaging tend to have lower markups of 2–5x Medicare."},
         {"q": "What markup is considered reasonable?", "a": "Most patient advocates use 3x Medicare as a reasonable ceiling for negotiation. Charges above 3x are worth disputing. Charges above 5x are high priority for dispute. 10x or above may indicate a billing error."},
-        {"q": "Do nonprofit hospitals charge less than for-profit?", "a": "Not necessarily. Multiple studies including a 2023 JAMA analysis found that nonprofit hospitals often charge as much or more than for-profit hospitals. Tax-exempt status does not guarantee fair pricing."},
+        {"q": "Do nonprofit hospitals charge less than for-profit?", "a": "Not necessarily. Tax-exempt status does not guarantee fair pricing."},
     ],
     "body": """<p class="lead">The average US hospital charges approximately 4–5x the Medicare rate on their chargemaster list price. Private equity-owned hospitals average 7–12x. Urban academic medical centers average 5–8x. Rural hospitals average 3–5x.</p>
 

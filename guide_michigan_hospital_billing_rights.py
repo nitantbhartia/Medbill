@@ -28,11 +28,11 @@ register("michigan-hospital-billing-rights", {
         },
         {
             "q": "How do I file an independent review appeal for a denied Michigan insurance claim?",
-            "a": "Under the Michigan Patients' Right to Independent Review Act (MCL 550.1901 et seq.), if your insurer denies a claim for medical necessity, experimental treatment, or similar reasons, you have the right to request an external independent medical review. File a written request with your insurer first (internal appeal). If the internal appeal is denied or not resolved within 30 days, you can request an independent external review through the Michigan Department of Insurance and Financial Services (DIFS). An accredited independent review organization (IRO) will review the denial and issue a binding decision — if they overturn the denial, the insurer must pay the claim. Michigan patients who use this process succeed in overturning denials at a rate of 54%.",
+            "a": "Under the Michigan Patients' Right to Independent Review Act (MCL 550.1901 et seq.), if your insurer denies a claim for medical necessity, experimental treatment, or similar reasons, you have the right to request an external independent medical review. File a written request with your insurer first (internal appeal). If the internal appeal is denied or not resolved within 30 days, you can request an independent external review through the Michigan Department of Insurance and Financial Services (DIFS). An accredited independent review organization (IRO) will review the denial and issue a binding decision — if they overturn the denial, the insurer must pay the claim.",
         },
     ],
     "body": f"""
-<p class="lead">Michigan patients who appeal insurance denials through the state&rsquo;s independent review process succeed at a rate of <strong>54%</strong> &mdash; yet most Michigan patients never file one. Michigan&rsquo;s Patients&rsquo; Bill of Rights, independent review law, and Medicaid expansion give you real tools. Here is how to use them.</p>
+<p class="lead">If your insurer denies a claim, Michigan&rsquo;s independent review process gives you a free, binding second look. Michigan&rsquo;s Patients&rsquo; Bill of Rights, independent review law, and Medicaid expansion give you real tools. Here is how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -87,7 +87,7 @@ register("michigan-hospital-billing-rights", {
     <li><strong>The IRO decision is binding.</strong> If the IRO overturns the insurer&rsquo;s denial, the insurer must cover the claim and cannot appeal the decision. You pay nothing for the external review.</li>
 </ol>
 
-<p>Michigan patients who use the external review process succeed at a <strong>54% rate</strong> &mdash; meaning more than half of externally reviewed denials are overturned in the patient&rsquo;s favor.</p>
+
 
 <table>
     <thead>
@@ -200,7 +200,7 @@ register("michigan-hospital-billing-rights", {
 </table>
 
 <div class="key-takeaway">
-    <strong>Michigan insurance denial for mental health or medical necessity?</strong> The Michigan independent review process (MCL 550.1901) is free, binding on the insurer, and succeeds 54% of the time. <a href="/hospitals/">Check your hospital&rsquo;s billing grade</a> in BillKarma&rsquo;s directory before you appeal &mdash; prior denial rates by health system can strengthen your case.
+    <strong>Michigan insurance denial for mental health or medical necessity?</strong> The Michigan independent review process (MCL 550.1901) is free and binding on the insurer. <a href="/hospitals/">Check your hospital&rsquo;s billing grade</a> in BillKarma&rsquo;s directory before you appeal &mdash; prior denial rates by health system can strengthen your case.
 </div>
 
 <h2 id="case-studies">7. Case studies</h2>
@@ -252,7 +252,7 @@ register("michigan-hospital-billing-rights", {
 
     <div class="faq-item">
         <h3>How do I file an independent review appeal for a denied Michigan insurance claim?</h3>
-        <p>Under MCL 550.1901, first file an internal appeal with your insurer (30-day standard, 72-hour urgent). If denied, request an external independent review from the Michigan Department of Insurance and Financial Services (DIFS) &mdash; filing is free. An accredited Independent Review Organization reviews the case and issues a binding decision. If the IRO overturns the denial, the insurer must pay. Michigan patients succeed in 54% of externally reviewed cases. Bring your physician&rsquo;s letter of medical necessity and all relevant clinical documentation.</p>
+        <p>Under MCL 550.1901, first file an internal appeal with your insurer (30-day standard, 72-hour urgent). If denied, request an external independent review from the Michigan Department of Insurance and Financial Services (DIFS) &mdash; filing is free. An accredited Independent Review Organization reviews the case and issues a binding decision. If the IRO overturns the denial, the insurer must pay. Bring your physician&rsquo;s letter of medical necessity and all relevant clinical documentation.</p>
     </div>
 </div>
 
