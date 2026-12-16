@@ -9,7 +9,7 @@ from fastapi.testclient import TestClient
 import main
 import state_grades as sg
 from debt_limits import STATE_NAMES
-from state_rights import BALANCE_BILLING_LAWS, CHARITY_CARE_LAWS
+from state_rights import BALANCE_BILLING_LAWS, CHARITY_CARE_LAWS, get_map_facts
 
 ROOT = Path(main.__file__).parent
 GRADES = sg.all_grades()
@@ -90,3 +90,10 @@ def test_map_page_publishes_the_method():
             assert f"<strong>{points}:</strong> {test}" in page
     assert "not an official rating or legal advice" in page
     assert sg.CHECKED_ON_TEXT in page and "is not graded yet" in page
+
+
+def test_a_missing_law_is_described_as_not_found():
+    """A zero means we looked and found nothing, never that no law exists."""
+    iowa, alabama = get_map_facts()["IA"], get_map_facts()["AL"]
+    assert "We found no state law" in iowa["surprise"] and sg.CHECKED_ON_TEXT in iowa["surprise"]
+    assert "We found no state law" in alabama["charity"] and sg.CHECKED_ON_TEXT in alabama["charity"]

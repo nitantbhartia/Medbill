@@ -24,7 +24,7 @@ register("michigan-hospital-billing-rights", {
         },
         {
             "q": "Does Michigan require hospitals to provide charity care?",
-            "a": "Michigan has no state law that mandates specific charity care income thresholds, but nonprofit Michigan hospitals must comply with IRS Section 501(r), which requires a written Financial Assistance Policy (FAP), limits on charges for qualifying patients, and a 240-day application window. Major Michigan health systems publish their own thresholds — Henry Ford Health offers financial assistance up to 400% FPL, and Beaumont Health extends assistance up to 300% FPL. Michigan passed its Medicaid expansion law, now the Healthy Michigan Plan, in 2013. It covers adults ages 19 to 64 with income up to 133% FPL.",
+            "a": "Michigan law caps what many uninsured patients pay. Hospitals that take Medicaid must accept 115% of Medicare rates as full payment from uninsured patients with income up to 250% FPL. We did not find a state law that requires free care. Nonprofit Michigan hospitals must comply with IRS Section 501(r), which requires a written Financial Assistance Policy (FAP), limits on charges for qualifying patients, and a 240-day application window. Major Michigan health systems publish their own thresholds — Henry Ford Health offers financial assistance up to 400% FPL, and Beaumont Health extends assistance up to 300% FPL. Michigan passed its Medicaid expansion law, now the Healthy Michigan Plan, in 2013. It covers adults ages 19 to 64 with income up to 133% FPL.",
         },
         {
             "q": "How do I file an independent review appeal for a denied Michigan insurance claim?",
@@ -223,7 +223,7 @@ register("michigan-hospital-billing-rights", {
 
     <div class="faq-item">
         <h3>Does Michigan require hospitals to provide charity care?</h3>
-        <p>Michigan has no state-mandated income threshold law for charity care, but nonprofit Michigan hospitals must comply with IRS Section 501(r) &mdash; requiring a written FAP, charge limits for qualifying patients, and a 240-day application window. Major systems like Henry Ford Health (up to 400% FPL) and Corewell Health (up to 300% FPL) have substantial published programs. Michigan passed its Medicaid expansion law in 2013. The <a href="https://www.michigan.gov/healthymiplan" target="_blank" rel="noopener">Healthy Michigan Plan</a> covers adults ages 19 to 64 up to 133% FPL.</p>
+        <p>Michigan law caps what many uninsured patients pay. Hospitals that take Medicaid must accept <a href="https://www.legislature.mi.gov/documents/mcl/pdf/mcl-400-105d.pdf" target="_blank" rel="noopener">115% of Medicare rates as full payment</a> from uninsured patients with income up to 250% FPL. We did not find a state law that requires free care. Nonprofit Michigan hospitals must comply with IRS Section 501(r) &mdash; requiring a written FAP, charge limits for qualifying patients, and a 240-day application window. Major systems like Henry Ford Health (up to 400% FPL) and Corewell Health (up to 300% FPL) have substantial published programs. Michigan passed its Medicaid expansion law in 2013. The <a href="https://www.michigan.gov/healthymiplan" target="_blank" rel="noopener">Healthy Michigan Plan</a> covers adults ages 19 to 64 up to 133% FPL.</p>
     </div>
 
     <div class="faq-item">

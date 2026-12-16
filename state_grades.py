@@ -7,9 +7,9 @@ so two states with the same facts always get the same grade.
 from __future__ import annotations
 
 from debt_limits import STATE_NAMES, ordinary_bill_years
-from state_rights import NO_MEDICAID_EXPANSION
+from state_rights import LAWS_CHECKED_TEXT, NO_MEDICAID_EXPANSION
 
-CHECKED_ON_TEXT = "December 15, 2026"
+CHECKED_ON_TEXT = LAWS_CHECKED_TEXT
 
 # Each category lists (tier key, points, plain-language test), best tier first.
 MEDICAID_TIERS = [
@@ -20,14 +20,14 @@ SURPRISE_TIERS = [
     ("both", 25, "State law limits what out-of-network providers can bill you for emergency care and for care at in-network facilities."),
     ("one", 15, "State law fully covers only one of those two."),
     ("narrow", 5, "State law covers only ambulance bills, requires a notice or consent, offers a dispute process, or covers only some insurers or the providers they pay."),
-    ("none", 0, "We found no state law that limits provider bills. Federal law still applies."),
+    ("none", 0, "We found no state law that limits provider bills when we checked. Federal law still applies."),
 ]
 CHARITY_TIERS = [
     ("full", 25, "The law requires free care up to at least 200% of the poverty level and discounts up to at least 300%."),
     ("strong", 18, "The law requires one of those two, but not both."),
     ("some", 10, "The law requires some free care, discounts or capped charges, with lower or no stated income levels, or only at some hospitals."),
     ("process", 4, "The law requires only a policy, a notice or screening."),
-    ("none", 0, "We found no state requirement. Federal rules for nonprofit hospitals still apply."),
+    ("none", 0, "We found no state requirement when we checked. Federal rules for nonprofit hospitals still apply."),
 ]
 TIME_TIERS = [
     ("short", 15, "3 years or less to sue over an ordinary hospital bill."),
@@ -55,8 +55,8 @@ CUTOFFS = [("A", 85), ("B", 70), ("C", 55), ("D", 40), ("F", 0)]
 SURPRISE = {
     "both": "CA CO CT DE FL GA IL ME MI MN NH NJ NM NY OH OR TX VA WA",
     "one": "IN MD MO NE NV",
-    "narrow": "AL AR AZ KS LA MA MS MT ND OK TN UT",
-    "none": "AK DC HI IA ID KY NC PA RI SC SD WI WY",
+    "narrow": "AK AL AR AZ DC HI ID KS KY LA MA MS MT NC ND OK PA RI SC SD TN UT WI WY",
+    "none": "IA",
 }
 WAGES = {
     "barred": "DE ME NC NY PA RI SC TX",
@@ -71,35 +71,69 @@ CHARITY_LEVELS = {
     "NJ": (200, 300), "NY": (200, 400), "OK": (0, 300), "OR": (200, 400), "RI": (200, 300), "VT": (250, 400),
     "WA": (200, 300),
 }
-CHARITY_SOME = set("CO CT DE GA MN NV OH TN TX".split())
-CHARITY_PROCESS = set("FL IN MT NC NM VA".split())
+CHARITY_SOME = set("CO CT DE GA IA MI MN NH NV OH SC TN TX WY".split())
+CHARITY_PROCESS = set("FL IN MT NC NE NM PA VA".split())
 
 AMBULANCE_UNCONFIRMED = (
     "Other sites report a state rule on ambulance bills. We could not find it in state law, and it would change the grade."
 )
-NOT_GRADED = {"VT": AMBULANCE_UNCONFIRMED, "WV": AMBULANCE_UNCONFIRMED}
+TAX_CONDITION = (
+    "Nonprofit hospitals must meet aid rules to keep a property tax exemption. Our method does not say how to score "
+    "a rule that applies only to hospitals that want a tax break, and it would change the grade."
+)
+NOT_GRADED = {
+    "ID": TAX_CONDITION,
+    "MO": "An old law says patients at some county hospitals must pay unless they are paupers. It does not clearly say "
+          "that care for them must be free, and the answer would change the grade.",
+    "UT": TAX_CONDITION,
+    "VT": AMBULANCE_UNCONFIRMED,
+    "WV": AMBULANCE_UNCONFIRMED,
+}
 
 # How the tiers were read where a state's facts did not fit neatly. Shown on the map page.
 JUDGMENT_CALLS = [
     "Rules that only limit what an insurer charges or pays, and not what a provider bills, score 0 for surprise billing.",
     "Maryland gets 15 for surprise billing. HMO members are fully covered, but PPO members only in part.",
     "Hospital aid counts only if the law requires it. North Carolina's larger aid program is voluntary, so it does not count.",
+    "Aid rules written into law for hospitals in a state program count, as in Georgia, Michigan, Ohio and Pennsylvania.",
+    "State rules that stop only in-network providers from billing you extra get 5 for surprise billing. Many of them cover only HMO members.",
+    "Alaska gets 5 for surprise billing because an estimate must say if a provider is out of network. You have to ask for the estimate.",
     "Where the time limit depends on the bill, we use the one for a hospital bill with no signed contract. "
     "If that is still unclear, we use the longer one.",
     "Yearly caps on wage garnishment in Iowa, and New Hampshire's rule that only wages already earned can be taken, count as a lower cap.",
 ]
 
 EXTRA_SOURCES = [
+    ("Alaska: estimates and network status (18.23.400)", "https://www.akleg.gov/basis/statutes.asp#18.23.400"),
     ("Connecticut: hospital charges for uninsured patients (19a-673)", "https://www.cga.ct.gov/current/pub/chap_368z.htm"),
-    ("D.C.: emergency care coverage (31-2802)", "https://code.dccouncil.gov/us/dc/council/code/sections/31-2802"),
+    ("D.C.: HMO providers (31-3412)", "https://code.dccouncil.gov/us/dc/council/code/sections/31-3412"),
+    ("D.C.: hospital financial assistance (44-425)", "https://code.dccouncil.gov/us/dc/council/code/sections/44-425"),
+    ("Hawaii: in-network providers (431:26-104)", "https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0431/HRS_0431-0026-0104.htm"),
+    ("Idaho: in-network providers (41-3915)", "https://legislature.idaho.gov/statutesrules/idstat/Title41/T41CH39/SECT41-3915/"),
+    ("Idaho: hospital property tax exemption (63-602D)", "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH6/SECT63-602D/"),
+    ("Iowa: free care at county hospitals (347.16)", "https://www.legis.iowa.gov/docs/code/347.16.pdf"),
     ("Kansas: provider charges for service corporation members (40-2,117)", "https://ksrevisor.gov/statutes/chapters/ch40/040_002_0117.html"),
-    ("Kentucky: emergency care coverage (304.17A-580)", "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=49557"),
+    ("Kentucky: in-network providers (304.17A-527)", "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17432"),
+    ("Michigan: hospital charges for uninsured patients (400.105d)", "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-400-105d.pdf"),
     ("Minnesota: hospital charges for uninsured patients (144.589)", "https://www.revisor.mn.gov/statutes/cite/144.589"),
-    ("North Carolina: emergency care coverage (58-3-190)", "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_58/GS_58-3-190.pdf"),
+    ("Missouri: county hospital patients (205.270)", "https://revisor.mo.gov/main/OneSection.aspx?section=205.270"),
+    ("Nebraska: county hospital boards (23-3505)", "https://nebraskalegislature.gov/laws/statutes.php?statute=23-3505"),
+    ("New Hampshire: hospital rates for self-pay patients (151:12-b)", "https://gc.nh.gov/rsa/html/XI/151/151-12-b.htm"),
+    ("North Carolina: HMO providers (58-67-115)", "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_58/GS_58-67-115.pdf"),
+    ("North Dakota: HMO providers (26.1-18.1)", "https://ndlegis.gov/cencode/t26-1c18-1.pdf"),
     ("Oklahoma: out-of-network ambulances (36-6050.3)", "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os36.pdf"),
-    ("Pennsylvania: emergency services (section 2116)", "https://www.palegis.us/WU01/LI/LI/US/PDF/1921/0/0284..PDF"),
+    ("Pennsylvania: ambulance billing (section 635.7)", "https://www.palegis.us/WU01/LI/LI/US/PDF/1921/0/0284..PDF"),
+    ("Pennsylvania: charity care plans, Department of Human Services", "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/documents/forms-and-pubs-omap/c_268692.pdf"),
+    ("Rhode Island: HMO members (27-41-26)", "https://webserver.rilegislature.gov/Statutes/TITLE27/27-41/27-41-26.htm"),
+    ("South Carolina: HMO providers (38-33-130)", "https://www.scstatehouse.gov/code/t38c033.php"),
+    ("South Carolina: Medically Indigent Assistance Program (44-6-150)", "https://www.scstatehouse.gov/code/t44c006.php"),
+    ("South Dakota: in-network providers (58-17F-11)", "https://sdlegislature.gov/Statutes/58-17F-11"),
     ("Texas: surprise bills, Department of Insurance", "https://www.tdi.texas.gov/tips/texas-protects-consumers-from-surprise-medical-bills.html"),
     ("Utah: ground ambulance rates and billing (HB 301, 2025)", "https://le.utah.gov/Session/2025/bills/enrolled/HB0301.pdf"),
+    ("Utah: hospital property tax exemption (59-2-1101)", "https://le.utah.gov/xcode/Title59/Chapter2/59-2-S1101.html"),
+    ("Wisconsin: HMO members (609.91)", "https://docs.legis.wisconsin.gov/statutes/statutes/609.pdf"),
+    ("Wyoming: HMO providers (title 26)", "https://wyoleg.gov/statutes/compress/title26.pdf"),
+    ("Wyoming: free care at county hospitals (18-8-106)", "https://wyoleg.gov/statutes/compress/title18.pdf"),
 ]
 
 
