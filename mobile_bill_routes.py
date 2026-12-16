@@ -22,10 +22,10 @@ import scanner
 from access_control import grant_bill_access
 from analyzer import infer_bill_type
 from api import ALLOWED_MIME_TYPES, VALID_OUTCOMES, _check_rate_limit, _request_client_key
-from compliance import log_audit
+from compliance import delete_bill_data, log_audit
 from db import get_db
 from dispute_workflow import build_dispute_letter, build_phone_script, split_script_sections
-from mobile_routes import delete_bill_everywhere, ok
+from mobile_routes import ok
 
 router = APIRouter(prefix="/api/m")
 
@@ -159,7 +159,7 @@ async def phone_script(bill_id: int, device_id: str = Depends(mobile_auth.device
 @router.delete("/bills/{bill_id}")
 async def delete_bill(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
     mobile_auth.require_device_bill_access(device_id, bill_id)
-    delete_bill_everywhere(bill_id)
+    delete_bill_data(bill_id)
     log_audit(action="mobile_delete_bill", resource_type="bill", resource_id=str(bill_id))
     return ok({"deleted": True})
 
