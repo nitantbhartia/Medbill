@@ -154,6 +154,7 @@ def create_mail_checkout(order_id: str) -> dict:
     return _stripe_post("checkout/sessions", {
         "mode": "payment",
         "payment_method_types[0]": "card",
+        "wallet_options[link][display]": "never",  # Link adds bank transfers and Klarna to a cards-only page
         "line_items[0][price_data][currency]": "usd",
         "line_items[0][price_data][unit_amount]": str(config.MAIL_LETTER_PRICE_CENTS),
         "line_items[0][price_data][product_data][name]": "Certified letter",

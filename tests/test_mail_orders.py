@@ -472,3 +472,12 @@ def test_mail_return_only_opens_the_app():
 
 def test_us_day_shows_an_evening_in_california_as_the_same_day():
     assert dispute_timeline.us_day("2026-12-16 03:00:00").isoformat() == "2026-12-15"
+
+
+def test_letter_checkout_takes_cards_only(monkeypatch):
+    """Stripe's Link button adds bank transfers and Klarna even when only cards are asked for, so it is off."""
+    sent = {}
+    monkeypatch.setattr(payment, "_stripe_post", lambda path, params: sent.update(params))
+    payment.create_mail_checkout("order-1")
+    assert (sent["payment_method_types[0]"], sent["wallet_options[link][display]"]) == ("card", "never")
+    assert "payment_method_types[1]" not in sent
