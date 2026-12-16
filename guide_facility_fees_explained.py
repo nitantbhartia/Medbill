@@ -290,9 +290,8 @@ register("hospital-facility-fees-explained", {
 <ul class="sources-list">
     <li><a href="https://www.medpac.gov/document/march-2023-report-to-the-congress-medicare-payment-policy/" target="_blank" rel="noopener">MedPAC &mdash; March 2023 Report to Congress: Medicare Payment Policy (Chapter on Hospital Outpatient Payment)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS &mdash; Hospital Outpatient Prospective Payment System (OPPS) Overview and Rate Tables</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/understanding-facility-fees-in-health-care/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Understanding Facility Fees in Health Care</a></li>
+    <li><a href="https://www.kff.org/medicare/five-things-to-know-about-medicare-site-neutral-payment-reforms/" target="_blank" rel="noopener">KFF: Five Things to Know About Medicare Site-Neutral Payment Reforms</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Good Faith Estimate and Patient-Provider Dispute Resolution</a></li>
-    <li><a href="https://www.physicianadvocacyinstitute.org/PAI-Research/Physician-Employment-Trends" target="_blank" rel="noopener">Physicians Advocacy Institute &mdash; Physician Employment Trends and Hospital Consolidation Data</a></li>
 </ul>
 """,
 })

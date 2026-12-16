@@ -269,9 +269,8 @@ register("medigap-medicare-supplement", {
     <li><a href="https://www.cms.gov/medicare/health-plans/medigap" target="_blank" rel="noopener">CMS: Medigap (Medicare Supplement Insurance) Regulations</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/medigap-enrollment-and-consumer-protections-vary-across-states/" target="_blank" rel="noopener">KFF: Medigap Enrollment and Consumer Protections by State</a></li>
     <li><a href="https://www.medicare.gov/publications/02110-choosing-a-medigap-policy.pdf" target="_blank" rel="noopener">CMS: Choosing a Medigap Policy &mdash; A Guide to Health Insurance for People with Medicare (2026)</a></li>
-    <li><a href="https://www.cms.gov/medicare/medicare-beneficiary-resources/medicare-costs" target="_blank" rel="noopener">CMS: Medicare Costs 2026 &mdash; Premiums, Deductibles, and Coinsurance</a></li>
-    <li><a href="https://www.ahip.org/resources/insurance-research" target="_blank" rel="noopener">AHIP: Health Insurance Research and Medigap Enrollment Data</a></li>
-    <li><a href="https://www.naic.org/consumer_medigap.htm" target="_blank" rel="noopener">NAIC: Medigap Consumer Resources and State Comparison</a></li>
+    <li><a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">Medicare.gov: Medicare Costs</a></li>
+    <li><a href="https://www.medicare.gov/health-drug-plans/medigap" target="_blank" rel="noopener">Medicare.gov: Medicare Supplement Insurance (Medigap)</a></li>
 </ul>
 """,
 })

@@ -75,9 +75,10 @@ Still open:
 - Marketplace deadlines in `going-uninsured-2027-hospital-bills`, `missed-open-enrollment-health-insurance-options`, `year-end-medical-bill-checklist`, `how-to-get-health-insurance`, `new-insurance-january-hospital-billed-old-plan`, `open-enrollment-health-insurance`, `how-to-choose-health-insurance`: change only when HealthCare.gov posts the extension.
 - Done the same day: statistics credited to BillKarma's own data were removed from about 215 guides. The live site had 19 scanned bills, 0 recorded dispute outcomes and 141 graded hospitals, so none could be reproduced. `tests/test_guide_claims.py` blocks new ones and `href="#"` links.
 - Done the same day: statistics credited to other organizations were checked; each now matches a page we opened and links to it, or was removed. Nearly all Health Affairs article links were false (the DOI did not exist or was another article) and were removed. The test blocks them.
-- 371 other source links return 404 across 244 guides (before the journal links were removed): `seo/dead-source-links-2026-12-15.md`. Replace or remove each, and check the claim it supports.
-- About 12 guides say the CFPB's 2025 rule removed medical debt from credit reports. A court vacated that rule on July 11, 2025.
-- Part D out-of-pocket cap is shown as $2,000 for 2026 in `medicare_part_d_explained`, `medicare_part_d_formulary`, `drug_formulary_tiers`, `medicare_vs_medicaid`: confirm the 2026 figure on Medicare.gov.
-- `aca_marketplace_subsidies` presents the expired enhanced subsidies as current.
+- Done the same day: dead source links were replaced with a page we opened, or removed. A second pass in a real browser found more dead or wrong-topic links on sites that block scripts (CFPB, DOL, HHS, Medicaid.gov, GAO, PubMed Central and others). Sites that show a bot check (nolo.com, difi.az.gov) could not be checked.
+- Not checked: whether the state laws named in each state billing guide exist and say what the guide says. Every one of five looked up was wrong (Alabama 22-21-8, Arkansas 20-9-1501, Nevada SB 375, Maryland HB 1122, Colorado SB22-189); those are corrected. Check the rest.
+- Done the same day: guides now say the CFPB's 2025 medical debt rule was vacated on July 11, 2025.
+- Done the same day: Part D cap is $2,100 for 2026 and $2,400 for 2027.
+- Done the same day: ACA subsidy guides use the 2026 rules (no credit above 400% of the poverty level).
 - HIPAA 30-day records guides: the limit is due to drop to 15 calendar days by July 19, 2027.
 - January 2027: switch 2026 Medicare amounts to 2027.

@@ -344,10 +344,9 @@ Sincerely,
 <ul class="sources-list">
     <li><a href="https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4" target="_blank" rel="noopener">IRS &mdash; Section 501(r)(4): Financial Assistance Policy Requirements for Nonprofit Hospitals</a></li>
     <li><a href="https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/AcuteInpatientPPS" target="_blank" rel="noopener">CMS &mdash; Hospital Inpatient Prospective Payment System and Federal Poverty Level Guidelines</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/medical-debt-in-the-united-states/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Medical Debt in the United States (2024 Data Brief)</a></li>
-    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-medical-debt-and-what-should-i-do-if-i-have-it-en-2128/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Medical Debt: Rights and Options for Consumers</a></li>
+    <li><a href="https://www.kff.org/health-costs/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt in the U.S.</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE &mdash; 2026 Federal Poverty Level Guidelines</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/issue-briefs/2023/hospital-charity-care-financial-assistance" target="_blank" rel="noopener">Commonwealth Fund &mdash; Hospital Charity Care: How Financial Assistance Programs Work in Practice</a></li>
 </ul>
 """,
 })

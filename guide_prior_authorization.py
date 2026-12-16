@@ -274,11 +274,10 @@ register("prior-authorization", {
 
 <ul class="sources-list">
     <li><a href="https://oig.hhs.gov/oei/reports/OEI-09-18-00260.asp" target="_blank" rel="noopener">HHS OIG: Medicare Advantage Prior Authorization Denials (2022)</a></li>
-    <li><a href="https://www.ama-assn.org/practice-management/prior-authorization/prior-authorization-and-the-physician" target="_blank" rel="noopener">AMA: 2022 Prior Authorization Physician Survey</a></li>
+    <li><a href="https://www.ama-assn.org/practice-management/prior-authorization" target="_blank" rel="noopener">AMA: Prior Authorization</a></li>
     <li><a href="https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f" target="_blank" rel="noopener">CMS: Interoperability and Prior Authorization Final Rule (2024)</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/prior-authorization-in-medicare-advantage/" target="_blank" rel="noopener">KFF: Prior Authorization in Medicare Advantage (2023)</a></li>
+    <li><a href="https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/" target="_blank" rel="noopener">KFF: Medicare Advantage Prior Authorization Determinations in 2024</a></li>
     <li><a href="https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/bp102c04.pdf" target="_blank" rel="noopener">CMS: Medicare Managed Care Manual — Appeals and Grievances</a></li>
-    <li><a href="https://www.ncsl.org/health/prior-authorization-state-laws" target="_blank" rel="noopener">NCSL: State Prior Authorization Laws (2025)</a></li>
 </ul>
 """,
 })

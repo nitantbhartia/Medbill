@@ -20,7 +20,7 @@ register("how-to-dispute-medicare-bill", {
         },
         {
             "q": "What is a QIO and when should I contact one?",
-            "a": "A Quality Improvement Organization (QIO) is a CMS-contracted group that handles fast-track appeals for Medicare patients who are being discharged too soon, and for some who were admitted and then switched to observation. Contact your QIO before you leave the hospital if you disagree with a discharge decision. You can find your state QIO at qioprogram.org.",
+            "a": "A Quality Improvement Organization (QIO) is a CMS-contracted group that handles fast-track appeals for Medicare patients who are being discharged too soon, and for some who were admitted and then switched to observation. Contact your QIO before you leave the hospital if you disagree with a discharge decision. You can find your state QIO at medicare.gov.",
         },
         {
             "q": "Can I dispute a Medicare bill if my doctor agrees it was wrong?",
@@ -132,7 +132,7 @@ register("how-to-dispute-medicare-bill", {
 
 <p>For billing disputes, the QIO's most important role is the fast-track discharge appeal described above. But QIOs also handle written complaints about quality of care, and premature discharge. If you were admitted as an inpatient and then switched to observation, you may be able to <a href="/guides/hospital-changed-inpatient-to-observation-appeal/">file a fast appeal</a>. That appeal does not cover stays that were observation the whole time.</p>
 
-<p>To find your state's QIO, visit <strong>qioprogram.org</strong> or call 1-800-MEDICARE. Have your Medicare number, hospital name, and discharge date ready.</p>
+<p>To find your state's QIO, call 1-800-MEDICARE. Have your Medicare number, hospital name, and discharge date ready.</p>
 
 <h2 id="deadlines">Key Deadlines at a Glance</h2>
 
@@ -175,9 +175,8 @@ register("how-to-dispute-medicare-bill", {
 <p>TTY users can call 1-877-486-2048. Spanish-language support is available at the same number.</p>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicare.gov/claims-appeals/file-an-appeal" target="_blank" rel="noopener">Medicare.gov &mdash; How to File an Appeal</a></li>
-    <li><a href="https://www.cms.gov/medicare/appeals-and-grievances" target="_blank" rel="noopener">CMS &mdash; Medicare Appeals and Grievances</a></li>
-    <li><a href="https://qioprogram.org" target="_blank" rel="noopener">QIO Program &mdash; Find Your State QIO</a></li>
+    <li><a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals" target="_blank" rel="noopener">Medicare.gov: Filing an Appeal</a></li>
+    <li><a href="https://www.cms.gov/medicare/quality/quality-improvement-organizations/family-centered-care" target="_blank" rel="noopener">CMS: Beneficiary and Family Centered Care QIOs (discharge and quality appeals)</a></li>
     <li><a href="https://www.hhs.gov/about/agencies/omha" target="_blank" rel="noopener">HHS Office of Medicare Hearings and Appeals (OMHA)</a></li>
 </ul>
 </article>""",

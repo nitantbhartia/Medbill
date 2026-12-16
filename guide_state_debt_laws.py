@@ -82,7 +82,7 @@ _STATE_DATA = [
     ("Maryland", "MD", 3, "Md. Code, Cts. & Jud. Proc. § 5-101",
      "25% of disposable earnings or amount over 30x federal min wage",
      "Maryland Medical Debt Protection Act (2021) requires hospitals to provide financial assistance and prohibits aggressive collection practices.",
-     "Medical debt cannot be reported to credit bureaus if under $500 (MD law mirrors federal CFPB rule)."),
+     "Medical debt cannot be reported to credit bureaus if under $500."),
     ("Wisconsin", "WI", 6, "Wis. Stat. § 893.43",
      "20% of disposable earnings",
      "Wisconsin has consumer-friendly debt collection rules and a 6-year SOL. HealthCheck/BadgerCare programs provide additional coverage for low-income residents.",
@@ -122,7 +122,7 @@ def _build_guide(state: str, abbr: str, sol_years: int, sol_citation: str,
         ),
         "category": "State Guides",
         "published": "2026-04-15",
-        "reviewed_on": "2026-04-15",
+        "reviewed_on": "2026-12-15",
         "author": "BillKarma Team",
         "faqs": [
             {

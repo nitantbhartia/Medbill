@@ -303,8 +303,7 @@ register("hospital-cash-pay-self-pay-discount", {
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule &mdash; Requirements including discounted cash price (2021, updated 2026)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Cash Prices vs. Negotiated Rates (2023)</a></li>
     <li><a href="https://www.kff.org/health-costs/report/2024-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: Employer Health Benefits Survey &mdash; High-Deductible Health Plan Enrollment Trends (2024)</a></li>
-    <li><a href="https://www.hfma.org/topics/hfma-s-patient-friendly-billing-project/self-pay-discount-benchmarks.html" target="_blank" rel="noopener">HFMA: Hospital Charity Care and Self-Pay Discount Benchmarks</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

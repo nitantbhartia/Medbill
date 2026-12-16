@@ -361,10 +361,10 @@ register("hospital-financial-assistance-charity-care", {
 <ul class="sources-list">
     <li><a href="https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4" target="_blank" rel="noopener">IRS Section 501(r)(4): Financial Assistance Policy Requirements for Charitable Hospitals</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/charitable-hospitals-financial-assistance-and-community-benefits/" target="_blank" rel="noopener">KFF: Charitable Hospital Financial Assistance and Community Benefits</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">ASPE/HHS Federal Poverty Level Guidelines (2026)</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Credit Reporting Changes</a></li>
-    <li><a href="https://oag.ca.gov/consumers/general/hospital-fair-pricing" target="_blank" rel="noopener">California Attorney General: Hospital Fair Pricing Policies (example of state enforcement)</a></li>
+    <li><a href="https://www.kff.org/health-costs/key-facts-about-hospitals/" target="_blank" rel="noopener">KFF: Key Facts About Hospitals</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
+    <li><a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">California HCAI: Hospital Fair Billing Program</a></li>
 </ul>
 """,
 })

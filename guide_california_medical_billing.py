@@ -85,7 +85,7 @@ register("california-medical-billing-laws", {
     </tbody>
 </table>
 
-<p><em>Note: FPL figures are updated annually each February. The numbers above reflect 2026 HHS guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
+<p><em>Note: FPL figures are updated annually each February. The numbers above reflect 2026 HHS guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
 
 <p>Use our calculator to see how your specific charges compare to Medicare rates &mdash; this gives you the strongest possible basis for your charity care application and any dispute:</p>
 
@@ -229,7 +229,7 @@ register("california-medical-billing-laws", {
 <ul>
     <li><strong>Insurance billing dispute:</strong> File with the <a href="https://www.dmhc.ca.gov/FileAComplaint.aspx" target="_blank" rel="noopener">California DMHC</a></li>
     <li><strong>Balance billing violation:</strong> File with the DMHC or the <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> (1-800-985-3059)</li>
-    <li><strong>Charity care denial:</strong> Contact the <a href="https://www.dhcs.ca.gov/provgovpart/Pages/Financial_Assistance.aspx" target="_blank" rel="noopener">California DHCS</a> or the state Attorney General</li>
+    <li><strong>Charity care denial:</strong> Contact the <a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">California DHCS</a> or the state Attorney General</li>
 </ul>
 
 <div class="key-takeaway">
@@ -284,7 +284,7 @@ register("california-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>How do I file a complaint about a California hospital billing error?</h3>
-        <p>For insurance-related billing disputes (balance billing, claims denials, insurer underpayments), file with the <a href="https://www.dmhc.ca.gov/FileAComplaint.aspx" target="_blank" rel="noopener">California DMHC</a>. For AB 1020 charity care complaints, contact the <a href="https://www.dhcs.ca.gov/provgovpart/Pages/Financial_Assistance.aspx" target="_blank" rel="noopener">California DHCS</a> or the state Attorney General. For No Surprises Act violations, file with both the DMHC and the CMS Help Desk at 1-800-985-3059.</p>
+        <p>For insurance-related billing disputes (balance billing, claims denials, insurer underpayments), file with the <a href="https://www.dmhc.ca.gov/FileAComplaint.aspx" target="_blank" rel="noopener">California DMHC</a>. For AB 1020 charity care complaints, contact the <a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">California DHCS</a> or the state Attorney General. For No Surprises Act violations, file with both the DMHC and the CMS Help Desk at 1-800-985-3059.</p>
     </div>
 
     <div class="faq-item">
@@ -298,8 +298,8 @@ register("california-medical-billing-laws", {
 <ul class="sources-list">
     <li><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1020" target="_blank" rel="noopener">California AB 1020 (2023): Hospital Charity Care Requirements</a></li>
     <li><a href="https://www.dmhc.ca.gov/FileAComplaint.aspx" target="_blank" rel="noopener">California Department of Managed Health Care: File a Complaint</a></li>
-    <li><a href="https://www.dhcs.ca.gov/provgovpart/Pages/Financial_Assistance.aspx" target="_blank" rel="noopener">California DHCS: Hospital Financial Assistance Programs</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
+    <li><a href="https://hcai.ca.gov/affordability/hospital-fair-billing-program/" target="_blank" rel="noopener">California HCAI: Hospital Fair Billing Program</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
 </ul>
 """,

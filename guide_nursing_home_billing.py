@@ -215,10 +215,10 @@ register("nursing-home-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/SNFPPS/PDPM" target="_blank" rel="noopener">CMS: Patient-Driven Payment Model (PDPM) for SNFs</a></li>
-    <li><a href="https://oig.hhs.gov/oei/reports/oei-02-18-00530.asp" target="_blank" rel="noopener">HHS OIG: Vulnerabilities in SNF Billing Under PDPM</a></li>
-    <li><a href="https://www.medicare.gov/publications/10153-medicare-skilled-nursing-facility-care.pdf" target="_blank" rel="noopener">Medicare: Skilled Nursing Facility Care (CMS Publication 10153)</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
+    <li><a href="https://www.medicare.gov/coverage/skilled-nursing-facility-care" target="_blank" rel="noopener">Medicare.gov: Skilled Nursing Facility Care</a></li>
     <li><a href="https://www.genworth.com/aging-and-you/finances/cost-of-care.html" target="_blank" rel="noopener">Genworth: 2025 Cost of Care Survey</a></li>
-    <li><a href="https://www.kff.org/medicare/fact-sheet/medicare-and-medicaid-nursing-home-coverage/" target="_blank" rel="noopener">KFF: Medicare and Medicaid Nursing Home Coverage</a></li>
+    <li><a href="https://www.kff.org/medicaid/5-questions-and-answers-about-medicaid-enrollees-who-use-long-term-care-ltc/" target="_blank" rel="noopener">KFF: Medicaid Enrollees Who Use Long-Term Care</a></li>
     <li><a href="https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care" target="_blank" rel="noopener">Medicare.gov: Skilled Nursing Facility Coverage Rules</a></li>
 </ul>
 """,

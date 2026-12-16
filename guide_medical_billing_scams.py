@@ -260,7 +260,7 @@ register("medical-billing-scams", {
     <li><strong>Keep a log of every medical visit.</strong> A simple note in your phone&mdash;date, provider, reason for visit&mdash;gives you a reference to check bills against.</li>
     <li><strong>Never give insurance information over the phone</strong> unless you initiated the call to a number you trust.</li>
     <li><strong>Shred medical paperwork</strong> before discarding. EOBs, bills, and insurance cards all contain information scammers can use.</li>
-    <li><strong>Monitor your credit reports.</strong> Check <a href="https://www.annualcreditreport.com/" target="_blank" rel="noopener noreferrer">AnnualCreditReport.com</a> at least annually. Medical debts over $500 can still appear on credit reports after the 2023 CFPB rule changes.</li>
+    <li><strong>Monitor your credit reports.</strong> Check <a href="https://www.annualcreditreport.com/" target="_blank" rel="noopener noreferrer">AnnualCreditReport.com</a> at least annually. Medical debts over $500 can still appear on credit reports once they are a year old.</li>
     <li><strong>Use your insurance portal.</strong> Most insurers let you see claims in real-time. Check it monthly to catch unauthorized use of your benefits early.</li>
     <li><strong>Request an annual summary</strong> from your primary care provider listing all visits and referrals. Compare it against your insurance claims to spot discrepancies.</li>
 </ul>
@@ -301,11 +301,10 @@ register("medical-billing-scams", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ftc.gov/reports/consumer-sentinel-network" target="_blank" rel="noopener noreferrer">FTC Consumer Sentinel Network Data Book (2025)</a></li>
     <li><a href="https://www.fbi.gov/investigate/white-collar-crime/health-care-fraud" target="_blank" rel="noopener noreferrer">FBI: Health Care Fraud Overview and Statistics</a></li>
     <li><a href="https://www.hhs.gov/hipaa/for-professionals/breach-notification/breach-reporting/index.html" target="_blank" rel="noopener noreferrer">HHS Breach Portal: Healthcare Data Breach Reports</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-kicks-off-rulemaking-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener noreferrer">CFPB: Medical Debt and Credit Reporting Rule (2023)</a></li>
-    <li><a href="https://oig.hhs.gov/reports-and-publications/featured-topics/health-care-fraud/" target="_blank" rel="noopener noreferrer">HHS Office of Inspector General: Health Care Fraud Reports</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
 </ul>
 """,
 })

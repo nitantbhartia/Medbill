@@ -6,6 +6,7 @@ register("explanation-of-benefits-eob-guide", {
     "title": "How to Read Your Explanation of Benefits (EOB)",
     "meta_description": "An EOB is not a bill—but it tells you exactly what you owe. Learn every section, catch common errors, decode denial codes, and know when your EOB and bill don't match.",
     "published": "2026-04-06",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -209,10 +210,9 @@ register("explanation-of-benefits-eob-guide", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/cciio/resources/files/uploads/uniform_glossary_final.pdf" target="_blank" rel="noopener">CMS: Uniform Glossary of Health Coverage and Medical Terms</a></li>
-    <li><a href="https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/aca-part-vi.pdf" target="_blank" rel="noopener">DOL: Claims and Appeal Procedures Under the ACA</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/patient-rights-to-appeal-private-health-plan-denials/" target="_blank" rel="noopener">KFF: Patient Rights to Appeal Private Health Plan Denials</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/claim-adjustment-reason-codes" target="_blank" rel="noopener">CMS: Claim Adjustment Reason Codes (CARC) and Remittance Advice Remark Codes (RARC)</a></li>
+    <li><a href="https://www.healthcare.gov/sbc-glossary/" target="_blank" rel="noopener">HealthCare.gov: Glossary of Health Coverage and Medical Terms</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers" target="_blank" rel="noopener">U.S. Department of Labor: Affordable Care Act Guidance for Plans</a></li>
+    <li><a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">KFF: Claims Denials and Appeals in ACA Marketplace Plans in 2024</a></li>
     <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Decision</a></li>
 </ul>
 

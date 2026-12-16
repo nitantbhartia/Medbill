@@ -228,11 +228,11 @@ register("maine-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://legislature.maine.gov/statutes/14/title14sec752.html" target="_blank" rel="noopener">14 MRS §752: Maine Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://www.maine.gov/pfr/insurance/consumers/health.htm" target="_blank" rel="noopener">Maine Bureau of Insurance: Health Insurance Consumer Assistance</a></li>
+    <li><a href="https://www.maine.gov/pfr/insurance/consumers" target="_blank" rel="noopener">Maine Bureau of Insurance: Consumers</a></li>
     <li><a href="https://www.maine.gov/dhhs/oms/" target="_blank" rel="noopener">Maine DHHS: Office of MaineCare Services</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Federal Surprise Billing Protections</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
 </ul>
 """,
 })

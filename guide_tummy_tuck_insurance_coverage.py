@@ -226,12 +226,12 @@ register("tummy-tuck-covered-by-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/plastic-reconstructive-surgery" target="_blank" rel="noopener">CMS Medicare Coverage: Plastic and Reconstructive Surgery</a></li>
+    <li><a href="https://www.medicare.gov/coverage/cosmetic-surgery" target="_blank" rel="noopener">Medicare.gov: Cosmetic Surgery</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Plastic Surgery CPT Codes</a></li>
     <li><a href="https://www.plasticsurgery.org/reconstructive-procedures/panniculectomy" target="_blank" rel="noopener">American Society of Plastic Surgeons: Panniculectomy Overview</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/aca-coverage-of-preventive-services/" target="_blank" rel="noopener">KFF: ACA Coverage Requirements and Medical Necessity Standards</a></li>
-    <li><a href="https://www.asmbs.org/resources/bariatric-surgery-coverage" target="_blank" rel="noopener">American Society for Metabolic and Bariatric Surgery: Post-Bariatric Coverage Resources</a></li>
-    <li><a href="https://www.cms.gov/CCIIO/Resources/Fact-Sheets-and-FAQs/external-appeals" target="_blank" rel="noopener">CMS: External Appeals Process Under the ACA</a></li>
+    <li><a href="https://www.kff.org/womens-health-policy/preventive-services-covered-by-private-health-plans/" target="_blank" rel="noopener">KFF: Preventive Services Covered by Private Health Plans</a></li>
+    <li><a href="https://asmbs.org/for-patients/" target="_blank" rel="noopener">ASMBS: For Patients</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">HealthCare.gov: External Review</a></li>
 </ul>
 """,
 })

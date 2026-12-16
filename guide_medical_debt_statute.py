@@ -23,8 +23,8 @@ register("medical-debt-statute-of-limitations", {
             "a": "Collectors can sue you — courts won't automatically dismiss an expired debt. But you can raise the expired statute of limitations as a legal defense ('affirmative defense') in your response to the lawsuit. If you do not respond to a lawsuit, the collector will likely win a default judgment even on time-barred debt. Never ignore a lawsuit summons. File a response asserting the SOL defense and consider consulting a consumer attorney.",
         },
         {
-            "q": "How does the new CFPB medical debt rule affect collections?",
-            "a": "In January 2025, the CFPB finalized a rule removing medical debt from credit reports. As of the effective date, credit bureaus must remove existing medical debt tradelines and cannot add new ones. This means medical debt no longer appears on credit reports and cannot be used in credit scoring decisions. However, this does not eliminate the underlying debt — collectors can still contact you and sue within the statute of limitations.",
+            "q": "Does the CFPB medical debt rule protect me?",
+            "a": "No. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old. Collectors can still contact you and sue within the statute of limitations.",
         },
         {
             "q": "What is 'zombie debt' and should I be worried about it?",
@@ -40,7 +40,7 @@ register("medical-debt-statute-of-limitations", {
         <li><a href="#what-is-sol">What is the statute of limitations on medical debt?</a></li>
         <li><a href="#state-table">State-by-state statute of limitations (2026)</a></li>
         <li><a href="#clock">What starts and resets the clock?</a></li>
-        <li><a href="#cfpb-rule">The 2025 CFPB medical debt credit report rule</a></li>
+        <li><a href="#cfpb-rule">Medical debt and your credit report</a></li>
         <li><a href="#zombie-debt">Zombie debt: what to watch for</a></li>
         <li><a href="#sued">What to do if you&rsquo;re sued for old medical debt</a></li>
         <li><a href="#your-options">Your options when facing medical debt</a></li>
@@ -148,25 +148,13 @@ register("medical-debt-statute-of-limitations", {
     <strong>Collectors contacting you about an old bill?</strong> <a href="/scan">Upload the original bill to BillKarma</a> &mdash; we&rsquo;ll check whether the underlying charges were accurate before you decide to pay, dispute, or assert the SOL. Even $1 paid on a time-barred debt can restart the clock.
 </div>
 
-<h2 id="cfpb-rule">4. The 2025 CFPB medical debt credit report rule</h2>
+<h2 id="cfpb-rule">4. Medical debt and your credit report</h2>
 
-<p>In January 2025, the Consumer Financial Protection Bureau (CFPB) finalized a rule with major consequences for medical debt:</p>
+<p><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">The three credit bureaus choose not to report</a> paid medical collections, medical collections under $500, or unpaid ones less than a year old. Unpaid medical debt over $500 can still appear after a year, unless your state bans it.</p>
 
-<ul>
-    <li><strong>Medical debt removed from credit reports:</strong> The three major credit bureaus (Experian, Equifax, TransUnion) must remove all medical debt tradelines from consumer credit reports</li>
-    <li><strong>No new medical debt reporting:</strong> Creditors and collectors cannot add new medical debt collections to credit reports</li>
-    <li><strong>Credit score impact eliminated:</strong> Since medical debt no longer appears on reports, it cannot affect your credit score</li>
-</ul>
+<p>A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
-<p>What the rule does <em>not</em> do:</p>
-<ul>
-    <li>It does not cancel the underlying debt — you still legally owe the money within the SOL</li>
-    <li>It does not prevent collectors from calling you or sending letters</li>
-    <li>It does not prevent collectors from suing you within the SOL</li>
-    <li>It does not apply to other types of debt (credit cards, auto loans, etc.)</li>
-</ul>
-
-<p>The practical effect: medical debt can no longer be used to deny you a credit card, mortgage, or auto loan. But it can still result in a lawsuit, wage garnishment, or bank account levy if a collector sues and wins before the SOL expires.</p>
+<p>Leaving a debt off your credit report does not cancel it. Collectors can still contact you, and they can sue before the SOL expires. A judgment can lead to wage garnishment or a bank levy.</p>
 
 <h2 id="zombie-debt">5. Zombie debt: what to watch for</h2>
 
@@ -286,8 +274,8 @@ register("medical-debt-statute-of-limitations", {
     </div>
 
     <div class="faq-item">
-        <h3>How does the 2025 CFPB medical debt rule affect my credit?</h3>
-        <p>The CFPB rule, finalized in January 2025, removes medical debt from all consumer credit reports. Medical debt collections can no longer appear on Experian, Equifax, or TransUnion reports and cannot affect your credit score. This means a medical debt cannot be used to deny you a loan or credit card. However, the underlying debt still exists — collectors can still contact you and sue within the SOL.</p>
+        <h3>Does the CFPB medical debt rule protect me?</h3>
+        <p>No. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old. Collectors can still contact you and sue within the SOL.</p>
     </div>
 
     <div class="faq-item">
@@ -299,11 +287,10 @@ register("medical-debt-statute-of-limitations", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cfpb.gov/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener">CFPB: Final Rule Removing Medical Debt from Credit Reports (2025)</a></li>
-    <li><a href="https://www.ftc.gov/business-guidance/resources/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (FDCPA)</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
+    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 100 Million Americans Carrying Medical Debt (2022)</a></li>
-    <li><a href="https://www.nolo.com/legal-encyclopedia/statute-of-limitations-state-laws.html" target="_blank" rel="noopener">Nolo: Statute of Limitations on Debt by State</a></li>
-    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-statute-of-limitations-on-a-debt/" target="_blank" rel="noopener">CFPB: What is a Statute of Limitations on a Debt?</a></li>
+    <li><a href="https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/" target="_blank" rel="noopener">CFPB: Can Debt Collectors Collect a Debt That&rsquo;s Several Years Old?</a></li>
 </ul>
 """,
 })

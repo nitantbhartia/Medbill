@@ -247,9 +247,9 @@ register("ct-scan-costs", {
     <li><a href="https://healthcostinstitute.org/" target="_blank" rel="noopener">Health Care Cost Institute (HCCI): Hospital Outpatient Spending Data</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Radiology</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) 2026</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/prices-paid-to-hospitals-by-private-health-plans/" target="_blank" rel="noopener">KFF: Prices Paid to Hospitals by Private Health Plans</a></li>
+    <li><a href="https://www.kff.org/health-costs/hospital-prices-have-risen-much-faster-for-private-insurance-than-medicare-since-2019/" target="_blank" rel="noopener">KFF: Hospital Prices for Private Insurance and Medicare</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: Healthcare Cost and Utilization Project (HCUP)</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Rule Enforcement</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
 </ul>
 """,
 })

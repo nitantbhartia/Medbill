@@ -236,7 +236,7 @@ register("uninsured-hospital-bill", {
     <li><a href="https://www.kff.org/uninsured/issue-brief/key-facts-about-the-uninsured-population/" target="_blank" rel="noopener">KFF: Key Facts About the Uninsured Population (2024)</a></li>
     <li><a href="https://www.cms.gov/nosurprises/consumers/uninsured-and-self-pay-patients" target="_blank" rel="noopener">CMS: No Surprises Act — Protections for Uninsured and Self-Pay Patients</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Report — Uninsured Patient Billing Practices</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-1.html" target="_blank" rel="noopener">RAND: Hospital Prices Relative to Medicare — What Private Insurers Pay</a></li>
 </ul>

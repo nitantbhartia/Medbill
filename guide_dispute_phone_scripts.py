@@ -568,9 +568,9 @@ register("medical-bill-dispute-phone-scripts", {
     <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act-text" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act &mdash; Full Text</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Patient Protections and Dispute Process</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">Kaiser Family Foundation: Claims Denials and Appeals in ACA Marketplace Plans</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Protections Report</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
+    <li><a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC: State Insurance Departments</a></li>
 </ul>
 """,
 })

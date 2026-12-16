@@ -6,6 +6,7 @@ register("free-medical-care-low-income", {
     "title": "Free Medical Care for Low-Income Patients: 12 Programs (2026)",
     "meta_description": "12 programs that provide free or heavily discounted medical care to low-income patients in 2026 — including Medicaid, FQHCs, Hill-Burton hospitals, and charity care.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -223,8 +224,8 @@ register("free-medical-care-low-income", {
 
 <ul class="sources-list">
     <li><a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA: Find a Health Center — FQHC Locator</a></li>
-    <li><a href="https://www.hrsa.gov/hill-burton/index.html" target="_blank" rel="noopener">HRSA: Hill-Burton Free and Reduced-Cost Health Care Program</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener">CMS: Medicaid Eligibility</a></li>
+    <li><a href="https://www.hrsa.gov/get-health-care/affordable/hill-burton" target="_blank" rel="noopener">HRSA: Hill-Burton Free and Reduced-Cost Health Care</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>
     <li><a href="https://www.insurekidsnow.gov/" target="_blank" rel="noopener">InsureKidsNow.gov: CHIP Enrollment</a></li>
     <li><a href="https://hab.hrsa.gov/about-ryan-white-hivaids-program" target="_blank" rel="noopener">HRSA: Ryan White HIV/AIDS Program</a></li>
     <li><a href="https://www.ihs.gov/" target="_blank" rel="noopener">Indian Health Service</a></li>

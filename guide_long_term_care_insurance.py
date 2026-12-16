@@ -208,11 +208,11 @@ register("long-term-care-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.medicaid.gov/medicaid/long-term-services-supports" target="_blank" rel="noopener">Medicaid.gov: Long-Term Services and Supports</a></li>
     <li><a href="https://acl.gov/ltc/basic-needs/how-much-care-will-you-need" target="_blank" rel="noopener">Administration for Community Living: How Much Long-Term Care Will You Need?</a></li>
-    <li><a href="https://www.cms.gov/medicare/health-plan-information/skilled-nursing-facility-care" target="_blank" rel="noopener">CMS: Medicare Skilled Nursing Facility Coverage</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/long-term-services-supports/index.html" target="_blank" rel="noopener">Medicaid.gov: Long-Term Services and Supports</a></li>
+    <li><a href="https://www.medicare.gov/coverage/skilled-nursing-facility-care" target="_blank" rel="noopener">Medicare.gov: Skilled Nursing Facility Care</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses — LTC Insurance Deductions</a></li>
-    <li><a href="https://www.naic.org/documents/consumer_alert_ltc_insurance.htm" target="_blank" rel="noopener">NAIC: Long-Term Care Insurance Consumer Guide</a></li>
+    <li><a href="https://content.naic.org/insurance-topics/long-term-care-insurance" target="_blank" rel="noopener">NAIC: Long-Term Care Insurance</a></li>
     <li><a href="https://www.genworth.com/aging-and-you/finances/cost-of-care.html" target="_blank" rel="noopener">Genworth 2026 Cost of Care Survey</a></li>
 </ul>
 """,

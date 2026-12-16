@@ -115,7 +115,7 @@ register("what-does-medicare-cover", {
 <p><strong>Key 2026 Part D features:</strong></p>
 
 <ul>
-    <li><strong>$2,000 out-of-pocket cap</strong> &mdash; the Inflation Reduction Act capped Part D out-of-pocket drug costs at $2,000/year starting in 2025, a major protection for beneficiaries on expensive medications.</li>
+    <li><strong>$2,100 out-of-pocket cap</strong> &mdash; the Inflation Reduction Act capped Part D out-of-pocket drug costs starting in 2025; the limit is $2,100 in 2026 and $2,400 in 2027, a major protection for beneficiaries on expensive medications.</li>
     <li><strong>Formulary</strong> &mdash; each plan has a list of covered drugs organized into tiers (generic, preferred brand, non-preferred brand, specialty). Higher tiers mean higher cost-sharing.</li>
     <li><strong>Extra Help (Low Income Subsidy)</strong> &mdash; if your income is below 150% FPL, you may qualify for Extra Help, which drastically reduces Part D premiums, deductibles, and copays.</li>
     <li><strong>Late enrollment penalty</strong> &mdash; 1% of the national base beneficiary premium per month you delayed enrollment without creditable coverage, added to your premium permanently.</li>

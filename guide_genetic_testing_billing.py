@@ -233,8 +233,8 @@ register("genetic-testing-billing", {
 <ul class="sources-list">
     <li><a href="https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination" target="_blank" rel="noopener">NIH National Human Genome Research Institute: Genetic Discrimination and GINA</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/brca-related-cancer-risk-assessment-genetic-counseling-and-genetic-testing" target="_blank" rel="noopener">USPSTF: BRCA-Related Cancer Risk Assessment and Genetic Testing Recommendation</a></li>
-    <li><a href="https://www.acog.org/clinical/clinical-guidance/practice-advisory/articles/2020/10/cell-free-dna-screening" target="_blank" rel="noopener">ACOG: Cell-Free DNA Screening for Fetal Aneuploidy</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/clinical-laboratory-fee-schedule" target="_blank" rel="noopener">CMS Clinical Laboratory Fee Schedule (2026)</a></li>
+    <li><a href="https://www.acog.org/womens-health/faqs/prenatal-genetic-screening-tests" target="_blank" rel="noopener">ACOG: Prenatal Genetic Screening Tests</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs" target="_blank" rel="noopener">CMS: Clinical Laboratory Fee Schedule</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Implementation</a></li>
     <li><a href="https://www.ajmc.com/" target="_blank" rel="noopener">American Journal of Managed Care: Genetic Testing Surprise Billing Analysis (2024)</a></li>
 </ul>

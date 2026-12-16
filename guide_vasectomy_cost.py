@@ -219,12 +219,11 @@ register("vasectomy-cost", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Surgery</a></li>
-    <li><a href="https://www.plannedparenthood.org/learn/birth-control/vasectomy/how-much-does-vasectomy-cost" target="_blank" rel="noopener">Planned Parenthood: Vasectomy Cost and Availability</a></li>
-    <li><a href="https://www.healthcare.gov/coverage/contraceptive-coverage/" target="_blank" rel="noopener">Healthcare.gov: Contraceptive Coverage Requirements</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/birth-control-benefits/" target="_blank" rel="noopener">HealthCare.gov: Birth Control Benefits</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses (HSA/FSA Qualified Expenses)</a></li>
     <li><a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA: Find a Health Center (FQHCs and Title X Clinics)</a></li>
     <li><a href="https://www.auanet.org/guidelines-and-quality/guidelines/vasectomy-guideline" target="_blank" rel="noopener">American Urological Association: Vasectomy Clinical Guideline</a></li>
-    <li><a href="https://www.kff.org/womens-health-policy/issue-brief/contraceptive-coverage-under-the-affordable-care-act/" target="_blank" rel="noopener">KFF: Contraceptive Coverage Under the ACA</a></li>
+    <li><a href="https://www.kff.org/womens-health-policy/policy-landscape-of-private-insurance-coverage-of-contraception-in-the-u-s/" target="_blank" rel="noopener">KFF: Private Insurance Coverage of Contraception</a></li>
 </ul>
 """,
 })

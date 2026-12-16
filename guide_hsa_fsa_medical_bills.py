@@ -468,9 +468,8 @@ register(
 <ul class="sources-list">
   <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502 &mdash; Medical and Dental Expenses</a></li>
   <li><a href="https://www.irs.gov/pub/irs-drop/rp-25-19.pdf" target="_blank" rel="noopener">IRS Revenue Procedure 2025-19 &mdash; HSA Limits for 2026</a></li>
-  <li><a href="https://www.healthcare.gov/have-job-based-coverage/hsa-eligible-plan/" target="_blank" rel="noopener">HealthCare.gov &mdash; HSA-Eligible Plans Explained</a></li>
-  <li><a href="https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/faqs/fsa-and-flexible-benefits.pdf" target="_blank" rel="noopener">DOL &mdash; FSA Frequently Asked Questions</a></li>
-  <li><a href="https://www.kff.org/health-costs/issue-brief/health-savings-accounts-hsas-and-high-deductible-health-plans-hdhps/" target="_blank" rel="noopener">KFF &mdash; HSAs and HDHPs: A Primer</a></li>
+  <li><a href="https://www.healthcare.gov/high-deductible-health-plan/" target="_blank" rel="noopener">HealthCare.gov: Health Savings Account-Eligible Plans</a></li>
+  <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
 </ul>
 """,
     },

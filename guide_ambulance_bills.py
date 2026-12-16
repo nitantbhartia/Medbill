@@ -264,10 +264,10 @@ register("how-to-fight-an-ambulance-bill", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act — Ambulance Provisions</a></li>
-    <li><a href="https://www.gao.gov/products/gao-22-105078" target="_blank" rel="noopener">GAO: Air Ambulance: Available Data Show Privately-Insured Patients Are at Financial Risk (2022)</a></li>
+    <li><a href="https://www.gao.gov/products/gao-19-292" target="_blank" rel="noopener">GAO: Air Ambulance: Available Data Show Privately-Insured Patients Are at Financial Risk (2019)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/ambulance" target="_blank" rel="noopener">CMS Medicare Ambulance Fee Schedule (2026)</a></li>
     <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB: What is the No Surprises Act?</a></li>
-    <li><a href="https://kffhealthnews.org/news/article/ground-ambulance-surprise-bills-no-surprises-act/" target="_blank" rel="noopener">KFF Health News: Ground Ambulance Billing and Patient Protections</a></li>
+    <li><a href="https://www.kff.org/private-insurance/ground-ambulance-rides-and-potential-for-surprise-billing/" target="_blank" rel="noopener">KFF: Ground Ambulance Rides and Potential for Surprise Billing</a></li>
 </ul>
 """,
 })

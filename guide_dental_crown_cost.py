@@ -254,10 +254,8 @@ register("dental-crown-cost", {
 
 <ul class="sources-list">
     <li><a href="https://www.ada.org/publications/cdt" target="_blank" rel="noopener">American Dental Association: Current Dental Terminology (CDT) 2026</a></li>
-    <li><a href="https://www.nadp.org/research/dental-benefits-research/" target="_blank" rel="noopener">National Association of Dental Plans: Dental Benefits Research</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/cost-related-problems-dental-coverage/" target="_blank" rel="noopener">KFF: Cost-Related Problems and Dental Coverage</a></li>
+    <li><a href="https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">KFF: Americans&rsquo; Challenges with Health Care Costs</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: National Healthcare Quality and Disparities Report</a></li>
-    <li><a href="https://www.cda.org/Home/Public/Your-Dental-Health/Dental-Insurance-Resources" target="_blank" rel="noopener">California Dental Association: Understanding Your Dental Benefits</a></li>
     <li><a href="https://jada.ada.org/" target="_blank" rel="noopener">Journal of the American Dental Association: Crown Material Longevity Studies</a></li>
 </ul>
 """,

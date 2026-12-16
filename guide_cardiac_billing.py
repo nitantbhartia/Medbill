@@ -538,8 +538,7 @@ register("cardiac-billing", {
 <h2 id="sources">10. Sources</h2>
 <ul class="sources-list">
   <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" rel="nofollow">CMS &mdash; Medicare Physician Fee Schedule (CPT rates including 93454, 92928, 33206)</a></li>
-  <li><a href="https://www.rand.org/pubs/research_reports/RRA1145-2.html" rel="nofollow">RAND Corporation &mdash; Hospital Price Variation Study: Cardiac Procedure Price Spread Across Hospitals</a></li>
-  <li><a href="https://www.acc.org/latest-in-cardiology/articles/2021/09/14/14/42/cost-of-cardiovascular-care" rel="nofollow">American College of Cardiology &mdash; Cost of Cardiovascular Care in the United States</a></li>
+  <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
   <li><a href="https://www.cms.gov/nosurprises" rel="nofollow">CMS &mdash; No Surprises Act: Patient Protections Against Surprise Medical Bills</a></li>
   <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" rel="nofollow">CMS &mdash; National Correct Coding Initiative (NCCI) Edits for Cardiac Bundling Rules</a></li>
 </ul>

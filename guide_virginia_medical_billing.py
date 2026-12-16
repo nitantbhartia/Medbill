@@ -296,7 +296,7 @@ register("virginia-medical-billing-laws", {
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections for Patients</a></li>
     <li><a href="https://www.scc.virginia.gov/pages/Bureau-of-Insurance" target="_blank" rel="noopener">Virginia Bureau of Insurance &mdash; Consumer Complaints and External Review</a></li>
     <li><a href="https://www.dmas.virginia.gov/" target="_blank" rel="noopener">Virginia Department of Medical Assistance Services (DMAS) &mdash; Virginia Indigent Care Program</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Medical Debt Resources and Consumer Protections</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

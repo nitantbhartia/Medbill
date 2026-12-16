@@ -277,7 +277,7 @@ register("florida-hospital-billing-rights", {
     <li><a href="https://ahca.myflorida.com/" target="_blank" rel="noopener">Florida Agency for Health Care Administration (AHCA): Hospital Regulation and Patient Complaints</a></li>
     <li><a href="https://www.floir.com/" target="_blank" rel="noopener">Florida Office of Insurance Regulation: Balance Billing Complaints and Consumer Assistance</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

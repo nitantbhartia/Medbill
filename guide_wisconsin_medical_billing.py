@@ -261,12 +261,12 @@ register("wisconsin-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.dhs.wisconsin.gov/badgercareplus/index.htm" target="_blank" rel="noopener">Wisconsin Department of Health Services: BadgerCare Plus Program Overview</a></li>
-    <li><a href="https://oci.wi.gov/Pages/Consumers/ConsumerHome.aspx" target="_blank" rel="noopener">Wisconsin Office of the Commissioner of Insurance: Consumer Resources</a></li>
+    <li><a href="https://oci.wi.gov/Pages/Consumers/Filing-a-Complaint.aspx" target="_blank" rel="noopener">Wisconsin Office of the Commissioner of Insurance: Filing a Complaint</a></li>
     <li><a href="https://datcp.wi.gov/Pages/Programs_Services/ConsumerProtection.aspx" target="_blank" rel="noopener">Wisconsin Department of Agriculture, Trade and Consumer Protection: Consumer Protection</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Nonprofit Hospitals</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Patient Protections Overview</a></li>
     <li><a href="https://docs.legis.wisconsin.gov/2001/related/acts/37" target="_blank" rel="noopener">Wisconsin Act 37 (1999): Financial Assistance Requirements for Nonprofit Hospitals</a></li>
-    <li><a href="https://www.kff.org/medicaid/state-indicator/medicaid-income-eligibility-limits-for-adults-at-application/" target="_blank" rel="noopener">KFF: Medicaid Income Eligibility Limits for Adults by State (2026)</a></li>
+    <li><a href="https://www.kff.org/medicaid/medicaid-and-chip-eligibility-enrollment-and-renewal-policies-as-states-prepare-for-major-medicaid-policy-changes/" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility, Enrollment, and Renewal Policies</a></li>
 </ul>
 """,
 })

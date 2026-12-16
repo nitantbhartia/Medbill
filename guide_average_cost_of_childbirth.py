@@ -341,10 +341,10 @@ register("average-cost-of-childbirth-2026", {
 
 <ul class="sources-list">
     <li><a href="https://www.fairhealth.org/publications/cost-of-having-a-baby" target="_blank" rel="noopener">FAIR Health &mdash; The Cost of Having a Baby: National and State-Level Estimates</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/health-care-costs-for-childbirth/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Health Care Costs for Childbirth in the United States</a></li>
+    <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS &mdash; Acute Inpatient PPS: DRG Rates for Vaginal Delivery and Cesarean Section</a></li>
     <li><a href="https://www.who.int/publications/i/item/WHO-RHR-15.02" target="_blank" rel="noopener">World Health Organization &mdash; WHO Statement on Caesarean Section Rates</a></li>
-    <li><a href="https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2019/03/safe-prevention-of-the-primary-cesarean-delivery" target="_blank" rel="noopener">American College of Obstetricians and Gynecologists &mdash; Safe Prevention of the Primary Cesarean Delivery</a></li>
+    <li><a href="https://www.acog.org/womens-health/faqs/cesarean-birth" target="_blank" rel="noopener">ACOG: Cesarean Birth FAQ</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Good Faith Estimate and Patient-Provider Dispute Resolution</a></li>
     <li><a href="https://mchb.hrsa.gov/data-research" target="_blank" rel="noopener">HRSA Maternal &amp; Child Health Bureau &mdash; National Data on Maternity Care Costs and Outcomes</a></li>
 </ul>

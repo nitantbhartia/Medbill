@@ -237,8 +237,7 @@ register("spinal-fusion-surgery-cost", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS: Acute Inpatient Prospective Payment System (IPPS) &mdash; DRG Rates 2026</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026</a></li>
-    <li><a href="https://journals.lww.com/spinejournal/fulltext" target="_blank" rel="noopener">Spine Journal: Clinical Criteria for Lumbar Spinal Fusion</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
     <li><a href="https://oig.hhs.gov/reports-and-publications/workplan/index.asp" target="_blank" rel="noopener">HHS OIG: Spinal Surgery Billing and Implant Overcharges Work Plan</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: National Healthcare Quality and Disparities Report</a></li>
 </ul>

@@ -228,10 +228,10 @@ register("tonsillectomy-cost", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; ENT Surgery</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections</a></li>
-    <li><a href="https://www.entnet.org/quality-practice/quality-improvement/clinical-practice-guidelines/" target="_blank" rel="noopener">American Academy of Otolaryngology&mdash;Head and Neck Surgery: Tonsillectomy Guidelines</a></li>
+    <li><a href="https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/" target="_blank" rel="noopener">AAO-HNS: Clinical Practice Guidelines</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: National Healthcare Quality and Disparities Report</a></li>
     <li><a href="https://www.kff.org/health-costs/" target="_blank" rel="noopener">KFF: Health Care Costs and Affordability</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
 </ul>
 """,
 })

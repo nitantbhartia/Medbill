@@ -24,7 +24,7 @@ register("chemotherapy-cost", {
         },
         {
             "q": "How do hospitals mark up chemotherapy drugs?",
-            "a": "Hospitals typically mark up chemotherapy drugs at an average of 3.5 times the Average Wholesale Price (AWP). For a drug with an AWP of $2,000 per dose, the hospital charges $7,000. The hospital&rsquo;s actual acquisition cost under the 340B Drug Pricing Program (which many cancer centers participate in) may be 25 to 50% below AWP, meaning the effective markup can exceed 10 times acquisition cost. Patients can request the drug&rsquo;s NDC code and AWP to benchmark charges.",
+            "a": "Hospitals typically mark up chemotherapy drugs at an average of 3.5 times the Average Wholesale Price (AWP). For a drug with an AWP of $2,100 per dose, the hospital charges $7,000. The hospital&rsquo;s actual acquisition cost under the 340B Drug Pricing Program (which many cancer centers participate in) may be 25 to 50% below AWP, meaning the effective markup can exceed 10 times acquisition cost. Patients can request the drug&rsquo;s NDC code and AWP to benchmark charges.",
         },
         {
             "q": "What financial assistance is available for chemotherapy costs?",
@@ -103,7 +103,7 @@ register("chemotherapy-cost", {
     </tbody>
 </table>
 
-<p>The coverage gap for oral chemotherapy has been a significant patient burden. Under Medicare Part D, a $10,000-per-month oral chemotherapy drug can result in thousands of dollars in out-of-pocket costs until the catastrophic coverage threshold is met. The Inflation Reduction Act (2022) has capped Medicare Part D out-of-pocket costs at $2,000 annually starting in 2025, providing significant relief for high-cost oral oncology drugs.</p>
+<p>The coverage gap for oral chemotherapy has been a significant patient burden. Under Medicare Part D, a $10,000-per-month oral chemotherapy drug can result in thousands of dollars in out-of-pocket costs until the catastrophic coverage threshold is met. The Inflation Reduction Act (2022) caps Medicare Part D out-of-pocket costs at $2,100 in 2026 and $2,400 in 2027, providing significant relief for high-cost oral oncology drugs.</p>
 
 <h2 id="facility-comparison">3. Hospital outpatient vs. in-office infusion center</h2>
 
@@ -133,7 +133,7 @@ register("chemotherapy-cost", {
 
 <ul>
     <li><strong>Part B (IV chemotherapy):</strong> Covers drugs administered by injection or infusion in a medical setting. Medicare pays 80% of the approved amount after the $283 Part B deductible (2026). You owe 20%, which on a $5,000 drug infusion is $1,000 per visit&mdash;a significant burden over multiple cycles. Medigap plans typically cover this 20% coinsurance.</li>
-    <li><strong>Part D (oral chemotherapy):</strong> Covered under your Part D drug plan subject to formulary placement and tier cost-sharing. The 2025 $2,000 annual out-of-pocket cap under the Inflation Reduction Act limits your maximum exposure for covered Part D drugs.</li>
+    <li><strong>Part D (oral chemotherapy):</strong> Covered under your Part D drug plan subject to formulary placement and tier cost-sharing. The 2026 $2,100 annual out-of-pocket cap under the Inflation Reduction Act limits your maximum exposure for covered Part D drugs.</li>
 </ul>
 
 <p>Medicare also covers related services during chemotherapy treatment, including:</p>
@@ -234,7 +234,7 @@ register("chemotherapy-cost", {
     </div>
     <div class="faq-item">
         <h3>Does Medicare cover chemotherapy?</h3>
-        <p>Yes. Medicare Part B covers intravenous chemotherapy administered in a hospital outpatient department or physician&rsquo;s office at 80% of the approved amount after your Part B deductible. Oral chemotherapy drugs are covered under Medicare Part D. The Inflation Reduction Act capped Part D out-of-pocket costs at $2,000 per year starting in 2025.</p>
+        <p>Yes. Medicare Part B covers intravenous chemotherapy administered in a hospital outpatient department or physician&rsquo;s office at 80% of the approved amount after your Part B deductible. Oral chemotherapy drugs are covered under Medicare Part D. The Inflation Reduction Act caps Part D out-of-pocket costs at $2,100 in 2026.</p>
     </div>
     <div class="faq-item">
         <h3>What is the CPT code for chemotherapy infusion?</h3>

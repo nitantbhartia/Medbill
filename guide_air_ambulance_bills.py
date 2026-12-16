@@ -328,12 +328,11 @@ register("air-ambulance-bills", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.gao.gov/products/gao-22-105078" target="_blank" rel="noopener">GAO &mdash; Air Ambulance: Available Data Show Privately-Insured Patients Are at Financial Risk (2022)</a></li>
+    <li><a href="https://www.gao.gov/products/gao-19-292" target="_blank" rel="noopener">GAO: Air Ambulance: Available Data Show Privately-Insured Patients Are at Financial Risk (2019)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Air Ambulance Protections and Complaint Process</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/ambulance" target="_blank" rel="noopener">CMS &mdash; Medicare Ambulance Fee Schedule (2026)</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/air-ambulance-services/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Air Ambulance Services: Understanding the Charges and Protections</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/no-surprises-act-implementation-what-to-expect-in-2022/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation</a></li>
     <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB &mdash; What Is the No Surprises Act?</a></li>
-    <li><a href="https://kffhealthnews.org/news/article/air-ambulance-bills-no-surprises-act-balance-billing/" target="_blank" rel="noopener">KFF Health News &mdash; Air Ambulance Bills and the No Surprises Act</a></li>
 </ul>
 """,
 })

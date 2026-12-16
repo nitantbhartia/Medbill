@@ -579,9 +579,8 @@ costs at facilities near you before committing to a specific clinic.</p>
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-  <li><a href="https://www.fda.gov/drugs/new-drugs-fda-cders-new-molecular-entities-and-new-therapeutic-biological-products/drug-approvals-and-databases" target="_blank" rel="noopener">FDA: Drug Approvals Database &mdash; Ozempic (2017), Wegovy (2021), Mounjaro (2022), Zepbound (2023)</a></li>
-  <li><a href="https://www.cms.gov/medicare/coverage/prescription-drug-coverage/part-d-formulary" target="_blank" rel="noopener">CMS: Medicare Part D Formulary and Coverage Rules (2025&ndash;2026)</a></li>
-  <li><a href="https://www.kff.org/health-costs/press-release/most-large-employers-cover-glp-1s-for-diabetes-but-fewer-cover-them-for-weight-loss/" target="_blank" rel="noopener">KFF: Large Employer GLP-1 Coverage Survey (2024)</a></li>
+  <li><a href="https://www.medicare.gov/health-drug-plans/part-d/what-drug-plans-cover" target="_blank" rel="noopener">Medicare.gov: What Drug Plans Cover</a></li>
+  <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
   <li><a href="https://www.goodrx.com/ozempic" target="_blank" rel="noopener">GoodRx: Ozempic, Wegovy, Mounjaro, Zepbound Pricing (February 2026)</a></li>
   <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2032183" target="_blank" rel="noopener">NEJM: STEP 1 Trial &mdash; Semaglutide 2.4 mg for Obesity (Wilding et al., 2021)</a></li>
   <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2307563" target="_blank" rel="noopener">NEJM: SELECT Trial &mdash; Semaglutide and Cardiovascular Outcomes in Obesity (Lincoff et al., 2023)</a></li>

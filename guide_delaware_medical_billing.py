@@ -211,12 +211,12 @@ register("delaware-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://delcode.delaware.gov/title10/c081/sc02/index.html" target="_blank" rel="noopener">10 Del. C. §8106: Delaware Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://insurance.delaware.gov/consumer-services/health-insurance/surprise-billing/" target="_blank" rel="noopener">Delaware Department of Insurance: Surprise Billing Consumer Guide</a></li>
-    <li><a href="https://dhss.delaware.gov/dhss/dmma/" target="_blank" rel="noopener">Delaware DHSS: Division of Medicaid &amp; Medical Assistance</a></li>
+    <li><a href="https://delcode.delaware.gov/title10/c081/index.html" target="_blank" rel="noopener">10 Del. C. Chapter 81: Delaware Statutes of Limitations</a></li>
+    <li><a href="https://insurance.delaware.gov/services/" target="_blank" rel="noopener">Delaware Department of Insurance: Services</a></li>
+    <li><a href="https://dhss.delaware.gov/dmma/" target="_blank" rel="noopener">Delaware Division of Medicaid and Medical Assistance</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Federal Surprise Billing Protections</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
 </ul>
 """,
 })

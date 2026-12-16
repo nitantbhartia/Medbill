@@ -249,9 +249,9 @@ register("pennsylvania-hospital-charity-care", {
 <ul class="sources-list">
     <li><a href="https://www.legis.state.pa.us/cfdocs/legis/LI/uconsCheck.cfm?txtType=HTM&amp;yr=1973&amp;sessInd=0&amp;smthLwInd=0&amp;act=169" target="_blank" rel="noopener">Pennsylvania Act 169 &mdash; Uncompensated Care Act (62 P.S. &sect; 1401 et seq.), Pennsylvania Legislature</a></li>
     <li><a href="https://www.health.pa.gov/topics/regulated/Pages/Hospitals.aspx" target="_blank" rel="noopener">Pennsylvania Department of Health &mdash; Hospital Regulation and Oversight</a></li>
-    <li><a href="https://www.cms.gov/medicare/billing/outpatient-observation-services" target="_blank" rel="noopener">CMS &mdash; Medicare Outpatient Observation Services: Billing and Coverage Rules</a></li>
+    <li><a href="https://www.medicare.gov/coverage/inpatient-hospital-care/inpatient-outpatient-status" target="_blank" rel="noopener">Medicare.gov: Inpatient or Outpatient Hospital Status</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Protections Against Surprise Medical Bills</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Medical Debt Resources and Consumer Protections</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

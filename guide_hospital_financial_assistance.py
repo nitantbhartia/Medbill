@@ -6,6 +6,7 @@ register("hospital-financial-assistance-programs", {
     "title": "Hospital Financial Assistance Programs: How to Qualify and Apply",
     "meta_description": "Nonprofit hospitals must offer financial assistance under IRS 501(r) rules. Learn income thresholds, required documents, how to apply, and what happens if you don't.",
     "published": "2026-04-06",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -183,7 +184,7 @@ register("hospital-financial-assistance-programs", {
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/new-requirements-for-501c3-hospitals-under-the-affordable-care-act" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Tax-Exempt Hospitals</a></li>
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE: Federal Poverty Level Guidelines 2026</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">KFF: Hospital Charity Care&mdash;How It Works and Why It Matters</a></li>
-    <li><a href="https://www.consumerfinance.gov/consumer-tools/medical-billing/" target="_blank" rel="noopener">CFPB: Medical Billing and Debt Collection Resources</a></li>
+    <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-surprise-medical-bill-and-what-should-i-know-about-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB: What Is a Surprise Medical Bill and What Should I Know About the No Surprises Act?</a></li>
     <li><a href="https://apps.irs.gov/app/eos/" target="_blank" rel="noopener">IRS: Tax Exempt Organization Search</a></li>
 </ul>
 

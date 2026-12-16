@@ -24,7 +24,7 @@ register("utah-medical-billing", {
         },
         {
             "q": "Did Utah fully expand Medicaid?",
-            "a": "Utah partially expanded Medicaid. Voters approved Proposition 3 in 2018 for full expansion, but the legislature modified it. As of 2020, Utah expanded Medicaid to cover adults earning up to 138% of the Federal Poverty Level under a traditional expansion. However, Utah's expansion has had enrollment caps and operational variations. Contact the Utah Department of Health and Human Services to confirm current eligibility at 1-844-786-2446 or apply at healthinsurance.utah.gov.",
+            "a": "Utah partially expanded Medicaid. Voters approved Proposition 3 in 2018 for full expansion, but the legislature modified it. As of 2020, Utah expanded Medicaid to cover adults earning up to 138% of the Federal Poverty Level under a traditional expansion. However, Utah's expansion has had enrollment caps and operational variations. Contact the Utah Department of Health and Human Services to confirm current eligibility at 1-844-786-2446 or apply at medicaid.utah.gov.",
         },
         {
             "q": "Does Utah protect patients from surprise medical bills?",
@@ -76,7 +76,7 @@ register("utah-medical-billing", {
     </tbody>
 </table>
 
-<p><em>FPL thresholds reflect 2026 HHS guidelines. Individual hospital charity care policies vary &mdash; always request your specific hospital&rsquo;s policy in writing. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
+<p><em>FPL thresholds reflect 2026 HHS guidelines. Individual hospital charity care policies vary &mdash; always request your specific hospital&rsquo;s policy in writing. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
 
 <div class="key-takeaway">
     <strong>Utah requires ALL hospitals &mdash; including for-profit &mdash; to offer charity care.</strong> This is stronger than most states. Even if your hospital is not a nonprofit, you can still apply for financial assistance under UT Code &sect;&nbsp;26B-2-224. <a href="/charity-care">Use BillKarma&rsquo;s eligibility tool</a> to check your household and generate a pre-filled application.
@@ -102,7 +102,7 @@ register("utah-medical-billing", {
 <ul>
     <li><strong>Retroactive coverage:</strong> Utah Medicaid can be applied retroactively for up to 3 months before the application date.</li>
     <li><strong>Children (CHIP):</strong> Utah Children&rsquo;s Health Insurance Program covers children in households up to 200% FPL.</li>
-    <li><strong>Apply:</strong> <a href="https://healthinsurance.utah.gov" target="_blank" rel="noopener">healthinsurance.utah.gov</a> or call 1-844-786-2446.</li>
+    <li><strong>Apply:</strong> <a href="https://medicaid.utah.gov/apply-medicaid/" target="_blank" rel="noopener">medicaid.utah.gov/apply-medicaid</a> or call 1-844-786-2446.</li>
 </ul>
 
 <p>If you had a recent hospital visit while uninsured and your income is under 138% FPL, apply for Medicaid immediately. Retroactive approval can eliminate the entire bill.</p>
@@ -172,7 +172,7 @@ register("utah-medical-billing", {
 <h3>Step 5: File complaints if unresolved</h3>
 <ul>
     <li><strong>Charity care/hospital complaints:</strong> <a href="https://hslic.utah.gov/" target="_blank" rel="noopener">Utah Department of Health and Human Services, Health Facility Licensing</a></li>
-    <li><strong>Insurance complaints:</strong> <a href="https://insurance.utah.gov/consumers/file-a-complaint/" target="_blank" rel="noopener">Utah Insurance Department</a></li>
+    <li><strong>Insurance complaints:</strong> <a href="https://insurance.utah.gov/complaints/" target="_blank" rel="noopener">Utah Insurance Department</a></li>
     <li><strong>No Surprises Act violations:</strong> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS Help Desk</a> (1-800-985-3059)</li>
 </ul>
 
@@ -247,7 +247,7 @@ register("utah-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Did Utah fully expand Medicaid?</h3>
-        <p>Yes. Utah implemented full Medicaid expansion in January 2020, covering adults up to 138% FPL (approximately $20,783 for a single person in 2026). Apply at <a href="https://healthinsurance.utah.gov" target="_blank" rel="noopener">healthinsurance.utah.gov</a> or call 1-844-786-2446. Coverage can be retroactive for up to 3 months.</p>
+        <p>Yes. Utah implemented full Medicaid expansion in January 2020, covering adults up to 138% FPL (approximately $20,783 for a single person in 2026). Apply at <a href="https://medicaid.utah.gov/apply-medicaid/" target="_blank" rel="noopener">medicaid.utah.gov/apply-medicaid</a> or call 1-844-786-2446. Coverage can be retroactive for up to 3 months.</p>
     </div>
     <div class="faq-item">
         <h3>What did Utah HB 228 do for patients?</h3>
@@ -264,11 +264,11 @@ register("utah-medical-billing", {
 <ul class="sources-list">
     <li><a href="https://le.utah.gov/xcode/Title26B/Chapter2/26B-2-S224.html" target="_blank" rel="noopener">Utah Code § 26B-2-224: Hospital Charity Care Requirements</a></li>
     <li><a href="https://le.utah.gov/xcode/Title78B/Chapter2/78B-2-S309.html" target="_blank" rel="noopener">Utah Code § 78B-2-309: Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://healthinsurance.utah.gov" target="_blank" rel="noopener">Utah Department of Health and Human Services: Medicaid Enrollment</a></li>
-    <li><a href="https://insurance.utah.gov/consumers/file-a-complaint/" target="_blank" rel="noopener">Utah Insurance Department: Consumer Complaint Filing</a></li>
+    <li><a href="https://medicaid.utah.gov/apply-medicaid/" target="_blank" rel="noopener">Utah Medicaid: How to Apply</a></li>
+    <li><a href="https://insurance.utah.gov/complaints/" target="_blank" rel="noopener">Utah Insurance Department: Complaints</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
     <li><a href="https://hslic.utah.gov/" target="_blank" rel="noopener">Utah DHHS: Health Facility Licensing and Complaints</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

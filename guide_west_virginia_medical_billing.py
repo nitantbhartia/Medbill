@@ -184,7 +184,7 @@ register("west-virginia-medical-billing", {
     <li>The SOL clock typically starts on the date of service or date of last payment, whichever is later.</li>
     <li>Any partial payment or written acknowledgment of the debt restarts the 10-year clock.</li>
     <li>Wage garnishment in WV is capped at 20% of disposable earnings &mdash; but 20% of a modest WV income can still be financially devastating.</li>
-    <li>Medical debt under $500 cannot be reported to credit bureaus under new CFPB rules effective 2025.</li>
+    <li>The three credit bureaus do not report medical collections under $500. This is their own policy, not a federal rule.</li>
     <li>Before making any payment on an old debt, consult a consumer law attorney to understand the SOL implications.</li>
 </ul>
 
@@ -238,7 +238,7 @@ register("west-virginia-medical-billing", {
     <li><a href="https://code.wvlegislature.gov/55-2-6/" target="_blank" rel="noopener">WV Code §55-2-6: Statute of Limitations on Written Contracts (10 years)</a></li>
     <li><a href="https://code.wvlegislature.gov/33-25A-8E/" target="_blank" rel="noopener">WV Code §33-25A-8e: Managed Care Surprise Billing Protections</a></li>
     <li><a href="https://wvinsurance.gov/Consumers/Health-Insurance" target="_blank" rel="noopener">WV Insurance Commission: Health Insurance Consumer Resources</a></li>
-    <li><a href="https://dhhr.wv.gov/bms/Pages/default.aspx" target="_blank" rel="noopener">WV DHHR Bureau for Medical Services: Medicaid Information</a></li>
+    <li><a href="https://bms.wv.gov/" target="_blank" rel="noopener">West Virginia Bureau for Medical Services (Medicaid)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Consumer Resources</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
 </ul>

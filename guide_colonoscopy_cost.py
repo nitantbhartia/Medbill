@@ -224,7 +224,6 @@ register("colonoscopy-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/colonoscopy" target="_blank" rel="noopener">CMS Medicare Coverage: Colorectal Cancer Screenings</a></li>
     <li><a href="https://www.congress.gov/bill/117th-congress/house-bill/2617" target="_blank" rel="noopener">Consolidated Appropriations Act 2023 &mdash; Medicare Colonoscopy Coinsurance Fix</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening" target="_blank" rel="noopener">USPSTF: Colorectal Cancer Screening Recommendation (Grade A)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Patient Protections</a></li>

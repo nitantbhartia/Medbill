@@ -213,10 +213,9 @@ register("shoulder-surgery-cost", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Orthopedic Surgery</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgery-center" target="_blank" rel="noopener">CMS Ambulatory Surgery Center Payment System 2026</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS: Ambulatory Surgical Center Payment</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
-    <li><a href="https://www.aaos.org/research/stats-facts/musculoskeletal-conditions/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: Musculoskeletal Conditions Statistics</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/" target="_blank" rel="noopener">KFF: Surprise Billing Protections and Out-of-Pocket Costs</a></li>
 </ul>
 """,

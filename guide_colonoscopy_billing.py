@@ -373,10 +373,9 @@ register("colonoscopy-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.federalregister.gov/documents/2023/04/19/2023-07908/coverage-of-certain-preventive-services-under-the-affordable-care-act" target="_blank" rel="noopener">Federal Register (2023): Coverage of Certain Preventive Services Under the Affordable Care Act &mdash; Final Rule (88 Fed. Reg. 23832)</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/preventive-services-aca-colonoscopy-cost-sharing/" target="_blank" rel="noopener">KFF (2023): Preventive Services Under the ACA &mdash; Colonoscopy Cost-Sharing and the Polyp Loophole</a></li>
-    <li><a href="https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=35000" target="_blank" rel="noopener">CMS: Medicare Coverage of Colorectal Cancer Screenings</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/cancer-related-preventive-services-covered-by-the-aca/" target="_blank" rel="noopener">KFF: Cancer-Related Preventive Services Covered by the ACA</a></li>
     <li><a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB: Submit a Complaint About Medical Billing</a></li>
-    <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Health-Insurance-Market-Reforms/Preventive-Services" target="_blank" rel="noopener">CMS: Preventive Services Coverage Under the ACA &mdash; Plan Requirements and Patient Protections</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov: Preventive Health Services</a></li>
     <li><a href="https://www.kff.org/report-section/ehbs-2024-section-7-employee-cost-sharing/" target="_blank" rel="noopener">KFF: 2024 Employer Health Benefits Survey &mdash; Section 7, Employee Cost-Sharing and Grandfathered Plans</a></li>
 </ul>
 """,

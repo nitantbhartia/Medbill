@@ -343,11 +343,11 @@ register("medical-debt-wage-garnishment", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.dol.gov/agencies/whd/garnishment" target="_blank" rel="noopener">U.S. Department of Labor: Consumer Credit Protection Act &mdash; Wage Garnishment (Title III)</a></li>
+    <li><a href="https://www.dol.gov/agencies/whd/wage-garnishment" target="_blank" rel="noopener">U.S. Department of Labor: Wage Garnishment</a></li>
     <li><a href="https://www.consumerfinance.gov/ask-cfpb/can-a-debt-collector-garnish-my-bank-account-or-my-wages-en-1439/" target="_blank" rel="noopener">CFPB: Can a Debt Collector Garnish My Bank Account or My Wages?</a></li>
     <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (FDCPA) &mdash; Full Text</a></li>
-    <li><a href="https://www.ssa.gov/deposit/GN-02410.htm" target="_blank" rel="noopener">Social Security Administration: Protection of Benefits from Garnishment and Levy</a></li>
-    <li><a href="https://www.nclc.org/issue/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection and Wage Garnishment Resources</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/31/part-212" target="_blank" rel="noopener">31 CFR Part 212: Garnishment of Accounts Containing Federal Benefit Payments</a></li>
+    <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F &mdash; Debt Collection Final Rule</a></li>
 </ul>
 """,

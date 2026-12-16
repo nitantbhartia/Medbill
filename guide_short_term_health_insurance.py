@@ -205,9 +205,9 @@ register("short-term-health-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/short-term-limited-duration-health-insurance/" target="_blank" rel="noopener">KFF: Short-Term Limited Duration Health Insurance</a></li>
+    <li><a href="https://www.kff.org/patient-consumer-protections/examining-short-term-limited-duration-health-plans-in-2026/" target="_blank" rel="noopener">KFF: Examining Short-Term Limited-Duration Health Plans in 2026</a></li>
     <li><a href="https://www.federalregister.gov/documents/2024/04/03/2024-06566/short-term-limited-duration-insurance" target="_blank" rel="noopener">Federal Register: 2024 Rule Limiting Short-Term Plan Duration</a></li>
-    <li><a href="https://www.cms.gov/marketplace/technical-assistance-resources/special-enrollment-periods" target="_blank" rel="noopener">CMS: ACA Marketplace Special Enrollment Periods</a></li>
+    <li><a href="https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/" target="_blank" rel="noopener">HealthCare.gov: Coverage Outside Open Enrollment</a></li>
     <li><a href="https://www.healthcare.gov/glossary/minimum-essential-coverage/" target="_blank" rel="noopener">HealthCare.gov: Minimum Essential Coverage</a></li>
     <li><a href="https://www.dol.gov/general/topic/health-plans/cobra" target="_blank" rel="noopener">U.S. Department of Labor: COBRA Continuation Coverage</a></li>
 </ul>

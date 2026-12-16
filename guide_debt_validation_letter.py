@@ -284,10 +284,10 @@ register("debt-validation-letter-medical-debt", {
 <ul class="sources-list">
     <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act — Full Text (15 U.S.C. § 1692g)</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F — Debt Collection Final Rule</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Report and Credit Reporting Changes</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-if-i-believe-i-do-not-owe-the-debt-or-i-want-more-information-about-the-debt-en-1403/" target="_blank" rel="noopener">CFPB: How to Dispute a Debt You Don't Owe</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.nclc.org/issue/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection Practices</a></li>
+    <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>
 </ul>
 """,
 })

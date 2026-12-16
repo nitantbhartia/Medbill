@@ -290,7 +290,7 @@ register("medical-expenses-tax-deduction", {
     <li><a href="https://www.irs.gov/taxtopics/tc502" target="_blank" rel="noopener noreferrer">IRS Topic No. 502: Medical and Dental Expenses</a></li>
     <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/projected" target="_blank" rel="noopener noreferrer">CMS National Health Expenditure Projections</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener noreferrer">KFF: Americans&rsquo; Challenges with Health Care Costs</a></li>
-    <li><a href="https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-about-medical-expenses-related-to-nutrition" target="_blank" rel="noopener noreferrer">IRS FAQs: Medical Expenses</a></li>
+    <li><a href="https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health" target="_blank" rel="noopener">IRS: Medical Expenses Related to Nutrition, Wellness and General Health</a></li>
 </ul>
 """,
 })

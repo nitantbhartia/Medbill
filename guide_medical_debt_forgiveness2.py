@@ -24,7 +24,7 @@ register("medical-debt-forgiveness", {
         },
         {
             "q": "Which states have passed laws specifically targeting medical debt relief?",
-            "a": "New York, Colorado, California, and Washington have the most significant state-level medical debt protections as of 2026. New York has a strong mandatory charity care law and enacted the Medical Debt Protection Act limiting collections. Colorado&rsquo;s 2022 Medical Debt Fairness Act expanded charity care eligibility and restricted extraordinary collection actions. California&rsquo;s Hospital Fair Pricing Act requires discounts up to 350% FPL. Washington mandates charity care at all hospitals, including for-profit systems.",
+            "a": "New York, Colorado, California, and Washington have the most significant state-level medical debt protections as of 2026. New York has a strong mandatory charity care law and enacted the Medical Debt Protection Act limiting collections. Colorado requires hospitals to screen uninsured patients for discounts, and a 2023 law (HB23-1126) keeps medical debt off credit reports. California&rsquo;s Hospital Fair Pricing Act requires discounts up to 350% FPL. Washington mandates charity care at all hospitals, including for-profit systems.",
         },
         {
             "q": "What should I do proactively to get my medical debt forgiven before it goes to collections?",
@@ -89,7 +89,7 @@ register("medical-debt-forgiveness", {
 <p>New York&rsquo;s Public Health Law &sect;2807-k mandates charity care at all nonprofit hospitals. The 2022 Medical Debt Protection Act (MDPA) prohibits hospitals and collection agencies from reporting medical debt under $3,000 to credit bureaus, restricts lawsuits for medical debt, and limits wage garnishment. Patients at or below 200% FPL are entitled to free care; the sliding scale extends to 300% FPL.</p>
 
 <h3>Colorado</h3>
-<p>The 2022 Medical Debt Fairness Act requires all hospitals (including for-profit) to offer charity care to patients below 200% FPL and prohibits extraordinary collection actions against patients below 400% FPL without a court determination of ability to pay. Hospitals must proactively screen all patients for eligibility.</p>
+<p>Colorado&rsquo;s <a href="https://hcpf.colorado.gov/hospital-discounted-care" target="_blank" rel="noopener">Hospital Discounted Care</a> program requires hospitals to screen uninsured patients and to limit what patients with income up to 250% FPL pay. <a href="https://leg.colorado.gov/bills/hb23-1126" target="_blank" rel="noopener">HB23-1126</a> (2023) bars credit bureaus from including medical debt in consumer reports.</p>
 
 <h3>California</h3>
 <p>The Hospital Fair Pricing Act (Health &amp; Safety Code &sect;127400) requires nonprofit and district hospitals to offer discounts to uninsured or underinsured patients below 350% FPL, with free care for those below 200% FPL. California also enacted AB 1020 in 2023, expanding protections and limiting medical debt credit reporting.</p>
@@ -120,9 +120,9 @@ register("medical-debt-forgiveness", {
         <tr>
             <td>Colorado</td>
             <td>Yes</td>
-            <td>200% FPL</td>
-            <td>Up to 400% FPL</td>
-            <td>Restricted (2022 law)</td>
+            <td>Set by hospital</td>
+            <td>Up to 250% FPL</td>
+            <td>Yes (2023 law)</td>
         </tr>
         <tr>
             <td>California</td>
@@ -192,7 +192,7 @@ register("medical-debt-forgiveness", {
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/new-requirements-for-501c3-hospitals-under-the-affordable-care-act" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Tax-Exempt Hospitals</a></li>
     <li><a href="https://ripmedicaldebt.org" target="_blank" rel="noopener">RIP Medical Debt: About the Organization</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt-in-the-united-states/" target="_blank" rel="noopener">KFF: The Burden of Medical Debt in the United States</a></li>
-    <li><a href="https://legislature.colorado.gov/bills/sb22-189" target="_blank" rel="noopener">Colorado SB22-189: Medical Debt Fairness Act</a></li>
+    <li><a href="https://leg.colorado.gov/bills/hb23-1126" target="_blank" rel="noopener">Colorado HB23-1126: Medical debt and consumer reports</a></li>
     <li><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB1020" target="_blank" rel="noopener">California AB 1020 (2023): Medical Debt Credit Reporting</a></li>
     <li><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=70.170.060" target="_blank" rel="noopener">Washington RCW 70.170.060: Charity Care Requirements</a></li>
 </ul>

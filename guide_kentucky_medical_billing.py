@@ -168,8 +168,8 @@ register("kentucky-medical-billing", {
 
 <h3>Step 5: File complaints if unresolved</h3>
 <ul>
-    <li><strong>Billing disputes:</strong> <a href="https://chfs.ky.gov/agencies/os/oig/dih/Pages/default.aspx" target="_blank" rel="noopener">Kentucky Cabinet for Health and Family Services, Division of Healthcare</a></li>
-    <li><strong>Insurance complaints:</strong> <a href="https://insurance.ky.gov/ppc/default.aspx" target="_blank" rel="noopener">Kentucky Department of Insurance</a></li>
+    <li><strong>Billing disputes:</strong> <a href="https://www.chfs.ky.gov/agencies/os/oig/dhc/Pages/default.aspx" target="_blank" rel="noopener">Kentucky Cabinet for Health and Family Services, Division of Healthcare</a></li>
+    <li><strong>Insurance complaints:</strong> <a href="https://insurance.ky.gov/ppc/new_default.aspx" target="_blank" rel="noopener">Kentucky Department of Insurance</a></li>
     <li><strong>No Surprises Act violations:</strong> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS Help Desk</a> (1-800-985-3059)</li>
 </ul>
 
@@ -262,10 +262,10 @@ register("kentucky-medical-billing", {
     <li><a href="https://kynect.ky.gov" target="_blank" rel="noopener">kynect.ky.gov: Apply for Kentucky Medicaid and KCHIP</a></li>
     <li><a href="https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43620" target="_blank" rel="noopener">KRS 311.372: Kentucky Hospital Charity Care Requirements</a></li>
     <li><a href="https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43411" target="_blank" rel="noopener">KRS 413.120: Kentucky Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://insurance.ky.gov/ppc/default.aspx" target="_blank" rel="noopener">Kentucky Department of Insurance: Consumer Protection</a></li>
+    <li><a href="https://insurance.ky.gov/ppc/new_default.aspx" target="_blank" rel="noopener">Kentucky Department of Insurance</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://chfs.ky.gov/agencies/os/oig/dih/Pages/default.aspx" target="_blank" rel="noopener">Kentucky Cabinet for Health and Family Services: Division of Healthcare</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://www.chfs.ky.gov/agencies/os/oig/dhc/Pages/default.aspx" target="_blank" rel="noopener">Kentucky Cabinet for Health and Family Services: Division of Health Care</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

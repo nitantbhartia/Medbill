@@ -241,13 +241,11 @@ register("hearing-aid-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.medicaid.gov/medicaid/benefits" target="_blank" rel="noopener">Medicaid.gov: Benefits</a></li>
     <li><a href="https://www.fda.gov/medical-devices/hearing-aids/otc-hearing-aids-what-you-should-know" target="_blank" rel="noopener">FDA: Over-the-Counter Hearing Aids: What You Should Know</a></li>
-    <li><a href="https://www.cms.gov/medicare/coverage/hearing-eye-dental-care" target="_blank" rel="noopener">CMS Medicare: Hearing, Eye, and Dental Care Coverage</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-hearing-coverage/" target="_blank" rel="noopener">KFF: Medicare and Hearing Coverage</a></li>
-    <li><a href="https://oig.hhs.gov/fraud/consumer-alerts/hearing-aids/" target="_blank" rel="noopener">HHS Office of Inspector General: Hearing Aid Fraud Alert</a></li>
+    <li><a href="https://www.medicare.gov/coverage/hearing-aids" target="_blank" rel="noopener">Medicare.gov: Hearing Aids</a></li>
+    <li><a href="https://oig.hhs.gov/fraud/consumer-alerts/" target="_blank" rel="noopener">HHS Office of Inspector General: Consumer Alerts</a></li>
     <li><a href="https://www.nidcd.nih.gov/health/statistics/quick-statistics-hearing" target="_blank" rel="noopener">NIDCD: Quick Statistics About Hearing</a></li>
-    <li><a href="https://www.va.gov/health-care/about-va-health-benefits/hearing-aid-and-prosthetic-limb-benefits/" target="_blank" rel="noopener">VA: Hearing Aid and Prosthetic Limb Benefits</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/benefits/index.html" target="_blank" rel="noopener">CMS Medicaid: Benefits Information by State</a></li>
 </ul>
 """,
 })

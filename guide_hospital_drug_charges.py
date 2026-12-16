@@ -259,11 +259,10 @@ register("hospital-drug-charges", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.gao.gov/products/gao-15-434" target="_blank" rel="noopener">U.S. GAO: Drug Pricing — Research on Savings from Lower-Cost Medications (2015)</a></li>
     <li><a href="https://www.cms.gov/medicare/medicare-fee-for-service-part-b-drugs/mcrpartbdrugavgsalesprice" target="_blank" rel="noopener">CMS: Part B Drug Average Sales Price Lookup</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://340bopais.hrsa.gov" target="_blank" rel="noopener">HRSA: 340B OPAIS Database (Participating Entities)</a></li>
-    <li><a href="https://oig.hhs.gov/oei/reports/OEI-03-19-00240.asp" target="_blank" rel="noopener">HHS OIG: 340B Program Oversight and Drug Acquisition Discounts</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
 </ul>
 """,
 })

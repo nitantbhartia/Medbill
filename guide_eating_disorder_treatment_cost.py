@@ -225,11 +225,7 @@ register("eating-disorder-treatment-insurance", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Other-Insurance-Protections/mhpaea_factsheet" target="_blank" rel="noopener">CMS: Mental Health Parity and Addiction Equity Act (MHPAEA)</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">DOL EBSA: MHPAEA Enforcement Guidance and NQTL Comparative Analysis Requirements</a></li>
-    <li><a href="https://www.hhs.gov/about/news/2023/07/25/hhs-releases-report-mental-health-parity-protections.html" target="_blank" rel="noopener">HHS: Report on Mental Health Parity Protections — Eating Disorder Focus (2023)</a></li>
-    <li><a href="https://www.nationaleatingdisorders.org/insurance-coverage-eating-disorder-treatment/" target="_blank" rel="noopener">NEDA: Insurance Coverage for Eating Disorder Treatment</a></li>
-    <li><a href="https://theprojectheal.org/insurance-navigation/" target="_blank" rel="noopener">Project HEAL: Insurance Navigation Program</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7217171/" target="_blank" rel="noopener">NIH: Mortality and Treatment Outcomes in Anorexia Nervosa</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health and Substance Use Disorder Parity</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
 </ul>
 """,

@@ -201,11 +201,10 @@ register("mental-health-parity-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">DOL: Mental Health Parity and Addiction Equity Act — EBSA</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health and Substance Use Disorder Parity</a></li>
     <li><a href="https://www.federalregister.gov/documents/2024/09/09/2024-19170/requirements-related-to-the-mental-health-parity-and-addiction-equity-act" target="_blank" rel="noopener">Federal Register: MHPAEA Final Rule (2024)</a></li>
     <li><a href="https://www.cms.gov/cciio/programs-and-initiatives/other-insurance-protections/mhpaea_factsheet" target="_blank" rel="noopener">CMS: Mental Health Parity Fact Sheet</a></li>
     <li><a href="https://www.kff.org/mental-health/issue-brief/mental-health-parity-at-a-crossroads/" target="_blank" rel="noopener">KFF: Mental Health Parity at a Crossroads</a></li>
-    <li><a href="https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/publications/mhpaea-self-compliance-tool.pdf" target="_blank" rel="noopener">DOL: MHPAEA Self-Compliance Tool for Patients and Employers</a></li>
 </ul>
 """,
 })

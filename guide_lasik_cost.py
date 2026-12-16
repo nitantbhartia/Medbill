@@ -244,8 +244,6 @@ register("lasik-eye-surgery-cost", {
     <li><a href="https://www.fda.gov/medical-devices/surgery-devices/lasik" target="_blank" rel="noopener">FDA: LASIK Eye Surgery &mdash; What You Should Know</a></li>
     <li><a href="https://www.aao.org/eye-health/treatments/lasik-surgery-overview" target="_blank" rel="noopener">American Academy of Ophthalmology: LASIK Surgery Overview</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses (LASIK FSA/HSA Eligibility)</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6020804/" target="_blank" rel="noopener">Journal of Cataract &amp; Refractive Surgery: LASIK Outcomes Meta-Analysis 10-Year Data</a></li>
-    <li><a href="https://www.aafp.org/pubs/afp/issues/2023/0700/lasik.html" target="_blank" rel="noopener">American Academy of Family Physicians: LASIK Patient Selection and Outcomes</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener">FAIR Health Consumer: Vision Procedure Cost Lookup</a></li>
 </ul>
 """,

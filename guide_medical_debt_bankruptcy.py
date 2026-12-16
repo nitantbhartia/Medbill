@@ -28,7 +28,7 @@ register("medical-debt-bankruptcy", {
         },
         {
             "q": "Are there alternatives to bankruptcy for medical debt?",
-            "a": "Yes, and they should be explored first. Hospital charity care (financial assistance programs) can eliminate 100% of your debt if your income qualifies. Medical debt negotiation can reduce balances 40&ndash;60%. Payment plan arrangements stop collection activity. CFPB complaints against aggressive collectors are effective. The 2025 CFPB rule removed most medical debt from credit reports, reducing one of the key reasons patients felt pressured to file bankruptcy for medical debt specifically.",
+            "a": "Yes, and they should be explored first. Hospital charity care (financial assistance programs) can eliminate 100% of your debt if your income qualifies. Medical debt negotiation can reduce balances 40&ndash;60%. Payment plan arrangements stop collection activity. CFPB complaints against aggressive collectors are effective. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old.",
         },
     ],
     "body": f"""
@@ -42,7 +42,7 @@ register("medical-debt-bankruptcy", {
         <li><a href="#costs">Cost of filing bankruptcy</a></li>
         <li><a href="#what-bankruptcy-cannot-discharge">What bankruptcy cannot discharge</a></li>
         <li><a href="#credit-impact">Credit impact and the &ldquo;fresh start&rdquo;</a></li>
-        <li><a href="#2025-cfpb-rule">2025 CFPB rule: medical debt and credit reports</a></li>
+        <li><a href="#credit-reports">Medical debt and credit reports</a></li>
         <li><a href="#alternatives">Alternatives to bankruptcy you should try first</a></li>
         <li><a href="#decision-framework">How to decide: bankruptcy vs. alternatives</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
@@ -154,17 +154,13 @@ register("medical-debt-bankruptcy", {
 
 <p>Also note: if your credit report already shows multiple medical debt collections, judgments, and potential garnishments, the marginal impact of a bankruptcy filing may be smaller than you expect. The discharge also removes all those negative items, giving you a cleaner starting point.</p>
 
-<h2 id="2025-cfpb-rule">6. 2025 CFPB rule: medical debt and credit reports</h2>
+<h2 id="credit-reports">6. Medical debt and credit reports</h2>
 
-<p>In 2025, the Consumer Financial Protection Bureau (CFPB) finalized a rule prohibiting credit reporting agencies from including medical debt on credit reports, with limited exceptions. Key provisions:</p>
+<p><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">The three credit bureaus choose not to report</a> paid medical collections, medical collections under $500, or unpaid ones less than a year old. Unpaid medical debt over $500 can still appear after a year, unless your state bans it.</p>
 
-<ul>
-    <li>Medical debt under $500 cannot appear on credit reports at all.</li>
-    <li>Medical debt over $500 can only appear under specific circumstances (primarily if it has been sold to a debt buyer and certain other conditions are met).</li>
-    <li>The rule applies to new reporting; many existing medical collections were removed from reports upon the rule taking effect.</li>
-</ul>
+<p>A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
-<p><strong>Impact on the bankruptcy decision:</strong> One of the traditional reasons patients filed bankruptcy specifically for medical debt was to remove damaging collection items from their credit report. The 2025 CFPB rule reduces this incentive, since medical debt collections may no longer appear on your report regardless. If your primary motivation for bankruptcy was credit report cleanup related to medical debt, the new rule may make bankruptcy unnecessary for that specific goal. Consult a bankruptcy attorney or credit counselor to assess your current report before filing.</p>
+<p><strong>What this means for bankruptcy:</strong> Paying or settling a medical collection takes it off your reports, while a bankruptcy stays on them for 7 to 10 years. If cleaning up your credit is the main reason you are thinking about filing, talk to a credit counselor or bankruptcy attorney first.</p>
 
 <h2 id="alternatives">7. Alternatives to bankruptcy you should try first</h2>
 
@@ -228,7 +224,7 @@ register("medical-debt-bankruptcy", {
 
     <div class="faq-item">
         <h3>Are there alternatives to bankruptcy for medical debt?</h3>
-        <p>Yes. Hospital charity care can eliminate 100% of your debt if your income qualifies. Medical debt negotiation, interest-free payment plans, CFPB complaints, and the 2025 rule removing most medical debt from credit reports all reduce the pressure to file. Try these options before paying an attorney and accepting a 7&ndash;10 year credit impact.</p>
+        <p>Yes. Hospital charity care can eliminate 100% of your debt if your income qualifies. Medical debt negotiation, interest-free payment plans, and CFPB complaints can all reduce the pressure to file. Try these options before paying an attorney and accepting a 7&ndash;10 year credit impact.</p>
     </div>
 </div>
 

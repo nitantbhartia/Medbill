@@ -210,10 +210,10 @@ register("ambulance-bill", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Resources &mdash; Air Ambulance Provisions</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/ambulance" target="_blank" rel="noopener">CMS Medicare Ambulance Fee Schedule 2026</a></li>
-    <li><a href="https://www.gao.gov/products/gao-22-104783" target="_blank" rel="noopener">GAO: Air Ambulance: Available Data Show Continued High Charges and Fees</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation &mdash; Ground Ambulance Provisions</a></li>
+    <li><a href="https://www.gao.gov/products/gao-19-292" target="_blank" rel="noopener">GAO: Air Ambulance: Available Data Show Privately-Insured Patients Are at Financial Risk (2019)</a></li>
+    <li><a href="https://www.kff.org/private-insurance/ground-ambulance-rides-and-potential-for-surprise-billing/" target="_blank" rel="noopener">KFF: Ground Ambulance Rides and Potential for Surprise Billing</a></li>
     <li><a href="https://www.naemsp.org/" target="_blank" rel="noopener">National Association of EMS Physicians: EMS Billing Standards</a></li>
-    <li><a href="https://www.aambulance.org/" target="_blank" rel="noopener">American Ambulance Association: Cost of EMS Services</a></li>
+    <li><a href="https://ambulance.org/" target="_blank" rel="noopener">American Ambulance Association</a></li>
 </ul>
 """,
 })

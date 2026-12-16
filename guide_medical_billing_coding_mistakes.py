@@ -339,7 +339,7 @@ register("medical-billing-coding-mistakes", {
     <li><a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">USC Schaeffer Center &mdash; It&rsquo;s Worth Challenging That Troubling Medical Bill (2024)</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS &mdash; National Correct Coding Initiative (NCCI) Edits: Bundling Rules and Code Pair Tables</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS &mdash; Medicare Physician Fee Schedule: 2026 Rate Tables and E/M Code Valuations</a></li>
-    <li><a href="https://oig.hhs.gov/reports-and-publications/featured-topics/upcoding/" target="_blank" rel="noopener">HHS Office of Inspector General &mdash; Reports on Upcoding in Medicare Claims</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections and Patient Rights</a></li>
 </ul>
 """,

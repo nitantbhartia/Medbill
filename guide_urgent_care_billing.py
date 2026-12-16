@@ -235,10 +235,8 @@ register("urgent-care-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/physician-fee-schedule" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.ama-assn.org/practice-management/cpt/em-office-or-other-outpatient-services" target="_blank" rel="noopener">AMA: E/M Coding — Office or Outpatient Services</a></li>
-    <li><a href="https://www.healthsystemtracker.org/brief/hospital-owned-urgent-care-centers-charge-more/" target="_blank" rel="noopener">Peterson-KFF Health System Tracker: Hospital-Owned Urgent Care Cost Differences</a></li>
-    <li><a href="https://www.consumerreports.org/health/urgent-care/urgent-care-center-billing-pitfalls/" target="_blank" rel="noopener">Consumer Reports: Urgent Care Billing Pitfalls</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule</a></li>
+    <li><a href="https://www.ama-assn.org/practice-management/cpt/cpt-evaluation-and-management" target="_blank" rel="noopener">AMA: CPT Evaluation and Management</a></li>
     <li><a href="https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/HospitalOutpatientPPS" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System (HOPPS)</a></li>
 </ul>
 """,

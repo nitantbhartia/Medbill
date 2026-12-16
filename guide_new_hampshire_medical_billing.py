@@ -217,11 +217,11 @@ register("new-hampshire-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.gencourt.state.nh.us/rsa/html/LI/508/508-4.htm" target="_blank" rel="noopener">NH RSA 508:4: Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://www.insurance.nh.gov/consumers/health-insurance/surprise-billing" target="_blank" rel="noopener">NH Insurance Department: Surprise Billing Consumer Guide</a></li>
-    <li><a href="https://www.dhhs.nh.gov/programs-services/medicaid/granite-advantage" target="_blank" rel="noopener">NH DHHS: Granite Advantage Health Care Program</a></li>
+    <li><a href="https://www.insurance.nh.gov/consumers" target="_blank" rel="noopener">New Hampshire Insurance Department: Consumers</a></li>
+    <li><a href="https://www.dhhs.nh.gov/programs-services/medicaid" target="_blank" rel="noopener">New Hampshire DHHS: Medicaid</a></li>
+    <li><a href="https://gc.nh.gov/rsa/html/LII/508/508-4.htm" target="_blank" rel="noopener">NH RSA 508:4: Personal Actions</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Consumer Resources</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
 </ul>
 """,

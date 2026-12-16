@@ -20,7 +20,7 @@ register("how-to-get-health-insurance", {
         },
         {
             "q": "How much does ACA marketplace insurance cost per month?",
-            "a": "Without subsidies, ACA marketplace premiums average $450 to $600 per month for an individual. With premium tax credits (subsidies), many low- and middle-income enrollees pay significantly less. Households with income between 100 and 400% of the federal poverty level receive tax credits, and enhanced subsidies ensure no one pays more than 8.5% of their income for the benchmark silver plan. In 2026, the average marketplace enrollee receives about $6,100 per year in subsidies, bringing monthly costs for many to $0 to $150.",
+            "a": "Without subsidies, ACA marketplace premiums average $450 to $600 per month for an individual. With premium tax credits (subsidies), many low- and middle-income enrollees pay significantly less. Households with income between 100 and 400% of the federal poverty level can receive tax credits. In 2026, people who qualify pay 2.10% to 9.96% of income for the benchmark silver plan. People above 400% get no tax credit.",
         },
         {
             "q": "What is a qualifying life event for special enrollment?",
@@ -108,7 +108,7 @@ register("how-to-get-health-insurance", {
     <li>Income change that makes you newly eligible for subsidies</li>
 </ul>
 
-<p><strong>Premium tax credits (subsidies)</strong> reduce your monthly premium. You may qualify if your household income is between 100% and 400% of the federal poverty level&mdash;and, under current enhanced subsidy rules, even above 400% FPL if the benchmark plan costs more than 8.5% of your income. The 2026 FPL benchmarks for key household sizes:</p>
+<p><strong>Premium tax credits (subsidies)</strong> reduce your monthly premium. You may qualify if your household income is between 100% and 400% of the federal poverty level. The extra subsidies that helped people above 400% ended on December 31, 2025. The 2026 FPL benchmarks for key household sizes:</p>
 
 <table>
     <thead>
@@ -217,8 +217,8 @@ register("how-to-get-health-insurance", {
 <ul class="sources-list">
     <li><a href="https://www.healthcare.gov" target="_blank" rel="noopener">Healthcare.gov: ACA Marketplace Plan Finder and Enrollment</a></li>
     <li><a href="https://www.kff.org/health-insurance/issue-brief/key-facts-about-the-uninsured-population/" target="_blank" rel="noopener">KFF: Key Facts About the Uninsured Population</a></li>
-    <li><a href="https://www.cms.gov/marketplace/resources/fact-sheets" target="_blank" rel="noopener">CMS: ACA Marketplace Enrollment Fact Sheets</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener">Medicaid.gov: Eligibility and Enrollment</a></li>
+    <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/marketplace-products" target="_blank" rel="noopener">CMS: Marketplace Enrollment Data</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>
     <li><a href="https://www.medicare.gov/basics/get-started-with-medicare" target="_blank" rel="noopener">Medicare.gov: Getting Started with Medicare</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/cobra" target="_blank" rel="noopener">Department of Labor: COBRA Continuation Coverage</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>

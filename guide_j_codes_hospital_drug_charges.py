@@ -6,7 +6,7 @@ register("j-codes-hospital-drug-charges", {
     "title": "J-Codes on a Hospital Bill: How to Check Drug Charges",
     "meta_description": "J-codes are billing codes for drugs like injections and IV drugs. Learn how units work and how to compare each drug line to Medicare’s per-unit price.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -257,7 +257,6 @@ register("j-codes-hospital-drug-charges", {
     <li><a href="https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files" target="_blank" rel="noopener">CMS &mdash; Medicare Part B Drug Payment Limit Files (ASP pricing files)</a></li>
     <li><a href="https://www.medpac.gov/wp-content/uploads/2026/10/MedPAC_Payment_Basics_26_PartB_FINAL_SEC.pdf" target="_blank" rel="noopener">MedPAC &mdash; Part B Drug Payment Systems, Payment Basics (October 2026)</a></li>
     <li><a href="https://www.cgsmedicare.com/jc/coverage/fees/4thqrtr26drug.pdf" target="_blank" rel="noopener">CGS Administrators &mdash; DME MAC Jurisdiction C Drug Fees, October 1&ndash;December 31, 2026</a></li>
-    <li><a href="https://www.cms.gov/Outreach-and-Education/MLN/WBT/MLN7388180-MLN-WBT-1450/1450/lesson05/13/index.html" target="_blank" rel="noopener">CMS Medicare Learning Network &mdash; Revenue Codes</a></li>
     <li><a href="https://medicaid.ncdhhs.gov/blog/2022/03/30/pharmacy-billing-reminder-revenue-codes-025x-and-063x" target="_blank" rel="noopener">NC Medicaid &mdash; Pharmacy Billing Reminder for Revenue Codes 025x and 063x</a></li>
     <li><a href="https://www.medicare.gov/coverage/outpatient-hospital-services" target="_blank" rel="noopener">Medicare.gov &mdash; Outpatient hospital services</a></li>
     <li><a href="https://www.medicare.gov/coverage/prescription-drugs-outpatient" target="_blank" rel="noopener">Medicare.gov &mdash; Prescription drugs (outpatient)</a></li>

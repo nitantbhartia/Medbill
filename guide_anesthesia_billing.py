@@ -275,10 +275,8 @@ register("anesthesia-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act — Patient Protections and Resources</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/anesthesiologist" target="_blank" rel="noopener">CMS: Anesthesiologist Center — Fee Schedule and Payment Rates (2026)</a></li>
-    <li><a href="https://www.asahq.org/standards-and-practice-parameters/relative-value-guide" target="_blank" rel="noopener">American Society of Anesthesiologists: Relative Value Guide (2025)</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/medicare-correct-coding-initiative-ncci/ncci-policy-manual" target="_blank" rel="noopener">CMS: NCCI Policy Manual — Anesthesia Billing Guidelines</a></li>
-    <li><a href="https://kff.org/health-costs/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation and Patient Experiences (2024)</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/no-surprises-act-implementation-what-to-expect-in-2022/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation</a></li>
 </ul>
 """,
 })

@@ -168,7 +168,7 @@ register("how-to-appeal-insurance-denial-and-win", {
 
 <h3>State insurance department complaints</h3>
 
-<p>Regardless of plan type, you can file a complaint with your <a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">state insurance department</a>. State regulators investigate complaints and can pressure insurers to reverse decisions. This is a powerful tool, especially when combined with a formal appeal.</p>
+<p>Regardless of plan type, you can file a complaint with your <a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">state insurance department</a>. State regulators investigate complaints and can pressure insurers to reverse decisions. This is a powerful tool, especially when combined with a formal appeal.</p>
 
 <h2 id="three-level-process">4. The 3-level appeal process</h2>
 
@@ -373,7 +373,7 @@ register("how-to-appeal-insurance-denial-and-win", {
 
 <ul>
     <li><strong>When to file:</strong> If the insurer missed response deadlines, didn&rsquo;t provide required information, or upheld a denial you believe violates state law</li>
-    <li><strong>How to file:</strong> Visit your state insurance department website or use the <a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC directory</a> to find your state&rsquo;s complaint portal</li>
+    <li><strong>How to file:</strong> Visit your state insurance department website or use the <a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC directory</a> to find your state&rsquo;s complaint portal</li>
     <li><strong>What to include:</strong> Denial letters, appeal correspondence, supporting documentation, and a clear description of the issue</li>
 </ul>
 
@@ -445,11 +445,11 @@ register("how-to-appeal-insurance-denial-and-win", {
     <li><a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">KFF &mdash; Claims Denials and Appeals in ACA Marketplace Plans in 2024</a></li>
     <li><a href="https://oig.hhs.gov/reports/all/2018/medicare-advantage-appeal-outcomes-and-audit-findings-raise-concerns-about-service-and-payment-denials/" target="_blank" rel="noopener">HHS OIG &mdash; Medicare Advantage Appeal Outcomes and Audit Findings (2018)</a></li>
     <li><a href="https://oig.hhs.gov/reports/all/2022/some-medicare-advantage-organization-denials-of-prior-authorization-requests-raise-concerns-about-beneficiary-access-to-medically-necessary-care/" target="_blank" rel="noopener">HHS OIG &mdash; Medicare Advantage Prior Authorization Denials (2022)</a></li>
-    <li><a href="https://www.dol.gov/sites/dolgov/files/EBSA/about-ebsa/our-activities/resource-center/publications/your-rights-after-a-claim-is-denied.pdf" target="_blank" rel="noopener">U.S. Department of Labor: Your Rights After a Health Insurance Claim Is Denied (ERISA)</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/filing-a-claim-for-your-health-benefits" target="_blank" rel="noopener">U.S. Department of Labor: Filing a Claim for Your Health Benefits</a></li>
     <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/appeals/" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Company Decision</a></li>
     <li><a href="https://www.cms.gov/cciio/resources/consumer-assistance-grants" target="_blank" rel="noopener">CMS: Consumer Assistance Program &mdash; Appeals and External Review</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections</a></li>
-    <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
+    <li><a href="https://content.naic.org/state-insurance-departments" target="_blank" rel="noopener">NAIC: State Insurance Departments</a></li>
 </ul>
 """,
 })

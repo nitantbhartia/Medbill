@@ -6,6 +6,7 @@ register("medicaid-billing-rights", {
     "title": "Medicaid Billing Rights: What Providers Can and Cannot Charge You",
     "meta_description": "Medicaid patients cannot be balance billed. Learn your billing rights, how to file complaints, retroactive eligibility rules, and what to do if a provider refuses Medicaid mid-treatment.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -157,9 +158,8 @@ register("medicaid-billing-rights", {
 </ul>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Eligibility</a></li>
-    <li><a href="https://www.cms.gov/regulations-guidance/guidance/transmittals/downloads/r2762cp.pdf" target="_blank" rel="noopener">CMS &mdash; Medicaid Balance Billing Prohibition</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/beneficiary-support/appeals-and-grievances/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Appeals and Grievances</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/managed-care" target="_blank" rel="noopener">Medicaid.gov: Managed Care</a></li>
     <li><a href="https://oig.hhs.gov/fraud/medicaid-fraud-control-units-mfcu/" target="_blank" rel="noopener">HHS OIG &mdash; Medicaid Fraud Control Units</a></li>
 </ul>
 </article>""",

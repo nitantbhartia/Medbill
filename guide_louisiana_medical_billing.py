@@ -58,7 +58,7 @@ register("louisiana-medical-billing", {
 <ul>
     <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with household income at or below <strong>138% of the Federal Poverty Level</strong> qualify. That&rsquo;s approximately $20,783 for a single person or $35,277 for a family of three in 2026.</li>
     <li><strong>Retroactive coverage:</strong> If you are approved for Medicaid, coverage can be applied retroactively for up to 3 months before your application date. A recent hospital bill may be covered.</li>
-    <li><strong>Enrollment:</strong> Apply at <a href="https://ldh.la.gov/index.cfm/page/109" target="_blank" rel="noopener">ldh.la.gov</a> or through Louisiana&rsquo;s combined benefits portal.</li>
+    <li><strong>Enrollment:</strong> Apply at <a href="https://ldh.la.gov/medicaid" target="_blank" rel="noopener">ldh.la.gov</a> or through Louisiana&rsquo;s combined benefits portal.</li>
     <li><strong>700,000+ enrolled:</strong> As of 2025, over 700,000 Louisianans have gained coverage through the expansion &mdash; about 15% of the state population.</li>
 </ul>
 
@@ -76,7 +76,7 @@ register("louisiana-medical-billing", {
     </tbody>
 </table>
 
-<p><em>FPL figures reflect 2026 HHS guidelines. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
+<p><em>FPL figures reflect 2026 HHS guidelines. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
 
 <div class="key-takeaway">
     <strong>Apply for Medicaid before paying any hospital bill.</strong> Louisiana&rsquo;s expansion covers adults earning up to 138% FPL, and retroactive eligibility can wipe out bills from the past 3 months. Even if you were uninsured at the time of your visit, a retroactive Medicaid approval can eliminate the bill entirely. <a href="/charity-care">Check your eligibility now.</a>
@@ -176,7 +176,7 @@ register("louisiana-medical-billing", {
 <ul>
     <li><strong>Billing disputes and hospital complaints:</strong> <a href="https://ldh.la.gov/index.cfm/page/155" target="_blank" rel="noopener">Louisiana Department of Health</a></li>
     <li><strong>No Surprises Act violations:</strong> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS Help Desk</a> (1-800-985-3059)</li>
-    <li><strong>Insurance complaints:</strong> <a href="https://www.ldi.la.gov/consumers/file-a-complaint" target="_blank" rel="noopener">Louisiana Department of Insurance</a></li>
+    <li><strong>Insurance complaints:</strong> <a href="https://www.ldi.la.gov/" target="_blank" rel="noopener">Louisiana Department of Insurance</a></li>
 </ul>
 
 <div class="key-takeaway">
@@ -240,13 +240,11 @@ register("louisiana-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://ldh.la.gov/index.cfm/page/109" target="_blank" rel="noopener">Louisiana Department of Health: Medicaid Expansion Information</a></li>
+    <li><a href="https://ldh.la.gov/medicaid" target="_blank" rel="noopener">Louisiana Department of Health: Medicaid</a></li>
     <li><a href="https://www.legis.la.gov/legis/Law.aspx?d=100284" target="_blank" rel="noopener">LA RS 46:446.1: Louisiana Medicaid Expansion</a></li>
-    <li><a href="https://www.legis.la.gov/legis/LawSearchResults.aspx?searchText=3494&searchType=LEGIS" target="_blank" rel="noopener">Louisiana Civil Code Article 3494: Three-Year Prescription</a></li>
-    <li><a href="https://www.ldi.la.gov/consumers/file-a-complaint" target="_blank" rel="noopener">Louisiana Department of Insurance: File a Consumer Complaint</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://www.consumerfinance.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

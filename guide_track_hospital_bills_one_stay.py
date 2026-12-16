@@ -6,7 +6,7 @@ register("track-hospital-bills-one-stay", {
     "title": "Track Every Hospital Bill From One Stay (Free Template)",
     "meta_description": "One hospital stay can bring bills from the hospital, doctors, labs and ambulance. Use this free tracker to match each bill to its EOB and keep deadlines.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -329,7 +329,6 @@ register("track-hospital-bills-one-stay", {
     <li><a href="https://www.cms.gov/nosurprises/consumers" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: consumers</a></li>
     <li><a href="https://www.medicare.gov/coverage/emergency-department-services" target="_blank" rel="noopener">Medicare.gov &mdash; Emergency department services</a></li>
     <li><a href="https://www.ama-assn.org/practice-management/cpt/cpt-overview-and-code-approval" target="_blank" rel="noopener">American Medical Association &mdash; CPT overview and code approval</a></li>
-    <li><a href="https://www.cms.gov/Outreach-and-Education/MLN/WBT/MLN7388180-MLN-WBT-1450/1450/lesson05/13/index.html" target="_blank" rel="noopener">CMS Medicare Learning Network &mdash; Revenue codes (CMS-1450)</a></li>
     <li><a href="https://resdac.org/articles/how-identify-hospital-claims-emergency-room-visits-medicare-claims-data" target="_blank" rel="noopener">ResDAC &mdash; How to identify hospital claims for emergency room visits (revenue codes 0450&ndash;0459)</a></li>
     <li><a href="https://hfs.illinois.gov/medicalproviders/notices/notice.prn120516a.html" target="_blank" rel="noopener">Illinois HFS &mdash; Provider notice on emergency department codes (including 99284)</a></li>
     <li><a href="https://cms.gov/regulations-and-guidance/guidance/transmittals/downloads/r3619cp.pdf" target="_blank" rel="noopener">CMS &mdash; Transmittal R3619CP (CPT 80053, comprehensive metabolic panel)</a></li>

@@ -238,7 +238,7 @@ register("knee-arthroscopy-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (CPT 29870&ndash;29888)</a></li>
     <li><a href="https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdId=34426" target="_blank" rel="noopener noreferrer">CMS: LCD for Arthroscopy of the Knee</a></li>
     <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa013259" target="_blank" rel="noopener noreferrer">Moseley et al., NEJM 2002: Controlled Trial of Arthroscopic Surgery for Osteoarthritis of the Knee</a></li>
-    <li><a href="https://www.aaos.org/quality/quality-programs/knee/" target="_blank" rel="noopener noreferrer">AAOS: Knee Clinical Practice Guidelines</a></li>
+    <li><a href="https://www.orthoinfo.org/bodypart/kneelower-leg/knee-arthroscopy/" target="_blank" rel="noopener">AAOS OrthoInfo: Knee Arthroscopy</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs by Procedure</a></li>
 </ul>
 """,

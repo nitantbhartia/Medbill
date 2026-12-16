@@ -293,12 +293,10 @@ register("coordination-of-benefits-dual-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://content.naic.org/cipr-topics/coordination-benefits" target="_blank" rel="noopener">NAIC: Coordination of Benefits Model Regulation</a></li>
-    <li><a href="https://www.cms.gov/medicare/coordination-benefits-recovery/coordination-benefits-recovery-overview" target="_blank" rel="noopener">CMS: Medicare Secondary Payer Overview</a></li>
-    <li><a href="https://www.cms.gov/medicare/coordination-benefits-recovery/who-pays-first" target="_blank" rel="noopener">CMS: Medicare &mdash; Who Pays First</a></li>
+    <li><a href="https://content.naic.org/sites/default/files/model-law-120.pdf" target="_blank" rel="noopener">NAIC: Coordination of Benefits Model Regulation</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/an-employees-guide-to-health-benefits-under-cobra" target="_blank" rel="noopener">U.S. Department of Labor: COBRA Continuation Coverage</a></li>
     <li><a href="https://www.healthcare.gov/health-care-law-protections/" target="_blank" rel="noopener">HealthCare.gov: Health Care Law Protections</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-medicaid-dual-eligible-beneficiaries/" target="_blank" rel="noopener">KFF: Medicare and Medicaid Dual-Eligible Beneficiaries</a></li>
+    <li><a href="https://www.macpac.gov/topic/dually-eligible-beneficiaries/" target="_blank" rel="noopener">MACPAC: Dually Eligible Beneficiaries</a></li>
 </ul>
 """,
 })

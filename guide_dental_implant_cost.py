@@ -231,9 +231,9 @@ register("dental-implant-cost", {
     <li><a href="https://www.ada.org/publications/cdt" target="_blank" rel="noopener">American Dental Association: Current Dental Terminology (CDT) Code Reference</a></li>
     <li><a href="https://www.aaid-implant.org/dental-implants/how-much-do-dental-implants-cost/" target="_blank" rel="noopener">American Academy of Implant Dentistry: Implant Cost Overview</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses (FSA/HSA Eligibility)</a></li>
-    <li><a href="https://www.cms.gov/files/document/dental-coverage-overview.pdf" target="_blank" rel="noopener">CMS: Medicare Dental Coverage Overview</a></li>
+    <li><a href="https://www.cms.gov/medicare/coverage/dental" target="_blank" rel="noopener">CMS: Medicare Dental Coverage</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener">FAIR Health Consumer: Dental Procedure Cost Lookup</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6124682/" target="_blank" rel="noopener">Journal of Dental Research: 10-Year Implant Survival Rates (Meta-Analysis)</a></li>
+    <li><a href="https://www.fda.gov/medical-devices/dental-devices/dental-implants-what-you-should-know" target="_blank" rel="noopener">FDA: Dental Implants: What You Should Know</a></li>
 </ul>
 """,
 })

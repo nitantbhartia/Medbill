@@ -190,7 +190,7 @@ register("acl-surgery-cost", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (CPT 29888)</a></li>
-    <li><a href="https://www.aaos.org/quality/quality-programs/acl-reconstruction/" target="_blank" rel="noopener noreferrer">AAOS: ACL Reconstruction Clinical Practice Guidelines</a></li>
+    <li><a href="https://www.orthoinfo.org/bodypart/kneelower-leg/anterior-cruciate-ligament-acl-injuries/" target="_blank" rel="noopener">AAOS OrthoInfo: ACL Injuries</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs for Knee Procedures</a></li>
     <li><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">PubMed: Autograft vs. Allograft ACL Outcomes Meta-analyses</a></li>
     <li><a href="https://www.apta.org/" target="_blank" rel="noopener noreferrer">APTA: Physical Therapy Guidelines for ACL Rehabilitation</a></li>

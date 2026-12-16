@@ -218,9 +218,9 @@ register("cataract-surgery-cost", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Ophthalmology</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS Ambulatory Surgical Center Payment System 2026</a></li>
-    <li><a href="https://www.cms.gov/medicare/coverage/cataract" target="_blank" rel="noopener">CMS Medicare Coverage: Cataract Surgery and Intraocular Lenses</a></li>
+    <li><a href="https://www.medicare.gov/coverage/cataract-surgery" target="_blank" rel="noopener">Medicare.gov: Cataract Surgery</a></li>
     <li><a href="https://www.aao.org/eye-health/diseases/what-is-cataract" target="_blank" rel="noopener">American Academy of Ophthalmology: Cataract Overview</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-outpatient-prescription-drugs/" target="_blank" rel="noopener">KFF: Medicare Beneficiary Cost-Sharing and Medigap</a></li>
+    <li><a href="https://www.kff.org/medicare/key-facts-about-medigap-enrollment-and-premiums-for-medicare-beneficiaries/" target="_blank" rel="noopener">KFF: Key Facts About Medigap Enrollment and Premiums</a></li>
 </ul>
 """,
 })

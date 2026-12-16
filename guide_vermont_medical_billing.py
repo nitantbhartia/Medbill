@@ -231,7 +231,7 @@ register("vermont-medical-billing", {
 <ul class="sources-list">
     <li><a href="https://legislature.vermont.gov/statutes/section/12/005/00511" target="_blank" rel="noopener">12 V.S.A. §511: Vermont Statute of Limitations on Written Contracts</a></li>
     <li><a href="https://legislature.vermont.gov/statutes/section/08/107/04089h" target="_blank" rel="noopener">8 V.S.A. §4089h: Vermont Surprise Billing Protections</a></li>
-    <li><a href="https://dfr.vermont.gov/consumer-resources/health-insurance" target="_blank" rel="noopener">VT Dept. of Financial Regulation: Health Insurance Consumer Resources</a></li>
+    <li><a href="https://dfr.vermont.gov/consumers" target="_blank" rel="noopener">Vermont Department of Financial Regulation: Consumers</a></li>
     <li><a href="https://healthconnect.vermont.gov/" target="_blank" rel="noopener">Vermont Health Connect: Coverage Enrollment Portal</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Consumer Resources</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>

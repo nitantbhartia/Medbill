@@ -192,8 +192,7 @@ register("dual-eligible-medicare-medicaid-billing", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare-medicaid-coordination/medicare-and-medicaid-coordination/medicare-medicaid-coordination-office" target="_blank" rel="noopener">CMS &mdash; Medicare-Medicaid Coordination Office</a></li>
     <li><a href="https://www.medicare.gov/basics/costs/help/medicare-savings-programs" target="_blank" rel="noopener">Medicare.gov &mdash; Medicare Savings Programs</a></li>
-    <li><a href="https://www.medicaid.gov/medicaid/dual-eligibles/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Dual Eligible Individuals</a></li>
-    <li><a href="https://www.kff.org/medicaid/issue-brief/10-things-to-know-about-medicare-and-medicaid/" target="_blank" rel="noopener">KFF &mdash; Medicare and Medicaid: Dual Eligibility</a></li>
+    <li><a href="https://www.macpac.gov/topic/dually-eligible-beneficiaries/" target="_blank" rel="noopener">MACPAC: Dually Eligible Beneficiaries</a></li>
     <li><a href="https://shiphelp.org" target="_blank" rel="noopener">SHIP &mdash; Free Medicare Counseling</a></li>
 </ul>
 </article>""",

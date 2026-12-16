@@ -284,7 +284,6 @@ register("epidural-cost-during-labor", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.asahq.org/standards-and-practice-parameters/statement-on-anesthesia-care-team" target="_blank" rel="noopener noreferrer">American Society of Anesthesiologists: Standards for Anesthesia Care</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener noreferrer">CMS: No Surprises Act Implementation and Guidance</a></li>
     <li><a href="https://www.acog.org/womens-health/faqs/medications-for-pain-relief-during-labor-and-delivery" target="_blank" rel="noopener noreferrer">ACOG: Pain Relief During Labor and Delivery</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener noreferrer">FAIR Health Consumer: Anesthesia Cost Estimates</a></li>

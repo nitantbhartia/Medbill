@@ -20,7 +20,7 @@ register("settle-medical-debt-collections", {
         },
         {
             "q": "Will settling medical debt hurt my credit score?",
-            "a": "Since 2023, paid medical collections are automatically removed from credit reports. This means settling a medical debt will result in the tradeline being removed, which helps your credit. Settling is better for your credit than leaving the debt unpaid. The CFPB's 2025 rule goes further, removing most medical debt from credit reports entirely.",
+            "a": "Since 2023, paid medical collections are automatically removed from credit reports. This means settling a medical debt will result in the tradeline being removed, which helps your credit. Settling is better for your credit than leaving the debt unpaid. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025.",
         },
         {
             "q": "Should I settle medical debt or pay in full?",
@@ -231,7 +231,7 @@ register("settle-medical-debt-collections", {
 
     <div class="faq-item">
         <h3>Will settling medical debt hurt my credit score?</h3>
-        <p>Settling helps your credit. Since 2023, paid and settled medical collections are automatically removed from credit reports. There is no credit difference between paying in full and settling for less. The CFPB's 2025 rule removes most medical debt from reports entirely.</p>
+        <p>Settling helps your credit. Since 2023, paid and settled medical collections are automatically removed from credit reports. There is no credit difference between paying in full and settling for less. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025.</p>
     </div>
 
     <div class="faq-item">
@@ -248,8 +248,8 @@ register("settle-medical-debt-collections", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ftc.gov/reports/structure-and-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: Structure and Practices of the Debt Buying Industry — Purchase Prices</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Credit Reporting Changes</a></li>
+    <li><a href="https://www.ftc.gov/reports/structure-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: The Structure and Practices of the Debt Buying Industry</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt and Credit Score Changes (2023)</a></li>
     <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (Full Text)</a></li>
     <li><a href="https://www.irs.gov/taxtopics/tc431" target="_blank" rel="noopener">IRS: Topic 431 — Canceled Debt and Form 1099-C</a></li>

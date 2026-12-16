@@ -229,7 +229,7 @@ register("std-testing-cost", {
 <ul class="sources-list">
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/topic_search_results?topic_status=P" target="_blank" rel="noopener">U.S. Preventive Services Task Force: Current Recommendations</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Benefits</a></li>
-    <li><a href="https://www.cdc.gov/std/statistics/default.htm" target="_blank" rel="noopener">CDC: STI Surveillance Data</a></li>
+    <li><a href="https://www.cdc.gov/sti-statistics/index.html" target="_blank" rel="noopener">CDC: STI Statistics</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Lab</a></li>
     <li><a href="https://www.plannedparenthood.org/get-care/our-services/std-testing-treatment" target="_blank" rel="noopener">Planned Parenthood: STD Testing and Treatment</a></li>
     <li><a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">HRSA: Find a Health Center</a></li>

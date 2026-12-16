@@ -61,7 +61,7 @@ register("nebraska-medical-billing", {
     <li><strong>Voter-protected expansion.</strong> Because the expansion was passed by voter initiative (amending state statute), it has stronger political protection than legislatively enacted expansions.</li>
     <li><strong>Retroactive coverage:</strong> Nebraska Medicaid can cover claims retroactively for up to 3 months before the application date. Apply immediately after a hospital visit if you were uninsured.</li>
     <li><strong>Children (CHIP):</strong> Nebraska&rsquo;s CHIP program (Kids Connection) covers children in households up to 208% FPL.</li>
-    <li><strong>Apply:</strong> <a href="https://dhhs.ne.gov/Pages/Medicaid.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a> or the ACCESSNebraska portal.</li>
+    <li><strong>Apply:</strong> <a href="https://dhhs.ne.gov/Pages/Medicaid-Clients.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a> or the ACCESSNebraska portal.</li>
 </ul>
 
 <table>
@@ -79,7 +79,7 @@ register("nebraska-medical-billing", {
 </table>
 
 <div class="key-takeaway">
-    <strong>Nebraska Medicaid retroactive coverage can eliminate recent hospital bills.</strong> If you were uninsured within the past 3 months and earn under 138% FPL, apply at <a href="https://dhhs.ne.gov/Pages/Medicaid.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a> today. Approval can zero out the entire bill.
+    <strong>Nebraska Medicaid retroactive coverage can eliminate recent hospital bills.</strong> If you were uninsured within the past 3 months and earn under 138% FPL, apply at <a href="https://dhhs.ne.gov/Pages/Medicaid-Clients.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a> today. Approval can zero out the entire bill.
 </div>
 
 <h2 id="lb1105">2. Nebraska LB 1105 medical debt collection protections (2022)</h2>
@@ -129,7 +129,7 @@ register("nebraska-medical-billing", {
     <li><strong>Air ambulance:</strong> No balance billing for out-of-network air ambulance services.</li>
 </ul>
 
-<p>Report NSA violations to <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS</a> at 1-800-985-3059 or file with the <a href="https://doi.nebraska.gov/consumer-resources/file-a-complaint" target="_blank" rel="noopener">Nebraska Department of Insurance</a>.</p>
+<p>Report NSA violations to <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS</a> at 1-800-985-3059 or file with the <a href="https://doi.nebraska.gov/consumer/file-complaint" target="_blank" rel="noopener">Nebraska Department of Insurance</a>.</p>
 
 <h2 id="statute-of-limitations">5. Statute of limitations on medical debt in Nebraska (5 years)</h2>
 
@@ -173,7 +173,7 @@ register("nebraska-medical-billing", {
 <p>Under Nebraska LB 1105, hospitals must provide an itemized bill on request. Write to the billing department requesting a complete statement with every CPT code, revenue code, description, date, quantity, and unit price.</p>
 
 <h3>Step 2: Check Nebraska Medicaid eligibility</h3>
-<p>If your income is under 138% FPL, apply immediately at <a href="https://dhhs.ne.gov/Pages/Medicaid.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a>. Retroactive coverage for the past 3 months can eliminate the bill.</p>
+<p>If your income is under 138% FPL, apply immediately at <a href="https://dhhs.ne.gov/Pages/Medicaid-Clients.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a>. Retroactive coverage for the past 3 months can eliminate the bill.</p>
 
 <h3>Step 3: Apply for financial assistance</h3>
 <p>Even without a state mandate, most Nebraska nonprofit hospitals offer IRS 501(r)-compliant financial assistance. Ask the billing department for the application. Under LB 1105, they must disclose this program to you before sending your account to collections.</p>
@@ -183,10 +183,10 @@ register("nebraska-medical-billing", {
 
 <h3>Step 5: File complaints if needed</h3>
 <ul>
-    <li><strong>LB 1105 violations:</strong> <a href="https://dhhs.ne.gov/Pages/Health-Facility-Licensing.aspx" target="_blank" rel="noopener">Nebraska DHHS, Health Facility Licensing</a></li>
-    <li><strong>Insurance and surprise billing:</strong> <a href="https://doi.nebraska.gov/consumer-resources/file-a-complaint" target="_blank" rel="noopener">Nebraska Department of Insurance</a></li>
+    <li><strong>LB 1105 violations:</strong> <a href="https://dhhs.ne.gov/licensure/Pages/default.aspx" target="_blank" rel="noopener">Nebraska DHHS, Health Facility Licensing</a></li>
+    <li><strong>Insurance and surprise billing:</strong> <a href="https://doi.nebraska.gov/consumer/file-complaint" target="_blank" rel="noopener">Nebraska Department of Insurance</a></li>
     <li><strong>No Surprises Act:</strong> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS Help Desk</a> (1-800-985-3059)</li>
-    <li><strong>Debt collection abuse:</strong> <a href="https://ago.nebraska.gov/consumer-protection-division" target="_blank" rel="noopener">Nebraska Attorney General Consumer Protection</a></li>
+    <li><strong>Debt collection abuse:</strong> <a href="https://ago.nebraska.gov/consumer-protection" target="_blank" rel="noopener">Nebraska Attorney General Consumer Protection</a></li>
 </ul>
 
 <div class="key-takeaway">
@@ -260,7 +260,7 @@ register("nebraska-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>When did Nebraska expand Medicaid and who qualifies?</h3>
-        <p>Nebraska voters approved Medicaid expansion through Initiative 427 in November 2018. The expansion took effect October 1, 2020, covering adults age 19&ndash;64 with incomes up to 138% FPL (approximately $20,783 for a single person in 2026). Apply at <a href="https://dhhs.ne.gov/Pages/Medicaid.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a>. Coverage can be retroactive for up to 3 months.</p>
+        <p>Nebraska voters approved Medicaid expansion through Initiative 427 in November 2018. The expansion took effect October 1, 2020, covering adults age 19&ndash;64 with incomes up to 138% FPL (approximately $20,783 for a single person in 2026). Apply at <a href="https://dhhs.ne.gov/Pages/Medicaid-Clients.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a>. Coverage can be retroactive for up to 3 months.</p>
     </div>
     <div class="faq-item">
         <h3>What did Nebraska LB 1105 do for patients?</h3>
@@ -276,20 +276,20 @@ register("nebraska-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Nebraska protect patients from surprise medical bills?</h3>
-        <p>Nebraska relies on the federal No Surprises Act for surprise billing protection. Under the NSA, you cannot be balance-billed for emergency services or for non-emergency care from out-of-network ancillary providers at in-network facilities without advance written consent. Report violations to CMS at 1-800-985-3059 or the <a href="https://doi.nebraska.gov/consumer-resources/file-a-complaint" target="_blank" rel="noopener">Nebraska Department of Insurance</a>.</p>
+        <p>Nebraska relies on the federal No Surprises Act for surprise billing protection. Under the NSA, you cannot be balance-billed for emergency services or for non-emergency care from out-of-network ancillary providers at in-network facilities without advance written consent. Report violations to CMS at 1-800-985-3059 or the <a href="https://doi.nebraska.gov/consumer/file-complaint" target="_blank" rel="noopener">Nebraska Department of Insurance</a>.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://dhhs.ne.gov/Pages/Medicaid.aspx" target="_blank" rel="noopener">Nebraska DHHS: Medicaid Expansion Enrollment (Initiative 427)</a></li>
+    <li><a href="https://dhhs.ne.gov/Pages/Medicaid-Clients.aspx" target="_blank" rel="noopener">Nebraska DHHS: Medicaid</a></li>
     <li><a href="https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=48624" target="_blank" rel="noopener">Nebraska LB 1105: Medical Debt Collection Protections (2022)</a></li>
     <li><a href="https://nebraskalegislature.gov/laws/statutes.php?statute=25-205" target="_blank" rel="noopener">Nebraska Revised Statutes § 25-205: Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://doi.nebraska.gov/consumer-resources/file-a-complaint" target="_blank" rel="noopener">Nebraska Department of Insurance: Consumer Complaint Filing</a></li>
+    <li><a href="https://doi.nebraska.gov/consumer/file-complaint" target="_blank" rel="noopener">Nebraska Department of Insurance: File a Complaint</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://ago.nebraska.gov/consumer-protection-division" target="_blank" rel="noopener">Nebraska Attorney General: Consumer Protection Division</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://ago.nebraska.gov/consumer-protection" target="_blank" rel="noopener">Nebraska Attorney General: Consumer Protection</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

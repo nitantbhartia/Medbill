@@ -234,13 +234,11 @@ register("insulin-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/files/document/medicare-drug-price-negotiation-fact-sheet.pdf" target="_blank" rel="noopener">CMS: Inflation Reduction Act Insulin Copay Cap for Medicare Part D</a></li>
+    <li><a href="https://www.kff.org/medicare/out-of-pocket-costs-for-insulin-among-people-with-medicare-decreased-by-half-between-2020-and-2024/" target="_blank" rel="noopener">KFF: Out-of-Pocket Insulin Costs for People with Medicare</a></li>
     <li><a href="https://www.fda.gov/drugs/biosimilars/biosimilar-product-information" target="_blank" rel="noopener">FDA: Biosimilar Product Information — Insulin Products</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/insulin-costs-and-coverage/" target="_blank" rel="noopener">KFF: Insulin Costs and Coverage in 2026</a></li>
     <li><a href="https://insulinaffordability.com/" target="_blank" rel="noopener">Eli Lilly: Insulin Value Program</a></li>
-    <li><a href="https://www.novonordisk-us.com/patients/patient-assistance.html" target="_blank" rel="noopener">Novo Nordisk: Patient Assistance Program</a></li>
+    <li><a href="https://www.novocare.com/" target="_blank" rel="noopener">Novo Nordisk: NovoCare</a></li>
     <li><a href="https://insulinsvalyou.com/" target="_blank" rel="noopener">Sanofi: Insulins Valyou Savings Program</a></li>
-    <li><a href="https://www.goodrx.com/conditions/diabetes/insulin-prices" target="_blank" rel="noopener">GoodRx: Insulin Price Comparison (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
 </ul>
 """,

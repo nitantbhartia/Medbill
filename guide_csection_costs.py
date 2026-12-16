@@ -260,10 +260,9 @@ register("how-much-does-c-section-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.kff.org/health-costs/issue-brief/health-care-costs-for-childbirth/" target="_blank" rel="noopener noreferrer">KFF: Health Care Costs for Childbirth in the United States</a></li>
+    <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://hcup-us.ahrq.gov/reports/statbriefs/sb298-Deliveries-Hospital-Costs-2020.jsp" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs for Childbirth Deliveries</a></li>
-    <li><a href="https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2019/03/cesarean-delivery-on-maternal-request" target="_blank" rel="noopener noreferrer">ACOG: Cesarean Delivery Clinical Guidelines</a></li>
+    <li><a href="https://www.acog.org/clinical/guidance/committee-opinion/2019/01/cesarean-delivery-on-maternal-request/" target="_blank" rel="noopener">ACOG: Cesarean Delivery on Maternal Request</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener noreferrer">CMS: No Surprises Act &amp; Good Faith Estimate Requirements</a></li>
 </ul>
 """,

@@ -314,7 +314,7 @@ register("hysterectomy-costs", {
     <li>FAIR Health Consumer. <em>Hysterectomy Cost Estimates by Approach.</em> <a href="https://www.fairhealthconsumer.org" target="_blank" rel="noopener">fairhealthconsumer.org</a></li>
     <li>Centers for Medicare &amp; Medicaid Services. <em>2026 Medicare Physician Fee Schedule &mdash; CPT 58150, 58260, 58550, 58571, 58573.</em> <a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">cms.gov</a></li>
     <li>American College of Obstetricians and Gynecologists (ACOG). <em>Hysterectomy: Patient FAQ.</em> <a href="https://www.acog.org" target="_blank" rel="noopener">acog.org</a></li>
-    <li>Agency for Healthcare Research and Quality (AHRQ). <em>HCUPnet: Hysterectomy Statistics.</em> <a href="https://hcupnet.ahrq.gov" target="_blank" rel="noopener">hcupnet.ahrq.gov</a></li>
+    <li><a href="https://hcup-us.ahrq.gov/" target="_blank" rel="noopener">AHRQ: Healthcare Cost and Utilization Project (HCUP)</a></li>
     <li>Intuitive Surgical. <em>da Vinci System Overview and Published Studies.</em> <a href="https://www.intuitive.com" target="_blank" rel="noopener">intuitive.com</a></li>
 </ul>
 """,

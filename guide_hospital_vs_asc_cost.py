@@ -197,12 +197,11 @@ register("hospital-vs-asc-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgery-center" target="_blank" rel="noopener">CMS: Ambulatory Surgery Center Payment System</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS: Ambulatory Surgical Center Payment</a></li>
     <li><a href="https://www.medicare.gov/care-compare" target="_blank" rel="noopener">CMS Care Compare: Find Certified ASCs</a></li>
-    <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital and ASC Price Research</a></li>
-    <li><a href="https://www.aaahc.org/accreditation/ambulatory-surgery-centers/" target="_blank" rel="noopener">AAAHC: ASC Accreditation Standards</a></li>
+    <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Out-of-Network Provider Protections</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/how-much-more-than-medicare-do-private-insurers-pay/" target="_blank" rel="noopener">KFF: Private Insurer vs. Medicare Payment Rates</a></li>
+    <li><a href="https://www.kff.org/health-costs/hospital-prices-have-risen-much-faster-for-private-insurance-than-medicare-since-2019/" target="_blank" rel="noopener">KFF: Hospital Prices for Private Insurance and Medicare</a></li>
 </ul>
 """,
 })

@@ -24,7 +24,7 @@ register("how-long-to-pay-medical-bill", {
         },
         {
             "q": "How long does medical debt stay on your credit report?",
-            "a": "Since 2023, medical debt cannot appear on credit reports until at least 365 days after the first delinquency, and collections under $500 are excluded entirely. The CFPB finalized a rule in 2025 that goes further, removing medical debt from credit reports altogether. Paid medical collections are also automatically removed by all three major bureaus.",
+            "a": "Since 2023, medical debt cannot appear on credit reports until at least 365 days after the first delinquency, and collections under $500 are excluded entirely. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. Paid medical collections are also automatically removed by all three major bureaus.",
         },
         {
             "q": "What is the statute of limitations on medical bills?",
@@ -69,7 +69,7 @@ register("how-long-to-pay-medical-bill", {
         <tr><td>Day 90&ndash;120</td><td>Pre-collection warning</td><td>Letter warning that the account will be sent to collections. Last chance to negotiate directly with the hospital.</td><td><strong>Moderate</strong> &mdash; hospital prefers settlement to selling debt</td></tr>
         <tr><td>Day 120&ndash;180</td><td>Sent to collections</td><td>Account transferred to external collection agency. Hospital receives 4&ndash;7 cents per dollar.</td><td><strong>Lower</strong> &mdash; now dealing with third party</td></tr>
         <tr><td>Day 180&ndash;365</td><td>Collections activity</td><td>Collector contacts you by phone and mail. Cannot report to credit bureaus until 365 days from first delinquency.</td><td><strong>Low but real</strong> &mdash; can validate and negotiate</td></tr>
-        <tr><td>Year 1+</td><td>Credit reporting eligible</td><td>Debt may appear on credit reports (if over $500 and still unpaid). CFPB 2025 rule further restricts reporting.</td><td><strong>Still negotiable</strong> &mdash; settlements remain possible</td></tr>
+        <tr><td>Year 1+</td><td>Credit reporting eligible</td><td>Debt may appear on credit reports (if over $500 and still unpaid).</td><td><strong>Still negotiable</strong> &mdash; settlements remain possible</td></tr>
         <tr><td>Year 3&ndash;10</td><td>Statute of limitations window</td><td>Collector can sue within SOL (state-dependent, typically 3&ndash;6 years). After SOL, debt is time-barred.</td><td><strong>Increases as SOL nears</strong> &mdash; collectors more willing to settle</td></tr>
     </tbody>
 </table>
@@ -116,10 +116,10 @@ register("how-long-to-pay-medical-bill", {
     <li><strong>365-day buffer:</strong> Since 2023, medical debt cannot appear on your credit report until at least 365 days after the date of first delinquency. This means you have a full year from when the bill first becomes overdue to resolve it without any credit impact.</li>
     <li><strong>Collections under $500 excluded entirely:</strong> Medical collections with a balance under $500 do not appear on credit reports at all, regardless of how long they&rsquo;ve been unpaid.</li>
     <li><strong>Paid medical collections removed:</strong> All three major credit bureaus (Experian, Equifax, TransUnion) automatically remove medical collections from your credit report once they&rsquo;re paid or settled.</li>
-    <li><strong>CFPB 2025 rule:</strong> The Consumer Financial Protection Bureau finalized a rule in January 2025 that goes further &mdash; removing medical debt from credit reports entirely and prohibiting its use in credit scoring decisions. This means even unpaid medical debt over $500 should no longer appear on credit reports under the new rule.</li>
+    <li><strong>No federal ban:</strong> A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</li>
 </ul>
 
-<p>What this means practically: <strong>medical debt no longer has the power to destroy your credit score</strong> the way it once did. This does not mean you can ignore it &mdash; collectors can still contact you and sue you within the statute of limitations &mdash; but the credit threat that collectors use as leverage has been largely defanged.</p>
+<p>What this means practically: <strong>you have about a year to fix a bill before it can reach your credit report</strong>. After that, unpaid medical debt over $500 can still appear. You can&rsquo;t ignore it &mdash; collectors can still contact you and sue you within the statute of limitations.</p>
 
 <h2 id="using-time">5. Using time strategically to save money</h2>
 
@@ -290,7 +290,7 @@ register("how-long-to-pay-medical-bill", {
 
     <div class="faq-item">
         <h3>How long does medical debt stay on your credit report?</h3>
-        <p>Medical debt cannot appear on your credit report until at least 365 days after the first delinquency, and collections under $500 are excluded entirely. Paid medical collections are removed from all three bureaus. The CFPB&rsquo;s 2025 rule goes further, removing medical debt from credit reports altogether and prohibiting its use in credit scoring decisions.</p>
+        <p>Medical debt cannot appear on your credit report until at least 365 days after the first delinquency, and collections under $500 are excluded entirely. Paid medical collections are removed from all three bureaus. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
     </div>
 
     <div class="faq-item">
@@ -308,11 +308,10 @@ register("how-long-to-pay-medical-bill", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act" target="_blank" rel="noopener">CMS: Emergency Medical Treatment and Labor Act (EMTALA)</a></li>
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/" target="_blank" rel="noopener">CFPB: Final Rule Removing Medical Debt from Credit Reports (2025)</a></li>
+    <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance and Billing Requirements</a></li>
     <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (FDCPA)</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey &mdash; Medical Debt Prevalence and Impact (2024)</a></li>
-    <li><a href="https://www.nolo.com/legal-encyclopedia/statute-of-limitations-state-laws.html" target="_blank" rel="noopener">Nolo: Statute of Limitations on Debt by State (2026)</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt and Credit Report Changes (2023)</a></li>
 </ul>
 """,

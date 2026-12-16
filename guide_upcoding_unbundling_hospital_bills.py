@@ -6,6 +6,7 @@ register("upcoding-unbundling-hospital-bills", {
     "title": "Upcoding and Unbundling on Hospital Bills: How to Spot Them",
     "meta_description": "Upcoding bills a higher level than the care you got; unbundling bills one service as several. How to spot both on an itemized bill and ask for a correction.",
     "published": "2026-11-11",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Errors",
     "faqs": [
@@ -161,11 +162,10 @@ register("upcoding-unbundling-hospital-bills", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://aapc.com/codes/scc_articles/article_pdf/44/compliance-oig-to-send-cms-names-of-1700-docs-who-overbilled-high-level-em-codes-111243" target="_blank" rel="noopener">AAPC: summary of the HHS-OIG report on Medicare E/M coding trends, 2001&ndash;2010 (OEI-04-10-00180)</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/2012/coding-trends-of-medicare-evaluation-and-management-services/" target="_blank" rel="noopener">HHS-OIG: Coding Trends of Medicare Evaluation and Management Services (OEI-04-10-00180)</a></li>
     <li><a href="https://www.nelsonmullins.com/insights/blogs/healthcare_essentials/federal-healthcare-policy-developments/increased-enforcement-activity-expected-relating-to-healthcare-provider-billing-upcoding" target="_blank" rel="noopener">Nelson Mullins: summary of OIG's report on rising highest-severity inpatient stays, FY2014&ndash;2019</a></li>
     <li><a href="https://www.cms.gov/files/document/r13701cp.pdf" target="_blank" rel="noopener">CMS: Claims Processing Manual, Chapter 23 section 20.9, National Correct Coding Initiative</a></li>
     <li><a href="https://med.noridianmedicare.com/web/jfb/topics/claim-submission/ncci" target="_blank" rel="noopener">Noridian Medicare: NCCI edits and modifiers 59 and X{{EPSU}}</a></li>
-    <li><a href="https://www.regence.com/web/regence_provider/bundling-edits" target="_blank" rel="noopener">Regence: bundling edits policy, definition of unbundling</a></li>
 </ul>
 """,
 })

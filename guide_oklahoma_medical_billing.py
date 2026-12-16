@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("oklahoma-medical-billing", {
     "title": "Oklahoma Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Oklahoma expanded Medicaid in 2021 (SQ 802) and enacted HB 2846 surprise billing protections. Learn the 5-year debt SOL and how to cut your hospital bill. Free scan.",
+    "meta_description": "Oklahoma expanded Medicaid in 2021 (SQ 802). Federal law bans most surprise bills. Learn the 5-year debt SOL and how to cut your hospital bill. Free scan.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -20,11 +20,11 @@ register("oklahoma-medical-billing", {
         },
         {
             "q": "What is the statute of limitations on medical debt in Oklahoma?",
-            "a": "Oklahoma has a 5-year statute of limitations on written contracts under 12 Okla. Stat. § 95. Most hospital bills where you signed a financial responsibility form are treated as written contracts. Open accounts (bills without a signed agreement) also have a 5-year SOL under the same statute. The clock starts from the date of the last payment or the date the debt became due. Any payment restarts the 5-year period.",
+            "a": "Oklahoma has a 5-year statute of limitations on written contracts under 12 Okla. Stat. § 95. Most hospital bills where you signed a financial responsibility form are treated as written contracts. Bills without a signed agreement have a 3-year limit under the same statute. The clock starts from the date of the last payment or the date the debt became due. Any payment restarts the 5-year period.",
         },
         {
             "q": "Does Oklahoma protect patients from surprise medical bills?",
-            "a": "Yes. Oklahoma enacted HB 2846, which provides state-level surprise billing protections for patients in state-regulated health plans. HB 2846 limits patient cost-sharing to in-network levels for out-of-network emergency services and for some non-emergency services at in-network facilities. The federal No Surprises Act (effective January 2022) provides additional coverage for self-funded employer plans not covered by state law.",
+            "a": "Yes, through the federal No Surprises Act, in effect since January 2022. It limits you to in-network cost-sharing for emergency care and for most out-of-network providers at in-network facilities, in both employer and individual plans. File complaints with the Oklahoma Insurance Department or the federal No Surprises Help Desk at 1-800-985-3059.",
         },
         {
             "q": "Can a hospital garnish my wages for medical debt in Oklahoma?",
@@ -32,14 +32,14 @@ register("oklahoma-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Oklahoma voters approved Medicaid expansion through State Question 802 in 2020, covering approximately <strong>200,000 previously uninsured Oklahomans</strong> starting July 2021. Unlike many states, Oklahoma has no state law mandating charity care for nonprofit hospitals &mdash; making it critical to understand your rights under the federal No Surprises Act, HB 2846, and Oklahoma&rsquo;s 5-year statute of limitations on medical debt.</p>
+<p class="lead">Oklahoma voters approved Medicaid expansion through State Question 802 in 2020, covering approximately <strong>200,000 previously uninsured Oklahomans</strong> starting July 2021. Unlike many states, Oklahoma has no state law mandating charity care for nonprofit hospitals &mdash; making it critical to understand your rights under the federal No Surprises Act and Oklahoma&rsquo;s 5-year statute of limitations on medical debt.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
         <li><a href="#medicaid">Oklahoma SoonerCare Medicaid expansion (SQ 802)</a></li>
         <li><a href="#charity-care">Charity care at Oklahoma hospitals</a></li>
-        <li><a href="#surprise-billing">Surprise billing protections (HB 2846 &amp; NSA)</a></li>
+        <li><a href="#surprise-billing">Surprise billing protections (No Surprises Act)</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt (5 years)</a></li>
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
         <li><a href="#how-to-dispute">How to dispute an Oklahoma hospital bill</a></li>
@@ -94,25 +94,25 @@ register("oklahoma-medical-billing", {
 
 {_embed(mode="markup", title="Compare your Oklahoma hospital bill to Medicare rates", subtitle="Enter a CPT code and charged amount to see the markup over Medicare.", height="420")}
 
-<h2 id="surprise-billing">3. Surprise billing protections (HB 2846 &amp; federal NSA)</h2>
+<h2 id="surprise-billing">3. Surprise billing protections (No Surprises Act)</h2>
 
-<p>Oklahoma enacted <strong>HB 2846</strong> to protect patients in state-regulated health plans from surprise out-of-network bills. Combined with the federal No Surprises Act, Oklahoma patients have layered protection:</p>
+<p>The federal No Surprises Act protects Oklahoma patients with employer or individual health insurance:</p>
 
 <table>
     <thead>
-        <tr><th>Protection</th><th>Oklahoma HB 2846</th><th>Federal No Surprises Act (2022)</th></tr>
+        <tr><th>Situation</th><th>Federal No Surprises Act (2022)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Emergency services</td><td>In-network cost-sharing only for state-regulated plans</td><td>Same; applies to all plan types including self-funded employer plans</td></tr>
-        <tr><td>Non-emergency at in-network facility</td><td>Covered for state-regulated plans</td><td>Covers ancillary providers (anesthesiologists, radiologists, etc.) for all plans</td></tr>
-        <tr><td>Written consent exception</td><td>Patient may consent to OON billing in advance</td><td>Same; 72-hour advance notice and consent required with specific disclosures</td></tr>
-        <tr><td>Air ambulance</td><td>Not covered by state law</td><td>Covered under NSA</td></tr>
-        <tr><td>Dispute resolution</td><td>Oklahoma Insurance Department complaint process</td><td>Federal IDR process at CMS</td></tr>
+        <tr><td>Emergency services</td><td>In-network cost-sharing only, including in self-funded employer plans</td></tr>
+        <tr><td>Non-emergency at in-network facility</td><td>In-network cost-sharing for anesthesiologists, radiologists and other ancillary providers</td></tr>
+        <tr><td>Written consent exception</td><td>Some providers may ask you to give up protection with advance written notice. Ancillary providers may not.</td></tr>
+        <tr><td>Air ambulance</td><td>Covered. Ground ambulance is not.</td></tr>
+        <tr><td>Payment disputes</td><td>Settled between the provider and insurer, not you</td></tr>
     </tbody>
 </table>
 
 <div class="guide-cta-inline">
-    <p><strong>Got a surprise bill in Oklahoma?</strong> BillKarma checks your bill for HB 2846 and federal NSA violations, then generates a ready-to-mail dispute letter. <a href="/scan">Scan your bill free &mdash; takes under 2 minutes.</a></p>
+    <p><strong>Got a surprise bill in Oklahoma?</strong> BillKarma checks your bill for No Surprises Act violations, then generates a ready-to-mail dispute letter. <a href="/scan">Scan your bill free &mdash; takes under 2 minutes.</a></p>
 </div>
 
 <h2 id="statute-of-limitations">4. Statute of limitations on medical debt in Oklahoma (5 years)</h2>
@@ -162,7 +162,7 @@ register("oklahoma-medical-billing", {
 <p>Even without a state mandate, most Oklahoma nonprofit hospitals offer financial assistance. Ask the billing department directly for a &ldquo;financial assistance application.&rdquo; Submit it with income documentation (pay stubs, tax return) within 240 days of the first billing statement.</p>
 
 <h3>Step 4: Check for billing errors and surprise bill violations</h3>
-<p>Use our <a href="/calculator">Medicare rate calculator</a> to benchmark charges. Look for surprise bills from out-of-network ancillary providers &mdash; these may violate HB 2846 or the federal NSA.</p>
+<p>Use our <a href="/calculator">Medicare rate calculator</a> to benchmark charges. Look for surprise bills from out-of-network ancillary providers &mdash; these may violate the No Surprises Act.</p>
 
 <h3>Step 5: Negotiate or file a complaint</h3>
 <ul>
@@ -196,7 +196,7 @@ register("oklahoma-medical-billing", {
         <span>$195.00</span>
     </div>
     <div class="line-item error">
-        <span>Separate bill from Frontier Radiology LLC (out-of-network) &nbsp; &#10060; <em>If this radiologist interpreted your CT scan at an in-network ER without your advance written consent, this is likely a No Surprises Act / HB 2846 violation. You owe only your in-network cost-sharing.</em></span>
+        <span>Separate bill from Frontier Radiology LLC (out-of-network) &nbsp; &#10060; <em>If this radiologist interpreted your CT scan at an in-network ER without your advance written consent, this is likely a No Surprises Act violation. You owe only your in-network cost-sharing.</em></span>
         <span>$780.00</span>
     </div>
     <div class="line-total">
@@ -226,9 +226,9 @@ register("oklahoma-medical-billing", {
 </div>
 
 <div class="case-study">
-    <h3>Case study: $780 surprise radiology bill eliminated under HB 2846 &mdash; Tulsa</h3>
+    <h3>Case study: $780 surprise radiology bill eliminated under the No Surprises Act &mdash; Tulsa</h3>
     <p><strong>Situation:</strong> A Tulsa patient received a separate $780 bill from an out-of-network radiology group that interpreted imaging at an in-network hospital. No advance consent was obtained.</p>
-    <p><strong>Action:</strong> Dispute filed citing Oklahoma HB 2846 and the federal No Surprises Act.</p>
+    <p><strong>Action:</strong> Dispute filed citing the federal No Surprises Act.</p>
     <p><strong>Result:</strong> The radiology group withdrew the bill within 21 days.</p>
     <p><strong>Savings: $780.</strong></p>
 </div>
@@ -254,7 +254,7 @@ register("oklahoma-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Oklahoma protect patients from surprise medical bills?</h3>
-        <p>Yes. Oklahoma HB 2846 protects patients in state-regulated plans from surprise out-of-network bills, and the federal No Surprises Act covers all plan types. If you receive a surprise bill from an out-of-network ancillary provider at an in-network facility, dispute it. File complaints with the <a href="https://www.oid.ok.gov/consumers/" target="_blank" rel="noopener">Oklahoma Insurance Department</a> or CMS.</p>
+        <p>Yes, through the federal No Surprises Act, which covers employer and individual plans. If you receive a surprise bill from an out-of-network ancillary provider at an in-network facility, dispute it. File complaints with the <a href="https://www.oid.ok.gov/consumers/" target="_blank" rel="noopener">Oklahoma Insurance Department</a> or CMS.</p>
     </div>
     <div class="faq-item">
         <h3>Does Oklahoma protect my home from medical debt collectors?</h3>
@@ -265,13 +265,13 @@ register("oklahoma-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://oklahoma.gov/ohca/individuals/sooner-care.html" target="_blank" rel="noopener">Oklahoma Health Care Authority: SoonerCare Expansion Information</a></li>
+    <li><a href="https://law.justia.com/codes/oklahoma/title-12/section-12-95/" target="_blank" rel="noopener">12 Okla. Stat. &sect; 95: Time limits on contract claims</a></li>
+    <li><a href="https://oklahoma.gov/ohca/individuals.html" target="_blank" rel="noopener">Oklahoma Health Care Authority: Members and Applicants</a></li>
     <li><a href="https://www.sos.ok.gov/documents/questions/802.pdf" target="_blank" rel="noopener">Oklahoma State Question 802: Medicaid Expansion Constitutional Amendment</a></li>
     <li><a href="https://www.oid.ok.gov/consumers/" target="_blank" rel="noopener">Oklahoma Insurance Department: Consumer Resources and Complaint Filing</a></li>
-    <li><a href="https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=134823" target="_blank" rel="noopener">12 Okla. Stat. § 95: Oklahoma Statute of Limitations</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://www.consumerfinance.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

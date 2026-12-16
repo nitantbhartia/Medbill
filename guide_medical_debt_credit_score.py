@@ -6,7 +6,7 @@ register(
     "medical-debt-credit-score",
     {
         "title": "Medical Debt and Your Credit Score: What Changed in 2025",
-        "meta_description": "New CFPB rules removed medical debt under $500 from credit reports in 2025. Learn how medical debt affects your credit, how to dispute inaccurate.",
+        "meta_description": "Unpaid medical debt over $500 can still hurt your credit after a year. Learn what the credit bureaus leave off and how to dispute a mistake.",
         "published": "2026-02-23",
         "reviewed_on": "2026-12-15",
         "author": "BillKarma Team",
@@ -14,7 +14,7 @@ register(
         "faqs": [
             {
                 "q": "How long does medical debt stay on a credit report?",
-                "a": "Under the Fair Credit Reporting Act, paid medical collections can no longer appear on credit reports as of 2023. Unpaid medical collections over $500 can remain on your report for up to 7 years from the date of first delinquency. The CFPB&rsquo;s 2025 rule removed all medical debt under $500 from credit reports entirely, and a pending rule would remove all remaining medical debt from reports."
+                "a": "The credit bureaus have not reported paid medical collections since 2022, or those under $500 since 2023. Unpaid medical collections over $500 can remain on your report for up to 7 years from the date of first delinquency. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025."
             },
             {
                 "q": "Can a hospital send my bill to collections while I&rsquo;m still disputing it?",
@@ -26,7 +26,7 @@ register(
             },
             {
                 "q": "What is the CFPB medical debt rule?",
-                "a": "In January 2025, the Consumer Financial Protection Bureau finalized a rule prohibiting credit reporting agencies from including medical debt on consumer credit reports. The rule first eliminated medical debts under $500 immediately. A broader rule to remove all medical debt from reports was in the regulatory pipeline as of early 2026, though it faces legal challenges from the credit reporting industry."
+                "a": "It is not in effect. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old."
             },
             {
                 "q": "Can I dispute a medical collection I actually owe?",
@@ -35,15 +35,13 @@ register(
         ],
         "body": f"""
 <p class="lead">
-  About 100 million Americans have debt from medical or dental bills, according to KFF. The 2025 CFPB rule changed the
-  landscape significantly, but millions of Americans still have inaccurate medical collections damaging
-  their credit right now.
+  About 100 million Americans have debt from medical or dental bills, according to KFF. The credit bureaus leave some of it off your report, but unpaid debt over $500 can still hurt your score.
 </p>
 
 <nav class="toc">
   <strong>In this guide</strong>
   <ol>
-    <li><a href="#cfpb-rule">What the 2025 CFPB Rule Changed</a></li>
+    <li><a href="#cfpb-rule">What Shows on Your Credit Report Now</a></li>
     <li><a href="#how-it-gets-reported">How Medical Debt Gets on Your Credit Report</a></li>
     <li><a href="#fico-impact">FICO 8 vs. FICO 9: How Scoring Models Treat Medical Debt</a></li>
     <li><a href="#dispute-process">How to Dispute Medical Collections in 30 Days</a></li>
@@ -53,48 +51,33 @@ register(
   </ol>
 </nav>
 
-<h2 id="cfpb-rule">1. What the 2025 CFPB Rule Changed</h2>
-<p>
-  In January 2025, the Consumer Financial Protection Bureau (CFPB) finalized a rule that fundamentally
-  altered how medical debt is treated in consumer credit reporting. The rule was the result of years of
-  research showing that medical debt is a poor predictor of creditworthiness&mdash;people who can&rsquo;t
-  pay a $300 hospital bill aren&rsquo;t inherently credit risks; they&rsquo;re often just uninsured or underinsured.
-</p>
-<p>
-  <strong>What the 2025 rule did immediately:</strong> Removed all medical debts under $500 from credit reports
-  across all three major bureaus (Equifax, Experian, TransUnion). If you had a small medical collection
-  dragging down your score, it should have disappeared from your report in the months following the rule&rsquo;s
-  effective date.
-</p>
-<p>
-  <strong>What&rsquo;s still pending:</strong> A broader CFPB rule that would remove all medical debt&mdash;regardless
-  of amount&mdash;from credit reports was in regulatory review as of early 2026. This rule faces legal
-  challenges from credit reporting industry groups.
-</p>
+<h2 id="cfpb-rule">1. What Shows on Your Credit Report Now</h2>
+<p><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">The three credit bureaus choose not to report</a> paid medical collections, medical collections under $500, or unpaid ones less than a year old. Unpaid medical debt over $500 can still appear after a year, unless your state bans it.</p>
+<p>A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.</p>
 
 <table>
   <thead>
     <tr>
       <th>Medical Debt Type</th>
-      <th>Pre-2025 Treatment</th>
-      <th>Post-2025 Treatment</th>
+      <th>Before the 2022&ndash;2023 changes</th>
+      <th>Now</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>Medical debt under $500</td>
       <td>Could appear on report, hurt score</td>
-      <td>Removed from all reports (2025 rule)</td>
+      <td>Not reported (2023 bureau policy)</td>
     </tr>
     <tr>
       <td>Paid medical collections</td>
       <td>Remained on report for 7 years (FICO 8)</td>
-      <td>Removed from reports (2023 bureau policy)</td>
+      <td>Removed from reports (2022 bureau policy)</td>
     </tr>
     <tr>
       <td>Unpaid medical collections over $500</td>
       <td>Appeared after 180-day grace period</td>
-      <td>Still reportable; pending broader CFPB rule</td>
+      <td>Still reportable after one year, unless your state bans it</td>
     </tr>
     <tr>
       <td>Medical debt in bankruptcy</td>
@@ -108,7 +91,7 @@ register(
   <h3>Key Takeaway 1</h3>
   <p>
     If you have a medical collection under $500, it should have been removed from your credit report
-    under the 2025 CFPB rule. Pull your reports at AnnualCreditReport.com and verify. If it&rsquo;s still there,
+    under the bureaus&rsquo; policy. Pull your reports at AnnualCreditReport.com and verify. If it&rsquo;s still there,
     file a dispute. Use the <a href="/scan">BillKarma bill scanner</a> to identify any billing errors
     before debt reaches collections.
   </p>
@@ -329,10 +312,8 @@ register(
   <div class="faq-item">
     <h3>How long does medical debt stay on a credit report?</h3>
     <p>
-      Under the Fair Credit Reporting Act, paid medical collections can no longer appear on credit reports
-      as of 2023. Unpaid medical collections over $500 can remain on your report for up to 7 years from
-      the date of first delinquency. The CFPB&rsquo;s 2025 rule removed all medical debt under $500 from
-      credit reports entirely.
+      The credit bureaus have not reported paid medical collections since 2022, or those under $500 since 2023. Unpaid medical collections over $500 can remain on your report for up to 7 years from
+      the date of first delinquency. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>.
     </p>
   </div>
 
@@ -360,10 +341,7 @@ register(
   <div class="faq-item">
     <h3>What is the CFPB medical debt rule?</h3>
     <p>
-      In January 2025, the CFPB finalized a rule prohibiting credit reporting agencies from including
-      medical debt on consumer credit reports. The rule immediately eliminated medical debts under $500.
-      A broader rule to remove all medical debt from reports was in the regulatory pipeline as of early 2026,
-      though it faces legal challenges from the credit reporting industry.
+      It is not in effect. A January 2025 CFPB rule would have kept most medical debt off credit reports, but <a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">a federal court struck it down on July 11, 2025</a>. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old.
     </p>
   </div>
 
@@ -380,11 +358,10 @@ register(
 </div>
 
 <ul class="sources-list">
-  <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-finalizes-rule-to-remove-medical-debt-from-credit-reports/" target="_blank" rel="noopener">CFPB &mdash; Final Rule: Medical Debt and Credit Reports (2025)</a></li>
+  <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
   <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act-text" target="_blank" rel="noopener">FTC &mdash; Fair Debt Collection Practices Act (FDCPA) Full Text</a></li>
   <li><a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com &mdash; Free Credit Reports from All Three Bureaus</a></li>
   <li><a href="https://www.kff.org/health-costs/issue-brief/the-burden-of-medical-debt-in-the-united-states/" target="_blank" rel="noopener">KFF &mdash; The Burden of Medical Debt in the United States</a></li>
-  <li><a href="https://www.myfico.com/credit-education/medical-bills-and-your-credit-scores" target="_blank" rel="noopener">myFICO &mdash; How Medical Bills Affect Credit Scores</a></li>
 </ul>
 """,
     },

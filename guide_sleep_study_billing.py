@@ -424,10 +424,9 @@ register("sleep-study-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Physician Fee Schedule &mdash; CPT 95806, 95810, 95811 Payment Rates (2026)</a></li>
-    <li><a href="https://www.cms.gov/medicare/coverage/durable-medical-equipment-coverage/cpap-devices" target="_blank" rel="noopener">CMS: Medicare Coverage of CPAP Devices and Accessories &mdash; Capped Rental Policy</a></li>
-    <li><a href="https://aasm.org/clinical-resources/coding-reimbursement/sleep-medicine-billing-codes/" target="_blank" rel="noopener">American Academy of Sleep Medicine: Sleep Medicine Billing and Coding Resources</a></li>
+    <li><a href="https://www.medicare.gov/coverage/continuous-positive-airway-pressure-therapy" target="_blank" rel="noopener">Medicare.gov: CPAP Therapy</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Patient Protections for Scheduled Services at In-Network Facilities</a></li>
-    <li><a href="https://www.cms.gov/medicare/coverage/home-health-agencies/sleep-testing" target="_blank" rel="noopener">CMS: Local Coverage Determination for Polysomnography and Home Sleep Testing</a></li>
+    <li><a href="https://www.medicare.gov/coverage/sleep-studies" target="_blank" rel="noopener">Medicare.gov: Sleep Studies</a></li>
 </ul>
 """,
 })

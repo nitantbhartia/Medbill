@@ -317,12 +317,11 @@ register("common-hospital-billing-errors", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://oig.hhs.gov/reports-and-publications/medicare-and-medicaid-fraud-waste-and-abuse/" target="_blank" rel="noopener">HHS Office of Inspector General: Medicare Improper Payment Reporting and Audit Results</a></li>
-    <li><a href="https://www.aarp.org/money/personal-finance/info-2021/medical-billing-errors.html" target="_blank" rel="noopener">AARP: Medical Billing Errors &mdash; What Patients Need to Know</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/data-note-americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">KFF: Americans&rsquo; Challenges with Health Care Costs &mdash; Medical Billing Concerns</a></li>
-    <li><a href="https://www.cms.gov/priorities/key-initiatives/improper-payments" target="_blank" rel="noopener">CMS: Medicare Fee-for-Service Improper Payment Rate Reporting</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
+    <li><a href="https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">KFF: Americans&rsquo; Challenges with Health Care Costs</a></li>
+    <li><a href="https://www.cms.gov/data-research/monitoring-programs/improper-payment-measurement-programs/comprehensive-error-rate-testing-cert" target="_blank" rel="noopener">CMS: Comprehensive Error Rate Testing (CERT)</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits &mdash; Unbundling Prevention</a></li>
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/hospital-outpatient" target="_blank" rel="noopener">CMS: Outpatient Prospective Payment System (OPPS) &mdash; 2026 Medicare Rates</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS: Hospital Outpatient Prospective Payment System</a></li>
 </ul>
 """,
 })

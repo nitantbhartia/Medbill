@@ -224,7 +224,7 @@ register("mississippi-medical-billing", {
     <li><a href="https://law.justia.com/codes/mississippi/chapter-1-limitations-of-actions-generally/section-15-1-29-actions-on-unwritten-contracts-open-accounts-and-simple-contracts/" target="_blank" rel="noopener">Miss. Code §15-1-29: Mississippi Statute of Limitations on Written Contracts</a></li>
     <li><a href="https://medicaid.ms.gov/" target="_blank" rel="noopener">Mississippi Division of Medicaid: Eligibility &amp; Application Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Federal Surprise Billing Protections</a></li>
-    <li><a href="https://www.mid.ms.gov/consumers/consumer-assistance.aspx" target="_blank" rel="noopener">Mississippi Insurance Department: Consumer Assistance</a></li>
+    <li><a href="https://www.mid.ms.gov/mississippi-insurance-department/consumers/" target="_blank" rel="noopener">Mississippi Insurance Department: Consumers</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
     <li><a href="https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions-interactive-map/" target="_blank" rel="noopener">KFF: Status of State Medicaid Expansion Decisions</a></li>
 </ul>

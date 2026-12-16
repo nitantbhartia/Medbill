@@ -255,7 +255,7 @@ register("missouri-medical-billing", {
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Charitable Hospitals</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Patient Protections and Complaint Process</a></li>
     <li><a href="https://revisor.mo.gov/main/OneSection.aspx?section=516.110" target="_blank" rel="noopener">RSMo 516.110: Missouri Statute of Limitations &mdash; Written Contracts (10 years)</a></li>
-    <li><a href="https://www.kff.org/medicaid/state-indicator/medicaid-income-eligibility-limits-for-adults-at-application/" target="_blank" rel="noopener">KFF: Medicaid Income Eligibility Limits for Adults by State (2026)</a></li>
+    <li><a href="https://www.kff.org/medicaid/medicaid-and-chip-eligibility-enrollment-and-renewal-policies-as-states-prepare-for-major-medicaid-policy-changes/" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility, Enrollment, and Renewal Policies</a></li>
 </ul>
 """,
 })

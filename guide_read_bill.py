@@ -170,7 +170,7 @@ register("how-to-read-your-medical-bill", {
 
 <h3>c) Unbundling</h3>
 
-<p>Some services are supposed to be billed as a single &ldquo;bundled&rdquo; code. For example, a Comprehensive Metabolic Panel (CPT 80053) includes all 14 tests in a Basic Metabolic Panel (CPT 80048). If both appear on your bill, you&rsquo;re being double-charged. The CMS maintains <a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-edits" target="_blank" rel="noopener">NCCI edits</a> that define which codes can&rsquo;t be billed together.</p>
+<p>Some services are supposed to be billed as a single &ldquo;bundled&rdquo; code. For example, a Comprehensive Metabolic Panel (CPT 80053) includes all 14 tests in a Basic Metabolic Panel (CPT 80048). If both appear on your bill, you&rsquo;re being double-charged. The CMS maintains <a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">NCCI edits</a> that define which codes can&rsquo;t be billed together.</p>
 
 <div class="case-study">
     <h3>Example: Lab panel unbundling</h3>
@@ -279,7 +279,7 @@ register("how-to-read-your-medical-bill", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS)</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-edits" target="_blank" rel="noopener">CMS National Correct Coding Initiative (NCCI) Edits</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Act &mdash; CMS</a></li>
     <li><a href="https://www.ama-assn.org/practice-management/cpt" target="_blank" rel="noopener">AMA CPT Code Information</a></li>
 </ul>

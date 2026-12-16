@@ -294,9 +294,7 @@ register("how-to-check-doctor-in-network", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Overview, Protections, and Complaint Process</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Surprise Medical Bills: Prevalence and Impact on Consumers</a></li>
-    <li><a href="https://www.commonwealthfund.org/publications/issue-briefs/2023/provider-directory-accuracy" target="_blank" rel="noopener">Commonwealth Fund &mdash; Provider Directory Accuracy and Its Impact on Out-of-Network Billing</a></li>
-    <li><a href="https://www.cms.gov/cciio/resources/regulations-and-guidance/continuity-of-care" target="_blank" rel="noopener">CMS &mdash; Continuity of Care and Network Adequacy Requirements</a></li>
-    <li><a href="https://www.naic.org/cipr-topics/topic-network-adequacy.htm" target="_blank" rel="noopener">National Association of Insurance Commissioners &mdash; Network Adequacy and Provider Directory Standards</a></li>
+    <li><a href="https://content.naic.org/insurance-topics/network-adequacy" target="_blank" rel="noopener">NAIC: Network Adequacy</a></li>
 </ul>
 """,
 })

@@ -139,10 +139,9 @@ register("how-to-get-itemized-hospital-bill", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc/downloads/usersguide.pdf" target="_blank" rel="noopener">CMS Medicare Conditions of Participation &mdash; Patient Rights (42 CFR &sect;482.13)</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Requirements</a></li>
-    <li><a href="https://www.gao.gov/products/gao-22-104622" target="_blank" rel="noopener">GAO: Hospital Billing Practices and Price Transparency</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/" target="_blank" rel="noopener">KFF: Patient Rights and Hospital Billing</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci" target="_blank" rel="noopener">CMS National Correct Coding Initiative (NCCI) Edits</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
 </ul>
 
 </article>""",

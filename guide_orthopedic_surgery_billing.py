@@ -400,9 +400,7 @@ register("orthopedic-surgery-billing-costs", {
 </div>
 
 <ul class="sources-list">
-  <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgery-center-asc" rel="nofollow">CMS &mdash; Ambulatory Surgery Center Payment System</a></li>
-  <li><a href="https://www.healthcarebluebook.com" rel="nofollow">Healthcare Bluebook &mdash; Orthopedic Procedure Cost Comparison</a></li>
-  <li><a href="https://www.aaos.org/quality/research/orthopaedic-outcomes/" rel="nofollow">AAOS &mdash; Orthopaedic Outcomes and Cost Research</a></li>
+  <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS: Ambulatory Surgical Center Payment</a></li>
   <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" rel="nofollow">CMS Hospital Price Transparency Rule</a></li>
   <li><a href="https://www.innovation.cms.gov/innovation-models/bpci-advanced" rel="nofollow">CMS &mdash; BPCI Advanced Bundled Payments Program</a></li>
 </ul>

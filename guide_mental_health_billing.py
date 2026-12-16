@@ -244,11 +244,8 @@ register("mental-health-billing-and-parity-rights", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/CCIIO/Programs-and-Initiatives/Other-Insurance-Protections/mhpaea_factsheet" target="_blank" rel="noopener">CMS: Mental Health Parity and Addiction Equity Act (MHPAEA)</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">Department of Labor: MHPAEA Compliance Guidance</a></li>
-    <li><a href="https://www.hhs.gov/sites/default/files/mhpaea-report-to-congress-2022.pdf" target="_blank" rel="noopener">HHS: MHPAEA Report to Congress (2022)</a></li>
-    <li><a href="https://kffhealthnews.org/news/article/mental-health-parity-insurance-denials/" target="_blank" rel="noopener">KFF Health News: Mental Health Coverage Denials and Parity</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health and Substance Use Disorder Parity</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule — Mental Health CPT Rates (2026)</a></li>
-    <li><a href="https://www.naic.org/documents/prod_serv_consumer_mental_health_guide.pdf" target="_blank" rel="noopener">NAIC: Consumer Guide to Mental Health Benefits</a></li>
 </ul>
 """,
 })

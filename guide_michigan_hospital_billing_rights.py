@@ -260,10 +260,10 @@ register("michigan-hospital-billing-rights", {
 
 <ul class="sources-list">
     <li><a href="https://www.legislature.mi.gov/(S(2xqbevzc3qb02m4qdm0fqcxb))/mileg.aspx?page=getObject&amp;objectName=mcl-333-20201" target="_blank" rel="noopener">MCL 333.20201 &mdash; Michigan Patients&rsquo; Bill of Rights, Michigan Public Health Code</a></li>
-    <li><a href="https://www.michigan.gov/lara/bureau-list/ois/consumer-info/insurance-appeals" target="_blank" rel="noopener">Michigan DIFS &mdash; Independent Review of Insurance Denials (MCL 550.1901)</a></li>
+    <li><a href="https://www.michigan.gov/difs/consumers" target="_blank" rel="noopener">Michigan Department of Insurance and Financial Services: Consumers</a></li>
     <li><a href="https://www.legislature.mi.gov/(S(2xqbevzc3qb02m4qdm0fqcxb))/mileg.aspx?page=getObject&amp;objectName=mcl-600-5807" target="_blank" rel="noopener">MCL &sect; 600.5807 &mdash; Michigan Statute of Limitations for Written Contracts and Open Accounts</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections for Patients</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">Consumer Financial Protection Bureau &mdash; Medical Debt Resources and Consumer Protections</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>
 """,
 })

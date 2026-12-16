@@ -265,7 +265,7 @@ register("weight-loss-surgery-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/coverage/bariatric-surgery" target="_blank" rel="noopener">CMS: Medicare Coverage of Bariatric Surgery (2026)</a></li>
+    <li><a href="https://www.medicare.gov/coverage/bariatric-surgery" target="_blank" rel="noopener">Medicare.gov: Bariatric Surgery</a></li>
     <li><a href="https://asmbs.org/resources/estimate-of-bariatric-surgery-numbers" target="_blank" rel="noopener">American Society for Metabolic and Bariatric Surgery: National Procedure Estimates</a></li>
     <li><a href="https://www.facs.org/quality-programs/accreditation-and-verification/metabolic-and-bariatric-surgery-accreditation-and-quality-improvement-program/" target="_blank" rel="noopener">MBSAQIP: Metabolic and Bariatric Surgery Accreditation Standards</a></li>
     <li><a href="https://www.niddk.nih.gov/health-information/weight-management/bariatric-surgery" target="_blank" rel="noopener">NIH/NIDDK: Bariatric Surgery Procedures and Outcomes</a></li>

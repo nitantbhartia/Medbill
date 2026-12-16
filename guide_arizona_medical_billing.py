@@ -196,7 +196,7 @@ register("arizona-medical-billing-laws", {
 
 <ul>
     <li>Phone: 602-417-4000 (option 4)</li>
-    <li>Online: <a href="https://www.azahcccs.gov/Members/GetHelp/" target="_blank" rel="noopener">azahcccs.gov/Members/GetHelp</a></li>
+    <li>Online: <a href="https://www.azahcccs.gov/AHCCCS/HealthcareAdvocacy/OIFA.html" target="_blank" rel="noopener">azahcccs.gov/AHCCCS/HealthcareAdvocacy/OIFA.html</a></li>
 </ul>
 
 <h3>Arizona Attorney General &mdash; Consumer Protection Division</h3>
@@ -298,7 +298,7 @@ register("arizona-medical-billing-laws", {
     <li><a href="https://www.azleg.gov/ars/20/03102.htm" target="_blank" rel="noopener">ARS 20-3102: Surprise Out-of-Network Billing Protections (Arizona Legislature)</a></li>
     <li><a href="https://www.azleg.gov/ars/12/00548.htm" target="_blank" rel="noopener">ARS 12-548: Statute of Limitations &mdash; Written Contracts (Arizona Legislature)</a></li>
     <li><a href="https://www.azleg.gov/ars/12/00543.htm" target="_blank" rel="noopener">ARS 12-543: Statute of Limitations &mdash; Oral Agreements (Arizona Legislature)</a></li>
-    <li><a href="https://www.azahcccs.gov/Members/GetHelp/" target="_blank" rel="noopener">AHCCCS: Member Help and Ombudsman Resources</a></li>
+    <li><a href="https://www.azahcccs.gov/AHCCCS/HealthcareAdvocacy/OIFA.html" target="_blank" rel="noopener">AHCCCS: Office of Individual and Family Affairs</a></li>
     <li><a href="https://difi.az.gov/consumers/file-complaint" target="_blank" rel="noopener">Arizona Department of Insurance and Financial Institutions: File a Complaint</a></li>
     <li><a href="https://www.azag.gov/consumer" target="_blank" rel="noopener">Arizona Attorney General: Consumer Protection Division</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>

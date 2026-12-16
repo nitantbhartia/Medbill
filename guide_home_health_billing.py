@@ -350,10 +350,9 @@ register("home-health-billing", {
 <h2 id="sources">10. Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/home-health-agency/pdgm" target="_blank" rel="noopener">CMS: Patient-Driven Groupings Model (PDGM) — Home Health Payment Overview</a></li>
-    <li><a href="https://oig.hhs.gov/reports-and-publications/oig-reports/2023/home-health-billing-fraud.asp" target="_blank" rel="noopener">HHS Office of Inspector General: Home Health Billing Improper Payments Report (2023)</a></li>
-    <li><a href="https://www.medpac.gov/document/march-2024-report-to-the-congress-medicare-payment-policy-chapter-9-home-health-care/" target="_blank" rel="noopener">MedPAC: March 2024 Report to Congress — Home Health Care Services, Chapter 9</a></li>
-    <li><a href="https://www.kff.org/medicare/issue-brief/medicare-home-health-care/" target="_blank" rel="noopener">KFF: Medicare Home Health Care — Coverage, Use, and Spending</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/home-health/home-health-patient-driven-groupings-model" target="_blank" rel="noopener">CMS: Home Health Patient-Driven Groupings Model</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/" target="_blank" rel="noopener">HHS Office of Inspector General: All Reports</a></li>
+    <li><a href="https://www.medpac.gov/document/march-2024-report-to-the-congress-medicare-payment-policy/" target="_blank" rel="noopener">MedPAC: March 2024 Report to the Congress</a></li>
     <li><a href="https://www.medicare.gov/coverage/home-health-services" target="_blank" rel="noopener">Medicare.gov: Home Health Services — What Medicare Covers</a></li>
     <li><a href="https://oig.hhs.gov/fraud/fugitives/profiles.asp?type=homehealth" target="_blank" rel="noopener">HHS OIG: Home Health Fraud — Audit Findings and Enforcement Actions</a></li>
 </ul>

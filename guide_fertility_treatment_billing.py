@@ -260,8 +260,7 @@ register("fertility-treatment-billing", {
     <li><a href="https://www.asrm.org/" target="_blank" rel="noopener">American Society for Reproductive Medicine: IVF Cost Data</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.fertilityanswers.com/" target="_blank" rel="noopener">FertilityIQ: Clinic Cost Comparison Data</a></li>
-    <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6016043/" target="_blank" rel="noopener">NIH: Cost-Effectiveness of IVF Treatment Strategies</a></li>
-    <li><a href="https://www.healthcare.gov/coverage/infertility/" target="_blank" rel="noopener">Healthcare.gov: Infertility Coverage and Appeals</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/what-marketplace-plans-cover/" target="_blank" rel="noopener">HealthCare.gov: What Marketplace Plans Cover</a></li>
 </ul>
 """,
 })

@@ -20,7 +20,7 @@ register("north-dakota-medical-billing", {
         },
         {
             "q": "Does North Dakota have Medicaid expansion?",
-            "a": "Yes. North Dakota expanded Medicaid in 2014 under the ACA. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level — approximately $20,120 for a single person in 2026. Apply through the ND Department of Human Services at dhs.nd.gov.",
+            "a": "Yes. North Dakota expanded Medicaid in 2014 under the ACA. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level — approximately $20,120 for a single person in 2026. Apply through the ND Health and Human Services at hhs.nd.gov.",
         },
         {
             "q": "What is the statute of limitations on medical debt in North Dakota?",
@@ -149,8 +149,8 @@ register("north-dakota-medical-billing", {
     <tbody>
         <tr><td>Surprise billing / balance billing</td><td>ND Insurance Department</td><td>insurance.nd.gov &mdash; 1-800-247-0560</td></tr>
         <tr><td>Insurance claim denial</td><td>ND Insurance Department</td><td>File online at insurance.nd.gov</td></tr>
-        <tr><td>Charity care denial</td><td>ND Department of Human Services</td><td>dhs.nd.gov &mdash; 1-800-755-2604</td></tr>
-        <tr><td>Medicaid billing errors</td><td>ND Medicaid</td><td>dhs.nd.gov/medicaid</td></tr>
+        <tr><td>Charity care denial</td><td>ND Health and Human Services</td><td>hhs.nd.gov &mdash; 1-800-755-2604</td></tr>
+        <tr><td>Medicaid billing errors</td><td>ND Medicaid</td><td>hhs.nd.gov/healthcare/medicaid</td></tr>
         <tr><td>Hospital billing fraud</td><td>ND AG / HHS OIG</td><td>oig.hhs.gov/fraud/report-fraud</td></tr>
     </tbody>
 </table>
@@ -202,7 +202,7 @@ register("north-dakota-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does North Dakota have Medicaid expansion?</h3>
-        <p>Yes. North Dakota expanded Medicaid in 2014. Adults ages 19&ndash;64 with income at or below 138% FPL (approximately $20,120/year for a single person) qualify. Apply through ND DHS at dhs.nd.gov.</p>
+        <p>Yes. North Dakota expanded Medicaid in 2014. Adults ages 19&ndash;64 with income at or below 138% FPL (approximately $20,120/year for a single person) qualify. Apply through ND DHS at hhs.nd.gov.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in North Dakota?</h3>
@@ -218,10 +218,10 @@ register("north-dakota-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.legis.nd.gov/cencode/t28c01.pdf" target="_blank" rel="noopener">NDCC §28-01-16: Statute of Limitations on Written Contracts</a></li>
-    <li><a href="https://www.insurance.nd.gov/consumers/health-insurance" target="_blank" rel="noopener">ND Insurance Department: Health Insurance Consumer Resources</a></li>
-    <li><a href="https://www.dhs.nd.gov/services/medical-services/medicaid" target="_blank" rel="noopener">ND Department of Human Services: Medicaid Program</a></li>
+    <li><a href="https://www.insurance.nd.gov/consumers" target="_blank" rel="noopener">North Dakota Insurance Department: Consumers</a></li>
+    <li><a href="https://www.hhs.nd.gov/healthcare/medicaid" target="_blank" rel="noopener">ND Health and Human Services: Medicaid Program</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Consumer Resources</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
 </ul>
 """,

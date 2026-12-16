@@ -259,9 +259,9 @@ register("therapy-cost-per-session", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Mental Health</a></li>
     <li><a href="https://www.samhsa.gov/find-help/national-helpline" target="_blank" rel="noopener">SAMHSA: National Helpline and Treatment Locator</a></li>
-    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health Parity and Addiction Equity Act</a></li>
+    <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-and-substance-use-disorder-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health and Substance Use Disorder Parity</a></li>
     <li><a href="https://openpathcollective.org/" target="_blank" rel="noopener">Open Path Collective: Affordable Therapy Network</a></li>
-    <li><a href="https://www.kff.org/mental-health/issue-brief/mental-health-care-costs-and-coverage/" target="_blank" rel="noopener">KFF: Mental Health Care Costs and Coverage</a></li>
+    <li><a href="https://www.kff.org/mental-health/health-policy-101-mental-health-and-substance-use-disorders/" target="_blank" rel="noopener">KFF: Mental Health and Substance Use Disorders</a></li>
     <li><a href="https://findtreatment.gov/" target="_blank" rel="noopener">SAMHSA: Find Treatment Facility Locator</a></li>
 </ul>
 """,

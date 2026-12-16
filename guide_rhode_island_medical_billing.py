@@ -169,7 +169,7 @@ register("rhode-island-medical-billing", {
     <li>The SOL clock typically starts on the date of service or the date of last payment, whichever is later.</li>
     <li>Any partial payment or written acknowledgment of the debt restarts the 10-year clock.</li>
     <li>The debt remains collectible for a full decade &mdash; be cautious about making small payments on debts you plan to contest.</li>
-    <li>Medical debt under $500 cannot be reported to credit bureaus under new CFPB rules effective 2025, regardless of SOL.</li>
+    <li>The three credit bureaus do not report medical collections under $500. This is their own policy, not a federal rule.</li>
 </ul>
 
 <div class="key-takeaway">
@@ -219,8 +219,8 @@ register("rhode-island-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://ohic.ri.gov/" target="_blank" rel="noopener">Rhode Island Office of the Health Insurance Commissioner</a></li>
     <li><a href="https://law.justia.com/codes/rhode-island/title-9/chapter-9-1/section-9-1-13/" target="_blank" rel="noopener">RIGL §9-1-13: Statute of Limitations on Written Contracts (10 years)</a></li>
-    <li><a href="https://ohic.ri.gov/consumer-assistance/surprise-billing" target="_blank" rel="noopener">RI OHIC: Surprise Billing Consumer Resources</a></li>
     <li><a href="https://health.ri.gov/licenses/detail.php?id=228" target="_blank" rel="noopener">RI Dept. of Health: HEALTH-002 Charity Care Regulation</a></li>
     <li><a href="https://eohhs.ri.gov/programs-and-services/medicaid" target="_blank" rel="noopener">RI EOHHS: Medicaid Program Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Consumer Resources</a></li>

@@ -6,6 +6,7 @@ register("medicaid-spend-down-explained", {
     "title": "Medicaid Spend-Down Explained: How to Qualify When Your Income Is Too High",
     "meta_description": "Medicaid spend-down lets you qualify by deducting medical expenses from income. Learn how the process works month-to-month, which states allow it, and how to document expenses correctly.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -163,10 +164,8 @@ register("medicaid-spend-down-explained", {
 </ul>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicaid.gov/medicaid/eligibility/medicaid-eligibility-options/spend-down/index.html" target="_blank" rel="noopener">Medicaid.gov &mdash; Spend-Down</a></li>
-    <li><a href="https://www.cms.gov/files/document/smd13001.pdf" target="_blank" rel="noopener">CMS &mdash; State Medicaid Director Letter on Medically Needy Eligibility</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>
     <li><a href="https://www.medicaidplanningassistance.org/medicaid-spend-down/" target="_blank" rel="noopener">Medicaid Planning Assistance &mdash; Spend-Down Overview</a></li>
-    <li><a href="https://www.benefits.gov/benefit/1714" target="_blank" rel="noopener">Benefits.gov &mdash; Medicaid</a></li>
 </ul>
 </article>""",
 })

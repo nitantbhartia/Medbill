@@ -172,7 +172,7 @@ register("surgery-center-vs-hospital-cost", {
     <li><strong>Anesthesiologist:</strong> Verify the anesthesiologist is also in-network</li>
     <li><strong>Prior authorization:</strong> Some procedures require prior auth regardless of facility type</li>
     <li><strong>Cost-sharing:</strong> Your copay/coinsurance may be lower at an ASC&mdash;check your plan&rsquo;s benefit summary</li>
-    <li><strong>Medicare:</strong> Most outpatient procedures are covered at ASCs. Check the <a href="https://www.cms.gov/medicare/payment/fee-schedules/ambulatory-surgical-center-asc" target="_blank" rel="noopener noreferrer">CMS ASC covered procedures list</a></li>
+    <li><strong>Medicare:</strong> Most outpatient procedures are covered at ASCs. Check the <a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener noreferrer">CMS ASC covered procedures list</a></li>
 </ul>
 
 <h2 id="find-asc">8. How to find an ASC near you</h2>
@@ -223,7 +223,7 @@ register("surgery-center-vs-hospital-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/ambulatory-surgical-center-asc" target="_blank" rel="noopener noreferrer">CMS: Ambulatory Surgical Center Payment System (2026)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS: Ambulatory Surgical Center Payment</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener noreferrer">CMS: Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://www.ascassociation.org/research" target="_blank" rel="noopener noreferrer">ASC Association: Cost and Quality Research</a></li>
     <li><a href="https://www.medicare.gov/care-compare/" target="_blank" rel="noopener noreferrer">Medicare Care Compare: Find ASCs Near You</a></li>

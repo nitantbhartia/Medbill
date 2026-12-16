@@ -225,7 +225,6 @@ register("stent-surgery-cost", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener noreferrer">CMS: Acute Inpatient PPS &mdash; DRG Rates (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (CPT 92928, 92929)</a></li>
-    <li><a href="https://www.acc.org/latest-in-cardiology/articles/2021/07/14/14/55/percutaneous-coronary-intervention" target="_blank" rel="noopener noreferrer">American College of Cardiology: PCI Clinical Guidelines</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs by Procedure</a></li>
     <li><a href="https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdId=33944" target="_blank" rel="noopener noreferrer">CMS: LCD for Percutaneous Coronary Intervention</a></li>
 </ul>

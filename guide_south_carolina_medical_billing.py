@@ -77,7 +77,7 @@ register("south-carolina-medical-billing", {
     </tbody>
 </table>
 
-<p><em>FPL figures reflect 2026 HHS guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
+<p><em>FPL figures reflect 2026 HHS guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
 
 <div class="key-takeaway">
     <strong>Always apply for charity care before paying.</strong> Under SC Code &sect;&nbsp;44-7-3410, every nonprofit hospital in South Carolina must have a financial assistance program. <a href="/charity-care">Use BillKarma&rsquo;s free eligibility tool</a> to see if you qualify and get a pre-filled application for your hospital.
@@ -175,7 +175,7 @@ register("south-carolina-medical-billing", {
 
 <h3>Step 5: File a complaint if needed</h3>
 <ul>
-    <li><strong>Charity care denial:</strong> File a complaint with <a href="https://www.scdhec.gov/" target="_blank" rel="noopener">SCDHEC</a></li>
+    <li><strong>Charity care denial:</strong> File a complaint with <a href="https://dph.sc.gov/" target="_blank" rel="noopener">South Carolina Department of Public Health</a></li>
     <li><strong>Surprise billing:</strong> File with the <a href="https://doi.sc.gov/" target="_blank" rel="noopener">SC Department of Insurance</a></li>
     <li><strong>No Surprises Act violations:</strong> Contact the <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> at 1-800-985-3059</li>
     <li><strong>Debt collection abuse:</strong> File with the <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a> or <a href="https://www.scag.gov/" target="_blank" rel="noopener">SC Attorney General</a></li>
@@ -278,11 +278,11 @@ register("south-carolina-medical-billing", {
 <ul class="sources-list">
     <li><a href="https://www.scstatehouse.gov/code/t44c007.php" target="_blank" rel="noopener">SC Code &sect; 44-7-3410: Nonprofit Hospital Charity Care Requirements</a></li>
     <li><a href="https://www.scstatehouse.gov/code/t15c003.php" target="_blank" rel="noopener">SC Code &sect; 15-3-530: Statute of Limitations on Civil Actions</a></li>
-    <li><a href="https://www.scdhhs.gov/apply-benefits" target="_blank" rel="noopener">SC DHHS: Apply for SC Healthy Connections Medicaid</a></li>
-    <li><a href="https://doi.sc.gov/consumers/health-insurance" target="_blank" rel="noopener">SC Department of Insurance: Health Insurance Consumer Resources</a></li>
+    <li><a href="https://www.scdhhs.gov/members/getting-started" target="_blank" rel="noopener">SC DHHS: Getting Started With Medicaid</a></li>
+    <li><a href="https://doi.sc.gov/consumers" target="_blank" rel="noopener">South Carolina Department of Insurance: Consumer Services</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://www.consumerfinance.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

@@ -386,10 +386,9 @@ register("out-of-network-medical-bills", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Overview and Consumer Protections</a></li>
     <li><a href="https://www.fairhealth.org" target="_blank" rel="noopener">FAIR Health &mdash; Independent Nonprofit Health Cost Data</a></li>
-    <li><a href="https://www.ncsl.org/health/balance-billing-protections-state-laws" target="_blank" rel="noopener">National Conference of State Legislatures: State Balance Billing Laws</a></li>
-    <li><a href="https://www.kff.org/private-insurance/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">Kaiser Family Foundation: No Surprises Act Implementation &mdash; What to Know</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/no-surprises-act-implementation-what-to-expect-in-2022/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">Kaiser Family Foundation: Surprise Medical Bills &mdash; Data and Analysis</a></li>
-    <li><a href="https://www.cms.gov/files/document/federal-independent-dispute-resolution-idr-process-guidance-disputes.pdf" target="_blank" rel="noopener">CMS: Federal Independent Dispute Resolution (IDR) Process Guidance</a></li>
+    <li><a href="https://www.cms.gov/initiatives/no-surprise-billing/overview/engaging-idr" target="_blank" rel="noopener">CMS: Independent Dispute Resolution</a></li>
 </ul>
 """,
 })

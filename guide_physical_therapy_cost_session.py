@@ -250,8 +250,7 @@ register("physical-therapy-cost-per-session", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (PT CPT codes)</a></li>
     <li><a href="https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/bp102c15.pdf" target="_blank" rel="noopener noreferrer">CMS: Medicare Benefit Policy Manual &mdash; Chapter 15, Covered Medical and Other Health Services (PT)</a></li>
-    <li><a href="https://www.apta.org/patient-care/public-health-population-care/physical-therapy-outcomes-registry" target="_blank" rel="noopener noreferrer">APTA: Physical Therapy Outcomes Registry</a></li>
-    <li><a href="https://www.hhs.gov/opa/no-surprises/index.html" target="_blank" rel="noopener noreferrer">HHS: No Surprises Act &mdash; Good Faith Estimates</a></li>
+    <li><a href="https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights" target="_blank" rel="noopener noreferrer">CMS: Medical Bill Rights</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs by Procedure</a></li>
 </ul>
 """,

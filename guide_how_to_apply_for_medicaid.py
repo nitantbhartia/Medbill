@@ -303,11 +303,11 @@ register("how-to-apply-for-medicaid", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener noreferrer">Medicaid.gov &mdash; Eligibility</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener noreferrer">Medicaid.gov: Eligibility Policy</a></li>
     <li><a href="https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions/" target="_blank" rel="noopener noreferrer">Kaiser Family Foundation &mdash; Status of State Medicaid Expansion Decisions</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener noreferrer">HHS ASPE &mdash; Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
     <li><a href="https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/" target="_blank" rel="noopener noreferrer">HealthCare.gov &mdash; Getting Medicaid or CHIP Coverage</a></li>
-    <li><a href="https://www.cms.gov/medicaid/eligibility/modified-adjusted-gross-income" target="_blank" rel="noopener noreferrer">CMS &mdash; Modified Adjusted Gross Income (MAGI) Methodology</a></li>
+    <li><a href="https://www.healthcare.gov/income-and-household-information/income/" target="_blank" rel="noopener">HealthCare.gov: What&rsquo;s Included as Income</a></li>
 </ul>
 """,
 })

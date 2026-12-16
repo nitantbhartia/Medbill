@@ -225,7 +225,7 @@ register("how-to-choose-health-insurance", {
 
 <ul class="sources-list">
     <li><a href="https://www.healthcare.gov/choose-a-plan/" target="_blank" rel="noopener noreferrer">HealthCare.gov: How to Choose a Health Insurance Plan</a></li>
-    <li><a href="https://www.kff.org/health-costs/report/employer-health-benefits-annual-survey/" target="_blank" rel="noopener noreferrer">KFF: Employer Health Benefits Survey (2025)</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
     <li><a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener noreferrer">IRS Publication 969: HSA Contribution Limits (2026)</a></li>
     <li><a href="https://www.cms.gov/marketplace" target="_blank" rel="noopener noreferrer">CMS: Health Insurance Marketplace Information</a></li>
     <li><a href="https://www.kff.org/interactive/subsidy-calculator/" target="_blank" rel="noopener noreferrer">KFF: Health Insurance Marketplace Subsidy Calculator</a></li>

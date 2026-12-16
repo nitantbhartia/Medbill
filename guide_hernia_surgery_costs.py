@@ -315,8 +315,7 @@ register("hernia-surgery-costs", {
     <li>Centers for Medicare &amp; Medicaid Services. <em>2026 Medicare Physician Fee Schedule.</em> <a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">cms.gov</a></li>
     <li>American College of Surgeons. <em>Hernia Repair: Patient Education.</em> <a href="https://www.facs.org" target="_blank" rel="noopener">facs.org</a></li>
     <li>FAIR Health Consumer. <em>Procedure Cost Lookup &mdash; CPT 49650.</em> <a href="https://www.fairhealthconsumer.org" target="_blank" rel="noopener">fairhealthconsumer.org</a></li>
-    <li>Healthcare Bluebook. <em>Fair Price for Hernia Repair.</em> <a href="https://www.healthcarebluebook.com" target="_blank" rel="noopener">healthcarebluebook.com</a></li>
-    <li>Agency for Healthcare Research and Quality (AHRQ). <em>HCUPnet: National Statistics on Hernia Repair.</em> <a href="https://hcupnet.ahrq.gov" target="_blank" rel="noopener">hcupnet.ahrq.gov</a></li>
+    <li><a href="https://hcup-us.ahrq.gov/" target="_blank" rel="noopener">AHRQ: Healthcare Cost and Utilization Project (HCUP)</a></li>
 </ul>
 """,
 })

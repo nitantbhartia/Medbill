@@ -24,7 +24,7 @@ register("zombie-medical-debt", {
         },
         {
             "q": "Can zombie medical debt appear on my credit report?",
-            "a": "As of 2023, medical debt under $500 no longer appears on credit reports regardless of age. Paid medical collections are removed entirely. Additionally, the CFPB's 2025 rule removes all medical debt from credit reports. Even before these rules, debts could only appear for 7 years from the date of first delinquency under the Fair Credit Reporting Act — which is separate from and shorter than the SOL in many states.",
+            "a": "As of 2023, medical debt under $500 no longer appears on credit reports regardless of age. Paid medical collections are removed entirely. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025. Debts can only appear for 7 years from the date of first delinquency under the Fair Credit Reporting Act — which is separate from and shorter than the SOL in many states.",
         },
         {
             "q": "How do I know if medical debt is a zombie debt?",
@@ -65,7 +65,7 @@ register("zombie-medical-debt", {
         <tr><td>Documentation</td><td>Some account records available</td><td>Often just a spreadsheet — no itemized bills or signed agreements</td></tr>
         <tr><td>Statute of limitations</td><td>Usually active</td><td>Often expired</td></tr>
         <tr><td>Can they sue?</td><td>Yes</td><td>Legally questionable — time-barred in many cases</td></tr>
-        <tr><td>Credit reporting</td><td>May appear after 12 months</td><td>Generally cannot appear (7-year FCRA limit or CFPB 2025 rule)</td></tr>
+        <tr><td>Credit reporting</td><td>May appear after 12 months</td><td>Generally cannot appear (7-year FCRA limit)</td></tr>
     </tbody>
 </table>
 
@@ -160,7 +160,7 @@ register("zombie-medical-debt", {
 
 <h3>Step 5: Dispute with credit bureaus if reported</h3>
 
-<p>Medical debt under $500 no longer appears on credit reports. Under the CFPB's 2025 rule, most medical debt is being removed entirely. If zombie debt appears on your report despite these rules, file a dispute directly with each credit bureau.</p>
+<p>Medical debt under $500 no longer appears on credit reports. Older debts drop off seven years after the first missed payment. If zombie debt appears on your report anyway, file a dispute directly with each credit bureau.</p>
 
 <h2 id="dont-do">6. What NOT to do (common traps)</h2>
 
@@ -227,7 +227,7 @@ register("zombie-medical-debt", {
 
     <div class="faq-item">
         <h3>Can zombie medical debt appear on my credit report?</h3>
-        <p>Under the Fair Credit Reporting Act, debts can only appear for 7 years from the date of first delinquency. Medical debt under $500 no longer appears at all (2023 rule), and the CFPB's 2025 rule removes most medical debt from credit reports entirely. If zombie debt appears despite these protections, file a dispute with the credit bureaus immediately.</p>
+        <p>Under the Fair Credit Reporting Act, debts can only appear for 7 years from the date of first delinquency. Medical debt under $500 no longer appears at all (2023 bureau policy). If zombie debt appears despite these protections, file a dispute with the credit bureaus immediately.</p>
     </div>
 
     <div class="faq-item">
@@ -239,11 +239,11 @@ register("zombie-medical-debt", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Protection Report</a></li>
+    <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (15 U.S.C. § 1692)</a></li>
-    <li><a href="https://www.ftc.gov/reports/structure-and-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: Structure and Practices of the Debt Buying Industry</a></li>
+    <li><a href="https://www.ftc.gov/reports/structure-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: The Structure and Practices of the Debt Buying Industry</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F — Debt Collection Final Rule</a></li>
-    <li><a href="https://www.nclc.org/issue/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Zombie Debt and Time-Barred Collections</a></li>
+    <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
 </ul>
 """,

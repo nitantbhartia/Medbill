@@ -64,7 +64,7 @@ register("new-mexico-medical-billing", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>In New Mexico, medical debt cannot appear on your credit report.</strong> If a collection agency threatens to report your medical debt to a credit bureau, that threat is illegal under HB 372. Document the threat and file a complaint with the <a href="https://www.nmag.gov/consumer-protection/" target="_blank" rel="noopener">New Mexico Attorney General</a>.
+    <strong>In New Mexico, medical debt cannot appear on your credit report.</strong> If a collection agency threatens to report your medical debt to a credit bureau, that threat is illegal under HB 372. Document the threat and file a complaint with the <a href="https://nmdoj.gov/get-help/submit-a-complaint/" target="_blank" rel="noopener">New Mexico Attorney General</a>.
 </div>
 
 <h2 id="charity-care">2. Charity care under NM Statute &sect; 24-14A</h2>
@@ -93,7 +93,7 @@ register("new-mexico-medical-billing", {
     </tbody>
 </table>
 
-<p><em>FPL figures reflect 2026 HHS guidelines. Individual hospital thresholds vary. Verify at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
+<p><em>FPL figures reflect 2026 HHS guidelines. Individual hospital thresholds vary. Verify at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
 
 <h2 id="medicaid">3. New Mexico Medicaid (Centennial Care)</h2>
 
@@ -154,7 +154,7 @@ register("new-mexico-medical-billing", {
 <p>New Mexico provides a homestead exemption protecting up to $60,000 in home equity (or $120,000 for joint owners) from forced sale to satisfy a judgment &mdash; one of the stronger homestead protections in the Southwest.</p>
 
 <h3>New Mexico Unfair Practices Act</h3>
-<p>The New Mexico Unfair Practices Act (NMSA 1978 &sect;&nbsp;57-12-1 et seq.) prohibits deceptive or unfair business practices in debt collection. Patients can file complaints with the <a href="https://www.nmag.gov/consumer-protection/" target="_blank" rel="noopener">New Mexico Attorney General</a> and may be entitled to treble damages if the collector willfully violated the law.</p>
+<p>The New Mexico Unfair Practices Act (NMSA 1978 &sect;&nbsp;57-12-1 et seq.) prohibits deceptive or unfair business practices in debt collection. Patients can file complaints with the <a href="https://nmdoj.gov/get-help/submit-a-complaint/" target="_blank" rel="noopener">New Mexico Attorney General</a> and may be entitled to treble damages if the collector willfully violated the law.</p>
 
 <h2 id="how-to-dispute">7. How to dispute a New Mexico hospital bill</h2>
 
@@ -172,10 +172,10 @@ register("new-mexico-medical-billing", {
 
 <h3>Step 5: File complaints if needed</h3>
 <ul>
-    <li><strong>Hospital complaints:</strong> <a href="https://www.env.nm.gov/health-facility-licensing-certification/" target="_blank" rel="noopener">New Mexico Health Facility Licensing and Certification</a></li>
-    <li><strong>Credit reporting violation (HB 372):</strong> <a href="https://www.nmag.gov/consumer-protection/" target="_blank" rel="noopener">New Mexico Attorney General</a></li>
+    <li><strong>Hospital complaints:</strong> <a href="https://www.hca.nm.gov/" target="_blank" rel="noopener">New Mexico Health Facility Licensing and Certification</a></li>
+    <li><strong>Credit reporting violation (HB 372):</strong> <a href="https://nmdoj.gov/get-help/submit-a-complaint/" target="_blank" rel="noopener">New Mexico Attorney General</a></li>
     <li><strong>No Surprises Act violations:</strong> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS Help Desk</a> (1-800-985-3059)</li>
-    <li><strong>Insurance complaints:</strong> <a href="https://www.osi.state.nm.us/consumers/file-complaint/" target="_blank" rel="noopener">New Mexico Office of Superintendent of Insurance</a></li>
+    <li><strong>Insurance complaints:</strong> <a href="https://www.osi.state.nm.us/en/pages/misc/consumer-assistance/" target="_blank" rel="noopener">New Mexico Office of Superintendent of Insurance</a></li>
 </ul>
 
 <div class="key-takeaway">
@@ -249,7 +249,7 @@ register("new-mexico-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Did New Mexico ban reporting medical debt to credit bureaus?</h3>
-        <p>Yes. New Mexico HB 372 (2023) prohibits medical providers and collection agencies from reporting any medical debt to consumer reporting agencies. This is one of the strongest state-level credit reporting bans in the country. If a collector threatens to report your medical debt to a credit bureau in New Mexico, that threat is illegal. File a complaint with the <a href="https://www.nmag.gov/consumer-protection/" target="_blank" rel="noopener">New Mexico Attorney General</a>.</p>
+        <p>Yes. New Mexico HB 372 (2023) prohibits medical providers and collection agencies from reporting any medical debt to consumer reporting agencies. This is one of the strongest state-level credit reporting bans in the country. If a collector threatens to report your medical debt to a credit bureau in New Mexico, that threat is illegal. File a complaint with the <a href="https://nmdoj.gov/get-help/submit-a-complaint/" target="_blank" rel="noopener">New Mexico Attorney General</a>.</p>
     </div>
     <div class="faq-item">
         <h3>Are New Mexico hospitals required to offer charity care?</h3>
@@ -273,12 +273,11 @@ register("new-mexico-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.nmlegis.gov/Sessions/23%20Regular/bills/house/HB0372.pdf" target="_blank" rel="noopener">New Mexico HB 372: Medical Debt Credit Reporting Prohibition (2023)</a></li>
-    <li><a href="https://www.nmlegis.gov/Legislation/Statute_Reference?StatuteID=37-1-3" target="_blank" rel="noopener">NMSA § 37-1-3: New Mexico Statute of Limitations on Written Contracts</a></li>
     <li><a href="https://www.bewellnm.com" target="_blank" rel="noopener">Be Well NM: Apply for New Mexico Medicaid / Centennial Care</a></li>
-    <li><a href="https://www.nmag.gov/consumer-protection/" target="_blank" rel="noopener">New Mexico Attorney General: Consumer Protection Division</a></li>
+    <li><a href="https://nmdoj.gov/get-help/submit-a-complaint/" target="_blank" rel="noopener">New Mexico Department of Justice: Submit a Complaint</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
-    <li><a href="https://www.osi.state.nm.us/consumers/file-complaint/" target="_blank" rel="noopener">New Mexico Office of Superintendent of Insurance: Consumer Complaints</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://www.osi.state.nm.us/en/pages/misc/consumer-assistance/" target="_blank" rel="noopener">New Mexico Office of Superintendent of Insurance: Consumer Assistance</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
 </ul>
 """,
 })

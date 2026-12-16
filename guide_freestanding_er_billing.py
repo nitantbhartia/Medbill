@@ -251,7 +251,6 @@ register("freestanding-er-billing", {
     <li><a href="https://www.tdi.texas.gov/" target="_blank" rel="noopener">Texas Department of Insurance: Freestanding ER Regulations</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Implementation</a></li>
     <li><a href="https://www.acep.org/" target="_blank" rel="noopener">American College of Emergency Physicians: Emergency Department Coding Guidelines</a></li>
-    <li><a href="https://www.annals.org/" target="_blank" rel="noopener">Annals of Emergency Medicine: Freestanding ED Utilization Patterns</a></li>
 </ul>
 """,
 })

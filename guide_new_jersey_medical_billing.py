@@ -140,7 +140,7 @@ register("new-jersey-medical-billing-laws", {
     </tbody>
 </table>
 
-<p><em>FPL figures based on 2026 HHS poverty guidelines. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
+<p><em>FPL figures based on 2026 HHS poverty guidelines. Verify current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a>.</em></p>
 
 {_embed(mode="markup", title="Compare your NJ hospital bill to Medicare rates", subtitle="Enter a CPT code and billed amount to see the markup over Medicare.", height="420")}
 
@@ -284,12 +284,12 @@ register("new-jersey-medical-billing-laws", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.nj.gov/health/healthcarequality/health-care-professionals/charity-care/" target="_blank" rel="noopener">NJ Department of Health: Hospital Care Payment Assistance (Charity Care) Program</a></li>
+    <li><a href="https://www.nj.gov/health/charitycare/" target="_blank" rel="noopener">New Jersey Department of Health: Charity Care</a></li>
     <li><a href="https://www.njleg.state.nj.us/2018/Bills/PL18/32_.PDF" target="_blank" rel="noopener">P.L. 2018, c.32: New Jersey Out-of-Network Consumer Protection Act (Full Text)</a></li>
     <li><a href="https://www.state.nj.us/dobi/" target="_blank" rel="noopener">NJ Department of Banking and Insurance: Consumer Complaints and Resources</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Federal Patient Rights</a></li>
-    <li><a href="https://www.cfpb.gov/consumer-tools/medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt Resources for Consumers</a></li>
-    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
+    <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
     <li><a href="https://www.njcourts.gov/attorneys/rules-of-court" target="_blank" rel="noopener">NJ Courts: Rules Governing Wage Garnishment and Judgment Enforcement</a></li>
 </ul>
 """,

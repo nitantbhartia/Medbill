@@ -178,7 +178,7 @@ register("wyoming-medical-billing", {
     <li>Any partial payment or written acknowledgment of the debt restarts the 8-year period.</li>
     <li>After the SOL expires, collectors can still contact you but cannot win a court judgment.</li>
     <li>Wyoming&rsquo;s 8-year SOL is longer than most states but shorter than Rhode Island and West Virginia (both 10 years).</li>
-    <li>Medical debt under $500 cannot be reported to credit bureaus under new CFPB rules effective 2025.</li>
+    <li>The three credit bureaus do not report medical collections under $500. This is their own policy, not a federal rule.</li>
 </ul>
 
 <div class="key-takeaway">
@@ -229,10 +229,10 @@ register("wyoming-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://wyoleg.gov/statutes/compress/title01.pdf" target="_blank" rel="noopener">Wyo. Stat. §1-3-105: Statute of Limitations on Written Contracts (8 years)</a></li>
-    <li><a href="https://doi.wyo.gov/consumers/health-insurance" target="_blank" rel="noopener">Wyoming Insurance Department: Health Insurance Consumer Resources</a></li>
+    <li><a href="https://doi.wyo.gov/consumers" target="_blank" rel="noopener">Wyoming Department of Insurance: Consumers</a></li>
     <li><a href="https://health.wyo.gov/healthcarefin/medicaid/" target="_blank" rel="noopener">Wyoming Department of Health: Medicaid Program Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act (Federal Surprise Billing Protections)</a></li>
-    <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS Hospital Price Transparency Rule</a></li>
+    <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
     <li><a href="https://oig.hhs.gov/fraud/report-fraud/" target="_blank" rel="noopener">HHS OIG: Report Healthcare Fraud</a></li>
 </ul>
 """,
