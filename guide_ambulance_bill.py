@@ -6,6 +6,7 @@ register("ambulance-bill", {
     "title": "Ambulance Bill: Why It\u2019s So High & How to Fight It (2026)",
     "meta_description": "Ground ambulance bills average $1,200\u2013$2,500 and air ambulance $12,000\u2013$50,000+. Learn the HCPCS codes on your bill, what the No Surprises Act covers, and how to negotiate your balance.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -15,7 +16,7 @@ register("ambulance-bill", {
         },
         {
             "q": "Does the No Surprises Act cover ambulance bills?",
-            "a": "It depends on the type of ambulance. For air ambulance (helicopter and fixed-wing), the No Surprises Act fully applies as of 2022: you pay only your in-network cost-sharing regardless of whether the air ambulance service is in your insurance network. For ground ambulance, the rule is more complicated. As of 2025, CMS is still finalizing the ground ambulance rulemaking, so ground balance billing protections are not yet fully federal law. Some states have their own protections&mdash;check your state insurance commissioner&rsquo;s website.",
+            "a": "It depends on the type of ambulance. For air ambulance (helicopter and fixed-wing), the No Surprises Act fully applies as of 2022: you pay only your in-network cost-sharing regardless of whether the air ambulance service is in your insurance network. Ground ambulance is different. The No Surprises Act does not cover ground ambulances, so there is no federal protection from a ground ambulance balance bill. Some states have their own protections&mdash;check your state insurance commissioner&rsquo;s website.",
         },
         {
             "q": "What is the difference between ALS and BLS billing on an ambulance bill?",
@@ -58,8 +59,7 @@ register("ambulance-bill", {
 
 <p>Air ambulance costs are even more extreme. A helicopter transport involves aircraft maintenance, aviation fuel, a flight crew with specialized training, and a medical crew&mdash;all for a transport that may cover only 50 to 100 miles. Operating costs for a single helicopter transport average $10,000 to $15,000, which is why list prices of $20,000 to $50,000 are common.</p>
 
-<div class="key-takeaway">
-    <strong>BillKarma found billing errors in 37% of ambulance claims reviewed</strong>&mdash;the most common being ALS billed when BLS was provided. <a href="/scan">Upload your ambulance bill</a> to see if yours has errors.
+<div class="key-takeaway"><a href="/scan">Upload your ambulance bill</a> to see if yours has errors.
 </div>
 
 <h2 id="hcpcs-codes">2. HCPCS codes on your ambulance bill</h2>
@@ -98,13 +98,13 @@ register("ambulance-bill", {
 
 <p><strong>Air ambulance: fully protected.</strong> If you were transported by helicopter or fixed-wing air ambulance, the NSA fully applies regardless of whether the air ambulance company is in your insurance network. You pay only your in-network cost-sharing (your deductible, coinsurance, and copay). The air ambulance company and your insurer must resolve any payment dispute between themselves without charging you the balance. This protection applies to all group health plans and non-grandfathered individual plans.</p>
 
-<p><strong>Ground ambulance: partially protected, still evolving.</strong> Ground ambulance was explicitly excluded from the original NSA balance billing protections while Congress directed a separate federal advisory committee to study the issue. That committee issued recommendations in 2023, and CMS published a proposed rule in 2024. As of 2026, the ground ambulance rule has not been fully finalized. This means:</p>
+<p><strong>Ground ambulance: no federal protection.</strong> The No Surprises Act <a href="https://chir.georgetown.edu/consumers-still-face-surprise-bills-for-ground-ambulances-states-are-trying-to-protect-them/" target="_blank" rel="noopener">leaves out ground ambulances</a>. An advisory committee recommended protections, but Congress has not passed them. This means:</p>
 
 <ul>
     <li>In states with their own surprise billing laws covering ground ambulance, those protections apply.</li>
     <li>In states without ground ambulance protections, you may still be balance billed for the difference between what your insurer pays and what the ambulance service charges.</li>
     <li>Medicaid beneficiaries have separate protections in most states.</li>
-    <li>Medicare beneficiaries cannot be balance billed beyond Medicare&rsquo;s allowed amount if the ambulance company accepts Medicare assignment (most do).</li>
+    <li>For rides Medicare covers, ambulance companies <a href="https://www.law.cornell.edu/cfr/text/42/414.610" target="_blank" rel="noopener">must accept Medicare&rsquo;s amount as full payment</a>. You owe only the Part B deductible and 20%.</li>
 </ul>
 
 <p>Check your state insurance commissioner&rsquo;s website or <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS&rsquo;s No Surprises Act resource page</a> for the current status of protections in your state.</p>
@@ -124,7 +124,7 @@ register("ambulance-bill", {
 
 <h2 id="common-errors">5. Common ambulance billing errors</h2>
 
-<p>BillKarma\u2019s analysis of ambulance claims found errors in 37% of reviewed bills. The most common and financially significant errors are:</p>
+<p>The most common and financially significant errors are:</p>
 
 <table>
     <thead>
@@ -189,7 +189,7 @@ register("ambulance-bill", {
     </div>
     <div class="faq-item">
         <h3>Does the No Surprises Act cover ambulance bills?</h3>
-        <p>It depends on the type of ambulance. For air ambulance (helicopter and fixed-wing), the No Surprises Act fully applies as of 2022: you pay only your in-network cost-sharing regardless of whether the air ambulance service is in your insurance network. For ground ambulance, the rule is more complicated. As of 2025, CMS is still finalizing the ground ambulance rulemaking, so ground balance billing protections are not yet fully federal law. Some states have their own protections&mdash;check your state insurance commissioner&rsquo;s website.</p>
+        <p>It depends on the type of ambulance. For air ambulance (helicopter and fixed-wing), the No Surprises Act fully applies as of 2022: you pay only your in-network cost-sharing regardless of whether the air ambulance service is in your insurance network. Ground ambulance is different. The No Surprises Act does not cover ground ambulances, so there is no federal protection from a ground ambulance balance bill. Some states have their own protections&mdash;check your state insurance commissioner&rsquo;s website.</p>
     </div>
     <div class="faq-item">
         <h3>What is the difference between ALS and BLS billing on an ambulance bill?</h3>
@@ -214,7 +214,6 @@ register("ambulance-bill", {
     <li><a href="https://www.kff.org/health-costs/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation &mdash; Ground Ambulance Provisions</a></li>
     <li><a href="https://www.naemsp.org/" target="_blank" rel="noopener">National Association of EMS Physicians: EMS Billing Standards</a></li>
     <li><a href="https://www.aambulance.org/" target="_blank" rel="noopener">American Ambulance Association: Cost of EMS Services</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.01227" target="_blank" rel="noopener">Health Affairs: Surprise Billing and Air Ambulance Costs</a></li>
 </ul>
 """,
 })

@@ -6,6 +6,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     "title": "What Happens If You Don\u2019t Pay Medical Bills? (2026)",
     "meta_description": "What really happens when you don\u2019t pay medical bills? Month-by-month timeline from first notice to collections, credit damage, lawsuits, and wage garnishment.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -15,7 +16,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
         },
         {
             "q": "Can medical debt affect my credit score?",
-            "a": "Yes, but recent rule changes have reduced the impact. As of 2023, the three major credit bureaus no longer report medical debt under $500. Paid medical collections are removed from credit reports entirely. Unpaid medical debt over $500 cannot appear on your credit report until it has been in collections for at least one year. These changes, announced by Equifax, Experian, and TransUnion, have removed an estimated 70% of medical collections from consumer credit reports.",
+            "a": "Yes, but recent rule changes have reduced the impact. As of 2023, the three major credit bureaus no longer report medical debt under $500. Paid medical collections are removed from credit reports entirely. Unpaid medical debt over $500 cannot appear on your credit report until it has been in collections for at least one year.",
         },
         {
             "q": "Can a hospital sue me for unpaid medical bills?",
@@ -112,7 +113,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     </tbody>
 </table>
 
-<p>These changes, implemented by Equifax, Experian, and TransUnion in coordination with the Consumer Financial Protection Bureau (CFPB), removed an estimated <strong>70% of medical collections</strong> from consumer credit reports. The CFPB also proposed a rule in 2024 to ban medical debt from credit reports entirely, though that rule&rsquo;s implementation status depends on regulatory proceedings.</p>
+<p>These changes, implemented by Equifax, Experian, and TransUnion in coordination with the Consumer Financial Protection Bureau (CFPB), removed many medical collections from credit reports. The CFPB also proposed a rule in 2024 to ban medical debt from credit reports entirely, though that rule&rsquo;s implementation status depends on regulatory proceedings.</p>
 
 <h3>What this means in practice</h3>
 
@@ -128,7 +129,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
 <h3>Who sues and how often</h3>
 
-<p>A 2023 study by the Kaiser Family Foundation found that about <strong>1 in 5 hospitals</strong> regularly sue patients for unpaid bills. Large nonprofit hospital systems are the most frequent filers, despite being required by IRS rules to offer financial assistance. Some hospital systems file thousands of lawsuits per year, while others have policies against suing patients below certain income thresholds.</p>
+<p>A 2022 <a href="https://kffhealthnews.org/health-care-costs/medical-debt-hospitals-sue-patients-threaten-credit-khn-investigation/" target="_blank" rel="noopener">KFF Health News investigation</a> of more than 500 hospitals found that more than two-thirds had policies that allow lawsuits or other legal action over unpaid bills. Some hospital systems file thousands of lawsuits per year, while others have policies against suing patients below certain income thresholds.</p>
 
 <h3>State-by-state thresholds and protections</h3>
 
@@ -245,7 +246,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
 <h3>a) Request an itemized bill and check for errors</h3>
 
-<p>Medical billing errors affect an estimated 49&ndash;80% of hospital bills, depending on the study. Before paying anything, request a full itemized statement with CPT codes, quantities, and line-by-line charges. <a href="/scan">Upload your bill to BillKarma</a> to automatically flag duplicate charges, upcoding, unbundling, and charges that exceed the Medicare benchmark.</p>
+<p>Check the bill for errors first. Before paying anything, request a full itemized statement with CPT codes, quantities, and line-by-line charges. <a href="/scan">Upload your bill to BillKarma</a> to automatically flag duplicate charges, upcoding, unbundling, and charges that exceed the Medicare benchmark.</p>
 
 <h3>b) Negotiate the bill directly</h3>
 
@@ -266,6 +267,8 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 <h3>f) If the bill is already in collections</h3>
 
 <p>You still have options. Request debt validation. Negotiate a settlement (collection agencies routinely accept 30&ndash;60% of the original amount). Get any settlement agreement in writing before making a payment. Confirm that the collector will report the debt as &ldquo;paid in full&rdquo; or request a &ldquo;pay for delete&rdquo; agreement. If you can&rsquo;t afford the bill, read our <a href="/guides/cant-afford-medical-bill/">guide on what to do when you can&rsquo;t afford a medical bill</a>.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $14,200 ER bill reduced to $0 through charity care</h3>
@@ -293,7 +296,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
     <div class="faq-item">
         <h3>Can medical debt affect my credit score?</h3>
-        <p>Yes, but recent rule changes have reduced the impact. As of 2023, the three major credit bureaus no longer report medical debt under $500. Paid medical collections are removed from credit reports entirely. Unpaid medical debt over $500 cannot appear on your credit report until it has been in collections for at least one year. These changes removed an estimated 70% of medical collections from consumer credit reports.</p>
+        <p>Yes, but recent rule changes have reduced the impact. As of 2023, the three major credit bureaus no longer report medical debt under $500. Paid medical collections are removed from credit reports entirely. Unpaid medical debt over $500 cannot appear on your credit report until it has been in collections for at least one year.</p>
     </div>
 
     <div class="faq-item">
@@ -326,7 +329,6 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals" target="_blank" rel="noopener">IRS &mdash; Requirements for 501(c)(3) Hospitals: Financial Assistance and Community Benefit</a></li>
     <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act" target="_blank" rel="noopener">Federal Trade Commission &mdash; Fair Debt Collection Practices Act (FDCPA)</a></li>
     <li><a href="https://www.equifax.com/newsroom/all-news/equifax-experian-transunion-support-us-consumers-medical-debt/" target="_blank" rel="noopener">Equifax, Experian, TransUnion &mdash; Joint Statement on Medical Debt Credit Reporting Changes (2023)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.01166" target="_blank" rel="noopener">Health Affairs &mdash; Hospital Lawsuits Against Patients and the Role of Financial Assistance Policies</a></li>
     <li><a href="https://www.dol.gov/agencies/whd/garnishment" target="_blank" rel="noopener">U.S. Department of Labor &mdash; Wage Garnishment: Federal Limits and Employee Protections</a></li>
 </ul>
 """,

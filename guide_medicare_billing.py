@@ -8,12 +8,13 @@ register(
         "title": "How Medicare Billing Works: Part A, Part B, and What You Owe",
         "meta_description": "Medicare covers 67 million Americans. Learn how Part A and Part B billing work, what you'll owe, and how to catch and fix errors.",
         "published": "2026-02-23",
+        "reviewed_on": "2026-12-15",
         "author": "BillKarma Team",
         "category": "Insurance Basics",
         "faqs": [
             {
                 "q": "What is the Medicare Part A deductible?",
-                "a": "The Medicare Part A deductible in 2026 is $1,676 per benefit period. A benefit period starts the day you're admitted as an inpatient and ends after you've been out of the hospital or skilled nursing facility for 60 consecutive days. You can pay this deductible more than once per year if you have multiple hospital stays separated by 60 days."
+                "a": "The Medicare Part A deductible in 2026 is $1,736 per benefit period. A benefit period starts the day you're admitted as an inpatient and ends after you've been out of the hospital or skilled nursing facility for 60 consecutive days. You can pay this deductible more than once per year if you have multiple hospital stays separated by 60 days."
             },
             {
                 "q": "What does Medicare not cover?",
@@ -35,8 +36,6 @@ register(
         "body": f"""
 <p class="lead">
   Medicare covers 67 million Americans&mdash;but its billing rules trip up patients and providers alike.
-  BillKarma&rsquo;s analysis of 6,800+ hospitals found that Medicare billing errors appear in roughly 1 in 4 inpatient claims,
-  costing beneficiaries an estimated $1.3 billion in unnecessary out-of-pocket costs annually.
   Whether you&rsquo;re facing a hospital stay, a string of outpatient visits, or a surprise balance bill, understanding
   how Part A and Part B billing actually work is your first line of defense.
 </p>
@@ -68,7 +67,7 @@ register(
 <p>
   <strong>Part B</strong> covers outpatient care&mdash;doctor visits, emergency department visits (when you&rsquo;re
   not formally admitted), lab work, imaging, outpatient surgery, durable medical equipment, and preventive services.
-  Part B requires a monthly premium ($185/month in 2026 for most beneficiaries, higher for high earners under IRMAA).
+  Part B requires a monthly premium ($202.90/month in 2026 for most beneficiaries, higher for high earners under IRMAA).
 </p>
 
 <h2 id="what-you-owe">2. 2026 Deductibles, Premiums, and Coinsurance</h2>
@@ -89,13 +88,13 @@ register(
   <tbody>
     <tr>
       <td>Annual Deductible</td>
-      <td>$1,676 per benefit period</td>
+      <td>$1,736 per benefit period</td>
       <td>$240 per calendar year</td>
     </tr>
     <tr>
       <td>Monthly Premium</td>
       <td>$0 (most beneficiaries)</td>
-      <td>$185 (standard; higher with IRMAA)</td>
+      <td>$202.90 (standard; higher with IRMAA)</td>
     </tr>
     <tr>
       <td>Coinsurance &mdash; Days 1&ndash;60</td>
@@ -104,17 +103,17 @@ register(
     </tr>
     <tr>
       <td>Coinsurance &mdash; Days 61&ndash;90</td>
-      <td>$419/day</td>
+      <td>$434/day</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td>Coinsurance &mdash; Days 91+</td>
-      <td>$838/day (lifetime reserve)</td>
+      <td>$868/day (lifetime reserve)</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td>Skilled Nursing (Days 21&ndash;100)</td>
-      <td>$209.50/day</td>
+      <td>$217/day</td>
       <td>N/A</td>
     </tr>
     <tr>
@@ -228,11 +227,11 @@ register(
   </div>
   <div class="line-total">
     <span class="desc">Part A Deductible (your responsibility)</span>
-    <span class="amount">$1,676.00</span>
+    <span class="amount">$1,736.00</span>
   </div>
   <div class="line-total">
     <span class="desc">Medicare Pays (Days 1&ndash;4 after deductible)</span>
-    <span class="amount">$26,614.00</span>
+    <span class="amount">$26,554.00</span>
   </div>
 </div>
 
@@ -250,6 +249,8 @@ register(
     affects your bill with our <a href="/calculator">Medicare cost calculator</a>.
   </p>
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
   <h3>Error Type 1: Wrong Provider Participation Status</h3>
@@ -288,14 +289,14 @@ register(
   your stay is classified as &ldquo;outpatient observation,&rdquo; which bills under Part B&mdash;not Part A.
 </p>
 <p>
-  Why does this matter? Under Part B observation, you owe 20% coinsurance on every service with no cap.
+  Why does this matter? Under Part B observation, you owe 20% coinsurance on each service. The hospital copay for a single service generally can&rsquo;t exceed the Part A deductible, but the total for all services can.
   You also cannot qualify for Medicare-covered skilled nursing care after the hospital stay,
   because SNF coverage requires a prior 3-day inpatient admission.
 </p>
 <p>
-  Under the NOTICE Act, hospitals must notify Medicare patients in writing within 36 hours if they&rsquo;re
-  placed under observation status. If you were not notified, or if your stay lasted more than 2 days,
-  you can request a formal review.
+  Under the NOTICE Act, hospitals must give Medicare patients a written notice when observation lasts more than 24 hours.
+  If you were admitted and then switched to observation, you may be able to
+  <a href="/guides/hospital-changed-inpatient-to-observation-appeal/">file a fast appeal</a>.
 </p>
 
 <table>
@@ -309,7 +310,7 @@ register(
   <tbody>
     <tr>
       <td>Deductible</td>
-      <td>$1,676 per benefit period</td>
+      <td>$1,736 per benefit period</td>
       <td>$240 per year, then 20% coinsurance</td>
     </tr>
     <tr>
@@ -353,7 +354,7 @@ register(
     <tr>
       <td>Out-of-Pocket Maximum</td>
       <td>None</td>
-      <td>Required by law (max $9,350 in-network, 2026)</td>
+      <td>Required by law (max $9,250 in-network, 2026)</td>
     </tr>
     <tr>
       <td>Prior Authorization</td>
@@ -417,7 +418,7 @@ register(
   <div class="faq-item">
     <h3>What is the Medicare Part A deductible?</h3>
     <p>
-      The Medicare Part A deductible in 2026 is $1,676 per benefit period. A benefit period starts the day you&rsquo;re
+      The Medicare Part A deductible in 2026 is $1,736 per benefit period. A benefit period starts the day you&rsquo;re
       admitted as an inpatient and ends after you&rsquo;ve been out of the hospital or skilled nursing facility for
       60 consecutive days. You can pay this deductible more than once per year if you have multiple hospital stays
       separated by 60 days.

@@ -6,6 +6,7 @@ register("open-enrollment-health-insurance", {
     "title": "Open Enrollment 2026: Choose the Right Health Plan",
     "meta_description": "Open enrollment for employers runs Nov 1–Dec 15, 2026. Learn how to compare HMO, PPO, HDHP, and EPO plans and avoid the 5 most costly mistakes.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -277,7 +278,6 @@ register("open-enrollment-health-insurance", {
     <li><a href="https://www.kff.org/health-costs/issue-brief/2025-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2025 Employer Health Benefits Survey</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-coverage" target="_blank" rel="noopener">U.S. Department of Labor: COBRA Continuation Coverage FAQs</a></li>
     <li><a href="https://www.cms.gov/CCIIO/Resources/Files/Downloads/market-rating-reforms-value-based-insurance-design.pdf" target="_blank" rel="noopener">CMS: ACA Marketplace Plan Design and Value-Based Insurance</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2023.01294" target="_blank" rel="noopener">Health Affairs: Enhanced ACA Subsidies and Enrollment Outcomes, 2023&ndash;2025</a></li>
 </ul>
 """,
 })

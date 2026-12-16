@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("insurance-claim-denied-what-to-do", {
     "title": "Insurance Claim Denied? Here's Exactly What to Do (2026)",
-    "meta_description": "Insurance denied your claim? Learn the most common denial reasons, your ACA appeal rights, how to write an effective appeal, and why 39% of appealed denials are overturned.",
+    "meta_description": "Insurance denied your claim? Learn the most common denial reasons, your ACA appeal rights, and how to write an effective appeal, step by step.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Appeals & Disputes",
     "faqs": [
@@ -31,7 +32,7 @@ register("insurance-claim-denied-what-to-do", {
         },
     ],
     "body": f"""
-<p class="lead">Your insurance company denied your claim. It feels like a dead end&mdash;but it&rsquo;s not. <strong>39% of denied claims that are appealed are overturned.</strong> Insurers count on the fact that most patients won&rsquo;t fight back. Here is exactly what to do, step by step.</p>
+<p class="lead">Your insurance company denied your claim. It feels like a dead end&mdash;but it&rsquo;s not. On HealthCare.gov plans in 2024, insurers reversed their decision in about one in three internal appeals, according to <a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">KFF</a>. Insurers count on the fact that most patients won&rsquo;t fight back. Here is exactly what to do, step by step.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1.25rem 1.5rem;margin:1.5rem 0;border-radius:4px;">
     <strong>Direct answer:</strong> You have the legal right to appeal any denied insurance claim. First, file an internal appeal with your insurer within 180 days of the denial. If that fails, request external review by an independent organization&mdash;the insurer must accept this review and is bound by its decision. Your doctor&rsquo;s letter of medical necessity and clinical guidelines are your most powerful appeal tools.
@@ -175,7 +176,7 @@ register("insurance-claim-denied-what-to-do", {
 
 <div class="cta-box" style="background:#f3f4f6;border:2px solid #4f46e5;padding:1.5rem;margin:2rem 0;border-radius:6px;text-align:center;">
     <strong style="font-size:1.1rem;">Ready to appeal your denied claim?</strong>
-    <p style="margin:.75rem 0;">BillKarma generates customized appeal letters based on your denial reason&mdash;no legal expertise required. 39% of appealed denials are overturned.</p>
+    <p style="margin:.75rem 0;">BillKarma generates customized appeal letters based on your denial reason&mdash;no legal expertise required.</p>
     <a href="/fight-debt" style="background:#4f46e5;color:#fff;padding:.75rem 1.5rem;border-radius:4px;text-decoration:none;font-weight:600;">Generate My Appeal Letter &rarr;</a>
 </div>
 
@@ -211,11 +212,7 @@ register("insurance-claim-denied-what-to-do", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: How to Appeal a Health Insurance Decision</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: Claims and Appeals: An Overview of ACA-Required Protections (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">U.S. Department of Labor: ERISA Claims and Appeals Procedures</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: External Review of Health Plan Decisions</a></li>
-    <li><a href="#" target="_blank" rel="noopener">NAIC: Consumer Insurance Resources by State</a></li>
+    <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/" target="_blank" rel="noopener">HealthCare.gov &mdash; How to appeal an insurance company decision</a></li>
 </ul>
 """,
 })

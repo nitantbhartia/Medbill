@@ -6,6 +6,7 @@ register("knee-replacement-surgery-cost", {
     "title": "Knee Replacement Cost in 2026: What You'll Actually Pay",
     "meta_description": "Total knee replacement averages $30,000-$50,000. With insurance you'll pay $3,000-$8,000. See the full cost breakdown, Medicare rates, and how to save.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -19,7 +20,7 @@ register("knee-replacement-surgery-cost", {
         },
         {
             "q": "Does Medicare cover knee replacement surgery?",
-            "a": "Yes. Medicare covers total knee replacement as a medically necessary procedure. Medicare pays hospitals via DRG 470 (major joint replacement without complications), which reimburses approximately $12,000-$14,000 depending on the region. Your Part A deductible is $1,676, and after that, Medicare covers days 1-60 in full. For outpatient/ASC settings, you pay 20% coinsurance after meeting the Part B deductible.",
+            "a": "Yes. Medicare covers total knee replacement as a medically necessary procedure. Medicare pays hospitals via DRG 470 (major joint replacement without complications), which reimburses approximately $12,000-$14,000 depending on the region. Your Part A deductible is $1,736 in 2026 ($1,776 in 2027), and after that, Medicare covers days 1-60 in full. For outpatient/ASC settings, you pay 20% coinsurance after meeting the Part B deductible.",
         },
         {
             "q": "Is a partial knee replacement cheaper than a total knee replacement?",
@@ -85,7 +86,7 @@ register("knee-replacement-surgery-cost", {
     </thead>
     <tbody>
         <tr><td>Employer insurance (PPO)</td><td>$35,000&ndash;$50,000</td><td>$3,000&ndash;$8,000 (deductible + 20% coinsurance up to OOP max)</td></tr>
-        <tr><td>Medicare (Original)</td><td>$12,000&ndash;$14,000 (DRG rate)</td><td>$1,676 deductible + $0 for days 1&ndash;60</td></tr>
+        <tr><td>Medicare (Original)</td><td>$12,000&ndash;$14,000 (DRG rate)</td><td>$1,736 deductible (2026) + $0 for days 1&ndash;60</td></tr>
         <tr><td>Medicare Advantage</td><td>Varies by plan</td><td>$1,500&ndash;$5,000 (plan-specific copay)</td></tr>
         <tr><td>Medicaid</td><td>$8,000&ndash;$12,000 (Medicaid rate)</td><td>$0&ndash;$4</td></tr>
         <tr><td>Uninsured (hospital chargemaster)</td><td>$35,000&ndash;$60,000</td><td>Full amount (negotiate down 40&ndash;60%)</td></tr>
@@ -93,9 +94,10 @@ register("knee-replacement-surgery-cost", {
     </tbody>
 </table>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Same surgery, $32,000 price difference</h3>
-    <p>A 2025 RAND Corporation analysis found that the price of a total knee replacement ranged from <strong>$18,500 to $50,800</strong> within the same metro area. The cheapest option was an ambulatory surgery center; the most expensive was a large academic medical center 12 miles away. The clinical outcomes were statistically identical.</p>
 </div>
 
 <h2 id="medicare-coverage">3. Medicare coverage and rates</h2>
@@ -112,7 +114,7 @@ register("knee-replacement-surgery-cost", {
     </tbody>
 </table>
 
-<p><strong>Your cost on Original Medicare:</strong> You pay the Part A deductible ($1,676 in 2026) for the hospital stay. Days 1&ndash;60 are fully covered after the deductible. If you have a Medigap supplement, it may cover the deductible too.</p>
+<p><strong>Your cost on Original Medicare:</strong> You pay the Part A deductible ($1,736 in 2026, $1,776 in 2027) for the hospital stay. Days 1&ndash;60 are fully covered after the deductible. If you have a Medigap supplement, it may cover the deductible too.</p>
 
 <p><strong>Important:</strong> If your surgeon is &ldquo;non-participating&rdquo; with Medicare, they can charge up to 15% above the Medicare-approved amount. Always confirm your surgeon is Medicare-participating before scheduling. See our <a href="/guides/medicare-billing/">Medicare billing guide</a> for more.</p>
 
@@ -227,7 +229,7 @@ register("knee-replacement-surgery-cost", {
 
     <div class="faq-item">
         <h3>Does Medicare cover knee replacement surgery?</h3>
-        <p>Yes. Medicare pays approximately $12,000&ndash;$14,000 via DRG 470. You owe the Part A deductible ($1,676), then days 1&ndash;60 are fully covered. Medigap plans may cover the deductible. Medicare also covers knee replacement at ASCs.</p>
+        <p>Yes. Medicare pays approximately $12,000&ndash;$14,000 via DRG 470. You owe the Part A deductible ($1,736 in 2026, $1,776 in 2027), then days 1&ndash;60 are fully covered. Medigap plans may cover the deductible. Medicare also covers knee replacement at ASCs.</p>
     </div>
 
     <div class="faq-item">

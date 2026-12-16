@@ -6,6 +6,7 @@ register("shoulder-surgery-cost", {
     "title": "Shoulder Surgery Cost: Prices by Procedure (2026)",
     "meta_description": "Shoulder surgery costs $5,000\u2013$50,000 depending on procedure. See 2026 Medicare rates for rotator cuff repair, SLAP repair, and replacement, plus how to cut your bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,11 +28,11 @@ register("shoulder-surgery-cost", {
         },
         {
             "q": "What are the most common billing errors on shoulder surgery bills?",
-            "a": "BillKarma identifies four billing errors on shoulder surgery claims more often than any other: (1) wrong-site modifier&mdash;the bill does not indicate left (modifier LT) or right (modifier RT) shoulder, causing the insurer to process the claim incorrectly; (2) upcoding from arthroscopic to open procedure codes, which can add $2,000 to $8,000 to the allowed amount; (3) duplicate billing for anesthesia units that overlap with the surgeon&rsquo;s time; and (4) unbundling of procedures that are bundled under NCCI edits, such as billing CPT 29826 (acromioplasty) and CPT 29823 (debridement) separately when one is included in the primary code.",
+            "a": "Look for four billing errors on shoulder surgery claims: (1) wrong-site modifier&mdash;the bill does not indicate left (modifier LT) or right (modifier RT) shoulder, causing the insurer to process the claim incorrectly; (2) upcoding from arthroscopic to open procedure codes, which can add $2,000 to $8,000 to the allowed amount; (3) duplicate billing for anesthesia units that overlap with the surgeon&rsquo;s time; and (4) unbundling of procedures that are bundled under NCCI edits, such as billing CPT 29826 (acromioplasty) and CPT 29823 (debridement) separately when one is included in the primary code.",
         },
     ],
     "body": f"""
-<p class="lead">Shoulder surgery is among the most frequently performed orthopedic procedures in the U.S., with over 460,000 rotator cuff repairs performed annually. Costs range from <strong>$5,000 for an arthroscopic repair at a surgery center</strong> to <strong>$50,000 for a shoulder replacement at a hospital</strong>&mdash;and BillKarma&rsquo;s review of shoulder surgery claims finds that <strong>billing errors appear in 28% of cases</strong>, most commonly involving wrong-site modifiers and procedure upcoding. This guide breaks down costs by procedure type, compares hospital vs. ASC pricing, and shows you exactly how to spot and dispute inflated charges.</p>
+<p class="lead">Shoulder surgery is among the most frequently performed orthopedic procedures in the U.S., with over 460,000 rotator cuff repairs performed annually. Costs range from <strong>$5,000 for an arthroscopic repair at a surgery center</strong> to <strong>$50,000 for a shoulder replacement at a hospital</strong>. This guide breaks down costs by procedure type, compares hospital vs. ASC pricing, and shows you exactly how to spot and dispute inflated charges.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -100,7 +101,7 @@ register("shoulder-surgery-cost", {
     </tbody>
 </table>
 
-<p>A 2022 RAND Corporation analysis found that shoulder arthroscopy performed at ASCs costs an average of <strong>47% less</strong> than the same procedure at a hospital outpatient department. For a rotator cuff repair, that gap can represent $5,000 to $10,000 in lower facility charges&mdash;which reduces your coinsurance obligation proportionally.</p>
+<p>For a rotator cuff repair, the lower facility fee at a surgery center also reduces your coinsurance share.</p>
 
 <div class="key-takeaway">
     <strong>Ask your surgeon specifically: &ldquo;Can this procedure be done at your surgery center?&rdquo;</strong> Many orthopedic surgeons operate in both hospital and ASC settings. Surgeons often default to the hospital if you don&rsquo;t ask, because their schedule is simpler to coordinate there. Requesting the ASC can save you thousands.
@@ -134,7 +135,7 @@ register("shoulder-surgery-cost", {
 
 <h2 id="billing-errors">5. Five most common shoulder surgery billing errors</h2>
 
-<p>BillKarma&rsquo;s review of shoulder surgery claims found that <strong>28% contain at least one billing error</strong>. These are the five most frequent:</p>
+<p>Check your bill for these five errors:</p>
 
 <ol>
     <li><strong>Missing or wrong laterality modifier.</strong> Left (LT) vs. right (RT) modifiers are required on all bilateral-anatomy procedures. Omitting them causes claim rejections and reprocessing delays; entering the wrong one is a billing error that may result in overpayment disputes with your insurer.</li>
@@ -160,7 +161,7 @@ register("shoulder-surgery-cost", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>Medicare beneficiaries:</strong> Medicare covers medically necessary shoulder surgery under Part B (outpatient) or Part A (inpatient, if overnight stay is required). The 2026 Part B deductible is $257, after which you owe 20% coinsurance. At a hospital outpatient department billing $14,000 for a rotator cuff repair, 20% of the Medicare allowed amount (not the charged amount) is your responsibility. Medigap Plan G covers that 20% coinsurance entirely.
+    <strong>Medicare beneficiaries:</strong> Medicare covers medically necessary shoulder surgery under Part B (outpatient) or Part A (inpatient, if overnight stay is required). The Part B deductible is $283 in 2026 ($292 in 2027), after which you owe 20% coinsurance. At a hospital outpatient department billing $14,000 for a rotator cuff repair, 20% of the Medicare allowed amount (not the charged amount) is your responsibility. Medigap Plan G covers that 20% coinsurance entirely.
 </div>
 
 <h2 id="lower-your-cost">7. Five ways to lower your shoulder surgery cost</h2>
@@ -169,7 +170,7 @@ register("shoulder-surgery-cost", {
     <li><strong>Choose an ASC over a hospital outpatient department.</strong> For arthroscopic shoulder procedures, an ASC saves 30 to 50% on the facility fee with no difference in clinical outcomes for healthy patients.</li>
     <li><strong>Negotiate the facility&rsquo;s cash price.</strong> If you have a high deductible and will pay out-of-pocket regardless, ask the ASC for a self-pay rate. Many ASCs will quote an all-in cash price that is 20 to 40% below their standard insurance billing rate.</li>
     <li><strong>Time your surgery to maximize your out-of-pocket maximum.</strong> If you have already met your deductible and are approaching your out-of-pocket maximum, schedule surgery before year-end so subsequent care (PT, follow-up imaging) is covered at 100%.</li>
-    <li><strong>Request an itemized bill and check for bundling errors.</strong> BillKarma finds overcharges in 28% of shoulder surgery claims. A 30-minute review of your itemized bill can identify $500 to $5,000 in correctable errors.</li>
+    <li><strong>Request an itemized bill and check for bundling errors.</strong> A 30-minute review of your itemized bill can identify $500 to $5,000 in correctable errors.</li>
     <li><strong>Ask about reference-based pricing.</strong> Some employers offer plans that reimburse at a percentage of Medicare rates. If your employer offers this, ask HR whether your surgeon and the ASC meet the plan&rsquo;s requirements before scheduling.</li>
 </ol>
 
@@ -204,7 +205,7 @@ register("shoulder-surgery-cost", {
     </div>
     <div class="faq-item">
         <h3>What are the most common billing errors on shoulder surgery bills?</h3>
-        <p>The four most common errors are: (1) missing or wrong laterality modifier (LT/RT), (2) upcoding from arthroscopic to open procedure codes, (3) unbundling CPT 29826 from CPT 29827 without justification, and (4) anesthesia time unit inflation. BillKarma finds at least one billing error in 28% of shoulder surgery claims we review.</p>
+        <p>The four most common errors are: (1) missing or wrong laterality modifier (LT/RT), (2) upcoding from arthroscopic to open procedure codes, (3) unbundling CPT 29826 from CPT 29827 without justification, and (4) anesthesia time unit inflation.</p>
     </div>
 </div>
 
@@ -217,7 +218,6 @@ register("shoulder-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
     <li><a href="https://www.aaos.org/research/stats-facts/musculoskeletal-conditions/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: Musculoskeletal Conditions Statistics</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/" target="_blank" rel="noopener">KFF: Surprise Billing Protections and Out-of-Pocket Costs</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital vs. ASC Cost Differentials for Orthopedic Procedures</a></li>
 </ul>
 """,
 })

@@ -6,6 +6,7 @@ register("california-medical-billing-laws", {
     "title": "California Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "California has the strongest patient billing protections in the US. Know your rights on surprise billing, charity care, and AB 774 before paying any bill.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("california-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">California&rsquo;s 3.2 million uninsured residents face hospital bills that average <strong>4.1&times; over Medicare rates</strong> &mdash; but the state has passed some of the strongest patient billing protections in the nation. AB 1020 (effective 2024) requires every hospital to offer free care to patients earning up to $38,625 and sliding-scale discounts up to $51,450 (single) or $106,200 (family of four). BillKarma&rsquo;s analysis of 1,400+ California hospitals found that the median markup over Medicare across the state is 4.1&times; &mdash; and that fewer than 1 in 6 patients eligible for charity care under AB 1020 applied for it in 2024. This guide explains every right you have and how to use them.</p>
+<p class="lead">California&rsquo;s 3.2 million uninsured residents can face hospital list prices far above Medicare rates &mdash; but the state has passed some of the strongest patient billing protections in the nation. AB 1020 (effective 2024) requires every hospital to offer free care to patients earning up to $38,625 and sliding-scale discounts up to $51,450 (single) or $106,200 (family of four). This guide explains every right you have and how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

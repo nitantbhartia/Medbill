@@ -6,6 +6,7 @@ register("freestanding-er-billing", {
     "title": "Freestanding ER Bills: Why They're 3x Higher (2026)",
     "meta_description": "Freestanding ERs charge hospital-level facility fees for minor visits. Learn why they cost 3x more, which states regulate them, and how to dispute inflated.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -35,7 +36,7 @@ register("freestanding-er-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Over <strong>700 freestanding emergency rooms</strong> operate across the United States, and patients who walk into one for a minor issue like a sprained ankle or sore throat routinely receive bills 3 to 10 times higher than they would at an urgent care clinic down the street. A 2023 Health Affairs study found that the average freestanding ER visit costs <strong>$2,199</strong> compared to <strong>$264</strong> for a comparable urgent care visit&mdash;a difference driven almost entirely by facility fees that patients never see coming.</p>
+<p class="lead">Over <strong>700 freestanding emergency rooms</strong> operate across the United States, and patients who walk into one for a minor issue like a sprained ankle or sore throat routinely receive bills 3 to 10 times higher than they would at an urgent care clinic down the street. Most of the difference is the facility fee.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -55,7 +56,7 @@ register("freestanding-er-billing", {
 
 <p>A freestanding emergency room is an emergency department that operates in a standalone building, separate from any hospital campus. From the outside, it looks almost identical to an urgent care clinic: a small building in a strip mall or shopping center with a lit "Emergency" sign. Inside, it has the same equipment as a hospital ER&mdash;CT scanners, X-ray machines, cardiac monitors&mdash;and is staffed by board-certified emergency physicians.</p>
 
-<p>The critical difference is licensing. A freestanding ER is licensed as an emergency department under state law, which means it can&mdash;and does&mdash;bill at hospital ER rates. An urgent care clinic is licensed as an outpatient clinic and bills at office visit rates. BillKarma's analysis of freestanding ER bills found that the average facility fee markup is 5.2x Medicare rates, compared to 3.1x at hospital-based ERs. This licensing distinction creates a billing gap of <strong>$1,500 to $8,000</strong> for the same clinical service.</p>
+<p>The critical difference is licensing. A freestanding ER is licensed as an emergency department under state law, which means it can&mdash;and does&mdash;bill at hospital ER rates. An urgent care clinic is licensed as an outpatient clinic and bills at office visit rates. This licensing distinction creates a billing gap of <strong>$1,500 to $8,000</strong> for the same clinical service.</p>
 
 <p>Texas leads the nation with over <strong>200 freestanding ERs</strong>, followed by Colorado (60+) and Ohio (30+). The industry has grown rapidly since 2010, driven by the high profit margins that ER-level facility fees generate on low-acuity visits.</p>
 
@@ -120,6 +121,8 @@ register("freestanding-er-billing", {
 </div>
 
 <p>Compare this to what the same visit would cost at urgent care: an office visit ($150&ndash;$250), ankle X-ray ($75&ndash;$150), and bandage (included). <strong>Total at urgent care: $225&ndash;$400.</strong> The freestanding ER billed <strong>18&ndash;32 times more</strong> for identical clinical care.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $8,400 sprained ankle at a freestanding ER</h3>
@@ -244,7 +247,6 @@ register("freestanding-er-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.healthaffairs.org/" target="_blank" rel="noopener">Health Affairs: Freestanding Emergency Department Cost Analysis (2023)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.tdi.texas.gov/" target="_blank" rel="noopener">Texas Department of Insurance: Freestanding ER Regulations</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Implementation</a></li>

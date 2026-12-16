@@ -6,6 +6,7 @@ register("physical-therapy-billing", {
     "title": "Physical Therapy Billing: Common Errors & Disputes (2026)",
     "meta_description": "Physical therapy billing errors cost patients hundreds. Learn the CPT codes, 8-minute rule, and how to spot duplicate charges before paying your PT bill.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -23,7 +24,7 @@ register("physical-therapy-billing", {
         },
         {
             "q": "Does Medicare cover physical therapy?",
-            "a": "Yes. Medicare Part B covers medically necessary outpatient PT after you meet the annual Part B deductible ($257 in 2026). Medicare pays 80% of the approved amount; you pay 20% coinsurance. In 2018, Congress eliminated the PT 'cap' — Medicare now covers ongoing PT as long as it is medically necessary and documented. There is no annual limit.",
+            "a": "Yes. Medicare Part B covers medically necessary outpatient PT after you meet the annual Part B deductible ($283 in 2026, $292 in 2027). Medicare pays 80% of the approved amount; you pay 20% coinsurance. In 2018, Congress eliminated the PT 'cap' — Medicare now covers ongoing PT as long as it is medically necessary and documented. There is no annual limit.",
         },
         {
             "q": "How do I dispute a physical therapy billing error?",
@@ -31,7 +32,7 @@ register("physical-therapy-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Americans make <strong>more than 200 million physical therapy visits per year</strong>, and billing errors are rampant. A 2022 OIG (Office of Inspector General) report found that <a href="https://oig.hhs.gov/oei/reports/OEI-02-19-00101.asp" target="_blank" rel="noopener">approximately 25% of Medicare PT claims contained documentation or billing errors</a> — improper unit counts, unsupported diagnoses, and services billed without required physician orders. For private-pay patients, the errors are just as common but harder to catch without knowing the billing rules. Here&rsquo;s the full picture.</p>
+<p class="lead">Americans make <strong>more than 200 million physical therapy visits per year</strong>, and billing mistakes happen. For private-pay patients, errors can be harder to catch without knowing the billing rules. Here&rsquo;s the full picture.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -141,7 +142,7 @@ register("physical-therapy-billing", {
     </tbody>
 </table>
 
-<p>According to BillKarma&rsquo;s analysis of outpatient billing data from 6,200+ hospital-affiliated facilities, patients at hospital-based PT departments pay a median of <strong>2.4&times; more per session</strong> than patients at independent PT clinics for identical CPT codes — a cost gap that compounds across a full course of treatment. On a 20-session course of PT, that difference can exceed $2,000.</p>
+
 
 <p>You may not know your clinic is hospital-affiliated until the bill arrives. Check before your first visit by asking: &ldquo;Will I receive a separate facility fee from the hospital?&rdquo; If the answer is yes, consider whether an independent clinic (same services, same quality) is available in your network.</p>
 
@@ -224,7 +225,7 @@ register("physical-therapy-billing", {
 
     <div class="faq-item">
         <h3>Does Medicare cover physical therapy?</h3>
-        <p>Yes. Medicare Part B covers medically necessary outpatient PT after the annual Part B deductible ($257 in 2026). Medicare pays 80%; you pay 20% coinsurance. There is no annual cap on PT coverage (the cap was eliminated in 2018), as long as PT is documented as medically necessary.</p>
+        <p>Yes. Medicare Part B covers medically necessary outpatient PT after the annual Part B deductible ($283 in 2026, $292 in 2027). Medicare pays 80%; you pay 20% coinsurance. There is no annual cap on PT coverage (the cap was eliminated in 2018), as long as PT is documented as medically necessary.</p>
     </div>
 
     <div class="faq-item">

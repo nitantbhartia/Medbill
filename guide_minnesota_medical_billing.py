@@ -6,6 +6,7 @@ register("minnesota-medical-billing-laws", {
     "title": "Minnesota Medical Billing Laws: Surprise Billing",
     "meta_description": "Minnesota surprise billing law (62Q.556), MinnesotaCare, charity care rules, and medical debt protections. Learn how to dispute hospital bills and protect.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("minnesota-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Minnesota enacted its own surprise billing protections under Statute 62Q.556 in 2019 &mdash; nearly three years before the federal No Surprises Act took effect. Combined with MinnesotaCare (one of the nation&rsquo;s few state-level public option programs), robust charity care at major systems like Hennepin Healthcare and Mayo Clinic, and a 6-year statute of limitations on medical debt, Minnesota patients have meaningful tools to fight unfair hospital bills. <strong>BillKarma&rsquo;s analysis of Minnesota hospital billing data found that Twin Cities metro hospitals charge a median of 3.6&times; Medicare rates, with some outpatient departments exceeding 5&times;.</strong> Here is how to use Minnesota&rsquo;s laws to protect yourself.</p>
+<p class="lead">Minnesota enacted its own surprise billing protections under Statute 62Q.556 in 2019 &mdash; nearly three years before the federal No Surprises Act took effect. Combined with MinnesotaCare (one of the nation&rsquo;s few state-level public option programs), robust charity care at major systems like Hennepin Healthcare and Mayo Clinic, and a 6-year statute of limitations on medical debt, Minnesota patients have meaningful tools to fight unfair hospital bills. Here is how to use Minnesota&rsquo;s laws to protect yourself.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -161,13 +162,7 @@ register("minnesota-medical-billing-laws", {
 
 <p><strong>MN Hospital Price Comparison Tool:</strong> The Minnesota Department of Health maintains a hospital price comparison tool at <a href="https://www.health.state.mn.us" target="_blank" rel="noopener">health.state.mn.us</a> that shows average charges for common inpatient and outpatient procedures at individual Minnesota hospitals. This tool predates the federal CMS price transparency rule and provides Minnesota-specific data not available in national databases.</p>
 
-<p><strong>Average markups at Minnesota hospitals:</strong> BillKarma&rsquo;s analysis of Minnesota hospital chargemaster data reveals significant variation in hospital-to-Medicare markup ratios across the state:</p>
-
-<ul>
-    <li><strong>Twin Cities metro area:</strong> Median markup of 3.6&times; Medicare rates, with some hospital outpatient departments reaching 5.2&times;</li>
-    <li><strong>Rochester (Mayo Clinic):</strong> Markup ratios averaging 3.2&times; Medicare rates &mdash; below the Twin Cities average despite Mayo&rsquo;s reputation as a premium provider</li>
-    <li><strong>Greater Minnesota (rural hospitals):</strong> Markup ratios typically between 2.4&times; and 3.0&times; Medicare rates, reflecting lower operating costs and smaller payer mix leverage</li>
-</ul>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <p>Under the federal <strong>Hospital Price Transparency Rule</strong> (effective January 2021), all Minnesota hospitals must publish machine-readable files containing negotiated rates for all services. CMS can impose penalties of up to $5,500 per day for noncompliance. Check your hospital&rsquo;s pricing at <a href="/hospitals/">BillKarma&rsquo;s hospital directory</a> for markup comparisons and transparency compliance grades.</p>
 

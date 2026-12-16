@@ -120,7 +120,7 @@ class TestGuidePages:
     def test_guide_article_has_sources(self):
         r = client.get("/guides/how-to-read-your-medical-bill")
         assert "cms.gov" in r.text
-        assert "healthaffairs.org" in r.text
+        assert "ama-assn.org" in r.text
 
     def test_guide_not_found(self):
         r = client.get("/guides/nonexistent-guide")

@@ -6,6 +6,7 @@ register("echocardiogram-cost", {
     "title": "Echocardiogram Cost in 2026: What You'll Pay With & Without Insurance",
     "meta_description": "Echocardiogram costs range from $500 at a freestanding center to $3,000+ at a hospital. Learn what Medicare covers, how prior auth works, and how to avoid surprise bills from out-of-network cardiologists.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -15,7 +16,7 @@ register("echocardiogram-cost", {
         },
         {
             "q": "Does Medicare cover echocardiograms?",
-            "a": "Yes. Medicare Part B covers echocardiograms when medically necessary — meaning there is a diagnosed or suspected cardiac condition such as coronary artery disease, heart failure, valvular disease, or unexplained symptoms (chest pain, shortness of breath, palpitations). Medicare pays 80% of the approved amount after the Part B deductible ($257 in 2026). You pay the remaining 20%.",
+            "a": "Yes. Medicare Part B covers echocardiograms when medically necessary — meaning there is a diagnosed or suspected cardiac condition such as coronary artery disease, heart failure, valvular disease, or unexplained symptoms (chest pain, shortness of breath, palpitations). Medicare pays 80% of the approved amount after the Part B deductible ($283 in 2026, $292 in 2027). You pay the remaining 20%.",
         },
         {
             "q": "Do I need prior authorization for an echocardiogram?",
@@ -31,7 +32,7 @@ register("echocardiogram-cost", {
         },
     ],
     "body": f"""
-<p class="lead">An echocardiogram is one of the most ordered cardiac tests in the United States&mdash;and one of the most variable in price. The same transthoracic echo can cost <strong>$500 at a freestanding cardiology center</strong> or <strong>$3,000 at a hospital outpatient department</strong>. BillKarma data shows cardiac diagnostic testing has a <strong>34% billing error rate</strong>, driven largely by split component billing and out-of-network reading cardiologists. Here is what to expect in 2026.</p>
+<p class="lead">An echocardiogram is one of the most ordered cardiac tests in the United States&mdash;and one of the most variable in price. The same transthoracic echo can cost <strong>$500 at a freestanding cardiology center</strong> or <strong>$3,000 at a hospital outpatient department</strong>. Here is what to expect in 2026.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -103,7 +104,7 @@ register("echocardiogram-cost", {
     <li>Pre-operative cardiac risk assessment (when clinically indicated)</li>
 </ul>
 
-<p>Medicare pays 80% of the approved amount after the <strong>$257 Part B deductible</strong> (2026). You pay 20%. If you have a Medicare supplement (Medigap) plan, it typically covers that 20%. If you are in Medicare Advantage, your plan&rsquo;s cost-sharing rules apply instead.</p>
+<p>Medicare pays 80% of the approved amount after the <strong>$283 Part B deductible</strong> (2026). You pay 20%. If you have a Medicare supplement (Medigap) plan, it typically covers that 20%. If you are in Medicare Advantage, your plan&rsquo;s cost-sharing rules apply instead.</p>
 
 {_embed(mode="cost", cpt="93306", title="Look up echocardiogram costs", subtitle="See what Medicare pays for echocardiograms in your area.")}
 
@@ -133,6 +134,8 @@ register("echocardiogram-cost", {
 </ul>
 
 <p>When both are performed in a freestanding cardiology practice that employs both the sonographer and the reading cardiologist, they are often billed as a single global fee. But at hospitals, the facility and the cardiologist bill separately&mdash;and the cardiologist may be employed by a separate physician group that is <em>not in-network</em> with your insurance, even though the hospital is.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $1,800 surprise bill from an out-of-network cardiologist</h3>
@@ -185,7 +188,7 @@ register("echocardiogram-cost", {
 
     <div class="faq-item">
         <h3>Does Medicare cover echocardiograms?</h3>
-        <p>Yes, when medically necessary for a documented cardiac condition. Medicare Part B pays 80% of the approved amount after the $257 Part B deductible. Covered indications include heart failure, CAD, valvular disease, cardiomyopathy, and unexplained cardiac symptoms.</p>
+        <p>Yes, when medically necessary for a documented cardiac condition. Medicare Part B pays 80% of the approved amount after the $283 Part B deductible (2026). Covered indications include heart failure, CAD, valvular disease, cardiomyopathy, and unexplained cardiac symptoms.</p>
     </div>
 
     <div class="faq-item">
@@ -207,12 +210,7 @@ register("echocardiogram-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American College of Cardiology: Appropriate Use Criteria for Echocardiography (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicare Part B Fee Schedule (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Society of Echocardiography: Guidelines for Performing a Comprehensive Adult TTE (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: No Surprises Act Implementation (2022&ndash;2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Healthcare Bluebook: Echocardiogram Fair Price Data (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">JAMA Internal Medicine: Facility Fee Variation in Cardiac Diagnostics (2024)</a></li>
+    <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
 </ul>
 """,
 })

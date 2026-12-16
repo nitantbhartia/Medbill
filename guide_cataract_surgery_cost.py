@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("cataract-surgery-cost", {
     "title": "Cataract Surgery Cost in 2026: What Insurance Covers",
-    "meta_description": "Cataract surgery costs $3,500&ndash;$7,000 per eye without insurance. Medicare covers standard lenses after a $257 deductible. Learn what's covered, what's not, and how to spot billing errors.",
+    "meta_description": "Cataract surgery costs $3,500&ndash;$7,000 per eye without insurance. Medicare covers standard lenses after a $283 deductible (2026). Learn what's covered, what's not, and how to spot billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -15,7 +16,7 @@ register("cataract-surgery-cost", {
         },
         {
             "q": "Does Medicare cover cataract surgery?",
-            "a": "Yes. Medicare Part B covers cataract surgery (CPT 66984) for a standard monofocal intraocular lens. After the annual Part B deductible ($257 in 2026), Medicare pays 80% of the approved amount and you pay 20% coinsurance. If you have a Medigap supplement plan, it typically covers the 20% coinsurance, reducing your out-of-pocket to near zero for standard surgery. Medicare does not cover premium IOL upgrades like multifocal or toric lenses.",
+            "a": "Yes. Medicare Part B covers cataract surgery (CPT 66984) for a standard monofocal intraocular lens. After the annual Part B deductible ($283 in 2026, $292 in 2027), Medicare pays 80% of the approved amount and you pay 20% coinsurance. If you have a Medigap supplement plan, it typically covers the 20% coinsurance, reducing your out-of-pocket to near zero for standard surgery. Medicare does not cover premium IOL upgrades like multifocal or toric lenses.",
         },
         {
             "q": "What is the difference between CPT 66984 and CPT 66982?",
@@ -31,10 +32,10 @@ register("cataract-surgery-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Cataract surgery is the most common surgery performed in the United States&mdash;more than 4 million procedures each year. For Medicare patients, the out-of-pocket cost can be close to zero for a standard procedure. But the bill can climb to <strong>$5,000 or more per eye</strong> when premium lens upgrades, laser add-ons, and facility fees enter the picture. This guide breaks down every cost component, explains exactly what Medicare and commercial insurance cover, and shows you how to spot the billing errors that appear in <strong>26% of cataract surgery claims</strong> according to BillKarma&rsquo;s claims data.</p>
+<p class="lead">Cataract surgery is the most common surgery performed in the United States&mdash;more than 4 million procedures each year. For Medicare patients, the out-of-pocket cost can be close to zero for a standard procedure. But the bill can climb to <strong>$5,000 or more per eye</strong> when premium lens upgrades, laser add-ons, and facility fees enter the picture. This guide breaks down every cost component, explains exactly what Medicare and commercial insurance cover.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
-    <strong>Direct answer:</strong> Without insurance, cataract surgery costs <strong>$3,500&ndash;$7,000 per eye</strong> for a standard procedure. With Medicare, you pay only the 20% coinsurance after your $257 Part B deductible&mdash;typically <strong>$200&ndash;$500 out of pocket per eye</strong> for the basic procedure. Medigap plans cover the 20%, bringing your cost to near zero. Premium IOL lenses ($1,500&ndash;$3,000/eye) and laser-assisted surgery ($500&ndash;$1,500/eye) are <strong>never covered</strong> by Medicare or commercial insurance.
+    <strong>Direct answer:</strong> Without insurance, cataract surgery costs <strong>$3,500&ndash;$7,000 per eye</strong> for a standard procedure. With Medicare, you pay only the 20% coinsurance after your $283 Part B deductible (2026)&mdash;typically <strong>$200&ndash;$500 out of pocket per eye</strong> for the basic procedure. Medigap plans cover the 20%, bringing your cost to near zero. Premium IOL lenses ($1,500&ndash;$3,000/eye) and laser-assisted surgery ($500&ndash;$1,500/eye) are <strong>never covered</strong> by Medicare or commercial insurance.
 </div>
 
 <nav class="toc">
@@ -87,7 +88,7 @@ register("cataract-surgery-cost", {
 <p>Here is how the cost-sharing works under Medicare in 2026:</p>
 
 <ul>
-    <li><strong>Part B deductible:</strong> $257 per year. Once met, it applies to all Part B services for the rest of the year.</li>
+    <li><strong>Part B deductible:</strong> $283 per year. Once met, it applies to all Part B services for the rest of the year.</li>
     <li><strong>Medicare pays:</strong> 80% of the Medicare-approved amount for the surgeon and facility.</li>
     <li><strong>You pay:</strong> 20% coinsurance. For a combined surgeon plus facility charge with an approved amount of $1,500, that is $300 out of pocket per eye.</li>
     <li><strong>With Medigap:</strong> Medigap Plans C, D, F, G, and N cover the 20% coinsurance entirely or in part, reducing your cost to near zero for the base procedure.</li>
@@ -156,7 +157,7 @@ register("cataract-surgery-cost", {
 
 <h2 id="billing-errors">6. Common billing errors to look for</h2>
 
-<p>BillKarma&rsquo;s analysis of ophthalmology claims found billing errors in <strong>26% of cataract surgery claims</strong>. The most common errors are:</p>
+<p>The most common errors are:</p>
 
 <ul>
     <li><strong>Upcoding 66984 to 66982:</strong> The most frequent error. Some billing departments routinely use the complex code (66982) for all cataract procedures to collect a higher reimbursement. Check your operative note&mdash;if the surgeon&rsquo;s notes describe a routine procedure with no complications or special techniques, billing 66982 is incorrect.</li>
@@ -191,7 +192,7 @@ register("cataract-surgery-cost", {
     </div>
     <div class="faq-item">
         <h3>Does Medicare cover cataract surgery?</h3>
-        <p>Yes. Medicare Part B covers cataract surgery with a standard monofocal lens. You pay the annual Part B deductible ($257 in 2026) and 20% coinsurance. Medigap plans typically cover the 20%, bringing your cost to near zero. Medicare does not cover premium IOL upgrades or laser-assisted surgery add-ons.</p>
+        <p>Yes. Medicare Part B covers cataract surgery with a standard monofocal lens. You pay the annual Part B deductible ($283 in 2026, $292 in 2027) and 20% coinsurance. Medigap plans typically cover the 20%, bringing your cost to near zero. Medicare does not cover premium IOL upgrades or laser-assisted surgery add-ons.</p>
     </div>
     <div class="faq-item">
         <h3>Are premium IOL lenses covered by insurance?</h3>
@@ -207,9 +208,7 @@ register("cataract-surgery-cost", {
     </div>
 </div>
 
-<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">
-    <strong>Received a cataract surgery bill you think is wrong?</strong><br>
-    BillKarma finds billing errors in 26% of ophthalmology claims. Upload your bill and we&rsquo;ll flag every line item that doesn&rsquo;t add up&mdash;and show you exactly how to dispute it.
+<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">Upload your bill and we&rsquo;ll flag every line item that doesn&rsquo;t add up&mdash;and show you exactly how to dispute it.
     <br><br>
     <a href="/fight-debt" style="background:#2563eb;color:#fff;padding:0.5rem 1.25rem;border-radius:4px;text-decoration:none;font-weight:600;">Fight your bill &rarr;</a>
 </div>
@@ -222,7 +221,6 @@ register("cataract-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/coverage/cataract" target="_blank" rel="noopener">CMS Medicare Coverage: Cataract Surgery and Intraocular Lenses</a></li>
     <li><a href="https://www.aao.org/eye-health/diseases/what-is-cataract" target="_blank" rel="noopener">American Academy of Ophthalmology: Cataract Overview</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/medicare-and-outpatient-prescription-drugs/" target="_blank" rel="noopener">KFF: Medicare Beneficiary Cost-Sharing and Medigap</a></li>
-    <li><a href="https://www.healthaffairs.org/" target="_blank" rel="noopener">Health Affairs: Outpatient Surgical Facility Cost Differentials</a></li>
 </ul>
 """,
 })

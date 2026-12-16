@@ -6,6 +6,7 @@ register("illinois-hospital-charity-care", {
     "title": "Illinois Hospital Charity Care: Free",
     "meta_description": "Illinois requires charity care up to 600% FPL — one of the broadest standards in the US. Learn income limits, how to apply, and what free care covers.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("illinois-hospital-charity-care", {
         },
     ],
     "body": f"""
-<p class="lead">Illinois requires hospitals to provide free care for patients earning up to 200% of the Federal Poverty Level &mdash; and sliding-scale help all the way to 600% FPL ($193,200 for a family of four in 2026), one of the broadest thresholds in the nation. BillKarma&rsquo;s analysis of Illinois hospitals found that the 200% FPL charity care threshold means a family of four earning up to <strong>$64,400 qualifies for completely free hospital care</strong> &mdash; but fewer than 1 in 5 eligible patients actually apply, leaving an estimated <strong>$890 million in unclaimed charity care</strong> annually. This guide tells you exactly how to claim yours &mdash; and warns you about the state&rsquo;s 10-year statute of limitations that can work against you if a hospital does take you to court.</p>
+<p class="lead">Illinois requires hospitals to provide free care for patients earning up to 200% of the Federal Poverty Level &mdash; and sliding-scale help all the way to 600% FPL ($193,200 for a family of four in 2026), one of the broadest thresholds in the nation. This guide tells you exactly how to claim yours &mdash; and warns you about the state&rsquo;s 10-year statute of limitations that can work against you if a hospital does take you to court.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

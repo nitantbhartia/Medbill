@@ -6,6 +6,7 @@ register("medical-billing-advocate", {
     "title": "Medical Billing Advocates: Are They Worth It? (2026 Guide)",
     "meta_description": "Medical billing advocates review bills, negotiate with hospitals, and file appeals. Learn what they cost, when to hire one, how to find a certified advocate, and when BillKarma can do it for free.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiating Bills",
     "faqs": [
@@ -58,7 +59,7 @@ register("medical-billing-advocate", {
 <p>A medical billing advocate&rsquo;s core work covers four areas:</p>
 
 <ol>
-    <li><strong>Bill auditing.</strong> They review your itemized bill line by line, checking CPT codes against what was actually performed, looking for duplicate charges, upcoding, unbundling violations, and charges for services you did not receive. Medical billing errors appear in an estimated 80% of bills, according to the Medical Billing Advocates of America.</li>
+    <li><strong>Bill auditing.</strong> They review your itemized bill line by line, checking CPT codes against what was actually performed, looking for duplicate charges, upcoding, unbundling violations, and charges for services you did not receive.</li>
     <li><strong>Insurance claim appeals.</strong> When a claim is denied or processed incorrectly, advocates write and submit appeals using clinical and policy arguments. They understand payer-specific appeal requirements, deadlines, and escalation paths that most patients do not.</li>
     <li><strong>Hospital negotiation.</strong> For uninsured patients or balances after insurance, advocates negotiate directly with hospital financial departments, often leveraging knowledge of the hospital&rsquo;s charity care policies, financial assistance thresholds, and what the hospital would accept from Medicare or Medicaid for the same service.</li>
     <li><strong>Ongoing billing management.</strong> For patients with chronic illness generating continuous billing activity (oncology, dialysis, complex surgeries), advocates can manage the full billing cycle: tracking EOBs, catching errors in real time, and managing financial assistance renewals.</li>
@@ -202,6 +203,8 @@ register("medical-billing-advocate", {
     <li><strong>BillKarma:</strong> Identifies billing errors, checks for coding issues, and generates dispute letters at no cost. The right first step before deciding whether to hire a professional.</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $28,000 post-surgery bill cut to $8,400</h3>
     <p><strong>Situation:</strong> Robert, 58, had a spinal fusion surgery and received a $28,000 balance after insurance. The bill included duplicate implant charges, anesthesia time units billed at 2&times; the actual case duration, and a room classification error (ICU rate applied for a step-down unit stay). His insurer had already processed the claim and he believed nothing could be done.</p>
@@ -242,15 +245,5 @@ register("medical-billing-advocate", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Patient Advocate Certification Board (PACB): BCPA Certification Standards</a></li>
-    <li><a href="#" target="_blank" rel="noopener">ALLIANCE of Professional Health Advocates: Member Directory and Ethics Standards</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Medical Billing Advocates of America: Medical Billing Error Rate Research</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Patient Advocate Foundation: Case Management Services</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: State Consumer Assistance Programs</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Medical Debt and Billing Disputes in America (2025)</a></li>
-</ul>
 """,
 })

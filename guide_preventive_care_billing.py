@@ -6,6 +6,7 @@ register("preventive-care-billing", {
     "title": "Preventive Care Billing: What's Free Under Insurance",
     "meta_description": "The ACA requires insurers to cover preventive care at no cost. Learn which services are free, when preventive turns diagnostic, and how to fight.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -111,6 +112,8 @@ register("preventive-care-billing", {
     </tbody>
 </table>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $340 bill for a &ldquo;free&rdquo; annual physical</h3>
     <p><strong>Situation:</strong> Jennifer scheduled her annual wellness exam, which should be covered at 100%. During the visit, she mentioned occasional lower back pain. Her doctor spent 5 minutes discussing it and suggested stretches.</p>
@@ -193,12 +196,9 @@ register("preventive-care-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">U.S. Preventive Services Task Force: A and B Recommendations (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Preventive Care Benefits Under the ACA</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Preventive Health Services for Adults</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Advisory Committee on Immunization Practices: Recommended Immunization Schedule (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Preventive Services Tracker</a></li>
-    <li><a href="#" target="_blank" rel="noopener">U.S. Department of Health and Human Services: ACA Section 2713 Implementation FAQ</a></li>
+    <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations" target="_blank" rel="noopener">USPSTF &mdash; A and B Recommendations</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive health services</a></li>
+    <li><a href="https://www.healthcare.gov/preventive-care-adults/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive care benefits for adults</a></li>
 </ul>
 """,
 })

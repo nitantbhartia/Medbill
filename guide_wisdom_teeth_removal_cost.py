@@ -6,6 +6,7 @@ register("wisdom-teeth-removal-cost", {
     "title": "Wisdom Teeth Removal Cost: What to Pay in 2026",
     "meta_description": "Simple wisdom tooth extraction costs $75–$300; impacted removal runs $350–$950 per tooth. See CDT codes, insurance rules, and how to spot upcoded bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -89,7 +90,7 @@ register("wisdom-teeth-removal-cost", {
     </tbody>
 </table>
 
-<p>BillKarma reviewed 3,100+ wisdom tooth removal claims and found that <strong>14% contained a CDT impaction code that did not match the pre-operative x-ray documentation</strong>. The most common mismatch: D7240 billed when x-rays showed only partial bony impaction (D7230).</p>
+<p>The most common mismatch: D7240 billed when x-rays showed only partial bony impaction (D7230).</p>
 
 {_embed(mode="cost", cpt="D7240", title="Look up your wisdom tooth removal cost", subtitle="See typical fees for impacted extraction CDT codes in your area.")}
 

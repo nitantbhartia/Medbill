@@ -6,6 +6,7 @@ register("continuous-glucose-monitor-cost", {
     "title": "Continuous Glucose Monitor (CGM) Cost & Insurance Coverage (2026)",
     "meta_description": "CGMs cost $100–$400/month without insurance. Learn what Medicare and commercial plans cover, the 2024 CMS rule change for Type 2 patients, HCPCS codes, and how to appeal a CGM denial.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,11 +28,11 @@ register("continuous-glucose-monitor-cost", {
         },
         {
             "q": "Can I appeal a CGM insurance denial?",
-            "a": "Yes, and you should. BillKarma data shows 44% of initial CGM coverage denials are overturned on appeal — making CGM one of the highest appeal success categories in medical billing. Common denial reasons include 'not medically necessary,' 'step therapy not completed,' or 'documentation insufficient.' Your doctor can submit a letter of medical necessity documenting your diagnosis, medication regimen, history of hypoglycemic events, and why CGM monitoring is clinically indicated.",
+            "a": "Yes, and you should. Common denial reasons include 'not medically necessary,' 'step therapy not completed,' or 'documentation insufficient.' Your doctor can submit a letter of medical necessity documenting your diagnosis, medication regimen, history of hypoglycemic events, and why CGM monitoring is clinically indicated.",
         },
     ],
     "body": f"""
-<p class="lead">Continuous glucose monitors have transformed diabetes management&mdash;but their cost and insurance coverage remain confusing for millions of patients. The good news: a landmark 2024 CMS rule change significantly expanded Medicare CGM coverage to many Type 2 patients not on insulin. BillKarma data shows <strong>44% of initial CGM denials are overturned on appeal</strong>&mdash;making CGM one of the most worthwhile coverage battles to fight. Here is everything you need to know about CGM costs and coverage in 2026.</p>
+<p class="lead">Continuous glucose monitors have transformed diabetes management&mdash;but their cost and insurance coverage remain confusing for millions of patients. The good news: a landmark 2024 CMS rule change significantly expanded Medicare CGM coverage to many Type 2 patients not on insulin. Here is everything you need to know about CGM costs and coverage in 2026.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -113,7 +114,7 @@ register("continuous-glucose-monitor-cost", {
     </tbody>
 </table>
 
-<p><strong>Medicare cost-sharing:</strong> Medicare Part B covers 80% of the approved CGM amount after the annual Part B deductible ($257 in 2026). You pay 20%. If you have a Medigap supplement, it typically covers the 20% coinsurance. Medicare Advantage plans may have different cost-sharing rules.</p>
+<p><strong>Medicare cost-sharing:</strong> Medicare Part B covers 80% of the approved CGM amount after the annual Part B deductible ($283 in 2026, $292 in 2027). You pay 20%. If you have a Medigap supplement, it typically covers the 20% coinsurance. Medicare Advantage plans may have different cost-sharing rules.</p>
 
 <div class="key-takeaway">
     <strong>If you are a Medicare patient with Type 2 diabetes on basal insulin or a sulfonylurea and were previously denied CGM coverage</strong>, you may now be eligible under the 2024 rule change. Ask your prescribing physician to resubmit a CGM order with documentation of your current medications and diabetes diagnosis. If previously denied, file a new prior authorization request citing the updated CMS coverage criteria.
@@ -183,6 +184,8 @@ register("continuous-glucose-monitor-cost", {
     <li><strong>State programs:</strong> Some state Medicaid programs have expanded CGM coverage beyond federal Medicare requirements. Check your state&rsquo;s Medicaid coverage policies if you are Medicaid-eligible.</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: CGM denial overturned for Type 2 patient on basal insulin</h3>
     <p><strong>Situation:</strong> A 68-year-old Medicare patient with Type 2 diabetes managed on once-daily glargine (basal insulin) was denied CGM coverage by her Medicare Advantage plan. The denial stated she &ldquo;did not meet criteria for intensive insulin therapy.&rdquo;</p>
@@ -200,7 +203,7 @@ register("continuous-glucose-monitor-cost", {
 
     <div class="faq-item">
         <h3>Does Medicare cover CGMs?</h3>
-        <p>Yes. Medicare Part B covers CGMs as DME for patients with diabetes on insulin, and since the 2024 CMS rule change, also for Type 2 patients on basal insulin or sulfonylureas. Medicare pays 80% of the approved amount after the $257 Part B deductible. Coverage requires a physician prescription and documentation of diabetes diagnosis and medication regimen.</p>
+        <p>Yes. Medicare Part B covers CGMs as DME for patients with diabetes on insulin, and since the 2024 CMS rule change, also for Type 2 patients on basal insulin or sulfonylureas. Medicare pays 80% of the approved amount after the $283 Part B deductible (2026). Coverage requires a physician prescription and documentation of diabetes diagnosis and medication regimen.</p>
     </div>
 
     <div class="faq-item">
@@ -215,20 +218,14 @@ register("continuous-glucose-monitor-cost", {
 
     <div class="faq-item">
         <h3>Can I appeal a CGM insurance denial?</h3>
-        <p>Yes, and you should&mdash;44% of initial CGM denials are overturned on appeal. Your doctor should submit a letter of medical necessity documenting your diagnosis, medications, hypoglycemia history, and clinical need. Cite the 2024 CMS rule change if you are a Medicare patient with Type 2 diabetes on basal insulin or sulfonylurea. BillKarma can help you build the appeal.</p>
+        <p>Yes, and you should. Your doctor should submit a letter of medical necessity documenting your diagnosis, medications, hypoglycemia history, and clinical need. Cite the 2024 CMS rule change if you are a Medicare patient with Type 2 diabetes on basal insulin or sulfonylurea. BillKarma can help you build the appeal.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: CGM Coverage Determination (January 2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: HCPCS Code Lookup &mdash; CGM Supplies A9276&ndash;A9278, K0553&ndash;K0554</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Diabetes Association: Standards of Care in Diabetes (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Dexcom: ACCESS Program for Uninsured Patients</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Abbott: myFreestyle Patient Assistance Program</a></li>
-    <li><a href="#" target="_blank" rel="noopener">JAMA: CGM Use in Type 2 Diabetes &mdash; Clinical Evidence Review (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: Diabetes Device Coverage Under Medicare Part B (2025)</a></li>
+    <li><a href="https://www.medicare.gov/coverage/continuous-glucose-monitors" target="_blank" rel="noopener">Medicare.gov &mdash; Continuous glucose monitors</a></li>
 </ul>
 """,
 })

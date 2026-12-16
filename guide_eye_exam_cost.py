@@ -6,6 +6,7 @@ register("eye-exam-cost", {
     "title": "Eye Exam Cost in 2026: With & Without Insurance",
     "meta_description": "Routine eye exams cost $100–$250 without vision insurance. Learn what VSP and EyeMed cover, the difference between vision and medical billing, and free exam resources.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -23,7 +24,7 @@ register("eye-exam-cost", {
         },
         {
             "q": "Why did I get two bills from my eye exam?",
-            "a": "Eye doctors routinely bill both your vision plan (for the routine refraction) and your health insurance (for any medical condition evaluated during the same visit). If your optometrist noted dry eye disease, tested your eye pressure for glaucoma, or documented a retinal condition, that portion is billed to your health insurance. This dual billing is legal and common but frequently surprises patients. BillKarma data shows 43% of eye exam patients receive unexpected charges due to this dual billing practice.",
+            "a": "Eye doctors routinely bill both your vision plan (for the routine refraction) and your health insurance (for any medical condition evaluated during the same visit). If your optometrist noted dry eye disease, tested your eye pressure for glaucoma, or documented a retinal condition, that portion is billed to your health insurance. This dual billing is legal and common but frequently surprises patients.",
         },
         {
             "q": "Are children&rsquo;s eye exams covered by insurance?",
@@ -31,7 +32,7 @@ register("eye-exam-cost", {
         },
     ],
     "body": f"""
-<p class="lead">An eye exam sounds simple&mdash;yet <strong>43% of eye exam patients receive unexpected bills</strong>, according to BillKarma data, most commonly because the same visit generates two separate claims: one to your vision plan for the routine refraction, and another to your health insurance for any medical condition the doctor evaluated. Here is what eye exams cost in 2026, how insurance pays, and how to avoid the billing surprises that catch most patients off guard.</p>
+<p class="lead">Here is what eye exams cost in 2026, how insurance pays, and how to avoid the billing surprises that catch most patients off guard.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -199,7 +200,7 @@ register("eye-exam-cost", {
 
     <div class="faq-item">
         <h3>Why did I get two bills from my eye exam?</h3>
-        <p>Eye doctors bill both your vision plan (routine refraction) and your health insurance (any medical condition evaluated). If your doctor noted dry eye, checked for glaucoma, or documented a retinal condition, that portion goes to your health insurer, subject to your deductible and coinsurance. This dual billing is legal and common&mdash;43% of eye exam patients receive unexpected charges because of it.</p>
+        <p>Eye doctors bill both your vision plan (routine refraction) and your health insurance (any medical condition evaluated). If your doctor noted dry eye, checked for glaucoma, or documented a retinal condition, that portion goes to your health insurer, subject to your deductible and coinsurance. This dual billing is legal and common.</p>
     </div>
 
     <div class="faq-item">
@@ -211,12 +212,9 @@ register("eye-exam-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American Optometric Association: CPT Coding for Comprehensive Eye Exams (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicare Vision Coverage</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Essential Health Benefits &mdash; Pediatric Vision</a></li>
-    <li><a href="#" target="_blank" rel="noopener">EyeCare America: Program Overview</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Academy of Ophthalmology: Billing for Eye Exams (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">BillKarma Internal Data: Eye Exam Billing Surprise Analysis (2026)</a></li>
+    <li><a href="https://www.medicare.gov/coverage/eye-exams-routine" target="_blank" rel="noopener">Medicare.gov &mdash; Eye exams (routine)</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/essential-health-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Essential health benefits</a></li>
+    
 </ul>
 """,
 })

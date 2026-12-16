@@ -6,12 +6,13 @@ register("how-to-negotiate-medical-bills", {
     "title": "How to Negotiate Medical Bills: Scripts That Work (2026)",
     "meta_description": "Practical scripts and strategies to negotiate your medical bill down by 30-60%. Works whether you have insurance or not. Examples with dollar amounts.",
     "published": "2026-02-18",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
         {
             "q": "Can you really negotiate a medical bill?",
-            "a": "Yes. Medical bills are not fixed prices. Hospitals routinely accept less than the billed amount from insurance companies, and most will negotiate with patients directly. Studies show that patients who negotiate their bills reduce them by an average of 30-50%. The key is having data to support your request, such as Medicare rates for the same services.",
+            "a": "Yes. Medical bills are not fixed prices. Hospitals routinely accept less than the billed amount from insurance companies, and most will negotiate with patients directly. In a 2023 national survey, 62% of people who tried to negotiate a medical bill said the price dropped. The key is having data to support your request, such as Medicare rates for the same services.",
         },
         {
             "q": "How much can I negotiate off a medical bill?",
@@ -98,6 +99,8 @@ register("how-to-negotiate-medical-bills", {
 <p><strong>Typical result:</strong> 30&ndash;60% reduction.</p>
 
 
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Phone script</h3>
@@ -285,7 +288,6 @@ register("how-to-negotiate-medical-bills", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Charitable Hospital Requirements</a></li>
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/hhs-poverty-guidelines" target="_blank" rel="noopener">HHS Federal Poverty Level Guidelines (2026)</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Protections</a></li>

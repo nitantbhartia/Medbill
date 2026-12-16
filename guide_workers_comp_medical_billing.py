@@ -6,6 +6,7 @@ register("workers-comp-medical-billing", {
     "title": "Workers' Comp Medical Billing: How It Works & Your Rights (2026)",
     "meta_description": "Workers' comp pays all medical bills for work injuries at $0 out of pocket for you. Here's how billing works, what to do if your claim is denied, and your rights as an injured worker.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -31,7 +32,7 @@ register("workers-comp-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Workers' compensation is an entirely separate billing system from regular health insurance — and most injured workers don't know how it works until they're in the middle of a claim. The core principle is simple: <strong>if you are injured on the job, your employer's workers' comp insurance pays all medical bills. Your out-of-pocket cost is $0.</strong> But <strong>23% of workers' comp medical bills contain errors</strong>, most from providers billing under the wrong payor — meaning your personal insurer gets billed instead of the comp carrier, and you get stuck with a bill you shouldn't owe.</p>
+<p class="lead">Workers' compensation is an entirely separate billing system from regular health insurance — and most injured workers don't know how it works until they're in the middle of a claim. The core principle is simple: <strong>if you are injured on the job, your employer's workers' comp insurance pays all medical bills. Your out-of-pocket cost is $0.</strong> A common problem is a provider billing the wrong payor. Your personal insurer gets billed instead of the comp carrier, and you get stuck with a bill you shouldn't owe.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Workers' comp pays 100% of medical costs for accepted work injury claims — no copays or deductibles. Providers bill the comp carrier, not you. If you received a bill for a work injury, it may be a billing error.
@@ -143,7 +144,7 @@ register("workers-comp-medical-billing", {
 
 <h2 id="billing-errors">6. Common billing errors in workers' comp</h2>
 
-<p>BillKarma data shows that <strong>23% of workers' comp medical bills contain errors</strong>, and the most common cause is billing under the wrong payor. Here's what to check:</p>
+<p>Here's what to check:</p>
 
 <ol>
     <li><strong>Wrong payor billed.</strong> Provider billed your personal health insurance instead of the workers' comp carrier. You'll get an EOB from your health insurer — if the service was for a work injury, this is wrong. Call the provider's billing department with the comp claim number and ask them to refile.</li>

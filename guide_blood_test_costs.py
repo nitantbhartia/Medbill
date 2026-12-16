@@ -6,6 +6,7 @@ register("how-much-does-blood-test-cost", {
     "title": "How Much Does a Blood Test Cost? (2026 Price Guide)",
     "meta_description": "Blood tests cost $10-$3,000 depending on the test. A basic panel is $100-$300 without insurance. See costs for 15 common tests and where to get them cheapest.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -42,7 +43,7 @@ register("how-much-does-blood-test-cost", {
         <li><a href="#insurance-coverage">Insurance coverage and preventive screening rules</a></li>
         <li><a href="#free-tests">When blood tests are free under the ACA</a></li>
         <li><a href="#save-money">5 ways to save on blood work</a></li>
-        <li><a href="#case-studies">Real-world examples</a></li>
+        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -113,6 +114,8 @@ register("how-much-does-blood-test-cost", {
 <p><strong>Chargemaster pricing.</strong> Hospitals set prices via their Chargemaster&mdash;an internal, unregulated price list. These prices are not based on cost, market rates, or what Medicare pays. They&rsquo;re set by hospital administrators and are primarily used as a starting point for insurance negotiations. Uninsured patients who don&rsquo;t negotiate get the full Chargemaster price. Learn more in our <a href="/guides/why-lab-test-bills-are-so-high/">guide to why lab test bills are so high</a>.</p>
 
 <p><strong>Volume economics.</strong> Quest Diagnostics processes over <strong>500 million tests per year</strong> across dedicated lab facilities optimized for throughput. Their cost per test is a fraction of a hospital lab that processes a few hundred tests daily alongside patient care. This scale advantage gets passed to consumers in the form of lower pricing.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Same test, 17x price difference</h3>
@@ -223,7 +226,6 @@ register("how-much-does-blood-test-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory" target="_blank" rel="noopener noreferrer">CMS Clinical Laboratory Fee Schedule (2026)</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener noreferrer">HealthCare.gov: Preventive Care Benefits</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics" target="_blank" rel="noopener noreferrer">U.S. Preventive Services Task Force: Recommended Screenings</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01019" target="_blank" rel="noopener noreferrer">Health Affairs: Variation in Prices Paid for Lab Tests</a></li>
     <li><a href="https://www.gao.gov/products/gao-14-131" target="_blank" rel="noopener noreferrer">GAO: Medicare Lab Test Payment Rates</a></li>
     <li><a href="https://kffhealthnews.org/news/article/hospital-outpatient-lab-tests-expensive/" target="_blank" rel="noopener noreferrer">KFF Health News: Hospital Outpatient Labs Among the Priciest</a></li>
 </ul>

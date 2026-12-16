@@ -6,6 +6,7 @@ register("rhode-island-medical-billing", {
     "title": "Rhode Island Medical Billing Laws & Rights (2026)",
     "meta_description": "Rhode Island has the longest medical debt SOL in the US at 10 years. OHIC bans surprise billing and HEALTH-002 requires charity care. Learn your rights as an RI patient.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("rhode-island-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Rhode Island hospital charges average <strong>4.0&times; the Medicare rate</strong> &mdash; and BillKarma&rsquo;s analysis of 22 RI hospitals shows that informed patients can dramatically reduce what they owe. Rhode Island has the <strong>longest medical debt statute of limitations in the United States at 10 years</strong> under RIGL §9-1-13, OHIC enforces surprise billing protections, and the HEALTH-002 regulation requires charity care at every licensed hospital. Here&rsquo;s what every Rhode Island patient needs to know.</p>
+<p class="lead">Rhode Island hospital list prices can be several times what Medicare pays. Rhode Island has the <strong>longest medical debt statute of limitations in the United States at 10 years</strong> under RIGL §9-1-13, OHIC enforces surprise billing protections, and the HEALTH-002 regulation requires charity care at every licensed hospital. Here&rsquo;s what every Rhode Island patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -39,7 +40,7 @@ register("rhode-island-medical-billing", {
         <li><a href="#surprise-billing">Rhode Island surprise billing protections</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated Rhode Island hospital bill</a></li>
-        <li><a href="#major-hospitals">RI hospital systems and their billing grades</a></li>
+        <li><a href="#major-hospitals">RI hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Rhode Island</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations: 10-year warning for RI patients</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -129,21 +130,9 @@ register("rhode-island-medical-billing", {
 
 {_embed(mode="markup", title="Is your Rhode Island hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">4. RI hospital systems and their billing grades</h2>
+<h2 id="major-hospitals">4. RI hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>Rhode Island Hospital (Lifespan)</td><td>Providence</td><td>3.9&times;</td><td>200% FPL (free), sliding to 350%</td></tr>
-        <tr><td>The Miriam Hospital (Lifespan)</td><td>Providence</td><td>3.8&times;</td><td>200% FPL (free), sliding to 350%</td></tr>
-        <tr><td>Care New England (Women &amp; Infants)</td><td>Providence</td><td>4.1&times;</td><td>200% FPL (free), sliding to 300%</td></tr>
-        <tr><td>St. Joseph Health Services</td><td>North Providence</td><td>4.3&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>South County Hospital</td><td>Wakefield</td><td>4.0&times;</td><td>200% FPL (free)</td></tr>
-        <tr><td>Newport Hospital (Lifespan)</td><td>Newport</td><td>3.7&times;</td><td>200% FPL (free), sliding to 300%</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Comparing Rhode Island hospitals?</strong> Use our <a href="/hospitals/">hospital directory</a> to see billing transparency grades, markup levels, and charity care availability for every RI hospital before scheduling a procedure.

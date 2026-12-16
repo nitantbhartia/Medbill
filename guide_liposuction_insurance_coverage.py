@@ -6,6 +6,7 @@ register("liposuction-covered-by-insurance", {
     "title": "Is Liposuction Covered by Insurance? When It Can Be (2026)",
     "meta_description": "Cosmetic liposuction is never covered, but lipedema liposuction, lipoma removal, and panniculectomy often are. Here's how to get your fat-removal procedure covered.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -15,7 +16,7 @@ register("liposuction-covered-by-insurance", {
         },
         {
             "q": "How do I get insurance to cover lipedema liposuction?",
-            "a": "You need documentation showing clinical staging (Stage I–III lipedema), failure of at least 6 months of conservative treatment (compression garments, manual lymphatic drainage, diet), and functional impairment — pain, limited mobility, or recurrent infections. Your physician should submit prior authorization with these records and use the appropriate CPT code (17999 or a lipedema-specific code if your insurer has adopted one). BillKarma data shows that 55% of denied lipedema liposuction claims are reversed on appeal when staging documentation is provided.",
+            "a": "You need documentation showing clinical staging (Stage I–III lipedema), failure of at least 6 months of conservative treatment (compression garments, manual lymphatic drainage, diet), and functional impairment — pain, limited mobility, or recurrent infections. Your physician should submit prior authorization with these records and use the appropriate CPT code (17999 or a lipedema-specific code if your insurer has adopted one).",
         },
         {
             "q": "What is the CPT code for lipoma removal?",
@@ -31,7 +32,7 @@ register("liposuction-covered-by-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">Cosmetic liposuction — done to improve appearance — is <strong>never covered by insurance</strong>. But several fat-removal procedures are medically necessary and routinely covered when properly documented. The difference often comes down to diagnosis codes, staging paperwork, and whether your provider knows how to navigate a prior authorization. <strong>BillKarma data shows that lipedema billing denials are reversed on appeal in 55% of cases when staging documentation is provided</strong> — meaning more than half of denied patients could have been covered.</p>
+<p class="lead">Cosmetic liposuction — done to improve appearance — is <strong>never covered by insurance</strong>. But several fat-removal procedures are medically necessary and routinely covered when properly documented. The difference often comes down to diagnosis codes, staging paperwork, and whether your provider knows how to navigate a prior authorization.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Standard liposuction for cosmetic purposes = not covered. Liposuction for lipedema, lipoma removal (CPT 27048/27337), panniculectomy, and gynecomastia surgery (CPT 19300) = potentially covered with proper documentation.
@@ -73,9 +74,7 @@ register("liposuction-covered-by-insurance", {
     <li><strong>Specialist evaluation</strong> — referral from a vascular surgeon, lymphedema specialist, or physician with documented lipedema expertise.</li>
 </ol>
 
-<div class="key-takeaway">
-    <strong>55% of denied lipedema liposuction claims are reversed on appeal when staging documentation is submitted.</strong> If you were denied, do not accept that as final. <a href="/fight-debt">BillKarma can help you build an appeal.</a>
-</div>
+<div class="key-takeaway">If you were denied, do not accept that as final. <a href="/fight-debt">BillKarma can help you build an appeal.</a></div>
 
 <h2 id="other-covered">3. Other fat-removal procedures insurance covers</h2>
 
@@ -162,7 +161,7 @@ register("liposuction-covered-by-insurance", {
 
     <div class="faq-item">
         <h3>How do I get insurance to cover lipedema liposuction?</h3>
-        <p>You need clinical staging documentation, evidence of failed conservative treatment (compression, lymphatic drainage, weight management — at least 6 months), and documented functional impairment. Submit a prior authorization with these materials. If denied, appeal with a peer-to-peer review request. BillKarma data shows 55% of denials reverse on appeal with staging documentation.</p>
+        <p>You need clinical staging documentation, evidence of failed conservative treatment (compression, lymphatic drainage, weight management — at least 6 months), and documented functional impairment. Submit a prior authorization with these materials. If denied, appeal with a peer-to-peer review request.</p>
     </div>
 
     <div class="faq-item">
@@ -186,7 +185,6 @@ register("liposuction-covered-by-insurance", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://lipedema.org/insurance-coverage/" target="_blank" rel="noopener">Lipedema Foundation: Insurance Coverage Resources</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2021.01809" target="_blank" rel="noopener">Health Affairs: Lipedema Recognition and Insurance Coverage Trends</a></li>
     <li><a href="https://www.acog.org/" target="_blank" rel="noopener">American College of Obstetricians and Gynecologists: Lipedema Clinical Guidelines</a></li>
     <li><a href="https://www.plasticsurgery.org/documents/medical-professionals/health-policy/insurance-coverage-criteria/gynecomastia.pdf" target="_blank" rel="noopener">American Society of Plastic Surgeons: Gynecomastia Coverage Criteria</a></li>
 </ul>

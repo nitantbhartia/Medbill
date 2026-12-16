@@ -6,6 +6,7 @@ register("balance-billing", {
     "title": "Balance Billing: What It Is and How to Fight It (2026)",
     "meta_description": "Balance billing happens when a provider charges you the gap between their rate and what insurance paid. Learn when it's illegal under the No Surprises Act and how to dispute it.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -31,7 +32,7 @@ register("balance-billing", {
         },
     ],
     "body": f"""
-<p class="lead">You went to an in-network hospital. You followed all the rules. Then a bill arrived from an anesthesiologist, radiologist, or ER doctor you never chose&mdash;for thousands of dollars your insurance refuses to pay in full. This is balance billing, and it has been one of the most common and damaging medical billing abuses in the US. <strong>NSA violations resulted in an estimated $1.2 billion in illegal charges intercepted in 2025.</strong> Here is exactly what balance billing is, when it is illegal under the No Surprises Act, and how to fight it step by step.</p>
+<p class="lead">You went to an in-network hospital. You followed all the rules. Then a bill arrived from an anesthesiologist, radiologist, or ER doctor you never chose&mdash;for thousands of dollars your insurance refuses to pay in full. This is balance billing, and it has been one of the most common and damaging medical billing abuses in the US. Here is exactly what balance billing is, when it is illegal under the No Surprises Act, and how to fight it step by step.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -145,6 +146,8 @@ register("balance-billing", {
     <li><strong>Use BillKarma.</strong> <a href="/fight-debt">Upload your bill</a> to generate a customized dispute letter and get guidance specific to your state.</li>
 </ol>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Dispute letter template for an illegal balance bill</h3>
     <p><em>&ldquo;I am writing to dispute the balance of $[AMOUNT] on account [ACCOUNT NUMBER]. Under the No Surprises Act (42 U.S.C. &sect; 300gg-111), I am entitled to pay only my in-network cost-sharing amount for [emergency care / services provided by an out-of-network provider at an in-network facility]. My Explanation of Benefits from [INSURER NAME] shows my patient responsibility is $[EOB AMOUNT]. I did not sign an NSA consent waiver authorizing out-of-network billing. I request that you correct this bill to $[EOB AMOUNT] within 30 days. If unresolved, I will file a complaint with CMS and the [STATE] Department of Insurance.&rdquo;</em></p>
@@ -201,12 +204,8 @@ register("balance-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: No Surprises Act Overview</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: No Surprises Act Consumer Complaint Process (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: No Surprises Act Implementation Update (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">New York State Department of Financial Services: Surprise Bill Protections</a></li>
-    <li><a href="#" target="_blank" rel="noopener">California Department of Managed Health Care: AB 72 Balance Billing Protections</a></li>
-    <li><a href="#" target="_blank" rel="noopener">BillKarma Internal Data: NSA Violation Tracking Report (2026)</a></li>
+    <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprise Billing</a></li>
+    
 </ul>
 """,
 })

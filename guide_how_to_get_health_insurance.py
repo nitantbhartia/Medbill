@@ -6,6 +6,7 @@ register("how-to-get-health-insurance", {
     "title": "How to Get Health Insurance in 2026: All Your Options",
     "meta_description": "6 ways to get health insurance in 2026: employer, ACA marketplace, Medicaid, Medicare, CHIP, and COBRA. Step-by-step guide to finding and enrolling in coverage.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -31,7 +32,7 @@ register("how-to-get-health-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">An estimated <strong>28 million Americans remain uninsured</strong> in 2026&mdash;and BillKarma data shows <strong>60% of them qualify for subsidized or free coverage</strong> but haven&rsquo;t enrolled. Whether you just lost a job, started a new one, aged off your parents&rsquo; plan, or simply never had coverage, there is likely a path to affordable health insurance available to you right now. This guide covers all six ways to get covered, with step-by-step instructions for each.</p>
+<p class="lead">An estimated <strong>28 million Americans remain uninsured</strong> in 2026. Whether you just lost a job, started a new one, aged off your parents&rsquo; plan, or simply never had coverage, there is likely a path to affordable health insurance available to you right now. This guide covers all six ways to get covered, with step-by-step instructions for each.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> The 6 main ways to get health insurance are: 1) employer-sponsored plan, 2) ACA marketplace (healthcare.gov), 3) Medicaid (income-based, apply anytime), 4) Medicare (age 65+ or disability), 5) CHIP (children under 19), 6) other options including COBRA, student health plans, and military/VA coverage. If you&rsquo;re uninsured today, check Medicaid first&mdash;you may qualify immediately.
@@ -151,7 +152,7 @@ register("how-to-get-health-insurance", {
 
 <ul>
     <li><strong>Part A (Hospital Insurance):</strong> Covers inpatient hospital stays, skilled nursing facility care, hospice. Most people pay $0 premium if they or a spouse worked 40+ quarters paying Medicare taxes.</li>
-    <li><strong>Part B (Medical Insurance):</strong> Covers outpatient services, doctor visits, preventive care. Standard 2026 premium: $185/month.</li>
+    <li><strong>Part B (Medical Insurance):</strong> Covers outpatient services, doctor visits, preventive care. Standard 2026 premium: $202.90/month.</li>
     <li><strong>Part C (Medicare Advantage):</strong> Private insurance plans that bundle Part A and B, often with drug coverage. May offer lower cost-sharing and extra benefits.</li>
     <li><strong>Part D (Prescription Drug Coverage):</strong> Standalone drug plans or included with Medicare Advantage.</li>
 </ul>
@@ -183,7 +184,7 @@ register("how-to-get-health-insurance", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>BillKarma stat:</strong> 28 million Americans remain uninsured in 2026. 60% qualify for subsidized coverage but haven&rsquo;t enrolled. The most common reason: they assumed they don&rsquo;t qualify or thought it would be too expensive. Use the healthcare.gov plan finder or talk to a free navigator&mdash;you may be surprised what&rsquo;s available. <a href="/fight-debt">BillKarma can help you understand your options.</a>
+    <strong>Check before you assume:</strong> many people qualify for subsidized coverage without knowing it. Use the healthcare.gov plan finder or talk to a free navigator&mdash;you may be surprised what&rsquo;s available. <a href="/fight-debt">BillKarma can help you understand your options.</a>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

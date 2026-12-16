@@ -6,6 +6,7 @@ register("hearing-aids-billing", {
     "title": "Hearing Aid Costs and Insurance: Coverage",
     "meta_description": "Hearing aids cost $1,000-$6,000 per ear. OTC options start at $200. Learn insurance coverage rules, Medicare limits, state mandates, and how to save.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -126,7 +127,7 @@ register("hearing-aids-billing", {
 
 <div class="key-takeaway">
     <strong>Key point:</strong> The biggest cost variable is not the device technology &mdash; it is where you
-    buy it. BillKarma data shows that private audiologist pricing averages 2.8x the wholesale cost of hearing aids, while Costco averages 1.4x. The same manufacturer's hearing aid can cost $3,500 per ear at a private audiologist, $1,250 at
+    buy it. The same manufacturer's hearing aid can cost $3,500 per ear at a private audiologist, $1,250 at
     Costco, or $400 as an OTC self-fitting version. Before purchasing, compare prices across all three channels.
     If you received a bill for hearing-related services, <a href="/scan">upload it to BillKarma</a> to check
     for overcharges on diagnostic codes.
@@ -315,7 +316,7 @@ register("hearing-aids-billing", {
     <strong>Children's mandates:</strong> Approximately 23 states require commercial insurers to cover
     hearing aids for children under 18. Coverage varies from $1,000 per ear every 3 years to full coverage
     with no dollar cap. These mandates apply only to fully-insured plans regulated by the state and do not
-    apply to self-insured employer plans (which cover approximately 60% of workers with employer-sponsored
+    apply to self-insured employer plans (which cover 71% of workers with employer-sponsored
     insurance).
 </p>
 
@@ -443,12 +444,7 @@ register("hearing-aids-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">FDA: Over-the-Counter Hearing Aids &mdash; Final Rule (August 2022, Effective October 2022)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare Coverage of Hearing Services and Hearing Aids &mdash; Benefit Policy Manual</a></li>
-    <li><a href="#" target="_blank" rel="noopener">NASEM: Hearing Health Care for Adults &mdash; Priorities for Improving Access and Affordability</a></li>
-    <li><a href="#" target="_blank" rel="noopener">JAMA Otolaryngology: Self-Fitting OTC Hearing Aids vs. Audiologist-Fitted Devices &mdash; Randomized Clinical Trial</a></li>
-    <li><a href="#" target="_blank" rel="noopener">VA: Audiology and Hearing Aid Services &mdash; Eligibility and Benefits</a></li>
-    <li><a href="#" target="_blank" rel="noopener">ASHA: State Insurance Mandates for Hearing Aid Coverage &mdash; 2025 Update</a></li>
+    <li><a href="https://www.fda.gov/medical-devices/consumer-products/hearing-aids" target="_blank" rel="noopener">FDA &mdash; Hearing aids</a></li>
 </ul>
 """,
 })

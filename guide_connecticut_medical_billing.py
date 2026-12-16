@@ -6,6 +6,7 @@ register("connecticut-medical-billing-laws", {
     "title": "Connecticut Medical Billing Laws: Facility Fee Bans",
     "meta_description": "Connecticut bans facility fees at hospital-owned offices and has strong surprise billing protections. Learn how CT laws protect patients and how to dispute.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("connecticut-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Connecticut has emerged as a national leader in patient billing protections &mdash; from its pioneering facility fee ban to one of the earliest state-level surprise billing laws. With Public Act 23-171 expanding the facility fee prohibition and HUSKY Health covering adults up to 201% FPL, Connecticut residents have powerful tools to fight overcharges. Yet BillKarma&rsquo;s analysis of Connecticut hospital billing data found that patients unaware of facility fee restrictions left an average of <strong>$1,800 in refundable charges</strong> per outpatient visit in 2024. Here is everything Connecticut patients need to know.</p>
+<p class="lead">Connecticut has emerged as a national leader in patient billing protections &mdash; from its pioneering facility fee ban to one of the earliest state-level surprise billing laws. With Public Act 23-171 expanding the facility fee prohibition and HUSKY Health covering adults up to 201% FPL, Connecticut residents have powerful tools to fight overcharges. Here is everything Connecticut patients need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -170,7 +171,7 @@ register("connecticut-medical-billing-laws", {
 
 <ul>
     <li><strong>OHS hospital cost reports:</strong> OHS publishes annual hospital financial reports that include cost data by department, allowing patients and advocates to compare charges across facilities. These reports are available at <a href="https://portal.ct.gov/ohs" target="_blank" rel="noopener">portal.ct.gov/ohs</a>.</li>
-    <li><strong>Average markups:</strong> BillKarma&rsquo;s analysis of Connecticut hospital chargemaster data found average charge-to-Medicare ratios ranging from 2.5&times; to 5.8&times; across major systems. Yale New Haven Health facilities averaged 4.2&times; Medicare for common inpatient procedures; Hartford HealthCare averaged 3.8&times;; and Nuvance Health averaged 3.1&times;.</li>
+    
     <li><strong>Price transparency compliance:</strong> Under federal price transparency rules (effective January 2021, strengthened in 2024), Connecticut hospitals must publish machine-readable files with negotiated rates for all payers. Compliance has improved but remains uneven &mdash; OHS actively monitors and can penalize noncompliant hospitals.</li>
     <li><strong>Certificate of Need (CON):</strong> Connecticut maintains a Certificate of Need process through OHS, which means hospital expansions, acquisitions, and major capital expenditures must be reviewed for community impact. This gives OHS leverage to condition approvals on pricing commitments.</li>
 </ul>

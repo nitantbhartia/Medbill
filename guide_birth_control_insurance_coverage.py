@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("birth-control-insurance-coverage", {
     "title": "Birth Control Insurance Coverage: What&rsquo;s Free in 2026",
-    "meta_description": "Under the ACA, most health plans must cover FDA-approved contraception at $0. Learn what's covered, what exceptions exist, how to fight a denial, and why 28% of patients are still incorrectly charged.",
+    "meta_description": "Under the ACA, most health plans must cover FDA-approved contraception at $0. Learn what's covered, what exceptions exist, how to fight a denial, and what to do if you are charged.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -31,7 +32,7 @@ register("birth-control-insurance-coverage", {
         },
     ],
     "body": f"""
-<p class="lead">The Affordable Care Act&rsquo;s contraception mandate is one of the broadest preventive coverage requirements in U.S. insurance history&mdash;and one of the most frequently violated. BillKarma data shows that <strong>28% of patients who are legally entitled to $0 birth control are incorrectly charged</strong>. Whether it is a copay on a prescription, a deductible applied to an IUD insertion, or a denial of a specific brand, these charges are almost always wrong and almost always reversible. Here is exactly what you are entitled to and how to get it.</p>
+<p class="lead">The Affordable Care Act&rsquo;s contraception mandate is one of the broadest preventive coverage requirements in U.S. insurance history&mdash;and one of the most frequently violated. Whether it is a copay on a prescription, a deductible applied to an IUD insertion, or a denial of a specific brand, these charges are almost always wrong and almost always reversible. Here is exactly what you are entitled to and how to get it.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
     <strong>The rule in one sentence:</strong> If you have a non-grandfathered ACA-compliant health plan and no religious employer exemption applies, every FDA-approved contraceptive method must be covered at $0&mdash;no copay, no deductible, no coinsurance. This includes pills, patches, rings, IUDs, implants, injections, barrier methods, emergency contraception, and sterilization.
@@ -124,6 +125,8 @@ register("birth-control-insurance-coverage", {
     <li>If you discuss other health issues at the insertion visit (making it a &ldquo;comprehensive visit&rdquo; rather than a contraception-only visit), the insurer may apply cost-sharing to the non-contraceptive portion. To avoid this, schedule a separate visit for insertion only.</li>
     <li>If the IUD is being used to treat a non-contraceptive condition (e.g., endometriosis, heavy periods), the claim may be coded as a treatment rather than preventive contraception, triggering cost-sharing. Ask your provider which diagnosis code they will use on the claim.</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $1,100 IUD charge reversed</h3>
@@ -220,12 +223,9 @@ register("birth-control-insurance-coverage", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Benefits for Women</a></li>
-    <li><a href="#" target="_blank" rel="noopener">42 U.S.C. &sect;300gg-13 &mdash; ACA Preventive Services Mandate</a></li>
-    <li><a href="#" target="_blank" rel="noopener">FDA: Birth Control Guide &mdash; Approved Contraceptive Methods</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HHS: Coverage of Contraceptive Services &mdash; Frequently Asked Questions (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Women&rsquo;s Law Center: Contraceptive Coverage Under the ACA (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Contraceptive Coverage Under the ACA (2024 Update)</a></li>
+    <li><a href="https://www.healthcare.gov/preventive-care-women/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive care benefits for women</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive health services</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/birth-control-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Birth control benefits</a></li>
 </ul>
 """,
 })

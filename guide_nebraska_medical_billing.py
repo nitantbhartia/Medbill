@@ -6,6 +6,7 @@ register("nebraska-medical-billing", {
     "title": "Nebraska Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Nebraska expanded Medicaid via Initiative 427 and passed LB 1105 debt protections. Learn the 5-year SOL and how to cut your hospital bill. Free analysis.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("nebraska-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Nebraska voters took matters into their own hands in 2018, approving Medicaid expansion through Initiative 427 after the legislature had failed to act. Since the expansion took effect in October 2020, over <strong>100,000 previously uninsured Nebraskans</strong> have gained coverage. BillKarma&rsquo;s analysis of billing data from 85+ Nebraska hospitals found a median markup of <strong>4.0&times; Medicare rates</strong> for self-pay patients. Nebraska&rsquo;s 2022 LB 1105 medical debt collection law, combined with a 5-year statute of limitations and strong federal protections, gives patients meaningful tools to fight unfair bills. This guide explains all of them.</p>
+<p class="lead">Nebraska voters took matters into their own hands in 2018, approving Medicaid expansion through Initiative 427 after the legislature had failed to act. Since the expansion took effect in October 2020, over <strong>100,000 previously uninsured Nebraskans</strong> have gained coverage. Nebraska&rsquo;s 2022 LB 1105 medical debt collection law, combined with a 5-year statute of limitations and strong federal protections, gives patients meaningful tools to fight unfair bills. This guide explains all of them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

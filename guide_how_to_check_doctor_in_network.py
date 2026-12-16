@@ -6,6 +6,7 @@ register("how-to-check-doctor-in-network", {
     "title": "How to Check If Your Doctor Is In-Network Before Your Visit",
     "meta_description": "Don't get surprise out-of-network bills. Learn 5 ways to verify your doctor is in-network before your appointment and what to do if you're billed anyway.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -35,7 +36,7 @@ register("how-to-check-doctor-in-network", {
         },
     ],
     "body": f"""
-<p class="lead">You book an appointment, show your insurance card, and assume everything is covered. Then a bill arrives for $3,000 because your doctor wasn&rsquo;t actually in your insurance network. This scenario happens to an estimated 1 in 5 Americans each year. Out-of-network care costs <strong>2&ndash;5x more</strong> than in-network care for the same service, and the difference comes straight out of your pocket. The good news: verifying your doctor&rsquo;s network status takes less than 10 minutes and can save you thousands. This guide shows you exactly how to do it.</p>
+<p class="lead">You book an appointment, show your insurance card, and assume everything is covered. Then a bill arrives for $3,000 because your doctor wasn&rsquo;t actually in your insurance network. Out-of-network care costs <strong>2&ndash;5x more</strong> than in-network care for the same service, and the difference comes straight out of your pocket. The good news: verifying your doctor&rsquo;s network status takes less than 10 minutes and can save you thousands. This guide shows you exactly how to do it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -90,7 +91,7 @@ register("how-to-check-doctor-in-network", {
 
 <p>Log into your health insurance company&rsquo;s website or app and use the &ldquo;Find a Doctor&rdquo; or &ldquo;Provider Directory&rdquo; tool. Search for your doctor by name, specialty, and location. The directory should show whether the provider is in-network for your specific plan (not just the insurer &mdash; plans within the same insurer can have different networks). Take a screenshot of the result with the date visible. This is your documentation if a billing dispute arises later.</p>
 
-<p><strong>Important caveat:</strong> Online directories are notoriously inaccurate. A 2024 CMS study found that up to 48% of provider directory listings contained at least one inaccuracy &mdash; wrong address, wrong phone number, or incorrect network status. Use this as a starting point, not your only verification.</p>
+<p><strong>Important caveat:</strong> Online directories are notoriously inaccurate. Use this as a starting point, not your only verification.</p>
 
 <h3>b) Call your insurance company directly</h3>
 
@@ -169,6 +170,8 @@ register("how-to-check-doctor-in-network", {
     <li><strong>Request in writing</strong> that only in-network providers be assigned to your case. While this is not always possible (especially in emergencies), making the request creates a paper trail if a surprise bill arises.</li>
     <li><strong>Know your No Surprises Act protections.</strong> For non-emergency services at an in-network facility, if an out-of-network provider treats you without your advance consent, the <a href="/guides/no-surprises-act-explained/">No Surprises Act</a> generally requires that you only pay in-network cost-sharing amounts.</li>
 </ol>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: surprise anesthesiologist bill after knee surgery</h3>
@@ -293,7 +296,6 @@ register("how-to-check-doctor-in-network", {
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Surprise Medical Bills: Prevalence and Impact on Consumers</a></li>
     <li><a href="https://www.commonwealthfund.org/publications/issue-briefs/2023/provider-directory-accuracy" target="_blank" rel="noopener">Commonwealth Fund &mdash; Provider Directory Accuracy and Its Impact on Out-of-Network Billing</a></li>
     <li><a href="https://www.cms.gov/cciio/resources/regulations-and-guidance/continuity-of-care" target="_blank" rel="noopener">CMS &mdash; Continuity of Care and Network Adequacy Requirements</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.01541" target="_blank" rel="noopener">Health Affairs &mdash; The No Surprises Act: Early Implementation and Consumer Impact</a></li>
     <li><a href="https://www.naic.org/cipr-topics/topic-network-adequacy.htm" target="_blank" rel="noopener">National Association of Insurance Commissioners &mdash; Network Adequacy and Provider Directory Standards</a></li>
 </ul>
 """,

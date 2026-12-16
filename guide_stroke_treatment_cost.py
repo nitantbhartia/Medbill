@@ -6,6 +6,7 @@ register("stroke-treatment-cost", {
     "title": "Stroke Treatment Cost in 2026: ER, Hospitalization & Rehab",
     "meta_description": "A stroke hospitalization averages $20,000–$100,000+ depending on type and severity. Here's what each phase costs, what Medicare covers, and the billing errors most common in stroke care.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,11 +28,11 @@ register("stroke-treatment-cost", {
         },
         {
             "q": "What are the most common billing errors in stroke care?",
-            "a": "The most common stroke billing errors are: (1) ICU-level care billed for days actually spent in a step-down or acute care unit, (2) incorrect admission date extending the billed stay, (3) tPA drug charge without medication administration documentation, (4) mechanical thrombectomy facility fee double-billed with procedure fee, and (5) rehab discharge timing errors that affect Medicare Part A coverage. BillKarma data shows stroke billing errors average $4,700 per case.",
+            "a": "The most common stroke billing errors are: (1) ICU-level care billed for days actually spent in a step-down or acute care unit, (2) incorrect admission date extending the billed stay, (3) tPA drug charge without medication administration documentation, (4) mechanical thrombectomy facility fee double-billed with procedure fee, and (5) rehab discharge timing errors that affect Medicare Part A coverage.",
         },
     ],
     "body": f"""
-<p class="lead">Stroke is the fifth-leading cause of death and a leading cause of long-term disability in the United States. It is also among the most expensive acute conditions to treat — a single stroke can generate hospital bills exceeding $100,000, followed by months of rehabilitation. BillKarma's analysis of stroke billing records found that <strong>stroke billing errors average $4,700 per case, most from ICU level-of-care miscoding</strong>. Here is what each phase of stroke care costs and how to spot errors in your bill.</p>
+<p class="lead">Stroke is the fifth-leading cause of death and a leading cause of long-term disability in the United States. It is also among the most expensive acute conditions to treat — a single stroke can generate hospital bills exceeding $100,000, followed by months of rehabilitation. Here is what each phase of stroke care costs and how to spot errors in your bill.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:16px 20px;margin:24px 0;border-radius:4px;">
     <strong>Quick answer:</strong> Ischemic stroke hospitalization averages $20,000–$50,000; hemorrhagic stroke $40,000–$100,000+. Mechanical thrombectomy adds $30,000–$60,000 for the procedure. Post-acute inpatient rehab averages $25,000–$50,000. Medicare covers all phases for formally admitted inpatients — but the observation status trap can cost you tens of thousands.
@@ -101,7 +102,7 @@ register("stroke-treatment-cost", {
     <li><strong>Total inpatient stay cost (not including procedures):</strong> $15,000–$30,000 ischemic; $30,000–$70,000 hemorrhagic.</li>
 </ul>
 
-<p>The biggest single billing error BillKarma finds in stroke cases is ICU charges applied to days when the patient was in a step-down unit. A single misclassified day can add $1,500–$3,500 to the bill.</p>
+<p>A single misclassified day can add $1,500–$3,500 to the bill.</p>
 
 <h2 id="rehabilitation-cost">4. Rehabilitation costs</h2>
 
@@ -150,7 +151,7 @@ register("stroke-treatment-cost", {
 
 <h2 id="billing-errors">7. Common billing errors in stroke care</h2>
 
-<p>BillKarma's analysis of stroke claims finds the following errors most frequently:</p>
+<p>Errors to look for, with rough examples of what each can add:</p>
 
 <table>
     <thead>
@@ -166,8 +167,7 @@ register("stroke-treatment-cost", {
     </tbody>
 </table>
 
-<div class="key-takeaway">
-    <strong>BillKarma finding:</strong> Stroke billing errors average $4,700 per case. The single most common source is ICU level-of-care miscoding — charging ICU rates for days spent in a lower-acuity unit. <a href="/scan">Upload your stroke bill</a> for a full line-item review.
+<div class="key-takeaway">One error to check for is ICU level-of-care miscoding — charging ICU rates for days spent in a lower-acuity unit. <a href="/scan">Upload your stroke bill</a> for a full line-item review.
 </div>
 
 {_embed(mode="scan", title="Review your stroke hospital bill", subtitle="Upload your itemized bill — BillKarma checks every CPT code and daily room charge against Medicare rates.")}
@@ -197,7 +197,7 @@ register("stroke-treatment-cost", {
 
     <div class="faq-item">
         <h3>What are the most common billing errors in stroke care?</h3>
-        <p>ICU-level charges billed for step-down unit days, tPA billed without administration documentation, duplicate procedure/facility fees, incorrect admission dates, and rehab coverage disqualified by observation status. BillKarma data shows stroke billing errors average $4,700 per case.</p>
+        <p>ICU-level charges billed for step-down unit days, tPA billed without administration documentation, duplicate procedure/facility fees, incorrect admission dates, and rehab coverage disqualified by observation status.</p>
     </div>
 </div>
 
@@ -208,7 +208,7 @@ register("stroke-treatment-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/inpatient-rehabilitation-facility" target="_blank" rel="noopener">CMS: Inpatient Rehabilitation Facility Prospective Payment System (IRF PPS)</a></li>
     <li><a href="https://www.cms.gov/medicare/billing/outpatientvsobservation" target="_blank" rel="noopener">CMS: Outpatient vs. Observation Status — What Medicare Beneficiaries Should Know</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000375" target="_blank" rel="noopener">American Heart Association: Heart Disease and Stroke Statistics — 2023 Update</a></li>
+    <li><a href="https://www.ahajournals.org/doi/10.1161/STR.0000000000000375" target="_blank" rel="noopener">American Heart Association: 2021 Guideline for the Prevention of Stroke</a></li>
     <li><a href="https://www.medicare.gov/coverage/inpatient-rehabilitation-care" target="_blank" rel="noopener">Medicare.gov: Inpatient Rehabilitation Care Coverage</a></li>
 </ul>
 """,

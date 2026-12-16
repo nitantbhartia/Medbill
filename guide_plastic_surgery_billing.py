@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("plastic-surgery-billing", {
     "title": "Plastic Surgery Insurance Coverage: What's Covered (2026)",
-    "meta_description": "38% of plastic surgery denials are overturned on appeal. Learn which procedures insurance must cover, how to document medical necessity, and how to appeal.",
+    "meta_description": "Learn which procedures insurance must cover, how to document medical necessity, and how to appeal.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -19,7 +20,7 @@ register("plastic-surgery-billing", {
         },
         {
             "q": "How do I appeal a cosmetic denial for breast reduction surgery?",
-            "a": "To appeal a breast reduction denial, you need physician documentation of functional impairment: chronic back pain, neck pain, rashes or infections under the breast, shoulder grooving from bra straps, or nerve symptoms. Submit a letter of medical necessity from your physician, photos documenting rashes or skin breakdown, and any conservative treatment records (physical therapy, pain medication) that have been tried. BillKarma data shows 38% of first appeals succeed when supported by this type of documentation.",
+            "a": "To appeal a breast reduction denial, you need physician documentation of functional impairment: chronic back pain, neck pain, rashes or infections under the breast, shoulder grooving from bra straps, or nerve symptoms. Submit a letter of medical necessity from your physician, photos documenting rashes or skin breakdown, and any conservative treatment records (physical therapy, pain medication) that have been tried.",
         },
         {
             "q": "Is eyelid surgery (blepharoplasty) covered by insurance?",
@@ -35,9 +36,7 @@ register("plastic-surgery-billing", {
   Health insurance covers reconstructive plastic surgery but not cosmetic surgery &mdash; a distinction
   that can mean the difference between a $0 copay and a $15,000+ out-of-pocket bill. The line between
   cosmetic and reconstructive is often blurry, and insurers deny coverage incorrectly in a significant
-  share of cases. <strong>BillKarma data shows that 38% of plastic surgery insurance denials citing
-  &ldquo;cosmetic&rdquo; are successfully overturned on first appeal when supported by physician
-  documentation of functional impairment or reconstructive necessity.</strong> Knowing how to document
+  share of cases. Knowing how to document
   and appeal can flip the outcome entirely.
 </p>
 
@@ -337,7 +336,7 @@ register("plastic-surgery-billing", {
   <li><strong>Gather your documentation package</strong> (letter of medical necessity, objective findings, conservative treatment records, specialist notes) as described above.</li>
   <li><strong>Write your appeal letter.</strong> Address each denial criterion point by point, citing specific page numbers in your supporting documentation. Use our <a href="/guides/dispute-letter-template/">letter template</a> as a starting point.</li>
   <li><strong>Submit by certified mail</strong> and keep a copy of everything you send. Note the date of submission &mdash; insurers are required to respond within 30 days for non-urgent appeals.</li>
-  <li><strong>If the internal appeal fails</strong>, request an independent external review. This is a federal right under the ACA for most plans. An independent physician reviews the clinical evidence without deference to your insurer&rsquo;s decision. External review overturns internal denials approximately 40% of the time.</li>
+  <li><strong>If the internal appeal fails</strong>, request an independent external review. This is a federal right under the ACA for most plans. An independent physician reviews the clinical evidence without deference to your insurer&rsquo;s decision.</li>
 </ol>
 <p>
   You can also escalate to your state insurance commissioner if you believe the denial was improper.
@@ -413,7 +412,7 @@ register("plastic-surgery-billing", {
   </div>
   <div class="faq-item">
     <h3>How do I appeal a cosmetic denial for breast reduction surgery?</h3>
-    <p>To appeal a breast reduction denial, you need physician documentation of functional impairment: chronic back pain, neck pain, rashes or infections under the breast, shoulder grooving from bra straps, or nerve symptoms. Submit a letter of medical necessity from your physician, photos documenting rashes or skin breakdown, and any conservative treatment records that have been tried. BillKarma data shows 38% of first appeals succeed when supported by this type of documentation.</p>
+    <p>To appeal a breast reduction denial, you need physician documentation of functional impairment: chronic back pain, neck pain, rashes or infections under the breast, shoulder grooving from bra straps, or nerve symptoms. Submit a letter of medical necessity from your physician, photos documenting rashes or skin breakdown, and any conservative treatment records that have been tried.</p>
   </div>
   <div class="faq-item">
     <h3>Is eyelid surgery (blepharoplasty) covered by insurance?</h3>

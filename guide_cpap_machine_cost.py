@@ -6,6 +6,7 @@ register("cpap-machine-cost", {
     "title": "CPAP Machine Cost & Insurance Coverage Guide (2026)",
     "meta_description": "CPAP machines cost $500–$1,500. BiPAP costs $800–$3,000. Insurance usually covers CPAP as DME after a sleep study. See 2026 prices, HCPCS codes, and billing errors to watch for.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -32,7 +33,7 @@ register("cpap-machine-cost", {
     ],
     "body": f"""
 <div class="answer-box">
-    <p><strong>Direct answer:</strong> CPAP machines cost <strong>$500 to $1,500</strong> without insurance. BiPAP devices run <strong>$800 to $3,000</strong>. Insurance covers CPAP as DME after a qualifying sleep study&mdash;most patients pay <strong>20% coinsurance</strong> after their deductible. Medicare covers CPAP when AHI &ge;5. BillKarma data shows DME billing errors affect <strong>23% of sleep-related equipment claims</strong>.</p>
+    <p><strong>Direct answer:</strong> CPAP machines cost <strong>$500 to $1,500</strong> without insurance. BiPAP devices run <strong>$800 to $3,000</strong>. Insurance covers CPAP as DME after a qualifying sleep study&mdash;most patients pay <strong>20% coinsurance</strong> after their deductible. Medicare covers CPAP when AHI &ge;5.</p>
 </div>
 
 <nav class="toc">
@@ -192,7 +193,7 @@ register("cpap-machine-cost", {
 
 <h2 id="billing-errors">8. Common CPAP and DME billing errors</h2>
 
-<p>BillKarma&rsquo;s data shows that <strong>23% of sleep-related equipment claims</strong> contain billing errors. The most common errors in CPAP billing:</p>
+<p>The most common errors in CPAP billing:</p>
 
 <ol>
     <li><strong>Billing for supplies not delivered:</strong> Auto-ship programs sometimes generate invoices before shipment is confirmed. Request delivery confirmation for any supply shipment billed to your insurance.</li>
@@ -240,7 +241,6 @@ register("cpap-machine-cost", {
     <li><a href="https://cpaprecall.philips.com/" target="_blank" rel="noopener">Philips CPAP Recall Information</a></li>
     <li><a href="https://www.sleepfoundation.org/sleep-apnea/cpap" target="_blank" rel="noopener">Sleep Foundation: CPAP Therapy Guide</a></li>
     <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502: Medical and Dental Expenses (FSA/HSA eligibility)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2024.00145" target="_blank" rel="noopener">Health Affairs: DME Billing Accuracy in Sleep Therapy</a></li>
 </ul>
 """,
 })

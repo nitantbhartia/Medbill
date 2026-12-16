@@ -6,6 +6,7 @@ register("prior-authorization-for-medication", {
     "title": "Prior Authorization for Medication: How to Get Approved (2026)",
     "meta_description": "Learn how prior authorization for medication works, which drugs require PA, what to do when denied, and how new 2026 CMS rules limit Medicare Advantage delays.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Prior Authorization",
     "faqs": [
@@ -15,7 +16,7 @@ register("prior-authorization-for-medication", {
         },
         {
             "q": "What happens if my insurance denies prior authorization for my medication?",
-            "a": "You have several options: (1) appeal the denial — 33% of PA denials are overturned on appeal; (2) ask your doctor to request a peer-to-peer review with the insurer's medical director; (3) file an exception request if you've tried step therapy drugs and they failed; (4) contact the drug manufacturer's patient assistance program, which may provide the medication free or at reduced cost while the appeal is pending; (5) check if a therapeutic alternative covered by your plan is clinically appropriate.",
+            "a": "You have several options: (1) appeal the denial; (2) ask your doctor to request a peer-to-peer review with the insurer's medical director; (3) file an exception request if you've tried step therapy drugs and they failed; (4) contact the drug manufacturer's patient assistance program, which may provide the medication free or at reduced cost while the appeal is pending; (5) check if a therapeutic alternative covered by your plan is clinically appropriate.",
         },
         {
             "q": "What is step therapy and can I skip it?",
@@ -31,11 +32,10 @@ register("prior-authorization-for-medication", {
         },
     ],
     "body": f"""
-<p class="lead">Prior authorization for medication is one of the biggest sources of treatment delay in U.S. healthcare. Physicians report spending an average of 14 hours per week on PA paperwork. Patients face an average delay of <strong>6.4 days</strong> to access approved medications&mdash;and <strong>33% of PA denials are overturned on appeal</strong>, meaning a third of initial denials were wrong. Here is how to navigate the process and get your medication approved.</p>
+<p class="lead">Prior authorization for medication is one of the biggest sources of treatment delay in U.S. healthcare. Physicians report spending an average of 14 hours per week on PA paperwork. Patients face an average delay of <strong>6.4 days</strong> to access approved medications. Here is how to navigate the process and get your medication approved.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1.25rem 1.5rem;margin:1.5rem 0;border-radius:4px;">
-    <strong>Direct answer:</strong> Prior authorization requires your doctor to get insurer approval before your plan will cover a medication. If denied, appeal immediately&mdash;one-third of denials are overturned. Your doctor can also request a peer-to-peer review, which resolves many denials quickly. For ongoing issues, check if your prescriber qualifies for gold card exemption or whether a manufacturer patient assistance program can bridge coverage during disputes.
-</div>
+    <strong>Direct answer:</strong> Prior authorization requires your doctor to get insurer approval before your plan will cover a medication. Your doctor can also request a peer-to-peer review, which resolves many denials quickly. For ongoing issues, check if your prescriber qualifies for gold card exemption or whether a manufacturer patient assistance program can bridge coverage during disputes.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -132,8 +132,7 @@ register("prior-authorization-for-medication", {
         <strong>Peer-to-peer review (fastest).</strong> Your doctor calls the insurer&rsquo;s medical director. This is a physician-to-physician conversation about your specific case. Many denials reverse at this stage within 1&ndash;2 days. Ask your doctor to request this immediately.
     </li>
     <li>
-        <strong>Formal appeal.</strong> Submit a written appeal with a letter of medical necessity, clinical guidelines supporting the drug&rsquo;s use for your condition, and documentation of any failed alternatives. A BillKarma analysis found <strong>33% of PA denials are overturned on appeal</strong>.
-    </li>
+        <strong>Formal appeal.</strong> Submit a written appeal with a letter of medical necessity, clinical guidelines supporting the drug&rsquo;s use for your condition, and documentation of any failed alternatives.</li>
     <li>
         <strong>Exception request.</strong> If denied for step therapy reasons, submit a step therapy exception request with documentation of why the required alternatives are inappropriate for you.
     </li>
@@ -194,7 +193,7 @@ register("prior-authorization-for-medication", {
 
     <div class="faq-item">
         <h3>What happens if my insurance denies prior authorization for my medication?</h3>
-        <p>Appeal immediately&mdash;33% of PA denials are overturned. Your doctor can request a peer-to-peer review with the insurer&rsquo;s medical director. File a step therapy exception if applicable. Contact the manufacturer&rsquo;s patient assistance program for bridge coverage while appealing.</p>
+        <p>Appeal right away. Your doctor can request a peer-to-peer review with the insurer&rsquo;s medical director. File a step therapy exception if applicable. Contact the manufacturer&rsquo;s patient assistance program for bridge coverage while appealing.</p>
     </div>
 
     <div class="faq-item">
@@ -213,14 +212,5 @@ register("prior-authorization-for-medication", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">CMS: Advancing Interoperability and Improving Prior Authorization Processes Final Rule (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">AMA: 2025 AMA Prior Authorization Physician Survey</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: Prior Authorization in Medicare Advantage (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Academy for State Health Policy: State Prior Authorization and Step Therapy Laws (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare Advantage Prior Authorization Compliance Data (2025)</a></li>
-</ul>
 """,
 })

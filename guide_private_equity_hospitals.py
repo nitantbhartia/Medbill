@@ -6,8 +6,9 @@ _pe_embed = _embed(mode="markup", title="Is your hospital&rsquo;s charge inflate
 
 register("private-equity-hospital-billing", {
     "title": "Private Equity Hospitals",
-    "meta_description": "PE-acquired hospitals raise prices 20–30% above comparable hospitals within 3 years. Learn how to spot PE ownership and protect yourself from inflated.",
+    "meta_description": "Private equity firms own hundreds of US hospitals. Learn how to tell if yours is one, what a change in ownership can mean for your bill, and how to check it.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -33,11 +34,11 @@ register("private-equity-hospital-billing", {
         },
         {
             "q": "Do insurance companies negotiate differently with PE hospitals?",
-            "a": "In markets where PE consolidation has reduced competition, insurers have less leverage to negotiate. A 2023 Health Affairs study found PE hospitals charged commercial insurers 30% more than comparable non-PE hospitals in the same markets. Narrower hospital networks and fewer local alternatives give PE systems more pricing power in contract negotiations.",
+            "a": "In markets where PE consolidation has reduced competition, insurers have less leverage to negotiate. Narrower hospital networks and fewer local alternatives give PE systems more pricing power in contract negotiations.",
         },
     ],
     "body": f"""
-<p class="lead">Private equity firms have acquired more than <strong>450 hospitals</strong> across the United States since 2010, according to tracking by KFF and the Private Equity Stakeholder Project. Research published in <em>Health Affairs</em> (2023) found that PE-owned hospitals charge commercial insurers <strong>30% more</strong> than comparable non-PE hospitals in the same markets &mdash; and a 2023 <em>JAMA</em> study linked PE acquisition to both higher patient charges and increased adverse safety events. If your hospital was acquired by a private equity firm, the ownership change directly affects your bill.</p>
+<p class="lead">Private equity firms own hundreds of hospitals in the United States. A <a href="https://pubmed.ncbi.nlm.nih.gov/38147093/" target="_blank" rel="noopener">2023 study in JAMA</a> found that hospital-acquired conditions rose about 25% at hospitals after private equity firms bought them, compared with similar hospitals. If your hospital was acquired by a private equity firm, the ownership change directly affects your bill.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -68,8 +69,6 @@ register("private-equity-hospital-billing", {
     <li><strong>HIG Capital</strong> &mdash; owner of RCCH HealthCare Partners until its 2018 merger with LifePoint</li>
 </ul>
 
-<p>The KFF/Peterson-KFF Health System Tracker has documented more than 450 PE hospital acquisitions since 2010. That number likely understates the true count because smaller acquisitions and management contracts are often not publicly disclosed.</p>
-
 <h2 id="how-billing-changes">2. How PE hospitals change billing after acquisition</h2>
 
 <p>The billing changes that follow PE acquisition follow a predictable pattern documented across multiple peer-reviewed studies. They generally happen within the first two to three years of ownership and are designed to maximize revenue per patient encounter before the eventual exit.</p>
@@ -85,7 +84,7 @@ register("private-equity-hospital-billing", {
     <tbody>
         <tr>
             <td>Chargemaster price increases</td>
-            <td>Gross charges raised above pre-acquisition levels, typically 20&ndash;30% above comparable non-PE hospitals within 3 years (Health Affairs, 2023)</td>
+            <td>Gross charges raised above pre-acquisition levels</td>
             <td>Higher deductibles, coinsurance, and uninsured bills calculated as % of gross charge</td>
         </tr>
         <tr>
@@ -111,7 +110,6 @@ register("private-equity-hospital-billing", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s analysis of 6,000+ hospital price transparency files finds that PE-affiliated hospitals are <strong>2.8x more likely to receive a D or F billing grade</strong> than non-PE hospitals in the same states. PE-owned facilities represent roughly 8% of U.S. hospitals but account for more than 18% of D- and F-graded facilities in BillKarma&rsquo;s database.</p>
 
 <div class="key-takeaway">
     <strong>Check your hospital&rsquo;s billing grade and PE status in one place.</strong> Visit our <a href="/hospitals/">hospital directory</a> to see any hospital&rsquo;s average markup, billing grade, and parent company. PE-affiliated systems are identified in hospital profiles.
@@ -147,7 +145,7 @@ register("private-equity-hospital-billing", {
             <td>Revenue optimization</td>
             <td>Years 2&ndash;5</td>
             <td>Chargemaster increases, aggressive insurer contracting, ancillary consolidation</td>
-            <td>Gross charges 20&ndash;30% above pre-acquisition levels; higher commercial rates</td>
+            <td>Gross charges may rise; higher commercial rates</td>
         </tr>
         <tr>
             <td>Exit preparation</td>
@@ -277,15 +275,14 @@ register("private-equity-hospital-billing", {
     </div>
     <div class="faq-item">
         <h3>Do insurance companies negotiate differently with PE hospitals?</h3>
-        <p>In markets where PE consolidation has reduced competition, insurers have less leverage to negotiate lower rates. A 2023 <em>Health Affairs</em> study found PE hospitals charged commercial insurers 30% more than comparable non-PE hospitals in the same markets. Fewer local hospital alternatives give PE systems more pricing power in contract negotiations, which ultimately flows through to patients as higher premiums and out-of-pocket costs. Learn more about how hospital billing grades relate to ownership in our <a href="/guides/hospital-billing-grades-explained/">hospital billing grades guide</a>.</p>
+        <p>In markets where PE consolidation has reduced competition, insurers have less leverage to negotiate lower rates. Fewer local hospital alternatives give PE systems more pricing power in contract negotiations, which ultimately flows through to patients as higher premiums and out-of-pocket costs. Learn more about how hospital billing grades relate to ownership in our <a href="/guides/hospital-billing-grades-explained/">hospital billing grades guide</a>.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://jamanetwork.com/journals/jama/fullarticle/2810742" target="_blank" rel="noopener">Kannan S, et al. &ldquo;Private Equity Acquisition of Hospitals and Patient Outcomes.&rdquo; <em>JAMA</em>, 2023. Found PE acquisition associated with higher patient charges and adverse events.</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.01361" target="_blank" rel="noopener">Health Affairs (2023): PE hospitals had 30% higher prices than non-PE hospitals in comparable markets.</a></li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/38147093/" target="_blank" rel="noopener">JAMA &mdash; Hospital adverse events after private equity acquisition (2023)</a></li>
     <li><a href="https://www.bmj.com/content/382/bmj-2023-075814" target="_blank" rel="noopener">BMJ (2023): PE ownership associated with increased adverse events and higher patient charges &mdash; systematic review.</a></li>
     <li><a href="https://www.healthsystemtracker.org/brief/private-equity-and-hospitals/" target="_blank" rel="noopener">KFF/Peterson-KFF Health System Tracker: Tracking PE hospital acquisitions &mdash; 450+ since 2010.</a></li>
     <li><a href="https://pestakeholder.org/reports/private-equity-hospitals/" target="_blank" rel="noopener">Private Equity Stakeholder Project: PE Hospital Acquisition Tracker &mdash; staff cuts, service line closures, and financial outcomes.</a></li>

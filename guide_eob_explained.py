@@ -6,6 +6,7 @@ register("explanation-of-benefits-eob", {
     "title": "How to Read Your Explanation of Benefits (EOB) — Line by Line",
     "meta_description": "An EOB is not a bill — it's a record of how your insurance processed a claim. Learn what every column means and how to spot billing errors before you pay.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("explanation-of-benefits-eob", {
         },
     ],
     "body": f"""
-<p class="lead">Every time your insurance processes a medical claim, they send you an Explanation of Benefits (EOB). Most Americans throw it away assuming it&rsquo;s junk mail. That is a mistake. <strong>31% of patients who compare their EOB to their provider bill find a discrepancy</strong> &mdash; and the EOB is the document that proves what you actually owe. Here is how to read it, line by line.</p>
+<p class="lead">Every time your insurance processes a medical claim, they send you an Explanation of Benefits (EOB). Most Americans throw it away assuming it&rsquo;s junk mail. That is a mistake. Here is how to read it, line by line.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -246,6 +247,8 @@ register("explanation-of-benefits-eob", {
     <li><strong>Do not pay a bill that exceeds your EOB&rsquo;s patient responsibility</strong> until you have spoken with both the provider&rsquo;s billing department and your insurer to resolve the discrepancy.</li>
 </ol>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: EOB comparison prevents $1,400 overpayment</h3>
     <p><strong>Situation:</strong> Sarah had a colonoscopy in February. Her EOB showed: billed amount $3,200, allowed amount $1,100, contractual adjustment $2,100, insurance paid $880, patient responsibility $220 (20% coinsurance, deductible already met).</p>
@@ -301,11 +304,7 @@ register("explanation-of-benefits-eob", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Explanation of Benefits</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Reading Your Medicare Summary Notice</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Consumer Financial Protection Bureau: Medical Billing Errors Report (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Medical Association: CPT Code Guidelines</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Understanding Your Health Insurance EOB</a></li>
+    <li><a href="https://www.medicare.gov/basics/forms-publications-mailings/mailings/costs-and-coverage/medicare-summary-notice" target="_blank" rel="noopener">Medicare.gov &mdash; Medicare Summary Notice</a></li>
 </ul>
 """,
 })

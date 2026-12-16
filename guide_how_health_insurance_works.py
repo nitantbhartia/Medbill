@@ -6,6 +6,7 @@ register("how-health-insurance-works", {
     "title": "How Health Insurance Works: A Complete Guide to Premiums",
     "meta_description": "Understand how health insurance actually works: premiums, deductibles, copays, coinsurance, out-of-pocket maximums, how claims flow, and network types.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("how-health-insurance-works", {
         },
     ],
     "body": f"""
-<p class="lead">Health insurance is the single biggest factor in what you actually pay for medical care&mdash;yet most Americans don&rsquo;t fully understand how it works. A 2024 survey found that <strong>56% of insured adults</strong> could not correctly define basic terms like deductible and coinsurance. That confusion costs real money: people who don&rsquo;t understand their coverage overpay on bills, skip preventive care, and choose plans that don&rsquo;t match their needs. Here&rsquo;s how health insurance actually works, in plain language.</p>
+<p class="lead">Health insurance is the single biggest factor in what you actually pay for medical care&mdash;yet most Americans don&rsquo;t fully understand how it works. Here&rsquo;s how health insurance actually works, in plain language.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -105,6 +106,8 @@ register("how-health-insurance-works", {
 </div>
 
 <p><strong>What happened:</strong> The hospital charged $12,000, but the insurance-negotiated rate was only $8,400 (the &ldquo;allowed amount&rdquo;). The patient paid the remaining $1,000 deductible, then 20% coinsurance on the rest ($1,480). Total patient cost: <strong>$2,480</strong>. If this patient has more care this year, they only need to pay $3,020 more before hitting the $6,000 out-of-pocket max (they&rsquo;ve already paid $500 + $1,000 + $1,480 = $2,980). Use our <a href="/calculator">cost calculator</a> to look up the Medicare allowable rate for any procedure&mdash;it&rsquo;s a useful benchmark for what you should expect to pay.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Understanding your plan saves $4,200</h3>
@@ -214,11 +217,7 @@ register("how-health-insurance-works", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: How Health Insurance Works</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Employer Health Benefits Survey (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Marketplace Open Enrollment Period</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Health Insurance Literacy Survey (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">U.S. Department of Labor: Understanding Your Health Plan</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2026 Employer Health Benefits Survey</a></li>
 </ul>
 """,
 })

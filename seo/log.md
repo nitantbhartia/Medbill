@@ -69,3 +69,11 @@ Not fixed, needs a person (details in the audit report): unsourced statistics an
 - Owner asked for creative formats; same accuracy bar. Plus anatomy-of-an-er-bill (annotated sample ER statement), shipped separately. Formats: myth/fact, time-boxed checklist, copy-paste email templates, decision table, annotated sample statements, tracker template, letter template.
 - New: hospital-bill-myths, big-hospital-bill-first-48-hours, er-visit-billing-checklist, hospital-billing-email-templates, how-a-hospital-bill-is-made, caregiver-managing-parents-hospital-bills, questions-before-surgery-cost, hospital-or-insurer-who-to-call, emergency-medicaid-immigrants-hospital-bills, language-help-hospital-bill, ai-chatbot-read-hospital-bill, sent-out-lab-test-bill, contractual-adjustment-hospital-bill, eob-denial-codes-explained, crowdfunding-hospital-bill, mental-health-crisis-er-bill, track-hospital-bills-one-stay, letter-of-medical-necessity, wrong-info-hospital-bill-claim-denied.
 - Re-check in early 2027: public charge and P.L. 119-21 retro-coverage dates (emergency-medicaid guide), Section 1557 status (language-help), MHPAEA 2024 rule enforcement (mental-health-crisis), 1099-K threshold (crowdfunding), GoFundMe fee page.
+
+## 2026-12-15 (50 trending guides)
+- Owner asked for 50 timely guides, live, with a sitemap submission. Topics, queries, sources, re-check dates and existing pages to refresh: `seo/trending-guides-2026-12-15.md`.
+- Same accuracy bar: no case studies, no unsourced statistics, examples labelled.
+- Next: in late January, check Search Console impressions for these slugs and fold any that compete with older guides.
+- Same day: corrected outdated or unsourced facts in older guides (list and open items in the file above). Guides now carry `reviewed_on` when edited, and the guides sitemap uses it as lastmod.
+- Same day: removed unsupported "BillKarma data" statistics and invented per-hospital markup tables from about 215 guides, replaced or removed dead source links, and labelled case studies as illustrative in 93 more guides.
+- Same day: checked statistics credited to other organizations (appeal success, billing error rates, charity care, price transparency, and others) in about 155 guides; corrected with a link or removed, and removed false journal citations.

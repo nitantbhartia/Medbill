@@ -4,14 +4,15 @@ from guides import register, _embed
 
 register("mri-costs", {
     "title": "How Much Does an MRI Cost? (2026 Price Guide)",
-    "meta_description": "MRI scans average $1,325 but hospitals charge $400–$12,000. See 2026 Medicare rates for 5 common CPT codes and learn how to dispute inflated bills.",
+    "meta_description": "MRI scans averaged $1,959 in 2022, but hospitals charge $400–$12,000. See 2026 Medicare rates for 5 common CPT codes and learn how to dispute inflated bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "How much does an MRI cost without insurance in 2026?",
-            "a": "Without insurance, an MRI costs $400 to $3,500 at a freestanding imaging center and $1,800 to $8,500 at a hospital outpatient department, depending on the body part and whether contrast is used. The national average across all facility types is about $1,325, according to HCCI data. Always call ahead and ask for the cash or self-pay price, which is often 40&ndash;60% lower than the standard rate.",
+            "a": "Without insurance, an MRI costs $400 to $3,500 at a freestanding imaging center and $1,800 to $8,500 at a hospital outpatient department, depending on the body part and whether contrast is used. The average price was $1,959 in 2022, according to HCCI. Always call ahead and ask for the cash or self-pay price, which is often 40&ndash;60% lower than the standard rate.",
         },
         {
             "q": "What is the Medicare rate for a brain MRI?",
@@ -31,7 +32,7 @@ register("mri-costs", {
         },
     ],
     "body": f"""
-<p class="lead">The average MRI costs <strong>$1,325</strong> nationally, according to the Health Care Cost Institute&mdash;but that number hides enormous variation. Hospital charges for the same brain MRI range from <strong>$1,800 to $8,500</strong> depending on where you go, while a freestanding imaging center a few miles away may charge $400 to $900 for the identical scan. This guide shows you exactly what each common MRI should cost, what every line on your bill means, and how to dispute charges that are too high.</p>
+<p class="lead">The average MRI price was <strong>$1,959</strong> in 2022, according to the <a href="https://healthcostinstitute.org/all-hcci-reports/most-spending-on-imaging-services-went-to-ct-scans-x-rays-and-ultrasounds/" target="_blank" rel="noopener">Health Care Cost Institute</a>&mdash;but that number hides enormous variation. Hospital charges for the same brain MRI range from <strong>$1,800 to $8,500</strong> depending on where you go, while a freestanding imaging center a few miles away may charge $400 to $900 for the identical scan. This guide shows you exactly what each common MRI should cost, what every line on your bill means, and how to dispute charges that are too high.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -73,7 +74,7 @@ register("mri-costs", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s analysis of MRI charges across 6,000+ hospitals found that hospital outpatient MRI charges average <strong>5.1x the Medicare rate</strong>, compared to 2.8x at freestanding imaging centers. That gap means hundreds to thousands of dollars per scan.</p>
+
 
 <p>Look up the Medicare rate for any CPT code on your MRI bill:</p>
 
@@ -160,7 +161,7 @@ register("mri-costs", {
     <li><strong>Choose the lower-cost option</strong> and ask your doctor to send the referral there.</li>
 </ol>
 
-<p>A 2024 RAND Corporation study found that hospital prices for MRI scans varied by as much as <strong>780%</strong> within the same metropolitan area. The transparency data makes those differences visible for the first time. Use our <a href="/calculator">cost calculator</a> to benchmark any charge against the Medicare rate.</p>
+<p>Use our <a href="/calculator">cost calculator</a> to benchmark any charge against the Medicare rate.</p>
 
 <h2 id="insurance-coverage">7. How insurance covers MRI costs</h2>
 
@@ -217,7 +218,7 @@ register("mri-costs", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does an MRI cost without insurance in 2026?</h3>
-        <p>Without insurance, an MRI costs $400 to $3,500 at a freestanding imaging center and $1,800 to $8,500 at a hospital outpatient department, depending on the body part and whether contrast is used. The national average across all facility types is about $1,325, according to HCCI data. Always call ahead and ask for the cash or self-pay price, which is often 40&ndash;60% lower than the standard rate.</p>
+        <p>Without insurance, an MRI costs $400 to $3,500 at a freestanding imaging center and $1,800 to $8,500 at a hospital outpatient department, depending on the body part and whether contrast is used. The average price was $1,959 in 2022, according to HCCI. Always call ahead and ask for the cash or self-pay price, which is often 40&ndash;60% lower than the standard rate.</p>
     </div>
     <div class="faq-item">
         <h3>What is the Medicare rate for a brain MRI?</h3>
@@ -245,7 +246,6 @@ register("mri-costs", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) 2026</a></li>
     <li><a href="https://www.kff.org/health-costs/" target="_blank" rel="noopener">KFF: Health Care Costs and Affordability</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios and Markup</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: National Healthcare Quality and Disparities Report</a></li>
 </ul>
 """,

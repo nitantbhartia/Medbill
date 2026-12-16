@@ -12,9 +12,9 @@ import mobile_accounts
 import mobile_auth
 import mobile_purchases
 from api import _check_rate_limit
-from compliance import log_audit
+from compliance import delete_bill_data, log_audit
 from dispute_workflow import build_dispute_letter
-from mobile_routes import delete_bill_everywhere, ok
+from mobile_routes import ok
 
 router = APIRouter(prefix="/api/m")
 
@@ -44,7 +44,7 @@ async def delete_account(device_id: str = Depends(mobile_auth.device_from_reques
     account = mobile_accounts.account_for_device(device_id)
     if not account:
         raise HTTPException(403, "Sign in with Apple first")
-    mobile_accounts.delete_account(account, delete_bill_everywhere)
+    mobile_accounts.delete_account(account, delete_bill_data)
     log_audit(action="mobile_delete_account", resource_type="account", resource_id=str(account["id"]))
     return ok({"deleted": True})
 

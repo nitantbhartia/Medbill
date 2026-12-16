@@ -6,6 +6,7 @@ register("blood-work-cost", {
     "title": "Blood Work Cost Without Insurance in 2026 (Every Major Test)",
     "meta_description": "CMP costs $10–$120, CBC $8–$100, full annual panel $100–$500. Hospital labs charge 3–5x more than Quest or LabCorp. See every CPT code and how to avoid facility fee overcharges.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("blood-work-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Blood work is one of the most common medical services&mdash;and one of the most widely mispriced. A comprehensive metabolic panel that costs <strong>$10 to $25</strong> at a direct-to-consumer lab can cost <strong>$80 to $250</strong> at a hospital outpatient lab for the exact same test. The difference is not test quality&mdash;it is the hospital&rsquo;s facility fee. BillKarma&rsquo;s data shows laboratory billing errors affect <strong>24% of claims</strong>, most from facility fee overcharges that patients never see coming. This guide gives you the price for every major blood test, explains where to get the cheapest draws, and shows you how to read and dispute your lab bill.</p>
+<p class="lead">Blood work is one of the most common medical services&mdash;and one of the most widely mispriced. A comprehensive metabolic panel that costs <strong>$10 to $25</strong> at a direct-to-consumer lab can cost <strong>$80 to $250</strong> at a hospital outpatient lab for the exact same test. The difference is not test quality&mdash;it is the hospital&rsquo;s facility fee. This guide gives you the price for every major blood test, explains where to get the cheapest draws, and shows you how to read and dispute your lab bill.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> CMP costs <strong>$10&ndash;$25</strong> at a direct-to-consumer lab or <strong>$60&ndash;$120</strong> at a hospital. CBC is <strong>$8&ndash;$20</strong> vs. <strong>$50&ndash;$100</strong>. A full annual panel runs <strong>$50&ndash;$150</strong> via GoodRx/discount labs or <strong>$250&ndash;$500</strong> at a hospital. Always choose an independent lab over a hospital outpatient lab for routine blood work.
@@ -171,13 +172,13 @@ register("blood-work-cost", {
 
 <ul>
     <li><strong>Commercial insurance:</strong> Labs are billed to your medical benefit. Each test has a CPT code and an allowed amount. If your deductible is not met, you pay the allowed amount. After deductible, you pay coinsurance (typically 20 to 30%). Most plans have $0 cost-sharing for in-network labs after deductible, but confirm with your specific plan.</li>
-    <li><strong>Medicare Part B:</strong> Covers 80% of the Medicare-approved amount for clinical laboratory services; you pay 20% coinsurance after the Part B deductible ($257 in 2026). However, clinical diagnostic lab tests ordered by your doctor are covered at 100% with $0 coinsurance under the Clinical Laboratory Fee Schedule&mdash;no deductible, no coinsurance. This applies to independent labs; hospital outpatient labs may be subject to the OPPS copayment instead.</li>
+    <li><strong>Medicare Part B:</strong> Covers 80% of the Medicare-approved amount for clinical laboratory services; you pay 20% coinsurance after the Part B deductible ($283 in 2026, $292 in 2027). However, clinical diagnostic lab tests ordered by your doctor are covered at 100% with $0 coinsurance under the Clinical Laboratory Fee Schedule&mdash;no deductible, no coinsurance. This applies to independent labs; hospital outpatient labs may be subject to the OPPS copayment instead.</li>
     <li><strong>Medicare Advantage:</strong> Plans vary widely. Some have $0 lab copays; others have tiered copays depending on whether labs are drawn at preferred vs. non-preferred facilities. Check your plan&rsquo;s Summary of Benefits.</li>
 </ul>
 
 <h2 id="billing-errors">7. Common lab billing errors</h2>
 
-<p>BillKarma&rsquo;s analysis found billing errors in <strong>24% of laboratory claims</strong>. The most common:</p>
+<p>Errors to look for:</p>
 
 <ol>
     <li><strong>Hospital facility fee on routine outpatient lab draw.</strong> The most frequent and most costly error. Patients are charged a hospital facility fee for a blood draw they could have gotten at a freestanding lab for a fraction of the price. While this is technically correct billing (not an error), it is a cost trap patients can avoid with advance planning. If you already received the facility fee bill, call the hospital and ask if they will rebill at the outpatient lab rate or provide a charity care discount.</li>

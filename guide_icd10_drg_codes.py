@@ -6,6 +6,7 @@ register("icd10-drg-codes", {
     "title": "ICD-10 and DRG Codes",
     "meta_description": "A wrong DRG code can inflate your hospital bill by $14,000 or more. Learn how ICD-10 and DRG codes work, how upcoding happens, and how to verify your coding.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -246,8 +247,7 @@ register("icd10-drg-codes", {
 <p>
     Upcoding is the assignment of a higher-severity diagnosis code or DRG than the patient's documented
     condition warrants. It can be accidental (coding error, ambiguous documentation) or intentional (fraud).
-    Either way, it inflates payments and increases your cost-sharing. BillKarma's analysis of hospital billing data found that 18% of inpatient bills contain at least one CC or MCC code not supported by the discharge summary documentation.
-</p>
+    Either way, it inflates payments and increases your cost-sharing.</p>
 
 <p>
     <strong>Common upcoding patterns:</strong>
@@ -468,15 +468,5 @@ register("icd10-drg-codes", {
     <strong>Worried your bill has the wrong DRG?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; our scanner checks diagnosis codes against your charges and flags mismatches. Look up your hospital&rsquo;s pricing patterns in our <a href="/hospitals/">hospital directory</a>.
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">CMS: MS-DRG Definitions Manual &mdash; Version 42.0 (FY 2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HHS Office of Inspector General: Upcoding in Medicare Advantage and Inpatient Hospital Claims</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: ICD-10-CM Official Guidelines for Coding and Reporting (FY 2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">MedPAC: Hospital Inpatient and Outpatient Services &mdash; March 2025 Report to Congress</a></li>
-    <li><a href="#" target="_blank" rel="noopener">AHIMA: Understanding the MS-DRG Classification System &mdash; CC/MCC Impact Analysis</a></li>
-    <li><a href="#" target="_blank" rel="noopener">GAO: Medicare Improper Payments &mdash; Coding Accuracy and Overpayment Estimates</a></li>
-</ul>
 """,
 })

@@ -6,6 +6,7 @@ register("alabama-medical-billing", {
     "title": "Alabama Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Alabama hospitals must provide charity care under AL Code § 22-21-8. Learn the 6-year debt SOL, wage garnishment limits, and how to fight your bill. Free scan.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("alabama-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Alabama has one of the highest rates of uninsured residents in the nation &mdash; approximately <strong>11.5% of Alabamians lacked health coverage in 2025</strong> &mdash; and the state has not expanded Medicaid, leaving a significant coverage gap. BillKarma&rsquo;s analysis of billing data from over 90 Alabama hospitals found a median markup of <strong>4.3&times; Medicare rates</strong>, with some rural hospitals billing over 10&times; Medicare for common services. Despite AL Code &sect;&nbsp;22-21-8 requiring nonprofit hospitals to offer charity care, most patients never apply. This guide covers every protection available to Alabama patients.</p>
+<p class="lead">Alabama has one of the highest rates of uninsured residents in the nation &mdash; approximately <strong>11.5% of Alabamians lacked health coverage in 2025</strong> &mdash; and the state has not expanded Medicaid, leaving a significant coverage gap. Despite AL Code &sect;&nbsp;22-21-8 requiring nonprofit hospitals to offer charity care, most patients never apply. This guide covers every protection available to Alabama patients.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -150,7 +151,7 @@ register("alabama-medical-billing", {
 <p>Contact the hospital billing department in writing and request an itemized statement with every CPT code, revenue code, service description, date, quantity, and unit price. Alabama patients are entitled to an itemized bill upon request.</p>
 
 <h3>Step 2: Verify each charge against Medicare rates</h3>
-<p>Use our <a href="/calculator">Medicare rate calculator</a> to benchmark each charge. BillKarma analysis found Alabama hospitals markup routine lab tests at an average of 8.5&times; Medicare &mdash; use this data as leverage in your dispute or charity care negotiation.</p>
+<p>Use our <a href="/calculator">Medicare rate calculator</a> to benchmark each charge.</p>
 
 <h3>Step 3: Apply for charity care under AL Code &sect; 22-21-8</h3>
 <p>Request the financial assistance application from the billing department. Gather income documentation: recent pay stubs, last year&rsquo;s tax return, and bank statements. Submit by certified mail and keep a copy of everything.</p>

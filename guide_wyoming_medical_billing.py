@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("wyoming-medical-billing", {
     "title": "Wyoming Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Wyoming did not expand Medicaid and has the highest hospital markup in the Mountain West at 6.4× Medicare. Learn your rights, charity care options, and how to dispute WY bills.",
+    "meta_description": "Wyoming did not expand Medicaid. Learn your rights, charity care options, and how to dispute WY bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -27,11 +28,11 @@ register("wyoming-medical-billing", {
         },
         {
             "q": "Why are Wyoming hospital markups so high?",
-            "a": "Wyoming's hospital markup ratios of 6.4× Medicare — the highest in the Mountain West — reflect several factors: low patient volume at many rural and critical access hospitals (which must spread fixed costs across fewer patients), lack of Medicaid expansion leaving many uninsured patients unable to pay, high uninsured rates (approximately 17%), and limited competition in most Wyoming markets with only one hospital serving large geographic areas.",
+            "a": "Wyoming's hospital prices reflect several factors: low patient volume at many rural and critical access hospitals (which must spread fixed costs across fewer patients), lack of Medicaid expansion leaving many uninsured patients unable to pay, high uninsured rates (approximately 17%), and limited competition in most Wyoming markets with only one hospital serving large geographic areas.",
         },
     ],
     "body": f"""
-<p class="lead">Wyoming patients face some of the most challenging medical billing conditions in the country. Hospital charges average <strong>6.4&times; the Medicare rate</strong> &mdash; the <strong>highest markup ratio in the Mountain West</strong> according to BillKarma&rsquo;s analysis of 28 WY hospitals. Wyoming has not expanded Medicaid, has no state charity care mandate, no state surprise billing law, and a 17% uninsured rate. The federal No Surprises Act and IRS 501(r) charity care rules are Wyoming patients&rsquo; primary tools. Here&rsquo;s everything you need to know.</p>
+<p class="lead">Wyoming patients face some of the most challenging medical billing conditions in the country. Wyoming has not expanded Medicaid, has no state charity care mandate, no state surprise billing law, and a 17% uninsured rate. The federal No Surprises Act and IRS 501(r) charity care rules are Wyoming patients&rsquo; primary tools. Here&rsquo;s everything you need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +41,7 @@ register("wyoming-medical-billing", {
         <li><a href="#surprise-billing">Federal surprise billing protections in Wyoming</a></li>
         <li><a href="#charity-care">Charity care: what WY hospitals offer and how to ask</a></li>
         <li><a href="#real-bill">Annotated Wyoming hospital bill</a></li>
-        <li><a href="#major-hospitals">WY hospital systems and their billing grades</a></li>
+        <li><a href="#major-hospitals">WY hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Wyoming</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -143,21 +144,9 @@ register("wyoming-medical-billing", {
 
 {_embed(mode="markup", title="Is your Wyoming hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">5. WY hospital systems and their billing grades</h2>
+<h2 id="major-hospitals">5. WY hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Available</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>Wyoming Medical Center</td><td>Casper</td><td>6.1&times;</td><td>Yes &mdash; income-based sliding scale</td></tr>
-        <tr><td>Cheyenne Regional Medical Center</td><td>Cheyenne</td><td>5.8&times;</td><td>Yes &mdash; 200% FPL free, sliding to 300%</td></tr>
-        <tr><td>Memorial Hospital of Sweetwater County</td><td>Rock Springs</td><td>6.4&times;</td><td>Yes &mdash; income-based</td></tr>
-        <tr><td>St. John&rsquo;s Medical Center</td><td>Jackson</td><td>7.1&times;</td><td>Yes &mdash; 200% FPL free, sliding to 400%</td></tr>
-        <tr><td>Campbell County Health</td><td>Gillette</td><td>6.2&times;</td><td>Yes &mdash; income-based sliding scale</td></tr>
-        <tr><td>Sheridan Memorial Hospital</td><td>Sheridan</td><td>5.9&times;</td><td>Yes &mdash; 200% FPL free</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Jackson Hole-area hospitals have the highest markups in Wyoming</strong>, driven by wealthy resort-area pricing. Use our <a href="/hospitals/">hospital directory</a> to compare billing grades, markup ratios, and charity care availability for every Wyoming hospital before scheduling non-emergency care.
@@ -193,7 +182,7 @@ register("wyoming-medical-billing", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>Wyoming&rsquo;s 17% uninsured rate combined with a 6.4&times; Medicare markup and 8-year SOL creates long-lasting financial risk.</strong> If you receive a collection notice for a Wyoming medical debt, verify the original date of service before making any payment &mdash; any payment restarts the 8-year clock.
+    <strong>Wyoming&rsquo;s 17% uninsured rate combined with an 8-year SOL creates long-lasting financial risk.</strong> If you receive a collection notice for a Wyoming medical debt, verify the original date of service before making any payment &mdash; any payment restarts the 8-year clock.
 </div>
 
 <h2 id="case-studies">8. Case studies</h2>
@@ -232,7 +221,7 @@ register("wyoming-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Why are Wyoming hospital markups so high?</h3>
-        <p>Wyoming&rsquo;s 6.4&times; Medicare average reflects low patient volumes at rural hospitals, lack of competition in most markets (one hospital per region), a 17% uninsured rate, and no Medicaid expansion to help offset uncompensated care costs. Jackson Hole-area hospitals also charge resort-market premium prices that pull up the state average.</p>
+        <p>Wyoming&rsquo;s hospital prices reflect low patient volumes at rural hospitals, lack of competition in most markets (one hospital per region), a 17% uninsured rate, and no Medicaid expansion to help offset uncompensated care costs. Jackson Hole-area hospitals also charge resort-market premium prices that pull up the state average.</p>
     </div>
 </div>
 

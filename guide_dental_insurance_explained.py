@@ -6,6 +6,7 @@ register("dental-insurance-explained", {
     "title": "Dental Insurance: Coverage, Limits & Hidden Gaps (2026)",
     "meta_description": "Dental plans cap benefits at $1,500 yet a crown costs $2,000. Learn how waiting periods, downgrades, and frequency limits slash your real coverage.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("dental-insurance-explained", {
         },
     ],
     "body": f"""
-<p class="lead">The average dental insurance plan pays a maximum of <strong>$1,500 per year</strong>&mdash;less than the cost of a single crown. BillKarma found that <strong>31% of dental insurance claims are partially denied due to frequency limitations or downgrades</strong>. This guide breaks down exactly what dental insurance covers, where it falls short, and how to extract maximum value from every dollar of your premium.</p>
+<p class="lead">The average dental insurance plan pays a maximum of <strong>$1,500 per year</strong>&mdash;less than the cost of a single crown. This guide breaks down exactly what dental insurance covers, where it falls short, and how to extract maximum value from every dollar of your premium.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -151,7 +152,7 @@ register("dental-insurance-explained", {
 
 <h2 id="insurer-tactics">5. Insurer tactics: downgrades and frequency limits</h2>
 
-<p>Two insurer practices quietly reduce your effective benefit: downgrades (alternate benefit substitutions) and frequency limits. BillKarma analysis found these account for the majority of partially denied dental claims.</p>
+<p>Two insurer practices quietly reduce your effective benefit: downgrades (alternate benefit substitutions) and frequency limits.</p>
 
 <p><strong>Downgrades (Alternate Benefit Substitution):</strong> When your dentist uses a tooth-colored resin composite filling on a back tooth, your insurer may pay only the amalgam rate. Amalgam reimbursement is typically $90&ndash;$130; composite reimbursement is $130&ndash;$200. The $40&ndash;$80 difference per tooth comes from your pocket. On a plan that uses downgrades, ask your dentist for a predetermination letter before treatment so you know exactly what you&rsquo;ll owe.</p>
 

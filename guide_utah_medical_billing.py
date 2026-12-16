@@ -6,6 +6,7 @@ register("utah-medical-billing", {
     "title": "Utah Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Utah hospitals must provide charity care under UT Code § 26B-2-224. Learn HB 228 debt rules, 6-year SOL, and how to cut your bill. Free analysis.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("utah-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Utah has some of the nation&rsquo;s most dynamic hospital market growth &mdash; the state added more than 15 new hospital facilities in the past decade &mdash; and BillKarma&rsquo;s analysis of billing data from 50+ Utah hospitals found a median markup of <strong>3.7&times; Medicare rates</strong>, with major health systems in Salt Lake City averaging closer to 4.5&times;. Utah Code &sect;&nbsp;26B-2-224 requires all licensed hospitals to maintain charity care programs, and HB 228 added new patient protections in 2022. Combined with a 6-year statute of limitations on medical debt, Utah patients have meaningful tools to fight unfair bills. This guide explains all of them.</p>
+<p class="lead">Utah has some of the nation&rsquo;s most dynamic hospital market growth &mdash; the state added more than 15 new hospital facilities in the past decade. Utah Code &sect;&nbsp;26B-2-224 requires all licensed hospitals to maintain charity care programs, and HB 228 added new patient protections in 2022. Combined with a 6-year statute of limitations on medical debt, Utah patients have meaningful tools to fight unfair bills. This guide explains all of them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -184,7 +185,7 @@ register("utah-medical-billing", {
 <div class="bill-example">
     <div class="bill-header">Itemized Statement &mdash; Wasatch Valley Medical Center &mdash; Outpatient Surgery Center &mdash; Date of Service: 02/14/2026</div>
     <div class="line-item error">
-        <span>27130 &mdash; Total Hip Arthroplasty &nbsp; &#10060; <em>Medicare pays approximately $9,000 for this code in an outpatient setting. At $58,000 billed, this is 6.4&times; Medicare &mdash; well above Utah&rsquo;s median 3.7&times;. Any patient earning under 250% FPL should apply for charity care before paying a dollar.</em></span>
+        <span>27130 &mdash; Total Hip Arthroplasty &nbsp; &#10060; <em>Medicare pays approximately $9,000 for this code in an outpatient setting. At $58,000 billed, this is 6.4&times; Medicare. Any patient earning under 250% FPL should apply for charity care before paying a dollar.</em></span>
         <span>$58,000.00</span>
     </div>
     <div class="line-item flagged">

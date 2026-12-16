@@ -6,6 +6,7 @@ register("skilled-nursing-facility-billing", {
     "title": "Skilled Nursing Facility Billing: Costs",
     "meta_description": "Medicare covers up to 100 days in a skilled nursing facility, but coinsurance starts at day 21. Learn SNF costs, coverage rules, and how to appeal denials.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -150,7 +151,7 @@ register("skilled-nursing-facility-billing", {
 
 <h2 id="common-denials">4. Common reasons for SNF coverage denials</h2>
 
-<p>Medicare denies SNF coverage more often than many patients expect. According to the HHS Office of Inspector General, Medicare Advantage plans denied approximately 13% of prior authorization requests for SNF admissions in recent years — and many of those denials were later overturned on appeal. The most common denial reasons are:</p>
+<p>Medicare denies SNF coverage more often than many patients expect. Of the prior authorization requests that Medicare Advantage plans denied, 13% met Medicare coverage rules, according to a <a href="https://oig.hhs.gov/reports/all/2022/some-medicare-advantage-organization-denials-of-prior-authorization-requests-raise-concerns-about-beneficiary-access-to-medically-necessary-care/" target="_blank" rel="noopener">2022 HHS Inspector General report</a>. The most common denial reasons are:</p>
 
 <ul>
     <li><strong>No qualifying three-day inpatient stay.</strong> The patient was on observation status, or the inpatient stay was fewer than three full days. This is the most frequent and most frustrating denial because it is often discovered only after the SNF admission.</li>
@@ -170,7 +171,7 @@ register("skilled-nursing-facility-billing", {
 <ol>
     <li><strong>Level 1 — Redetermination.</strong> File with your Medicare Administrative Contractor (MAC) within 120 days of the denial notice. Include a detailed letter from the treating physician explaining exactly what skilled services are needed and why they can only be provided in a SNF. Success rate at this level: approximately 30&ndash;40%.</li>
     <li><strong>Level 2 — Reconsideration.</strong> If the redetermination is denied, request a reconsideration by a Qualified Independent Contractor (QIC) within 180 days. The QIC is an independent organization, not the same entity that made the initial decision. Provide any additional medical records or physician statements.</li>
-    <li><strong>Level 3 — Administrative Law Judge (ALJ) hearing.</strong> If the amount in dispute exceeds $180 (2026 threshold), you can request a hearing before an ALJ within 60 days. This is where many patients win — ALJs overturn SNF denials at rates estimated above 50% in some analyses because they review the full medical record in context.</li>
+    <li><strong>Level 3 — Administrative Law Judge (ALJ) hearing.</strong> If the amount in dispute exceeds $180 (2026 threshold), you can request a hearing before an ALJ within 60 days.</li>
     <li><strong>Level 4 — Medicare Appeals Council.</strong> If the ALJ rules against you, request review by the Medicare Appeals Council within 60 days.</li>
     <li><strong>Level 5 — Federal court.</strong> For amounts exceeding $1,840 (2026), you can file in federal district court within 60 days of the Council decision.</li>
 </ol>
@@ -244,12 +245,8 @@ register("skilled-nursing-facility-billing", {
 <h2 id="sources">9. Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare Skilled Nursing Facility Coverage &mdash; Benefit Period Rules and Coinsurance Rates (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HHS Office of Inspector General: Medicare Advantage Prior Authorization Denials for Skilled Nursing Facility Care</a></li>
-    <li><a href="#" target="_blank" rel="noopener">MedPAC: March 2025 Report to Congress &mdash; Skilled Nursing Facility Services, Chapter 8</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: Medicaid&rsquo;s Role in Nursing Home Care &mdash; Coverage, Spending, and Eligibility</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Jimmo v. Sebelius Settlement: CMS Clarification on Skilled Care Coverage Standards</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Genworth Financial: Cost of Care Survey &mdash; 2025 Median Nursing Home Costs by State</a></li>
+    <li><a href="https://www.medicare.gov/coverage/skilled-nursing-facility-care" target="_blank" rel="noopener">Medicare.gov &mdash; Skilled nursing facility care</a></li>
+    <li><a href="https://www.cms.gov/medicare/settlements/jimmo" target="_blank" rel="noopener">CMS &mdash; Jimmo settlement</a></li>
 </ul>
 """,
 })

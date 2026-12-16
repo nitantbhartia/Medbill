@@ -6,6 +6,7 @@ register("medicaid-income-limits-2026", {
     "title": "2026 Medicaid Income Limits by State: Do You Qualify?",
     "meta_description": "Find out if you qualify for Medicaid in 2026. See income limits by household size, ACA expansion vs. non-expansion states, CHIP thresholds, and how to apply.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -102,7 +103,7 @@ register("medicaid-income-limits-2026", {
     <li><strong>Non-disabled, childless adults</strong> &mdash; generally ineligible regardless of income in non-expansion states</li>
 </ul>
 
-<p>The result is the <strong>&ldquo;coverage gap&rdquo;</strong>: adults in non-expansion states who earn too much for traditional Medicaid but too little to qualify for marketplace subsidies (which start at 100% FPL) fall into a gap with no affordable coverage options. An estimated 2.8 million people were in this gap as of 2025.</p>
+<p>The result is the <strong>&ldquo;coverage gap&rdquo;</strong>: adults in non-expansion states who earn too much for traditional Medicaid but too little to qualify for marketplace subsidies (which start at 100% FPL) fall into a gap with no affordable coverage options.</p>
 
 <h2 id="magi-vs-asset">4. MAGI vs. asset-based Medicaid</h2>
 
@@ -215,11 +216,7 @@ register("medicaid-income-limits-2026", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicaid Eligibility (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Status of State Medicaid Expansion Decisions (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility, Enrollment, and Cost Sharing Policies (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Medicaid.gov: Medicaid Estate Recovery Program</a></li>
+    <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS &mdash; Poverty Guidelines</a></li>
 </ul>
 """,
 })

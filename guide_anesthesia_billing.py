@@ -6,6 +6,7 @@ register("anesthesia-billing", {
     "title": "Anesthesia Billing: Why It\u2019s So Confusing & How to Avoid Surprises",
     "meta_description": "Anesthesia is billed using base units and time units — unlike any other medical service. Learn how the formula works, what the No Surprises Act covers, and how to audit your anesthesia bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -35,7 +36,7 @@ register("anesthesia-billing", {
         },
     ],
     "body": f"""
-<p class="lead">A 2020 study in <em>Health Affairs</em> found that <strong>1 in 5</strong> patients undergoing scheduled surgery at an in-network hospital received an out-of-network bill from their anesthesiologist. The average surprise anesthesia bill was <strong>$1,219</strong>. Since 2022, the No Surprises Act has made most of these bills illegal &mdash; but patients still receive them, and many pay without knowing they have protections. Here&rsquo;s how anesthesia billing works, what to look for on your bill, and how to fight back.</p>
+<p class="lead">A 2020 <a href="https://pubmed.ncbi.nlm.nih.gov/32044941/" target="_blank" rel="noopener">study in JAMA</a> of planned surgeries with an in-network surgeon and facility found that about 1 in 5 led to an out-of-network bill. Anesthesiologists were involved in 37% of those cases. When they were, the average potential bill was $1,219. Since 2022, the No Surprises Act has made most of these bills illegal &mdash; but patients still receive them, and many pay without knowing they have protections. Here&rsquo;s how anesthesia billing works, what to look for on your bill, and how to fight back.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -273,7 +274,6 @@ register("anesthesia-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01453" target="_blank" rel="noopener">Health Affairs: Surprise Out-of-Network Anesthesia Bills (2020)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act — Patient Protections and Resources</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/anesthesiologist" target="_blank" rel="noopener">CMS: Anesthesiologist Center — Fee Schedule and Payment Rates (2026)</a></li>
     <li><a href="https://www.asahq.org/standards-and-practice-parameters/relative-value-guide" target="_blank" rel="noopener">American Society of Anesthesiologists: Relative Value Guide (2025)</a></li>

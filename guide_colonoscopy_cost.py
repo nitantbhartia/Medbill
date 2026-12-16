@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("colonoscopy-cost", {
     "title": "Colonoscopy Cost in 2026: Free Under ACA, When It&rsquo;s Not",
-    "meta_description": "Preventive colonoscopies are free under the ACA&mdash;until a polyp is removed. Learn the polyp trap, CPT codes, and how to fight unexpected bills. 34% of patients get surprised.",
+    "meta_description": "Preventive colonoscopies are free under the ACA&mdash;until a polyp is removed. Learn the polyp trap, CPT codes, and how to fight unexpected bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("colonoscopy-cost", {
         },
     ],
     "body": f"""
-<p class="lead">A colonoscopy is supposed to be free. The Affordable Care Act mandates that preventive colonoscopies be covered 100%&mdash;no copay, no deductible&mdash;for average-risk adults 45 and older. But BillKarma&rsquo;s claims data shows that <strong>34% of colonoscopy patients receive an unexpected bill</strong>, most often because a polyp was removed and the procedure was reclassified as diagnostic. This guide explains exactly when a colonoscopy is free, when it isn&rsquo;t, what every charge means, and how to fight a bill you shouldn&rsquo;t have received.</p>
+<p class="lead">A colonoscopy is supposed to be free. The Affordable Care Act mandates that preventive colonoscopies be covered 100%&mdash;no copay, no deductible&mdash;for average-risk adults 45 and older. This guide explains exactly when a colonoscopy is free, when it isn&rsquo;t, what every charge means, and how to fight a bill you shouldn&rsquo;t have received.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
     <strong>Direct answer:</strong> A preventive colonoscopy is <strong>free (no cost-sharing)</strong> under the ACA if you are average-risk, use an in-network provider, and nothing is found or removed. If a polyp is removed, most commercial plans reclassify it as diagnostic and apply your deductible&mdash;average unexpected patient cost: <strong>$1,000&ndash;$2,500</strong>. Medicare patients are exempt from this reclassification since a 2022 law change. Without insurance, the full procedure costs <strong>$2,000&ndash;$4,500</strong>.
@@ -197,7 +198,7 @@ register("colonoscopy-cost", {
     </div>
     <div class="faq-item">
         <h3>What is the polyp trap?</h3>
-        <p>The polyp trap is the reclassification of a free preventive colonoscopy into a cost-sharing diagnostic procedure when a polyp is removed. It affects 34% of colonoscopy patients according to BillKarma data. Call your insurer before the procedure to ask how they handle polypectomies and get the answer documented.</p>
+        <p>The polyp trap is the reclassification of a free preventive colonoscopy into a cost-sharing diagnostic procedure when a polyp is removed. Call your insurer before the procedure to ask how they handle polypectomies and get the answer documented.</p>
     </div>
     <div class="faq-item">
         <h3>How do I fight a bill after the polyp trap?</h3>
@@ -228,7 +229,6 @@ register("colonoscopy-cost", {
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening" target="_blank" rel="noopener">USPSTF: Colorectal Cancer Screening Recommendation (Grade A)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Patient Protections</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">KFF: Surprise Medical Bills and the No Surprises Act</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.00612" target="_blank" rel="noopener">Health Affairs: ACA Preventive Services and Cost-Sharing Reclassification</a></li>
 </ul>
 """,
 })

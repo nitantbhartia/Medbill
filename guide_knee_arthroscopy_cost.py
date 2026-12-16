@@ -6,6 +6,7 @@ register("knee-arthroscopy-cost", {
     "title": "Knee Arthroscopy Cost in 2026: What to Expect",
     "meta_description": "Knee arthroscopy costs $5,000–$25,000+. At a surgery center it's 40–60% less. See costs by procedure type, Medicare coverage, CPT codes, and how to spot billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,14 +28,14 @@ register("knee-arthroscopy-cost", {
         },
         {
             "q": "What are the most common knee arthroscopy billing errors?",
-            "a": "Orthopedic billing has a 36% error rate—one of the highest in medicine. Common knee arthroscopy errors include: billing CPT 29881 (meniscectomy) when a less extensive 29870 (diagnostic only) was performed; unbundling separate charges for the arthroscope, irrigation, and closure that should be bundled into the procedure code; duplicate facility and professional fees; and upcoding a partial meniscectomy (29881) to a meniscus repair (29882/29883), which pays more.",
+            "a": "Common knee arthroscopy errors include: billing CPT 29881 (meniscectomy) when a less extensive 29870 (diagnostic only) was performed; unbundling separate charges for the arthroscope, irrigation, and closure that should be bundled into the procedure code; duplicate facility and professional fees; and upcoding a partial meniscectomy (29881) to a meniscus repair (29882/29883), which pays more.",
         },
     ],
     "body": f"""
-<p class="lead">Knee arthroscopy costs <strong>$5,000&ndash;$25,000+</strong> without insurance. At an ambulatory surgery center, the same procedure costs <strong>40&ndash;60% less</strong> than at a hospital. With insurance, most patients pay <strong>$1,500&ndash;$6,000</strong> out of pocket. Orthopedic billing has a 36% error rate&mdash;the highest of any specialty. Here&rsquo;s the full breakdown.</p>
+<p class="lead">Knee arthroscopy costs <strong>$5,000&ndash;$25,000+</strong> without insurance. At an ambulatory surgery center, the same procedure costs <strong>40&ndash;60% less</strong> than at a hospital. With insurance, most patients pay <strong>$1,500&ndash;$6,000</strong> out of pocket. Here&rsquo;s the full breakdown.</p>
 
 <div class="answer-box">
-    <strong>Quick answer:</strong> Knee arthroscopy costs $5,000&ndash;$25,000+ without insurance depending on what&rsquo;s done. Surgery centers charge 40&ndash;60% less than hospitals for identical procedures. Medicare covers it when medically necessary, but not for osteoarthritis alone. Request an itemized bill with CPT codes&mdash;36% of orthopedic bills contain errors.
+    <strong>Quick answer:</strong> Knee arthroscopy costs $5,000&ndash;$25,000+ without insurance depending on what&rsquo;s done. Surgery centers charge 40&ndash;60% less than hospitals for identical procedures. Medicare covers it when medically necessary, but not for osteoarthritis alone. Request an itemized bill with CPT codes and check it.
 </div>
 
 <nav class="toc">
@@ -87,12 +88,14 @@ register("knee-arthroscopy-cost", {
     <tbody>
         <tr><td>Employer PPO (meniscectomy, deductible not met)</td><td>$12,000&ndash;$18,000</td><td>Deductible ($1,500&ndash;$3,000) + 20% until OOP max</td></tr>
         <tr><td>Employer PPO (deductible met)</td><td>$12,000&ndash;$18,000</td><td>20% coinsurance (~$1,200&ndash;$1,800) up to OOP max</td></tr>
-        <tr><td>Medicare (outpatient, Part B)</td><td>APC payment</td><td>20% after Part B deductible ($257)</td></tr>
+        <tr><td>Medicare (outpatient, Part B)</td><td>APC payment</td><td>20% after Part B deductible ($283 in 2026, $292 in 2027)</td></tr>
         <tr><td>Medicaid</td><td>Medicaid rate</td><td>$0&ndash;$4</td></tr>
         <tr><td>Uninsured (hospital cash price)</td><td>$12,000&ndash;$25,000</td><td>Full amount (negotiate 40&ndash;60% reduction)</td></tr>
         <tr><td>Uninsured (ASC cash price)</td><td>$5,000&ndash;$12,000</td><td>Full amount (often posted online by ASCs)</td></tr>
     </tbody>
 </table>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Same surgery: $18,000 at hospital vs. $7,200 at ASC</h3>
@@ -166,7 +169,7 @@ register("knee-arthroscopy-cost", {
 
 <h2 id="billing-errors">7. Common billing errors</h2>
 
-<p>Orthopedic billing has a <strong>36% error rate</strong>&mdash;among the highest of any medical specialty. For knee arthroscopy specifically:</p>
+<p>Errors to check for on a knee arthroscopy bill:</p>
 
 <ul>
     <li><strong>Upcoding the procedure:</strong> Billing a meniscus repair (29882, higher RVU) when a meniscectomy (29881) was actually performed. Repair pays more, but requires different surgical technique documented in the operative report.</li>

@@ -6,6 +6,7 @@ register("psychiatric-hospital-billing", {
     "title": "Psychiatric Hospital Billing: What to Expect & Your Rights (2026)",
     "meta_description": "Psychiatric hospitalization can cost $10,000–$50,000. Learn how mental health parity law protects you, how prior auth works for psych admissions, and how to appeal a denial.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -27,11 +28,11 @@ register("psychiatric-hospital-billing", {
         },
         {
             "q": "What percentage of psychiatric prior auth denials get overturned on appeal?",
-            "a": "BillKarma data shows that 58% of prior authorization denials for psychiatric care are overturned on external review. This is one of the highest overturn rates of any category. The key is submitting a complete appeal with clinical documentation: the admitting psychiatrist's assessment, specific DSM-5 criteria met, evidence of danger to self or others or inability to care for self, and a letter from the treating clinician. Do not accept a first denial as final.",
+            "a": "The key is submitting a complete appeal with clinical documentation: the admitting psychiatrist's assessment, specific DSM-5 criteria met, evidence of danger to self or others or inability to care for self, and a letter from the treating clinician. Do not accept a first denial as final.",
         },
     ],
     "body": f"""
-<p class="lead">Psychiatric hospitalization is one of the most expensive and least understood areas of medical billing. Inpatient stays average <strong>$1,500–$3,000 per day</strong>, and a typical 3–7 day stay produces a bill of <strong>$10,000–$50,000</strong>. Insurance coverage is legally required to be equivalent to medical coverage — but denials are common. BillKarma data shows <strong>58% of prior authorization denials for psychiatric care are overturned on external review</strong>. Here is what you need to know to understand your bill and protect your rights.</p>
+<p class="lead">Psychiatric hospitalization is one of the most expensive and least understood areas of medical billing. Inpatient stays average <strong>$1,500–$3,000 per day</strong>, and a typical 3–7 day stay produces a bill of <strong>$10,000–$50,000</strong>. Insurance coverage is legally required to be equivalent to medical coverage — but denials are common. Here is what you need to know to understand your bill and protect your rights.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -160,7 +161,7 @@ register("psychiatric-hospital-billing", {
 
 <h2 id="billing-errors">7. Common billing errors to catch</h2>
 
-<p>Psychiatric billing is among the most error-prone categories in medical billing. The most frequent errors BillKarma identifies include:</p>
+<p>Psychiatric billing is among the most error-prone categories in medical billing. Errors to look for include:</p>
 
 <ul>
     <li><strong>Wrong place of service code:</strong> PHP services billed with inpatient place-of-service code (21) instead of outpatient (52 or 57). This results in incorrect cost-sharing for the patient.</li>
@@ -173,7 +174,7 @@ register("psychiatric-hospital-billing", {
 
 <h2 id="appeals">8. How to appeal a psychiatric denial</h2>
 
-<p>BillKarma data shows 58% of prior authorization denials for psychiatric care are overturned on external review — the highest overturn rate of any category we track. The key is a complete, well-documented appeal.</p>
+<p>The key is a complete, well-documented appeal.</p>
 
 <ol>
     <li><strong>Get the denial letter and reason code.</strong> The insurer must provide a specific reason. Common reasons: "not medically necessary," "lower level of care appropriate," "criteria not met." Each requires a different response.</li>
@@ -216,7 +217,7 @@ register("psychiatric-hospital-billing", {
 
     <div class="faq-item">
         <h3>What percentage of psychiatric prior auth denials get overturned on appeal?</h3>
-        <p>BillKarma data shows 58% of prior authorization denials for psychiatric care are overturned on external review — one of the highest rates of any medical category. A complete appeal with clinical documentation significantly increases the chances of overturn. Do not accept a first denial as final.</p>
+        <p>A complete appeal with clinical documentation significantly increases the chances of overturn. Do not accept a first denial as final.</p>
     </div>
 </div>
 

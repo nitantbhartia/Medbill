@@ -6,6 +6,7 @@ register("vasectomy-cost", {
     "title": "Vasectomy Cost: Insurance Coverage & Pricing (2026)",
     "meta_description": "Vasectomy costs $300\u2013$1,000 out of pocket and as little as $0 with insurance. See 2026 CPT code 55250 rates, HSA rules, and how to verify coverage in advance.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("vasectomy-cost", {
         },
     ],
     "body": f"""
-<p class="lead">A vasectomy is one of the most cost-effective forms of permanent contraception available&mdash;at <strong>$300 to $1,000 out of pocket</strong> or <strong>$0 to $200 with insurance</strong>, it costs a fraction of tubal ligation and a fraction of a lifetime of other contraception. But BillKarma finds that <strong>1 in 3 patients</strong> who have insurance coverage for vasectomies never verify it in advance and end up paying the full cash rate. This guide shows you what to pay, how to confirm your coverage, and how to use HSA or FSA funds to cut the cost further.</p>
+<p class="lead">A vasectomy is one of the most cost-effective forms of permanent contraception available&mdash;at <strong>$300 to $1,000 out of pocket</strong> or <strong>$0 to $200 with insurance</strong>, it costs a fraction of tubal ligation and a fraction of a lifetime of other contraception. This guide shows you what to pay, how to confirm your coverage, and how to use HSA or FSA funds to cut the cost further.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

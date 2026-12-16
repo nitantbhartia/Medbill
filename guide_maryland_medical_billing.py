@@ -6,6 +6,7 @@ register("maryland-medical-billing-laws", {
     "title": "Maryland Medical Billing Laws: The All-Payer System",
     "meta_description": "Maryland is the only state where a government commission sets all hospital rates. Learn how the HSCRC all-payer system, charity care, and debt protections.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("maryland-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Maryland is unlike any other state in America when it comes to hospital billing. Since 1971, the Health Services Cost Review Commission (HSCRC) has set the rates that every hospital in the state may charge &mdash; and every payer, from Medicare to Medicaid to private insurers to self-pay patients, pays the <strong>same approved rate</strong> for the same service. There are no chargemaster games, no wildly inflated list prices, and no secret insurer-negotiated discounts. BillKarma&rsquo;s analysis of Maryland hospital billing data found that patients in other states pay an average of <strong>2.5&times; more</strong> than Maryland patients for comparable inpatient procedures &mdash; yet many Marylanders still overpay because they don&rsquo;t know how the system works or that they can challenge charges that exceed HSCRC-approved rates. Here is what every Maryland patient needs to know.</p>
+<p class="lead">Maryland is unlike any other state in America when it comes to hospital billing. Since 1971, the Health Services Cost Review Commission (HSCRC) has set the rates that every hospital in the state may charge &mdash; and every payer, from Medicare to Medicaid to private insurers to self-pay patients, pays the <strong>same approved rate</strong> for the same service. There are no chargemaster games, no wildly inflated list prices, and no secret insurer-negotiated discounts. Here is what every Maryland patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

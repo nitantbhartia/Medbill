@@ -6,6 +6,7 @@ register("what-preventive-care-is-free", {
     "title": "What Preventive Care Is Free Under Your Insurance in 2026?",
     "meta_description": "The ACA requires most plans to cover USPSTF Grade A/B preventive services at $0. Here is the full list of free screenings, vaccines, and counseling — and how to fight a wrongful charge.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -27,11 +28,11 @@ register("what-preventive-care-is-free", {
         },
         {
             "q": "How do I dispute a charge for preventive care that should have been free?",
-            "a": "Start by requesting the Explanation of Benefits (EOB) and the claim's CPT codes. If you were charged cost-sharing for a preventive service (CPT codes 99381–99397 or HCPCS Z-codes), file an internal appeal with your insurer citing ACA Section 2713. If the appeal is denied, file a complaint with your state insurance commissioner or the federal marketplace at HealthCare.gov.",
+            "a": "Start by requesting the Explanation of Benefits (EOB) and the claim's CPT codes. If you were charged cost-sharing for a preventive service (such as CPT codes 99381–99397), file an internal appeal with your insurer citing ACA Section 2713. If the appeal is denied, file a complaint with your state insurance commissioner or the federal marketplace at HealthCare.gov.",
         },
     ],
     "body": f"""
-<p class="lead">Under the Affordable Care Act, most health insurance plans are required to cover a broad list of preventive services at <strong>absolutely no cost to you</strong> &mdash; no copay, no coinsurance, no deductible. Yet BillKarma data shows that <strong>42% of patients who should pay $0 for preventive care are incorrectly charged</strong>. Knowing exactly what is covered, and how to fight a wrongful bill, can save you hundreds every year.</p>
+<p class="lead">Under the Affordable Care Act, most health insurance plans are required to cover a broad list of preventive services at <strong>absolutely no cost to you</strong> &mdash; no copay, no coinsurance, no deductible. Knowing exactly what is covered, and how to fight a wrongful bill, can save you hundreds every year.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -97,7 +98,7 @@ register("what-preventive-care-is-free", {
 
 <h2 id="vaccines">3. Free vaccines for adults and children</h2>
 
-<p>All vaccines recommended by the Advisory Committee on Immunization Practices (ACIP) must be covered at $0 cost-sharing for both adults and children. The list below covers the most commonly billed vaccines:</p>
+<p>All vaccines recommended by the Advisory Committee on Immunization Practices (ACIP) must be covered at $0 cost-sharing for both adults and children. Those recommendations have been in dispute in court since 2025, so check <a href="/guides/are-vaccines-free-insurance-2027/">which vaccines are still free in 2027</a> before you go. The list below covers the most commonly billed vaccines:</p>
 
 <ul>
     <li><strong>Flu (influenza):</strong> Annually for everyone 6 months and older</li>
@@ -149,12 +150,14 @@ register("what-preventive-care-is-free", {
 <p>The single most common billing problem with preventive care: you go in for your annual physical and mention a symptom or existing condition. Your provider addresses it during the same visit. The visit is now partially &ldquo;diagnostic,&rdquo; and you receive a bill for cost-sharing on the diagnostic portion.</p>
 
 <ol>
-    <li><strong>What happens in the billing system:</strong> The provider bills a preventive visit code (e.g., CPT 99395 for adults ages 40&ndash;64) plus a separate evaluation and management (E&M) code (e.g., 99213 or 99214) for the problem addressed. Insurance covers the preventive code at $0 but applies your deductible and coinsurance to the E&M code.</li>
+    <li><strong>What happens in the billing system:</strong> The provider bills a preventive visit code (e.g., CPT 99396 for an established patient aged 40&ndash;64, or 99395 for ages 18&ndash;39) plus a separate evaluation and management (E&M) code (e.g., 99213 or 99214) for the problem addressed. Insurance covers the preventive code at $0 but applies your deductible and coinsurance to the E&M code.</li>
     <li><strong>This is legal</strong> &mdash; the provider is allowed to bill for both services on the same day. You are not being scammed. But you can manage it.</li>
     <li><strong>How to avoid it:</strong> At the start of your preventive visit, tell your provider explicitly: &ldquo;I&rsquo;d like this coded as a preventive visit only. If we need to address any problems, can we schedule a separate appointment or a separate visit today?&rdquo;</li>
     <li><strong>How to catch it after the fact:</strong> Review your EOB. If you see both a preventive code (99381&ndash;99397) and an E&M code billed on the same day, you will likely have a patient balance on the E&M. This is only a billing error if the provider did not actually address a separate problem.</li>
     <li><strong>If you were charged cost-sharing on the preventive code itself</strong> (not the E&M), that is always a billing error and should be disputed.</li>
 </ol>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $180 charge on a free annual physical</h3>
@@ -178,7 +181,7 @@ register("what-preventive-care-is-free", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>BillKarma finding:</strong> 42% of patients who qualify for $0 preventive care are incorrectly charged. The most common errors are applying a deductible to a covered screening, billing a vaccine administration fee as non-preventive, and misclassifying a preventive visit as a standard office visit. If your bill looks wrong, it probably is. <a href="/fight-debt">Let BillKarma check it.</a>
+    <strong>Errors to look for:</strong> applying a deductible to a covered screening, billing a vaccine administration fee as non-preventive, and misclassifying a preventive visit as a standard office visit. <a href="/fight-debt">Let BillKarma check it.</a>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -213,13 +216,10 @@ register("what-preventive-care-is-free", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">U.S. Preventive Services Task Force: A and B Recommendations (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Benefits for Adults</a></li>
-    <li><a href="#" target="_blank" rel="noopener">ACA Section 2713: Coverage of Preventive Health Services</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Disease Control and Prevention: ACIP Vaccine Recommendations</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HRSA: Women&rsquo;s Preventive Services Guidelines</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Braidwood Management, Inc. v. Becerra, 5th Circuit Court of Appeals</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Preventive Services Coverage Under the ACA (2025)</a></li>
+    <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations" target="_blank" rel="noopener">USPSTF &mdash; A and B Recommendations</a></li>
+    <li><a href="https://www.healthcare.gov/preventive-care-adults/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive care benefits for adults</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive health services</a></li>
+    <li><a href="https://www.healthcare.gov/preventive-care-women/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive care benefits for women</a></li>
 </ul>
 """,
 })

@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("telehealth-billing-insurance", {
     "title": "Telehealth & Virtual Care Insurance Coverage in 2026",
-    "meta_description": "Most insurance plans cover telehealth visits in 2026, but coverage rules, copays, and coding requirements vary. Learn what's covered, which CPT modifiers apply, and how to avoid the billing errors that affect 23% of telehealth claims.",
+    "meta_description": "Most plans cover telehealth in 2026, but rules and copays vary. See what Medicare covers at home through 2027 and which billing codes to check.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -23,7 +24,7 @@ register("telehealth-billing-insurance", {
         },
         {
             "q": "Does Medicare cover telehealth permanently after COVID?",
-            "a": "Yes. Post-COVID legislation made many expanded telehealth provisions permanent. Medicare Part B now covers telehealth for mental health, primary care, specialist visits, and more. Some provisions (like allowing coverage when the patient is at home rather than a clinical site) were extended permanently by the Consolidated Appropriations Act.",
+            "a": "Partly. Medicare covers telehealth from anywhere in the U.S., including your home, through December 31, 2027. Congress has extended that date several times and would have to act again to continue it. Home telehealth for mental health care is a separate, permanent benefit.",
         },
         {
             "q": "Can I get a prescription via telehealth?",
@@ -31,7 +32,7 @@ register("telehealth-billing-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">Telehealth became a mainstream healthcare delivery channel during COVID&mdash;and it has stayed that way. In 2026, most commercial insurance plans, Medicare, and all 50 Medicaid programs cover telehealth visits. But coverage rules, copay structures, and billing requirements are inconsistent enough that <strong>23% of telehealth bills contain coding errors</strong>, mostly from incorrect place-of-service codes. Here is what your plan covers, what to watch out for, and how to avoid overpaying.</p>
+<p class="lead">Telehealth became a mainstream healthcare delivery channel during COVID&mdash;and it has stayed that way. In 2026, most commercial insurance plans, Medicare, and all 50 Medicaid programs cover telehealth visits. But coverage rules, copay structures, and billing requirements are inconsistent, and a wrong place-of-service code can change what you owe. Here is what your plan covers, what to watch out for, and how to avoid overpaying.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -51,7 +52,7 @@ register("telehealth-billing-insurance", {
 
 <h2 id="coverage-landscape">1. Telehealth coverage landscape in 2026</h2>
 
-<p>The coverage picture in 2026 is dramatically better than pre-2020. COVID-era emergency authorizations have largely been made permanent or extended, and most major insurers have integrated telehealth as a standard benefit. Here is where things stand:</p>
+<p>The coverage picture in 2026 is dramatically better than pre-2020. COVID-era rules have largely been extended, some of them permanently, and most major insurers have integrated telehealth as a standard benefit. Here is where things stand:</p>
 
 <table>
     <thead>
@@ -60,7 +61,7 @@ register("telehealth-billing-insurance", {
     <tbody>
         <tr><td><strong>Large commercial plans</strong> (Aetna, Cigna, UnitedHealth, Anthem)</td><td>Covered; most services same as in-person</td><td>Yes, but lower reimbursement</td><td>Same or lower than in-person copay</td></tr>
         <tr><td><strong>Small employer / self-funded plans</strong></td><td>Varies; check your Summary of Benefits</td><td>Plan-dependent</td><td>Varies; may differ from in-person</td></tr>
-        <tr><td><strong>Medicare Part B</strong></td><td>Permanent coverage for most services</td><td>Yes (with limitations)</td><td>20% after Part B deductible</td></tr>
+        <tr><td><strong>Medicare Part B</strong></td><td>Covered from home through December 31, 2027; mental health care is permanent</td><td>Yes (with limitations)</td><td>20% after Part B deductible</td></tr>
         <tr><td><strong>Medicaid</strong></td><td>All 50 states cover some telehealth</td><td>Most states; policies vary</td><td>Low or $0 depending on state</td></tr>
         <tr><td><strong>ACA marketplace plans</strong></td><td>Covered as essential benefit</td><td>Most plans</td><td>Deductible + coinsurance or copay</td></tr>
     </tbody>
@@ -74,13 +75,13 @@ register("telehealth-billing-insurance", {
 
 <h2 id="medicare-medicaid">2. Medicare and Medicaid telehealth rules</h2>
 
-<p><strong>Medicare:</strong> The Consolidated Appropriations Act and subsequent legislation made several COVID-era telehealth expansions permanent for Medicare. Key provisions now permanently in effect:</p>
+<p><strong>Medicare:</strong> Medicare.gov says you can get <a href="https://www.medicare.gov/coverage/telehealth" target="_blank" rel="noopener">covered telehealth from anywhere in the U.S.</a>, including your home, through December 31, 2027. Home telehealth for mental health care is permanent. What applies now:</p>
 
 <ul>
-    <li>Patient can be at home (not just a clinical site) for mental health and most telehealth services</li>
+    <li>You can be at home for most telehealth services through December 31, 2027</li>
     <li>Primary care and chronic care management visits via telehealth are covered</li>
     <li>Federally Qualified Health Centers (FQHCs) and Rural Health Clinics (RHCs) can serve as originating sites</li>
-    <li>Mental health services: patients must have an in-person visit with the provider within 6 months of starting telehealth mental health treatment and annually thereafter (this requirement applies to new patients as of January 2025)</li>
+    <li>Mental health services: the rule requiring an in-person visit within 6 months before starting is on hold through December 31, 2027</li>
     <li>Place of Service code 02 (telehealth, patient not at home) or 10 (telehealth, patient at home) must be used correctly</li>
 </ul>
 
@@ -142,7 +143,7 @@ register("telehealth-billing-insurance", {
     <li>Prior authorization requirements for mental health telehealth cannot be more stringent than for medical telehealth</li>
 </ul>
 
-<p><strong>Medicare mental health telehealth:</strong> Medicare now permanently covers individual and group therapy, psychiatric evaluation, and medication management via telehealth. New patients must have an in-person visit within 6 months of starting telehealth mental health treatment and annually thereafter. This rule does not apply if you are an established patient.</p>
+<p><strong>Medicare mental health telehealth:</strong> Medicare now permanently covers individual and group therapy, psychiatric evaluation, and medication management via telehealth. A rule requiring an in-person visit within 6 months before you start is on hold through December 31, 2027. Ask your provider what will apply after that.</p>
 
 <p><strong>Substance use disorder:</strong> Telehealth coverage for opioid use disorder treatment (including buprenorphine prescribing) was expanded during COVID and most provisions have been maintained through extensions. Check current DEA rules, which are subject to change.</p>
 
@@ -158,7 +159,7 @@ register("telehealth-billing-insurance", {
 
 <h2 id="billing-errors">7. Common billing errors and how to spot them</h2>
 
-<p>BillKarma data shows that <strong>23% of telehealth bills contain coding errors</strong>, most of which result in patients being overcharged or claims being incorrectly denied. The most common errors:</p>
+<p>These are the errors to look for on your bill and EOB:</p>
 
 <ul>
     <li><strong>Wrong place-of-service code.</strong> Using POS 02 (telehealth, not at home) when the patient was at home (POS 10 is correct) or using POS 11 (office) for a telehealth visit. POS 11 on a telehealth claim triggers repricing at in-person rates, which may be higher or may cause a denial.</li>
@@ -168,6 +169,8 @@ register("telehealth-billing-insurance", {
     <li><strong>Audio-only coded as video visit.</strong> Billing a phone-only call under video telehealth codes (with modifier 95) instead of telephone codes (99441&ndash;99443) is a coding error that can lead to claim denial or audit.</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: $0 telehealth visit billed as $280</h3>
     <p><strong>Situation:</strong> James used his insurer&rsquo;s preferred telehealth platform (Amwell) for a sick visit, expecting his plan&rsquo;s $0 telehealth copay. He received a bill for $280.</p>
@@ -176,7 +179,7 @@ register("telehealth-billing-insurance", {
     <p><strong>Result:</strong> James&rsquo;s bill was reduced to $0, matching his plan&rsquo;s telehealth benefit. <strong>A simple coding correction saved him $280.</strong></p>
 </div>
 
-<p>If you have received a telehealth bill that seems incorrect, <a href="/fight-debt">let BillKarma review it</a>. We identify place-of-service errors, missing modifiers, and parity violations automatically.</p>
+<p>We identify place-of-service errors, missing modifiers, and parity violations automatically.</p>
 
 <h2 id="verify">8. How to verify coverage before your visit</h2>
 
@@ -208,7 +211,7 @@ register("telehealth-billing-insurance", {
 
     <div class="faq-item">
         <h3>Does Medicare cover telehealth permanently after COVID?</h3>
-        <p>Yes. Post-COVID legislation made most expanded telehealth provisions permanent for Medicare, including allowing patients to receive services from home and covering mental health, primary care, and specialist visits via telehealth.</p>
+        <p>Partly. Medicare covers telehealth from anywhere in the U.S., including your home, through December 31, 2027. Congress has extended that date several times and would have to act again to continue it. Home telehealth for mental health care is a separate, permanent benefit.</p>
     </div>
 
     <div class="faq-item">
@@ -220,11 +223,8 @@ register("telehealth-billing-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Telehealth</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Medical Association: Telehealth CPT Coding Guide (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">U.S. DEA: Telemedicine and Controlled Substances</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Telehealth Policy After COVID-19</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Conference of State Legislatures: State Telehealth Laws</a></li>
+    <li><a href="https://www.medicare.gov/coverage/telehealth" target="_blank" rel="noopener">Medicare.gov &mdash; Telehealth</a></li>
+    <li><a href="https://www.kff.org/medicare/issue-brief/what-to-know-about-medicare-coverage-of-telehealth/" target="_blank" rel="noopener">KFF &mdash; What to Know About Medicare Coverage of Telehealth</a></li>
 </ul>
 """,
 })

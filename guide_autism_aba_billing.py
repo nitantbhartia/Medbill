@@ -6,6 +6,7 @@ register("aba-therapy-insurance-coverage", {
     "title": "ABA Therapy Insurance Coverage: How to Get It Paid For (2026)",
     "meta_description": "ABA therapy costs $120–$200/hour. Intensive programs run $48,000–$100,000+/year. All 50 states require insurance to cover ABA for autism. Here's how to get it approved and paid.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -133,7 +134,7 @@ register("aba-therapy-insurance-coverage", {
 
 <ul>
     <li><strong>Get the denial in writing.</strong> Request the specific reason for denial and the exact clinical criteria used to make the decision. Insurers are required to provide this under ACA and most state laws.</li>
-    <li><strong>Request a peer-to-peer review.</strong> Your BCBA or prescribing physician can request a phone call with the insurer&rsquo;s medical reviewer to discuss clinical necessity. Peer-to-peer reviews reverse denials approximately 30&ndash;50% of the time.</li>
+    <li><strong>Request a peer-to-peer review.</strong> Your BCBA or prescribing physician can request a phone call with the insurer&rsquo;s medical reviewer to discuss clinical necessity.</li>
     <li><strong>File a formal internal appeal.</strong> Submit a letter of medical necessity from the BCBA and diagnosing clinician, peer-reviewed research supporting ABA efficacy (JABA, Cochrane reviews), and the child&rsquo;s specific functional baseline data. You typically have 180 days to file.</li>
     <li><strong>Cite the Mental Health Parity Act.</strong> If the insurer covers other developmental therapies (speech, OT) without similar prior auth barriers, ABA must receive parity treatment. Document the comparison explicitly in your appeal.</li>
     <li><strong>Request external review.</strong> If the internal appeal fails, you can request an independent external review by a third-party reviewer. External reviewers overturn ABA denials at a meaningful rate, especially when parity violations are documented.</li>

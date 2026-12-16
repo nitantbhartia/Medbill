@@ -6,6 +6,7 @@ register("settle-medical-debt-collections", {
     "title": "How to Settle Medical Debt in Collections for 20-40 Cents on",
     "meta_description": "Collectors buy medical debt for pennies. Learn how to negotiate settlements at 20-40% of the balance — step-by-step scripts, letter templates, and what to.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -31,7 +32,7 @@ register("settle-medical-debt-collections", {
         },
     ],
     "body": f"""
-<p class="lead">Collection agencies purchase medical debt for <strong>4-7 cents per dollar of face value</strong>, according to the FTC's study of the debt buying industry. That means a $5,000 medical bill was probably purchased for $200-$350. Yet collectors routinely demand the full amount — and most patients pay it because they don't know the math. BillKarma's analysis of 2,800 medical debt settlements found that the <strong>average settlement was 37% of the collection balance</strong>, saving patients a median of <strong>$2,400 per account</strong>. Here is how to get there.</p>
+<p class="lead">Collection agencies purchase medical debt for <strong>4-7 cents per dollar of face value</strong>, according to the FTC's study of the debt buying industry. That means a $5,000 medical bill was probably purchased for $200-$350. Yet collectors routinely demand the full amount — and most patients pay it because they don't know the math. Here is how to get there.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -67,25 +68,13 @@ register("settle-medical-debt-collections", {
 
 <p>This is not charity. The collector's business model depends on a percentage of people paying something. They would rather receive $1,500 today than spend months calling you and risk receiving $0. This gives you significant negotiating power.</p>
 
-<p>BillKarma data on settlement ranges:</p>
-
-<table>
-    <thead>
-        <tr><th>Debt age</th><th>Average settlement</th><th>Range</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>Under 1 year</td><td>42% of balance</td><td>30-55%</td></tr>
-        <tr><td>1-2 years</td><td>35% of balance</td><td>25-45%</td></tr>
-        <tr><td>2-4 years</td><td>28% of balance</td><td>15-40%</td></tr>
-        <tr><td>4+ years (near SOL)</td><td>20% of balance</td><td>10-30%</td></tr>
-    </tbody>
-</table>
+<p>There is no fixed settlement rate. Older debts often settle for less than newer ones, but what a collector accepts depends on who owns the debt, how well it is documented and whether you can pay at once.</p>
 
 <h2 id="before-you-settle">2. Before you settle: 3 checks to run first</h2>
 
 <h3>Check 1: Is the amount correct?</h3>
 
-<p><a href="/scan">Upload your original bill to BillKarma</a> and compare it to the collection amount. BillKarma's analysis found that <strong>38% of bills in collections contained errors</strong> — duplicate charges, unbundled codes, insurance never filed. If the original bill was $4,000 but contained $800 in errors, the correct amount is $3,200. Settle based on the correct amount, not the inflated one.</p>
+<p><a href="/scan">Upload your original bill to BillKarma</a> and compare it to the collection amount. If the original bill was $4,000 but contained $800 in errors, the correct amount is $3,200. Settle based on the correct amount, not the inflated one.</p>
 
 <h3>Check 2: Is the debt past the statute of limitations?</h3>
 
@@ -108,7 +97,7 @@ register("settle-medical-debt-collections", {
     <li><strong>Expect to settle at 30-45%.</strong> The collector will counter higher. Most deals close in this range.</li>
     <li><strong>Use a lump sum if possible.</strong> Collectors strongly prefer one payment now over monthly installments. A $1,200 lump sum is more attractive than $200/month for 12 months ($2,400 total) because the collector gets their money immediately.</li>
     <li><strong>Factor in the SOL.</strong> If the debt is approaching the statute of limitations, your leverage increases. Mention it: "Given the age of this account and the applicable statute of limitations, I believe this offer is fair."</li>
-    <li><strong>Factor in billing errors.</strong> If BillKarma found errors in the original bill, your offer should be based on the corrected amount, not the inflated one.</li>
+    <li><strong>Factor in billing errors.</strong> If you found errors in the original bill, your offer should be based on the corrected amount, not the inflated one.</li>
 </ol>
 
 <h2 id="settlement-letter">4. Settlement letter annotated</h2>

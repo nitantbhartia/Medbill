@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("car-accident-medical-bills", {
     "title": "Car Accident Medical Bills: Who Pays & How It Works (2026)",
-    "meta_description": "Car accident medical bills average $18,500 and 34% contain billing errors. Learn who pays first, how PIP and MedPay work, and how to manage bills while your case is open.",
+    "meta_description": "Learn who pays first, how PIP and MedPay work, and how to manage bills while your case is open.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -31,7 +32,7 @@ register("car-accident-medical-bills", {
         },
     ],
     "body": f"""
-<p class="lead">Car accident medical billing is unlike any other healthcare billing situation. The average car accident generates <strong>$18,500 in medical bills</strong>&mdash;and BillKarma data shows <strong>34% of those bills contain errors</strong>, often inflated charges that appear when providers know a personal injury case is involved. Who pays your bills, in what order, and how much you ultimately owe depends on your state, your auto insurance coverage, and whether you have health insurance. This guide explains every piece of the puzzle.</p>
+<p class="lead">Car accident medical billing is unlike any other healthcare billing situation. Who pays your bills, in what order, and how much you ultimately owe depends on your state, your auto insurance coverage, and whether you have health insurance. This guide explains every piece of the puzzle.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> In no-fault states (12 states), your own PIP auto insurance pays first. In at-fault states, the at-fault driver&rsquo;s liability insurance is responsible, but you&rsquo;ll use your own MedPay or health insurance in the interim. Don&rsquo;t ignore bills while waiting for the case to resolve&mdash;document everything and keep every provider informed that a PI case is pending.
@@ -151,14 +152,14 @@ register("car-accident-medical-bills", {
 
 <ul>
     <li><strong>You are personally liable</strong> if the case does not settle or settles for less than the medical bills.</li>
-    <li><strong>Provider bills under LOPs are often inflated</strong>&mdash;BillKarma data shows LOP-billed amounts average 2.3x the standard rate for the same services. This inflates the lien amount your attorney must negotiate down at settlement.</li>
+    
     <li><strong>Negotiating down LOP bills</strong> at settlement is standard practice. Most providers expect it. An experienced PI attorney should be able to reduce LOP balances by 30&ndash;60% at settlement.</li>
 </ul>
 
 <p>A <strong>medical lien</strong> is a formal legal claim filed against your future settlement by a medical provider (or their lien purchasing company) to ensure payment. Hospitals, ambulance services, and specialty providers may file liens directly against your settlement proceeds. Once a lien is filed, the settlement funds cannot be disbursed without resolving the lien.</p>
 
 <div class="key-takeaway">
-    <strong>BillKarma stat:</strong> Car accident medical bills average $18,500 and 34% contain billing errors that inflate the amount. Common errors: duplicate billing, upcoded procedure codes, charges for services during dates you weren&rsquo;t treated. <a href="/scan">Upload your car accident bills to BillKarma</a> to catch errors before they become part of your lien.
+    <strong>Errors to check for:</strong> duplicate billing, upcoded procedure codes, charges for services during dates you weren&rsquo;t treated. <a href="/scan">Upload your car accident bills to BillKarma</a> to catch errors before they become part of your lien.
 </div>
 
 <h2 id="managing-open-case">7. Managing bills while your case is open</h2>
@@ -223,12 +224,11 @@ register("car-accident-medical-bills", {
     <li><a href="https://www.kff.org/private-insurance/issue-brief/surprise-billing-and-the-no-surprises-act/" target="_blank" rel="noopener">KFF: No Surprises Act and Balance Billing</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/cobra" target="_blank" rel="noopener">Department of Labor: ERISA Subrogation and Reimbursement Rights</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2021.01313" target="_blank" rel="noopener">Health Affairs: Medical Billing in Personal Injury Cases</a></li>
 </ul>
 
 <div class="cta-box">
     <h3>Car accident bills piling up?</h3>
-    <p>BillKarma identifies billing errors in car accident medical bills and helps you negotiate. We&rsquo;ve found errors in 34% of PI medical bills. <a href="/fight-debt">Start for free &rarr;</a></p>
+    <p><a href="/fight-debt">Start for free &rarr;</a></p>
 </div>
 """,
 })

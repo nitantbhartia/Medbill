@@ -6,6 +6,7 @@ register("therapy-cost-per-session", {
     "title": "How Much Does Therapy Cost Per Session? (2026 Prices)",
     "meta_description": "Therapy costs $100–$200/session without insurance, $20–$50 with insurance. See 2026 rates by therapy type, billing codes, and how to find affordable care.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -23,7 +24,7 @@ register("therapy-cost-per-session", {
         },
         {
             "q": "Does Medicare cover therapy?",
-            "a": "Yes. Medicare Part B covers outpatient mental health services, including individual therapy, group therapy, and psychiatric evaluations. Medicare pays 80% of the approved amount after your Part B deductible ($257 in 2026). Your 20% share for a 60-minute session typically runs $22 to $35. Therapists must be licensed clinical social workers, psychologists, or psychiatrists to bill Medicare.",
+            "a": "Yes. Medicare Part B covers outpatient mental health services, including individual therapy, group therapy, and psychiatric evaluations. Medicare pays 80% of the approved amount after your Part B deductible ($283 in 2026, $292 in 2027). Your 20% share for a 60-minute session typically runs $22 to $35. Therapists must be licensed clinical social workers, psychologists, or psychiatrists to bill Medicare.",
         },
         {
             "q": "Is online therapy cheaper than in-person therapy?",
@@ -165,13 +166,13 @@ register("therapy-cost-per-session", {
     <li>Nurse practitioners and physician assistants</li>
 </ul>
 
-<p>Medicare&rsquo;s approved amount for CPT 90837 (60-minute individual therapy) is approximately $114 in 2026. After your $257 Part B deductible, you owe 20%, or roughly $23 per session. If you have a Medicare Supplement (Medigap) plan, it typically covers that 20% coinsurance, making therapy effectively free after the deductible.</p>
+<p>Medicare&rsquo;s approved amount for CPT 90837 (60-minute individual therapy) is approximately $114 in 2026. After your $283 Part B deductible (2026), you owe 20%, or roughly $23 per session. If you have a Medicare Supplement (Medigap) plan, it typically covers that 20% coinsurance, making therapy effectively free after the deductible.</p>
 
 <p><strong>Medicaid</strong> covers mental health services in all 50 states, though the scope and cost sharing vary significantly by state. Most Medicaid plans cover therapy with $0 to $4 copays. If you are on Medicaid, use your state&rsquo;s Medicaid provider directory to find covered therapists&mdash;not all private therapists accept Medicaid.</p>
 
 <h2 id="billing-codes">6. Therapy billing codes explained</h2>
 
-<p>Understanding the CPT codes on your Explanation of Benefits (EOB) lets you verify you were billed correctly for the session you actually received. Therapists sometimes bill for a longer session than was provided&mdash;a form of upcoding that affects 19% of mental health claims according to BillKarma&rsquo;s data.</p>
+<p>Understanding the CPT codes on your Explanation of Benefits (EOB) lets you verify you were billed correctly for the session you actually received.</p>
 
 <table>
     <thead>
@@ -197,7 +198,7 @@ register("therapy-cost-per-session", {
 
 <h2 id="billing-errors">7. Common therapy billing errors</h2>
 
-<p>BillKarma&rsquo;s analysis finds that billing errors affect <strong>19% of mental health claims</strong>&mdash;a rate higher than most medical specialties. The most common errors include:</p>
+<p>The most common errors include:</p>
 
 <ol>
     <li><strong>Upcoded session length:</strong> Billing 90837 (60 min) for a 45-minute session. The difference is about $26 in Medicare rates&mdash;but insurers may pay $50 to $80 more for the longer code.</li>
@@ -213,7 +214,7 @@ register("therapy-cost-per-session", {
 
 <h2 id="find-therapist">8. How to find an in-network therapist</h2>
 
-<p>Finding an in-network therapist takes more effort than finding an in-network physician, because mental health provider directories are notoriously inaccurate. Studies show that up to 45% of directory listings are outdated. Follow these steps to avoid surprise bills:</p>
+<p>Finding an in-network therapist takes more effort than finding an in-network physician, because mental health provider directories are notoriously inaccurate. Follow these steps to avoid surprise bills:</p>
 
 <ol>
     <li><strong>Start with your insurer&rsquo;s online directory.</strong> Filter by specialty (e.g., licensed clinical social worker, psychologist), location, and whether they are accepting new patients.</li>
@@ -245,7 +246,7 @@ register("therapy-cost-per-session", {
     </div>
     <div class="faq-item">
         <h3>Does Medicare cover therapy?</h3>
-        <p>Yes. Medicare Part B covers outpatient mental health services, including individual therapy, group therapy, and psychiatric evaluations. Medicare pays 80% of the approved amount after your Part B deductible ($257 in 2026). Your 20% share for a 60-minute session typically runs $22 to $35. Therapists must be licensed clinical social workers, psychologists, or psychiatrists to bill Medicare.</p>
+        <p>Yes. Medicare Part B covers outpatient mental health services, including individual therapy, group therapy, and psychiatric evaluations. Medicare pays 80% of the approved amount after your Part B deductible ($283 in 2026, $292 in 2027). Your 20% share for a 60-minute session typically runs $22 to $35. Therapists must be licensed clinical social workers, psychologists, or psychiatrists to bill Medicare.</p>
     </div>
     <div class="faq-item">
         <h3>Is online therapy cheaper than in-person therapy?</h3>
@@ -261,7 +262,6 @@ register("therapy-cost-per-session", {
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/mental-health-parity" target="_blank" rel="noopener">U.S. Department of Labor: Mental Health Parity and Addiction Equity Act</a></li>
     <li><a href="https://openpathcollective.org/" target="_blank" rel="noopener">Open Path Collective: Affordable Therapy Network</a></li>
     <li><a href="https://www.kff.org/mental-health/issue-brief/mental-health-care-costs-and-coverage/" target="_blank" rel="noopener">KFF: Mental Health Care Costs and Coverage</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2023.00337" target="_blank" rel="noopener">Health Affairs: Mental Health Provider Directory Accuracy</a></li>
     <li><a href="https://findtreatment.gov/" target="_blank" rel="noopener">SAMHSA: Find Treatment Facility Locator</a></li>
 </ul>
 """,

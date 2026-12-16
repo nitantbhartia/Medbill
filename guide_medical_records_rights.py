@@ -6,6 +6,7 @@ register("medical-records-rights", {
     "title": "How to Get Your Medical Records: HIPAA Rights",
     "meta_description": "HIPAA gives you the right to your medical records within 30 days. Learn allowable fees, how to request electronic copies, and how to file an OCR complaint if.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("medical-records-rights", {
         },
     ],
     "body": f"""
-<p class="lead">The HHS Office for Civil Rights has imposed over <strong>$2.3 million in penalties</strong> against providers who failed to give patients their medical records on time&mdash;yet one in four record requests still takes longer than the legal 30-day deadline, and some patients are charged <strong>$200 or more</strong> for records that should cost under $20. HIPAA gives you an unconditional right to your health information. Here is exactly how to exercise it, what you should pay, and what to do when a provider stonewalls.</p>
+<p class="lead">HIPAA gives you an unconditional right to your health information. Here is exactly how to exercise it, what you should pay, and what to do when a provider stonewalls.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -134,7 +135,7 @@ register("medical-records-rights", {
 
 <h2 id="allowable-fees">4. Allowable fees: what providers can and cannot charge</h2>
 
-<p>HIPAA allows providers to charge a &ldquo;reasonable, cost-based fee&rdquo; for copies&mdash;but many providers overcharge dramatically. BillKarma's review of hospital billing practices found that 23% of hospitals initially charge more than HIPAA-permitted fees for medical records. Here is what the law allows and what states cap:</p>
+<p>HIPAA allows providers to charge a &ldquo;reasonable, cost-based fee&rdquo; for copies&mdash;but many providers overcharge dramatically. Here is what the law allows and what states cap:</p>
 
 <table>
     <thead>
@@ -172,6 +173,8 @@ register("medical-records-rights", {
 <p>If the provider misses the deadline, <strong>do not wait quietly</strong>. Send a written follow-up citing the deadline, stating that you will file an OCR complaint if records are not provided within 10 additional business days. This letter resolves most delays immediately. Check whether the facility has a pattern of billing issues in our <a href="/hospitals/">hospital directory</a>&mdash;providers with poor billing grades often have poor records compliance as well.</p>
 
 <h2 id="when-denied">6. What to do when you are denied or overcharged</h2>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Hospital charged $847 for records, patient filed OCR complaint and got them free</h3>

@@ -6,6 +6,7 @@ register("georgia-hospital-billing-rights", {
     "title": "Georgia Hospital Billing Rights: Charity Care",
     "meta_description": "Georgia has not expanded Medicaid and lacks a state charity care mandate — but federal 501(r) rules and the No Surprises Act still protect you.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("georgia-hospital-billing-rights", {
         },
     ],
     "body": f"""
-<p class="lead">Georgia has approximately <strong>1.05 million uninsured residents</strong> and no state law mandating charity care income floors &mdash; yet <strong>BillKarma&rsquo;s analysis of Georgia hospital billing data found that patients without Medicaid coverage face a median markup of 4.9&times; over Medicare rates</strong>, among the highest in the Southeast. Federal 501(r) rules and the No Surprises Act still give you meaningful tools to fight back. Here is what Georgia law actually requires and how to use it.</p>
+<p class="lead">Georgia has approximately <strong>1.05 million uninsured residents</strong> and no state law mandating charity care income floors. Federal 501(r) rules and the No Surprises Act still give you meaningful tools to fight back. Here is what Georgia law actually requires and how to use it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

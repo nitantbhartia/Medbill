@@ -6,6 +6,7 @@ register("north-carolina-medical-debt-laws", {
     "title": "North Carolina Medical Debt Laws: No Wage Garnishment",
     "meta_description": "North Carolina prohibits wage garnishment for medical debt by private collectors — one of only a handful of states with this protection.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("north-carolina-medical-debt-laws", {
         },
     ],
     "body": f"""
-<p class="lead">North Carolina prohibits wage garnishment for medical debt by private creditors under <strong>NC Gen. Stat. &sect; 1-362</strong> &mdash; one of only a handful of states with this protection. Yet <strong>BillKarma&rsquo;s analysis of North Carolina billing data found that only 32% of NC hospitals proactively conduct mandated Medicaid and charity care screening</strong> before sending accounts to collections, leaving thousands of newly-eligible patients &mdash; many covered after the 2023 Medicaid expansion &mdash; receiving bills they no longer owe.</p>
+<p class="lead">North Carolina prohibits wage garnishment for medical debt by private creditors under <strong>NC Gen. Stat. &sect; 1-362</strong> &mdash; one of only a handful of states with this protection.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

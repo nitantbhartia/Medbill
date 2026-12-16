@@ -6,6 +6,7 @@ register("how-to-apply-for-medicaid", {
     "title": "How to Apply for Medicaid in 2026 (Step-by-Step)",
     "meta_description": "Apply for Medicaid in 15 minutes online. See income limits by state and family size, what documents you need, and how to get approved faster.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -119,6 +120,8 @@ register("how-to-apply-for-medicaid", {
 </table>
 
 <p>In non-expansion states, childless adults without a disability often fall into a &ldquo;coverage gap&rdquo; &mdash; they earn too much for traditional Medicaid but too little for Marketplace subsidies. If you are in this situation, check whether your state offers any limited benefit programs or <a href="/guides/uninsured-hospital-bill/">see our guide on managing hospital bills without insurance</a>.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Maria in Texas vs. Maria in California</h3>

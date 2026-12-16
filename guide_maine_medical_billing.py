@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("maine-medical-billing", {
     "title": "Maine Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Maine's LD 1472 bans surprise billing and DHHS requires charity care. Learn the 6-year SOL, wage garnishment rules, and how to dispute Maine hospital bills at 4.2× Medicare.",
+    "meta_description": "Maine's LD 1472 bans surprise billing and DHHS requires charity care. Learn the 6-year SOL, wage garnishment rules, and how to dispute a Maine hospital bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("maine-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Maine hospitals charge a median <strong>4.2&times; the Medicare rate</strong> according to BillKarma&rsquo;s analysis of 36 Maine hospitals. Maine patients benefit from LD 1472 surprise billing protections, a Medicaid expansion that took full effect in 2019, and DHHS charity care requirements for nonprofit hospitals. Maine&rsquo;s 6-year statute of limitations on medical debt also gives patients more time to address old bills. Here&rsquo;s everything Maine patients need to know.</p>
+<p class="lead">Maine patients benefit from LD 1472 surprise billing protections, a Medicaid expansion that took full effect in 2019, and DHHS charity care requirements for nonprofit hospitals. Maine&rsquo;s 6-year statute of limitations on medical debt also gives patients more time to address old bills. Here&rsquo;s everything Maine patients need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -39,7 +40,7 @@ register("maine-medical-billing", {
         <li><a href="#surprise-billing">Maine surprise billing protections (LD 1472)</a></li>
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated Maine hospital bill</a></li>
-        <li><a href="#major-hospitals">Maine hospital systems and billing grades</a></li>
+        <li><a href="#major-hospitals">Maine hospital prices and financial help</a></li>
         <li><a href="#medicaid">MaineCare Medicaid expansion</a></li>
         <li><a href="#complaints">How to file a complaint in Maine</a></li>
         <li><a href="#sol">Statute of limitations and debt collection</a></li>
@@ -130,21 +131,9 @@ register("maine-medical-billing", {
 
 {_embed(mode="markup", title="Is your Maine hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">4. Maine hospital systems and billing grades</h2>
+<h2 id="major-hospitals">4. Maine hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>Maine Medical Center (MaineHealth)</td><td>Portland</td><td>3.9&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>Central Maine Medical Center</td><td>Lewiston / Auburn</td><td>4.3&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Northern Light Eastern Maine Medical Center</td><td>Bangor</td><td>4.2&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Maine General Medical Center</td><td>Augusta / Waterville</td><td>4.4&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Pen Bay Medical Center (MaineHealth)</td><td>Rockport</td><td>4.1&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>York Hospital</td><td>York</td><td>4.0&times;</td><td>200% FPL (free), sliding scale</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Choosing a Maine hospital?</strong> Check our <a href="/hospitals/">hospital directory</a> for billing transparency grades, markup levels, and charity care availability at all 36 Maine hospitals.

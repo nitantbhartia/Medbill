@@ -6,6 +6,7 @@ register("chemotherapy-cost", {
     "title": "How Much Does Chemotherapy Cost? (2026 Complete Guide)",
     "meta_description": "Chemotherapy costs $10,000–$200,000+ per treatment cycle. See drug-by-drug costs, Medicare coverage, patient assistance programs, and how hospitals mark up chemo drugs.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -15,7 +16,7 @@ register("chemotherapy-cost", {
         },
         {
             "q": "Does Medicare cover chemotherapy?",
-            "a": "Yes. Medicare Part B covers intravenous (IV) chemotherapy administered in a hospital outpatient department or physician&rsquo;s office. Medicare pays 80% of the approved amount after your Part B deductible ($257 in 2026), and you owe 20%. Oral chemotherapy drugs are covered under Medicare Part D, subject to your plan&rsquo;s formulary and cost-sharing. The Oral Parity Act has led more plans to align oral and IV chemo cost sharing, but coverage details vary by plan.",
+            "a": "Yes. Medicare Part B covers intravenous (IV) chemotherapy administered in a hospital outpatient department or physician&rsquo;s office. Medicare pays 80% of the approved amount after your Part B deductible ($283 in 2026, $292 in 2027), and you owe 20%. Oral chemotherapy drugs are covered under Medicare Part D, subject to your plan&rsquo;s formulary and cost-sharing. The Oral Parity Act has led more plans to align oral and IV chemo cost sharing, but coverage details vary by plan.",
         },
         {
             "q": "What is the CPT code for chemotherapy infusion?",
@@ -32,7 +33,7 @@ register("chemotherapy-cost", {
     ],
     "body": f"""
 <div class="answer-box">
-    <p><strong>Direct answer:</strong> Chemotherapy costs <strong>$10,000 to $200,000+ per treatment course</strong> depending on the drug regimen, number of cycles, and facility. Hospitals mark up chemo drugs an average of <strong>3.5 times</strong> the wholesale price. Medicare Part B covers IV chemo at 80% after your deductible. Patient assistance programs can cover drug costs entirely for qualifying patients. BillKarma&rsquo;s data shows a <strong>37% billing error rate</strong> in oncology claims.</p>
+    <p><strong>Direct answer:</strong> Chemotherapy costs <strong>$10,000 to $200,000+ per treatment course</strong> depending on the drug regimen, number of cycles, and facility. Hospitals mark up chemo drugs an average of <strong>3.5 times</strong> the wholesale price. Medicare Part B covers IV chemo at 80% after your deductible. Patient assistance programs can cover drug costs entirely for qualifying patients.</p>
 </div>
 
 <nav class="toc">
@@ -124,14 +125,14 @@ register("chemotherapy-cost", {
     </tbody>
 </table>
 
-<p>A 2024 study in JAMA Oncology found that patients receiving chemotherapy at hospital outpatient departments paid an average of $1,800 more per infusion visit than patients treated at physician offices for the same drugs and regimens. Over a 6-cycle treatment course, that difference totals over $10,000. If your oncologist treats patients at both a hospital and a private infusion suite, ask which setting will minimize your facility fees.</p>
+<p>Hospital outpatient departments often charge a facility fee for each infusion that a physician&rsquo;s office does not. If your oncologist treats patients at both a hospital and a private infusion suite, ask which setting will minimize your facility fees.</p>
 
 <h2 id="medicare-coverage">4. Medicare coverage for chemotherapy</h2>
 
 <p>Medicare&rsquo;s coverage of chemotherapy splits across two parts depending on how the drug is administered:</p>
 
 <ul>
-    <li><strong>Part B (IV chemotherapy):</strong> Covers drugs administered by injection or infusion in a medical setting. Medicare pays 80% of the approved amount after the $257 Part B deductible. You owe 20%, which on a $5,000 drug infusion is $1,000 per visit&mdash;a significant burden over multiple cycles. Medigap plans typically cover this 20% coinsurance.</li>
+    <li><strong>Part B (IV chemotherapy):</strong> Covers drugs administered by injection or infusion in a medical setting. Medicare pays 80% of the approved amount after the $283 Part B deductible (2026). You owe 20%, which on a $5,000 drug infusion is $1,000 per visit&mdash;a significant burden over multiple cycles. Medigap plans typically cover this 20% coinsurance.</li>
     <li><strong>Part D (oral chemotherapy):</strong> Covered under your Part D drug plan subject to formulary placement and tier cost-sharing. The 2025 $2,000 annual out-of-pocket cap under the Inflation Reduction Act limits your maximum exposure for covered Part D drugs.</li>
 </ul>
 
@@ -148,7 +149,7 @@ register("chemotherapy-cost", {
 
 <p>Chemotherapy drug markups are among the highest in all of medicine. Hospitals purchase drugs at the Average Wholesale Price (AWP) or below (especially 340B-eligible hospitals, which can purchase drugs at 25 to 50% below AWP), then charge patients and insurers multiples of that price.</p>
 
-<p>BillKarma&rsquo;s analysis of oncology billing data shows hospitals charge an average of <strong>3.5 times AWP</strong> for chemotherapy drugs. For a drug with an AWP of $3,000 per dose, the bill reads $10,500. At a 340B-eligible hospital that acquired the drug for $1,500, the effective markup is 7 times acquisition cost.</p>
+<p>At a 340B-eligible hospital that acquired the drug for $1,500, the effective markup is 7 times acquisition cost.</p>
 
 <p>To benchmark the drug charge on your bill:</p>
 <ol>
@@ -209,7 +210,7 @@ register("chemotherapy-cost", {
 
 <h2 id="billing-errors">8. Common oncology billing errors</h2>
 
-<p>BillKarma&rsquo;s analysis identifies a <strong>37% billing error rate</strong> in oncology claims. The most common errors specific to chemotherapy billing:</p>
+<p>The most common errors specific to chemotherapy billing:</p>
 
 <ol>
     <li><strong>Wrong NDC code:</strong> Billing for a more expensive drug formulation than was administered, or listing the wrong drug entirely. Request the NDC code on your itemized bill and verify it matches what you received.</li>
@@ -255,7 +256,6 @@ register("chemotherapy-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Oncology</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient PPS 2026 &mdash; Chemotherapy Administration</a></li>
     <li><a href="https://www.hrsa.gov/opa/index.html" target="_blank" rel="noopener">HRSA: 340B Drug Pricing Program</a></li>
-    <li><a href="https://jamanetwork.com/journals/jamaoncology" target="_blank" rel="noopener">JAMA Oncology: Site of Care Cost Differentials in Chemotherapy</a></li>
     <li><a href="https://cancercare.org" target="_blank" rel="noopener">CancerCare: Financial Assistance for Cancer Patients</a></li>
     <li><a href="https://copays.org" target="_blank" rel="noopener">Patient Advocate Foundation: Co-Pay Relief Program</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/explaining-the-prescription-drug-provisions-in-the-inflation-reduction-act/" target="_blank" rel="noopener">KFF: Medicare Drug Price Provisions in the Inflation Reduction Act</a></li>

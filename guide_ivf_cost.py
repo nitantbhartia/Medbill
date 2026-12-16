@@ -6,6 +6,7 @@ register("ivf-cost", {
     "title": "IVF Cost in 2026: What Insurance Covers & How to Afford It",
     "meta_description": "A single IVF cycle costs $12,000–$25,000 without insurance. See what 20 state mandates cover, employer fertility benefits, CPT codes, and how to spot billing errors on fertility claims.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,7 +28,7 @@ register("ivf-cost", {
         },
         {
             "q": "What billing errors should I look for on my IVF EOB?",
-            "a": "Common IVF billing errors include unbundled monitoring visits that should be included in the global cycle fee, charges for services billed under infertility diagnosis codes when your plan only covers fertility preservation, duplicate lab charges across multiple cycle days, and upcoded embryo culture codes. BillKarma&rsquo;s data shows fertility billing errors affect 33% of IVF claims due to the complex multi-procedure nature of the treatment.",
+            "a": "Common IVF billing errors include unbundled monitoring visits that should be included in the global cycle fee, charges for services billed under infertility diagnosis codes when your plan only covers fertility preservation, duplicate lab charges across multiple cycle days, and upcoded embryo culture codes.",
         },
     ],
     "body": f"""
@@ -108,7 +109,7 @@ register("ivf-cost", {
 
 <p>As of 2026, <strong>20 states</strong> have enacted fertility insurance mandates. Coverage depth varies: some mandate coverage of diagnosis only, others require full IVF coverage. Key mandate states include Illinois, Massachusetts, New Jersey, Connecticut, Maryland, New York, Rhode Island, and Washington. States added most recently include Colorado and Maine.</p>
 
-<p>Even in mandate states, self-insured employer plans (governed by ERISA) are exempt from state mandates. Approximately 60% of covered workers are in self-insured plans&mdash;so your employer&rsquo;s voluntary fertility benefit policy matters as much as your state law.</p>
+<p>Even in mandate states, self-insured employer plans (governed by ERISA) are exempt from state mandates. <a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF</a> found that 71% of covered workers in 2026 were in self-insured plans&mdash;so your employer&rsquo;s voluntary fertility benefit policy matters as much as your state law.</p>
 
 <p>Leading employers in fertility benefits as of 2026:</p>
 
@@ -195,7 +196,7 @@ register("ivf-cost", {
 
 <h2 id="billing-errors">7. Common billing errors and how to catch them</h2>
 
-<p>BillKarma&rsquo;s analysis finds that fertility billing errors affect <strong>33% of IVF claims</strong>&mdash;the highest error rate of any procedure category we track. The complexity of multi-procedure, multi-day billing creates ample opportunity for mistakes.</p>
+<p>The complexity of multi-procedure, multi-day billing creates ample opportunity for mistakes.</p>
 
 <p>The most common errors:</p>
 
@@ -250,7 +251,7 @@ register("ivf-cost", {
     </div>
     <div class="faq-item">
         <h3>What billing errors should I look for on my IVF EOB?</h3>
-        <p>Common IVF billing errors include unbundled monitoring visits that should be included in the global cycle fee, charges for services billed under infertility diagnosis codes when your plan only covers fertility preservation, duplicate lab charges across multiple cycle days, and upcoded embryo culture codes. BillKarma&rsquo;s data shows fertility billing errors affect 33% of IVF claims due to the complex multi-procedure nature of the treatment.</p>
+        <p>Common IVF billing errors include unbundled monitoring visits that should be included in the global cycle fee, charges for services billed under infertility diagnosis codes when your plan only covers fertility preservation, duplicate lab charges across multiple cycle days, and upcoded embryo culture codes.</p>
     </div>
 </div>
 
@@ -262,7 +263,6 @@ register("ivf-cost", {
     <li><a href="https://www.kff.org/womens-health-policy/issue-brief/infertility-treatment-coverage-laws/" target="_blank" rel="noopener">KFF: State Laws Related to Insurance Coverage for Infertility Treatment</a></li>
     <li><a href="https://www.resolve.org/learn/financial-resources-for-family-building/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE: The National Infertility Association &mdash; Insurance Coverage by State</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.01408" target="_blank" rel="noopener">Health Affairs: Fertility Treatment Costs and Insurance Coverage</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/aca-implementation-part-xlix" target="_blank" rel="noopener">DOL: ERISA and State Fertility Mandate Exemptions</a></li>
 </ul>
 """,

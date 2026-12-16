@@ -6,6 +6,7 @@ register("how-much-does-mri-ct-scan-cost", {
     "title": "How Much Does an MRI or CT Scan Cost? A Complete Price Guide",
     "meta_description": "MRI scans cost $400-$3,500 and CT scans $300-$6,750 depending on where you go. Learn what drives imaging costs and 5 ways to pay less for your scan.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -270,7 +271,6 @@ register("how-much-does-mri-ct-scan-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS)</a></li>
     <li><a href="https://www.kff.org/health-costs/" target="_blank" rel="noopener">KFF: Health Care Costs and Affordability</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios</a></li>
     <li><a href="https://www.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria" target="_blank" rel="noopener">American College of Radiology: Appropriateness Criteria</a></li>
     <li><a href="https://www.cms.gov/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency Requirements</a></li>
 </ul>

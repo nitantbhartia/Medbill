@@ -6,6 +6,7 @@ register("tennessee-hospital-charity-care", {
     "title": "Tennessee Hospital Charity Care: How to Apply (2026)",
     "meta_description": "Tennessee didn't expand Medicaid, leaving 300,000 uninsured. Nonprofit hospitals must provide free care under 200% FPL. Learn how to apply and qualify.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -31,7 +32,7 @@ register("tennessee-hospital-charity-care", {
         },
     ],
     "body": f"""
-<p class="lead">Tennessee did not expand Medicaid, leaving roughly <strong>300,000 uninsured Tennesseans</strong> in a coverage gap &mdash; earning too much for TennCare but too little for ACA marketplace subsidies. Yet nonprofit hospitals in Tennessee are required under IRS rules to provide charity care, and BillKarma&rsquo;s analysis of 89 Tennessee hospitals finds the median charge-to-Medicare markup is 5.1&times;, making financial assistance applications critical for uninsured patients facing large bills. Here&rsquo;s exactly what Tennessee patients can do.</p>
+<p class="lead">Tennessee did not expand Medicaid, leaving roughly <strong>300,000 uninsured Tennesseans</strong> in a coverage gap &mdash; earning too much for TennCare but too little for ACA marketplace subsidies. Yet nonprofit hospitals in Tennessee are required under IRS rules to provide charity care. Here&rsquo;s exactly what Tennessee patients can do.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

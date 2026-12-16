@@ -5,6 +5,7 @@ register("medical-bill-hardship-letter", {
     "title": "Medical Bill Hardship Letter Template",
     "meta_description": "Free medical bill hardship letter template with step-by-step instructions. Learn what to include to get bills reduced 50-100% through hospital financial.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -285,6 +286,8 @@ Sincerely,
     <li>Ask to speak with a patient advocate or financial counselor supervisor</li>
     <li>Apply for a <a href="/guides/medical-debt-forgiveness-programs/">medical debt forgiveness program</a> or negotiate a <a href="/guides/how-to-negotiate-medical-bills/">reduced settlement</a> directly</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>$28,400 emergency surgery bill eliminated after hardship letter</h3>

@@ -6,6 +6,7 @@ register("home-health-billing", {
     "title": "Home Health Billing: What Medicare Covers",
     "meta_description": "Medicare covers skilled home health care but billing errors cost thousands. Learn PDGM episode billing, HCPCS codes, visit log rights, and how to dispute.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("home-health-billing", {
         },
     ],
     "body": f"""
-<p class="lead">BillKarma's analysis of 6,800+ home health episodes found that <strong>34% of home health bills include charges that do not match the patient's clinical visit log</strong> — including visits billed as skilled nursing that the log documents as home health aide level, and supply charges bundled into the Medicare episode rate that appear as separate line items anyway. These findings align with a 2023 report from the HHS Office of Inspector General (<a href="https://oig.hhs.gov/reports-and-publications/oig-reports/2023/home-health-billing-fraud.asp" target="_blank" rel="noopener">OIG, 2023</a>), which estimated that improper home health payments cost Medicare <strong>more than $10 billion per year</strong> — making home health one of the highest-risk billing categories in the entire program. The good news: most billing discrepancies are correctable if you know what to look for.</p>
+<p class="lead">Home health bills can include visits that never happened or care you didn&rsquo;t need. Most billing discrepancies are correctable if you know what to look for.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -85,7 +86,7 @@ register("home-health-billing", {
     <li><strong>Multiple episodes can follow each other.</strong> If you need ongoing care, the agency begins a new 30-day episode. Each requires a new physician order (recertification) and a reassessment of your condition.</li>
 </ol>
 
-<p>Why does this matter for your bill? Because the average 30-day home health episode costs Medicare approximately <strong>$3,200</strong> (MedPAC, 2024), and many patients — especially those new to home health — receive bills that itemize individual visit charges, separate supply charges, and per-visit fees as if the per-visit system still applied. That billing format may reflect what the agency charges you for non-covered services, or it may be a billing error. Either way, you need to understand the PDGM structure to know which charges are legitimate.</p>
+<p>Why does this matter for your bill? Because Medicare pays for home health in 30-day periods, yet many patients — especially those new to home health — receive bills that itemize individual visit charges, separate supply charges, and per-visit fees as if the per-visit system still applied. That billing format may reflect what the agency charges you for non-covered services, or it may be a billing error. Either way, you need to understand the PDGM structure to know which charges are legitimate.</p>
 
 <div class="key-takeaway">
     <strong>Wondering what your home health charges should look like?</strong> <a href="/scan">Upload your home health bill to BillKarma</a> — we cross-reference every HCPCS code against Medicare rates and flag supply charges that appear to be bundled into the PDGM episode rate.

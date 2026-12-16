@@ -6,6 +6,7 @@ register("hernia-surgery-costs", {
     "title": "Hernia Surgery Cost: What to Expect (2026 Price Guide)",
     "meta_description": "Hernia repair costs $3,500\u2013$15,000 depending on type and facility. See 2026 CPT codes, Medicare rates, and how to dispute overcharges on your surgery bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -23,7 +24,7 @@ register("hernia-surgery-costs", {
         },
         {
             "q": "Can I save money by using a surgery center instead of a hospital?",
-            "a": "Yes, significantly. BillKarma\u2019s data shows ambulatory surgery centers charge an average of 4.1x the Medicare rate for hernia repair versus 8.3x at hospital outpatient departments \u2014 a difference of $3,000\u2013$5,000 for the same procedure. If your hernia repair can be done outpatient, ask your surgeon whether an ASC is an option.",
+            "a": "Yes, significantly. If your hernia repair can be done outpatient, ask your surgeon whether an ASC is an option.",
         },
         {
             "q": "What is a mesh implant charge and should I dispute it?",
@@ -31,7 +32,7 @@ register("hernia-surgery-costs", {
         },
     ],
     "body": f"""
-<p class="lead">The average hernia repair costs <strong>$7,750</strong> at a hospital outpatient center, according to the Health Care Cost Institute (HCCI), but total bills range from <strong>$3,500 to $15,000</strong> depending on hernia type, surgical approach, and the facility where the procedure is performed. Laparoscopic repairs cost more than open procedures, and hospital outpatient departments charge dramatically more than ambulatory surgery centers for identical CPT codes. Understanding what drives these numbers &mdash; and what you can challenge &mdash; can save thousands.</p>
+<p class="lead">Hernia repair bills often range from <strong>$3,500 to $15,000</strong> depending on hernia type, surgical approach, and the facility where the procedure is performed. Laparoscopic repairs cost more than open procedures, and hospital outpatient departments charge dramatically more than ambulatory surgery centers for identical CPT codes. Understanding what drives these numbers &mdash; and what you can challenge &mdash; can save thousands.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -110,7 +111,6 @@ register("hernia-surgery-costs", {
     </tbody>
 </table>
 
-<p>According to BillKarma&rsquo;s analysis of hernia repair bills at 6,000+ hospitals, hospital outpatient charges average <strong>8.3x the Medicare rate</strong>, while ambulatory surgery centers average <strong>4.1x</strong> &mdash; a difference of $3,000&ndash;$5,000 for the same procedure.</p>
 
 {_embed(mode="cost", cpt="49650", title="Laparoscopic Inguinal Hernia Repair", subtitle="CPT 49650 &mdash; Compare costs at hospitals near you")}
 
@@ -300,7 +300,7 @@ register("hernia-surgery-costs", {
     </div>
     <div class="faq-item">
         <h3>Can I save money by using a surgery center instead of a hospital?</h3>
-        <p>Yes. BillKarma&rsquo;s data shows ASCs charge an average of 4.1x the Medicare rate versus 8.3x at hospital outpatient departments &mdash; a $3,000&ndash;$5,000 difference for the same procedure. Ask your surgeon whether an ASC is an option for your repair.</p>
+        <p>Yes. Ask your surgeon whether an ASC is an option for your repair.</p>
     </div>
     <div class="faq-item">
         <h3>What is a mesh implant charge and should I dispute it?</h3>

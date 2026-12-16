@@ -6,6 +6,7 @@ register("epidural-cost-during-labor", {
     "title": "Epidural Cost During Labor: What to Expect (2026)",
     "meta_description": "An epidural during labor costs $2,000-$5,000. Most insurance covers it. See what the anesthesiologist charges, how billing works, and what to watch for.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -95,6 +96,8 @@ register("epidural-cost-during-labor", {
 </table>
 
 <p>This is why two patients at the same hospital can receive wildly different epidural bills. A fast labor with 3 hours of epidural coverage might cost $1,200 in anesthesia fees, while a prolonged labor lasting 14 hours could generate $4,000+ in charges.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Why one epidural cost $1,400 and another cost $4,200</h3>
@@ -284,7 +287,6 @@ register("epidural-cost-during-labor", {
     <li><a href="https://www.asahq.org/standards-and-practice-parameters/statement-on-anesthesia-care-team" target="_blank" rel="noopener noreferrer">American Society of Anesthesiologists: Standards for Anesthesia Care</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener noreferrer">CMS: No Surprises Act Implementation and Guidance</a></li>
     <li><a href="https://www.acog.org/womens-health/faqs/medications-for-pain-relief-during-labor-and-delivery" target="_blank" rel="noopener noreferrer">ACOG: Pain Relief During Labor and Delivery</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.01103" target="_blank" rel="noopener noreferrer">Health Affairs: Out-of-Network Billing in Childbirth</a></li>
     <li><a href="https://www.fairhealthconsumer.org/" target="_blank" rel="noopener noreferrer">FAIR Health Consumer: Anesthesia Cost Estimates</a></li>
 </ul>
 """,

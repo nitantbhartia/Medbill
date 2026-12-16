@@ -6,6 +6,7 @@ register("zombie-medical-debt", {
     "title": "Zombie Medical Debt",
     "meta_description": "Old medical debt resurfacing? Zombie debt collectors buy expired bills for pennies. Learn how to identify zombie debt, check the SOL, and protect yourself.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -31,7 +32,7 @@ register("zombie-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">The debt buying industry purchased over <strong>$200 billion in face-value consumer debt in 2023</strong>, and medical debt is the most commonly sold category. A growing subset of this market is "zombie debt" — old, often time-barred medical bills resold for as little as <strong>1-3 cents per dollar</strong>. BillKarma's analysis of collection notices from users found that <strong>18% involved debts more than 4 years old</strong>, and of those, nearly half were past the statute of limitations in the consumer's state. These collectors are counting on fear and confusion. Here is how to fight back.</p>
+<p class="lead">A growing subset of this market is "zombie debt" — old, often time-barred medical bills resold for as little as <strong>1-3 cents per dollar</strong>. These collectors are counting on fear and confusion. Here is how to fight back.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -71,8 +72,7 @@ register("zombie-medical-debt", {
 <p>The business model is simple: buy a portfolio of 10,000 old medical debts for $50,000 total. If even 5% of consumers pay the full amount out of fear, the buyer profits handsomely. They are betting on your ignorance of the law.</p>
 
 <div class="key-takeaway">
-    <strong>Contacted about an old bill?</strong> <a href="/scan">Upload your original bill to BillKarma</a> first &mdash; before paying anything, verify the charges are accurate. BillKarma's review of bills in collections found 38% contained errors that should have been caught before the debt was ever sold.
-</div>
+    <strong>Contacted about an old bill?</strong> <a href="/scan">Upload your original bill to BillKarma</a> first &mdash; before paying anything, verify the charges are accurate.</div>
 
 <h2 id="how-it-works">2. How the zombie debt pipeline works</h2>
 

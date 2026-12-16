@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("idaho-medical-billing", {
     "title": "Idaho Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Idaho expanded Medicaid in 2020 and relies on federal NSA surprise billing rules. Learn your rights, charity care options, and how to dispute Idaho hospital bills at 4.7× Medicare.",
+    "meta_description": "Idaho expanded Medicaid in 2020 and relies on federal NSA surprise billing rules. Learn your rights, charity care options, and how to dispute an Idaho hospital bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("idaho-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Idaho hospitals charge a median <strong>4.7&times; the Medicare rate</strong> according to BillKarma&rsquo;s analysis of 58 Idaho hospitals. Despite Medicaid expansion in 2020, roughly 12% of Idahoans remain uninsured &mdash; among the higher rates in the western US. Idaho has no state surprise billing law, so federal NSA protections are the primary shield against balance billing. Here&rsquo;s what every Idaho patient needs to know to protect themselves from inflated medical bills.</p>
+<p class="lead">Despite Medicaid expansion in 2020, roughly 12% of Idahoans remain uninsured &mdash; among the higher rates in the western US. Idaho has no state surprise billing law, so federal NSA protections are the primary shield against balance billing. Here&rsquo;s what every Idaho patient needs to know to protect themselves from inflated medical bills.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -39,7 +40,7 @@ register("idaho-medical-billing", {
         <li><a href="#surprise-billing">Surprise billing: federal protections that apply in Idaho</a></li>
         <li><a href="#charity-care">Charity care and financial assistance in Idaho</a></li>
         <li><a href="#real-bill">Annotated Idaho hospital bill</a></li>
-        <li><a href="#major-hospitals">Idaho hospital systems and billing grades</a></li>
+        <li><a href="#major-hospitals">Idaho hospital prices and financial help</a></li>
         <li><a href="#medicaid">Idaho Medicaid expansion (Prop 2)</a></li>
         <li><a href="#complaints">How to file a complaint in Idaho</a></li>
         <li><a href="#sol">Statute of limitations and debt collection</a></li>
@@ -121,21 +122,9 @@ register("idaho-medical-billing", {
 
 {_embed(mode="markup", title="Is your Idaho hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 
-<h2 id="major-hospitals">4. Idaho hospital systems and billing grades</h2>
+<h2 id="major-hospitals">4. Idaho hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>St. Luke&rsquo;s Boise Medical Center</td><td>Boise</td><td>4.4&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>St. Alphonsus Regional Medical Center</td><td>Boise</td><td>4.6&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>St. Luke&rsquo;s Magic Valley</td><td>Twin Falls</td><td>4.8&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>Kootenai Health</td><td>Coeur d&rsquo;Alene</td><td>5.1&times;</td><td>200% FPL (free), varies</td></tr>
-        <tr><td>Eastern Idaho Regional Medical Center</td><td>Idaho Falls</td><td>4.9&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Portneuf Medical Center</td><td>Pocatello</td><td>4.5&times;</td><td>200% FPL (free), sliding scale</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
     <strong>Comparing Idaho hospitals?</strong> Use our <a href="/hospitals/">hospital directory</a> to see billing transparency grades, markup multiples, and charity care thresholds for all 58 Idaho hospitals before scheduling a procedure.

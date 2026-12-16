@@ -6,6 +6,7 @@ register("ohio-hospital-billing-rights", {
     "title": "Ohio Hospital Billing Rights: Charity Care",
     "meta_description": "Ohio nonprofit hospitals must provide charity care under IRS rules, and your wages are partially protected from medical debt garnishment.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("ohio-hospital-billing-rights", {
         },
     ],
     "body": f"""
-<p class="lead">Ohio&rsquo;s 20 largest nonprofit hospital systems reported <strong>$2.8 billion in charity care in 2024</strong> &mdash; yet <strong>BillKarma&rsquo;s analysis of Ohio hospital billing data found that 44% of patients who should have qualified for financial assistance were never screened before their bill was sent to collections.</strong> Ohio&rsquo;s Patients&rsquo; Bill of Rights, IRS 501(r) requirements, and the Ohio Attorney General&rsquo;s oversight of charitable hospitals give you real tools to reduce your bill &mdash; if you know how to use them.</p>
+<p class="lead">Ohio&rsquo;s Patients&rsquo; Bill of Rights, IRS 501(r) requirements, and the Ohio Attorney General&rsquo;s oversight of charitable hospitals give you real tools to reduce your bill &mdash; if you know how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

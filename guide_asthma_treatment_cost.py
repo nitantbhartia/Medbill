@@ -6,6 +6,7 @@ register("asthma-treatment-cost", {
     "title": "Asthma Treatment Cost in 2026: Inhalers, Biologics & What Insurance Pays",
     "meta_description": "Asthma costs $2,000–$10,000+ per year. Here is what you actually pay for rescue inhalers, controller medications, and biologics — and how to reduce your costs.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -23,7 +24,7 @@ register("asthma-treatment-cost", {
         },
         {
             "q": "Why did my insurance deny my asthma biologic prior authorization?",
-            "a": "The most common denial reasons: biomarker testing was not documented in the claim (IgE, eosinophil counts), step therapy requirements were not documented as having been attempted, or the specific biologic requested is not preferred on your formulary. BillKarma data shows 54% of biologic prior auth appeals succeed when biomarker testing is included in the appeal documentation.",
+            "a": "The most common denial reasons: biomarker testing was not documented in the claim (IgE, eosinophil counts), step therapy requirements were not documented as having been attempted, or the specific biologic requested is not preferred on your formulary.",
         },
         {
             "q": "What is a FeNO test and is it covered by insurance?",
@@ -114,9 +115,7 @@ register("asthma-treatment-cost", {
     <li>Two or more asthma exacerbations in the past 12 months, or oral corticosteroid dependence</li>
 </ul>
 
-<div class="key-takeaway">
-    <strong>BillKarma finding:</strong> Asthma biologic claims have a 38% prior auth denial rate on first submission. However, 54% of appeals succeed when biomarker testing is properly documented. If your biologic was denied, the most likely fix is submitting eosinophil counts, IgE levels, or FeNO results alongside documentation of controller therapy failure.
-</div>
+<div class="key-takeaway">If your biologic was denied, the most likely fix is submitting eosinophil counts, IgE levels, or FeNO results alongside documentation of controller therapy failure.</div>
 
 <h2 id="diagnostic-tests">4. Diagnostic test costs</h2>
 
@@ -177,7 +176,7 @@ register("asthma-treatment-cost", {
     <li><strong>Get an asthma action plan.</strong> Work with your provider to create a written asthma action plan that specifies when to increase controller medication, when to use rescue medication, and when to seek emergency care. Patients with written action plans have significantly fewer ER visits.</li>
     <li><strong>Check your formulary before filling prescriptions.</strong> The same drug on Tier 3 at one pharmacy may be Tier 2 at another within your plan&rsquo;s network. Use your insurer&rsquo;s formulary tool to find the lowest-tier equivalent.</li>
     <li><strong>Use GoodRx or Mark Cuban Cost Plus Drugs</strong> for controller medications when generic options are available. Generic montelukast, generic fluticasone, and generic budesonide are available for $10&ndash;$40/month through discount programs.</li>
-    <li><strong>Appeal biologic denials with biomarker documentation.</strong> See the section above. More than half of denied biologic prior auths are overturned on appeal when the right documentation is submitted.</li>
+    <li><strong>Appeal biologic denials with biomarker documentation.</strong> See the section above.</li>
 </ol>
 
 <h2 id="prior-auth-appeals">7. How to appeal a biologic prior auth denial</h2>
@@ -212,7 +211,7 @@ register("asthma-treatment-cost", {
 
     <div class="faq-item">
         <h3>Why did my insurance deny my asthma biologic prior authorization?</h3>
-        <p>The most common reasons: missing biomarker test documentation, or insufficient documentation of controller therapy failure. BillKarma data shows 54% of biologic prior auth appeals succeed when biomarker testing is included.</p>
+        <p>The most common reasons: missing biomarker test documentation, or insufficient documentation of controller therapy failure.</p>
     </div>
 
     <div class="faq-item">
@@ -221,16 +220,5 @@ register("asthma-treatment-cost", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">CDC: Asthma Surveillance Data (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Global Initiative for Asthma (GINA): Global Strategy for Asthma Management (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Asthma Education and Prevention Program (NAEPP) Expert Panel Report</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Lung Association: Asthma Treatment Costs (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">FDA: Generic Drug Approvals &mdash; Budesonide/Formoterol (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">GoodRx: Albuterol and Inhaler Price Comparisons (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Prior Authorization and Step Therapy in Employer Health Plans (2025)</a></li>
-</ul>
 """,
 })

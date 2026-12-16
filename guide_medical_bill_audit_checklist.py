@@ -6,6 +6,7 @@ register("medical-bill-audit-checklist", {
     "title": "Medical Bill Audit Checklist: 12 Things to Check (2026)",
     "meta_description": "Don't pay a medical bill without checking it first. This 12-point audit checklist catches duplicate charges, upcoding, unbundling, and billing errors.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -15,7 +16,7 @@ register("medical-bill-audit-checklist", {
         },
         {
             "q": "How common are medical billing errors?",
-            "a": "Very common. The HHS Office of Inspector General finds Medicare improper payment rates around 7% in annual audits. BillKarma's analysis flags potential billing issues in approximately 1 in 4 hospital bills reviewed. Errors range from simple duplicates and data entry mistakes to upcoding and unbundling that can add hundreds or thousands of dollars to your bill. The more complex the care (surgery, multi-day stays, ER visits), the more likely the bill contains errors."
+            "a": "No one has a reliable national count of errors on patients&rsquo; bills. CMS estimated that 6.55% of Original Medicare payments were improper in fiscal year 2025, which includes payments with missing paperwork. Errors range from simple duplicates and data entry mistakes to upcoding and unbundling that can add hundreds or thousands of dollars to your bill. The more complex the care (surgery, multi-day stays, ER visits), the more likely the bill contains errors."
         },
         {
             "q": "What is the difference between an itemized bill and an Explanation of Benefits?",
@@ -31,7 +32,7 @@ register("medical-bill-audit-checklist", {
         },
     ],
     "body": f"""
-<p class="lead">The average American hospital bill contains <strong>multiple line items that are worth questioning</strong> — from duplicate charges and incorrect codes to inflated facility fees and services that were never provided. BillKarma's analysis of thousands of hospital bills finds potential billing issues in approximately 1 in 4 bills reviewed. The difference between patients who catch errors and those who do not often comes down to one thing: a systematic review. This 12-point checklist is the same process professional medical billing advocates use, adapted so you can do it yourself in 30 to 60 minutes.</p>
+<p class="lead">The average American hospital bill contains <strong>multiple line items that are worth questioning</strong> — from duplicate charges and incorrect codes to inflated facility fees and services that were never provided. The difference between patients who catch errors and those who do not often comes down to one thing: a systematic review. This 12-point checklist is the same process professional medical billing advocates use, adapted so you can do it yourself in 30 to 60 minutes.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -290,7 +291,7 @@ register("medical-bill-audit-checklist", {
 
     <div class="faq-item">
         <h3>How common are medical billing errors?</h3>
-        <p>Very common. BillKarma flags potential billing issues in approximately 1 in 4 hospital bills reviewed. The HHS OIG finds Medicare improper payment rates around 7% annually. Errors are more common on complex bills — multi-day stays, surgeries, and ER visits. See our <a href="/guides/common-hospital-billing-errors/">billing errors guide</a> for the 7 most common types.</p>
+        <p>No one has a reliable national count of errors on patients&rsquo; bills. <a href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2025-improper-payments-fact-sheet" target="_blank" rel="noopener">CMS</a> estimated that 6.55% of Original Medicare payments were improper in fiscal year 2025, which includes payments with missing paperwork. Errors are more common on complex bills — multi-day stays, surgeries, and ER visits. See our <a href="/guides/common-hospital-billing-errors/">billing errors guide</a> for the 7 most common types.</p>
     </div>
 
     <div class="faq-item">
@@ -312,12 +313,7 @@ register("medical-bill-audit-checklist", {
 <h2 id="sources">7. Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">HHS Office of Inspector General: Medicare Fee-for-Service Improper Payment Rate &mdash; Annual Audit Results</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits &mdash; Unbundling Prevention and Code Pair Reference</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule &mdash; 2026 CPT Code Rates and Relative Value Units</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Medical Billing Advocates of America: Patient Bill Audit Outcomes and Savings Data</a></li>
-    <li><a href="#" target="_blank" rel="noopener">AARP: How to Read and Dispute a Medical Bill &mdash; Consumer Guide</a></li>
-    <li><a href="#" target="_blank" rel="noopener">KFF: Americans&rsquo; Challenges with Health Care Costs &mdash; Billing Error Prevalence and Impact</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS &mdash; Physician Fee Schedule</a></li>
 </ul>
 """,
 })

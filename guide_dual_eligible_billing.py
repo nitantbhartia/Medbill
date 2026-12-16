@@ -6,6 +6,7 @@ register("dual-eligible-medicare-medicaid-billing", {
     "title": "Dual Eligible Billing: Medicare + Medicaid and Why You Should Never Owe Anything",
     "meta_description": "Dual eligible patients (Medicare + Medicaid) cannot be billed. Learn how Medicare pays first, Medicaid pays second, QMB/SLMB programs, D-SNPs, and what to do when billed incorrectly.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -113,7 +114,7 @@ register("dual-eligible-medicare-medicaid-billing", {
 
 <h3>Specified Low-Income Medicare Beneficiary (SLMB)</h3>
 <ul>
-    <li><strong>Covers:</strong> Medicare Part B premium ($185/month in 2026)</li>
+    <li><strong>Covers:</strong> Medicare Part B premium ($202.90/month in 2026)</li>
     <li><strong>2026 income limits:</strong> Approximately $1,526/month (individual), $2,063/month (couple)</li>
     <li><strong>Annual savings:</strong> $2,220/year in Part B premiums</li>
     <li><strong>Automatic Extra Help:</strong> SLMB enrollment qualifies you for Part D Extra Help</li>

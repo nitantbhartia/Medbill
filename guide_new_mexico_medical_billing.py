@@ -6,6 +6,7 @@ register("new-mexico-medical-billing", {
     "title": "New Mexico Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "New Mexico HB 372 bans medical debt from credit reports. Learn Centennial Care Medicaid, 6-year SOL, and how to cut your hospital bill. Free analysis.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("new-mexico-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">New Mexico leads the nation in one critical patient protection: a <strong>2023 ban on reporting medical debt to credit bureaus</strong> under HB 372, making it impossible for medical debt to damage your credit score. Combined with one of the country&rsquo;s most robust Medicaid programs (covering approximately 40% of state residents), BillKarma&rsquo;s analysis of 55+ New Mexico hospitals found a median markup of <strong>3.5&times; Medicare rates</strong> &mdash; lower than the national average. New Mexico&rsquo;s 6-year statute of limitations and the New Mexico Hospital Financial Assistance Act add further protections. This guide covers every tool available to New Mexico patients.</p>
+<p class="lead">New Mexico leads the nation in one critical patient protection: a <strong>2023 ban on reporting medical debt to credit bureaus</strong> under HB 372, making it impossible for medical debt to damage your credit score. New Mexico&rsquo;s 6-year statute of limitations and the New Mexico Hospital Financial Assistance Act add further protections. This guide covers every tool available to New Mexico patients.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -121,7 +122,7 @@ register("new-mexico-medical-billing", {
 </ul>
 
 <div class="guide-cta-inline">
-    <p><strong>Got a surprise bill in New Mexico?</strong> Under HB 372, it cannot hurt your credit. But you can still dispute it. BillKarma identifies NSA violations and generates a dispute letter. <a href="/scan">Scan your bill free.</a></p>
+    <p><strong>Got a surprise bill in New Mexico?</strong> Under HB 372, it cannot hurt your credit. But you can still dispute it. <a href="/scan">Scan your bill free.</a></p>
 </div>
 
 <h2 id="statute-of-limitations">5. Statute of limitations on medical debt in New Mexico (6 years)</h2>

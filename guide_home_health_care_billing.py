@@ -6,6 +6,7 @@ register("home-health-care-billing", {
     "title": "Home Health Care Billing: What Medicare Pays & What You Owe (2026)",
     "meta_description": "Medicare covers home health care at $0 cost-sharing — but only if you meet strict criteria. Learn the homebound requirement, the 60-day episode, and how to catch billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -31,7 +32,7 @@ register("home-health-care-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Home health care is one of the most confusing areas of Medicare billing — and one where errors are common. BillKarma data shows <strong>home health billing errors affect 29% of claims</strong>, most stemming from incorrect homebound status documentation. When properly covered, Medicare pays for home health services at <strong>$0 cost to you</strong> — no deductible, no copay. But the distinction between covered skilled care and non-covered custodial care is the line that determines whether you owe nothing or thousands of dollars per month.</p>
+<p class="lead">Home health care is one of the most confusing areas of Medicare billing — and one where errors are common. When properly covered, Medicare pays for home health services at <strong>$0 cost to you</strong> — no deductible, no copay. But the distinction between covered skilled care and non-covered custodial care is the line that determines whether you owe nothing or thousands of dollars per month.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -186,7 +187,7 @@ register("home-health-care-billing", {
 
 <h2 id="billing-errors">8. Common billing errors to catch</h2>
 
-<p>BillKarma identifies home health billing errors in 29% of claims reviewed. The most common errors:</p>
+<p>The most common errors:</p>
 
 <ul>
     <li><strong>Billing for visits not made:</strong> Agencies sometimes bill for a scheduled visit that was cancelled or not made. Cross-reference visit dates on your bill against your own records or a visit log.</li>

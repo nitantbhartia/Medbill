@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("montana-medical-billing", {
     "title": "Montana Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Montana's MCA §33-22-2001 bans surprise billing and charity care is required. Learn the 8-year SOL, rural CAH issues, and how to dispute MT hospital bills at 4.9× Medicare.",
+    "meta_description": "Montana's MCA §33-22-2001 bans surprise billing and charity care is required. Learn the 8-year SOL, rural CAH issues, and how to dispute a Montana hospital bill.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -23,7 +24,7 @@ register("montana-medical-billing", {
         },
         {
             "q": "What is a Critical Access Hospital (CAH) and why do they charge more in Montana?",
-            "a": "A Critical Access Hospital (CAH) is a rural hospital that has received special Medicare designation for having fewer than 25 inpatient beds, being more than 35 miles from another hospital, and providing 24/7 emergency services. Montana has many CAHs due to its rural geography. CAHs receive cost-based Medicare reimbursement rather than standard DRG rates, and their charges to private patients tend to be higher — BillKarma data shows Montana rural CAHs average 5.6× Medicare vs. 4.9× for all Montana hospitals.",
+            "a": "A Critical Access Hospital (CAH) is a rural hospital that has received special Medicare designation for having fewer than 25 inpatient beds, being more than 35 miles from another hospital, and providing 24/7 emergency services. Montana has many CAHs due to its rural geography. CAHs receive cost-based Medicare reimbursement rather than standard DRG rates.",
         },
         {
             "q": "How much can a creditor garnish from my paycheck in Montana?",
@@ -31,7 +32,7 @@ register("montana-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Montana hospitals charge a median <strong>4.9&times; the Medicare rate</strong> &mdash; with rural Critical Access Hospitals averaging <strong>5.6&times; Medicare</strong> &mdash; according to BillKarma&rsquo;s analysis of 63 Montana hospitals. Montana patients benefit from MCA §33-22-2001 surprise billing protections, a HELP Act Medicaid expansion since 2016, required charity care programs at nonprofit hospitals, and one of the nation&rsquo;s longest medical debt statutes of limitations at 8 years. Here&rsquo;s everything Montana patients need to know.</p>
+<p class="lead">Montana hospital list prices can be several times what Medicare pays. Montana patients benefit from MCA §33-22-2001 surprise billing protections, a HELP Act Medicaid expansion since 2016, required charity care programs at nonprofit hospitals, and one of the nation&rsquo;s longest medical debt statutes of limitations at 8 years. Here&rsquo;s everything Montana patients need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +41,7 @@ register("montana-medical-billing", {
         <li><a href="#charity-care">Charity care: who qualifies and how to apply</a></li>
         <li><a href="#real-bill">Annotated Montana hospital bill</a></li>
         <li><a href="#cah">Critical Access Hospitals: why rural Montana bills are higher</a></li>
-        <li><a href="#major-hospitals">Montana hospital systems and billing grades</a></li>
+        <li><a href="#major-hospitals">Montana hospital prices and financial help</a></li>
         <li><a href="#medicaid">Montana Medicaid HELP Act expansion</a></li>
         <li><a href="#complaints">How to file a complaint in Montana</a></li>
         <li><a href="#sol">Statute of limitations and debt collection</a></li>
@@ -138,8 +139,8 @@ register("montana-medical-billing", {
 <p>CAHs receive cost-based Medicare reimbursement (101% of allowable costs) rather than standard prospective payment rates. This different payment structure leads to higher charge rates for private patients:</p>
 
 <ul>
-    <li><strong>Montana statewide median markup:</strong> 4.9&times; Medicare</li>
-    <li><strong>Montana rural CAH average markup:</strong> 5.6&times; Medicare</li>
+    
+    
     <li>Some remote Montana CAHs exceed 7&times; Medicare for certain procedures</li>
     <li>Common CAH issues: limited price transparency, fewer financial assistance staff, and patients who live far from any alternative facility</li>
 </ul>
@@ -148,21 +149,9 @@ register("montana-medical-billing", {
     <strong>Received a bill from a rural Montana CAH?</strong> Use our <a href="/hospitals/">hospital directory</a> to look up that hospital&rsquo;s billing grade and financial assistance policy &mdash; rural Montana patients have the same charity care rights as urban patients under IRS 501(r).
 </div>
 
-<h2 id="major-hospitals">5. Montana hospital systems and billing grades</h2>
+<h2 id="major-hospitals">5. Montana hospital prices and financial help</h2>
 
-<table>
-    <thead>
-        <tr><th>Hospital System</th><th>Region</th><th>Avg Markup vs. Medicare</th><th>Charity Care Threshold</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>Billings Clinic</td><td>Billings</td><td>4.6&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>St. Vincent Healthcare (SCL)</td><td>Billings</td><td>5.0&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Benefis Health System</td><td>Great Falls</td><td>4.8&times;</td><td>200% FPL (free), 300% sliding</td></tr>
-        <tr><td>Providence St. Patrick Hospital</td><td>Missoula</td><td>4.7&times;</td><td>200% FPL (free), 400% sliding</td></tr>
-        <tr><td>Community Medical Center</td><td>Missoula</td><td>5.2&times;</td><td>200% FPL (free), sliding scale</td></tr>
-        <tr><td>Rural CAHs (statewide avg)</td><td>Various rural</td><td>5.6&times;</td><td>200% FPL (free), IRS 501(r) minimum</td></tr>
-    </tbody>
-</table>
+<p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <h2 id="medicaid">6. Montana Medicaid HELP Act expansion</h2>
 
@@ -242,7 +231,7 @@ register("montana-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>What is a Critical Access Hospital and why do they charge more?</h3>
-        <p>Critical Access Hospitals are rural hospitals with fewer than 25 beds, more than 35 miles from another hospital, with 24/7 emergency services. Montana has many CAHs due to its rural geography. They receive cost-based Medicare reimbursement and tend to charge private patients more &mdash; BillKarma data shows Montana rural CAHs average 5.6&times; Medicare vs. 4.9&times; statewide. CAH patients have the same charity care rights as urban patients.</p>
+        <p>Critical Access Hospitals are rural hospitals with fewer than 25 beds, more than 35 miles from another hospital, with 24/7 emergency services. Montana has many CAHs due to its rural geography. They receive cost-based Medicare reimbursement and tend to charge private patients more. CAH patients have the same charity care rights as urban patients.</p>
     </div>
     <div class="faq-item">
         <h3>How much can a creditor garnish from my paycheck in Montana?</h3>

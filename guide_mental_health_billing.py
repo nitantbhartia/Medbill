@@ -6,6 +6,7 @@ register("mental-health-billing-and-parity-rights", {
     "title": "Mental Health Billing: Your Rights Under Parity Laws",
     "meta_description": "Federal parity law requires equal mental health coverage. Learn your rights, how to spot violations, and how to appeal a denied mental health claim.",
     "published": "2026-02-19",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -96,6 +97,8 @@ register("mental-health-billing-and-parity-rights", {
 </div>
 
 
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Example: Visit cap parity violation — $3,200 in denied claims reversed</h3>

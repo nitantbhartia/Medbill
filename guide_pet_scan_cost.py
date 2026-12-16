@@ -6,6 +6,7 @@ register("pet-scan-cost", {
     "title": "PET Scan Cost: 2026 Pricing & Insurance Coverage",
     "meta_description": "PET scans average $3,000–$6,000 at hospitals but $1,500–$2,500 at freestanding centers. See 2026 Medicare rates, prior auth rules, and how to appeal a denial.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -23,7 +24,7 @@ register("pet-scan-cost", {
         },
         {
             "q": "What is the most common reason a PET scan claim is denied?",
-            "a": "The single most common denial reason is lack of prior authorization&mdash;either the authorization was never obtained, or it was obtained for a different CPT code or indication than what was billed. The second most common reason is a documented indication that does not meet the payer&rsquo;s medical necessity criteria. BillKarma data shows that 34% of PET scan prior authorization requests are initially denied by commercial insurers, with 67% of those denials successfully overturned on first appeal.",
+            "a": "The single most common denial reason is lack of prior authorization&mdash;either the authorization was never obtained, or it was obtained for a different CPT code or indication than what was billed. The second most common reason is a documented indication that does not meet the payer&rsquo;s medical necessity criteria.",
         },
         {
             "q": "How do I appeal a denied PET scan claim?",
@@ -70,8 +71,6 @@ register("pet-scan-cost", {
         <tr><td>Amyloid PET (Alzheimer&rsquo;s)</td><td>78816 w/ A9586</td><td>~$2,500 + tracer</td><td>$5,000&ndash;$9,000</td><td>$3,000&ndash;$5,000</td></tr>
     </tbody>
 </table>
-
-<p>BillKarma&rsquo;s analysis of PET scan claims across 4,800+ hospitals found that hospital outpatient charges average <strong>2.4x the Medicare rate</strong> for CPT 78816, while freestanding imaging centers average 1.1x&mdash;close to what Medicare considers the fair market price.</p>
 
 {_embed(mode="cost", cpt="78816", title="Look up your PET scan cost", subtitle="See what Medicare pays for CPT 78816 whole body PET scan.")}
 
@@ -124,7 +123,7 @@ register("pet-scan-cost", {
 
 <p>Prior authorization (PA) is mandatory for PET scans under virtually all commercial insurance plans. Ordering physicians or their offices must submit a PA request&mdash;including clinical notes, diagnosis codes, and the specific CPT code&mdash;before the scan is performed. A PET scan performed without valid PA is almost always denied on the basis of &ldquo;no authorization on file.&rdquo;</p>
 
-<p>BillKarma data shows that <strong>34% of PET scan prior authorization requests are initially denied by commercial insurers</strong>&mdash;one of the highest denial rates of any imaging modality. The most common reasons:</p>
+<p>Insurers often require prior authorization for PET scans. Common reasons for a denial:</p>
 
 <ul>
     <li>Indication not meeting the payer&rsquo;s medical necessity criteria for the specific cancer type or stage.</li>
@@ -167,8 +166,8 @@ register("pet-scan-cost", {
     <li><strong>Identify the mismatch.</strong> Compare the CPT code and diagnosis code on the claim against the PA you received. Even a single digit difference can cause a denial.</li>
     <li><strong>Gather clinical documentation.</strong> Your appeal needs: ordering physician&rsquo;s notes establishing medical necessity, relevant pathology or prior imaging reports, and a letter of medical necessity citing the applicable clinical guidelines (NCCN guidelines for oncology, ACC guidelines for cardiac).</li>
     <li><strong>File within the deadline.</strong> Commercial plan deadlines are typically 60 to 180 days from the denial date. Medicare appeal deadlines are 120 days for Part B claims.</li>
-    <li><strong>Request a peer-to-peer review.</strong> If the denial is for medical necessity, the ordering physician can request a peer-to-peer call with the insurer&rsquo;s medical director. This overturns denials in approximately 40% of cases without a formal appeal.</li>
-    <li><strong>Escalate to external review.</strong> If your internal appeal is denied, the ACA guarantees your right to an independent external review by a third-party organization. External reviewers overturn insurer denials approximately 45% of the time for imaging-related claims.</li>
+    <li><strong>Request a peer-to-peer review.</strong> If the denial is for medical necessity, the ordering physician can request a peer-to-peer call with the insurer&rsquo;s medical director. This can resolve a denial without a formal appeal.</li>
+    <li><strong>Escalate to external review.</strong> If your internal appeal is denied, the ACA guarantees your right to an independent external review by a third-party organization.</li>
 </ol>
 
 <h2 id="case-study">7. Illustrative case study</h2>
@@ -207,11 +206,11 @@ register("pet-scan-cost", {
     </div>
     <div class="faq-item">
         <h3>What is the most common reason a PET scan claim is denied?</h3>
-        <p>The single most common denial reason is lack of prior authorization. The second most common is a documented indication that does not meet the payer&rsquo;s medical necessity criteria. BillKarma data shows that 34% of PET scan prior authorization requests are initially denied by commercial insurers, with 67% of those denials successfully overturned on first appeal.</p>
+        <p>The single most common denial reason is lack of prior authorization. The second most common is a documented indication that does not meet the payer&rsquo;s medical necessity criteria.</p>
     </div>
     <div class="faq-item">
         <h3>How do I appeal a denied PET scan claim?</h3>
-        <p>A successful appeal requires: documentation from your ordering physician citing NCCN or ACC guidelines, the specific CPT code and denial reason, and a written appeal submitted within your plan&rsquo;s deadline. If the internal appeal fails, request an independent external review under the ACA. External reviewers overturn insurer denials in approximately 45% of imaging-related cases.</p>
+        <p>A successful appeal requires: documentation from your ordering physician citing NCCN or ACC guidelines, the specific CPT code and denial reason, and a written appeal submitted within your plan&rsquo;s deadline. If the internal appeal fails, request an independent external review under the ACA.</p>
     </div>
 </div>
 
@@ -223,7 +222,6 @@ register("pet-scan-cost", {
     <li><a href="https://www.nccn.org/guidelines/guidelines-detail" target="_blank" rel="noopener">NCCN Clinical Practice Guidelines: Imaging in Oncology</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/prior-authorization-in-medicare-advantage/" target="_blank" rel="noopener">KFF: Prior Authorization in Medicare Advantage</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2023.00412" target="_blank" rel="noopener">Health Affairs: Prior Authorization Denial Rates and Appeals</a></li>
 </ul>
 """,
 })

@@ -6,6 +6,7 @@ register("out-of-network-medical-bills", {
     "title": "Out-of-Network Medical Bills: Your Rights",
     "meta_description": "Out-of-network bills can cost 2-5x more. Learn your No Surprises Act rights, how insurance calculates OON reimbursement, and 7 ways to reduce your bill.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -277,6 +278,8 @@ register("out-of-network-medical-bills", {
 <h3>Step 7: File a complaint</h3>
 <p>If the provider refuses to negotiate or is violating the No Surprises Act, file a complaint with CMS at <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a> (federal) and with your state insurance commissioner. If you&rsquo;re being pursued for debt you don&rsquo;t owe, visit our <a href="/fight-debt">fight debt resources</a> for tools to protect yourself.</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: Fighting a $14,200 out-of-network surgery bill</h3>
     <p>A patient had scheduled shoulder surgery at an in-network surgical center. The surgeon was in-network, but the anesthesiologist was out-of-network. The anesthesiologist billed <strong>$6,200</strong> (CPT 01630). The patient&rsquo;s insurer processed it out-of-network, allowing only $1,800 and leaving the patient with a $4,400 balance bill plus $200 in coinsurance.</p>
@@ -387,7 +390,6 @@ register("out-of-network-medical-bills", {
     <li><a href="https://www.kff.org/private-insurance/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">Kaiser Family Foundation: No Surprises Act Implementation &mdash; What to Know</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">Kaiser Family Foundation: Surprise Medical Bills &mdash; Data and Analysis</a></li>
     <li><a href="https://www.cms.gov/files/document/federal-independent-dispute-resolution-idr-process-guidance-disputes.pdf" target="_blank" rel="noopener">CMS: Federal Independent Dispute Resolution (IDR) Process Guidance</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01451" target="_blank" rel="noopener">Health Affairs: Prevalence and Magnitude of Surprise Out-of-Network Bills</a></li>
 </ul>
 """,
 })

@@ -6,6 +6,7 @@ register("what-is-coinsurance", {
     "title": "What Is Coinsurance? How the 80/20 Split Actually Works",
     "meta_description": "Coinsurance is the percentage you pay after your deductible is met. Learn how the 80/20 split works, how it differs from copays, and how to calculate your real exposure.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("what-is-coinsurance", {
         },
     ],
     "body": f"""
-<p class="lead">Coinsurance is the percentage of a medical bill you pay after your deductible is met. It sounds simple &mdash; but BillKarma data shows patients underestimate their total cost-sharing by an average of <strong>$1,800</strong> because they calculate only their deductible and forget that coinsurance can stack thousands of dollars of additional exposure on top of it. Here is exactly how coinsurance works and how to calculate your real out-of-pocket costs.</p>
+<p class="lead">Coinsurance is the percentage of a medical bill you pay after your deductible is met. Here is exactly how coinsurance works and how to calculate your real out-of-pocket costs.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -232,11 +233,11 @@ register("what-is-coinsurance", {
     <tbody>
         <tr>
             <td><strong>Part A (Hospital)</strong></td>
-            <td>Days 1&ndash;60: $0 coinsurance after $1,676 deductible. Days 61&ndash;90: $419/day coinsurance. Days 91+: $838/day (lifetime reserve days).</td>
+            <td>Days 1&ndash;60: $0 coinsurance after $1,736 deductible (2026). Days 61&ndash;90: $434/day coinsurance. Days 91+: $868/day (lifetime reserve days).</td>
         </tr>
         <tr>
             <td><strong>Part B (Medical)</strong></td>
-            <td>20% coinsurance after $257 annual deductible for most covered services &mdash; with no out-of-pocket maximum. This is why Medigap plans are important for Medicare beneficiaries.</td>
+            <td>20% coinsurance after $283 annual deductible (2026) for most covered services &mdash; with no out-of-pocket maximum. This is why Medigap plans are important for Medicare beneficiaries.</td>
         </tr>
         <tr>
             <td><strong>Part D (Drugs)</strong></td>
@@ -267,6 +268,8 @@ register("what-is-coinsurance", {
     <li>But your remaining OOP max is $6,000 &minus; $4,200 = $1,800.</li>
     <li><strong>Your actual cost: $1,800</strong> (capped by OOP max, not the coinsurance formula).</li>
 </ul>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Coinsurance math prevents a $2,200 planning error</h3>
@@ -311,11 +314,10 @@ register("what-is-coinsurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Coinsurance Definition and Examples</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: 2026 Medicare Cost-Sharing</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Kaiser Family Foundation: Employer Health Benefits Survey (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">IRS: Publication 969 &mdash; Health Savings Accounts (2026)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Consumer Financial Protection Bureau: Medical Cost-Sharing Survey (2025)</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/co-insurance/" target="_blank" rel="noopener">HealthCare.gov &mdash; Coinsurance</a></li>
+    <li><a href="https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener">CMS &mdash; 2026 Medicare Parts A and B premiums and deductibles</a></li>
+    <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2026 Employer Health Benefits Survey</a></li>
+    <li><a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener">IRS &mdash; Publication 969, Health Savings Accounts</a></li>
 </ul>
 """,
 })

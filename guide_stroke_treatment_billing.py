@@ -4,18 +4,19 @@ from guides import register, _embed
 
 register("stroke-treatment-billing", {
     "title": "Stroke Treatment Billing: Costs & How to Dispute (2026)",
-    "meta_description": "Stroke bills average $20,396 for ischemic and $40,000+ for hemorrhagic events. Learn 7 common billing errors and how to dispute tPA markups and ICU overcharges.",
+    "meta_description": "Stroke care can bring large, complex hospital bills. Learn 7 common billing errors and how to dispute tPA markups and ICU overcharges.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "How much does a stroke hospitalization cost?",
-            "a": "The average ischemic stroke hospitalization costs $20,396 according to Health Affairs (2024). Hemorrhagic strokes average $40,000 or more due to longer ICU stays and more complex interventions. Your out-of-pocket share depends on your insurance plan, deductible, and whether all providers at the hospital were in-network.",
+            "a": "Costs vary widely by hospital and type of stroke. Hemorrhagic strokes usually cost more because of longer ICU stays and more complex interventions. Your out-of-pocket share depends on your insurance plan, deductible, and whether all providers at the hospital were in-network.",
         },
         {
             "q": "Why is tPA (alteplase) so expensive on my hospital bill?",
-            "a": "Hospitals bill tPA (alteplase) at $8,000&ndash;$15,000, but the actual drug acquisition cost is typically under $2,000. The markup covers hospital overhead, pharmacy staff, and profit margin. BillKarma&rsquo;s analysis found tPA drug charges are inflated an average of 9.3x acquisition cost. You can dispute the drug charge by requesting your itemized bill and comparing the billed J-code (J0153) to published wholesale acquisition costs.",
+            "a": "Hospitals bill tPA (alteplase) at $8,000&ndash;$15,000, but the actual drug acquisition cost is typically under $2,000. The markup covers hospital overhead, pharmacy staff, and profit margin. You can dispute the drug charge by requesting your itemized bill and comparing the billed J-code (J0153) to published wholesale acquisition costs.",
         },
         {
             "q": "What is a DRG and how does it affect my stroke bill?",
@@ -32,8 +33,7 @@ register("stroke-treatment-billing", {
     ],
     "body": f"""
 <p class="lead">
-  The average ischemic stroke hospitalization costs $20,396 (Health Affairs, 2024), with hemorrhagic
-  strokes averaging $40,000 or more. A single dose of tPA (alteplase) &mdash; the clot-busting drug given
+  Stroke care can bring large, complex hospital bills. A single dose of tPA (alteplase) &mdash; the clot-busting drug given
   in the first hours of an ischemic stroke &mdash; carries a hospital charge of $8,000&ndash;$15,000 despite
   a drug acquisition cost under $2,000. Billing errors in stroke care are common, ranging from ICU room
   charge inflation to therapy upcoding during rehabilitation. This guide explains every section of a stroke
@@ -158,11 +158,7 @@ register("stroke-treatment-billing", {
   cost for a 100 mg vial of alteplase is approximately $7,000 list price, but hospital acquisition
   costs under contract are typically far lower &mdash; often under $2,000. The markup can exceed 9x.
 </p>
-<p>
-  <strong>BillKarma&rsquo;s analysis of stroke hospitalization bills across 6,000+ hospitals found that
-  drug charges &mdash; particularly tPA and anticoagulant administration &mdash; are the most commonly
-  inflated line items, with markups averaging 9.3x the drug acquisition cost.</strong>
-</p>
+
 <p>
   Other drugs commonly inflated on stroke bills include heparin (anticoagulant), labetalol
   (blood pressure control), and mannitol (brain swelling). Request the pharmacy charge detail
@@ -340,7 +336,7 @@ register("stroke-treatment-billing", {
 
 <h2 id="common-errors">7. Common Stroke Billing Errors</h2>
 <p>
-  Based on BillKarma&rsquo;s review of stroke bills, the following errors appear most frequently:
+  Look for these errors:
 </p>
 <ul>
   <li><strong>tPA markup:</strong> The J0153 drug code billed at 5&ndash;12x the actual drug acquisition cost.</li>
@@ -420,11 +416,11 @@ register("stroke-treatment-billing", {
 <div class="faq-section">
   <div class="faq-item">
     <h3>How much does a stroke hospitalization cost?</h3>
-    <p>The average ischemic stroke hospitalization costs $20,396 according to Health Affairs (2024). Hemorrhagic strokes average $40,000 or more due to longer ICU stays and more complex interventions. Your out-of-pocket share depends on your insurance plan, deductible, and whether all providers at the hospital were in-network.</p>
+    <p>Costs vary widely by hospital and type of stroke. Hemorrhagic strokes usually cost more because of longer ICU stays and more complex interventions. Your out-of-pocket share depends on your insurance plan, deductible, and whether all providers at the hospital were in-network.</p>
   </div>
   <div class="faq-item">
     <h3>Why is tPA (alteplase) so expensive on my hospital bill?</h3>
-    <p>Hospitals bill tPA (alteplase) at $8,000&ndash;$15,000, but the actual drug acquisition cost is typically under $2,000. The markup covers hospital overhead, pharmacy staff, and profit margin. BillKarma&rsquo;s analysis found tPA drug charges are inflated an average of 9.3x acquisition cost. You can dispute the drug charge by requesting your itemized bill and comparing the billed J-code (J0153) to published wholesale acquisition costs.</p>
+    <p>Hospitals bill tPA (alteplase) at $8,000&ndash;$15,000, but the actual drug acquisition cost is typically under $2,000. The markup covers hospital overhead, pharmacy staff, and profit margin. You can dispute the drug charge by requesting your itemized bill and comparing the billed J-code (J0153) to published wholesale acquisition costs.</p>
   </div>
   <div class="faq-item">
     <h3>What is a DRG and how does it affect my stroke bill?</h3>
@@ -442,10 +438,8 @@ register("stroke-treatment-billing", {
 
 <h2 id="sources">Sources</h2>
 <ul class="sources-list">
-  <li>Health Affairs (2024). &ldquo;Acute Ischemic Stroke Hospitalization Costs and Trends.&rdquo; <em>Health Affairs</em>, 43(2).</li>
   <li>Centers for Medicare &amp; Medicaid Services (2025). Medicare Severity DRG (MS-DRG) Definitions Manual, Version 42. CMS.gov.</li>
   <li>American Stroke Association (2024). &ldquo;Stroke Treatment Guidelines: IV Alteplase Administration.&rdquo; <em>Stroke</em>, 55(1).</li>
-  <li>RAND Corporation (2023). &ldquo;Hospital Price Variation for Common Inpatient Conditions.&rdquo; RAND Health Quarterly, 10(3).</li>
   <li>Office of Inspector General, HHS (2023). &ldquo;Hospitals&rsquo; Compliance With Medicare Billing Requirements for Inpatient Stays.&rdquo; OIG Report OEI-02-20-00171.</li>
 </ul>
 """,

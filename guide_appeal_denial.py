@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("how-to-appeal-insurance-denial", {
     "title": "How to Appeal a Health Insurance Claim Denial",
-    "meta_description": "Insurance denials get overturned 40-50% of the time on first appeal. Learn exactly how to appeal a denied claim with templates, timelines, and examples.",
+    "meta_description": "Insurance claim denied? Learn exactly how to appeal a denied claim, with templates, timelines and examples, and how to ask for an independent review.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "hide_default_cta": True,
@@ -36,7 +37,7 @@ register("how-to-appeal-insurance-denial", {
         },
     ],
     "body": f"""
-<p class="lead">Insurance companies deny about 17% of in-network claims, according to KFF. But here&rsquo;s what they don&rsquo;t advertise: <strong>40&ndash;50% of first-level appeals succeed</strong>, and external reviews overturn denials another 40% of the time. Most patients never appeal&mdash;which is exactly what insurers count on. An appealed MRI denial alone can save you <strong>$2,000&ndash;$4,000</strong>. This guide walks you through every step of the appeals process, with templates, timelines, and worked examples.</p>
+<p class="lead">HealthCare.gov plans denied 19% of in-network claims in 2024, and fewer than 1% of those denials were appealed, according to <a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">KFF</a>. When people did appeal, insurers reversed their decision about one time in three. Most patients never appeal&mdash;which is exactly what insurers count on. An appealed MRI denial alone can save you <strong>$2,000&ndash;$4,000</strong>. This guide walks you through every step of the appeals process, with templates, timelines, and worked examples.</p>
 
 <div class="guide-cta-inline">
     <h3>Got a denial notice like this?</h3>
@@ -61,18 +62,18 @@ register("how-to-appeal-insurance-denial", {
 
 <h2 id="why-claims-denied">1. Why claims get denied (and which denials are worth appealing)</h2>
 
-<p>Not all denials are the same. Some are simple paperwork errors that get fixed with a phone call. Others require a formal appeal with clinical evidence. Here&rsquo;s a breakdown of the most common denial reasons, how often they succeed on appeal, and whether they&rsquo;re worth your time:</p>
+<p>Not all denials are the same. Some are simple paperwork errors that get fixed with a phone call. Others require a formal appeal with clinical evidence. Here are common denial reasons and whether they&rsquo;re worth your time:</p>
 
 <table>
     <thead>
-        <tr><th>Denial Reason</th><th>How Common</th><th>Appeal Success Rate</th><th>Worth Appealing?</th></tr>
+        <tr><th>Denial Reason</th><th>Worth Appealing?</th></tr>
     </thead>
     <tbody>
-        <tr><td>&ldquo;Not medically necessary&rdquo;</td><td>~40% of denials</td><td>~50%</td><td>Yes &mdash; get a letter of medical necessity from your doctor</td></tr>
-        <tr><td>&ldquo;Prior authorization required&rdquo;</td><td>~25% of denials</td><td>~60%</td><td>Yes &mdash; often a paperwork error, not a clinical decision</td></tr>
-        <tr><td>&ldquo;Out of network&rdquo;</td><td>~15% of denials</td><td>~35%</td><td>Yes &mdash; check if the <a href="/guides/no-surprises-act-explained/">No Surprises Act</a> applies</td></tr>
-        <tr><td>&ldquo;Service not covered&rdquo;</td><td>~10% of denials</td><td>~20%</td><td>Maybe &mdash; lower success, but worth it for expensive services</td></tr>
-        <tr><td>&ldquo;Coding error&rdquo;</td><td>~10% of denials</td><td>~80%</td><td>Yes &mdash; very high success when the correct code is resubmitted</td></tr>
+        <tr><td>&ldquo;Not medically necessary&rdquo;</td><td>Yes &mdash; get a letter of medical necessity from your doctor</td></tr>
+        <tr><td>&ldquo;Prior authorization required&rdquo;</td><td>Yes &mdash; often a paperwork error, not a clinical decision</td></tr>
+        <tr><td>&ldquo;Out of network&rdquo;</td><td>Yes &mdash; check if the <a href="/guides/no-surprises-act-explained/">No Surprises Act</a> applies</td></tr>
+        <tr><td>&ldquo;Service not covered&rdquo;</td><td>Maybe &mdash; harder to win, but worth it for expensive services</td></tr>
+        <tr><td>&ldquo;Coding error&rdquo;</td><td>Yes &mdash; ask for the claim to be resubmitted with the correct code</td></tr>
     </tbody>
 </table>
 
@@ -206,6 +207,8 @@ register("how-to-appeal-insurance-denial", {
 
 <p>Here&rsquo;s a complete sample appeal letter for a &ldquo;not medically necessary&rdquo; MRI denial. Adapt this to your situation by replacing the bracketed information:</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Sample appeal letter &mdash; &ldquo;not medically necessary&rdquo; MRI denial</h3>
     <p><em>[Your Name]<br>[Your Address]<br>[City, State, ZIP]<br>[Date]</em></p>
@@ -255,7 +258,7 @@ register("how-to-appeal-insurance-denial", {
 <ul>
     <li><strong>Independent reviewer</strong> &mdash; The person reviewing your case does not work for your insurance company. They are typically a physician or clinical expert in the relevant specialty, hired by an independent review organization (IRO).</li>
     <li><strong>Binding decision</strong> &mdash; If the external reviewer overturns your denial, the insurance company <strong>must</strong> comply. They cannot appeal the reviewer&rsquo;s decision.</li>
-    <li><strong>High success rate</strong> &mdash; About 40% of external reviews result in the denial being overturned, according to data from state insurance departments and CMS.</li>
+    
     <li><strong>Free to you</strong> &mdash; There is no cost to request an external review.</li>
 </ul>
 

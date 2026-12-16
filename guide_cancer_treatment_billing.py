@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("cancer-treatment-billing", {
     "title": "Cancer Treatment Billing: Navigating the Most Complex Medical Bills (2026)",
-    "meta_description": "Cancer patients receive billing errors in 39% of claims\u2014averaging $7,200. Understand how oncology, surgery, radiation, and drug billing works, and how to dispute every charge.",
+    "meta_description": "Understand how oncology, surgery, radiation, and drug billing works, and how to dispute every charge.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -23,7 +24,7 @@ register("cancer-treatment-billing", {
         },
         {
             "q": "What is financial toxicity and how do I address it?",
-            "a": "Financial toxicity refers to the financial harm caused by the cost of cancer treatment, including medical bills, lost income, and out-of-pocket expenses that push patients into debt or bankruptcy. Studies show that cancer patients average $5,000 to $11,000 in out-of-pocket costs per year even with insurance, and financial stress has been linked to worse clinical outcomes. Addressing financial toxicity starts with asking your oncology team for a referral to an oncology social worker and financial counselor, who can connect you with copay assistance foundations, manufacturer programs, and hospital charity care before bills accumulate.",
+            "a": "Financial toxicity refers to the financial harm caused by the cost of cancer treatment, including medical bills, lost income, and out-of-pocket expenses that push patients into debt or bankruptcy. Addressing financial toxicity starts with asking your oncology team for a referral to an oncology social worker and financial counselor, who can connect you with copay assistance foundations, manufacturer programs, and hospital charity care before bills accumulate.",
         },
         {
             "q": "Can I qualify for Medicare disability if I have cancer?",
@@ -31,7 +32,7 @@ register("cancer-treatment-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Cancer treatment generates the most complex medical bills in American healthcare. A single course of treatment involves <strong>multiple providers, multiple facilities, multiple insurance interactions, and months or years of claims</strong>&mdash;each with its own billing codes, authorizations, and error opportunities. BillKarma\u2019s analysis found billing errors in <strong>39% of cancer-related claims reviewed</strong>, with average dollar-value errors of <strong>$7,200</strong>&mdash;the highest of any condition category. This guide explains how cancer billing works across every treatment type and gives you the tools to find and fix errors.</p>
+<p class="lead">Cancer treatment generates the most complex medical bills in American healthcare. A single course of treatment involves <strong>multiple providers, multiple facilities, multiple insurance interactions, and months or years of claims</strong>&mdash;each with its own billing codes, authorizations, and error opportunities. This guide explains how cancer billing works across every treatment type and gives you the tools to find and fix errors.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

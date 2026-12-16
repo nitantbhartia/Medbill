@@ -4,47 +4,48 @@ from guides import register, _embed
 
 register("medical-billing-errors-statistics-2026", {
     "title": "Medical Billing Errors: How Common Are They in 2026?",
-    "meta_description": "Up to 80% of medical bills contain errors. See the latest statistics, most common error types, and how to audit your own hospital bill.",
+    "meta_description": "What the evidence says about medical billing errors: federal audit results, a national patient survey, and why the 80% claim has no study behind it.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "What percentage of medical bills contain errors?",
-            "a": "Multiple studies put the number between 26% and 80%, depending on the definition of error and the type of care. The HHS Office of Inspector General finds improper payment rates of 7-8% in Medicare Fee-for-Service claims. The Medical Billing Advocates of America estimates that roughly 80% of medical bills contain at least one mistake. BillKarma's own analysis flags potential billing issues in approximately 1 in 4 hospital bills reviewed.",
+            "a": "No one has a reliable national figure. The often-quoted 80% is a billing advocates' estimate, and we could not find a published study behind it. The best official measure covers Original Medicare: CMS estimated that 6.55% of payments in fiscal year 2025, or $28.83 billion, were improper. Improper includes missing paperwork, so it is not the same as overcharged.",
         },
         {
             "q": "How much do billing errors cost patients each year?",
-            "a": "Billing errors are estimated to cost American patients approximately $210 billion per year, according to NHE and industry analyses. The average overcharge on a bill that contains errors is between $1,300 and $2,600, depending on the type of care. ER bills tend to have the highest error amounts, followed by surgical bills and inpatient stays.",
+            "a": "There is no reliable national total for patients. CMS estimated $28.83 billion in improper Original Medicare payments in fiscal year 2025, but that counts payments that did not meet program requirements, including ones with missing paperwork. It does not measure what patients overpaid.",
         },
         {
             "q": "What is the most common type of medical billing error?",
-            "a": "Upcoding — billing for a higher-level service than was actually performed — is the single most common billing error by dollar impact. Duplicate charges are the most common by frequency. Other prevalent errors include unbundling, wrong patient information, incorrect quantities, and charges for services never rendered.",
+            "a": "No national count ranks them. Common ones to check for are duplicate charges, upcoding (billing a higher-level service than the record supports), unbundling, wrong quantities, wrong patient or insurance information, and charges for services you did not receive.",
         },
         {
             "q": "What happens if I dispute a billing error?",
-            "a": "Patients who dispute billing errors succeed in getting adjustments roughly 60-70% of the time, according to medical billing advocate data. The average savings from a successful dispute is $800 to $3,000. Most disputes are resolved within 30 to 60 days. You do not need a professional advocate to dispute — a phone call with specific line items, CPT codes, and supporting documentation resolves many errors.",
+            "a": "Your odds are good if the mistake is real. In a 2023 national survey published in JAMA Health Forum, 74% of people who contacted a billing office about a mistake said it was corrected. Point to the specific line, date and code, and ask for a written answer.",
         },
         {
             "q": "Do I need a professional billing advocate to dispute an error?",
             "a": "Not for most errors. Simple mistakes like duplicate charges, wrong patient information, and math errors can usually be resolved with a single phone call to the billing department. For complex disputes involving upcoding, unbundling, or large dollar amounts, a professional advocate can help — but tools like BillKarma can flag the same errors automatically so you know exactly what to dispute and why.",
         },
         {
-            "q": "Which types of medical bills have the highest error rates?",
-            "a": "Emergency room bills have the highest error rate at an estimated 40-50%, largely driven by ER visit level upcoding. Surgical bills follow at 30-40%, often due to unbundling and duplicate charges. Outpatient procedure bills, lab bills, and imaging bills have lower but still significant error rates of 15-25%.",
+            "q": "Which types of medical bills should I check most carefully?",
+            "a": "Long or complex ones: emergency room visits, surgery and multi-day hospital stays. They have more line items and more codes, so there are more places for a mistake. We found no reliable error rate by type of care.",
         },
     ],
     "body": f"""
-<p class="lead">Studies show that <strong>26&ndash;49% of Medicare claims contain errors</strong>, and the Medical Billing Advocates of America estimates that <strong>80% of medical bills have at least one mistake</strong>. These errors cost American patients an estimated <strong>$210 billion per year</strong>. Despite these numbers, only about 20% of patients ever review their bills in detail. Here are the latest statistics on medical billing errors and what they mean for your bill.</p>
+<p class="lead">You may have read that 80% of medical bills contain errors. That figure is an estimate from billing advocates, and <strong>we could not find a published study behind it</strong>. Better evidence exists, and it is still a good reason to check your bill: in a national survey, <strong>74% of people who contacted a billing office about a mistake said it was corrected</strong>. Here is what the data does and does not show.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
         <li><a href="#key-statistics">Key statistics at a glance</a></li>
-        <li><a href="#common-errors">The 10 most common billing errors</a></li>
-        <li><a href="#error-rates-by-care">Error rates by care type</a></li>
-        <li><a href="#who-catches">Who catches billing errors</a></li>
-        <li><a href="#financial-impact">The financial impact</a></li>
+        <li><a href="#common-errors">10 common billing errors</a></li>
+        <li><a href="#error-rates-by-care">Which bills to check first</a></li>
+        <li><a href="#who-catches">How many people speak up</a></li>
+        <li><a href="#financial-impact">What an error can cost</a></li>
         <li><a href="#check-your-bill">How to check your bill for errors</a></li>
         <li><a href="#dispute-outcomes">What happens when you dispute</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
@@ -54,122 +55,80 @@ register("medical-billing-errors-statistics-2026", {
 
 <h2 id="key-statistics">1. Key statistics at a glance</h2>
 
-<p>The data on medical billing errors comes from federal audits, academic research, and industry analyses. Here are the numbers that matter most:</p>
+<p>These figures come from pages we opened and read. Each one measures something different, so read the last column too.</p>
 
 <table>
     <thead>
-        <tr>
-            <th>Statistic</th>
-            <th>Figure</th>
-            <th>Source</th>
-        </tr>
+        <tr><th>Finding</th><th>Figure</th><th>What it does and does not mean</th></tr>
     </thead>
     <tbody>
-        <tr><td>Share of medical bills with at least one error</td><td><strong>~80%</strong></td><td>Medical Billing Advocates of America</td></tr>
-        <tr><td>Medicare claims with improper payments</td><td><strong>7.7%</strong> ($31.5B)</td><td>HHS OIG, FY 2025 audit</td></tr>
-        <tr><td>Medicare claims containing coding errors</td><td><strong>26&ndash;49%</strong></td><td>OIG / JAMA Health Forum analysis</td></tr>
-        <tr><td>Estimated annual cost of billing errors to patients</td><td><strong>$210 billion</strong></td><td>NHE / Access One industry estimate</td></tr>
-        <tr><td>Average overcharge per bill with errors</td><td><strong>$1,300&ndash;$2,600</strong></td><td>Medical billing advocate industry data</td></tr>
-        <tr><td>ER bills with visit-level upcoding</td><td><strong>~40&ndash;50%</strong></td><td>Health Affairs / AAPC analysis</td></tr>
-        <tr><td>Patients who review their bills in detail</td><td><strong>~20%</strong></td><td>AARP / KFF consumer surveys</td></tr>
-        <tr><td>Patients who find errors when they do review</td><td><strong>~50%</strong></td><td>AARP / medical billing advocate data</td></tr>
-        <tr><td>Success rate of billing disputes</td><td><strong>60&ndash;70%</strong></td><td>Medical Billing Advocates of America</td></tr>
-        <tr><td>Average savings per successful dispute</td><td><strong>$800&ndash;$3,000</strong></td><td>Medical billing advocate industry data</td></tr>
-        <tr><td>Hospital bills flagged by BillKarma analysis</td><td><strong>~1 in 4</strong></td><td>BillKarma internal data</td></tr>
-        <tr><td>NCCI code pairs that cannot be billed together</td><td><strong>200,000+</strong></td><td>CMS NCCI edit tables</td></tr>
+        <tr><td>Original Medicare payments that were improper, fiscal year 2025 (<a href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2025-improper-payments-fact-sheet" target="_blank" rel="noopener">CMS</a>)</td><td><strong>6.55%</strong> ($28.83 billion)</td><td>Payments that did not meet program requirements. Missing paperwork counts, so this is not an overcharge rate.</td></tr>
+        <tr><td>Medicare office and hospital visit claims coded wrong in 2010 (<a href="https://oig.hhs.gov/reports/all/2014/improper-payments-for-evaluation-and-management-services-cost-medicare-billions-in-2010/" target="_blank" rel="noopener">HHS Inspector General</a>)</td><td><strong>42%</strong></td><td>Includes codes that were too low as well as too high. The data is old.</td></tr>
+        <tr><td>People who reported a billing mistake and said it was corrected (<a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">USC Schaeffer Center</a>)</td><td><strong>74%</strong></td><td>A 2023 national survey, based on what patients reported.</td></tr>
+        <tr><td>People who tried to negotiate and said the price dropped (same survey)</td><td><strong>62%</strong></td><td>Also self-reported.</td></tr>
+        <tr><td>People who said they could not afford a bill, asked, and got some relief (same survey)</td><td><strong>76%</strong></td><td>Also self-reported. The survey counted any form of relief.</td></tr>
     </tbody>
 </table>
 
-<p>The takeaway: billing errors are not rare exceptions. They are a structural feature of the American medical billing system &mdash; and they overwhelmingly favor the provider, not the patient.</p>
+<h3>What about the 80% claim?</h3>
+
+<p>You will see claims that 80%, 49% or 30% of medical bills contain errors, or that errors cost patients $210 billion a year. We looked for the studies behind them and could not find one that supports the number for ordinary patients&rsquo; bills. We have removed those figures from this guide.</p>
 
 <div class="key-takeaway">
     <strong>Think your bill might be wrong?</strong> <a href="/scan">Upload your bill to BillKarma</a> and we&rsquo;ll automatically flag duplicate charges, upcoding, unbundling, and charges that exceed the Medicare rate &mdash; in minutes, not hours.
 </div>
 
-<h2 id="common-errors">2. The 10 most common billing errors</h2>
+<h2 id="common-errors">2. 10 common billing errors</h2>
 
-<p>Not all billing errors are created equal. Some appear frequently but cost relatively little per incident; others are less common but can add thousands of dollars to a single bill. Here are the 10 most common errors, ranked by overall impact (frequency multiplied by average dollar amount):</p>
+<p>Some errors are easy to spot and others take a closer look at the codes. These are the ones worth checking for. The order is not a ranking.</p>
 
 <table>
     <thead>
         <tr>
-            <th>Rank</th>
             <th>Error Type</th>
             <th>What It Means</th>
-            <th>Estimated Frequency</th>
-            <th>Avg. Dollar Impact</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td>1</td>
             <td><strong>Upcoding</strong></td>
             <td>Billing a higher-level service code than the care actually warranted</td>
-            <td>~25&ndash;35% of ER and office visit bills</td>
-            <td>$500&ndash;$2,000+</td>
         </tr>
         <tr>
-            <td>2</td>
             <td><strong>Duplicate charges</strong></td>
             <td>Same service or supply billed more than once</td>
-            <td>~15&ndash;20% of multi-day inpatient bills</td>
-            <td>$50&ndash;$1,500</td>
         </tr>
         <tr>
-            <td>3</td>
             <td><strong>Unbundling</strong></td>
             <td>Billing component procedures separately instead of using the correct bundled code</td>
-            <td>~10&ndash;15% of surgical and procedural bills</td>
-            <td>$100&ndash;$800</td>
         </tr>
         <tr>
-            <td>4</td>
             <td><strong>Wrong patient information</strong></td>
             <td>Incorrect name, DOB, insurance ID, or group number causing claim denials</td>
-            <td>~10&ndash;12% of all claims</td>
-            <td>Varies (can cause full-balance billing)</td>
         </tr>
         <tr>
-            <td>5</td>
             <td><strong>Incorrect quantity</strong></td>
             <td>Billing for more units, doses, or supplies than were actually administered</td>
-            <td>~8&ndash;12% of inpatient bills</td>
-            <td>$50&ndash;$500</td>
         </tr>
         <tr>
-            <td>6</td>
             <td><strong>Services not rendered</strong></td>
             <td>Charges for consultations, tests, or medications that never occurred</td>
-            <td>~5&ndash;10% of hospital bills</td>
-            <td>$100&ndash;$1,000</td>
         </tr>
         <tr>
-            <td>7</td>
             <td><strong>Incorrect modifier usage</strong></td>
             <td>Wrong or missing CPT modifiers that change how a service is priced or processed</td>
-            <td>~8&ndash;10% of surgical claims</td>
-            <td>$200&ndash;$600</td>
         </tr>
         <tr>
-            <td>8</td>
             <td><strong>Wrong date of service</strong></td>
             <td>Charges dated on a day the patient was not present or had been discharged</td>
-            <td>~5&ndash;8% of multi-day stays</td>
-            <td>$500&ndash;$3,000 (per extra day)</td>
         </tr>
         <tr>
-            <td>9</td>
             <td><strong>Balance billing violations</strong></td>
             <td>Out-of-network providers billing beyond what the No Surprises Act or state law allows</td>
-            <td>~3&ndash;5% of out-of-network claims</td>
-            <td>$500&ndash;$5,000+</td>
         </tr>
         <tr>
-            <td>10</td>
             <td><strong>Coordination of benefits errors</strong></td>
             <td>When a patient has two insurance plans and the billing order is wrong or one plan is not billed</td>
-            <td>~5&ndash;7% of dual-coverage patients</td>
-            <td>$200&ndash;$2,000</td>
         </tr>
     </tbody>
 </table>
@@ -194,7 +153,7 @@ register("medical-billing-errors-statistics-2026", {
     </tbody>
 </table>
 
-<p>A Health Affairs analysis found that ER visit-level distributions have shifted dramatically upward over the past decade, with Level 4 and Level 5 visits now comprising the majority of ER claims &mdash; even as patient acuity has not changed proportionally. The result: patients are systematically billed at higher rates than their care warrants. If you visited the ER for a straightforward issue (sprained ankle, minor laceration, UTI) and were billed at Level 4 or 5, request a coding review.</p>
+<p>If you visited the ER for a straightforward issue (sprained ankle, minor laceration, UTI) and were billed at Level 4 or 5, request a coding review.</p>
 
 <h3>Error 2: Duplicate charges &mdash; the most frequent error</h3>
 
@@ -210,59 +169,42 @@ register("medical-billing-errors-statistics-2026", {
 
 {_embed(mode="markup", title="Check if your charge looks right", subtitle="Enter a CPT code and the amount you were charged to compare against Medicare rates.", height="420")}
 
-<h2 id="error-rates-by-care">3. Error rates by care type</h2>
+<h2 id="error-rates-by-care">3. Which bills to check first</h2>
 
-<p>Billing error rates vary significantly depending on the type of care. More complex encounters generate more line items, more codes, and more opportunities for mistakes. Here is how error rates break down by care setting:</p>
+<p>We found no reliable error rate by type of care. But longer, more complex bills have more lines and more codes, so there are more places for a mistake:</p>
 
 <table>
     <thead>
-        <tr>
-            <th>Care Type</th>
-            <th>Estimated Error Rate</th>
-            <th>Most Common Error</th>
-            <th>Average Overcharge</th>
-        </tr>
+        <tr><th>Care type</th><th>What to look for</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>Emergency room</strong></td><td>40&ndash;50%</td><td>Upcoding (visit level inflation)</td><td>$1,200&ndash;$2,600</td></tr>
-        <tr><td><strong>Inpatient surgery</strong></td><td>30&ndash;40%</td><td>Unbundling and duplicate charges</td><td>$1,500&ndash;$4,000</td></tr>
-        <tr><td><strong>Outpatient procedures</strong></td><td>20&ndash;30%</td><td>Incorrect modifiers and facility fees</td><td>$400&ndash;$1,200</td></tr>
-        <tr><td><strong>Lab and pathology</strong></td><td>15&ndash;25%</td><td>Duplicate charges and incorrect quantities</td><td>$100&ndash;$500</td></tr>
-        <tr><td><strong>Imaging (MRI, CT, X-ray)</strong></td><td>15&ndash;20%</td><td>Wrong imaging code (with vs. without contrast)</td><td>$200&ndash;$800</td></tr>
+        <tr><td><strong>Emergency room</strong></td><td>A visit level higher than your record supports</td></tr>
+        <tr><td><strong>Inpatient surgery</strong></td><td>Unbundled codes and duplicate charges</td></tr>
+        <tr><td><strong>Outpatient procedures</strong></td><td>Wrong modifiers and facility fees</td></tr>
+        <tr><td><strong>Lab and pathology</strong></td><td>Duplicate charges and wrong quantities</td></tr>
+        <tr><td><strong>Imaging (MRI, CT, X-ray)</strong></td><td>Wrong code, such as with or without contrast</td></tr>
     </tbody>
 </table>
 
-<p>Emergency room bills have the highest error rate for two reasons. First, ER visits involve rapid, multi-provider care with documentation completed after the fact &mdash; which increases coding mistakes. Second, ER visit level coding (CPT 99281&ndash;99285) is subjective and hospitals have financial incentives to code at the highest defensible level. A JAMA study found that ER visit coding distributions have shifted significantly toward higher levels over the past decade, suggesting systematic upcoding rather than truly sicker patients.</p>
+<p>Start with emergency room bills. The visit level (CPT 99281&ndash;99285) depends on judgment, and it sets a large part of the price.</p>
 
-<p>Surgical bills carry the second-highest risk because of the sheer number of billable components: the surgeon&rsquo;s professional fee, the anesthesia fee, the facility fee, individual supply charges, recovery room charges, and post-operative care. Each component is an opportunity for an error &mdash; or an opportunity to unbundle what should be a single charge into several.</p>
+<p>Surgical bills have many separate parts: the surgeon&rsquo;s professional fee, the anesthesia fee, the facility fee, individual supply charges, recovery room charges, and post-operative care. Each component is an opportunity for an error &mdash; or an opportunity to unbundle what should be a single charge into several.</p>
 
-<h2 id="who-catches">4. Who catches billing errors</h2>
+<h2 id="who-catches">4. How many people speak up</h2>
 
-<p>The short answer: almost no one. That&rsquo;s what makes billing errors so profitable for the system.</p>
-
-<p>According to AARP and KFF consumer surveys, <strong>only about 20% of patients review their medical bills in detail</strong>. The other 80% either pay without reviewing, set up a payment plan without questioning the amount, or ignore the bill entirely. Of the patients who <em>do</em> review their bills:</p>
-
-<ul>
-    <li><strong>~50% find at least one questionable charge</strong> &mdash; a line item that doesn&rsquo;t match their recollection of care, a duplicate, or a charge they can&rsquo;t identify</li>
-    <li><strong>~30% of those who find errors actually dispute them</strong> &mdash; the rest don&rsquo;t know how, don&rsquo;t have time, or assume the hospital is right</li>
-    <li><strong>60&ndash;70% of disputes result in an adjustment</strong> &mdash; meaning the hospital agrees the charge was wrong or reduces it</li>
-</ul>
-
-<p>Putting those numbers together: out of 100 patients who receive a bill with an error, roughly 20 review it, 10 find something wrong, 3 dispute it, and 2 get an adjustment. The other 98 pay the incorrect amount. This math explains why the system persists &mdash; the expected revenue from billing errors far exceeds the cost of the occasional correction.</p>
+<p>In the <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">USC survey</a>, about 1 in 5 people said they had recently received a bill they disagreed with or could not afford. About 6 in 10 of them contacted the billing office. Of those who called about a mistake, 74% said it was corrected.</p>
 
 <div class="key-takeaway">
-    <strong>Don&rsquo;t be one of the 80% who never check.</strong> <a href="/scan">Upload your bill to BillKarma</a> for an automated review that takes minutes, not hours. We check every line against Medicare rates, flag duplicates, and identify unbundled codes.
+    <strong>Check before you pay.</strong> <a href="/scan">Upload your bill to BillKarma</a> to compare each line with Medicare rates and look for duplicates and unbundled codes.
 </div>
 
-<h2 id="financial-impact">5. The financial impact</h2>
+<h2 id="financial-impact">5. What an error can cost</h2>
 
-<p>Billing errors are not just an inconvenience &mdash; they are a significant financial burden on American families. Here is what the data shows about real-dollar impact:</p>
-
-<h3>The national picture</h3>
-
-<p>National health expenditures in the United States exceeded <strong>$4.8 trillion in 2024</strong>, according to CMS. If even 5% of that spending represents billing errors and improper payments, the annual cost of mistakes is <strong>over $240 billion</strong>. The HHS OIG&rsquo;s own estimate of Medicare improper payments alone was $31.5 billion in fiscal year 2025 &mdash; and that covers only the federal Medicare program, not commercial insurance or Medicaid.</p>
+<p>The cost depends on the line that is wrong. A duplicate lab test may add a small amount, while a wrong surgery or visit code can change the bill by hundreds or thousands of dollars. These examples show how that works.</p>
 
 <h3>Case study: ER visit for a child&rsquo;s broken arm</h3>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>The Carter family &mdash; Austin, Texas</h3>
@@ -294,7 +236,7 @@ register("medical-billing-errors-statistics-2026", {
     <p><strong>After dispute:</strong> James called the lab and asked for the diagnosis code to be corrected to the preventive code. The claim was reprocessed, and his bill was <strong>reduced to $0</strong>.</p>
 </div>
 
-<p>These cases illustrate a pattern: the errors are not random. They consistently result in higher charges, and they are consistently correctable when patients know what to look for. Use our <a href="/calculator">calculator</a> to check the Medicare rate for any CPT code on your bill.</p>
+<p>In each example, the fix started with one specific line on an itemized bill. Use our <a href="/calculator">calculator</a> to check the Medicare rate for any CPT code on your bill.</p>
 
 {_embed(mode="cost", title="Look up any procedure cost", subtitle="Enter a CPT code to see what Medicare pays in your area.", height="380")}
 
@@ -333,35 +275,9 @@ register("medical-billing-errors-statistics-2026", {
 
 <h2 id="dispute-outcomes">7. What happens when you dispute</h2>
 
-<p>Many patients avoid disputing because they assume it won&rsquo;t work. The data says otherwise.</p>
+<p>Speaking up often works. In a <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey</a>, 74% of people who contacted a billing office about a mistake said it was corrected, and 62% of those who tried to negotiate said the price dropped. These are patients&rsquo; own reports, not a guarantee.</p>
 
-<h3>Success rates</h3>
-
-<p>Medical billing advocates report that <strong>60&ndash;70% of billing disputes result in an adjustment</strong> &mdash; either a correction of the error or a reduction in the charge. For specific error types, the success rates are even higher:</p>
-
-<table>
-    <thead>
-        <tr>
-            <th>Error Type</th>
-            <th>Dispute Success Rate</th>
-            <th>Average Adjustment</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr><td>Duplicate charges</td><td>~90%</td><td>Full removal of the duplicate</td></tr>
-        <tr><td>Wrong patient/insurance information</td><td>~85%</td><td>Claim reprocessed; balance eliminated</td></tr>
-        <tr><td>Incorrect quantities</td><td>~80%</td><td>Corrected to actual quantity administered</td></tr>
-        <tr><td>Upcoding (visit level)</td><td>~55&ndash;65%</td><td>Downgrade of 1&ndash;2 levels; $500&ndash;$2,000 reduction</td></tr>
-        <tr><td>Unbundling</td><td>~50&ndash;60%</td><td>Rebilled under correct bundled code</td></tr>
-        <tr><td>Balance billing violations</td><td>~70&ndash;80%</td><td>Balance eliminated under No Surprises Act</td></tr>
-    </tbody>
-</table>
-
-<p>Duplicate charges have the highest success rate because they are objectively verifiable &mdash; the same service on the same date billed twice is indefensible. Upcoding disputes are harder because visit level coding involves clinical judgment, but hospitals still agree to downgrades more than half the time when patients present specific documentation.</p>
-
-<h3>Average savings</h3>
-
-<p>Across all error types, the <strong>average savings from a successful billing dispute is $800 to $3,000</strong>, according to medical billing advocate data. For ER bills specifically, the average is higher &mdash; closer to $1,200 to $2,600 &mdash; because ER upcoding involves large per-incident dollar amounts.</p>
+<p>Duplicate charges and wrong quantities are the simplest to settle, because the bill or your record shows the problem. Upcoding is harder, because the visit level involves clinical judgment. Ask for a coding review and point to what your record says.</p>
 
 <h3>Timeline</h3>
 
@@ -383,22 +299,22 @@ register("medical-billing-errors-statistics-2026", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What percentage of medical bills contain errors?</h3>
-        <p>Multiple studies put the number between 26% and 80%, depending on the definition of &ldquo;error&rdquo; and the type of care. The HHS Office of Inspector General finds Medicare improper payment rates of 7&ndash;8% by dollar amount. The Medical Billing Advocates of America estimates 80% of bills contain at least one mistake. BillKarma&rsquo;s analysis flags potential issues in approximately <a href="/scan">1 in 4 hospital bills</a> reviewed.</p>
+        <p>No one has a reliable national figure. The often-quoted 80% is a billing advocates&rsquo; estimate, and we could not find a published study behind it. The best official measure covers Original Medicare: CMS estimated that 6.55% of payments in fiscal year 2025, or $28.83 billion, were improper. Improper includes missing paperwork, so it is not the same as overcharged.</p>
     </div>
 
     <div class="faq-item">
         <h3>How much do billing errors cost patients each year?</h3>
-        <p>An estimated $210 billion per year across the U.S. healthcare system, based on NHE data and industry analyses. Individual overcharges average $1,300 to $2,600 per bill when errors are present. ER bills and surgical bills carry the highest per-incident impact.</p>
+        <p>There is no reliable national total for patients. CMS estimated $28.83 billion in improper Original Medicare payments in fiscal year 2025, but that counts payments that did not meet program requirements, including ones with missing paperwork. It does not measure what patients overpaid.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is the most common type of medical billing error?</h3>
-        <p>By frequency, duplicate charges are the most common. By dollar impact, upcoding &mdash; billing for a higher-level service than was performed &mdash; is the costliest. Both are detectable with an itemized bill and basic knowledge of what to look for. Use our <a href="/calculator">calculator</a> to check if a CPT code charge looks reasonable.</p>
+        <p>No national count ranks them. Common ones to check for are duplicate charges, upcoding, unbundling, wrong quantities, wrong patient or insurance information, and charges for services you did not receive. Use our <a href="/calculator">calculator</a> to check if a CPT code charge looks reasonable.</p>
     </div>
 
     <div class="faq-item">
         <h3>What happens if I dispute a billing error?</h3>
-        <p>Patients who dispute succeed roughly 60&ndash;70% of the time. For simple errors like duplicates, the success rate is over 90%. For upcoding disputes, it&rsquo;s 55&ndash;65%. The average savings from a successful dispute is $800 to $3,000. Most disputes are resolved within 30 to 60 days. See our <a href="/guides/how-to-dispute-a-medical-bill/">dispute guide</a> for letter templates and step-by-step instructions.</p>
+        <p>Your odds are good if the mistake is real. In a 2023 national survey published in JAMA Health Forum, 74% of people who contacted a billing office about a mistake said it was corrected. Point to the specific line, date and code, and ask for a written answer. See our <a href="/guides/how-to-dispute-a-medical-bill/">dispute guide</a> for letter templates and step-by-step instructions.</p>
     </div>
 
     <div class="faq-item">
@@ -407,24 +323,19 @@ register("medical-billing-errors-statistics-2026", {
     </div>
 
     <div class="faq-item">
-        <h3>Which types of bills have the highest error rates?</h3>
-        <p>Emergency room bills lead at 40&ndash;50%, driven primarily by visit-level upcoding. Surgical bills follow at 30&ndash;40%, mainly from unbundling and duplicates. Outpatient, lab, and imaging bills have error rates of 15&ndash;25%. The more complex the care, the more opportunity for billing errors. For a complete checklist, see our <a href="/guides/medical-bill-audit-checklist/">audit checklist guide</a>.</p>
+        <h3>Which types of medical bills should I check most carefully?</h3>
+        <p>Long or complex ones: emergency room visits, surgery and multi-day hospital stays. They have more line items and more codes, so there are more places for a mistake. We found no reliable error rate by type of care. For a complete checklist, see our <a href="/guides/medical-bill-audit-checklist/">audit checklist guide</a>.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://oig.hhs.gov/reports-and-publications/medicare-and-medicaid-fraud-waste-and-abuse/" target="_blank" rel="noopener">HHS Office of Inspector General &mdash; Medicare Improper Payment Reporting and Annual Audit Results</a></li>
-    <li><a href="https://www.cms.gov/priorities/key-initiatives/improper-payments" target="_blank" rel="noopener">CMS &mdash; Medicare Fee-for-Service Improper Payment Rate Data</a></li>
-    <li><a href="https://jamanetwork.com/journals/jama-health-forum" target="_blank" rel="noopener">JAMA Health Forum &mdash; Studies on Medicare Claim Accuracy and Coding Error Prevalence</a></li>
-    <li><a href="https://www.healthaffairs.org/topic/costs-spending" target="_blank" rel="noopener">Health Affairs &mdash; Research on Emergency Department Coding Trends and Upcoding</a></li>
-    <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data" target="_blank" rel="noopener">CMS &mdash; National Health Expenditure (NHE) Data and Projections</a></li>
-    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS &mdash; National Correct Coding Initiative (NCCI) Edits and Code Pair Reference</a></li>
-    <li><a href="https://www.aarp.org/money/personal-finance/info-2021/medical-billing-errors.html" target="_blank" rel="noopener">AARP &mdash; Medical Billing Errors: What Patients Need to Know</a></li>
-    <li><a href="https://www.kff.org/health-costs/issue-brief/data-note-americans-challenges-with-health-care-costs/" target="_blank" rel="noopener">KFF &mdash; Americans&rsquo; Challenges with Health Care Costs and Medical Billing</a></li>
-    <li><a href="https://www.aapc.com/resources/medical-coding-billing" target="_blank" rel="noopener">AAPC &mdash; Medical Coding and Billing Error Research and Industry Standards</a></li>
-    <li><a href="https://www.medicalbillingadvocatesofamerica.com/" target="_blank" rel="noopener">Medical Billing Advocates of America &mdash; Billing Error Rates and Patient Dispute Outcomes</a></li>
+    <li><a href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2025-improper-payments-fact-sheet" target="_blank" rel="noopener">CMS &mdash; Fiscal Year 2025 Improper Payments Fact Sheet</a></li>
+    <li><a href="https://oig.hhs.gov/reports/all/2014/improper-payments-for-evaluation-and-management-services-cost-medicare-billions-in-2010/" target="_blank" rel="noopener">HHS Office of Inspector General &mdash; Improper Payments for Evaluation and Management Services (2014)</a></li>
+    <li><a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">USC Schaeffer Center &mdash; It&rsquo;s Worth Challenging That Troubling Medical Bill (2024)</a></li>
+    <li><a href="https://doi.org/10.1001/jamahealthforum.2024.2744" target="_blank" rel="noopener">JAMA Health Forum &mdash; Duffy et al., patient survey on medical bills (2024)</a></li>
+    <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS &mdash; National Correct Coding Initiative (NCCI) Edits</a></li>
 </ul>
 """,
 })

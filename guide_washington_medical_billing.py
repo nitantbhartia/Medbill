@@ -6,6 +6,7 @@ register("washington-state-medical-billing-laws", {
     "title": "Washington State Medical Billing Laws",
     "meta_description": "Washington bans surprise billing and requires charity care up to 400% FPL. Learn your rights under the BBPA, WA Charity Care Act, and how to dispute.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("washington-state-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">Washington State has built one of the most comprehensive patient billing protection frameworks in the country. The Balance Billing Protection Act (SB 5526, effective 2020) was among the first state laws to ban surprise bills from out-of-network providers &mdash; and it remains one of the strongest, covering emergency services, non-emergency care at in-network facilities, <em>and</em> ground ambulance transport. Combined with the Washington Charity Care Act (RCW 70.170), which requires every hospital to provide free care to patients below 300% of the Federal Poverty Level, Washington patients have powerful tools to fight unfair medical bills. BillKarma&rsquo;s analysis of 100+ Washington hospitals found that the median markup over Medicare across the state is 3.7&times; &mdash; yet fewer than 1 in 5 eligible patients applied for charity care in 2025. This guide explains every protection available to you and how to use them.</p>
+<p class="lead">Washington State has built one of the most comprehensive patient billing protection frameworks in the country. The Balance Billing Protection Act (SB 5526, effective 2020) was among the first state laws to ban surprise bills from out-of-network providers &mdash; and it remains one of the strongest, covering emergency services, non-emergency care at in-network facilities, <em>and</em> ground ambulance transport. Combined with the Washington Charity Care Act (RCW 70.170), which requires every hospital to provide free care to patients below 300% of the Federal Poverty Level, Washington patients have powerful tools to fight unfair medical bills. This guide explains every protection available to you and how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -249,7 +250,7 @@ register("washington-state-medical-billing-laws", {
 
 <h3>Step 2: Compare charges to Medicare rates</h3>
 
-<p>Look up each CPT code on your bill using our <a href="/calculator">free calculator</a>. If any charge exceeds 3&ndash;5&times; the Medicare rate, that is a significant red flag and strong basis for a dispute. BillKarma&rsquo;s analysis shows Washington hospitals charge a median of 3.7&times; Medicare, but some line items can be 8&ndash;12&times; Medicare rates.</p>
+<p>Look up each CPT code on your bill using our <a href="/calculator">free calculator</a>. If any charge exceeds 3&ndash;5&times; the Medicare rate, that is a significant red flag and strong basis for a dispute.</p>
 
 <h3>Step 3: Check for BBPA violations</h3>
 

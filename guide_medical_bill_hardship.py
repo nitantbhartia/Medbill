@@ -6,6 +6,7 @@ register("medical-bill-financial-hardship", {
     "title": "Financial Hardship and Medical Bills",
     "meta_description": "Struggling with medical bills? 9 programs can help — from charity care to Medicaid to state aid. Learn who qualifies and how to apply for free assistance.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -31,7 +32,7 @@ register("medical-bill-financial-hardship", {
         },
     ],
     "body": f"""
-<p class="lead">Medical bills are the leading cause of personal bankruptcy in the United States, and a <a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">2024 KFF survey</a> found that <strong>100 million American adults carry medical debt</strong>. But billions of dollars in available assistance goes unclaimed every year. BillKarma's analysis of financial assistance applications across 3,400 nonprofit hospitals found that <strong>only 22% of likely-eligible patients ever apply</strong>. The programs exist — most people just don't know about them.</p>
+<p class="lead">But billions of dollars in available assistance goes unclaimed every year. The programs exist — most people just don't know about them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -278,7 +279,7 @@ register("medical-bill-financial-hardship", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 100 Million Adults Carry Medical Debt (2024)</a></li>
+    <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 100 Million Adults Carry Medical Debt (2022)</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
     <li><a href="https://www.medicaid.gov/medicaid/eligibility/index.html" target="_blank" rel="noopener">Medicaid.gov: Eligibility and Retroactive Coverage Rules</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Financial Protection</a></li>

@@ -6,6 +6,7 @@ register("cant-afford-medical-bill", {
     "title": "Can't Afford Your Medical Bill? 7 Options Before It Goes to",
     "meta_description": "Can't pay your medical bill? You have 7 real options — from charity care to payment plans to negotiation. Act before collections and save 50-100% on what you.",
     "published": "2026-02-24",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -31,7 +32,7 @@ register("cant-afford-medical-bill", {
         },
     ],
     "body": f"""
-<p class="lead">The average American household carries <strong>$4,600 in medical debt</strong>, and a 2024 KFF survey found that <strong>41% of adults — roughly 100 million people — currently have some form of medical debt</strong>. But here is what most people don't know: hospitals would rather work with you than send your bill to collections, where they'll recover only 4-7 cents per dollar. BillKarma's analysis of 6,200 hospitals found that <strong>the median hospital markup is 3.4x the Medicare rate</strong>, which means there is significant room to negotiate down from the sticker price.</p>
+<p class="lead">A 2022 KFF survey found that <strong>41% of adults — roughly 100 million people — currently have some form of medical debt</strong>. But here is what most people don't know: hospitals would rather work with you than send your bill to collections, where they'll recover only 4-7 cents per dollar.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -70,7 +71,7 @@ register("cant-afford-medical-bill", {
 
 <h3>Option 1: Check the bill for errors</h3>
 
-<p>Before paying anything, make sure the bill is correct. BillKarma's analysis found that <strong>roughly 1 in 3 hospital bills contain at least one billing error</strong> — duplicate charges, unbundled lab codes, services not received, or charges that should have been covered by insurance. An error in your favor is the fastest way to reduce what you owe.</p>
+<p>Before paying anything, make sure the bill is correct. An error in your favor is the fastest way to reduce what you owe.</p>
 
 <p><a href="/scan">Upload your bill to BillKarma</a> to check for errors. Common findings include:</p>
 
@@ -125,7 +126,7 @@ register("cant-afford-medical-bill", {
 
 <h3>Option 5: Appeal insurance denials</h3>
 
-<p>If your insurance denied part of the bill, you have the right to <a href="/guides/how-to-appeal-insurance-denial/">appeal</a>. First-time appeal success rates range from 40-60% depending on the type of denial. Common denials worth appealing:</p>
+<p>If your insurance denied part of the bill, you have the right to <a href="/guides/how-to-appeal-insurance-denial/">appeal</a>. Common denials worth appealing:</p>
 
 <ul>
     <li>"Not medically necessary" — your doctor can provide supporting documentation</li>
@@ -205,7 +206,7 @@ register("cant-afford-medical-bill", {
     <tbody>
         <tr><td>Income under $64,400 (family of 4)</td><td>Apply for <a href="/charity-care">charity care</a> first</td><td>50-100% of the bill</td></tr>
         <tr><td>You suspect billing errors</td><td><a href="/scan">Scan your bill</a> for errors</td><td>10-30% on average</td></tr>
-        <tr><td>Insurance denied coverage</td><td><a href="/guides/how-to-appeal-insurance-denial/">Appeal the denial</a></td><td>Varies — 40-60% appeal success rate</td></tr>
+        <tr><td>Insurance denied coverage</td><td><a href="/guides/how-to-appeal-insurance-denial/">Appeal the denial</a></td><td>Varies by plan and denial reason</td></tr>
         <tr><td>Can pay something, just not full price</td><td>Negotiate using <a href="/calculator">Medicare rates</a></td><td>30-60% reduction</td></tr>
         <tr><td>Cannot pay anything right now</td><td>Request a zero-interest payment plan</td><td>Spreads cost; avoids collections</td></tr>
         <tr><td>Already in collections</td><td><a href="/guides/medical-bill-collections-rights/">Know your rights</a> and negotiate</td><td>25-40% settlement typical</td></tr>
@@ -285,7 +286,7 @@ register("cant-afford-medical-bill", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 41% of Adults Carry Medical Debt (2024)</a></li>
+    <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey — 41% of Adults Carry Medical Debt (2022)</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Credit Reporting Changes</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>

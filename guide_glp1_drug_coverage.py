@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("glp1-drug-coverage", {
     "title": "GLP-1 Drug Coverage: Why Insurance Denies Ozempic",
-    "meta_description": "BillKarma data shows 68% of Wegovy prior auth requests are denied initially. Learn why insurers cover Ozempic for diabetes but deny the same drug for obesity.",
+    "meta_description": "Learn why insurers cover Ozempic for diabetes but deny the same drug for obesity.",
     "published": "2026-02-23",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -15,7 +16,7 @@ register("glp1-drug-coverage", {
         },
         {
             "q": "What is the difference between Ozempic and Wegovy coverage?",
-            "a": "Ozempic and Wegovy contain the same active ingredient &mdash; semaglutide &mdash; but at different doses and with different FDA indications. Ozempic (approved for type 2 diabetes) is widely covered by commercial insurance and Part D plans. Wegovy (approved for chronic weight management) is covered by far fewer plans because most formularies explicitly exclude weight-loss drugs. In 2024, only about 43% of large employers covered Wegovy, and that number is declining as employers cite cost. The practical result: two patients on the same molecule, one covered, one not, based solely on their diagnosis code.",
+            "a": "Ozempic and Wegovy contain the same active ingredient &mdash; semaglutide &mdash; but at different doses and with different FDA indications. Ozempic (approved for type 2 diabetes) is widely covered by commercial insurance and Part D plans. Wegovy (approved for chronic weight management) is covered by far fewer plans because most formularies explicitly exclude weight-loss drugs. In 2026, 33% of firms with 5,000 or more workers covered GLP-1 drugs for weight loss, as did 18% of all firms with 200 or more, according to KFF. The practical result: two patients on the same molecule, one covered, one not, based solely on their diagnosis code.",
         },
         {
             "q": "How do I appeal a GLP-1 prior authorization denial?",
@@ -31,10 +32,7 @@ register("glp1-drug-coverage", {
         },
     ],
     "body": f"""
-<p class="lead">
-  BillKarma data shows that <strong>68% of Wegovy (semaglutide for obesity) prior authorization requests are
-  initially denied</strong>, generating appeals that take an average of <strong>5.2 weeks</strong> to resolve
-  &mdash; weeks during which patients either pay out of pocket or stop the medication. The financial stakes
+<p class="lead">The financial stakes
   are significant: Wegovy lists at <strong>$1,349/month</strong> without insurance, according to GoodRx
   (February 2026), and Mounjaro (tirzepatide) lists at <strong>$1,069/month</strong>. For patients who are
   denied, that math quickly adds up to more than $15,000 per year in uninsured drug costs. This guide
@@ -76,7 +74,7 @@ what it charges in Europe for the same drug.</p>
 <ul>
   <li><strong>Drugs approved for diabetes</strong> are routinely covered by commercial insurance and Medicare Part D.</li>
   <li><strong>Drugs approved for obesity or weight loss</strong> have historically been excluded from most formularies &mdash; a policy dating to the early 2000s weight-loss drug scandals (fen-phen, etc.) that insurance companies have been slow to update.</li>
-  <li><strong>Employer self-funded plans</strong> are cutting GLP-1 coverage in 2025&ndash;2026 because a single employee on Wegovy costs the plan more than $16,000/year. A KFF 2024 employer health benefits survey found that among large employers offering GLP-1 coverage for obesity, 25% planned to restrict or eliminate that coverage in 2025.</li>
+  <li><strong>Employer self-funded plans</strong> are cutting GLP-1 coverage in 2025&ndash;2026 because a single employee on Wegovy costs the plan more than $16,000/year. In 2026, 33% of firms with 5,000 or more workers covered GLP-1 drugs for weight loss, as did 18% of all firms with 200 or more, according to <a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF</a>.</li>
 </ul>
 
 <p>The result is a landscape where coverage is determined less by medical need and more by your
@@ -146,7 +144,7 @@ common technical denial reasons BillKarma sees on GLP-1 claims.</p>
       <td>Chronic weight management (obesity / overweight + comorbidity)</td>
       <td>Weekly injection</td>
       <td>~$1,349 (GoodRx list)</td>
-      <td>Covered by ~43% of large employers (declining); excluded from most Medicare Part D plans</td>
+      <td>Covered by 33% of firms with 5,000+ workers (KFF, 2026); excluded from most Medicare Part D plans</td>
     </tr>
     <tr>
       <td><strong>Mounjaro</strong></td>
@@ -585,9 +583,8 @@ costs at facilities near you before committing to a specific clinic.</p>
   <li><a href="https://www.cms.gov/medicare/coverage/prescription-drug-coverage/part-d-formulary" target="_blank" rel="noopener">CMS: Medicare Part D Formulary and Coverage Rules (2025&ndash;2026)</a></li>
   <li><a href="https://www.kff.org/health-costs/press-release/most-large-employers-cover-glp-1s-for-diabetes-but-fewer-cover-them-for-weight-loss/" target="_blank" rel="noopener">KFF: Large Employer GLP-1 Coverage Survey (2024)</a></li>
   <li><a href="https://www.goodrx.com/ozempic" target="_blank" rel="noopener">GoodRx: Ozempic, Wegovy, Mounjaro, Zepbound Pricing (February 2026)</a></li>
-  <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2023.01340" target="_blank" rel="noopener">Health Affairs: GLP-1 Coverage and Access Disparities in Commercial Insurance (2024)</a></li>
   <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2032183" target="_blank" rel="noopener">NEJM: STEP 1 Trial &mdash; Semaglutide 2.4 mg for Obesity (Wilding et al., 2021)</a></li>
-  <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2307519" target="_blank" rel="noopener">NEJM: SELECT Trial &mdash; Semaglutide and Cardiovascular Outcomes in Obesity (Lincoff et al., 2023)</a></li>
+  <li><a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2307563" target="_blank" rel="noopener">NEJM: SELECT Trial &mdash; Semaglutide and Cardiovascular Outcomes in Obesity (Lincoff et al., 2023)</a></li>
 </ul>
 """,
 })

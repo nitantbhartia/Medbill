@@ -6,6 +6,7 @@ register("surprise-medical-bills-after-surgery", {
     "title": "Surprise Medical Bills After Surgery: Why They Happen",
     "meta_description": "Got a surprise bill after surgery from the anesthesiologist, assistant surgeon, or lab? Learn why it happens and exactly how to dispute it legally.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -35,7 +36,7 @@ register("surprise-medical-bills-after-surgery", {
         },
     ],
     "body": f"""
-<p class="lead">You did everything right &mdash; chose an in-network surgeon, got pre-authorization, confirmed costs. Then weeks later, surprise bills arrive from the anesthesiologist, assistant surgeon, pathology lab, or the facility. A 2023 KFF survey found that <strong>1 in 4 surgical patients</strong> received at least one unexpected bill after a scheduled procedure. The average surprise post-surgery bill ranged from <strong>$1,000 to $5,000</strong>, with some exceeding $10,000. Here&rsquo;s why post-surgery surprise bills happen and exactly how to fight each type.</p>
+<p class="lead">You did everything right &mdash; chose an in-network surgeon, got pre-authorization, confirmed costs. Then weeks later, surprise bills arrive from the anesthesiologist, assistant surgeon, pathology lab, or the facility. Here&rsquo;s why post-surgery surprise bills happen and exactly how to fight each type.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -169,7 +170,7 @@ register("surprise-medical-bills-after-surgery", {
 
 <h2 id="anesthesia-surprises">3. Anesthesia surprise bills</h2>
 
-<p>Anesthesia is the single most common source of surprise bills after surgery. A 2020 <em>Health Affairs</em> study found that <strong>1 in 5 patients</strong> at in-network hospitals received an out-of-network anesthesia bill. The reason: most hospitals do not employ anesthesiologists directly. Instead, they contract with independent anesthesiology staffing companies that may not participate in your insurance network.</p>
+<p>Anesthesia is a common source of surprise bills after surgery. A 2020 <a href="https://pubmed.ncbi.nlm.nih.gov/32044941/" target="_blank" rel="noopener">study in JAMA</a> of planned surgeries with an in-network surgeon and facility found that about 1 in 5 led to an out-of-network bill. Anesthesiologists were involved in 37% of those cases. The reason: most hospitals do not employ anesthesiologists directly. Instead, they contract with independent anesthesiology staffing companies that may not participate in your insurance network.</p>
 
 <p><strong>Why it happens:</strong></p>
 <ul>
@@ -188,6 +189,8 @@ register("surprise-medical-bills-after-surgery", {
     <li>Request the anesthesia record and verify the base units, time units, and any qualifying circumstance codes (see our <a href="/guides/anesthesia-billing/">complete anesthesia billing guide</a> for details)</li>
     <li>If the NSA does not apply, negotiate using the Medicare rate as a benchmark</li>
 </ol>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>$3,200 anesthesia surprise bill eliminated after knee replacement</h3>
@@ -385,7 +388,6 @@ register("surprise-medical-bills-after-surgery", {
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections and Complaint Process</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01453" target="_blank" rel="noopener">Health Affairs: Surprise Out-of-Network Billing at In-Network Hospitals (2020)</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">KFF: Surprise Medical Bills &mdash; Prevalence and Patient Impact Analysis</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule &mdash; Global Surgery Indicators and Rates</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/medicare-correct-coding-initiative-ncci" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) &mdash; Procedure-to-Procedure Edits</a></li>

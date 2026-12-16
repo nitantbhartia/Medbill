@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("dental-crown-cost", {
     "title": "Dental Crown Cost in 2026: With & Without Insurance",
-    "meta_description": "Dental crowns cost $1,000–$3,500 without insurance. See material cost comparisons, CDT codes, how insurance annual maximums leave gaps, and the 22% billing error rate on crown procedures.",
+    "meta_description": "Dental crowns cost $1,000–$3,500 without insurance. See material cost comparisons, CDT codes, how insurance annual maximums leave gaps, and which billing errors to check.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,7 +28,7 @@ register("dental-crown-cost", {
         },
         {
             "q": "What are common dental crown billing errors?",
-            "a": "BillKarma&rsquo;s data shows dental billing errors in 22% of crown procedures. The most common: upcoding the crown material (billing all-ceramic when PFM was placed), billing for a core buildup as a separate charge when it is already included in the crown code, and billing for crown temporization (D2950) and core buildup (D2950/D2954) as separate procedures on the same day as the crown preparation without clinical justification.",
+            "a": "Errors to check for include upcoding the crown material (billing all-ceramic when PFM was placed), billing for a core buildup as a separate charge when it is already included in the crown code, and billing for crown temporization (D2950) and core buildup (D2950/D2954) as separate procedures on the same day as the crown preparation without clinical justification.",
         },
     ],
     "body": f"""
@@ -195,7 +196,7 @@ register("dental-crown-cost", {
 
 <h2 id="billing-errors">8. Common billing errors and how to catch them</h2>
 
-<p>BillKarma&rsquo;s data finds dental billing errors in <strong>22% of crown procedures</strong>. The most impactful errors:</p>
+<p>The most impactful errors:</p>
 
 <ul>
     <li><strong>Crown material upcoding:</strong> Billing D2740 (all-ceramic, higher fee) when a PFM crown (D2720/D2721, lower fee) was actually placed. If you can see a metal line at the gumline of your crown, it is likely PFM, not all-ceramic. Ask your dentist for the lab slip confirming the material.</li>
@@ -245,7 +246,7 @@ register("dental-crown-cost", {
     </div>
     <div class="faq-item">
         <h3>What are common dental crown billing errors?</h3>
-        <p>BillKarma&rsquo;s data shows dental billing errors in 22% of crown procedures. The most common: upcoding the crown material (billing all-ceramic when PFM was placed), billing for a core buildup as a separate charge when it is already included in the crown code, and billing for temporization separately when it is bundled into the crown fee under your plan&rsquo;s fee schedule.</p>
+        <p>Errors to check for include upcoding the crown material (billing all-ceramic when PFM was placed), billing for a core buildup as a separate charge when it is already included in the crown code, and billing for temporization separately when it is bundled into the crown fee under your plan&rsquo;s fee schedule.</p>
     </div>
 </div>
 

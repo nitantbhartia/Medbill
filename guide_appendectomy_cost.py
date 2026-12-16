@@ -6,6 +6,7 @@ register("appendectomy-cost", {
     "title": "How Much Does an Appendectomy Cost in 2026?",
     "meta_description": "Emergency appendectomy costs $20,000–$50,000 on average. Perforated appendix can reach $100,000+. See CPT codes 44950, 44970, 44960 and how to fight surprise OON bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -118,7 +119,6 @@ register("appendectomy-cost", {
 
 <h2 id="no-surprises">4. The No Surprises Act and OON providers</h2>
 
-<p>BillKarma&rsquo;s data shows appendectomy patients have <strong>one of the highest rates of out-of-network surprise bills</strong> of any procedure&mdash;primarily because the surgeon and anesthesiologist are called in emergently and may not be in your insurance network, even when the ER and hospital are.</p>
 
 <p>The No Surprises Act (effective January 2022) protects you in this situation. Here is what it means in practice:</p>
 
@@ -166,7 +166,7 @@ register("appendectomy-cost", {
     </tbody>
 </table>
 
-<p>Medicare pays the hospital a fixed DRG rate regardless of what the hospital charges. The surgeon, anesthesiologist, and other physicians are paid separately under Part B. Medicare beneficiaries are responsible for the Part A deductible ($1,632 in 2026) and Part B coinsurance (20% after the Part B deductible of $257).</p>
+<p>Medicare pays the hospital a fixed DRG rate regardless of what the hospital charges. The surgeon, anesthesiologist, and other physicians are paid separately under Part B. Medicare beneficiaries are responsible for the Part A deductible ($1,632 in 2026) and Part B coinsurance (20% after the Part B deductible ($283 in 2026, $292 in 2027)).</p>
 
 <h2 id="billing-errors">7. Common billing errors in appendectomy claims</h2>
 
@@ -223,7 +223,6 @@ register("appendectomy-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) 2026</a></li>
     <li><a href="https://www.kff.org/health-costs/" target="_blank" rel="noopener">KFF: Health Care Costs and Affordability</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: National Healthcare Quality and Disparities Report</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios and Markup</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
 </ul>
 """,

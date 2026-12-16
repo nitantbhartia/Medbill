@@ -8,6 +8,7 @@ register(
         "title": "Medical Debt and Your Credit Score: What Changed in 2025",
         "meta_description": "New CFPB rules removed medical debt under $500 from credit reports in 2025. Learn how medical debt affects your credit, how to dispute inaccurate.",
         "published": "2026-02-23",
+        "reviewed_on": "2026-12-15",
         "author": "BillKarma Team",
         "category": "Medical Debt",
         "faqs": [
@@ -34,10 +35,7 @@ register(
         ],
         "body": f"""
 <p class="lead">
-  Medical debt is the leading cause of personal bankruptcy in the United States, affecting an estimated
-  100 million Americans. BillKarma&rsquo;s analysis of 6,800+ hospitals found that 43% of patients with
-  outstanding balances received at least one billing error before collections were initiated&mdash;meaning
-  many people are being pursued for debt they don&rsquo;t actually owe. The 2025 CFPB rule changed the
+  About 100 million Americans have debt from medical or dental bills, according to KFF. The 2025 CFPB rule changed the
   landscape significantly, but millions of Americans still have inaccurate medical collections damaging
   their credit right now.
 </p>
@@ -260,6 +258,8 @@ register(
     and scripts for every step of the process.
   </p>
 </div>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
   <h3>Case Study: Successful Dispute &mdash; Wrong Person</h3>

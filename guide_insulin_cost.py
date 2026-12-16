@@ -6,6 +6,7 @@ register("insulin-cost", {
     "title": "How Much Does Insulin Cost in 2026? (With & Without Insurance)",
     "meta_description": "Insulin costs $25–$300 per vial depending on brand, insurance, and discounts. See exact 2026 prices, the $35/month cap, savings programs, and how to fight a denial.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("insulin-cost", {
         },
     ],
     "body": f"""
-<p class="lead">The list price of insulin in the US bears almost no resemblance to what most patients actually pay — but the gap between those prices can cost uninsured patients hundreds of dollars per month if they don't know their options. The Inflation Reduction Act capped insulin at <strong>$35/month for Medicare Part D enrollees</strong>. Manufacturer savings programs reduce brand-name insulin to <strong>$35–$99/month</strong> for many uninsured patients. And BillKarma's analysis found that <strong>insulin billing errors affect 12% of diabetic patient claims</strong> — meaning the price problem isn't just what you pay at the pharmacy.</p>
+<p class="lead">The list price of insulin in the US bears almost no resemblance to what most patients actually pay — but the gap between those prices can cost uninsured patients hundreds of dollars per month if they don't know their options. The Inflation Reduction Act capped insulin at <strong>$35/month for Medicare Part D enrollees</strong>. Manufacturer savings programs reduce brand-name insulin to <strong>$35–$99/month</strong> for many uninsured patients.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -183,7 +184,7 @@ register("insulin-cost", {
     <li><strong>Maine, New Hampshire, Illinois, Virginia, and others:</strong> Various caps and cost-sharing limits — check your state insurance commissioner's website</li>
 </ul>
 
-<p>Note: These state laws apply to <em>state-regulated</em> insurance plans — primarily individual and small group plans sold in the state. They do not apply to self-insured employer plans (which are regulated by federal ERISA law, not state law), which cover roughly 60% of insured workers.</p>
+<p>Note: These state laws apply to <em>state-regulated</em> insurance plans — primarily individual and small group plans sold in the state. They do not apply to self-insured employer plans (which are regulated by federal ERISA law, not state law), which cover 71% of insured workers (KFF, 2026).</p>
 
 <h2 id="fighting-denials">8. How to fight an insurance denial for insulin</h2>
 
@@ -197,7 +198,7 @@ register("insulin-cost", {
     <li><strong>External review.</strong> After exhausting internal appeals, request independent external review. For insulin denials tied to life-sustaining medication, most states and plans allow expedited external review within 72 hours.</li>
 </ol>
 
-<p>BillKarma's data shows that <strong>insulin billing errors affect 12% of diabetic patient claims</strong> — including incorrect quantity billing, wrong product codes, and duplicate charges. If you've received a bill for insulin-related care, <a href="/fight-debt">upload it to BillKarma</a> to check for errors before paying.</p>
+<p>If you've received a bill for insulin-related care, <a href="/fight-debt">upload it to BillKarma</a> to check for errors before paying.</p>
 
 {_embed(mode="cost", title="Check what your diabetes care should cost", subtitle="Look up Medicare rates for any CPT code — including office visits, lab work, and supplies.")}
 
@@ -226,7 +227,7 @@ register("insulin-cost", {
 
     <div class="faq-item">
         <h3>Can insulin billing errors cause me to be overcharged?</h3>
-        <p>Yes. BillKarma's analysis found that 12% of diabetic patient claims contain billing errors — including incorrect quantity units (billing for more vials than dispensed), incorrect product codes, duplicate charges, and billing for supplies not provided. If you've received a medical bill involving insulin or diabetes management, review the itemized charges carefully. Upload your bill to BillKarma to check for errors before paying.</p>
+        <p>Yes. If you've received a medical bill involving insulin or diabetes management, review the itemized charges carefully. Upload your bill to BillKarma to check for errors before paying.</p>
     </div>
 </div>
 

@@ -6,6 +6,7 @@ register("hip-replacement-surgery-cost", {
     "title": "Hip Replacement Cost in 2026: What You'll Actually Pay",
     "meta_description": "Total hip replacement averages $32,000-$52,000. With insurance you'll pay $3,000-$8,000. See the full cost breakdown, Medicare rates, and 5 ways to save.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -15,11 +16,11 @@ register("hip-replacement-surgery-cost", {
         },
         {
             "q": "How much does a hip replacement cost with insurance?",
-            "a": "With insurance, most patients pay $3,000-$8,000 out of pocket, depending on their deductible and coinsurance. Hip replacement often hits the out-of-pocket maximum, capping your total cost for the year. Medicare patients pay the Part A deductible ($1,676 in 2026) with no additional cost for days 1-60.",
+            "a": "With insurance, most patients pay $3,000-$8,000 out of pocket, depending on their deductible and coinsurance. Hip replacement often hits the out-of-pocket maximum, capping your total cost for the year. Medicare patients pay the Part A deductible ($1,736 in 2026, $1,776 in 2027) with no additional cost for days 1-60.",
         },
         {
             "q": "Does Medicare cover hip replacement?",
-            "a": "Yes. Medicare covers total hip replacement under DRG 470 (without complications, ~$12,000-$14,000) or DRG 469 (with complications, ~$16,000-$20,000). You pay the Part A deductible of $1,676. Medicare also covers hip replacement at ambulatory surgery centers for eligible patients.",
+            "a": "Yes. Medicare covers total hip replacement under DRG 470 (without complications, ~$12,000-$14,000) or DRG 469 (with complications, ~$16,000-$20,000). You pay the Part A deductible ($1,736 in 2026, $1,776 in 2027). Medicare also covers hip replacement at ambulatory surgery centers for eligible patients.",
         },
         {
             "q": "How long is the hospital stay for a hip replacement?",
@@ -82,13 +83,15 @@ register("hip-replacement-surgery-cost", {
     </thead>
     <tbody>
         <tr><td>Employer PPO</td><td>$35,000&ndash;$52,000</td><td>$3,000&ndash;$8,000 (deductible + coinsurance up to OOP max)</td></tr>
-        <tr><td>Original Medicare</td><td>$12,000&ndash;$14,000 (DRG rate)</td><td>$1,676 (Part A deductible)</td></tr>
+        <tr><td>Original Medicare</td><td>$12,000&ndash;$14,000 (DRG rate)</td><td>$1,736 in 2026 (Part A deductible)</td></tr>
         <tr><td>Medicare Advantage</td><td>Varies</td><td>$1,500&ndash;$5,000 (plan copay)</td></tr>
         <tr><td>Medicaid</td><td>$8,000&ndash;$12,000</td><td>$0&ndash;$4</td></tr>
         <tr><td>Uninsured (chargemaster)</td><td>$35,000&ndash;$65,000</td><td>Full amount (negotiate 40&ndash;60% off)</td></tr>
         <tr><td>Uninsured (cash pay rate)</td><td>$20,000&ndash;$30,000</td><td>Full amount</td></tr>
     </tbody>
 </table>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>$48,000 vs. $22,000 for the same surgery</h3>
@@ -109,7 +112,7 @@ register("hip-replacement-surgery-cost", {
     </tbody>
 </table>
 
-<p><strong>Your cost:</strong> Part A deductible of $1,676, then $0 for days 1&ndash;60. If you have a Medigap plan, it may cover the deductible. For outpatient hip replacement at an ASC, you pay 20% coinsurance under Part B.</p>
+<p><strong>Your cost:</strong> Part A deductible ($1,736 in 2026, $1,776 in 2027), then $0 for days 1&ndash;60. If you have a Medigap plan, it may cover the deductible. For outpatient hip replacement at an ASC, you pay 20% coinsurance under Part B.</p>
 
 <p>For details on how Medicare handles orthopedic billing, see our <a href="/guides/orthopedic-surgery-billing-costs/">orthopedic billing guide</a>.</p>
 
@@ -176,7 +179,7 @@ register("hip-replacement-surgery-cost", {
 
 <div class="case-study">
     <h3>$51,000 bill cut to $16,800</h3>
-    <p>A 67-year-old Medicare patient in Florida had a hip replacement at a for-profit hospital. The billed amount was $51,000. Medicare paid $13,200 (DRG 470). The patient owed $1,676 (Part A deductible). After reviewing the itemized bill, she found a $3,400 charge for a &ldquo;custom surgical tray&rdquo; and a $2,100 &ldquo;recovery room&rdquo; fee that were both bundled in the DRG. She disputed them, and the hospital wrote off both charges. Total out-of-pocket: <strong>$1,676</strong>.</p>
+    <p>A 67-year-old Medicare patient in Florida had a hip replacement at a for-profit hospital. The billed amount was $51,000. Medicare paid $13,200 (DRG 470). The patient owed $1,736 (Part A deductible). After reviewing the itemized bill, she found a $3,400 charge for a &ldquo;custom surgical tray&rdquo; and a $2,100 &ldquo;recovery room&rdquo; fee that were both bundled in the DRG. She disputed them, and the hospital wrote off both charges. Total out-of-pocket: <strong>$1,736</strong>.</p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -189,12 +192,12 @@ register("hip-replacement-surgery-cost", {
 
     <div class="faq-item">
         <h3>How much does a hip replacement cost with insurance?</h3>
-        <p>$3,000&ndash;$8,000 out of pocket (deductible + coinsurance up to your OOP max). Many patients hit their annual maximum with this surgery. Medicare patients pay the $1,676 Part A deductible.</p>
+        <p>$3,000&ndash;$8,000 out of pocket (deductible + coinsurance up to your OOP max). Many patients hit their annual maximum with this surgery. Medicare patients pay the $1,736 Part A deductible (2026).</p>
     </div>
 
     <div class="faq-item">
         <h3>Does Medicare cover hip replacement?</h3>
-        <p>Yes. Medicare pays $12,000&ndash;$14,000 under DRG 470 (no complications). You owe the Part A deductible ($1,676). Medigap plans may cover the deductible. Medicare also covers hip replacement at ASCs.</p>
+        <p>Yes. Medicare pays $12,000&ndash;$14,000 under DRG 470 (no complications). You owe the Part A deductible ($1,736 in 2026, $1,776 in 2027). Medigap plans may cover the deductible. Medicare also covers hip replacement at ASCs.</p>
     </div>
 
     <div class="faq-item">

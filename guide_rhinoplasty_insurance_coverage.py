@@ -6,6 +6,7 @@ register("rhinoplasty-covered-by-insurance", {
     "title": "Rhinoplasty & Septoplasty: When Insurance Covers Your Nose (2026)",
     "meta_description": "Cosmetic rhinoplasty is never covered by insurance, but septoplasty for a deviated septum, turbinate reduction, and reconstructive nasal surgery often are. Learn what documentation you need and how to appeal a denial.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -23,7 +24,7 @@ register("rhinoplasty-covered-by-insurance", {
         },
         {
             "q": "How often is septoplasty prior authorization denied?",
-            "a": "47% of septoplasty prior authorization requests are denied initially, according to BillKarma data. However, 62% of those appeals succeed with proper documentation. The most common denial reason is insufficient documentation of functional impairment and failed conservative treatment. A well-supported appeal with objective testing and specialist letters is highly effective.",
+            "a": "The most common denial reason is insufficient documentation of functional impairment and failed conservative treatment. A well-supported appeal with objective testing and specialist letters is highly effective.",
         },
         {
             "q": "Does Medicare cover septoplasty?",
@@ -31,7 +32,7 @@ register("rhinoplasty-covered-by-insurance", {
         },
     ],
     "body": f"""
-<p class="lead">Rhinoplasty is one of the most searched procedures when it comes to insurance coverage questions&mdash;and for good reason. The line between &ldquo;cosmetic&rdquo; and &ldquo;medically necessary&rdquo; is drawn sharply, but it is not always where people expect. BillKarma data shows that <strong>47% of septoplasty prior authorization requests are denied initially</strong>, yet <strong>62% of appeals succeed</strong> when backed by proper documentation. Here is how insurance evaluates nasal surgery and what you need to get covered.</p>
+<p class="lead">Rhinoplasty is one of the most searched procedures when it comes to insurance coverage questions&mdash;and for good reason. The line between &ldquo;cosmetic&rdquo; and &ldquo;medically necessary&rdquo; is drawn sharply, but it is not always where people expect. Here is how insurance evaluates nasal surgery and what you need to get covered.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -118,6 +119,8 @@ register("rhinoplasty-covered-by-insurance", {
 
 <p><strong>5. Photos.</strong> For traumatic deformity or congenital abnormalities, pre-injury or comparison photos help document the structural change requiring correction.</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: Septoplasty approved after initial denial</h3>
     <p><strong>Situation:</strong> Robert, 34, had a severely deviated septum causing significant nasal obstruction and disrupted sleep. His ENT submitted a prior authorization for septoplasty (CPT 30520) with turbinate reduction (CPT 30140). It was denied for &ldquo;insufficient documentation of medical necessity.&rdquo;</p>
@@ -203,7 +206,7 @@ register("rhinoplasty-covered-by-insurance", {
 
     <div class="faq-item">
         <h3>How often is septoplasty prior authorization denied?</h3>
-        <p>47% of septoplasty prior authorization requests are initially denied, per BillKarma data. But 62% of those appeals succeed with proper documentation of functional impairment and failed conservative treatment.</p>
+        
     </div>
 
     <div class="faq-item">
@@ -212,14 +215,5 @@ register("rhinoplasty-covered-by-insurance", {
     </div>
 </div>
 
-<h2 id="sources">Sources</h2>
-
-<ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American Academy of Otolaryngology&ndash;Head and Neck Surgery: Deviated Septum</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: CPT 30520 Coverage</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Society of Plastic Surgeons: Rhinoplasty Insurance Guidelines</a></li>
-    <li><a href="#" target="_blank" rel="noopener">ACAAI: Nasal Obstruction and Polyp Treatment Guidelines</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare Claims Processing Manual, Chapter 7 (Home Health)</a></li>
-</ul>
 """,
 })

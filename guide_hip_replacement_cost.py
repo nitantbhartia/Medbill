@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("hip-replacement-cost", {
     "title": "Hip Replacement Surgery Cost in 2026: Full Breakdown",
-    "meta_description": "Hip replacement surgery costs $30,000&ndash;$70,000+ without insurance. Medicare pays ~$12,000&ndash;$18,000 (DRG 470). See implant costs, ASC savings, and how to catch billing errors in 29% of claims.",
+    "meta_description": "Hip replacement surgery costs $30,000&ndash;$70,000+ without insurance. Medicare pays ~$12,000&ndash;$18,000 (DRG 470). See implant costs, ASC savings, and how to catch billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -15,7 +16,7 @@ register("hip-replacement-cost", {
         },
         {
             "q": "What does Medicare pay for hip replacement surgery?",
-            "a": "Medicare reimburses hip replacement under MS-DRG 470 (major joint replacement without major complication) or DRG 469 (with major complication). For DRG 470, Medicare pays the hospital approximately $12,000&ndash;$18,000 as a bundled payment covering facility, implant, and most ancillary services. The patient pays the Part A inpatient deductible ($1,676 per benefit period in 2026) with no daily coinsurance for the first 60 days. Medigap covers the inpatient deductible.",
+            "a": "Medicare reimburses hip replacement under MS-DRG 470 (major joint replacement without major complication) or DRG 469 (with major complication). For DRG 470, Medicare pays the hospital approximately $12,000&ndash;$18,000 as a bundled payment covering facility, implant, and most ancillary services. The patient pays the Part A inpatient deductible ($1,736 per benefit period in 2026, $1,776 in 2027) with no daily coinsurance for the first 60 days. Medigap covers the inpatient deductible.",
         },
         {
             "q": "Does hip replacement require prior authorization?",
@@ -31,10 +32,10 @@ register("hip-replacement-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Total hip arthroplasty is among the most common and most costly surgical procedures in the United States&mdash;more than 450,000 are performed each year. Without insurance, the total charge can exceed <strong>$70,000</strong>. Medicare pays the hospital a bundled <strong>$12,000&ndash;$18,000</strong> for the same procedure. That enormous gap between charged amounts and actual payment creates fertile ground for billing errors, which BillKarma finds in <strong>29% of hip replacement claims</strong>. This guide breaks down every cost component, explains Medicare&rsquo;s DRG payment system, and gives you the questions to ask before and after surgery to protect your wallet.</p>
+<p class="lead">Total hip arthroplasty is among the most common and most costly surgical procedures in the United States&mdash;more than 450,000 are performed each year. Without insurance, the total charge can exceed <strong>$70,000</strong>. Medicare pays the hospital a bundled <strong>$12,000&ndash;$18,000</strong> for the same procedure. This guide breaks down every cost component, explains Medicare&rsquo;s DRG payment system, and gives you the questions to ask before and after surgery to protect your wallet.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
-    <strong>Direct answer:</strong> Hip replacement costs <strong>$30,000&ndash;$70,000+</strong> without insurance. Medicare pays hospitals a bundled <strong>$12,000&ndash;$18,000</strong> (DRG 470); you pay the Part A deductible ($1,676 in 2026) and nothing more for the first 60 days if inpatient. Commercial insurance typically covers 80%+ after your deductible. Ambulatory surgery centers cost <strong>35&ndash;50% less</strong> than hospital settings for appropriate candidates. Implant billing errors (upcoding device type or billing components included in the DRG) appear in 29% of claims.
+    <strong>Direct answer:</strong> Hip replacement costs <strong>$30,000&ndash;$70,000+</strong> without insurance. Medicare pays hospitals a bundled <strong>$12,000&ndash;$18,000</strong> (DRG 470); you pay the Part A deductible ($1,736 in 2026, $1,776 in 2027) and nothing more for the first 60 days if inpatient. Commercial insurance typically covers 80%+ after your deductible. Ambulatory surgery centers cost <strong>35&ndash;50% less</strong> than hospital settings for appropriate candidates. Implant billing errors (upcoding device type or billing components included in the DRG) are worth checking for.
 </div>
 
 <nav class="toc">
@@ -92,7 +93,7 @@ register("hip-replacement-cost", {
 
 <p>The DRG payment is <strong>all-inclusive for the facility</strong>&mdash;it covers the operating room, the implant device, nursing care, standard medications, and most ancillary services during the hospitalization. The hospital cannot bill Medicare separately for the hip implant as though it were an additional item on top of the DRG. If your itemized bill shows a separate implant charge alongside a DRG code on a Medicare claim, that is a potential billing error.</p>
 
-<p>The surgeon and anesthesiologist bill separately under Medicare Part B, as the DRG only covers the facility. Your Part A deductible ($1,676 in 2026) covers the first 60 days of inpatient care with no daily coinsurance. After day 60, coinsurance of $419/day applies through day 90.</p>
+<p>The surgeon and anesthesiologist bill separately under Medicare Part B, as the DRG only covers the facility. Your Part A deductible ($1,736 in 2026, $1,776 in 2027) covers the first 60 days of inpatient care with no daily coinsurance. After day 60, coinsurance of $434/day applies through day 90.</p>
 
 <h2 id="implant-types">3. Implant types and cost: titanium, ceramic, and metal</h2>
 
@@ -145,12 +146,12 @@ register("hip-replacement-cost", {
 <p>For Medicare patients, whether you are formally admitted as an inpatient or kept in observation status (outpatient) has dramatic cost implications&mdash;and you may not be told which status you are in unless you ask.</p>
 
 <ul>
-    <li><strong>Inpatient:</strong> Covered under Part A. You pay the deductible ($1,676 in 2026) and nothing further for the first 60 days. Implant and facility costs are bundled into the DRG rate.</li>
+    <li><strong>Inpatient:</strong> Covered under Part A. You pay the deductible ($1,736 in 2026, $1,776 in 2027) and nothing further for the first 60 days. Implant and facility costs are bundled into the DRG rate.</li>
     <li><strong>Observation / outpatient:</strong> Covered under Part B. You owe 20% coinsurance on the hospital&rsquo;s outpatient charges, which are not DRG-bundled. A hip replacement billed as outpatient at a hospital could generate a 20% coinsurance obligation on $30,000+&mdash;meaning $6,000 or more out of pocket.</li>
     <li><strong>Skilled nursing facility (SNF) qualification:</strong> Medicare covers up to 100 days in a skilled nursing facility after a qualifying inpatient stay of at least 3 days. If you are in observation status (even overnight), that time does not count toward the 3-day SNF qualification&mdash;meaning Medicare will not cover your post-acute rehabilitation stay.</li>
 </ul>
 
-<p>Ask every day you are in the hospital: &ldquo;Am I admitted as an inpatient or am I on observation status?&rdquo; If you are on observation and expect a multi-day stay, ask your surgeon or hospitalist to change your status to inpatient if clinically justified. The Medicare Appeals Council has upheld observation status challenges in some cases.</p>
+<p>Ask every day you are in the hospital: &ldquo;Am I admitted as an inpatient or am I on observation status?&rdquo; If you are on observation and expect a multi-day stay, ask your surgeon or hospitalist to change your status to inpatient if clinically justified. If you were admitted as an inpatient and then switched to observation, you may be able to <a href="/guides/hospital-changed-inpatient-to-observation-appeal/">file a fast appeal</a>. That appeal does not cover stays that were observation the whole time.</p>
 
 <h2 id="cpt-codes">6. CPT codes on your hip replacement bill</h2>
 
@@ -173,7 +174,7 @@ register("hip-replacement-cost", {
 
 <h2 id="billing-errors">7. Common billing errors to look for</h2>
 
-<p>BillKarma identifies billing errors in <strong>29% of hip replacement claims</strong>. The most frequent errors include:</p>
+<p>The most frequent errors include:</p>
 
 <ul>
     <li><strong>Implant upcoding:</strong> Billing for a premium ceramic-on-ceramic implant when a standard metal-on-polyethylene device was used. Ask your surgeon what specific implant was used and look up its model number in the operative report. The device billed should match what is documented in the surgical notes.</li>
@@ -206,7 +207,7 @@ register("hip-replacement-cost", {
     </div>
     <div class="faq-item">
         <h3>What does Medicare pay for hip replacement?</h3>
-        <p>Medicare reimburses hip replacement under DRG 470 (without major complication) at approximately $12,000&ndash;$18,000 to the hospital. This is a bundled payment that includes the facility, implant, and ancillary services. The patient pays the Part A deductible ($1,676 in 2026) with no additional coinsurance for the first 60 days of inpatient care. The surgeon bills separately under Part B at 80% covered after the Part B deductible.</p>
+        <p>Medicare reimburses hip replacement under DRG 470 (without major complication) at approximately $12,000&ndash;$18,000 to the hospital. This is a bundled payment that includes the facility, implant, and ancillary services. The patient pays the Part A deductible ($1,736 in 2026, $1,776 in 2027) with no additional coinsurance for the first 60 days of inpatient care. The surgeon bills separately under Part B at 80% covered after the Part B deductible.</p>
     </div>
     <div class="faq-item">
         <h3>Is hip replacement covered at an ambulatory surgery center?</h3>
@@ -214,7 +215,7 @@ register("hip-replacement-cost", {
     </div>
     <div class="faq-item">
         <h3>What is the most common billing error in hip replacement?</h3>
-        <p>Implant upcoding&mdash;billing for a higher-cost premium implant when a standard device was used&mdash;and separately billing implant components that should be bundled into the Medicare DRG payment are the most frequent errors BillKarma finds. Always request the operative report and match the implant brand and model to what appears on your bill.</p>
+        <p>Implant upcoding&mdash;billing for a higher-cost premium implant when a standard device was used. Always request the operative report and match the implant brand and model to what appears on your bill.</p>
     </div>
     <div class="faq-item">
         <h3>Why does inpatient vs. outpatient status matter for Medicare?</h3>
@@ -222,9 +223,7 @@ register("hip-replacement-cost", {
     </div>
 </div>
 
-<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">
-    <strong>Got a hip replacement bill that doesn&rsquo;t add up?</strong><br>
-    BillKarma finds billing errors in 29% of orthopedic claims, including implant upcoding, DRG unbundling, and incorrect revision codes. Upload your bill and we&rsquo;ll show you exactly what to dispute.
+<div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;border-radius:6px;padding:1.25rem 1.5rem;margin:2rem 0;">Upload your bill and we&rsquo;ll show you exactly what to dispute.
     <br><br>
     <a href="/fight-debt" style="background:#2563eb;color:#fff;padding:0.5rem 1.25rem;border-radius:4px;text-decoration:none;font-weight:600;">Fight your bill &rarr;</a>
 </div>
@@ -238,7 +237,6 @@ register("hip-replacement-cost", {
     <li><a href="https://www.aaos.org/research/research-and-quality/musculoskeletal-outcomes-data/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: THA Outcomes Data</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency &mdash; Orthopedics</a></li>
     <li><a href="https://www.kff.org/medicare/issue-brief/medicare-observation-status/" target="_blank" rel="noopener">KFF: Medicare Observation Status and Cost Implications</a></li>
-    <li><a href="https://www.healthaffairs.org/" target="_blank" rel="noopener">Health Affairs: Bundled Payment Models and Orthopedic Surgery</a></li>
 </ul>
 """,
 })

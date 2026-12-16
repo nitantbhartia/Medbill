@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("heart-bypass-surgery-cost", {
     "title": "How Much Does Heart Bypass Surgery Cost in 2026?",
-    "meta_description": "Heart bypass surgery (CABG) costs $70,000–$200,000+. Medicare pays $25,000–$40,000. Learn what drives costs, CPT codes, and how to avoid the 41% cardiac billing error rate.",
+    "meta_description": "Heart bypass surgery (CABG) costs $70,000–$200,000+. Medicare pays $25,000–$40,000. Learn what drives costs, CPT codes, and how to check your bill for errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -32,7 +33,7 @@ register("heart-bypass-surgery-cost", {
     ],
     "body": f"""
 <div class="answer-box">
-    <p><strong>Direct answer:</strong> Heart bypass surgery costs <strong>$70,000 to $200,000+</strong> depending on the number of bypasses and the facility. Medicare pays <strong>$25,000 to $40,000</strong>. Commercial insurance typically covers 80%+ after your deductible, leaving most insured patients with <strong>$3,000 to $10,000</strong> out of pocket. Cardiac bills carry the highest billing error rate of any specialty&mdash;41%&mdash;making itemized bill review essential.</p>
+    <p><strong>Direct answer:</strong> Heart bypass surgery costs <strong>$70,000 to $200,000+</strong> depending on the number of bypasses and the facility. Medicare pays <strong>$25,000 to $40,000</strong>. Commercial insurance typically covers 80%+ after your deductible, leaving most insured patients with <strong>$3,000 to $10,000</strong> out of pocket. Cardiac bills have many separate charges, so ask for the itemized bill and review it.</p>
 </div>
 
 <nav class="toc">
@@ -75,7 +76,7 @@ register("heart-bypass-surgery-cost", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s analysis of cardiac billing data shows that cardiac surgical bills carry a <strong>41% error rate</strong>&mdash;the highest of any medical specialty. The combination of multiple simultaneous CPT codes, add-on procedures, and extended ICU stays creates significant opportunity for billing errors and upcoding.</p>
+<p>The combination of multiple simultaneous CPT codes, add-on procedures, and extended ICU stays creates significant opportunity for billing errors and upcoding.</p>
 
 <p>Look up the Medicare benchmark for your bypass surgery CPT code:</p>
 
@@ -125,8 +126,8 @@ register("heart-bypass-surgery-cost", {
 <p>Your Medicare costs as a patient:</p>
 
 <ol>
-    <li><strong>Part A deductible:</strong> $1,676 per benefit period in 2026, which covers the first 60 days of inpatient care.</li>
-    <li><strong>Part B costs:</strong> Surgeon, anesthesiologist, and cardiologist fees are covered under Part B at 80% of the approved amount after your $257 deductible. You owe the remaining 20%.</li>
+    <li><strong>Part A deductible:</strong> $1,736 per benefit period in 2026, $1,776 in 2027, which covers the first 60 days of inpatient care.</li>
+    <li><strong>Part B costs:</strong> Surgeon, anesthesiologist, and cardiologist fees are covered under Part B at 80% of the approved amount after your $283 deductible (2026). You owe the remaining 20%.</li>
     <li><strong>Medicare Supplement (Medigap):</strong> If you have a Medigap plan, it covers most or all of the 20% coinsurance and the Part A deductible, leaving you with little to no out-of-pocket cost.</li>
 </ol>
 
@@ -161,7 +162,7 @@ register("heart-bypass-surgery-cost", {
 
 <h2 id="billing-errors">7. Cardiac billing errors and how to catch them</h2>
 
-<p>BillKarma&rsquo;s data shows cardiac surgery generates the highest billing error rate of any specialty at <strong>41%</strong>. Common errors in bypass surgery billing include:</p>
+<p>Common errors in bypass surgery billing include:</p>
 
 <ol>
     <li><strong>Duplicate procedure billing:</strong> The same CPT code billed by both the hospital (technical component) and the surgeon (professional component) when only one charge is appropriate.</li>
@@ -219,7 +220,6 @@ register("heart-bypass-surgery-cost", {
     <li><a href="https://www.heart.org/en/health-topics/heart-attack/treatment-of-a-heart-attack/cardiac-procedures-and-surgeries" target="_blank" rel="noopener">American Heart Association: Cardiac Procedures and Surgeries</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/no-surprises-act-implementation/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation and Patient Protections</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.01363" target="_blank" rel="noopener">Health Affairs: Cardiac Surgery Billing Accuracy and Error Rates</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Resources for Patients</a></li>
 </ul>
 """,

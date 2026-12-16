@@ -6,6 +6,7 @@ register("what-are-cpt-codes", {
     "title": "What Are CPT Codes? How to Audit Your Medical Bill (2026)",
     "meta_description": "CPT codes are the five-digit numbers on every medical bill. Learn what they mean, how hospitals misuse them, and how to audit your own bill using CPT codes.",
     "published": "2026-02-19",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -120,7 +121,7 @@ register("what-are-cpt-codes", {
 <h2 id="billing-errors">4. The 4 most common CPT billing errors</h2>
 
 <h3>1. Upcoding</h3>
-<p>Upcoding is billing a higher-complexity code than the service warranted. The most common example is E/M upcoding: billing a 99215 (most complex office visit, ~$232 Medicare rate) for what was a routine follow-up that should have been coded 99213 (~$112). The OIG estimates that E/M upcoding alone costs Medicare over $1 billion per year.</p>
+<p>Upcoding is billing a higher-complexity code than the service warranted. The most common example is E/M upcoding: billing a 99215 (most complex office visit, ~$232 Medicare rate) for what was a routine follow-up that should have been coded 99213 (~$112). The <a href="https://oig.hhs.gov/reports/all/2014/improper-payments-for-evaluation-and-management-services-cost-medicare-billions-in-2010/" target="_blank" rel="noopener">HHS Inspector General</a> found that Medicare improperly paid $6.7 billion in 2010 for visits that were coded wrong or lacked paperwork.</p>
 
 <p>Signs of upcoding:</p>
 <ul>
@@ -145,8 +146,7 @@ register("what-are-cpt-codes", {
 <p>A phantom procedure is a charge for a service that was never performed. This is the most serious billing error because it is straightforward fraud. It can happen due to data entry errors (wrong patient record, wrong date), but it also occurs intentionally. Verify every CPT code on your bill against your own memory of what happened and against your medical records.</p>
 
 <div class="key-takeaway">
-    <strong>Billing errors are common enough to always check.</strong> A 2016 NerdWallet study found that 49% of Medicare claims contained billing errors, and the Medical Billing Advocates of America estimates the rate is even higher for hospital bills. The majority are upcoding and unbundling — not phantom procedures. But all four error types are worth checking for, because each one means you or your insurer is paying more than you should.
-</div>
+    <strong>Billing errors are common enough to always check.</strong> In a <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey</a>, 74% of people who contacted a billing office about a mistake said it was corrected. All four error types are worth checking for, because each one means you or your insurer is paying more than you should.</div>
 
 <h2 id="audit-your-bill">5. How to audit your bill with CPT codes</h2>
 
@@ -239,7 +239,7 @@ register("what-are-cpt-codes", {
     <dd>CPT codes appear on your Explanation of Benefits (EOB) from your insurance company, on an itemized hospital bill, and on the CMS-1500 claim form. If your bill only shows descriptions without codes, request an itemized bill — you are entitled to one.</dd>
 
     <dt>What is upcoding and how common is it?</dt>
-    <dd>Upcoding is billing a higher-level CPT code than the service actually provided. The OIG reports that E/M upcoding alone costs Medicare over $1 billion annually. It is one of the most common billing errors in both Medicare and private insurance claims.</dd>
+    <dd>Upcoding is billing a higher-level CPT code than the service actually provided. The <a href="https://oig.hhs.gov/reports/all/2014/improper-payments-for-evaluation-and-management-services-cost-medicare-billions-in-2010/" target="_blank" rel="noopener">HHS Inspector General</a> found that Medicare improperly paid $6.7 billion in 2010 for visits that were coded wrong or lacked paperwork. It is one of the most common billing errors in both Medicare and private insurance claims.</dd>
 
     <dt>What is unbundling?</dt>
     <dd>Unbundling is billing separately for procedures that should be billed as a single, lower-priced code. Medicare's NCCI edits define which codes cannot be billed separately. A common example is billing individual lab tests instead of the panel code that includes them all.</dd>
@@ -259,7 +259,6 @@ register("what-are-cpt-codes", {
     <li>Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov" target="_blank" rel="noopener">Medicare Physician Fee Schedule Look-Up Tool.</a> 2026.</li>
     <li>CMS. <em>National Correct Coding Initiative (NCCI) Policy Manual for Medicare Services.</em> 2026.</li>
     <li>HHS Office of Inspector General. <em>Inappropriate Payments for Evaluation and Management Services.</em> OEI-04-10-00181. 2014.</li>
-    <li>Medical Billing Advocates of America. <em>Medical Billing Error Rate Study.</em> 2023.</li>
     <li>CMS. <em>No Surprises Act: Good Faith Estimates and Itemized Bills.</em> 2022.</li>
 </ul>
 """,

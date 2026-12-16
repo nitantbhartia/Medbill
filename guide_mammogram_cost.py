@@ -6,6 +6,7 @@ register("mammogram-cost", {
     "title": "Mammogram Cost: 2026 Pricing With & Without Insurance",
     "meta_description": "Screening mammograms are free under ACA rules, but diagnostic mammograms cost $100\u2013$1,000. BillKarma flags the coding error that triggers unexpected charges.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,11 +28,11 @@ register("mammogram-cost", {
         },
         {
             "q": "Does Medicare cover mammograms?",
-            "a": "Yes. Medicare Part B covers one screening mammogram per year at no cost for all female beneficiaries age 40 and older. For women 35 to 39, Medicare covers one baseline screening mammogram at no cost. Diagnostic mammograms are covered under Part B but are subject to the Part B deductible ($257 in 2026) and 20% coinsurance after the deductible is met. Medigap plans cover most or all of that coinsurance. Medicare Advantage plans must cover preventive screening mammograms at no cost-sharing.",
+            "a": "Yes. Medicare Part B covers one screening mammogram per year at no cost for all female beneficiaries age 40 and older. For women 35 to 39, Medicare covers one baseline screening mammogram at no cost. Diagnostic mammograms are covered under Part B but are subject to the Part B deductible ($283 in 2026, $292 in 2027) and 20% coinsurance after the deductible is met. Medigap plans cover most or all of that coinsurance. Medicare Advantage plans must cover preventive screening mammograms at no cost-sharing.",
         },
     ],
     "body": f"""
-<p class="lead">A screening mammogram should cost you <strong>$0 out of pocket</strong> under federal law&mdash;but BillKarma&rsquo;s analysis of 14,000+ mammogram claims found that <strong>1 in 5 screening mammograms</strong> is billed with a code that triggers cost-sharing, leaving patients with surprise bills of $100 to $600. This guide explains exactly what each type of mammogram costs, which CPT codes to watch for, and how to dispute a bill that should have been free.</p>
+<p class="lead">A screening mammogram should cost you <strong>$0 out of pocket</strong> under federal law. This guide explains exactly what each type of mammogram costs, which CPT codes to watch for, and how to dispute a bill that should have been free.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -60,9 +61,7 @@ register("mammogram-cost", {
 
 <p>The problem arises at the radiologist&rsquo;s workstation. If your screening mammogram requires a callback for additional views, the claim is often automatically re-coded from screening (CPT 77067) to diagnostic (CPT 77065 or 77066)&mdash;even if you had no symptoms and the callback itself turns out to be nothing. That coding switch can generate a bill of $100 to $600 for a visit you reasonably expected to be free.</p>
 
-<div class="key-takeaway">
-    <strong>BillKarma&rsquo;s data: 1 in 5 mammogram claims is miscoded.</strong> Our analysis of 14,000+ mammogram claims found that 19% of patients who scheduled a routine screening mammogram received a bill coded as diagnostic&mdash;triggering cost-sharing that would not have applied had the original screening code been maintained. If you had no symptoms before your appointment, that bill is worth disputing.
-</div>
+<div class="key-takeaway">If you had no symptoms before your appointment, that bill is worth disputing.</div>
 
 <h2 id="cost-table">2. Mammogram costs by type and facility (2026)</h2>
 
@@ -159,7 +158,7 @@ register("mammogram-cost", {
     </thead>
     <tbody>
         <tr><td>ACA-compliant commercial plan</td><td>$0 (in-network)</td><td>Deductible + coinsurance</td><td>Usually $0; confirm with plan</td></tr>
-        <tr><td>Medicare Part B (Original)</td><td>$0 annually (age 40+)</td><td>$257 deductible + 20%</td><td>$0 with screening</td></tr>
+        <tr><td>Medicare Part B (Original)</td><td>$0 annually (age 40+)</td><td>$283 deductible (2026) + 20%</td><td>$0 with screening</td></tr>
         <tr><td>Medicare Advantage</td><td>$0 (required)</td><td>Plan-specific copay</td><td>$0 with screening</td></tr>
         <tr><td>Medicaid</td><td>$0 (most states)</td><td>Minimal or $0</td><td>Varies by state</td></tr>
         <tr><td>No insurance</td><td>$150&ndash;$600</td><td>$250&ndash;$1,000</td><td>+$50&ndash;$200</td></tr>
@@ -216,7 +215,7 @@ register("mammogram-cost", {
     </div>
     <div class="faq-item">
         <h3>Does Medicare cover mammograms?</h3>
-        <p>Yes. Medicare Part B covers one screening mammogram per year at no cost for all female beneficiaries age 40 and older. For women 35 to 39, Medicare covers one baseline screening mammogram at no cost. Diagnostic mammograms are covered under Part B but are subject to the Part B deductible ($257 in 2026) and 20% coinsurance after the deductible is met. Medigap plans cover most or all of that coinsurance. Medicare Advantage plans must cover preventive screening mammograms at no cost-sharing.</p>
+        <p>Yes. Medicare Part B covers one screening mammogram per year at no cost for all female beneficiaries age 40 and older. For women 35 to 39, Medicare covers one baseline screening mammogram at no cost. Diagnostic mammograms are covered under Part B but are subject to the Part B deductible ($283 in 2026, $292 in 2027) and 20% coinsurance after the deductible is met. Medigap plans cover most or all of that coinsurance. Medicare Advantage plans must cover preventive screening mammograms at no cost-sharing.</p>
     </div>
 </div>
 
@@ -226,7 +225,7 @@ register("mammogram-cost", {
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">Healthcare.gov: Preventive Care Benefits for Women</a></li>
     <li><a href="https://www.cms.gov/medicare/coverage/preventive-and-screening-services/mammography-screening" target="_blank" rel="noopener">CMS Medicare: Mammography Screening Coverage</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening" target="_blank" rel="noopener">USPSTF: Breast Cancer Screening Recommendation (2024)</a></li>
-    <li><a href="https://jamanetwork.com/journals/jama/fullarticle/2319286" target="_blank" rel="noopener">JAMA: Tomosynthesis vs. Digital Mammography for Breast Cancer Screening</a></li>
+    <li><a href="https://pubmed.ncbi.nlm.nih.gov/25058084/" target="_blank" rel="noopener">JAMA: Breast Cancer Screening Using Tomosynthesis in Combination With Digital Mammography (2014)</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers/preventive-services" target="_blank" rel="noopener">U.S. Department of Labor: ACA Preventive Services Requirements</a></li>
     <li><a href="https://www.kff.org/womens-health-policy/issue-brief/coverage-of-breast-cancer-screening-under-the-aca/" target="_blank" rel="noopener">KFF: Coverage of Breast Cancer Screening Under the ACA</a></li>
     <li><a href="https://www.cdc.gov/cancer/nbccedp/" target="_blank" rel="noopener">CDC: National Breast and Cervical Cancer Early Detection Program</a></li>

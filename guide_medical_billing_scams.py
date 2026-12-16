@@ -6,12 +6,13 @@ register("medical-billing-scams", {
     "title": "Medical Billing Scams: How to Spot Fake Bills in 2026",
     "meta_description": "Medical billing scams cost Americans $2.7B per year. Learn 8 red flags of a fake medical bill, how to verify any bill is real, and what to do if targeted.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
         {
             "q": "How common are medical billing scams?",
-            "a": "Medical billing fraud costs Americans an estimated $2.7 billion per year according to the FTC. The FBI estimates that healthcare fraud overall exceeds $100 billion annually. Scams spike after major data breaches and during open enrollment periods when consumers expect to receive medical paperwork.",
+            "a": "Scams spike after major data breaches and during open enrollment periods when consumers expect to receive medical paperwork.",
         },
         {
             "q": "What is the difference between a billing scam and a billing error?",
@@ -31,7 +32,7 @@ register("medical-billing-scams", {
         },
     ],
     "body": """
-<p class="lead">Medical billing scams cost Americans an estimated <strong>$2.7 billion per year</strong>, according to the FTC. The FBI puts total healthcare fraud losses at over $100 billion annually. Whether it&rsquo;s a completely fake bill arriving in your mailbox or a real provider inflating charges for services you never received, medical billing fraud is one of the fastest-growing categories of consumer fraud in the country. Here&rsquo;s how to spot it, verify any bill, and protect yourself.</p>
+<p class="lead">Whether it&rsquo;s a completely fake bill arriving in your mailbox or a real provider inflating charges for services you never received, medical billing fraud is one of the fastest-growing categories of consumer fraud in the country. Here&rsquo;s how to spot it, verify any bill, and protect yourself.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -50,7 +51,7 @@ register("medical-billing-scams", {
 
 <h2 id="how-common">1. How common are medical billing scams?</h2>
 
-<p>Healthcare fraud is big business. The National Health Care Anti-Fraud Association estimates that <strong>3&ndash;10% of all healthcare spending</strong> is lost to fraud, waste, and abuse. For individual consumers, the most common threat is fake or fraudulent bills designed to trick you into paying for care you never received.</p>
+<p>Healthcare fraud is big business. For individual consumers, the most common threat is fake or fraudulent bills designed to trick you into paying for care you never received.</p>
 
 <p>The problem has gotten worse in recent years for several reasons:</p>
 
@@ -148,6 +149,8 @@ register("medical-billing-scams", {
 <h3>Step 5: Upload the bill for analysis</h3>
 <p>Use <a href="/scan">BillKarma&rsquo;s free bill scanner</a> to analyze the charges against Medicare rates and flag common billing errors. While our tool catches billing errors rather than outright scams, charges that are wildly out of range can indicate fraud.</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: The phantom surgery bill</h3>
     <p>Maria, a 54-year-old in Houston, received a $14,800 bill from &ldquo;Southwest Surgical Associates&rdquo; for an outpatient knee procedure she never had. The bill included a real-looking CPT code (29881 &ndash; knee arthroscopy) and a plausible facility fee. But Maria hadn&rsquo;t had any knee problems. When she checked her insurance portal, there was no matching EOB. She called the number on the bill and got a voicemail that never called back. She filed a report with the FTC and placed a fraud alert on her credit. It turned out her insurance information had been stolen in a data breach six months earlier and was being used to generate fake bills targeting patients directly.</p>
@@ -172,7 +175,7 @@ register("medical-billing-scams", {
 
 <h2 id="scam-vs-error">5. Scam vs. billing error: how to tell the difference</h2>
 
-<p>Not every wrong bill is a scam. In fact, <a href="/guides/common-hospital-billing-errors/">medical billing errors</a> affect an estimated 80% of hospital bills. Here&rsquo;s how to distinguish the two:</p>
+<p>Not every wrong bill is a scam. Here&rsquo;s how to distinguish the two:</p>
 
 <table>
     <thead>
@@ -271,7 +274,7 @@ register("medical-billing-scams", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How common are medical billing scams?</h3>
-        <p>Medical billing fraud costs Americans an estimated $2.7 billion per year according to the FTC. The FBI estimates that healthcare fraud overall exceeds $100 billion annually. Scams spike after major data breaches and during open enrollment periods when consumers expect to receive medical paperwork.</p>
+        <p>Scams spike after major data breaches and during open enrollment periods when consumers expect to receive medical paperwork.</p>
     </div>
 
     <div class="faq-item">

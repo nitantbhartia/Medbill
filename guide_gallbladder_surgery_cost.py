@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("gallbladder-removal-cost", {
     "title": "Gallbladder Removal (Cholecystectomy) Cost in 2026",
-    "meta_description": "Gallbladder removal costs $10,000–$30,000 without insurance. ASCs run 40–60% cheaper than hospitals. See CPT codes, Medicare DRG rates, and the 27% billing error rate on cholecystectomy claims.",
+    "meta_description": "Gallbladder removal costs $10,000–$30,000 without insurance. ASCs run 40–60% cheaper than hospitals. See CPT codes, Medicare DRG rates, and which billing errors to check.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,11 +28,11 @@ register("gallbladder-removal-cost", {
         },
         {
             "q": "What are common billing errors on gallbladder surgery claims?",
-            "a": "BillKarma&rsquo;s data shows gallbladder surgery billing errors affect 27% of claims. The most common errors include: using CPT 47563 (with cholangiography) when no cholangiography was performed, billing for an unbundled assistant surgeon without prior insurance authorization, using the wrong CPT code if the procedure was converted from laparoscopic to open, and duplicate billing for pathology across the hospital and surgeon bills.",
+            "a": "The most common errors include: using CPT 47563 (with cholangiography) when no cholangiography was performed, billing for an unbundled assistant surgeon without prior insurance authorization, using the wrong CPT code if the procedure was converted from laparoscopic to open, and duplicate billing for pathology across the hospital and surgeon bills.",
         },
     ],
     "body": f"""
-<p class="lead">Gallbladder removal (cholecystectomy) is one of the most common surgeries in the United States, with over 700,000 performed annually. The laparoscopic version is typically an outpatient procedure with a two-week recovery&mdash;but the cost ranges from <strong>$10,000 to $30,000</strong> without insurance, and billing errors affect <strong>27% of claims</strong>. Choosing an outpatient surgery center instead of a hospital can save $10,000 to $18,000 on the same procedure. This guide breaks down every cost, explains when insurance covers the surgery, and shows you the specific billing errors to look for on your itemized bill.</p>
+<p class="lead">Gallbladder removal (cholecystectomy) is one of the most common surgeries in the United States, with over 700,000 performed annually. The laparoscopic version is typically an outpatient procedure with a two-week recovery&mdash;but the cost ranges from <strong>$10,000 to $30,000</strong> without insurance. Choosing an outpatient surgery center instead of a hospital can save $10,000 to $18,000 on the same procedure. This guide breaks down every cost, explains when insurance covers the surgery, and shows you the specific billing errors to look for on your itemized bill.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:16px 20px;margin:24px 0;border-radius:4px;">
     <strong>Quick answer:</strong> Laparoscopic cholecystectomy at an outpatient surgery center costs $6,000&ndash;$12,000 total vs. $18,000&ndash;$30,000 at a hospital. Insurance covers it when medically necessary (symptomatic gallstones, acute cholecystitis). The key billing mistake to watch for: CPT 47563 billed instead of 47562 when no cholangiography was actually performed.
@@ -172,7 +173,7 @@ register("gallbladder-removal-cost", {
 
 <h2 id="billing-errors">7. Common billing errors and how to catch them</h2>
 
-<p>BillKarma&rsquo;s analysis finds gallbladder surgery billing errors in <strong>27% of claims</strong>. Key errors to investigate on your itemized bill and EOB:</p>
+<p>Key errors to investigate on your itemized bill and EOB:</p>
 
 <ul>
     <li><strong>Cholangiography billed without documentation:</strong> The most common error. Your operative note should explicitly state that cholangiography was performed and interpreted. If it does not, CPT 47563 on your bill is incorrect. Request your operative note from the hospital medical records department (you are entitled to it) and compare it to the CPT codes billed.</li>
@@ -224,7 +225,7 @@ register("gallbladder-removal-cost", {
     </div>
     <div class="faq-item">
         <h3>What are common billing errors on gallbladder surgery claims?</h3>
-        <p>BillKarma&rsquo;s data shows gallbladder surgery billing errors affect 27% of claims. The most common errors: using CPT 47563 (with cholangiography) when none was performed, billing for an unbundled assistant surgeon without prior insurance authorization, using the wrong CPT code if the procedure was converted from laparoscopic to open, and duplicate billing for pathology across the hospital and surgeon bills.</p>
+        <p>The most common errors: using CPT 47563 (with cholangiography) when none was performed, billing for an unbundled assistant surgeon without prior insurance authorization, using the wrong CPT code if the procedure was converted from laparoscopic to open, and duplicate billing for pathology across the hospital and surgeon bills.</p>
     </div>
 </div>
 

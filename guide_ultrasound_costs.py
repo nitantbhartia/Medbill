@@ -6,6 +6,7 @@ register("ultrasound-costs", {
     "title": "How Much Does an Ultrasound Cost? (2026 Price Guide)",
     "meta_description": "Hospital ultrasounds average $1,000–$3,000 but imaging centers charge $200–$600. See 2026 Medicare rates for 6 CPT codes and how to dispute overcharges.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("ultrasound-costs", {
         },
     ],
     "body": f"""
-<p class="lead">Hospital ultrasound charges average <strong>$1,000 to $3,000</strong>, but freestanding imaging centers perform the same scan for <strong>$200 to $600</strong>&mdash;a difference of $800 or more for an identical exam. BillKarma&rsquo;s review of ultrasound charges at 6,000+ hospitals found hospital outpatient ultrasound charges average <strong>4.3x the Medicare rate</strong>, compared to 2.1x at independent imaging centers. This guide covers every common ultrasound type, what the codes on your bill mean, and how to dispute charges that are inflated.</p>
+<p class="lead">Hospital ultrasound charges average <strong>$1,000 to $3,000</strong>, but freestanding imaging centers perform the same scan for <strong>$200 to $600</strong>&mdash;a difference of $800 or more for an identical exam. This guide covers every common ultrasound type, what the codes on your bill mean, and how to dispute charges that are inflated.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -255,7 +256,6 @@ register("ultrasound-costs", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Ultrasound and Echocardiography</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) 2026</a></li>
     <li><a href="https://www.kff.org/womens-health-policy/issue-brief/coverage-and-use-of-maternity-care/" target="_blank" rel="noopener">KFF: Coverage and Use of Maternity Care Services</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2022.00611" target="_blank" rel="noopener">Health Affairs: Facility Fee Variation in Outpatient Settings</a></li>
     <li><a href="https://www.ahrq.gov/research/findings/nhqrdr/index.html" target="_blank" rel="noopener">AHRQ: Healthcare Cost and Utilization Project &mdash; Outpatient Data</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/medicare-correct-coding-initiative-ncci" target="_blank" rel="noopener">CMS: Medicare Correct Coding Initiative (NCCI) Edits</a></li>
 </ul>

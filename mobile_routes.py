@@ -9,6 +9,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request
 
 import config
 import mail_orders
+import mobile_accounts
 import mobile_auth
 import outcome_stats
 from api import _check_rate_limit, _request_client_key
@@ -154,13 +155,8 @@ async def hospital_insight(facility_id: str, device_id: str = Depends(mobile_aut
 
 
 def delete_bill_everywhere(bill_id: int) -> bool:
-    """Remove a bill and every row that points at it, including access and purchase records.
-    True when a letter we mailed for it is already on its way and can't be stopped."""
+    """Delete a bill. True when a letter we mailed for it is already on its way and can't be stopped."""
     letter_on_its_way = mail_orders.forget_bill(bill_id)
-    with get_db() as db:
-        db.execute("DELETE FROM bill_access_sessions WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM report_unlocks WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM evidence_uploads WHERE bill_id = ?", (bill_id,))
     delete_bill_data(bill_id)
     return letter_on_its_way
 
@@ -173,16 +169,8 @@ async def delete_device(device_id: str = Depends(mobile_auth.device_from_request
             "SELECT bill_id FROM bill_access_sessions WHERE session_id = ?", (device_id,)
         ).fetchall()]
     for bill_id in bill_ids:
-        delete_bill_everywhere(bill_id)
-    with get_db() as db:
-        db.execute("DELETE FROM mobile_events WHERE device_id = ?", (device_id,))
-        db.execute("DELETE FROM hold_call_events WHERE call_id IN (SELECT id FROM hold_calls WHERE device_id = ?)", (device_id,))
-        db.execute("DELETE FROM hold_calls WHERE device_id = ?", (device_id,))
-        db.execute("DELETE FROM phone_verifications WHERE device_id = ?", (device_id,))
-        db.execute("DELETE FROM inbound_mail_log WHERE device_id = ?", (device_id,))
-        db.execute("DELETE FROM hold_call_credits WHERE device_id = ?", (device_id,))
-        db.execute("DELETE FROM mobile_entitlements WHERE device_id = ?", (device_id,))
-        db.execute("DELETE FROM mobile_devices WHERE device_id = ?", (device_id,))
+        delete_bill_data(bill_id)
+    mobile_accounts.forget_device(device_id)
     log_audit(action="mobile_delete_device", resource_type="device", resource_id=device_id)
     return ok({"deleted": True})
 

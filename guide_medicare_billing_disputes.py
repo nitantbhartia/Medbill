@@ -6,6 +6,7 @@ register("how-to-dispute-medicare-bill", {
     "title": "How to Dispute a Medicare Bill: Appeals, Deadlines & the 4-Level Process",
     "meta_description": "Learn how to dispute a Medicare bill using the MSN vs EOB, file a formal appeal, meet the 120-day deadline, and use QIO fast-track appeals for inpatient stays.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -19,7 +20,7 @@ register("how-to-dispute-medicare-bill", {
         },
         {
             "q": "What is a QIO and when should I contact one?",
-            "a": "A Quality Improvement Organization (QIO) is a CMS-contracted group that handles fast-track appeals for Medicare patients who are being discharged too soon or who are under observation status. Contact your QIO before you leave the hospital if you disagree with a discharge decision. You can find your state QIO at qioprogram.org.",
+            "a": "A Quality Improvement Organization (QIO) is a CMS-contracted group that handles fast-track appeals for Medicare patients who are being discharged too soon, and for some who were admitted and then switched to observation. Contact your QIO before you leave the hospital if you disagree with a discharge decision. You can find your state QIO at qioprogram.org.",
         },
         {
             "q": "Can I dispute a Medicare bill if my doctor agrees it was wrong?",
@@ -129,7 +130,7 @@ register("how-to-dispute-medicare-bill", {
 
 <p>Quality Improvement Organizations are CMS-contracted entities in each state that serve two key Medicare functions: (1) reviewing and improving quality of care, and (2) handling beneficiary complaints and expedited appeals.</p>
 
-<p>For billing disputes, the QIO's most important role is the fast-track discharge appeal described above. But QIOs also handle written complaints about quality of care, premature discharge, and hospital observation status classification.</p>
+<p>For billing disputes, the QIO's most important role is the fast-track discharge appeal described above. But QIOs also handle written complaints about quality of care, and premature discharge. If you were admitted as an inpatient and then switched to observation, you may be able to <a href="/guides/hospital-changed-inpatient-to-observation-appeal/">file a fast appeal</a>. That appeal does not cover stays that were observation the whole time.</p>
 
 <p>To find your state's QIO, visit <strong>qioprogram.org</strong> or call 1-800-MEDICARE. Have your Medicare number, hospital name, and discharge date ready.</p>
 

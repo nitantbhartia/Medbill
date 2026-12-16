@@ -6,6 +6,7 @@ register("why-lab-test-bills-are-so-high", {
     "title": "Why Lab Test Bills Are So High — And How to Get a Fair Price",
     "meta_description": "A basic blood panel costs $14 at Medicare rates but hospitals bill $300–$500. Learn how lab test pricing works, which codes to check, and how to cut your.",
     "published": "2026-02-19",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -170,6 +171,8 @@ register("why-lab-test-bills-are-so-high", {
     <strong>Think your lab billed individual tests instead of a panel?</strong> <a href="/scan">Scan your bill with BillKarma</a> &mdash; we automatically detect unbundling violations and calculate the dollar amount you're owed back.
 </div>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Real unbundling example: $487 billed instead of $14</h3>
     <p>A patient's hospital lab bill included eight separate line items for individual chemistry tests (sodium, potassium, chloride, CO2, glucose, BUN, creatinine, calcium)—all performed on the same date. Each was billed at $40–$80 individually, totaling $487. All eight are included in CPT 80048 (Basic Metabolic Panel), which Medicare reimburses at $14. The patient cited the NCCI bundling rules in a dispute letter. The hospital replaced the eight individual codes with CPT 80048. <strong>Total reduction: $473.</strong></p>
@@ -244,7 +247,6 @@ register("why-lab-test-bills-are-so-high", {
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory" target="_blank" rel="noopener">CMS Clinical Laboratory Fee Schedule (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-edits" target="_blank" rel="noopener">CMS National Correct Coding Initiative (NCCI) Edits</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01019" target="_blank" rel="noopener">Health Affairs: Variation in Prices Paid by Insurers for the Same Lab Tests (2019)</a></li>
     <li><a href="https://kffhealthnews.org/news/article/hospital-outpatient-lab-tests-expensive/" target="_blank" rel="noopener">KFF Health News: Hospital Outpatient Labs Among the Priciest for Tests</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/hospital-chargemaster" target="_blank" rel="noopener">CMS Hospital Chargemaster Data and Price Transparency</a></li>
 </ul>

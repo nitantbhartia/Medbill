@@ -6,6 +6,7 @@ register("medical-expenses-tax-deduction", {
     "title": "Medical Expense Tax Deduction: How to Deduct Medical Bills",
     "meta_description": "You can deduct medical expenses exceeding 7.5% of your AGI. See what qualifies, how to calculate your deduction, and common mistakes that trigger audits.",
     "published": "2026-04-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -118,6 +119,8 @@ register("medical-expenses-tax-deduction", {
 
 <p>Here&rsquo;s a worked example for a family of four with an AGI of $90,000:</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Example: The Martinez family</h3>
     <p><strong>Adjusted Gross Income (AGI):</strong> $90,000</p>
@@ -166,7 +169,7 @@ register("medical-expenses-tax-deduction", {
 <ul>
     <li>Marketplace (ACA) premiums, minus any premium tax credit received</li>
     <li>COBRA continuation premiums</li>
-    <li>Medicare Part B ($185.00/month in 2026) and Part D premiums</li>
+    <li>Medicare Part B ($202.90/month in 2026) and Part D premiums</li>
     <li>Medigap/Medicare Supplement premiums</li>
     <li>Dental and vision insurance premiums (if paid after-tax)</li>
 </ul>

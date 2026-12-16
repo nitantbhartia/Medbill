@@ -6,6 +6,7 @@ register("kidney-stone-treatment-cost", {
     "title": "Kidney Stone Treatment Cost in 2026: ER, Shockwave & Surgery",
     "meta_description": "Kidney stone treatment costs range from $3,000 for an ER visit to $50,000+ for surgery. Learn what Medicare covers, how observation status affects your bill, and common billing errors to watch for.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,11 +28,11 @@ register("kidney-stone-treatment-cost", {
         },
         {
             "q": "What are the most common billing errors on kidney stone claims?",
-            "a": "BillKarma data shows kidney stone ER billing errors appear in 36% of claims, with an average overcharge of $1,100. The most common errors are: wrong E&M level for the ER visit (upcoded to higher complexity than documented), unbundling imaging guidance from the procedure (fluoroscopy or ultrasound guidance is often bundled with the procedure code), and wrong stone location code (ureter vs. kidney codes have different reimbursement levels).",
+            "a": "The most common errors are: wrong E&M level for the ER visit (upcoded to higher complexity than documented), unbundling imaging guidance from the procedure (fluoroscopy or ultrasound guidance is often bundled with the procedure code), and wrong stone location code (ureter vs. kidney codes have different reimbursement levels).",
         },
     ],
     "body": f"""
-<p class="lead">Kidney stones affect roughly 1 in 11 Americans&mdash;and the financial hit can be nearly as painful as the stone itself. Treatment costs range from <strong>$3,000 for an ER pain management visit</strong> to <strong>$50,000+ for complex surgery</strong>. BillKarma data shows kidney stone ER billing errors appear in <strong>36% of claims</strong>, averaging a <strong>$1,100 overcharge</strong>. Here is what treatment actually costs in 2026, what insurance covers, and how to protect yourself from billing errors.</p>
+<p class="lead">Kidney stones affect roughly 1 in 11 Americans&mdash;and the financial hit can be nearly as painful as the stone itself. Treatment costs range from <strong>$3,000 for an ER pain management visit</strong> to <strong>$50,000+ for complex surgery</strong>. Here is what treatment actually costs in 2026, what insurance covers, and how to protect yourself from billing errors.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -107,13 +108,13 @@ register("kidney-stone-treatment-cost", {
     </thead>
     <tbody>
         <tr><td>Medicare billing</td><td>Part A (hospital insurance)</td><td>Part B (medical insurance)</td></tr>
-        <tr><td>Medicare patient cost</td><td>$1,676 deductible (2026), then $0 for 60 days</td><td>20% coinsurance on all services, no cap</td></tr>
+        <tr><td>Medicare patient cost</td><td>$1,736 deductible (2026), then $0 for 60 days</td><td>20% coinsurance on all services, no cap</td></tr>
         <tr><td>Skilled nursing facility eligibility</td><td>Qualifies after 3-night inpatient stay</td><td>Does NOT qualify (observation doesn&rsquo;t count)</td></tr>
         <tr><td>Commercial insurance</td><td>Inpatient benefits apply</td><td>Outpatient benefits apply (often higher cost-sharing)</td></tr>
     </tbody>
 </table>
 
-<p>If you are kept overnight for kidney stone management, ask your doctor directly: <em>&ldquo;Am I being formally admitted as an inpatient or placed under observation?&rdquo;</em> You have the right to know your status. If placed under observation and you believe inpatient admission was warranted, you can request a review. Medicare patients can contact their Quality Improvement Organization (QIO) to appeal a hospital&rsquo;s decision to keep them as outpatient/observation.</p>
+<p>If you are kept overnight for kidney stone management, ask your doctor directly: <em>&ldquo;Am I being formally admitted as an inpatient or placed under observation?&rdquo;</em> You have the right to know your status. If placed under observation and you believe inpatient admission was warranted, ask for a review before you leave the hospital. For Medicare patients: If you were admitted as an inpatient and then switched to observation, you may be able to <a href="/guides/hospital-changed-inpatient-to-observation-appeal/">file a fast appeal</a>. That appeal does not cover stays that were observation the whole time.</p>
 
 <h2 id="insurance-coverage">4. Insurance coverage and Medicare DRGs</h2>
 
@@ -175,12 +176,14 @@ register("kidney-stone-treatment-cost", {
 
 <p><strong>Stone analysis:</strong> When a stone is retrieved during ureteroscopy or PCNL (or caught by straining urine), it should be sent for compositional analysis. The composition (calcium oxalate, uric acid, struvite, cystine) determines the specific prevention strategy. Stone analysis typically costs $100&ndash;$300 and is covered by insurance as part of the treatment episode.</p>
 
-<p><strong>The cost of prevention vs. recurrence:</strong> Kidney stones recur in roughly 50% of patients within 10 years without prevention. A $400 urine test and $20/month potassium citrate or thiazide diuretic is dramatically cheaper than another ER visit and procedure. Follow through with your urologist&rsquo;s recommended prevention workup&mdash;it is both medically and financially the right decision.</p>
+<p><strong>The cost of prevention vs. recurrence:</strong> If you have had one kidney stone, you are more likely to have another. A $400 urine test and $20/month potassium citrate or thiazide diuretic is dramatically cheaper than another ER visit and procedure. Follow through with your urologist&rsquo;s recommended prevention workup&mdash;it is both medically and financially the right decision.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $1,100 overcharge found on kidney stone ER bill</h3>
     <p><strong>Situation:</strong> A 44-year-old patient went to the ER for severe flank pain. CT confirmed a 5mm right ureteral stone. He was given IV ketorolac and tamsulosin and discharged. He received a combined bill of $6,800 from the hospital.</p>
-    <p><strong>What BillKarma found:</strong> The ER visit was coded 99285 (high complexity) when the medical record documented a straightforward moderate-complexity presentation with no comorbidities and a clear diagnosis. Additionally, the CT scan was billed with a separate radiology reading fee (professional component) that the hospital had already included in its facility charge for a globally billed imaging department.</p>
+    <p><strong>What the bill review found:</strong> The ER visit was coded 99285 (high complexity) when the medical record documented a straightforward moderate-complexity presentation with no comorbidities and a clear diagnosis. Additionally, the CT scan was billed with a separate radiology reading fee (professional component) that the hospital had already included in its facility charge for a globally billed imaging department.</p>
     <p><strong>The outcome:</strong> After requesting a coding review, the E&M was corrected from 99285 to 99284 (saving $380 in coinsurance on the allowed amount difference), and the duplicate CT professional component charge of $720 was removed. <strong>Total savings: $1,100.</strong></p>
 </div>
 
@@ -209,19 +212,14 @@ register("kidney-stone-treatment-cost", {
 
     <div class="faq-item">
         <h3>What are the most common billing errors on kidney stone claims?</h3>
-        <p>The three most common errors are wrong E&M level for the ER visit, unbundling imaging guidance (fluoroscopy or ultrasound) that is already bundled in the procedure code, and billing the wrong stone location code. BillKarma data shows these errors appear in 36% of kidney stone claims, averaging $1,100 in overcharges.</p>
+        <p>The three most common errors are wrong E&M level for the ER visit, unbundling imaging guidance (fluoroscopy or ultrasound) that is already bundled in the procedure code, and billing the wrong stone location code.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">American Urological Association: Surgical Management of Stones Guidelines (2025)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: Medicare Part A and B Coverage for Urologic Procedures</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Kidney Foundation: Kidney Stones (2024)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: Medicare DRG Assignment &mdash; Urinary Stone Diagnosis Related Groups</a></li>
-    <li><a href="#" target="_blank" rel="noopener">JAMA: Kidney Stone Recurrence and Prevention Strategies (2023)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">Healthcare Bluebook: Ureteroscopy and ESWL Fair Price Data (2026)</a></li>
+    <li><a href="https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones" target="_blank" rel="noopener">NIDDK &mdash; Kidney Stones</a></li>
 </ul>
 """,
 })

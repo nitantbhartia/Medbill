@@ -6,6 +6,7 @@ register("hospital-liens-explained", {
     "title": "Hospital Liens: What They Are and How to Fight Them (2026)",
     "meta_description": "A hospital lien lets hospitals claim part of your injury settlement. Learn how liens work, your rights, and strategies to reduce or eliminate them.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -35,7 +36,7 @@ register("hospital-liens-explained", {
         },
     ],
     "body": f"""
-<p class="lead">You were injured in a car accident, received emergency treatment, and now you&rsquo;re pursuing a personal injury claim. Then a letter arrives from the hospital: they&rsquo;ve filed a <strong>hospital lien</strong> against your settlement. Suddenly, the compensation you expected is being claimed by the hospital before you see a dime. Hospital liens are one of the most misunderstood &mdash; and most financially damaging &mdash; aspects of personal injury cases. In 2024, hospitals filed an estimated <strong>1.2 million liens</strong> nationwide, with average lien amounts ranging from $15,000 to $80,000. The good news: hospital liens can be challenged, reduced, and sometimes invalidated entirely.</p>
+<p class="lead">You were injured in a car accident, received emergency treatment, and now you&rsquo;re pursuing a personal injury claim. Then a letter arrives from the hospital: they&rsquo;ve filed a <strong>hospital lien</strong> against your settlement. Suddenly, the compensation you expected is being claimed by the hospital before you see a dime. Hospital liens are one of the most misunderstood &mdash; and most financially damaging &mdash; aspects of personal injury cases. The good news: hospital liens can be challenged, reduced, and sometimes invalidated entirely.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -174,6 +175,8 @@ register("hospital-liens-explained", {
     <li><strong>Insurance rate comparison:</strong> If you have health insurance, compare the lien amount against what your insurer would have paid for the same services. The gap between billed charges and negotiated rates is often 50&ndash;80%.</li>
 </ul>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: lien invalidated on procedural grounds</h3>
     <p>A 38-year-old woman in Georgia was rear-ended and treated at a regional hospital for a cervical sprain and concussion. The hospital filed a lien for $22,400. Her personal injury attorney reviewed the lien filing and discovered two defects: the hospital filed the lien 95 days after discharge, exceeding Georgia&rsquo;s 75-day filing deadline, and the lien notice was never sent to the at-fault driver&rsquo;s insurer as required by O.C.G.A. &sect; 44-14-471. The attorney filed a motion to invalidate the lien, and the court agreed. <strong>The entire $22,400 lien was eliminated, and the patient retained those funds from her $55,000 settlement.</strong></p>
@@ -285,7 +288,6 @@ register("hospital-liens-explained", {
     <li><a href="https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/HospitalOutpatientPPS" target="_blank" rel="noopener">CMS &mdash; Hospital Outpatient Prospective Payment System Rate Tables (Medicare Benchmarks)</a></li>
     <li><a href="https://www.naic.org/cipr-topics/topic-hospital-liens.htm" target="_blank" rel="noopener">National Association of Insurance Commissioners &mdash; Hospital Liens and Third-Party Liability Claims</a></li>
     <li><a href="https://www.ncsl.org/health/hospital-lien-laws-and-medical-debt-protections" target="_blank" rel="noopener">National Conference of State Legislatures &mdash; Hospital Lien Laws and Medical Debt Protections by State</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2023.00612" target="_blank" rel="noopener">Health Affairs &mdash; The Impact of Hospital Chargemaster Pricing on Personal Injury Settlements</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-pricing-and-the-uninsured/" target="_blank" rel="noopener">Kaiser Family Foundation &mdash; Hospital Pricing and the Uninsured: Billed Charges vs. Actual Costs</a></li>
 </ul>
 """,

@@ -6,6 +6,7 @@ register("managing-diabetes-costs", {
     "title": "The Real Cost of Managing Diabetes in 2026 (With & Without Insurance)",
     "meta_description": "Type 1 diabetes costs $16,000\u2013$35,000/year. Type 2 costs $9,000\u2013$18,000/year. See the full breakdown by supply type and learn every strategy to cut costs\u2014including $25 Walmart insulin and Medicare CGM coverage.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -27,7 +28,7 @@ register("managing-diabetes-costs", {
         },
         {
             "q": "What triggers a prior authorization for a CGM or insulin pump?",
-            "a": "Most commercial insurers and Medicare require prior authorization for CGMs and insulin pumps. Common requirements for CGM prior auth include: a diabetes diagnosis, current insulin use (or documented hypoglycemia history for Medicare), a physician order, and sometimes a 30-day log of blood glucose readings. For insulin pumps, insurers typically require: multiple daily injections for at least 6 months, documented A1C and glucose variability, and a statement from the provider that the patient can manage pump therapy. If your prior auth is denied, appeal with clinical documentation&mdash;approval rates on first appeal exceed 50% for CGMs.",
+            "a": "Most commercial insurers and Medicare require prior authorization for CGMs and insulin pumps. Common requirements for CGM prior auth include: a diabetes diagnosis, current insulin use (or documented hypoglycemia history for Medicare), a physician order, and sometimes a 30-day log of blood glucose readings. For insulin pumps, insurers typically require: multiple daily injections for at least 6 months, documented A1C and glucose variability, and a statement from the provider that the patient can manage pump therapy.",
         },
     ],
     "body": f"""
@@ -77,7 +78,7 @@ register("managing-diabetes-costs", {
     </tbody>
 </table>
 
-<p>BillKarma\u2019s analysis of diabetes-related claims found billing errors in <strong>26% of claims reviewed</strong>, most commonly in CGM and insulin coding. Errors in these two categories alone averaged $340 per incident.</p>
+
 
 <h2 id="insulin-costs">2. Insulin costs and the $35/month cap</h2>
 
@@ -185,13 +186,12 @@ register("managing-diabetes-costs", {
     <li><strong>Apply for manufacturer assistance for GLP-1 medications.</strong> Ozempic (semaglutide), Mounjaro (tirzepatide), and Jardiance all have patient assistance programs for uninsured or underinsured patients. Income limits apply but are often set at 400% FPL or higher.</li>
 </ol>
 
-<div class="key-takeaway">
-    <strong>BillKarma found billing errors in 26% of diabetes-related claims</strong>, most in CGM and insulin coding. <a href="/scan">Upload your EOB or medical bill</a> to check for errors on your diabetes care charges.
+<div class="key-takeaway"><a href="/scan">Upload your EOB or medical bill</a> to check for errors on your diabetes care charges.
 </div>
 
 <h2 id="billing-errors">7. Common billing errors in diabetes care</h2>
 
-<p>Diabetes care generates complex billing across multiple providers and supply categories, creating abundant opportunities for errors. The most common issues BillKarma finds:</p>
+<p>Diabetes care generates complex billing across multiple providers and supply categories, creating abundant opportunities for errors. Issues to look for:</p>
 
 <table>
     <thead>
@@ -232,7 +232,7 @@ register("managing-diabetes-costs", {
     </div>
     <div class="faq-item">
         <h3>What triggers a prior authorization for a CGM or insulin pump?</h3>
-        <p>Most commercial insurers and Medicare require prior authorization for CGMs and insulin pumps. Common requirements for CGM prior auth include a diabetes diagnosis, current insulin use (or documented hypoglycemia history for Medicare), a physician order, and sometimes a 30-day log of blood glucose readings. For insulin pumps, insurers typically require multiple daily injections for at least 6 months, documented A1C and glucose variability, and a statement from the provider that the patient can manage pump therapy. Approval rates on first appeal exceed 50% for CGMs.</p>
+        <p>Most commercial insurers and Medicare require prior authorization for CGMs and insulin pumps. Common requirements for CGM prior auth include a diabetes diagnosis, current insulin use (or documented hypoglycemia history for Medicare), a physician order, and sometimes a 30-day log of blood glucose readings. For insulin pumps, insurers typically require multiple daily injections for at least 6 months, documented A1C and glucose variability, and a statement from the provider that the patient can manage pump therapy.</p>
     </div>
 </div>
 

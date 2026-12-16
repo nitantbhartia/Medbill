@@ -6,6 +6,7 @@ register("new-york-medical-billing-laws", {
     "title": "New York Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "New York offers strong patient billing protections — charity care up to 400% FPL, balance billing bans, and 180-day billing limits. Learn your rights.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("new-york-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">New York&rsquo;s roughly 2.1 million uninsured residents &mdash; plus millions more who are underinsured &mdash; have access to some of the strongest billing protections in the country. Public Health Law &sect; 2807-k requires free hospital care below 250% FPL and sliding-scale help all the way to 400% FPL ($128,800 for a family of four in 2026). BillKarma&rsquo;s analysis of New York hospital billing data found that patients unaware of the state&rsquo;s 400% FPL threshold left an average of <strong>$3,200 in unclaimed financial assistance</strong> per inpatient stay in 2024 alone. Here is what every New York patient needs to know.</p>
+<p class="lead">New York&rsquo;s roughly 2.1 million uninsured residents &mdash; plus millions more who are underinsured &mdash; have access to some of the strongest billing protections in the country. Public Health Law &sect; 2807-k requires free hospital care below 250% FPL and sliding-scale help all the way to 400% FPL ($128,800 for a family of four in 2026). Here is what every New York patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

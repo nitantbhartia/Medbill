@@ -6,6 +6,7 @@ register("chiropractic-billing", {
     "title": "Chiropractic Billing: Insurance Limits",
     "meta_description": "Chiropractic visits cost $30-$200 each but insurers cap visits at 20-30 per year. Learn CPT codes 98940-98943, Medicare's limited coverage, maintenance care.",
     "published": "2026-02-26",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("chiropractic-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Americans spend over <strong>$18 billion annually</strong> on chiropractic care, making it the most commonly used form of complementary healthcare in the country. Yet chiropractic billing is riddled with confusion: Medicare covers only one specific service, most insurers cap visits at <strong>20&ndash;30 per year</strong>, and a 2024 OIG audit found that <strong>46% of Medicare chiropractic claims did not meet coverage requirements</strong>. Here is how chiropractic billing works, what your insurance actually covers, and how to avoid paying for services you should not owe.</p>
+<p class="lead">Americans spend over <strong>$18 billion annually</strong> on chiropractic care, making it the most commonly used form of complementary healthcare in the country. Yet chiropractic billing is riddled with confusion: Medicare covers only one specific service, most insurers cap visits at <strong>20&ndash;30 per year</strong>, and a <a href="https://oig.hhs.gov/reports/all/2016/hundreds-of-millions-in-medicare-payments-for-chiropractic-services-did-not-comply-with-medicare-requirements" target="_blank" rel="noopener">2016 HHS Inspector General audit</a> estimated that 82% of Medicare payments for chiropractic care in its review did not meet Medicare requirements. Here is how chiropractic billing works, what your insurance actually covers, and how to avoid paying for services you should not owe.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -68,7 +69,7 @@ register("chiropractic-billing", {
     </tbody>
 </table>
 
-<p>The spine has 5 regions: cervical (neck), thoracic (mid-back), lumbar (low back), sacral, and pelvic. The most commonly billed code is <strong>98941</strong> (3&ndash;4 regions), which covers a typical full-spine adjustment. If your chiropractor only adjusted your low back and neck (2 regions), the correct code is <strong>98940</strong>&mdash;not 98941. BillKarma data shows that 38% of chiropractic bills use 98941 (3&ndash;4 regions) when the visit notes support only 98940 (1&ndash;2 regions), making region upcoding the most common chiropractic billing error.</p>
+<p>The spine has 5 regions: cervical (neck), thoracic (mid-back), lumbar (low back), sacral, and pelvic. The most commonly billed code is <strong>98941</strong> (3&ndash;4 regions), which covers a typical full-spine adjustment. If your chiropractor only adjusted your low back and neck (2 regions), the correct code is <strong>98940</strong>&mdash;not 98941.</p>
 
 {_embed(mode="cost", cpt="98941", title="Look up chiropractic costs", subtitle="See what Medicare pays for spinal manipulation in your area.")}
 
@@ -109,10 +110,10 @@ register("chiropractic-billing", {
     <li>The chiropractor&rsquo;s examination on your first visit is <strong>not covered</strong>&mdash;you pay the full exam fee out of pocket</li>
     <li>X-rays taken by the chiropractor are <strong>not covered</strong> by Medicare (though X-rays ordered by your medical doctor and taken at a radiology facility are covered under Part B)</li>
     <li>Therapies performed alongside the adjustment (e-stim, ultrasound, exercises) are <strong>not covered</strong></li>
-    <li>Medicare pays 80% of the approved amount for the manipulation after the Part B deductible ($257 in 2026)</li>
+    <li>Medicare pays 80% of the approved amount for the manipulation after the Part B deductible ($283 in 2026, $292 in 2027)</li>
 </ul>
 
-<p>A common and serious billing error occurs when chiropractors bill Medicare for non-covered services using modifier codes that make them appear covered. The HHS Office of Inspector General has repeatedly flagged this practice, finding that <strong>46% of Medicare chiropractic claims in their most recent audit</strong> either did not meet coverage criteria or were for non-covered services.</p>
+<p>A common and serious billing error occurs when chiropractors bill Medicare for non-covered services using modifier codes that make them appear covered. The HHS Inspector General&rsquo;s 2016 audit found that most of the services it sampled were not medically necessary under Medicare rules.</p>
 
 <div class="key-takeaway">
     <strong>Medicare patients:</strong> Before starting chiropractic care, ask the chiropractor to clearly separate covered services (spinal manipulation only) from non-covered services on every bill. Get a written estimate of your out-of-pocket costs for non-covered services before your first visit. Use our <a href="/calculator">cost calculator</a> to verify the Medicare-approved amount for your manipulation code.
@@ -130,6 +131,8 @@ register("chiropractic-billing", {
 </ul>
 
 <p>Medicare is particularly strict: the moment a patient reaches maximum improvement, all subsequent chiropractic visits are classified as maintenance and will not be reimbursed. The chiropractor is required to issue an Advance Beneficiary Notice (ABN) informing the patient that Medicare will not pay, <strong>before</strong> providing the maintenance visit. If the chiropractor does not give you an ABN and Medicare denies the claim, the chiropractor cannot bill you for the visit.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: 40 visits billed when insurance covers 20&mdash;patient stuck with $3,200</h3>

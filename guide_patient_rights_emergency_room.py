@@ -6,6 +6,7 @@ register("patient-rights-emergency-room", {
     "title": "Your Rights in the Emergency Room: What Hospitals Can",
     "meta_description": "Federal law guarantees your right to ER care regardless of insurance. Learn what EMTALA protects, what hospitals can't do, and how to fight an ER bill.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -231,6 +232,8 @@ register("patient-rights-emergency-room", {
     </tbody>
 </table>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Case study: ER demanded insurance card before treating chest pain</h3>
     <p>A 54-year-old patient arrived at a hospital ER with chest pain and shortness of breath. The registration desk told him he needed to provide his insurance card before being seen. He waited 25 minutes at the desk while staff processed his insurance information before a nurse began his screening exam. Under EMTALA, the hospital was required to begin the medical screening exam promptly regardless of insurance status. The patient filed a complaint with his CMS regional office, and the hospital was investigated and required to implement corrective measures. <strong>If this happens to you, insist on being seen immediately and document the delay&mdash;it is an EMTALA violation.</strong></p>
@@ -315,7 +318,7 @@ register("patient-rights-emergency-room", {
 
 <h3>f) Upload your bill for a free audit</h3>
 
-<p>Once you receive your ER bill, <a href="/scan">upload it to BillKarma</a> to check for upcoding, duplicate charges, and excessive markups. ER bills are among the most error-prone bills in healthcare&mdash;studies suggest that up to 80% contain at least one billing error.</p>
+<p>Once you receive your ER bill, <a href="/scan">upload it to BillKarma</a> to check for upcoding, duplicate charges, and excessive markups.</p>
 
 <div class="key-takeaway">
     <strong>Got your ER bill?</strong> <a href="/scan">Upload it to BillKarma</a> to check for upcoding, duplicate charges, and excessive markups. We compare every line item against Medicare rates and flag the charges most likely to be reduced on appeal.

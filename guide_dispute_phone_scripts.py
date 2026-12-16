@@ -6,6 +6,7 @@ register("medical-bill-dispute-phone-scripts", {
     "title": "Medical Bill Dispute Phone Scripts: Exactly What to Say",
     "meta_description": "Word-for-word phone scripts for disputing medical bills with hospitals, insurers, and collectors. Tested against real billing scenarios. Just read and call.",
     "published": "2026-02-28",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -186,6 +187,8 @@ register("medical-bill-dispute-phone-scripts", {
 
 <p>Use the <a href="/calculator">BillKarma calculator</a> to look up the Medicare rate for any CPT code before making this call. Having the exact dollar figure turns a vague complaint into a specific, data-backed request.</p>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Example: ER visit overcharge reduced by $1,840</h3>
     <p>A patient in Ohio received a $2,890 charge for an ER visit coded as Level 4 (CPT 99284). Using BillKarma, she looked up the Medicare rate ($371) and called billing: &ldquo;My ER visit is coded at Level 4, but I was seen for a twisted ankle, had one X-ray, and was discharged in 45 minutes. The Medicare rate for a Level 4 ER visit is $371, and I believe my visit should be coded at Level 2 or 3 at most. Can you review the coding?&rdquo; The hospital reviewed the chart, downgraded to Level 3 (CPT 99283), and reduced the charge to $1,050. <strong>Savings: $1,840.</strong></p>
@@ -327,7 +330,7 @@ register("medical-bill-dispute-phone-scripts", {
 
 <h2 id="script-insurance-denial">6. Script 5: Calling your insurance company about a denial</h2>
 
-<p>If your insurance company denied a claim, you have the right to appeal. The first appeal is usually handled by phone, but you should follow up in writing. The magic words are &ldquo;formal appeal&rdquo; and &ldquo;medical necessity.&rdquo; Insurance companies deny claims hoping you won&rsquo;t fight back&mdash;according to the Kaiser Family Foundation, fewer than 1 in 500 in-network denials are appealed, yet roughly half of all appeals succeed.</p>
+<p>If your insurance company denied a claim, you have the right to appeal. The first appeal is usually handled by phone, but you should follow up in writing. The magic words are &ldquo;formal appeal&rdquo; and &ldquo;medical necessity.&rdquo; On HealthCare.gov plans in 2024, insurers reversed their decision in about one in three internal appeals, according to <a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/" target="_blank" rel="noopener">KFF</a>. Fewer than 1% of denied claims were appealed.</p>
 
 <div class="bill-example">
     <div class="bill-header">SCRIPT: APPEALING AN INSURANCE CLAIM DENIAL</div>
@@ -567,7 +570,6 @@ register("medical-bill-dispute-phone-scripts", {
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">Kaiser Family Foundation: Claims Denials and Appeals in ACA Marketplace Plans</a></li>
     <li><a href="https://www.consumerfinance.gov/about-us/newsroom/cfpb-publishes-report-on-medical-debt/" target="_blank" rel="noopener">CFPB: Medical Debt and Consumer Protections Report</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Medicare Physician Fee Schedule (2026)</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios and Pricing Variability</a></li>
     <li><a href="https://www.naic.org/state_web_map.htm" target="_blank" rel="noopener">NAIC: State Insurance Commissioner Directory</a></li>
 </ul>
 """,

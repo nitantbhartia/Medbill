@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("genetic-testing-cost", {
     "title": "Genetic Testing Cost & Insurance Coverage in 2026",
-    "meta_description": "Genetic testing costs range from $100 for carrier screening to $5,000+ for whole exome sequencing. Learn what insurance covers, when BRCA testing is free under ACA rules, and how billing errors affect 31% of genetic testing claims.",
+    "meta_description": "Genetic testing costs range from $100 for carrier screening to $5,000+ for whole exome sequencing. Learn what insurance covers, when BRCA testing is free under ACA rules, and which billing codes to check.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("genetic-testing-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Genetic testing has become dramatically more accessible&mdash;and more confusing from a billing standpoint. Costs range from <strong>under $100 for targeted carrier screening</strong> to <strong>$5,000 or more for whole exome sequencing</strong>. Insurance coverage depends heavily on the type of test, the clinical indication, and which lab you use. BillKarma data shows that <strong>genetic testing billing errors affect 31% of claims</strong>, mostly from incorrect CPT code selection for the specific gene tested. Here is what you need to know.</p>
+<p class="lead">Genetic testing has become dramatically more accessible&mdash;and more confusing from a billing standpoint. Costs range from <strong>under $100 for targeted carrier screening</strong> to <strong>$5,000 or more for whole exome sequencing</strong>. Insurance coverage depends heavily on the type of test, the clinical indication, and which lab you use. Billing depends on choosing the right CPT code for the specific gene tested, so check it. Here is what you need to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -207,13 +208,15 @@ register("genetic-testing-cost", {
 
 <h2 id="billing-errors">8. Billing errors: wrong codes and unbundling</h2>
 
-<p>BillKarma data shows that <strong>genetic testing billing errors affect 31% of claims</strong>. The errors are different from other medical billing categories because they almost always involve coding specificity rather than simple duplicate or upcoding issues.</p>
+<p>Genetic testing errors often involve the specific code chosen, not just duplicates. Look for:</p>
 
 <p><strong>Incorrect CPT code for the specific gene tested (most common):</strong> The CPT code system for molecular pathology (81401&ndash;81479) has specific codes for hundreds of individual genes. Billing CPT 81479 (unlisted molecular pathology) when a specific code exists for the gene is both incorrect and almost guaranteed to trigger a denial. Conversely, billing a more expensive panel code when a targeted single-gene test was actually performed is an upcoding error. Both errors are common when billing staff are not familiar with the molecular pathology code set.</p>
 
 <p><strong>Unbundling individual gene codes when a panel code should be used:</strong> Some labs bill each gene in a multi-gene panel as a separate 81401&ndash;81479 code instead of using the appropriate panel code (81432 for hereditary breast/ovarian cancer panel, for example). This unbundling can inflate costs and violates correct coding guidelines.</p>
 
 <p><strong>Billing preventive BRCA testing as diagnostic:</strong> If BRCA testing qualifies for the ACA no-cost-sharing preventive mandate but is billed under a diagnostic code, you will be charged cost-sharing that should not apply. The diagnosis code and billing context must identify the service as preventive (Z-code diagnosis) to trigger the no-cost-sharing benefit.</p>
+
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: Preventive BRCA test billed as diagnostic</h3>
@@ -223,7 +226,7 @@ register("genetic-testing-cost", {
     <p><strong>Result:</strong> The claim was reprocessed as preventive. Diane&rsquo;s bill was reduced to $0. <strong>Savings: $847.</strong></p>
 </div>
 
-<p>If you have received a genetic testing bill that seems inconsistent with your insurance coverage, <a href="/fight-debt">let BillKarma review it</a>. Genetic testing billing errors require specific expertise to identify and correct.</p>
+<p>Genetic testing billing errors require specific expertise to identify and correct.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -257,11 +260,9 @@ register("genetic-testing-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">U.S. Preventive Services Task Force: BRCA-Related Cancer Risk Assessment (2019)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Coverage Requirements (ACA)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">National Human Genome Research Institute: Genetic Information Nondiscrimination Act (GINA)</a></li>
-    <li><a href="#" target="_blank" rel="noopener">ACOG: Carrier Screening in the Age of Genomic Medicine</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American College of Medical Genetics: Molecular Pathology CPT Coding Guide (2026)</a></li>
+    <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations" target="_blank" rel="noopener">USPSTF &mdash; A and B Recommendations</a></li>
+    <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive health services</a></li>
+    <li><a href="https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination" target="_blank" rel="noopener">NHGRI &mdash; Genetic Discrimination</a></li>
 </ul>
 """,
 })

@@ -6,6 +6,7 @@ register("carpal-tunnel-surgery-cost", {
     "title": "Carpal Tunnel Surgery Cost: 2026 Prices & Insurance",
     "meta_description": "Carpal tunnel surgery costs $2,000–$8,000. See 2026 Medicare rates for CPT 64721 and 29848, ASC vs. hospital savings, and how to dispute inflated bills.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -72,7 +73,7 @@ register("carpal-tunnel-surgery-cost", {
     </tbody>
 </table>
 
-<p>BillKarma&rsquo;s analysis of 3,200+ carpal tunnel surgery claims found that hospital outpatient department charges average <strong>4.7x the Medicare rate</strong> for CPT 64721, while ASC charges average 2.1x. Choosing an ASC brings the effective markup closer to what Medicare considers fair.</p>
+
 
 {_embed(mode="cost", cpt="64721", title="Look up your carpal tunnel surgery cost", subtitle="See what Medicare pays for CPT 64721 open carpal tunnel release.")}
 
@@ -217,8 +218,6 @@ register("carpal-tunnel-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgery-center" target="_blank" rel="noopener">CMS Ambulatory Surgery Center Payment System 2026</a></li>
     <li><a href="https://www.aaos.org/diseases--conditions/diseases--conditions/carpal-tunnel-syndrome/" target="_blank" rel="noopener">American Academy of Orthopaedic Surgeons: Carpal Tunnel Syndrome</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Research</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios and Markup</a></li>
-    <li><a href="https://jamanetwork.com/journals/jama/fullarticle/2786171" target="_blank" rel="noopener">JAMA: Surgical vs. Nonsurgical Treatment for Carpal Tunnel Syndrome</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician/pfs-relative-value-files" target="_blank" rel="noopener">CMS: Physician Fee Schedule Relative Value Files 2026</a></li>
 </ul>
 """,

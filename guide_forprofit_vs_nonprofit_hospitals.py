@@ -6,12 +6,13 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     "title": "For-Profit vs. Nonprofit Hospitals",
     "meta_description": "For-profit hospitals charge higher markups on average — but nonprofit doesn't mean fair billing. Learn how ownership type affects your bill and your rights.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "Do nonprofit hospitals charge less than for-profit hospitals?",
-            "a": "On average, for-profit hospitals carry higher markups than nonprofits, according to Health Affairs research. But the gap is smaller than most patients expect, and many large nonprofit systems receive D or F billing grades. Nonprofit status affects tax treatment, not pricing — always check the individual hospital's billing grade rather than assuming ownership type predicts cost.",
+            "a": "For-profit hospitals often have higher list prices than nonprofits. But the gap is smaller than most patients expect, and many large nonprofit systems receive D or F billing grades. Nonprofit status affects tax treatment, not pricing — always check the individual hospital's billing grade rather than assuming ownership type predicts cost.",
         },
         {
             "q": "What do nonprofit hospitals owe patients?",
@@ -23,7 +24,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
         },
         {
             "q": "Are government hospitals cheaper?",
-            "a": "Generally yes. Government-owned hospitals (county, state, federal VA, and public district hospitals) tend to carry lower average markups than both for-profit and nonprofit private hospitals, according to BillKarma's analysis of CMS price transparency data. They also tend to serve more uninsured and underinsured patients and often have the most generous charity care policies.",
+            "a": "Often. Government-owned hospitals tend to serve more uninsured and underinsured patients and often have the most generous charity care policies.",
         },
         {
             "q": "How do I find out who owns my hospital?",
@@ -35,7 +36,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Nonprofit hospitals receive <strong>$28 billion in annual tax exemptions</strong> &mdash; yet BillKarma&rsquo;s analysis of 6,000+ hospital price transparency files finds that more than 1 in 3 hospitals with an F billing grade (charging over 8 times the Medicare rate) are nonprofits operating with federal tax-exempt status. The nonprofit label is a tax classification, not a promise of fair billing. Here&rsquo;s what ownership type actually means for your bill &mdash; and what the law requires each type to give you.</p>
+<p class="lead">Nonprofit hospitals received about <strong>$28 billion</strong> in tax benefits in 2020. The nonprofit label is a tax classification, not a promise of fair billing. Here&rsquo;s what ownership type actually means for your bill &mdash; and what the law requires each type to give you.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -132,15 +133,15 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     </tbody>
 </table>
 
-<p>According to Health Affairs research on hospital charge-to-cost ratios, for-profit hospitals have historically maintained higher ratios than nonprofits &mdash; but the gap has narrowed as large nonprofit systems have grown more dominant in regional markets. When one nonprofit system controls 60&ndash;80% of hospital beds in a metropolitan area, it faces the same reduced pricing pressure that for-profit chains experience in low-competition markets.</p>
+<p>For-profit hospitals have historically maintained higher ratios than nonprofits &mdash; but the gap has narrowed as large nonprofit systems have grown more dominant in regional markets. When one nonprofit system controls 60&ndash;80% of hospital beds in a metropolitan area, it faces the same reduced pricing pressure that for-profit chains experience in low-competition markets.</p>
 
 <h2 id="nonprofit-paradox">3. The nonprofit paradox: tax breaks vs. billing reality</h2>
 
 <p>The word &ldquo;nonprofit&rdquo; implies restraint. The billing reality often doesn&rsquo;t match the expectation.</p>
 
-<p>Nonprofit hospitals receive approximately <strong>$28 billion in annual federal, state, and local tax exemptions</strong>, according to a 2021 study in <em>JAMA Internal Medicine</em>. That exemption is supposed to be offset by community benefit &mdash; including charity care for patients who can&rsquo;t pay. But the Lown Institute, which publishes an annual Fair Share analysis of nonprofit hospital finances, found that most large nonprofit hospital systems spend far less on charity care and community investment than the value of their tax exemptions.</p>
+<p>Nonprofit hospitals received about <strong>$28 billion</strong> in tax benefits in 2020, according to <a href="https://www.kff.org/health-costs/the-estimated-value-of-tax-exemption-for-nonprofit-hospitals-was-about-28-billion-in-2020/" target="_blank" rel="noopener">KFF</a>. That exemption is supposed to be offset by community benefit &mdash; including charity care for patients who can&rsquo;t pay. But the Lown Institute, which publishes an annual Fair Share analysis of nonprofit hospital finances, found that most large nonprofit hospital systems spend far less on charity care and community investment than the value of their tax exemptions.</p>
 
-<p>BillKarma&rsquo;s analysis of CMS price transparency data finds that more than 1 in 3 F-grade hospitals &mdash; those charging more than 8 times the Medicare rate &mdash; are tax-exempt nonprofits. That means when you look at the very worst billing actors in the U.S. hospital system, the majority are split between for-profits and nonprofits, not concentrated in either category. The nonprofit label does not prevent a hospital from:</p>
+<p>The nonprofit label does not prevent a hospital from:</p>
 <ul>
     <li>Publishing a chargemaster with 8x+ Medicare markups (an F grade)</li>
     <li>Billing uninsured patients at full chargemaster prices</li>
@@ -171,7 +172,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
 
 <h2 id="government-hospitals">5. Government hospitals: the underrated option</h2>
 
-<p>Government hospitals &mdash; county hospitals, public hospital districts, state university hospitals, and VA medical centers &mdash; are consistently the lowest-markup hospital type in BillKarma&rsquo;s data. Several reasons explain this:</p>
+<p>Government hospitals (county hospitals, public hospital districts, state university hospitals and VA medical centers) often have lower list prices. Several reasons explain this:</p>
 
 <ul>
     <li><strong>No shareholder return requirement.</strong> Public hospitals aren&rsquo;t optimizing for profit margin, which removes the main incentive for aggressive chargemaster inflation.</li>
@@ -245,7 +246,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     </div>
     <div class="faq-item">
         <h3>Are government hospitals cheaper?</h3>
-        <p>Generally yes. Government-owned hospitals (county, state, and public district hospitals) tend to carry lower average markups and more generous financial assistance programs than private hospitals of either type, according to BillKarma&rsquo;s analysis of CMS price transparency data. They are consistently underutilized by patients who don&rsquo;t realize they&rsquo;re eligible for care there.</p>
+        <p>Generally yes. Government-owned hospitals often have generous charity care, but many eligible patients don&rsquo;t realize they can get care there.</p>
     </div>
     <div class="faq-item">
         <h3>How do I find out who owns my hospital?</h3>
@@ -260,8 +261,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios by Ownership Type (2022)</a></li>
-    <li><a href="https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2778106" target="_blank" rel="noopener">JAMA Internal Medicine: Valuing the Tax Exemption for Nonprofit Hospitals &mdash; $28 Billion Annually (2021)</a></li>
+    <li><a href="https://www.kff.org/health-costs/the-estimated-value-of-tax-exemption-for-nonprofit-hospitals-was-about-28-billion-in-2020/" target="_blank" rel="noopener">KFF &mdash; Estimated Value of Tax Exemption for Nonprofit Hospitals</a></li>
     <li><a href="https://lownhospitalsindex.org/2023-fair-share-spending/" target="_blank" rel="noopener">Lown Institute: Fair Share Spending Report &mdash; Nonprofit Hospital Community Benefit Analysis (2023)</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/section-501r-requirements-for-tax-exempt-hospitals" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Tax-Exempt Hospitals</a></li>
     <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND Corporation: Hospital Price Transparency Study &mdash; Prices Paid to U.S. Hospitals (2023)</a></li>

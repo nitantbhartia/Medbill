@@ -6,6 +6,7 @@ register("florida-hospital-billing-rights", {
     "title": "Florida Hospital Billing Rights: Wage Garnishment Exemptions",
     "meta_description": "Florida has one of the strongest wage garnishment exemptions for medical debt. Learn your rights, charity care options, and how to dispute Florida hospital.",
     "published": "2026-02-22",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -31,7 +32,7 @@ register("florida-hospital-billing-rights", {
         },
     ],
     "body": f"""
-<p class="lead">Florida&rsquo;s 2.8 million uninsured residents face ER markups that average <strong>5.3&times; over Medicare rates</strong> &mdash; the third-highest ER markup rate among large states, according to BillKarma&rsquo;s analysis of Florida hospital billing data. But Florida offers one of the nation&rsquo;s strongest wage garnishment shields: heads of household have <strong>100% of their wages protected</strong> under the state constitution. Combined with federal No Surprises Act protections and IRS charity care rules at nonprofits, Florida patients who know their rights can significantly reduce or eliminate large hospital bills. Here&rsquo;s how.</p>
+<p class="lead">But Florida offers one of the nation&rsquo;s strongest wage garnishment shields: heads of household have <strong>100% of their wages protected</strong> under the state constitution. Combined with federal No Surprises Act protections and IRS charity care rules at nonprofits, Florida patients who know their rights can significantly reduce or eliminate large hospital bills. Here&rsquo;s how.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -123,7 +124,7 @@ register("florida-hospital-billing-rights", {
     <li>Florida hospitals have a financial incentive to classify patients as observation rather than inpatient because of lower Medicare audit risk</li>
 </ul>
 
-<p>If you were in the hospital for 2 or more nights and were billed under Part B rather than Part A, ask your physician whether a request for inpatient admission status was submitted. You can appeal observation status classification through Medicare&rsquo;s Beneficiary and Family Centered Care Quality Improvement Organization (BFCC-QIO) within 60 days of discharge.</p>
+<p>If you were in the hospital for 2 or more nights and were billed under Part B rather than Part A, ask your physician whether a request for inpatient admission status was submitted. If you were admitted as an inpatient and then switched to observation, you may be able to <a href="/guides/hospital-changed-inpatient-to-observation-appeal/">file a fast appeal</a>. That appeal does not cover stays that were observation the whole time.</p>
 
 <h3>Medicare Part A and Part B cost comparison</h3>
 
@@ -158,7 +159,7 @@ register("florida-hospital-billing-rights", {
         <span>Medicare allowed: $310 &nbsp;|&nbsp; Balance billed to patient: $840.00</span>
     </div>
     <div class="line-item error">
-        <span>Follow-up Stay (Days 3&ndash;4) &mdash; Billed as Observation Status &nbsp; &#10060; <em>Patient was in hospital bed for 2 additional nights after initial admission. Billing records show &ldquo;observation&rdquo; rather than inpatient. Triggers Part B coinsurance instead of Part A coverage. Request physician order review and appeal to BFCC-QIO.</em></span>
+        <span>Follow-up Stay (Days 3&ndash;4) &mdash; Billed as Observation Status &nbsp; &#10060; <em>Patient was in hospital bed for 2 additional nights after initial admission. Billing records show &ldquo;observation&rdquo; rather than inpatient. Triggers Part B coinsurance instead of Part A coverage. Ask whether an inpatient order was changed, and request the Medicare Change of Status Notice.</em></span>
         <span>Part B coinsurance billed to patient: $4,200.00</span>
     </div>
     <div class="line-item">
@@ -200,7 +201,7 @@ register("florida-hospital-billing-rights", {
     <li><strong>Balance billing (state-regulated plans):</strong> <a href="https://www.floir.com/" target="_blank" rel="noopener">Florida OIR</a> &mdash; file online at floir.com</li>
     <li><strong>Hospital licensing violations (billing practices):</strong> <a href="https://ahca.myflorida.com/" target="_blank" rel="noopener">Florida AHCA</a> &mdash; file at ahca.myflorida.com</li>
     <li><strong>No Surprises Act violations (federal):</strong> CMS Help Desk &mdash; 1-800-985-3059 or cms.gov/nosurprises</li>
-    <li><strong>Medicare observation status appeal:</strong> BFCC-QIO &mdash; must be filed within 60 days of discharge</li>
+    <li><strong>Medicare change from inpatient to observation:</strong> <a href="/guides/hospital-changed-inpatient-to-observation-appeal/">fast appeal</a> through the review organization named on your notice, ideally before you leave the hospital</li>
     <li><strong>Medicare billing dispute (Part A/B):</strong> 1-800-MEDICARE or file a redetermination with your Medicare Administrative Contractor</li>
 </ul>
 
@@ -235,7 +236,7 @@ register("florida-hospital-billing-rights", {
 <div class="case-study">
     <h3>Case study 3: $4,200 observation status error corrected &mdash; Orlando</h3>
     <p><strong>Situation:</strong> A 72-year-old Medicare beneficiary in Orlando spent 4 days in the hospital after hip replacement surgery. She was classified as &ldquo;observation status&rdquo; for days 3 and 4, triggering a Part B coinsurance bill of $4,200 instead of Part A coverage.</p>
-    <p><strong>Action:</strong> Her daughter, reviewing the Explanation of Benefits, noticed the observation status designation on days 3&ndash;4 and contacted the hospital&rsquo;s Medicare billing department. She also filed an appeal through the Florida BFCC-QIO (FMQAI) within 30 days of discharge, attaching the physician&rsquo;s treatment notes documenting medically necessary continued inpatient care.</p>
+    <p><strong>Action:</strong> Her daughter, reviewing the Explanation of Benefits, noticed the observation status designation on days 3&ndash;4 and contacted the hospital&rsquo;s Medicare billing department. She also filed an appeal through the Florida BFCC-QIO (FMQAI) after discharge, attaching the physician&rsquo;s treatment notes documenting medically necessary continued inpatient care.</p>
     <p><strong>Result:</strong> The BFCC-QIO upheld the appeal and reclassified days 3&ndash;4 as inpatient. The $4,200 Part B coinsurance charge was removed. The patient owed only the standard Part A deductible of $1,632 for the entire stay.</p>
     <p><strong>Savings: $2,568 (difference between observation coinsurance and Part A deductible).</strong></p>
 </div>
@@ -260,7 +261,7 @@ register("florida-hospital-billing-rights", {
 
     <div class="faq-item">
         <h3>How do I file a complaint about a Florida hospital billing error?</h3>
-        <p>For balance billing violations by state-regulated plans, file with the <a href="https://www.floir.com/" target="_blank" rel="noopener">Florida OIR</a>. For hospital licensing and general billing complaints, file with the <a href="https://ahca.myflorida.com/" target="_blank" rel="noopener">Florida AHCA</a>. For No Surprises Act violations with self-funded employer plans, file with CMS at 1-800-985-3059. For Medicare observation status disputes, contact the BFCC-QIO within 60 days of discharge.</p>
+        <p>For balance billing violations by state-regulated plans, file with the <a href="https://www.floir.com/" target="_blank" rel="noopener">Florida OIR</a>. For hospital licensing and general billing complaints, file with the <a href="https://ahca.myflorida.com/" target="_blank" rel="noopener">Florida AHCA</a>. For No Surprises Act violations with self-funded employer plans, file with CMS at 1-800-985-3059. If Medicare patients are switched from inpatient to observation, the Medicare Change of Status Notice names the review organization to call.</p>
     </div>
 
     <div class="faq-item">

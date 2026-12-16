@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("aca-marketplace-subsidies", {
     "title": "ACA Marketplace Subsidies: How Much Can You Save in 2026?",
-    "meta_description": "The average marketplace enrollee gets $6,100/year in ACA subsidies. Learn how premium tax credits and cost-sharing reductions work and how to claim what you're owed.",
+    "meta_description": "Learn how premium tax credits and cost-sharing reductions work and how to claim what you're owed.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -31,7 +32,7 @@ register("aca-marketplace-subsidies", {
         },
     ],
     "body": f"""
-<p class="lead">The average ACA marketplace enrollee receives <strong>$6,100 per year in federal subsidies</strong>&mdash;yet BillKarma data shows <strong>3.2 million people who qualify don&rsquo;t claim them</strong>. There are two types of financial assistance: the Premium Tax Credit, which cuts your monthly premium, and Cost-Sharing Reductions, which slash your deductible and out-of-pocket maximum. Understanding how both work can mean the difference between $0 and $800 per month in premiums, and between a $9,450 and a $900 out-of-pocket maximum. This guide shows you exactly how to calculate and claim what you&rsquo;re owed.</p>
+<p class="lead">There are two types of financial assistance: the Premium Tax Credit, which cuts your monthly premium, and Cost-Sharing Reductions, which slash your deductible and out-of-pocket maximum. Understanding how both work can mean the difference between $0 and $800 per month in premiums, and between a $9,450 and a $900 out-of-pocket maximum. This guide shows you exactly how to calculate and claim what you&rsquo;re owed.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Two ACA subsidies: 1) Premium Tax Credit (PTC) &mdash; reduces monthly premium, available to households 100%&ndash;400%+ FPL. 2) Cost-Sharing Reductions (CSR) &mdash; lowers deductible/copays/OOP max, only on Silver plans, only for income 100&ndash;250% FPL. Choose Silver if you&rsquo;re in the CSR range. Apply at healthcare.gov.
@@ -141,9 +142,7 @@ register("aca-marketplace-subsidies", {
 
 <p><strong>You do not separately apply for CSR.</strong> When you apply at healthcare.gov, the system determines your income and automatically shows Silver plans with CSR applied. The cost-sharing reductions appear in the plan details showing the lower deductible and OOP max. If you choose a Bronze, Gold, or Platinum plan, the CSR does not apply.</p>
 
-<div class="key-takeaway">
-    <strong>BillKarma stat:</strong> The average marketplace enrollee receives $6,100/year in subsidies, but 3.2 million eligible people don&rsquo;t claim them. The most common reason: they overestimated their income during enrollment and chose a Bronze plan thinking it was cheaper. If your income is 100&ndash;250% FPL, re-run your numbers at healthcare.gov with Silver plans included. <a href="/fight-debt">BillKarma can help you understand your coverage options.</a>
-</div>
+<div class="key-takeaway">If your income is 100&ndash;250% FPL, re-run your numbers at healthcare.gov with Silver plans included. <a href="/fight-debt">BillKarma can help you understand your coverage options.</a></div>
 
 <h2 id="aptc-reconciliation">5. APTC and year-end tax reconciliation</h2>
 

@@ -6,6 +6,7 @@ register("medical-debt-credit-report-2026", {
     "title": "Medical Debt and Your Credit Report in 2026: What’s Changed",
     "meta_description": "Medical debt credit report rules changed in 2025-2026. Learn what\u2019s reported, state protections, and 4 ways to remove medical debt from your credit report.",
     "published": "2026-02-27",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -23,7 +24,7 @@ register("medical-debt-credit-report-2026", {
         },
         {
             "q": "How much does medical debt lower my credit score?",
-            "a": "Research from the CFPB found that medical debt on a credit report lowers scores by an average of 22 points. The actual impact depends on the scoring model your lender uses. FICO 9 and VantageScore 4.0 ignore paid medical collections and weigh unpaid medical debt less than other collections. FICO 8 \u2014 still widely used by mortgage lenders \u2014 treats medical collections almost the same as other collections, though with slightly less weight.",
+            "a": "The actual impact depends on the scoring model your lender uses. FICO 9 and VantageScore 4.0 ignore paid medical collections and weigh unpaid medical debt less than other collections. FICO 8 \u2014 still widely used by mortgage lenders \u2014 treats medical collections almost the same as other collections, though with slightly less weight.",
         },
         {
             "q": "How do I remove medical debt from my credit report?",
@@ -31,11 +32,11 @@ register("medical-debt-credit-report-2026", {
         },
         {
             "q": "Should I pay a medical collection to get it off my credit report?",
-            "a": "Under the 2023 credit bureau voluntary rules, paying a medical collection results in its removal from your report. Under FICO 9 and VantageScore 4.0, paid medical collections are ignored entirely. However, before paying, verify the bill is accurate \u2014 38% of medical bills in collections contain errors. Upload your bill to BillKarma to check for billing errors before sending any payment to a collector.",
+            "a": "Under the 2023 credit bureau voluntary rules, paying a medical collection results in its removal from your report. Under FICO 9 and VantageScore 4.0, paid medical collections are ignored entirely. However, before paying, verify the bill is accurate. Upload your bill to BillKarma to check for billing errors before sending any payment to a collector.",
         },
     ],
     "body": f"""
-<p class="lead">Medical debt on your credit report dropped your score by an average of 22 points, according to CFPB research. The rules changed dramatically in 2025&ndash;2026: a federal rule that would have wiped $49 billion in medical debt from credit reports was struck down by a court, but credit bureaus voluntarily removed billions more, and 9 new state laws took effect. Here&rsquo;s what&rsquo;s actually protected right now and what to do if medical debt is hurting your credit.</p>
+<p class="lead">The rules changed dramatically in 2025&ndash;2026: a federal rule that would have wiped $49 billion in medical debt from credit reports was struck down by a court, but credit bureaus voluntarily removed billions more, and 9 new state laws took effect. Here&rsquo;s what&rsquo;s actually protected right now and what to do if medical debt is hurting your credit.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -93,7 +94,7 @@ register("medical-debt-credit-report-2026", {
 
 <div class="key-takeaway">
     <h3>Key takeaway</h3>
-    <p>If you have a medical collection under $500, a paid medical collection, or a medical debt less than 12 months old on your credit report, it should not be there. Pull your reports at <a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com</a> and dispute any entries that violate these rules. Before paying a collector, <a href="/scan">upload your bill to BillKarma</a> to check for billing errors &mdash; 38% of medical bills in collections contain mistakes.</p>
+    <p>If you have a medical collection under $500, a paid medical collection, or a medical debt less than 12 months old on your credit report, it should not be there. Pull your reports at <a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com</a> and dispute any entries that violate these rules. Before paying a collector, <a href="/scan">upload your bill to BillKarma</a> to check for billing errors.</p>
 </div>
 
 <h2 id="cfpb-rule">2. The CFPB rule that almost changed everything</h2>
@@ -268,7 +269,7 @@ register("medical-debt-credit-report-2026", {
 
 <p><strong>The mortgage problem:</strong> If you&rsquo;re applying for a mortgage, this matters enormously. Many mortgage lenders still use FICO 8 or older models, which treat medical collections nearly as harshly as other types of debt. Fannie Mae and Freddie Mac mandated a transition to FICO 10T starting in 2025, which is more forgiving of medical debt &mdash; but adoption is uneven, and many lenders still pull FICO 8 scores during underwriting.</p>
 
-<p><strong>The 22-point problem:</strong> CFPB research found medical debt lowers credit scores by an average of 22 points. That may sound small, but for someone on the threshold of a credit tier (e.g., 738 vs. 760), those 22 points can mean a 0.5% higher mortgage interest rate &mdash; costing $20,000&ndash;$40,000 over the life of a 30-year loan.</p>
+
 
 <div class="key-takeaway">
     <h3>Key takeaway</h3>
@@ -354,6 +355,8 @@ register("medical-debt-credit-report-2026", {
 
 <h2 id="scenarios">7. Common scenarios and what to do</h2>
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Scenario 1: &ldquo;I paid the bill but it&rsquo;s still on my credit report&rdquo;</h3>
     <p>A BillKarma user in Denver paid a $1,200 hospital bill in March 2025 after it went to collections. Six months later, the collection was still showing on her Experian report. Under the 2022 voluntary bureau policy, paid medical collections must be removed.</p>
@@ -390,7 +393,7 @@ register("medical-debt-credit-report-2026", {
 
 <p>The best strategy is keeping medical debt off your credit report in the first place. You have a 12-month window from the first delinquency before the debt can even appear &mdash; use that time wisely.</p>
 
-<p><strong>Step 1: Dispute the underlying bill first.</strong> Request an itemized bill within 30 days of any medical service. <a href="/scan">Upload it to BillKarma</a> to check for duplicate charges, upcoding, unbundling errors, and charges for services not received. BillKarma&rsquo;s analysis of 6,800+ hospitals found that 43% of patients with outstanding balances had at least one billing error.</p>
+<p><strong>Step 1: Dispute the underlying bill first.</strong> Request an itemized bill within 30 days of any medical service. <a href="/scan">Upload it to BillKarma</a> to check for duplicate charges, upcoding, unbundling errors, and charges for services not received.</p>
 
 <p><strong>Step 2: Apply for financial assistance before the debt goes to collections.</strong> If you&rsquo;re struggling to pay, apply for the hospital&rsquo;s <a href="/charity-care">charity care or financial assistance program</a>. Nonprofit hospitals (60% of US hospitals) are legally required to offer these programs. If your income is under 200% of the Federal Poverty Level ($31,200 for an individual in 2026), you likely qualify for 100% forgiveness. Even patients above that threshold often qualify for significant discounts.</p>
 
@@ -425,7 +428,7 @@ register("medical-debt-credit-report-2026", {
 
     <div class="faq-item">
         <h3>How much does medical debt lower my credit score?</h3>
-        <p>CFPB research found an average drop of 22 points. The actual impact depends on your overall credit profile and which scoring model is used. Under FICO 9 and VantageScore 4.0, paid medical collections are ignored. Under FICO 8 (still common for mortgages), medical collections carry nearly the same weight as other collections. Those 22 points can mean the difference between mortgage rate tiers, costing $20,000&ndash;$40,000 over a 30-year loan.</p>
+        <p>The actual impact depends on your overall credit profile and which scoring model is used. Under FICO 9 and VantageScore 4.0, paid medical collections are ignored. Under FICO 8 (still common for mortgages), medical collections carry nearly the same weight as other collections.</p>
     </div>
 
     <div class="faq-item">

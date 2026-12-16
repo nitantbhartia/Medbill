@@ -6,6 +6,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
     "title": "How to Negotiate a Medical Bill Down to Zero (or Close)",
     "meta_description": "Uninsured discounts, charity care, and lump-sum settlements can cut a medical bill by 60-100%. Follow this exact sequence to get the best result on your bill.",
     "published": "2026-04-10",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -66,7 +67,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
     <li><strong>Wrong patient class:</strong> Being billed as an inpatient when you were in observation status (or vice versa).</li>
 </ul>
 
-<p>Studies consistently find that 40&ndash;80% of hospital bills contain at least one error. Disputing errors in writing before making any payment often resolves a significant portion of the balance without requiring any further negotiation.</p>
+<p>In a <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey</a>, 74% of people who contacted a billing office about a mistake said it was corrected. Disputing errors in writing before making any payment often resolves a significant portion of the balance without requiring any further negotiation.</p>
 
 <h2 id="step2-self-pay">Step 2: Request the self-pay / uninsured discount</h2>
 

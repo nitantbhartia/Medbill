@@ -6,6 +6,7 @@ register("how-much-does-surgery-cost", {
     "title": "How Much Does Surgery Cost? Common Procedure Prices (2026)",
     "meta_description": "Surgery costs range from $3,500 to $100,000+ depending on procedure and location. Learn what drives costs, compare prices, and find ways to save thousands.",
     "published": "2026-02-20",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -315,7 +316,6 @@ register("how-much-does-surgery-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) &mdash; 2026 Final Rule</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc" target="_blank" rel="noopener">CMS Ambulatory Surgical Center (ASC) Payment System &mdash; 2026 Final Rule</a></li>
     <li><a href="https://hcup-us.ahrq.gov/" target="_blank" rel="noopener">AHRQ Healthcare Cost and Utilization Project (HCUP) &mdash; Surgery Cost Statistics</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2020.00893" target="_blank" rel="noopener">Health Affairs: Hospital Charge-to-Cost Ratios (2022)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.asahq.org/standards-and-practice-parameters/statement-on-anesthesia-care-team" target="_blank" rel="noopener">American Society of Anesthesiologists: Anesthesia Billing and Base Unit Values</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Act &mdash; CMS</a></li>

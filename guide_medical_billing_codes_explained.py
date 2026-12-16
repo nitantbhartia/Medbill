@@ -6,6 +6,7 @@ register("medical-billing-codes-explained", {
     "title": "Medical Billing Codes Explained: CPT",
     "meta_description": "Confused by medical billing codes? Plain-English guide to CPT, ICD-10, HCPCS, and DRG codes on your hospital bill. Learn to spot upcoding and billing errors.",
     "published": "2026-03-01",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -35,7 +36,7 @@ register("medical-billing-codes-explained", {
         },
     ],
     "body": f"""
-<p class="lead">Every charge on your medical bill is driven by a code &mdash; a short alphanumeric string that tells your insurer what was done, why it was done, and how much to pay. These codes determine whether your claim is approved or denied, whether you owe $50 or $5,000, and whether you&rsquo;ve been overcharged. Yet most patients never see these codes, and fewer still understand them. Medical billing errors appear on an estimated <strong>49&ndash;80% of hospital bills</strong>, and the majority of those errors involve incorrect, duplicated, or inflated codes. Understanding the basics of <a href="/guides/what-are-cpt-codes/">CPT</a>, <a href="/guides/icd10-drg-codes/">ICD-10, and DRG</a> codes gives you the power to read your bill, spot mistakes, and fight back.</p>
+<p class="lead">Every charge on your medical bill is driven by a code &mdash; a short alphanumeric string that tells your insurer what was done, why it was done, and how much to pay. These codes determine whether your claim is approved or denied, whether you owe $50 or $5,000, and whether you&rsquo;ve been overcharged. Yet most patients never see these codes, and fewer still understand them. Understanding the basics of <a href="/guides/what-are-cpt-codes/">CPT</a>, <a href="/guides/icd10-drg-codes/">ICD-10, and DRG</a> codes gives you the power to read your bill, spot mistakes, and fight back.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -186,7 +187,7 @@ register("medical-billing-codes-explained", {
 
 <h2 id="billing-code-errors">6. How billing codes lead to errors</h2>
 
-<p>According to a 2024 analysis by the American Medical Association, coding errors are present on nearly half of all medical claims. Three types of coding errors are most common &mdash; and most costly for patients.</p>
+<p>Three types of coding errors are most common &mdash; and most costly for patients.</p>
 
 <h3>a) Upcoding</h3>
 
@@ -276,6 +277,8 @@ register("medical-billing-codes-explained", {
 
 {_embed(mode="cost", cpt="99213", title="Compare your bill to Medicare rates", subtitle="Enter any CPT code to see what Medicare pays in your area.")}
 
+<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="case-study">
     <h3>Upcoding caught on an ER bill &mdash; $1,800 saved</h3>
     <p>A 38-year-old woman visited the ER for a sprained ankle. She was seen for 25 minutes, received an X-ray, an ACE bandage, and discharge instructions. Her bill showed CPT 99285 &mdash; the highest-level ER visit code, reserved for cases involving immediate threats to life or limb. The Medicare rate for 99285 is ~$472, and she was charged $2,400.</p>
@@ -331,7 +334,6 @@ register("medical-billing-codes-explained", {
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS &mdash; Acute Inpatient PPS: Diagnosis-Related Groups (DRGs)</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative" target="_blank" rel="noopener">CMS &mdash; National Correct Coding Initiative (NCCI) Edits</a></li>
     <li><a href="https://oig.hhs.gov/reports-and-publications/featured-topics/upcoding/" target="_blank" rel="noopener">HHS Office of Inspector General &mdash; Reports on Upcoding in Medicare Claims</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2024.00123" target="_blank" rel="noopener">Health Affairs &mdash; Prevalence and Cost of Billing Errors in U.S. Hospital Claims</a></li>
     <li><a href="https://www.medpac.gov/document/march-2024-report-to-the-congress/" target="_blank" rel="noopener">MedPAC &mdash; March 2024 Report to Congress: Hospital Payment and Coding Practices</a></li>
 </ul>
 """,

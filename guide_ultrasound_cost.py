@@ -6,6 +6,7 @@ register("ultrasound-cost", {
     "title": "How Much Does an Ultrasound Cost in 2026?",
     "meta_description": "Ultrasound costs range from $200 to $3,000+ depending on type and location. See what you should pay with and without insurance, common CPT codes, and how to spot billing errors.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -31,7 +32,7 @@ register("ultrasound-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Ultrasounds are one of the most commonly ordered diagnostic imaging tests in medicine&mdash;and one of the most frequently misbilled. Radiology billing errors affect <strong>31% of imaging claims</strong>, according to BillKarma data. Costs range from under $200 at a freestanding imaging center to over $3,000 for a cardiac echocardiogram at a hospital. Here is what you should actually pay, how to read your bill, and the specific errors to look for.</p>
+<p class="lead">Ultrasounds are one of the most commonly ordered diagnostic imaging tests in medicine&mdash;and one of the most frequently misbilled. Costs range from under $200 at a freestanding imaging center to over $3,000 for a cardiac echocardiogram at a hospital. Here is what you should actually pay, how to read your bill, and the specific errors to look for.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
     <strong>Quick answer:</strong> A standard abdominal or pelvic ultrasound costs $300&ndash;$700 without insurance at a hospital, or $150&ndash;$400 at a freestanding imaging center. With insurance, most patients pay $50&ndash;$300 after deductible and coinsurance. Always expect two separate bills: one for the facility and one for the radiologist who reads the images.
@@ -118,7 +119,7 @@ register("ultrasound-cost", {
 <p>Medicare Part B covers ultrasounds that are medically necessary and ordered by your physician. Coverage rules:</p>
 
 <ul>
-    <li>You pay the Part B deductible ($257 in 2026) if not yet met, then 20% coinsurance.</li>
+    <li>You pay the Part B deductible ($283 in 2026, $292 in 2027) if not yet met, then 20% coinsurance.</li>
     <li>Medicare pays 80% of the approved amount to the provider.</li>
     <li>If you have Medicare Supplement (Medigap) insurance, your coinsurance may be covered, reducing your cost to near $0.</li>
     <li>Medicare Advantage plans cover ultrasounds under their outpatient benefit, typically with a fixed copay.</li>
@@ -151,7 +152,7 @@ register("ultrasound-cost", {
 
 <h2 id="billing-errors">7. Common billing errors to catch</h2>
 
-<p>BillKarma data shows that 31% of imaging claims contain at least one billable error. The most common ultrasound billing errors are:</p>
+<p>The most common ultrasound billing errors are:</p>
 
 <ol>
     <li><strong>Upcoding complete vs. limited exam.</strong> A limited ultrasound (e.g., 76705) is billed as a complete study (76700) to capture higher reimbursement. Ask your sonographer or the ordering physician whether a complete or limited exam was ordered and performed.</li>
@@ -197,12 +198,8 @@ register("ultrasound-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="#" target="_blank" rel="noopener">Centers for Medicare &amp; Medicaid Services: 2026 Medicare Physician Fee Schedule</a></li>
-    <li><a href="#" target="_blank" rel="noopener">American Institute of Ultrasound in Medicine (AIUM): Practice Guidelines for Ultrasound</a></li>
-    <li><a href="#" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Policy Manual</a></li>
-    <li><a href="#" target="_blank" rel="noopener">HealthCare.gov: Preventive Care Benefits for Women</a></li>
-    <li><a href="#" target="_blank" rel="noopener">FDA: Ultrasound Imaging &mdash; Safety Information for Patients</a></li>
-    <li><a href="#" target="_blank" rel="noopener">RAND Corporation: Prices Paid to Hospitals by Private Health Plans (2024)</a></li>
+    <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS &mdash; Physician Fee Schedule</a></li>
+    <li><a href="https://www.healthcare.gov/preventive-care-women/" target="_blank" rel="noopener">HealthCare.gov &mdash; Preventive care benefits for women</a></li>
 </ul>
 """,
 })

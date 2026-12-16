@@ -6,7 +6,7 @@ register("er-doctor-bill-staffing-company", {
     "title": "ER Doctor Bill From a Company You Don't Know? Read This",
     "meta_description": "Got an ER bill from US Acute Care Solutions, TeamHealth or another physician group? Why it's separate from the hospital, how to verify it, what to check.",
     "published": "2026-12-04",
-    "reviewed_on": "2026-12-04",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -138,7 +138,7 @@ register("er-doctor-bill-staffing-company", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.teamhealth.com/wp-content/uploads/2022/11/Cedar-FAQ-TH-Brand-Central-Template-10.26.22.pdf" target="_blank" rel="noopener">TeamHealth &mdash; Patient Billing FAQ</a></li>
+    <li><a href="https://thbillpay.teamhealth.com/Information/FAQ" target="_blank" rel="noopener">TeamHealth &mdash; Patient Billing FAQ</a></li>
     <li><a href="https://www.usacs.com/contact" target="_blank" rel="noopener">US Acute Care Solutions &mdash; Contact and Patient Billing</a></li>
     <li><a href="https://www.usacs.com/em-hm-alignment" target="_blank" rel="noopener">US Acute Care Solutions &mdash; Service Lines</a></li>
     <li><a href="https://www.pdh.org/announcements/important-information-for-community-members-and-patients-us-acute-care-solutions." target="_blank" rel="noopener">Hospital patient notice (pdh.org) &mdash; Important Information for Community Members and Patients: US Acute Care Solutions</a></li>

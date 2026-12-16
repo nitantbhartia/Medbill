@@ -4,8 +4,9 @@ from guides import register, _embed
 
 register("hospital-vs-asc-cost", {
     "title": "Hospital vs Surgery Center Cost Comparison (2026)",
-    "meta_description": "ASCs cost 40–60% less than hospitals for the same procedure. BillKarma found patients saved an average of $4,200 by choosing a surgery center.",
+    "meta_description": "ASCs cost 40–60% less than hospitals for the same procedure.",
     "published": "2026-04-05",
+    "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -31,7 +32,7 @@ register("hospital-vs-asc-cost", {
         },
     ],
     "body": f"""
-<p class="lead">The same knee arthroscopy costs <strong>$3,100 at a surgery center and $6,500 at a hospital</strong>&mdash;a difference of $3,400 for an identical procedure. <strong>BillKarma analysis found patients who chose an ASC over a hospital for the same procedure saved an average of $4,200.</strong> This guide shows you exactly which procedures offer the biggest savings, why hospitals cost more, and the one hidden trap to avoid before you schedule.</p>
+<p class="lead">The same knee arthroscopy costs <strong>$3,100 at a surgery center and $6,500 at a hospital</strong>&mdash;a difference of $3,400 for an identical procedure. This guide shows you exactly which procedures offer the biggest savings, why hospitals cost more, and the one hidden trap to avoid before you schedule.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -200,7 +201,6 @@ register("hospital-vs-asc-cost", {
     <li><a href="https://www.medicare.gov/care-compare" target="_blank" rel="noopener">CMS Care Compare: Find Certified ASCs</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-price-transparency.html" target="_blank" rel="noopener">RAND Corporation: Hospital and ASC Price Research</a></li>
     <li><a href="https://www.aaahc.org/accreditation/ambulatory-surgery-centers/" target="_blank" rel="noopener">AAAHC: ASC Accreditation Standards</a></li>
-    <li><a href="https://www.healthaffairs.org/doi/10.1377/hlthaff.2019.01175" target="_blank" rel="noopener">Health Affairs: ASC vs. Hospital Outpatient Price Differentials</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Out-of-Network Provider Protections</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/how-much-more-than-medicare-do-private-insurers-pay/" target="_blank" rel="noopener">KFF: Private Insurer vs. Medicare Payment Rates</a></li>
 </ul>

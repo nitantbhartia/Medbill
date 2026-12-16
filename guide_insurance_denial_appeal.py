@@ -4,6 +4,7 @@ register("health-insurance-denial-appeal-guide", {
     "title": "How to Appeal a Health Insurance Denial (And Win)",
     "meta_description": "Step-by-step guide to appealing a health insurance denial: internal appeal, external review, peer-to-peer review, and expedited appeal for urgent care within 72 hours.",
     "published": "2026-04-06",
+    "reviewed_on": "2026-12-15",
     "category": "Insurance & Coverage",
     "faqs": [
         {
@@ -12,7 +13,7 @@ register("health-insurance-denial-appeal-guide", {
         },
         {
             "question": "What is a peer-to-peer review and how do I request one?",
-            "answer": "A peer-to-peer review is a direct call between your treating physician and the insurer's medical director who made the denial decision. Your doctor presents the clinical case in real time. Studies show peer-to-peer reviews reverse denials roughly 50% of the time. Ask your doctor's office to request one immediately after a denial—many insurers only allow it within 30 days.",
+            "answer": "A peer-to-peer review is a direct call between your treating physician and the insurer's medical director who made the denial decision. Your doctor presents the clinical case in real time. Ask your doctor's office to request one immediately after a denial—many insurers only allow it within 30 days.",
         },
         {
             "question": "What happens if I lose both my internal appeal and external review?",
@@ -48,7 +49,7 @@ register("health-insurance-denial-appeal-guide", {
 <ul>
   <li>Ask your doctor's office to request a peer-to-peer review <strong>immediately</strong> after the denial — many insurers limit it to within 14–30 days of the denial.</li>
   <li>Your doctor should prepare: the clinical rationale, relevant guidelines (UpToDate, specialty society recommendations), prior treatment failures, and patient-specific factors that make this the appropriate treatment.</li>
-  <li>Studies and insurer data show P2P reviews reverse denials at approximately a 50% rate.</li>
+  
 </ul>
 
 <h2>Step 3: Expedited Appeal for Urgent Care (72-Hour Decision)</h2>
