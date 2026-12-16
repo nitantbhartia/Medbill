@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Leftover data | BillKarma ops{% endblock %}
+
+{% block content %}
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 80px">
+    <h1 style="margin: 0; font-size: 36px; letter-spacing: -0.03em; font-weight: 800">Leftover data</h1>
+    <p class="bk-lede">What failed deletes left on the server. This page only counts; it can't delete anything.</p>
+
+    <h2 style="margin: 32px 0 0; font-size: 22px">App bills nobody can open: {{ counts.app_bills }}</h2>
+    <p class="bk-muted">Someone scanned or emailed these from the app, and they are no longer in anyone's list.
+        {% if counts.app_bills %}Scanned between {{ counts.oldest }} and {{ counts.newest }} (UTC). {% endif %}The server has {{ counts.total_bills }} bills in all.</p>
+
+    <h2 style="margin: 32px 0 0; font-size: 22px">Other bills with no owner: {{ counts.other_bills }}</h2>
+    <p class="bk-muted">These didn't come from the app, so a failed delete is not the likely cause. Check them before removing any.</p>
+
+    <h2 style="margin: 32px 0 0; font-size: 22px">Records from deleted accounts</h2>
+    <table style="margin-top: 16px">
+        <thead><tr><th style="text-align: left">Record</th><th style="text-align: right">Count</th></tr></thead>
+        <tbody>
+        {% for label, count in counts.device_rows.items() %}
+            <tr><td>{{ label }}</td><td style="text-align: right">{{ count }}</td></tr>
+        {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}
