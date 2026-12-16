@@ -219,13 +219,14 @@ def verify_webhook_signature(payload: bytes, sig_header: str, secret: str) -> bo
 
 
 def record_payment_success(session_id: str) -> int | None:
-    """Mark a payment as paid and return bill_id. Returns None if already processed."""
+    """Mark a payment as paid and return bill_id. Returns None if already processed.
+    Stripe still calls a refunded checkout "paid", so a refunded payment must stay refunded."""
     with get_db() as db:
         row = db.execute(
             "SELECT id, bill_id, status FROM dispute_payments WHERE stripe_session_id = ?",
             (session_id,),
         ).fetchone()
-        if not row or row["status"] == "paid":
+        if not row or row["status"] in ("paid", "refunded"):
             return None
         db.execute(
             "UPDATE dispute_payments SET status = 'paid' WHERE id = ?",

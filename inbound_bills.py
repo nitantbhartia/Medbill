@@ -4,9 +4,12 @@ import logging
 import re
 import secrets
 
+from fastapi import HTTPException
+
 import config
 import mobile_accounts
 import reply_reader
+import scan_limits
 import scan_pipeline
 from access_control import grant_bill_access
 from db import get_db
@@ -52,6 +55,11 @@ def process(email_id: str, to_addresses: list[str]) -> str:
         return "dropped"
     if _over_daily_limit(device["device_id"]):
         log.warning("Dropped inbound email %s: device is over %d bills a day", email_id, config.INBOUND_MAX_PER_DAY)
+        return "rate_limited"
+    try:
+        scan_limits.count_extra_read()
+    except HTTPException:
+        log.warning("Dropped inbound email %s: the site-wide scan ceiling is reached", email_id)
         return "rate_limited"
     email = reply_reader.fetch_inbound_email(email_id)
     wanted = [a for a in email["attachments"] if a.get("content_type") in config.UPLOAD_MIME_TYPES][:config.MOBILE_SCAN_MAX_PAGES]

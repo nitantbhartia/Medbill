@@ -309,6 +309,10 @@ HOSPITAL_PROCEDURE_SITEMAP_MAX = 40000  # sitemap files allow 50,000 URLs
 HOSPITAL_PROCEDURE_ALTERNATIVES = 5
 HOSPITAL_PROCEDURE_MIN_HOSPITALS = 30  # codes priced by fewer hospitals are noindex and left out of the sitemap
 
+# Backstops on what we pay for in any 24 hours, whoever asks (see spend_limits.py).
+AI_READS_PER_DAY = int(os.getenv("AI_READS_PER_DAY", "3000"))  # one scan makes several
+AI_TEXTS_PER_DAY = int(os.getenv("AI_TEXTS_PER_DAY", "500"))  # chat, strategy, negotiation, hospital replies
+EMAILS_PER_DAY = int(os.getenv("EMAILS_PER_DAY", "500"))
 # Free-scan limits (see scan_limits.py). All are counts over the last 24 hours.
 SCAN_DAILY_LIMIT_PER_VISITOR = int(os.getenv("SCAN_DAILY_LIMIT_PER_VISITOR", "3"))  # web: successful scans per browser
 SCAN_DAILY_LIMIT_PER_IP = int(os.getenv("SCAN_DAILY_LIMIT_PER_IP", "8"))  # web: attempts per network address
@@ -421,11 +425,17 @@ MAIL_CONSENT_VERSION = "2026-12"
 MAIL_KINDS = {"dispute", "follow_up"}
 MAIL_MAX_PAGES = 6  # Lob charges more above this
 MAIL_MAX_TEXT_LEN = 30_000
+MAIL_MAX_TEXT_LINES = 400
 MAIL_NAME_MAX_LEN = 40  # Lob's limits
 MAIL_LINE_MAX_LEN = 64
 MAIL_ORDER_ID_BYTES = 18
 MAIL_LETTERS_PER_DAY = 5
 MAIL_CHECKS_PER_HOUR = 30
+# Lob charges for each address lookup, and people look addresses up before they pay. Counts over 24 hours (see spend_limits.py).
+MAIL_LOOKUPS_PER_DEVICE = int(os.getenv("MAIL_LOOKUPS_PER_DEVICE", "30"))  # five letters take about 20
+MAIL_LOOKUPS_PER_IP = int(os.getenv("MAIL_LOOKUPS_PER_IP", "40"))  # carriers share addresses
+MAIL_LOOKUPS_TOTAL = int(os.getenv("MAIL_LOOKUPS_TOTAL", "200"))  # the most one bad day can cost
+MAIL_CHECK_REUSE_SECONDS = 3600
 MAIL_CANCEL_MARGIN_MINUTES = 15  # stop offering it this long before Lob's own deadline
 MAIL_CANCEL_MINUTES = 225  # when Lob doesn't say: it allows 4 hours by default
 MAIL_CANCEL_RETRY_SECONDS = 300

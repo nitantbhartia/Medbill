@@ -172,6 +172,7 @@ def _mail_certified(
             to_address=hospital_address,
             letter_text=letter_text,
             api_key=config.LOB_API_KEY,
+            idempotency_key=description,  # names the case and the letter
         )
     except RuntimeError as exc:
         log.error("Certified mail failed for case %d: %s", case["id"], exc)

@@ -11,6 +11,7 @@ from google.genai import types
 
 import config
 from analyzer import get_bill_results, compute_case_summary
+import spend_limits
 from db import get_db
 from debt_limits import describe_limit, describe_payment_rule
 from state_rights import (
@@ -23,6 +24,7 @@ from state_rights import (
 log = logging.getLogger(__name__)
 
 MAX_HISTORY_TURNS = 20
+MAX_TURN_CHARS = 8_000
 MAX_MESSAGE_LEN = 2000
 
 
@@ -202,7 +204,7 @@ def get_advisor_response(
     contents = []
     for turn in history[-MAX_HISTORY_TURNS:]:
         role = turn.get("role", "user")
-        text = turn.get("content", "")
+        text = str(turn.get("content") or "")[:MAX_TURN_CHARS]  # the browser sends these, and we pay by length
         contents.append(types.Content(
             role=role,
             parts=[types.Part.from_text(text=text)],
@@ -214,6 +216,7 @@ def get_advisor_response(
         parts=[types.Part.from_text(text=message)],
     ))
 
+    spend_limits.count_ai_text()
     client = genai.Client(api_key=config.GEMINI_API_KEY)
     response = client.models.generate_content(
         model=config.GEMINI_MODEL,
@@ -248,7 +251,7 @@ def stream_advisor_response(
     contents = []
     for turn in history[-MAX_HISTORY_TURNS:]:
         role = turn.get("role", "user")
-        text = turn.get("content", "")
+        text = str(turn.get("content") or "")[:MAX_TURN_CHARS]  # the browser sends these, and we pay by length
         contents.append(types.Content(
             role=role,
             parts=[types.Part.from_text(text=text)],
@@ -262,6 +265,7 @@ def stream_advisor_response(
     client = genai.Client(api_key=config.GEMINI_API_KEY)
 
     try:
+        spend_limits.count_ai_text()
         for chunk in client.models.generate_content_stream(
             model=config.GEMINI_MODEL,
             contents=contents,

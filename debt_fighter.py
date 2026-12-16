@@ -773,6 +773,7 @@ def send_via_lob(db, debt_letter_id: int, api_key: str) -> dict:
         to_address=row["collector_address"] or "",
         letter_text=row["letter_text"] or "",
         api_key=api_key,
+        idempotency_key=f"debt-letter-{debt_letter_id}",
     )
     db.execute(
         "UPDATE debt_letters SET lob_id = ?, tracking_number = ?, status = 'sent', sent_at = CURRENT_TIMESTAMP WHERE id = ?",
@@ -789,11 +790,15 @@ def send_certified_letter(
     to_address: str,
     letter_text: str,
     api_key: str,
+    idempotency_key: str,
 ) -> dict:
     """Mail a plain-text letter by Lob certified mail.
 
+    Lob mails one letter per idempotency_key a day, so trying again after a timeout doesn't mail it twice.
     Returns dict with lob_id, tracking_number, expected_delivery_date. Raises RuntimeError on failure.
     """
+    if len(letter_text) > config.MAIL_MAX_TEXT_LEN or letter_text.count("\n") > config.MAIL_MAX_TEXT_LINES:
+        raise RuntimeError("Letter is too long to mail")  # Lob charges by the page
     letter_html = _letter_text_to_lob_html(letter_text)
     from_addr = _parse_address_for_lob(from_address)
     to_addr = _parse_address_for_lob(to_address)
@@ -833,6 +838,7 @@ def send_certified_letter(
         headers={
             "Authorization": auth_header,
             "Content-Type": "application/x-www-form-urlencoded",
+            "Idempotency-Key": idempotency_key,
         },
         method="POST",
     )
