@@ -134,7 +134,7 @@ LETTER_TYPES = {
 FDCPA_RIGHTS = [
     {
         "right": "Right to Validation",
-        "detail": "Within 5 days of first contact, a collector must send you a written notice with the debt amount, creditor name, and your right to dispute. You have 30 days to dispute in writing.",
+        "detail": "A collector must give you a validation notice in its first communication or within 5 days after it, with the debt amount, creditor name, and your right to dispute. You have 30 days after you receive the notice to dispute in writing. The notice shows the end date.",
     },
     {
         "right": "Right to Stop Contact",

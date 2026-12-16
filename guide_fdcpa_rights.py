@@ -99,7 +99,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 
 <h3>7. Continue collecting after you request validation</h3>
 
-<p>If you send a written debt validation request within 30 days of the first contact, the collector must <strong>stop all collection activity</strong> until they provide written proof that the debt is valid and they have authority to collect it. Continuing to call, send letters, or report to credit bureaus during this period is a violation.</p>
+<p>If you dispute the debt in writing within 30 days of receiving the collector's validation notice, the collector must <strong>stop all collection activity</strong> until they provide written proof that the debt is valid and they have authority to collect it. Continuing to try to collect before it sends that proof is a violation.</p>
 
 <h3>8. Threaten lawsuits they don't intend to file</h3>
 
@@ -116,7 +116,7 @@ register("fdcpa-rights-medical-debt-collectors", {
         <tr><td>Inflated balance</td><td>§ 1692e(2)(A)</td><td>Compare collection notice to original bill</td></tr>
         <tr><td>Disclosing to third parties</td><td>§ 1692c(b)</td><td>Witness statements, written records</td></tr>
         <tr><td>Contacting at work after objection</td><td>§ 1692c(a)(3)</td><td>Written objection copy, continued call records</td></tr>
-        <tr><td>Collecting during validation period</td><td>§ 1692g(b)</td><td>Certified mail receipt for validation letter, continued activity records</td></tr>
+        <tr><td>Collecting after a timely written dispute, before sending verification</td><td>§ 1692g(b)</td><td>Certified mail receipt for validation letter, continued activity records</td></tr>
         <tr><td>Threatening lawsuit on time-barred debt</td><td>§ 1692e(5)</td><td>Collection letter or voicemail, SOL calculation for your state</td></tr>
     </tbody>
 </table>
@@ -177,7 +177,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 
 <h3>Step 2: Send a debt validation letter within 30 days</h3>
 
-<p>Under FDCPA § 1692g, you have 30 days from the first contact to demand written validation. This forces the collector to prove the debt is yours, the amount is correct, and they have authority to collect. Use our <a href="/collection-notice">debt validation letter generator</a> to create and send a legally correct letter via certified mail.</p>
+<p>Under FDCPA § 1692g, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The collector must give you that notice in its first communication or within 5 days after it, and the notice shows the end date. A timely dispute pauses collection and forces the collector to prove the debt is yours, the amount is correct, and they have authority to collect. Use our <a href="/collection-notice">debt validation letter generator</a> to create and send a legally correct letter via certified mail.</p>
 
 <h3>Step 3: Send a cease-and-desist letter if calls are harassing</h3>
 
@@ -225,7 +225,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 <h2 id="protect-yourself">6. How to protect yourself from the start</h2>
 
 <ol>
-    <li><strong>Send a validation letter within 30 days of first contact.</strong> This is the single most important step. It pauses collection activity and forces the collector to prove their case. Use our <a href="/collection-notice">letter generator</a> to send one via certified mail.</li>
+    <li><strong>Send a validation letter within 30 days of receiving the validation notice.</strong> This is the single most important step. Check the end date on the notice. A timely written dispute pauses collection activity and forces the collector to prove their case. Use our <a href="/collection-notice">letter generator</a> to send one via certified mail.</li>
     <li><strong>Never acknowledge the debt verbally.</strong> Don't say "I know I owe this" or "I can't pay right now." Acknowledgment can be used against you and may reset the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> in some states.</li>
     <li><strong>Request all communication in writing.</strong> This creates a paper trail and reduces opportunities for verbal harassment or misrepresentation.</li>
     <li><strong>Check the original bill for errors.</strong> Errors in the original bill mean errors in the collection amount.</li>

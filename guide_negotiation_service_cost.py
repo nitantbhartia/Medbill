@@ -167,7 +167,7 @@ register("medical-bill-negotiation-service-cost", {
         <tr><td>Bill under about $5,000 with errors or high prices</td><td>Do it yourself, or a flat-fee written dispute</td></tr>
         <tr><td>Bill of $5,000&ndash;$20,000</td><td>Written dispute first; a capped contingency service if the hospital won't move</td></tr>
         <tr><td>Bill over $20,000, or insurance denials mixed in</td><td>A human advocate on contingency with a cap is often worth it</td></tr>
-        <tr><td>Already in collections</td><td>A <a href="/guides/debt-validation-letter-medical-debt/">debt validation letter</a> within 30 days of the first notice</td></tr>
+        <tr><td>Already in collections</td><td>A <a href="/guides/debt-validation-letter-medical-debt/">debt validation letter</a> within 30 days of receiving the validation notice</td></tr>
     </tbody>
 </table>
 

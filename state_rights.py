@@ -189,7 +189,7 @@ WAGE_GARNISHMENT = {
 
 FEDERAL_RIGHTS = [
     "No Surprises Act protects against balance billing for emergency services and at in-network facilities.",
-    "FDCPA protects against abusive debt collection practices. You can demand debt validation within 30 days.",
+    "FDCPA protects against abusive debt collection practices. If you dispute a debt in writing within 30 days of receiving the validation notice, the collector must pause until it sends verification.",
     "IRS 501(r) requires nonprofit hospitals to offer financial assistance policies.",
     "Hospitals must provide a Good Faith Estimate to uninsured/self-pay patients before scheduled services.",
 ]

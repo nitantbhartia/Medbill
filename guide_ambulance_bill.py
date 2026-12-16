@@ -178,7 +178,7 @@ register("ambulance-bill", {
     <li><strong>Private ambulance companies:</strong> Negotiate directly. Ask for their hardship application or propose a settlement.</li>
 </ul>
 
-<p><strong>If your bill has been sent to collections:</strong> You still have rights. Dispute the debt in writing within 30 days of the first collection notice (under the Fair Debt Collection Practices Act). Request verification of the debt, including the itemized bill and documentation of the level of service. A collection agency cannot verify HCPCS codes or patient care reports&mdash;which often leads to a settlement at a significant discount.</p>
+<p><strong>If your bill has been sent to collections:</strong> You still have rights. Dispute the debt in writing within 30 days of receiving the collector&rsquo;s validation notice (under the Fair Debt Collection Practices Act). The notice shows the end date. Request verification of the debt, including the itemized bill and documentation of the level of service. A collection agency cannot verify HCPCS codes or patient care reports&mdash;which often leads to a settlement at a significant discount.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 

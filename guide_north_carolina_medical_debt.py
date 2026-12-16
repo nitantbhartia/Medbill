@@ -28,7 +28,7 @@ register("north-carolina-medical-debt-laws", {
         },
         {
             "q": "What should I do if a North Carolina hospital sends my bill to collections?",
-            "a": "Ask the hospital for its financial assistance application right away. Under NC Gen. Stat. § 131E-91, a hospital cannot send your bill to collections while your application is pending. It must also give you written notice at least 30 days before it refers the bill. If that did not happen, ask the hospital to pull the account back. Also send a debt validation letter to the collection agency within 30 days of first contact. If the hospital refuses, contact the NC Attorney General.",
+            "a": "Ask the hospital for its financial assistance application right away. Under NC Gen. Stat. § 131E-91, a hospital cannot send your bill to collections while your application is pending. It must also give you written notice at least 30 days before it refers the bill. If that did not happen, ask the hospital to pull the account back. Also send a debt validation letter to the collection agency within 30 days of receiving its validation notice. The notice shows the end date. If the hospital refuses, contact the NC Attorney General.",
         },
     ],
     "body": f"""
@@ -236,7 +236,7 @@ register("north-carolina-medical-debt-laws", {
 
     <div class="faq-item">
         <h3>What should I do if a North Carolina hospital sends my bill to collections?</h3>
-        <p>Apply for financial assistance right away. Under <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_131E/GS_131E-91.pdf" target="_blank" rel="noopener">G.S. &sect; 131E-91</a>, a hospital cannot send your bill to collections while your application is pending, and it must give you 30 days&rsquo; written notice first. If it broke these rules, ask it to pull the account back. Also send a debt validation letter to the collection agency within 30 days of first contact.</p>
+        <p>Apply for financial assistance right away. Under <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_131E/GS_131E-91.pdf" target="_blank" rel="noopener">G.S. &sect; 131E-91</a>, a hospital cannot send your bill to collections while your application is pending, and it must give you 30 days&rsquo; written notice first. If it broke these rules, ask it to pull the account back. Also send a debt validation letter to the collection agency within 30 days of receiving its validation notice. The notice shows the end date.</p>
     </div>
 </div>
 

@@ -61,11 +61,10 @@ def get_recommendation(answers: dict) -> dict:
     # Collections path
     if situation == "collections":
         headline = "You have strong legal protections. Here\u2019s your plan."
-        if timing in ("this_week", "this_month"):
-            urgency = "Act now \u2014 you have 30 days from first contact for the strongest FDCPA protections."
+        urgency = "Act now \u2014 you have 30 days after you receive the collector\u2019s validation notice to dispute in writing and make it pause. Check the end date on the notice."
         actions.append({
             "title": "Send a debt validation letter",
-            "description": "Force the collector to prove they own the debt and the amount is correct. They must stop collecting until they respond.",
+            "description": "Force the collector to prove they own the debt and the amount is correct. If you dispute in writing in time, they must stop collecting until they send verification.",
             "impact": "high",
             "url": "/collection-notice",
             "button": "Generate FDCPA Letter",

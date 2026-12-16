@@ -141,7 +141,7 @@ register("stop-medical-debt-collector-calls", {
 <p><strong>Important considerations before sending:</strong></p>
 
 <ol>
-    <li><strong>Send a debt validation letter first.</strong> If you are within the 30-day validation window, send a <a href="/guides/debt-validation-letter-medical-debt/">debt validation letter</a> before or alongside the cease-and-desist. The validation letter forces the collector to prove the debt — the cease-and-desist just stops communication.</li>
+    <li><strong>Send a debt validation letter first.</strong> If you are within 30 days of receiving the validation notice, send a <a href="/guides/debt-validation-letter-medical-debt/">debt validation letter</a> before or alongside the cease-and-desist. The validation letter forces the collector to prove the debt — the cease-and-desist just stops communication.</li>
     <li><strong>A cease-and-desist does not eliminate the debt.</strong> The collector can still sue you (and must be allowed to notify you of that). It only stops the phone calls, letters, and emails.</li>
     <li><strong>Use certified mail with return receipt.</strong> This creates legal proof of delivery.</li>
 </ol>

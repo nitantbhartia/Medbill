@@ -209,8 +209,8 @@ register(
 </p>
 <p>
   <strong>Step 2: Request debt validation.</strong> Before disputing, send a debt validation letter to the collection
-  agency within 30 days of first contact. Under the FDCPA, they must provide proof of the original debt.
-  If they can&rsquo;t validate, they must stop collection activity and remove the entry.
+  agency within 30 days of receiving its validation notice. The notice shows the end date. If you dispute the debt in
+  writing in that time, the collector must stop collecting until it sends verification.
 </p>
 <p>
   <strong>Step 3: Dispute in writing with the bureau.</strong> Submit disputes to each bureau separately via
@@ -236,8 +236,8 @@ register(
 <div class="key-takeaway">
   <h3>Key Takeaway 3</h3>
   <p>
-    You have 30 days from a debt collector&rsquo;s first contact to request debt validation.
-    During this window, they cannot continue collection activity. Use it. Read our full guide on
+    You have 30 days after you receive a debt collector&rsquo;s validation notice to dispute the debt in writing.
+    Once you do, the collector must stop collecting until it sends verification. Don&rsquo;t wait. Read our full guide on
     <a href="/guides/how-to-dispute-a-medical-bill/">how to dispute a medical bill</a> for templates
     and scripts for every step of the process.
   </p>

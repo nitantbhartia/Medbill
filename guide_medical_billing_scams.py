@@ -24,7 +24,7 @@ register("medical-billing-scams", {
         },
         {
             "q": "Can scammers send me to collections for a fake medical bill?",
-            "a": "Scammers cannot send legitimate collection actions, but they may impersonate collection agencies to pressure you into paying. Under the FDCPA, you have the right to request debt validation within 30 days of first contact. A legitimate collector must provide the original creditor name, amount owed, and your right to dispute. If a collector cannot validate the debt, they must stop all collection activity.",
+            "a": "Scammers cannot send legitimate collection actions, but they may impersonate collection agencies to pressure you into paying. Under the FDCPA, you have 30 days after you receive a collector's validation notice to dispute the debt in writing. A legitimate collector must provide the original creditor name, amount owed, and your right to dispute. If a collector cannot validate the debt, they must stop all collection activity.",
         },
         {
             "q": "How do I protect myself from medical billing identity theft?",
@@ -162,7 +162,7 @@ register("medical-billing-scams", {
 <p>This straddles the line between scam and <a href="/guides/common-hospital-billing-errors/">billing error</a>. A real provider you actually visited bills for more expensive procedures than what was performed (upcoding), adds charges for services that weren&rsquo;t provided, or bills for longer visit times than actually occurred. While sometimes an honest mistake, systematic upcoding is fraud.</p>
 
 <h3>Fake collection calls</h3>
-<p>Scammers call claiming to be a collection agency for an old medical debt. They create urgency by threatening credit damage or legal action. Under the <a href="/guides/medical-bill-collections-rights/">FDCPA</a>, you have the right to demand written validation of any debt within 30 days.</p>
+<p>Scammers call claiming to be a collection agency for an old medical debt. They create urgency by threatening credit damage or legal action. Under the <a href="/guides/medical-bill-collections-rights/">FDCPA</a>, a real collector must give you a validation notice in its first communication or within five days after it. You then have 30 days after you receive it to dispute the debt in writing.</p>
 
 <h3>Insurance impersonation scams</h3>
 <p>Callers pose as your insurance company, claiming you owe a balance or need to &ldquo;verify your account&rdquo; by providing your Social Security number or payment. Legitimate insurers communicate billing issues in writing through your member portal.</p>
@@ -279,7 +279,7 @@ register("medical-billing-scams", {
 
     <div class="faq-item">
         <h3>Can scammers send me to collections for a fake medical bill?</h3>
-        <p>Scammers cannot send legitimate collection actions, but they may impersonate collection agencies to pressure you into paying. Under the FDCPA, you have the right to request <a href="/guides/medical-bill-collections-rights/">debt validation</a> within 30 days of first contact. A legitimate collector must provide the original creditor name, amount owed, and your right to dispute.</p>
+        <p>Scammers cannot send legitimate collection actions, but they may impersonate collection agencies to pressure you into paying. Under the FDCPA, you have 30 days after you receive a collector's <a href="/guides/medical-bill-collections-rights/">validation notice</a> to dispute the debt in writing. A legitimate collector must provide the original creditor name, amount owed, and your right to dispute.</p>
     </div>
 
     <div class="faq-item">

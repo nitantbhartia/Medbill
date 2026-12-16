@@ -28,11 +28,11 @@ register("medical-bill-dispute-phone-scripts", {
         },
         {
             "q": "How do I dispute a bill that has already gone to collections?",
-            "a": "Under the Fair Debt Collection Practices Act, you have 30 days from the first collection notice to request written debt validation. If you dispute in writing in that time, the collector must stop collecting until it sends verification. Use the debt validation script in this guide, send it via certified mail, and simultaneously contact the original hospital to dispute the underlying charges.",
+            "a": "Under the Fair Debt Collection Practices Act, you have 30 days after you receive the collector's validation notice to dispute the debt. The notice shows the end date. If you dispute in writing in that time, the collector must stop collecting until it sends verification. Use the debt validation script in this guide, send it via certified mail, and simultaneously contact the original hospital to dispute the underlying charges.",
         },
         {
             "q": "Do I need to pay the bill while I am disputing it?",
-            "a": "No. While a formal dispute is pending, the hospital should not send your account to collections. Say on the call: I am formally disputing this charge and request that collection activity be paused pending resolution. Follow up in writing. If the bill is already in collections, a written dispute sent within 30 days of the collector's notice pauses collection until the collector sends verification.",
+            "a": "No. While a formal dispute is pending, the hospital should not send your account to collections. Say on the call: I am formally disputing this charge and request that collection activity be paused pending resolution. Follow up in writing. If the bill is already in collections, a written dispute sent within 30 days of receiving the collector's validation notice pauses collection until the collector sends verification.",
         },
     ],
     "body": f"""
@@ -390,7 +390,7 @@ register("medical-bill-dispute-phone-scripts", {
 
 <h2 id="script-collection-agency">7. Script 6: Responding to a collection agency</h2>
 
-<p>If a medical bill has been sent to a collection agency, you have powerful protections under the Fair Debt Collection Practices Act (FDCPA). The most important right: within 30 days of the first contact, you can demand written validation of the debt, and the collector must stop all collection activity until they provide it. Many collectors cannot produce adequate documentation&mdash;and debts they can&rsquo;t validate must be dropped.</p>
+<p>If a medical bill has been sent to a collection agency, you have powerful protections under the Fair Debt Collection Practices Act (FDCPA). The most important right: if you dispute the debt in writing within 30 days of receiving the collector&rsquo;s validation notice, the collector must stop collecting until it sends verification. The notice shows the end date. A phone call alone does not trigger that pause, so follow up in writing.</p>
 
 <div class="bill-example">
     <div class="bill-header">SCRIPT: RESPONDING TO A COLLECTION AGENCY (FDCPA-AWARE)</div>
@@ -423,7 +423,7 @@ register("medical-bill-dispute-phone-scripts", {
         <span>&nbsp;</span>
     </div>
     <div class="line-item">
-        <span>&ldquo;I understand you&rsquo;d like to resolve this today, but I&rsquo;m not making any payment until I receive written validation. Under the FDCPA, you are required to cease collection activity while the debt is being validated. I will review the documentation once I receive it and respond in writing. Please send the validation to [YOUR ADDRESS].&rdquo;</span>
+        <span>&ldquo;I understand you&rsquo;d like to resolve this today, but I&rsquo;m not making any payment until I receive written validation. I am also disputing this debt in writing. Under the FDCPA, once you receive a timely written dispute you must stop collecting until you send verification. I will review the documentation once I receive it and respond in writing. Please send the validation to [YOUR ADDRESS].&rdquo;</span>
         <span>&nbsp;</span>
     </div>
     <div class="line-item">
@@ -435,7 +435,7 @@ register("medical-bill-dispute-phone-scripts", {
         <span>&nbsp;</span>
     </div>
     <div class="line-item">
-        <span>&ldquo;I&rsquo;m aware that under the 2023 credit bureau rules, medical debt under $500 cannot be reported, and paid medical collections are removed from credit reports entirely. I&rsquo;m disputing this debt in writing within 30 days of your notice. Under the FDCPA, you must then stop collecting until you send me verification.&rdquo;</span>
+        <span>&ldquo;I&rsquo;m aware that under the 2023 credit bureau rules, medical debt under $500 cannot be reported, and paid medical collections are removed from credit reports entirely. I&rsquo;m disputing this debt in writing within 30 days of receiving your validation notice. Under the FDCPA, you must then stop collecting until you send me verification.&rdquo;</span>
         <span>&nbsp;</span>
     </div>
     <div class="line-item">
@@ -539,12 +539,12 @@ register("medical-bill-dispute-phone-scripts", {
 
     <div class="faq-item">
         <h3>How do I dispute a bill that has already gone to collections?</h3>
-        <p>Send a written debt validation request within 30 days of the first collection notice. Under the FDCPA, the collector must stop all activity until they validate the debt. Simultaneously contact the original hospital to dispute the underlying charges. Use our <a href="/fight-debt">debt validation tools</a> for a ready-to-send template.</p>
+        <p>Dispute the debt in writing within 30 days of receiving the collector&rsquo;s validation notice. The notice shows the end date. Under the FDCPA, the collector must then stop collecting until it sends verification. Simultaneously contact the original hospital to dispute the underlying charges. Use our <a href="/fight-debt">debt validation tools</a> for a ready-to-send template.</p>
     </div>
 
     <div class="faq-item">
         <h3>Do I need to pay the bill while I am disputing it?</h3>
-        <p>No. Tell the billing department: &ldquo;I am formally disputing this charge and request that collection activity be paused pending resolution.&rdquo; Follow up in writing. If the bill is already in collections, a written dispute sent within 30 days of the collector&rsquo;s notice pauses collection until the agency sends verification.</p>
+        <p>No. Tell the billing department: &ldquo;I am formally disputing this charge and request that collection activity be paused pending resolution.&rdquo; Follow up in writing. If the bill is already in collections, a written dispute sent within 30 days of receiving the collector&rsquo;s validation notice pauses collection until the agency sends verification.</p>
     </div>
 </div>
 

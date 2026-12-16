@@ -209,7 +209,7 @@ register("medical-debt-forgiveness-programs", {
     <li><strong>Check your eligibility for charity care.</strong> Use our <a href="/charity-care">eligibility checker</a>. If you qualify, this is the fastest path to 50-100% forgiveness.</li>
     <li><strong>Apply for financial assistance.</strong> Gather your tax return, pay stubs, and household information. Submit a complete application to patient financial services. Request an account hold while it's processed.</li>
     <li><strong>Check for Medicaid eligibility.</strong> If your income is under 138% FPL in an expansion state, Medicaid may cover the bill retroactively (up to 3 months back, or 1 to 2 months if you apply from January 1, 2027).</li>
-    <li><strong>If already in collections: send a validation letter.</strong> Use our <a href="/collection-notice">letter generator</a> within 30 days of the first collection notice.</li>
+    <li><strong>If already in collections: send a validation letter.</strong> Use our <a href="/collection-notice">letter generator</a> within 30 days of receiving the collector&rsquo;s validation notice. The notice shows the end date.</li>
     <li><strong>Negotiate a settlement on any remaining balance.</strong> Offer 25-40% as a lump sum. Use our <a href="/settle-debt">settlement letter tool</a>.</li>
     <li><strong>Monitor your credit reports.</strong> Verify that paid or forgiven debts are removed from all three bureaus.</li>
 </ol>

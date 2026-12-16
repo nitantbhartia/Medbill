@@ -152,7 +152,7 @@ register("zombie-medical-debt", {
 
 <h3>Step 3: Send a debt validation letter within 30 days</h3>
 
-<p>Even for zombie debt, send a <a href="/guides/debt-validation-letter-medical-debt/">validation letter</a> via certified mail within 30 days of the first notice. This forces the collector to prove the debt is yours, the amount is correct, and they own it. Zombie debt buyers rarely have this documentation. Use our <a href="/collection-notice">letter generator</a> to create and mail the letter.</p>
+<p>Even for zombie debt, send a <a href="/guides/debt-validation-letter-medical-debt/">validation letter</a> via certified mail within 30 days of receiving the validation notice. The notice shows the end date. A timely written dispute makes the collector pause, and it forces the collector to prove the debt is yours, the amount is correct, and they own it. Zombie debt buyers rarely have this documentation. Use our <a href="/collection-notice">letter generator</a> to create and mail the letter.</p>
 
 <h3>Step 4: Verify the original charges</h3>
 

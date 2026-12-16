@@ -12,7 +12,7 @@ register("hospital-bill-myths", {
     "faqs": [
         {
             "q": "Can I ask questions about a hospital bill before I pay it?",
-            "a": "Yes. You can ask the billing office for an itemized bill and an explanation of any charge before paying. If the bill is already with a debt collector, you have 30 days from the validation notice to dispute it in writing, and the collector must pause collecting the disputed amount until it responds, according to the CFPB.",
+            "a": "Yes. You can ask the billing office for an itemized bill and an explanation of any charge before paying. If the bill is already with a debt collector, you have 30 days after you receive the validation notice to dispute it in writing. If you do, the collector must pause collecting the disputed amount until it responds, according to the CFPB.",
         },
         {
             "q": "Does a hospital have to give me an itemized bill?",
@@ -59,7 +59,7 @@ register("hospital-bill-myths", {
 <p>An itemized bill lists each service, its billing code and its price. It is the document that lets you spot duplicates and charges for things you did not get. Our guide on <a href="/guides/how-to-get-itemized-hospital-bill/">how to get an itemized hospital bill</a> walks through the request.</p>
 
 <h3>Myth 3: &ldquo;You have to pay before you can ask questions.&rdquo;</h3>
-<p><strong>Fact:</strong> Nothing requires you to pay first. If the bill has gone to a debt collector, the collector must send a validation notice. You then have 30 days to dispute the debt in writing. If you ask for verification in that window, the collector must pause collecting the disputed amount until it responds, the Consumer Financial Protection Bureau (CFPB) says.</p>
+<p><strong>Fact:</strong> Nothing requires you to pay first. If the bill has gone to a debt collector, the collector must send a validation notice. You have 30 days after you receive it to dispute the debt in writing. If you ask for verification in that window, the collector must pause collecting the disputed amount until it responds, the Consumer Financial Protection Bureau (CFPB) says.</p>
 
 <div class="key-takeaway">
     <h3>Key takeaway</h3>
@@ -126,7 +126,7 @@ register("hospital-bill-myths", {
         </tr>
         <tr>
             <td>Dispute a debt with a collector</td>
-            <td>30 days from the validation notice</td>
+            <td>30 days after you receive the validation notice</td>
             <td>CFPB</td>
         </tr>
         <tr>
@@ -161,7 +161,7 @@ register("hospital-bill-myths", {
     <li><strong>Read every line.</strong> Look for duplicate charges, services you did not get, and dates that do not match your stay.</li>
     <li><strong>Ask for the financial assistance policy.</strong> Nonprofit hospitals must have one. Apply if you might qualify, even if you think your income is too high.</li>
     <li><strong>If insurance denied a claim, appeal.</strong> File within 180 days of the denial notice and keep every letter.</li>
-    <li><strong>If a collector contacts you, dispute in writing within 30 days.</strong> Ask for verification before you pay.</li>
+    <li><strong>If a collector contacts you, dispute in writing within 30 days of receiving the validation notice.</strong> Ask for verification before you pay.</li>
     <li><strong>Hold off on small &ldquo;good faith&rdquo; payments</strong> until you know the bill is right and you know your options.</li>
 </ol>
 
@@ -175,7 +175,7 @@ register("hospital-bill-myths", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Can I ask questions about a hospital bill before I pay it?</h3>
-        <p>Yes. You can ask the billing office for an itemized bill and an explanation of any charge before paying. If the bill is already with a debt collector, you have 30 days from the validation notice to dispute it in writing, and the collector must pause collecting the disputed amount until it responds, according to the CFPB.</p>
+        <p>Yes. You can ask the billing office for an itemized bill and an explanation of any charge before paying. If the bill is already with a debt collector, you have 30 days after you receive the validation notice to dispute it in writing. If you do, the collector must pause collecting the disputed amount until it responds, according to the CFPB.</p>
     </div>
     <div class="faq-item">
         <h3>Does a hospital have to give me an itemized bill?</h3>

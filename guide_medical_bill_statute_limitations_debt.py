@@ -176,7 +176,7 @@ register("when-medical-debt-expires-statute-of-limitations", {
     <li><strong>Claims that the debt is &ldquo;about to expire&rdquo; from your credit report.</strong> This is designed to create urgency around a debt that may already be time-barred.</li>
 </ul>
 
-<p>When contacted by a collector on a potentially old debt, your first step is always to send a debt validation letter demanding written verification of the original creditor, the date of first delinquency, and the amount owed. You have 30 days from the first contact to request this. Do not make any payment or verbal acknowledgment until you have reviewed the validation letter.</p>
+<p>When contacted by a collector on a potentially old debt, your first step is always to send a debt validation letter demanding written verification of the original creditor, the date of first delinquency, and the amount owed. To make the collector pause, dispute the debt in writing within 30 days of receiving its validation notice. The notice shows the end date. Do not make any payment or verbal acknowledgment until you have reviewed the validation letter.</p>
 
 <h2 id="credit-report">The 7-year credit report rule</h2>
 

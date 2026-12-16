@@ -156,9 +156,9 @@ register("how-long-to-pay-medical-bill", {
 <h3>Timeline of collection agency actions</h3>
 
 <ol>
-    <li><strong>Initial contact (Day 1):</strong> The collector sends a written notice with the amount owed, the original creditor, and a statement of your right to request debt validation within 30 days.</li>
-    <li><strong>Phone calls begin (Days 1&ndash;30):</strong> Collectors may start calling. Under the FDCPA, they cannot call before 8 a.m. or after 9 p.m., cannot call your workplace if you tell them not to, and cannot use threats or harassment.</li>
-    <li><strong>30-day validation window:</strong> You have 30 days from the first written notice to send a debt validation request. If you dispute in writing in that time, the collector must stop collecting until it sends verification. This is your most critical right &mdash; use it.</li>
+    <li><strong>First contact:</strong> In its first communication, or within five days after it, the collector must give you a validation notice. It shows the amount owed, the creditor, and the end date of your 30-day period to dispute.</li>
+    <li><strong>Phone calls begin:</strong> Collectors may start calling. Under the FDCPA, they cannot call before 8 a.m. or after 9 p.m., cannot call your workplace if you tell them not to, and cannot use threats or harassment.</li>
+    <li><strong>30-day validation window:</strong> You have 30 days after you receive the validation notice to dispute the debt. If you dispute in writing in that time, the collector must stop collecting until it sends verification. This is your most critical right &mdash; use it.</li>
     <li><strong>Ongoing collection attempts:</strong> If you don&rsquo;t respond, the collector continues calling and sending letters. They may offer settlement options (often 40&ndash;60% of the balance).</li>
     <li><strong>Potential lawsuit:</strong> If the debt is within the statute of limitations and the balance is large enough (typically over $3,000&ndash;$5,000), the collector may file a lawsuit. You must respond to any court summons &mdash; ignoring it results in a default judgment.</li>
 </ol>
@@ -166,7 +166,7 @@ register("how-long-to-pay-medical-bill", {
 <h3>Your rights under the FDCPA</h3>
 
 <ul>
-    <li><strong>30-day validation period:</strong> Request proof the debt is valid and the collector has authority to collect</li>
+    <li><strong>30-day validation period:</strong> Dispute the debt in writing before the end date on the validation notice, and the collector must pause until it sends verification</li>
     <li><strong>Written-only communication:</strong> You can demand all contact be in writing</li>
     <li><strong>No harassment:</strong> Repeated calls, threats, or abusive language are violations</li>
     <li><strong>Cease communication:</strong> You can send a cease-and-desist letter to stop all contact (the debt still exists, but they cannot contact you)</li>
@@ -242,7 +242,7 @@ register("how-long-to-pay-medical-bill", {
         </tr>
         <tr>
             <td><strong>Bill is 120+ days old (in collections)</strong></td>
-            <td><a href="/fight-debt">Validate the debt</a> within 30 days of first collection notice, check for errors, negotiate</td>
+            <td><a href="/fight-debt">Validate the debt</a> within 30 days of receiving the validation notice, check for errors, negotiate</td>
             <td>Settlements of 25&ndash;50% of balance are common with collection agencies</td>
         </tr>
         <tr>

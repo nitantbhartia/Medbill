@@ -210,7 +210,7 @@ register("medical-debt-statute-of-limitations", {
 <p><strong>What to do with a zombie debt collection letter:</strong></p>
 <ol>
     <li>Do not pay anything — even a token amount can reset the SOL</li>
-    <li>Send a debt validation letter via certified mail within 30 days (required under the Fair Debt Collection Practices Act)</li>
+    <li>Send a debt validation letter via certified mail within 30 days of receiving the validation notice. The notice shows the end date. A timely written dispute makes the collector pause until it sends verification</li>
     <li>Once validated, compare the debt date to your state&rsquo;s SOL</li>
     <li>If time-barred, send a cease-and-desist letter if you wish to stop contact</li>
     <li>If the collector sues anyway, respond to the lawsuit citing the SOL defense</li>
@@ -274,7 +274,7 @@ register("medical-debt-statute-of-limitations", {
 
     <div class="faq-item">
         <h3>What is zombie debt and how do I handle it?</h3>
-        <p>Zombie debt is old debt — often past the SOL — purchased by debt buyers who contact you hoping you&rsquo;ll pay without realizing you&rsquo;re not legally obligated to do so (or that a payment will reset the SOL). If you receive a collection letter for old, unfamiliar debt: don&rsquo;t pay anything, send a debt validation letter by certified mail within 30 days, then check the debt date against your state&rsquo;s SOL before taking any further action.</p>
+        <p>Zombie debt is old debt — often past the SOL — purchased by debt buyers who contact you hoping you&rsquo;ll pay without realizing you&rsquo;re not legally obligated to do so (or that a payment will reset the SOL). If you receive a collection letter for old, unfamiliar debt: don&rsquo;t pay anything, send a debt validation letter by certified mail within 30 days of receiving the validation notice, then check the debt date against your state&rsquo;s SOL before taking any further action.</p>
     </div>
 </div>
 
