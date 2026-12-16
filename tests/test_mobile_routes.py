@@ -317,6 +317,29 @@ def test_assistance_check_letter_and_wins():
     assert client.get("/api/m/wins", headers=headers).json()["data"]["total_saved"] == 0
 
 
+
+@pytest.mark.parametrize("zip_code, sent, percent, eligibility, year_label", [
+    ("99501", 250, 200, "likely_full", "2026 Federal Poverty Level for Alaska."),
+    ("96813", 230, 200, "likely_full", "2026 Federal Poverty Level for Hawaii."),
+    ("33021", 250, 250, "likely_partial", "2026 Federal Poverty Level."),
+])
+def test_assistance_restates_the_phones_percentage_for_alaska_and_hawaii(zip_code, sent, percent, eligibility, year_label):
+    _, headers = new_device()
+    bill_id = scan(headers, zip_code)["bill_id"]
+    household = {"fpl_percentage": sent, "household_size": 4}
+    check = client.post(f"/api/m/bills/{bill_id}/assistance", json=household, headers=headers).json()["data"]
+    assert (check["fpl_percentage"], check["eligibility"]) == (percent, eligibility)
+    letter = client.post(f"/api/m/bills/{bill_id}/assistance-letter", json=household, headers=headers).json()["data"]["letter"]
+    assert f"approximately {percent}% of the {year_label}" in letter
+
+
+def test_assistance_uses_the_hospitals_state_without_a_zip_code(monkeypatch):
+    monkeypatch.setattr("mobile_assistance_routes._bill_state", lambda bill_id: "AK")
+    _, headers = new_device()
+    bill_id = scan(headers, "00000")["bill_id"]
+    check = client.post(f"/api/m/bills/{bill_id}/assistance", json={"fpl_percentage": 250, "household_size": 4}, headers=headers)
+    assert check.json()["data"]["fpl_percentage"] == 200
+
 # ── Insurance statement (EOB) ──────────────────────────────────────────────────
 
 EOB_PAGE = ("eob_pages", ("eob.jpg", b"fake-eob", "image/jpeg"))

@@ -383,6 +383,9 @@ MAX_HOUSEHOLD_SIZE = 20
 FPL_YEAR = 2026
 FPL_ONE_PERSON = 15960
 FPL_EACH_ADDITIONAL_PERSON = 5680
+# Alaska and Hawaii have their own, higher guidelines: (one person, each additional person).
+FPL_BY_STATE = {"AK": (19950, 7100), "HI": (18360, 6530)}
+FPL_STATE_ZIP_PREFIXES = {"995": "AK", "996": "AK", "997": "AK", "998": "AK", "999": "AK", "967": "HI", "968": "HI"}
 MAX_FPL_PERCENT = 5000
 
 # Years of the CMS files the analyzer actually loads (cms_loader.RAW_CMS_URLS_2026). Update with the data.

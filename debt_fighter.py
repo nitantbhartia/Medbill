@@ -453,9 +453,21 @@ Sent via USPS Certified Mail"""
 
 # ── Charity care ─────────────────────────────────────────────────────────────
 
-def get_fpl(household_size: int) -> int:
+def get_fpl(household_size: int, state: str | None = None) -> int:
     """Federal Poverty Level for a household size, from the guidelines in config.py."""
-    return config.FPL_ONE_PERSON + config.FPL_EACH_ADDITIONAL_PERSON * (max(household_size, 1) - 1)
+    one_person, each_additional = config.FPL_BY_STATE.get(
+        state, (config.FPL_ONE_PERSON, config.FPL_EACH_ADDITIONAL_PERSON))
+    return one_person + each_additional * (max(household_size, 1) - 1)
+
+
+def fpl_state_from_zip(zip_code: str) -> str | None:
+    """AK or HI for a ZIP code there, else None: every other state shares one guideline."""
+    return config.FPL_STATE_ZIP_PREFIXES.get(zip_code[:3])
+
+
+def fpl_name(state: str | None) -> str:
+    """The guideline's name in a letter, so the hospital can check the percentage against the right table."""
+    return f"{config.FPL_YEAR} Federal Poverty Level" + (f" for {STATE_NAMES[state]}" if state in config.FPL_BY_STATE else "")
 
 
 def check_charity_care(income: float, household_size: int) -> dict:
@@ -465,9 +477,9 @@ def check_charity_care(income: float, household_size: int) -> dict:
     return {**charity_care_for_percent(fpl_pct, household_size), "income": income}
 
 
-def charity_care_for_percent(fpl_pct: int, household_size: int) -> dict:
+def charity_care_for_percent(fpl_pct: int, household_size: int, state: str | None = None) -> dict:
     """Eligibility from a poverty-level percentage, so the app can keep income on the phone."""
-    fpl = get_fpl(household_size)
+    fpl = get_fpl(household_size, state)
 
     if fpl_pct <= 200:
         eligibility = "likely_full"
@@ -656,8 +668,9 @@ def generate_charity_care_letter(
     bill_amount = _validate_amount(bill_amount)
     date_of_service = _sanitize_text(date_of_service) if date_of_service else ""
 
-    fpl = get_fpl(household_size)
-    fpl_pct = round(income / fpl * 100)
+    zip_code = re.search(r"\b(\d{5})(?:-\d{4})?\s*$", user_address)
+    state = fpl_state_from_zip(zip_code[1]) if zip_code else None
+    fpl_pct = round(income / get_fpl(household_size, state) * 100)
     today_str = date.today().strftime("%B %d, %Y")
     service_ref = f" for services on {date_of_service}" if date_of_service else ""
 
@@ -689,7 +702,7 @@ Dear Financial Assistance Department:
 
 I am writing to request consideration under your hospital's Financial Assistance Program (FAP) for the balance of ${bill_amount} on the above-referenced account{service_ref}.
 
-My household consists of {household_size} person{"s" if household_size > 1 else ""} with an annual household income of ${income:,.0f}. This represents approximately {fpl_pct}% of the {config.FPL_YEAR} Federal Poverty Level for my household size.
+My household consists of {household_size} person{"s" if household_size > 1 else ""} with an annual household income of ${income:,.0f}. This represents approximately {fpl_pct}% of the {fpl_name(state)} for my household size.
 
 I am unable to pay this bill in full and respectfully request that you review my application for financial assistance under your hospital's policy, as required by IRS Section 501(r) for tax-exempt hospitals.
 
