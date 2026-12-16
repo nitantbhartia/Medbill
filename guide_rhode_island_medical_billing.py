@@ -24,7 +24,7 @@ register("rhode-island-medical-billing", {
         },
         {
             "q": "Does Rhode Island have Medicaid expansion?",
-            "a": "Yes. Rhode Island expanded Medicaid under the ACA and covers adults ages 19–64 with household income at or below 138% of the federal poverty level — approximately $20,120 for a single person in 2026. Apply through the RI Executive Office of Health and Human Services at eohhs.ri.gov.",
+            "a": "Yes. Rhode Island expanded Medicaid under the ACA and covers adults ages 19–64 with household income at or below 138% of the federal poverty level — approximately $22,025 for a single person in 2026. Apply through the RI Executive Office of Health and Human Services at eohhs.ri.gov.",
         },
         {
             "q": "How much of my wages can be garnished for a medical debt in Rhode Island?",
@@ -211,7 +211,7 @@ register("rhode-island-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Rhode Island have Medicaid expansion?</h3>
-        <p>Yes. Rhode Island expanded Medicaid under the ACA. <a href="https://webserver.rilegislature.gov/Statutes/TITLE40/40-8.12/40-8.12-2.htm" target="_blank" rel="noopener">State law</a> covers adults ages 19&ndash;64 with income at or below 138% FPL (approximately $20,120/year for a single person). Apply through RI EOHHS at eohhs.ri.gov.</p>
+        <p>Yes. Rhode Island expanded Medicaid under the ACA. <a href="https://webserver.rilegislature.gov/Statutes/TITLE40/40-8.12/40-8.12-2.htm" target="_blank" rel="noopener">State law</a> covers adults ages 19&ndash;64 with income at or below 138% FPL (approximately $22,025/year for a single person). Apply through RI EOHHS at eohhs.ri.gov.</p>
     </div>
     <div class="faq-item">
         <h3>How much can a creditor garnish from my wages in Rhode Island?</h3>

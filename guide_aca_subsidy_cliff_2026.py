@@ -92,7 +92,7 @@ register("aca-subsidy-cliff-2026", {
 
 <p><strong>People earning 150&ndash;400% FPL ($23,475&ndash;$62,600 individual / $48,225&ndash;$128,600 family of four).</strong> This group received the largest enhanced subsidies and now sees the biggest reductions. Many are middle-income workers without employer-sponsored insurance&mdash;self-employed individuals, gig workers, small business owners, and early retirees. Their premiums have roughly doubled.</p>
 
-<p><strong>People just above 400% FPL.</strong> This is the true &ldquo;cliff.&rdquo; A single person earning $62,601 gets zero premium subsidies, while someone earning $62,600 still qualifies. The enhanced subsidies had smoothed this cliff away. Now it&rsquo;s back, and a $1 difference in income can mean $3,000+ per year in premium costs.</p>
+<p><strong>People just above 400% FPL.</strong> This is the true &ldquo;cliff.&rdquo; A single person earning $62,601 gets zero premium subsidies, while someone earning $62,600 still qualifies. The enhanced subsidies had smoothed this cliff away. Now it&rsquo;s back, and a $1 difference in income can mean $3,000+ per year in premium costs. These are the limits for 2026 coverage. For 2027 coverage, 400% FPL is $63,840 for one person and $132,000 for a family of four.</p>
 
 <p><strong>Older enrollees (50&ndash;64).</strong> ACA premiums are age-rated: insurers can charge older adults up to 3x more than younger adults. A 60-year-old earning $60,000 may face a benchmark Silver plan premium of $1,200/month before subsidies. Under the extra subsidies, they paid about $415 a month. In 2026 they pay about $498 (9.96% of income). If they earned just over $62,600, they would pay the full $1,200.</p>
 
@@ -245,7 +245,7 @@ register("aca-subsidy-cliff-2026", {
 
 <p>Even if you&rsquo;ve lost your ACA plan, multiple safety nets exist. Many people affected by the subsidy cliff qualify for assistance they don&rsquo;t know about:</p>
 
-<p><strong>Medicaid.</strong> If your income has dropped or is lower than expected, you may qualify for Medicaid. In the 40 states that expanded Medicaid, adults earning up to 138% FPL ($20,783 individual / $42,900 family of four) qualify. Apply through your state&rsquo;s Medicaid agency or at <a href="https://www.healthcare.gov/" target="_blank" rel="noopener">HealthCare.gov</a>. There is no enrollment period&mdash;you can apply any time.</p>
+<p><strong>Medicaid.</strong> If your income has dropped or is lower than expected, you may qualify for Medicaid. In the 40 states that expanded Medicaid, adults earning up to 138% FPL ($22,025 individual / $45,540 family of four) qualify. Apply through your state&rsquo;s Medicaid agency or at <a href="https://www.healthcare.gov/" target="_blank" rel="noopener">HealthCare.gov</a>. There is no enrollment period&mdash;you can apply any time.</p>
 
 <p><strong>CHIP (Children&rsquo;s Health Insurance Program).</strong> Even if you can&rsquo;t afford coverage for yourself, your children may qualify for CHIP. Income limits are typically 200&ndash;300% FPL, and many states cover children up to 400% FPL. Premiums are minimal or zero. Apply at <a href="https://www.insurekidsnow.gov/" target="_blank" rel="noopener">InsureKidsNow.gov</a> or through your state&rsquo;s Medicaid office.</p>
 

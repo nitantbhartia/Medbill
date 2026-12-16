@@ -12,7 +12,7 @@ register("medicaid-income-limits-2026", {
     "faqs": [
         {
             "q": "What is the Medicaid income limit for a single adult in 2026?",
-            "a": "In states that expanded Medicaid under the ACA, the income limit for a single adult is 138% of the federal poverty level, which equals approximately $20,782/year in 2026. In non-expansion states, adults without dependent children often do not qualify for Medicaid regardless of income, unless they are pregnant, elderly, disabled, or care for young children.",
+            "a": "In states that expanded Medicaid under the ACA, the income limit for a single adult is 138% of the federal poverty level, which equals approximately $22,025/year in 2026. In non-expansion states, adults without dependent children often do not qualify for Medicaid regardless of income, unless they are pregnant, elderly, disabled, or care for young children.",
         },
         {
             "q": "Do I have to own very little property to qualify for Medicaid?",
@@ -35,7 +35,7 @@ register("medicaid-income-limits-2026", {
 <p class="lead">Medicaid is the largest source of health coverage in the United States, covering over 90 million people in 2025. Whether you qualify depends heavily on your state&mdash;because expansion status, income limits, and covered benefits vary dramatically. This guide covers every factor you need to know for 2026.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1.25rem 1.5rem;margin:1.5rem 0;border-radius:4px;">
-    <strong>Direct answer:</strong> In the 41 states (plus D.C.) that expanded Medicaid under the ACA, adults qualify with income up to 138% FPL&mdash;about $20,782/year for a single person in 2026. In the 10 non-expansion states, income limits are far lower, and many adults without children don&rsquo;t qualify at all. Children qualify up to 200&ndash;300% FPL through Medicaid or CHIP in most states.
+    <strong>Direct answer:</strong> In the 40 states (plus D.C.) that expanded Medicaid under the ACA, adults qualify with income up to 138% FPL&mdash;about $22,025/year for a single person in 2026. In the 10 non-expansion states, income limits are far lower, and many adults without children don&rsquo;t qualify at all. Children qualify up to 200&ndash;300% FPL through Medicaid or CHIP in most states.
 </div>
 
 <nav class="toc">
@@ -63,13 +63,13 @@ register("medicaid-income-limits-2026", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (ACA Expansion)</th><th>200% FPL (CHIP typical)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1</td><td>$15,060</td><td>$20,782</td><td>$30,120</td></tr>
-        <tr><td>2</td><td>$20,440</td><td>$28,207</td><td>$40,880</td></tr>
-        <tr><td>3</td><td>$25,820</td><td>$35,631</td><td>$51,640</td></tr>
-        <tr><td>4</td><td>$31,200</td><td>$43,056</td><td>$62,400</td></tr>
-        <tr><td>5</td><td>$36,580</td><td>$50,480</td><td>$73,160</td></tr>
-        <tr><td>6</td><td>$41,960</td><td>$57,904</td><td>$83,920</td></tr>
-        <tr><td>Each additional</td><td>+$5,380</td><td>+$7,424</td><td>+$10,760</td></tr>
+        <tr><td>1</td><td>$15,960</td><td>$22,025</td><td>$31,920</td></tr>
+        <tr><td>2</td><td>$21,640</td><td>$29,863</td><td>$43,280</td></tr>
+        <tr><td>3</td><td>$27,320</td><td>$37,702</td><td>$54,640</td></tr>
+        <tr><td>4</td><td>$33,000</td><td>$45,540</td><td>$66,000</td></tr>
+        <tr><td>5</td><td>$38,680</td><td>$53,378</td><td>$77,360</td></tr>
+        <tr><td>6</td><td>$44,360</td><td>$61,217</td><td>$88,720</td></tr>
+        <tr><td>Each additional</td><td>+$5,680</td><td>+$7,838</td><td>+$11,360</td></tr>
     </tbody>
 </table>
 
@@ -77,7 +77,7 @@ register("medicaid-income-limits-2026", {
 
 <h2 id="expansion-states">2. ACA expansion states: the 138% FPL rule</h2>
 
-<p>As of 2026, <strong>41 states plus the District of Columbia</strong> have adopted the ACA Medicaid expansion. In these states, any adult under 65 with income at or below 138% FPL qualifies for Medicaid&mdash;regardless of whether they have children, a disability, or another categorical requirement.</p>
+<p>As of 2026, <strong>40 states plus the District of Columbia</strong> have adopted the ACA Medicaid expansion. In these states, any adult under 65 with income at or below 138% FPL qualifies for Medicaid&mdash;regardless of whether they have children, a disability, or another categorical requirement.</p>
 
 <p><strong>Key features in expansion states:</strong></p>
 
@@ -89,7 +89,7 @@ register("medicaid-income-limits-2026", {
     <li>Adults who earn slightly above 138% FPL (up to 400% FPL) qualify for ACA marketplace subsidies instead</li>
 </ul>
 
-<p><strong>Expansion states (as of 2026):</strong> Arizona, Arkansas, California, Colorado, Connecticut, Delaware, D.C., Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Utah, Vermont, Virginia, Washington, West Virginia, Wisconsin.</p>
+<p><strong>Expansion states (as of 2026):</strong> Alaska, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, D.C., Hawaii, Idaho, Illinois, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Missouri, Montana, Nebraska, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Dakota, Utah, Vermont, Virginia, Washington, West Virginia.</p>
 
 <h2 id="non-expansion">3. Non-expansion states: lower limits and categorical rules</h2>
 
@@ -189,7 +189,7 @@ register("medicaid-income-limits-2026", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the Medicaid income limit for a single adult in 2026?</h3>
-        <p>In expansion states: $20,782/year (138% FPL). In non-expansion states: limits vary by category and can be as low as 50% FPL for parents, with most childless adults ineligible regardless of income.</p>
+        <p>In expansion states: $22,025/year (138% FPL). In non-expansion states: limits vary by category and can be as low as 50% FPL for parents, with most childless adults ineligible regardless of income.</p>
     </div>
 
     <div class="faq-item">

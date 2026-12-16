@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("income-based-medical-bill-discounts", {
     "title": "Income-Based Medical Bill Discounts: Do You Qualify",
-    "meta_description": "Earn under $62,400? You may qualify for 25-100% off hospital bills through income-based discounts. Learn the FPL thresholds, how to apply, and what to expect.",
+    "meta_description": "Earn under $63,840? You may qualify for 25-100% off hospital bills through income-based discounts. Learn the FPL thresholds, how to apply, and what to expect.",
     "published": "2026-02-24",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,11 +12,11 @@ register("income-based-medical-bill-discounts", {
     "faqs": [
         {
             "q": "What income qualifies for hospital bill discounts?",
-            "a": "Income thresholds are based on the Federal Poverty Level (FPL) and vary by hospital. Most nonprofit hospitals offer 100% free care for incomes under 200% FPL ($31,200 individual / $64,400 family of four in 2026), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some hospitals extend partial discounts up to 500% FPL ($78,000 individual). Use BillKarma's charity care checker to see your specific hospital's thresholds.",
+            "a": "Income thresholds are based on the Federal Poverty Level (FPL) and vary by hospital. Most nonprofit hospitals offer 100% free care for incomes under 200% FPL ($31,920 individual / $66,000 family of four in 2026), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some hospitals extend partial discounts up to 500% FPL ($79,800 individual). Use BillKarma's charity care checker to see your specific hospital's thresholds.",
         },
         {
             "q": "What is the Federal Poverty Level and how is it calculated?",
-            "a": "The Federal Poverty Level (FPL) is an income measure set annually by the Department of Health and Human Services. For 2026, 100% FPL is approximately $15,600 for an individual and $32,200 for a family of four, with about $5,500 added for each additional family member. Hospital financial assistance thresholds are expressed as multiples of the FPL — for example, 200% FPL means twice the poverty level.",
+            "a": "The Federal Poverty Level (FPL) is an income measure set annually by the Department of Health and Human Services. For 2026, 100% FPL is approximately $15,960 for an individual and $33,000 for a family of four, with $5,680 added for each additional family member. Hospital financial assistance thresholds are expressed as multiples of the FPL — for example, 200% FPL means twice the poverty level.",
         },
         {
             "q": "Can I get a medical bill discount if I have health insurance?",
@@ -59,16 +59,16 @@ register("income-based-medical-bill-discounts", {
         <tr><th>Household size</th><th>100% FPL</th><th>200% FPL</th><th>300% FPL</th><th>400% FPL</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,600</td><td>$31,200</td><td>$46,800</td><td>$62,400</td></tr>
-        <tr><td>2 people</td><td>$21,100</td><td>$42,200</td><td>$63,300</td><td>$84,400</td></tr>
-        <tr><td>3 people</td><td>$26,600</td><td>$53,200</td><td>$79,800</td><td>$106,400</td></tr>
-        <tr><td>4 people</td><td>$32,200</td><td>$64,400</td><td>$96,600</td><td>$128,800</td></tr>
-        <tr><td>5 people</td><td>$37,700</td><td>$75,400</td><td>$113,100</td><td>$150,800</td></tr>
-        <tr><td>6 people</td><td>$43,200</td><td>$86,400</td><td>$129,600</td><td>$172,800</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$31,920</td><td>$47,880</td><td>$63,840</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$43,280</td><td>$64,920</td><td>$86,560</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$54,640</td><td>$81,960</td><td>$109,280</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$66,000</td><td>$99,000</td><td>$132,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$77,360</td><td>$116,040</td><td>$154,720</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$88,720</td><td>$133,080</td><td>$177,440</td></tr>
     </tbody>
 </table>
 
-<p><strong>Key point:</strong> Household size matters as much as income. A single person earning $35,000 is at 224% FPL — above the free-care threshold at most hospitals. But that same person with two dependents (household of 3) is at 132% FPL — well within the range for 100% free care at most facilities.</p>
+<p><strong>Key point:</strong> Household size matters as much as income. A single person earning $35,000 is at 219% FPL — above the free-care threshold at most hospitals. But that same person with two dependents (household of 3) is at 128% FPL — well within the range for 100% free care at most facilities.</p>
 
 <h2 id="income-table">2. Income thresholds for medical bill discounts (2026)</h2>
 
@@ -79,12 +79,12 @@ register("income-based-medical-bill-discounts", {
         <tr><th>Income tier</th><th>Individual</th><th>Family of 4</th><th>Typical discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 150% FPL</td><td>Under $23,400</td><td>Under $48,300</td><td>100% free care</td></tr>
-        <tr><td>150-200% FPL</td><td>$23,400-$31,200</td><td>$48,300-$64,400</td><td>100% free care</td></tr>
-        <tr><td>200-250% FPL</td><td>$31,200-$39,000</td><td>$64,400-$80,500</td><td>75-100% discount</td></tr>
-        <tr><td>250-300% FPL</td><td>$39,000-$46,800</td><td>$80,500-$96,600</td><td>50-75% discount</td></tr>
-        <tr><td>300-400% FPL</td><td>$46,800-$62,400</td><td>$96,600-$128,800</td><td>25-50% discount</td></tr>
-        <tr><td>400-500% FPL</td><td>$62,400-$78,000</td><td>$128,800-$161,000</td><td>10-25% discount</td></tr>
+        <tr><td>Under 150% FPL</td><td>Under $23,940</td><td>Under $49,500</td><td>100% free care</td></tr>
+        <tr><td>150-200% FPL</td><td>$23,940-$31,920</td><td>$49,500-$66,000</td><td>100% free care</td></tr>
+        <tr><td>200-250% FPL</td><td>$31,920-$39,900</td><td>$66,000-$82,500</td><td>75-100% discount</td></tr>
+        <tr><td>250-300% FPL</td><td>$39,900-$47,880</td><td>$82,500-$99,000</td><td>50-75% discount</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% discount</td></tr>
+        <tr><td>400-500% FPL</td><td>$63,840-$79,800</td><td>$132,000-$165,000</td><td>10-25% discount</td></tr>
     </tbody>
 </table>
 
@@ -194,12 +194,12 @@ register("income-based-medical-bill-discounts", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What income qualifies for hospital bill discounts?</h3>
-        <p>Most nonprofit hospitals offer 100% free care under 200% FPL ($31,200 individual / $64,400 family of four), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some extend partial discounts to 500% FPL. Use our <a href="/charity-care">charity care checker</a> to see your specific hospital's thresholds.</p>
+        <p>Most nonprofit hospitals offer 100% free care under 200% FPL ($31,920 individual / $66,000 family of four), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some extend partial discounts to 500% FPL. Use our <a href="/charity-care">charity care checker</a> to see your specific hospital's thresholds.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is the Federal Poverty Level and how is it calculated?</h3>
-        <p>The FPL is an income measure set annually by HHS. For 2026, 100% FPL is ~$15,600 for an individual and ~$32,200 for a family of four. Hospital discount thresholds use multiples of the FPL. Household size matters — a family of 4 earning $60,000 is at ~186% FPL and likely qualifies for 100% free care.</p>
+        <p>The FPL is an income measure set annually by HHS. For 2026, 100% FPL is ~$15,960 for an individual and ~$33,000 for a family of four. Hospital discount thresholds use multiples of the FPL. Household size matters — a family of 4 earning $60,000 is at ~182% FPL and likely qualifies for 100% free care.</p>
     </div>
 
     <div class="faq-item">

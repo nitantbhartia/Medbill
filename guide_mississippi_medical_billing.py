@@ -56,7 +56,7 @@ register("mississippi-medical-billing", {
 <ul>
     <li><strong>Children (CHIP)</strong>: Covered up to 209% FPL</li>
     <li><strong>Pregnant women</strong>: Covered up to 194% FPL for pregnancy-related services</li>
-    <li><strong>Parents with dependent children</strong>: Covered only up to 27% FPL &mdash; approximately $7,300/year for a family of three &mdash; one of the lowest thresholds in the nation</li>
+    <li><strong>Parents with dependent children</strong>: Covered only up to 27% FPL &mdash; approximately $7,400/year for a family of three &mdash; one of the lowest thresholds in the nation</li>
     <li><strong>Childless adults</strong>: Generally not eligible for Mississippi Medicaid regardless of income</li>
 </ul>
 
@@ -93,11 +93,11 @@ register("mississippi-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,060</td><td>Under $31,200</td><td>100% (free care) at most nonprofits</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$15,060&ndash;$30,120</td><td>$31,200&ndash;$62,400</td><td>100% at UMMC and some systems; varies elsewhere</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$30,120&ndash;$45,180</td><td>$62,400&ndash;$93,600</td><td>25&ndash;60% discount (varies widely by hospital)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$45,180&ndash;$60,240</td><td>$93,600&ndash;$124,800</td><td>Varies; negotiate directly</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $60,240</td><td>Over $124,800</td><td>Negotiate; payment plans available</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care) at most nonprofits</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td><td>100% at UMMC and some systems; varies elsewhere</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>25&ndash;60% discount (varies widely by hospital)</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>Varies; negotiate directly</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td><td>Negotiate; payment plans available</td></tr>
     </tbody>
 </table>
 

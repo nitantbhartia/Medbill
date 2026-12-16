@@ -12,7 +12,7 @@ register("kentucky-medical-billing", {
     "faqs": [
         {
             "q": "What is kynect and who qualifies for Kentucky Medicaid?",
-            "a": "kynect is Kentucky's state-based health benefits platform used to apply for Medicaid (called Medicaid or Kentucky Children's Health Insurance Program/KCHIP). Kentucky expanded Medicaid under the ACA, covering adults with household incomes up to 138% of the Federal Poverty Level — approximately $20,783 for a single adult in 2026. Kentucky has one of the largest Medicaid enrollment rates per capita in the nation. Apply at kynect.ky.gov or call 1-855-459-6328.",
+            "a": "kynect is Kentucky's state-based health benefits platform used to apply for Medicaid (called Medicaid or Kentucky Children's Health Insurance Program/KCHIP). Kentucky expanded Medicaid under the ACA, covering adults with household incomes up to 138% of the Federal Poverty Level — approximately $22,025 for a single adult in 2026. Kentucky has one of the largest Medicaid enrollment rates per capita in the nation. Apply at kynect.ky.gov or call 1-855-459-6328.",
         },
         {
             "q": "Are Kentucky hospitals required to offer charity care?",
@@ -55,7 +55,7 @@ register("kentucky-medical-billing", {
 
 <p>Key details about Kentucky Medicaid:</p>
 <ul>
-    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with household income at or below <strong>138% FPL</strong> qualify. That&rsquo;s approximately $20,783 for a single person or $35,277 for a family of three in 2026.</li>
+    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with household income at or below <strong>138% FPL</strong> qualify. That&rsquo;s approximately $22,025 for a single person or $37,702 for a family of three in 2026.</li>
     <li><strong>Retroactive coverage:</strong> Medicaid can cover <a href="https://www.law.cornell.edu/regulations/kentucky/907-KAR-20-100" target="_blank" rel="noopener">up to 3 months before the month you apply</a> if you qualified then. <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">A federal change</a> cuts this to 1 month for expansion adults, and 2 months for others, who apply on or after January 1, 2027. If you were recently hospitalized without insurance, apply immediately &mdash; the bill may be covered.</li>
     <li><strong>Children (KCHIP):</strong> <a href="https://kidshealth.ky.gov/Pages/index.aspx" target="_blank" rel="noopener">KCHIP</a> covers children under 19 in households up to 218% FPL.</li>
     <li><strong>Pregnant women:</strong> KCHIP also covers pregnant women up to 218% FPL.</li>
@@ -67,12 +67,12 @@ register("kentucky-medical-billing", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid limit)</th><th>200% FPL (common charity care threshold)</th><th>300% FPL (common discount limit)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$31,300</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$42,300</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$36,777</td><td>$53,300</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$64,300</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$51,957</td><td>$75,300</td><td>$112,950</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$59,547</td><td>$86,300</td><td>$129,450</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$43,280</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$37,702</td><td>$54,640</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$66,000</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$53,378</td><td>$77,360</td><td>$116,040</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$61,217</td><td>$88,720</td><td>$133,080</td></tr>
     </tbody>
 </table>
 
@@ -207,7 +207,7 @@ register("kentucky-medical-billing", {
 
 
 <div class="key-takeaway">
-    <strong>Kentucky has one of the nation&rsquo;s broadest Medicaid programs.</strong> If your income is under $20,783 (single) or under $35,277 (family of three), you likely qualify. Apply at <a href="https://kynect.ky.gov" target="_blank" rel="noopener">kynect.ky.gov</a> before paying any hospital bill.
+    <strong>Kentucky has one of the nation&rsquo;s broadest Medicaid programs.</strong> If your income is under $22,025 (single) or under $37,702 (family of three), you likely qualify. Apply at <a href="https://kynect.ky.gov" target="_blank" rel="noopener">kynect.ky.gov</a> before paying any hospital bill.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -215,7 +215,7 @@ register("kentucky-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is kynect and who qualifies for Kentucky Medicaid?</h3>
-        <p>kynect is Kentucky&rsquo;s integrated benefits platform for Medicaid enrollment. Adults earning up to 138% FPL ($20,783 single / $35,277 family of three in 2026) qualify for Medicaid. Kentucky has one of the highest Medicaid enrollment rates in the nation. Apply at <a href="https://kynect.ky.gov" target="_blank" rel="noopener">kynect.ky.gov</a>. Coverage can reach back up to 3 months. For most adults who apply on or after January 1, 2027, that drops to 1 month.</p>
+        <p>kynect is Kentucky&rsquo;s integrated benefits platform for Medicaid enrollment. Adults earning up to 138% FPL ($22,025 single / $37,702 family of three in 2026) qualify for Medicaid. Kentucky has one of the highest Medicaid enrollment rates in the nation. Apply at <a href="https://kynect.ky.gov" target="_blank" rel="noopener">kynect.ky.gov</a>. Coverage can reach back up to 3 months. For most adults who apply on or after January 1, 2027, that drops to 1 month.</p>
     </div>
     <div class="faq-item">
         <h3>Are Kentucky hospitals required to offer charity care?</h3>

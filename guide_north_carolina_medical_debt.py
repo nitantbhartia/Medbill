@@ -113,7 +113,7 @@ register("north-carolina-medical-debt-laws", {
 
 <h2 id="medicaid-expansion">3. The 2023 NC Medicaid expansion and your bills</h2>
 
-<p>North Carolina <a href="https://medicaid.ncdhhs.gov/north-carolina-expands-medicaid" target="_blank" rel="noopener">expanded Medicaid on December 1, 2023</a>. Adults 19 to 64 can qualify. If your household income is at or below approximately 138% FPL ($22,590 for a single person; $46,440 for a family of four in 2026), you may be eligible for NC Medicaid.</p>
+<p>North Carolina <a href="https://medicaid.ncdhhs.gov/north-carolina-expands-medicaid" target="_blank" rel="noopener">expanded Medicaid on December 1, 2023</a>. Adults 19 to 64 can qualify. If your household income is at or below approximately 138% FPL ($22,025 for a single person; $45,540 for a family of four in 2026), you may be eligible for NC Medicaid.</p>
 
 <p>If you have an unpaid hospital bill:</p>
 
@@ -231,7 +231,7 @@ register("north-carolina-medical-debt-laws", {
 
     <div class="faq-item">
         <h3>How does North Carolina&rsquo;s 2023 Medicaid expansion affect my medical bills?</h3>
-        <p>NC expanded Medicaid on December 1, 2023. Adults 19 to 64 with income up to 138% FPL ($22,590 single / $46,440 family of four in 2026) can qualify. Medicaid can also pay for some care you got before you applied, so apply quickly if you have a recent bill.</p>
+        <p>NC expanded Medicaid on December 1, 2023. Adults 19 to 64 with income up to 138% FPL ($22,025 single / $45,540 family of four in 2026) can qualify. Medicaid can also pay for some care you got before you applied, so apply quickly if you have a recent bill.</p>
     </div>
 
     <div class="faq-item">

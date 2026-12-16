@@ -1733,9 +1733,6 @@ async def tool_detail(request: Request, slug: str):
     )
 
 
-_FPL_BASE = 15650   # 2026 federal poverty level, 1 person
-_FPL_ADD  =  5380   # each additional person
-
 @app.get("/map/", response_class=HTMLResponse)
 async def state_protections_map(request: Request):
     canonical_url = f"{config.APP_URL.rstrip('/')}/map/"
@@ -1790,8 +1787,8 @@ async def charity_care_tool(request: Request):
         "og_title": "Charity Care Eligibility Checker — Free Hospital Care (2026) | BillKarma",
         "meta_description": "Find out if you qualify for free or reduced hospital care. Enter your state, household size, and income to check your charity care eligibility instantly.",
         "meta_robots": "index, follow",
-        "fpl_base": _FPL_BASE,
-        "fpl_add": _FPL_ADD,
+        "fpl_base": config.FPL_ONE_PERSON,
+        "fpl_add": config.FPL_EACH_ADDITIONAL_PERSON,
     })
 
 

@@ -16,7 +16,7 @@ register("iowa-medical-billing", {
         },
         {
             "q": "Does Iowa have Medicaid expansion?",
-            "a": "Yes. Iowa expanded Medicaid under the ACA through its Iowa Health and Wellness Plan (IHAWP), covering adults earning up to 138% of the Federal Poverty Level — approximately $20,783 for a single person in 2026. Iowa implemented expansion through a private managed care model. Apply at hhs.iowa.gov or call 1-800-338-8366. Coverage starts the first day of the month you apply, so apply in the same month as your care if you can. Only pregnant women, babies under 1 and nursing home residents can get earlier months covered.",
+            "a": "Yes. Iowa expanded Medicaid under the ACA through its Iowa Health and Wellness Plan (IHAWP), covering adults earning up to 138% of the Federal Poverty Level — approximately $22,025 for a single person in 2026. Iowa implemented expansion through a private managed care model. Apply at hhs.iowa.gov or call 1-800-338-8366. Coverage starts the first day of the month you apply, so apply in the same month as your care if you can. Only pregnant women, babies under 1 and nursing home residents can get earlier months covered.",
         },
         {
             "q": "What is the statute of limitations on medical debt in Iowa?",
@@ -67,12 +67,12 @@ register("iowa-medical-billing", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid)</th><th>200% FPL (typical free care)</th><th>300% FPL (typical discount limit)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$31,300</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$42,300</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$36,777</td><td>$53,300</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$64,300</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$51,957</td><td>$75,300</td><td>$112,950</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$59,547</td><td>$86,300</td><td>$129,450</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$43,280</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$37,702</td><td>$54,640</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$66,000</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$53,378</td><td>$77,360</td><td>$116,040</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$61,217</td><td>$88,720</td><td>$133,080</td></tr>
     </tbody>
 </table>
 
@@ -88,7 +88,7 @@ register("iowa-medical-billing", {
 
 <p>Key details:</p>
 <ul>
-    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with income at or below <strong>138% FPL</strong> qualify. Approximately $20,783 single / $44,367 family of four in 2026.</li>
+    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with income at or below <strong>138% FPL</strong> qualify. Approximately $22,025 single / $45,540 family of four in 2026.</li>
     <li><strong>When coverage starts:</strong> the <a href="https://www.legis.iowa.gov/docs/iac/rule/441.74.5.pdf" target="_blank" rel="noopener">first day of the month you apply</a>, or later if you did not yet qualify. Iowa ended the older 3-month look-back for most people. It still applies to pregnant women, babies under 1 and nursing home residents, but <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">a federal change</a> cuts it to 2 months for applications filed on or after January 1, 2027. Apply in the same month as your hospital visit if you can.</li>
     <li><strong>Managed care organizations (MCOs):</strong> most members get care through a <a href="https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link" target="_blank" rel="noopener">private health plan</a>: Iowa Total Care, Molina Healthcare of Iowa or Wellpoint Iowa. Ask the hospital which plans it accepts.</li>
     <li><strong>Children (Hawki):</strong> <a href="https://hhs.iowa.gov/medicaid/plans-programs/hawki" target="_blank" rel="noopener">Hawki</a> covers children under 19 in families that earn too much for Medicaid but cannot afford private insurance. No family pays more than $40 a month.</li>
@@ -243,7 +243,7 @@ register("iowa-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Iowa have Medicaid expansion?</h3>
-        <p>Yes. Iowa expanded Medicaid through the Iowa Health and Wellness Plan (IHAWP), covering adults earning up to 138% FPL (approximately $20,783 for a single person in 2026). Apply at <a href="https://hhs.iowa.gov/medicaid/plans-programs/hawki" target="_blank" rel="noopener">hhs.iowa.gov/medicaid/plans-programs/hawki</a> or call 1-800-338-8366. Coverage starts the first day of the month you apply. Only pregnant women, babies under 1 and nursing home residents can get earlier months covered.</p>
+        <p>Yes. Iowa expanded Medicaid through the Iowa Health and Wellness Plan (IHAWP), covering adults earning up to 138% FPL (approximately $22,025 for a single person in 2026). Apply at <a href="https://hhs.iowa.gov/medicaid/plans-programs/hawki" target="_blank" rel="noopener">hhs.iowa.gov/medicaid/plans-programs/hawki</a> or call 1-800-338-8366. Coverage starts the first day of the month you apply. Only pregnant women, babies under 1 and nursing home residents can get earlier months covered.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Iowa?</h3>

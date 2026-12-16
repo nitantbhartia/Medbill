@@ -12,7 +12,7 @@ register("nebraska-medical-billing", {
     "faqs": [
         {
             "q": "When did Nebraska expand Medicaid and who qualifies?",
-            "a": "Nebraska voters approved Medicaid expansion through Initiative 427 in November 2018, and the expansion took effect October 1, 2020. The program, called Heritage Health Adult, covers adults age 19–64 with household incomes up to 138% of the Federal Poverty Level — approximately $20,783 for a single person in 2026. Since May 1, 2026, expansion members must meet work requirements unless they are exempt. Apply through dhhs.ne.gov.",
+            "a": "Nebraska voters approved Medicaid expansion through Initiative 427 in November 2018, and the expansion took effect October 1, 2020. The program, called Heritage Health Adult, covers adults age 19–64 with household incomes up to 138% of the Federal Poverty Level — approximately $22,025 for a single person in 2026. Since May 1, 2026, expansion members must meet work requirements unless they are exempt. Apply through dhhs.ne.gov.",
         },
         {
             "q": "What state laws protect Nebraska patients with hospital bills?",
@@ -56,7 +56,7 @@ register("nebraska-medical-billing", {
 
 <p>Key details about Nebraska Medicaid expansion:</p>
 <ul>
-    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with income at or below 138% FPL qualify. Approximately $20,783 for a single person or $44,367 for a family of four in 2026.</li>
+    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with income at or below 138% FPL qualify. Approximately $22,025 for a single person or $45,540 for a family of four in 2026.</li>
     <li><strong>Work requirements:</strong> Since May 1, 2026, expansion members and applicants must <a href="https://dhhs.ne.gov/Pages/WorkRequirements.aspx" target="_blank" rel="noopener">meet work requirements</a> unless they are exempt. Check the exemptions before you apply.</li>
     <li><strong>Retroactive coverage:</strong> Federal law lets Medicaid <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">go back up to 3 months</a> before the month you apply. In May 2026, Nebraska <a href="https://dhhs.ne.gov/Documents/Rescinding%20Notice%20of%20Section%201115%20Sustainable%20Coverage%20Demonstration.pdf" target="_blank" rel="noopener">dropped a plan</a> to shorten this. For applications on or after January 1, 2027, federal law cuts this to 1 month for expansion adults. Apply right after a hospital visit if you were uninsured.</li>
     <li><strong>Children (CHIP):</strong> Nebraska&rsquo;s CHIP program (Kids Connection) covers children in households up to 208% FPL.</li>
@@ -68,12 +68,12 @@ register("nebraska-medical-billing", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid limit)</th><th>200% FPL</th><th>300% FPL</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$31,300</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$42,300</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$36,777</td><td>$53,300</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$64,300</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$51,957</td><td>$75,300</td><td>$112,950</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$59,547</td><td>$86,300</td><td>$129,450</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$43,280</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$37,702</td><td>$54,640</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$66,000</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$53,378</td><td>$77,360</td><td>$116,040</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$61,217</td><td>$88,720</td><td>$133,080</td></tr>
     </tbody>
 </table>
 
@@ -239,7 +239,7 @@ register("nebraska-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>When did Nebraska expand Medicaid and who qualifies?</h3>
-        <p>Nebraska voters approved Medicaid expansion through Initiative 427 in November 2018. The expansion took effect October 1, 2020, covering adults age 19&ndash;64 with incomes up to 138% FPL (approximately $20,783 for a single person in 2026). Apply at <a href="https://dhhs.ne.gov/Pages/Medicaid-Clients.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a>. Coverage can go back up to 3 months. For applications on or after January 1, 2027, federal law cuts this to 1 month for expansion adults. Work requirements have applied since May 1, 2026.</p>
+        <p>Nebraska voters approved Medicaid expansion through Initiative 427 in November 2018. The expansion took effect October 1, 2020, covering adults age 19&ndash;64 with incomes up to 138% FPL (approximately $22,025 for a single person in 2026). Apply at <a href="https://dhhs.ne.gov/Pages/Medicaid-Clients.aspx" target="_blank" rel="noopener">dhhs.ne.gov</a>. Coverage can go back up to 3 months. For applications on or after January 1, 2027, federal law cuts this to 1 month for expansion adults. Work requirements have applied since May 1, 2026.</p>
     </div>
     <div class="faq-item">
         <h3>What state laws protect Nebraska patients with hospital bills?</h3>

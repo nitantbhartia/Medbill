@@ -158,8 +158,7 @@ register("medicare-part-d-explained", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>Full Extra Help</td><td>~135% FPL (~$20,700 individual)</td><td>$0 premium (benchmark plan), $0 deductible, $1&ndash;$4 copays</td></tr>
-        <tr><td>Partial Extra Help</td><td>~150% FPL (~$23,000 individual)</td><td>Reduced premium, reduced deductible, lower copays</td></tr>
+        <tr><td>Extra Help</td><td>Up to 150% FPL ($23,940 individual, $32,460 married couple; <a href="https://www.medicare.gov/basics/costs/help/drug-costs" target="_blank" rel="noopener">Medicare</a>)</td><td>$0 plan premium, $0 deductible, and a small fixed copay for each drug</td></tr>
     </tbody>
 </table>
 

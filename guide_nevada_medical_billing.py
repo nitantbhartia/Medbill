@@ -20,7 +20,7 @@ register("nevada-medical-billing", {
         },
         {
             "q": "What is the federal poverty level for Nevada charity care in 2026?",
-            "a": "In 2026, 200% FPL is $29,160 for a single person and $60,000 for a family of four. Nevada law does not set these as charity care limits. Each hospital picks its own, so ask for its written policy. Many use 200% FPL as a cutoff for free care.",
+            "a": "In 2026, 200% FPL is $31,920 for a single person and $66,000 for a family of four. Nevada law does not set these as charity care limits. Each hospital picks its own, so ask for its written policy. Many use 200% FPL as a cutoff for free care.",
         },
         {
             "q": "How do I file a complaint about a Nevada hospital bill?",
@@ -82,11 +82,11 @@ register("nevada-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $14,580</td><td>Under $30,000</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$14,580&ndash;$29,160</td><td>$30,000&ndash;$60,000</td><td>100% at most hospitals</td></tr>
-        <tr><td>200&ndash;250% FPL</td><td>$29,160&ndash;$36,450</td><td>$60,000&ndash;$75,000</td><td>50&ndash;75% discount</td></tr>
-        <tr><td>250&ndash;300% FPL</td><td>$36,450&ndash;$43,740</td><td>$75,000&ndash;$90,000</td><td>25&ndash;50% discount</td></tr>
-        <tr><td>Over 300% FPL</td><td>Over $43,740</td><td>Over $90,000</td><td>Varies by hospital policy</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care)</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td><td>100% at most hospitals</td></tr>
+        <tr><td>200&ndash;250% FPL</td><td>$31,920&ndash;$39,900</td><td>$66,000&ndash;$82,500</td><td>50&ndash;75% discount</td></tr>
+        <tr><td>250&ndash;300% FPL</td><td>$39,900&ndash;$47,880</td><td>$82,500&ndash;$99,000</td><td>25&ndash;50% discount</td></tr>
+        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td><td>Varies by hospital policy</td></tr>
     </tbody>
 </table>
 
@@ -189,7 +189,7 @@ register("nevada-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>What is the federal poverty level for Nevada charity care in 2026?</h3>
-        <p>In 2026, 200% FPL is $29,160 for a single person and $60,000 for a family of four. Nevada law does not set these as charity care limits. Each hospital picks its own, so ask for its written policy.</p>
+        <p>In 2026, 200% FPL is $31,920 for a single person and $66,000 for a family of four. Nevada law does not set these as charity care limits. Each hospital picks its own, so ask for its written policy.</p>
     </div>
     <div class="faq-item">
         <h3>How do I file a complaint about a Nevada hospital bill?</h3>

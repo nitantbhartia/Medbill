@@ -16,7 +16,7 @@ register("maryland-medical-billing-laws", {
         },
         {
             "q": "Does Maryland have charity care for hospital bills?",
-            "a": "Yes. State law (Health-General § 19-214.1) requires hospitals to give free medically necessary care at or below 200% of the Federal Poverty Level. From 201% to 250% FPL you must get at least 75% off, and from 251% to 300% FPL at least 60% off. If your medical debt is more than 25% of your family income, discounts of 35% to 50% reach up to 500% FPL. In 2026, 300% FPL is approximately $46,950 for a single person and $96,450 for a family of four. Apply through the hospital's patient financial services department with proof of income.",
+            "a": "Yes. State law (Health-General § 19-214.1) requires hospitals to give free medically necessary care at or below 200% of the Federal Poverty Level. From 201% to 250% FPL you must get at least 75% off, and from 251% to 300% FPL at least 60% off. If your medical debt is more than 25% of your family income, discounts of 35% to 50% reach up to 500% FPL. In 2026, 300% FPL is approximately $47,880 for a single person and $99,000 for a family of four. Apply through the hospital's patient financial services department with proof of income.",
         },
         {
             "q": "What is Maryland's statute of limitations on medical debt?",
@@ -115,11 +115,11 @@ register("maryland-medical-billing-laws", {
         <tr><th>Household Size</th><th>200% FPL (free care threshold)</th><th>250% FPL (at least 75% off)</th><th>300% FPL (at least 60% off)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$31,300</td><td>$39,125</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$42,300</td><td>$52,875</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$53,300</td><td>$66,625</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$64,300</td><td>$80,375</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$75,300</td><td>$94,125</td><td>$112,950</td></tr>
+        <tr><td>1 person</td><td>$31,920</td><td>$39,900</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$43,280</td><td>$54,100</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$54,640</td><td>$68,300</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$66,000</td><td>$82,500</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$77,360</td><td>$96,700</td><td>$116,040</td></tr>
     </tbody>
 </table>
 
@@ -222,7 +222,7 @@ register("maryland-medical-billing-laws", {
         <span>$3,400.00</span>
     </div>
     <div class="line-item error">
-        <span>Financial Assistance Denial &nbsp; &#10060; <em>Patient income: $42,000 (single), 268% FPL. Hospital denied charity care citing 200% FPL threshold, but Health-General &sect; 19-214.1 requires at least 60% off from 251% to 300% FPL. Appeal with income documentation.</em></span>
+        <span>Financial Assistance Denial &nbsp; &#10060; <em>Patient income: $42,000 (single), 263% FPL. Hospital denied charity care citing 200% FPL threshold, but Health-General &sect; 19-214.1 requires at least 60% off from 251% to 300% FPL. Appeal with income documentation.</em></span>
         <span>DENIAL NOTED &mdash; APPEAL REQUIRED</span>
     </div>
     <div class="line-total">
@@ -235,7 +235,7 @@ register("maryland-medical-billing-laws", {
     </div>
 </div>
 
-<p>The path to the corrected liability: (1) file HSCRC complaint to enforce the approved surgical rate, reducing the hernia repair from $18,200 to $14,600; (2) challenge the recovery room charge if it is bundled into the approved rate, potentially eliminating $3,400; (3) appeal the financial assistance denial, because at 268% FPL the law requires at least 60% off (Health-General &sect; 19-214.1). The combination brings total patient responsibility from $35,750 to an estimated $6,200 or less.</p>
+<p>The path to the corrected liability: (1) file HSCRC complaint to enforce the approved surgical rate, reducing the hernia repair from $18,200 to $14,600; (2) challenge the recovery room charge if it is bundled into the approved rate, potentially eliminating $3,400; (3) appeal the financial assistance denial, because at 263% FPL the law requires at least 60% off (Health-General &sect; 19-214.1). The combination brings total patient responsibility from $35,750 to an estimated $6,200 or less.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 
@@ -247,7 +247,7 @@ register("maryland-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>Does Maryland have charity care for hospital bills?</h3>
-        <p>Yes. Under Health-General Article &sect; 19-214.1, hospitals must provide free care at or below 200% FPL, at least 75% off from 201% to 250% FPL, and at least 60% off from 251% to 300% FPL. People with large medical debts can get discounts up to 500% FPL. In 2026, 200% FPL is $31,300 for a single person and $64,300 for a family of four. Apply through the hospital&rsquo;s patient financial services department with proof of income. You have up to 240 days from the first billing statement to apply. For step-by-step instructions, see our <a href="/charity-care">charity care guide</a>.</p>
+        <p>Yes. Under Health-General Article &sect; 19-214.1, hospitals must provide free care at or below 200% FPL, at least 75% off from 201% to 250% FPL, and at least 60% off from 251% to 300% FPL. People with large medical debts can get discounts up to 500% FPL. In 2026, 200% FPL is $31,920 for a single person and $66,000 for a family of four. Apply through the hospital&rsquo;s patient financial services department with proof of income. You have up to 240 days from the first billing statement to apply. For step-by-step instructions, see our <a href="/charity-care">charity care guide</a>.</p>
     </div>
 
     <div class="faq-item">

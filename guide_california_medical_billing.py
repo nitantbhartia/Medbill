@@ -12,7 +12,7 @@ register("california-medical-billing-laws", {
     "faqs": [
         {
             "q": "What is the income limit for charity care at California hospitals?",
-            "a": "400% of the Federal Poverty Level (FPL): about $62,600 for a single person or $128,600 for a family of four. California's Hospital Fair Pricing Act, as changed by AB 1020 in 2022, says patients at or below that level must be able to get charity care or a discounted payment if they are uninsured or have high medical costs. Each hospital decides who gets fully free care. Some rural hospitals may set a lower limit. The hospital cannot set a deadline to apply.",
+            "a": "400% of the Federal Poverty Level (FPL): about $63,840 for a single person or $132,000 for a family of four. California's Hospital Fair Pricing Act, as changed by AB 1020 in 2022, says patients at or below that level must be able to get charity care or a discounted payment if they are uninsured or have high medical costs. Each hospital decides who gets fully free care. Some rural hospitals may set a lower limit. The hospital cannot set a deadline to apply.",
         },
         {
             "q": "How long do California hospitals have to wait before sending my bill to collections?",
@@ -32,7 +32,7 @@ register("california-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">California&rsquo;s 3.2 million uninsured residents can face hospital list prices far above Medicare rates &mdash; but the state has passed some of the strongest patient billing protections in the nation. Licensed hospitals must offer charity care or discounted payments to uninsured patients, and insured patients with high medical costs, who earn up to about $62,600 (single) or $128,600 (family of four). Medical debt is also banned from credit reports. This guide explains every right you have and how to use them.</p>
+<p class="lead">California&rsquo;s 3.2 million uninsured residents can face hospital list prices far above Medicare rates &mdash; but the state has passed some of the strongest patient billing protections in the nation. Licensed hospitals must offer charity care or discounted payments to uninsured patients, and insured patients with high medical costs, who earn up to about $63,840 (single) or $132,000 (family of four). Medical debt is also banned from credit reports. This guide explains every right you have and how to use them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -65,7 +65,7 @@ register("california-medical-billing-laws", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>California&rsquo;s law covers for-profit hospitals too.</strong> If you were treated at a licensed hospital in California and your income is below about $62,600 (single) or $128,600 (family of four), ask the billing department for the financial assistance application. Check your hospital&rsquo;s markup rate in our <a href="/hospitals/">hospital directory</a>.
+    <strong>California&rsquo;s law covers for-profit hospitals too.</strong> If you were treated at a licensed hospital in California and your income is below about $63,840 (single) or $132,000 (family of four), ask the billing department for the financial assistance application. Check your hospital&rsquo;s markup rate in our <a href="/hospitals/">hospital directory</a>.
 </div>
 
 <h2 id="income-limits">2. 2026 income limits</h2>
@@ -77,11 +77,11 @@ register("california-medical-billing-laws", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>400% FPL (limit for charity care or discount)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$62,600</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$84,600</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$106,600</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$128,600</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$150,600</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$63,840</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$86,560</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$109,280</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$132,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$154,720</td></tr>
     </tbody>
 </table>
 
@@ -244,7 +244,7 @@ register("california-medical-billing-laws", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the income limit for charity care at California hospitals?</h3>
-        <p>400% FPL &mdash; roughly $62,600 for a single person or $128,600 for a family of four. Patients at or below it must be able to get charity care or a discounted payment if they are uninsured or have high medical costs. Each hospital decides who gets fully free care. The law covers for-profit hospitals too, though some rural hospitals may set a lower limit.</p>
+        <p>400% FPL &mdash; roughly $63,840 for a single person or $132,000 for a family of four. Patients at or below it must be able to get charity care or a discounted payment if they are uninsured or have high medical costs. Each hospital decides who gets fully free care. The law covers for-profit hospitals too, though some rural hospitals may set a lower limit.</p>
     </div>
 
     <div class="faq-item">

@@ -16,7 +16,7 @@ register("how-to-get-health-insurance", {
         },
         {
             "q": "How do I know if I qualify for Medicaid?",
-            "a": "Medicaid eligibility is based primarily on income. In states that have expanded Medicaid under the ACA, adults with income up to 138% of the federal poverty level ($21,597 for an individual in 2026) qualify. Non-expansion states have different, often stricter, income limits. Pregnant women, children, and people with disabilities typically qualify at higher income thresholds. Apply at your state Medicaid agency or through healthcare.gov&mdash;there is no enrollment deadline for Medicaid.",
+            "a": "Medicaid eligibility is based primarily on income. In states that have expanded Medicaid under the ACA, adults with income up to 138% of the federal poverty level ($22,025 for an individual in 2026) qualify. Non-expansion states have different, often stricter, income limits. Pregnant women, children, and people with disabilities typically qualify at higher income thresholds. Apply at your state Medicaid agency or through healthcare.gov&mdash;there is no enrollment deadline for Medicaid.",
         },
         {
             "q": "How much does ACA marketplace insurance cost per month?",
@@ -108,7 +108,7 @@ register("how-to-get-health-insurance", {
     <li>Income change that makes you newly eligible for subsidies</li>
 </ul>
 
-<p><strong>Premium tax credits (subsidies)</strong> reduce your monthly premium. You may qualify if your household income is between 100% and 400% of the federal poverty level. The extra subsidies that helped people above 400% ended on December 31, 2025. The 2026 FPL benchmarks for key household sizes:</p>
+<p><strong>Premium tax credits (subsidies)</strong> reduce your monthly premium. You may qualify if your household income is between 100% and 400% of the federal poverty level. The extra subsidies that helped people above 400% ended on December 31, 2025. Marketplace savings use <a href="https://www.healthcare.gov/glossary/federal-poverty-level-fpl/" target="_blank" rel="noopener">the prior year&rsquo;s figures</a>, so the 2026 amounts below apply to 2027 plans. Medicaid uses them now:</p>
 
 <table>
     <thead>
@@ -120,10 +120,10 @@ register("how-to-get-health-insurance", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$62,600</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$84,600</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$128,600</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$59,547</td><td>$172,600</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$63,840</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$86,560</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$132,000</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$61,217</td><td>$177,440</td></tr>
     </tbody>
 </table>
 
@@ -196,7 +196,7 @@ register("how-to-get-health-insurance", {
     </div>
     <div class="faq-item">
         <h3>How do I know if I qualify for Medicaid?</h3>
-        <p>In states that expanded Medicaid, adults with income up to 138% FPL ($21,597 for an individual in 2026) qualify. Non-expansion states have different rules. Pregnant women, children, and people with disabilities qualify at higher income thresholds in most states. Apply at healthcare.gov or your state Medicaid agency&mdash;there is no enrollment deadline.</p>
+        <p>In states that expanded Medicaid, adults with income up to 138% FPL ($22,025 for an individual in 2026) qualify. Non-expansion states have different rules. Pregnant women, children, and people with disabilities qualify at higher income thresholds in most states. Apply at healthcare.gov or your state Medicaid agency&mdash;there is no enrollment deadline.</p>
     </div>
     <div class="faq-item">
         <h3>How much does ACA marketplace insurance cost per month?</h3>

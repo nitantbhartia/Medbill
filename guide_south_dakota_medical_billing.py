@@ -57,7 +57,7 @@ register("south-dakota-medical-billing", {
 
 <ul>
     <li><strong>Who qualifies:</strong> Adults ages 19&ndash;64 with household income at or below 138% of the federal poverty level.</li>
-    <li><strong>Income thresholds (2026):</strong> Approximately $20,120/year for a single person; $41,400/year for a family of four.</li>
+    <li><strong>Income thresholds (2026):</strong> Approximately $22,025/year for a single person; $45,540/year for a family of four.</li>
     <li><strong>How to apply:</strong> Apply online through SD Department of Social Services at dss.sd.gov or call 1-888-828-0059.</li>
     <li><strong>Retroactive coverage:</strong> If you qualify, Medicaid can cover care from up to 3 months before the month you apply. <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">Federal law</a> shortens this starting January 1, 2027, to 1 month for expansion adults and 2 months for other groups.</li>
 </ul>
@@ -90,11 +90,11 @@ register("south-dakota-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount at Nonprofit Hospitals</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $14,580</td><td>Under $30,000</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;138% FPL</td><td>$14,580&ndash;$20,120</td><td>$30,000&ndash;$41,400</td><td>100% (now Medicaid eligible)</td></tr>
-        <tr><td>138&ndash;200% FPL</td><td>$20,120&ndash;$29,160</td><td>$41,400&ndash;$60,000</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$29,160&ndash;$43,740</td><td>$60,000&ndash;$90,000</td><td>25&ndash;50% discount (varies by hospital)</td></tr>
-        <tr><td>Over 300% FPL</td><td>Over $43,740</td><td>Over $90,000</td><td>Payment plans; some hospitals offer additional assistance</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care)</td></tr>
+        <tr><td>100&ndash;138% FPL</td><td>$15,960&ndash;$22,025</td><td>$33,000&ndash;$45,540</td><td>100% (now Medicaid eligible)</td></tr>
+        <tr><td>138&ndash;200% FPL</td><td>$22,025&ndash;$31,920</td><td>$45,540&ndash;$66,000</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>25&ndash;50% discount (varies by hospital)</td></tr>
+        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td><td>Payment plans; some hospitals offer additional assistance</td></tr>
     </tbody>
 </table>
 
@@ -200,7 +200,7 @@ register("south-dakota-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does South Dakota have Medicaid expansion?</h3>
-        <p>Yes, as of July 1, 2023 via voter-approved Amendment D. Adults ages 19&ndash;64 with income at or below 138% FPL ($20,120/year for a single person) now qualify. Apply through SD DSS at dss.sd.gov or call 1-888-828-0059.</p>
+        <p>Yes, as of July 1, 2023 via voter-approved Amendment D. Adults ages 19&ndash;64 with income at or below 138% FPL ($22,025/year for a single person) now qualify. Apply through SD DSS at dss.sd.gov or call 1-888-828-0059.</p>
     </div>
     <div class="faq-item">
         <h3>Does South Dakota have surprise billing protections?</h3>

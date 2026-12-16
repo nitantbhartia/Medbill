@@ -111,7 +111,7 @@ register("virginia-medical-billing-laws", {
     </tbody>
 </table>
 
-<p>For 2026, <strong>200% FPL</strong> is approximately $62,400 for a family of four. At <strong>400% FPL</strong>, the threshold is approximately $124,800 for a family of four. Many Virginia families earning moderate incomes qualify for substantial discounts.</p>
+<p>For 2026, <strong>200% FPL</strong> is approximately $66,000 for a family of four. At <strong>400% FPL</strong>, the threshold is approximately $132,000 for a family of four. Many Virginia families earning moderate incomes qualify for substantial discounts.</p>
 
 <p>Learn more about financial assistance eligibility and how to apply: <a href="/charity-care">BillKarma&rsquo;s Charity Care and Financial Assistance Guide</a>.</p>
 

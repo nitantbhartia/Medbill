@@ -36,7 +36,7 @@ register("hospital-financial-assistance-charity-care", {
         },
     ],
     "body": f"""
-<p class="lead">Every nonprofit hospital must have a written financial assistance policy, and many patients don&rsquo;t know they can apply. If you earn under $62,400 as an individual or $128,800 as a family of four, you may qualify for free or deeply discounted hospital care&mdash;even after you&rsquo;ve already received the bill. Financial assistance is a legal right at most hospitals, not a handout. Here&rsquo;s how to claim it.</p>
+<p class="lead">Every nonprofit hospital must have a written financial assistance policy, and many patients don&rsquo;t know they can apply. If you earn under $63,840 as an individual or $132,000 as a family of four, you may qualify for free or deeply discounted hospital care&mdash;even after you&rsquo;ve already received the bill. Financial assistance is a legal right at most hospitals, not a handout. Here&rsquo;s how to claim it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -82,9 +82,9 @@ register("hospital-financial-assistance-charity-care", {
         <tr><th>Income Level (% of FPL)</th><th>Individual Income (2026)</th><th>Family of 4 Income (2026)</th><th>Typical Assistance</th></tr>
     </thead>
     <tbody>
-        <tr><td>Below 200% FPL</td><td>Under $31,200</td><td>Under $64,400</td><td>100% free care &mdash; entire bill written off</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,200&ndash;$46,800</td><td>$64,400&ndash;$96,600</td><td>50&ndash;80% discount</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$46,800&ndash;$62,400</td><td>$96,600&ndash;$128,800</td><td>25&ndash;50% discount</td></tr>
+        <tr><td>Below 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% free care &mdash; entire bill written off</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>50&ndash;80% discount</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>25&ndash;50% discount</td></tr>
     </tbody>
 </table>
 

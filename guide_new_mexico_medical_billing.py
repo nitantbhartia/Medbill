@@ -85,12 +85,12 @@ register("new-mexico-medical-billing", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid)</th><th>200% FPL (typical free care)</th><th>300% FPL (typical discount limit)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$31,300</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$42,300</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$36,777</td><td>$53,300</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$64,300</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$51,957</td><td>$75,300</td><td>$112,950</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$59,547</td><td>$86,300</td><td>$129,450</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$43,280</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$37,702</td><td>$54,640</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$66,000</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$53,378</td><td>$77,360</td><td>$116,040</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$61,217</td><td>$88,720</td><td>$133,080</td></tr>
     </tbody>
 </table>
 
@@ -102,7 +102,7 @@ register("new-mexico-medical-billing", {
 
 <p>Key details:</p>
 <ul>
-    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with income at or below <strong>138% FPL</strong> qualify. Approximately $20,783 single / $44,367 family of four in 2026.</li>
+    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with income at or below <strong>138% FPL</strong> qualify. Approximately $22,025 single / $45,540 family of four in 2026.</li>
     <li><strong>Coverage for past bills:</strong> Medicaid can pay for care you got shortly before you applied. <a href="https://www.hsd.state.nm.us/medicaidchanges/" target="_blank" rel="noopener">From January 2027</a>, this reaches back one month for most adults 19 to 64 and two months for most other people. Before that, it can reach back up to 3 months. Apply right away.</li>
     <li><strong>Comprehensive benefits:</strong> New Mexico Medicaid covers dental, behavioral health, and long-term services in addition to medical care.</li>
     <li><strong>Children:</strong> Children can qualify at higher incomes than adults.</li>
@@ -237,7 +237,7 @@ register("new-mexico-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does New Mexico have strong Medicaid coverage?</h3>
-        <p>New Mexico Medicaid, called Turquoise Care, covers adults earning up to 138% FPL (approximately $20,783 for a single person in 2026). It can also pay some bills from before you applied, but <a href="https://www.hsd.state.nm.us/medicaidchanges/" target="_blank" rel="noopener">that window shrinks in January 2027</a>. Apply at <a href="https://yes.nm.gov/" target="_blank" rel="noopener">yes.nm.gov</a>.</p>
+        <p>New Mexico Medicaid, called Turquoise Care, covers adults earning up to 138% FPL (approximately $22,025 for a single person in 2026). It can also pay some bills from before you applied, but <a href="https://www.hsd.state.nm.us/medicaidchanges/" target="_blank" rel="noopener">that window shrinks in January 2027</a>. Apply at <a href="https://yes.nm.gov/" target="_blank" rel="noopener">yes.nm.gov</a>.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in New Mexico?</h3>

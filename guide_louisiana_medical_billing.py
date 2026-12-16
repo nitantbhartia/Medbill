@@ -12,7 +12,7 @@ register("louisiana-medical-billing", {
     "faqs": [
         {
             "q": "Did Louisiana expand Medicaid?",
-            "a": "Yes. Louisiana expanded Medicaid under the ACA, through Executive Order JBE 16-01, and coverage began July 1, 2016. The expansion covers adults earning up to 138% of the Federal Poverty Level — approximately $20,783 for a single person in 2026. Apply through the Louisiana Department of Health at ldh.la.gov. Medicaid can cover up to 3 months before the month you apply. For applications filed on or after January 1, 2027, that drops to 1 month for most adults ages 19 to 64.",
+            "a": "Yes. Louisiana expanded Medicaid under the ACA, through Executive Order JBE 16-01, and coverage began July 1, 2016. The expansion covers adults earning up to 138% of the Federal Poverty Level — approximately $22,025 for a single person in 2026. Apply through the Louisiana Department of Health at ldh.la.gov. Medicaid can cover up to 3 months before the month you apply. For applications filed on or after January 1, 2027, that drops to 1 month for most adults ages 19 to 64.",
         },
         {
             "q": "What is the charity hospital legacy system in Louisiana?",
@@ -55,7 +55,7 @@ register("louisiana-medical-billing", {
 
 <p>Key details about Louisiana&rsquo;s Medicaid expansion:</p>
 <ul>
-    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with household income at or below <strong>138% of the Federal Poverty Level</strong> <a href="https://ldh.la.gov/assets/medicaid/MedicaidEligibilityPolicy/H-3500.pdf" target="_blank" rel="noopener">qualify</a>. That&rsquo;s approximately $20,783 for a single person or $35,277 for a family of three in 2026.</li>
+    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with household income at or below <strong>138% of the Federal Poverty Level</strong> <a href="https://ldh.la.gov/assets/medicaid/MedicaidEligibilityPolicy/H-3500.pdf" target="_blank" rel="noopener">qualify</a>. That&rsquo;s approximately $22,025 for a single person or $37,702 for a family of three in 2026.</li>
     <li><strong>Retroactive coverage:</strong> Medicaid can cover up to 3 months before the month you apply. <a href="https://ldh.la.gov/Medicaid/work-requirements" target="_blank" rel="noopener">Starting January 1, 2027</a>, that drops to 1 month for most adults ages 19 to 64, and 2 months for children, people 65 and older and people with disabilities.</li>
     <li><strong>Enrollment:</strong> Apply at <a href="https://ldh.la.gov/medicaid" target="_blank" rel="noopener">ldh.la.gov</a> or through Louisiana&rsquo;s combined benefits portal.</li>
 </ul>
@@ -65,12 +65,12 @@ register("louisiana-medical-billing", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid limit)</th><th>200% FPL (common charity care threshold)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$31,300</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$42,300</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$36,777</td><td>$53,300</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$64,300</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$51,957</td><td>$75,300</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$59,547</td><td>$86,300</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$43,280</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$37,702</td><td>$54,640</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$66,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$53,378</td><td>$77,360</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$61,217</td><td>$88,720</td></tr>
     </tbody>
 </table>
 

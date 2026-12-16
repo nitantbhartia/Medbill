@@ -16,7 +16,7 @@ register("washington-state-medical-billing-laws", {
         },
         {
             "q": "What is the income limit for free charity care at Washington hospitals?",
-            "a": "It depends on the hospital. Under RCW 70.170.060, large hospitals and health systems must give free care up to 300% of the Federal Poverty Level (FPL), about $46,950 for a single person or $96,450 for a family of four in 2026. They must give discounts up to 400% FPL. All other hospitals must give free care up to 200% FPL and discounts up to 300% FPL. The rule covers insured patients too, for the part they owe. You can apply after you get the bill.",
+            "a": "It depends on the hospital. Under RCW 70.170.060, large hospitals and health systems must give free care up to 300% of the Federal Poverty Level (FPL), about $47,880 for a single person or $99,000 for a family of four in 2026. They must give discounts up to 400% FPL. All other hospitals must give free care up to 200% FPL and discounts up to 300% FPL. The rule covers insured patients too, for the part they owe. You can apply after you get the bill.",
         },
         {
             "q": "What is Washington's statute of limitations on medical debt?",
@@ -110,18 +110,18 @@ register("washington-state-medical-billing-laws", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>300% FPL (free care at large hospitals)</th><th>400% FPL (top of discounts at large hospitals)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$46,950</td><td>$62,600</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$63,450</td><td>$84,600</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$79,950</td><td>$106,600</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$96,450</td><td>$128,600</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$112,950</td><td>$150,600</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$47,880</td><td>$63,840</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$64,920</td><td>$86,560</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$81,960</td><td>$109,280</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$99,000</td><td>$132,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$116,040</td><td>$154,720</td></tr>
     </tbody>
 </table>
 
 <p><em>Note: FPL figures are updated annually each February by HHS. The numbers above reflect the 2026 federal poverty guidelines. Confirm current thresholds at <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">aspe.hhs.gov</a> before applying.</em></p>
 
 <div class="key-takeaway">
-    <strong>Ask which rule your hospital follows.</strong> At a large hospital or health system, a single person earning up to $46,950 or a family of four earning up to $96,450 qualifies for a <strong>100% write-off</strong>. At other hospitals the free care limit is 200% FPL. Check if you qualify using our <a href="/charity-care">charity care eligibility guide</a>, then look up your hospital&rsquo;s charity care record in our <a href="/hospitals/">hospital directory</a>.
+    <strong>Ask which rule your hospital follows.</strong> At a large hospital or health system, a single person earning up to $47,880 or a family of four earning up to $99,000 qualifies for a <strong>100% write-off</strong>. At other hospitals the free care limit is 200% FPL. Check if you qualify using our <a href="/charity-care">charity care eligibility guide</a>, then look up your hospital&rsquo;s charity care record in our <a href="/hospitals/">hospital directory</a>.
 </div>
 
 {_embed(mode="markup", title="Compare your Washington hospital bill to Medicare rates", subtitle="Enter a CPT code and charged amount to see the markup over Medicare.", height="420")}
@@ -174,7 +174,7 @@ register("washington-state-medical-billing-laws", {
 <h3>Eligibility</h3>
 
 <ul>
-    <li><strong>Adults:</strong> Up to 138% FPL ($21,597 single / $44,367 family of four in 2026) under the ACA Medicaid expansion.</li>
+    <li><strong>Adults:</strong> Up to 138% FPL ($22,025 single / $45,540 family of four in 2026) under the ACA Medicaid expansion.</li>
     <li><strong>Children (Apple Health for Kids):</strong> Up to <a href="https://www.hca.wa.gov/assets/free-or-low-cost/22-315.pdf" target="_blank" rel="noopener">317% FPL</a>. Families at the higher end pay a small monthly premium.</li>
     <li><strong>Pregnant individuals:</strong> Up to 215% FPL, with coverage through 12 months postpartum.</li>
 </ul>
@@ -280,7 +280,7 @@ register("washington-state-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>What is the income limit for free charity care at Washington hospitals?</h3>
-        <p>It depends on the hospital. Under RCW 70.170.060, large hospitals and health systems must give free care up to 300% of the Federal Poverty Level (FPL), about $46,950 for a single person or $96,450 for a family of four in 2026. They must give discounts up to 400% FPL. All other hospitals must give free care up to 200% FPL and discounts up to 300% FPL. The rule covers insured patients too, for the part they owe. You can apply after you get the bill.</p>
+        <p>It depends on the hospital. Under RCW 70.170.060, large hospitals and health systems must give free care up to 300% of the Federal Poverty Level (FPL), about $47,880 for a single person or $99,000 for a family of four in 2026. They must give discounts up to 400% FPL. All other hospitals must give free care up to 200% FPL and discounts up to 300% FPL. The rule covers insured patients too, for the part they owe. You can apply after you get the bill.</p>
     </div>
 
     <div class="faq-item">

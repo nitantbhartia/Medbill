@@ -12,7 +12,7 @@ register("new-york-medical-billing-laws", {
     "faqs": [
         {
             "q": "What is the income limit for charity care at New York hospitals?",
-            "a": "Under New York Public Health Law Section 2807-k, hospitals must waive all charges for uninsured and underinsured patients with income below 200% of the Federal Poverty Level (FPL). Discounts are required up to 400% FPL. In 2026, 400% FPL is approximately $62,600 for a single person and $128,600 for a family of four. You count as underinsured if your out-of-pocket medical costs are more than 10% of your yearly income. You can apply at any time, even after the bill has gone to collections.",
+            "a": "Under New York Public Health Law Section 2807-k, hospitals must waive all charges for uninsured and underinsured patients with income below 200% of the Federal Poverty Level (FPL). Discounts are required up to 400% FPL. In 2026, 400% FPL is approximately $63,840 for a single person and $132,000 for a family of four. You count as underinsured if your out-of-pocket medical costs are more than 10% of your yearly income. You can apply at any time, even after the bill has gone to collections.",
         },
         {
             "q": "Can New York hospitals garnish my wages for medical debt?",
@@ -32,7 +32,7 @@ register("new-york-medical-billing-laws", {
         },
     ],
     "body": f"""
-<p class="lead">New York has some of the strongest medical billing protections in the country. <a href="https://www.nysenate.gov/legislation/laws/PBH/2807-K" target="_blank" rel="noopener">Public Health Law &sect; 2807-k</a> requires hospitals to waive charges below 200% FPL and to give discounts all the way to 400% FPL ($128,600 for a family of four in 2026). Medical debt cannot lead to wage garnishment, and providers cannot report it to credit bureaus. Here is what every New York patient needs to know.</p>
+<p class="lead">New York has some of the strongest medical billing protections in the country. <a href="https://www.nysenate.gov/legislation/laws/PBH/2807-K" target="_blank" rel="noopener">Public Health Law &sect; 2807-k</a> requires hospitals to waive charges below 200% FPL and to give discounts all the way to 400% FPL ($132,000 for a family of four in 2026). Medical debt cannot lead to wage garnishment, and providers cannot report it to credit bureaus. Here is what every New York patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -78,11 +78,11 @@ register("new-york-medical-billing-laws", {
         <tr><th>Household Size</th><th>200% FPL (free care below this)</th><th>300% FPL</th><th>400% FPL (max for discount)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$31,300</td><td>$46,950</td><td>$62,600</td></tr>
-        <tr><td>2 people</td><td>$42,300</td><td>$63,450</td><td>$84,600</td></tr>
-        <tr><td>3 people</td><td>$53,300</td><td>$79,950</td><td>$106,600</td></tr>
-        <tr><td>4 people</td><td>$64,300</td><td>$96,450</td><td>$128,600</td></tr>
-        <tr><td>5 people</td><td>$75,300</td><td>$112,950</td><td>$150,600</td></tr>
+        <tr><td>1 person</td><td>$31,920</td><td>$47,880</td><td>$63,840</td></tr>
+        <tr><td>2 people</td><td>$43,280</td><td>$64,920</td><td>$86,560</td></tr>
+        <tr><td>3 people</td><td>$54,640</td><td>$81,960</td><td>$109,280</td></tr>
+        <tr><td>4 people</td><td>$66,000</td><td>$99,000</td><td>$132,000</td></tr>
+        <tr><td>5 people</td><td>$77,360</td><td>$116,040</td><td>$154,720</td></tr>
     </tbody>
 </table>
 
@@ -162,7 +162,7 @@ register("new-york-medical-billing-laws", {
         <span>$8,900.00</span>
     </div>
     <div class="line-item error">
-        <span>Charity Care Denial Notice &nbsp; &#10060; <em>Patient income: $58,000 (single), 380% of FPL. NY PHL § 2807-k requires discounts up to 400% FPL for uninsured and underinsured patients. If either fits, the denial is improper. Request written denial reason and appeal with proof of income documentation.</em></span>
+        <span>Charity Care Denial Notice &nbsp; &#10060; <em>Patient income: $58,000 (single), 363% of FPL. NY PHL § 2807-k requires discounts up to 400% FPL for uninsured and underinsured patients. If either fits, the denial is improper. Request written denial reason and appeal with proof of income documentation.</em></span>
         <span>DENIAL NOTED &mdash; APPEAL REQUIRED</span>
     </div>
     <div class="line-total">
@@ -175,7 +175,7 @@ register("new-york-medical-billing-laws", {
     </div>
 </div>
 
-<p>The path to the corrected liability: (1) dispute the ICU reclassification to step-down, reducing room charges from $36,800 to ~$13,600; (2) dispute the out-of-network surgeon balance bill ($8,900 eliminated under NY Financial Services Law Article 6); (3) appeal the charity care denial and receive a sliding-scale reduction on the remaining balance at 380% FPL. The result goes from $79,440 to a manageable payment plan.</p>
+<p>The path to the corrected liability: (1) dispute the ICU reclassification to step-down, reducing room charges from $36,800 to ~$13,600; (2) dispute the out-of-network surgeon balance bill ($8,900 eliminated under NY Financial Services Law Article 6); (3) appeal the charity care denial and receive a sliding-scale reduction on the remaining balance at 363% FPL. The result goes from $79,440 to a manageable payment plan.</p>
 
 <p>Want to see the Medicare rates for 27447 and other procedures on your bill? <a href="/calculator">Use our free calculator</a> to get the benchmark instantly.</p>
 
@@ -215,7 +215,7 @@ register("new-york-medical-billing-laws", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the income limit for charity care at New York hospitals?</h3>
-        <p>Under NY PHL &sect; 2807-k, hospitals must waive charges below 200% FPL (approximately $31,300 single / $64,300 family of four in 2026). Discounts are required up to 400% FPL ($62,600 single / $128,600 family of four). You must be uninsured, or have out-of-pocket medical costs above 10% of your income. All licensed general hospitals must comply. You can apply at any time.</p>
+        <p>Under NY PHL &sect; 2807-k, hospitals must waive charges below 200% FPL (approximately $31,920 single / $66,000 family of four in 2026). Discounts are required up to 400% FPL ($63,840 single / $132,000 family of four). You must be uninsured, or have out-of-pocket medical costs above 10% of your income. All licensed general hospitals must comply. You can apply at any time.</p>
     </div>
 
     <div class="faq-item">

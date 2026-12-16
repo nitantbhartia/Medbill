@@ -66,12 +66,12 @@ register("utah-medical-billing", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid)</th><th>150% FPL (common free care threshold)</th><th>250% FPL (common discount limit)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$23,475</td><td>$39,125</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$31,725</td><td>$52,875</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$36,777</td><td>$39,975</td><td>$66,625</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$48,225</td><td>$80,375</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$51,957</td><td>$56,475</td><td>$94,125</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$59,547</td><td>$64,725</td><td>$107,875</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$23,940</td><td>$39,900</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$32,460</td><td>$54,100</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$37,702</td><td>$40,980</td><td>$68,300</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$49,500</td><td>$82,500</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$53,378</td><td>$58,020</td><td>$96,700</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$61,217</td><td>$66,540</td><td>$110,900</td></tr>
     </tbody>
 </table>
 
@@ -99,7 +99,7 @@ register("utah-medical-billing", {
 
 <h2 id="medicaid">3. Utah Medicaid expansion</h2>
 
-<p>Utah expanded Medicaid to cover adults earning up to <strong>138% of the Federal Poverty Level</strong> (approximately $20,783 for a single adult in 2026). <a href="https://medicaid.utah.gov/expansion/" target="_blank" rel="noopener">Federal officials approved the full expansion</a> on December 23, 2019. If your job offers health insurance, you may have to enroll in it, and Medicaid can help pay the premium.</p>
+<p>Utah expanded Medicaid to cover adults earning up to <strong>138% of the Federal Poverty Level</strong> (approximately $22,025 for a single adult in 2026). <a href="https://medicaid.utah.gov/expansion/" target="_blank" rel="noopener">Federal officials approved the full expansion</a> on December 23, 2019. If your job offers health insurance, you may have to enroll in it, and Medicaid can help pay the premium.</p>
 
 <ul>
     <li><strong>Retroactive coverage:</strong> If you qualify, Medicaid can cover care from up to 3 months before the month you apply. <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">Federal law</a> shortens this starting January 1, 2027, to 1 month for expansion adults and 2 months for other groups.</li>
@@ -234,7 +234,7 @@ register("utah-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Did Utah fully expand Medicaid?</h3>
-        <p>Yes. Utah adopted full Medicaid expansion after federal approval in December 2019. It covers adults up to 138% FPL (approximately $20,783 for a single person in 2026). Apply at <a href="https://medicaid.utah.gov/apply-medicaid/" target="_blank" rel="noopener">medicaid.utah.gov/apply-medicaid</a> or call 1-844-786-2446. Coverage can reach back up to 3 months. Starting January 1, 2027, this drops to 1 month for expansion adults and 2 months for other groups.</p>
+        <p>Yes. Utah adopted full Medicaid expansion after federal approval in December 2019. It covers adults up to 138% FPL (approximately $22,025 for a single person in 2026). Apply at <a href="https://medicaid.utah.gov/apply-medicaid/" target="_blank" rel="noopener">medicaid.utah.gov/apply-medicaid</a> or call 1-844-786-2446. Coverage can reach back up to 3 months. Starting January 1, 2027, this drops to 1 month for expansion adults and 2 months for other groups.</p>
     </div>
     <div class="faq-item">
         <h3>Does a Utah hospital have to warn me before medical debt hits my credit?</h3>

@@ -65,12 +65,12 @@ register("alabama-medical-billing", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>200% FPL (typical free care threshold)</th><th>300% FPL (typical discount threshold)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$31,300</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$42,300</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$53,300</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$64,300</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$75,300</td><td>$112,950</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$86,300</td><td>$129,450</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$31,920</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$43,280</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$54,640</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$66,000</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$77,360</td><td>$116,040</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$88,720</td><td>$133,080</td></tr>
     </tbody>
 </table>
 
@@ -85,7 +85,7 @@ register("alabama-medical-billing", {
 <p>Alabama is one of 10 states that has <strong>not expanded Medicaid</strong> under the Affordable Care Act as of 2026. Alabama Medicaid eligibility remains extremely narrow:</p>
 
 <ul>
-    <li><strong>Parents and caretaker relatives:</strong> Income must be at or below approximately 18% FPL (about $4,400/year for a family of three). This is one of the lowest thresholds in the nation.</li>
+    <li><strong>Parents and caretaker relatives:</strong> Income must be at or below approximately 18% FPL (about $4,900/year for a family of three). This is one of the lowest thresholds in the nation.</li>
     <li><strong>Childless adults:</strong> Generally ineligible for Medicaid regardless of income, unless they qualify on the basis of disability or pregnancy.</li>
     <li><strong>Pregnant women:</strong> Covered up to 146% FPL during pregnancy and for <a href="https://www.medicaid.alabama.gov/documents/3.0_Apply/3.1_General_Info/3.1_Medicaid_Eligibility_Groups_Grid_3-11-26.pdf" target="_blank" rel="noopener">12 months after the birth</a>.</li>
     <li><strong>Children (CHIP/ALL Kids):</strong> Available to children in households up to 312% FPL.</li>

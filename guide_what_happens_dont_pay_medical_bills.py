@@ -256,7 +256,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
 <h3>c) Apply for financial assistance or charity care</h3>
 
-<p>Every nonprofit hospital is required to have a financial assistance program. Eligibility varies, but many programs cover patients earning up to 200&ndash;400% of the federal poverty level ($62,400&ndash;$124,800 for a family of four in 2025). Financial assistance can reduce your bill by 50&ndash;100%. See our <a href="/guides/hospital-financial-assistance-charity-care/">guide to hospital financial assistance and charity care</a> for eligibility criteria and application steps.</p>
+<p>Every nonprofit hospital is required to have a financial assistance program. Eligibility varies, but many programs cover patients earning up to 200&ndash;400% of the federal poverty level ($66,000&ndash;$132,000 for a family of four in 2026). Financial assistance can reduce your bill by 50&ndash;100%. See our <a href="/guides/hospital-financial-assistance-charity-care/">guide to hospital financial assistance and charity care</a> for eligibility criteria and application steps.</p>
 
 <h3>d) Write a hardship letter</h3>
 

@@ -12,7 +12,7 @@ register("oklahoma-medical-billing", {
     "faqs": [
         {
             "q": "When did Oklahoma expand Medicaid and who qualifies?",
-            "a": "Oklahoma expanded Medicaid under the ACA through State Question 802, approved by voters in June 2020 and effective July 1, 2021. The expansion covers adults age 19–64 with household incomes up to 138% of the Federal Poverty Level — approximately $20,783 for a single person in 2026. Oklahoma's program is called SoonerCare. Apply at mysoonercare.org or call 1-800-987-7767.",
+            "a": "Oklahoma expanded Medicaid under the ACA through State Question 802, approved by voters in June 2020 and effective July 1, 2021. The expansion covers adults age 19–64 with household incomes up to 138% of the Federal Poverty Level — approximately $22,025 for a single person in 2026. Oklahoma's program is called SoonerCare. Apply at mysoonercare.org or call 1-800-987-7767.",
         },
         {
             "q": "Does Oklahoma require hospitals to offer charity care?",
@@ -55,7 +55,7 @@ register("oklahoma-medical-billing", {
 
 <p>Key details about Oklahoma SoonerCare expansion:</p>
 <ul>
-    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with household income at or below <strong>138% FPL</strong> qualify. That&rsquo;s approximately $20,783 for a single person or $44,367 for a family of four in 2026.</li>
+    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with household income at or below <strong>138% FPL</strong> qualify. That&rsquo;s approximately $22,025 for a single person or $45,540 for a family of four in 2026.</li>
     <li><strong>Coverage for past bills:</strong> For expansion adults, SoonerCare can reach back only <a href="https://oklahoma.gov/ohca/policies-and-rules/xpolicy/medical-assistance-for-adults-and-children-eligibility/soonercare-for-pregnant-women-and-families-with-children/certification--redetermination-and-notification/retroactive-eligibility.html" target="_blank" rel="noopener">one month before the month you apply</a>. Pregnant women and people under 19 can get up to two months. You must ask for it and send proof, so apply right away.</li>
     <li><strong>Enrollment:</strong> Apply at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a> or call 1-800-987-7767.</li>
     <li><strong>Voter mandate:</strong> SQ 802 <a href="https://ballotpedia.org/Oklahoma_State_Question_802,_Medicaid_Expansion_Initiative_(June_2020)" target="_blank" rel="noopener">amended the Oklahoma Constitution</a>. The legislature cannot end the expansion on its own. Voters would have to approve a change.</li>
@@ -66,12 +66,12 @@ register("oklahoma-medical-billing", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid limit)</th><th>200% FPL</th><th>300% FPL</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$31,300</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$42,300</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$36,777</td><td>$53,300</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$64,300</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$51,957</td><td>$75,300</td><td>$112,950</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$59,547</td><td>$86,300</td><td>$129,450</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$43,280</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$37,702</td><td>$54,640</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$66,000</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$53,378</td><td>$77,360</td><td>$116,040</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$61,217</td><td>$88,720</td><td>$133,080</td></tr>
     </tbody>
 </table>
 
@@ -221,7 +221,7 @@ register("oklahoma-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>When did Oklahoma expand Medicaid and who qualifies?</h3>
-        <p>Oklahoma expanded Medicaid through State Question 802, approved by voters in June 2020 and effective July 1, 2021. Adults age 19&ndash;64 earning up to 138% FPL ($20,783 single in 2026) qualify for SoonerCare. Apply at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a>. Coverage for expansion adults can reach back one month before the month you apply.</p>
+        <p>Oklahoma expanded Medicaid through State Question 802, approved by voters in June 2020 and effective July 1, 2021. Adults age 19&ndash;64 earning up to 138% FPL ($22,025 single in 2026) qualify for SoonerCare. Apply at <a href="https://www.mysoonercare.org" target="_blank" rel="noopener">mysoonercare.org</a>. Coverage for expansion adults can reach back one month before the month you apply.</p>
     </div>
     <div class="faq-item">
         <h3>Does Oklahoma require hospitals to offer charity care?</h3>

@@ -16,7 +16,7 @@ register("medical-debt-forgiveness-programs", {
         },
         {
             "q": "How do I get my medical debt forgiven?",
-            "a": "The most accessible path is hospital financial assistance (charity care). If the hospital is nonprofit (60% of US hospitals), they are legally required to offer it. Apply through the hospital's patient financial services department. You'll need your tax return, pay stubs, and household information. If your income is under 200% of the Federal Poverty Level ($31,200 individual), you likely qualify for 100% forgiveness. If your income is under 400% FPL ($62,400 individual), you may qualify for 25-80% forgiveness.",
+            "a": "The most accessible path is hospital financial assistance (charity care). If the hospital is nonprofit (60% of US hospitals), they are legally required to offer it. Apply through the hospital's patient financial services department. You'll need your tax return, pay stubs, and household information. If your income is under 200% of the Federal Poverty Level ($31,920 individual), you likely qualify for 100% forgiveness. If your income is under 400% FPL ($63,840 individual), you may qualify for 25-80% forgiveness.",
         },
         {
             "q": "Does RIP Medical Debt forgive all medical debt?",
@@ -80,9 +80,9 @@ register("medical-debt-forgiveness-programs", {
         <tr><th>Income tier (% of FPL)</th><th>Individual income</th><th>Family of 4</th><th>Typical forgiveness</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 200% FPL</td><td>Under $31,200</td><td>Under $64,400</td><td>100% — entire bill forgiven</td></tr>
-        <tr><td>200-300% FPL</td><td>$31,200-$46,800</td><td>$64,400-$96,600</td><td>50-80% forgiven</td></tr>
-        <tr><td>300-400% FPL</td><td>$46,800-$62,400</td><td>$96,600-$128,800</td><td>25-50% forgiven</td></tr>
+        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% — entire bill forgiven</td></tr>
+        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td><td>50-80% forgiven</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% forgiven</td></tr>
     </tbody>
 </table>
 

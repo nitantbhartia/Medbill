@@ -65,12 +65,12 @@ register("arkansas-medical-billing", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid)</th><th>200% FPL (typical free care)</th><th>300% FPL (typical discount limit)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$31,300</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$42,300</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$36,777</td><td>$53,300</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$64,300</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$51,957</td><td>$75,300</td><td>$112,950</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$59,547</td><td>$86,300</td><td>$129,450</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$43,280</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$37,702</td><td>$54,640</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$66,000</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$53,378</td><td>$77,360</td><td>$116,040</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$61,217</td><td>$88,720</td><td>$133,080</td></tr>
     </tbody>
 </table>
 
@@ -86,7 +86,7 @@ register("arkansas-medical-billing", {
 
 <p>Key ARHOME details:</p>
 <ul>
-    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with income at or below 138% FPL qualify. Approximately $20,783 single / $44,367 family of four in 2026.</li>
+    <li><strong>Income threshold:</strong> Adults (age 19&ndash;64) with income at or below 138% FPL qualify. Approximately $22,025 single / $45,540 family of four in 2026.</li>
     <li><strong>Private plan model:</strong> ARHOME <a href="https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/arhome/" target="_blank" rel="noopener">uses Medicaid dollars to buy private health insurance</a> for most members. Some people, such as those who are medically frail, stay in regular Medicaid.</li>
     <li><strong>New rules coming:</strong> The state says new community engagement and work rules launch in full on January 1, 2027.</li>
     <li><strong>Retroactive coverage:</strong> For adults in the expansion group, coverage can reach back only <a href="https://www.law.cornell.edu/regulations/arkansas/016-28-21-Ark-Code-R-007" target="_blank" rel="noopener">30 days before you apply</a>. Most other Medicaid groups can get up to 3 months. Apply right after a hospital visit if you were uninsured.</li>
@@ -212,7 +212,7 @@ register("arkansas-medical-billing", {
 
 
 <div class="key-takeaway">
-    <strong>Arkansas ARHOME covers 138% FPL and reaches back 30 days.</strong> If you had a hospital visit while uninsured and your income is under $20,783 (single) or $44,367 (family of four), apply for ARHOME at <a href="https://access.arkansas.gov" target="_blank" rel="noopener">access.arkansas.gov</a> immediately. If the visit was in the 30 days before you apply, coverage may pay the bill.
+    <strong>Arkansas ARHOME covers 138% FPL and reaches back 30 days.</strong> If you had a hospital visit while uninsured and your income is under $22,025 (single) or $45,540 (family of four), apply for ARHOME at <a href="https://access.arkansas.gov" target="_blank" rel="noopener">access.arkansas.gov</a> immediately. If the visit was in the 30 days before you apply, coverage may pay the bill.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -224,7 +224,7 @@ register("arkansas-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>What is Arkansas Works / ARHOME and who qualifies?</h3>
-        <p>ARHOME is Arkansas&rsquo;s Medicaid expansion program, covering adults earning up to 138% FPL ($20,783 single / $44,367 family of four in 2026). It buys private insurance for most members. Apply at <a href="https://access.arkansas.gov" target="_blank" rel="noopener">access.arkansas.gov</a>. For this group, coverage can reach back 30 days before you apply.</p>
+        <p>ARHOME is Arkansas&rsquo;s Medicaid expansion program, covering adults earning up to 138% FPL ($22,025 single / $45,540 family of four in 2026). It buys private insurance for most members. Apply at <a href="https://access.arkansas.gov" target="_blank" rel="noopener">access.arkansas.gov</a>. For this group, coverage can reach back 30 days before you apply.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Arkansas?</h3>

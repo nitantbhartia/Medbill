@@ -28,7 +28,7 @@ register("medicare-vs-medicaid-explained", {
         },
         {
             "q": "What income level qualifies for Medicaid?",
-            "a": "In the 40 states that expanded Medicaid, adults with income up to 138% of the federal poverty level ($20,783 for an individual, $42,900 for a family of 4 in 2026) qualify. In the 10 non-expansion states, eligibility is much more restrictive\u2014often limited to pregnant women, children, and people with disabilities. Check your state's specific limits.",
+            "a": "In the 40 states that expanded Medicaid, adults with income up to 138% of the federal poverty level ($22,025 for an individual, $45,540 for a family of 4 in 2026) qualify. In the 10 non-expansion states, eligibility is much more restrictive\u2014often limited to pregnant women, children, and people with disabilities. Check your state's specific limits.",
         },
     ],
     "body": """
@@ -104,10 +104,10 @@ register("medicare-vs-medicaid-explained", {
         <tr><th>Household Size</th><th>Expansion States (138% FPL)</th><th>Non-Expansion States (typical)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$20,783/year</td><td>Varies; often no coverage for childless adults</td></tr>
-        <tr><td>2 people</td><td>$28,208/year</td><td>Varies by state</td></tr>
-        <tr><td>3 people</td><td>$35,633/year</td><td>Varies by state</td></tr>
-        <tr><td>4 people</td><td>$42,900/year</td><td>Varies by state</td></tr>
+        <tr><td>1 person</td><td>$22,025/year</td><td>Varies; often no coverage for childless adults</td></tr>
+        <tr><td>2 people</td><td>$29,863/year</td><td>Varies by state</td></tr>
+        <tr><td>3 people</td><td>$37,702/year</td><td>Varies by state</td></tr>
+        <tr><td>4 people</td><td>$45,540/year</td><td>Varies by state</td></tr>
     </tbody>
 </table>
 
@@ -248,7 +248,7 @@ register("medicare-vs-medicaid-explained", {
 
     <div class="faq-item">
         <h3>What income level qualifies for Medicaid?</h3>
-        <p>In the 40 expansion states, adults earning up to 138% of the federal poverty level qualify ($20,783/year for an individual in 2026). In the 10 non-expansion states, eligibility is much more restrictive. Children qualify at higher income levels in all states through Medicaid and CHIP.</p>
+        <p>In the 40 expansion states, adults earning up to 138% of the federal poverty level qualify ($22,025/year for an individual in 2026). In the 10 non-expansion states, eligibility is much more restrictive. Children qualify at higher income levels in all states through Medicaid and CHIP.</p>
     </div>
 </div>
 
