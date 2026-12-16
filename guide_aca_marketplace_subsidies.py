@@ -112,6 +112,8 @@ register("aca-marketplace-subsidies", {
     </tbody>
 </table>
 
+<p><strong>Signing up for 2027?</strong> Marketplace savings use <a href="https://www.healthcare.gov/glossary/federal-poverty-level-fpl/" target="_blank" rel="noopener">the prior year&rsquo;s poverty level</a>, so 2027 plans use the 2026 figures: 100% FPL is $15,960 for one person and $33,000 for a family of four, and 400% FPL is $63,840 and $132,000. Medicaid already uses the 2026 figures, so the 138% limit is now $22,025 for one person and $45,540 for a family of four.</p>
+
 <p><strong>Alaska and Hawaii:</strong> FPL figures are higher in these states. Use healthcare.gov&rsquo;s calculator with your state to get the correct thresholds.</p>
 
 <p><strong>The Medicaid cliff in non-expansion states:</strong> In the 10 states that have not expanded Medicaid, adults with income below 100% FPL may fall into the &ldquo;coverage gap&rdquo;&mdash;too poor for marketplace subsidies (which start at 100% FPL) but not qualifying for Medicaid. If you are in a non-expansion state with income below $15,650 as an individual, check your state&rsquo;s Medicaid rules for any available categories you might qualify under.</p>

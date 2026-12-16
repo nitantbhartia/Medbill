@@ -12,7 +12,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
     "faqs": [
         {
             "q": "Can you really negotiate a hospital bill to zero?",
-            "a": "Yes, for patients who qualify for charity care at a nonprofit hospital. If your household income is below 200% of the Federal Poverty Level (about $31,300 for a single person in 2026), most nonprofit hospitals will eliminate the bill entirely or reduce it to a nominal amount. Even above that threshold, combinations of the self-pay discount, financial assistance, and lump-sum settlement can often eliminate 60&ndash;90% of the original bill.",
+            "a": "Yes, for patients who qualify for charity care at a nonprofit hospital. If your household income is below 200% of the Federal Poverty Level (about $31,920 for a single person in 2026), most nonprofit hospitals will eliminate the bill entirely or reduce it to a nominal amount. Even above that threshold, combinations of the self-pay discount, financial assistance, and lump-sum settlement can often eliminate 60&ndash;90% of the original bill.",
         },
         {
             "q": "What is a self-pay discount and how do I get it?",
@@ -114,7 +114,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
 
 <h2 id="made-up-example">Made-up example: $18,000 ER bill</h2>
 
-<p>Here is how the negotiation sequence plays out on a hypothetical $18,000 emergency room bill for an uninsured patient with a household income of $42,000 (about 270% of the 2026 FPL for a single person):</p>
+<p>Here is how the negotiation sequence plays out on a hypothetical $18,000 emergency room bill for an uninsured patient with a household income of $42,000 (about 263% of the 2026 FPL for a single person):</p>
 
 <table>
     <thead>

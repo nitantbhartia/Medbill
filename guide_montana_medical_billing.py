@@ -20,7 +20,7 @@ register("montana-medical-billing", {
         },
         {
             "q": "Does Montana have Medicaid expansion?",
-            "a": "Yes. Montana expanded Medicaid in January 2016 through the HELP (Health and Economic Livelihood Partnership) Act, covering adults up to 138% of the federal poverty level. In 2026, that is approximately $20,783 for a single person. Montana Medicaid (Healthy Montana Kids Plus and adult expansion) is administered by the Department of Public Health and Human Services. Apply at dphhs.mt.gov/MontanaHealthcarePrograms or call 1-800-362-8312.",
+            "a": "Yes. Montana expanded Medicaid in January 2016 through the HELP (Health and Economic Livelihood Partnership) Act, covering adults up to 138% of the federal poverty level. In 2026, that is approximately $22,025 for a single person. Montana Medicaid (Healthy Montana Kids Plus and adult expansion) is administered by the Department of Public Health and Human Services. Apply at dphhs.mt.gov/MontanaHealthcarePrograms or call 1-800-362-8312.",
         },
         {
             "q": "What is a Critical Access Hospital (CAH) and why do they charge more in Montana?",
@@ -76,11 +76,11 @@ register("montana-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,060</td><td>Under $31,200</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$15,060&ndash;$30,120</td><td>$31,200&ndash;$62,400</td><td>100% at most Montana nonprofits</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$30,120&ndash;$45,180</td><td>$62,400&ndash;$93,600</td><td>50&ndash;75% discount</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$45,180&ndash;$60,240</td><td>$93,600&ndash;$124,800</td><td>25&ndash;50% discount (varies)</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $60,240</td><td>Over $124,800</td><td>Negotiate directly; payment plans available</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care)</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td><td>100% at most Montana nonprofits</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>50&ndash;75% discount</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>25&ndash;50% discount (varies)</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td><td>Negotiate directly; payment plans available</td></tr>
     </tbody>
 </table>
 
@@ -159,10 +159,10 @@ register("montana-medical-billing", {
 
 <p>In 2026, 138% FPL thresholds in Montana are approximately:</p>
 <ul>
-    <li>$20,783 for a single person</li>
-    <li>$28,208 for a family of two</li>
-    <li>$35,633 for a family of three</li>
-    <li>$43,056 for a family of four</li>
+    <li>$22,025 for a single person</li>
+    <li>$29,863 for a family of two</li>
+    <li>$37,702 for a family of three</li>
+    <li>$45,540 for a family of four</li>
 </ul>
 
 <p>Apply through Montana DPHHS at dphhs.mt.gov/MontanaHealthcarePrograms, at any county DPHHS office, or by calling 1-800-362-8312. Montana Medicaid can go back up to 3 months before you apply, if you ask for it on your application. From January 1, 2027, <a href="https://dphhs.mt.gov/medicaidchanges" target="_blank" rel="noopener">the limit drops</a> to 1 month for expansion adults and 2 months for most other groups.</p>
@@ -212,7 +212,7 @@ register("montana-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Montana have Medicaid expansion?</h3>
-        <p>Yes. Montana expanded Medicaid in January 2016 under the HELP Act, covering adults up to 138% FPL &mdash; approximately $20,783 for a single person in 2026. Coverage can go back up to 3 months. From January 1, 2027, that drops to 1 month for expansion adults. Apply at dphhs.mt.gov/MontanaHealthcarePrograms or call 1-800-362-8312.</p>
+        <p>Yes. Montana expanded Medicaid in January 2016 under the HELP Act, covering adults up to 138% FPL &mdash; approximately $22,025 for a single person in 2026. Coverage can go back up to 3 months. From January 1, 2027, that drops to 1 month for expansion adults. Apply at dphhs.mt.gov/MontanaHealthcarePrograms or call 1-800-362-8312.</p>
     </div>
     <div class="faq-item">
         <h3>What is a Critical Access Hospital and why do they charge more?</h3>

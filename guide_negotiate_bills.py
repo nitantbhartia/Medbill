@@ -118,7 +118,7 @@ register("how-to-negotiate-medical-bills", {
 
 <h3>Strategy 4: Request financial hardship consideration</h3>
 
-<p><strong>Best for:</strong> Patients with income below 400% of the federal poverty level ($62,400 for an individual in 2026).</p>
+<p><strong>Best for:</strong> Patients with income below 400% of the federal poverty level ($63,840 for an individual in 2026).</p>
 <p><strong>Typical result:</strong> 50&ndash;100% reduction at nonprofit hospitals.</p>
 
 
@@ -141,9 +141,9 @@ register("how-to-negotiate-medical-bills", {
         <tr><th>Income Level (% of Federal Poverty Level)</th><th>Individual Income (2026)</th><th>Family of 4 Income (2026)</th><th>Typical Assistance</th></tr>
     </thead>
     <tbody>
-        <tr><td>Below 200% FPL</td><td>Under $31,200</td><td>Under $64,400</td><td>Free care (100% write-off) at most nonprofit hospitals</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,200&ndash;$46,800</td><td>$64,400&ndash;$96,600</td><td>50&ndash;80% discount at most nonprofit hospitals</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$46,800&ndash;$62,400</td><td>$96,600&ndash;$128,800</td><td>25&ndash;50% discount at many nonprofit hospitals</td></tr>
+        <tr><td>Below 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>Free care (100% write-off) at most nonprofit hospitals</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>50&ndash;80% discount at most nonprofit hospitals</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>25&ndash;50% discount at many nonprofit hospitals</td></tr>
     </tbody>
 </table>
 

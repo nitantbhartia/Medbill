@@ -34,7 +34,7 @@ register("hospital-charity-care-by-state", {
     "body": f"""<article>
 
 <div class="answer-box" style="border-left: 4px solid #22c55e; padding: 1rem 1.25rem; background: #f0fdf4; margin-bottom: 1.5rem;">
-    <strong>Quick Answer:</strong> If you received care at a nonprofit hospital and your household income is below 200&ndash;400% of the Federal Poverty Level (roughly $37,000&ndash;$75,000 for a single person in 2026), you likely qualify for free or reduced-cost care. Federal law requires nonprofit hospitals to have this program. Say the words &ldquo;I would like to apply for financial assistance&rdquo;&mdash;that triggers their legal obligation to help you.
+    <strong>Quick Answer:</strong> If you received care at a nonprofit hospital and your household income is below 200&ndash;400% of the Federal Poverty Level (roughly $32,000&ndash;$64,000 for a single person in 2026), you likely qualify for free or reduced-cost care. Federal law requires nonprofit hospitals to have this program. Say the words &ldquo;I would like to apply for financial assistance&rdquo;&mdash;that triggers their legal obligation to help you.
 </div>
 
 <p class="lead">More than 2,600 nonprofit hospitals operate in the United States. Every one of them must maintain a written charity care program under IRS Section 501(r) rules&mdash;or risk losing federal tax-exempt status. This guide covers exactly how charity care works, how it varies by state, and what to say when you call.</p>
@@ -67,7 +67,7 @@ register("hospital-charity-care-by-state", {
 
 <h2 id="income-thresholds">Typical income thresholds (FPL percentages)</h2>
 
-<p>Most hospital charity care programs use the Federal Poverty Level as the eligibility benchmark. The FPL for a single person in 2026 is $15,650; for a family of four, it is $32,150 (contiguous U.S.). Here is what assistance typically looks like at different income levels:</p>
+<p>Most hospital charity care programs use the Federal Poverty Level as the eligibility benchmark. The FPL for a single person in 2026 is $15,960; for a family of four, it is $33,000 (contiguous U.S.). Here is what assistance typically looks like at different income levels:</p>
 
 <ul>
     <li><strong>0&ndash;200% FPL:</strong> Full charity care. Bill reduced to zero or to a nominal administrative amount (some hospitals charge $20&ndash;$50).</li>

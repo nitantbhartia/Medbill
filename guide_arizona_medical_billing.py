@@ -20,7 +20,7 @@ register("arizona-medical-billing-laws", {
         },
         {
             "q": "How do I qualify for AHCCCS (Arizona Medicaid)?",
-            "a": "AHCCCS covers Arizona adults with household incomes up to 138% of the Federal Poverty Level — roughly $21,597 for a single person or $44,367 for a family of four in 2026. Children qualify at higher income levels through KidsCare (up to 225% FPL, with a monthly premium). You can apply online at healthearizonaplus.gov, in person at a DES office, or through a hospital enrollment counselor. For most adults, coverage starts on the first day of the month you apply, so apply in the same month as your care. Pregnant women and children under 19 can get up to 3 earlier months.",
+            "a": "AHCCCS covers Arizona adults with household incomes up to 138% of the Federal Poverty Level — roughly $22,025 for a single person or $45,540 for a family of four in 2026. Children qualify at higher income levels through KidsCare (up to 225% FPL, with a monthly premium). You can apply online at healthearizonaplus.gov, in person at a DES office, or through a hospital enrollment counselor. For most adults, coverage starts on the first day of the month you apply, so apply in the same month as your care. Pregnant women and children under 19 can get up to 3 earlier months.",
         },
         {
             "q": "Can Arizona hospitals garnish my wages for unpaid medical bills?",
@@ -151,11 +151,11 @@ register("arizona-medical-billing-laws", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (AHCCCS adult)</th><th>200% FPL</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$21,597</td><td>$31,300</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$29,187</td><td>$42,300</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$36,777</td><td>$53,300</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$44,367</td><td>$64,300</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$51,957</td><td>$75,300</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$29,863</td><td>$43,280</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$37,702</td><td>$54,640</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$45,540</td><td>$66,000</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$53,378</td><td>$77,360</td></tr>
     </tbody>
 </table>
 
@@ -257,7 +257,7 @@ register("arizona-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>How do I qualify for AHCCCS (Arizona Medicaid)?</h3>
-        <p>AHCCCS covers adults with household incomes up to 138% FPL &mdash; roughly $21,597 for a single person or $44,367 for a family of four in 2026. Children qualify through KidsCare at higher income levels (up to 225% FPL). Apply online at <a href="https://www.healthearizonaplus.gov" target="_blank" rel="noopener">healthearizonaplus.gov</a>, at a DES office, or through a hospital financial counselor. For most adults, coverage goes back only to the first day of the month you apply.</p>
+        <p>AHCCCS covers adults with household incomes up to 138% FPL &mdash; roughly $22,025 for a single person or $45,540 for a family of four in 2026. Children qualify through KidsCare at higher income levels (up to 225% FPL). Apply online at <a href="https://www.healthearizonaplus.gov" target="_blank" rel="noopener">healthearizonaplus.gov</a>, at a DES office, or through a hospital financial counselor. For most adults, coverage goes back only to the first day of the month you apply.</p>
     </div>
 
     <div class="faq-item">

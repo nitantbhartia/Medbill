@@ -111,7 +111,7 @@ register("medical-bill-hardship-letter", {
 <p>State explicitly what you are asking for: full write-off, percentage reduction, or enrollment in the hospital&rsquo;s financial assistance program. Do not be vague. A sentence like &ldquo;I am requesting a full reduction of my $14,200 balance through your hospital&rsquo;s financial assistance program&rdquo; is far more effective than &ldquo;I am hoping you can help with my bill.&rdquo;</p>
 
 <h3>c) Your financial situation in specific numbers</h3>
-<p>Provide your annual household income, household size, and how your income compares to the Federal Poverty Level (FPL). Most hospital financial assistance programs use FPL as the primary eligibility benchmark. For 2026, the FPL for a single person is $15,650 and for a family of four is $32,250. Many hospital programs cover patients earning up to 200&ndash;400% of FPL.</p>
+<p>Provide your annual household income, household size, and how your income compares to the Federal Poverty Level (FPL). Most hospital financial assistance programs use FPL as the primary eligibility benchmark. For 2026, the FPL for a single person is $15,960 and for a family of four is $33,000. Many hospital programs cover patients earning up to 200&ndash;400% of FPL.</p>
 
 <h3>d) The hardship event or circumstance</h3>
 <p>Briefly explain what caused the financial hardship. Common qualifying events include:</p>

@@ -89,12 +89,12 @@ register("colorado-medical-billing-laws", {
         <tr><th>Household Size</th><th>100% FPL (2026)</th><th>250% FPL (discounted care limit)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$15,650</td><td>$39,125</td></tr>
-        <tr><td>2 people</td><td>$21,150</td><td>$52,875</td></tr>
-        <tr><td>3 people</td><td>$26,650</td><td>$66,625</td></tr>
-        <tr><td>4 people</td><td>$32,150</td><td>$80,375</td></tr>
-        <tr><td>5 people</td><td>$37,650</td><td>$94,125</td></tr>
-        <tr><td>6 people</td><td>$43,150</td><td>$107,875</td></tr>
+        <tr><td>1 person</td><td>$15,960</td><td>$39,900</td></tr>
+        <tr><td>2 people</td><td>$21,640</td><td>$54,100</td></tr>
+        <tr><td>3 people</td><td>$27,320</td><td>$68,300</td></tr>
+        <tr><td>4 people</td><td>$33,000</td><td>$82,500</td></tr>
+        <tr><td>5 people</td><td>$38,680</td><td>$96,700</td></tr>
+        <tr><td>6 people</td><td>$44,360</td><td>$110,900</td></tr>
     </tbody>
 </table>
 

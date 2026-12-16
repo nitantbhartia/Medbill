@@ -81,9 +81,9 @@ register("medical-bill-financial-hardship", {
         <tr><th>Income level</th><th>Individual (2026)</th><th>Family of 4 (2026)</th><th>Typical assistance</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 200% FPL</td><td>Under $31,200</td><td>Under $64,400</td><td>100% free care</td></tr>
-        <tr><td>200-300% FPL</td><td>$31,200-$46,800</td><td>$64,400-$96,600</td><td>50-80% discount</td></tr>
-        <tr><td>300-400% FPL</td><td>$46,800-$62,400</td><td>$96,600-$128,800</td><td>25-50% discount</td></tr>
+        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% free care</td></tr>
+        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td><td>50-80% discount</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% discount</td></tr>
     </tbody>
 </table>
 

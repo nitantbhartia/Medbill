@@ -20,7 +20,7 @@ register("uninsured-hospital-bill", {
         },
         {
             "q": "Can an uninsured patient apply for hospital charity care?",
-            "a": "Yes — uninsured patients are the primary beneficiaries of hospital charity care programs. At nonprofit hospitals (60% of all US hospitals), financial assistance under IRS Section 501(r) is designed specifically for patients who cannot afford to pay. Income thresholds are generous: many hospitals offer 100% free care for patients under 200% FPL ($31,200 individual / $64,400 family of four) and partial discounts up to 300-400% FPL.",
+            "a": "Yes — uninsured patients are the primary beneficiaries of hospital charity care programs. At nonprofit hospitals (60% of all US hospitals), financial assistance under IRS Section 501(r) is designed specifically for patients who cannot afford to pay. Income thresholds are generous: many hospitals offer 100% free care for patients under 200% FPL ($31,920 individual / $66,000 family of four) and partial discounts up to 300-400% FPL.",
         },
         {
             "q": "What is a good faith estimate under the No Surprises Act?",

@@ -28,7 +28,7 @@ register("delaware-medical-billing", {
         },
         {
             "q": "Does Delaware have Medicaid expansion?",
-            "a": "Yes. Delaware expanded Medicaid under the ACA, covering adults up to 138% of the federal poverty level. In 2026, that is approximately $20,783 for a single person. Delaware's Medicaid program is called Diamond State Health Plan. Apply through the Delaware DHSS at benefits.delaware.gov or call 1-866-843-7212.",
+            "a": "Yes. Delaware expanded Medicaid under the ACA, covering adults up to 138% of the federal poverty level. In 2026, that is approximately $22,025 for a single person. Delaware's Medicaid program is called Diamond State Health Plan. Apply through the Delaware DHSS at benefits.delaware.gov or call 1-866-843-7212.",
         },
     ],
     "body": f"""
@@ -199,7 +199,7 @@ register("delaware-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Delaware have Medicaid expansion?</h3>
-        <p>Yes. Delaware expanded Medicaid under the ACA, covering adults up to 138% FPL &mdash; approximately $20,783 for a single person in 2026. Apply through Diamond State Health Plan at benefits.delaware.gov or call 1-866-843-7212.</p>
+        <p>Yes. Delaware expanded Medicaid under the ACA, covering adults up to 138% FPL &mdash; approximately $22,025 for a single person in 2026. Apply through Diamond State Health Plan at benefits.delaware.gov or call 1-866-843-7212.</p>
     </div>
 </div>
 

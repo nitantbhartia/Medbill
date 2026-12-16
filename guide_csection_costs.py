@@ -204,7 +204,7 @@ register("how-much-does-c-section-cost", {
 
 <h3>d) Apply for financial assistance</h3>
 
-<p>All nonprofit hospitals (about 60% of U.S. hospitals) are required by the IRS to offer financial assistance programs. If your household income is below 200&ndash;400% of the federal poverty level ($62,400&ndash;$124,800 for a family of four in 2026), you may qualify for free or reduced-cost care. You can apply even after the bill has been issued. Check your hospital&rsquo;s policy in our <a href="/hospitals/">hospital directory</a> or see our <a href="/guides/hospital-financial-assistance-programs/">financial assistance guide</a>.</p>
+<p>All nonprofit hospitals (about 60% of U.S. hospitals) are required by the IRS to offer financial assistance programs. If your household income is below 200&ndash;400% of the federal poverty level ($66,000&ndash;$132,000 for a family of four in 2026), you may qualify for free or reduced-cost care. You can apply even after the bill has been issued. Check your hospital&rsquo;s policy in our <a href="/hospitals/">hospital directory</a> or see our <a href="/guides/hospital-financial-assistance-programs/">financial assistance guide</a>.</p>
 
 <h3>e) Set up a zero-interest payment plan</h3>
 

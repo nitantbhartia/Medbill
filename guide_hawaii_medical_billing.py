@@ -24,7 +24,7 @@ register("hawaii-medical-billing", {
         },
         {
             "q": "Does Hawaii have Medicaid expansion?",
-            "a": "Yes. Hawaii's Medicaid program is called Med-QUEST and covers adults up to 138% of the federal poverty level. In 2026, that is approximately $20,783 for a single person. Hawaii also uses a waiver program (QUEST Integration) that combines Medicaid and CHIP into a single managed care program. Apply at mybenefits.hawaii.gov or call 1-800-316-8005.",
+            "a": "Yes. Hawaii's Medicaid program is called Med-QUEST and covers adults up to 138% of the federal poverty level. In 2026, that is approximately $25,337 for a single person. Hawaii also uses a waiver program (QUEST Integration) that combines Medicaid and CHIP into a single managed care program. Apply at mybenefits.hawaii.gov or call 1-800-316-8005.",
         },
         {
             "q": "How much can a creditor garnish from my paycheck in Hawaii?",
@@ -87,11 +87,11 @@ register("hawaii-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,060</td><td>Under $31,200</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$15,060&ndash;$30,120</td><td>$31,200&ndash;$62,400</td><td>100% at most nonprofits</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$30,120&ndash;$45,180</td><td>$62,400&ndash;$93,600</td><td>40&ndash;70% discount (varies)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$45,180&ndash;$60,240</td><td>$93,600&ndash;$124,800</td><td>20&ndash;40% discount (varies)</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $60,240</td><td>Over $124,800</td><td>Negotiate directly; payment plans available</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $18,360</td><td>Under $37,950</td><td>100% (free care)</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$18,360&ndash;$36,720</td><td>$37,950&ndash;$75,900</td><td>100% at most nonprofits</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$36,720&ndash;$55,080</td><td>$75,900&ndash;$113,850</td><td>40&ndash;70% discount (varies)</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$55,080&ndash;$73,440</td><td>$113,850&ndash;$151,800</td><td>20&ndash;40% discount (varies)</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $73,440</td><td>Over $151,800</td><td>Negotiate directly; payment plans available</td></tr>
     </tbody>
 </table>
 
@@ -192,7 +192,7 @@ register("hawaii-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Hawaii have Medicaid expansion?</h3>
-        <p>Yes. Hawaii&rsquo;s Med-QUEST program covers adults up to 138% FPL &mdash; approximately $20,783 for a single person in 2026. Apply at mybenefits.hawaii.gov or call 1-800-316-8005. Hawaii also uses a combined QUEST Integration waiver covering both Medicaid and CHIP populations.</p>
+        <p>Yes. Hawaii&rsquo;s Med-QUEST program covers adults up to 138% FPL &mdash; approximately $25,337 for a single person in 2026. Apply at mybenefits.hawaii.gov or call 1-800-316-8005. Hawaii also uses a combined QUEST Integration waiver covering both Medicaid and CHIP populations.</p>
     </div>
     <div class="faq-item">
         <h3>How much can a creditor garnish from my paycheck in Hawaii?</h3>

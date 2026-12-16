@@ -16,7 +16,7 @@ register("how-to-apply-for-medicaid", {
         },
         {
             "q": "What income is too high for Medicaid?",
-            "a": "In the 40 Medicaid expansion states (plus DC), adults can qualify with household income up to 138% of the Federal Poverty Level \u2014 $21,597 per year for a single person or $44,367 for a family of four in 2026. Children qualify at higher levels (typically 200\u2013300% FPL), and pregnant women often qualify up to 200% FPL. In the 10 non-expansion states, income limits for non-disabled adults are much lower and vary by state.",
+            "a": "In the 40 Medicaid expansion states (plus DC), adults can qualify with household income up to 138% of the Federal Poverty Level \u2014 $22,025 per year for a single person or $45,540 for a family of four in 2026. Children qualify at higher levels (typically 200\u2013300% FPL), and pregnant women often qualify up to 200% FPL. In the 10 non-expansion states, income limits for non-disabled adults are much lower and vary by state.",
         },
         {
             "q": "Can I get Medicaid if I have a job?",
@@ -32,7 +32,7 @@ register("how-to-apply-for-medicaid", {
         },
     ],
     "body": f"""
-<p class="lead">More than <strong>90 million Americans</strong> are enrolled in Medicaid, making it the largest health insurance program in the country. Yet millions of eligible people never apply &mdash; often because they assume they won&rsquo;t qualify or don&rsquo;t know where to start. In expansion states, a single adult earning under <strong>$21,597 per year</strong> qualifies, and the application takes as little as 15 minutes online.</p>
+<p class="lead">More than <strong>90 million Americans</strong> are enrolled in Medicaid, making it the largest health insurance program in the country. Yet millions of eligible people never apply &mdash; often because they assume they won&rsquo;t qualify or don&rsquo;t know where to start. In expansion states, a single adult earning under <strong>$22,025 per year</strong> qualifies, and the application takes as little as 15 minutes online.</p>
 
 <div class="answer-box"><strong>Quick answer</strong>Apply online at Healthcare.gov or your state Medicaid portal, by phone, or in person at your local Medicaid office. Approval typically takes 45 days (90 days for disability cases). Coverage can reach back up to 3 months before you apply, or 1 to 2 months if you apply on or after January 1, 2027.</div>
 
@@ -80,18 +80,18 @@ register("how-to-apply-for-medicaid", {
         <tr><th>Household size</th><th>100% FPL (annual)</th><th>138% FPL &mdash; Medicaid limit</th><th>Monthly income limit</th></tr>
     </thead>
     <tbody>
-        <tr><td>1</td><td>$15,650</td><td>$21,597</td><td>$1,800</td></tr>
-        <tr><td>2</td><td>$21,150</td><td>$29,187</td><td>$2,432</td></tr>
-        <tr><td>3</td><td>$26,650</td><td>$36,777</td><td>$3,065</td></tr>
-        <tr><td>4</td><td>$32,150</td><td>$44,367</td><td>$3,697</td></tr>
-        <tr><td>5</td><td>$37,650</td><td>$51,957</td><td>$4,330</td></tr>
-        <tr><td>6</td><td>$43,150</td><td>$59,547</td><td>$4,962</td></tr>
-        <tr><td>7</td><td>$48,650</td><td>$67,137</td><td>$5,595</td></tr>
-        <tr><td>8</td><td>$54,150</td><td>$74,727</td><td>$6,227</td></tr>
+        <tr><td>1</td><td>$15,960</td><td>$22,025</td><td>$1,835</td></tr>
+        <tr><td>2</td><td>$21,640</td><td>$29,863</td><td>$2,489</td></tr>
+        <tr><td>3</td><td>$27,320</td><td>$37,702</td><td>$3,142</td></tr>
+        <tr><td>4</td><td>$33,000</td><td>$45,540</td><td>$3,795</td></tr>
+        <tr><td>5</td><td>$38,680</td><td>$53,378</td><td>$4,448</td></tr>
+        <tr><td>6</td><td>$44,360</td><td>$61,217</td><td>$5,101</td></tr>
+        <tr><td>7</td><td>$50,040</td><td>$69,055</td><td>$5,755</td></tr>
+        <tr><td>8</td><td>$55,720</td><td>$76,894</td><td>$6,408</td></tr>
     </tbody>
 </table>
 
-<p>For each additional person beyond 8, add $5,500 to the 100% FPL figure. Note: Medicaid uses <strong>Modified Adjusted Gross Income (MAGI)</strong>, which includes wages, self-employment income, Social Security benefits, and tax-exempt interest &mdash; but does <em>not</em> count asset values like your home or car.</p>
+<p>For each additional person beyond 8, add $5,680 to the 100% FPL figure. Note: Medicaid uses <strong>Modified Adjusted Gross Income (MAGI)</strong>, which includes wages, self-employment income, Social Security benefits, and tax-exempt interest &mdash; but does <em>not</em> count asset values like your home or car.</p>
 
 <div class="key-takeaway">
     <strong>Important:</strong> The 138% FPL threshold includes a built-in 5% income disregard. The statutory limit is 133% FPL, but the effective limit is 138% after the disregard is applied.
@@ -108,12 +108,12 @@ register("how-to-apply-for-medicaid", {
     <tbody>
         <tr>
             <td><strong>Expansion states (40 + D.C.)</strong></td>
-            <td>AK, AZ, AR, CA, CO, CT, DE, HI, ID, IL, IN, IA, KS, KY, LA, ME, MD, MA, MI, MN, MO, MT, NE, NV, NH, NJ, NM, NY, NC, ND, OH, OK, OR, PA, RI, SD, UT, VA, VT, WA, WV, D.C.</td>
-            <td>138% FPL ($21,597 for individual)</td>
+            <td>AK, AZ, AR, CA, CO, CT, DE, HI, ID, IL, IN, IA, KY, LA, ME, MD, MA, MI, MN, MO, MT, NE, NV, NH, NJ, NM, NY, NC, ND, OH, OK, OR, PA, RI, SD, UT, VA, VT, WA, WV, D.C.</td>
+            <td>138% FPL ($22,025 for individual)</td>
         </tr>
         <tr>
             <td><strong>Non-expansion states (10)</strong></td>
-            <td>AL, FL, GA, MS, SC, TN, TX, WI, WY</td>
+            <td>AL, FL, GA, KS, MS, SC, TN, TX, WI, WY</td>
             <td>Varies; many cover parents only below 50% FPL and do not cover childless adults</td>
         </tr>
     </tbody>
@@ -274,7 +274,7 @@ register("how-to-apply-for-medicaid", {
     </div>
     <div class="faq-item">
         <h3>What income is too high for Medicaid?</h3>
-        <p>In the 40 Medicaid expansion states (plus D.C.), adults can qualify with household income up to 138% of the Federal Poverty Level &mdash; <strong>$21,597 per year for a single person</strong> or $44,367 for a family of four in 2026. Children qualify at higher levels (typically 200&ndash;300% FPL), and pregnant women often qualify up to 200% FPL. In the 10 non-expansion states, income limits for non-disabled adults are much lower and vary by state.</p>
+        <p>In the 40 Medicaid expansion states (plus D.C.), adults can qualify with household income up to 138% of the Federal Poverty Level &mdash; <strong>$22,025 per year for a single person</strong> or $45,540 for a family of four in 2026. Children qualify at higher levels (typically 200&ndash;300% FPL), and pregnant women often qualify up to 200% FPL. In the 10 non-expansion states, income limits for non-disabled adults are much lower and vary by state.</p>
     </div>
     <div class="faq-item">
         <h3>Can I get Medicaid if I have a job?</h3>

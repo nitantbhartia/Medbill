@@ -175,8 +175,8 @@ register("indiana-medical-billing-laws", {
         <tr><th>Income Level (% FPL)</th><th>Individual Annual Income (2026)</th><th>Plan Tier</th><th>Monthly POWER Contribution</th><th>Copays</th></tr>
     </thead>
     <tbody>
-        <tr><td>0&ndash;100% FPL</td><td>$0&ndash;$15,060</td><td>HIP Basic (no contribution) or HIP Plus (with contribution)</td><td>$0&ndash;$20</td><td>HIP Plus: few; HIP Basic: $4&ndash;$75 per service</td></tr>
-        <tr><td>101&ndash;138% FPL</td><td>$15,061&ndash;$20,783</td><td>HIP Plus (contribution required)</td><td>$20 or less</td><td>Minimal (most services covered with no copay)</td></tr>
+        <tr><td>0&ndash;100% FPL</td><td>$0&ndash;$15,960</td><td>HIP Basic (no contribution) or HIP Plus (with contribution)</td><td>$0&ndash;$20</td><td>HIP Plus: few; HIP Basic: $4&ndash;$75 per service</td></tr>
+        <tr><td>101&ndash;138% FPL</td><td>$15,961&ndash;$22,025</td><td>HIP Plus (contribution required)</td><td>$20 or less</td><td>Minimal (most services covered with no copay)</td></tr>
     </tbody>
 </table>
 

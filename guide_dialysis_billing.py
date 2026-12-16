@@ -185,7 +185,7 @@ register("dialysis-billing", {
 
 <p><strong>Consider home dialysis.</strong> Home peritoneal dialysis or home hemodialysis is 20&ndash;40% cheaper than in-center treatment, eliminates travel costs, and avoids the Medicare waiting period. Ask your nephrologist for a referral to a home dialysis training program.</p>
 
-<p><strong>Apply for Extra Help (Medicare Part D).</strong> The Medicare Part D Low-Income Subsidy (Extra Help) program covers Part D premiums, deductibles, and copays for qualifying patients. Income limits are approximately $22,590 for individuals (2026). Phosphate binders and other oral ESRD drugs covered under Part D can cost $200&ndash;$600/month without Extra Help.</p>
+<p><strong>Apply for Extra Help (Medicare Part D).</strong> The Medicare Part D Low-Income Subsidy (Extra Help) program covers Part D premiums, deductibles, and copays for qualifying patients. Income limits are approximately $23,940 for individuals (2026). Phosphate binders and other oral ESRD drugs covered under Part D can cost $200&ndash;$600/month without Extra Help.</p>
 
 <p><strong>Audit every statement.</strong> Review your monthly dialysis bill for unbundled medications, duplicate treatments, and separately billed labs. <a href="/scan">Upload your bill to BillKarma</a> for an automated audit that catches bundling errors and compares charges against Medicare rates.</p>
 

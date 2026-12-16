@@ -24,7 +24,7 @@ register("west-virginia-medical-billing", {
         },
         {
             "q": "Does West Virginia have Medicaid expansion?",
-            "a": "Yes, since January 1, 2014. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level, about $20,120 for a single person in 2026. The program is run by the West Virginia Department of Human Services. Start at bms.wv.gov.",
+            "a": "Yes, since January 1, 2014. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level, about $22,025 for a single person in 2026. The program is run by the West Virginia Department of Human Services. Start at bms.wv.gov.",
         },
         {
             "q": "Why is medical debt hard on West Virginia patients?",
@@ -91,11 +91,11 @@ register("west-virginia-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $14,580</td><td>Under $30,000</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;138% FPL</td><td>$14,580&ndash;$20,120</td><td>$30,000&ndash;$41,400</td><td>100% (Medicaid eligible)</td></tr>
-        <tr><td>138&ndash;200% FPL</td><td>$20,120&ndash;$29,160</td><td>$41,400&ndash;$60,000</td><td>75&ndash;100% discount</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$29,160&ndash;$43,740</td><td>$60,000&ndash;$90,000</td><td>25&ndash;75% discount</td></tr>
-        <tr><td>Over 300% FPL</td><td>Over $43,740</td><td>Over $90,000</td><td>Payment plans; some hospitals offer additional assistance</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care)</td></tr>
+        <tr><td>100&ndash;138% FPL</td><td>$15,960&ndash;$22,025</td><td>$33,000&ndash;$45,540</td><td>100% (Medicaid eligible)</td></tr>
+        <tr><td>138&ndash;200% FPL</td><td>$22,025&ndash;$31,920</td><td>$45,540&ndash;$66,000</td><td>75&ndash;100% discount</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>25&ndash;75% discount</td></tr>
+        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td><td>Payment plans; some hospitals offer additional assistance</td></tr>
     </tbody>
 </table>
 
@@ -209,7 +209,7 @@ register("west-virginia-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does West Virginia have Medicaid expansion?</h3>
-        <p>Yes, since January 1, 2014. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level, about $20,120 for a single person in 2026. The program is run by the West Virginia Department of Human Services. Start at bms.wv.gov.</p>
+        <p>Yes, since January 1, 2014. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level, about $22,025 for a single person in 2026. The program is run by the West Virginia Department of Human Services. Start at bms.wv.gov.</p>
     </div>
     <div class="faq-item">
         <h3>Why is medical debt hard on West Virginia patients?</h3>

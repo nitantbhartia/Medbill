@@ -56,12 +56,12 @@ register("wyoming-medical-billing", {
 <ul>
     <li><strong>Who Wyoming Medicaid covers</strong>: <a href="https://health.wyo.gov/healthcarefin/medicaid/programs-and-eligibility/" target="_blank" rel="noopener">Children</a> up to age 5 at 154% FPL and ages 6&ndash;18 at 133% FPL, pregnant women up to 154% FPL (with 12 months of coverage after birth), parents with children under 18 up to about <a href="https://www.kff.org/medicaid/state-indicator/medicaid-income-eligibility-limits-for-parents/" target="_blank" rel="noopener">43% FPL</a>, and some people with disabilities.</li>
     <li><strong>The Medicaid gap</strong>: Adults without dependent children and parents earning between about 43% and 100% FPL do not qualify for Medicaid but may also earn too little to afford ACA marketplace plans after subsidies.</li>
-    <li><strong>Marketplace coverage</strong>: Adults earning at or above 100% FPL ($14,580/year for a single person) can apply for ACA marketplace coverage with income-based subsidies at healthcare.gov.</li>
+    <li><strong>Marketplace coverage</strong>: Adults earning at or above 100% FPL ($15,960/year for a single person) can apply for ACA marketplace coverage with income-based subsidies at healthcare.gov.</li>
     <li><strong>Critical access hospitals</strong>: Many Wyoming hospitals are federally designated Critical Access Hospitals, which have some additional obligations but also serve extremely rural areas where accessing any care requires long travel.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>Uninsured in Wyoming?</strong> If you earn above 100% FPL ($14,580/year for a single person), you likely qualify for a subsidized marketplace plan at <a href="https://healthcare.gov" target="_blank" rel="noopener">healthcare.gov</a>. If you have a dependent child, check Wyoming Medicaid eligibility at wyomingmedicaid.com. Many Wyoming residents in the coverage gap are unaware of the marketplace subsidy options available to them.
+    <strong>Uninsured in Wyoming?</strong> If you earn above 100% FPL ($15,960/year for a single person), you likely qualify for a subsidized marketplace plan at <a href="https://healthcare.gov" target="_blank" rel="noopener">healthcare.gov</a>. If you have a dependent child, check Wyoming Medicaid eligibility at wyomingmedicaid.com. Many Wyoming residents in the coverage gap are unaware of the marketplace subsidy options available to them.
 </div>
 
 <h2 id="surprise-billing">2. Federal surprise billing protections in Wyoming</h2>
@@ -88,11 +88,11 @@ register("wyoming-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount at Nonprofit Hospitals</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $14,580</td><td>Under $30,000</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;150% FPL</td><td>$14,580&ndash;$21,870</td><td>$30,000&ndash;$45,000</td><td>75&ndash;100% discount (varies by hospital)</td></tr>
-        <tr><td>150&ndash;200% FPL</td><td>$21,870&ndash;$29,160</td><td>$45,000&ndash;$60,000</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$29,160&ndash;$43,740</td><td>$60,000&ndash;$90,000</td><td>25&ndash;50% discount (varies by hospital)</td></tr>
-        <tr><td>Over 300% FPL</td><td>Over $43,740</td><td>Over $90,000</td><td>Payment plans; negotiate directly</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care)</td></tr>
+        <tr><td>100&ndash;150% FPL</td><td>$15,960&ndash;$23,940</td><td>$33,000&ndash;$49,500</td><td>75&ndash;100% discount (varies by hospital)</td></tr>
+        <tr><td>150&ndash;200% FPL</td><td>$23,940&ndash;$31,920</td><td>$49,500&ndash;$66,000</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>25&ndash;50% discount (varies by hospital)</td></tr>
+        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td><td>Payment plans; negotiate directly</td></tr>
     </tbody>
 </table>
 

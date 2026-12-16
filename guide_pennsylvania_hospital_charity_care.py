@@ -82,9 +82,9 @@ register("pennsylvania-hospital-charity-care", {
         <tr><th>FPL Level</th><th>Single Individual (2026)</th><th>Family of 4 (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>100% FPL</td><td>$15,650</td><td>$32,150</td></tr>
-        <tr><td>200% FPL</td><td>$31,300</td><td>$64,300</td></tr>
-        <tr><td>300% FPL</td><td>$46,950</td><td>$96,450</td></tr>
+        <tr><td>100% FPL</td><td>$15,960</td><td>$33,000</td></tr>
+        <tr><td>200% FPL</td><td>$31,920</td><td>$66,000</td></tr>
+        <tr><td>300% FPL</td><td>$47,880</td><td>$99,000</td></tr>
     </tbody>
 </table>
 

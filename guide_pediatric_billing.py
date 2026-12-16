@@ -89,15 +89,15 @@ register("pediatric-billing", {
         <tr><th>Family Size</th><th>2026 FPL (100%)</th><th>200% FPL</th><th>250% FPL</th><th>300% FPL</th></tr>
     </thead>
     <tbody>
-        <tr><td>2</td><td>$21,150</td><td>$42,300</td><td>$52,875</td><td>$63,450</td></tr>
-        <tr><td>3</td><td>$26,650</td><td>$53,300</td><td>$66,625</td><td>$79,950</td></tr>
-        <tr><td>4</td><td>$32,150</td><td>$64,300</td><td>$80,375</td><td>$96,450</td></tr>
-        <tr><td>5</td><td>$37,650</td><td>$75,300</td><td>$94,125</td><td>$112,950</td></tr>
-        <tr><td>6</td><td>$43,150</td><td>$86,300</td><td>$107,875</td><td>$129,450</td></tr>
+        <tr><td>2</td><td>$21,640</td><td>$43,280</td><td>$54,100</td><td>$64,920</td></tr>
+        <tr><td>3</td><td>$27,320</td><td>$54,640</td><td>$68,300</td><td>$81,960</td></tr>
+        <tr><td>4</td><td>$33,000</td><td>$66,000</td><td>$82,500</td><td>$99,000</td></tr>
+        <tr><td>5</td><td>$38,680</td><td>$77,360</td><td>$96,700</td><td>$116,040</td></tr>
+        <tr><td>6</td><td>$44,360</td><td>$88,720</td><td>$110,900</td><td>$133,080</td></tr>
     </tbody>
 </table>
 
-<p>Most states set <a href="https://www.kff.org/affordable-care-act/state-indicator/medicaid-and-chip-income-eligibility-limits-for-children-as-a-percent-of-the-federal-poverty-level/" target="_blank" rel="noopener">CHIP eligibility</a> between 200% and 300% FPL. For example, in New York, children in families earning up to 400% FPL ($128,600 for a family of four) qualify for CHIP. In Texas, the limit is 201% FPL ($64,623 for a family of four). Check your state&rsquo;s income limits at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a> or call 1-877-KIDS-NOW.</p>
+<p>Most states set <a href="https://www.kff.org/affordable-care-act/state-indicator/medicaid-and-chip-income-eligibility-limits-for-children-as-a-percent-of-the-federal-poverty-level/" target="_blank" rel="noopener">CHIP eligibility</a> between 200% and 300% FPL. For example, in New York, children in families earning up to 400% FPL ($132,000 for a family of four) qualify for CHIP. In Texas, the limit is 201% FPL ($66,330 for a family of four). Check your state&rsquo;s income limits at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a> or call 1-877-KIDS-NOW.</p>
 
 <p>CHIP covers:</p>
 <ul>
@@ -212,7 +212,7 @@ register("pediatric-billing", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>Nonprofit children&rsquo;s hospitals must offer financial assistance.</strong> If your family earns less than 300&ndash;400% of the federal poverty level (roughly $96,000&ndash;$128,000 for a family of four), you likely qualify for a significant discount. Check the hospital&rsquo;s billing policies in our <a href="/hospitals/">hospital directory</a> before you assume you must pay the full amount.
+    <strong>Nonprofit children&rsquo;s hospitals must offer financial assistance.</strong> If your family earns less than 300&ndash;400% of the federal poverty level (roughly $99,000&ndash;$132,000 for a family of four), you likely qualify for a significant discount. Check the hospital&rsquo;s billing policies in our <a href="/hospitals/">hospital directory</a> before you assume you must pay the full amount.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -225,7 +225,7 @@ register("pediatric-billing", {
 
     <div class="faq-item">
         <h3>What is CHIP and does my child qualify?</h3>
-        <p>CHIP provides low-cost or free health coverage for children in families earning too much for Medicaid but unable to afford private insurance. Income limits vary by state, generally covering families at 200&ndash;300% of the federal poverty level. A family of four earning up to $64,000&ndash;$96,000 typically qualifies. Premiums are $0&ndash;$50/month. Apply at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a>.</p>
+        <p>CHIP provides low-cost or free health coverage for children in families earning too much for Medicaid but unable to afford private insurance. Income limits vary by state, generally covering families at 200&ndash;300% of the federal poverty level. A family of four earning up to $66,000&ndash;$99,000 typically qualifies. Premiums are $0&ndash;$50/month. Apply at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a>.</p>
     </div>
 
     <div class="faq-item">

@@ -16,7 +16,7 @@ register("missouri-medical-billing", {
         },
         {
             "q": "Who qualifies for MO HealthNet (Missouri Medicaid) after the 2021 expansion?",
-            "a": "Missouri voters approved Medicaid expansion (Amendment 2) in August 2020, and the state began processing applications in October 2021. MO HealthNet now covers adults aged 19&ndash;64 with household incomes up to 138% of the Federal Poverty Level &mdash; roughly $21,597 for a single person or $44,367 for a family of four in 2026. Children qualify at higher income levels. Apply online at mydss.mo.gov or at a local Missouri Family Support Division office. Coverage can go back up to 3 months before you apply. For applications on or after January 1, 2027, that drops to 1 month for expansion adults and 2 months for other groups.",
+            "a": "Missouri voters approved Medicaid expansion (Amendment 2) in August 2020, and the state began processing applications in October 2021. MO HealthNet now covers adults aged 19&ndash;64 with household incomes up to 138% of the Federal Poverty Level &mdash; roughly $22,025 for a single person or $45,540 for a family of four in 2026. Children qualify at higher income levels. Apply online at mydss.mo.gov or at a local Missouri Family Support Division office. Coverage can go back up to 3 months before you apply. For applications on or after January 1, 2027, that drops to 1 month for expansion adults and 2 months for other groups.",
         },
         {
             "q": "Do Missouri nonprofit hospitals have to provide free or reduced-cost care?",
@@ -51,7 +51,7 @@ register("missouri-medical-billing", {
 
 <h2 id="mo-healthnet">1. MO HealthNet: Missouri Medicaid after the 2021 expansion</h2>
 
-<p>Missouri voters approved Medicaid expansion (Amendment 2) in August 2020, and the state <a href="https://dss.mo.gov/adult-medicaid-expansion-faqs-providers-0" target="_blank" rel="noopener">began processing applications in October 2021</a>. This opened coverage to an estimated 275,000 additional Missourians. Adults with household incomes up to <strong>138% FPL</strong> now qualify &mdash; roughly $21,597 for a single person and $44,367 for a family of four in 2026.</p>
+<p>Missouri voters approved Medicaid expansion (Amendment 2) in August 2020, and the state <a href="https://dss.mo.gov/adult-medicaid-expansion-faqs-providers-0" target="_blank" rel="noopener">began processing applications in October 2021</a>. This opened coverage to an estimated 275,000 additional Missourians. Adults with household incomes up to <strong>138% FPL</strong> now qualify &mdash; roughly $22,025 for a single person and $45,540 for a family of four in 2026.</p>
 
 <p>If you have an unpaid Missouri hospital bill, apply for MO HealthNet immediately. Coverage can go back up to 3 months, which may cover the visit that led to your bill. Apply soon: for applications on or after January 1, 2027, <a href="https://dss.mo.gov/hr1-implementation" target="_blank" rel="noopener">that drops to 1 month</a> for expansion adults and 2 months for other groups. Apply at <a href="https://mydss.mo.gov" target="_blank" rel="noopener">mydss.mo.gov</a> or through the hospital&rsquo;s financial counselor.</p>
 
@@ -61,10 +61,10 @@ register("missouri-medical-billing", {
         <tr><th>Eligibility group</th><th>Income limit (% FPL)</th><th>Single person annual limit</th><th>Family of 4 annual limit</th></tr>
     </thead>
     <tbody>
-        <tr><td>Adults 19&ndash;64 (expansion)</td><td>138% FPL</td><td>$21,597</td><td>$44,367</td></tr>
-        <tr><td>Pregnant women</td><td>196% FPL</td><td>$30,674</td><td>$62,980</td></tr>
-        <tr><td>Children (0&ndash;18)</td><td>150% FPL</td><td>$23,475</td><td>$48,225</td></tr>
-        <tr><td>Infants (0&ndash;1)</td><td>196% FPL</td><td>$30,674</td><td>$62,980</td></tr>
+        <tr><td>Adults 19&ndash;64 (expansion)</td><td>138% FPL</td><td>$22,025</td><td>$45,540</td></tr>
+        <tr><td>Pregnant women</td><td>196% FPL</td><td>$31,282</td><td>$64,680</td></tr>
+        <tr><td>Children (0&ndash;18)</td><td>150% FPL</td><td>$23,940</td><td>$49,500</td></tr>
+        <tr><td>Infants (0&ndash;1)</td><td>196% FPL</td><td>$31,282</td><td>$64,680</td></tr>
         <tr><td>Seniors and disabled (SSI-related)</td><td>Varies by program</td><td>Contact DSS</td><td>Contact DSS</td></tr>
         <tr><td>Adults above 138% FPL</td><td>Not eligible (see ACA marketplace)</td><td>&mdash;</td><td>&mdash;</td></tr>
     </tbody>
@@ -197,7 +197,7 @@ register("missouri-medical-billing", {
 
     <div class="faq-item">
         <h3>Who qualifies for MO HealthNet after the 2021 expansion?</h3>
-        <p>Voters approved expansion in August 2020, and the state began processing applications in October 2021. Adults 19&ndash;64 qualify at incomes up to 138% FPL &mdash; about $21,597 for a single person or $44,367 for a family of four in 2026. Apply at <a href="https://mydss.mo.gov" target="_blank" rel="noopener">mydss.mo.gov</a> or through a hospital financial counselor. Coverage can go back up to 3 months. For applications on or after January 1, 2027, that drops to 1 month for expansion adults.</p>
+        <p>Voters approved expansion in August 2020, and the state began processing applications in October 2021. Adults 19&ndash;64 qualify at incomes up to 138% FPL &mdash; about $22,025 for a single person or $45,540 for a family of four in 2026. Apply at <a href="https://mydss.mo.gov" target="_blank" rel="noopener">mydss.mo.gov</a> or through a hospital financial counselor. Coverage can go back up to 3 months. For applications on or after January 1, 2027, that drops to 1 month for expansion adults.</p>
     </div>
 
     <div class="faq-item">

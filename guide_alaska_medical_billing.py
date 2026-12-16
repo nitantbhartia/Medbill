@@ -20,7 +20,7 @@ register("alaska-medical-billing", {
         },
         {
             "q": "Does Alaska have Medicaid expansion?",
-            "a": "Yes. Alaska expanded Medicaid in September 2015 under the ACA, covering adults up to 138% of the federal poverty level. In 2026, that is $20,783 for a single person. Alaska Medicaid is administered by the Division of Health Care Services. Apply through the Division of Public Assistance at health.alaska.gov or call 1-800-478-7778.",
+            "a": "Yes. Alaska expanded Medicaid in September 2015 under the ACA, covering adults up to 138% of the federal poverty level. In 2026, that is $27,531 for a single person. Alaska Medicaid is administered by the Division of Health Care Services. Apply through the Division of Public Assistance at health.alaska.gov or call 1-800-478-7778.",
         },
         {
             "q": "Why are Alaska hospital bills so much higher than other states?",
@@ -87,11 +87,11 @@ register("alaska-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,060</td><td>Under $31,200</td><td>100% (free care) at most nonprofits</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$15,060&ndash;$30,120</td><td>$31,200&ndash;$62,400</td><td>100% at Providence; varies elsewhere</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$30,120&ndash;$45,180</td><td>$62,400&ndash;$93,600</td><td>25&ndash;60% discount (varies by hospital)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$45,180&ndash;$60,240</td><td>$93,600&ndash;$124,800</td><td>10&ndash;25% discount (varies by hospital)</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $60,240</td><td>Over $124,800</td><td>Negotiate directly; payment plans available</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $19,950</td><td>Under $41,250</td><td>100% (free care) at most nonprofits</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$19,950&ndash;$39,900</td><td>$41,250&ndash;$82,500</td><td>100% at Providence; varies elsewhere</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$39,900&ndash;$59,850</td><td>$82,500&ndash;$123,750</td><td>25&ndash;60% discount (varies by hospital)</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$59,850&ndash;$79,800</td><td>$123,750&ndash;$165,000</td><td>10&ndash;25% discount (varies by hospital)</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $79,800</td><td>Over $165,000</td><td>Negotiate directly; payment plans available</td></tr>
     </tbody>
 </table>
 
@@ -138,12 +138,12 @@ register("alaska-medical-billing", {
 
 <h2 id="medicaid">5. Alaska Medicaid and coverage options</h2>
 
-<p>Alaska <a href="https://health.alaska.gov/media/1hsa0qo1/mesa-final-report-a.pdf" target="_blank" rel="noopener">expanded Medicaid in September 2015</a>, covering adults up to 138% FPL. In 2026, that is approximately $20,783 for a single person or $35,633 for a family of three (Alaska guidelines). Apply through the Division of Public Assistance at health.alaska.gov.</p>
+<p>Alaska <a href="https://health.alaska.gov/media/1hsa0qo1/mesa-final-report-a.pdf" target="_blank" rel="noopener">expanded Medicaid in September 2015</a>, covering adults up to 138% FPL. In 2026, that is approximately $27,531 for a single person or $47,127 for a family of three (Alaska guidelines). Apply through the Division of Public Assistance at health.alaska.gov.</p>
 
 <p>Alaska also has the <strong>Denali KidCare</strong> program (CHIP) covering children and pregnant women at higher income levels. For individuals above Medicaid limits, the federal marketplace at healthcare.gov offers subsidized plans; Alaska historically has high premiums but also high federal subsidies.</p>
 
 <div class="key-takeaway">
-    <strong>Uninsured in Alaska?</strong> If your income is under 138% FPL ($20,783 for a single person in 2026), you likely qualify for Alaska Medicaid, which can eliminate past medical debt for ongoing care. Apply at <a href="https://health.alaska.gov/en/division-of-public-assistance/" target="_blank" rel="noopener">health.alaska.gov/en/division-of-public-assistance</a>.
+    <strong>Uninsured in Alaska?</strong> If your income is under 138% FPL ($27,531 for a single person in 2026), you likely qualify for Alaska Medicaid, which can eliminate past medical debt for ongoing care. Apply at <a href="https://health.alaska.gov/en/division-of-public-assistance/" target="_blank" rel="noopener">health.alaska.gov/en/division-of-public-assistance</a>.
 </div>
 
 <h2 id="complaints">6. How to file a complaint in Alaska</h2>
@@ -189,7 +189,7 @@ register("alaska-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Alaska have Medicaid expansion?</h3>
-        <p>Yes. Alaska expanded Medicaid in 2015, covering adults up to 138% FPL &mdash; approximately $20,783 for a single person in 2026. Apply through the Division of Public Assistance at health.alaska.gov or call 1-800-478-7778.</p>
+        <p>Yes. Alaska expanded Medicaid in 2015, covering adults up to 138% FPL &mdash; approximately $27,531 for a single person in 2026. Apply through the Division of Public Assistance at health.alaska.gov or call 1-800-478-7778.</p>
     </div>
     <div class="faq-item">
         <h3>Why are Alaska hospital bills so much higher than other states?</h3>

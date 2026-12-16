@@ -20,7 +20,7 @@ register("new-hampshire-medical-billing", {
         },
         {
             "q": "What is the income limit for New Hampshire Granite Advantage Medicaid?",
-            "a": "Granite Advantage Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level. In 2026, that is approximately $20,120 for a single person and $41,400 for a family of four. Apply through NH DHHS at dhhs.nh.gov.",
+            "a": "Granite Advantage Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level. In 2026, that is approximately $22,025 for a single person and $45,540 for a family of four. Apply through NH DHHS at dhhs.nh.gov.",
         },
         {
             "q": "What is the statute of limitations on medical debt in New Hampshire?",
@@ -82,11 +82,11 @@ register("new-hampshire-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $14,580</td><td>Under $30,000</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;138% FPL</td><td>$14,580&ndash;$20,120</td><td>$30,000&ndash;$41,400</td><td>100% (Granite Advantage eligible)</td></tr>
-        <tr><td>138&ndash;200% FPL</td><td>$20,120&ndash;$29,160</td><td>$41,400&ndash;$60,000</td><td>75&ndash;100% discount</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$29,160&ndash;$43,740</td><td>$60,000&ndash;$90,000</td><td>25&ndash;75% discount</td></tr>
-        <tr><td>Over 300% FPL</td><td>Over $43,740</td><td>Over $90,000</td><td>Varies by hospital policy</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care)</td></tr>
+        <tr><td>100&ndash;138% FPL</td><td>$15,960&ndash;$22,025</td><td>$33,000&ndash;$45,540</td><td>100% (Granite Advantage eligible)</td></tr>
+        <tr><td>138&ndash;200% FPL</td><td>$22,025&ndash;$31,920</td><td>$45,540&ndash;$66,000</td><td>75&ndash;100% discount</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>25&ndash;75% discount</td></tr>
+        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td><td>Varies by hospital policy</td></tr>
     </tbody>
 </table>
 
@@ -194,7 +194,7 @@ register("new-hampshire-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>What is the income limit for Granite Advantage Medicaid?</h3>
-        <p>Granite Advantage covers adults ages 19&ndash;64 with income at or below 138% FPL &mdash; approximately $20,120/year for a single person in 2026. Apply through NH DHHS at dhhs.nh.gov.</p>
+        <p>Granite Advantage covers adults ages 19&ndash;64 with income at or below 138% FPL &mdash; approximately $22,025/year for a single person in 2026. Apply through NH DHHS at dhhs.nh.gov.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in New Hampshire?</h3>

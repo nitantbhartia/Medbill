@@ -74,7 +74,7 @@ register("free-medical-care-low-income", {
 <h2 id="medicaid-chip">2. Medicaid and CHIP</h2>
 
 <h3>1. Medicaid</h3>
-<p>Medicaid is the largest source of free health coverage in the US, serving over 80 million Americans. In the 40 states that expanded Medicaid under the ACA, adults with incomes up to <strong>138% of the federal poverty level</strong> ($20,780/year for an individual in 2026) qualify. Non-expansion states have narrower eligibility, often covering only pregnant women, children, and very low-income parents.</p>
+<p>Medicaid is the largest source of free health coverage in the US, serving over 80 million Americans. In the 40 states that expanded Medicaid under the ACA, adults with incomes up to <strong>138% of the federal poverty level</strong> ($22,025/year for an individual in 2026) qualify. Non-expansion states have narrower eligibility, often covering only pregnant women, children, and very low-income parents.</p>
 <ul>
     <li><strong>What it covers:</strong> Doctor visits, hospital care, prescriptions, mental health, substance use treatment, dental (in many states), and long-term care</li>
     <li><strong>Cost:</strong> Free for most recipients; small copays in some states</li>

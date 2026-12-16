@@ -12,7 +12,7 @@ register("new-jersey-medical-billing-laws", {
     "faqs": [
         {
             "q": "Who qualifies for charity care at New Jersey hospitals?",
-            "a": "All acute care hospitals in New Jersey, including for-profit ones, take part in the state charity care program. If your household income is at or below 200% of the Federal Poverty Level (FPL), you pay nothing. From 200% to 300% FPL, you pay 20% to 80% of the charge, based on income. There are also asset limits: $7,500 for one person and $15,000 for a family. In 2026, 200% FPL is approximately $31,300 for a single person and $64,300 for a family of four. The 300% FPL threshold is approximately $46,950 for a single person and $96,450 for a family of four. You can apply up to one year after the date of service.",
+            "a": "All acute care hospitals in New Jersey, including for-profit ones, take part in the state charity care program. If your household income is at or below 200% of the Federal Poverty Level (FPL), you pay nothing. From 200% to 300% FPL, you pay 20% to 80% of the charge, based on income. There are also asset limits: $7,500 for one person and $15,000 for a family. In 2026, 200% FPL is approximately $31,920 for a single person and $66,000 for a family of four. The 300% FPL threshold is approximately $47,880 for a single person and $99,000 for a family of four. You can apply up to one year after the date of service.",
         },
         {
             "q": "How does New Jersey&rsquo;s Out-of-Network Consumer Protection Act work?",
@@ -134,11 +134,11 @@ register("new-jersey-medical-billing-laws", {
         <tr><th>Household Size</th><th>200% FPL (free care)</th><th>250% FPL</th><th>300% FPL (max for reduced care)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$31,300</td><td>$39,125</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$42,300</td><td>$52,875</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$53,300</td><td>$66,625</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$64,300</td><td>$80,375</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$75,300</td><td>$94,125</td><td>$112,950</td></tr>
+        <tr><td>1 person</td><td>$31,920</td><td>$39,900</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$43,280</td><td>$54,100</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$54,640</td><td>$68,300</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$66,000</td><td>$82,500</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$77,360</td><td>$96,700</td><td>$116,040</td></tr>
     </tbody>
 </table>
 
@@ -236,7 +236,7 @@ register("new-jersey-medical-billing-laws", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Who qualifies for charity care at New Jersey hospitals?</h3>
-        <p>All acute care hospitals in New Jersey, for-profit and nonprofit, take part in <a href="https://www.nj.gov/health/hcf/charity-care/overview/" target="_blank" rel="noopener">charity care</a>. At or below 200% FPL (approximately $31,300 single / $64,300 family of four in 2026), you pay nothing. Up to 300% FPL ($46,950 single / $96,450 family of four), you pay 20% to 80% of the charge. Assets must be under $7,500 for one person or $15,000 for a family. You can apply up to one year after the date of service.</p>
+        <p>All acute care hospitals in New Jersey, for-profit and nonprofit, take part in <a href="https://www.nj.gov/health/hcf/charity-care/overview/" target="_blank" rel="noopener">charity care</a>. At or below 200% FPL (approximately $31,920 single / $66,000 family of four in 2026), you pay nothing. Up to 300% FPL ($47,880 single / $99,000 family of four), you pay 20% to 80% of the charge. Assets must be under $7,500 for one person or $15,000 for a family. You can apply up to one year after the date of service.</p>
     </div>
 
     <div class="faq-item">

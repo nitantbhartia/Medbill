@@ -20,7 +20,7 @@ register("maine-medical-billing", {
         },
         {
             "q": "Does Maine have Medicaid expansion?",
-            "a": "Yes. Maine expanded Medicaid through a voter-approved ballot initiative in 2017, with expansion taking full effect in 2019. Maine's Medicaid program is called MaineCare and covers adults up to 138% of the federal poverty level. In 2026, that is approximately $20,783 for a single person. Apply through Maine DHHS at maine.gov/dhhs/ofi or call 1-855-797-4357.",
+            "a": "Yes. Maine expanded Medicaid through a voter-approved ballot initiative in 2017, with expansion taking full effect in 2019. Maine's Medicaid program is called MaineCare and covers adults up to 138% of the federal poverty level. In 2026, that is approximately $22,025 for a single person. Apply through Maine DHHS at maine.gov/dhhs/ofi or call 1-855-797-4357.",
         },
         {
             "q": "What are Maine's charity care requirements for hospitals?",
@@ -75,11 +75,11 @@ register("maine-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,060</td><td>Under $31,200</td><td>100% (free care required by state law)</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$15,060&ndash;$30,120</td><td>$31,200&ndash;$62,400</td><td>100% (free care required by state law)</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$30,120&ndash;$45,180</td><td>$62,400&ndash;$93,600</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$45,180&ndash;$60,240</td><td>$93,600&ndash;$124,800</td><td>20&ndash;50% discount (varies)</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $60,240</td><td>Over $124,800</td><td>Negotiate directly; payment plans available</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care required by state law)</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td><td>100% (free care required by state law)</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>20&ndash;50% discount (varies)</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td><td>Negotiate directly; payment plans available</td></tr>
     </tbody>
 </table>
 
@@ -145,10 +145,10 @@ register("maine-medical-billing", {
 
 <p>In 2026, 138% FPL thresholds in Maine are approximately:</p>
 <ul>
-    <li>$20,783 for a single person</li>
-    <li>$28,208 for a family of two</li>
-    <li>$35,633 for a family of three</li>
-    <li>$43,056 for a family of four</li>
+    <li>$22,025 for a single person</li>
+    <li>$29,863 for a family of two</li>
+    <li>$37,702 for a family of three</li>
+    <li>$45,540 for a family of four</li>
 </ul>
 
 <p>Apply through Maine DHHS at maine.gov/dhhs/ofi, in person at any Maine DHHS district office, or by calling 1-855-797-4357. Federal law lets Medicaid cover up to 3 months before the month you apply, if you qualified then. <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">Starting January 1, 2027</a>, that drops to 1 month for expansion adults and 2 months for others.</p>
@@ -198,7 +198,7 @@ register("maine-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does Maine have Medicaid expansion?</h3>
-        <p>Yes. Maine voters approved Medicaid expansion in 2017, and it took full effect in 2019. MaineCare covers adults up to 138% FPL &mdash; approximately $20,783 for a single person in 2026. Apply at maine.gov/dhhs/ofi or call 1-855-797-4357. Coverage can reach back up to 3 months. For most adults who apply on or after January 1, 2027, that drops to 1 month.</p>
+        <p>Yes. Maine voters approved Medicaid expansion in 2017, and it took full effect in 2019. MaineCare covers adults up to 138% FPL &mdash; approximately $22,025 for a single person in 2026. Apply at maine.gov/dhhs/ofi or call 1-855-797-4357. Coverage can reach back up to 3 months. For most adults who apply on or after January 1, 2027, that drops to 1 month.</p>
     </div>
     <div class="faq-item">
         <h3>What are Maine's charity care requirements for hospitals?</h3>

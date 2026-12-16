@@ -34,7 +34,7 @@ register("medical-bill-hardship-payment-plan", {
     "body": f"""<article>
 
 <div class="answer-box" style="border-left: 4px solid #22c55e; padding: 1rem 1.25rem; background: #f0fdf4; margin-bottom: 1.5rem;">
-    <strong>Quick Answer:</strong> If your household income is below 400% of the Federal Poverty Level (about $62,600 for a single person in 2026), a nonprofit hospital cannot charge you extraordinary interest or fees on a payment plan under IRS 501(r) rules. Call the financial counseling office, say &ldquo;I am requesting a hardship payment plan,&rdquo; and propose a monthly amount you can actually afford. Most hospitals will agree.
+    <strong>Quick Answer:</strong> If your household income is below 400% of the Federal Poverty Level (about $63,840 for a single person in 2026), a nonprofit hospital cannot charge you extraordinary interest or fees on a payment plan under IRS 501(r) rules. Call the financial counseling office, say &ldquo;I am requesting a hardship payment plan,&rdquo; and propose a monthly amount you can actually afford. Most hospitals will agree.
 </div>
 
 <p class="lead">A large hospital bill doesn&rsquo;t have to be paid all at once. Hospital payment plans are available to almost every patient who asks&mdash;and for patients who qualify for financial assistance, the law requires those plans to be interest-free. The problem is that most hospitals won&rsquo;t proactively offer the best terms; you have to ask for them. This guide covers your rights, the exact words to use, and a sample letter template you can send if the billing department is uncooperative.</p>

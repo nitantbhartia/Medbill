@@ -16,7 +16,7 @@ register("minnesota-medical-billing-laws", {
         },
         {
             "q": "What is MinnesotaCare and who qualifies?",
-            "a": "MinnesotaCare is Minnesota's public health insurance program for residents who earn too much to qualify for Medical Assistance (Medicaid) but cannot afford private insurance. In 2026, single adults earning up to approximately 200% FPL ($31,200) and families earning up to 200% FPL for their household size are eligible. MinnesotaCare covers doctor visits, hospital stays, prescriptions, mental health services, dental care, and preventive care. Premiums are income-based and range from $0 to roughly $80 per month. Apply through MNsure, Minnesota's health insurance marketplace, at mnsure.org or by calling 651-539-2099.",
+            "a": "MinnesotaCare is Minnesota's public health insurance program for residents who earn too much to qualify for Medical Assistance (Medicaid) but cannot afford private insurance. In 2026, single adults earning up to approximately 200% FPL ($31,920) and families earning up to 200% FPL for their household size are eligible. MinnesotaCare covers doctor visits, hospital stays, prescriptions, mental health services, dental care, and preventive care. Premiums are income-based and range from $0 to roughly $80 per month. Apply through MNsure, Minnesota's health insurance marketplace, at mnsure.org or by calling 651-539-2099.",
         },
         {
             "q": "What is Minnesota's statute of limitations on medical debt?",
@@ -92,11 +92,13 @@ register("minnesota-medical-billing-laws", {
         <tr><th>Program</th><th>Income Limit (Single Adult, 2026)</th><th>Income Limit (Family of 4, 2026)</th><th>Monthly Premium</th><th>Coverage</th></tr>
     </thead>
     <tbody>
-        <tr><td>Medical Assistance (Medicaid)</td><td>Up to $21,597 (138% FPL)</td><td>Up to $44,568 (138% FPL)</td><td>$0</td><td>Comprehensive: hospital, physician, Rx, dental, vision, mental health, long-term care</td></tr>
-        <tr><td>MinnesotaCare</td><td>$21,598&ndash;$31,200 (138%&ndash;200% FPL)</td><td>$44,569&ndash;$64,400 (138%&ndash;200% FPL)</td><td>$0&ndash;$80 (income-based)</td><td>Comprehensive: hospital, physician, Rx, dental, mental health, preventive</td></tr>
-        <tr><td>MNsure Marketplace (with subsidies)</td><td>$31,201&ndash;$62,400 (200%&ndash;400% FPL)</td><td>$64,401&ndash;$128,800 (200%&ndash;400% FPL)</td><td>Varies (premium tax credits available)</td><td>Depends on plan selected; all ACA essential health benefits covered</td></tr>
+        <tr><td>Medical Assistance (Medicaid)</td><td>Up to $22,025 (138% FPL)</td><td>Up to $45,540 (138% FPL)</td><td>$0</td><td>Comprehensive: hospital, physician, Rx, dental, vision, mental health, long-term care</td></tr>
+        <tr><td>MinnesotaCare</td><td>$22,026&ndash;$31,920 (138%&ndash;200% FPL)</td><td>$45,541&ndash;$66,000 (138%&ndash;200% FPL)</td><td>$0&ndash;$80 (income-based)</td><td>Comprehensive: hospital, physician, Rx, dental, mental health, preventive</td></tr>
+        <tr><td>MNsure Marketplace (with subsidies)</td><td>$31,921&ndash;$63,840 (200%&ndash;400% FPL)</td><td>$66,001&ndash;$132,000 (200%&ndash;400% FPL)</td><td>Varies (premium tax credits available)</td><td>Depends on plan selected; all ACA essential health benefits covered</td></tr>
     </tbody>
 </table>
+
+<p>These amounts use the 2026 federal poverty level. Marketplace savings use <a href="https://www.healthcare.gov/glossary/federal-poverty-level-fpl/" target="_blank" rel="noopener">the prior year&rsquo;s figures</a>, so the marketplace row applies to 2027 plans.</p>
 
 <p><strong>How to apply:</strong> Apply for both MA and MinnesotaCare through <strong>MNsure</strong> at <a href="https://www.mnsure.org" target="_blank" rel="noopener">mnsure.org</a> or by calling 651-539-2099. MNsure will automatically determine which program you qualify for based on your income. You can apply year-round for MA and MinnesotaCare &mdash; there is no open enrollment restriction for these programs.</p>
 
@@ -249,7 +251,7 @@ register("minnesota-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>What is MinnesotaCare and who qualifies?</h3>
-        <p>MinnesotaCare is Minnesota&rsquo;s public health insurance program for residents earning between 138% and 200% FPL &mdash; roughly $21,600 to $31,200 for a single adult in 2026. It covers hospital, physician, prescription, dental, mental health, and preventive services with income-based premiums from $0 to $80/month. Apply at mnsure.org. MinnesotaCare does not cover past care, so apply early. Medical Assistance can go back up to 3 months.</p>
+        <p>MinnesotaCare is Minnesota&rsquo;s public health insurance program for residents earning between 138% and 200% FPL &mdash; roughly $22,025 to $31,920 for a single adult in 2026. It covers hospital, physician, prescription, dental, mental health, and preventive services with income-based premiums from $0 to $80/month. Apply at mnsure.org. MinnesotaCare does not cover past care, so apply early. Medical Assistance can go back up to 3 months.</p>
     </div>
 
     <div class="faq-item">

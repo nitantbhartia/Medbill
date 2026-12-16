@@ -90,9 +90,9 @@ register("cant-afford-medical-bill", {
         <tr><th>Income level (% of Federal Poverty Level)</th><th>Individual income</th><th>Family of 4</th><th>Typical benefit</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 200% FPL</td><td>Under $31,200</td><td>Under $64,400</td><td>100% free care</td></tr>
-        <tr><td>200-300% FPL</td><td>$31,200-$46,800</td><td>$64,400-$96,600</td><td>50-80% discount</td></tr>
-        <tr><td>300-400% FPL</td><td>$46,800-$62,400</td><td>$96,600-$128,800</td><td>25-50% discount</td></tr>
+        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% free care</td></tr>
+        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td><td>50-80% discount</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% discount</td></tr>
     </tbody>
 </table>
 
@@ -204,7 +204,7 @@ register("cant-afford-medical-bill", {
         <tr><th>Your situation</th><th>Best first step</th><th>Expected savings</th></tr>
     </thead>
     <tbody>
-        <tr><td>Income under $64,400 (family of 4)</td><td>Apply for <a href="/charity-care">charity care</a> first</td><td>50-100% of the bill</td></tr>
+        <tr><td>Income under $66,000 (family of 4)</td><td>Apply for <a href="/charity-care">charity care</a> first</td><td>50-100% of the bill</td></tr>
         <tr><td>You suspect billing errors</td><td><a href="/scan">Scan your bill</a> for errors</td><td>10-30% on average</td></tr>
         <tr><td>Insurance denied coverage</td><td><a href="/guides/how-to-appeal-insurance-denial/">Appeal the denial</a></td><td>Varies by plan and denial reason</td></tr>
         <tr><td>Can pay something, just not full price</td><td>Negotiate using <a href="/calculator">Medicare rates</a></td><td>30-60% reduction</td></tr>

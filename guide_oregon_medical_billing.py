@@ -20,7 +20,7 @@ register("oregon-medical-billing", {
         },
         {
             "q": "What income qualifies for Oregon hospital charity care?",
-            "a": "Oregon nonprofit hospitals must provide free care to patients at or below 200% of the federal poverty level (about $29,160 for a single person in 2026). They must cut the bill by at least 75% up to 300% FPL, at least 50% up to 350% FPL, and at least 25% up to 400% FPL. This applies whether or not you have insurance. Ask for the hospital&rsquo;s financial assistance application when you receive your bill.",
+            "a": "Oregon nonprofit hospitals must provide free care to patients at or below 200% of the federal poverty level (about $31,920 for a single person in 2026). They must cut the bill by at least 75% up to 300% FPL, at least 50% up to 350% FPL, and at least 25% up to 400% FPL. This applies whether or not you have insurance. Ask for the hospital&rsquo;s financial assistance application when you receive your bill.",
         },
         {
             "q": "How do I file a complaint about a hospital bill in Oregon?",
@@ -77,11 +77,11 @@ register("oregon-medical-billing", {
         <tr><th>Income Level (% FPL)</th><th>Single (2026)</th><th>Family of Four (2026)</th><th>Minimum Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Up to 200% FPL</td><td>Up to $29,160</td><td>Up to $60,000</td><td>100% (free care)</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$29,160&ndash;$43,740</td><td>$60,000&ndash;$90,000</td><td>At least 75%</td></tr>
-        <tr><td>300&ndash;350% FPL</td><td>$43,740&ndash;$51,030</td><td>$90,000&ndash;$105,000</td><td>At least 50%</td></tr>
-        <tr><td>350&ndash;400% FPL</td><td>$51,030&ndash;$58,320</td><td>$105,000&ndash;$120,000</td><td>At least 25%</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $58,320</td><td>Over $120,000</td><td>Varies by hospital</td></tr>
+        <tr><td>Up to 200% FPL</td><td>Up to $31,920</td><td>Up to $66,000</td><td>100% (free care)</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>At least 75%</td></tr>
+        <tr><td>300&ndash;350% FPL</td><td>$47,880&ndash;$55,860</td><td>$99,000&ndash;$115,500</td><td>At least 50%</td></tr>
+        <tr><td>350&ndash;400% FPL</td><td>$55,860&ndash;$63,840</td><td>$115,500&ndash;$132,000</td><td>At least 25%</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td><td>Varies by hospital</td></tr>
     </tbody>
 </table>
 
@@ -176,7 +176,7 @@ register("oregon-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>What income qualifies for Oregon hospital charity care?</h3>
-        <p>Nonprofit hospitals must give free care up to 200% FPL (about $29,160 for a single person in 2026). The minimum discount is 75% up to 300% FPL, 50% up to 350% FPL, and 25% up to 400% FPL. You can qualify even if you have insurance. Ask for the hospital&rsquo;s financial assistance application.</p>
+        <p>Nonprofit hospitals must give free care up to 200% FPL (about $31,920 for a single person in 2026). The minimum discount is 75% up to 300% FPL, 50% up to 350% FPL, and 25% up to 400% FPL. You can qualify even if you have insurance. Ask for the hospital&rsquo;s financial assistance application.</p>
     </div>
     <div class="faq-item">
         <h3>How do I file a complaint about a hospital bill in Oregon?</h3>

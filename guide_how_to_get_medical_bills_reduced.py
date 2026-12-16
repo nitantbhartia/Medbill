@@ -163,7 +163,7 @@ register("how-to-get-medical-bills-reduced", {
 <h3>Who qualifies</h3>
 
 <ul>
-    <li><strong>Most generous programs:</strong> Income below 200% of the federal poverty level (about $31,200 for an individual, $64,400 for a family of four in 2026) &mdash; many hospitals write off 100% of the bill.</li>
+    <li><strong>Most generous programs:</strong> Income below 200% of the federal poverty level (about $31,920 for an individual, $66,000 for a family of four in 2026) &mdash; many hospitals write off 100% of the bill.</li>
     <li><strong>Partial assistance:</strong> Income between 200&ndash;400% of the federal poverty level &mdash; bills are typically reduced by 50&ndash;75%.</li>
     <li><strong>Some hospitals go further:</strong> Major health systems like Cleveland Clinic, Kaiser Permanente, and Providence Health offer assistance to patients earning up to 400&ndash;500% of the federal poverty level.</li>
 </ul>

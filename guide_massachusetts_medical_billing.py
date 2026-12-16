@@ -12,7 +12,7 @@ register("massachusetts-medical-billing-laws", {
     "faqs": [
         {
             "q": "What is the Health Safety Net in Massachusetts and who qualifies?",
-            "a": "The Health Safety Net (HSN) is Massachusetts's unique program that covers medically necessary hospital and community health center services for uninsured and underinsured residents. Full HSN coverage is available to individuals at or below 150% of the Federal Poverty Level ($23,475 single / $48,225 family of four in 2026). Partial HSN coverage with a deductible applies from 150% to 300% FPL ($46,950 single / $96,450 family of four). Unlike charity care programs in other states, HSN is a statewide program administered by the Massachusetts Health Safety Net Office, not left to individual hospital discretion.",
+            "a": "The Health Safety Net (HSN) is Massachusetts's unique program that covers medically necessary hospital and community health center services for uninsured and underinsured residents. Full HSN coverage is available to individuals at or below 150% of the Federal Poverty Level ($23,940 single / $49,500 family of four in 2026). Partial HSN coverage with a deductible applies from 150% to 300% FPL ($47,880 single / $99,000 family of four). Unlike charity care programs in other states, HSN is a statewide program administered by the Massachusetts Health Safety Net Office, not left to individual hospital discretion.",
         },
         {
             "q": "Can I use Chapter 93A to fight an unfair medical bill in Massachusetts?",
@@ -82,11 +82,11 @@ register("massachusetts-medical-billing-laws", {
         <tr><th>Household Size</th><th>150% FPL (Full HSN &mdash; free care)</th><th>300% FPL (max for Partial HSN)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$23,475</td><td>$46,950</td></tr>
-        <tr><td>2 people</td><td>$31,725</td><td>$63,450</td></tr>
-        <tr><td>3 people</td><td>$39,975</td><td>$79,950</td></tr>
-        <tr><td>4 people</td><td>$48,225</td><td>$96,450</td></tr>
-        <tr><td>5 people</td><td>$56,475</td><td>$112,950</td></tr>
+        <tr><td>1 person</td><td>$23,940</td><td>$47,880</td></tr>
+        <tr><td>2 people</td><td>$32,460</td><td>$64,920</td></tr>
+        <tr><td>3 people</td><td>$40,980</td><td>$81,960</td></tr>
+        <tr><td>4 people</td><td>$49,500</td><td>$99,000</td></tr>
+        <tr><td>5 people</td><td>$58,020</td><td>$116,040</td></tr>
     </tbody>
 </table>
 
@@ -218,7 +218,7 @@ register("massachusetts-medical-billing-laws", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the Health Safety Net in Massachusetts and who qualifies?</h3>
-        <p>The Health Safety Net (HSN) is a statewide program covering medically necessary hospital and community health center care for uninsured and underinsured Massachusetts residents. Full HSN (no cost-sharing) is available at or below 150% FPL ($23,475 single / $48,225 family of four in 2026). Partial HSN (with a deductible) covers residents from 150% to 300% FPL ($46,950 single / $96,450 family of four). Apply through the hospital&rsquo;s financial counseling office or contact <a href="https://www.mass.gov/info-details/health-safety-net-for-patients" target="_blank" rel="noopener">mass.gov/info-details/health-safety-net-for-patients</a>.</p>
+        <p>The Health Safety Net (HSN) is a statewide program covering medically necessary hospital and community health center care for uninsured and underinsured Massachusetts residents. Full HSN (no cost-sharing) is available at or below 150% FPL ($23,940 single / $49,500 family of four in 2026). Partial HSN (with a deductible) covers residents from 150% to 300% FPL ($47,880 single / $99,000 family of four). Apply through the hospital&rsquo;s financial counseling office or contact <a href="https://www.mass.gov/info-details/health-safety-net-for-patients" target="_blank" rel="noopener">mass.gov/info-details/health-safety-net-for-patients</a>.</p>
     </div>
 
     <div class="faq-item">

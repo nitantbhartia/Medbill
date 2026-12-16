@@ -12,7 +12,7 @@ register("illinois-hospital-charity-care", {
     "faqs": [
         {
             "q": "What is the income limit for free charity care at Illinois hospitals?",
-            "a": "Under the Hospital Uninsured Patient Discount Act (210 ILCS 89), most Illinois hospitals must give free medically necessary care to uninsured Illinois residents at or below 200% of the Federal Poverty Level. In 2026, that is approximately $31,200 for a single individual or $64,400 for a family of four. Uninsured patients up to 600% FPL, or about $93,600 for a single person or $193,200 for a family of four, qualify for a discount. At rural and Critical Access hospitals the limits are 125% for free care and 300% for a discount. If you have insurance, ask about the hospital's own policy.",
+            "a": "Under the Hospital Uninsured Patient Discount Act (210 ILCS 89), most Illinois hospitals must give free medically necessary care to uninsured Illinois residents at or below 200% of the Federal Poverty Level. In 2026, that is approximately $31,920 for a single individual or $66,000 for a family of four. Uninsured patients up to 600% FPL, or about $95,760 for a single person or $198,000 for a family of four, qualify for a discount. At rural and Critical Access hospitals the limits are 125% for free care and 300% for a discount. If you have insurance, ask about the hospital's own policy.",
         },
         {
             "q": "Does Illinois allow wage garnishment for medical debt?",
@@ -28,11 +28,11 @@ register("illinois-hospital-charity-care", {
         },
         {
             "q": "What is the 600% FPL sliding scale for Illinois hospital charity care?",
-            "a": "The Hospital Uninsured Patient Discount Act requires most Illinois hospitals to discount bills for uninsured residents with income up to 600% FPL. In 2026, that is approximately $93,600 for a single person or $193,200 for a family of four. State law sets the discount by formula: an eligible patient cannot be charged more than about 135% of what the care cost the hospital. A hospital also cannot collect more than 20% of your family income in 12 months, though it may make an exception for people with large assets.",
+            "a": "The Hospital Uninsured Patient Discount Act requires most Illinois hospitals to discount bills for uninsured residents with income up to 600% FPL. In 2026, that is approximately $95,760 for a single person or $198,000 for a family of four. State law sets the discount by formula: an eligible patient cannot be charged more than about 135% of what the care cost the hospital. A hospital also cannot collect more than 20% of your family income in 12 months, though it may make an exception for people with large assets.",
         },
     ],
     "body": f"""
-<p class="lead">Illinois requires most hospitals to provide free care to uninsured residents earning up to 200% of the Federal Poverty Level &mdash; and discounts all the way to 600% FPL ($193,200 for a family of four in 2026). This guide tells you exactly how to claim yours &mdash; and warns you about the state&rsquo;s 10-year time limit on written contracts, which can work against you if a hospital does take you to court.</p>
+<p class="lead">Illinois requires most hospitals to provide free care to uninsured residents earning up to 200% of the Federal Poverty Level &mdash; and discounts all the way to 600% FPL ($198,000 for a family of four in 2026). This guide tells you exactly how to claim yours &mdash; and warns you about the state&rsquo;s 10-year time limit on written contracts, which can work against you if a hospital does take you to court.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -68,7 +68,7 @@ register("illinois-hospital-charity-care", {
 <p><strong>If you have insurance:</strong> The discount law does not cover you, even if you have a high-deductible plan. Ask about the hospital&rsquo;s own policy. Federal rules require every nonprofit hospital to have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a>, and many cover insured patients too. The hospital must also offer insured patients a chance to ask for a payment plan before it uses a collection agency.</p>
 
 <div class="key-takeaway">
-    <strong>No insurance?</strong> If your household earns less than $193,200 (family of four) or $93,600 (single), you may qualify for a reduced hospital bill. Check your hospital&rsquo;s specific policy in our <a href="/hospitals/">hospital directory</a> and use our <a href="/calculator">calculator</a> to benchmark your charges against Medicare rates before applying.
+    <strong>No insurance?</strong> If your household earns less than $198,000 (family of four) or $95,760 (single), you may qualify for a reduced hospital bill. Check your hospital&rsquo;s specific policy in our <a href="/hospitals/">hospital directory</a> and use our <a href="/calculator">calculator</a> to benchmark your charges against Medicare rates before applying.
 </div>
 
 <h2 id="income-thresholds">2. 2026 income thresholds: free care and discounts to 600% FPL</h2>
@@ -78,11 +78,11 @@ register("illinois-hospital-charity-care", {
         <tr><th>Household Size</th><th>200% FPL (free care)</th><th>400% FPL</th><th>600% FPL (max for discount)</th></tr>
     </thead>
     <tbody>
-        <tr><td>1 person</td><td>$31,300</td><td>$62,600</td><td>$93,900</td></tr>
-        <tr><td>2 people</td><td>$42,300</td><td>$84,600</td><td>$126,900</td></tr>
-        <tr><td>3 people</td><td>$53,300</td><td>$106,600</td><td>$159,900</td></tr>
-        <tr><td>4 people</td><td>$64,300</td><td>$128,600</td><td>$192,900</td></tr>
-        <tr><td>5 people</td><td>$75,300</td><td>$150,600</td><td>$225,900</td></tr>
+        <tr><td>1 person</td><td>$31,920</td><td>$63,840</td><td>$95,760</td></tr>
+        <tr><td>2 people</td><td>$43,280</td><td>$86,560</td><td>$129,840</td></tr>
+        <tr><td>3 people</td><td>$54,640</td><td>$109,280</td><td>$163,920</td></tr>
+        <tr><td>4 people</td><td>$66,000</td><td>$132,000</td><td>$198,000</td></tr>
+        <tr><td>5 people</td><td>$77,360</td><td>$154,720</td><td>$232,080</td></tr>
     </tbody>
 </table>
 
@@ -238,7 +238,7 @@ register("illinois-hospital-charity-care", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the income limit for free charity care at Illinois hospitals?</h3>
-        <p>Under the Hospital Uninsured Patient Discount Act (210 ILCS 89), most hospitals must give free medically necessary care to uninsured Illinois residents at or below 200% FPL &mdash; approximately $31,300 for a single person or $64,300 for a family of four in 2026. Uninsured patients up to 600% FPL ($93,900 single / $192,900 family of four) qualify for a discount. Rural and Critical Access hospitals use 125% and 300%. For-profit hospitals must comply too. If you have insurance, ask about the hospital&rsquo;s own policy.</p>
+        <p>Under the Hospital Uninsured Patient Discount Act (210 ILCS 89), most hospitals must give free medically necessary care to uninsured Illinois residents at or below 200% FPL &mdash; approximately $31,920 for a single person or $66,000 for a family of four in 2026. Uninsured patients up to 600% FPL ($95,760 single / $198,000 family of four) qualify for a discount. Rural and Critical Access hospitals use 125% and 300%. For-profit hospitals must comply too. If you have insurance, ask about the hospital&rsquo;s own policy.</p>
     </div>
 
     <div class="faq-item">
@@ -258,7 +258,7 @@ register("illinois-hospital-charity-care", {
 
     <div class="faq-item">
         <h3>What is the 600% FPL sliding scale for Illinois hospital charity care?</h3>
-        <p>The Hospital Uninsured Patient Discount Act requires most hospitals to discount bills for uninsured residents with income up to 600% FPL. In 2026, that is approximately $93,900 for a single person or $192,900 for a family of four. You cannot be charged more than about 135% of what the care cost the hospital, and the hospital cannot collect more than 20% of your family income in 12 months unless you own large assets. Many hospitals offer more under their own policies.</p>
+        <p>The Hospital Uninsured Patient Discount Act requires most hospitals to discount bills for uninsured residents with income up to 600% FPL. In 2026, that is approximately $95,760 for a single person or $198,000 for a family of four. You cannot be charged more than about 135% of what the care cost the hospital, and the hospital cannot collect more than 20% of your family income in 12 months unless you own large assets. Many hospitals offer more under their own policies.</p>
     </div>
 </div>
 

@@ -6,6 +6,7 @@ from datetime import date
 from typing import Any
 
 from db import get_db
+from debt_fighter import get_fpl
 from debt_limits import (CHECKED_ON, DEBT_LIMITS, STATE_NAMES, describe_limit,
                          describe_payment_rule, limit_status, years_label)
 from tools_catalog import get_tool
@@ -16,17 +17,6 @@ from validators.geo import get_medicare_locality, get_region
 from validators.pricing import get_medicare_rate, get_opps_rate
 from validators.unbundling import check_unbundling
 
-
-FPL_2026 = {
-    1: 15650,
-    2: 21150,
-    3: 26650,
-    4: 32150,
-    5: 37650,
-    6: 43150,
-    7: 48650,
-    8: 54150,
-}
 
 STATE_CODES = {name.upper(): code for code, name in STATE_NAMES.items()}
 
@@ -260,8 +250,7 @@ def _run_financial_assistance(payload: dict[str, Any]) -> tuple[str, str, dict[s
     hospital_name = (payload.get("hospital_name") or "").strip()
     hospital = _hospital_by_name(hospital_name)
 
-    base = FPL_2026.get(household_size, FPL_2026[8] + ((household_size - 8) * 5500))
-    ratio = (income / base * 100) if base else 0.0
+    ratio = income / get_fpl(household_size) * 100
     likely_discount = "50-100%" if ratio <= 300 else "0-40%" if ratio <= 400 else "unlikely"
 
     is_nonprofit = None

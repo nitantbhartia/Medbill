@@ -189,7 +189,7 @@ register("hospital-cash-pay-self-pay-discount", {
 
 <h3>Ask about charity care at the same time</h3>
 
-<p>If your income is below 400% of the Federal Poverty Level (approximately $62,400 for an individual in 2026), you may qualify for financial assistance on top of any cash discount. All nonprofit hospitals are required to have financial assistance programs under IRS Section 501(r). Ask both questions: &ldquo;What is your discounted cash rate, and what financial assistance programs do you offer?&rdquo; See our full guide to <a href="/guides/hospital-billing-grades-explained/">hospital billing grades</a> for context on whether your hospital is likely to have generous financial assistance policies.</p>
+<p>If your income is below 400% of the Federal Poverty Level (approximately $63,840 for an individual in 2026), you may qualify for financial assistance on top of any cash discount. All nonprofit hospitals are required to have financial assistance programs under IRS Section 501(r). Ask both questions: &ldquo;What is your discounted cash rate, and what financial assistance programs do you offer?&rdquo; See our full guide to <a href="/guides/hospital-billing-grades-explained/">hospital billing grades</a> for context on whether your hospital is likely to have generous financial assistance policies.</p>
 
 <h2 id="traps">5. The traps: when cash pricing backfires</h2>
 

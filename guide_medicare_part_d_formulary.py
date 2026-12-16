@@ -171,7 +171,7 @@ register("medicare-part-d-drug-coverage", {
 </ul>
 
 <h3>Who can apply for Extra Help</h3>
-<p>Even if you don't get Medicaid or SSI, you may qualify for Extra Help if your annual income is below approximately $22,590 (individual) or $30,660 (married couple) in 2026, and your assets are limited. Apply through Social Security at ssa.gov/extrahelp or call 1-800-772-1213.</p>
+<p>Even if you don't get Medicaid or SSI, you may qualify for Extra Help if your annual income is below approximately $23,940 (individual) or $32,460 (married couple) in 2026, and your assets are limited. Apply through Social Security at ssa.gov/extrahelp or call 1-800-772-1213.</p>
 
 <h2 id="prior-auth">Prior Authorization for Specialty Drugs</h2>
 

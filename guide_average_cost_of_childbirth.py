@@ -268,7 +268,7 @@ register("average-cost-of-childbirth-2026", {
 
 <h3>e) Apply for financial assistance early</h3>
 
-<p>If your household income is below 300&ndash;400% of the federal poverty level ($93,600 for a family of four in 2026), you may qualify for hospital financial assistance that covers 50&ndash;100% of the bill. Apply before delivery &mdash; most hospitals have dedicated maternity financial counselors. See our <a href="/guides/hospital-financial-assistance-charity-care/">charity care guide</a> for eligibility details and application tips.</p>
+<p>If your household income is below 300% of the federal poverty level ($99,000 for a family of four in 2026), you may qualify for hospital financial assistance that covers 50&ndash;100% of the bill. Apply before delivery &mdash; most hospitals have dedicated maternity financial counselors. See our <a href="/guides/hospital-financial-assistance-charity-care/">charity care guide</a> for eligibility details and application tips.</p>
 
 <h3>f) Negotiate after delivery</h3>
 
