@@ -136,7 +136,7 @@ register("medical-debt-after-death", {
 
 <p><strong>Do not admit to owing the debt.</strong> Saying &ldquo;I&rsquo;ll try to pay&rdquo; or making any payment&mdash;even a small one&mdash;could be interpreted as accepting the obligation. If you are not legally responsible, say: &ldquo;I am not personally responsible for this debt. Please direct all claims to the estate.&rdquo; For more on your rights, see <a href="/guides/medical-debt-and-debt-collectors/">our guide to dealing with medical debt collectors</a>.</p>
 
-<p><strong>Request validation in writing.</strong> Under the FDCPA, you can request written proof that the debt is valid and that the collector has the right to collect. Send this request within 30 days of first contact.</p>
+<p><strong>Request validation in writing.</strong> Under the FDCPA, you can request written proof that the debt is valid and that the collector has the right to collect. Dispute in writing within 30 days of receiving the validation notice, and the collector must pause until it sends verification. The notice shows the end date.</p>
 
 <p><strong>Direct collectors to the estate executor.</strong> If an estate is in probate, provide the collector with the executor&rsquo;s name and contact information. The executor is responsible for paying valid debts from estate assets.</p>
 
@@ -166,7 +166,7 @@ register("medical-debt-after-death", {
 
     <div class="faq-item">
         <h3>Can a debt collector contact me about a dead relative&rsquo;s medical bills?</h3>
-        <p>Collectors may contact the spouse, executor, or estate administrator. They cannot demand payment from family members who are not legally responsible. If a collector claims you owe the debt, request debt validation in writing within 30 days and consult an attorney.</p>
+        <p>Collectors may contact the spouse, executor, or estate administrator. They cannot demand payment from family members who are not legally responsible. If a collector claims you owe the debt, dispute it in writing within 30 days of receiving the validation notice and consult an attorney.</p>
     </div>
 
     <div class="faq-item">

@@ -28,7 +28,7 @@ register("texas-hospital-charity-care", {
         },
         {
             "q": "What should I do if a Texas hospital sends me to collections?",
-            "a": "First, request a full itemized bill in writing — Texas law gives you the right to one. Then apply for financial assistance at the hospital (even during collections, nonprofit hospitals must still accept applications). Send a debt validation letter to the collector within 30 days of first contact to verify the debt is accurate. If the charges include errors, submit a written dispute to both the hospital and the collector. Check when the debt became due against Texas's 4-year limit. If the hospital is nonprofit, a complaint to the IRS about failure to comply with 501(r) charity care requirements can also be effective.",
+            "a": "First, request a full itemized bill in writing — Texas law gives you the right to one. Then apply for financial assistance at the hospital (even during collections, nonprofit hospitals must still accept applications). Send a debt validation letter to the collector within 30 days of receiving its validation notice, and dispute the debt in it. If the charges include errors, submit a written dispute to both the hospital and the collector. Check when the debt became due against Texas's 4-year limit. If the hospital is nonprofit, a complaint to the IRS about failure to comply with 501(r) charity care requirements can also be effective.",
         },
     ],
     "body": f"""
@@ -199,7 +199,7 @@ register("texas-hospital-charity-care", {
 <ul>
     <li><strong>Right to an itemized bill:</strong> <a href="https://statutes.capitol.texas.gov/Docs/HS/htm/HS.185.htm" target="_blank" rel="noopener">Health and Safety Code Section 185.002</a> requires hospitals and other facilities to send a written, itemized bill in plain language when they ask you to pay. It is due within 30 days after the last insurance payment. A provider that does not follow this rule cannot pursue debt collection against you.</li>
     <li><strong>IRS 501(r) screening requirement:</strong> Nonprofit hospitals cannot take extraordinary collection actions (lawsuits, liens, wage assignments) until they have made a reasonable effort to determine whether you qualify for financial assistance and notified you of your eligibility.</li>
-    <li><strong>Debt validation right (FDCPA):</strong> Once a collections agency contacts you, you have 30 days to request debt validation in writing. The collector must verify the debt before continuing collection efforts.</li>
+    <li><strong>Debt validation right (FDCPA):</strong> You have 30 days after you receive a collector&rsquo;s validation notice to dispute the debt in writing. The notice shows the end date. If you dispute in time, the collector must stop collecting until it sends verification.</li>
     <li><strong>Hill-Burton Act:</strong> Some Texas hospitals that received federal Hill-Burton construction funds before 1997 must still provide free or reduced-cost care to low-income patients. Check the HRSA database to see if your hospital has remaining Hill-Burton obligations.</li>
 </ul>
 
@@ -264,7 +264,7 @@ register("texas-hospital-charity-care", {
 
     <div class="faq-item">
         <h3>What should I do if a Texas hospital sends me to collections?</h3>
-        <p>Request the full itemized bill in writing. Apply for financial assistance at the nonprofit hospital (still available up to 240 days after the first bill, even during collections). Send a debt validation letter to the collector within 30 days of first contact. Dispute any billing errors in writing with both the hospital and the collector. Check when the debt became due against the 4-year limit. If the hospital is nonprofit and failed to screen you for financial assistance before collections, file a complaint with the IRS or your state attorney general.</p>
+        <p>Request the full itemized bill in writing. Apply for financial assistance at the nonprofit hospital (still available up to 240 days after the first bill, even during collections). Send a debt validation letter to the collector within 30 days of receiving its validation notice. Dispute any billing errors in writing with both the hospital and the collector. Check when the debt became due against the 4-year limit. If the hospital is nonprofit and failed to screen you for financial assistance before collections, file a complaint with the IRS or your state attorney general.</p>
     </div>
 </div>
 

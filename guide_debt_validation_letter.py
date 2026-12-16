@@ -12,11 +12,11 @@ register("debt-validation-letter-medical-debt", {
     "faqs": [
         {
             "q": "What is a debt validation letter for medical debt?",
-            "a": "A debt validation letter is a written request you send to a debt collector demanding proof that the debt is valid and that they have the legal right to collect it. Under the FDCPA, you have 30 days from the collector's first contact to send this letter. Once the collector receives it, they must pause all collection activity until they provide written documentation proving the debt amount, the original creditor, and their authority to collect.",
+            "a": "A debt validation letter is a written request you send to a debt collector demanding proof that the debt is valid and that they have the legal right to collect it. Under the FDCPA, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date. If your letter disputes the debt in that time, the collector must stop collecting until it sends verification.",
         },
         {
             "q": "Does a debt validation letter stop collections?",
-            "a": "Yes — temporarily. Once a collector receives your written validation request (sent within the 30-day window), they must stop all collection activity until they provide adequate documentation. This means no calls, no letters, and no credit bureau reporting until they validate. If they never verify the debt, they may not start collecting it again.",
+            "a": "Yes — temporarily. Once a collector receives a written dispute sent within 30 days of you receiving its validation notice, it must stop collecting until it sends verification. This means no calls, no letters, and no credit bureau reporting until they validate. If they never verify the debt, they may not start collecting it again.",
         },
         {
             "q": "What happens if the debt collector ignores my validation letter?",
@@ -24,7 +24,7 @@ register("debt-validation-letter-medical-debt", {
         },
         {
             "q": "Can I send a debt validation letter after 30 days?",
-            "a": "You can request validation at any time, but the FDCPA's pause-collection requirement only applies if you send it within 30 days of the collector's first contact. After 30 days, the collector can choose to validate or not, and they are not legally required to stop collecting while they respond. Send your letter within the 30-day window for maximum protection.",
+            "a": "You can still dispute the debt, but the collector only has to pause if you dispute in writing within 30 days of receiving its validation notice. After 30 days, the collector can choose to validate or not, and they are not legally required to stop collecting while they respond. Don't wait: send your letter before the end date on the notice.",
         },
         {
             "q": "Should I send a debt validation letter by certified mail?",
@@ -32,7 +32,7 @@ register("debt-validation-letter-medical-debt", {
         },
     ],
     "body": f"""
-<p class="lead">If a debt collector contacts you about a medical bill, you can ask it to prove the debt. Send a debt validation letter within 30 days of the collector&rsquo;s notice, and it must pause collection until it answers.</p>
+<p class="lead">If a debt collector contacts you about a medical bill, you can ask it to prove the debt. Send a debt validation letter that disputes the debt within 30 days of receiving the collector&rsquo;s validation notice, and it must pause collection until it sends verification.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -59,7 +59,7 @@ register("debt-validation-letter-medical-debt", {
     <li><strong>They have authority to collect</strong> — that the collection agency legally owns or is authorized to collect this specific debt</li>
 </ol>
 
-<p>Your right to request validation comes from <strong>FDCPA § 1692g</strong>. When you send this letter within 30 days of the collector's first contact, the collector must:</p>
+<p>Your right to request validation comes from <strong>FDCPA § 1692g</strong>. When you dispute the debt in writing within 30 days of receiving the collector's validation notice, the collector must:</p>
 
 <ul>
     <li>Stop all collection activity (calls, letters, credit reporting) until they respond</li>
@@ -89,23 +89,25 @@ register("debt-validation-letter-medical-debt", {
 <p>When a collector buys a portfolio of thousands of medical debts for 4-7 cents on the dollar, they often receive only a spreadsheet with names, amounts, and account numbers — not the itemized bills, insurance records, or signed agreements that proper validation requires.</p>
 
 <div class="key-takeaway">
-    <strong>Got a collection notice in the last 30 days?</strong> <a href="/scan">Upload your original bill to BillKarma</a> &mdash; we flag billing errors, duplicate charges, and insurance gaps that weaken the collector's position if they try to validate the debt.
+    <strong>Received a validation notice in the last 30 days?</strong> <a href="/scan">Upload your original bill to BillKarma</a> &mdash; we flag billing errors, duplicate charges, and insurance gaps that weaken the collector's position if they try to validate the debt.
 </div>
 
 <h2 id="when-to-send">3. When to send your letter (the 30-day rule)</h2>
 
-<p>The FDCPA gives you <strong>30 days from the date of the collector's first written communication</strong> to request validation with full legal protection. Here is the timeline:</p>
+<p>The FDCPA gives you <strong>30 days after you receive the collector's validation notice</strong> to dispute the debt in writing and make the collector pause. The clock does not start with a first phone call. A collector must give you the notice in its first communication or within 5 days after it, unless you have already paid the debt.</p>
+
+<p><strong>Use the end date printed on the notice.</strong> Federal rules make the collector show it. The collector may assume you received a mailed or emailed notice 5 business days after sending it, so the printed date may not match your own count. You can dispute after that date, but the collector does not have to pause. Here is the timeline:</p>
 
 <table>
     <thead>
         <tr><th>Day</th><th>Event</th><th>Your action</th></tr>
     </thead>
     <tbody>
-        <tr><td>Day 0</td><td>You receive the first collection letter or notice</td><td>Note the date on the letter and the date you received it</td></tr>
+        <tr><td>Day 0</td><td>You receive the validation notice</td><td>Note the date you received it and the dispute end date printed on it</td></tr>
         <tr><td>Day 1-5</td><td>Review the notice, compare to your original bill</td><td>Gather your hospital bill, EOB, and any payment records</td></tr>
         <tr><td>Day 5-10</td><td>Prepare your validation letter</td><td>Use our <a href="/collection-notice">letter generator</a> or the template below</td></tr>
         <tr><td>Day 10-15</td><td>Send via certified mail</td><td>Keep the tracking number and return receipt</td></tr>
-        <tr><td>Day 30</td><td>Deadline for validation request</td><td>Your letter must be postmarked by this date</td></tr>
+        <tr><td>Day 30</td><td>The 30-day period ends. Use the end date printed on the notice</td><td>Make sure the collector has your letter by this date</td></tr>
     </tbody>
 </table>
 
@@ -235,22 +237,22 @@ register("debt-validation-letter-medical-debt", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is a debt validation letter for medical debt?</h3>
-        <p>A debt validation letter is a written request demanding that a collector prove three things: that the debt is yours, how much you actually owe (with an itemized breakdown), and that they have the legal right to collect it. Under the FDCPA, sending this within 30 days of first contact forces the collector to pause all collection activity until they provide documentation. It is the most effective first step when dealing with any medical debt collector.</p>
+        <p>A debt validation letter is a written request demanding that a collector prove three things: that the debt is yours, how much you actually owe (with an itemized breakdown), and that they have the legal right to collect it. Under the FDCPA, disputing in writing within 30 days of receiving the validation notice makes the collector stop collecting until it sends verification. It is the most effective first step when dealing with any medical debt collector.</p>
     </div>
 
     <div class="faq-item">
         <h3>Does a debt validation letter stop collections?</h3>
-        <p>Yes — if sent within 30 days of the collector's first contact. The collector must pause all collection activity (calls, letters, credit reporting) until they provide written validation. If they never verify the debt, they may not start collecting it again. This is why sending the letter quickly is so important — the 30-day window is your strongest legal protection.</p>
+        <p>Yes — if you dispute the debt in writing within 30 days of receiving the collector's validation notice. The collector must then stop collecting until it sends verification. If they never verify the debt, they may not start collecting it again. This is why sending the letter quickly is so important — the 30-day window is your strongest legal protection.</p>
     </div>
 
     <div class="faq-item">
         <h3>What happens if the debt collector ignores my validation letter?</h3>
-        <p>If the collector continues collecting after receiving your validation request (within the 30-day window), they are violating the FDCPA. Document everything — continued calls, letters, or credit reporting — and file complaints with the <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a> and your state attorney general. You can also sue for up to $1,000 in statutory damages plus actual damages and attorney fees.</p>
+        <p>If the collector continues collecting after receiving your written dispute (sent within the 30-day window), they are violating the FDCPA. Document everything — continued calls, letters, or credit reporting — and file complaints with the <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a> and your state attorney general. You can also sue for up to $1,000 in statutory damages plus actual damages and attorney fees.</p>
     </div>
 
     <div class="faq-item">
         <h3>Can I send a debt validation letter after 30 days?</h3>
-        <p>You can request validation at any time, but the legal requirement for the collector to pause activity only applies within the 30-day window. After 30 days, the collector may choose to respond or ignore your request, and they are not required to stop collecting while they decide. For maximum protection, always send within the 30-day window.</p>
+        <p>You can still dispute the debt, but the collector only has to pause if you dispute in writing within 30 days of receiving its validation notice. After 30 days, the collector may choose to respond or ignore your request, and they are not required to stop collecting while they decide. Don't wait: send your letter before the end date on the notice.</p>
     </div>
 
     <div class="faq-item">

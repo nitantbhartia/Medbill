@@ -419,14 +419,16 @@ def _run_debt_rights_checker(payload: dict[str, Any]) -> tuple[str, str, dict[st
     in_30 = (payload.get("first_notice_within_30_days") or "unsure").strip().lower()
 
     rights = [
-        "You can request debt validation within 30 days of first collector notice.",
-        "Collectors must stop collection activity until validation is provided after timely request.",
+        "You have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date.",
+        "If you dispute in writing in that time, the collector must stop collecting until it sends verification.",
         "Medical collections under current federal rules are typically not reported until at least 1 year old.",
     ]
     if in_collections == "yes":
         rights.append("You can send written cease-communication instructions under FDCPA limits.")
     if in_30 == "yes":
-        rights.append("You are in the strongest validation request window right now.")
+        rights.append("Your dispute window may still be open. Check the end date on the notice and send your written dispute before then.")
+    if in_30 == "no":
+        rights.append("You can still dispute the debt, but the collector does not have to pause for a late dispute.")
     rights.append(f"State selected: {st}. Check state-specific SOL before acknowledging debt.")
 
     return ("rights_summary", "Rights summary generated from your answers.", {"rights": rights, "state": st, "last_updated": "2026-02-21"})
@@ -441,7 +443,7 @@ def _run_debt_validation_generator(payload: dict[str, Any]) -> tuple[str, str, d
         f"{date.today().isoformat()}\n\n"
         f"To: {collector}\n"
         f"Re: Debt Validation Request, Account {account}\n\n"
-        f"I am writing in response to your notice dated {notice}. Under 15 U.S.C. § 1692g, I request full validation of this debt, including itemized statements, chain of assignment, and proof this account is legally collectible.\n"
+        f"I am writing in response to your notice dated {notice}. I dispute this debt. Under 15 U.S.C. § 1692g, I request full validation of it, including itemized statements, chain of assignment, and proof this account is legally collectible.\n"
         "Please cease collection activity until validation is provided.\n\n"
         f"Sincerely,\n{patient}\n"
     )

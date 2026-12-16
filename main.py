@@ -1127,7 +1127,7 @@ _CATEGORY_META = {
         "faqs": [
             {"question": "How do I dispute a medical bill?", "answer": "Start by getting an itemized bill and comparing each charge to the Medicare rate. For errors, write a formal dispute letter to the billing department citing the specific codes and discrepancies. Follow up in writing and keep copies of everything."},
             {"question": "How long do I have to dispute a medical bill?", "answer": "There's no federal deadline for disputing billing errors, but do it quickly — ideally within 30–60 days of receiving the bill. Your insurer typically has 30-day deadlines for claim appeals from the date of denial."},
-            {"question": "Can I dispute a bill that's already in collections?", "answer": "Yes. Under the Fair Debt Collection Practices Act, you can request debt validation within 30 days of first contact from a collector. You can also dispute billing errors with the original provider even after the account has been sent to collections."},
+            {"question": "Can I dispute a bill that's already in collections?", "answer": "Yes. Under the Fair Debt Collection Practices Act, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. Use the end date printed on the notice. If you dispute in time, the collector must stop collecting until it sends verification. You can also dispute billing errors with the original provider even after the account has been sent to collections."},
         ],
     },
     "medical-debt": {

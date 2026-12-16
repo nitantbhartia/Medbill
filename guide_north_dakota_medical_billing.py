@@ -172,7 +172,7 @@ register("north-dakota-medical-billing", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>Being contacted by a medical debt collector in North Dakota?</strong> Know your rights under the federal Fair Debt Collection Practices Act (FDCPA). You can request debt validation in writing within 30 days of first contact, and collectors must cease contact if you send a written cease-and-desist letter.
+    <strong>Being contacted by a medical debt collector in North Dakota?</strong> Know your rights under the federal Fair Debt Collection Practices Act (FDCPA). You have 30 days after you receive the collector&rsquo;s validation notice to dispute the debt in writing, and the notice shows the end date. Collectors must cease contact if you send a written cease-and-desist letter.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

@@ -16,7 +16,7 @@ register("how-to-dispute-a-medical-bill", {
         },
         {
             "q": "Can I dispute a medical bill that has already gone to collections?",
-            "a": "Yes. Under the Fair Debt Collection Practices Act (FDCPA), you have 30 days from the first collection notice to request debt validation. The collector must provide proof that the debt is accurate and that they have the right to collect it. If the bill contains errors, the original hospital billing department can still correct them.",
+            "a": "Yes. Under the Fair Debt Collection Practices Act (FDCPA), you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date. If you dispute in time, the collector must stop collecting until it sends verification. If the bill contains errors, the original hospital billing department can still correct them.",
         },
         {
             "q": "Will disputing a medical bill hurt my credit score?",
@@ -184,7 +184,7 @@ register("how-to-dispute-a-medical-bill", {
 
     <div class="faq-item">
         <h3>Can I dispute a medical bill that has already gone to collections?</h3>
-        <p>Yes. Under the Fair Debt Collection Practices Act (FDCPA), you have 30 days from the first collection notice to request debt validation. The collector must provide proof that the debt is accurate and that they have the right to collect it. If the bill contains errors, the original hospital billing department can still correct them.</p>
+        <p>Yes. Under the Fair Debt Collection Practices Act (FDCPA), you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date. If you dispute in time, the collector must stop collecting until it sends verification. If the bill contains errors, the original hospital billing department can still correct them.</p>
     </div>
 
     <div class="faq-item">

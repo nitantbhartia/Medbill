@@ -24,7 +24,7 @@ register("medical-bill-dispute-letter", {
         },
         {
             "q": "Can I dispute a medical bill that's already been sent to collections?",
-            "a": "Yes. Under the Fair Debt Collection Practices Act (FDCPA), you have the right to dispute a debt within 30 days of the first collection notice. The collector must pause collection activities while they verify the debt. You can also dispute the underlying billing error directly with the original hospital — collection agencies typically return accounts to the original creditor when a valid dispute is filed.",
+            "a": "Yes. Under the Fair Debt Collection Practices Act (FDCPA), you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date. If you dispute in time, the collector must pause until it sends verification. You can also dispute the underlying billing error directly with the original hospital — collection agencies typically return accounts to the original creditor when a valid dispute is filed.",
         },
         {
             "q": "How long does a hospital have to respond to a dispute letter?",
@@ -223,7 +223,7 @@ Example: &ldquo;Line item: CPT 99284 (Emergency Department Visit, Level 4) bille
 
     <div class="faq-item">
         <h3>Can I dispute a medical bill that&rsquo;s already in collections?</h3>
-        <p>Yes. Under the FDCPA, you have 30 days from first contact by the collector to dispute. Dispute both with the collector (in writing) and with the original hospital. Many states also prohibit medical debt from being reported to credit agencies for 180 days after the bill is issued, giving you time to resolve the dispute first.</p>
+        <p>Yes. Under the FDCPA, you have 30 days after you receive the collector's validation notice to dispute in writing and make it pause. The notice shows the end date. Dispute both with the collector (in writing) and with the original hospital. Many states also prohibit medical debt from being reported to credit agencies for 180 days after the bill is issued, giving you time to resolve the dispute first.</p>
     </div>
 
     <div class="faq-item">

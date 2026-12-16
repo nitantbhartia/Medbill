@@ -28,7 +28,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
         },
         {
             "q": "What should I do if I get a collections notice for a medical bill?",
-            "a": "Do not ignore it. Within 30 days, send a written debt validation letter requesting proof that the debt is yours and the amount is correct. This pauses collection activity until they respond. Then check if you were ever offered financial assistance — if you were not and you are a lower-income patient, the hospital may have violated IRS 501(r) rules and you can dispute the collection.",
+            "a": "Do not ignore it. Within 30 days of receiving the collector's validation notice, send a letter that disputes the debt and asks for proof. The notice shows the end date. A timely written dispute pauses collection until the collector sends verification. Then check if you were ever offered financial assistance — if you were not and you are a lower-income patient, the hospital may have violated IRS 501(r) rules and you can dispute the collection.",
         },
     ],
     "body": f"""
@@ -62,7 +62,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
         <tr><td><strong>Day 30–60</strong></td><td>First patient bill mailed. Reflects your balance after insurance processing (or full charge if uninsured).</td><td>Request an itemized bill. Upload to BillKarma to check for errors.</td></tr>
         <tr><td><strong>Day 60–90</strong></td><td>Second billing notice (reminder). Account may be flagged as "overdue" internally.</td><td>Call billing. Ask about financial assistance, payment plans, or self-pay discounts.</td></tr>
         <tr><td><strong>Day 90–120</strong></td><td>Final notice before escalation. Some hospitals transfer to internal collections team. Nonprofit hospitals begin their 120-day IRS clock.</td><td>Last best window to negotiate directly with hospital billing.</td></tr>
-        <tr><td><strong>Day 120–180</strong></td><td>Nonprofit hospitals have met IRS minimum. Many hospitals refer accounts to third-party collection agencies at this stage.</td><td>If contacted by a collector, send a debt validation letter within 30 days.</td></tr>
+        <tr><td><strong>Day 120–180</strong></td><td>Nonprofit hospitals have met IRS minimum. Many hospitals refer accounts to third-party collection agencies at this stage.</td><td>If contacted by a collector, send a debt validation letter within 30 days of receiving its validation notice.</td></tr>
         <tr><td><strong>Day 180+</strong></td><td>Account sold to or assigned to third-party collector. Potential credit bureau reporting (after one year, if over $500).</td><td>Negotiate settlement. Get agreement in writing before paying anything.</td></tr>
     </tbody>
 </table>
@@ -121,7 +121,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
     <li>Either purchased your debt (often for 3–10 cents on the dollar) or is collecting on commission</li>
     <li>Regulated by the FDCPA — cannot harass, use deceptive tactics, or call outside allowed hours</li>
     <li>Has less flexibility on the total amount, but often will settle for significantly less than face value</li>
-    <li>You have the right to request written debt validation within 30 days of first contact</li>
+    <li>You have 30 days after you receive the collector's validation notice to dispute the debt in writing</li>
     <li>Once debt is sold, the hospital typically cannot take it back — your relationship is now with the collector</li>
 </ul>
 
@@ -135,7 +135,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
 
 <ol>
     <li><strong>Don't ignore it.</strong> Ignoring collections notices allows the collector to pursue more aggressive options, including lawsuits in some states.</li>
-    <li><strong>Send a debt validation letter within 30 days.</strong> Under the FDCPA, you have 30 days from first contact to request written validation. This pauses collection activity until they provide proof the debt is valid and the amount is accurate.</li>
+    <li><strong>Send a debt validation letter within 30 days.</strong> Under the FDCPA, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date. A timely dispute pauses collection until the collector sends verification.</li>
     <li><strong>Check if you were offered financial assistance.</strong> If the hospital is nonprofit and never informed you about charity care or financial assistance eligibility before sending to collections, they may have violated IRS 501(r). You can use this as grounds to dispute the collection with the credit bureaus.</li>
     <li><strong>Request an itemized bill.</strong> Even at the collections stage, you have the right to a detailed itemized bill. Check it for errors — overbilling is common, and you should not pay inflated charges.</li>
     <li><strong>Negotiate a settlement.</strong> Collectors who purchased your debt bought it cheaply. Offer 40–60% of the balance as a lump-sum settlement and get the agreement in writing before sending any payment.</li>
@@ -190,7 +190,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
 
     <div class="faq-item">
         <h3>What happens if I ignore a medical collections notice?</h3>
-        <p>The collector can continue contacting you, report the debt to credit bureaus (after one year, if over $500), and in some states file a lawsuit to obtain a judgment. A judgment can lead to wage garnishment or bank levies depending on your state's laws. Ignoring it does not make it go away — respond with a debt validation request within 30 days.</p>
+        <p>The collector can continue contacting you, report the debt to credit bureaus (after one year, if over $500), and in some states file a lawsuit to obtain a judgment. A judgment can lead to wage garnishment or bank levies depending on your state's laws. Ignoring it does not make it go away — dispute the debt in writing within 30 days of receiving the collector's validation notice.</p>
     </div>
 
     <div class="faq-item">
