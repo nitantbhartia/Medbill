@@ -9,7 +9,6 @@ import main
 from debt_fighter import LETTER_TYPES
 
 ROOT = Path(main.__file__).parent
-# templates/collection_notice.html and templates/collection_notice_send_success.html are included here.
 PAGES = [*ROOT.glob("*.py"), *ROOT.glob("templates/**/*.html")]
 FALSE_CLAIMS = re.compile(
     r"(collector|agency|they) (has|have|is legally required|are legally required|must respond)[^.]{0,40}30 days[^.]{0,40}(respond|validat|verif)"
@@ -40,3 +39,11 @@ def test_validation_letter_explains_the_real_rule():
 def test_collection_notice_page_states_the_pause_rule():
     page = TestClient(main.app).get("/collection-notice").text
     assert "It has no deadline to answer." in page
+
+
+def test_page_after_mailing_a_letter_states_the_pause_rule():
+    assert (ROOT / "templates/collection_notice_send_success.html").exists()
+    page = TestClient(main.app).get("/collection-notice/send-success")
+    assert page.status_code == 200
+    assert "The collector has no deadline to answer." in page.text
+    assert "must stop collecting until it sends you verification" in page.text
