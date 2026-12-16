@@ -13,6 +13,7 @@ import lob_client
 import mail_letter
 import mail_orders
 import mail_tracking
+import mobile_mail_routes
 import payment
 from db import get_db
 from tests.test_mobile_routes import client, mobile_setup, new_device, scan  # noqa: F401
@@ -73,6 +74,7 @@ def lob(monkeypatch):
     fake = FakeLob()
     for name in ("create_letter", "find_letter", "get_letter", "cancel_letter", "verify_address"):
         monkeypatch.setattr(lob_client, name, getattr(fake, name))
+    mobile_mail_routes._checked.clear()
     monkeypatch.setattr(config, "MAIL_LETTERS_ENABLED", True)
     monkeypatch.setattr(config, "LOB_API_KEY", "test_x")
     monkeypatch.setattr(config, "STRIPE_SECRET_KEY", "sk_test_x")
@@ -184,6 +186,7 @@ def test_address_check_needs_consent_and_reports_unit_problems(bill, lob):
 def test_undeliverable_or_unconfirmed_addresses_cannot_be_paid_for(bill, lob, stripe):
     lob.deliverability = "undeliverable"
     assert place(bill).status_code == 400
+    mobile_mail_routes._checked.clear()
     lob.deliverability = "deliverable_missing_unit"
     assert place(bill).status_code == 400
     assert stripe.sessions == {}

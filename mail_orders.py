@@ -73,8 +73,10 @@ def add_event(bill_id: int | None, kind: str, source: str, order_id: int | None 
 
 
 def mailed_today(device_id: str) -> int:
+    """Letters the person canceled count too: Stripe keeps its fee on every refund."""
     with get_db() as db:
-        return db.execute("SELECT COUNT(*) FROM mail_orders WHERE device_id = ? AND paid_at > ? AND status NOT IN ('refund_pending', 'refunded')",
+        return db.execute("SELECT COUNT(*) FROM mail_orders WHERE device_id = ? AND paid_at > ? "
+                          "AND (status NOT IN ('refund_pending', 'refunded') OR last_error_code = 'canceled')",
                           (device_id, hours_ago(24))).fetchone()[0]
 
 

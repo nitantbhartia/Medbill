@@ -22,6 +22,7 @@ from google.genai import types
 import config
 import email_service
 from analyzer import get_bill_results, compute_case_summary
+import spend_limits
 from db import get_db
 from debt_limits import DEBT_LIMITS, years_label
 from dispute_workflow import build_dispute_letter, build_phone_script
@@ -271,6 +272,7 @@ def _ai_strategy_summary(
 Write a confident, action-oriented summary. Focus on the strongest argument and most likely path to savings. Be specific about the dollar amounts and key leverage points."""
 
     try:
+        spend_limits.count_ai_text()
         client = genai.Client(api_key=config.GEMINI_API_KEY)
         response = client.models.generate_content(
             model=config.GEMINI_MODEL,

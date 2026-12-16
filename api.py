@@ -834,6 +834,9 @@ async def get_message_script(request: Request, bill_id: int):
 # --- Negotiation endpoints ---
 
 
+_negotiation_rate_buckets: dict[str, list[float]] = collections.defaultdict(list)
+
+
 @router.post("/negotiate/start")
 async def start_negotiation(
     request: Request,
@@ -851,6 +854,12 @@ async def start_negotiation(
     return {"status": "ok", "data": {"negotiation_id": neg_id}}
 
 
+def _limit_negotiation(request: Request) -> None:
+    """Each step uses AI or sends an email."""
+    if not _check_named_rate_limit(_negotiation_rate_buckets, f"ip:{_request_client_key(request)}", 10, 3600):
+        raise HTTPException(429, "Too many requests. Please try again later.")
+
+
 def _require_negotiation_access(request: Request, negotiation_id: int) -> None:
     with get_db() as db:
         row = db.execute("SELECT bill_id FROM negotiations WHERE id = ?", (negotiation_id,)).fetchone()
@@ -863,6 +872,7 @@ def _require_negotiation_access(request: Request, negotiation_id: int) -> None:
 async def generate_email(request: Request, negotiation_id: int):
     """Generate the next dispute email draft."""
     _require_negotiation_access(request, negotiation_id)
+    _limit_negotiation(request)
     email_data = negotiation.generate_dispute_email(negotiation_id)
     return {"status": "ok", "data": email_data}
 
@@ -878,6 +888,7 @@ async def approve_message(request: Request, message_id: int):
     if not msg:
         raise HTTPException(404, "Message not found")
     require_bill_access(request, int(msg["bill_id"]))
+    _limit_negotiation(request)
     negotiation.approve_and_send(message_id)
     return {"status": "ok", "data": {"sent": True}}
 
@@ -888,6 +899,7 @@ async def record_response(request: Request, negotiation_id: int, body: str = For
     _require_negotiation_access(request, negotiation_id)
     if len(body) > config.MAX_NOTE_LEN:
         raise HTTPException(400, f"Response body exceeds {config.MAX_NOTE_LEN} characters")
+    _limit_negotiation(request)
     analysis = negotiation.record_hospital_response(negotiation_id, body)
     return {"status": "ok", "data": analysis}
 
@@ -1477,7 +1489,7 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
         if payment_purpose == "debt_letter":
             # Certified mail payment — trigger Lob send
             debt_letter_id = metadata.get("debt_letter_id")
-            if debt_letter_id:
+            if debt_letter_id and data.get("payment_status") == "paid":
                 try:
                     with get_db() as db:
                         outcome = _attempt_debt_letter_send(db, int(debt_letter_id), session_id)
@@ -1519,7 +1531,7 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
             if household.activate_from_session(data):
                 log_audit(action="household_activated", resource_type="household_member",
                           resource_id=str(metadata.get("user_id")), metadata={"session_id": session_id})
-        else:
+        elif data.get("payment_status") == "paid":
             # Dispute service payment
             bill_id = payment_module.record_payment_success(session_id)
             if bill_id:
@@ -1921,6 +1933,8 @@ async def generate_fdcpa_letter(request: Request):
         ("collector_address", config.MAX_ADDRESS_LEN),
         ("account_number", config.MAX_ACCOUNT_NUMBER_LEN),
         ("amount", config.MAX_AMOUNT_LEN),
+        ("date_of_notice", config.MAX_NAME_LEN),
+        ("dispute_reason", config.MAX_NOTE_LEN),
     ]
     for field, limit in _text_limits:
         if len((body.get(field) or "").strip()) > limit:
@@ -2159,6 +2173,8 @@ async def collection_notice_checkout(request: Request):
 
     params = {
         "mode": "payment",
+        "payment_method_types[0]": "card",  # a bank payment can fail days after the letter is mailed
+        "wallet_options[link][display]": "never",
         "customer_email": email,
         "line_items[0][price_data][currency]": "usd",
         "line_items[0][price_data][unit_amount]": str(config.FDCPA_LETTER_PRICE_CENTS),

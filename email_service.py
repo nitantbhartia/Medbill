@@ -22,6 +22,9 @@ def send_email(to: str, subject: str, html_body: str, text_body: str = "") -> bo
         log.warning("RESEND_API_KEY not set — email to %s not sent", to)
         return False
 
+    import spend_limits  # it sends its alerts through this module
+
+    spend_limits.count_email()
     payload = {
         "to": [to],
         "from": f"{config.EMAIL_FROM_NAME} <{config.EMAIL_FROM_ADDRESS}>",

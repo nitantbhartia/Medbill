@@ -8,6 +8,7 @@ import urllib.request
 from email.utils import parseaddr
 from html import escape
 
+from fastapi import HTTPException
 from google import genai
 from google.genai import types
 
@@ -15,6 +16,7 @@ import config
 import dispute_service
 import email_service
 import outcome_verification
+import spend_limits
 from db import get_db
 
 log = logging.getLogger(__name__)
@@ -76,13 +78,14 @@ def classify_reply(body: str) -> dict:
     """Ask Gemini what the hospital decided. Falls back to 'unclear' if it can't be read."""
     unclear = {"outcome": "unclear", "reason": None, "new_balance": None, "summary": "The hospital replied. Read their message below."}
     try:
+        spend_limits.count_ai_text()
         response = genai.Client(api_key=config.GEMINI_API_KEY).models.generate_content(
             model=config.GEMINI_MODEL,
             contents=CLASSIFY_PROMPT + body[:MAX_REPLY_CHARS],
             config=types.GenerateContentConfig(response_mime_type="application/json"),
         )
         result = json.loads(response.text)
-    except (ValueError, TypeError, OSError, genai.errors.APIError) as exc:
+    except (ValueError, TypeError, OSError, HTTPException, genai.errors.APIError) as exc:
         log.error("Could not classify hospital reply: %s", exc)
         return unclear
     if result.get("outcome") not in OUTCOMES:

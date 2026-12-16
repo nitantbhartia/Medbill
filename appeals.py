@@ -177,6 +177,7 @@ def mail_by_lob(case: dict) -> dict:
         to_address=case["insurer_appeal_address"],
         letter_text=case["letter_text"],
         api_key=config.LOB_API_KEY,
+        idempotency_key=f"appeal-{case['id']}",
     )
     record_sent(case, "certified_mail", result["tracking_number"])
     return result

@@ -77,6 +77,7 @@ def file_attorney_general_complaint(
             to_address=office[1],
             letter_text=letter_text,
             api_key=config.LOB_API_KEY,
+            idempotency_key=f"ag-complaint-{case_id}",
         )
     except RuntimeError as exc:
         log.error("Attorney General complaint for case %d failed: %s", case_id, exc)

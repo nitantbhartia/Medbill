@@ -4,10 +4,12 @@ import base64
 import logging
 from io import BytesIO
 
+from fastapi import HTTPException
 from google import genai
 from google.genai import types
 
 import config
+import spend_limits
 
 log = logging.getLogger(__name__)
 
@@ -118,6 +120,10 @@ Return valid JSON only. No markdown, no preamble."""
 def _get_client() -> genai.Client:
     if not config.GEMINI_API_KEY:
         raise ScannerNotConfigured("GEMINI_API_KEY is not set, so no bill can be read")
+    try:
+        spend_limits.count_ai_read()
+    except HTTPException as exc:
+        raise ScannerNotConfigured("The daily limit on AI reads is reached") from exc
     return genai.Client(api_key=config.GEMINI_API_KEY)
 
 
@@ -434,6 +440,8 @@ def _extract_with_ensemble(image_bytes: bytes, mime_type: str, prompt: str = EXT
             meta["variant"] = label
             meta["quality_score"] = round(score, 2)
             candidates.append((score, extracted, meta))
+        except ScannerNotConfigured:
+            raise
         except Exception as exc:
             log.warning("Variant extraction failed for %s: %s", label, exc)
             errors.append(f"{label}: {exc}")

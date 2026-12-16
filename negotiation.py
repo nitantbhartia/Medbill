@@ -8,6 +8,7 @@ from google.genai import types
 
 import config
 import email_service
+import spend_limits
 from db import get_db
 
 log = logging.getLogger(__name__)
@@ -167,6 +168,7 @@ Return JSON with these fields:
 - body: email body text
 - patient_summary: 2 sentences plain English summary for the patient"""
 
+    spend_limits.count_ai_text()
     client = genai.Client(api_key=config.GEMINI_API_KEY)
     response = client.models.generate_content(
         model=config.GEMINI_MODEL,
@@ -248,6 +250,7 @@ def approve_and_send(message_id: int) -> bool:
 
 def record_hospital_response(negotiation_id: int, email_body: str) -> dict:
     """Record an inbound hospital response and parse it with AI."""
+    spend_limits.count_ai_text()
     client = genai.Client(api_key=config.GEMINI_API_KEY)
 
     with get_db() as db:
