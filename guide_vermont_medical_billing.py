@@ -44,7 +44,6 @@ register("vermont-medical-billing", {
         <li><a href="#major-hospitals">VT hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Vermont</a></li>
         <li><a href="#garnishment">Debt rules: credit reports, time limit and wages</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -122,7 +121,8 @@ register("vermont-medical-billing", {
 <p>Here&rsquo;s a sample bill from a Burlington-area hospital for a patient treated for a kidney stone. Despite Vermont&rsquo;s relatively lower markups, billing errors still occur.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; UVM Medical Center &mdash; Date of Service: 02/08/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/08/2026</div>
     <div class="line-item">
         <span>99284 &mdash; Emergency Department Level 4 visit (facility)</span>
         <span>$3,100</span>
@@ -195,21 +195,6 @@ register("vermont-medical-billing", {
     <li><strong>Social Security.</strong> Federal law protects these benefits.</li>
     <li><strong>Go to the hearing.</strong> These protections work best when you show up and ask for them.</li>
 </ul>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Burlington patient eliminates $8,400 bill through retroactive Medicaid enrollment</h3>
-    <p>An uninsured Burlington resident earning $19,000/year (130% FPL) had emergency gallbladder surgery in September 2025, generating an $8,400 bill. A financial counselor at UVM Medical Center noted the patient fell within Vermont Medicaid income limits. The patient applied for Medicaid and was enrolled retroactively to the date of surgery.</p>
-    <p>Medicaid covered the full procedure. <strong>Total bill eliminated: $8,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Rutland patient catches $3,800 duplicate CT scan charge</h3>
-    <p>A Rutland resident uploaded her hospital bill to BillKarma after noticing the total seemed high for a kidney stone ER visit. The scan identified a $3,800 duplicate CT abdomen/pelvis charge billed twice on the same date. The patient called the hospital billing department, which confirmed the error and issued a corrected statement.</p>
-    <p><strong>Total savings from duplicate charge reversal: $3,800.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

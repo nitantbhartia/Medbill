@@ -294,6 +294,7 @@ register(
 </div>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <h3>Sample $4,800 Hospital Bill Paid via HSA</h3>
   <div class="line-item">
     <span class="desc">Outpatient Surgery Facility Fee (CPT 27447)</span>
@@ -349,40 +350,8 @@ register(
   </p>
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-  <h3>Case Study: HSA Triple Tax Advantage vs. Credit Card</h3>
-  <p>
-    Two patients each owed $4,300 after a knee surgery. Patient A paid with a credit card at 22% APR and
-    took 14 months to pay off the balance, paying $706 in interest. Patient B maxed out her HSA ($4,300),
-    paid the bill with HSA funds, and saved $1,032 in federal and state income taxes (24% combined rate).
-    Patient B&rsquo;s effective cost was $3,268. Patient A&rsquo;s effective cost was $5,006&mdash;
-    a $1,738 difference for the exact same medical care.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study: FSA Use-It-or-Lose-It Mistake</h3>
-  <p>
-    A user elected $2,800 into his FSA in January. By November, he had only spent $1,100. With no grace period
-    and no rollover option in his plan, he had six weeks to spend $1,700 on eligible expenses.
-    He scrambled to buy prescription eyeglasses, stock up on eligible OTC medications, and prepay a dental
-    appointment. He spent $1,650 and forfeited $50. Planning his election amount based on expected expenses
-    in the following year would have prevented the entire problem.
-  </p>
-</div>
-
-<div class="case-study">
-  <h3>Case Study: Reimbursing Three Years Later</h3>
-  <p>
-    A user paid $6,400 in out-of-pocket medical costs in 2023 while contributing to and investing her HSA.
-    She kept all receipts and EOBs. In 2026, she withdrew $6,400 from her HSA&mdash;now grown to $8,100&mdash;
-    to reimburse herself for 2023 expenses. The withdrawal was entirely tax-free. The $1,700 in investment
-    gains she withdrew above her original expenses was also tax-free because the reimbursement qualified.
-    Effectively, she converted stock market gains into tax-free cash.
-  </p>
-</div>
 
 <h2 id="fsa-pitfalls">6. FSA Use-It-or-Lose-It Pitfalls</h2>
 <p>

@@ -48,7 +48,6 @@ register("medical-debt-forgiveness-programs", {
         <li><a href="#state-programs">State and local forgiveness programs</a></li>
         <li><a href="#credit-changes">Credit reporting changes</a></li>
         <li><a href="#step-by-step">How to get your debt forgiven — step by step</a></li>
-        <li><a href="#case-studies">Real forgiveness stories</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -127,6 +126,7 @@ register("medical-debt-forgiveness-programs", {
 <h2 id="application-example">4. Annotated charity care application</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">FINANCIAL ASSISTANCE APPLICATION — Key Sections</div>
     <div class="line-item">
         <span>Patient Name, DOB, Address, Phone</span>
@@ -218,26 +218,10 @@ register("medical-debt-forgiveness-programs", {
     <strong>Research your hospital before applying.</strong> Our <a href="/hospitals/">hospital directory</a> shows each hospital's nonprofit status, charity care thresholds, billing grades, and financial assistance contact information &mdash; go in prepared.
 </div>
 
-<h2 id="case-studies">8. Real forgiveness stories</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $34,000 in medical debt — 100% forgiven through charity care</h3>
-    <p>An uninsured patient accumulated $34,000 in bills across three hospital visits over 8 months (ER visit, outpatient surgery, follow-up imaging). Their annual income was $22,000 (single, ~141% FPL). They applied for financial assistance at the nonprofit hospital system. At under 150% FPL, they qualified for 100% free care. All three accounts — totaling $34,000 — were written off within 4 weeks.</p>
-    <p><strong>Total forgiveness: $34,000 (100%). Not taxable. One application covered all accounts.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $8,700 ER bill — Undue Medical Debt forgiveness</h3>
-    <p>A patient had an $8,700 ER bill that went to collections. Two years later, they received a letter from Undue Medical Debt informing them that the debt had been purchased and forgiven. Their income qualified (under 4x FPL) and the debt exceeded 5% of their annual income. No action was required — the debt simply disappeared.</p>
-    <p><strong>Total forgiveness: $8,700 (100%). No application. No tax consequence.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $12,500 surgery bill — errors corrected, then charity care, then settlement</h3>
-    <p>A patient's $12,500 surgery bill was in collections. They <a href="/scan">uploaded the original bill to BillKarma</a> and found $2,800 in billing errors (duplicate anesthesia charges and unbundled surgical supplies). The corrected amount was $9,700. They applied for charity care at the nonprofit hospital (household income $44,000, family of three, ~165% FPL) and received 100% forgiveness on the corrected balance. The hospital recalled the debt from collections.</p>
-    <p><strong>Total forgiveness: $12,500 — $2,800 from error correction + $9,700 from charity care.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="How much is your hospital marking up?", subtitle="Enter a CPT code and amount to see the markup vs. Medicare.", height="420")}
 

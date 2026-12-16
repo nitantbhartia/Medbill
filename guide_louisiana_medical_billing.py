@@ -45,7 +45,6 @@ register("louisiana-medical-billing", {
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
         <li><a href="#how-to-dispute">How to dispute a Louisiana hospital bill</a></li>
         <li><a href="#bill-example">Annotated Louisiana hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
 </nav>
@@ -185,7 +184,8 @@ register("louisiana-medical-billing", {
 <h2 id="bill-example">8. Annotated Louisiana hospital bill</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Pelican Bay Medical Center &mdash; Outpatient Surgery &mdash; Date of Service: 01/29/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Outpatient Surgery &mdash; Date of Service: 01/29/2026</div>
     <div class="line-item error">
         <span>99215 &mdash; Office/Outpatient Visit, Level 5 &nbsp; &#10060; <em>Level 5 requires high medical decision complexity. A pre-operative intake visit with an ASA Class I patient typically supports a 99213 or 99214. Request the physician&rsquo;s notes to verify the documented complexity.</em></span>
         <span>$485.00</span>
@@ -212,25 +212,9 @@ register("louisiana-medical-billing", {
     </div>
 </div>
 
-<h2 id="case-study">9. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $22,000 surgical bill covered by retroactive Medicaid &mdash; Baton Rouge</h3>
-    <p><strong>Situation:</strong> A Baton Rouge fast-food worker underwent emergency appendectomy surgery. She was uninsured and received a $22,000 bill from a nonprofit hospital.</p>
-    <p><strong>Patient profile:</strong> Single, annual income $19,500 &mdash; approximately 125% FPL. Within Louisiana&rsquo;s Medicaid expansion limit of 138% FPL.</p>
-    <p><strong>Action:</strong> The patient was unaware she qualified for Medicaid. BillKarma identified her eligibility and helped her apply. She submitted the application within 60 days of the surgery.</p>
-    <p><strong>Result:</strong> Louisiana Medicaid approved retroactive coverage for the month of the surgery. The hospital billed Medicaid and wrote off the patient&rsquo;s entire $22,000 balance.</p>
-    <p><strong>Savings: $22,000.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $4,100 anesthesia surprise bill eliminated &mdash; New Orleans</h3>
-    <p><strong>Situation:</strong> A New Orleans patient had outpatient shoulder surgery at an in-network hospital. The surgeon was in-network; the anesthesiologist was not. The patient received a $4,100 balance bill from the anesthesiology group after insurance paid its share.</p>
-    <p><strong>Action:</strong> The patient disputed the bill under the federal No Surprises Act, which bars an out-of-network anesthesiologist at an in-network hospital from balance billing. A complaint was filed with CMS.</p>
-    <p><strong>Result:</strong> The anesthesiology group withdrew the balance bill within 3 weeks. The patient owed only their in-network surgical copay.</p>
-    <p><strong>Savings: $4,100.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Check Medicaid before charity care.</strong> Louisiana&rsquo;s Medicaid expansion covers adults up to 138% FPL with retroactive eligibility. If you qualify, the bill can be eliminated entirely &mdash; no negotiation needed. <a href="/charity-care">Check your eligibility now.</a>

@@ -44,7 +44,6 @@ register("medigap-medicare-supplement", {
         <li><a href="#medigap-vs-advantage">Medigap vs. Medicare Advantage comparison</a></li>
         <li><a href="#when-to-buy">When to buy: open enrollment rules</a></li>
         <li><a href="#billing-interactions">How Medigap interacts with your medical bills</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -225,17 +224,6 @@ register("medigap-medicare-supplement", {
 </ol>
 
 <p><strong>When Medigap claims are denied:</strong> Medigap denial is rare, but it can occur if: (1) Medicare denies the underlying claim (Medigap cannot pay what Medicare refuses to cover), (2) the service is not covered by Medicare at all, or (3) there is a coordination of benefits error. If your Medigap claim is denied, request the denial in writing, confirm that Medicare did pay its share, and appeal using the insurer&rsquo;s grievance process.</p>
-
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Hip replacement &mdash; Plan G keeps out-of-pocket to $283 on a $42,000 procedure</h3>
-    <p>A 71-year-old retired nurse in Ohio enrolled in Medigap Plan G when she turned 65. In January 2026, she needed a total hip replacement. The hospital&rsquo;s charged amount: <strong>$42,000</strong>. Medicare&rsquo;s approved amount: <strong>$18,400</strong>.</p>
-    <p>Medicare paid 80% of the approved amount: <strong>$14,720</strong>. The remaining 20% coinsurance was <strong>$3,680</strong>. The hospital also billed the Part A inpatient deductible of <strong>$1,736</strong>. Total Medicare beneficiary liability before Medigap: <strong>$5,416</strong>.</p>
-    <p>Her Plan G paid the $3,680 coinsurance and the $1,736 Part A deductible in full. Her actual out-of-pocket cost for the entire hospitalization: <strong>$283</strong>&mdash;the annual Part B deductible she had already paid earlier in the year. She paid nothing additional.</p>
-    <p>Her Plan G premium was $185/month ($2,220/year). Against a single hospitalization saving her $5,416 in cost-sharing, Plan G returned more than two years of premiums in a single claim. She had also paid zero coinsurance on specialist visits and imaging throughout the year. <strong>After premiums, she came out about $3,196 ahead on this one hospitalization.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

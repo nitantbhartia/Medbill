@@ -119,6 +119,7 @@ register(
 </p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <h3>Sample Bill That Went to Collections &mdash; $2,400 Emergency Visit</h3>
   <div class="line-item">
     <span class="desc">ED Facility Fee &mdash; Level 4 (CPT 99284)</span>
@@ -242,39 +243,8 @@ register(
   </p>
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-  <h3>Case Study: Successful Dispute &mdash; Wrong Person</h3>
-  <p>
-    A BillKarma user in Phoenix found a $1,840 medical collection on his credit report from a hospital in
-    a state he&rsquo;d never visited. The collection agency had matched his name and approximate address
-    to the wrong person. He sent a dispute to all three bureaus with a copy of his ID and utility bill
-    proving his address. All three bureaus deleted the entry within 22 days. His credit score increased
-    by 74 points.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study: Successful Dispute &mdash; Wrong Amount</h3>
-  <p>
-    A user in Atlanta had a $3,200 collection from a surgery center. Her insurer had paid $2,800; only $400
-    was her legitimate responsibility. The collection agency was pursuing the full pre-insurance amount in error.
-    She sent the dispute with her EOB showing the insurer payment. The collection was reduced to $400,
-    and the original $3,200 entry was deleted. She then negotiated a pay-for-delete on the $400.
-  </p>
-</div>
-
-<div class="case-study">
-  <h3>Case Study: Rapid Rescore After Debt Paid</h3>
-  <p>
-    A user trying to close on a mortgage had a $620 medical collection from 2023. Under FICO 9 (used by
-    her mortgage lender), the paid collection would be ignored&mdash;but it was still showing as unpaid.
-    She paid the collection and asked the lender to request a rapid rescore through their credit reporting
-    provider. The rescore updated within 72 hours. Her score jumped 61 points, and she qualified for
-    a better mortgage rate, saving approximately $18,000 over the life of the loan.
-  </p>
-</div>
 
 <h2 id="pay-for-delete">5. Negotiating Pay-for-Delete on Medical Collections</h2>
 <p>

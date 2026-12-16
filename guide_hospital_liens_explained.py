@@ -174,12 +174,6 @@ register("hospital-liens-explained", {
     <li><strong>Insurance rate comparison:</strong> If you have health insurance, compare the lien amount against what your insurer would have paid for the same services. The gap between billed charges and negotiated rates is often 50&ndash;80%.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: lien invalidated on procedural grounds</h3>
-    <p>A 38-year-old woman in Georgia was rear-ended and treated at a regional hospital for a cervical sprain and concussion. The hospital filed a lien for $22,400. Her personal injury attorney reviewed the lien filing and discovered two defects: the hospital filed the lien 95 days after discharge, exceeding Georgia&rsquo;s 75-day filing deadline, and the lien notice was never sent to the at-fault driver&rsquo;s insurer as required by O.C.G.A. &sect; 44-14-471. The attorney filed a motion to invalidate the lien, and the court agreed. <strong>The entire $22,400 lien was eliminated, and the patient retained those funds from her $55,000 settlement.</strong></p>
-</div>
 
 <h2 id="strategies-to-reduce">6. Strategies to reduce a hospital lien amount</h2>
 
@@ -211,10 +205,6 @@ register("hospital-liens-explained", {
 
 <p>The best time to negotiate a hospital lien is <em>before</em> the personal injury case settles. Once a settlement amount is finalized, the hospital knows exactly how much money is available. Negotiate the lien while the case outcome is still uncertain, when the hospital is more motivated to accept a reduced amount. For broader negotiation strategies, see our <a href="/guides/how-to-negotiate-medical-bills/">guide to negotiating medical bills</a>.</p>
 
-<div class="case-study">
-    <h3>Case study: lien reduced by 60% using Medicare comparison</h3>
-    <p>A 52-year-old man in Texas was T-boned at an intersection and spent three days in the hospital with fractured ribs, a pneumothorax, and a mild traumatic brain injury. The hospital filed a lien for $87,500 based on its full chargemaster rates. His personal injury attorney obtained an itemized bill, compared every line item against Medicare reimbursement rates, and found the total Medicare-equivalent cost was approximately $18,200. The attorney presented the comparison to the hospital&rsquo;s legal department and offered $35,000 &mdash; roughly 200% of Medicare. After two rounds of negotiation, the hospital accepted $35,000. <strong>Savings: $52,500 (a 60% reduction), which the patient retained from his $180,000 settlement.</strong></p>
-</div>
 
 <div class="key-takeaway">
     <strong>Don&rsquo;t accept the lien amount at face value.</strong> Hospital liens are based on chargemaster prices that bear little relationship to actual costs or what any insurer would pay. The average hospital lien is reduced by 30&ndash;60% through negotiation. <a href="/scan">Upload your bill to BillKarma</a> to get a line-by-line Medicare comparison you can use in negotiations.

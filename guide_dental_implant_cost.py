@@ -43,7 +43,6 @@ register("dental-implant-cost", {
         <li><a href="#fsa-hsa">Using FSA and HSA to pay for implants</a></li>
         <li><a href="#all-on-4">All-on-4 and full-arch implant costs</a></li>
         <li><a href="#dental-tourism">Dental tourism: costs, risks, and what to know</a></li>
-        <li><a href="#case-study">Case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -109,7 +108,8 @@ register("dental-implant-cost", {
 <p>Below is a realistic implant treatment estimate for a single upper molar, annotated with what to verify before signing:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Treatment Plan Estimate &mdash; Summit Oral Surgery &mdash; Patient Consultation: 03/28/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Treatment Plan Estimate &mdash; Sample Provider &mdash; Patient Consultation: 03/28/2026</div>
     <div class="line-item"><span>D7210 &mdash; Surgical extraction of failing tooth #14</span><span>$280.00</span></div>
     <div class="line-item flagged"><span>D7953 &mdash; Bone replacement graft &nbsp; &#9888; <em>Warning: ask whether this is definitely needed; request a CBCT scan result to confirm bone volume</em></span><span>$850.00</span></div>
     <div class="line-item"><span>D6010 &mdash; Surgical placement, endosteal implant #14</span><span>$2,200.00</span></div>
@@ -188,16 +188,6 @@ register("dental-implant-cost", {
 
 <div class="key-takeaway">
     <strong>Dental tourism can make sense for healthy, low-risk patients with a reliable clinic referral.</strong> It rarely makes sense if you need bone grafting, have medical comorbidities (diabetes, immunosuppression), or cannot make multiple trips. Always get all treatment records in English, including the implant brand and lot number.
-</div>
-
-<h2 id="case-study">7. Case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Using FSA + negotiation to cut a $5,200 implant bill to $3,400</h3>
-    <p>A 52-year-old marketing manager in Georgia needed a single molar implant after tooth #19 was extracted. The oral surgeon&rsquo;s estimate: <strong>$5,200</strong> (post $2,400, abutment $400, crown $1,900, bone graft $500). Her dental plan covered nothing for the post or graft.</p>
-    <p>She took three steps. First, she requested a CBCT scan report showing her bone volume was adequate and declined the $500 bone graft. Second, she asked for a 5% cash-pay discount by paying the post upfront at consultation ($2,280 instead of $2,400). Third, she used her FSA to pay the remaining $2,280 in crown and abutment charges&mdash;effectively saving 28% (her combined federal + state tax rate) on that portion.</p>
-    <p>Final out-of-pocket cost: <strong>$3,630 economic equivalent</strong> (cash paid $4,680 minus $1,050 in tax savings on FSA portion). She also uploaded her post-treatment bill to BillKarma, which confirmed no additional upcoded codes were present. <strong>Total savings vs. original estimate: $1,570</strong>, plus $1,050 in tax-equivalent savings.</p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

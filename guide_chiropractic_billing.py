@@ -132,19 +132,12 @@ register("chiropractic-billing", {
 
 <p>Medicare is particularly strict: the moment a patient reaches maximum improvement, all subsequent chiropractic visits are classified as maintenance and will not be reimbursed. The chiropractor is required to issue an Advance Beneficiary Notice (ABN) informing the patient that Medicare will not pay, <strong>before</strong> providing the maintenance visit. If the chiropractor does not give you an ABN and Medicare denies the claim, the chiropractor cannot bill you for the visit.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: 40 visits billed when insurance covers 20&mdash;patient stuck with $3,200</h3>
-    <p>A 35-year-old office worker began chiropractic care after a car accident, attending 3 visits per week. Her insurer (BCBS) covered 20 visits per year with a $35 copay. She exhausted her 20 covered visits in under 7 weeks but was never told she had hit the limit. The chiropractor&rsquo;s office continued scheduling her at the same frequency.</p>
-    <p>Over the next 14 weeks, she attended 20 additional visits at $160 per visit (the office&rsquo;s full charge, since insurance no longer covered them). She discovered the problem only when she received a collections notice for <strong>$3,200</strong> ($160 &times; 20 visits) that she assumed had been covered by insurance.</p>
-    <p>She disputed the bill on the grounds that the chiropractor&rsquo;s office had a duty to inform her when her benefits were exhausted. The office agreed to reduce the balance by 50% and set up a payment plan. <strong>She paid $1,600 instead of $3,200</strong>&mdash;but could have avoided the situation entirely by checking her EOBs or asking the office to verify remaining benefits periodically.</p>
-</div>
 
 <h2 id="common-billing-errors">5. Common chiropractic billing errors</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Back to Wellness Chiropractic &mdash; Patient Statement &mdash; DOS: 01/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Sample Provider &mdash; Patient Statement &mdash; DOS: 01/10/2026</div>
     <div class="line-item flagged">
         <span>98941 &mdash; Spinal manipulation, 3&ndash;4 regions &nbsp; &#9888; <em>Patient notes indicate adjustment to lumbar and cervical only (2 regions). Correct code: 98940.</em></span>
         <span>$85.00</span>
@@ -177,18 +170,7 @@ register("chiropractic-billing", {
     <li><strong>Billing Medicare for non-covered services:</strong> Charging Medicare for X-rays, exams, or therapies that are explicitly excluded from the Medicare chiropractic benefit.</li>
 </ol>
 
-<div class="case-study">
-    <h3>Case study: Medicare patient billed $1,840 for non-covered services over 6 months</h3>
-    <p>A 70-year-old Medicare beneficiary visited a chiropractor twice weekly for chronic low back pain. Over 6 months (48 visits), Medicare covered the spinal manipulation at each visit (98941, Medicare rate $46, patient&rsquo;s 20% coinsurance = $9.20 per visit). However, the chiropractor also performed electrical stimulation ($45) and therapeutic exercises ($50) at each visit&mdash;services not covered by Medicare.</p>
-    <p>The chiropractor&rsquo;s office billed these non-covered services to the patient without providing an Advance Beneficiary Notice (ABN) for most visits. The total billed to the patient for non-covered services: <strong>$4,560</strong> ($95 &times; 48 visits). After the patient&rsquo;s daughter reviewed the bills with a Medicare counselor, they discovered the ABN requirement. Because the chiropractor failed to issue ABNs for 38 of the 48 visits, the chiropractor could not legally hold the patient responsible for those charges. The patient&rsquo;s liability was reduced from $4,560 to <strong>$950</strong> (10 visits where ABNs were properly signed). <strong>Savings: $3,610.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $1,680 in upcoding reversed after comparing bills to exam findings</h3>
-    <p>A 42-year-old man visited his chiropractor twice a week for 12 weeks (24 visits) for lower back pain following a lifting injury. Every visit was billed as CPT 98943 (extraspinal manipulation, 1+ regions) in addition to CPT 98941 (spinal manipulation, 3&ndash;4 regions). The 98943 code added <strong>$70 per visit</strong> to each bill.</p>
-    <p>When the patient requested his clinical records, the examination notes consistently documented treatment to only two spinal regions (lumbar and sacral)&mdash;with no mention of extraspinal manipulation at any visit. He filed a dispute with the chiropractor&rsquo;s billing department, providing the clinical notes that contradicted the 98943 charges. The office acknowledged the coding error and removed the 98943 code from all 24 visits. <strong>Total refunded: $1,680 ($70 &times; 24 visits).</strong></p>
-    <p><strong>Lesson:</strong> Request your chiropractic treatment notes and compare the regions documented as treated against the CPT codes on your bill. If the notes say &ldquo;lumbar and cervical adjustment&rdquo; but the bill says 98941 (3&ndash;4 regions) or 98943 (extraspinal), you are being upcoded.</p>
-</div>
 
 <h2 id="how-to-dispute">6. How to dispute a chiropractic bill</h2>
 

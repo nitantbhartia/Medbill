@@ -44,7 +44,6 @@ register("connecticut-medical-billing-laws", {
         <li><a href="#hospital-pricing">Hospital pricing in Connecticut</a></li>
         <li><a href="#insurance-protections">CT insurance protections</a></li>
         <li><a href="#dispute-bill">How to dispute a CT hospital bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -189,6 +188,7 @@ register("connecticut-medical-billing-laws", {
 </ul>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Itemized Statement &mdash; CT Hospital-Owned Physician Office &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item">
         <span>99214 &mdash; Office Visit, Established Patient (Level 4)</span>
@@ -246,33 +246,6 @@ register("connecticut-medical-billing-laws", {
 <p><strong>Step 3: Send a formal dispute letter.</strong> In your letter, cite the Connecticut statute that applies (&sect; 19a-508c for facility fees, &sect;&sect; 38a-477aa and 20-7f for surprise bills). Include a deadline (30 days) and state that you will go to the right agency if the issue is not resolved.</p>
 
 <p>Check your hospital&rsquo;s billing track record in our <a href="/hospitals/">hospital directory</a> before you start your dispute &mdash; knowing the hospital&rsquo;s average markup and financial assistance policies strengthens your position.</p>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: $2,400 facility fee refund after &sect; 19a-508c complaint &mdash; New Haven</h3>
-    <p><strong>Situation:</strong> A patient in New Haven visited her cardiologist for a routine follow-up appointment (CPT 99214). The cardiologist&rsquo;s practice had been acquired by Yale New Haven Health two years prior, and the office &mdash; located in a medical office building 3 miles from the main hospital campus &mdash; was reclassified as a hospital outpatient department. The patient received two bills: a $280 professional fee and a $420 facility fee. Over the prior 18 months, she had accumulated $2,400 in facility fees across six visits to the same office.</p>
-    <p><strong>Action:</strong> The patient filed a complaint with the CT Office of Health Strategy citing the &sect; 19a-508c ban on facility fees for E&amp;M services at off-campus hospital outpatient departments. She included itemized bills from all six visits showing the facility fee line items, the office address confirming off-campus status, and the CPT codes (all E&amp;M codes in the 99211&ndash;99215 range).</p>
-    <p><strong>Result:</strong> OHS confirmed the charges violated &sect; 19a-508c. The hospital system issued a full refund of $2,400 in facility fees and updated its billing system to remove facility fee charges at that location for E&amp;M services going forward.</p>
-    <p><strong>Savings: $2,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: $6,800 bill reduced using CUTPA threat &mdash; Hartford</h3>
-    <p><strong>Situation:</strong> A patient in Hartford received a $6,800 bill for an outpatient orthopedic procedure at a Hartford HealthCare facility. The bill included a $3,200 charge for surgical supplies that the patient&rsquo;s research showed were typically billed at $800&ndash;$1,200 at non-hospital facilities. The hospital also failed to provide a Good Faith Estimate before the procedure despite the patient being self-pay, a violation of the federal No Surprises Act.</p>
-    <p><strong>Action:</strong> The patient sent a formal dispute letter to the hospital billing department citing three grounds: (1) the surgical supply markup was unconscionable under CUTPA, (2) the hospital failed to provide a Good Faith Estimate as required by the No Surprises Act for self-pay patients, and (3) the overall charge was 4.7&times; the Medicare rate for the procedure, well above the hospital&rsquo;s own stated financial assistance discount schedule. The letter stated that if the bill was not adjusted within 30 days, the patient would file a CUTPA complaint with the CT Attorney General and an OHS complaint.</p>
-    <p><strong>Result:</strong> The hospital&rsquo;s patient advocate contacted the patient within 10 days and offered a 55% reduction, bringing the bill from $6,800 to $3,060. The patient negotiated further to $2,500 with a 12-month interest-free payment plan.</p>
-    <p><strong>Savings: $4,300.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: HUSKY Health coverage discovered, $14,000 bill eliminated &mdash; Bridgeport</h3>
-    <p><strong>Situation:</strong> An uninsured patient in Bridgeport was treated in the emergency department and admitted for two nights after a severe asthma attack. The total bill was $14,000. The patient, a single adult earning $20,000/year, assumed she did not qualify for any assistance and was making $200/month payments on a hospital payment plan.</p>
-    <p><strong>Action:</strong> After using BillKarma to analyze her bill, the patient learned that her income of $20,000 was under the HUSKY D limit for one person ($22,025 a year, or 138% FPL, as of March 2026). She applied for HUSKY Health through Access Health CT and was approved with coverage backdated to cover her hospitalization.</p>
-    <p><strong>Result:</strong> HUSKY D covered the entire $14,000 hospital bill retroactively. The patient also received ongoing health coverage for future medical needs. The hospital refunded the $1,400 she had already paid on her payment plan.</p>
-    <p><strong>Savings: $14,000 (plus $1,400 refund of prior payments).</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

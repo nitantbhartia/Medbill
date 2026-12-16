@@ -96,9 +96,8 @@ register("aca-subsidy-cliff-2026", {
 
 <p><strong>Older enrollees (50&ndash;64).</strong> ACA premiums are age-rated: insurers can charge older adults up to 3x more than younger adults. A 60-year-old earning $60,000 may face a benchmark Silver plan premium of $1,200/month before subsidies. Under the extra subsidies, they paid about $415 a month. In 2026 they pay about $498 (9.96% of income). If they earned just over $62,600, they would pay the full $1,200.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
 <div class="case-study">
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example: a self-employed couple pays $1,600 more a year</h3>
     <p><strong>2025:</strong> A couple earns $80,000, which is 378% FPL for two people. With the extra subsidies, their share of the benchmark Silver plan was about 7.96% of income, or $531 a month.</p>
     <p><strong>2026:</strong> Their share is 9.96% of income, or $664 a month. That is about $1,600 more a year.</p>
@@ -193,6 +192,7 @@ register("aca-subsidy-cliff-2026", {
 </ol>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Before &amp; After: Uninsured ER Visit &mdash; What You&rsquo;re Charged vs. What You Should Pay</div>
     <div class="line-item flagged">
         <span>99284 &mdash; ER Visit Level 4 &nbsp; &#9888; <em>Medicare pays $482. Markup: 7.2x</em></span>
@@ -240,12 +240,6 @@ register("aca-subsidy-cliff-2026", {
 
 <p><strong>Good Faith Estimates.</strong> Before any scheduled (non-emergency) service, you have the right to a written estimate. If the final bill exceeds the estimate by $400 or more, you can initiate a dispute through the federal patient-provider dispute resolution process. Learn exactly how to use this protection in our <a href="/guides/good-faith-estimate-rights/">Good Faith Estimate rights guide</a>.</p>
 
-<div class="case-study">
-    <h3>Case study: Newly uninsured patient uses Good Faith Estimate to save $2,800</h3>
-    <p><strong>Situation:</strong> After dropping his ACA Silver plan in January 2026 due to the premium increase, David needed a knee MRI. He requested a good faith estimate from the imaging center, which quoted $1,200.</p>
-    <p><strong>What happened:</strong> The final bill came to $4,100&mdash;the imaging center had added contrast, a radiologist interpretation fee, and a &ldquo;facility fee&rdquo; not included in the estimate. Since the bill exceeded the estimate by more than $400, David initiated the federal dispute process.</p>
-    <p><strong>Result:</strong> The dispute resolved in David&rsquo;s favor. He paid $1,300 (the estimate plus a small allowed variance). He also <a href="/scan">scanned the original $4,100 bill</a> and found the facility fee was a known overcharge pattern at that imaging center. <strong>Total savings: $2,800.</strong></p>
-</div>
 
 <h2 id="financial-assistance">7. Financial assistance you may qualify for</h2>
 

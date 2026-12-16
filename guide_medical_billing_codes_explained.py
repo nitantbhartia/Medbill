@@ -204,7 +204,8 @@ register("medical-billing-codes-explained", {
 <p>Modifiers are two-digit codes appended to CPT codes to provide additional context. For example, modifier -59 indicates a &ldquo;distinct procedural service&rdquo; that should be paid separately. A missing modifier can cause a legitimate charge to be denied. A wrong modifier can cause an improper charge to slip through. The most commonly misused modifier is -25, which allows a provider to bill an office visit separately from a procedure performed during the same encounter.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Regional Medical Center &mdash; Date of Service: 01/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/22/2026</div>
     <div class="line-item">
         <span>99214 &mdash; Office visit, established patient, Level 4</span>
         <span>$310.00</span>
@@ -277,19 +278,7 @@ register("medical-billing-codes-explained", {
 
 {_embed(mode="cost", cpt="99213", title="Compare your bill to Medicare rates", subtitle="Enter any CPT code to see what Medicare pays in your area.")}
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Upcoding caught on an ER bill &mdash; $1,800 saved</h3>
-    <p>A 38-year-old woman visited the ER for a sprained ankle. She was seen for 25 minutes, received an X-ray, an ACE bandage, and discharge instructions. Her bill showed CPT 99285 &mdash; the highest-level ER visit code, reserved for cases involving immediate threats to life or limb. The Medicare rate for 99285 is ~$472, and she was charged $2,400.</p>
-    <p>She requested her medical records and confirmed no life-threatening condition was documented. She filed a written dispute arguing the visit should be coded as 99283 (moderate complexity ER visit, Medicare rate ~$180). The hospital reviewed the chart, agreed the documentation did not support a Level 5 visit, and recoded to 99283. Her charge dropped from $2,400 to $600. <strong>Savings: $1,800.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Unbundled lab charges reversed &mdash; $430 saved</h3>
-    <p>A 55-year-old man with diabetes received routine blood work at his annual physical. His bill included a comprehensive metabolic panel (CPT 80053) for $285 <em>plus</em> five individual tests that are already components of that panel &mdash; glucose ($65), calcium ($55), sodium ($60), potassium ($60), and creatinine ($55). The individual tests totaled $295 on top of the panel charge.</p>
-    <p>He contacted the billing department, cited the NCCI edit rules prohibiting unbundling of panel components, and requested removal of the five duplicate charges. After a 10-minute phone call, all five individual charges were removed. His lab portion of the bill dropped from $580 to $150 (after applying a more reasonable rate for the panel). <strong>Savings: $430.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

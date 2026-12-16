@@ -117,12 +117,6 @@ register("dialysis-billing", {
 
 <p><strong>Request hospital financial assistance.</strong> If you are uninsured during the waiting period, the dialysis facility may have a financial assistance or charity care program. Check our <a href="/hospitals/">hospital pricing directory</a> to find financial assistance programs at facilities in your area.</p>
 
-<div class="case-study">
-    <h3>Case study: $38,000 in waiting-period bills negotiated to $4,200</h3>
-    <p>A 52-year-old man began in-center hemodialysis in February after an acute kidney failure hospitalization. He was self-employed with no health insurance. During the 3-month Medicare waiting period (February through April), his dialysis facility (a Fresenius center) billed <strong>$38,000</strong> for 39 treatments at their uninsured rate of $975 per session.</p>
-    <p>He applied for the facility's financial hardship program, providing tax returns showing annual income of $44,000. The facility reduced the per-treatment rate to the Medicare-equivalent amount ($260/treatment) and offered a 24-month payment plan. <strong>Final cost: $4,200 for the entire waiting period.</strong> Savings: $33,800.</p>
-    <p><strong>Lesson:</strong> Dialysis facilities have financial assistance programs, but you must ask. Apply before the first bill goes to collections. Provide income documentation promptly.</p>
-</div>
 
 <div class="key-takeaway">
     <strong>Just diagnosed with ESRD?</strong> Ask your nephrologist about home dialysis training immediately&mdash;it can eliminate the 3-month Medicare waiting period. And <a href="/scan">scan any dialysis bills you receive</a> to verify you are not being overbilled during the gap.
@@ -141,7 +135,8 @@ register("dialysis-billing", {
 <p><strong>Incorrect coordination of benefits.</strong> If you have both private insurance and Medicare, the wrong payer may be billed as primary. During months 1&ndash;33, private insurance is primary. After month 33, Medicare is primary. Billing the wrong payer creates claim denials and delayed payments that result in patient balance bills.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Monthly Dialysis Statement &mdash; DaVita Kidney Care &mdash; January 2026 (13 treatments)</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Monthly Dialysis Statement &mdash; Sample Provider &mdash; January 2026 (13 treatments)</div>
     <div class="line-item">
         <span>90999 &mdash; Hemodialysis, composite rate (x13)</span>
         <span>$12,675.00</span>
@@ -180,19 +175,7 @@ register("dialysis-billing", {
 
 <p><strong>Collections practices.</strong> Both companies are known for aggressive collections. If you fall behind on copays or coinsurance, expect calls starting within 30&ndash;60 days. Accounts may be sent to collections within 90&ndash;120 days. Request a payment plan in writing at the start of treatment to avoid this cycle.</p>
 
-<div class="case-study">
-    <h3>Case study: $14,400 in annual overcharges caught by auditing monthly statements</h3>
-    <p>A 61-year-old Medicare patient receiving hemodialysis three times per week at a DaVita center reviewed her monthly statements after noticing inconsistencies. Over 6 months, she identified: Epogen billed separately 8 times ($1,800 total) despite being bundled under ESRD PPS, two duplicate treatment charges ($1,950), and monthly lab panels billed separately 4 times ($1,680). <strong>Total identified overcharges: $5,430 in 6 months, projecting to $10,860&ndash;$14,400 annually.</strong></p>
-    <p>She filed a formal billing dispute with the facility, citing CMS bundling rules, and contacted her Medicare Administrative Contractor. The facility corrected the claims and issued credits totaling <strong>$5,430</strong>. She continued auditing her statements monthly thereafter.</p>
-    <p><strong>Lesson:</strong> Keep a dialysis treatment log and compare it to your monthly statement. Check every line for medications and labs that should be bundled. Use our <a href="/calculator">cost calculator</a> to verify Medicare rates for any charges on your statement.</p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $8,400 in duplicate EPO charges reversed over 6 months</h3>
-    <p>A 57-year-old Medicare patient on in-center hemodialysis noticed that his Explanation of Benefits statements listed Epogen (J0882) charges on dates he had documented in his personal dialysis log as no-treatment days (holidays and a brief hospitalization). Over 6 months, he identified <strong>14 separate EPO charges totaling $8,400</strong> that appeared on claims for dates when he did not receive dialysis at the center.</p>
-    <p>He filed a formal billing dispute with the Fresenius center, attaching his personal log and hospital admission records proving he was inpatient on several of the billed dates. The facility investigated and confirmed the charges were billing errors&mdash;a combination of duplicate claim submissions and charges posted to incorrect dates of service. All 14 charges were reversed, and his Medicare coinsurance payments were refunded. <strong>Total recovered: $8,400 in erroneous charges plus $1,680 in coinsurance he had already paid.</strong></p>
-    <p><strong>Lesson:</strong> Keep your own dialysis treatment log with dates, times, and any medications administered. Compare it against every monthly statement and EOB. Duplicate and phantom charges in dialysis billing compound quickly over time.</p>
-</div>
 
 {_embed(mode="cost", cpt="90999", title="Look up dialysis treatment costs", subtitle="Check Medicare rates for dialysis CPT codes on your bill.")}
 

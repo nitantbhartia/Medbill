@@ -42,7 +42,6 @@ register("wisdom-teeth-removal-cost", {
         <li><a href="#anatomy-of-bill">Anatomy of a wisdom tooth removal bill</a></li>
         <li><a href="#upcoding">Common upcoding: D7230 billed as D7240</a></li>
         <li><a href="#dentist-vs-surgeon">General dentist vs. oral surgeon pricing</a></li>
-        <li><a href="#case-study">Case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -126,7 +125,8 @@ register("wisdom-teeth-removal-cost", {
 <p>Here is what a four-tooth wisdom tooth removal bill looks like from an oral surgery practice&mdash;annotated with what to verify:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Procedure Statement &mdash; Lakeside Oral Surgery &mdash; Date of Service: 04/02/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Procedure Statement &mdash; Sample Provider &mdash; Date of Service: 04/02/2026</div>
     <div class="line-item flagged"><span>D7240 &mdash; Complete bony impaction #17 &nbsp; &#9888; <em>Warning: verify against pre-op panoramic x-ray that #17 is fully covered by bone</em></span><span>$875.00</span></div>
     <div class="line-item flagged"><span>D7240 &mdash; Complete bony impaction #32 &nbsp; &#9888; <em>Warning: same verification needed for #32</em></span><span>$875.00</span></div>
     <div class="line-item"><span>D7230 &mdash; Partial bony impaction #1</span><span>$550.00</span></div>
@@ -177,15 +177,6 @@ register("wisdom-teeth-removal-cost", {
 </table>
 
 <p>For teeth classified as D7220 (soft-tissue impaction), a general dentist is typically appropriate and meaningfully less expensive. For D7240 (complete bony impaction), especially when teeth are close to the inferior alveolar nerve on the x-ray, an oral surgeon&rsquo;s additional training is worth the premium.</p>
-
-<h2 id="case-study">6. Case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Four-tooth removal&mdash;upcoding caught, $880 recovered</h3>
-    <p>A 24-year-old graduate student in Texas had all four wisdom teeth removed by an oral surgeon. The bill totaled <strong>$3,700</strong>&mdash;all four coded as D7240 (complete bony impaction, $875 each) plus IV sedation ($200) and a panoramic x-ray ($150). His dental plan covered 50% up to a $2,000 annual maximum, leaving him owing <strong>$1,850</strong>.</p>
-    <p>He uploaded the bill to BillKarma and requested his pre-operative panoramic x-ray from the surgeon&rsquo;s office. The x-ray clearly showed teeth #1 and #16 with their crowns partially above the bone level&mdash;meeting the definition of partial bony impaction (D7230, average $550) rather than complete bony impaction (D7240, $875). He contacted the billing office with the x-ray and the CDT code definitions. The office submitted corrected claims for both teeth, reducing his bill by <strong>$650 before insurance</strong>. After insurance reprocessing, his out-of-pocket dropped by <strong>$325</strong>. The BillKarma upload also identified the panoramic x-ray as a duplicate of one taken at his general dentist six weeks earlier; the surgeon&rsquo;s office waived the $150 charge. <strong>Total savings: $475 out-of-pocket</strong>, with $880 reduced from the total charge.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

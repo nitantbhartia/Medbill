@@ -44,7 +44,6 @@ register("arizona-medical-billing-laws", {
         <li><a href="#hospital-pricing">Hospital pricing in Arizona</a></li>
         <li><a href="#complaints">Filing complaints in Arizona</a></li>
         <li><a href="#how-to-dispute">How to dispute an Arizona hospital bill</a></li>
-        <li><a href="#case-studies">Case studies: real Arizona patient results</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -241,36 +240,6 @@ register("arizona-medical-billing-laws", {
 
 <div class="key-takeaway">
     <strong>Need help disputing your Arizona hospital bill?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we flag every charge above Medicare rates, identify coding errors, check for surprise billing violations, and generate a dispute letter with Arizona-specific legal citations. Takes under two minutes.
-</div>
-
-<h2 id="case-studies">8. Case studies: real Arizona patient results</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: AHCCCS retroactive coverage saves $14,200 &mdash; Tucson</h3>
-    <p><strong>Situation:</strong> A 34-year-old Tucson resident was rushed to the emergency room for acute appendicitis and underwent an emergency appendectomy. He had no health insurance at the time and received a hospital bill totaling $14,200 &mdash; approximately 5.3&times; the Medicare rate for the procedure and associated services.</p>
-    <p><strong>Patient profile:</strong> Single, annual income $19,800 (126% FPL). Eligible for AHCCCS but had never applied.</p>
-    <p><strong>Action:</strong> The hospital&rsquo;s financial counselor screened the patient for AHCCCS eligibility during the admission process. An AHCCCS application was submitted the day after surgery. Because AHCCCS coverage for most adults starts on the first day of the month of application, and the surgery was in that same month, the emergency appendectomy was covered under the patient&rsquo;s new AHCCCS enrollment.</p>
-    <p><strong>Result:</strong> AHCCCS covered the entire $14,200 bill. The patient&rsquo;s out-of-pocket cost was $0. He remained enrolled in AHCCCS for ongoing primary care.</p>
-    <p><strong>Savings: $14,200.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: Surprise anesthesiologist bill eliminated under the No Surprises Act &mdash; Phoenix</h3>
-    <p><strong>Situation:</strong> A Phoenix woman underwent a scheduled knee arthroscopy at an in-network surgical center. The surgeon and facility were in-network, but the anesthesiologist was out-of-network. The patient received a $4,800 bill from the anesthesiologist&rsquo;s group. Her insurance paid $1,600 (the in-network allowed amount), and the anesthesiologist billed the patient for the $3,200 balance.</p>
-    <p><strong>Patient profile:</strong> Insured through employer-sponsored PPO plan. Did not receive any advance notice of the anesthesiologist&rsquo;s out-of-network status.</p>
-    <p><strong>Action:</strong> The patient filed a written dispute with the anesthesiologist&rsquo;s billing office citing the federal No Surprises Act (the care was at an in-network facility, and an anesthesiologist cannot balance bill or ask for a waiver). She simultaneously filed a complaint with Arizona DIFI and the CMS No Surprises Help Desk.</p>
-    <p><strong>Result:</strong> The anesthesiologist&rsquo;s group withdrew the $3,200 balance bill within 21 days. The patient&rsquo;s total liability was her in-network copay of $150. The provider and insurer entered the federal IDR process to resolve the payment between themselves.</p>
-    <p><strong>Savings: $3,200.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: Cash-pay negotiation at a Phoenix hospital &mdash; $9,400 reduced to $2,800</h3>
-    <p><strong>Situation:</strong> An uninsured self-employed contractor in Phoenix needed an outpatient MRI of the lumbar spine and a follow-up orthopedic consultation. The hospital quoted $6,200 for the MRI and $3,200 for the consultation and injection &mdash; a total of $9,400. The Medicare rate for the same services was approximately $1,850.</p>
-    <p><strong>Patient profile:</strong> Single, annual income $62,000 (396% FPL). Too high for AHCCCS or most charity care programs.</p>
-    <p><strong>Action:</strong> Before scheduling, the patient used BillKarma to look up the Medicare rates and the hospital&rsquo;s machine-readable pricing file. Armed with the data showing a 5.1&times; markup, the patient called the hospital&rsquo;s self-pay department and requested the cash-pay / uninsured discount. The hospital offered a 40% discount. The patient countered with the Medicare rate comparison and requested pricing closer to the amounts generally billed to insured patients (the hospital&rsquo;s AGB rate). After two calls, the hospital agreed to a cash-pay price of $2,800 &mdash; paid in full at time of service.</p>
-    <p><strong>Result:</strong> Total cost reduced from $9,400 to $2,800 &mdash; a 70% reduction. No charity care application was required; this was a pure cash-pay negotiation using transparent pricing data.</p>
-    <p><strong>Savings: $6,600.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

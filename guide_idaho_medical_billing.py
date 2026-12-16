@@ -44,7 +44,6 @@ register("idaho-medical-billing", {
         <li><a href="#medicaid">Idaho Medicaid expansion (Prop 2)</a></li>
         <li><a href="#complaints">How to file a complaint in Idaho</a></li>
         <li><a href="#sol">Idaho Patient Act, time limits and debt collection</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -91,7 +90,8 @@ register("idaho-medical-billing", {
 <p>Here&rsquo;s a sample ER bill from a Boise-area hospital for a patient treated for a laceration. The patient was uninsured and self-pay.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; St. Luke&rsquo;s Boise Medical Center &mdash; Date of Service: 02/06/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/06/2026</div>
     <div class="line-item">
         <span>99282 &mdash; Emergency Department Level 2 visit (facility)</span>
         <span>$1,840</span>
@@ -188,21 +188,6 @@ register("idaho-medical-billing", {
     <li>Hospitals must obtain a court judgment before garnishing wages.</li>
     <li>Idaho Legal Aid at idaholegalaid.org provides free legal assistance to income-qualifying residents.</li>
 </ul>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Boise self-pay patient eliminates duplicate ER charge</h3>
-    <p>An uninsured Boise resident received a $5,164 ER bill after being treated for a laceration. Reviewing the itemized bill with BillKarma, the patient identified a duplicate Level 2 ER facility charge ($1,840) and extreme markups on lidocaine and gauze bandages. The patient submitted a written dispute to the St. Luke&rsquo;s billing department, attaching the itemized bill with the duplicate line item circled.</p>
-    <p>The hospital confirmed the billing error and issued a corrected statement. The patient also applied for charity care (income at 165% FPL) and received 100% forgiveness of the remaining balance. <strong>Total savings: $5,164.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Idaho Falls family qualifies for Medicaid after hospitalization</h3>
-    <p>An Idaho Falls family of four with income of $41,000/year (approximately 132% FPL) received a $22,000 hospital bill after a parent required emergency gallbladder surgery. They had been uninsured. After consulting with an Idaho IDHW caseworker, they learned they qualified for Medicaid expansion under Prop 2.</p>
-    <p>Idaho Medicaid was approved retroactively for 3 months, covering the hospitalization in full. <strong>Total bill covered: $22,000.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

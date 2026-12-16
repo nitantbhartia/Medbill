@@ -48,7 +48,6 @@ register("orthopedic-surgery-billing-costs", {
     <li><a href="#how-to-compare">How to Compare Hospitals</a></li>
     <li><a href="#implant-billing">Implant Billing</a></li>
     <li><a href="#bill-example">Reading a Knee Replacement Bill</a></li>
-    <li><a href="#case-studies">Case Studies</a></li>
     <li><a href="#bundled-payments">Bundled Payment Programs</a></li>
     <li><a href="#questions-to-ask">Questions to Ask Your Surgeon</a></li>
     <li><a href="#faqs">Frequently Asked Questions</a></li>
@@ -270,6 +269,7 @@ register("orthopedic-surgery-billing-costs", {
 
 <h2 id="bill-example">6. Reading a Knee Replacement Bill</h2>
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <div class="line-item">Surgeon fee &mdash; 27447 total knee arthroplasty | $5,200</div>
   <div class="line-item">Anesthesia &mdash; 01402 knee arthroplasty | $1,840</div>
   <div class="line-item flagged">Implant &mdash; total knee system (catalog not listed) | $28,400 <span class="flag-reason">Request catalog number. Medicare passthrough rate for standard total knee implant: $8,200&ndash;$9,800. Markup appears to be 190&ndash;240%.</span></div>
@@ -279,74 +279,17 @@ register("orthopedic-surgery-billing-costs", {
   <div class="line-total">Total Billed: $67,840 | Estimated fair value: $38,000&ndash;$44,000 | Implant dispute potential: $18,600</div>
 </div>
 
-<h2 id="case-studies">7. Case Studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="key-takeaway">
   <strong>Key Takeaway 3:</strong> For eligible patients, outpatient joint replacement at an ambulatory surgery
   center costs 40&ndash;60% less than at a hospital outpatient department with comparable surgical outcomes.
   Ask your surgeon whether you are a candidate before assuming you must have surgery in a hospital.
   <a href="/calculator">Calculate your estimated out-of-pocket cost for orthopedic surgery.</a>
 </div>
-<div class="case-study">
-  <h3>$14,000 Savings by Choosing a Different In-Network Hospital</h3>
-  <p>
-    A 62-year-old retired teacher needed a total knee replacement. Her orthopedic surgeon had privileges at three
-    in-network hospitals. Using hospital price transparency data, she compared the negotiated rates for CPT 27447
-    with her insurer across all three facilities.
-  </p>
-  <p>
-    Hospital A (academic medical center): $58,200 total negotiated charge. Hospital B (community hospital, same
-    city): $44,100. Hospital C (affiliated ASC): $23,800. She confirmed with her surgeon that the ASC was appropriate
-    for her case (no significant comorbidities, planned same-day discharge). She chose Hospital C. Her 20% coinsurance
-    on $23,800 was $4,760 &mdash; compared to $11,640 at Hospital A. She saved $6,880 in out-of-pocket costs and
-    reduced her insurer&rsquo;s cost by over $27,000.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Price transparency data is now publicly available. Comparing all in-network options
-    before scheduling is one of the highest-leverage actions a patient can take.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Implant Cost Dispute Saves $3,200</h3>
-  <p>
-    A 55-year-old construction manager received a hip replacement at a regional hospital. His itemized bill listed
-    &ldquo;prosthetic hip device&rdquo; at $31,400 with no product details. He requested the operative report and
-    identified the implant as a Zimmer Biomet Taperloc Complete system.
-  </p>
-  <p>
-    Researching the catalog number, he found the published list price for the complete system was $19,200. The
-    hospital was billing $12,200 above list price for a product they likely acquired at a significant discount below
-    list. He submitted a written dispute to the billing department citing the manufacturer&rsquo;s published pricing.
-    The hospital reduced the implant charge to $22,100, saving him $9,300 in billed charges and $1,860 in
-    coinsurance (20%).
-  </p>
-  <p>
-    <strong>Lesson:</strong> Always request the implant manufacturer, product line, and catalog number from your
-    operative report. Then research the manufacturer&rsquo;s published pricing before accepting the bill.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Outpatient vs. Inpatient Knee Replacement: $8,000 Savings</h3>
-  <p>
-    A 58-year-old accountant was scheduled for a total knee replacement at a hospital outpatient department. His
-    insurer&rsquo;s negotiated rate for the inpatient-equivalent outpatient stay was $41,000. His surgeon mentioned
-    that he was a good candidate for outpatient surgery (same-day discharge).
-  </p>
-  <p>
-    He asked about performing the procedure at an affiliated ambulatory surgery center instead. The ASC rate for
-    the same procedure with the same surgeon was $23,000. His 20% coinsurance on $41,000 was $8,200. On $23,000
-    it was $4,600 (both after deductible). He saved $3,600 in out-of-pocket and recovered at home the same evening.
-    He reported his recovery was comparable to what friends described after inpatient knee replacement.
-  </p>
-  <p>
-    <strong>Lesson:</strong> For straightforward joint replacement cases, ask your surgeon explicitly whether outpatient
-    surgery at an ASC is appropriate. The cost difference is substantial and outcomes are comparable for eligible patients.
-  </p>
-</div>
 
-<h2 id="bundled-payments">8. Bundled Payment Programs</h2>
+<h2 id="bundled-payments">7. Bundled Payment Programs</h2>
 <p>
   Bundled payment programs replace the standard fee-for-service billing model with a single negotiated price
   covering the entire episode of care &mdash; surgery, facility, anesthesia, and sometimes post-acute rehabilitation.
@@ -363,7 +306,7 @@ register("orthopedic-surgery-billing-costs", {
   centers participate.
 </p>
 
-<h2 id="questions-to-ask">9. Questions to Ask Your Surgeon Before Scheduling</h2>
+<h2 id="questions-to-ask">8. Questions to Ask Your Surgeon Before Scheduling</h2>
 <p>These seven questions can save you thousands and help you make a better-informed care decision:</p>
 <p>1. What specific CPT codes will be billed for my procedure?</p>
 <p>2. Which implant system do you plan to use, and why? Is there a lower-cost alternative with equivalent outcomes for my case?</p>

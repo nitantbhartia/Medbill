@@ -171,6 +171,7 @@ register("hospital-price-transparency-rules-2026", {
 <p><strong>An example.</strong> Here is what you might find when you look up a common procedure in a hospital&rsquo;s price file:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Sample: Price transparency file entry &mdash; MRI Lumbar Spine (CPT 72148)</div>
     <div class="line-item">
         <span>Gross charge (chargemaster list price)</span>
@@ -216,16 +217,8 @@ register("hospital-price-transparency-rules-2026", {
 
 <h2 id="negotiate-with-data">5. Using price data in negotiations</h2>
 
-<p>Price transparency data is your strongest negotiation tool because it comes from the hospital&rsquo;s own published file. Here is a illustrative case study showing how one patient used it.</p>
+<p>Price transparency data is your strongest negotiation tool because it comes from the hospital&rsquo;s own published file.</p>
 
-<div class="case-study">
-    <h3>Case study: Patient finds negotiated rate 60% lower than billed amount</h3>
-    <p>A patient in Ohio received a bill for $4,800 after an outpatient knee arthroscopy (CPT 29881). Her insurer had processed the claim, and after applying her $2,500 deductible, the bill showed she owed $4,800 &mdash; the full gross charge minus nothing, because the claim appeared to have been processed at the chargemaster rate.</p>
-    <p>She downloaded the hospital&rsquo;s price transparency file and found the payer-specific negotiated rate for her exact insurer and plan: <strong>$1,920</strong>. The gross charge was $4,800. The hospital&rsquo;s own file showed her insurer had negotiated to pay 60% less than what she was billed.</p>
-    <p>She called the billing department and said: &ldquo;I&rsquo;ve reviewed your published price transparency file. The negotiated rate for [Insurer Name] [Plan Name] for CPT 29881 is listed as $1,920. My bill shows $4,800. Can you reprocess this claim at the correct negotiated rate?&rdquo;</p>
-    <p>After the billing department verified the rate in their own file, they reprocessed the claim. Her revised patient responsibility &mdash; after her deductible and coinsurance &mdash; dropped from $4,800 to <strong>$1,440</strong>.</p>
-    <p><strong>Savings: $3,360 by referencing the hospital&rsquo;s own posted data.</strong></p>
-</div>
 
 <p><strong>How to use price data in your own negotiation:</strong></p>
 
@@ -310,6 +303,7 @@ register("hospital-price-transparency-rules-2026", {
 <p><strong>Real price variation.</strong> To illustrate how dramatically prices differ, here is what three hospitals in the same metropolitan area charge for a diagnostic colonoscopy (CPT 45378), based on their published transparency files:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Price comparison: Diagnostic colonoscopy (CPT 45378) &mdash; same metro area, same insurer</div>
     <div class="line-item">
         <span>Hospital A (academic medical center) &mdash; negotiated rate</span>

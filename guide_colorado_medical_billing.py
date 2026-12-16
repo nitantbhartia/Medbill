@@ -44,7 +44,6 @@ register("colorado-medical-billing-laws", {
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
         <li><a href="#how-to-dispute">How to dispute a Colorado hospital bill</a></li>
         <li><a href="#bill-example">Annotated Colorado hospital bill</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -224,7 +223,8 @@ register("colorado-medical-billing-laws", {
 <p>The following example shows an outpatient visit at a Colorado hospital-owned clinic with three common billing problems: a facility fee the patient was not told about, an upcoded E&amp;M level, and charges well above Medicare benchmarks.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Colorado Regional Medical Center &mdash; Off-Campus Specialty Clinic &mdash; Date of Service: 01/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Off-Campus Specialty Clinic &mdash; Date of Service: 01/22/2026</div>
     <div class="line-item flagged">
         <span>Revenue Code 0510 &mdash; Outpatient Facility Fee &nbsp; &#9888; <em>Colorado law (HB 23-1215) requires notice of the fee amount at booking and again at the visit. It bans the fee for preventive care that insurance does not cover. This patient was never told about the fee.</em></span>
         <span>$680.00</span>
@@ -257,35 +257,6 @@ register("colorado-medical-billing-laws", {
     <li><strong>Upcoded office visit ($420):</strong> Request your visit notes and compare them to the <a href="/guides/hospital-facility-fees-explained/">E&amp;M coding requirements</a>. A routine follow-up visit is typically a 99213 ($110 Medicare) or 99214 ($165 Medicare), not a 99215 ($225 Medicare). Dispute the upcode with medical records as evidence.</li>
     <li><strong>Lab charges above Medicare ($240 for CMP):</strong> Medicare pays approximately $14 for a comprehensive metabolic panel (80053). A charge of $240 is a <strong>17&times; markup</strong>. While not illegal, this extreme markup strengthens your case for a charity care discount or negotiated reduction.</li>
 </ul>
-
-<h2 id="case-studies">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: $2,040 facility fee refund under HB 23-1215 &mdash; Denver</h3>
-    <p><strong>Situation:</strong> A patient in Denver visited a hospital-owned orthopedic clinic for three follow-up appointments over six months in 2025. Each visit included a $680 facility fee in addition to the physician&rsquo;s professional fee. The clinic was located in a medical office building 2.5 miles from the main hospital campus.</p>
-    <p><strong>Patient profile:</strong> Insured through employer plan, $3,000 deductible not yet met. The facility fees were applied entirely to the patient&rsquo;s deductible.</p>
-    <p><strong>Action:</strong> After the third visit, the patient uploaded all three bills to BillKarma. The system flagged the facility fees as a possible HB 23-1215 problem because the patient was never told the fee amount, at booking or at the visits. The patient sent a dispute letter citing HB 23-1215 and requesting refunds for all three facility fees. When the hospital did not respond within 30 days, the patient filed a complaint with the Colorado Attorney General.</p>
-    <p><strong>Result:</strong> The hospital checked its records and could not show that it had given the required notice. It refunded all three facility fees ($2,040 total) and changed how it notifies patients at that clinic.</p>
-    <p><strong>Savings: $2,040.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: $14,200 ER bill reduced to $0 through hospital charity care &mdash; Colorado Springs</h3>
-    <p><strong>Situation:</strong> A single mother of two in Colorado Springs was taken to the emergency room after a car accident. She had no insurance and received a $14,200 bill for X-rays, a CT scan, pain management, and wound care.</p>
-    <p><strong>Patient profile:</strong> Household of 3, annual income $48,000 &mdash; approximately 180% of FPL. Below the 250% FPL limit for Hospital Discounted Care, and below the 200% FPL cutoff for free care in this nonprofit hospital&rsquo;s own policy.</p>
-    <p><strong>Action:</strong> The patient contacted the hospital billing department and asked about financial assistance. The hospital provided the application, but the patient found the paperwork confusing and did not submit it for two months. BillKarma helped her complete the application with the required income documentation (two recent pay stubs and prior year&rsquo;s tax return) and submit it within the 240 days that federal law gives patients at nonprofit hospitals.</p>
-    <p><strong>Result:</strong> The hospital approved the application and wrote off the entire $14,200 bill under its own free care policy. Without that policy, state law would still have capped her price and her monthly payments.</p>
-    <p><strong>Savings: $14,200.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: $4,800 surprise anesthesiology bill eliminated &mdash; Aurora</h3>
-    <p><strong>Situation:</strong> A patient in Aurora underwent an outpatient knee arthroscopy at an in-network surgical center. The surgeon and facility were both in-network. Six weeks after the procedure, the patient received a separate $4,800 bill from the anesthesiologist&rsquo;s group, which was out-of-network. Insurance paid $1,900 based on the allowed amount, and the anesthesiologist billed the patient $2,900 as the &ldquo;balance.&rdquo;</p>
-    <p><strong>Action:</strong> The patient submitted a dispute citing Colorado&rsquo;s surprise billing law (HB 19-1174) and the federal No Surprises Act, noting that the anesthesiologist was an ancillary provider at an in-network facility and the patient had no meaningful choice. The patient also filed a complaint with the Colorado Division of Insurance. The Division confirmed that balance billing was prohibited in this scenario.</p>
-    <p><strong>Result:</strong> The anesthesiologist&rsquo;s group withdrew the $2,900 balance bill within 21 days of the Division&rsquo;s inquiry. The patient&rsquo;s total liability was limited to their in-network copay of $150.</p>
-    <p><strong>Savings: $2,900.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

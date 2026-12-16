@@ -54,6 +54,7 @@ register("balance-billing", {
 <p>Balance billing is the practice of charging a patient the gap between a provider&rsquo;s full billed rate and the amount the insurance company paid. It happens almost exclusively with out-of-network providers, because in-network providers have signed contracts agreeing to accept the insurance-allowed amount as payment in full.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Balance Billing Example &mdash; Out-of-Network Anesthesiologist</div>
     <div class="line-item">
         <span>Anesthesiologist billed amount</span>
@@ -146,12 +147,6 @@ register("balance-billing", {
     <li><strong>Use BillKarma.</strong> <a href="/fight-debt">Upload your bill</a> to generate a customized dispute letter and get guidance specific to your state.</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Dispute letter template for an illegal balance bill</h3>
-    <p><em>&ldquo;I am writing to dispute the balance of $[AMOUNT] on account [ACCOUNT NUMBER]. Under the No Surprises Act (42 U.S.C. &sect; 300gg-111), I am entitled to pay only my in-network cost-sharing amount for [emergency care / services provided by an out-of-network provider at an in-network facility]. My Explanation of Benefits from [INSURER NAME] shows my patient responsibility is $[EOB AMOUNT]. I did not sign an NSA consent waiver authorizing out-of-network billing. I request that you correct this bill to $[EOB AMOUNT] within 30 days. If unresolved, I will file a complaint with CMS and the [STATE] Department of Insurance.&rdquo;</em></p>
-</div>
 
 {_embed(mode="scan", title="Is your balance bill legal?", subtitle="Upload your bill and EOB to BillKarma for a free review.")}
 

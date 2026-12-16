@@ -112,12 +112,6 @@ register("emergency-room-vs-urgent-care-cost", {
     <li>COVID-19 testing and treatment</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>UTI: urgent care vs. ER cost comparison</h3>
-    <p>A patient with classic UTI symptoms (frequency, burning, no fever, no back pain) went to the ER because it was late on a Sunday. Her bill: $2,340 facility fee + $280 physician fee = $2,620 before insurance. Her copay was $300. The same condition treated at an urgent care center down the street would have cost $140 total, with a $40 copay. <strong>Cost of going to the wrong setting: $260 in extra out-of-pocket and $2,480 in extra system cost.</strong></p>
-</div>
 
 <h2 id="freestanding-er">4. Freestanding ERs: the most expensive trap</h2>
 

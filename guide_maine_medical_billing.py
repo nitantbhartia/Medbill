@@ -44,7 +44,6 @@ register("maine-medical-billing", {
         <li><a href="#medicaid">MaineCare Medicaid expansion</a></li>
         <li><a href="#complaints">How to file a complaint in Maine</a></li>
         <li><a href="#sol">Statute of limitations and debt collection</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -100,7 +99,8 @@ register("maine-medical-billing", {
 <p>Here&rsquo;s a sample ER bill from a Portland-area hospital for a patient treated for a severe allergic reaction. The patient had an in-network insurance plan.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Maine Medical Center &mdash; Portland &mdash; Date of Service: 03/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 03/10/2026</div>
     <div class="line-item">
         <span>99284 &mdash; Emergency Department Level 4 visit (facility)</span>
         <span>$3,180</span>
@@ -184,21 +184,6 @@ register("maine-medical-billing", {
 </ul>
 
 <p>Contact Pine Tree Legal Assistance at ptla.org for free legal help if you are facing collection or a lawsuit.</p>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Portland patient challenges 472× Benadryl markup</h3>
-    <p>A Portland patient received an $8,010 ER bill that included $340 for a single diphenhydramine (Benadryl) injection &mdash; 472 times the Medicare allowable of $0.72. After uploading the bill to BillKarma and identifying the extreme markup, the patient sent a written dispute to Maine Medical Center billing, citing the Medicare rate and requesting justification.</p>
-    <p>The hospital agreed to reduce the charge to a reasonable multiple of cost. Combined with removal of a duplicate ER charge, <strong>total bill reduction: $3,860.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Bangor uninsured patient qualifies for MaineCare retroactively</h3>
-    <p>An uninsured Bangor resident earning $18,500/year (approximately 123% FPL) was hospitalized for two days after a fall and received a $19,000 bill. A hospital financial counselor suggested applying for MaineCare. The application was submitted, and the patient qualified under Maine&rsquo;s Medicaid expansion program.</p>
-    <p>MaineCare was approved and reached back to the month of the hospital stay, covering the hospitalization in full. <strong>Total bill covered: $19,000.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

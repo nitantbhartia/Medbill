@@ -44,7 +44,6 @@ register("florida-hospital-billing-rights", {
         <li><a href="#bill-example">Annotated Florida ER bill: Medicare patient</a></li>
         <li><a href="#statute-of-limitations">Florida statute of limitations on medical debt</a></li>
         <li><a href="#how-to-dispute">How to file a complaint or dispute in Florida</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -151,7 +150,8 @@ register("florida-hospital-billing-rights", {
 <p>The following example shows a Florida ER visit for a Medicare patient, with four issues: Part A deductible, Part B physician coinsurance, a balance bill from an out-of-network specialist, and an observation status misclassification on a follow-up stay.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Explanation of Benefits &mdash; Sunshine Coast Regional Medical Center &mdash; Date of Service: 01/18/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Explanation of Benefits &mdash; Sample Hospital &mdash; Date of Service: 01/18/2026</div>
     <div class="line-item">
         <span>DRG 291 &mdash; Heart Failure with Major Complication (Inpatient Day 1) &mdash; Part A</span>
         <span>Medicare paid: $9,840 &nbsp;|&nbsp; Patient Part A deductible: $1,632.00</span>
@@ -218,34 +218,6 @@ register("florida-hospital-billing-rights", {
 
 <div class="key-takeaway">
     <strong>Medicare patient in Florida?</strong> Use our <a href="/calculator">free calculator</a> to look up the Medicare allowed amount for every procedure on your bill &mdash; and our <a href="/hospitals/">hospital directory</a> to see your facility&rsquo;s ER markup rate, charity care status, and transparency grade before you dispute a single line item.
-</div>
-
-<h2 id="case-studies">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: Head-of-family exemption blocked $34,000 wage garnishment &mdash; Tampa</h3>
-    <p><strong>Situation:</strong> A patient in Tampa accumulated $34,000 in hospital debt from a series of procedures in 2023&ndash;2024. Unable to pay, she ignored the bills. In 2025, the hospital obtained a court judgment and initiated wage garnishment proceedings against her employer.</p>
-    <p><strong>Patient profile:</strong> Single mother of two children, sole financial supporter of the household. Earned $48,000/year as a school administrator.</p>
-    <p><strong>Action:</strong> A Florida legal aid attorney told the patient about the head-of-family exemption under Florida Statutes &sect; 222.11. She had never signed a waiver. She filed a claim of exemption with the court within the 20-day window. The court granted the exemption, and the wage garnishment was blocked entirely.</p>
-    <p><strong>Result:</strong> $0 garnished from wages. The patient subsequently negotiated a lump-sum settlement of $8,500 (25 cents on the dollar) on the $34,000 judgment.</p>
-    <p><strong>Savings: $34,000 in garnishment blocked; $25,500 in negotiated reduction.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: $5,400 ER balance bill eliminated &mdash; Miami</h3>
-    <p><strong>Situation:</strong> A Miami patient with a Florida Blue HMO plan visited a network ER for abdominal pain. The facility was in-network, but the ER physician was employed by a separate group not in the Florida Blue network. After insurance paid, the physician group sent a $5,400 balance bill.</p>
-    <p><strong>Action:</strong> The patient sent a written dispute to the physician group citing the No Surprises Act and the Florida HMO balance billing ban in Florida Statutes &sect; 641.3154. The patient also filed a complaint with the Florida Division of Consumer Services.</p>
-    <p><strong>Result:</strong> The physician group withdrew the $5,400 bill within 45 days. Patient&rsquo;s liability: $0 above the HMO copay ($150).</p>
-    <p><strong>Savings: $5,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: $4,200 observation status error corrected &mdash; Orlando</h3>
-    <p><strong>Situation:</strong> A 72-year-old Medicare beneficiary in Orlando spent 4 days in the hospital after hip replacement surgery. She was classified as &ldquo;observation status&rdquo; for days 3 and 4, triggering a Part B coinsurance bill of $4,200 instead of Part A coverage.</p>
-    <p><strong>Action:</strong> Her daughter, reviewing the Explanation of Benefits, noticed the observation status designation on days 3&ndash;4 and contacted the hospital&rsquo;s Medicare billing department. She also filed an appeal through the Florida BFCC-QIO (FMQAI) after discharge, attaching the physician&rsquo;s treatment notes documenting medically necessary continued inpatient care.</p>
-    <p><strong>Result:</strong> The BFCC-QIO upheld the appeal and reclassified days 3&ndash;4 as inpatient. The $4,200 Part B coinsurance charge was removed. The patient owed only the standard Part A deductible of $1,632 for the entire stay.</p>
-    <p><strong>Savings: $2,568 (difference between observation coinsurance and Part A deductible).</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

@@ -54,7 +54,7 @@ register("hearing-aids-billing", {
         <li><a href="#otc-options">OTC hearing aids: how they compare</a></li>
         <li><a href="#where-to-buy">Where to buy: audiologist vs. Costco vs. online</a></li>
         <li><a href="#state-mandates">State mandates and VA benefits</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
+        <li><a href="#sample-bill">A sample hearing aid bill</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -337,65 +337,13 @@ register("hearing-aids-billing", {
     to verify the charges are correct and your coverage was applied properly.
 </p>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+<h2 id="sample-bill">7. A sample hearing aid bill</h2>
 
-<div class="case-study">
-    <h3>$11,200 hearing aids from audiologist vs. $1,600 OTC alternative</h3>
-    <p>
-        A 72-year-old retired accountant in Arizona was told by her audiologist that she had mild to moderate
-        sensorineural hearing loss and needed bilateral hearing aids. The audiologist recommended a premium
-        Phonak Lumity L90 receiver-in-canal pair at $5,600 per ear ($11,200 total). Her Medicare coverage
-        paid nothing toward the devices. She had no supplemental hearing benefit.
-    </p>
-    <p>
-        Before purchasing, her daughter researched OTC options and identified the Jabra Enhance Plus at
-        $799 per pair, designed for mild to moderate loss. The patient tried the OTC devices using the 60-day
-        return policy. After self-calibration using the smartphone app, she reported comparable improvement in
-        conversation clarity, TV listening, and restaurant environments. She kept the OTC devices.
-    </p>
-    <p>
-        <strong>Savings: $9,600</strong> ($11,200 minus $1,600 for two OTC devices, including a backup pair).
-        She plans to revisit a prescription fitting if her hearing loss progresses to moderate-severe, at
-        which point OTC devices would no longer be appropriate.
-    </p>
-</div>
 
-<div class="case-study">
-    <h3>Costco vs. private audiologist saves $3,800 for the same brand</h3>
-    <p>
-        A 65-year-old teacher in Ohio was quoted $6,800 for a pair of Phonak Audeo Paradise hearing aids at
-        a private audiologist's office. The quote included the devices, fitting, and 2 years of follow-up
-        adjustments. Before purchasing, he visited his local Costco hearing center.
-    </p>
-    <p>
-        Costco offered the Phonak Audeo Paradise (same model, same technology level) for $2,998 per pair,
-        including fitting by a licensed hearing instrument specialist and unlimited follow-up adjustments.
-        The total savings: <strong>$3,802</strong> for the same manufacturer's device with comparable
-        professional support. His hearing instrument specialist performed real-ear measurements and programmed
-        the devices using the same Phonak fitting software used by private audiologists.
-    </p>
-</div>
 
-<div class="case-study">
-    <h3>Medicare patient billed $340 for hearing aid evaluation that should have been a covered diagnostic visit</h3>
-    <p>
-        A 78-year-old Medicare beneficiary visited an audiologist after her primary care physician
-        referred her for evaluation of progressive hearing difficulty. The audiologist performed a
-        comprehensive audiological evaluation and billed it under CPT 92590 (hearing aid evaluation)
-        at <strong>$340</strong>&mdash;a code Medicare does not cover. The patient was billed the full amount.
-    </p>
-    <p>
-        The patient&rsquo;s son reviewed the bill and realized the visit was physician-referred and
-        diagnostic in nature, which should have been billed under CPT 92557 (comprehensive audiometry),
-        a code Medicare Part B does cover. He contacted the audiologist&rsquo;s office and requested the
-        claim be recoded to reflect the diagnostic purpose of the visit. The office resubmitted under
-        the correct code, Medicare covered the visit, and the <strong>$340 charge was refunded</strong>
-        in full.
-    </p>
-</div>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="line-item">Diagnostic audiometry &mdash; 92557 | $185</div>
     <div class="line-item">Tympanometry &mdash; 92567 | $65</div>
     <div class="line-item flagged">Hearing aid evaluation &mdash; 92590 | $225 <span class="flag-reason">Not covered by Medicare. If billed to Medicare, this is an improper charge. Patient should have been notified in advance via ABN.</span></div>

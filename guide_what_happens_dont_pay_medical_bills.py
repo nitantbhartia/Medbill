@@ -152,6 +152,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 <p>If a hospital or collection agency files a lawsuit, you will be served with a summons and complaint. <strong>Do not ignore it.</strong> If you don&rsquo;t respond, the court will enter a default judgment against you, which gives the creditor the legal right to garnish your wages, levy your bank accounts, and in some states, place a lien on your property. If you respond, you can raise defenses &mdash; including that the bill was incorrect, that you were not offered financial assistance, or that the statute of limitations has expired.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Example: What a medical debt lawsuit costs you &mdash; $6,800 emergency room bill</div>
     <div class="line-item">
         <span>Original ER bill (CPT 99285 &mdash; Level 5 emergency visit + imaging)</span>
@@ -269,19 +270,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
 <p>You still have options. Request debt validation. Negotiate a settlement (collection agencies routinely accept 30&ndash;60% of the original amount). Get any settlement agreement in writing before making a payment. Confirm that the collector will report the debt as &ldquo;paid in full&rdquo; or request a &ldquo;pay for delete&rdquo; agreement. If you can&rsquo;t afford the bill, read our <a href="/guides/cant-afford-medical-bill/">guide on what to do when you can&rsquo;t afford a medical bill</a>.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $14,200 ER bill reduced to $0 through charity care</h3>
-    <p>A 34-year-old self-employed graphic designer in Ohio went to the emergency room for severe abdominal pain that turned out to be appendicitis. The ER visit and emergency surgery generated a $14,200 bill. She earned $38,000 per year and had no health insurance. She ignored the first two bills out of panic.</p>
-    <p>At the 75-day mark, she called the hospital&rsquo;s billing department and asked about financial assistance. The hospital was a nonprofit system with a charity care policy covering patients under 300% of the federal poverty level ($46,800 for a single person in 2025). Her income qualified. She submitted a one-page application with her tax return and two pay stubs. Three weeks later, the hospital notified her that the entire $14,200 balance was forgiven under their charity care program. <strong>Total paid: $0.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study: $3,400 bill negotiated to $1,020 using Medicare rate comparison</h3>
-    <p>A 52-year-old teacher in Georgia received a $3,400 bill for an outpatient orthopedic consultation and knee X-rays at a hospital-owned clinic. The bill included a $1,800 facility fee (CPT 99214) and $1,600 for bilateral knee X-rays (CPT 73562). She used the BillKarma calculator and found that the Medicare rate for the same services totaled approximately $340.</p>
-    <p>She called the billing department, cited the Medicare rates, and asked for a &ldquo;fair cash rate.&rdquo; The hospital offered a 50% reduction to $1,700. She countered at $1,020 (3x the Medicare rate), citing the hospital&rsquo;s own financial assistance policy, which stated that uninsured patients should not be charged more than the amount generally billed to insured patients. The hospital accepted. <strong>Savings: $2,380 (70% reduction).</strong></p>
-</div>
 
 <div class="key-takeaway">
     <strong>The bottom line:</strong> Doing nothing is the worst financial decision you can make with a medical bill. Even a single phone call to the billing department can result in a 20&ndash;50% reduction. Applying for financial assistance can eliminate the bill entirely. The system is designed to reward patients who engage and penalize those who don&rsquo;t. <a href="/scan">Start by uploading your bill</a> to see what you actually owe.

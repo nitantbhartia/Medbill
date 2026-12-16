@@ -43,7 +43,6 @@ register("zombie-medical-debt", {
         <li><a href="#annotated-notice">Annotated zombie debt collection notice</a></li>
         <li><a href="#what-to-do">What to do when zombie debt appears</a></li>
         <li><a href="#dont-do">What NOT to do (common traps)</a></li>
-        <li><a href="#case-studies">Real zombie debt cases</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -103,6 +102,7 @@ register("zombie-medical-debt", {
 <h2 id="annotated-notice">4. Annotated zombie debt collection notice</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">COLLECTION NOTICE — Pacific Asset Recovery Group</div>
     <div class="line-item flagged">
         <span>Original Creditor: "Regional Medical Providers" &nbsp; &#9888; <em>Vague name — not a specific hospital. Which provider?</em></span>
@@ -179,30 +179,6 @@ register("zombie-medical-debt", {
 
 <div class="key-takeaway">
     <strong>Know your hospital's billing history.</strong> Check our <a href="/hospitals/">hospital directory</a> for pricing grades, markup data, and charity care policies &mdash; if the original hospital was a nonprofit, you may have been eligible for financial assistance that could have prevented the debt from ever reaching collections.
-</div>
-
-<h2 id="case-studies">7. Real zombie debt cases</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case 1: 7-year-old ER bill — time-barred, collector couldn't validate</h3>
-    <p>A patient received a collection notice for <strong>$2,900</strong> from an ER visit in 2019. The collection agency (a small firm they'd never heard of) demanded immediate payment. The patient checked the <a href="/statute-of-limitations">SOL calculator</a> and confirmed the debt was past the limit in their state (Arizona: <a href="https://www.azleg.gov/ars/12/00543.htm" target="_blank" rel="noopener">3 years for open accounts</a>).</p>
-    <p>They sent a validation letter via certified mail. The collector responded with a one-page summary showing only a name and dollar amount — no itemized charges, no signed agreement, no chain of ownership. The patient sent a follow-up letter noting inadequate validation and the expired SOL.</p>
-    <p><strong>Result: Collector ceased all contact. $2,900 debt effectively dropped.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case 2: Debt from 2018 — partial payment almost reset the clock</h3>
-    <p>A collector called about a <strong>$1,800</strong> hospital bill from 2018 and offered to settle for $500 "if you pay today." The patient nearly agreed but first checked the statute of limitations (Maryland: <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&amp;section=5-101&amp;enactments=false" target="_blank" rel="noopener">3 years</a>). The debt was time-barred. In Maryland, a payment <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&amp;section=5-1202&amp;enactments=false" target="_blank" rel="noopener">does not revive an expired consumer debt</a>, but in many states sending $500 could have reopened the window to sue for the remaining $1,300.</p>
-    <p>Instead, the patient sent a validation letter and a cease-and-desist. The collector never responded.</p>
-    <p><strong>Result: $1,800 debt avoided entirely. No payment made.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case 3: Zombie buyer sued on time-barred debt — case dismissed</h3>
-    <p>A debt buyer filed a lawsuit for <strong>$4,100</strong> on a hospital bill from 2020. The patient was served in January 2026 — more than 5 years after the date of last activity. Their state (Georgia) has a <a href="https://www.lexisnexis.com/hottopics/gacode/" target="_blank" rel="noopener">4-year SOL on open accounts</a> (O.C.G.A. 9-3-25). The patient filed an Answer raising the expired SOL as an affirmative defense.</p>
-    <p>The debt buyer's attorney reviewed the Answer and moved to dismiss the case rather than litigate a losing SOL defense.</p>
-    <p><strong>Result: $4,100 lawsuit dismissed. Filing fee: $50.</strong></p>
 </div>
 
 {_embed(mode="markup", title="Was your original bill overpriced?", subtitle="Enter a CPT code and amount to see the markup vs. Medicare.", height="420")}

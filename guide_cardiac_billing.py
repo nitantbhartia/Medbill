@@ -45,7 +45,6 @@ register("cardiac-billing", {
     <li><a href="#facility-fees">How Facility Fees Work for Cardiac Procedures</a></li>
     <li><a href="#no-surprises">The No Surprises Act and Cardiac Care</a></li>
     <li><a href="#dispute-steps">How to Dispute a Cardiac Billing Error &mdash; Step by Step</a></li>
-    <li><a href="#case-studies">Case Studies</a></li>
     <li><a href="#faqs">Frequently Asked Questions</a></li>
     <li><a href="#sources">Sources</a></li>
   </ol>
@@ -229,6 +228,7 @@ register("cardiac-billing", {
 </p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <div class="line-item">93454 &mdash; Coronary angiogram, diagnostic cardiac catheterization | Billed: $18,400 | Medicare benchmark: $1,200 (professional) + $4,200 (facility)</div>
   <div class="line-item">92928 &mdash; Percutaneous coronary stent placement, single vessel | Billed: $12,600 | Medicare benchmark: $2,800</div>
   <div class="line-item flagged">Facility fee &mdash; cardiac catheterization laboratory | Billed: $38,200 <span class="flag-reason">Facility fee billed at 8&times; the Medicare outpatient facility rate of $4,700. Request a line-by-line breakdown of what this charge covers before paying.</span></div>
@@ -385,94 +385,8 @@ register("cardiac-billing", {
   <a href="/hospitals/">Check your hospital&rsquo;s billing accuracy grade on BillKarma.</a>
 </div>
 
-<h2 id="case-studies">8. Case Studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-  <h3>$14,000 in Duplicate Monitoring Codes Found on a Stent Bill</h3>
-  <p>
-    A 67-year-old retired postal worker in Ohio had a coronary stent placed after an emergency cardiac
-    catheterization. His total bill came to $76,400. He paid the first statement without reviewing it,
-    then contacted a patient billing advocate after his insurer&rsquo;s EOB showed charges he did not
-    recognize.
-  </p>
-  <p>
-    The advocate requested the itemized bill and found CPT 93040 (rhythm strip, ECG interpretation) billed
-    seven times over the two days of his hospital stay &mdash; once on the day of the procedure and six times
-    the following day. Under CMS billing rules, inpatient cardiac monitoring is included in the daily
-    hospital care codes (99231&ndash;99233) and the global catheterization code. Billing 93040 separately
-    for each monitoring episode was not compliant with bundling guidelines.
-  </p>
-  <p>
-    The advocate submitted a written dispute citing the specific NCCI edits. The hospital billing department
-    acknowledged the error and removed all seven instances of 93040. Total reduction in billed charges:
-    $14,280. The patient&rsquo;s 20% coinsurance responsibility dropped by $2,856.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Rhythm strip and ECG interpretation codes are the most commonly duplicated
-    codes on cardiac inpatient bills. Count how many times they appear and check whether the global
-    catheterization or daily care code already covers them.
-  </p>
-</div>
-
-<div class="case-study">
-  <h3>No Surprises Act Saves $28,000 on Bypass Surgery</h3>
-  <p>
-    A 59-year-old teacher in Texas underwent a three-vessel coronary artery bypass grafting (CABG) at an
-    in-network hospital with an in-network cardiac surgeon. Her insurer&rsquo;s in-network out-of-pocket
-    maximum was $7,500. She reached that maximum through her surgery costs.
-  </p>
-  <p>
-    Six weeks later she received a separate bill for $31,800 from an anesthesiology group she had never
-    heard of. The group was not in her insurer&rsquo;s network. Her insurer processed the claim at
-    out-of-network rates, leaving her responsible for $28,200 after applying a minimal out-of-network
-    benefit.
-  </p>
-  <p>
-    She contacted her state insurance department and filed a complaint invoking the No Surprises Act.
-    Because the anesthesia was provided during a procedure at an in-network facility and she had no
-    opportunity to select an in-network anesthesiologist for an emergency procedure, the law applied.
-    Her insurer was required to reprocess the claim at in-network cost-sharing rates. Her remaining
-    liability dropped from $28,200 to $0 because she had already met her in-network out-of-pocket maximum.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Always verify that every provider billed in connection with a cardiac procedure
-    is in-network. If a surprise bill arrives for an anesthesiologist or other ancillary provider at an
-    in-network facility, the No Surprises Act almost certainly applies.
-  </p>
-</div>
-
-<div class="case-study">
-  <h3>Pacemaker Lead Repositioning Billed Separately, Saving $8,400</h3>
-  <p>
-    A 72-year-old woman in Florida received a dual-chamber pacemaker insertion (CPT 33208). Two days later,
-    one of the leads required repositioning because it had moved slightly. The hospital billed the lead
-    repositioning (CPT 33215) as a completely separate procedure at $9,200, in addition to the original
-    pacemaker insertion bill of $94,000.
-  </p>
-  <p>
-    Her daughter, who had worked in medical billing, recognized that pacemaker lead repositioning within
-    the global surgical period (typically 90 days post-procedure) is generally included in the global
-    fee for the original pacemaker insertion under Medicare and most commercial insurance bundling rules.
-    Billing it as a separate standalone procedure during the global period is a form of unbundling.
-  </p>
-  <p>
-    She submitted a written dispute to the hospital billing department citing the global surgical period
-    rules and requesting documentation showing why the modifier indicating a separate session applied.
-    The hospital reviewed the claim and agreed that the repositioning fell within the global period.
-    The $9,200 charge was removed, reducing her coinsurance by $1,840 and her insurer&rsquo;s payment
-    by approximately $7,360.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Any procedure performed within 90 days of a major cardiac surgery as a
-    direct complication or follow-up may be included in the global surgical fee. If you are billed
-    for a follow-up procedure shortly after cardiac surgery, ask whether it falls within the global
-    period before paying.
-  </p>
-</div>
-
 <div class="faq-section">
-  <h2 id="faqs">9. Frequently Asked Questions</h2>
+<h2 id="faqs">8. Frequently Asked Questions</h2>
 
   <div class="faq-item">
     <h3>How much does a heart stent procedure cost?</h3>
@@ -535,7 +449,7 @@ register("cardiac-billing", {
   </div>
 </div>
 
-<h2 id="sources">10. Sources</h2>
+<h2 id="sources">9. Sources</h2>
 <ul class="sources-list">
   <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" rel="nofollow">CMS &mdash; Medicare Physician Fee Schedule (CPT rates including 93454, 92928, 33206)</a></li>
   <li><a href="https://www.rand.org/health/projects/hospital-pricing.html" target="_blank" rel="noopener">RAND: Health Care Price Transparency Initiative</a></li>

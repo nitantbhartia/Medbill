@@ -46,7 +46,6 @@ register("fertility-treatment-billing", {
         <li><a href="#appealing-denials">Appealing insurance denials for fertility treatment</a></li>
         <li><a href="#medication-savings">How to save on fertility medications</a></li>
         <li><a href="#financing-options">Financing and multi-cycle discounts</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -148,7 +147,8 @@ register("fertility-treatment-billing", {
 <p><strong>Fertility grants.</strong> Organizations like Baby Quest Foundation, The Cade Foundation, and Pay It Forward Fertility offer grants of $2,000&ndash;$16,000 for fertility treatment. Application windows are typically annual. Apply early and to multiple programs.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Sample IVF Cycle Bill &mdash; Reproductive Medicine Associates &mdash; Cycle Dates: 10/01/2025&ndash;11/15/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Sample IVF Cycle Bill &mdash; Sample Provider &mdash; Cycle Dates: 10/01/2025&ndash;11/15/2025</div>
     <div class="line-item">
         <span>76857 &mdash; Pelvic ultrasound (x6 monitoring visits)</span>
         <span>$2,400.00</span>
@@ -191,29 +191,10 @@ register("fertility-treatment-billing", {
     </div>
 </div>
 
-<h2 id="case-studies">6. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>$42,000 for 2 IVF cycles: insurance denial appealed, $28,000 covered</h3>
-    <p>A 36-year-old teacher in Illinois was diagnosed with unexplained infertility after 18 months of trying to conceive. Her employer-sponsored insurance denied IVF coverage, stating it was "not medically necessary." Her total cost for two IVF cycles: <strong>$42,000</strong> ($19,500 for cycle 1, $22,500 for cycle 2 including PGT-A).</p>
-    <p>She filed a first-level appeal with a letter of medical necessity from her reproductive endocrinologist, citing <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356m.htm" target="_blank" rel="noopener">Illinois' fertility mandate</a> (which requires group plans with pregnancy benefits to cover IVF). Her employer had 180 employees. The insurer reversed the denial and covered <strong>$28,000</strong> of the total charges, leaving her responsible for $14,000&mdash;primarily medications and PGT-A, which were excluded from the mandate.</p>
-    <p><strong>Lesson:</strong> Know your state's mandate and whether your employer is self-insured (exempt) or fully insured (must comply). Illinois' mandate saved this patient $28,000.</p>
-</div>
 
-<div class="case-study">
-    <h3>Medication costs cut from $6,800 to $2,400 through specialty pharmacy</h3>
-    <p>A couple in New Jersey was quoted <strong>$6,800</strong> for IVF medications (Gonal-F 900 IU pens, Menopur, Cetrotide, and Ovidrel trigger) through their fertility clinic's in-house pharmacy. Before filling the prescriptions, they compared prices at three specialty pharmacies.</p>
-    <p>Freedom Fertility Pharmacy quoted <strong>$4,100</strong> for the same medications. They also applied for EMD Serono's compassionate care discount (based on income under 300% FPL) and received a 40% discount on Gonal-F. <strong>Final medication cost: $2,400.</strong> Savings: $4,400 on medications alone.</p>
-    <p><strong>Lesson:</strong> Never fill fertility prescriptions at your clinic without comparing prices at specialty pharmacies first. Ask about manufacturer discount programs.</p>
-</div>
 
-<div class="case-study">
-    <h3>Medication double-billed: $3,400 refund after line-by-line review</h3>
-    <p>A couple in Massachusetts going through their second IVF cycle received a consolidated bill of <strong>$21,800</strong> from their fertility clinic. When they requested a fully itemized statement and compared it line by line against their pharmacy receipts, they discovered that Gonal-F and Menopur had been billed twice&mdash;once through the clinic&rsquo;s in-house pharmacy (which they had used) and once as a &ldquo;medication management fee&rdquo; on the clinic&rsquo;s facility bill.</p>
-    <p>They contacted the clinic&rsquo;s billing department with documentation showing both charges. The clinic acknowledged the duplicate and issued a credit of <strong>$3,400</strong>. Without the line-by-line review, the couple would never have caught it. <strong>Savings: $3,400.</strong></p>
-    <p><strong>Lesson:</strong> Always request a fully itemized bill and cross-reference it against your pharmacy receipts. Fertility clinics bill from multiple departments, and duplicate medication charges are more common than patients realize.</p>
-</div>
+
 
 <p>Not sure if you were overcharged? <a href="/scan">Upload your fertility treatment bill to BillKarma</a> to check for duplicate charges, unbundled services, and inflated line items. Fertility billing is complex and errors are common. <a href="/scan">Scan your bill now</a>&mdash;it takes under 30 seconds.</p>
 

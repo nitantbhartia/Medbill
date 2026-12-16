@@ -184,14 +184,6 @@ register("continuous-glucose-monitor-cost", {
     <li><strong>State programs:</strong> Some state Medicaid programs have expanded CGM coverage beyond federal Medicare requirements. Check your state&rsquo;s Medicaid coverage policies if you are Medicaid-eligible.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: CGM denial overturned for Type 2 patient on basal insulin</h3>
-    <p><strong>Situation:</strong> A 68-year-old Medicare patient with Type 2 diabetes managed on once-daily glargine (basal insulin) was denied CGM coverage by her Medicare Advantage plan. The denial stated she &ldquo;did not meet criteria for intensive insulin therapy.&rdquo;</p>
-    <p><strong>The problem:</strong> Her Medicare Advantage plan had not yet updated its coverage criteria to reflect the 2024 CMS rule change extending coverage to patients on basal insulin. The denial was based on outdated pre-2024 criteria.</p>
-    <p><strong>The outcome:</strong> Her endocrinologist submitted an appeal citing the January 2024 CMS coverage determination and her documented A1C of 8.4% with two hypoglycemic episodes in the prior six months. The appeal was approved within 5 business days. Her CGM cost dropped from $130/month out-of-pocket (OTC purchase) to $26/month (20% coinsurance on the Medicare-approved amount). <strong>Annual savings: $1,248.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

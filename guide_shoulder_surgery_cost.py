@@ -44,7 +44,6 @@ register("shoulder-surgery-cost", {
         <li><a href="#billing-errors">5 most common shoulder surgery billing errors</a></li>
         <li><a href="#insurance-coverage">How insurance covers shoulder surgery</a></li>
         <li><a href="#lower-your-cost">5 ways to lower your shoulder surgery cost</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -122,7 +121,8 @@ register("shoulder-surgery-cost", {
 <p>A hospital outpatient shoulder surgery bill typically arrives as two separate statements: one from the hospital (facility fee) and one from the surgeon&rsquo;s group. Here is what a typical arthroscopic rotator cuff repair bill looks like and what to watch for:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Summit Orthopedic Hospital Outpatient &mdash; Date of Service: 02/28/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/28/2026</div>
     <div class="line-item flagged"><span>29827-RT &mdash; Arthroscopic Rotator Cuff Repair, Right Shoulder (Facility Fee) &nbsp; &#9888; <em>Warning: charged $14,200; Medicare rate $1,205; markup 11.8x</em></span><span>$14,200.00</span></div>
     <div class="line-item error"><span>29826-RT &mdash; Arthroscopic Acromioplasty, Right Shoulder &nbsp; &#10060; <em>Error: bundled with 29827 under NCCI edits; should not be billed separately</em></span><span>$3,100.00</span></div>
     <div class="line-item"><span>Anesthesia: 00400 &mdash; Shoulder/arm procedure, 8 base units + 90 time units</span><span>$2,150.00</span></div>
@@ -173,16 +173,6 @@ register("shoulder-surgery-cost", {
     <li><strong>Request an itemized bill and check for bundling errors.</strong> A 30-minute review of your itemized bill can identify $500 to $5,000 in correctable errors.</li>
     <li><strong>Ask about reference-based pricing.</strong> Some employers offer plans that reimburse at a percentage of Medicare rates. If your employer offers this, ask HR whether your surgeon and the ASC meet the plan&rsquo;s requirements before scheduling.</li>
 </ol>
-
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Rotator cuff repair &mdash; switching to ASC and disputing unbundling saves $9,400</h3>
-    <p>A 52-year-old contractor in Arizona tore his rotator cuff and was referred for arthroscopic repair (CPT 29827-RT) at the orthopedic surgeon&rsquo;s affiliated hospital outpatient center. The hospital&rsquo;s total charge estimate: <strong>$19,800</strong>. His insurance&rsquo;s allowed amount at that facility: $11,200. With $4,500 remaining on his deductible and 20% coinsurance, his estimated out-of-pocket cost was approximately <strong>$5,840</strong>.</p>
-    <p>He called the surgeon&rsquo;s office and asked whether the procedure could be performed at the practice&rsquo;s affiliated ASC instead. The ASC&rsquo;s allowed amount for the same procedure with the same surgeon: <strong>$6,100</strong>. His out-of-pocket at the ASC: approximately <strong>$4,720</strong> (deductible + 20% of remaining). First saving: $1,120.</p>
-    <p>After surgery, his itemized ASC bill included CPT 29826 (acromioplasty) billed separately alongside 29827. BillKarma flagged this as an NCCI bundling conflict. The billing department confirmed the acromioplasty was performed as part of the same session without a separate clinical justification and removed the $1,800 charge. <strong>Additional savings: $360 in coinsurance on the removed charge.</strong> Total out-of-pocket vs. original plan: <strong>$4,360 vs. $5,840 &mdash; total savings: $1,480.</strong> Against the original hospital estimate, total savings exceeded <strong>$9,400 in billed charges.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

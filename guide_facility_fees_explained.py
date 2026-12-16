@@ -125,7 +125,8 @@ register("hospital-facility-fees-explained", {
 <p>Here&rsquo;s what a follow-up cardiology visit looks like when it&rsquo;s billed through a hospital outpatient department vs. what the same visit would cost at an independent cardiologist&rsquo;s office.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; St. Luke&rsquo;s Heart Center (Hospital Outpatient Dept.) &mdash; Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item">
         <span>99214 &mdash; Office visit, established patient, Level 4 (Professional fee &mdash; billed by cardiologist)</span>
         <span>$285.00</span>
@@ -238,18 +239,7 @@ register("hospital-facility-fees-explained", {
     <li>Report the billing practice to CMS if you believe the hospital does not meet provider-based billing requirements</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Facility fee removed after pre-visit disclosure failure</h3>
-    <p>A 45-year-old patient in Connecticut visited a dermatologist for a routine skin check. The office had been acquired by a hospital system six months earlier. She received a $180 professional fee from the dermatologist and a $540 facility fee from the hospital &mdash; for a 10-minute visit in the same office she&rsquo;d visited for years as an independent practice.</p>
-    <p><a href="https://www.cga.ct.gov/current/pub/chap_368v.htm" target="_blank" rel="noopener">Connecticut law</a> requires hospitals to provide written notice of facility fees before a scheduled outpatient visit (section 19a-508c). The patient had received no notice. She submitted a written dispute citing the state law, and the hospital waived the $540 facility fee entirely. <strong>Savings: $540.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Facility fee reduced by 60% using Medicare comparison</h3>
-    <p>A 62-year-old man in Texas received a $925 facility fee for a follow-up visit with his pulmonologist at a hospital-owned clinic (CPT 99213, Level 3 established patient visit). The Medicare facility rate for 99213 is approximately $115. He called the billing department, cited the Medicare rate, and asked for a &ldquo;fair rate adjustment.&rdquo; The hospital reduced the facility fee to $370, a 60% reduction. <strong>Savings: $555.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

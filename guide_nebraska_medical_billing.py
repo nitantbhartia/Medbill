@@ -45,7 +45,6 @@ register("nebraska-medical-billing", {
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
         <li><a href="#how-to-dispute">How to dispute a Nebraska hospital bill</a></li>
         <li><a href="#bill-example">Annotated Nebraska hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -198,7 +197,8 @@ register("nebraska-medical-billing", {
 <h2 id="bill-example">8. Annotated Nebraska hospital bill</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Cornhusker Valley Medical Center &mdash; Outpatient Surgery &mdash; Date of Service: 03/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Outpatient Surgery &mdash; Date of Service: 03/10/2026</div>
     <div class="line-item error">
         <span>99215 &mdash; Office Visit Level 5, same day as surgery &nbsp; &#10060; <em>An E&amp;M service on the day of a procedure is generally included in the global surgery fee. A separate E&amp;M code billed on the same day as a major procedure by the same provider may violate the global surgery billing rules. Request the modifier documentation to verify a separate, unrelated service was provided.</em></span>
         <span>$495.00</span>
@@ -225,33 +225,10 @@ register("nebraska-medical-billing", {
     </div>
 </div>
 
-<h2 id="case-study">9. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $12,000 surgical bill zeroed via retroactive Medicaid &mdash; Omaha</h3>
-    <p><strong>Situation:</strong> An uninsured Omaha retail worker underwent emergency appendectomy surgery at Nebraska Medicine. Total bill: $12,000.</p>
-    <p><strong>Patient profile:</strong> Single adult, annual income $19,500 &mdash; approximately 125% FPL. Under Nebraska&rsquo;s 138% Medicaid expansion limit.</p>
-    <p><strong>Action:</strong> BillKarma identified Initiative 427 Medicaid eligibility and helped the patient apply through ACCESSNebraska within 45 days of surgery.</p>
-    <p><strong>Result:</strong> Nebraska Medicaid approved retroactive coverage for the month of surgery. The patient&rsquo;s balance was reduced to zero.</p>
-    <p><strong>Savings: $12,000.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: Financial assistance application pauses collections &mdash; Lincoln</h3>
-    <p><strong>Situation:</strong> A Lincoln resident with a $5,800 hospital bill received a notice that the account had been sent to a collection agency &mdash; without ever hearing about the hospital&rsquo;s financial assistance program.</p>
-    <p><strong>Action:</strong> The patient wrote to the hospital citing the federal 501(r) rules and applied for financial assistance. The nonprofit hospital had to accept the application because it came within 240 days of the first bill, even after the account went to collections.</p>
-    <p><strong>Result:</strong> Collection was paused while the financial assistance application was processed. The hospital approved a 60% discount (the patient earned 155% FPL), reducing the balance from $5,800 to $2,320.</p>
-    <p><strong>Savings: $3,480.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $3,800 anesthesia surprise bill dismissed &mdash; Grand Island</h3>
-    <p><strong>Situation:</strong> A Grand Island patient had orthopedic surgery at an in-network hospital. The anesthesiologist was out-of-network. No advance consent was obtained. The patient received a $3,800 balance bill after insurance paid its portion.</p>
-    <p><strong>Action:</strong> Dispute filed under the federal No Surprises Act. CMS confirmed the NSA violation.</p>
-    <p><strong>Result:</strong> The anesthesiology group withdrew the balance bill within 28 days. The patient owed only their in-network surgical deductible.</p>
-    <p><strong>Savings: $3,800.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Act fast on Medicaid.</strong> Retroactive coverage gets shorter for applications on or after January 1, 2027. If you earn under 138% FPL and recently had a hospital visit without insurance, applying for retroactive Nebraska Medicaid is almost always your best first step. <a href="/charity-care">Check your eligibility now.</a>

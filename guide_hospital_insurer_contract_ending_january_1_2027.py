@@ -110,7 +110,7 @@ register("hospital-insurer-contract-ending-january-1-2027", {
 </ul>
 
 <div class="bill-example">
-<p><strong>Example:</strong> Dana is 30 weeks pregnant. Her hospital’s contract ends December 31, and her plan’s notice is dated January 2. Her 90 days run through April 1. Her due date is March 12, so the birth falls inside the window. A routine visit in May would not.</p>
+<p><strong>Example (made-up person):</strong> Dana is 30 weeks pregnant. Her hospital’s contract ends December 31, and her plan’s notice is dated January 2. Her 90 days run through April 1. Her due date is March 12, so the birth falls inside the window. A routine visit in May would not.</p>
 </div>
 
 <p>During that window the hospital has duties too. It must <a href="https://www.law.cornell.edu/uscode/text/42/300gg-138" target="_blank" rel="noopener">accept the plan’s payment plus your normal cost sharing as payment in full</a>. A bill for the rest is worth disputing. Some states have their own rules as well. New Hampshire, for example, <a href="https://www.medicaldaily.com/cigna-hca-new-hampshire-members-contract-deadline-482180" target="_blank" rel="noopener">provides 60 days of continued access</a>, which the state can extend. Ask your state insurance department.</p>

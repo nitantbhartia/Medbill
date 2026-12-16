@@ -195,12 +195,6 @@ register("physical-therapy-cost-per-session", {
     <li><strong>Wrong date of service:</strong> Billing on a day the patient was not seen (common in high-volume clinics).</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$1,200 PT overcharge caught with an itemized bill</h3>
-    <p>A patient recovering from a rotator cuff repair received a PT bill for 24 sessions. After requesting an itemized statement with CPT codes, she found that 18 of 24 sessions billed 4 timed units, but her appointment records confirmed sessions were 45 minutes&mdash;not 60. At 4 units each, the clinic had overbilled by roughly 1 unit per session. After disputing with the billing office and her insurer, <strong>$1,200 was credited back</strong> to her account.</p>
-</div>
 
 <div class="cta-box">
     <h3>Is your PT bill accurate?</h3>

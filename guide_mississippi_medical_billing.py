@@ -44,7 +44,6 @@ register("mississippi-medical-billing", {
         <li><a href="#major-hospitals">Mississippi hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Mississippi</a></li>
         <li><a href="#sol">Statute of limitations and debt collection</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -109,7 +108,8 @@ register("mississippi-medical-billing", {
 <p>Here&rsquo;s a sample ER bill from a Jackson-area hospital for an uninsured patient treated for a broken arm.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Merit Health Central &mdash; Jackson &mdash; Date of Service: 02/28/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/28/2026</div>
     <div class="line-item">
         <span>99283 &mdash; Emergency Department Level 3 visit (facility)</span>
         <span>$2,640</span>
@@ -179,21 +179,6 @@ register("mississippi-medical-billing", {
 </ul>
 
 <p>For free legal help, contact Mississippi Center for Justice at mscenterforjustice.org or Mississippi Volunteer Lawyers Project at mvlp.net.</p>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Jackson uninsured patient qualifies for UMMC Indigent Care</h3>
-    <p>An uninsured Jackson resident with no income (qualifying at under 100% FPL) received a $14,800 bill after a two-day hospitalization at UMMC for a severe infection. A social worker informed the patient about UMMC&rsquo;s Indigent Care Program. The patient submitted proof of income (none) and Mississippi residency.</p>
-    <p>UMMC approved the application within 10 business days under its broad indigent care policy. <strong>Total bill eliminated: $14,800.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Gulfport patient disputes NSA balance bill from OON anesthesiologist</h3>
-    <p>A Gulfport patient with private insurance received a $3,200 balance bill from an out-of-network anesthesiologist at an in-network hospital. The patient had not been informed in advance that the anesthesiologist was out-of-network and had not signed any consent form for OON billing. Under the federal No Surprises Act, this was prohibited.</p>
-    <p>The patient filed a complaint with CMS. CMS confirmed the violation and directed the anesthesiologist group to reprocess the claim at the in-network rate. <strong>Total savings: $2,900.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

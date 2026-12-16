@@ -44,7 +44,6 @@ register("wisconsin-medical-billing", {
         <li><a href="#pricing">Wisconsin hospital pricing</a></li>
         <li><a href="#rights-table">Wisconsin patient rights at a glance</a></li>
         <li><a href="#how-to-dispute">How to dispute a Wisconsin medical bill</a></li>
-        <li><a href="#case-studies">Case studies: Wisconsin patient results</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -198,36 +197,6 @@ register("wisconsin-medical-billing", {
 
 <div class="key-takeaway">
     <strong>Found billing errors or a surprise balance bill?</strong> <a href="/hospitals/">Search our Wisconsin hospital directory</a> to check your hospital&rsquo;s pricing, charity care grade, and price transparency status &mdash; then use that data in your dispute letter.
-</div>
-
-<h2 id="case-studies">8. Case studies: Wisconsin patient results</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: Milwaukee charity care approval saves $18,400</h3>
-    <p><strong>Situation:</strong> A 28-year-old Milwaukee resident was admitted to Froedtert Hospital for an emergency appendectomy. Uninsured and working part-time, she received a bill for $18,400 &mdash; approximately 5.1&times; the Medicare rate for the procedure, anesthesia, and two-night stay.</p>
-    <p><strong>Patient profile:</strong> Single, annual income under 100% FPL. Eligible for BadgerCare Plus but had not applied.</p>
-    <p><strong>Action:</strong> The hospital&rsquo;s financial counselor screened her for BadgerCare Plus eligibility during admission. An application was submitted the next day. Because BadgerCare Plus can backdate coverage, the emergency appendectomy qualified for coverage under her newly approved enrollment.</p>
-    <p><strong>Result:</strong> BadgerCare Plus covered the entire $18,400 bill. Her out-of-pocket cost: $0. She remained enrolled in BadgerCare Plus for ongoing care.</p>
-    <p><strong>Savings: $18,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: Aurora balance bill dispute eliminates $4,100 charge</h3>
-    <p><strong>Situation:</strong> A Green Bay patient underwent a scheduled hip arthroscopy at an in-network Aurora Health Care facility. Her surgeon was in-network, but the anesthesiologist was out-of-network &mdash; a fact she was not informed of in advance. She received a $4,100 balance bill from the anesthesiology group after her insurance paid $1,200.</p>
-    <p><strong>Patient profile:</strong> Insured through employer-sponsored PPO. No written notice of out-of-network status was provided before the procedure.</p>
-    <p><strong>Action:</strong> She filed a written dispute with the anesthesiology billing group citing the federal No Surprises Act. She simultaneously filed a complaint with the Wisconsin OCI and the CMS No Surprises Help Desk. She attached documentation showing no advance written consent had been obtained.</p>
-    <p><strong>Result:</strong> The anesthesiology group withdrew the $4,100 balance bill within 18 days. Her total out-of-pocket was her in-network deductible contribution of $250. The insurer and provider entered the federal independent dispute resolution (IDR) process.</p>
-    <p><strong>Savings: $4,100.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: Froedtert itemized bill audit recovers $2,300 in duplicate charges</h3>
-    <p><strong>Situation:</strong> A Madison couple received a $22,600 hospital bill after a 3-day inpatient stay for a cardiac event. They suspected errors but did not know where to start. Both had Medicare supplement coverage, leaving $3,100 in patient responsibility after insurance.</p>
-    <p><strong>Patient profile:</strong> Retired couple, ages 68 and 71. Medicare primary with a Medigap supplement plan.</p>
-    <p><strong>Action:</strong> They used BillKarma to <a href="/scan">scan the itemized bill</a>. The tool flagged two duplicate daily room charges (billed 3 nights instead of 2), an ancillary supply charge for items the nursing notes showed were not used, and a physical therapy evaluation billed during a day when the patient&rsquo;s records showed no therapy session. Total disputed charges: $2,300. They submitted a written dispute with the specific line items and medical record references.</p>
-    <p><strong>Result:</strong> Froedtert removed $1,950 in duplicate and unsupported charges within 14 days of receiving the dispute. The remaining $350 in disputed supplies was resolved after a second review. Final patient responsibility was reduced from $3,100 to $850.</p>
-    <p><strong>Savings: $2,250.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

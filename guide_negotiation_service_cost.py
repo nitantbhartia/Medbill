@@ -94,21 +94,22 @@ register("medical-bill-negotiation-service-cost", {
 
 <p>Here is what each service would charge on three example bills, using only the published prices above. The savings amounts are examples to show the math, not promises of what any service will get you.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
 <div class="case-study">
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example 1: $2,400 ER bill, reduced by $900</h3>
     <p>Goodbill: 20% of $900 = <strong>$180</strong>. CareRoute: 18%&ndash;25% = <strong>$162&ndash;$225</strong>. Resolve: takes bills of $5,000 or more only, so <strong>not an option</strong>. BillKarma: flat fee for a $1,000&ndash;$5,000 bill = <strong>$49</strong>.</p>
     <p>You keep $851 with BillKarma and $720 with Goodbill. <strong>On small bills, many advocate services won't take the case, and fees take a bigger share of the savings.</strong></p>
 </div>
 
 <div class="case-study">
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example 2: $12,000 surgery bill, reduced by $4,000</h3>
     <p>Goodbill: 20% = <strong>$800</strong>. CareRoute: <strong>$720&ndash;$1,000</strong>. Resolve: 25% = <strong>$1,000</strong>. BillKarma: flat fee for a $5,000&ndash;$20,000 bill = <strong>$99</strong>.</p>
     <p>The gap is $700&ndash;$900. A human negotiator is worth that only if they would get a bigger reduction than a written dispute would.</p>
 </div>
 
 <div class="case-study">
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example 3: $40,000 inpatient bill, reduced by $15,000</h3>
     <p>Goodbill and CareRoute hit their caps = <strong>$1,000</strong>. Resolve: 10% is $1,500, but with savings under $25,000 its minimum fee is the lower of $2,500 or half the savings = <strong>$2,500</strong>. BillKarma = <strong>$149</strong>.</p>
     <p>On a bill this size, a capped contingency service is a reasonable choice if you want someone on the phone. An extra few thousand dollars of reduction would cover the fee.</p>
@@ -123,6 +124,7 @@ register("medical-bill-negotiation-service-cost", {
 <p>Every service, paid or free, starts with the itemized bill (the version that lists every charge and its billing code). Most of the savings come from two things: errors and prices far above what Medicare pays for the same code.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Itemized ER bill &mdash; example</div>
     <div class="line-item">
         <span>99284 &mdash; Emergency visit, level 4</span>

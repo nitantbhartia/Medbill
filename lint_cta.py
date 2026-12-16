@@ -5,7 +5,7 @@ Each guide must have exactly 3 CTAs (key-takeaway divs with hrefs)
 distributed through the article body:
   CTA #1:  0–35%   (after first data table, ~25%)
   CTA #2: 40–65%   (after how-to steps, ~55%)
-  CTA #3: 60–82%   (just before case studies, ~75%)
+  CTA #3: 60–82%   (just before the FAQ, ~75%)
 """
 import re
 import sys
@@ -79,7 +79,7 @@ def main(files):
     print()
     print("  Rules: CTA #1 at 0–35%, CTA #2 at 40–65%, CTA #3 at 60–82%")
     print("  Place CTAs at: after first table (~25%), after how-to steps (~55%),")
-    print("  just before case studies (~75%). See reference/ARTICLE_TEMPLATE.md.")
+    print("  just before the FAQ (~75%). See reference/ARTICLE_TEMPLATE.md.")
     return 1
 
 

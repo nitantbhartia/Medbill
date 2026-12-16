@@ -135,14 +135,6 @@ register("echocardiogram-cost", {
 
 <p>When both are performed in a freestanding cardiology practice that employs both the sonographer and the reading cardiologist, they are often billed as a single global fee. But at hospitals, the facility and the cardiologist bill separately&mdash;and the cardiologist may be employed by a separate physician group that is <em>not in-network</em> with your insurance, even though the hospital is.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $1,800 surprise bill from an out-of-network cardiologist</h3>
-    <p><strong>Situation:</strong> A patient had a stress echocardiogram at an in-network hospital. The hospital facility fee was covered by insurance. Three weeks later, she received a bill for $1,800 from a cardiology group she had never heard of.</p>
-    <p><strong>What happened:</strong> The cardiologist who interpreted her echo was employed by a separate physician group that was out-of-network with her insurance. The group billed the professional component (CPT 93350-26) separately at the out-of-network rate.</p>
-    <p><strong>The outcome:</strong> Because the service occurred at an in-network facility and she had no ability to choose the interpreting cardiologist, this situation was covered by the No Surprises Act. After filing a dispute, her insurer processed the claim at the in-network rate, reducing her responsibility to her standard 20% coinsurance. <a href="/fight-debt">BillKarma can help you file an NSA dispute</a> if you face a similar situation.</p>
-</div>
 
 <h2 id="cpt-codes">6. CPT codes and common billing errors</h2>
 

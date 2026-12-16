@@ -47,7 +47,6 @@ register("fdcpa-rights-medical-debt-collectors", {
         <li><a href="#how-to-respond">How to respond when a collector breaks the rules</a></li>
         <li><a href="#filing-complaints">Filing complaints and lawsuits</a></li>
         <li><a href="#protect-yourself">How to protect yourself from the start</a></li>
-        <li><a href="#case-studies">Examples of FDCPA violations</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -131,6 +130,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 <p>Here is a typical medical debt collection notice with potential violations flagged:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">COLLECTION NOTICE — Allied Recovery Services, Inc.</div>
     <div class="line-item">
         <span>Original Creditor: Lakeside Regional Medical Center</span>
@@ -237,29 +237,10 @@ register("fdcpa-rights-medical-debt-collectors", {
     <strong>Check your hospital's billing track record.</strong> Our <a href="/hospitals/">hospital directory</a> shows billing accuracy grades, markup data, and charity care policies for facilities near you &mdash; useful context when deciding whether to dispute or negotiate a collection amount.
 </div>
 
-<h2 id="case-studies">7. Examples of FDCPA violations</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: Inflated balance — $1,200 in unauthorized fees</h3>
-    <p>A patient received a collection notice for <strong>$5,847</strong> on an ER visit originally billed at $4,620. The collector had added $1,227 in "administrative fees" and "processing charges" not authorized by the original hospital agreement or state law. The patient sent a validation letter, compared the collection amount to the original bill, and filed a CFPB complaint.</p>
-    <p>The collector could not justify the added fees. The patient negotiated a settlement at 35% of the original bill amount ($1,617) and filed a state court claim for the FDCPA violation.</p>
-    <p><strong>Total savings: $4,230 off the inflated balance. The collector also paid $1,000 in statutory damages.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: Calls at illegal hours — harassment documented</h3>
-    <p>A collector called a patient 14 times in one week about a $2,300 medical bill, including three calls after 9 p.m. local time and two calls to the patient's workplace after being told to stop. The patient documented every call with screenshots and filed complaints with both the CFPB and state attorney general.</p>
-    <p>A consumer attorney took the case on contingency. The collector settled for $3,500 — $1,000 in statutory damages plus $2,500 in actual damages for documented emotional distress and lost work time.</p>
-    <p><strong>The patient received $3,500 and the underlying $2,300 debt was included in the settlement agreement.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: Lawsuit threat on time-barred debt</h3>
-    <p>A patient received a collection letter threatening a lawsuit for a $3,100 hospital bill from 2019. The patient checked the <a href="/statute-of-limitations">statute of limitations</a> for their state (<a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California &mdash; 4 years for written contracts</a>) and confirmed the debt was time-barred. The collection letter threatening legal action on a time-barred debt was a clear FDCPA § 1692e(5) violation.</p>
-    <p>The patient's attorney sent a demand letter citing the violation. The collector withdrew the claim, ceased all contact, and paid $1,000 in statutory damages plus attorney fees.</p>
-    <p><strong>Result: $3,100 debt dropped, $1,000 statutory damages received.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="Is your collection amount too high?", subtitle="Enter the CPT code and amount charged to see what Medicare pays.", height="420")}
 

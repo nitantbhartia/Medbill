@@ -43,7 +43,6 @@ register("income-based-medical-bill-discounts", {
         <li><a href="#application-example">Annotated financial assistance application</a></li>
         <li><a href="#how-to-apply">How to apply — step by step</a></li>
         <li><a href="#insured-patients">Discounts for insured patients (yes, you qualify too)</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -110,6 +109,7 @@ register("income-based-medical-bill-discounts", {
 <h2 id="application-example">4. Annotated financial assistance application</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">FINANCIAL ASSISTANCE APPLICATION — Key Sections</div>
     <div class="line-item">
         <span>Section 1: Patient Information (name, DOB, address)</span>
@@ -182,26 +182,10 @@ register("income-based-medical-bill-discounts", {
     <strong>Research your hospital's financial policies.</strong> Our <a href="/hospitals/">hospital directory</a> shows each facility's nonprofit status, income thresholds for discounts, and whether they extend assistance to insured patients' out-of-pocket costs.
 </div>
 
-<h2 id="case-studies">7. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: Family of 4 earning $58,000 — 50% discount on $9,200 surgery bill</h3>
-    <p>A family of four with a household income of $58,000 (~180% FPL) received a $9,200 bill for a child's tonsillectomy (CPT 42826). They applied for financial assistance at the nonprofit hospital. At under 200% FPL, they qualified for a 100% write-off under most policies, but this hospital's threshold was 150% for full free care and 200% for 50%. They received a <strong>50% discount</strong>, reducing the bill to $4,600, which they paid over 18 months at 0% interest.</p>
-    <p><strong>Total savings: $4,600 (50%).</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: Single person earning $27,000 — 100% free care on $16,400 ER bill</h3>
-    <p>An uninsured single person earning $27,000/year (~173% FPL) had a medical emergency resulting in a 2-day hospital stay billed at $16,400. They applied for charity care. At under 200% FPL, they qualified for 100% free care. The entire $16,400 was written off within 3 weeks of submitting the application.</p>
-    <p><strong>Total savings: $16,400 (100%).</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: Insured patient — 75% discount on $4,200 deductible</h3>
-    <p>An insured patient's surgery was covered by insurance, but they owed $4,200 in deductible and coinsurance. Their income was $38,000 (single, ~244% FPL). They applied for financial assistance on the patient-responsibility amount. The hospital granted a 75% discount, reducing the out-of-pocket cost to $1,050.</p>
-    <p><strong>Total savings: $3,150 (75%) on patient responsibility. Insurance had already paid its share.</strong></p>
-</div>
+
 
 {_embed(mode="cost", title="Look up what Medicare pays", subtitle="Enter a CPT code to see the fair rate for any service.")}
 

@@ -47,7 +47,6 @@ register("anesthesia-billing", {
         <li><a href="#common-problems">Common anesthesia billing problems</a></li>
         <li><a href="#nsa-protection">No Surprises Act protections for anesthesia</a></li>
         <li><a href="#how-to-dispute">How to dispute an anesthesia bill</a></li>
-        <li><a href="#case-studies">Case studies: anesthesia disputes resolved</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -120,7 +119,8 @@ register("anesthesia-billing", {
 <p>Here&rsquo;s a real anesthesia bill for a 75-minute knee replacement, annotated:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Anesthesia Services Invoice &mdash; Regional Anesthesia Partners, LLC &mdash; DOS: 01/28/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Anesthesia Services Invoice &mdash; Sample Provider &mdash; DOS: 01/28/2026</div>
     <div class="line-item">
         <span>01402 &mdash; Anesthesia, total knee arthroplasty &mdash; Base units: 7</span>
         <span></span>
@@ -214,28 +214,12 @@ register("anesthesia-billing", {
 <h3>Step 4: Negotiate or dispute</h3>
 <p>If the time units or qualifying codes are wrong, call the anesthesiology group&rsquo;s billing department with your anesthesia record in hand. For NSA violations, go through your insurer and the federal complaint process. For high conversion factors on legitimate out-of-network bills (where NSA may not apply), you can negotiate directly &mdash; ask for the &ldquo;Medicare rate&rdquo; or &ldquo;self-pay rate,&rdquo; or offer to pay the in-network equivalent rate.</p>
 
-<h2 id="case-studies">7. Case studies: anesthesia disputes resolved</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway"><strong>Not sure what you were charged for?</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare pays for any anesthesia CPT code on your bill.</div>
 
-<div class="case-study">
-    <h3>Case Study 1: Out-of-network anesthesia bill, NSA violation — $1,840 eliminated</h3>
-    <p>A patient scheduled a knee arthroscopy at an in-network hospital. The surgeon was in-network. After surgery, he received a separate bill for $1,840 from &ldquo;Allied Anesthesia Services&rdquo; &mdash; a group that was out-of-network with his insurer. His insurer&rsquo;s EOB showed the claim was processed at out-of-network rates, leaving him with $1,840 in patient responsibility.</p>
-    <p>He called his insurer, cited the No Surprises Act, and requested that the claim be reprocessed at in-network rates. The insurer confirmed the procedure was scheduled and the facility was in-network. The claim was reprocessed. His actual in-network cost-sharing for the anesthesia was his $150 specialist copay. <strong>Total savings: $1,690.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case Study 2: Incorrect qualifying circumstance code — $390 removed</h3>
-    <p>A 67-year-old patient had a colonoscopy (CPT 00810, 7 base units, 30 minutes = 2 time units). Her bill showed 12 total units: 7 base + 2 time + 3 qualifying circumstance units (99100). At her insurer&rsquo;s in-network conversion factor of $130/unit, the 99100 add-on cost her $390 out-of-pocket through her deductible.</p>
-    <p>She called the anesthesiology group and asked why 99100 was applied. After reviewing her chart, the billing department confirmed she was 67, not over 70, and the code did not apply. It was removed. <strong>Savings: $390.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case Study 3: Time unit dispute — 3 extra units removed</h3>
-    <p>A patient was billed 13 units for a 90-minute abdominal laparoscopy (00840, 7 base units). With 90 minutes of anesthesia time, the correct time units are 6 (90 &divide; 15 = 6). That should total 13 units &mdash; but the bill also included 3 qualifying circumstance units for 99100 (extreme age). The patient was 52.</p>
-    <p>After requesting the anesthesia record and verifying the code was erroneous, the billing department removed the 3-unit add-on. At the insurer&rsquo;s conversion factor of $95/unit, the correction reduced his bill by $285. <strong>Savings: $285.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

@@ -138,18 +138,12 @@ register("pediatric-billing", {
 
 <p>Neonatal Intensive Care Unit (NICU) bills are among the highest in all of healthcare. The average NICU stay costs <strong>$3,000&ndash;$12,000 per day</strong> depending on the level of care, and stays can last days to months. Even a brief 3-day NICU admission can produce a $45,000 bill.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $45,000 NICU bill for 3-day stay reduced to $4,500 through financial assistance</h3>
-    <p>A family in Ohio welcomed their first child, who was admitted to the NICU for 3 days due to respiratory distress after delivery. The baby required supplemental oxygen and monitoring but no ventilator or surgical intervention (Level II NICU care). The hospital bill totaled <strong>$45,200</strong>: $8,500 per day for NICU room and board ($25,500), $6,800 for respiratory therapy, $4,200 for lab work and monitoring, $3,400 for medications, and $5,300 in facility and equipment charges.</p>
-    <p>The family had employer-sponsored insurance, but the NICU was at a children&rsquo;s hospital that was out-of-network. Their insurer paid $12,000 (the out-of-network allowed amount), leaving a balance of $33,200. The family applied for the hospital&rsquo;s financial assistance program. With a household income of $72,000 and a family of three, they qualified for an 85% discount under the hospital&rsquo;s charity care policy. Their final responsibility: <strong>$4,500</strong> (payable over 12 months at 0% interest). <strong>Total reduction: $40,700 from original bill.</strong></p>
-</div>
 
 <p>NICU billing errors are common because the billing is complex&mdash;multiple daily charges for room, nursing, respiratory, pharmacy, lab, and monitoring. Here is an example of a NICU bill with common errors:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Children&rsquo;s Regional Medical Center &mdash; NICU &mdash; Baby M. &mdash; DOS: 01/15&ndash;01/17/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Sample Hospital &mdash; NICU &mdash; Sample patient &mdash; DOS: 01/15&ndash;01/17/2026</div>
     <div class="line-item flagged">
         <span>NICU Room &amp; Board, Level III (3 days) &nbsp; &#9888; <em>Medical record documents Level II care only (no ventilator, no surgery). Level III rate is $4,200/day higher.</em></span>
         <span>$36,000</span>
@@ -203,17 +197,7 @@ register("pediatric-billing", {
 
 <p><strong>If you received a bill for any of these services from an in-network provider, it is likely a billing error.</strong> The most common mistake is the provider billing the vaccine administration under a non-preventive diagnosis code, which causes the insurer&rsquo;s system to apply cost-sharing. Call your insurer and ask them to reprocess the claim under the preventive care benefit. For a full overview, see our <a href="/guides/preventive-care-billing/">preventive care billing guide</a>.</p>
 
-<div class="case-study">
-    <h3>Case study: Family billed $380 for routine vaccines that should have been free</h3>
-    <p>A mother took her 4-year-old to the pediatrician for a well-child visit and routine vaccinations (DTaP booster, IPV, MMR, and varicella). The visit was covered at 100% as preventive care, but the vaccine administration charges ($95 per vaccine &times; 4 = $380) were billed to the family&rsquo;s deductible.</p>
-    <p>The mother called her insurer and learned the pediatrician&rsquo;s office had submitted the vaccine CPT codes (90700, 90713, 90707, 90716) with a diagnosis code for the child&rsquo;s previously diagnosed asthma rather than the well-child visit code (Z00.129). The insurer reprocessed the claim with the correct preventive diagnosis code, and the $380 charge was reversed to $0. <strong>Savings: $380.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: Newborn circumcision billed on both mother&rsquo;s and baby&rsquo;s charts&mdash;$1,200 duplicate reversed</h3>
-    <p>Parents in Virginia reviewed their hospital bills after their son&rsquo;s birth and noticed a $1,200 circumcision charge on the baby&rsquo;s account. When they cross-referenced the mother&rsquo;s itemized bill, they found the same circumcision (CPT 54150) billed under the mother&rsquo;s chart as well&mdash;a clear duplicate.</p>
-    <p>They contacted the hospital billing department with both itemized statements highlighting the duplicate charge. The hospital confirmed the error and reversed the $1,200 charge from the mother&rsquo;s account within two weeks. <strong>Total savings: $1,200.</strong> This is a common newborn billing error&mdash;always request itemized bills for both the mother and baby and compare them line by line.</p>
-</div>
 
 <h2 id="fighting-overcharges">6. How to fight pediatric billing overcharges</h2>
 

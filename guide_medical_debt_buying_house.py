@@ -232,14 +232,6 @@ register("medical-debt-buying-house", {
 
 <p><strong>VA&rsquo;s residual income approach:</strong> VA loans use a residual income test instead of relying solely on DTI ratios. This means the VA looks at how much money you have left after all expenses &mdash; not just the ratio of debt to income. Medical payment plans reduce your residual income but are treated more leniently than other debts. Combined with the VA&rsquo;s overall borrower-friendly guidelines, this makes VA loans the most forgiving option for buyers with medical debt.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: FHA approval with $8,200 in medical collections</h3>
-    <p>A BillKarma user in Houston had $8,200 in medical collections from a 2023 hospitalization. His FICO 5 score was 612. He applied for an FHA loan with a 3.5% down payment. Under FHA guidelines, the $8,200 in medical collections was excluded from his outstanding collection calculation. The underwriter asked for a letter of explanation (see Section 6) but did not require him to pay off or establish payment plans for the medical debt.</p>
-    <p>Before applying, he <a href="/scan">uploaded his hospital bills to BillKarma</a> and found $1,400 in billing errors (duplicate lab charges and an upcoded ER visit). He disputed the errors with the hospital, reducing the true balance to $6,800. The FHA loan was approved. His mortgage payment was $1,340/month on a $210,000 home.</p>
-    <p><strong>Key lesson:</strong> FHA explicitly excludes medical collections from the calculation that would otherwise require payoff. But always check the underlying bills for errors &mdash; reducing the true balance strengthens your application.</p>
-</div>
 
 <h2 id="pay-off-decision">5. Should you pay off medical debt before applying?</h2>
 

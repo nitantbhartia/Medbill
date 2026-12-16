@@ -170,7 +170,8 @@ register("duplicate-charges-hospital-bills", {
 <p>Here is a sample itemized bill excerpt from a 3-day hospital stay following a laparoscopic appendectomy. We&rsquo;ve flagged every duplicate charge. The patient&rsquo;s total bill was $24,860 &mdash; of which <strong>$3,740 were duplicate charges</strong>.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Memorial Regional Hospital &mdash; Stay: 02/12/2026&ndash;02/14/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Stay: 02/12/2026&ndash;02/14/2026</div>
     <div class="line-item">
         <span>99285 &mdash; ER Visit Level 5 (02/12)</span>
         <span>$4,200.00</span>

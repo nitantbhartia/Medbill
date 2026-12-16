@@ -94,11 +94,6 @@ register("knee-replacement-surgery-cost", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Same surgery, $32,000 price difference</h3>
-</div>
 
 <h2 id="medicare-coverage">3. Medicare coverage and rates</h2>
 
@@ -186,10 +181,6 @@ register("knee-replacement-surgery-cost", {
 <h3>e) Apply for financial assistance</h3>
 <p>If you&rsquo;re uninsured or underinsured, apply for the hospital&rsquo;s financial assistance program before surgery. Nonprofit hospitals are required to have charity care policies. Many offer 50&ndash;100% discounts for patients below 300&ndash;400% of the federal poverty level. See our <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance guide</a>.</p>
 
-<div class="case-study">
-    <h3>$47,000 bill reduced to $14,200</h3>
-    <p>A 58-year-old uninsured patient in Texas received a $47,000 bill for a total knee replacement. After requesting an itemized bill, she found: a duplicate charge for the implant ($6,200), a DRG 469 coding (with complications) despite an uneventful recovery, and a $3,800 &ldquo;surgical tray&rdquo; charge. After disputing the errors and applying for the hospital&rsquo;s self-pay discount, the bill was reduced to <strong>$14,200</strong>&mdash;a 70% reduction.</p>
-</div>
 
 <h2 id="hidden-costs">8. Recovery costs people forget</h2>
 

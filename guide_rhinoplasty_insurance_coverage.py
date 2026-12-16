@@ -119,15 +119,6 @@ register("rhinoplasty-covered-by-insurance", {
 
 <p><strong>5. Photos.</strong> For traumatic deformity or congenital abnormalities, pre-injury or comparison photos help document the structural change requiring correction.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Septoplasty approved after initial denial</h3>
-    <p><strong>Situation:</strong> Robert, 34, had a severely deviated septum causing significant nasal obstruction and disrupted sleep. His ENT submitted a prior authorization for septoplasty (CPT 30520) with turbinate reduction (CPT 30140). It was denied for &ldquo;insufficient documentation of medical necessity.&rdquo;</p>
-    <p><strong>The problem:</strong> The ENT&rsquo;s notes described the deviated septum but did not document failed conservative treatment or specific functional impairment in daily life.</p>
-    <p><strong>What he did:</strong> Robert worked with BillKarma to <a href="/fight-debt">prepare the appeal</a>. His ENT amended the documentation to include: two months of failed fluticasone spray with dates, a sleep study showing moderate obstructive sleep apnea with AHI of 14 and documented mouth breathing, a rhinomanometry result showing 48% flow reduction on the obstructed side, and a detailed functional impairment statement describing how the obstruction prevented normal exercise and caused daily headaches.</p>
-    <p><strong>Result:</strong> The appeal was approved in 11 days. Insurance covered the septoplasty and turbinate reduction. Robert paid only his deductible and 20% coinsurance. <strong>Savings vs. self-pay: approximately $8,400.</strong></p>
-</div>
 
 <h2 id="combination-rhinoplasty">4. Combination rhinoplasty: covering the functional portion</h2>
 

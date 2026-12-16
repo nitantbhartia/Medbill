@@ -43,7 +43,6 @@ register("sued-for-medical-debt", {
         <li><a href="#how-to-respond">How to file your Answer (step by step)</a></li>
         <li><a href="#court-process">What happens in court</a></li>
         <li><a href="#settlement">Settling before trial</a></li>
-        <li><a href="#case-studies">Case examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -67,6 +66,7 @@ register("sued-for-medical-debt", {
 <h2 id="anatomy">2. Anatomy of a medical debt lawsuit</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">COMPLAINT — County Civil Court, Case No. 2026-CV-4482</div>
     <div class="line-item">
         <span>Plaintiff: Apex Recovery Partners, LLC (collection agency)</span>
@@ -221,29 +221,10 @@ register("sued-for-medical-debt", {
     <strong>Research your hospital before negotiating.</strong> Our <a href="/hospitals/">hospital directory</a> shows billing grades, markup patterns, and charity care eligibility &mdash; data that strengthens your position when the collector's attorney calls to settle.
 </div>
 
-<h2 id="case-studies">7. Case examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $5,400 ER debt — dismissed on SOL defense</h3>
-    <p>A debt buyer sued a patient for $5,400 from an ER visit dated March 2020. The patient filed an Answer raising the statute of limitations defense — their state (California) has a 4-year SOL on written contracts, and the lawsuit was filed in April 2025, more than 5 years after the date of last payment. The patient checked the <a href="/statute-of-limitations">SOL calculator</a> and confirmed the debt was time-barred.</p>
-    <p>The collector's attorney moved to dismiss after the Answer was filed. The case was dismissed with prejudice.</p>
-    <p><strong>Result: $5,400 debt — case dismissed. Total cost: $35 court filing fee.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $12,000 surgery bill — settled for $2,400 after billing errors found</h3>
-    <p>A collection agency sued for $12,000 on an outpatient surgery. The patient filed an Answer, requested discovery, and <a href="/scan">uploaded the original bill to BillKarma</a>. The scan found $3,200 in billing errors: a surgical tray (CPT 99070) billed separately from the surgical package, and duplicate anesthesia charges. The patient also found that the collector's purchase documentation did not include the patient's signed financial responsibility agreement.</p>
-    <p>At the settlement conference, the patient presented the billing errors and the documentation gaps. The collector agreed to settle for $2,400 (20% of the original claim) with the case dismissed.</p>
-    <p><strong>Total savings: $9,600 off the claimed amount.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $3,800 lab and imaging bill — qualified for charity care post-lawsuit</h3>
-    <p>A patient was sued for $3,800 in lab and imaging charges from a nonprofit hospital. After filing an Answer, they contacted the original hospital and applied for financial assistance. Their household income of $38,000 for a family of two qualified them for a 75% write-off under the hospital's FAP.</p>
-    <p>The hospital approved the charity care application and recalled the debt from the collector. The lawsuit was dismissed. The patient's remaining balance of $950 was placed on a zero-interest payment plan.</p>
-    <p><strong>Total savings: $2,850 (75%). Lawsuit dismissed.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="Check if your charges exceed Medicare rates", subtitle="Enter a CPT code and amount to see the markup.", height="420")}
 

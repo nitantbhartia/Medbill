@@ -43,7 +43,6 @@ register("pennsylvania-hospital-charity-care", {
         <li><a href="#bill-example">Annotated Pennsylvania inpatient bill</a></li>
         <li><a href="#how-to-apply">How to apply for charity care</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on Pennsylvania medical debt</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -132,7 +131,8 @@ register("pennsylvania-hospital-charity-care", {
 <p>Pennsylvania inpatient stays frequently contain four categories of errors that can add thousands to your bill. Here is an annotated example based on common Pennsylvania billing patterns:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Pennsylvania Regional Medical Center &mdash; Date of Service: 01/14/2026 &mdash; Patient Status: OBSERVATION (billed)</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/14/2026 &mdash; Patient Status: OBSERVATION (billed)</div>
     <div class="line-item error">
         <span>Revenue Code 0110 &mdash; Room &amp; Board, Medical/Surgical &mdash; 3 nights &nbsp; &#10060; <em>Patient was in hospital 3 nights but billed as observation (outpatient) rather than inpatient &mdash; triggers Part B cost-sharing instead of Part A, adding $4,200+ in exposure. Contest the classification using the MOON notice process.</em></span>
         <span>$9,600.00</span>
@@ -203,24 +203,6 @@ register("pennsylvania-hospital-charity-care", {
 <p>Pennsylvania gives creditors <strong>4 years to sue</strong> on most contract debts, written or unwritten, under <a href="https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&amp;ttl=42&amp;div=0&amp;chpt=55&amp;sctn=25&amp;subsctn=0" target="_blank" rel="noopener">42 Pa.C.S. &sect; 5525</a>. We did not find a separate time limit for medical debt. The clock usually starts when the bill goes unpaid.</p>
 
 <p>After 4 years, you can raise the time limit as a defense if you are sued. You must raise it yourself, so answer the lawsuit. A payment or a clear promise to pay may restart the clock. If a collector contacts you about a debt that is close to or past 4 years old, check the date of the debt and talk to a consumer attorney before you pay anything.</p>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: $41,000 Philadelphia inpatient bill eliminated under hospital sliding scale</h3>
-    <p><strong>Situation:</strong> A Philadelphia patient was hospitalized for 5 days for a cardiac event. Total billed: <strong>$41,000</strong>. The patient was uninsured, earning $28,000 per year for a family of two.</p>
-    <p><strong>Analysis:</strong> A family of two at $28,000 income falls at approximately 158% of the 2026 FPL, within the hospital&rsquo;s sliding-scale discount range. The hospital&rsquo;s policy required a 75% reduction at this income level, plus a residual hardship waiver for the remainder.</p>
-    <p><strong>Outcome:</strong> The hospital applied a 75% reduction ($30,750) and waived the remaining $10,250 balance under its hardship policy. <strong>Final patient balance: $0.</strong></p>
-    <p><strong>Savings: $41,000.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: Wage garnishment attempt stopped &mdash; collector withdrew lawsuit</h3>
-    <p><strong>Situation:</strong> A Pittsburgh-area patient received a lawsuit summons from a medical debt collection agency seeking $6,800 on a 2023 hospital bill. The complaint referenced possible wage garnishment as a collection remedy.</p>
-    <p><strong>Action:</strong> The patient&rsquo;s consumer attorney filed a written Answer citing Pennsylvania&rsquo;s prohibition on wage garnishment for consumer debt. The attorney also sent a letter to the collector explaining that even a court judgment does not entitle a private creditor to garnish Pennsylvania wages.</p>
-    <p><strong>Outcome:</strong> The collection agency withdrew the lawsuit within 14 days of receiving the Answer. <strong>Amount saved: $6,800 in potential judgment exposure.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

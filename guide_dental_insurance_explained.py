@@ -44,7 +44,6 @@ register("dental-insurance-explained", {
         <li><a href="#insurer-tactics">Insurer tactics: downgrades and frequency limits</a></li>
         <li><a href="#network-comparison">In-network vs. out-of-network comparison</a></li>
         <li><a href="#maximize-benefits">How to maximize your dental benefits</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -82,7 +81,8 @@ register("dental-insurance-explained", {
 <p>Dental insurance annual maximums have barely budged in 40 years. In the 1970s, a $1,000 annual maximum was meaningful. In 2026, it covers less than one crown. Here&rsquo;s how quickly a real treatment plan can blow through a typical maximum:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Treatment Plan &mdash; Patient: Sarah M. &mdash; Plan Annual Maximum: $1,500</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Treatment Plan &mdash; Sample patient &mdash; Plan Annual Maximum: $1,500</div>
     <div class="line-item"><span>D0120 &mdash; Periodic oral exam (preventive, 100% covered)</span><span>$0 patient cost</span></div>
     <div class="line-item"><span>D0274 &mdash; Bitewing X-rays, 4 images (preventive, 100% covered)</span><span>$0 patient cost</span></div>
     <div class="line-item"><span>D1110 &mdash; Prophylaxis / cleaning (preventive, 100% covered)</span><span>$0 patient cost</span></div>
@@ -92,7 +92,7 @@ register("dental-insurance-explained", {
     <div class="line-total"><span>TOTAL PATIENT COST</span><span>$1,736</span></div>
 </div>
 
-<p>Sarah&rsquo;s plan looked generous at $1,500, but one crown and one root canal later, she owed $1,736 out of pocket&mdash;more than her annual maximum. Planning ahead and timing elective procedures across calendar years is the most effective strategy to stretch coverage.</p>
+<p>In this example, the plan looked generous at $1,500, but one crown and one root canal later, the patient owes $1,736 out of pocket&mdash;more than the annual maximum. Planning ahead and timing elective procedures across calendar years is the most effective strategy to stretch coverage.</p>
 
 <p><strong>Annual maximum reset strategies:</strong> Your maximum resets on January 1 (for calendar-year plans) or on your plan anniversary date. If you need both a crown and a root canal, schedule the root canal in December and the crown in January to split the major costs across two benefit years. Ask your dentist for a phased treatment plan if your dentist agrees it is clinically appropriate.</p>
 
@@ -207,15 +207,8 @@ register("dental-insurance-explained", {
     <li><strong>Choose composite over amalgam only if you will pay the difference.</strong> If your plan downgrades composites on back teeth to amalgam rates, ask your dentist to note your preference and confirm what you will owe before treatment.</li>
 </ol>
 
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Downgrade surprise: $280 out of pocket on a &ldquo;covered&rdquo; filling</h3>
-    <p>A 38-year-old project manager in Illinois had three cavities filled at her in-network dentist. All three were posterior (back) teeth. Her dentist placed resin composite fillings (CDT D2393, one surface) at $195 each. Her plan covered basic restorative at 80%.</p>
-    <p>She expected to pay 20% of $585 ($117). Her EOB showed the plan paid 80% of the <em>amalgam rate</em>&mdash;$110 per tooth&mdash;not the composite rate. The plan paid $264 total; she owed $321. Her actual out-of-pocket was <strong>$204 more than she expected</strong> because of the alternate benefit downgrade clause buried on page 14 of her plan documents.</p>
-    <p>She uploaded her EOB to BillKarma, which flagged the downgrade and confirmed it was within the plan&rsquo;s contractual rights&mdash;but armed her with the information to ask for composite-rate reimbursement at her next appointment and to switch to a plan without alternate benefit clauses during open enrollment.</p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Already have a dental EOB that doesn&rsquo;t add up?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we identify downgrades, frequency limit errors, and missing tooth clause applications so you know exactly where your benefit went.

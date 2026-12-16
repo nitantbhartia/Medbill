@@ -43,7 +43,6 @@ register("invisalign-braces-cost", {
         <li><a href="#fsa-hsa">FSA and HSA strategies for orthodontics</a></li>
         <li><a href="#how-to-negotiate">How to negotiate your orthodontist&rsquo;s fee</a></li>
         <li><a href="#aligner-alternatives">Monthly aligner services as alternatives</a></li>
-        <li><a href="#case-study">Case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -110,7 +109,8 @@ register("invisalign-braces-cost", {
 <p>Unlike most dental procedures billed per appointment, orthodontic treatment is typically sold as a single comprehensive fee paid in installments. Here is what a typical Invisalign contract looks like&mdash;and the key terms to scrutinize before signing:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Orthodontic Financial Agreement &mdash; Westside Orthodontics &mdash; Date: 03/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Orthodontic Financial Agreement &mdash; Sample Provider &mdash; Date: 03/15/2026</div>
     <div class="line-item"><span>Comprehensive Invisalign treatment (D8080) &mdash; includes all aligners, refinements, retainers</span><span>$6,200.00</span></div>
     <div class="line-item flagged"><span>Records fee (D8660: photos, x-rays, digital scan) &nbsp; &#9888; <em>Warning: ask if this is included in the comprehensive fee or billed separately</em></span><span>$350.00</span></div>
     <div class="line-item flagged"><span>Retainer fee &mdash; 2 sets of clear retainers &nbsp; &#9888; <em>Warning: verify whether this is included in the comprehensive fee above</em></span><span>$400.00</span></div>
@@ -180,16 +180,6 @@ register("invisalign-braces-cost", {
 <p><strong>The monitoring risk:</strong> Without in-person x-rays and measurements, root resorption (shortening of tooth roots) can go undetected. This is rare but can cause permanent tooth loss. Traditional Invisalign with an in-person orthodontist includes periodic x-rays that catch this early.</p>
 
 <p>FSA and HSA funds can be used for remote aligner services, since they are qualified medical expenses regardless of the delivery model.</p>
-
-<h2 id="case-study">7. Case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Invisalign Full&mdash;three quotes, FSA strategy, $2,100 saved</h3>
-    <p>A 34-year-old software engineer in Colorado wanted Invisalign to correct moderate crowding in both arches. The first orthodontist she consulted quoted <strong>$7,400</strong>, including a $350 records fee and retainers. She got two more quotes: $6,200 and $5,900, both including records and retainers.</p>
-    <p>She returned to the $6,200 orthodontist (who had better reviews than the $5,900 office) and asked: &ldquo;If I pay in full today by check, what is your best fee?&rdquo; The office offered $5,800. She confirmed her dental plan had a $1,500 lifetime orthodontic maximum for adults (unusual for her employer&rsquo;s premium plan). The insurer paid $750 after processing.</p>
-    <p>She also structured her FSA to claim $3,300 in January of that year and $2,500 the following January, covering the remaining $5,050 balance with pre-tax dollars. At her 26% combined tax rate, the FSA generated <strong>$1,443 in tax savings</strong>. Total out-of-pocket economic cost: <strong>$3,607</strong> versus the original $7,400 quote. <strong>Total savings: $3,793</strong>.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

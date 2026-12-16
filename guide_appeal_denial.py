@@ -54,7 +54,6 @@ register("how-to-appeal-insurance-denial", {
         <li><a href="#how-to-file">How to file a first-level appeal (step by step)</a></li>
         <li><a href="#appeal-letter">Appeal letter template</a></li>
         <li><a href="#external-review">External review &mdash; your ace in the hole</a></li>
-        <li><a href="#real-results">Real appeal results (case studies)</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -90,13 +89,14 @@ register("how-to-appeal-insurance-denial", {
 <p>Every denial comes with a written notice&mdash;either a letter from your insurer or a section on your <a href="/guides/understanding-explanation-of-benefits/">Explanation of Benefits (EOB)</a>. This notice contains everything you need to start your appeal. Here&rsquo;s what a typical denial looks like, annotated with the key elements:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Explanation of Benefits &mdash; Aetna &mdash; Claim #2026-0215-7743</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Explanation of Benefits &mdash; Sample Health Plan &mdash; Claim #2026-0215-7743</div>
     <div class="line-item">
-        <span><strong>Patient:</strong> Jane Smith &nbsp; <strong>Member ID:</strong> AET-9928-4410</span>
+        <span><strong>Patient:</strong> Sample Patient &nbsp; <strong>Member ID:</strong> 000000000</span>
         <span><strong>Date of Service:</strong> 01/28/2026</span>
     </div>
     <div class="line-item">
-        <span><strong>Provider:</strong> Lakeview Orthopedic Associates (In-Network)</span>
+        <span><strong>Provider:</strong> Sample Provider (In-Network)</span>
         <span><strong>Claim #:</strong> 2026-0215-7743</span>
     </div>
     <div class="line-item" style="border-bottom: 2px solid #D1D5DB; margin-top: 8px; padding-bottom: 8px;">
@@ -207,33 +207,6 @@ register("how-to-appeal-insurance-denial", {
 
 <p>Here&rsquo;s a complete sample appeal letter for a &ldquo;not medically necessary&rdquo; MRI denial. Adapt this to your situation by replacing the bracketed information:</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Sample appeal letter &mdash; &ldquo;not medically necessary&rdquo; MRI denial</h3>
-    <p><em>[Your Name]<br>[Your Address]<br>[City, State, ZIP]<br>[Date]</em></p>
-    <p><em>Aetna Appeals Department<br>PO Box 14463<br>Lexington, KY 40512</em></p>
-    <p><strong>RE: Appeal of Claim Denial<br>Member ID: [YOUR MEMBER ID]<br>Claim Number: [CLAIM NUMBER]<br>Date of Service: [DATE]<br>Denied Service: MRI Knee without Contrast (CPT 73721)</strong></p>
-    <p>Dear Appeals Department,</p>
-    <p>I am writing to appeal the denial of claim [CLAIM NUMBER] for an MRI of the right knee (CPT 73721) performed on [DATE]. The claim was denied as &ldquo;not medically necessary&rdquo; (denial code NMN-401). I believe this denial should be overturned based on the following clinical evidence.</p>
-    <p><strong>Clinical history:</strong> I have been experiencing persistent right knee pain, swelling, and instability for the past four months. My orthopedic surgeon, Dr. [NAME], has documented the following in the enclosed clinical notes:</p>
-    <ul>
-        <li>Initial examination on [DATE] showed joint line tenderness and positive McMurray test, suggesting a meniscal tear</li>
-        <li>I completed 6 weeks of physical therapy (12 sessions) from [DATE] to [DATE] with no improvement in symptoms</li>
-        <li>X-rays on [DATE] were negative for fracture but cannot rule out soft tissue injury</li>
-        <li>Conservative treatments including rest, ice, NSAIDs, and physical therapy have failed to resolve symptoms</li>
-    </ul>
-    <p><strong>Why MRI is medically necessary:</strong> An MRI is the standard of care for evaluating suspected meniscal tears after conservative treatment fails. The American College of Radiology Appropriateness Criteria rates MRI as &ldquo;usually appropriate&rdquo; for patients with acute knee pain, physical exam findings suggesting internal derangement, and failure of conservative management. Without an MRI, my surgeon cannot confirm the diagnosis or plan appropriate treatment.</p>
-    <p><strong>Enclosed documentation:</strong></p>
-    <ol>
-        <li>Letter of medical necessity from Dr. [NAME], board-certified orthopedic surgeon</li>
-        <li>Office visit notes from [DATES]</li>
-        <li>Physical therapy records showing 12 sessions and lack of improvement</li>
-        <li>X-ray results from [DATE]</li>
-    </ol>
-    <p>I respectfully request that you reverse the denial of this claim and authorize coverage for the MRI. Please contact me at [PHONE] or [EMAIL] if you need additional information.</p>
-    <p><em>Sincerely,<br>[Your Name]</em></p>
-</div>
 
 <p><strong>Tips for a strong appeal letter:</strong></p>
 <ul>
@@ -285,39 +258,6 @@ register("how-to-appeal-insurance-denial", {
 <div class="key-takeaway">
     <strong>Not sure if your denial is worth fighting?</strong> <a href="/scan">Scan your bill with BillKarma</a> &mdash; we identify coding errors and overcharges that strengthen your appeal and show exactly how much money is on the table.
 </div>
-
-<h2 id="real-results">7. Real appeal results (case studies)</h2>
-
-<div class="case-study">
-    <h3>Case study 1: MRI denied as &ldquo;not medically necessary&rdquo; &mdash; approved on first appeal</h3>
-    <p>A 42-year-old patient was referred for an MRI of the knee (CPT 73721) after four months of persistent pain and failed physical therapy. The insurer denied the claim, stating the MRI was &ldquo;not medically necessary.&rdquo; The patient&rsquo;s orthopedist wrote a letter of medical necessity documenting the failed conservative treatment (12 physical therapy sessions), persistent symptoms (pain, swelling, mechanical locking), and clinical findings (positive McMurray test suggesting a meniscal tear). The appeal was submitted with the letter, PT records, and office notes.</p>
-    <p><strong>Result:</strong> First-level appeal approved within 21 days. The MRI was covered at the in-network allowed amount.</p>
-    <p><strong>Billed:</strong> $2,800 &rarr; <strong>Patient owed:</strong> $60 copay &rarr; <strong>Savings: $2,740</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: ER visit denied as &ldquo;not an emergency&rdquo; &mdash; overturned using prudent layperson standard</h3>
-    <p>A 55-year-old patient went to the ER at 2 a.m. with severe chest pain, shortness of breath, and dizziness. After testing, the diagnosis was gastroesophageal reflux (acid reflux)&mdash;not a heart attack. The insurer retroactively denied the ER claim, stating the condition was &ldquo;not a true emergency&rdquo; based on the final diagnosis.</p>
-    <p>The patient appealed, citing the <strong>prudent layperson standard</strong>&mdash;a legal standard (defined in the ACA and most state laws) that says ER coverage should be based on the patient&rsquo;s symptoms at the time, not the final diagnosis. A reasonable person experiencing crushing chest pain at 2 a.m. would seek emergency care. The appeal included the triage notes documenting the presenting symptoms.</p>
-    <p><strong>Result:</strong> Appeal approved. The insurer reversed the denial and processed the claim at in-network ER rates.</p>
-    <p><strong>Billed:</strong> $4,800 &rarr; <strong>Patient owed:</strong> $600 (deductible/coinsurance) &rarr; <strong>Savings: $4,200</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: Outpatient surgery prior authorization denied &mdash; approved after resubmission</h3>
-    <p>A patient was scheduled for outpatient arthroscopic knee surgery. The surgeon&rsquo;s office submitted a prior authorization request, but the insurer denied it, stating the submission was &ldquo;incomplete&rdquo;&mdash;clinical notes were missing from the request. The surgeon&rsquo;s office resubmitted the authorization with the full clinical notes, operative plan, and letter of medical necessity explaining why conservative treatment had failed.</p>
-    <p><strong>Result:</strong> Approved on appeal within 14 days. The surgery proceeded as scheduled.</p>
-    <p><strong>Billed:</strong> $18,000 &rarr; <strong>Patient owed:</strong> $1,500 (in-network deductible) &rarr; <strong>Without the appeal, patient would have owed: $18,000</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 4: Prescription drug denial overturned on external review</h3>
-    <p>A patient with rheumatoid arthritis was prescribed a biologic medication after failing two other drug therapies. The insurer denied the prescription as &ldquo;not the preferred treatment,&rdquo; insisting on a third step-therapy drug first. The patient&rsquo;s rheumatologist documented that the two failed therapies met the clinical criteria for the biologic and that the insurer&rsquo;s required step-therapy drug had a contraindication for this patient. The internal appeal was denied. The patient then requested an external review.</p>
-    <p><strong>Result:</strong> External reviewer (an independent rheumatologist) overturned the denial, agreeing that the biologic was medically appropriate given the patient&rsquo;s history.</p>
-    <p><strong>Annual cost of the medication:</strong> $24,000 &rarr; <strong>Patient copay with coverage:</strong> $150/month &rarr; <strong>Annual savings: $22,200</strong></p>
-</div>
-
-<p>Think you have a denied claim worth appealing? Start by looking up the service to understand its value. Then <a href="/scan">upload your denial notice or EOB to BillKarma</a> for help building your appeal.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 

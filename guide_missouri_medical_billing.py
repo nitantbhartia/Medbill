@@ -44,7 +44,6 @@ register("missouri-medical-billing", {
         <li><a href="#rights">Missouri patient rights at a glance</a></li>
         <li><a href="#complaints">Filing complaints in Missouri</a></li>
         <li><a href="#how-to-dispute">How to dispute a Missouri medical bill</a></li>
-        <li><a href="#case-studies">Case studies: Missouri patient results</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -187,36 +186,6 @@ register("missouri-medical-billing", {
 </ul>
 
 <p>Our <a href="/guides/dispute-bill/">bill dispute guide</a> has sample letter templates and step-by-step instructions.</p>
-
-<h2 id="case-studies">8. Case studies: Missouri patient results</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: St. Louis BJC HealthCare charity care eliminates $24,700 bill</h3>
-    <p><strong>Situation:</strong> A 35-year-old St. Louis resident was hospitalized at Barnes-Jewish Hospital (BJC HealthCare) for 4 days following a serious infection requiring IV antibiotics and surgery. Uninsured and self-employed, she received a bill for $24,700 &mdash; approximately 5.4&times; the Medicare rate for her procedure and inpatient stay.</p>
-    <p><strong>Patient profile:</strong> Single, annual income $28,000 (179% FPL). Above the MO HealthNet threshold of 138% FPL but below BJC&rsquo;s charity care free care threshold of 200% FPL.</p>
-    <p><strong>Action:</strong> She applied for BJC&rsquo;s Financial Assistance Program, submitting 2 pay stubs and her most recent tax return. BJC&rsquo;s sliding-scale policy showed that patients at 179% FPL qualify for free care under the 200% FPL threshold. No charity care application fee.</p>
-    <p><strong>Result:</strong> BJC approved 100% charity care, eliminating the entire $24,700 balance. Her out-of-pocket cost: $0. The approval took 12 business days from application submission.</p>
-    <p><strong>Savings: $24,700.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: Kansas City balance bill dispute saves $3,600</h3>
-    <p><strong>Situation:</strong> A Kansas City patient underwent scheduled knee replacement surgery at an in-network Mercy hospital. His orthopedic surgeon and the facility were both in-network. Three weeks after surgery he received a $3,600 balance bill from the anesthesiology group &mdash; which was out-of-network. He was never told the anesthesiologist was out-of-network and never signed a consent form.</p>
-    <p><strong>Patient profile:</strong> Insured through employer-sponsored PPO. Received no advance written notice of out-of-network anesthesiologist.</p>
-    <p><strong>Action:</strong> He sent a written NSA dispute to the anesthesiology group, citing the No Surprises Act and the absence of advance notice or signed consent. He filed a complaint with the Missouri DCI and the CMS No Surprises Help Desk simultaneously.</p>
-    <p><strong>Result:</strong> The anesthesiology group withdrew the $3,600 balance bill within 22 days. His total out-of-pocket was his in-network deductible contribution of $300. The provider and insurer entered the federal IDR process to settle the payment dispute.</p>
-    <p><strong>Savings: $3,600.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: MO HealthNet billing error results in $1,800 refund</h3>
-    <p><strong>Situation:</strong> An enrolled MO HealthNet member in Springfield received an unexpected bill from CoxHealth for $1,800 following an outpatient procedure. The patient had been enrolled in MO HealthNet for over a year and the procedure was covered under her plan. The bill cited &ldquo;billing error &mdash; insurance not on file&rdquo; as the reason for the patient balance.</p>
-    <p><strong>Patient profile:</strong> 42-year-old MO HealthNet enrollee, income at 95% FPL. The hospital had failed to update her Medicaid managed care plan information in their billing system.</p>
-    <p><strong>Action:</strong> She contacted MO HealthNet&rsquo;s managed care plan directly, obtained written confirmation of her coverage effective date and the procedure&rsquo;s covered status, and submitted a written dispute to CoxHealth billing with the documentation attached. She also filed a complaint with Missouri DSS.</p>
-    <p><strong>Result:</strong> CoxHealth corrected the billing error, resubmitted the claim to MO HealthNet, and reversed the $1,800 patient charge within 10 business days. Her account was brought to $0 balance. Missouri DSS confirmed the managed care plan had been notified to prevent future billing errors.</p>
-    <p><strong>Savings: $1,800.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

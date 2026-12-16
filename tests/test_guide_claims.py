@@ -90,3 +90,29 @@ def test_medicaid_look_back_mentions_the_2027_change(slug):
     text = guide_text(GUIDES[slug])
     if re.search(r"Medicaid[^.]{0,120}(?:up to|back) (?:<strong>)?(?:3|three) months", text):
         assert "2027" in text
+
+
+# Made-up patient stories were once published as results. Only labelled examples are allowed.
+PATIENT_STORY = re.compile(
+    r"case stud(?:y|ies)\b|testimonial|success stor"
+    r"|\b(?:BillKarma|our) (?:user|customer)s? (?:uploaded|saved|found|got|won|recovered)"
+    r"|real dollar example|not verified patient cases",
+    re.IGNORECASE,
+)
+EXAMPLE_BOX = re.compile(r'<div class="(case-study|bill-example)"[^>]*>(.*?)(?=<div class="(?:case-study|bill-example)"|<h2|\Z)', re.DOTALL)
+DOCUMENT_TEMPLATE = re.compile(r"template|script|letter|\[|application|agreement", re.IGNORECASE)
+
+
+@pytest.mark.parametrize("slug", sorted(GUIDES))
+def test_guide_has_no_patient_stories(slug):
+    assert not PATIENT_STORY.search(guide_text(GUIDES[slug]))
+
+
+@pytest.mark.parametrize("slug", sorted(GUIDES))
+def test_example_boxes_say_they_are_made_up(slug):
+    for kind, box in EXAMPLE_BOX.findall(GUIDES[slug]["body"]):
+        if "Made-up" in box or "made-up" in box:
+            continue
+        assert kind == "bill-example", box[:200]
+        assert "Itemized Statement" not in box and "Explanation of Benefits &mdash;" not in box, box[:200]
+        assert re.search(r"example|sample", box, re.IGNORECASE) or DOCUMENT_TEMPLATE.search(box), box[:200]

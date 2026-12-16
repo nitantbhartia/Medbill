@@ -57,6 +57,7 @@ register("what-is-coinsurance", {
 <p>Here is a concrete example on a plan with a <strong>$3,000 deductible and 20% coinsurance</strong>:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Hospital Bill &mdash; $10,000 Allowed Amount &mdash; Deductible Already Met</div>
     <div class="line-item">
         <span>Allowed amount (insurer&rsquo;s contracted rate for the service)</span>
@@ -83,6 +84,7 @@ register("what-is-coinsurance", {
 <p>Now the same scenario, but the deductible is only <strong>partially met</strong> (you have $1,500 remaining on your $3,000 deductible):</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Hospital Bill &mdash; $10,000 Allowed Amount &mdash; $1,500 Deductible Remaining</div>
     <div class="line-item">
         <span>Allowed amount</span>
@@ -269,14 +271,6 @@ register("what-is-coinsurance", {
     <li><strong>Your actual cost: $1,800</strong> (capped by OOP max, not the coinsurance formula).</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Coinsurance math prevents a $2,200 planning error</h3>
-    <p><strong>Situation:</strong> Kevin needed knee surgery. His plan had a $2,500 deductible, 20% coinsurance, and $8,500 OOP max. He had already paid $1,200 toward his deductible. The surgeon quoted a $22,000 allowed amount. Kevin assumed he would owe his deductible ($1,300 remaining) plus maybe a small copay.</p>
-    <p><strong>The actual math:</strong> $1,300 deductible + 20% of remaining $20,700 = $1,300 + $4,140 = <strong>$5,440</strong>. Kevin had not factored in coinsurance at all and was not financially prepared.</p>
-    <p><strong>What he did:</strong> He reviewed his OOP max status ($1,200 paid of $8,500 max), confirmed $7,300 remaining exposure, and moved $5,500 from his savings to his HSA before the procedure to pay with pre-tax dollars. He also <a href="/scan">scanned his post-surgery bill</a> and found two duplicate charges totaling $1,800 that were removed. Final cost: $3,640 after corrections. <strong>Savings from catching the error: $360 (his 20% of $1,800).</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

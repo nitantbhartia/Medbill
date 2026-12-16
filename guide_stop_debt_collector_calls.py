@@ -43,7 +43,6 @@ register("stop-medical-debt-collector-calls", {
         <li><a href="#documenting">Documenting harassment</a></li>
         <li><a href="#filing-complaints">Filing complaints that get results</a></li>
         <li><a href="#what-happens-next">What happens after you stop the calls</a></li>
-        <li><a href="#case-studies">Examples of stopped harassment</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -224,29 +223,10 @@ register("stop-medical-debt-collector-calls", {
     <strong>Find out if your hospital offers charity care.</strong> Check our <a href="/hospitals/">hospital directory</a> for financial assistance details, billing grades, and pricing data &mdash; many patients discover they qualify for programs that reduce or eliminate the debt entirely.
 </div>
 
-<h2 id="case-studies">7. Examples of stopped harassment</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: 22 calls in one week — CFPB complaint led to $1,000 settlement</h3>
-    <p>A patient received <strong>22 calls in 7 days</strong> from a collector about a $2,800 hospital bill — more than 3x the legal limit. The patient documented every call with screenshots and filed complaints with the CFPB and state AG. A consumer attorney took the case on contingency and sent a demand letter citing Regulation F violations.</p>
-    <p>The collector settled for $1,000 in statutory damages plus agreed to drop the $2,800 debt entirely to avoid further legal action.</p>
-    <p><strong>Result: $2,800 debt eliminated plus $1,000 paid to the patient.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: Collector called patient's elderly mother — third-party disclosure</h3>
-    <p>A collector called a patient's 78-year-old mother and told her that her daughter owed $4,500 in medical debt and "needed to take care of it." This is a clear FDCPA violation — collectors cannot disclose your debt to third parties. The patient filed CFPB and state AG complaints and provided her mother's written statement.</p>
-    <p>The collector agreed to cease all contact, remove the debt from credit bureaus, and settle the $4,500 balance for $900 (20%).</p>
-    <p><strong>Total savings: $3,600 on the debt. Third-party violation resolved.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: Workplace calls continued after objection — wage garnishment threat</h3>
-    <p>A patient told a collector not to call their workplace. The collector called two more times and told the receptionist it was about "an urgent financial matter." On the second call, the collector told the patient "we will garnish your wages next week" — despite having no court judgment. The patient documented the calls, sent a cease-and-desist letter, and filed a complaint.</p>
-    <p>A consumer attorney sent a demand letter citing workplace contact violations (§ 1692c(a)(3)) and the false wage garnishment threat (§ 1692e). The collector settled for $2,500 in damages and ceased all collection on the $3,200 debt.</p>
-    <p><strong>Result: $3,200 debt dropped, $2,500 in damages paid to patient.</strong></p>
-</div>
+
 
 {_embed(mode="cost", title="What does Medicare pay for your charges?", subtitle="Enter any CPT code to see the fair rate.")}
 

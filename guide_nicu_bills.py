@@ -185,23 +185,6 @@ register("nicu-bills-explained", {
   enrollment for newborns up to 60 days after birth, backdated to the date of delivery.
 </p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-  <h3>Case Study: Missed Insurance Enrollment &mdash; $127,000 NICU Bill</h3>
-  <p>
-    A family in Phoenix had a baby born at 32 weeks who required 18 days in a Level III NICU.
-    The father&rsquo;s employer plan covered the mother&rsquo;s delivery without issue. However,
-    the parents were overwhelmed by the NICU admission and did not add the baby to the father&rsquo;s
-    insurance within the 30-day enrollment window. When the $127,000 NICU bill arrived, the
-    insurer denied the entire claim because the baby was not an enrolled dependent at the time
-    of service. The family hired a billing advocate who argued that the baby should have been
-    covered under the plan&rsquo;s automatic newborn provision. After a formal appeal with
-    documentation of the NICU admission, the insurer agreed to retroactively enroll the baby
-    and process the claim. The family&rsquo;s final out-of-pocket was $8,200 (their plan&rsquo;s
-    out-of-pocket maximum) instead of $127,000.
-  </p>
-</div>
 
 <h2 id="common-errors">3. The 5 most common NICU billing errors</h2>
 <p>
@@ -244,6 +227,7 @@ register("nicu-bills-explained", {
 </p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <h3>Sample NICU Bill With Flagged Errors</h3>
   <div class="line-item">
     <span class="desc">NICU Level III &mdash; Day 1 (Admission)</span>
@@ -479,22 +463,6 @@ register("nicu-bills-explained", {
   Medicaid would cover.
 </p>
 
-<div class="case-study">
-  <h3>Case Study: Unbundled Labs and Upcoded Room Level &mdash; $12,800 in Errors</h3>
-  <p>
-    A family in Denver received a $186,000 bill after their son spent 28 days in the NICU following
-    a premature birth at 31 weeks. When they uploaded the itemized bill to
-    <a href="/scan">BillKarma&rsquo;s scanner</a>, three categories of errors were flagged. First,
-    days 22&ndash;28 were billed at Level III rates ($3,500/day) despite the medical record showing
-    the baby was transferred to the Level II special care nursery on day 22 &mdash; a $7,000
-    overcharge. Second, CBC panels on 8 dates were unbundled into individual component tests,
-    inflating lab charges by $2,880. Third, pulse oximetry sensors were billed as separate supply
-    charges for all 28 days at $35 each ($980), despite being included in the daily room rate.
-    The family submitted a written dispute with the itemized errors and supporting medical records.
-    The hospital corrected the bill, reducing the total by $12,800. With 20% coinsurance,
-    the family saved $2,560 out of pocket.
-  </p>
-</div>
 
 <h2 id="protecting-yourself">8. Protecting yourself during the NICU stay</h2>
 <p>

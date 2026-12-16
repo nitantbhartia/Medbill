@@ -91,7 +91,7 @@ register("how-long-to-pay-medical-bill", {
 
 <p>The bottom line: a &ldquo;due on receipt&rdquo; stamp does not mean you must pay immediately. It means the billing clock has started &mdash; and you should use the time wisely to check the bill for errors, explore your options, and negotiate from a position of knowledge.</p>
 
-<h2 id="late-fees-interest">3. When late fees and interest can be charged</h2>
+<h2 id="late-fees-interest">2. When late fees and interest can be charged</h2>
 
 <p>Late fees and interest on medical bills are governed by state law, and the rules are more favorable to patients than most people realize. Some states limit what hospitals can charge on overdue medical debt.</p>
 
@@ -107,7 +107,7 @@ register("how-long-to-pay-medical-bill", {
     <strong>Seeing late fees or interest on your bill?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we flag charges that may violate state rules, including improper late fees and interest on medical debt. You shouldn&rsquo;t pay penalties that aren&rsquo;t legally enforceable.
 </div>
 
-<h2 id="credit-reporting-buffer">4. The credit reporting buffer: 365 days and counting</h2>
+<h2 id="credit-reporting-buffer">3. The credit reporting buffer: 365 days and counting</h2>
 
 <p>One of the biggest changes in medical billing in recent years is how long you have before a medical bill can affect your credit. The rules have shifted dramatically in patients&rsquo; favor:</p>
 
@@ -120,7 +120,7 @@ register("how-long-to-pay-medical-bill", {
 
 <p>What this means practically: <strong>you have about a year to fix a bill before it can reach your credit report</strong>. After that, unpaid medical debt over $500 can still appear. You can&rsquo;t ignore it &mdash; collectors can still contact you and sue you within the statute of limitations.</p>
 
-<h2 id="using-time">5. Using time strategically to save money</h2>
+<h2 id="using-time">4. Using time strategically to save money</h2>
 
 <p>Time is your most powerful tool when dealing with a medical bill. Each stage of the billing timeline creates a different opportunity to reduce what you owe. Here&rsquo;s how to use each window:</p>
 
@@ -148,15 +148,8 @@ register("how-long-to-pay-medical-bill", {
 
 <p>Once the bill is with a collector, your options change but don&rsquo;t disappear. See <a href="/guides/medical-debt-statute-of-limitations/">our full statute of limitations guide</a> for state-specific rules on how long collectors can pursue you.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Strategic timing: $7,200 ER bill resolved for $1,440</h3>
-    <p>A patient in Texas received a $7,200 ER bill. Within the first 30 days, she <a href="/scan">uploaded the bill to BillKarma</a> and found $1,100 in duplicate charges (a facility fee billed twice). She disputed the errors, reducing the balance to $6,100. She then applied for financial assistance at the nonprofit hospital &mdash; at 260% FPL, she qualified for a 50% discount, bringing the balance to $3,050. Finally, she offered a lump-sum payment of $1,440 (47% of the adjusted balance) on day 85, before the pre-collection deadline. The hospital accepted.</p>
-    <p><strong>Total paid: $1,440 on a $7,200 original bill. Savings: $5,760 (80%). All achieved within the first 90 days.</strong></p>
-</div>
-
-<h2 id="collections">6. What happens when it goes to collections</h2>
+<h2 id="collections">5. What happens when it goes to collections</h2>
 
 <p>When a hospital sends your account to collections, here&rsquo;s the typical sequence of events and your rights at each step:</p>
 
@@ -181,7 +174,7 @@ register("how-long-to-pay-medical-bill", {
 
 <p>If a collector contacts you about an old medical bill, the first step is always to <a href="/fight-debt">validate the debt</a> before paying anything. Many collection accounts contain errors carried over from the original bill, or represent debts that were already paid, covered by insurance, or past the statute of limitations.</p>
 
-<h2 id="statute-of-limitations">7. Statute of limitations by state</h2>
+<h2 id="statute-of-limitations">6. Statute of limitations by state</h2>
 
 <p>The statute of limitations (SOL) is the time window during which a creditor or collector can sue you in court for unpaid medical debt. Once the SOL expires, the debt is &ldquo;time-barred&rdquo; &mdash; you may still technically owe the money, but a collector cannot successfully sue you if you raise the SOL as a defense. Medical debt is typically classified as a &ldquo;written contract&rdquo; if you signed a patient financial agreement, or an &ldquo;open account&rdquo; if you didn&rsquo;t. Use our <a href="/statute-of-limitations">statute of limitations calculator</a> to check your state.</p>
 
@@ -223,7 +216,7 @@ register("how-long-to-pay-medical-bill", {
 
 <p>Beware of &ldquo;zombie debt&rdquo; &mdash; old, time-barred debt that collectors purchase for pennies and try to collect by pressuring you into a payment that restarts the SOL. If you receive a collection letter for a debt you don&rsquo;t recognize or that seems very old, do not pay anything. Send a debt validation letter first and check the date against your state&rsquo;s SOL using our <a href="/statute-of-limitations">statute of limitations calculator</a>. Read more in our <a href="/guides/medical-debt-statute-of-limitations/">complete SOL guide</a>.</p>
 
-<h2 id="action-plan">8. Action plan based on where you are in the timeline</h2>
+<h2 id="action-plan">7. Action plan based on where you are in the timeline</h2>
 
 <p>Wherever you are in the billing timeline, there is a best next step. Find your situation below:</p>
 

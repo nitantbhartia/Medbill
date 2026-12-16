@@ -51,7 +51,6 @@ register("podiatry-billing", {
     <li><a href="#bill-example">Annotated Bill Example</a></li>
     <li><a href="#check-coverage">How to Check if a Foot Procedure Is Covered</a></li>
     <li><a href="#dispute">How to Dispute Podiatry Charges</a></li>
-    <li><a href="#case-studies">Case Studies</a></li>
     <li><a href="#faq">Frequently Asked Questions</a></li>
     <li><a href="#sources">Sources</a></li>
   </ol>
@@ -297,6 +296,7 @@ register("podiatry-billing", {
 </p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <div class="line-item error">
     <span class="code">11721</span>
     <span class="desc">Debridement of 7 toenails &mdash; DENIED: routine foot care (initial claim)</span>
@@ -385,60 +385,10 @@ register("podiatry-billing", {
   cannot bill you for the denied service.
 </p>
 
-<h2 id="case-studies">9. Case Studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-  <h3>Case Study 1: Routine Nail Care Billed Incorrectly as Covered &mdash; $340 Recovered</h3>
-  <p>
-    A 71-year-old Medicare patient in Georgia received quarterly nail debridement from his podiatrist.
-    Over two years, Medicare paid the claims under G0127. Then a new biller at the practice began
-    submitting the claims under CPT 11720 without the diabetic neuropathy diagnosis code, and Medicare
-    began denying them &mdash; then billing the patient.
-  </p>
-  <p>
-    The patient reviewed his Medicare Summary Notices and noticed the denial reason had changed from
-    &ldquo;payment made&rdquo; to &ldquo;routine foot care excluded.&rdquo; He contacted the
-    podiatrist&rsquo;s office, provided copies of his previous MSNs showing paid claims, and asked
-    the biller to resubmit with his E11.40 diagnosis code. Four corrected claims were resubmitted,
-    Medicare paid $136 in total, and the $340 the patient had been billed was removed.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study 2: Bunion Surgery Prior Auth Dispute &mdash; Coverage Confirmed</h3>
-  <p>
-    A 58-year-old woman in Michigan needed bunion surgery (CPT 28296) after two years of conservative
-    treatment. Her insurer initially denied prior authorization, stating that &ldquo;surgery is not
-    medically necessary.&rdquo; Her podiatrist had submitted the prior auth with only the CPT code
-    and diagnosis &mdash; no documentation of the conservative treatment history.
-  </p>
-  <p>
-    On appeal, her podiatrist submitted 24 months of office notes documenting custom orthotics
-    ($420 cost), two rounds of corticosteroid injections, and a physical therapy course. The appeal
-    included X-rays showing a hallux valgus angle of 32 degrees (above the surgical threshold of
-    20 degrees typically cited in insurer policies). Prior authorization was granted within 12 days.
-    Her surgery was completed at an ASC for a total facility + professional charge of $6,200, with
-    her insurance paying $4,800 and her deductible covering the remainder.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study 3: Diabetic Foot Care Correctly Covered After Initial Denial &mdash; $210 Reversed</h3>
-  <p>
-    A 66-year-old diabetic patient in Arizona was billed $210 for a podiatry visit including nail
-    debridement after Medicare denied the claim. Her Medicare Summary Notice cited &ldquo;routine
-    foot care not covered.&rdquo; She reviewed her MSN and noticed the claim used diagnosis code
-    E11.9 (Type 2 diabetes, unspecified) instead of E11.40 (Type 2 diabetes with diabetic
-    peripheral neuropathy, unspecified).
-  </p>
-  <p>
-    She called her podiatrist&rsquo;s office, confirmed her medical records documented diabetic
-    neuropathy, and asked the biller to resubmit with the corrected ICD-10 code. The corrected
-    claim was processed within 30 days. Medicare paid its share, her supplemental plan covered the
-    remainder, and the $210 patient balance was eliminated entirely.
-  </p>
-</div>
+
 
 {_embed(mode="cost", cpt="28296", title="Foot Surgery Cost Lookup", subtitle="Compare Medicare rates to hospital charges for podiatric procedures")}
 

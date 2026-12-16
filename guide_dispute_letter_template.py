@@ -44,7 +44,6 @@ register("medical-bill-dispute-letter", {
         <li><a href="#where-to-send">Where and how to send the letter</a></li>
         <li><a href="#after-sending">What happens after you send it</a></li>
         <li><a href="#escalation">How to escalate if the hospital ignores you</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -203,24 +202,6 @@ Example: &ldquo;Line item: CPT 99284 (Emergency Department Visit, Level 4) bille
 </ol>
 
 <div class="key-takeaway"><strong>See what's on your bill first.</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we flag every charge that exceeds the Medicare rate and show exact savings before you write the letter.</div>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>ER upcoding: $1,490 recovered with a single letter</h3>
-    <p>A patient in Georgia received a $3,200 ER bill for 4 stitches on his finger, coded at Level 4 (CPT 99284). He uploaded the bill to BillKarma, which identified the upcoding and generated a dispute letter citing the CMS ER level guidelines and the Medicare rate for CPT 99283 ($221 vs. $371). After sending via certified mail, the hospital adjusted the level to 3 within 18 days. <strong>Savings: $1,490.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Duplicate lab charges: $380 refunded after letter</h3>
-    <p>A patient in Colorado noticed two identical charges for a complete metabolic panel (CPT 80053, $240 each) on a hospital bill — run on the same date. Her dispute letter included the itemized bill showing both charges and a note from her doctor confirming only one blood draw occurred. The hospital issued a $240 credit within 3 weeks. <strong>Savings: $240 (plus $140 in avoided coinsurance).</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>No Surprises Act violation: $2,400 reversed</h3>
-    <p>A patient in Texas had knee surgery at an in-network hospital. His anesthesiologist was out-of-network and billed $2,800, applying out-of-network coinsurance of $2,400. His dispute letter cited the No Surprises Act (42 U.S.C. 300gg-111) and attached his EOB showing the anesthesiologist was the only out-of-network provider at an otherwise in-network facility. The insurer reclassified the bill at in-network cost-sharing ($200 coinsurance). <strong>Savings: $2,200.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

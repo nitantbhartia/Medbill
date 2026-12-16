@@ -78,6 +78,7 @@ register("eye-exam-cost", {
 <p>With in-network vision insurance (VSP, EyeMed, Spectera), a routine eye exam typically costs $0&ndash;$10 as a copay, covered once per year or once every two years depending on your plan. Here is a typical cost comparison:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Eye Exam Cost Comparison &mdash; With vs. Without VSP Vision Insurance</div>
     <div class="line-item">
         <span>Routine exam (OD), no insurance</span>

@@ -169,15 +169,6 @@ register("telehealth-billing-insurance", {
     <li><strong>Audio-only coded as video visit.</strong> Billing a phone-only call under video telehealth codes (with modifier 95) instead of telephone codes (99441&ndash;99443) is a coding error that can lead to claim denial or audit.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $0 telehealth visit billed as $280</h3>
-    <p><strong>Situation:</strong> James used his insurer&rsquo;s preferred telehealth platform (Amwell) for a sick visit, expecting his plan&rsquo;s $0 telehealth copay. He received a bill for $280.</p>
-    <p><strong>The problem:</strong> The provider used POS 11 (office) instead of POS 10 (telehealth, patient at home) and omitted modifier 95. The claim was processed as an in-person specialist visit, triggering his $280 specialist coinsurance rather than the $0 telehealth copay.</p>
-    <p><strong>What he did:</strong> James <a href="/fight-debt">filed a dispute through BillKarma</a>. We identified the POS and modifier error and contacted the provider&rsquo;s billing department to resubmit with POS 10 and modifier 95. The claim was reprocessed in 12 days.</p>
-    <p><strong>Result:</strong> James&rsquo;s bill was reduced to $0, matching his plan&rsquo;s telehealth benefit. <strong>A simple coding correction saved him $280.</strong></p>
-</div>
 
 <p>We identify place-of-service errors, missing modifiers, and parity violations automatically.</p>
 

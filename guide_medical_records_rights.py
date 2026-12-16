@@ -93,7 +93,8 @@ register("medical-records-rights", {
 <p>Here is an example of how medical records expose billing errors. This patient requested their operative report after receiving a bill for a knee arthroscopy:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Orthopedic Surgery Center &mdash; Patient Statement &mdash; DOS: 01/08/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Sample Provider &mdash; Patient Statement &mdash; DOS: 01/08/2026</div>
     <div class="line-item">
         <span>29881 &mdash; Arthroscopy, knee, meniscectomy</span>
         <span>$4,200</span>
@@ -116,7 +117,7 @@ register("medical-records-rights", {
     </div>
 </div>
 
-<p>By requesting the operative report and comparing it to the itemized bill, this patient identified <strong>$3,150 in questionable charges</strong>. The records showed one procedure was performed, but the bill listed three. Without the medical records, there would have been no way to dispute the charges. Check how your surgery center compares in our <a href="/hospitals/">hospital directory</a>.</p>
+<p>In this example, comparing the operative report with the itemized bill turns up <strong>$3,150</strong> in questionable charges: the records show one procedure, but the bill lists three. Check how your surgery center compares in our <a href="/hospitals/">hospital directory</a>.</p>
 
 <h2 id="how-to-request">3. How to request your records</h2>
 
@@ -176,13 +177,6 @@ register("medical-records-rights", {
 
 <h2 id="when-denied">6. What to do when you are denied or overcharged</h2>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Hospital charged $847 for records, patient filed OCR complaint and got them free</h3>
-    <p>A patient in Texas requested 120 pages of surgical records for a billing dispute after a knee replacement. The hospital&rsquo;s medical records vendor quoted <strong>$847</strong>: a $150 &ldquo;search and retrieval fee,&rdquo; $2.50 per page for the first 50 pages ($125), $1.00 per page for the remaining 70 pages ($70), plus a $502 &ldquo;certification and processing fee.&rdquo;</p>
-    <p>The patient filed an OCR complaint citing 45 CFR 164.524, noting that HIPAA does not permit search and retrieval fees for patient-directed requests and that $7.06 per page ($847 / 120 pages) was not a &ldquo;reasonable, cost-based fee.&rdquo; OCR contacted the hospital within 14 days. The hospital&rsquo;s vendor waived all fees and provided the records electronically at no charge within one week. <strong>Total savings: $847.</strong></p>
-</div>
 
 <h3>Filing an OCR complaint</h3>
 
@@ -198,17 +192,7 @@ register("medical-records-rights", {
 
 <p>You must file within 180 days of the violation. OCR complaints are free and do not require an attorney.</p>
 
-<div class="case-study">
-    <h3>Case study: Provider refused records over unpaid balance&mdash;$65,000 OCR penalty</h3>
-    <p>A small medical practice in North Carolina refused to release a patient&rsquo;s records until a $1,200 outstanding balance was paid. The patient filed an OCR complaint. OCR found the practice had a policy of withholding records from patients with unpaid bills&mdash;a direct HIPAA violation. The practice was fined <strong>$65,000</strong> and required to implement a corrective action plan. The patient received their records at no charge.</p>
-    <p>This case illustrates an important principle: your right to your medical records is <strong>unconditional</strong>. A provider cannot hold your records hostage for payment. If this happens to you, cite 45 CFR 164.524 in a written demand and file with OCR immediately.</p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: Hospital charged $1.25 per page for 680 pages&mdash;patient got electronic copy free after OCR complaint</h3>
-    <p>A patient in Florida needed her complete medical records for a malpractice consultation with an attorney. The hospital quoted <strong>$850</strong> for 680 pages at $1.25 per page. The patient requested an electronic copy instead, but the hospital insisted paper was the only option and would not waive the fee.</p>
-    <p>The patient filed an OCR complaint citing 45 CFR 164.524(c)(2), which requires providers to furnish records in the electronic format requested if they maintain records electronically. OCR contacted the hospital within 10 days. The hospital provided a complete electronic PDF copy at no charge within 15 days of the complaint. <strong>Total savings: $850.</strong></p>
-</div>
 
 <div class="key-takeaway">
     <strong>Getting your records is step one of any billing dispute.</strong> Once you have your clinical notes and itemized bill, <a href="/scan">upload both to BillKarma</a> and we will cross-reference the charges against the documented services. For a complete guide to disputing errors, see our <a href="/guides/how-to-dispute-a-medical-bill/">bill dispute guide</a>.

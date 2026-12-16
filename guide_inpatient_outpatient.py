@@ -43,7 +43,6 @@ register("inpatient-vs-outpatient-billing", {
         <li><a href="#how-to-check">How to check your status while admitted</a></li>
         <li><a href="#medicare-impact">How it affects Medicare patients specifically</a></li>
         <li><a href="#dispute">How to dispute a wrong status assignment</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -78,6 +77,7 @@ register("inpatient-vs-outpatient-billing", {
 </ul>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Hospital Bill &mdash; 3-Night Stay, Chest Pain Workup &mdash; Status: Observation (Outpatient)</div>
     <div class="line-item flagged">
         <span>Emergency department evaluation (CPT 99285, Level 5) &nbsp; &#9888; <em>Outpatient bill — 20% coinsurance applies to each line</em></span>
@@ -171,27 +171,6 @@ register("inpatient-vs-outpatient-billing", {
 
 <div class="key-takeaway">
     <strong>Ready to dispute?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we&rsquo;ll generate a pre-filled dispute letter citing the specific billing code anomalies and the clinical criteria for your case.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Hip fracture billed as observation — $4,200 SNF coverage denied</h3>
-    <p>An 81-year-old woman in Pennsylvania fractured her hip and stayed in the hospital for 4 nights. Despite needing surgery and physical therapy, she was classified as &ldquo;observation&rdquo; for the first night. Because her inpatient stay was technically only 3 days (not the required 3 <em>calendar</em> days), Medicare denied coverage for her subsequent skilled nursing facility stay — costing her $4,200 for the first 10 days of SNF care.</p>
-    <p>Her family filed a QIO appeal, arguing the first night met all clinical criteria for inpatient admission. The QIO agreed, reclassified the stay, and Medicare covered the SNF. <strong>Recovery: $4,200.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Outpatient surgery billed at inpatient rate</h3>
-    <p>A patient in Colorado had a laparoscopic appendectomy (CPT 44950) as a same-day outpatient procedure at his local hospital. He was home by evening. His EOB showed an inpatient DRG code instead of the outpatient APC code — the hospital&rsquo;s billing department had entered the wrong status, triggering an inpatient deductible of $1,600 instead of the $300 outpatient coinsurance he actually owed.</p>
-    <p>After requesting a billing review and providing his discharge summary (showing same-day discharge), the hospital corrected the code. <strong>Savings: $1,300.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Knee replacement: hospital vs. surgery center</h3>
-    <p>A 58-year-old teacher in Arizona needed bilateral knee replacement. Her orthopedic surgeon offered two options: inpatient at the affiliated hospital ($38,000 per knee, $76,000 total billed) or outpatient at a freestanding surgery center ($19,000 per knee). Both were in-network. Her 20% coinsurance: $15,200 at the hospital vs. $7,600 at the surgery center for both knees.</p>
-    <p>She chose the surgery center after comparing prices in BillKarma&rsquo;s <a href="/hospitals/">directory</a>. <strong>Savings: $7,600 in out-of-pocket cost.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

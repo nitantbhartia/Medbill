@@ -91,12 +91,6 @@ register("hip-replacement-surgery-cost", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$48,000 vs. $22,000 for the same surgery</h3>
-    <p>A 62-year-old in Phoenix compared prices for total hip replacement. The academic medical center quoted $48,000; a community hospital quoted $34,000; and an orthopedic ASC quoted $22,000. All three used the same implant brand. She chose the ASC and saved <strong>$26,000</strong>. Her insurance covered it at the ASC with a lower copay too.</p>
-</div>
 
 <h2 id="medicare">3. Medicare coverage and rates</h2>
 
@@ -177,10 +171,6 @@ register("hip-replacement-surgery-cost", {
 <h3>e) Apply for financial assistance</h3>
 <p>Nonprofit hospitals must offer charity care. Many cover 50&ndash;100% of costs for patients below 300&ndash;400% of the federal poverty level. Apply <em>before</em> surgery. See our <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance guide</a>.</p>
 
-<div class="case-study">
-    <h3>$51,000 bill cut to $16,800</h3>
-    <p>A 67-year-old Medicare patient in Florida had a hip replacement at a for-profit hospital. The billed amount was $51,000. Medicare paid $13,200 (DRG 470). The patient owed $1,736 (Part A deductible). After reviewing the itemized bill, she found a $3,400 charge for a &ldquo;custom surgical tray&rdquo; and a $2,100 &ldquo;recovery room&rdquo; fee that were both bundled in the DRG. She disputed them, and the hospital wrote off both charges. Total out-of-pocket: <strong>$1,736</strong>.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

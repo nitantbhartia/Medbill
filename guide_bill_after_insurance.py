@@ -103,6 +103,7 @@ register("why-you-owe-after-insurance-paid", {
 <p>Your Explanation of Benefits (EOB) is the document your insurance sends after processing a claim. It&rsquo;s the Rosetta Stone for understanding why you owe what you owe. Here&rsquo;s how to link the EOB to your bill with a side-by-side comparison:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Side-by-side: EOB vs. Medical Bill &mdash; Outpatient knee MRI</div>
     <div class="line-item" style="border-bottom: 2px solid #D1D5DB; padding-bottom: 8px;">
         <span><strong>Line</strong></span>
@@ -141,6 +142,7 @@ register("why-you-owe-after-insurance-paid", {
 <p>When the EOB and bill match, you can be reasonably confident the balance is correct. But here&rsquo;s what a mismatch looks like:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Mismatch example: EOB vs. Bill &mdash; same MRI</div>
     <div class="line-item">
         <span>EOB patient responsibility</span>
@@ -171,6 +173,7 @@ register("why-you-owe-after-insurance-paid", {
 <h3>Error 1: Insurance payment applied to billed amount instead of allowed amount</h3>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Error pattern: Wrong base amount &mdash; ER visit</div>
     <div class="line-item">
         <span>Provider billed (chargemaster price)</span>
@@ -203,6 +206,7 @@ register("why-you-owe-after-insurance-paid", {
 <h3>Error 2: Duplicate charges that insurance only paid once</h3>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Error pattern: Duplicate line item &mdash; lab work</div>
     <div class="line-item">
         <span>CBC (CPT 85025) &mdash; first charge</span>
@@ -231,6 +235,7 @@ register("why-you-owe-after-insurance-paid", {
 <h3>Error 3: Wrong CPT code changes your cost-sharing</h3>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Error pattern: Upcoded visit level &mdash; office visit</div>
     <div class="line-item error">
         <span>Billed: 99215 (Level 5 office visit) &nbsp; &#10060; <em>Highest-level visit for a routine follow-up</em></span>
@@ -270,13 +275,6 @@ register("why-you-owe-after-insurance-paid", {
 
 <p>In all of these cases, you can only be charged <strong>in-network cost-sharing rates</strong>. The provider and insurer must negotiate the rest between themselves &mdash; you are kept out of the middle.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Example: Anesthesiologist balance bill at in-network hospital</h3>
-    <p>A patient in Florida had shoulder surgery at an in-network hospital. The surgeon was in-network; the anesthesiologist was not. The anesthesiologist billed $6,200. Insurance paid $1,800 based on in-network rates. The anesthesiologist&rsquo;s office sent the patient a bill for $4,400 &mdash; the &ldquo;balance&rdquo; between their charge and the insurance payment.</p>
-    <p>Under the No Surprises Act, this is illegal. The patient should only owe in-network cost-sharing (in this case, a $150 copay). After filing a complaint with CMS, the $4,400 bill was withdrawn. <strong>Savings: $4,250.</strong></p>
-</div>
 
 <p><strong>How to file a No Surprises Act complaint:</strong></p>
 <ol>
@@ -327,10 +325,6 @@ register("why-you-owe-after-insurance-paid", {
     </tbody>
 </table>
 
-<div class="case-study">
-    <h3>Financial assistance reduced a $4,800 balance to $0</h3>
-    <p>A single mother in Illinois earning $38,000/year had a $4,800 patient balance after insurance paid for her son&rsquo;s emergency appendectomy. The nonprofit hospital&rsquo;s financial assistance policy covered 100% of the balance for patients under 250% of the federal poverty level. She applied, provided two pay stubs and a tax return, and the entire balance was written off within 3 weeks. <strong>Savings: $4,800.</strong></p>
-</div>
 
 <p>For a deeper guide on each of these options, see our guides on <a href="/guides/hospital-financial-assistance/">hospital financial assistance programs</a> and <a href="/guides/copay-vs-coinsurance-vs-deductible/">understanding your cost-sharing</a>.</p>
 
@@ -347,10 +341,6 @@ register("why-you-owe-after-insurance-paid", {
     <li><strong>Add up your payments manually.</strong> If the portal numbers don&rsquo;t seem right, tally every copay, coinsurance, and deductible payment from your EOBs for the year.</li>
 </ol>
 
-<div class="case-study">
-    <h3>Patient billed $1,400 after OOP max was met</h3>
-    <p>A patient in Pennsylvania undergoing chemotherapy hit her $8,000 out-of-pocket maximum in August. In September, she received a $1,400 bill for infusion services. Her insurer&rsquo;s accumulator confirmed the OOP max was met, but the oncology clinic&rsquo;s billing system hadn&rsquo;t synced. She sent the clinic a screenshot of her insurer&rsquo;s accumulator page and the bill was corrected to $0 within two weeks. <strong>Savings: $1,400.</strong></p>
-</div>
 
 <p>For a full breakdown of what counts (and what doesn&rsquo;t) toward your OOP max, see our <a href="/guides/out-of-pocket-maximum/">out-of-pocket maximum guide</a>.</p>
 

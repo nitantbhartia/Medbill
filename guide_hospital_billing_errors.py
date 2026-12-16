@@ -41,7 +41,6 @@ register("common-hospital-billing-errors", {
         <li><a href="#seven-errors">The 7 most common billing errors</a></li>
         <li><a href="#line-item-audit">How to do a line-item audit of your own bill</a></li>
         <li><a href="#how-to-dispute">How to dispute billing errors</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -185,7 +184,8 @@ register("common-hospital-billing-errors", {
 <p>Here is what a flagged itemized bill looks like:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Riverside General Hospital &mdash; Stay: 03/04/2026&ndash;03/06/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Stay: 03/04/2026&ndash;03/06/2026</div>
     <div class="line-item">
         <span>99284 &mdash; ER Visit Level 4 (03/04)</span>
         <span>$3,140.00</span>
@@ -256,28 +256,6 @@ register("common-hospital-billing-errors", {
 
 <div class="key-takeaway">
     <strong>Need help with the dispute?</strong> Use our <a href="/calculator">Medicare rate calculator</a> to document the benchmark rate for each disputed code, then follow the <a href="/guides/how-to-dispute-a-medical-bill/">step-by-step dispute guide</a> with letter templates you can send today.
-</div>
-
-<h2 id="case-studies">5. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Upcoded ER visit: Level 5 billed for a kidney stone</h3>
-    <p>A patient in Arizona went to the emergency room with flank pain and was diagnosed with a kidney stone (nephrolithiasis). Treatment consisted of a urinalysis (CPT 81001), abdominal CT (CPT 74178), IV fluids, and a pain medication injection. Total time in the ER: 3.5 hours. Discharge was with a prescription and a referral to urology.</p>
-    <p>The bill showed CPT 99285 (Level 5 ER visit, $4,890 billed) and a facility charge consistent with a life-threatening emergency. Medicare&rsquo;s rate for 99285 is $227; Medicare&rsquo;s rate for 99284 (Level 4) is $176; for 99283 (Level 3) it is $106.</p>
-    <p>The patient requested a coding review, noting that his visit involved moderate clinical decision-making, one imaging study, and no high-risk interventions &mdash; consistent with Level 3 or Level 4 criteria. The hospital reviewed and downgraded to CPT 99284. The facility charge was reduced from $4,890 to $2,940. <strong>Total recovered: $1,950.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Duplicate lab charges on a 4-day inpatient stay</h3>
-    <p>A patient in Tennessee had a 4-day hospitalization following an appendectomy (CPT 44950). After requesting an itemized bill with CPT codes, she found three instances of CPT 80053 (comprehensive metabolic panel, Medicare rate $14) billed twice on the same date &mdash; once under the laboratory department and once under the floor nursing charge. She also found CPT 85027 (complete blood count) duplicated on two of the four days.</p>
-    <p>Total duplicate charges: 5 line items averaging $280 each at the hospital&rsquo;s billed rate. She called the billing department, listed each duplicate by date and CPT code, and asked for a corrected bill. All five were removed without escalation. <strong>Total removed: $1,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Unbundled colonoscopy charges</h3>
-    <p>A patient in Florida had a screening colonoscopy with biopsy. The correct CPT code for a colonoscopy with biopsy is 45380 (Medicare rate: $198). His bill instead showed CPT 45378 (diagnostic colonoscopy, billed at $3,200) and CPT 43239 (upper GI biopsy, billed at $1,800) on the same date &mdash; an apparent unbundling error mixing colonoscopy and upper GI codes, and failing to apply the correct comprehensive code.</p>
-    <p>BillKarma&rsquo;s analyzer flagged the combination as an NCCI edit violation. The patient contacted the billing department referencing the NCCI edit and asked for rebilling under CPT 45380. After a coding review, the hospital corrected the claim and reprocessed. His out-of-pocket responsibility dropped from $980 (after insurance applied to the unbundled charges) to $0 (the procedure qualified as a preventive screening under his plan when billed correctly). <strong>Total impact: $980 out-of-pocket eliminated.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

@@ -97,6 +97,7 @@ register("medical-debt-bankruptcy", {
 <p>Bankruptcy has real costs that should factor into your decision:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Estimated Total Cost &mdash; Chapter 7 Bankruptcy</div>
     <div class="line-item">
         <span>Court filing fee</span>
@@ -175,14 +176,6 @@ register("medical-debt-bankruptcy", {
     <li><strong>Medical billing audit.</strong> <a href="/fight-debt">Upload your bill to BillKarma</a> for a free audit. A corrected bill can reduce your debt significantly before you make any payment or negotiation attempt.</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $34,000 in medical debt avoided bankruptcy through charity care</h3>
-    <p><strong>Situation:</strong> A patient with a household income of $48,000 (roughly 280% of the federal poverty level for a family of two) accumulated $34,000 in hospital bills after a two-day inpatient stay following complications from outpatient surgery. A debt collection agency had purchased the balance and was calling daily. The patient was considering Chapter 7 bankruptcy.</p>
-    <p><strong>What happened:</strong> BillKarma identified that the hospital was a nonprofit with a charity care policy covering patients up to 350% of FPL. The patient had never been informed of this program. They applied with documentation of their income. The hospital approved a 90% reduction, reducing the balance from $34,000 to $3,400. The debt buyer, notified that the hospital had applied charity care retroactively, was required to write off the remaining amount under the original hospital policy.</p>
-    <p><strong>Result:</strong> $34,000 in debt eliminated without filing bankruptcy, without paying attorney fees, and without a 10-year credit hit. Total cost to patient: zero.</p>
-</div>
 
 <h2 id="decision-framework">8. How to decide: bankruptcy vs. alternatives</h2>
 

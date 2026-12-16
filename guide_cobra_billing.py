@@ -48,7 +48,6 @@ register(
     <li><a href="#cobra-vs-aca">COBRA vs. ACA Marketplace: Side-by-Side Comparison</a></li>
     <li><a href="#billing-mistakes">Common COBRA Billing Mistakes</a></li>
     <li><a href="#is-it-worth-it">How to Calculate Whether COBRA Is Worth It</a></li>
-    <li><a href="#case-studies">When COBRA Was the Right Call &mdash; and When It Wasn&rsquo;t</a></li>
     <li><a href="#mini-cobra">State Continuation Coverage (Mini-COBRA)</a></li>
   </ol>
 </nav>
@@ -190,6 +189,7 @@ register(
 </p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <h3>Sample COBRA Election and First Premium Calculation</h3>
   <div class="line-item">
     <span class="desc">Monthly Group Health Premium (employer total)</span>
@@ -272,34 +272,7 @@ register(
   </p>
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-  <h3>Case Study: COBRA Was the Right Call &mdash; Cancer Treatment Continuity</h3>
-  <p>
-    A 41-year-old software engineer was laid off in March while undergoing chemotherapy at a specialized
-    cancer center. Her oncologist was not in any ACA marketplace plan network in her state.
-    Her COBRA premium was $1,380/month ($16,560/year). The closest ACA plan with her oncologist
-    did not exist&mdash;switching insurers would have meant a new oncologist mid-treatment.
-    She elected COBRA. She had already met her $4,000 out-of-pocket maximum for the year under her
-    employer plan. Total cost for the remaining 9 months of treatment: $12,420 in premiums, $0 in OOP costs.
-    The right call saved her an estimated $28,000 in out-of-network costs she would have faced
-    on a marketplace plan.
-  </p>
-</div>
-
-<div class="case-study">
-  <h3>Case Study: COBRA Was the Wrong Call &mdash; $4,800 Annual Overpayment</h3>
-  <p>
-    A 34-year-old marketing manager lost his job and automatically elected COBRA at $890/month
-    without shopping alternatives. His income for the year, after severance, was $38,000&mdash;
-    qualifying him for a $610/month ACA subsidy. A comparable Silver plan would have cost him $280/month.
-    He stayed on COBRA for 8 months before discovering the marketplace option. The cost difference:
-    $4,880 in excess premiums for the same coverage tier, same network area, with no ongoing treatment
-    that required network continuity. A 30-minute comparison at the outset of his job loss would have
-    saved him nearly $5,000.
-  </p>
-</div>
 
 <div class="key-takeaway">
   <h3>Key Takeaway 3</h3>
@@ -312,30 +285,6 @@ register(
   </p>
 </div>
 
-<div class="case-study">
-  <h3>Case Study: Missed 60-Day Election Window &mdash; $14,000 Stuck With Patient</h3>
-  <p>
-    A 29-year-old restaurant worker in Dallas was laid off in September. Her employer&rsquo;s group plan ended
-    immediately. She received the COBRA election notice by mail but set it aside while job hunting, assuming
-    she had &ldquo;plenty of time.&rdquo; Sixty-two days after her coverage ended, she went to an urgent care
-    clinic for what turned out to be appendicitis requiring emergency surgery. She elected COBRA the next day.
-  </p>
-  <p>
-    The problem: her 60-day election window had already closed two days earlier. Her COBRA election was invalid.
-    The insurer rejected it. The $14,200 in emergency surgical bills landed entirely on her as an uninsured patient.
-    Her employer had fewer than 20 employees, so federal COBRA did not apply&mdash;but Texas mini-COBRA (which
-    applies to employers with 2&ndash;19 employees) did. Because she had also missed the Texas continuation
-    election deadline, she had no coverage continuation option available.
-  </p>
-  <p>
-    She negotiated with the hospital directly using the uninsured self-pay rate and reduced the bill to $8,600.
-    The remaining $8,600 went to collections.
-    <strong>Total preventable cost: $14,200 &mdash; avoided with a single action on day 1.</strong>
-    The lesson: treat the COBRA election notice as a 60-day countdown starting the day coverage ends.
-    Calendar it immediately. If your employer has fewer than 20 employees, separately research your state&rsquo;s
-    mini-COBRA rules&mdash;the deadlines and procedures are different from federal COBRA.
-  </p>
-</div>
 
 <h2 id="mini-cobra">6. State Continuation Coverage (Mini-COBRA)</h2>
 <p>

@@ -44,7 +44,6 @@ register("illinois-hospital-charity-care", {
         <li><a href="#bill-example">Annotated Illinois outpatient surgery bill</a></li>
         <li><a href="#statute-of-limitations">Illinois statute of limitations: the 10-year written contract rule</a></li>
         <li><a href="#wage-garnishment">Wage garnishment protections in Illinois</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -149,7 +148,8 @@ register("illinois-hospital-charity-care", {
 <p>The following example shows an Illinois outpatient surgery at a hospital-affiliated clinic (a Hospital Outpatient Department, or HOPD) with four billing problems: an inflated facility fee versus an independent ASC rate, a duplicate supply charge, upcoded procedure complexity, and a balance bill from an in-facility assistant surgeon.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Prairie Lakes Medical Pavilion (HOPD) &mdash; Date of Service: 02/04/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 02/04/2026</div>
     <div class="line-item error">
         <span>Revenue Code 0510 &mdash; HOPD Facility Fee &nbsp; &#10060; <em>Same procedure (laparoscopic cholecystectomy) at an independent ASC would cost $3,200 in facility fees. Hospital-affiliated HOPD fee is $8,900 &mdash; a 2.8&times; markup for using a hospital-owned clinic. If the patient could have been referred to an ASC, this may be an opportunity to negotiate. Request comparison quote in writing.</em></span>
         <span>$8,900.00</span>
@@ -211,13 +211,6 @@ register("illinois-hospital-charity-care", {
 
 <p>Many hospitals ask you to sign a financial responsibility agreement at check-in. If you signed one, a collector may argue that the <strong>10-year written contract limit</strong> applies. That works against patients who ignore old debt.</p>
 
-<div class="case-study">
-    <h3>Important warning: Illinois&rsquo;s 10-year limit can work against debtors</h3>
-    <p><strong>Situation:</strong> An uninsured Chicago patient received a $9,400 hospital bill in 2017 following elective knee surgery. She signed the standard patient financial responsibility agreement at admission. Overwhelmed by debt and unaware of her legal options, she did not respond to any billing or collections notices. In 2026 &mdash; 9 years after the date of service &mdash; a debt buyer filed a lawsuit against her for the original $9,400 plus interest, totaling $14,200.</p>
-    <p><strong>Key issue:</strong> Because she signed a written financial responsibility agreement in 2017, the 10-year written contract limit can apply &mdash; not the 5-year limit. The lawsuit is still on time in 2026. She made no payments and never disputed the charges.</p>
-    <p><strong>What she should have done:</strong> In 2017, her income was 280% FPL, so she could have asked for the state&rsquo;s uninsured discount. She could also have disputed the debt with the hospital or negotiated a settlement for a fraction of the balance. A payment on the debt could have started a new 10-year clock, so it pays to get advice first.</p>
-    <p><strong>Lesson:</strong> Illinois&rsquo;s 10-year written contract limit means old hospital debt does not go away quickly. Address hospital bills early &mdash; apply for charity care, dispute errors, and negotiate settlements before debts age and accumulate interest.</p>
-</div>
 
 <h2 id="wage-garnishment">7. Wage garnishment protections in Illinois</h2>
 
@@ -238,35 +231,6 @@ register("illinois-hospital-charity-care", {
 
 <div class="key-takeaway">
     <strong>Illinois hospital bill above Medicare rates?</strong> Use our <a href="/calculator">free calculator</a> to benchmark every CPT code on your bill and our <a href="/hospitals/">hospital directory</a> to see your facility&rsquo;s markup rate and charity care policy. You can attach a Medicare comparison report to your application or use it to negotiate what is left.
-</div>
-
-<h2 id="case-studies">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: $31,000 inpatient bill eliminated under Illinois 200% FPL free care &mdash; Chicago</h3>
-    <p><strong>Situation:</strong> A family of four in Chicago received a $31,000 inpatient hospital bill after the father underwent emergency gallbladder surgery. The family had no insurance at the time of service due to a recent job loss.</p>
-    <p><strong>Patient profile:</strong> Family of 4, household income $61,000/year (approximately 189% of FPL for a family of four &mdash; below the 200% free care threshold).</p>
-    <p><strong>Action:</strong> A hospital financial counselor screened the family during the post-discharge follow-up and found that their income fell below the 200% FPL limit for free care under the Hospital Uninsured Patient Discount Act. The family submitted the financial assistance application with proof of income within 30 days of discharge.</p>
-    <p><strong>Result:</strong> The entire $31,000 bill was written off as charity care under 210 ILCS 89 and the hospital&rsquo;s own policy. The family owed $0.</p>
-    <p><strong>Savings: $31,000.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: Insured patient&rsquo;s $8,200 balance cut to $2,460 &mdash; Springfield</h3>
-    <p><strong>Situation:</strong> A single patient in Springfield received a $14,000 bill after outpatient surgery. She had insurance with a high deductible, leaving $8,200 in patient responsibility after insurance paid its share.</p>
-    <p><strong>Patient profile:</strong> Single individual, income $52,000/year (approximately 332% of FPL in 2026). The state discount law did not cover her because she had insurance. But the hospital&rsquo;s own financial assistance policy included insured patients.</p>
-    <p><strong>Action:</strong> The patient applied under the hospital&rsquo;s written financial assistance policy. Its sliding scale at her income level provided a 70% discount. Applied to the $8,200 patient responsibility balance, this reduced her liability to $2,460.</p>
-    <p><strong>Result:</strong> Patient responsibility reduced from $8,200 to $2,460. Combined with a BillKarma-identified duplicate supply charge ($340 refunded), total savings on the $14,000 original bill exceeded $11,500.</p>
-    <p><strong>Savings: $11,540.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: Illinois 10-year limit &mdash; 2017 debt still collectible in 2026 &mdash; cautionary case</h3>
-    <p><strong>Situation:</strong> An uninsured Rockford patient signed a standard patient financial responsibility agreement for a $9,400 surgical procedure in 2017. She never disputed the charges and ignored all bills and collections notices. In March 2026, a debt buyer filed a lawsuit seeking $14,200 (original principal plus 9 years of interest).</p>
-    <p><strong>What happened:</strong> Because she signed a written contract, the 10-year Illinois limit applied. The lawsuit was filed in year 9 &mdash; within the limit. She could not use the time limit as a defense. The debt buyer obtained a judgment for $14,200.</p>
-    <p><strong>What could have been done differently:</strong> In 2017, her household income of $72,000 (family of 4) was above the 200% free care limit but well below the 600% limit for the state&rsquo;s uninsured discount. She could have applied for that discount. She could also have disputed several billing errors in the original itemized bill. Instead, 9 years of inaction turned a disputable $9,400 bill into a $14,200 court judgment.</p>
-    <p><strong>Lesson:</strong> Hospital bills do not expire quickly in Illinois. Act early: apply for charity care, dispute errors, and negotiate before the bill ages.</p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

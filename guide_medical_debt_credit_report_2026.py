@@ -47,7 +47,6 @@ register("medical-debt-credit-report-2026", {
         <li><a href="#credit-score-impact">How medical debt affects your credit score</a></li>
         <li><a href="#check-report">How to check if medical debt is on your report</a></li>
         <li><a href="#remove-debt">How to remove medical debt from your credit report</a></li>
-        <li><a href="#scenarios">Common scenarios and what to do</a></li>
         <li><a href="#prevention">Preventing medical debt from reaching your credit</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
@@ -316,6 +315,7 @@ register("medical-debt-credit-report-2026", {
 <p><strong>Step 4: Document everything.</strong> Screenshot or save each report. Note which entries violate current rules. You&rsquo;ll need this documentation for the dispute process.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <h3>Sample credit report entry &mdash; medical collection</h3>
     <div class="line-item">
         <span class="desc">Creditor: ABC Collections (original: Regional Medical Center)</span>
@@ -373,43 +373,7 @@ register("medical-debt-credit-report-2026", {
     <p>Most medical debt that remains on credit reports shouldn&rsquo;t be there. The voluntary bureau rules and state laws have created a strong foundation for removal. Start by checking whether the debt qualifies for automatic exclusion, then escalate to formal disputes. For help navigating the dispute process and fighting unfair debt, see our <a href="/fight-debt">debt fighting tools</a>.</p>
 </div>
 
-<h2 id="scenarios">7. Common scenarios and what to do</h2>
-
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Scenario 1: &ldquo;I paid the bill but it&rsquo;s still on my credit report&rdquo;</h3>
-    <p>A BillKarma user in Denver paid a $1,200 hospital bill in March 2025 after it went to collections. Six months later, the collection was still showing on her Experian report. Under the 2022 voluntary bureau policy, paid medical collections must be removed.</p>
-    <p><strong>What she did:</strong> Filed a dispute with Experian, attaching her payment receipt and bank statement showing the cleared payment. She cited the Equifax/Experian/TransUnion joint announcement of March 2023 removing paid medical collections.</p>
-    <p><strong>Result:</strong> Experian deleted the entry within 18 days. Her credit score increased by 31 points.</p>
-    <p><strong>Lesson:</strong> Paying a medical collection should trigger automatic removal, but bureaus don&rsquo;t always process it promptly. Always follow up with a dispute if the entry persists beyond 60 days after payment.</p>
-</div>
-
-<div class="case-study">
-    <h3>Scenario 2: &ldquo;It&rsquo;s under $500 but still showing on my report&rdquo;</h3>
-    <p>A user in Atlanta had a $340 medical collection from a lab bill on his TransUnion and Equifax reports. The 2023 bureau policy should have excluded this debt entirely.</p>
-    <p><strong>What he did:</strong> Filed disputes with both bureaus, citing the April 2023 policy change and attaching the original bill showing the $340 balance. He also verified the bill was accurate by running it through our <a href="/scan">bill scanner</a>.</p>
-    <p><strong>Result:</strong> Both bureaus removed the entry within 22 days. His score jumped 19 points on TransUnion and 24 points on Equifax.</p>
-    <p><strong>Lesson:</strong> Under-$500 medical debts should not appear on your report. If they do, dispute immediately &mdash; this is a straightforward removal.</p>
-</div>
-
-<div class="case-study">
-    <h3>Scenario 3: &ldquo;My state banned medical debt reporting but it&rsquo;s still on my report&rdquo;</h3>
-    <p>A New York resident had a $2,800 unpaid medical collection from a 2023 ER visit on all three reports. New York&rsquo;s <a href="https://newyork.public.law/laws/n.y._public_health_law_section_4926" target="_blank" rel="noopener">Fair Medical Debt Reporting Act</a>, in force since December 2023, bars hospitals, licensed health professionals and ambulance services from reporting medical debt.</p>
-    <p><strong>What she did:</strong> Filed disputes with all three bureaus, citing New York&rsquo;s Fair Medical Debt Reporting Act and including her New York driver&rsquo;s license as proof of residency. She also filed a complaint with the New York Attorney General&rsquo;s office.</p>
-    <p><strong>Result:</strong> All three bureaus deleted the entry within 30 days. She also <a href="/scan">scanned the original bill</a> and found a $460 duplicate charge, which she used to negotiate a reduced settlement on the underlying debt.</p>
-    <p><strong>Lesson:</strong> State laws are powerful tools. If your state prohibits medical debt credit reporting, cite the statute explicitly and include proof of residency. Filing a complaint with your state AG adds enforcement pressure.</p>
-</div>
-
-<div class="case-study">
-    <h3>Scenario 4: &ldquo;I have medical debt over $500 in a state with no protections&rdquo;</h3>
-    <p>A user in Texas had a $3,400 medical collection from a surgery that went to collections in 2024. Texas is not on the list of states with a ban, the federal CFPB rule was struck down, and the balance exceeded the $500 voluntary threshold.</p>
-    <p><strong>What he did:</strong> First, he <a href="/scan">uploaded the original bill to BillKarma</a> and found $780 in overcharges (upcoded anesthesia and a duplicate facility fee). He disputed the original bill with the hospital, reducing the balance to $2,620. He then sent a <a href="/guides/pay-for-delete-medical-debt/">pay-for-delete letter</a> to the collector offering $900 (34%). The collector accepted $1,050 (40%) with written deletion.</p>
-    <p><strong>Result:</strong> Saved $2,350 off the original collection. All three tradelines deleted within 45 days. Credit score increased by 47 points.</p>
-    <p><strong>Lesson:</strong> Even without state protections, you have options. Check the underlying bill for errors first, then negotiate aggressively. Medical debt collectors purchased the debt for pennies on the dollar and will accept steep discounts.</p>
-</div>
-
-<h2 id="prevention">8. Preventing medical debt from reaching your credit</h2>
+<h2 id="prevention">7. Preventing medical debt from reaching your credit</h2>
 
 <p>The best strategy is keeping medical debt off your credit report in the first place. You have a 12-month window from the first delinquency before the debt can even appear &mdash; use that time wisely.</p>
 
@@ -470,7 +434,7 @@ register("medical-debt-credit-report-2026", {
     <li><a href="https://www.consumerfinance.gov/archive/blog/medical-debt-anything-already-paid-or-under-500-should-no-longer-be-on-your-credit-report/" target="_blank" rel="noopener">CFPB: Medical Debt and Your Credit Report</a></li>
     <li><a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com &mdash; Free Weekly Credit Reports</a></li>
     <li><a href="https://www.myfico.com/credit-education/credit-scores/fico-score-versions" target="_blank" rel="noopener">myFICO &mdash; FICO Score Versions and How They Treat Medical Debt</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-credit-reporting-act" target="_blank" rel="noopener">FTC &mdash; Fair Credit Reporting Act (FCRA) Full Text</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-III" target="_blank" rel="noopener">FTC &mdash; Fair Credit Reporting Act (FCRA) Full Text</a></li>
     <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act (FDCPA) Full Text</a></li>
     <li><a href="https://leg.colorado.gov/bills/hb22-1285" target="_blank" rel="noopener">Colorado HB 22-1285 &mdash; Medical Debt Collection Protections</a></li>
     <li><a href="https://california.public.law/codes/civil_code_section_1785.27" target="_blank" rel="noopener">California: Civil Code 1785.27 (SB 1061)</a></li>

@@ -44,7 +44,6 @@ register("south-carolina-medical-billing", {
         <li><a href="#debt-collection">Debt collection and wage garnishment rules</a></li>
         <li><a href="#how-to-dispute">How to dispute a South Carolina hospital bill</a></li>
         <li><a href="#bill-example">Annotated South Carolina hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -205,7 +204,8 @@ register("south-carolina-medical-billing", {
 <p>The following example shows a common pattern in South Carolina hospital bills: an inflated ER charge, an ancillary provider surprise bill, and charges far above Medicare benchmarks.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Palmetto Regional Medical Center &mdash; Emergency Department &mdash; Date of Service: 03/14/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Emergency Department &mdash; Date of Service: 03/14/2026</div>
     <div class="line-item error">
         <span>99285 &mdash; Emergency Department Visit, Level 5 &nbsp; &#10060; <em>Level 5 ED requires a high-severity presenting problem. If your visit involved a straightforward complaint (e.g., minor laceration, ear infection), a 99283 or 99284 is likely more appropriate. Request your visit notes and compare to AMA E&amp;M guidelines.</em></span>
         <span>$1,850.00</span>
@@ -239,25 +239,9 @@ register("south-carolina-medical-billing", {
     <li><strong>Out-of-network radiology surprise bill ($640):</strong> Write a dispute letter citing the federal No Surprises Act. The radiologist interpreted images at an in-network facility — you owe only your in-network cost-sharing amount, not the balance.</li>
 </ul>
 
-<h2 id="case-study">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $11,400 ER bill reduced to $0 through SC charity care &mdash; Columbia</h3>
-    <p><strong>Situation:</strong> A 34-year-old uninsured construction worker in Columbia visited the ER after a workplace injury. He received X-rays, wound care, and pain management, resulting in an $11,400 bill from a Prisma Health nonprofit hospital.</p>
-    <p><strong>Patient profile:</strong> Single, annual income $28,000 &mdash; approximately 179% FPL. Below the hospital&rsquo;s 200% FPL threshold for free care.</p>
-    <p><strong>Action:</strong> The patient did not know about charity care and began making $200/month payments. After two payments, he uploaded the bill to BillKarma. The system identified his likely charity care eligibility and flagged that his recent payments had reset the 3-year SOL clock. BillKarma generated a charity care application pre-filled with the hospital&rsquo;s specific income thresholds.</p>
-    <p><strong>Result:</strong> The hospital approved the application, wrote off the remaining $11,000 balance, and refunded the two $200 payments already made. The patient&rsquo;s total liability was reduced to zero.</p>
-    <p><strong>Savings: $11,400.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $2,800 surprise anesthesiology bill eliminated &mdash; Charleston</h3>
-    <p><strong>Situation:</strong> A Charleston patient underwent outpatient gallbladder surgery at an in-network hospital. The surgeon and facility were in-network. Six weeks later, the patient received a $2,800 bill from an out-of-network anesthesiologist&rsquo;s group. Insurance paid $900 and the group balance-billed the patient $1,900.</p>
-    <p><strong>Action:</strong> The patient disputed the balance bill under the federal No Surprises Act, noting that the anesthesiologist was an ancillary provider at an in-network facility with no advance consent obtained.</p>
-    <p><strong>Result:</strong> The anesthesiology group withdrew the balance bill within 30 days. The patient owed only their in-network coinsurance of $150.</p>
-    <p><strong>Savings: $1,900.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Know your 3-year clock.</strong> If your bill is approaching 3 years old and you have not made any payments or acknowledged the debt in writing, a collector may not be able to win a lawsuit against you. Use our <a href="/statute-of-limitations">SOL lookup tool</a> to check your specific debt.

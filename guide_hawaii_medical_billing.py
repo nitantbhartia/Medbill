@@ -44,7 +44,6 @@ register("hawaii-medical-billing", {
         <li><a href="#major-hospitals">Hawaii hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Hawaii</a></li>
         <li><a href="#garnishment">Wage garnishment and debt collection rules</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -103,7 +102,8 @@ register("hawaii-medical-billing", {
 <p>Here&rsquo;s a sample outpatient surgery bill from a Honolulu hospital for a patient with employer-sponsored insurance who received a bill from an out-of-network assistant surgeon.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; The Queen&rsquo;s Medical Center &mdash; Honolulu &mdash; Date of Service: 03/01/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 03/01/2026</div>
     <div class="line-item">
         <span>27447 &mdash; Total knee replacement (facility fee)</span>
         <span>$28,400</span>
@@ -174,21 +174,6 @@ register("hawaii-medical-billing", {
 <p>A hospital must sue you and win a judgment before any wages can be withheld. Hawaii also protects some property from creditors. <a href="https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0651/HRS_0651-0124.htm" target="_blank" rel="noopener">Most pensions and retirement accounts</a> are exempt, and so are <a href="https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0651/HRS_0651-0121.htm" target="_blank" rel="noopener">some household goods and tools</a>. The <a href="https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0651/HRS_0651-0092.htm" target="_blank" rel="noopener">home exemption</a> is $30,000 in equity for the head of a family or a person 65 or older, and $20,000 for others.</p>
 
 <p>The time limit to sue on a contract debt is <strong>6 years</strong> under <a href="https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0657/HRS_0657-0001.htm" target="_blank" rel="noopener">HRS &sect; 657-1</a>. We did not find a separate limit for medical debt.</p>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Honolulu patient challenges OON assistant surgeon balance bill</h3>
-    <p>A patient who underwent a scheduled knee replacement at an in-network Honolulu hospital received a $4,100 balance bill from an out-of-network assistant surgeon. The patient had not been informed in advance that the assistant surgeon was out-of-network and had not signed a consent form. Under the federal No Surprises Act, this was prohibited.</p>
-    <p>The patient filed a complaint with the No Surprises Help Desk. The assistant surgeon&rsquo;s group then reprocessed the claim at the in-network rate. <strong>Total savings: $3,750.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Maui uninsured patient qualifies for Hawaii Pacific Health assistance</h3>
-    <p>An uninsured Maui resident earning $27,000/year (approximately 179% FPL) was hospitalized for four days at Maui Memorial Medical Center after an appendectomy. The patient received a $42,000 itemized bill. After applying for the HHSC financial assistance program with two months of pay stubs and a recent bank statement, the application was reviewed under the state-operated hospital&rsquo;s charity care policy.</p>
-    <p>The patient&rsquo;s income fell under 200% FPL, qualifying for full charity care. Application was approved in 16 days. <strong>Total bill eliminated: $42,000.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

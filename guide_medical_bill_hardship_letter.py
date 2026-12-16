@@ -287,19 +287,7 @@ Sincerely,
     <li>Apply for a <a href="/guides/medical-debt-forgiveness-programs/">medical debt forgiveness program</a> or negotiate a <a href="/guides/how-to-negotiate-medical-bills/">reduced settlement</a> directly</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>$28,400 emergency surgery bill eliminated after hardship letter</h3>
-    <p>A 34-year-old warehouse worker in Ohio had emergency appendix surgery at a nonprofit hospital. His employer-sponsored insurance had a $7,500 deductible, leaving him with a $28,400 bill after the insurer paid its portion. He earned $38,000 per year supporting a family of four &mdash; approximately 118% of the Federal Poverty Level.</p>
-    <p>He submitted a one-page hardship letter with his tax return, three pay stubs, and a copy of the itemized bill. The hospital&rsquo;s financial assistance policy covered patients at up to 200% FPL for a full write-off. His application was approved in 22 days, and the entire $28,400 balance was eliminated. <strong>Savings: $28,400 &mdash; 100% reduction.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>$12,600 cardiac monitoring bill reduced by 80% for retired teacher</h3>
-    <p>A 67-year-old retired teacher in Georgia was admitted for cardiac monitoring and observation after experiencing chest pains. Her Medicare plan covered part of the stay, but because she was classified as &ldquo;observation&rdquo; rather than &ldquo;inpatient,&rdquo; her out-of-pocket share was $12,600. Living on a fixed income of $2,400 per month from Social Security and a small pension, she could not pay.</p>
-    <p>She wrote a hardship letter to the hospital&rsquo;s financial assistance department, attached her Social Security benefit statement and pension records, and noted that the bill represented more than five months of her total income. The hospital approved an 80% reduction, lowering her balance to $2,520, which she paid over 12 months at 0% interest. <strong>Savings: $10,080 &mdash; 80% reduction.</strong></p>
-</div>
 
 <div class="key-takeaway">
     <strong>Your next step:</strong> <a href="/scan">Upload your medical bill to BillKarma</a> to identify overcharges before you write your hardship letter. If your bill contains billing errors or inflated charges, addressing those <em>in addition to</em> submitting a hardship letter can maximize your total savings. Use our <a href="/calculator">calculator</a> to compare each charge against the Medicare rate.

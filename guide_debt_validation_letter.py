@@ -44,7 +44,6 @@ register("debt-validation-letter-medical-debt", {
         <li><a href="#template">Free debt validation letter template</a></li>
         <li><a href="#how-to-send">How to send it (certified mail, step by step)</a></li>
         <li><a href="#after-sending">What happens after you send it</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -224,29 +223,10 @@ register("debt-validation-letter-medical-debt", {
     <strong>Going through collections from a specific hospital?</strong> Check our <a href="/hospitals/">hospital directory</a> &mdash; see your facility's billing grade, charity care policy, and whether other patients have reported similar collection issues.
 </div>
 
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $3,200 ER bill — collector couldn't validate</h3>
-    <p>A patient received a collection notice for $3,200 from an ER visit. They sent a debt validation letter via certified mail on day 12. The collection agency responded with only a one-page printout showing the patient's name, the amount, and the hospital name — no itemized charges, no CPT codes, no signed agreement.</p>
-    <p>The patient sent a follow-up letter noting the inadequate validation and filed a CFPB complaint. The collector ceased all contact. The patient monitored their credit report and confirmed the debt was never reported.</p>
-    <p><strong>Total savings: $3,200 — the entire debt was effectively dropped.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $7,400 surgery bill — validation revealed insurance error</h3>
-    <p>A patient received a collection notice for $7,400 for an outpatient surgery (CPT 27447 — total knee arthroplasty). They sent a validation letter and simultaneously <a href="/scan">uploaded the original bill to BillKarma</a>. The BillKarma scan flagged that the Medicare rate for CPT 27447 was $1,847 — a 4x markup.</p>
-    <p>When the collector's validation response arrived, it showed that insurance had never been billed for the procedure. The patient contacted both the hospital and their insurance company. Insurance reprocessed the claim and paid $5,900. The patient's actual responsibility was $1,500 (their deductible).</p>
-    <p><strong>Total savings: $5,900 — insurance paid what it should have from the start.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $2,100 lab bill — duplicate charges found during validation</h3>
-    <p>A collection notice showed $2,100 in lab work. The patient sent a validation letter and compared the collector's itemized response to their original bill. Two charges were duplicated: a Comprehensive Metabolic Panel (CPT 80053, $287) and a CBC (CPT 85025, $142) each appeared twice. Additionally, the collector had added a $175 "account service fee" not in the original bill.</p>
-    <p>The patient disputed the duplicates with the original hospital (which confirmed the error) and challenged the unauthorized fee as an FDCPA violation. The corrected balance was $1,504, which the patient settled for $600 (40%).</p>
-    <p><strong>Total savings: $1,500 off the collection amount.</strong></p>
-</div>
+
 
 {_embed(mode="cost", title="Look up Medicare rates for your charges", subtitle="Enter any CPT code to see what Medicare pays in your area.")}
 

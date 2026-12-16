@@ -146,14 +146,6 @@ register("dermatologist-cost", {
     <li><strong>Appeal a denial.</strong> PA denials for biologics can often be overturned on appeal when your dermatologist submits additional clinical documentation. If you receive a denial, <a href="/fight-debt">BillKarma can help you build the appeal</a>.</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Dupixent prior auth denial overturned</h3>
-    <p><strong>Situation:</strong> A 34-year-old patient with severe atopic dermatitis received a denial for Dupixent. The insurer claimed she had not demonstrated failure of conventional therapy.</p>
-    <p><strong>The problem:</strong> Her dermatologist had documented topical steroid use in clinical notes but had not included a formal prior authorization letter summarizing treatment history and severity scores. The PA submission was missing the EASI score documentation.</p>
-    <p><strong>The outcome:</strong> After a peer-to-peer review between the dermatologist and the insurance medical director&mdash;with a complete clinical summary including EASI score of 28 (severe) and documentation of six months of failed topical therapy&mdash;the authorization was approved on the first appeal. The patient&rsquo;s out-of-pocket cost dropped from list price to a $5 copay via the manufacturer&rsquo;s patient assistance program.</p>
-</div>
 
 <h2 id="cpt-codes">6. CPT codes and billing errors to watch for</h2>
 

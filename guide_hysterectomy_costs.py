@@ -46,7 +46,6 @@ register("hysterectomy-costs", {
         <li><a href="#billing-errors">Common billing errors</a></li>
         <li><a href="#bill-example">Annotated bill example</a></li>
         <li><a href="#dispute">How to dispute hysterectomy charges</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -209,6 +208,7 @@ register("hysterectomy-costs", {
 <p>Below is a representative itemized bill for a laparoscopic total hysterectomy (CPT 58571) at a hospital outpatient department. Items marked as <strong>flagged</strong> warrant a closer look; items marked as <strong>errors</strong> should be disputed.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="line-item">
         <span class="service">Laparoscopic total hysterectomy (CPT 58571) &mdash; facility fee</span>
         <span class="charge">$14,200</span>
@@ -264,24 +264,6 @@ register("hysterectomy-costs", {
 </ol>
 
 <p>For <a href="/hospitals/">hospital-specific billing patterns</a>, check BillKarma&rsquo;s hospital comparison tool to see how your facility&rsquo;s charges compare to the national median for each CPT code.</p>
-
-<h2 id="case-studies">10. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case 1: Robotic markup dispute saves $3,200</h3>
-    <p>A 48-year-old patient in Charlotte received a bill including a $4,800 robotic technology surcharge for a laparoscopic hysterectomy (CPT 58571). Her operative report noted the da Vinci system was used but did not document any clinical reason robotic assistance was preferred over standard laparoscopic. The hospital reduced the robotic surcharge by $3,200 as part of a financial hardship adjustment.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case 2: Wrong CPT code corrected saves $2,800</h3>
-    <p>A 43-year-old in Houston was billed for CPT 58150 (total abdominal hysterectomy, Medicare rate $1,284) when her operative report clearly documented a laparoscopic-assisted vaginal hysterectomy (CPT 58550, Medicare rate $1,312). While the Medicare rates are similar, the hospital&rsquo;s chargemaster rate for the abdominal approach was $23,000 vs. $9,500 for the vaginal/laparoscopic approach. After the billing department reviewed the operative report, they reissued the claim with the correct code, reducing the facility charge by <strong>$13,500</strong>. Her insurance paid proportionally more, reducing her out-of-pocket by <strong>$2,800</strong>.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case 3: Unbundled oophorectomy charge reversed</h3>
-    <p>A 51-year-old in Seattle received a bill showing a full standalone facility fee for CPT 58661 (oophorectomy, $2,400) billed alongside CPT 58571 (laparoscopic total hysterectomy). Under CMS multiple-procedure payment rules, add-on code 58661 should be reimbursed at 50% when billed with 58571. The patient submitted a written dispute citing CMS payment policy. The hospital corrected the claim and reduced the oophorectomy charge to $1,200, saving <strong>$1,200</strong>.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

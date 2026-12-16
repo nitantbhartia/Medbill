@@ -44,7 +44,6 @@ register("wyoming-medical-billing", {
         <li><a href="#major-hospitals">WY hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Wyoming</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -113,7 +112,8 @@ register("wyoming-medical-billing", {
 <p>Here&rsquo;s a sample ER bill from a Casper-area hospital for a patient treated for a dislocated shoulder. The patient had no insurance and was unaware of financial assistance options.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Wyoming Medical Center &mdash; Date of Service: 11/04/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 11/04/2025</div>
     <div class="line-item">
         <span>99284 &mdash; Emergency Department Level 4 visit (facility)</span>
         <span>$4,200</span>
@@ -182,21 +182,6 @@ register("wyoming-medical-billing", {
 
 <div class="key-takeaway">
     <strong>Wyoming gives creditors 8 to 10 years to sue.</strong> If you get a collection notice for an old medical debt, check the dates before you pay. Any payment restarts the clock.
-</div>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Casper uninsured patient reduces $13,220 bill to $1,200 through charity care</h3>
-    <p>An uninsured Casper resident earning $16,000/year (110% FPL) received a $13,220 bill after an ER visit for a dislocated shoulder. After BillKarma flagged the duplicate ER charge, medication markup, and procedure overcharge, the patient requested an itemized bill correction and also applied for Wyoming Medical Center&rsquo;s charity care program.</p>
-    <p>The hospital corrected the duplicate charge ($4,200 reduction), adjusted the medication line ($340 reduction), and approved 85% charity care based on income. <strong>Total final balance: $1,200 from an original $13,220 bill.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Jackson patient invokes No Surprises Act after out-of-network anesthesia bill</h3>
-    <p>A Jackson resident had a scheduled outpatient procedure at the only in-network hospital in the area. The anesthesiologist was out-of-network and billed $5,400 beyond the patient&rsquo;s in-network deductible. Under the federal No Surprises Act, the anesthesiologist could not balance bill without advance written consent.</p>
-    <p>The patient filed a complaint with CMS. The agency confirmed the violation and required the anesthesiology group to reprocess at in-network rates. <strong>Total savings: $5,100.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

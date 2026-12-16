@@ -47,7 +47,6 @@ register("copay-vs-coinsurance-vs-deductible", {
         <li><a href="#what-counts">What counts toward each — and what doesn&rsquo;t</a></li>
         <li><a href="#common-errors">5 cost-sharing billing errors to look for</a></li>
         <li><a href="#plan-types">How cost-sharing differs by plan type (HMO, PPO, HDHP)</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -95,7 +94,8 @@ register("copay-vs-coinsurance-vs-deductible", {
 <p>Your Explanation of Benefits (EOB) — sent by your insurer after every claim — shows how your cost-sharing was applied. Here&rsquo;s a real one, annotated:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Explanation of Benefits &mdash; BlueCross Plan XYZ &mdash; Claim Date: 02/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Explanation of Benefits &mdash; Sample Health Plan &mdash; Claim Date: 02/10/2026</div>
     <div class="line-item">
         <span>Service: Outpatient MRI Brain w/ contrast (CPT 70553)</span>
         <span>&nbsp;</span>
@@ -194,27 +194,6 @@ register("copay-vs-coinsurance-vs-deductible", {
 
 <div class="key-takeaway">
     <strong>Disputing a cost-sharing error?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we generate a pre-filled dispute letter citing the specific plan provision being violated, so you don&rsquo;t have to figure out the language yourself.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Deductible applied twice for the same plan year</h3>
-    <p>A patient in Texas had a $2,000 individual deductible. She met it fully in April after a hospitalization. In June, she had outpatient surgery. The hospital&rsquo;s billing system showed her deductible balance as $2,000 (unmet) due to a sync error with the insurer&rsquo;s accumulator. She was billed $2,000 before coinsurance instead of $0.</p>
-    <p>After requesting her deductible accumulator statement from her insurer and submitting it alongside the bill, the hospital corrected the error. <strong>Savings: $2,000.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Anesthesiologist billed out-of-network at in-network facility</h3>
-    <p>A patient in Georgia had knee surgery at an in-network hospital. His surgeon and facility were in-network. The anesthesiologist was not — and billed separately at out-of-network rates, triggering a $1,800 coinsurance charge instead of the $300 copay he expected.</p>
-    <p>Under the <a href="/guides/balance-billing-and-surprise-medical-bills/">No Surprises Act</a>, the anesthesiologist&rsquo;s out-of-network charges were limited to in-network cost-sharing. After filing a complaint, the patient&rsquo;s cost-sharing was corrected. <strong>Savings: $1,500.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Out-of-pocket maximum hit — but bills kept coming</h3>
-    <p>A cancer patient in Ohio hit her $7,350 out-of-pocket maximum in September after chemotherapy and surgery. Her October lab work ($480 allowed) should have been $0 — but the lab billed her $96 in coinsurance anyway. The billing system at the lab hadn&rsquo;t received an updated accumulator from her insurer.</p>
-    <p>She called her insurer, confirmed the OOP max was hit, and the insurer sent a corrected EOB to the lab. The $96 charge was reversed. <strong>Savings: $96 — multiplied across four months of ongoing treatment, this pattern would have cost her nearly $1,000 unnecessarily.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

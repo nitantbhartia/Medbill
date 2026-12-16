@@ -32,7 +32,7 @@ register("how-to-read-your-medical-bill", {
         },
     ],
     "body": f"""
-<p class="lead">Medical bills can contain errors. But most patients pay without questioning because the bills are deliberately hard to read. This guide breaks down every section of a medical bill, explains the codes, and shows you exactly how to spot the most common overcharges&mdash;with a real annotated bill example you can compare against your own.</p>
+<p class="lead">Medical bills can contain errors. But most patients pay without questioning because the bills are deliberately hard to read. This guide breaks down every section of a medical bill, explains the codes, and shows you exactly how to spot the most common overcharges&mdash;with an annotated sample bill you can compare against your own.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -66,12 +66,11 @@ register("how-to-read-your-medical-bill", {
 </div>
 
 <h2 id="real-bill">2. An example bill, annotated</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<p>Here&rsquo;s what an actual ER bill looks like for a patient who went in with abdominal pain. We&rsquo;ve highlighted the problems:</p>
+<p>Here&rsquo;s what an itemized ER bill can look like after a visit for abdominal pain. We&rsquo;ve highlighted the problems:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; General Hospital &mdash; Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item">
         <span>99284 &mdash; ER Visit Level 4</span>
         <span>$2,890.00</span>
@@ -153,28 +152,18 @@ register("how-to-read-your-medical-bill", {
     <strong>Think your bill has errors?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we flag every charge that doesn&rsquo;t match Medicare rates and show you where to push back.
 </div>
 
-<div class="case-study">
-    <h3>Example: CT scan of the abdomen</h3>
-    <p>Medicare pays approximately <strong>$248</strong> for a CT abdomen with contrast (CPT 74178). We routinely see hospitals charge $1,800&ndash;$3,200 for this same scan&mdash;a 7x to 13x markup. At 3x the Medicare rate ($744), a patient billed $2,400 is overpaying by <strong>$1,656</strong>.</p>
-    <p>You can check how your hospital compares in our <a href="/hospitals/">hospital pricing directory</a>.</p>
-</div>
-
 <h3>b) Duplicate charges</h3>
 
 <p>The same service billed twice on the same date. This happens more often than you&rsquo;d think, especially with lab panels and medications. Check your bill for identical CPT codes on the same date&mdash;unless you genuinely received the service twice.</p>
-
-<div class="case-study">
-    <h3>Example: Double-billed blood count</h3>
-    <p>A Complete Blood Count (CPT 85025) costs around <strong>$10</strong> at the Medicare rate but gets billed at $150&ndash;$250 at hospitals. If it appears twice, that&rsquo;s $150&ndash;$250 of pure overcharge. We see duplicate CBCs on roughly 1 in 15 ER bills.</p>
-</div>
 
 <h3>c) Unbundling</h3>
 
 <p>Some services are supposed to be billed as a single &ldquo;bundled&rdquo; code. For example, a Comprehensive Metabolic Panel (CPT 80053) includes all 14 tests in a Basic Metabolic Panel (CPT 80048). If both appear on your bill, you&rsquo;re being double-charged. The CMS maintains <a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">NCCI edits</a> that define which codes can&rsquo;t be billed together.</p>
 
 <div class="case-study">
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example: Lab panel unbundling</h3>
-    <p>A patient gets a Comprehensive Metabolic Panel (CPT 80053, billed at $487) and a Basic Metabolic Panel (CPT 80048, billed at $294) on the same visit. The CMP already includes every test in the BMP. The $294 BMP charge is pure overcharge&mdash;those tests were already run and billed. This is one of the most common unbundling errors we catch.</p>
+    <p>A patient gets a Comprehensive Metabolic Panel (CPT 80053, billed at $487) and a Basic Metabolic Panel (CPT 80048, billed at $294) on the same visit. The CMP already includes every test in the BMP. The $294 BMP charge is pure overcharge&mdash;those tests were already run and billed.</p>
 </div>
 
 <h3>d) Upcoding</h3>
@@ -201,6 +190,7 @@ register("how-to-read-your-medical-bill", {
 <p>A supply or medication billed for more units than you received. Common with IV medications, where a partial vial might be billed as a full one, and with items like surgical supplies or wound care kits.</p>
 
 <div class="case-study">
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example: IV medication overcount</h3>
     <p>A patient receives one 4mg dose of ondansetron (Zofran) for nausea but gets billed for 3 units at $85 each. The extra 2 units ($170) are pure overcharge. Always cross-reference medication quantities against your discharge paperwork.</p>
 </div>
@@ -240,10 +230,6 @@ register("how-to-read-your-medical-bill", {
 
 <p>If this feels like a lot of work, you can <a href="/scan">upload your bill to BillKarma</a> and we&rsquo;ll do the entire audit automatically&mdash;comparing every line item against federal pricing data and generating a dispute letter for you in 30 seconds.</p>
 
-<div class="case-study">
-    <h3>Example: ER visit for abdominal pain</h3>
-    <p>A BillKarma user uploaded a $5,323 ER bill for abdominal pain. Our scanner identified <strong>$476 in billing errors</strong> (a duplicate CBC and an unbundled lab panel) plus <strong>$813 in charges above 3x Medicare rates</strong> (the chest X-ray). Total potential savings: <strong>$1,289</strong>. The user sent our auto-generated dispute letter and got $940 reduced from their bill within 3 weeks.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

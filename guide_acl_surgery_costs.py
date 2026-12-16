@@ -100,12 +100,6 @@ register("acl-surgery-cost", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>College athlete saves $14,000 by choosing an ASC</h3>
-    <p>A 20-year-old college soccer player in Texas tore her ACL. Her parents&rsquo; high-deductible insurance plan had a $5,000 deductible. The hospital quoted $36,000; a sports medicine ASC quoted $18,500 for the same surgeon. At the hospital, she&rsquo;d pay $5,000 deductible + 20% of $31,000 = ~$11,200. At the ASC, she paid $5,000 deductible + 20% of $13,500 = ~$7,700. <strong>Savings: $3,500</strong> out of pocket, and her insurer saved $17,500.</p>
-</div>
 
 <h2 id="hospital-vs-asc">4. Hospital vs. surgery center</h2>
 

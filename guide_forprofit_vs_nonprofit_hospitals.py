@@ -47,7 +47,6 @@ register("for-profit-vs-nonprofit-hospital-billing", {
         <li><a href="#what-nonprofits-owe">What nonprofit hospitals owe you (federal law)</a></li>
         <li><a href="#government-hospitals">Government hospitals: the underrated option</a></li>
         <li><a href="#what-to-do">How to use ownership type when comparing hospitals</a></li>
-        <li><a href="#case-studies">Examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -206,27 +205,6 @@ register("for-profit-vs-nonprofit-hospital-billing", {
 
 <div class="key-takeaway">
     <strong>Got a bill from any type of hospital?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we flag overcharges against Medicare rates, identify whether you likely qualify for financial assistance, and show you the specific line items worth disputing.
-</div>
-
-<h2 id="case-studies">7. Examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>For-profit vs. government hospital: same colonoscopy, $1,200 difference</h3>
-    <p>A patient in Phoenix needed a screening colonoscopy (CPT 45380, Medicare rate $198). She had a high-deductible plan with 20% coinsurance. Her closest hospital was a for-profit regional chain facility with a D billing grade &mdash; gross charge $1,840. The county hospital 12 miles away, a government facility with an A billing grade, listed the same CPT code at $412. Both were in-network. Her coinsurance at the for-profit facility: $368. At the county hospital: $82.</p>
-    <p>She scheduled at the county hospital. <strong>Total savings: $286 in direct coinsurance, plus $1,428 less applied to her deductible.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Large nonprofit system, F grade: charity care unlocked $3,200 in relief</h3>
-    <p>A patient treated at a large regional nonprofit hospital (tax-exempt 501(c)(3), billing grade F, average markup 9.4x Medicare) received a $5,800 bill for an overnight observation stay. The patient&rsquo;s household income was 210% of the Federal Poverty Level. The hospital&rsquo;s financial assistance policy &mdash; which they had not been offered at discharge &mdash; covered patients up to 300% FPL at 100% discount.</p>
-    <p>After the patient requested the FAP application and submitted income documentation, the entire balance was written off. <strong>Total savings: $5,800 &mdash; available by law under 501(r), but never proactively offered.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Nonprofit vs. for-profit: same city, same procedure, different grades</h3>
-    <p>A patient in Nashville needed an MRI of the knee (CPT 73721, Medicare rate $107). Two in-network hospitals were nearby: a for-profit facility with a C grade (4.3x markup, gross charge $460) and a nonprofit academic medical center with a B grade (2.8x, gross charge $300). The nonprofit, despite its tax-exempt status, was the cheaper option &mdash; illustrating that ownership type alone doesn&rsquo;t determine price.</p>
-    <p>After insurance processed the claims, the patient&rsquo;s 25% coinsurance was $115 at the for-profit and $75 at the nonprofit. <strong>Savings: $40 &mdash; and the academic center had a higher CMS Star Rating.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

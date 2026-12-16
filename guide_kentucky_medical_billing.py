@@ -44,7 +44,6 @@ register("kentucky-medical-billing", {
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
         <li><a href="#how-to-dispute">How to dispute a Kentucky hospital bill</a></li>
         <li><a href="#bill-example">Annotated Kentucky hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -175,7 +174,8 @@ register("kentucky-medical-billing", {
 <h2 id="bill-example">7. Annotated Kentucky hospital bill</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Bluegrass Regional Medical Center &mdash; Outpatient Services &mdash; Date of Service: 02/20/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Outpatient Services &mdash; Date of Service: 02/20/2026</div>
     <div class="line-item error">
         <span>99214 &mdash; Office Visit, Level 4, billed twice for same date &nbsp; &#10060; <em>Duplicate billing for the same E&amp;M code on the same date by the same provider is not permitted. Only one E&amp;M visit code should be billed per provider per date of service in most circumstances. Dispute the duplicate immediately.</em></span>
         <span>$580.00 (&times;2)</span>
@@ -202,25 +202,9 @@ register("kentucky-medical-billing", {
     </div>
 </div>
 
-<h2 id="case-study">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $16,200 surgery bill zeroed out via retroactive Medicaid &mdash; Louisville</h3>
-    <p><strong>Situation:</strong> A Louisville restaurant worker had emergency gallbladder surgery without insurance. The total bill from Norton Healthcare was $16,200.</p>
-    <p><strong>Patient profile:</strong> Single adult, annual income $21,000 &mdash; approximately 134% FPL. Just under Kentucky&rsquo;s 138% Medicaid expansion threshold.</p>
-    <p><strong>Action:</strong> BillKarma identified Medicaid eligibility and helped the patient apply through kynect within 45 days of surgery. The patient qualified for retroactive coverage covering the month of surgery.</p>
-    <p><strong>Result:</strong> Kentucky Medicaid approved retroactive coverage. The hospital billed Medicaid and the patient&rsquo;s balance was reduced to zero.</p>
-    <p><strong>Savings: $16,200.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $8,400 ER bill reduced 70% through hospital charity care &mdash; Lexington</h3>
-    <p><strong>Situation:</strong> An uninsured Lexington resident earning $38,000/year (243% FPL) received an $8,400 ER bill from UK HealthCare after an asthma attack.</p>
-    <p><strong>Action:</strong> Too high for full charity care but within the sliding-scale discount range. BillKarma helped prepare the charity care application with the correct income documentation. The hospital&rsquo;s policy provided a 70% discount for patients between 200% and 250% FPL.</p>
-    <p><strong>Result:</strong> The hospital approved a 70% discount, reducing the bill to $2,520. A 12-month, 0% interest payment plan was set up for the remaining balance.</p>
-    <p><strong>Savings: $5,880.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Kentucky has one of the nation&rsquo;s broadest Medicaid programs.</strong> If your income is under $20,783 (single) or under $35,277 (family of three), you likely qualify. Apply at <a href="https://kynect.ky.gov" target="_blank" rel="noopener">kynect.ky.gov</a> before paying any hospital bill.

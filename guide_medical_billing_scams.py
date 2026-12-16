@@ -149,12 +149,6 @@ register("medical-billing-scams", {
 <h3>Step 5: Upload the bill for analysis</h3>
 <p>Use <a href="/scan">BillKarma&rsquo;s free bill scanner</a> to analyze the charges against Medicare rates and flag common billing errors. While our tool catches billing errors rather than outright scams, charges that are wildly out of range can indicate fraud.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: The phantom surgery bill</h3>
-    <p>Maria, a 54-year-old in Houston, received a $14,800 bill from &ldquo;Southwest Surgical Associates&rdquo; for an outpatient knee procedure she never had. The bill included a real-looking CPT code (29881 &ndash; knee arthroscopy) and a plausible facility fee. But Maria hadn&rsquo;t had any knee problems. When she checked her insurance portal, there was no matching EOB. She called the number on the bill and got a voicemail that never called back. She filed a report with the FTC and placed a fraud alert on her credit. It turned out her insurance information had been stolen in a data breach six months earlier and was being used to generate fake bills targeting patients directly.</p>
-</div>
 
 <h2 id="scam-types">4. Common medical billing scam types</h2>
 
@@ -246,10 +240,6 @@ register("medical-billing-scams", {
 <h3>Step 6: Check your medical records</h3>
 <p>Request your medical records from any provider named in the fraudulent bill. If someone used your identity to receive care, those false records need to be corrected to avoid dangerous medical errors in your future care.</p>
 
-<div class="case-study">
-    <h3>Case study: Catching a fake collection call</h3>
-    <p>James, a 38-year-old in Chicago, received a call from &ldquo;National Medical Recovery&rdquo; demanding $3,200 for an unpaid ER visit from 2024. The caller threatened to report the debt to credit bureaus within 48 hours and offered a &ldquo;settlement&rdquo; of $1,600 if he paid by Zelle immediately. James knew his rights: he asked for written debt validation, which the caller refused to provide. He hung up, checked his credit reports (no medical collections), called his insurance company (no matching claim), and reported the call to the FTC. The phone number was linked to dozens of similar complaints across five states.</p>
-</div>
 
 <h2 id="protect-yourself">7. How to protect yourself going forward</h2>
 
