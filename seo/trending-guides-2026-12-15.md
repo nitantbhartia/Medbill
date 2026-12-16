@@ -76,7 +76,10 @@ Still open:
 - Done the same day: statistics credited to BillKarma's own data were removed from about 215 guides. The live site had 19 scanned bills, 0 recorded dispute outcomes and 141 graded hospitals, so none could be reproduced. `tests/test_guide_claims.py` blocks new ones and `href="#"` links.
 - Done the same day: statistics credited to other organizations were checked; each now matches a page we opened and links to it, or was removed. Nearly all Health Affairs article links were false (the DOI did not exist or was another article) and were removed. The test blocks them.
 - Done the same day: dead source links were replaced with a page we opened, or removed. A second pass in a real browser found more dead or wrong-topic links on sites that block scripts (CFPB, DOL, HHS, Medicaid.gov, GAO, PubMed Central and others). Sites that show a bot check (nolo.com, difi.az.gov) could not be checked.
-- Not checked: whether the state laws named in each state billing guide exist and say what the guide says. Every one of five looked up was wrong (Alabama 22-21-8, Arkansas 20-9-1501, Nevada SB 375, Maryland HB 1122, Colorado SB22-189); those are corrected. Check the rest.
+- Done the same day: every state law, bill and regulation named in the guides was checked against an official page we opened (1,238 claim checks: 424 confirmed, 677 corrected, 137 removed). `tests/test_guide_claims.py` blocks the disproved citations.
+- Not done: `tools_engine.py`, `state_rights.py` and the map and time-limit tables in `main.py` still hold old state figures that now contradict the guides (for example Arkansas 5 years, should be 2; New York 6, should be 3; Virginia 5, should be 3).
+- Not done: poverty-level dollars. The official 2026 figure is $15,960 for one person and $5,680 for each extra person. Many guides, `main.py` and `tools_engine.py` use $15,650 or $14,580.
+- Recheck in January 2027: Medicaid look-back wording (changes January 1, 2027), Delaware charity care rules, Illinois home-lien ban, South Carolina itemized bill rule, West Virginia ground ambulance law.
 - Done the same day: guides now say the CFPB's 2025 medical debt rule was vacated on July 11, 2025.
 - Done the same day: Part D cap is $2,100 for 2026 and $2,400 for 2027.
 - Done the same day: ACA subsidy guides use the 2026 rules (no credit above 400% of the poverty level).

@@ -188,7 +188,7 @@ register("federal-poverty-level-medical-bills-2026", {
 
 <p>Medicaid expansion under the ACA extended eligibility to nearly all adults below 138% FPL in participating states. As of 2026, 41 states plus D.C. have expanded Medicaid. In these states, a single adult earning less than $21,597 qualifies for Medicaid.</p>
 
-<p>If you received medical care and later determine you were Medicaid-eligible at the time of service, you may be able to apply retroactively for Medicaid coverage in many states. Retroactive Medicaid coverage can pay outstanding hospital bills from up to three months before your application date in some programs. Contact your state Medicaid office to check retroactive eligibility rules.</p>
+<p>If you received medical care and later determine you were Medicaid-eligible at the time of service, you may be able to apply retroactively for Medicaid coverage in many states. Retroactive Medicaid coverage can pay outstanding hospital bills from up to three months before your application date in some programs. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others. Contact your state Medicaid office to check retroactive eligibility rules.</p>
 
 <h2 id="aca-subsidies">100&ndash;400% FPL: ACA marketplace subsidies</h2>
 

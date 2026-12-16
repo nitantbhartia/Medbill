@@ -20,7 +20,7 @@ register("workers-compensation-medical-billing", {
         },
         {
             "q": "Can I choose my own doctor for a work injury?",
-            "a": "It depends on the state. Some states (including California and Florida) allow workers to choose their own doctor after initial treatment or after a certain period. Others require you to see a workers comp-designated employer medical provider (EMP) for initial treatment, and may require authorization before you can see a different provider. Check your state&rsquo;s workers compensation rules before switching providers, or you may risk having that treatment denied."
+            "a": "It depends on the state. In California, you can pick your own doctor after 30 days if your employer has no medical provider network. In Florida, the insurer picks the doctor, but you can ask in writing for one change. Others require you to see a workers comp-designated employer medical provider (EMP) for initial treatment, and may require authorization before you can see a different provider. Check your state&rsquo;s workers compensation rules before switching providers, or you may risk having that treatment denied."
         },
         {
             "q": "What happens if my employer says my injury isn\u2019t work-related?",
@@ -403,7 +403,7 @@ register("workers-compensation-medical-billing", {
   </div>
   <div class="faq-item">
     <h3>Can I choose my own doctor for a work injury?</h3>
-    <p>It depends on the state. Some states (including California and Florida) allow workers to choose their own doctor after initial treatment or after a certain period. Others require you to see a workers comp-designated employer medical provider (EMP) for initial treatment, and may require authorization before you can see a different provider. Check your state&rsquo;s workers compensation rules before switching providers, or you may risk having that treatment denied.</p>
+    <p>It depends on the state. In California, you can <a href="https://california.public.law/codes/labor_code_section_4600" target="_blank" rel="noopener">pick your own doctor after 30 days</a> if your employer has no medical provider network. In Florida, the insurer picks the doctor, but you can <a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0400-0499/0440/Sections/0440.13.html" target="_blank" rel="noopener">ask in writing for one change</a>. Others require you to see a workers comp-designated employer medical provider (EMP) for initial treatment, and may require authorization before you can see a different provider. Check your state&rsquo;s workers compensation rules before switching providers, or you may risk having that treatment denied.</p>
   </div>
   <div class="faq-item">
     <h3>What happens if my employer says my injury isn&rsquo;t work-related?</h3>
@@ -420,6 +420,8 @@ register("workers-compensation-medical-billing", {
   <li><a href="https://www.nasi.org/research/workers-compensation/" rel="nofollow">National Academy of Social Insurance &mdash; Workers&rsquo; Comp Research</a></li>
   <li><a href="https://www.iaiabc.org/" rel="nofollow">International Association of Industrial Accident Boards and Commissions</a></li>
   <li><a href="https://www.dol.gov/agencies/owcp/regs/feeschedule/fee" rel="nofollow">U.S. Department of Labor: OWCP Fee Schedules Overview</a></li>
+    <li><a href="https://california.public.law/codes/labor_code_section_4600" target="_blank" rel="noopener">California Labor Code 4600</a></li>
+    <li><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0400-0499/0440/Sections/0440.13.html" target="_blank" rel="noopener">Florida Statutes 440.13</a></li>
 </ul>
 """
 })

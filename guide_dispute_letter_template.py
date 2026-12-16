@@ -258,7 +258,7 @@ Example: &ldquo;Line item: CPT 99284 (Emergency Department Visit, Level 4) bille
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act — Independent Dispute Resolution</a></li>
     <li><a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB: Submit a Complaint About a Medical Bill</a></li>
     <li><a href="https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html" target="_blank" rel="noopener">HHS: HIPAA Right to Access Medical Records</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/rules/fair-debt-collection-practices-act-text" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act</a></li>
     <li><a href="https://www.naag.org/issues/consumer-protection/" target="_blank" rel="noopener">National Association of Attorneys General: Consumer Protection Resources</a></li>
 </ul>
 """,

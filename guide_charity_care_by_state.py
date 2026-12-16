@@ -20,7 +20,7 @@ register("hospital-charity-care-by-state", {
         },
         {
             "q": "What if the hospital says I don&rsquo;t qualify?",
-            "a": "Ask for the denial in writing and request the specific reason. You can appeal by providing additional documentation or by explaining circumstances that aren&rsquo;t reflected in your tax return (a recent job loss, medical expenses that reduce disposable income, etc.). Some states, like California and New York, have mandatory charity care laws with appeal rights that are stronger than the federal 501(r) baseline.",
+            "a": "Ask for the denial in writing and request the specific reason. You can appeal by providing additional documentation or by explaining circumstances that aren&rsquo;t reflected in your tax return (a recent job loss, medical expenses that reduce disposable income, etc.). Some states, like New York, Washington and Illinois, set their own minimum charity care rules that go beyond the federal 501(r) baseline.",
         },
         {
             "q": "Can I apply retroactively after the bill has gone to collections?",
@@ -80,7 +80,7 @@ register("hospital-charity-care-by-state", {
 
 <h2 id="state-table">Charity care thresholds: 10 major states</h2>
 
-<p>Several states have enacted laws that set minimum charity care standards for hospitals&mdash;either raising the income threshold floor or imposing caps on billing for lower-income patients. The table below reflects the <em>state legal minimum</em> where a mandatory law exists, and the typical range for voluntary hospital programs in states without such laws.</p>
+<p>Several states have enacted laws that set minimum charity care standards for hospitals. The table below shows the <em>state legal minimum</em> where we confirmed one, with a link to each law. In every state, a nonprofit hospital must have its own written policy, and it can be more generous than the state minimum.</p>
 
 <table>
     <thead>
@@ -94,68 +94,68 @@ register("hospital-charity-care-by-state", {
     <tbody>
         <tr>
             <td>California</td>
-            <td>Up to 200% FPL</td>
-            <td>200&ndash;350% FPL (sliding scale)</td>
-            <td>Hospital Fair Pricing Act; uninsured or underinsured only</td>
+            <td>Set by each hospital</td>
+            <td>Charity care or a discount up to 400% FPL</td>
+            <td><a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">Hospital Fair Pricing Act</a>; uninsured patients and patients with high medical costs. Rural hospitals may use a lower limit</td>
         </tr>
         <tr>
             <td>New York</td>
-            <td>Up to 200% FPL</td>
-            <td>200&ndash;300% FPL (sliding scale)</td>
-            <td>NY Public Health Law &sect;2807-k; strong mandatory program</td>
+            <td>Below 200% FPL</td>
+            <td>200&ndash;400% FPL (sliding scale)</td>
+            <td><a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">Public Health Law 2807-k</a>; all charges waived below 200%</td>
         </tr>
         <tr>
             <td>Colorado</td>
+            <td>Set by each hospital</td>
             <td>Up to 250% FPL</td>
-            <td>250&ndash;400% FPL</td>
-            <td>2022 Medical Debt Fairness Act expanded eligibility</td>
+            <td><a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">C.R.S. 25.5-3-501</a> and <a href="https://colorado.public.law/statutes/crs_25.5-3-503" target="_blank" rel="noopener">25.5-3-503</a>; payments capped at 4% of monthly income for the hospital bill</td>
         </tr>
         <tr>
             <td>Texas</td>
-            <td>Voluntary (no state minimum)</td>
-            <td>Voluntary (typical: 200% FPL free)</td>
-            <td>Relies on IRS 501(r); no state mandate for for-profit hospitals</td>
+            <td>No state income level</td>
+            <td>No state income level</td>
+            <td>Nonprofit hospitals must <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_311.045" target="_blank" rel="noopener">provide charity care and community benefits</a></td>
         </tr>
         <tr>
             <td>Florida</td>
-            <td>Voluntary (no state minimum)</td>
-            <td>Voluntary (typical: 200% FPL free)</td>
-            <td>Relies on 501(r); Medicaid expansion not adopted until 2023</td>
+            <td>No state minimum confirmed</td>
+            <td>No state minimum confirmed</td>
+            <td><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">Federal 501(r) rules</a> apply to nonprofits. Florida <a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">has not expanded Medicaid</a></td>
         </tr>
         <tr>
             <td>Illinois</td>
             <td>Up to 200% FPL</td>
-            <td>200&ndash;600% FPL (sliding scale)</td>
-            <td>Illinois Hospital Uncompensated Care Act; among broadest in the U.S.</td>
+            <td>200&ndash;600% FPL</td>
+            <td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">Hospital Uninsured Patient Discount Act</a>; uninsured patients, care over $150. Rural hospitals have lower limits</td>
         </tr>
         <tr>
             <td>Washington</td>
-            <td>Up to 200% FPL</td>
-            <td>200&ndash;400% FPL</td>
-            <td>RCW 70.170.060; mandatory for all hospitals, including for-profit</td>
+            <td>Up to 300% FPL at large hospitals; 200% at others</td>
+            <td>Up to 400% FPL at large hospitals; 300% at others</td>
+            <td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=70.170.060" target="_blank" rel="noopener">RCW 70.170.060</a>; covers all licensed hospitals</td>
         </tr>
         <tr>
             <td>Massachusetts</td>
-            <td>Up to 300% FPL</td>
-            <td>300&ndash;400% FPL</td>
-            <td>M.G.L. c.118E; free care pool program for uninsured</td>
+            <td>Up to 150% FPL</td>
+            <td>150&ndash;300% FPL (with a deductible)</td>
+            <td><a href="https://www.law.cornell.edu/regulations/massachusetts/101-CMR-613-04" target="_blank" rel="noopener">Health Safety Net, 101 CMR 613.04</a>; state residents</td>
         </tr>
         <tr>
             <td>Pennsylvania</td>
-            <td>Voluntary (typical: 200% FPL free)</td>
-            <td>Voluntary (typical: up to 400% FPL)</td>
-            <td>No statewide minimum; relies on 501(r) and individual hospital policies</td>
+            <td>No state minimum confirmed</td>
+            <td>No state minimum confirmed</td>
+            <td><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">Federal 501(r) rules</a> apply to nonprofits; each hospital sets its own limits</td>
         </tr>
         <tr>
             <td>Ohio</td>
-            <td>Voluntary (typical: 200% FPL free)</td>
-            <td>Voluntary (typical: up to 400% FPL)</td>
-            <td>Attorney General guidance encourages charity care; no statutory minimum</td>
+            <td>Up to 100% FPL</td>
+            <td>No state minimum confirmed</td>
+            <td><a href="https://codes.ohio.gov/ohio-revised-code/section-5168.14" target="_blank" rel="noopener">R.C. 5168.14</a>; Ohio residents not on Medicaid, for basic, medically necessary hospital care</td>
         </tr>
     </tbody>
 </table>
 
-<p><em>Sources: State hospital association websites, state attorney general guidance, KFF State Health Facts. Thresholds are subject to change&mdash;verify with your hospital&rsquo;s Financial Assistance Policy.</em></p>
+<p><em>Checked against state law in December 2026. Thresholds are subject to change&mdash;verify with your hospital&rsquo;s Financial Assistance Policy.</em></p>
 
 { _embed(mode="cost", cpt="99285", title="How do your charges compare to Medicare rates?", subtitle="Enter a CPT code to see what Medicare pays vs. what hospitals typically charge.") }
 
@@ -218,6 +218,8 @@ register("hospital-charity-care-by-state", {
 
 <ul class="sources-list">
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/new-requirements-for-501c3-hospitals-under-the-affordable-care-act" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Tax-Exempt Hospitals</a></li>
+    <li>State charity care laws: <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California</a>, <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">New York</a>, <a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">Colorado</a>, <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_311.045" target="_blank" rel="noopener">Texas</a>, <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021000890K10.htm" target="_blank" rel="noopener">Illinois</a>, <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=70.170.060" target="_blank" rel="noopener">Washington</a>, <a href="https://www.law.cornell.edu/regulations/massachusetts/101-CMR-613-04" target="_blank" rel="noopener">Massachusetts</a>, <a href="https://codes.ohio.gov/ohio-revised-code/section-5168.14" target="_blank" rel="noopener">Ohio</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: written financial assistance policy</a> and <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">1.501(r)-6: 240 days to apply</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">KFF: Hospital Charity Care&mdash;How It Works and Why It Matters</a></li>
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE: Federal Poverty Level Guidelines 2026</a></li>
     <li><a href="https://apps.irs.gov/app/eos/" target="_blank" rel="noopener">IRS: Tax Exempt Organization Search</a></li>

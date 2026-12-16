@@ -20,7 +20,7 @@ register("sued-for-medical-debt", {
         },
         {
             "q": "How long do I have to respond to a medical debt lawsuit?",
-            "a": "The deadline varies by state, typically 20 to 30 days from when you are served with the summons. Check the summons document itself — it will state the deadline. In some states, like California, it's 30 days. In New York, it's 20 days if served in person, 30 days if served by other means. Missing this deadline results in a default judgment.",
+            "a": "It depends on your state and court, often 14 to 30 days after you are served. California and Illinois usually give 30 days. New York gives 20 days if you were handed the summons in New York, and 30 days for most other ways of service. Texas justice courts, which hear smaller debts, give 14 days. Your summons states the deadline or a court date. Miss it and the court can enter a default judgment.",
         },
         {
             "q": "What are the best defenses against a medical debt lawsuit?",
@@ -56,7 +56,7 @@ register("sued-for-medical-debt", {
 <p>Here is what you need to do immediately:</p>
 
 <ol>
-    <li><strong>Note the deadline.</strong> The summons will state how many days you have to respond (typically 20-30 days). Mark this date on your calendar. Missing it means automatic loss.</li>
+    <li><strong>Note the deadline.</strong> The summons will state how many days you have to respond (often 14 to 30 days). Mark this date on your calendar. Missing it means automatic loss.</li>
     <li><strong>Read the complaint.</strong> The summons comes with a complaint that states who is suing you, how much they claim you owe, and the legal basis for the lawsuit. Read every page.</li>
     <li><strong>Do not contact the collector to negotiate — yet.</strong> Anything you say can be used in the lawsuit. Respond through the court first.</li>
     <li><strong>Gather your documents.</strong> Find your original hospital bill, your <a href="/guides/understanding-explanation-of-benefits/">Explanation of Benefits</a>, any payment receipts, and any correspondence with the collector.</li>
@@ -112,16 +112,18 @@ register("sued-for-medical-debt", {
         <tr><th>Response deadline by state (common examples)</th><th>Days to respond</th></tr>
     </thead>
     <tbody>
-        <tr><td>California</td><td>30 days</td></tr>
-        <tr><td>Texas</td><td>20 days (Monday following 20 days after service)</td></tr>
-        <tr><td>New York</td><td>20 days (personal service) / 30 days (other)</td></tr>
-        <tr><td>Florida</td><td>20 days</td></tr>
-        <tr><td>Illinois</td><td>30 days</td></tr>
-        <tr><td>Ohio</td><td>28 days</td></tr>
-        <tr><td>Pennsylvania</td><td>20 days</td></tr>
-        <tr><td>Georgia</td><td>30 days</td></tr>
+        <tr><td><a href="https://selfhelp.courts.ca.gov/debt-lawsuits/respond" target="_blank" rel="noopener">California</a></td><td>30 days</td></tr>
+        <tr><td><a href="https://www.txcourts.gov/media/1463426/texas-rules-of-civil-procedure.pdf" target="_blank" rel="noopener">Texas</a></td><td>Justice court (smaller debts): 14 days. County and district court: 10 a.m. on the first Monday after 20 days</td></tr>
+        <tr><td><a href="https://www.nysenate.gov/legislation/laws/CVP/320" target="_blank" rel="noopener">New York</a></td><td>20 days if handed to you in the state; 30 days after service is complete for most other methods</td></tr>
+        <tr><td><a href="https://floridarules.net/fl-rule/defenses/" target="_blank" rel="noopener">Florida</a></td><td>20 days. Small claims court uses a pretrial conference date instead, and you must go</td></tr>
+        <tr><td><a href="https://www.illinoislegalaid.org/legal-information/what-know-if-youve-been-sued" target="_blank" rel="noopener">Illinois</a></td><td>30 days, unless your summons gives a court date</td></tr>
+        <tr><td><a href="https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/civil/CivilProcedure.pdf" target="_blank" rel="noopener">Ohio</a></td><td>28 days under the civil rules</td></tr>
+        <tr><td><a href="https://www.pacodeandbulletin.gov/secure/pacode/data/231/chapter1000/s1026.html" target="_blank" rel="noopener">Pennsylvania</a></td><td>20 days under the civil rules</td></tr>
+        <tr><td><a href="https://www.gwinnettcourts.com/magistrate/civil-filing-forms" target="_blank" rel="noopener">Georgia</a></td><td>30 days (magistrate court)</td></tr>
     </tbody>
 </table>
+
+<p><em>Small claims courts may use different rules. Always follow the deadline or court date on your own summons.</em></p>
 
 <div class="key-takeaway">
     <strong>Was the original bill accurate?</strong> <a href="/scan">Upload your hospital bill to BillKarma</a> &mdash; billing errors in the original charges are a direct defense in court. If the bill was wrong, the lawsuit amount is wrong.
@@ -250,7 +252,7 @@ register("sued-for-medical-debt", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What happens if I ignore a medical debt lawsuit?</h3>
-        <p>The court enters a default judgment against you — the collector wins automatically. With a judgment, they can garnish your wages (up to 25% in most states), freeze your bank accounts, or place liens on your property. You lose all ability to dispute the amount or raise defenses. <strong>Always respond</strong>, even if you can't afford a lawyer. Filing a basic Answer costs $25-75 and prevents default.</p>
+        <p>The court enters a default judgment against you — the collector wins automatically. With a judgment, they can garnish your wages in many states (<a href="https://www.law.cornell.edu/uscode/text/15/1673" target="_blank" rel="noopener">federal law caps this at 25% of take-home pay</a>, and some states bar it for medical debt), freeze your bank accounts, or place liens on your property. You lose all ability to dispute the amount or raise defenses. <strong>Always respond</strong>, even if you can't afford a lawyer. Filing a basic Answer costs $25-75 and prevents default.</p>
     </div>
 
     <div class="faq-item">
@@ -260,7 +262,7 @@ register("sued-for-medical-debt", {
 
     <div class="faq-item">
         <h3>How long do I have to respond to a medical debt lawsuit?</h3>
-        <p>Typically 20 to 30 days from the date you are served, depending on your state. The summons document itself states the exact deadline. Mark this date immediately and do not wait until the last day. Missing the deadline results in a default judgment against you.</p>
+        <p>It depends on your state and court, often 14 to 30 days after you are served. California and Illinois usually give 30 days. New York gives 20 days if you were handed the summons in New York, and 30 days for most other ways of service. Texas justice courts, which hear smaller debts, give 14 days. Your summons states the deadline or a court date. Miss it and the court can enter a default judgment.</p>
     </div>
 
     <div class="faq-item">
@@ -277,8 +279,18 @@ register("sued-for-medical-debt", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://selfhelp.courts.ca.gov/debt-lawsuits/respond" target="_blank" rel="noopener">California Courts: Respond to a Debt Lawsuit</a></li>
+    <li><a href="https://www.txcourts.gov/media/1463426/texas-rules-of-civil-procedure.pdf" target="_blank" rel="noopener">Texas Rules of Civil Procedure (Rules 99 and 502)</a></li>
+    <li><a href="https://www.nysenate.gov/legislation/laws/CVP/320" target="_blank" rel="noopener">New York CPLR 320: Defendant&rsquo;s Appearance</a></li>
+    <li><a href="https://floridarules.net/fl-rule/defenses/" target="_blank" rel="noopener">Florida Rule of Civil Procedure 1.140</a></li>
+    <li><a href="https://www.courtrules.net/florida/florida-small-claims/rule-7-090" target="_blank" rel="noopener">Florida Small Claims Rule 7.090</a></li>
+    <li><a href="https://www.illinoislegalaid.org/legal-information/what-know-if-youve-been-sued" target="_blank" rel="noopener">Illinois Legal Aid Online: If You Have Been Sued</a></li>
+    <li><a href="https://www.supremecourt.ohio.gov/docs/LegalResources/Rules/civil/CivilProcedure.pdf" target="_blank" rel="noopener">Ohio Rules of Civil Procedure</a></li>
+    <li><a href="https://www.pacodeandbulletin.gov/secure/pacode/data/231/chapter1000/s1026.html" target="_blank" rel="noopener">Pennsylvania Rule of Civil Procedure 1026</a></li>
+    <li><a href="https://www.gwinnettcourts.com/magistrate/civil-filing-forms" target="_blank" rel="noopener">Gwinnett County Magistrate Court: Civil Filing Forms</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/1673" target="_blank" rel="noopener">15 U.S.C. &sect; 1673: Federal Wage Garnishment Limit</a></li>
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act — Full Text</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act — Full Text</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F — Debt Collection Final Rule</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>

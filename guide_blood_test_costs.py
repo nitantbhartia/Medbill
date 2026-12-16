@@ -28,7 +28,7 @@ register("how-much-does-blood-test-cost", {
         },
         {
             "q": "Can I order blood tests without a doctor?",
-            "a": "Yes, in most states. Direct-to-consumer lab services like Walk-In Lab, Ulta Lab Tests, and Request A Test let you order blood work online, visit a local draw site, and receive results in 1-3 days. Prices are typically 50-80% less than hospital pricing. Some states (New York, New Jersey, Rhode Island) restrict direct-to-consumer lab ordering and require a physician's order.",
+            "a": "Yes, in most states. Direct-to-consumer lab services like Walk-In Lab, Ulta Lab Tests, and Request A Test let you order blood work online, visit a local draw site, and receive results in 1-3 days. Prices are typically 50-80% less than hospital pricing. Some states, such as New York and Maryland, generally require an order from a doctor or other authorized person.",
         },
     ],
     "body": f"""
@@ -216,7 +216,7 @@ register("how-much-does-blood-test-cost", {
 
     <div class="faq-item">
         <h3>Can I order blood tests without a doctor?</h3>
-        <p>Yes, in most states. Direct-to-consumer services like Walk-In Lab, Ulta Lab Tests, and Request A Test let you order blood work online at pre-negotiated cash prices. You visit a local Quest or LabCorp draw site and receive results in 1&ndash;3 days. Prices are 50&ndash;80% below hospital rates. Note: New York, New Jersey, and Rhode Island restrict direct-to-consumer ordering and require a physician&rsquo;s order.</p>
+        <p>Yes, in most states. Direct-to-consumer services like Walk-In Lab, Ulta Lab Tests, and Request A Test let you order blood work online at pre-negotiated cash prices. You visit a local Quest or LabCorp draw site and receive results in 1&ndash;3 days. Prices are 50&ndash;80% below hospital rates. Note: <a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-58-1.7" target="_blank" rel="noopener">New York</a> and <a href="https://www.law.cornell.edu/regulations/maryland/COMAR-10-10-06-02" target="_blank" rel="noopener">Maryland</a> generally require an order from a doctor or other authorized person.</p>
     </div>
 </div>
 
@@ -226,6 +226,8 @@ register("how-much-does-blood-test-cost", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs" target="_blank" rel="noopener">CMS: Clinical Laboratory Fee Schedule</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener noreferrer">HealthCare.gov: Preventive Care Benefits</a></li>
     <li><a href="https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics" target="_blank" rel="noopener noreferrer">U.S. Preventive Services Task Force: Recommended Screenings</a></li>
+    <li><a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-58-1.7" target="_blank" rel="noopener">New York 10 NYCRR 58-1.7</a></li>
+    <li><a href="https://www.law.cornell.edu/regulations/maryland/COMAR-10-10-06-02" target="_blank" rel="noopener">Maryland COMAR 10.10.06.02</a></li>
 </ul>
 """,
 })

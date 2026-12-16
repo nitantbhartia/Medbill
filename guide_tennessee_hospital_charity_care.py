@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("tennessee-hospital-charity-care", {
     "title": "Tennessee Hospital Charity Care: How to Apply (2026)",
-    "meta_description": "Tennessee didn't expand Medicaid, leaving 300,000 uninsured. Nonprofit hospitals must provide free care under 200% FPL. Learn how to apply and qualify.",
+    "meta_description": "Tennessee has not expanded Medicaid. Learn how to apply for hospital charity care, who can get TennCare, and the state cap on bills for uninsured patients.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,19 +12,19 @@ register("tennessee-hospital-charity-care", {
     "faqs": [
         {
             "q": "Do Tennessee hospitals have to provide free care?",
-            "a": "Nonprofit hospitals in Tennessee are required to provide charity care under IRS 501(r) rules. Most Tennessee nonprofit hospitals provide free care to patients under 200% of the federal poverty level (about $29,160 for a single person in 2026) and offer sliding-scale discounts up to 300&ndash;400% FPL. For-profit hospitals are not required to provide charity care, though many offer financial assistance programs voluntarily.",
+            "a": "Nonprofit hospitals must have a written financial assistance policy under federal 501(r) rules. The rules do not set an income limit, so each hospital chooses who gets free or discounted care. Many use 200% of the federal poverty level (about $29,160 for a single person in 2026) for free care. For-profit hospitals are not covered by the federal rules. But a Tennessee law, Tenn. Code § 68-11-262, says hospitals cannot require an uninsured patient to pay more than 175% of the cost of the care.",
         },
         {
             "q": "How do I apply for charity care at a Tennessee hospital?",
-            "a": "Ask the hospital&rsquo;s billing or financial counseling department for a Financial Assistance Application. You&rsquo;ll need proof of income (pay stubs, tax return, or bank statements) and proof of Tennessee residency. Apply as soon as you receive your bill &mdash; most hospitals require applications within 240 days of the first billing statement. Retroactive approval to $0 is possible if you qualify.",
+            "a": "Ask the hospital&rsquo;s billing or financial counseling department for a Financial Assistance Application. You&rsquo;ll need proof of income (pay stubs, tax return, or bank statements) and proof of Tennessee residency. Apply as soon as you receive your bill &mdash; nonprofit hospitals must accept applications for at least 240 days from the first bill after discharge. Retroactive approval to $0 is possible if you qualify.",
         },
         {
             "q": "Does Tennessee have Medicaid expansion?",
-            "a": "Tennessee did not adopt the ACA Medicaid expansion. TennCare (Tennessee Medicaid) covers children up to 250% FPL, pregnant women up to 195% FPL, and very low-income parents and people with disabilities. Most low-income uninsured adults in Tennessee do not qualify for TennCare. Apply through TennCare Connect at tenncareconnect.tn.gov.",
+            "a": "Tennessee has not adopted the ACA Medicaid expansion. TennCare (Tennessee Medicaid) covers pregnant women up to 250% FPL, parents and caretakers of minor children up to 100% FPL, children under limits that depend on age, and some people who are older or have disabilities. CoverKids covers other children up to 250% FPL. Most adults without children or a disability do not qualify, even with very low income. Apply through TennCare Connect at tenncareconnect.tn.gov.",
         },
         {
             "q": "What if a Tennessee hospital denies my charity care application?",
-            "a": "You have the right to appeal the denial. Ask the hospital for their written appeals process. You can also contact the Tennessee Justice Center (tennesseejustice.org) for free legal assistance, or file a complaint with the Tennessee Attorney General&rsquo;s Consumer Protection Division. If the hospital is a nonprofit, IRS Form 990 (publicly available) shows their charity care spending and policies.",
+            "a": "Ask the hospital for the reason in writing and how to appeal. You can also contact the Tennessee Justice Center (tennesseejustice.org) for free legal assistance, or file a complaint with the Tennessee Attorney General&rsquo;s Consumer Protection Division. If the hospital is a nonprofit, IRS Form 990 (publicly available) shows its charity care spending and policies.",
         },
         {
             "q": "What hospitals in Nashville offer the best charity care?",
@@ -32,7 +32,7 @@ register("tennessee-hospital-charity-care", {
         },
     ],
     "body": f"""
-<p class="lead">Tennessee did not expand Medicaid, leaving roughly <strong>300,000 uninsured Tennesseans</strong> in a coverage gap &mdash; earning too much for TennCare but too little for ACA marketplace subsidies. Yet nonprofit hospitals in Tennessee are required under IRS rules to provide charity care. Here&rsquo;s exactly what Tennessee patients can do.</p>
+<p class="lead">Tennessee has not expanded Medicaid, leaving roughly <strong>300,000 uninsured Tennesseans</strong> in a coverage gap &mdash; earning too much for TennCare but too little for ACA marketplace subsidies. But nonprofit hospitals must have a financial assistance policy under federal rules. And state law caps what any hospital can make an uninsured patient pay. Here&rsquo;s exactly what Tennessee patients can do.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -51,7 +51,7 @@ register("tennessee-hospital-charity-care", {
 
 <h2 id="who-qualifies">1. Who qualifies for Tennessee charity care</h2>
 
-<p>Every nonprofit hospital in Tennessee must maintain a Financial Assistance Policy (FAP) and provide care to qualifying patients at reduced or no cost. The minimum threshold under IRS 501(r) rules requires free care for patients under 200% FPL, but many Tennessee hospitals voluntarily extend discounts further.</p>
+<p>Every nonprofit hospital in Tennessee must have a written Financial Assistance Policy (FAP) under <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">federal 501(r) rules</a>. The rules <strong>do not set an income limit</strong>. Each hospital decides who gets free or discounted care. The table shows common ranges, not legal limits.</p>
 
 <table>
     <thead>
@@ -68,20 +68,28 @@ register("tennessee-hospital-charity-care", {
 
 <p>Even if your income exceeds these thresholds, Tennessee hospitals may grant assistance based on extraordinary medical expenses relative to income &mdash; a concept called &ldquo;medical hardship.&rdquo; A $40,000 bill for someone earning $55,000/year may still qualify as hardship under many hospital policies.</p>
 
+<h3>No insurance? State law caps your bill</h3>
+
+<p><a href="https://codes.findlaw.com/tn/title-68-health-safety-and-environmental-protection/tn-code-sect-68-11-262/" target="_blank" rel="noopener">Tenn. Code &sect; 68-11-262</a> says a hospital cannot require an uninsured patient to pay more than <strong>175% of the cost</strong> of the services. This means the hospital&rsquo;s cost, not its list price. The cost is figured from the hospital&rsquo;s yearly report to the state. The rule also covers surgery centers and outpatient diagnostic centers, and it applies to for-profit hospitals too.</p>
+
+<p>If you are uninsured, ask the billing office in writing: &ldquo;Does my bill meet the 175% of cost limit in Tenn. Code 68-11-262?&rdquo; A <a href="https://www.tncourts.gov/courts/court-appeals/opinions/2019/06/24/shaleen-fowler-et-al-v-morristown-hamblen-hospital" target="_blank" rel="noopener">2019 Tennessee appeals court ruling</a> found that patients cannot sue under this law on their own. You can still raise it with the hospital or in a complaint.</p>
+
+<p><a href="https://publications.tnsosfiles.com/acts/105/pub/pc0419.pdf" target="_blank" rel="noopener">The same 2007 law</a> requires each hospital to write a short statement of its charity care policies and post it where the public can see it.</p>
+
 <div class="key-takeaway">
     <strong>Worried about a large Tennessee hospital bill?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we flag billing errors that are especially common in Tennessee&rsquo;s high-markup hospital market, then show you exactly what to dispute.
 </div>
 
 <h2 id="how-to-apply">2. How to apply: step by step</h2>
 
-<p>Tennessee hospitals process charity care applications throughout the year, but most require applications within 240 days of the first billing statement. Here&rsquo;s the process:</p>
+<p>Tennessee hospitals process charity care applications throughout the year, and nonprofit hospitals must accept them for <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">at least 240 days from the first bill after discharge</a>. Here&rsquo;s the process:</p>
 
 <ol>
     <li><strong>Request an itemized bill.</strong> You&rsquo;re entitled to one for free. Don&rsquo;t pay or arrange a payment plan until you&rsquo;ve reviewed it. Learn how to read it using our <a href="/guides/how-to-get-itemized-bill/">itemized bill guide</a>.</li>
     <li><strong>Contact financial counseling.</strong> Ask for the hospital&rsquo;s Financial Assistance Application (also called Charity Care Application). Every nonprofit hospital must have one.</li>
     <li><strong>Gather documents.</strong> You&rsquo;ll typically need: two most recent pay stubs, most recent tax return (or a statement of no filing), bank statements for past 2&ndash;3 months, and proof of Tennessee residency (utility bill, lease, or state ID).</li>
     <li><strong>Submit and follow up.</strong> Most Tennessee hospitals acknowledge applications within 7&ndash;10 business days. If you haven&rsquo;t heard back in 2 weeks, call the financial counseling office.</li>
-    <li><strong>Pause collections.</strong> While your application is pending, the hospital cannot send your bill to collections under IRS 501(r) rules. Get this in writing.</li>
+    <li><strong>Pause collections.</strong> Once you send a complete application, a nonprofit hospital must pause lawsuits, garnishment and credit reporting under federal 501(r) rules. Ask for this in writing.</li>
 </ol>
 
 <h2 id="hospital-policies">3. Major Tennessee hospital charity care policies</h2>
@@ -100,7 +108,7 @@ register("tennessee-hospital-charity-care", {
     </tbody>
 </table>
 
-<p>For-profit hospitals (including many HCA facilities operating under for-profit entities) are not legally required to provide charity care, but most still offer financial assistance programs. Always ask &mdash; the worst they can say is no.</p>
+<p>For-profit hospitals (including many HCA facilities operating under for-profit entities) are not covered by the federal 501(r) rules, but most still offer financial assistance programs. The 175% of cost limit still applies to them. Always ask &mdash; the worst they can say is no.</p>
 
 <h2 id="real-bill">4. Annotated Tennessee hospital bill</h2>
 
@@ -146,6 +154,7 @@ register("tennessee-hospital-charity-care", {
     <li><strong>Appeal the denial in writing.</strong> Request the hospital&rsquo;s written appeals process. Include any additional documentation of financial hardship.</li>
     <li><strong>Contact the Tennessee Justice Center.</strong> This nonprofit provides free legal help for healthcare billing issues. Reach them at tennesseejustice.org or 615-255-0331.</li>
     <li><strong>File with the Tennessee AG.</strong> The Tennessee Attorney General&rsquo;s Consumer Protection Division can investigate charity care denials that violate hospital policy. File at tn.gov/attorneygeneral/cpd.</li>
+    <li><strong>Uninsured? Raise the state cap.</strong> Ask if your bill is above 175% of cost, the limit in Tenn. Code &sect; 68-11-262.</li>
     <li><strong>Request a hardship review.</strong> Even if your income exceeds the standard threshold, extraordinary medical expenses relative to income can qualify you for an exception.</li>
 </ul>
 
@@ -155,17 +164,19 @@ register("tennessee-hospital-charity-care", {
 
 <h2 id="tenncare">6. TennCare eligibility and enrollment</h2>
 
-<p>TennCare is Tennessee&rsquo;s Medicaid program. Unlike states that expanded Medicaid under the ACA, Tennessee covers only specific groups:</p>
+<p>TennCare is Tennessee&rsquo;s Medicaid program. <a href="https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-childrens-health-insurance-program-basic-health-program-eligibility-levels" target="_blank" rel="noopener">Tennessee has not expanded Medicaid</a>, so it covers only certain groups. These are <a href="https://www.tn.gov/tenncare/members-applicants/eligibility/categories.html" target="_blank" rel="noopener">TennCare&rsquo;s income limits</a>:</p>
 
 <ul>
-    <li><strong>Children:</strong> Up to 250% FPL (CoverKids program extends to 250% FPL)</li>
-    <li><strong>Pregnant women:</strong> Up to 195% FPL</li>
-    <li><strong>Parents and caretakers:</strong> Very low income only (around 95% FPL for parents)</li>
+    <li><strong>Children:</strong> 195% FPL for babies under 1, 142% FPL for ages 1&ndash;5, and 133% FPL for ages 6&ndash;18. <a href="https://www.tn.gov/content/dam/tn/tenncare/documents/eligibilityrefguide.pdf" target="_blank" rel="noopener">CoverKids</a> covers other children up to 250% FPL.</li>
+    <li><strong>Pregnant women:</strong> Up to 250% FPL</li>
+    <li><strong>Parents and caretakers of minor children:</strong> Up to 100% FPL</li>
     <li><strong>People with disabilities:</strong> SSI recipients automatically qualify</li>
     <li><strong>Elderly (65+):</strong> Low-income Medicare/Medicaid dual eligible</li>
 </ul>
 
-<p>Most low-income single adults in Tennessee do not qualify for TennCare. If you fall in the coverage gap, you may qualify for cost-sharing reductions on the ACA marketplace if your income is at least 100% FPL. Apply at healthcare.gov during open enrollment or after a qualifying life event. Use BillKarma&rsquo;s <a href="/hospitals/">hospital directory</a> to find Tennessee hospitals with the most generous charity care policies before scheduling care.</p>
+<p>Most adults without children or a disability do not qualify for TennCare, no matter how low their income is. If you fall in the coverage gap, you may qualify for cost-sharing reductions on the ACA marketplace if your income is at least 100% FPL. Apply at healthcare.gov during open enrollment or after a qualifying life event. Use BillKarma&rsquo;s <a href="/hospitals/">hospital directory</a> to find Tennessee hospitals with the most generous charity care policies before scheduling care.</p>
+
+<p><strong>Have insurance and got a surprise bill?</strong> The federal No Surprises Act limits you to in-network cost-sharing for most emergency care and most out-of-network care at in-network facilities. Call 1-800-985-3059 for help. Tennessee also has <a href="https://publications.tnsosfiles.com/acts/110/pub/pc0840.pdf" target="_blank" rel="noopener">a 2018 law</a> that requires health care facilities to give written notice, and get your signature, before they collect out-of-network charges. The <a href="https://www.tn.gov/content/dam/tn/commerce/documents/insurance/interpretiveopinions/IO_100518.pdf" target="_blank" rel="noopener">Tennessee Department of Commerce and Insurance</a> takes questions at 615-741-2218.</p>
 
 <h2 id="case-studies">7. Case studies</h2>
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
@@ -184,7 +195,7 @@ register("tennessee-hospital-charity-care", {
 
 <div class="case-study">
     <h3>Balance bill dispute under federal No Surprises Act</h3>
-    <p>A Knoxville patient with employer insurance received surgery at an in-network Ballad Health facility. An out-of-network assistant surgeon billed $2,600 above the patient&rsquo;s in-network cost-sharing. Tennessee has no state-specific surprise billing law, but the federal No Surprises Act applied.</p>
+    <p>A Knoxville patient with employer insurance received surgery at an in-network Ballad Health facility. An out-of-network assistant surgeon billed $2,600 above the patient&rsquo;s in-network cost-sharing. The federal No Surprises Act applied.</p>
     <p>The patient disputed the charge citing the NSA. The provider was required to reduce the bill to the in-network cost-sharing amount. <strong>Savings: $2,350.</strong></p>
 </div>
 
@@ -193,15 +204,15 @@ register("tennessee-hospital-charity-care", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Do Tennessee hospitals have to provide free care?</h3>
-        <p>Nonprofit hospitals in Tennessee are required to provide charity care under IRS 501(r) rules. Most provide free care under 200% FPL (about $29,160 for a single person in 2026) and sliding-scale discounts up to 300&ndash;400% FPL. For-profit hospitals are not required to provide charity care, though many offer assistance voluntarily.</p>
+        <p>Nonprofit hospitals must have a written financial assistance policy under federal 501(r) rules, but the rules set no income limit. Many give free care under 200% FPL (about $29,160 for a single person in 2026). For-profit hospitals are not covered by the federal rules. For uninsured patients, Tenn. Code &sect; 68-11-262 caps what any hospital can require you to pay at 175% of cost.</p>
     </div>
     <div class="faq-item">
         <h3>How do I apply for charity care at a Tennessee hospital?</h3>
-        <p>Ask the hospital&rsquo;s financial counseling department for a Financial Assistance Application. You&rsquo;ll need proof of income and Tennessee residency. Apply as soon as you receive your bill &mdash; most hospitals require applications within 240 days. Retroactive approval to $0 is possible if you qualify.</p>
+        <p>Ask the hospital&rsquo;s financial counseling department for a Financial Assistance Application. You&rsquo;ll need proof of income and Tennessee residency. Apply as soon as you receive your bill &mdash; nonprofit hospitals must accept applications for at least 240 days from the first bill after discharge. Retroactive approval to $0 is possible if you qualify.</p>
     </div>
     <div class="faq-item">
         <h3>Does Tennessee have Medicaid expansion?</h3>
-        <p>Tennessee did not adopt the ACA Medicaid expansion. TennCare covers children up to 250% FPL, pregnant women up to 195% FPL, and very low-income parents and people with disabilities. Most low-income uninsured adults in Tennessee do not qualify. Apply through TennCare Connect at tenncareconnect.tn.gov.</p>
+        <p>Tennessee has not adopted the ACA Medicaid expansion. TennCare (Tennessee Medicaid) covers pregnant women up to 250% FPL, parents and caretakers of minor children up to 100% FPL, children under limits that depend on age, and some people who are older or have disabilities. CoverKids covers other children up to 250% FPL. Most adults without children or a disability do not qualify, even with very low income. Apply through TennCare Connect at tenncareconnect.tn.gov.</p>
     </div>
     <div class="faq-item">
         <h3>What if a Tennessee hospital denies my charity care application?</h3>
@@ -217,6 +228,13 @@ register("tennessee-hospital-charity-care", {
 
 <ul class="sources-list">
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/new-requirements-for-501c3-hospitals-under-the-affordable-care-act" target="_blank" rel="noopener">IRS: 501(r) Charity Care Requirements for Nonprofit Hospitals</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital financial assistance policies</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and collection limits</a></li>
+    <li><a href="https://codes.findlaw.com/tn/title-68-health-safety-and-environmental-protection/tn-code-sect-68-11-262/" target="_blank" rel="noopener">Tenn. Code &sect; 68-11-262: Limit on charges to uninsured patients</a></li>
+    <li><a href="https://publications.tnsosfiles.com/acts/105/pub/pc0419.pdf" target="_blank" rel="noopener">Tennessee Public Chapter 419 (2007): Uninsured charges and charity care notices</a></li>
+    <li><a href="https://publications.tnsosfiles.com/acts/110/pub/pc0840.pdf" target="_blank" rel="noopener">Tennessee Public Chapter 840 (2018): Out-of-network notices</a></li>
+    <li><a href="https://www.tn.gov/tenncare/members-applicants/eligibility/categories.html" target="_blank" rel="noopener">TennCare: Eligibility categories and income limits</a></li>
+    <li><a href="https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-childrens-health-insurance-program-basic-health-program-eligibility-levels" target="_blank" rel="noopener">Medicaid.gov: Medicaid eligibility levels by state</a></li>
     <li><a href="https://www.kff.org/medicaid/issue-brief/status-of-state-medicaid-expansion-decisions-interactive-map/" target="_blank" rel="noopener">KFF: State Medicaid Expansion Status</a></li>
     <li><a href="https://tennesseejustice.org/" target="_blank" rel="noopener">Tennessee Justice Center: Free Healthcare Legal Assistance</a></li>
     <li><a href="https://www.tn.gov/tenncare/members-applicants.html" target="_blank" rel="noopener">TennCare: Eligibility and Enrollment</a></li>

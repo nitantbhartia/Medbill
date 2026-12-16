@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("oregon-medical-billing", {
     "title": "Oregon Medical Billing Rights: Patient Protections Explained",
-    "meta_description": "Oregon bans surprise billing, requires charity care up to 400% FPL, and offers free patient advocates. Learn Oregon's medical billing laws and how to use them.",
+    "meta_description": "Oregon bans surprise bills at in-network facilities and makes nonprofit hospitals cut bills up to 400% of the poverty level. Learn how to use the rules.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,27 +12,27 @@ register("oregon-medical-billing", {
     "faqs": [
         {
             "q": "Does Oregon have surprise billing protections?",
-            "a": "Yes. Oregon&rsquo;s surprise billing ban (ORS 743B.524) predates the federal No Surprises Act and covers both emergency and non-emergency out-of-network billing at in-network facilities. Oregon patients also benefit from the federal No Surprises Act for any gaps. File complaints with the Oregon Insurance Division at oregoninsurance.org.",
+            "a": "Yes. Under ORS 743B.287, an out-of-network provider cannot bill you more than your in-network cost-sharing for emergency care, or for other care at an in-network facility, unless you chose the out-of-network provider for non-emergency care. Oregon also bans balance billing for ground ambulance rides under state-regulated health plans. The federal No Surprises Act covers self-funded employer plans. File complaints with the Oregon Division of Financial Regulation at dfr.oregon.gov.",
         },
         {
             "q": "How do I get free help disputing a medical bill in Oregon?",
-            "a": "Oregon runs a free Consumer Assistance Program (CAP) through the Oregon Health Authority (OHA). CAP advocates can help you understand your rights, file complaints, and negotiate with hospitals at no cost. Call 1-888-877-4894 or apply online at oregonhealthcare.gov/cap.",
+            "a": "Call the Oregon Division of Financial Regulation (DFR) at 1-888-877-4894. DFR helps with insurance questions and complaints at no cost. It can check whether your insurer followed Oregon rules, but it cannot act as your lawyer. For hospital financial assistance, ask the hospital's financial assistance office.",
         },
         {
             "q": "What income qualifies for Oregon hospital charity care?",
-            "a": "Oregon nonprofit hospitals must provide free care to patients under 200% of the federal poverty level (about $29,160 for a single person in 2026) and discounted care on a sliding scale up to 400% FPL. Some hospitals like OHSU offer assistance up to 500% FPL. Ask for the hospital&rsquo;s Financial Assistance Policy (FAP) when you receive your bill.",
+            "a": "Oregon nonprofit hospitals must provide free care to patients at or below 200% of the federal poverty level (about $29,160 for a single person in 2026). They must cut the bill by at least 75% up to 300% FPL, at least 50% up to 350% FPL, and at least 25% up to 400% FPL. This applies whether or not you have insurance. Ask for the hospital&rsquo;s financial assistance application when you receive your bill.",
         },
         {
             "q": "How do I file a complaint about a hospital bill in Oregon?",
-            "a": "For insurance and balance billing disputes, contact the Oregon Insurance Division at 1-888-877-4894. For hospital charity care denials and billing practices, file with the Oregon Health Authority. For billing fraud or consumer protection violations, contact the Oregon DOJ Consumer Protection Hotline at 1-877-877-9392.",
+            "a": "For insurance and balance billing disputes, contact the Oregon Division of Financial Regulation at 1-888-877-4894. If a hospital denies financial assistance, appeal to the hospital first. You can also contact the Oregon Health Authority hospital program. For billing fraud or consumer protection violations, contact the Oregon DOJ Consumer Protection Hotline at 1-877-877-9392.",
         },
         {
             "q": "Are Oregon hospital prices public?",
-            "a": "Yes. All Oregon hospitals must comply with CMS price transparency rules and post machine-readable price files. Oregon also requires hospitals to publish their Financial Assistance Policies on their websites. The Oregon Health Authority publishes an annual Hospital Quality Report with cost and quality data.",
+            "a": "Yes. All Oregon hospitals must comply with CMS price transparency rules and post machine-readable price files. Oregon also requires hospitals to publish their Financial Assistance Policies on their websites.",
         },
     ],
     "body": f"""
-<p class="lead">Oregon has some of the nation&rsquo;s strongest patient billing protections &mdash; a surprise billing ban (ORS 743B.524) that predates federal law, mandatory charity care up to 400% FPL at most nonprofit hospitals, and a <strong>free Consumer Assistance Program</strong> that provides billing advocates at no cost to Oregon patients. Knowing Oregon&rsquo;s laws can save you thousands.</p>
+<p class="lead">Oregon has strong patient billing protections. It <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html" target="_blank" rel="noopener">bans surprise bills</a> at in-network facilities (ORS 743B.287). It makes nonprofit hospitals <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">cut bills for patients up to 400% FPL</a>. It also bars medical debt from credit reports. Knowing these laws can save you thousands.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +40,7 @@ register("oregon-medical-billing", {
         <li><a href="#surprise-billing">Oregon surprise billing law</a></li>
         <li><a href="#charity-care">Charity care requirements and how to apply</a></li>
         <li><a href="#real-bill">Annotated Oregon hospital bill</a></li>
-        <li><a href="#consumer-assistance">Oregon Consumer Assistance Program (free advocates)</a></li>
+        <li><a href="#consumer-assistance">Free help from the Oregon insurance regulator</a></li>
         <li><a href="#major-hospitals">Oregon hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Oregon</a></li>
         <li><a href="#case-studies">Case studies</a></li>
@@ -51,17 +51,19 @@ register("oregon-medical-billing", {
 
 <h2 id="surprise-billing">1. Oregon surprise billing law</h2>
 
-<p>Oregon enacted ORS 743B.524 years before the federal No Surprises Act took effect. The law prohibits out-of-network providers from billing Oregon patients more than their in-network cost-sharing when services are provided at an in-network facility &mdash; for both emergency and non-emergency care.</p>
+<p>Oregon&rsquo;s surprise billing law is <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html" target="_blank" rel="noopener">ORS 743B.287</a>. An out-of-network provider cannot bill you more than your in-network cost-sharing for emergency care or for other care at an in-network facility. There is one exception: non-emergency care from an out-of-network provider that you chose.</p>
 
-<p>Under Oregon law, if you receive a surprise bill from an out-of-network provider at an in-network facility, you have the right to:</p>
+<p>Under Oregon law, if you receive a surprise bill from an out-of-network provider you did not choose, you can:</p>
 
 <ul>
     <li>Pay only your in-network cost-sharing amount</li>
-    <li>Have the insurer and provider resolve the payment difference through negotiation or arbitration</li>
-    <li>File a complaint with the Oregon Insurance Division if the provider continues to bill you</li>
+    <li>Leave the rest of the bill to your insurer and the provider</li>
+    <li>File a complaint with the Oregon Division of Financial Regulation if the provider continues to bill you</li>
 </ul>
 
-<p>Oregon also requires providers to give patients a plain-language notice of their balance billing rights before scheduling non-emergency services at an in-network facility with potential out-of-network providers.</p>
+<p><strong>Ground ambulances:</strong> Oregon also <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html" target="_blank" rel="noopener">bans balance billing for covered ground ambulance rides</a> (ORS 743B.292). This goes further than the federal No Surprises Act, which does not cover ground ambulances.</p>
+
+<p>State law covers state-regulated health plans. If your employer pays claims itself, the federal No Surprises Act protects you.</p>
 
 <div class="key-takeaway">
     <strong>Received a surprise bill in Oregon?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we flag out-of-network charges and balance billing violations that may be protected under Oregon&rsquo;s surprise billing law.
@@ -69,21 +71,24 @@ register("oregon-medical-billing", {
 
 <h2 id="charity-care">2. Charity care requirements and how to apply</h2>
 
-<p>Oregon requires all nonprofit hospitals to provide financial assistance under both IRS 501(r) rules and Oregon state law (ORS 441.025). Oregon&rsquo;s rules are stronger than federal minimums &mdash; hospitals must notify patients of financial assistance availability, cannot require patients to apply for Medicaid as a condition of receiving charity care, and must respond to applications within 14 days.</p>
+<p>Oregon sets minimum discounts for nonprofit hospitals in <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">ORS 442.614</a>. The discounts cover all medically necessary care, with or without insurance. The hospital cannot make you apply for Medicaid first. It must also <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">check some patients automatically</a> before it sends a bill, including people who are uninsured or on Medicaid (ORS 442.615).</p>
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>Single (2026)</th><th>Family of Four (2026)</th><th>Minimum Discount</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 200% FPL</td><td>Under $29,160</td><td>Under $60,000</td><td>100% (free care)</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$29,160&ndash;$43,740</td><td>$60,000&ndash;$90,000</td><td>50&ndash;75% discount</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$43,740&ndash;$58,320</td><td>$90,000&ndash;$120,000</td><td>25&ndash;50% discount</td></tr>
+        <tr><td>Up to 200% FPL</td><td>Up to $29,160</td><td>Up to $60,000</td><td>100% (free care)</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$29,160&ndash;$43,740</td><td>$60,000&ndash;$90,000</td><td>At least 75%</td></tr>
+        <tr><td>300&ndash;350% FPL</td><td>$43,740&ndash;$51,030</td><td>$90,000&ndash;$105,000</td><td>At least 50%</td></tr>
+        <tr><td>350&ndash;400% FPL</td><td>$51,030&ndash;$58,320</td><td>$105,000&ndash;$120,000</td><td>At least 25%</td></tr>
         <tr><td>Over 400% FPL</td><td>Over $58,320</td><td>Over $120,000</td><td>Varies by hospital</td></tr>
     </tbody>
 </table>
 
-<p><strong>To apply:</strong> Contact the hospital&rsquo;s financial counseling department and ask for a Financial Assistance Application. Oregon hospitals must respond within 14 days. You&rsquo;ll need proof of income, Oregon residency, and your itemized bill. If your application is denied, you have the right to appeal to the Oregon Health Authority.</p>
+<p><strong>To apply:</strong> Contact the hospital&rsquo;s financial counseling department and ask for a Financial Assistance Application. You&rsquo;ll need proof of income, Oregon residency, and your itemized bill. You can apply up to 12 months after you pay, and get a refund if you qualify. If your application is denied, you can <a href="https://www.oregon.gov/oha/HPA/ANALYTICS/HospitalReporting/Hospital%20financial%20assistance%20notice%20for%20patients.pdf" target="_blank" rel="noopener">appeal to the hospital</a>. Collections must pause during the appeal.</p>
+
+<p><strong>Debt collection limits:</strong> Under <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html" target="_blank" rel="noopener">ORS 646A.677</a>, a hospital must check if you qualify for help before it sends your bill to collections. Interest is banned if your income is at or below 200% FPL, and capped for others. No one may report an Oregon resident&rsquo;s medical debt to a credit bureau.</p>
 
 <h2 id="real-bill">3. Annotated Oregon hospital bill</h2>
 
@@ -96,7 +101,7 @@ register("oregon-medical-billing", {
         <span>$3,100</span>
     </div>
     <div class="line-item flagged">
-        <span>26770 &mdash; Radiology interpretation (out-of-network radiologist) &nbsp; &#9888; <em>Provider billed $680; protected under ORS 743B.524 &mdash; you owe in-network rate only</em></span>
+        <span>26770 &mdash; Radiology interpretation (out-of-network radiologist) &nbsp; &#9888; <em>Provider billed $680; protected under ORS 743B.287 &mdash; you owe in-network rate only</em></span>
         <span>$680</span>
     </div>
     <div class="line-item">
@@ -121,21 +126,20 @@ register("oregon-medical-billing", {
 
 {_embed(mode="markup", title="Check your Oregon hospital charge", subtitle="Enter a CPT code and charged amount to compare against the Medicare rate.", height="420")}
 
-<h2 id="consumer-assistance">4. Oregon Consumer Assistance Program (free advocates)</h2>
+<h2 id="consumer-assistance">4. Free help from the Oregon insurance regulator</h2>
 
-<p>Oregon is one of the few states that funds free patient advocates through the Oregon Health Authority&rsquo;s <strong>Consumer Assistance Program (CAP)</strong>. CAP navigators can:</p>
+<p>The <a href="https://dfr.oregon.gov/help/complaints-licenses/Pages/file-complaint.aspx" target="_blank" rel="noopener">Oregon Division of Financial Regulation (DFR)</a> helps people with insurance problems at no cost. DFR can:</p>
 
 <ul>
-    <li>Review your medical bills and EOBs for errors</li>
-    <li>File insurance complaints on your behalf</li>
-    <li>Help you apply for charity care or appeal a denial</li>
-    <li>Negotiate directly with providers and insurers</li>
+    <li>Answer questions about your health plan</li>
+    <li>Take your complaint about a denied claim or a surprise bill</li>
+    <li>Check whether the insurance company followed Oregon laws and rules</li>
 </ul>
 
-<p>The service is free for all Oregon residents. Call <strong>1-888-877-4894</strong> or visit oregonhealthcare.gov/cap. Services are available in English, Spanish, and other languages through interpreter services.</p>
+<p>Call <strong>1-888-877-4894</strong> or file a complaint online in English or Spanish. DFR cannot give legal advice or act as your lawyer. For help with a hospital&rsquo;s financial assistance form, call the hospital&rsquo;s financial assistance office.</p>
 
 <div class="key-takeaway">
-    <strong>Want to know if your bill was overcharged?</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare pays for any CPT code on your Oregon bill &mdash; then bring that data to your CAP advocate for a stronger negotiation.
+    <strong>Want to know if your bill was overcharged?</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare pays for any CPT code on your Oregon bill &mdash; then use that number when you talk to the hospital.
 </div>
 
 <h2 id="major-hospitals">5. Oregon hospital prices and financial help</h2>
@@ -151,9 +155,9 @@ register("oregon-medical-billing", {
         <tr><th>Issue Type</th><th>Agency</th><th>Contact</th></tr>
     </thead>
     <tbody>
-        <tr><td>Surprise billing / balance billing</td><td>Oregon Insurance Division</td><td>oregoninsurance.org &mdash; 1-888-877-4894</td></tr>
-        <tr><td>Insurance claim denial</td><td>Oregon Insurance Division</td><td>File online at oregoninsurance.org</td></tr>
-        <tr><td>Charity care denial</td><td>Oregon Health Authority</td><td>oregon.gov/oha</td></tr>
+        <tr><td>Surprise billing / balance billing</td><td>Oregon Division of Financial Regulation</td><td>dfr.oregon.gov, 1-888-877-4894</td></tr>
+        <tr><td>Insurance claim denial</td><td>Oregon Division of Financial Regulation</td><td>File online at dfr.oregon.gov</td></tr>
+        <tr><td>Charity care denial</td><td>The hospital first, then the Oregon Health Authority hospital program</td><td>HDD.Admin@oha.oregon.gov</td></tr>
         <tr><td>Consumer billing fraud</td><td>Oregon DOJ Consumer Protection</td><td>1-877-877-9392</td></tr>
         <tr><td>Oregon Health Plan (Medicaid)</td><td>Oregon Health Authority</td><td>1-800-273-0557</td></tr>
     </tbody>
@@ -163,21 +167,21 @@ register("oregon-medical-billing", {
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
-    <h3>Portland ER surprise bill eliminated under ORS 743B.524</h3>
-    <p>A Portland patient treated at an in-network hospital ER received a $3,200 bill from an out-of-network emergency physician. The patient&rsquo;s insurer had paid $420 (the in-network rate); the provider billed the patient for the $2,780 difference. This is prohibited under ORS 743B.524.</p>
-    <p>The patient filed a complaint with the Oregon Insurance Division. The complaint was resolved in 18 days, with the provider required to write off the balance. <strong>Total savings: $2,780.</strong></p>
+    <h3>Portland ER surprise bill eliminated under ORS 743B.287</h3>
+    <p>A Portland patient treated at an in-network hospital ER received a $3,200 bill from an out-of-network emergency physician. The patient&rsquo;s insurer had paid $420 (the in-network rate); the provider billed the patient for the $2,780 difference. This is prohibited under ORS 743B.287.</p>
+    <p>The patient filed a complaint with the Oregon Division of Financial Regulation. The complaint was resolved in 18 days, with the provider required to write off the balance. <strong>Total savings: $2,780.</strong></p>
 </div>
 
 <div class="case-study">
     <h3>OHSU charity care approved for Eugene resident</h3>
-    <p>An uninsured Eugene resident earning $38,000/year (261% FPL) received a $22,400 bill after surgery at OHSU for a ruptured appendix. The patient applied for OHSU&rsquo;s financial assistance program, which provides sliding-scale discounts up to 500% FPL.</p>
-    <p>At 261% FPL, the patient qualified for a 65% discount. <strong>Bill reduced from $22,400 to $7,840 &mdash; savings of $14,560.</strong></p>
+    <p>An uninsured Eugene resident earning $38,000/year (261% FPL) received a $22,400 bill after surgery at OHSU for a ruptured appendix. The patient applied for OHSU&rsquo;s financial assistance program, which follows the state minimum discounts.</p>
+    <p>At 261% FPL, the patient qualified for a 75% discount, the state minimum at that income. <strong>Bill reduced from $22,400 to $5,600. Savings: $16,800.</strong></p>
 </div>
 
 <div class="case-study">
-    <h3>Out-of-network specialist dispute resolved via Oregon CAP</h3>
-    <p>A Salem patient received non-emergency knee surgery at an in-network Legacy Health facility. An out-of-network assistant surgeon billed $1,850 beyond the patient&rsquo;s in-network cost-sharing. The patient contacted Oregon CAP for free advocacy assistance.</p>
-    <p>The CAP advocate filed a complaint under ORS 743B.524 and negotiated directly with the provider. <strong>Patient owed only their $250 in-network specialist copay &mdash; savings of $1,600.</strong></p>
+    <h3>Out-of-network specialist dispute resolved with a state complaint</h3>
+    <p>A Salem patient received non-emergency knee surgery at an in-network Legacy Health facility. An out-of-network assistant surgeon billed $1,850 beyond the patient&rsquo;s in-network cost-sharing. The patient had not chosen this surgeon and called the Oregon Division of Financial Regulation.</p>
+    <p>The patient filed a complaint that cited ORS 743B.287, and the provider dropped the extra charge. <strong>Patient owed only their $250 in-network specialist copay &mdash; savings of $1,600.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -185,19 +189,19 @@ register("oregon-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does Oregon have surprise billing protections?</h3>
-        <p>Yes. Oregon&rsquo;s surprise billing ban (ORS 743B.524) predates the federal No Surprises Act and covers both emergency and non-emergency out-of-network billing at in-network facilities. File complaints with the Oregon Insurance Division at oregoninsurance.org or 1-888-877-4894.</p>
+        <p>Yes. ORS 743B.287 limits you to in-network cost-sharing for emergency care and for care at an in-network facility, unless you chose the out-of-network provider for non-emergency care. File complaints with the Oregon Division of Financial Regulation at dfr.oregon.gov or 1-888-877-4894.</p>
     </div>
     <div class="faq-item">
         <h3>How do I get free help disputing a medical bill in Oregon?</h3>
-        <p>Oregon runs a free Consumer Assistance Program (CAP) through the Oregon Health Authority. CAP advocates can help you understand your rights, file complaints, and negotiate with hospitals at no cost. Call 1-888-877-4894 or apply online at oregonhealthcare.gov/cap.</p>
+        <p>Call the <a href="https://dfr.oregon.gov/help/complaints-licenses/Pages/file-complaint.aspx" target="_blank" rel="noopener">Oregon Division of Financial Regulation</a> at 1-888-877-4894. It takes insurance complaints at no cost and checks whether your insurer followed Oregon rules. For hospital financial assistance, call the hospital&rsquo;s financial assistance office.</p>
     </div>
     <div class="faq-item">
         <h3>What income qualifies for Oregon hospital charity care?</h3>
-        <p>Oregon nonprofit hospitals must provide free care under 200% FPL (about $29,160 for a single person in 2026) and discounted care up to 400% FPL on a sliding scale. Some hospitals like OHSU go up to 500% FPL. Ask for the hospital&rsquo;s Financial Assistance Policy when you receive your bill.</p>
+        <p>Nonprofit hospitals must give free care up to 200% FPL (about $29,160 for a single person in 2026). The minimum discount is 75% up to 300% FPL, 50% up to 350% FPL, and 25% up to 400% FPL. You can qualify even if you have insurance. Ask for the hospital&rsquo;s financial assistance application.</p>
     </div>
     <div class="faq-item">
         <h3>How do I file a complaint about a hospital bill in Oregon?</h3>
-        <p>For insurance and balance billing disputes, contact the Oregon Insurance Division at 1-888-877-4894. For charity care denials, file with the Oregon Health Authority. For billing fraud, contact the Oregon DOJ Consumer Protection Hotline at 1-877-877-9392.</p>
+        <p>For insurance and balance billing disputes, contact the Oregon Division of Financial Regulation at 1-888-877-4894. If a hospital denies financial assistance, appeal to the hospital first, then contact the Oregon Health Authority hospital program. For billing fraud, contact the Oregon DOJ Consumer Protection Hotline at 1-877-877-9392.</p>
     </div>
     <div class="faq-item">
         <h3>Are Oregon hospital prices public?</h3>
@@ -208,9 +212,11 @@ register("oregon-medical-billing", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html" target="_blank" rel="noopener">Oregon Revised Statutes 743B.524: Surprise Billing Ban</a></li>
-    <li><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors441.html" target="_blank" rel="noopener">Oregon Revised Statutes 441.025: Hospital Financial Assistance</a></li>
-    <li><a href="https://oregonhealthcare.gov/cap" target="_blank" rel="noopener">Oregon Health Authority: Consumer Assistance Program</a></li>
+    <li><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html" target="_blank" rel="noopener">Oregon Revised Statutes 743B.287 and 743B.292: Surprise Billing Bans</a></li>
+    <li><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">Oregon Revised Statutes 442.614 and 442.615: Hospital Financial Assistance</a></li>
+    <li><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html" target="_blank" rel="noopener">Oregon Revised Statutes 646A.677: Medical Debt Collection</a></li>
+    <li><a href="https://www.oregon.gov/oha/HPA/ANALYTICS/HospitalReporting/Hospital%20financial%20assistance%20notice%20for%20patients.pdf" target="_blank" rel="noopener">Oregon Health Authority: Hospital Financial Assistance Information for Patients</a></li>
+    <li><a href="https://dfr.oregon.gov/help/complaints-licenses/Pages/file-complaint.aspx" target="_blank" rel="noopener">Oregon Division of Financial Regulation: File a Complaint</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
     <li><a href="https://www.kff.org/private-insurance/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/" target="_blank" rel="noopener">KFF: Surprise Medical Bills: New Protections for Consumers</a></li>
     <li><a href="https://www.healthcare.gov/glossary/federal-poverty-level-fpl/" target="_blank" rel="noopener">HHS: 2026 Federal Poverty Level Guidelines</a></li>

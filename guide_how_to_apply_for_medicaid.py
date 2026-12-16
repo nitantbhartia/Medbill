@@ -28,13 +28,13 @@ register("how-to-apply-for-medicaid", {
         },
         {
             "q": "Can Medicaid cover bills I already received?",
-            "a": "Yes. Medicaid offers retroactive coverage for up to three months before your application date, as long as you would have been eligible during that period and had medical expenses. This means if you received a hospital bill two months ago and then enrolled in Medicaid, the program can pay for those services retroactively. Ask your caseworker about retroactive eligibility when you apply.",
+            "a": "Yes. Medicaid offers retroactive coverage for up to three months before your application date, as long as you would have been eligible during that period and had medical expenses. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others. This means if you received a hospital bill two months ago and then enrolled in Medicaid, the program can pay for those services retroactively. Ask your caseworker about retroactive eligibility when you apply.",
         },
     ],
     "body": f"""
 <p class="lead">More than <strong>90 million Americans</strong> are enrolled in Medicaid, making it the largest health insurance program in the country. Yet millions of eligible people never apply &mdash; often because they assume they won&rsquo;t qualify or don&rsquo;t know where to start. In expansion states, a single adult earning under <strong>$21,597 per year</strong> qualifies, and the application takes as little as 15 minutes online.</p>
 
-<div class="answer-box"><strong>Quick answer</strong>Apply online at Healthcare.gov or your state Medicaid portal, by phone, or in person at your local Medicaid office. Approval typically takes 45 days (90 days for disability cases). Coverage can be retroactive to 3 months before your application date.</div>
+<div class="answer-box"><strong>Quick answer</strong>Apply online at Healthcare.gov or your state Medicaid portal, by phone, or in person at your local Medicaid office. Approval typically takes 45 days (90 days for disability cases). Coverage can reach back up to 3 months before you apply, or 1 to 2 months if you apply on or after January 1, 2027.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -54,7 +54,7 @@ register("how-to-apply-for-medicaid", {
 
 <h2 id="who-qualifies">1. Who qualifies for Medicaid</h2>
 
-<p>Medicaid eligibility depends on three factors: <strong>income, household size, and what state you live in</strong>. After the Affordable Care Act, 40 states plus Washington, D.C. expanded Medicaid to cover all adults with income up to 138% of the Federal Poverty Level (FPL). The remaining 10 states have more restrictive eligibility rules.</p>
+<p>Medicaid eligibility depends on three factors: <strong>income, household size, and what state you live in</strong>. After the Affordable Care Act, <a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">40 states plus Washington, D.C.</a> expanded Medicaid to cover all adults with income up to 138% of the Federal Poverty Level (FPL). The remaining 10 states have more restrictive eligibility rules.</p>
 
 <p>In general, these groups may qualify for Medicaid regardless of state:</p>
 
@@ -155,7 +155,7 @@ register("how-to-apply-for-medicaid", {
 <p>Download the paper application from your state Medicaid website or request one by phone. Fill it out, attach copies (not originals) of required documents, and mail to your state agency. This is the slowest method &mdash; allow extra time for postal delivery.</p>
 
 <div class="key-takeaway">
-    <strong>Tip:</strong> Apply as soon as possible. Medicaid can provide <strong>retroactive coverage for up to 3 months</strong> before your application date if you were eligible and had medical expenses during that period. If you already have unpaid bills, applying now could mean Medicaid covers them.
+    <strong>Tip:</strong> Apply as soon as possible. Medicaid can provide <strong>retroactive coverage for up to 3 months</strong> before your application date if you were eligible and had medical expenses during that period. If you already have unpaid bills, applying now could mean Medicaid covers them. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others.
 </div>
 
 <h2 id="documents">5. Documents you need</h2>
@@ -235,7 +235,7 @@ register("how-to-apply-for-medicaid", {
 
 <h3>Retroactive coverage</h3>
 
-<p>Medicaid can cover medical expenses from up to <strong>3 months before your application date</strong>, provided you would have been eligible during that time. This is critical if you have outstanding hospital bills. When you apply, tell your caseworker about any unpaid medical expenses from the prior 3 months so they can apply retroactive coverage.</p>
+<p>Medicaid can cover medical expenses from up to <strong>3 months before your application date</strong>, provided you would have been eligible during that time. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others. This is critical if you have outstanding hospital bills. When you apply, tell your caseworker about any unpaid medical expenses from before you applied so they can apply retroactive coverage.</p>
 
 <div class="case-study">
     <h3>Case study: Retroactive coverage saves $14,200</h3>
@@ -296,7 +296,7 @@ register("how-to-apply-for-medicaid", {
     </div>
     <div class="faq-item">
         <h3>Can Medicaid cover bills I already received?</h3>
-        <p>Yes. Medicaid offers <strong>retroactive coverage for up to 3 months</strong> before your application date, as long as you would have been eligible during that period and had medical expenses. This means if you received a hospital bill two months ago and then enrolled in Medicaid, the program can pay for those services retroactively. Ask your caseworker about retroactive eligibility when you apply.</p>
+        <p>Yes. Medicaid offers <strong>retroactive coverage for up to 3 months</strong> before your application date, as long as you would have been eligible during that period and had medical expenses. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others. This means if you received a hospital bill two months ago and then enrolled in Medicaid, the program can pay for those services retroactively. Ask your caseworker about retroactive eligibility when you apply.</p>
     </div>
 </div>
 
@@ -308,6 +308,7 @@ register("how-to-apply-for-medicaid", {
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS: Federal Poverty Guidelines</a></li>
     <li><a href="https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/" target="_blank" rel="noopener noreferrer">HealthCare.gov &mdash; Getting Medicaid or CHIP Coverage</a></li>
     <li><a href="https://www.healthcare.gov/income-and-household-information/income/" target="_blank" rel="noopener">HealthCare.gov: What&rsquo;s Included as Income</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">KFF &mdash; Status of state Medicaid expansion decisions</a></li>
 </ul>
 """,
 })

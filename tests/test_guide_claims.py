@@ -50,6 +50,12 @@ DEAD_OR_WRONG = [
     "Nevada SB 375",
     "Maryland HB 1122",
     "SB22-189",  # Colorado: failed geriatric training bill
+    # State citations that turned out to be about something else, or not to exist.
+    "LB 1105", "33-22-2001", "SB 1419", "20-3102", "HB 372", "24-14A", "26.1-36-09.16",
+    "131E-214.16", "135.71", "311.372", "46:446.1", "LD 1472", "SB 125 ", "Charitable Health Care Act",
+    "HEALTH-002", "44-7-3410", "SB 1072", "26B-2-224", "4089h", "33-25A-8", "SB 5526", "SB 1164",
+    "743B.524", "3702.30", "Act 169",
+    "482.13",  # Medicare patient rights rule: says nothing about bills
 ]
 
 
@@ -65,3 +71,22 @@ def test_guide_explains_the_cfpb_rule_was_vacated(slug):
     text = guide_text(GUIDES[slug])
     if re.search(r"January 2025 CFPB rule", text):
         assert re.search(r"vacated|struck down|threw (?:it )?out|court", text)
+
+
+# States that had not adopted the Medicaid expansion as of December 2026 (KFF tracker).
+NOT_EXPANDED = ["Alabama", "Florida", "Georgia", "Kansas", "Mississippi", "South Carolina",
+                "Tennessee", "Texas", "Wisconsin", "Wyoming"]
+
+
+@pytest.mark.parametrize("slug", sorted(GUIDES))
+def test_guide_does_not_say_these_states_expanded_medicaid(slug):
+    states = "|".join(NOT_EXPANDED)
+    assert not re.search(rf"(?<!Has )(?:{states}) (?:has )?(?:fully )?expanded Medicaid", guide_text(GUIDES[slug]))
+
+
+@pytest.mark.parametrize("slug", sorted(GUIDES))
+def test_medicaid_look_back_mentions_the_2027_change(slug):
+    """Federal law cuts the three-month look-back for applications from January 1, 2027."""
+    text = guide_text(GUIDES[slug])
+    if re.search(r"Medicaid[^.]{0,120}(?:up to|back) (?:<strong>)?(?:3|three) months", text):
+        assert "2027" in text

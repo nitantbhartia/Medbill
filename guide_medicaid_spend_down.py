@@ -106,7 +106,7 @@ register("medicaid-spend-down-explained", {
     <li><strong>Spend-down:</strong> The mechanism within the medically needy category by which excess income is "spent down" through medical expenses to reach the income threshold.</li>
 </ul>
 
-<p>Some states use different terminology. Connecticut calls it the "Medicaid Portion Program." New York calls it "Surplus Income Program." The concept is the same regardless of the name.</p>
+<p>Some states use different terminology. Connecticut <a href="https://portal.ct.gov/DSS/Common-Elements/Medicaid-Spend-Down-Information-and-Forms" target="_blank" rel="noopener">calls it a spend-down</a>. New York <a href="https://www.health.ny.gov/health_care/medicaid/excess_income.htm" target="_blank" rel="noopener">calls it the Excess Income or Surplus Income program</a>. The concept is the same regardless of the name.</p>
 
 {_embed("cost", title="Estimate Medicaid Spend-Down Amount", subtitle="See how much you need to spend down to qualify for Medicaid.")}
 
@@ -166,6 +166,8 @@ register("medicaid-spend-down-explained", {
 <ul class="sources-list">
     <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>
     <li><a href="https://www.medicaidplanningassistance.org/medicaid-spend-down/" target="_blank" rel="noopener">Medicaid Planning Assistance &mdash; Spend-Down Overview</a></li>
+    <li><a href="https://www.health.ny.gov/health_care/medicaid/excess_income.htm" target="_blank" rel="noopener">New York State Department of Health &mdash; Medicaid Excess Income Program</a></li>
+    <li><a href="https://portal.ct.gov/DSS/Common-Elements/Medicaid-Spend-Down-Information-and-Forms" target="_blank" rel="noopener">Connecticut DSS &mdash; Medicaid spend-down</a></li>
 </ul>
 </article>""",
 })

@@ -247,7 +247,7 @@ register("hernia-surgery-costs", {
 
 <h2 id="dispute">9. How to dispute hernia surgery charges</h2>
 
-<p>Start by requesting your <strong>itemized bill</strong> from both the facility and each physician group that billed you. Federal law gives you the right to an itemized bill. Review every line item against your operative report (also request this from the facility).</p>
+<p>Start by requesting your <strong>itemized bill</strong> from both the facility and each physician group that billed you. HIPAA gives you the right to copies of your billing records, and many states also require an itemized bill. Review every line item against your operative report (also request this from the facility).</p>
 
 <p>Common errors to look for:</p>
 

@@ -260,9 +260,9 @@ register("aca-subsidy-cliff-2026", {
 <p><strong>State-level programs.</strong> Many states have additional programs for uninsured residents:</p>
 
 <ul>
-    <li>California&rsquo;s Medi-Cal covers adults up to 138% FPL with no premiums</li>
-    <li>New York&rsquo;s Essential Plan covers adults up to 200% FPL for $0&ndash;$20/month</li>
-    <li>Minnesota&rsquo;s MinnesotaCare covers adults up to 200% FPL</li>
+    <li>California&rsquo;s Medi-Cal <a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">covers adults up to 138% FPL</a></li>
+    <li>New York&rsquo;s Essential Plan <a href="https://info.nystateofhealth.ny.gov/essentialplan" target="_blank" rel="noopener">covers adults up to 200% FPL</a> with no monthly premium</li>
+    <li>Minnesota&rsquo;s MinnesotaCare <a href="https://www.revisor.mn.gov/statutes/cite/256L.04" target="_blank" rel="noopener">covers adults up to 200% FPL</a></li>
     <li>Several states have enacted their own premium assistance programs to offset the federal subsidy loss</li>
 </ul>
 
@@ -330,6 +330,8 @@ register("aca-subsidy-cliff-2026", {
     <li><a href="https://www.cbo.gov/publication/59890" target="_blank" rel="noopener">Congressional Budget Office: Budgetary Effects of Extending Enhanced ACA Subsidies</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Protections for Uninsured and Self-Pay Patients</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance Requirements</a></li>
+    <li><a href="https://info.nystateofhealth.ny.gov/essentialplan" target="_blank" rel="noopener">NY State of Health &mdash; Essential Plan</a></li>
+    <li><a href="https://www.revisor.mn.gov/statutes/cite/256L.04" target="_blank" rel="noopener">Minnesota Statutes 256L.04</a></li>
 </ul>
 """,
 })

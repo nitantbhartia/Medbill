@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("alabama-medical-billing", {
     "title": "Alabama Medical Billing Laws & Patient Rights (2026)",
-    "meta_description": "Nonprofit Alabama hospitals must have a charity care policy under federal law. Learn the 6-year debt SOL, wage garnishment limits, and how to fight your bill. Free scan.",
+    "meta_description": "Nonprofit Alabama hospitals must have a charity care policy under federal law. Learn the 3- and 6-year debt time limits and the wage garnishment cap.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -16,7 +16,7 @@ register("alabama-medical-billing", {
         },
         {
             "q": "What is the statute of limitations on medical debt in Alabama?",
-            "a": "Alabama has a 6-year statute of limitations on most written contracts, which typically covers signed hospital financial responsibility agreements and payment plans. Open accounts (bills without a signed agreement) have a 6-year SOL as well under Alabama Code § 6-2-34. The clock starts from the date of the last payment or the date the account became delinquent. Making any payment restarts the 6-year clock.",
+            "a": "It depends on the type of debt. Signed written agreements and settled (stated) accounts have a 6-year limit under Alabama Code § 6-2-34. Open accounts have a 3-year limit under § 6-2-37, counted from the last item on the account or the date it was due. A partial payment made before the limit runs out can restart the clock. A payment made after it has run out does not.",
         },
         {
             "q": "Did Alabama expand Medicaid?",
@@ -24,11 +24,11 @@ register("alabama-medical-billing", {
         },
         {
             "q": "How much of my wages can be garnished for medical debt in Alabama?",
-            "a": "Alabama follows federal garnishment limits: up to 25% of disposable earnings per week, or the amount by which disposable earnings exceed 30 times the federal minimum wage ($7.25/hour), whichever is less. A creditor must first sue you and obtain a court judgment before any garnishment can begin. Alabama does not provide state-level exemptions beyond the federal floor. Responding to any collections lawsuit is critical — a default judgment allows immediate garnishment.",
+            "a": "Alabama follows federal garnishment limits: up to 25% of disposable earnings per week, or the amount by which disposable earnings exceed 30 times the federal minimum wage ($7.25/hour), whichever is less. Alabama Code § 6-10-7 also shields 75% of your wages. A creditor must first sue you and obtain a court judgment before any garnishment can begin. Responding to any collections lawsuit is critical — a default judgment allows immediate garnishment.",
         },
         {
             "q": "Does Alabama have surprise billing protections?",
-            "a": "Alabama does not have a comprehensive state surprise billing law beyond the federal No Surprises Act, which took effect January 1, 2022. Under the NSA, patients in all plan types — including employer-sponsored self-funded plans — cannot be balance-billed for emergency services or for non-emergency services by out-of-network ancillary providers (like anesthesiologists and radiologists) at in-network facilities, unless the patient provided advance written consent. File violations with CMS at 1-800-985-3059.",
+            "a": "Yes. The federal No Surprises Act covers emergency care and most out-of-network care at in-network facilities. Ancillary providers, like anesthesiologists and radiologists, cannot ask you to waive it. The federal law leaves out ground ambulances, but Alabama Act 2026-349 fills that gap. Since October 1, 2026, ambulance services can bill patients in state-regulated health plans only their in-network cost-sharing for covered services. Report federal violations to CMS at 1-800-985-3059.",
         },
     ],
     "body": f"""
@@ -88,7 +88,7 @@ register("alabama-medical-billing", {
 <ul>
     <li><strong>Parents and caretaker relatives:</strong> Income must be at or below approximately 18% FPL (about $4,400/year for a family of three). This is one of the lowest thresholds in the nation.</li>
     <li><strong>Childless adults:</strong> Generally ineligible for Medicaid regardless of income, unless they qualify on the basis of disability or pregnancy.</li>
-    <li><strong>Pregnant women:</strong> Covered up to 146% FPL during pregnancy and for 60 days postpartum.</li>
+    <li><strong>Pregnant women:</strong> Covered up to 146% FPL during pregnancy and for <a href="https://www.medicaid.alabama.gov/documents/3.0_Apply/3.1_General_Info/3.1_Medicaid_Eligibility_Groups_Grid_3-11-26.pdf" target="_blank" rel="noopener">12 months after the birth</a>.</li>
     <li><strong>Children (CHIP/ALL Kids):</strong> Available to children in households up to 312% FPL.</li>
     <li><strong>Elderly and disabled:</strong> Income and asset tests apply; contact Alabama Medicaid Agency for specifics.</li>
 </ul>
@@ -99,15 +99,16 @@ register("alabama-medical-billing", {
 
 <h2 id="surprise-billing">3. Surprise billing protections (No Surprises Act)</h2>
 
-<p>Alabama does not have a comprehensive state surprise billing law. Patients rely on the <strong>federal No Surprises Act</strong>, which took effect January 1, 2022, for protection against unexpected out-of-network bills.</p>
+<p>Most protection in Alabama comes from the <strong>federal No Surprises Act</strong>, which took effect January 1, 2022. A new state law adds protection for ground ambulance bills.</p>
 
 <p>Under the NSA, patients are protected from balance billing in these situations:</p>
 
 <ul>
     <li><strong>Emergency services:</strong> Out-of-network providers at emergency facilities cannot balance bill patients. You owe only your in-network cost-sharing amount, regardless of which providers treated you.</li>
-    <li><strong>Ancillary providers at in-network facilities:</strong> Out-of-network anesthesiologists, radiologists, pathologists, assistant surgeons, and hospitalists at in-network hospitals cannot balance bill without advance written consent from the patient.</li>
+    <li><strong>Ancillary providers at in-network facilities:</strong> Out-of-network anesthesiologists, radiologists, pathologists, assistant surgeons, and hospitalists at in-network hospitals cannot balance bill you. They also cannot ask you to waive this protection.</li>
     <li><strong>Good Faith Estimates:</strong> Uninsured patients must receive a written Good Faith Estimate before any scheduled service costing $400 or more. If the final bill exceeds the estimate by more than $400, you can dispute it through the Patient-Provider Dispute Resolution process.</li>
     <li><strong>Air ambulance:</strong> Out-of-network air ambulance providers cannot balance bill beyond in-network cost-sharing amounts.</li>
+    <li><strong>Ground ambulance (Alabama law):</strong> The federal act does not cover ground ambulances. <a href="https://alaleg.gov/legislation/SB269-2026RS" target="_blank" rel="noopener">Alabama Act 2026-349</a> does. Since October 1, 2026, an ambulance service may collect only your in-network cost-sharing for covered services, even if it is out of network. It applies to health plans issued in Alabama. It does not apply to Medicaid, and a self-funded employer plan may not be covered. The law is set to end on June 1, 2029.</li>
 </ul>
 
 <div class="guide-cta-inline">
@@ -116,39 +117,45 @@ register("alabama-medical-billing", {
 
 <h2 id="statute-of-limitations">4. Statute of limitations on medical debt in Alabama</h2>
 
-<p>Alabama has a <strong>6-year statute of limitations</strong> on written contracts and open accounts under Alabama Code &sect;&nbsp;6-2-34. Most medical bills &mdash; whether or not you signed a financial responsibility form &mdash; are subject to this 6-year period.</p>
+<p>Alabama has <strong>two time limits</strong> that can apply to a medical bill. Signed written agreements and settled (stated) accounts have a <strong>6-year</strong> limit under <a href="https://alaleg.gov/code-of-alabama?section=6-2-34" target="_blank" rel="noopener">Alabama Code &sect;&nbsp;6-2-34</a>. Open accounts have a <strong>3-year</strong> limit under <a href="https://alaleg.gov/code-of-alabama?section=6-2-37" target="_blank" rel="noopener">&sect;&nbsp;6-2-37</a>. Which one fits your bill depends on what you signed, so check your paperwork.</p>
 
 <table>
     <thead>
         <tr><th>Debt Type</th><th>Alabama SOL</th><th>Notes</th></tr>
     </thead>
     <tbody>
-        <tr><td>Written contract (signed payment plan or financial agreement)</td><td>6 years</td><td>Most hospital admission paperwork qualifies as a written contract</td></tr>
-        <tr><td>Open account (no signed contract)</td><td>6 years</td><td>Applies to most physician and lab bills</td></tr>
-        <tr><td>Court judgment</td><td>20 years</td><td>Always respond to a collections lawsuit — default judgments are enforceable for 20 years</td></tr>
+        <tr><td>Written contract (signed payment plan or financial agreement)</td><td>6 years</td><td>Admission paperwork you signed may count as a written contract</td></tr>
+        <tr><td>Open account (no signed contract)</td><td>3 years</td><td>Counted from the last item on the account or the date it was due</td></tr>
+        <tr><td>Court judgment</td><td>20 years</td><td><a href="https://alaleg.gov/code-of-alabama?section=6-2-32" target="_blank" rel="noopener">&sect;&nbsp;6-2-32</a>. Always respond to a collections lawsuit, because a default judgment lasts this long too</td></tr>
     </tbody>
 </table>
 
-<p><strong>Warning:</strong> Alabama&rsquo;s 6-year SOL is longer than many states. Do not assume an old debt is expired without verifying the date of last payment. Any payment &mdash; even a small one &mdash; restarts the entire 6-year clock. Use our <a href="/statute-of-limitations">SOL lookup tool</a> before making any payment on old medical debt.</p>
+<p><strong>Warning:</strong> Do not assume an old debt is expired without checking the date of the last payment. Under <a href="https://alaleg.gov/code-of-alabama?section=6-2-16" target="_blank" rel="noopener">&sect;&nbsp;6-2-16</a>, a partial payment made before the limit runs out, or a signed written promise to pay, can restart the clock. A payment made after the limit has run out does not. Use our <a href="/statute-of-limitations">SOL lookup tool</a> before making any payment on old medical debt.</p>
 
 <h2 id="debt-collection">5. Debt collection and wage garnishment in Alabama</h2>
 
 <h3>Wage garnishment limits</h3>
-<p>Alabama follows federal garnishment limits: up to <strong>25% of disposable earnings</strong>, or the amount by which weekly disposable earnings exceed 30 times the federal minimum wage, whichever is less. Alabama does not provide enhanced state-level exemptions beyond this federal floor.</p>
+<p>Alabama follows federal garnishment limits: up to <strong>25% of disposable earnings</strong>, or the amount by which weekly disposable earnings exceed 30 times the federal minimum wage, whichever is less (<a href="https://www.law.cornell.edu/uscode/text/15/1673" target="_blank" rel="noopener">15 U.S.C. 1673</a>). State law, <a href="https://alaleg.gov/code-of-alabama?section=6-10-7" target="_blank" rel="noopener">Alabama Code &sect;&nbsp;6-10-7</a>, also shields 75% of your wages.</p>
 
 <ul>
     <li>A creditor must first win a court judgment before garnishing wages. Never ignore a collections lawsuit.</li>
-    <li>Head-of-household status does not provide additional garnishment protection in Alabama beyond the federal limits.</li>
+    <li>Section 6-10-7 gives no extra wage protection for being the head of a household.</li>
     <li>Certain income sources are exempt from garnishment entirely: Social Security benefits, veterans&rsquo; benefits, unemployment compensation, and workers&rsquo; compensation payments.</li>
 </ul>
 
 <h3>Property exemptions</h3>
-<p>Alabama provides a homestead exemption of up to $15,000 (or $30,000 for joint owners) that protects home equity from forced sale to satisfy a judgment. Personal property exemptions protect up to $3,000 in personal property. These exemptions apply only if you respond to the lawsuit and raise them as defenses.</p>
+<p>Alabama protects part of your home and belongings from sale to pay a judgment. The State Treasurer <a href="https://treasury.alabama.gov/resources/consumer-price-index-law/" target="_blank" rel="noopener">adjusts the amounts</a> every three years:</p>
+<ul>
+    <li><strong>Home:</strong> $18,800 for each owner, rising to $20,475 for exemptions claimed on or after April 1, 2027 (<a href="https://alaleg.gov/code-of-alabama?section=6-10-2" target="_blank" rel="noopener">&sect;&nbsp;6-10-2</a>).</li>
+    <li><strong>Age 62 or older, or disabled:</strong> $56,400, under a 2026 change to the same law.</li>
+    <li><strong>Personal property:</strong> $9,400, rising to $10,225 for exemptions claimed on or after April 1, 2027, plus clothing, family pictures and books (<a href="https://alaleg.gov/code-of-alabama?section=6-10-6" target="_blank" rel="noopener">&sect;&nbsp;6-10-6</a>).</li>
+</ul>
+<p>The amount that applies can depend on when the debt began. Do not ignore court papers, and ask a lawyer or legal aid office how to claim these.</p>
 
 <h2 id="how-to-dispute">6. How to dispute an Alabama hospital bill</h2>
 
 <h3>Step 1: Request a fully itemized bill</h3>
-<p>Contact the hospital billing department in writing and request an itemized statement with every CPT code, revenue code, service description, date, quantity, and unit price. Alabama patients are entitled to an itemized bill upon request.</p>
+<p>Contact the hospital billing department in writing and request an itemized statement with every CPT code, revenue code, service description, date, quantity, and unit price. We did not confirm an Alabama law on itemized bills, but <a href="https://www.law.cornell.edu/cfr/text/45/164.524" target="_blank" rel="noopener">federal privacy rules</a> give you the right to copies of your billing records, usually within 30 days.</p>
 
 <h3>Step 2: Verify each charge against Medicare rates</h3>
 <p>Use our <a href="/calculator">Medicare rate calculator</a> to benchmark each charge.</p>
@@ -161,13 +168,13 @@ register("alabama-medical-billing", {
 
 <h3>Step 5: File complaints if the hospital refuses to cooperate</h3>
 <ul>
-    <li><strong>Charity care denial:</strong> <a href="https://www.alabamapublichealth.gov/providerstandards/complaints.html" target="_blank" rel="noopener">Alabama Department of Public Health, Health Facility Division</a></li>
+    <li><strong>Hospital care or licensing problem:</strong> <a href="https://www.alabamapublichealth.gov/providerstandards/complaints.html" target="_blank" rel="noopener">Alabama Department of Public Health, Health Facility Division</a></li>
     <li><strong>No Surprises Act violation:</strong> <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> (1-800-985-3059)</li>
     <li><strong>Debt collection abuse:</strong> <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">CFPB</a> or <a href="https://www.alabamaag.gov/consumer-complaint/" target="_blank" rel="noopener">Alabama Attorney General Consumer Protection</a></li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>Alabama&rsquo;s 6-year SOL cuts both ways.</strong> It gives collectors more time to sue you, but it also gives you 6 years to resolve the debt without a judgment. Focus on charity care, negotiation, and payment plans well before the debt reaches collections.
+    <strong>Do not wait for the clock to run out.</strong> A collector has 3 to 6 years to sue you in Alabama, depending on the type of debt. Focus on charity care, negotiation, and payment plans well before the debt reaches collections.
 </div>
 
 <h2 id="bill-example">7. Annotated Alabama hospital bill</h2>
@@ -220,13 +227,13 @@ register("alabama-medical-billing", {
 <div class="case-study">
     <h3>Case study: $3,200 time-barred debt dismissed in Huntsville</h3>
     <p><strong>Situation:</strong> A Huntsville resident received a collections notice for a $3,200 medical bill from 2019. A debt buyer had purchased the account and was threatening to sue.</p>
-    <p><strong>Action:</strong> The patient used BillKarma&rsquo;s SOL lookup tool. The last payment on the account was in January 2020, making the debt exactly at the 6-year Alabama SOL in January 2026. The patient sent a debt validation letter and informed the collector that any lawsuit would be met with an SOL defense.</p>
+    <p><strong>Action:</strong> The patient used BillKarma&rsquo;s SOL lookup tool. The last payment on the account was in January 2020, making the debt exactly at Alabama&rsquo;s longer 6-year limit for written contracts in January 2026. The patient sent a debt validation letter and informed the collector that any lawsuit would be met with an SOL defense.</p>
     <p><strong>Result:</strong> The debt buyer ceased contact. The account was too close to the SOL boundary to make litigation economically viable.</p>
     <p><strong>Savings: $3,200.</strong></p>
 </div>
 
 <div class="key-takeaway">
-    <strong>Don&rsquo;t pay old bills without checking the SOL first.</strong> Alabama&rsquo;s 6-year SOL is long, but many patients have bills approaching that limit. Use our <a href="/statute-of-limitations">free SOL tool</a> before making any payment — one payment resets the entire clock.
+    <strong>Don&rsquo;t pay old bills without checking the SOL first.</strong> Alabama&rsquo;s limit is 3 years for open accounts and 6 years for written contracts. Use our <a href="/statute-of-limitations">free SOL tool</a> before making any payment. A partial payment before the limit runs out can restart the clock.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -238,7 +245,7 @@ register("alabama-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Alabama?</h3>
-        <p>Alabama&rsquo;s SOL on medical debt is 6 years, under AL Code &sect;&nbsp;6-2-34. The clock starts on the date of the last payment or the date the debt became due. Any payment &mdash; even a partial one &mdash; resets the 6-year period. Check your specific debt&rsquo;s SOL status with our <a href="/statute-of-limitations">lookup tool</a> before making any payment to a collector.</p>
+        <p>It is 6 years for signed written agreements and settled accounts (AL Code &sect;&nbsp;6-2-34) and 3 years for open accounts (&sect;&nbsp;6-2-37). A partial payment made before the limit runs out can restart the clock. Check your specific debt&rsquo;s SOL status with our <a href="/statute-of-limitations">lookup tool</a> before making any payment to a collector.</p>
     </div>
     <div class="faq-item">
         <h3>Did Alabama expand Medicaid?</h3>
@@ -246,11 +253,11 @@ register("alabama-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>How much of my wages can be garnished for medical debt in Alabama?</h3>
-        <p>Alabama follows federal garnishment limits: up to 25% of disposable earnings or the amount exceeding 30 times the federal minimum wage, whichever is less. A creditor must first obtain a court judgment before garnishing wages. Always respond to collections lawsuits — a default judgment gives the creditor immediate garnishment rights for up to 20 years.</p>
+        <p>Alabama follows federal garnishment limits: up to 25% of disposable earnings or the amount exceeding 30 times the federal minimum wage, whichever is less. State law also shields 75% of your wages. A creditor must first obtain a court judgment before garnishing wages. Always respond to collections lawsuits, because a judgment can be enforced for up to 20 years.</p>
     </div>
     <div class="faq-item">
         <h3>Does Alabama have surprise billing protections?</h3>
-        <p>Alabama relies on the federal No Surprises Act (effective January 2022) for surprise billing protection. Under the NSA, you cannot be balance-billed for emergency services or for non-emergency care from out-of-network ancillary providers at in-network facilities. Report violations to CMS at <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a> or call 1-800-985-3059.</p>
+        <p>Yes. The federal No Surprises Act (effective January 2022) bars balance bills for emergency services and for out-of-network ancillary care at in-network facilities. Since October 1, 2026, Alabama Act 2026-349 also limits ground ambulance bills to your in-network cost-sharing if your health plan is regulated by the state. Report violations to CMS at <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a> or call 1-800-985-3059.</p>
     </div>
 </div>
 
@@ -259,8 +266,15 @@ register("alabama-medical-billing", {
 <ul class="sources-list">
     <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital financial assistance policies</a></li>
     <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and collection limits</a></li>
-    <li><a href="https://law.justia.com/codes/alabama/title-6/chapter-2/article-2/section-6-2-34/" target="_blank" rel="noopener">Alabama Code &sect; 6-2-34: Six-year limit on contract claims</a></li>
+    <li><a href="https://alaleg.gov/code-of-alabama?section=6-2-34" target="_blank" rel="noopener">Alabama Code &sect; 6-2-34: Six-year limit on written contracts and stated accounts</a></li>
+    <li><a href="https://alaleg.gov/code-of-alabama?section=6-2-37" target="_blank" rel="noopener">Alabama Code &sect; 6-2-37: Three-year limit on open accounts</a></li>
+    <li><a href="https://alaleg.gov/code-of-alabama?section=6-2-16" target="_blank" rel="noopener">Alabama Code &sect; 6-2-16: Partial payments and written promises</a></li>
+    <li><a href="https://alaleg.gov/code-of-alabama?section=6-10-7" target="_blank" rel="noopener">Alabama Code &sect; 6-10-7: Wage exemption</a></li>
+    <li><a href="https://alaleg.gov/code-of-alabama?section=6-10-2" target="_blank" rel="noopener">Alabama Code &sect; 6-10-2: Homestead exemption</a></li>
+    <li><a href="https://treasury.alabama.gov/resources/consumer-price-index-law/" target="_blank" rel="noopener">Alabama State Treasurer: Adjusted exemption amounts</a></li>
+    <li><a href="https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB269-enr.pdf" target="_blank" rel="noopener">Alabama Act 2026-349 (SB269): Ground ambulance billing</a></li>
     <li><a href="https://medicaid.alabama.gov/" target="_blank" rel="noopener">Alabama Medicaid Agency: Eligibility and Enrollment</a></li>
+    <li><a href="https://www.medicaid.alabama.gov/documents/3.0_Apply/3.1_General_Info/3.1_Medicaid_Eligibility_Groups_Grid_3-11-26.pdf" target="_blank" rel="noopener">Alabama Medicaid: Eligibility groups (2026)</a></li>
     <li><a href="https://www.alabamapublichealth.gov/providerstandards/complaints.html" target="_blank" rel="noopener">Alabama Department of Public Health: Filing Complaints</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Overview and Patient Rights</a></li>
     <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>

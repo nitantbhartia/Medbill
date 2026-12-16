@@ -105,7 +105,7 @@ register("kaiser-permanente-billing-disputes", {
     <li><strong>Contact Member Services first (by phone).</strong> Many billing issues resolve without a formal grievance. Call the Member Services number on your Kaiser ID card and document the call (date, representative name, what was said).</li>
     <li><strong>File a formal grievance in writing</strong> if the phone call doesn't resolve it. Log in to kp.org (or your regional Kaiser portal), navigate to "My Health Manager," and use the secure message system—or mail a written grievance to your regional Kaiser Member Services address.</li>
     <li><strong>Include:</strong> your Kaiser member ID, date of service, facility or provider name, itemized bill, EOB, and a clear statement of what you are disputing and why.</li>
-    <li><strong>Kaiser's response time:</strong> Standard grievances must be resolved within 30 days in California. Urgent grievances (affecting ongoing care) require a 3-day response in California; other states vary.</li>
+    <li><strong>Kaiser's response time:</strong> Standard grievances <a href="https://california.public.law/codes/health_and_safety_code_section_1368.01" target="_blank" rel="noopener">must be resolved within 30 days</a> in California. Urgent grievances (a serious threat to your health) require a response within 3 days in California; other states vary.</li>
 </ol>
 
 <h2 id="imr-california">California's IMR Process (DMHC)</h2>
@@ -117,7 +117,7 @@ register("kaiser-permanente-billing-disputes", {
     <li><strong>When you can file:</strong> After Kaiser denies or delays a service as not medically necessary, experimental, or investigational—you can request IMR after just <em>one</em> internal grievance, or if Kaiser doesn't resolve your grievance within 30 days.</li>
     <li><strong>Free to file:</strong> There is no cost for IMR review.</li>
     <li><strong>Binding decision:</strong> If the IMR reviewer overturns Kaiser's denial, Kaiser must provide the service or pay the claim. Kaiser cannot appeal an IMR decision.</li>
-    <li><strong>Expedited IMR:</strong> Available within 3 business days when the standard timeline would seriously jeopardize your health.</li>
+    <li><strong>Expedited IMR:</strong> <a href="https://california.public.law/codes/health_and_safety_code_section_1374.33" target="_blank" rel="noopener">Decided within 3 days</a> when waiting would seriously threaten your health.</li>
     <li><strong>How to file:</strong> Visit dmhc.ca.gov/complaints-help/file-an-imr or call 1-888-466-2219. You can also file online or by mail.</li>
 </ul>
 
@@ -135,13 +135,13 @@ register("kaiser-permanente-billing-disputes", {
     </thead>
     <tbody>
         <tr><td>California</td><td>DMHC (Dept. of Managed Health Care)</td><td>IMR — binding; file at dmhc.ca.gov after 1 internal denial</td></tr>
-        <tr><td>Colorado</td><td>Division of Insurance</td><td>IRO external review; file at doi.colorado.gov</td></tr>
+        <tr><td>Colorado</td><td>Division of Insurance</td><td><a href="https://colorado.public.law/statutes/crs_10-16-113.5" target="_blank" rel="noopener">External review</a>, binding; ask within 4 months of Kaiser's final denial</td></tr>
         <tr><td>Georgia</td><td>Insurance Commissioner</td><td>External review per ACA; file at oci.ga.gov</td></tr>
-        <tr><td>Hawaii</td><td>Insurance Division</td><td>External review per ACA; file at cca.hawaii.gov/ins</td></tr>
-        <tr><td>Maryland</td><td>Insurance Administration</td><td>External review + state health care arbitration; mia.maryland.gov</td></tr>
-        <tr><td>Oregon</td><td>Dept. of Consumer and Business Services</td><td>External review; insurance.oregon.gov</td></tr>
-        <tr><td>Virginia</td><td>Bureau of Insurance</td><td>External review per ACA; scc.virginia.gov/pages/insurance</td></tr>
-        <tr><td>Washington</td><td>Insurance Commissioner</td><td>External review; insurance.wa.gov</td></tr>
+        <tr><td>Hawaii</td><td>Insurance Division</td><td><a href="https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0432E/HRS_0432E-0034.htm" target="_blank" rel="noopener">External review</a>; file with the commissioner within 130 days</td></tr>
+        <tr><td>Maryland</td><td>Insurance Administration</td><td><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&amp;section=15-10A-03&amp;enactments=false" target="_blank" rel="noopener">Complaint to the Commissioner</a> within 4 months of the denial; mia.maryland.gov</td></tr>
+        <tr><td>Oregon</td><td>Dept. of Consumer and Business Services</td><td><a href="https://oregon.public.law/statutes/ors_743b.252" target="_blank" rel="noopener">External review</a> through the state program</td></tr>
+        <tr><td>Virginia</td><td>Bureau of Insurance</td><td><a href="https://law.lis.virginia.gov/vacode/title38.2/chapter35.1/section38.2-3561/" target="_blank" rel="noopener">External review</a>; ask within 120 days of the notice</td></tr>
+        <tr><td>Washington</td><td>Insurance Commissioner</td><td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.43.535" target="_blank" rel="noopener">Independent review</a>; insurance.wa.gov</td></tr>
     </tbody>
 </table>
 
@@ -164,8 +164,8 @@ register("kaiser-permanente-billing-disputes", {
 <ul>
     <li><strong>Kaiser internal grievance deadline:</strong> As soon as possible; no legal minimum for you, but file promptly</li>
     <li><strong>Kaiser response time (California, standard):</strong> 30 days</li>
-    <li><strong>Kaiser response time (urgent):</strong> 3 business days (California)</li>
-    <li><strong>California IMR deadline:</strong> File within 6 months of Kaiser's denial</li>
+    <li><strong>Kaiser response time (urgent):</strong> 3 days (California)</li>
+    <li><strong>California IMR deadline:</strong> <a href="https://california.public.law/codes/health_and_safety_code_section_1374.30" target="_blank" rel="noopener">File within 6 months</a> of Kaiser's denial</li>
     <li><strong>Kaiser Member Services:</strong> Number on your ID card; kp.org</li>
     <li><strong>California DMHC Help Center:</strong> 1-888-466-2219 / dmhc.ca.gov</li>
     <li><strong>EBSA (ERISA plans):</strong> 1-866-444-3272</li>
@@ -175,6 +175,9 @@ register("kaiser-permanente-billing-disputes", {
     <li><a href="https://www.dmhc.ca.gov/FileaComplaint.aspx" target="_blank" rel="noopener">California DMHC: How to File a Complaint</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa" target="_blank" rel="noopener">Department of Labor &mdash; EBSA (ERISA Plans)</a></li>
     <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">HealthCare.gov: External Review</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1368.01" target="_blank" rel="noopener">California Health and Safety Code 1368.01</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1374.30" target="_blank" rel="noopener">California Health and Safety Code 1374.30</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1374.33" target="_blank" rel="noopener">California Health and Safety Code 1374.33</a></li>
 </ul>
 </article>""",
 })

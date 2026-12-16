@@ -12,7 +12,7 @@ register("medical-bill-hardship-payment-plan", {
     "faqs": [
         {
             "q": "Are hospitals required to offer payment plans?",
-            "a": "Nonprofit hospitals are required under IRS 501(r) rules to offer payment plans as part of their financial assistance obligations, and those plans must not charge &ldquo;extraordinary&rdquo; interest or fees for patients who qualify for financial assistance. While the law does not set a specific interest cap for all patients, many state laws (including California, Colorado, and New York) cap interest at 0% or a low rate for patients below certain income thresholds. For-profit hospitals have no federal obligation to offer payment plans but most do as a business matter.",
+            "a": "Nonprofit hospitals are required under IRS 501(r) rules to offer payment plans as part of their financial assistance obligations, and those plans must not charge &ldquo;extraordinary&rdquo; interest or fees for patients who qualify for financial assistance. While the law does not set a specific interest cap for all patients, some state laws do. California requires interest-free plans for patients who qualify for hospital aid, New York caps hospital plan interest at 2%, and Colorado caps medical debt interest at 3%. For-profit hospitals have no federal obligation to offer payment plans but most do as a business matter.",
         },
         {
             "q": "What is &ldquo;hardship status&rdquo; and how do I get it?",
@@ -60,7 +60,7 @@ register("medical-bill-hardship-payment-plan", {
 
 <ul>
     <li>If you qualify for full or partial charity care (typically below 200&ndash;400% FPL), the hospital cannot layer interest charges on top of your agreed balance.</li>
-    <li>Several states have enacted stronger rules. California prohibits hospitals from charging more than 0% interest on payment plans for patients below 350% FPL. Colorado and New York have similar protections.</li>
+    <li>Several states have enacted stronger rules. California hospitals must offer <a href="https://california.public.law/codes/health_and_safety_code_section_127425" target="_blank" rel="noopener">interest-free payment plans</a> to patients who qualify for financial assistance. New York <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">caps interest at 2%</a> on hospital financial assistance payment plans. Colorado <a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">caps medical debt interest at 3%</a>.</li>
     <li>Even if you are above the charity care threshold, you can often negotiate a 0% plan by framing it as a hardship situation and offering consistent on-time payments.</li>
 </ul>
 
@@ -212,6 +212,9 @@ Sincerely,
     <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-surprise-medical-bill-and-what-should-i-know-about-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB: What Is a Surprise Medical Bill and What Should I Know About the No Surprises Act?</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">KFF: Hospital Charity Care&mdash;How It Works and Why It Matters</a></li>
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE: Federal Poverty Level Guidelines 2026</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_127425" target="_blank" rel="noopener">California Health and Safety Code 127425</a></li>
+    <li><a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">New York Public Health Law 2807-k</a></li>
+    <li><a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">Colorado SB23-093 &mdash; Medical debt interest</a></li>
 </ul>
 
 </article>""",

@@ -176,33 +176,33 @@ register("out-of-network-medical-bills", {
 
 <p>The No Surprises Act banned balance billing in certain situations (see Section 2 above), but it&rsquo;s still legal for elective out-of-network care in many cases. However, <strong>many states have their own balance billing protections</strong> that go further than federal law.</p>
 
-<h3>States with balance billing protections beyond federal law</h3>
+<h3>States with their own balance billing protections</h3>
 
 <table>
     <thead>
-        <tr><th>State</th><th>Key Protection</th><th>Effective</th></tr>
+        <tr><th>State</th><th>Key Protection</th></tr>
     </thead>
     <tbody>
-        <tr><td>California</td><td>Comprehensive ban on balance billing for emergency and non-emergency at in-network facilities; covers ground ambulance in many cases</td><td>2017</td></tr>
-        <tr><td>New York</td><td>Emergency and surprise bill protections with independent arbitration; covers most facility-based providers</td><td>2015</td></tr>
-        <tr><td>Texas</td><td>Balance billing ban for emergency care and facility-based providers at in-network facilities; state IDR process</td><td>2020</td></tr>
-        <tr><td>Colorado</td><td>Surprise billing protections including ground ambulance in certain situations; covers HMO and PPO plans</td><td>2020</td></tr>
-        <tr><td>Illinois</td><td>Prohibits balance billing for emergency and non-emergency OON providers at in-network facilities</td><td>2022</td></tr>
-        <tr><td>Florida</td><td>Balance billing protections for HMO and PPO members; covers emergency and facility-based providers</td><td>2016</td></tr>
-        <tr><td>Connecticut</td><td>Prohibits balance billing for emergency services and surprise out-of-network care</td><td>2016</td></tr>
-        <tr><td>Georgia</td><td>Surprise billing protections for emergency and non-emergency services at in-network facilities</td><td>2021</td></tr>
-        <tr><td>Maryland</td><td>Prohibits balance billing for covered emergency services and at in-network facilities</td><td>2021</td></tr>
-        <tr><td>New Jersey</td><td>Comprehensive surprise bill law covering emergency, out-of-network referrals, and inadvertent OON care</td><td>2019</td></tr>
-        <tr><td>New Mexico</td><td>Surprise billing protections for emergency care and facility-based providers</td><td>2019</td></tr>
-        <tr><td>Oregon</td><td>Prohibits balance billing for emergency services; covers some non-emergency OON care</td><td>2020</td></tr>
-        <tr><td>Virginia</td><td>Balance billing protections for emergency services and certain elective procedures at in-network facilities</td><td>2021</td></tr>
-        <tr><td>Washington</td><td>Balance billing ban for emergency services; covers behavioral health and surgical services at in-network facilities</td><td>2019</td></tr>
-        <tr><td>Michigan</td><td>Surprise billing protections for emergency and non-emergency at in-network hospitals; applies to fully insured plans</td><td>2022</td></tr>
-        <tr><td>Ohio</td><td>Prohibits balance billing for emergency care and surprise OON providers at in-network hospitals</td><td>2023</td></tr>
+        <tr><td>California</td><td>Doctors you didn&rsquo;t choose at in-network facilities <a href="https://california.public.law/codes/health_and_safety_code_section_1371.9" target="_blank" rel="noopener">can bill only your in-network cost share</a>; <a href="https://california.public.law/codes/health_and_safety_code_section_1371.56" target="_blank" rel="noopener">ground ambulances too</a>, since 2024</td></tr>
+        <tr><td>New York</td><td>Out-of-network providers <a href="https://newyork.public.law/laws/n.y._financial_services_law_section_606" target="_blank" rel="noopener">can bill only your in-network cost share</a> for emergency care and surprise bills; disputes go to independent review</td></tr>
+        <tr><td>Texas</td><td><a href="https://texas.public.law/statutes/tex._ins._code_section_1271.155" target="_blank" rel="noopener">Balance billing ban</a> for emergency care in state-regulated plans; providers and plans settle payment through <a href="https://statutes.capitol.texas.gov/Docs/IN/htm/IN.1467.htm" target="_blank" rel="noopener">state mediation or arbitration</a></td></tr>
+        <tr><td>Colorado</td><td><a href="https://doi.colorado.gov/insurance-products/health-insurance/health-insurance-initiatives/out-of-network-health-care" target="_blank" rel="noopener">Protects you</a> for most emergency care, out-of-network providers at in-network facilities, and private ground ambulances</td></tr>
+        <tr><td>Illinois</td><td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.3a.htm" target="_blank" rel="noopener">Limits bills</a> from out-of-network providers for emergency care and care at in-network facilities; ground ambulances are added January 1, 2027</td></tr>
+        <tr><td>Florida</td><td><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0600-0699/0627/Sections/0627.64194.html" target="_blank" rel="noopener">Protects insured patients</a> from balance bills for covered emergency care and for non-emergency care at in-network facilities when they had no choice of provider</td></tr>
+        <tr><td>Connecticut</td><td>You <a href="https://www.cga.ct.gov/current/pub/chap_700c.htm" target="_blank" rel="noopener">pay only in-network cost sharing</a> for emergency care and surprise bills (section 38a-477aa)</td></tr>
+        <tr><td>Georgia</td><td><a href="https://gov.georgia.gov/document/2020-signed-legislation/hb-888/download" target="_blank" rel="noopener">Surprise billing protections</a> for emergency care and non-emergency care at in-network facilities</td></tr>
+        <tr><td>Maryland</td><td>Providers <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&amp;section=19-710&amp;enactments=false" target="_blank" rel="noopener">can&rsquo;t bill HMO members</a> for covered care beyond their cost share; PPO members are protected from <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&amp;section=14-205.2&amp;enactments=false" target="_blank" rel="noopener">on-call and hospital-based doctors who accept assignment</a></td></tr>
+        <tr><td>New Jersey</td><td><a href="https://pub.njleg.gov/bills/2018/PL18/32_.PDF" target="_blank" rel="noopener">Limits bills</a> for emergency care and accidental out-of-network care at in-network facilities</td></tr>
+        <tr><td>New Mexico</td><td>Out-of-network providers <a href="https://www.nmlegis.gov/Sessions/19%20Regular/final/SB0337.pdf" target="_blank" rel="noopener">can&rsquo;t knowingly send a surprise bill</a></td></tr>
+        <tr><td>Oregon</td><td><a href="https://oregon.public.law/statutes/ors_743b.287" target="_blank" rel="noopener">Bars balance billing</a> for emergency care and other care at in-network facilities, with exceptions if you chose the provider</td></tr>
+        <tr><td>Virginia</td><td><a href="https://law.lis.virginia.gov/vacode/title38.2/chapter34/section38.2-3445.01/" target="_blank" rel="noopener">Bars balance bills</a> for emergency care and for surgical or related care at in-network facilities</td></tr>
+        <tr><td>Washington</td><td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=48.49.020" target="_blank" rel="noopener">Bars balance bills</a> for emergency care, including behavioral health emergencies, and certain care at in-network facilities</td></tr>
+        <tr><td>Michigan</td><td>In covered surprise situations, out-of-network providers <a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-333-24507" target="_blank" rel="noopener">can collect only your in-network cost share</a></td></tr>
+        <tr><td>Ohio</td><td><a href="https://codes.ohio.gov/ohio-revised-code/section-3902.51" target="_blank" rel="noopener">Bars balance bills</a> for emergency care and unexpected out-of-network care at in-network facilities</td></tr>
     </tbody>
 </table>
 
-<p><strong>Federal vs. state overlap:</strong> When both federal and state protections apply, you get whichever is more favorable. Some state laws cover situations the No Surprises Act doesn&rsquo;t &mdash; like ground ambulance (California, Colorado) or broader definitions of surprise billing. Check your state&rsquo;s insurance commissioner website for the most current rules.</p>
+<p><strong>Federal vs. state overlap:</strong> When both federal and state protections apply, you get whichever is more favorable. Some state laws cover situations the No Surprises Act doesn&rsquo;t &mdash; like ground ambulances (California and, for private companies, Colorado). Check your state&rsquo;s insurance commissioner website for the most current rules.</p>
 
 <div class="key-takeaway">
     <strong>Even if you live in a state without additional protections,</strong> the federal No Surprises Act covers surprise out-of-network bills in emergencies and at in-network facilities. For a deep dive into balance billing law and state-specific protections, see our <a href="/guides/balance-billing/">balance billing guide</a>.
@@ -389,6 +389,9 @@ register("out-of-network-medical-bills", {
     <li><a href="https://www.kff.org/affordable-care-act/no-surprises-act-implementation-what-to-expect-in-2022/" target="_blank" rel="noopener">KFF: No Surprises Act Implementation</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills/" target="_blank" rel="noopener">Kaiser Family Foundation: Surprise Medical Bills &mdash; Data and Analysis</a></li>
     <li><a href="https://www.cms.gov/initiatives/no-surprise-billing/overview/engaging-idr" target="_blank" rel="noopener">CMS: Independent Dispute Resolution</a></li>
+    <li><a href="https://newyork.public.law/laws/n.y._financial_services_law_section_606" target="_blank" rel="noopener">New York Financial Services Law 606</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1371.9" target="_blank" rel="noopener">California Health and Safety Code 1371.9</a></li>
+    <li><a href="https://doi.colorado.gov/insurance-products/health-insurance/health-insurance-initiatives/out-of-network-health-care" target="_blank" rel="noopener">Colorado Division of Insurance &mdash; Out-of-network health care</a></li>
 </ul>
 """,
 })

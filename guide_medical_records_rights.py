@@ -12,11 +12,11 @@ register("medical-records-rights", {
     "faqs": [
         {
             "q": "How long does a provider have to give me my medical records?",
-            "a": "Under HIPAA, a covered entity must provide your records within 30 calendar days of receiving your written request. They may take a one-time 30-day extension if they notify you in writing with a reason and a completion date. In practice, most providers fulfill requests within 10-15 business days. Some states have shorter timelines: California requires 15 days, and New York requires 10 days for records needed for ongoing treatment.",
+            "a": "Under HIPAA, a covered entity must provide your records within 30 calendar days of receiving your written request. They may take a one-time 30-day extension if they notify you in writing with a reason and a completion date. In practice, most providers fulfill requests within 10-15 business days. Some states have shorter timelines: California requires copies within 15 days, and New York requires providers to let you inspect your records within 10 days.",
         },
         {
             "q": "Can a hospital charge me for my medical records?",
-            "a": "Yes, but fees are limited. Under HIPAA's Right of Access rule, providers can only charge a 'reasonable, cost-based fee' that covers copying, postage, and preparation. They cannot charge for searching or retrieving records. Many states cap per-page fees at $0.50-$1.00. For electronic copies, providers can charge labor costs for creating the electronic file but not for maintaining the EHR system. If you are charged more than $50 for a standard record request, the fee may exceed what is permissible.",
+            "a": "Yes, but fees are limited. Under HIPAA's Right of Access rule, providers can only charge a 'reasonable, cost-based fee' that covers copying, postage, and preparation. They cannot charge for searching or retrieving records. Many states also cap per-page fees, such as $0.25 in California and $0.75 in New York. For electronic copies, providers can charge labor costs for creating the electronic file but not for maintaining the EHR system. If you are charged more than $50 for a standard record request, the fee may exceed what is permissible.",
         },
         {
             "q": "Can I get my medical records electronically?",
@@ -135,7 +135,7 @@ register("medical-records-rights", {
 
 <h2 id="allowable-fees">4. Allowable fees: what providers can and cannot charge</h2>
 
-<p>HIPAA allows providers to charge a &ldquo;reasonable, cost-based fee&rdquo; for copies&mdash;but many providers overcharge dramatically. Here is what the law allows and what states cap:</p>
+<p>HIPAA allows providers to charge a &ldquo;reasonable, cost-based fee&rdquo; for copies&mdash;but many providers overcharge dramatically. Here is what the law allows and what states cap. When you ask for your own records, the HIPAA limit applies even if a state allows more:</p>
 
 <table>
     <thead>
@@ -143,13 +143,14 @@ register("medical-records-rights", {
     </thead>
     <tbody>
         <tr><td>Federal (HIPAA)</td><td>&ldquo;Reasonable, cost-based&rdquo;</td><td>Labor cost only</td><td>Not allowed</td><td>None specified</td></tr>
-        <tr><td>California</td><td>$0.25/page</td><td>$0.25/page equivalent</td><td>Not allowed</td><td>None</td></tr>
-        <tr><td>New York</td><td>$0.75/page</td><td>$0.75/page equivalent</td><td>Not allowed</td><td>None</td></tr>
-        <tr><td>Texas</td><td>$0.50/page (first 20), then $0.25</td><td>Flat fee rules</td><td>$23.63 allowed</td><td>Varies</td></tr>
-        <tr><td>Florida</td><td>$1.00/page (first 25), then $0.25</td><td>$1.00/page equivalent</td><td>Not allowed</td><td>None</td></tr>
-        <tr><td>Illinois</td><td>$0.88/page (first 25), then $0.38</td><td>Electronic fee schedule</td><td>$22.76 allowed</td><td>None</td></tr>
-        <tr><td>Ohio</td><td>&ldquo;Reasonable&rdquo;</td><td>&ldquo;Reasonable&rdquo;</td><td>Not specified</td><td>None</td></tr>
-        <tr><td>Pennsylvania</td><td>$1.49/page + search fees</td><td>Lower rate</td><td>$24.49 allowed</td><td>None</td></tr>
+        <tr><td><a href="https://california.public.law/codes/health_and_safety_code_section_123110" target="_blank" rel="noopener">California</a></td><td>$0.25/page</td><td>Cost-based</td><td>Not listed</td><td>None</td></tr>
+        <tr><td><a href="https://newyork.public.law/laws/n.y._public_health_law_section_18" target="_blank" rel="noopener">New York</a></td><td>Up to $0.75/page</td><td>Reasonable</td><td>Not listed</td><td>Free if you cannot pay, or for a government benefits claim</td></tr>
+        <tr><td><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_241.154" target="_blank" rel="noopener">Texas (hospitals)</a></td><td>$30 for the first 10 pages, $1 for pages 11&ndash;60, $0.50 for 61&ndash;400, then $0.25</td><td>Separate limits</td><td>Included in the first $30</td><td>None</td></tr>
+        <tr><td><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.3025.html" target="_blank" rel="noopener">Florida (hospitals)</a></td><td>Up to $1.00/page</td><td>Up to $2 for non-paper records</td><td>Up to $1 per year of records requested</td><td>None</td></tr>
+        <tr><td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/073500050K8-2001.htm" target="_blank" rel="noopener">Illinois</a></td><td>$0.75 (first 25 pages), $0.50 (26&ndash;50), then $0.25, adjusted each year</td><td>Separate limits</td><td>No handling fee for patients</td><td>None</td></tr>
+        <tr><td><a href="https://codes.ohio.gov/ohio-revised-code/section-3701.741" target="_blank" rel="noopener">Ohio</a></td><td>Federal cost-based limit for patients</td><td>Up to $50 total</td><td>Not listed</td><td>$50 for electronic copies</td></tr>
+        <tr><td><a href="https://www.cga.ct.gov/current/pub/chap_369.htm" target="_blank" rel="noopener">Connecticut</a></td><td>Up to $0.65/page, all fees and postage included</td><td>Same</td><td>Not allowed on top</td><td>None</td></tr>
+        <tr><td><a href="https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-8-43G-15-3" target="_blank" rel="noopener">New Jersey (hospitals)</a></td><td>Up to $1.00/page</td><td>Same</td><td>See the rule</td><td>$100 for the first 100 pages, then up to $0.25/page</td></tr>
     </tbody>
 </table>
 
@@ -161,13 +162,14 @@ register("medical-records-rights", {
 
 <h2 id="timelines">5. Timelines and state-specific rules</h2>
 
-<p>HIPAA sets the baseline: <strong>30 calendar days</strong> from receipt of your request, with one permitted 30-day extension if the provider notifies you in writing. Several states impose shorter deadlines:</p>
+<p>HIPAA sets the baseline: <strong>30 calendar days</strong> from receipt of your request, with one permitted 30-day extension if the provider notifies you in writing. Some states set shorter deadlines:</p>
 
 <ul>
-    <li><strong>California:</strong> 15 days (Health &amp; Safety Code &sect;123110)</li>
-    <li><strong>New York:</strong> 10 days for records needed for ongoing treatment; 30 days otherwise</li>
-    <li><strong>Connecticut:</strong> 30 days, but provider must acknowledge receipt within 10 days</li>
-    <li><strong>New Jersey:</strong> 30 days, with specific rules for records needed for disability claims</li>
+    <li><strong>California:</strong> 15 days for copies (<a href="https://california.public.law/codes/health_and_safety_code_section_123110" target="_blank" rel="noopener">Health &amp; Safety Code &sect;123110</a>)</li>
+    <li><strong>New York:</strong> 10 days to let you inspect your records (<a href="https://newyork.public.law/laws/n.y._public_health_law_section_18" target="_blank" rel="noopener">Public Health Law &sect;18</a>)</li>
+    <li><strong>Texas:</strong> 15 days for hospitals, after they get your request and payment (<a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_241.154" target="_blank" rel="noopener">Health &amp; Safety Code &sect;241.154</a>)</li>
+    <li><strong>Connecticut:</strong> 30 days, the same as HIPAA (<a href="https://www.cga.ct.gov/current/pub/chap_369.htm" target="_blank" rel="noopener">Conn. Gen. Stat. &sect;20-7c</a>)</li>
+    <li><strong>New Jersey:</strong> 30 days for hospitals, the same as HIPAA (<a href="https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-8-43G-15-3" target="_blank" rel="noopener">N.J.A.C. 8:43G-15.3</a>)</li>
 </ul>
 
 <p>If the provider misses the deadline, <strong>do not wait quietly</strong>. Send a written follow-up citing the deadline, stating that you will file an OCR complaint if records are not provided within 10 additional business days. This letter resolves most delays immediately. Check whether the facility has a pattern of billing issues in our <a href="/hospitals/">hospital directory</a>&mdash;providers with poor billing grades often have poor records compliance as well.</p>
@@ -217,7 +219,7 @@ register("medical-records-rights", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How long does a provider have to give me my medical records?</h3>
-        <p>HIPAA requires records within <strong>30 calendar days</strong> of your written request, with one permitted 30-day extension. Some states have shorter timelines: California requires 15 days, New York requires 10 days for records needed for ongoing treatment. If the provider misses the deadline, send a follow-up letter and file an OCR complaint if they do not respond within 10 additional business days.</p>
+        <p>HIPAA requires records within <strong>30 calendar days</strong> of your written request, with one permitted 30-day extension. Some states have shorter timelines: California requires copies <a href="https://california.public.law/codes/health_and_safety_code_section_123110" target="_blank" rel="noopener">within 15 days</a>, and New York requires providers to let you inspect your records <a href="https://newyork.public.law/laws/n.y._public_health_law_section_18" target="_blank" rel="noopener">within 10 days</a>. If the provider misses the deadline, send a follow-up letter and file an OCR complaint if they do not respond within 10 additional business days.</p>
     </div>
 
     <div class="faq-item">
@@ -247,6 +249,7 @@ register("medical-records-rights", {
 
 <ul class="sources-list">
     <li><a href="https://www.hhs.gov/hipaa/for-individuals/right-to-access/index.html" target="_blank" rel="noopener">HHS: Your Right to Access Your Health Information Under HIPAA</a></li>
+    <li>State record laws: <a href="https://california.public.law/codes/health_and_safety_code_section_123110" target="_blank" rel="noopener">California</a>, <a href="https://newyork.public.law/laws/n.y._public_health_law_section_18" target="_blank" rel="noopener">New York</a>, <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_241.154" target="_blank" rel="noopener">Texas</a>, <a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.3025.html" target="_blank" rel="noopener">Florida</a>, <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/073500050K8-2001.htm" target="_blank" rel="noopener">Illinois</a>, <a href="https://codes.ohio.gov/ohio-revised-code/section-3701.741" target="_blank" rel="noopener">Ohio</a>, <a href="https://www.cga.ct.gov/current/pub/chap_369.htm" target="_blank" rel="noopener">Connecticut</a>, <a href="https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-8-43G-15-3" target="_blank" rel="noopener">New Jersey</a></li>
     <li><a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-E/section-164.524" target="_blank" rel="noopener">45 CFR 164.524: Access of Individuals to Protected Health Information</a></li>
 </ul>
 """,

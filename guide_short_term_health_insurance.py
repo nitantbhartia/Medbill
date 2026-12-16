@@ -186,7 +186,7 @@ register("short-term-health-insurance", {
     </div>
     <div class="faq-item">
         <h3>How long can a short-term health plan last in 2026?</h3>
-        <p>Under the 2024 Biden administration rule, short-term plans are limited to an initial term of no more than 3 months, with a maximum total duration of 4 months including renewals. Some states ban short-term plans entirely, including California and New York.</p>
+        <p>Under the 2024 Biden administration rule, short-term plans are limited to an initial term of no more than 3 months, with a maximum total duration of 4 months including renewals. Some states ban short-term plans entirely, including <a href="https://california.public.law/codes/insurance_code_section_10123.61" target="_blank" rel="noopener">California</a> and <a href="https://info.nystateofhealth.ny.gov/sites/default/files/NYStateofHealthComment_ShortTermInsuranceProposedRegulation.pdf" target="_blank" rel="noopener">New York</a>.</p>
     </div>
     <div class="faq-item">
         <h3>Do short-term health plans cover pre-existing conditions?</h3>
@@ -210,6 +210,8 @@ register("short-term-health-insurance", {
     <li><a href="https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/" target="_blank" rel="noopener">HealthCare.gov: Coverage Outside Open Enrollment</a></li>
     <li><a href="https://www.healthcare.gov/glossary/minimum-essential-coverage/" target="_blank" rel="noopener">HealthCare.gov: Minimum Essential Coverage</a></li>
     <li><a href="https://www.dol.gov/general/topic/health-plans/cobra" target="_blank" rel="noopener">U.S. Department of Labor: COBRA Continuation Coverage</a></li>
+    <li><a href="https://california.public.law/codes/insurance_code_section_10123.61" target="_blank" rel="noopener">California Insurance Code 10123.61</a></li>
+    <li><a href="https://info.nystateofhealth.ny.gov/sites/default/files/NYStateofHealthComment_ShortTermInsuranceProposedRegulation.pdf" target="_blank" rel="noopener">NY State of Health &mdash; Comments on short-term plans</a></li>
 </ul>
 """,
 })

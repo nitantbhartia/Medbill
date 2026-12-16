@@ -16,7 +16,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
         },
         {
             "q": "What is a self-pay discount and how do I get it?",
-            "a": "A self-pay discount (also called an uninsured discount) is a reduction that hospitals apply to patients who are paying out of pocket rather than through an insurer. It requires no income verification and can be requested by simply saying &ldquo;I would like the self-pay discount.&rdquo; At most hospitals, self-pay rates are 40&ndash;60% off the chargemaster (list price). Some states, like California, require nonprofit hospitals to charge uninsured patients no more than the lowest negotiated rate with any insurer.",
+            "a": "A self-pay discount (also called an uninsured discount) is a reduction that hospitals apply to patients who are paying out of pocket rather than through an insurer. It requires no income verification and can be requested by simply saying &ldquo;I would like the self-pay discount.&rdquo; At most hospitals, self-pay rates are 40&ndash;60% off the chargemaster (list price). California limits a discounted hospital bill to what Medicare or Medi-Cal would pay, whichever is greater, for uninsured patients up to 400% of the Federal Poverty Level.",
         },
         {
             "q": "What is a reasonable lump-sum settlement offer for a hospital bill?",
@@ -54,7 +54,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
 
 <h2 id="step1-itemized">Step 1: Request the itemized bill and find errors</h2>
 
-<p>Before negotiating, you need to know exactly what you&rsquo;re being charged for. Request an itemized statement&mdash;not the summary bill&mdash;from the hospital billing department. You are entitled to this under federal law and most state laws.</p>
+<p>Before negotiating, you need to know exactly what you&rsquo;re being charged for. Request an itemized statement&mdash;not the summary bill&mdash;from the hospital billing department. <a href="https://www.law.cornell.edu/cfr/text/45/164.524" target="_blank" rel="noopener">Federal privacy law (HIPAA)</a> also lets you get copies of your billing records.</p>
 
 <p>Common billing errors to look for:</p>
 
@@ -226,6 +226,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
 <ul class="sources-list">
     <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/new-requirements-for-501c3-hospitals-under-the-affordable-care-act" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Tax-Exempt Hospitals</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">KFF: Hospital Charity Care&mdash;How It Works and Why It Matters</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">California Health &amp; Safety Code 127405: limit on discounted hospital bills</a></li>
     <li><a href="https://www.healthcarepricingproject.org" target="_blank" rel="noopener">Health Care Pricing Project: Hospital Pricing Research</a></li>
     <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-surprise-medical-bill-and-what-should-i-know-about-the-no-surprises-act-en-2123/" target="_blank" rel="noopener">CFPB: What Is a Surprise Medical Bill and What Should I Know About the No Surprises Act?</a></li>
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS ASPE: Federal Poverty Level Guidelines 2026</a></li>

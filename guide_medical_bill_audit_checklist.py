@@ -12,7 +12,7 @@ register("medical-bill-audit-checklist", {
     "faqs": [
         {
             "q": "How do I get an itemized medical bill?",
-            "a": "Call the hospital or provider's billing department and ask specifically for an itemized bill with CPT codes and individual line items. A summary statement showing only category totals is not sufficient for an audit. Under federal law, you have the right to an itemized statement. Some hospitals provide this automatically; others require a specific request. Ask for a bill that includes the date of service, CPT or HCPCS code, description, quantity, and charge for every line item."
+            "a": "Call the hospital or provider's billing department and ask specifically for an itemized bill with CPT codes and individual line items. A summary statement showing only category totals is not sufficient for an audit. HIPAA gives you the right to copies of your billing records, and many states also require an itemized bill. Some hospitals provide this automatically; others require a specific request. Ask for a bill that includes the date of service, CPT or HCPCS code, description, quantity, and charge for every line item."
         },
         {
             "q": "How common are medical billing errors?",
@@ -286,7 +286,7 @@ register("medical-bill-audit-checklist", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How do I get an itemized medical bill?</h3>
-        <p>Call the billing department and ask for an itemized bill with CPT codes and individual line items. You have the right to an itemized statement under federal law. Specify that you need each service on a separate line with its CPT or HCPCS code, date, quantity, and charge — not a summary by category.</p>
+        <p>Call the billing department and ask for an itemized bill with CPT codes and individual line items. HIPAA gives you the right to copies of your billing records, and many states also require an itemized bill. Specify that you need each service on a separate line with its CPT or HCPCS code, date, quantity, and charge — not a summary by category.</p>
     </div>
 
     <div class="faq-item">

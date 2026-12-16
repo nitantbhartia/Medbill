@@ -100,7 +100,7 @@ register("medical-debt-buying-house", {
         </tr>
         <tr>
             <td>2025&ndash;2026</td>
-            <td>10+ states enact medical debt credit reporting laws</td>
+            <td>At least 14 states have medical debt credit reporting laws</td>
             <td>Homebuyers in CO, CA, NY, and other states get additional protection</td>
             <td>Active (state-by-state)</td>
         </tr>
@@ -307,29 +307,27 @@ register("medical-debt-buying-house", {
 
 <p>With the federal CFPB rule struck down in 2025, state-level protections have become the most powerful shield for homebuyers with medical debt. If you live in one of these states, medical debt may not appear on your credit report at all &mdash; meaning it has zero impact on your mortgage score.</p>
 
-<p><strong>States that ban all medical debt from credit reports:</strong></p>
+<p><strong>States that keep some or all medical debt off credit reports:</strong></p>
 <ul>
-    <li><strong>California</strong> (SB 1061, 2025) &mdash; No medical debt on credit reports, statewide</li>
-    <li><strong>New York</strong> (Medical Debt Protection Act, 2025) &mdash; No medical debt on reports; also caps interest at 2% and restricts wage garnishment</li>
-    <li><strong>Washington</strong> (HB 1531, 2025) &mdash; No medical debt reporting; restricts collection lawsuits</li>
-    <li><strong>Minnesota</strong> (HF 2127, 2026) &mdash; No medical debt reporting; caps interest at 0%</li>
+    <li><strong>California</strong> (<a href="https://california.public.law/codes/civil_code_section_1785.27" target="_blank" rel="noopener">Civil Code 1785.27 (SB 1061)</a>) &mdash; Medical providers and collectors cannot report medical debt. Knowing reporting makes the debt void</li>
+    <li><strong>Colorado</strong> (<a href="https://leg.colorado.gov/bills/hb23-1126" target="_blank" rel="noopener">HB 23-1126</a>) &mdash; Credit bureaus cannot list medical debt</li>
+    <li><strong>Connecticut</strong> (<a href="https://www.cga.ct.gov/2024/act/pa/pdf/2024PA-00006-R00SB-00395-PA.pdf" target="_blank" rel="noopener">Public Act 24-6</a>) &mdash; Health care providers and collectors cannot report medical debt</li>
+    <li><strong>Illinois</strong> (<a href="https://www.ilga.gov/documents/legislation/ilcs/documents/081505050K2EEEE.htm" target="_blank" rel="noopener">815 ILCS 505/2EEEE</a>) &mdash; Credit bureaus cannot list medical debt. Credit card debt is not covered</li>
+    <li><strong>Maine</strong> (<a href="https://legislature.maine.gov/statutes/10/title10sec1310-H.html" target="_blank" rel="noopener">10 M.R.S. 1310-H(4)</a>) &mdash; Credit bureaus cannot list medical debt, and collectors cannot report it</li>
+    <li><strong>Maryland</strong> (<a href="https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1020?ys=2025RS" target="_blank" rel="noopener">HB 1020, Fair Medical Debt Reporting Act</a>) &mdash; Credit bureaus cannot list medical debt, and providers cannot report it</li>
+    <li><strong>Minnesota</strong> (<a href="https://www.revisor.mn.gov/statutes/cite/332C.03" target="_blank" rel="noopener">Minn. Stat. 332C.03</a>) &mdash; Credit bureaus cannot list medical debt, and collectors cannot report it</li>
+    <li><strong>New Jersey</strong> (<a href="https://pub.njleg.gov/bills/2024/PL24/48_.PDF" target="_blank" rel="noopener">P.L.2024, c.48</a>) &mdash; Providers and collectors cannot report debt for later care. Bureaus cannot list paid medical debt or debt under $500</li>
+    <li><strong>New York</strong> (<a href="https://newyork.public.law/laws/n.y._public_health_law_section_4926" target="_blank" rel="noopener">Public Health Law 4926, Fair Medical Debt Reporting Act</a>) &mdash; Hospitals, licensed health professionals and ambulance services cannot report medical debt</li>
+    <li><strong>Oregon</strong> (<a href="https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html" target="_blank" rel="noopener">ORS 646A.677</a>) &mdash; Medical debt cannot be reported to credit bureaus</li>
+    <li><strong>Rhode Island</strong> (<a href="https://webserver.rilegislature.gov/Statutes/TITLE6/6-60/6-60-3.htm" target="_blank" rel="noopener">R.I. Gen. Laws 6-60-3</a>) &mdash; Credit bureaus cannot list medical debt</li>
+    <li><strong>Vermont</strong> (<a href="https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT021/ACT021%20As%20Enacted.pdf" target="_blank" rel="noopener">Act 21 of 2025</a>) &mdash; Credit bureaus cannot list medical debt, and large facilities and collectors cannot report it</li>
+    <li><strong>Virginia</strong> (<a href="https://law.lis.virginia.gov/vacode/title59.1/chapter35/section59.1-444.4/" target="_blank" rel="noopener">Va. Code 59.1-444.4</a>) &mdash; Health care facilities, ambulance services and their collectors cannot report medical debt</li>
+    <li><strong>Washington</strong> (<a href="https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5480-S.SL.pdf" target="_blank" rel="noopener">ESSB 5480</a>) &mdash; Providers and collectors cannot report medical debt. Doing so makes the debt void</li>
 </ul>
 
-<p><strong>States with elevated protection thresholds:</strong></p>
-<ul>
-    <li><strong>Colorado</strong> (HB 22-1285, expanded 2025) &mdash; Medical debt under $2,500 excluded from reports; 120-day notice required before collections</li>
-    <li><strong>Nevada</strong> (AB 307, 2025) &mdash; Medical debt under $2,500 excluded; financial hardship screening required</li>
-    <li><strong>Connecticut</strong> (SB 1004, 2025) &mdash; Medical debt under $1,000 excluded; 180-day notice before collection</li>
-</ul>
+<p>Most of these laws do not cover medical bills you put on a credit card. Nevada has no ban, but a <a href="https://www.leg.state.nv.us/nrs/nrs-649.html" target="_blank" rel="noopener">collection agency must wait 60 days</a> after mailing you a notice before it collects or reports a medical debt.</p>
 
-<p><strong>States with income-based protections:</strong></p>
-<ul>
-    <li><strong>Illinois</strong> (Patient Billing Act amendments, 2025) &mdash; No reporting for patients under 400% FPL</li>
-    <li><strong>Oregon</strong> (SB 490, 2025) &mdash; No reporting for patients under 400% FPL; 240-day notice before collections</li>
-    <li><strong>Maryland</strong> (Medical Debt Protection Act, 2024) &mdash; Restricts credit reporting and collection for patients under 300% FPL</li>
-</ul>
-
-<p><strong>What this means for homebuyers:</strong> If you live in California, New York, Washington, or Minnesota, medical debt cannot appear on your credit report under state law &mdash; regardless of the amount. In Colorado or Nevada, debts under $2,500 are protected. If you&rsquo;re buying a home in one of these states and a medical collection appears on your report, dispute it immediately and cite the specific state statute. For detailed state-by-state rules, see our guide on <a href="/guides/medical-debt-credit-report-2026/">medical debt and credit reports in 2026</a>.</p>
+<p><strong>What this means for homebuyers:</strong> If you live in one of these 14 states, medical debt should not be on your credit report in most cases. If you&rsquo;re buying a home in one of these states and a medical collection appears on your report, dispute it immediately and cite the specific state statute. For detailed state-by-state rules, see our guide on <a href="/guides/medical-debt-credit-report-2026/">medical debt and credit reports in 2026</a>.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 

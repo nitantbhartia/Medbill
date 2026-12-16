@@ -97,7 +97,7 @@ register("pediatric-billing", {
     </tbody>
 </table>
 
-<p>Most states set CHIP eligibility between 200% and 300% FPL. For example, in New York, children in families earning up to 400% FPL ($128,600 for a family of four) qualify for CHIP. In Texas, the limit is 201% FPL ($64,623 for a family of four). Check your state&rsquo;s income limits at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a> or call 1-877-KIDS-NOW.</p>
+<p>Most states set <a href="https://www.kff.org/affordable-care-act/state-indicator/medicaid-and-chip-income-eligibility-limits-for-children-as-a-percent-of-the-federal-poverty-level/" target="_blank" rel="noopener">CHIP eligibility</a> between 200% and 300% FPL. For example, in New York, children in families earning up to 400% FPL ($128,600 for a family of four) qualify for CHIP. In Texas, the limit is 201% FPL ($64,623 for a family of four). Check your state&rsquo;s income limits at <a href="https://www.insurekidsnow.gov" target="_blank" rel="noopener">InsureKidsNow.gov</a> or call 1-877-KIDS-NOW.</p>
 
 <p>CHIP covers:</p>
 <ul>
@@ -267,6 +267,7 @@ register("pediatric-billing", {
     <li><a href="https://www.kff.org/medicaid/medicaid-and-chip-eligibility-enrollment-and-renewal-policies-as-states-prepare-for-major-medicaid-policy-changes/" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility, Enrollment, and Renewal Policies</a></li>
     <li><a href="https://www.healthcare.gov/preventive-care-children/" target="_blank" rel="noopener">Healthcare.gov: Preventive Care Benefits for Children</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS: Acute Inpatient Prospective Payment System</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/medicaid-and-chip-income-eligibility-limits-for-children-as-a-percent-of-the-federal-poverty-level/" target="_blank" rel="noopener">KFF &mdash; Medicaid and CHIP income limits for children</a></li>
 </ul>
 """,
 })

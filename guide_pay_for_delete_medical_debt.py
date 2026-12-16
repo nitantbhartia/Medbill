@@ -200,7 +200,7 @@ register("pay-for-delete-medical-debt", {
 
 <div class="case-study">
     <h3>Case 3: $7,500 surgery collection — settled for $1,875 after SOL warning</h3>
-    <p>A patient received a collection notice for $7,500 on a surgery from 2021. They checked the <a href="/statute-of-limitations">SOL calculator</a> — the debt was 6 months from expiring in their state (Texas — 4 years on open accounts). They sent a pay-for-delete letter offering $1,500 (20%), noting the approaching SOL expiration. The collector accepted $1,875 (25%) with written deletion agreement.</p>
+    <p>A patient received a collection notice for $7,500 on a surgery from 2021. They checked the <a href="/statute-of-limitations">SOL calculator</a> — the debt was 6 months from expiring in their state (<a href="https://statutes.capitol.texas.gov/?tab=1&amp;code=CP&amp;chapter=CP.16&amp;artSec=16.004" target="_blank" rel="noopener">Texas &mdash; 4 years on open accounts</a>). They sent a pay-for-delete letter offering $1,500 (20%), noting the approaching SOL expiration. The collector accepted $1,875 (25%) with written deletion agreement.</p>
     <p><strong>Total savings: $5,625 (75%). Collector agreed to avoid losing the ability to collect entirely.</strong></p>
 </div>
 
@@ -240,7 +240,7 @@ register("pay-for-delete-medical-debt", {
 <ul class="sources-list">
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt Credit Reporting Changes (2023)</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (15 U.S.C. § 1692)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act (15 U.S.C. § 1692)</a></li>
     <li><a href="https://www.ftc.gov/reports/structure-practices-debt-buying-industry" target="_blank" rel="noopener">FTC: The Structure and Practices of the Debt Buying Industry</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F — Debt Collection Practices</a></li>

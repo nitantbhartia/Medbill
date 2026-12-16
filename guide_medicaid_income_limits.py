@@ -20,7 +20,7 @@ register("medicaid-income-limits-2026", {
         },
         {
             "q": "Can I apply for Medicaid at any time of year?",
-            "a": "Yes. Unlike marketplace plans, Medicaid has no open enrollment period. You can apply any time of year through HealthCare.gov, your state's Medicaid agency, or a local enrollment office. If you are approved, coverage may be retroactive up to 3 months before your application in many states.",
+            "a": "Yes. Unlike marketplace plans, Medicaid has no open enrollment period. You can apply any time of year through HealthCare.gov, your state's Medicaid agency, or a local enrollment office. If you are approved, coverage may be retroactive up to 3 months before your application in many states. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others.",
         },
         {
             "q": "What is CHIP and how does it differ from Medicaid?",
@@ -93,7 +93,7 @@ register("medicaid-income-limits-2026", {
 
 <h2 id="non-expansion">3. Non-expansion states: lower limits and categorical rules</h2>
 
-<p>The 10 states that have not adopted expansion (Alabama, Florida, Georgia, Mississippi, South Carolina, Tennessee, Texas, Wyoming, and others) impose much tighter limits&mdash;and require applicants to fall into a specific category:</p>
+<p>The 10 states that have not adopted expansion (<a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">Alabama, Florida, Georgia, Kansas, Mississippi, South Carolina, Tennessee, Texas, Wisconsin, and Wyoming</a>) impose much tighter limits&mdash;and require applicants to fall into a specific category:</p>
 
 <ul>
     <li><strong>Pregnant women</strong> &mdash; typically covered up to 133&ndash;200% FPL</li>
@@ -126,7 +126,7 @@ register("medicaid-income-limits-2026", {
 
 <ul>
     <li>Most states cover children up to <strong>200&ndash;300% FPL</strong> through Medicaid or CHIP</li>
-    <li>Several states cover up to 400% FPL (California covers up to 322% FPL for full-scope Medicaid for children; New York covers children at all income levels)</li>
+    <li>Limits vary. <a href="https://www.kff.org/affordable-care-act/state-indicator/medicaid-and-chip-income-eligibility-limits-for-children-as-a-percent-of-the-federal-poverty-level/" target="_blank" rel="noopener">California covers children up to 266% FPL</a> in most of the state. New York&rsquo;s Child Health Plus has subsidized premiums up to about 400% FPL, and families above that <a href="https://www.health.ny.gov/health_care/child_health_plus/eligibility_and_cost.htm" target="_blank" rel="noopener">can buy in at full price</a></li>
     <li>CHIP may have small monthly premiums (typically $50/family or less) and modest copays for higher-income families</li>
     <li>Coverage includes comprehensive pediatric benefits: checkups, immunizations, dental, vision, and mental health</li>
     <li>In some states, CHIP also covers pregnant women and provides presumptive eligibility (temporary coverage while the full application is processed)</li>
@@ -143,7 +143,7 @@ register("medicaid-income-limits-2026", {
     <li><strong>Hospital financial counselors</strong> &mdash; if you&rsquo;re already receiving care, the hospital can often help you apply on the spot</li>
 </ol>
 
-<p><strong>Retroactive coverage:</strong> Many states allow Medicaid to cover bills from up to 3 months before your application date, as long as you would have been eligible during that period. If you received medical care while uninsured and later enroll in Medicaid, ask your caseworker explicitly about retroactive coverage&mdash;it can eliminate thousands of dollars in bills.</p>
+<p><strong>Retroactive coverage:</strong> Many states allow Medicaid to cover bills from up to 3 months before your application date, as long as you would have been eligible during that period. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others. If you received medical care while uninsured and later enroll in Medicaid, ask your caseworker explicitly about retroactive coverage&mdash;it can eliminate thousands of dollars in bills.</p>
 
 <div class="key-takeaway">
     <strong>Already have a bill?</strong> If you received care before applying for Medicaid and coverage is approved retroactively, the provider must accept Medicaid payment as payment in full. Any bills you already paid during that period may need to be refunded. <a href="/scan">Upload your bill to BillKarma</a> to check what you should actually owe.
@@ -199,7 +199,7 @@ register("medicaid-income-limits-2026", {
 
     <div class="faq-item">
         <h3>Can I apply for Medicaid at any time of year?</h3>
-        <p>Yes. Medicaid has no open enrollment period. Apply through HealthCare.gov, your state agency, or a local office any time. Coverage may apply retroactively up to 3 months before your application.</p>
+        <p>Yes. Medicaid has no open enrollment period. Apply through HealthCare.gov, your state agency, or a local office any time. Coverage may apply retroactively up to 3 months before your application. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others.</p>
     </div>
 
     <div class="faq-item">
@@ -217,6 +217,9 @@ register("medicaid-income-limits-2026", {
 
 <ul class="sources-list">
     <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener">HHS &mdash; Poverty Guidelines</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">KFF &mdash; Status of state Medicaid expansion decisions</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/medicaid-and-chip-income-eligibility-limits-for-children-as-a-percent-of-the-federal-poverty-level/" target="_blank" rel="noopener">KFF &mdash; Medicaid and CHIP income limits for children</a></li>
+    <li><a href="https://www.health.ny.gov/health_care/child_health_plus/eligibility_and_cost.htm" target="_blank" rel="noopener">New York State Department of Health &mdash; Child Health Plus eligibility and cost</a></li>
 </ul>
 """,
 })

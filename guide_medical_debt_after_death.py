@@ -70,33 +70,33 @@ register("medical-debt-after-death", {
 
 <h2 id="community-property">2. Community property states: when spouses may owe</h2>
 
-<p>The biggest exception to the &ldquo;family doesn&rsquo;t pay&rdquo; rule applies to <strong>surviving spouses in community property states</strong>. In these states, debts incurred during a marriage are considered joint obligations of both spouses, even if only one spouse signed for the services.</p>
+<p>The biggest exception to the &ldquo;family doesn&rsquo;t pay&rdquo; rule applies to <strong>surviving spouses in community property states</strong>. In these states, property and many debts from the marriage belong to both spouses. Rules differ by state, so a spouse may owe even without signing.</p>
 
 <table>
     <thead>
         <tr><th>Community Property State</th><th>Spouse Liable for Medical Debt?</th><th>Key Notes</th></tr>
     </thead>
     <tbody>
-        <tr><td>Arizona</td><td>Yes</td><td>Community debt presumption applies to medical bills during marriage</td></tr>
-        <tr><td>California</td><td>Yes</td><td>Surviving spouse liable for necessities of life, including medical care</td></tr>
-        <tr><td>Idaho</td><td>Yes</td><td>Community property includes debts for &ldquo;common benefit&rdquo;</td></tr>
-        <tr><td>Louisiana</td><td>Yes</td><td>Community obligations include medical expenses during marriage</td></tr>
-        <tr><td>Nevada</td><td>Yes</td><td>Community debts are joint obligations</td></tr>
-        <tr><td>New Mexico</td><td>Yes</td><td>Community property applies to medical debts incurred during marriage</td></tr>
-        <tr><td>Texas</td><td>Yes</td><td>Necessities doctrine makes spouse liable for medical care</td></tr>
-        <tr><td>Washington</td><td>Yes</td><td>Community debt includes medical expenses during marriage</td></tr>
-        <tr><td>Wisconsin</td><td>Yes</td><td>Marital property state with similar rules to community property</td></tr>
+        <tr><td>Arizona</td><td>Often</td><td><a href="https://www.azleg.gov/ars/25/00215.htm" target="_blank" rel="noopener">Community property pays debts</a> taken on for the benefit of the couple</td></tr>
+        <tr><td>California</td><td>Yes</td><td>A spouse is <a href="https://california.public.law/codes/family_code_section_914" target="_blank" rel="noopener">personally liable for &ldquo;necessaries of life&rdquo;</a> debts from the marriage, which can include medical care</td></tr>
+        <tr><td>Idaho</td><td>Often</td><td>Community debts <a href="https://legislature.idaho.gov/statutesrules/idstat/Title32/T32CH9/SECT32-912/" target="_blank" rel="noopener">don&rsquo;t reach the separate property</a> of a spouse who didn&rsquo;t agree in writing</td></tr>
+        <tr><td>Louisiana</td><td>It depends</td><td><a href="https://www.irs.gov/publications/p555" target="_blank" rel="noopener">Community property state</a>; ask a local attorney</td></tr>
+        <tr><td>Nevada</td><td>Sometimes</td><td>A spouse who fails to support the other <a href="https://www.leg.state.nv.us/nrs/nrs-123.html" target="_blank" rel="noopener">can owe for necessities</a> someone else provided</td></tr>
+        <tr><td>New Mexico</td><td>It depends</td><td><a href="https://www.irs.gov/publications/p555" target="_blank" rel="noopener">Community property state</a>; ask a local attorney</td></tr>
+        <tr><td>Texas</td><td>Sometimes</td><td>A spouse who fails the duty of support <a href="https://texas.public.law/statutes/tex._fam._code_section_2.501" target="_blank" rel="noopener">is liable for &ldquo;necessaries&rdquo;</a> provided to the other</td></tr>
+        <tr><td>Washington</td><td>Yes</td><td>Family expenses <a href="https://app.leg.wa.gov/rcw/default.aspx?cite=26.16.205" target="_blank" rel="noopener">can be charged to the property of both spouses</a></td></tr>
+        <tr><td>Wisconsin</td><td>Often</td><td>Debts from the marriage <a href="https://docs.legis.wisconsin.gov/statutes/statutes/766/55" target="_blank" rel="noopener">are presumed to be for the family</a></td></tr>
     </tbody>
 </table>
 
-<p>In the remaining <strong>41 common-law states</strong>, a surviving spouse is generally not responsible for the deceased spouse&rsquo;s medical debt unless they co-signed a financial agreement or personally guaranteed payment. The debt is the estate&rsquo;s responsibility only.</p>
+<p>In the remaining <strong>41 common-law states</strong>, a surviving spouse is often not responsible for the deceased spouse&rsquo;s medical debt unless they co-signed or guaranteed payment. But the rules differ. Illinois lets creditors <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/075000650K15.htm" target="_blank" rel="noopener">charge family expenses to both spouses</a>, while Minnesota says a spouse <a href="https://www.revisor.mn.gov/statutes/cite/519.05" target="_blank" rel="noopener">is not liable for the other&rsquo;s debts</a>. Check your state before you pay.</p>
 
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
     <h3>Case study: $47,000 in medical debt after a spouse&rsquo;s death in California</h3>
     <p><strong>Situation:</strong> Robert, age 72, died after a three-month hospital stay in California. His medical bills totaled <strong>$47,000</strong> after Medicare payments. His wife Patricia had not signed any hospital financial agreements.</p>
-    <p><strong>The outcome:</strong> Because California is a community property state, Patricia was liable for medical debt incurred during their marriage. However, she hired a patient advocate who reviewed the itemized bills and found <strong>$9,200 in billing errors</strong>&mdash;duplicate charges for daily room rates and unbundled lab tests. The corrected balance was $37,800.</p>
+    <p><strong>The outcome:</strong> California makes a spouse <a href="https://california.public.law/codes/family_code_section_914" target="_blank" rel="noopener">liable for necessaries of life</a> (Family Code 914), which can include medical care, so Patricia faced liability for the bills. However, she hired a patient advocate who reviewed the itemized bills and found <strong>$9,200 in billing errors</strong>&mdash;duplicate charges for daily room rates and unbundled lab tests. The corrected balance was $37,800.</p>
     <p><strong>Resolution:</strong> Patricia applied for the hospital&rsquo;s financial assistance program (the hospital was nonprofit). Based on her income of $34,000/year, she qualified for a 70% reduction. <strong>Final amount owed: $11,340, paid over 24 months at $472.50/month with zero interest. Total savings: $35,660.</strong></p>
     <p>Check whether a hospital is nonprofit and review its billing track record in our <a href="/hospitals/">hospital pricing directory</a>. For more on financial assistance programs, see <a href="/guides/hospital-charity-care-financial-assistance/">our guide to charity care</a>.</p>
 </div>
@@ -107,7 +107,7 @@ register("medical-debt-after-death", {
 
 <p><strong>Co-signed financial agreements:</strong> If you signed a hospital admission form that includes a &ldquo;responsible party&rdquo; or &ldquo;guarantor&rdquo; clause, you may have agreed to pay the bill. Read hospital paperwork carefully&mdash;these clauses are often buried in routine intake forms. This is the most common way family members become liable. Even if you did co-sign, use our <a href="/calculator">cost calculator</a> to verify the charges match Medicare rates&mdash;you should only be responsible for accurate amounts.</p>
 
-<p><strong>Filial responsibility laws:</strong> About 30 states have filial responsibility statutes that can require adult children to pay for a parent&rsquo;s necessities, including medical care. These laws are rarely enforced, but they exist and have been used in cases involving nursing home debt. Pennsylvania is the most aggressive state in enforcing filial responsibility. If you are facing a filial responsibility claim, <a href="/guides/how-to-negotiate-medical-bills/">our guide to negotiating medical bills</a> can help you reduce the amount owed.</p>
+<p><strong>Filial responsibility laws:</strong> Some states have filial responsibility statutes that can require adult children to support a parent who can&rsquo;t pay for basic needs. These laws are rarely enforced, but they exist and have been used in cases involving nursing home debt. <a href="https://www.palegis.us/WU01/LI/LI/CT/HTM/23/00.046.003.000..HTM" target="_blank" rel="noopener">Pennsylvania&rsquo;s law</a> is one example. It does not apply if the child can&rsquo;t afford to pay. If you are facing a filial responsibility claim, <a href="/guides/how-to-negotiate-medical-bills/">our guide to negotiating medical bills</a> can help you reduce the amount owed.</p>
 
 <p><strong>Minors&rsquo; medical debt:</strong> Parents are responsible for the medical debt of their minor children. If a child incurs medical debt and later dies, the parents remain liable for those bills.</p>
 
@@ -194,5 +194,14 @@ register("medical-debt-after-death", {
     </div>
 </div>
 
+<h2 id="sources">Sources</h2>
+
+<ul class="sources-list">
+    <li><a href="https://www.irs.gov/publications/p555" target="_blank" rel="noopener">IRS Publication 555 &mdash; Community property</a></li>
+    <li><a href="https://california.public.law/codes/family_code_section_914" target="_blank" rel="noopener">California Family Code 914</a></li>
+    <li><a href="https://www.palegis.us/WU01/LI/LI/CT/HTM/23/00.046.003.000..HTM" target="_blank" rel="noopener">Pennsylvania 23 Pa.C.S. 4603</a></li>
+    <li><a href="https://www.revisor.mn.gov/statutes/cite/519.05" target="_blank" rel="noopener">Minnesota Statutes 519.05</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/075000650K15.htm" target="_blank" rel="noopener">Illinois 750 ILCS 65/15 &mdash; Family expenses</a></li>
+</ul>
 """,
 })

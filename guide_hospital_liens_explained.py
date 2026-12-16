@@ -16,11 +16,11 @@ register("hospital-liens-explained", {
         },
         {
             "q": "Can a hospital take my entire settlement?",
-            "a": "In most states, no. Many states cap hospital liens at a percentage of the total settlement, commonly one-third. Some states limit the lien to the amount of reasonable and necessary charges. However, if you do not challenge an inflated lien, the hospital can claim its full billed charges from your settlement proceeds. An attorney experienced in personal injury liens can negotiate the lien amount down significantly.",
+            "a": "In many states, no. Some states cap the lien at a share of your recovery. California and Texas cap it at 50%, and Illinois caps all medical liens together at 40%. Virginia caps a hospital's lien at $2,500. Other states set no percentage cap but limit the lien to reasonable charges. If you do not challenge an inflated lien, the hospital may claim its full billed charges. A lawyer who handles injury liens can often negotiate the amount down.",
         },
         {
             "q": "How do I find out if a hospital filed a lien against me?",
-            "a": "Hospital liens are typically filed with the county clerk or recorder in the county where the hospital is located or where you received treatment. You can search the county records or ask your personal injury attorney to check. Many states also require the hospital to send a copy of the lien notice to the injured patient and the at-fault party or their insurer within a specific timeframe.",
+            "a": "It depends on the state. In Georgia, for example, liens are filed with the superior court clerk, and in Colorado with the secretary of state. California has no filing step, only written notice to the person who may owe you money. Ask your injury lawyer to check, and ask the hospital in writing if it claims a lien. Many states also require the hospital to send a notice to you, the at-fault party or their insurer.",
         },
         {
             "q": "Can I negotiate a hospital lien?",
@@ -78,13 +78,13 @@ register("hospital-liens-explained", {
 
 <h2 id="how-hospital-liens-work">2. How hospital liens work</h2>
 
-<p>Hospital lien laws exist in nearly every state, though the specific rules vary. The general process follows a predictable pattern:</p>
+<p>Most states have a hospital lien law, though the rules vary. A few do not. The general process follows a predictable pattern:</p>
 
 <p><strong>Step 1 &mdash; Treatment.</strong> You receive emergency or inpatient treatment at a hospital for injuries caused by a third party. The hospital identifies that a third-party claim exists, often through intake questions about how the injury occurred.</p>
 
-<p><strong>Step 2 &mdash; Lien filing.</strong> The hospital files a written lien notice with the county clerk or recorder, typically in the county where the hospital is located. Most states require the hospital to file within a specific window &mdash; commonly 30 to 180 days after discharge.</p>
+<p><strong>Step 2 &mdash; Lien filing.</strong> In most states with a lien law, the hospital files a written notice with a public office, such as the county clerk or recorder. Some states set a deadline after discharge, such as <a href="https://www.azleg.gov/ars/33/00932.htm" target="_blank" rel="noopener">30 days in Arizona</a>, <a href="https://gov.georgia.gov/document/2023-signed-legislation/sb-168/download" target="_blank" rel="noopener">75 days in Georgia</a> or <a href="https://iga.in.gov/laws/2026/ic/titles/32#32-33-4-4" target="_blank" rel="noopener">90 days in Indiana</a>. Others only require notice before the case settles or is paid.</p>
 
-<p><strong>Step 3 &mdash; Notice to parties.</strong> The hospital must send copies of the lien notice to the injured patient, the at-fault party (if known), and the at-fault party&rsquo;s insurance company. Failure to properly serve notice is one of the most common grounds for invalidating a lien.</p>
+<p><strong>Step 3 &mdash; Notice to parties.</strong> Many states make the hospital send the notice to you, the at-fault party or that party&rsquo;s insurance company. Failure to properly serve notice is one of the most common grounds for invalidating a lien.</p>
 
 <p><strong>Step 4 &mdash; Lien attaches.</strong> Once properly filed and served, the lien attaches to any settlement, judgment, or verdict the patient receives from the at-fault party. The at-fault party&rsquo;s insurer and the patient&rsquo;s attorney are legally obligated to satisfy the lien before distributing funds.</p>
 
@@ -137,10 +137,9 @@ register("hospital-liens-explained", {
 <p>Many states have recognized that allowing hospitals to lien for full billed charges creates an unfair result for injured patients. State approaches to capping lien amounts include:</p>
 
 <ul>
-    <li><strong>Percentage caps:</strong> Some states cap the hospital lien at one-third or 40% of the total settlement amount, ensuring the patient retains a meaningful portion of recovery.</li>
+    <li><strong>Caps:</strong> Some states limit the lien to a share of your recovery or a dollar amount. California and Texas use 50%. Illinois limits all medical liens together to 40%. <a href="https://law.lis.virginia.gov/vacode/8.01-66.2/" target="_blank" rel="noopener">Virginia caps a hospital lien at $2,500</a>.</li>
     <li><strong>Reasonable charges:</strong> Some states limit the lien to &ldquo;reasonable and necessary&rdquo; charges rather than the full chargemaster price, allowing patients to challenge inflated amounts.</li>
-    <li><strong>Made whole doctrine:</strong> Several states apply the &ldquo;made whole&rdquo; doctrine, which prevents a lienholder from collecting until the patient has been fully compensated for all damages.</li>
-    <li><strong>No cap:</strong> Some states allow the hospital to lien for its full billed charges with no cap, putting the burden on the patient to negotiate.</li>
+    <li><strong>No percentage cap:</strong> In other states, such as Georgia, the only limit is that the charges must be reasonable. You or your lawyer have to challenge them.</li>
 </ul>
 
 {_embed(mode="cost", cpt="99284", title="Check Medicare rates for your ER visit", subtitle="Enter a CPT code from your hospital bill to compare against the lien amount.")}
@@ -158,7 +157,7 @@ register("hospital-liens-explained", {
 <p>Because hospital liens are creatures of statute, the hospital must strictly comply with every filing requirement. Common procedural defects that can invalidate a lien:</p>
 
 <ul>
-    <li><strong>Late filing:</strong> The hospital filed the lien after the statutory deadline (e.g., more than 180 days after discharge in states with that limit).</li>
+    <li><strong>Late filing:</strong> The hospital filed the lien after the statutory deadline (for example, more than 75 days after discharge in Georgia).</li>
     <li><strong>Wrong county:</strong> The lien was filed in a county other than where the hospital is located or where treatment was provided.</li>
     <li><strong>Defective notice:</strong> The hospital failed to send notice to the injured patient, the at-fault party, or the at-fault party&rsquo;s insurer as required.</li>
     <li><strong>Missing information:</strong> The lien notice omitted required details such as the dates of service, the name of the injured party, or the amount claimed.</li>
@@ -167,7 +166,7 @@ register("hospital-liens-explained", {
 
 <h3>Excessive-charge challenges</h3>
 
-<p>Even if the lien is procedurally valid, you can challenge the amount. Most states allow patients or their attorneys to contest lien amounts that exceed reasonable charges:</p>
+<p>Even if the lien is procedurally valid, you can challenge the amount. Many lien laws cover only reasonable charges, so you can contest an amount that goes beyond that:</p>
 
 <ul>
     <li><strong>Medicare comparison:</strong> Compare each line item on the lien against the Medicare reimbursement rate. If the hospital is charging 5&ndash;10x Medicare, document the gap. Courts and arbitrators increasingly recognize Medicare rates as a benchmark for reasonableness.</li>
@@ -202,7 +201,7 @@ register("hospital-liens-explained", {
 
 <h3>c) Argue proportional reduction</h3>
 
-<p>Many states recognize the &ldquo;common fund&rdquo; doctrine, which holds that when an attorney&rsquo;s work creates the settlement fund from which the lien will be paid, the lienholder should bear a proportional share of the attorney&rsquo;s fees. If your attorney&rsquo;s fee is 33% and case costs are 5%, you can argue the hospital&rsquo;s lien should be reduced by 38% proportionally.</p>
+<p>Courts in some states use the &ldquo;common fund&rdquo; doctrine, which holds that when an attorney&rsquo;s work creates the settlement fund from which the lien will be paid, the lienholder should bear a proportional share of the attorney&rsquo;s fees. If your attorney&rsquo;s fee is 33% and case costs are 5%, you can argue the hospital&rsquo;s lien should be reduced by 38% proportionally.</p>
 
 <h3>d) Request the hospital&rsquo;s financial assistance policy</h3>
 
@@ -223,28 +222,28 @@ register("hospital-liens-explained", {
 
 <h2 id="state-by-state">7. State-by-state hospital lien laws</h2>
 
-<p>Hospital lien laws vary dramatically by state. The table below summarizes key provisions in major states. Always verify current law with an attorney, as state legislatures frequently update lien statutes.</p>
+<p>Hospital lien laws vary dramatically by state. The table below sums up the rules in ten states. Laws change, so check the current law with a lawyer.</p>
 
 <table>
     <thead>
         <tr><th>State</th><th>Lien Statute</th><th>Filing Deadline</th><th>Cap on Lien Amount</th><th>Key Provisions</th></tr>
     </thead>
     <tbody>
-        <tr><td>California</td><td>Civ. Code &sect;&sect; 3045.1&ndash;3045.6</td><td>Before settlement or judgment</td><td>Reasonable charges; liens on ER care only for uninsured patients</td><td>Lien must be filed with county recorder; notice to patient and insurer required; lien limited to emergency and related services</td></tr>
-        <tr><td>Texas</td><td>Prop. Code &sect;&sect; 55.001&ndash;55.008</td><td>Before settlement</td><td>No statutory cap on amount</td><td>Lien must be filed with county clerk; hospital must send notice to patient and at-fault party; covers hospital charges only (not physician fees)</td></tr>
-        <tr><td>Florida</td><td>Fla. Stat. &sect; 395.602</td><td>Within 30 days of discharge</td><td>No statutory cap; subject to reasonable-charge challenge</td><td>Lien must be filed with the clerk of court; limited to inpatient and ER services; patient and insurer must receive notice</td></tr>
-        <tr><td>New York</td><td>Lien Law &sect;&sect; 189&ndash;189-b</td><td>Before settlement or judgment</td><td>Limited by the &ldquo;made whole&rdquo; doctrine in some courts</td><td>Filed with county clerk; hospital must provide written notice within specified period; covers all hospital services</td></tr>
-        <tr><td>Illinois</td><td>770 ILCS 23/1</td><td>Within 90 days of discharge</td><td>Lien cannot exceed charges for treatment of injuries from the accident</td><td>Hospital must file with county recorder; notice to all interested parties; only covers services related to the injury</td></tr>
-        <tr><td>Georgia</td><td>O.C.G.A. &sect; 44-14-470 et seq.</td><td>Within 75 days of discharge</td><td>No statutory cap on amount</td><td>Filed with clerk of superior court; notice to patient and at-fault party; strict filing requirements frequently result in invalidation</td></tr>
-        <tr><td>Ohio</td><td>ORC &sect; 2305.24</td><td>Before settlement or judgment</td><td>No statutory cap; subject to reasonableness review</td><td>Filed with county recorder; notice to patient required; lien covers hospital services related to the injury only</td></tr>
-        <tr><td>Pennsylvania</td><td>No hospital lien statute</td><td>N/A</td><td>N/A</td><td>Pennsylvania does not have a hospital lien law; hospitals must pursue standard collection remedies</td></tr>
-        <tr><td>Arizona</td><td>A.R.S. &sect;&sect; 33-931&ndash;33-938</td><td>Before settlement or judgment</td><td>Total of all liens cannot exceed one-third of settlement</td><td>One-third cap is a significant patient protection; filed with county recorder; notice to patient and at-fault party required</td></tr>
-        <tr><td>Colorado</td><td>C.R.S. &sect; 38-27-101 et seq.</td><td>Within 30 days of discharge</td><td>50% of settlement after attorney fees deducted</td><td>Filed with county clerk; notice required; lien amount reduced by proportional attorney fees and costs</td></tr>
+        <tr><td>California</td><td><a href="https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=3.&part=4.&title=14.&chapter=4.&lawCode=CIV" target="_blank" rel="noopener">Civ. Code &sect;&sect; 3045.1&ndash;3045.6</a></td><td>Notice before you are paid</td><td>Reasonable and necessary charges, up to 50% of what is due to you after prior liens</td><td>No public filing. Hospital sends written notice by registered mail to the liable person and insurer. Covers emergency and ongoing care.</td></tr>
+        <tr><td>Texas</td><td><a href="https://tcss.legis.texas.gov/resources/PR/htm/PR.55.htm" target="_blank" rel="noopener">Prop. Code ch. 55</a></td><td>Before the money is paid</td><td>The lowest of: charges for the first 100 days, 50% of your recovery, or the hospital amount a jury awarded</td><td>Applies if you were admitted within 72 hours of the accident. Filed with the county clerk, with notice to you. Can include some ER doctor charges.</td></tr>
+        <tr><td>Florida</td><td><a href="https://www.mwl-law.com/florida-hospital-liens/" target="_blank" rel="noopener">No statewide statute</a>; some county rules</td><td>Varies by county</td><td>Varies by county</td><td>Liens come from county ordinances. Ask which rule, if any, applies in the county where you were treated.</td></tr>
+        <tr><td>New York</td><td><a href="https://www.nysenate.gov/legislation/laws/LIE/189" target="_blank" rel="noopener">Lien Law &sect; 189</a></td><td>Notice before you are paid</td><td>Reasonable charges at cost rates; no percentage cap in the section</td><td>For public and charitable hospitals. Treatment must start within one week of the injury. Notice goes to the liable person and the lien is filed with the county clerk.</td></tr>
+        <tr><td>Illinois</td><td><a href="https://www.ilga.gov/Documents/legislation/ilcs/documents/077000230K10.htm" target="_blank" rel="noopener">770 ILCS 23/10</a></td><td>No filing deadline in the section</td><td>All medical liens together cannot exceed 40% of your recovery; no one type of provider can take more than one-third</td><td>Written notice must be served on you and the liable person.</td></tr>
+        <tr><td>Georgia</td><td><a href="https://gov.georgia.gov/document/2023-signed-legislation/sb-168/download" target="_blank" rel="noopener">O.C.G.A. &sect;&sect; 44-14-470 and 44-14-471</a></td><td>Within 75 days of discharge</td><td>Reasonable charges; no percentage cap</td><td>Notice to you and the liable people at least 15 days before filing. Filed with the superior court clerk.</td></tr>
+        <tr><td>Ohio</td><td><a href="https://www.mwl-law.com/wp-content/uploads/2019/09/HOSPITAL-LIEN-LAWS-IN-ALL-50-STATES-CHART-00219150x9EBBF.pdf" target="_blank" rel="noopener">No statewide statute</a></td><td>N/A</td><td>N/A</td><td>We did not find an Ohio hospital lien law. The hospital can still bill you and use normal collections.</td></tr>
+        <tr><td>Pennsylvania</td><td><a href="https://www.mwl-law.com/wp-content/uploads/2019/09/HOSPITAL-LIEN-LAWS-IN-ALL-50-STATES-CHART-00219150x9EBBF.pdf" target="_blank" rel="noopener">No statewide statute</a></td><td>N/A</td><td>N/A</td><td>We did not find a Pennsylvania hospital lien law. The hospital can still bill you and use normal collections.</td></tr>
+        <tr><td>Arizona</td><td><a href="https://www.azleg.gov/ars/33/00931.htm" target="_blank" rel="noopener">A.R.S. &sect;&sect; 33-931 to 33-936</a></td><td>Within 30 days after discharge</td><td>Customary charges. One-third of your recovery is usually protected from these liens, with exceptions</td><td>Recorded with the county recorder. The hospital must mail you a copy within 5 days.</td></tr>
+        <tr><td>Colorado</td><td><a href="https://olls.info/crs/crs2026-title-38.pdf" target="_blank" rel="noopener">C.R.S. &sect; 38-27-101 et seq.</a></td><td>Before settlement or payment</td><td>Reasonable and necessary charges, on the net amount due to you; no percentage cap</td><td>Hospital must bill your insurance first. Filed with the secretary of state, with a copy mailed to you within 10 days. You may recover twice the lien if the hospital breaks the rules.</td></tr>
     </tbody>
 </table>
 
 <div class="key-takeaway">
-    <strong>State law is everything.</strong> A hospital lien that is perfectly valid in Texas could be invalid in Georgia if the hospital missed the 75-day filing deadline. A lien for $90,000 in Ohio might be uncapped, while the same lien in Arizona would be limited to one-third of the settlement. Always check your state&rsquo;s specific statute and consult a personal injury attorney who practices in your jurisdiction.
+    <strong>State law is everything.</strong> A lien filed 90 days after discharge may be too late in Georgia, where the limit is 75 days. A hospital could claim far more than $2,500 in some states, but not in Virginia. Always check your state&rsquo;s specific statute and consult a personal injury attorney who practices in your jurisdiction.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -257,12 +256,12 @@ register("hospital-liens-explained", {
 
     <div class="faq-item">
         <h3>Can a hospital take my entire settlement?</h3>
-        <p>In most states, no. Many states cap hospital liens at a percentage of the total settlement, commonly one-third. Some states limit the lien to the amount of reasonable and necessary charges. However, if you do not challenge an inflated lien, the hospital can claim its full billed charges from your settlement proceeds. An attorney experienced in personal injury liens can negotiate the lien amount down significantly.</p>
+        <p>In many states, no. Some states cap the lien at a share of your recovery. California and Texas cap it at 50%, and Illinois caps all medical liens together at 40%. Virginia caps a hospital&rsquo;s lien at $2,500. Other states set no percentage cap but limit the lien to reasonable charges. If you do not challenge an inflated lien, the hospital may claim its full billed charges. A lawyer who handles injury liens can often negotiate the amount down.</p>
     </div>
 
     <div class="faq-item">
         <h3>How do I find out if a hospital filed a lien against me?</h3>
-        <p>Hospital liens are typically filed with the county clerk or recorder in the county where the hospital is located or where you received treatment. You can search the county records or ask your personal injury attorney to check. Many states also require the hospital to send a copy of the lien notice to the injured patient and the at-fault party or their insurer within a specific timeframe.</p>
+        <p>It depends on the state. In Georgia, for example, liens are filed with the superior court clerk, and in Colorado with the secretary of state. California has no filing step, only written notice to the person who may owe you money. Ask your injury lawyer to check, and ask the hospital in writing if it claims a lien. Many states also require the hospital to send a notice to you, the at-fault party or their insurer.</p>
     </div>
 
     <div class="faq-item">
@@ -284,7 +283,16 @@ register("hospital-liens-explained", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.americanbar.org/groups/tort_trial_insurance_practice/publications/the_brief/2019-20/spring/hospital-liens-personal-injury-cases/" target="_blank" rel="noopener">American Bar Association &mdash; Hospital Liens in Personal Injury Cases: A State-by-State Overview</a></li>
+    <li><a href="https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?division=3.&part=4.&title=14.&chapter=4.&lawCode=CIV" target="_blank" rel="noopener">California Civil Code &sect;&sect; 3045.1&ndash;3045.6: Hospital Liens</a></li>
+    <li><a href="https://tcss.legis.texas.gov/resources/PR/htm/PR.55.htm" target="_blank" rel="noopener">Texas Property Code Chapter 55: Hospital and Emergency Medical Services Liens</a></li>
+    <li><a href="https://www.nysenate.gov/legislation/laws/LIE/189" target="_blank" rel="noopener">New York Lien Law &sect; 189: Liens of Hospitals</a></li>
+    <li><a href="https://www.ilga.gov/Documents/legislation/ilcs/documents/077000230K10.htm" target="_blank" rel="noopener">Illinois Health Care Services Lien Act, 770 ILCS 23/10</a></li>
+    <li><a href="https://gov.georgia.gov/document/2023-signed-legislation/sb-168/download" target="_blank" rel="noopener">Georgia SB 168 (2023): O.C.G.A. &sect;&sect; 44-14-470 and 44-14-471</a></li>
+    <li><a href="https://www.azleg.gov/ars/33/00931.htm" target="_blank" rel="noopener">Arizona Revised Statutes &sect; 33-931: Health Care Provider Liens</a></li>
+    <li><a href="https://olls.info/crs/crs2026-title-38.pdf" target="_blank" rel="noopener">Colorado Revised Statutes Title 38, Article 27: Hospital Liens</a></li>
+    <li><a href="https://law.lis.virginia.gov/vacode/8.01-66.2/" target="_blank" rel="noopener">Virginia Code &sect; 8.01-66.2: Hospital Lien Limits</a></li>
+    <li><a href="https://iga.in.gov/laws/2026/ic/titles/32#32-33-4-4" target="_blank" rel="noopener">Indiana Code &sect; 32-33-4-4: Hospital Lien Filing</a></li>
+    <li><a href="https://www.mwl-law.com/wp-content/uploads/2019/09/HOSPITAL-LIEN-LAWS-IN-ALL-50-STATES-CHART-00219150x9EBBF.pdf" target="_blank" rel="noopener">Matthiesen, Wickert &amp; Lehrer: Hospital Lien Laws in All 50 States</a></li>
     <li><a href="https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/HospitalOutpatientPPS" target="_blank" rel="noopener">CMS &mdash; Hospital Outpatient Prospective Payment System Rate Tables (Medicare Benchmarks)</a></li>
 </ul>
 """,

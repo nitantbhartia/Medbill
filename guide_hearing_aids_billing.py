@@ -313,17 +313,18 @@ register("hearing-aids-billing", {
 </p>
 
 <p>
-    <strong>Children's mandates:</strong> Approximately 23 states require commercial insurers to cover
-    hearing aids for children under 18. Coverage varies from $1,000 per ear every 3 years to full coverage
-    with no dollar cap. These mandates apply only to fully-insured plans regulated by the state and do not
+    <strong>Children's mandates:</strong> Many states require commercial insurers to cover
+    hearing aids for children. Amounts and age limits vary, so check with your state insurance department. These mandates apply only to fully-insured plans regulated by the state and do not
     apply to self-insured employer plans (which cover 71% of workers with employer-sponsored
     insurance).
 </p>
 
 <p>
-    <strong>Adult mandates:</strong> As of 2026, approximately 8 states (including Arkansas, Connecticut,
-    Illinois, New Hampshire, and Rhode Island) mandate some level of hearing aid coverage for adults in
-    commercial insurance plans. Benefits are typically capped at $1,000 to $3,000 per ear every 3 to 5 years.
+    <strong>Adult mandates:</strong> Some states require coverage for adults in state-regulated plans.
+    <a href="https://www.cga.ct.gov/current/pub/chap_700c.htm" target="_blank" rel="noopener">Connecticut</a> covers hearing aids in group plans, and plans may limit it to one per ear every 24 months.
+    <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.30.htm" target="_blank" rel="noopener">Illinois</a> covers one per ear every 36 months. <a href="https://www.revisor.mn.gov/statutes/cite/62Q.675" target="_blank" rel="noopener">Minnesota</a> covers one per ear every three years.
+    <a href="https://gc.nh.gov/rsa/html/XXXVII/415/415-6-p.htm" target="_blank" rel="noopener">New Hampshire</a> sets a minimum of $1,500 per aid every 60 months, and <a href="https://webserver.rilegislature.gov/Statutes/TITLE27/27-18/27-18-60.htm" target="_blank" rel="noopener">Rhode Island</a> sets
+    $1,750 per aid. <a href="https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2009%2FPublic%2FACT1179.pdf" target="_blank" rel="noopener">Arkansas</a> plans must offer at least $1,400 per ear every three years.
 </p>
 
 <p>
@@ -445,6 +446,10 @@ register("hearing-aids-billing", {
 
 <ul class="sources-list">
     <li><a href="https://www.fda.gov/medical-devices/consumer-products/hearing-aids" target="_blank" rel="noopener">FDA &mdash; Hearing aids</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356z.30.htm" target="_blank" rel="noopener">Illinois Insurance Code 356z.30</a></li>
+    <li><a href="https://www.revisor.mn.gov/statutes/cite/62Q.675" target="_blank" rel="noopener">Minnesota Statutes 62Q.675</a></li>
+    <li><a href="https://gc.nh.gov/rsa/html/XXXVII/415/415-6-p.htm" target="_blank" rel="noopener">New Hampshire RSA 415:6-p</a></li>
+    <li><a href="https://webserver.rilegislature.gov/Statutes/TITLE27/27-18/27-18-60.htm" target="_blank" rel="noopener">Rhode Island General Laws 27-18-60</a></li>
 </ul>
 """,
 })

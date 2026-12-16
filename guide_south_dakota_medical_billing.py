@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("south-dakota-medical-billing", {
     "title": "South Dakota Medical Billing Laws & Rights (2026)",
-    "meta_description": "SD expanded Medicaid in 2023 via Amendment D. SDCL §15-2-13 gives a 6-year SOL on medical debt. Learn your rights, charity care options, and how to dispute SD hospital bills.",
+    "meta_description": "South Dakota expanded Medicaid in 2023. Learn about the 6-year limit on debt lawsuits, the 20% cap on wage garnishment, and hospital and county help with bills.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,27 +12,27 @@ register("south-dakota-medical-billing", {
     "faqs": [
         {
             "q": "Does South Dakota have Medicaid expansion?",
-            "a": "Yes, but it is recent. South Dakota voters approved Amendment D in November 2022, and Medicaid expansion took effect July 1, 2023 — making South Dakota one of the last states to expand. Medicaid now covers adults ages 19–64 with income at or below 138% FPL. Apply through the SD Department of Social Services at dss.sd.gov.",
+            "a": "Yes, but it is recent. South Dakota voters approved Amendment D in November 2022, and Medicaid expansion took effect July 1, 2023. Medicaid now covers adults ages 19–64 with income at or below 138% FPL. Apply through the SD Department of Social Services at dss.sd.gov.",
         },
         {
             "q": "Does South Dakota have surprise billing protections?",
-            "a": "South Dakota does not have a state-specific surprise billing law. However, the federal No Surprises Act (effective January 1, 2022) applies to all states, including South Dakota. It prohibits out-of-network providers at in-network facilities from balance billing beyond your in-network cost-sharing for emergency and many non-emergency services. File complaints with CMS at cms.gov/nosurprises.",
+            "a": "We did not find a South Dakota surprise billing law. The federal No Surprises Act applies in the state. It limits you to in-network cost-sharing for most emergency care and for most out-of-network care at in-network facilities. It does not cover ground ambulances. For help, call the federal help desk at 1-800-985-3059 or the South Dakota Division of Insurance at 605-773-3563.",
         },
         {
             "q": "Does South Dakota require hospitals to offer charity care?",
-            "a": "South Dakota does not have a state law mandating charity care. Nonprofit hospitals must maintain financial assistance programs under IRS 501(r) rules, but for-profit hospitals have no state requirement. If you are uninsured or underinsured, always ask any hospital — nonprofit or for-profit — whether they offer financial assistance. Most do, even without a legal obligation.",
+            "a": "We did not find a state law that makes hospitals give free care based on income. Nonprofit hospitals must have a financial assistance policy under the federal 501(r) rules. The rules set no income limit, so each hospital chooses its own. Counties can also help. Under SDCL § 28-13-33, a county must pay the hospital for emergency hospital care of residents who meet the state's rules for being medically indigent. Ask both the hospital and your county.",
         },
         {
             "q": "What is the statute of limitations on medical debt in South Dakota?",
-            "a": "Under SDCL §15-2-13, the statute of limitations on written contracts in South Dakota is 6 years. After 6 years from the date of last activity, a creditor cannot successfully sue you in court to collect the debt. Making any partial payment or written acknowledgment of the debt can restart this clock.",
+            "a": "It is 6 years for contract debts, written or not, under SDCL § 15-2-13. We did not find a separate limit for medical debt. After 6 years, you can raise the time limit as a defense if you are sued. A payment or a signed, written promise can restart the clock.",
         },
         {
             "q": "How much of my wages can be garnished for a medical debt in South Dakota?",
-            "a": "South Dakota limits wage garnishment to a maximum of 20% of your disposable earnings — lower than the federal maximum of 25%. This gives South Dakota patients slightly more protection than the federal standard. Social Security benefits and certain other income remain fully exempt from garnishment.",
+            "a": "South Dakota protects more of your pay than federal law does. Under SDCL § 21-18-51, a creditor with a court judgment can take the lesser of 20% of your disposable earnings or the amount above 40 times the federal minimum wage each week. The amount drops by $25 a week for each dependent family member who lives with you. The federal cap is 25%.",
         },
     ],
     "body": f"""
-<p class="lead">South Dakota hospital list prices can be several times what Medicare pays. South Dakota was one of the <strong>last states to expand Medicaid</strong>, finally doing so in July 2023 via Amendment D passed by voters. The state relies on the federal No Surprises Act for surprise billing protection and has voluntary (not mandated) charity care for most hospitals. Here&rsquo;s what every South Dakota patient needs to know.</p>
+<p class="lead">South Dakota hospital list prices can be several times what Medicare pays. The state <strong>expanded Medicaid in July 2023</strong> after voters passed Amendment D. Surprise billing protection comes from the federal No Surprises Act. Nonprofit hospitals must have a financial assistance policy, and counties must cover some emergency care for people who cannot pay. Here&rsquo;s what every South Dakota patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -52,7 +52,7 @@ register("south-dakota-medical-billing", {
 
 <h2 id="medicaid-expansion">1. South Dakota Medicaid expansion (Amendment D, 2023)</h2>
 
-<p>South Dakota voters approved constitutional Amendment D in November 2022 with 56% of the vote, requiring the state legislature to expand Medicaid under the ACA. Expansion took effect July 1, 2023, making South Dakota one of the last states to adopt expansion.</p>
+<p>South Dakota voters approved constitutional Amendment D in November 2022 with 56% of the vote. It added Medicaid expansion to the <a href="https://sdlegislature.gov/api/Statutes/0N-21-10.html" target="_blank" rel="noopener">South Dakota Constitution, Article XXI, section 10</a>. Expansion took effect July 1, 2023. In November 2026, voters <a href="https://www.dakotanewsnow.com/2026/11/04/south-dakota-voters-reject-medicaid-60-threshold-amendments-pass-voter-id-unclaimed-property/" target="_blank" rel="noopener">rejected a measure</a> that could have ended it if federal funding dropped.</p>
 
 <p>Key facts about SD Medicaid expansion:</p>
 
@@ -60,22 +60,22 @@ register("south-dakota-medical-billing", {
     <li><strong>Who qualifies:</strong> Adults ages 19&ndash;64 with household income at or below 138% of the federal poverty level.</li>
     <li><strong>Income thresholds (2026):</strong> Approximately $20,120/year for a single person; $41,400/year for a family of four.</li>
     <li><strong>How to apply:</strong> Apply online through SD Department of Social Services at dss.sd.gov or call 1-888-828-0059.</li>
-    <li><strong>Retroactive coverage:</strong> Medicaid can sometimes cover care received after your eligibility date even if you applied late. Ask your caseworker about retroactive coverage.</li>
+    <li><strong>Retroactive coverage:</strong> If you qualify, Medicaid can cover care from up to 3 months before the month you apply. <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">Federal law</a> shortens this starting January 1, 2027, to 1 month for expansion adults and 2 months for other groups.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>Uninsured in South Dakota?</strong> You may now qualify for Medicaid if your income is below 138% FPL. If you received hospital care after July 1, 2023 without insurance and your income qualifies, apply for Medicaid immediately &mdash; it may retroactively eliminate your bill. Apply at dss.sd.gov.
+    <strong>Uninsured in South Dakota?</strong> You may now qualify for Medicaid if your income is below 138% FPL. If you got hospital care in the last 3 months without insurance, apply right away. Medicaid may cover the bill. Apply at dss.sd.gov.
 </div>
 
 <h2 id="surprise-billing">2. Surprise billing protections under federal law</h2>
 
-<p>South Dakota does not have a state-level surprise billing law. However, the federal No Surprises Act (effective January 1, 2022) provides comprehensive protections for South Dakota patients through federal enforcement.</p>
+<p>We did not find a South Dakota surprise billing law. The <a href="https://dlr.sd.gov/insurance/no_surprises_act.aspx" target="_blank" rel="noopener">state Division of Insurance</a> points patients to the federal No Surprises Act, which started on January 1, 2022.</p>
 
 <p>Key federal protections that apply in South Dakota:</p>
 
 <ul>
-    <li><strong>Emergency services</strong>: No balance billing from any out-of-network provider for emergency care, regardless of where you are treated.</li>
-    <li><strong>Non-emergency care at in-network facilities</strong>: Out-of-network providers (anesthesiologists, radiologists, lab services) cannot balance bill without your advance written consent and a cost estimate.</li>
+    <li><strong>Emergency services</strong>: You pay only in-network cost-sharing for emergency care, even at an out-of-network hospital. Ground ambulances are not covered.</li>
+    <li><strong>Non-emergency care at in-network facilities</strong>: Ancillary providers, such as anesthesiologists, radiologists and labs, cannot balance bill you. They cannot ask you to sign away this right.</li>
     <li><strong>Good Faith Estimates</strong>: Uninsured or self-pay patients must receive written cost estimates before scheduled services.</li>
     <li><strong>Independent Dispute Resolution</strong>: Payment disagreements between insurers and providers go to federal arbitration &mdash; not passed to patients.</li>
 </ul>
@@ -84,7 +84,7 @@ register("south-dakota-medical-billing", {
 
 <h2 id="charity-care">3. Charity care: what SD hospitals offer and how to ask</h2>
 
-<p>South Dakota has no state law mandating charity care. However, nonprofit hospitals (which make up the majority of SD facilities) must maintain financial assistance programs under IRS 501(r) rules. For-profit hospitals often offer assistance voluntarily to remain competitive and community-focused.</p>
+<p>We did not find a South Dakota law that makes hospitals give free care based on income. Nonprofit hospitals must have a written financial assistance policy under <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">federal 501(r) rules</a>. The rules set no income limit, so each hospital chooses its own. The table shows typical policies, not legal limits.</p>
 
 <table>
     <thead>
@@ -107,7 +107,19 @@ register("south-dakota-medical-billing", {
     <li>Your itemized hospital bill</li>
 </ul>
 
-<p>Apply before making any payment. Under IRS 501(r) rules, nonprofit hospitals cannot aggressively collect (sue, garnish, report to credit) while an application is pending.</p>
+<p>Apply before making any payment. Under IRS 501(r) rules, nonprofit hospitals must pause lawsuits, garnishment and credit reporting once you send a complete application. You have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">at least 240 days from the first bill after discharge</a> to apply.</p>
+
+<h3>Ask your county for help too</h3>
+
+<p>South Dakota counties have a duty to help residents who cannot pay for hospital care:</p>
+
+<ul>
+    <li><strong>Emergency care.</strong> <a href="https://sdlegislature.gov/api/Statutes/28-13-33.html" target="_blank" rel="noopener">SDCL &sect; 28-13-33</a> makes your home county responsible to the hospital for emergency care if you are &ldquo;medically indigent&rdquo; under state rules.</li>
+    <li><strong>Planned care.</strong> The county must approve it before you get the care.</li>
+    <li><strong>Deadline.</strong> You can <a href="https://sdlegislature.gov/api/Statutes/28-13-32.3.html" target="_blank" rel="noopener">apply to the county within 2 years of leaving the hospital</a>.</li>
+</ul>
+
+<p>Call your county government and ask how to apply. You can also ask a hospital or doctor for prices before care. <a href="https://sdlegislature.gov/api/Statutes/34-12E-8.html" target="_blank" rel="noopener">SDCL &sect; 34-12E-8</a> requires fees and charges to be disclosed when you ask.</p>
 
 <h2 id="real-bill">4. Annotated South Dakota hospital bill</h2>
 
@@ -168,18 +180,20 @@ register("south-dakota-medical-billing", {
     </tbody>
 </table>
 
-<p>When filing a complaint, include your itemized bill, any EOB (Explanation of Benefits), correspondence with the hospital or insurer, and a clear timeline. Federal surprise billing complaints through CMS are typically acknowledged within 3 business days.</p>
+<p>When filing a complaint, include your itemized bill, any EOB (Explanation of Benefits), correspondence with the hospital or insurer, and a clear timeline.</p>
 
 <h2 id="statute-of-limitations">7. Statute of limitations on medical debt</h2>
 
-<p>Under SDCL §15-2-13, South Dakota&rsquo;s statute of limitations on written contracts is <strong>6 years</strong>. This means creditors have 6 years from the date of last activity to file a lawsuit to collect a medical debt.</p>
+<p><a href="https://sdlegislature.gov/api/Statutes/15-2-13.html" target="_blank" rel="noopener">SDCL &sect; 15-2-13</a> gives creditors <strong>6 years</strong> to sue on contract debts, written or not. We did not find a separate limit for medical debt.</p>
 
 <ul>
-    <li>The SOL clock typically starts on the date of service or the date of last payment, whichever is later.</li>
-    <li>Making any partial payment or acknowledging the debt in writing can restart the 6-year period.</li>
-    <li>After the SOL expires, collectors can still contact you &mdash; they simply cannot win a court judgment.</li>
+    <li>The clock usually starts when the bill goes unpaid.</li>
+    <li>A payment can restart the 6 years. So can a promise to pay, but only if it is <a href="https://sdlegislature.gov/api/Statutes/15-2-29.html" target="_blank" rel="noopener">in writing and signed by you</a>.</li>
+    <li>After 6 years, you can raise the time limit as a defense. Answer the lawsuit, because the court may not raise it for you.</li>
     <li>The three credit bureaus do not report medical collections under $500. This is their own policy, not a federal rule.</li>
 </ul>
+
+<p><strong>Wage garnishment.</strong> If a creditor wins a judgment, <a href="https://sdlegislature.gov/api/Statutes/21-18-51.html" target="_blank" rel="noopener">SDCL &sect; 21-18-51</a> limits what it can take from your pay each week. The limit is the lesser of 20% of your disposable earnings or the amount above 40 times the federal minimum wage. It drops by $25 a week for each dependent family member who lives with you.</p>
 
 <h2 id="case-studies">8. Case studies</h2>
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
@@ -205,19 +219,19 @@ register("south-dakota-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Does South Dakota have surprise billing protections?</h3>
-        <p>South Dakota has no state-level law, but the federal No Surprises Act applies. Out-of-network providers at in-network facilities cannot balance bill beyond your in-network cost-sharing without advance written consent. File federal complaints at cms.gov/nosurprises.</p>
+        <p>We did not find a state law, but the federal No Surprises Act applies. It limits you to in-network cost-sharing for most emergency care and for most out-of-network care at in-network facilities. For help, call 1-800-985-3059.</p>
     </div>
     <div class="faq-item">
         <h3>Does South Dakota require charity care?</h3>
-        <p>State law does not mandate it, but nonprofit hospitals must maintain financial assistance programs under IRS 501(r). Always ask any hospital — most have programs even without a legal requirement.</p>
+        <p>We did not find a state law that makes hospitals give free care based on income. Nonprofit hospitals must have a financial assistance policy under federal 501(r) rules. Counties must also pay for some emergency hospital care of residents who are medically indigent. Ask both.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in South Dakota?</h3>
-        <p>Under SDCL §15-2-13, the SOL is 6 years. After 6 years from the date of last activity, creditors cannot win a court judgment. Any partial payment or written acknowledgment can reset the clock.</p>
+        <p>It is 6 years for contract debts, written or not, under SDCL &sect; 15-2-13. After that, you can raise the time limit as a defense. A payment or a signed, written promise can restart the clock.</p>
     </div>
     <div class="faq-item">
         <h3>How much can a creditor garnish from my wages in South Dakota?</h3>
-        <p>South Dakota caps wage garnishment at 20% of disposable earnings &mdash; lower than the federal maximum of 25%. Social Security and certain other income sources are fully exempt from garnishment.</p>
+        <p>The lesser of 20% of your disposable earnings or the amount above 40 times the federal minimum wage each week, under SDCL &sect; 21-18-51. The amount drops by $25 a week for each dependent who lives with you. A creditor needs a court judgment first.</p>
     </div>
 </div>
 
@@ -225,7 +239,17 @@ register("south-dakota-medical-billing", {
 
 <ul class="sources-list">
     <li><a href="https://dss.sd.gov/medicaid/" target="_blank" rel="noopener">South Dakota Department of Social Services: Medicaid</a></li>
-    <li><a href="https://sdlegislature.gov/Statutes/15-2-13" target="_blank" rel="noopener">SDCL §15-2-13: Statute of Limitations on Written Contracts (6 years)</a></li>
+    <li><a href="https://sdlegislature.gov/api/Statutes/0N-21-10.html" target="_blank" rel="noopener">South Dakota Constitution, Article XXI, section 10: Medicaid expansion</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">42 U.S.C. 1396a: Medicaid coverage before the application month</a></li>
+    <li><a href="https://sdlegislature.gov/api/Statutes/15-2-13.html" target="_blank" rel="noopener">SDCL &sect; 15-2-13: Six-year limit on contract lawsuits</a></li>
+    <li><a href="https://sdlegislature.gov/api/Statutes/15-2-29.html" target="_blank" rel="noopener">SDCL &sect; 15-2-29: Written acknowledgment of a debt</a></li>
+    <li><a href="https://sdlegislature.gov/api/Statutes/21-18-51.html" target="_blank" rel="noopener">SDCL &sect; 21-18-51: Wage garnishment limit</a></li>
+    <li><a href="https://sdlegislature.gov/api/Statutes/28-13-33.html" target="_blank" rel="noopener">SDCL &sect; 28-13-33: County duty to pay for hospital care</a></li>
+    <li><a href="https://sdlegislature.gov/api/Statutes/28-13-32.3.html" target="_blank" rel="noopener">SDCL &sect; 28-13-32.3: Time to apply to the county</a></li>
+    <li><a href="https://sdlegislature.gov/api/Statutes/34-12E-8.html" target="_blank" rel="noopener">SDCL &sect; 34-12E-8: Disclosure of fees and charges</a></li>
+    <li><a href="https://dlr.sd.gov/insurance/no_surprises_act.aspx" target="_blank" rel="noopener">South Dakota Division of Insurance: No Surprises Act</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital financial assistance policies</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and collection limits</a></li>
     <li><a href="https://dlr.sd.gov/insurance/consumers.aspx" target="_blank" rel="noopener">South Dakota Division of Insurance: Consumer Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act (Federal Surprise Billing Protections)</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>

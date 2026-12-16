@@ -282,9 +282,10 @@ register("medical-bankruptcy-guide", {
   and unbundling errors are common and can reduce your bill substantially before any negotiation.
 </p>
 <p>
-  <strong>3. Negotiate a payment plan.</strong> Hospitals cannot send a bill to collections while a payment plan
-  is in effect (in most states). Request a payment plan at $50&ndash;$100/month &mdash; far less than attorney
-  fees. This does not reduce the balance but preserves your credit and prevents collections.
+  <strong>3. Negotiate a payment plan.</strong> Ask the hospital to agree in writing not to send the
+  bill to collections while you pay on time. Nonprofit hospitals must also wait at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">120 days after the first bill</a>
+  before steps like a lawsuit or credit reporting. Request a payment plan at $50&ndash;$100/month &mdash; far less than attorney
+  fees. This does not reduce the balance but can protect your credit if the hospital agrees to hold off on collections.
 </p>
 <p>
   <strong>4. Negotiate medical debt settlement.</strong> Hospitals and collection agencies regularly settle medical
@@ -292,8 +293,9 @@ register("medical-bankruptcy-guide", {
   settlement agreement in writing before paying. The forgiven amount may be taxable income (Form 1099-C).
 </p>
 <p>
-  <strong>5. Check state patient protection laws.</strong> Several states have enacted laws prohibiting medical
-  debt from appearing on credit reports, capping interest on medical debt, or requiring extended payment plans.
+  <strong>5. Check state patient protection laws.</strong> Some states limit what collectors can do. <a href="https://law.lis.virginia.gov/vacode/59.1-444.4/" target="_blank" rel="noopener">Virginia</a> and
+  <a href="https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5480-S.SL.pdf" target="_blank" rel="noopener">Washington</a> do not let providers or collectors report medical debt to credit bureaus. Both also cap
+  interest: <a href="https://law.lis.virginia.gov/vacode/59.1-612/" target="_blank" rel="noopener">3% a year for large facilities in Virginia</a> and <a href="https://app.leg.wa.gov/RCW/default.aspx?cite=19.52.010" target="_blank" rel="noopener">9% in Washington</a>.
   Check your state&rsquo;s current medical debt protections before filing bankruptcy.
 </p>
 <div class="key-takeaway">
@@ -481,6 +483,10 @@ register("medical-bankruptcy-guide", {
 </div>
 
 <ul class="sources-list">
+  <li><a href="https://www.law.cornell.edu/uscode/text/11/707" target="_blank" rel="noopener">11 U.S.C. &sect; 707: Chapter 7 Means Test</a></li>
+  <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and Collection</a></li>
+  <li><a href="https://law.lis.virginia.gov/vacode/59.1-444.4/" target="_blank" rel="noopener">Virginia Code &sect; 59.1-444.4: Medical Debt Credit Reporting</a></li>
+  <li><a href="https://app.leg.wa.gov/RCW/default.aspx?cite=19.52.010" target="_blank" rel="noopener">RCW 19.52.010: Interest on Medical Debt</a></li>
   <li><a href="https://www.uscourts.gov/services-forms/bankruptcy" rel="nofollow">U.S. Courts &mdash; Bankruptcy Official Information and Forms</a></li>
   <li><a href="https://www.justice.gov/ust/means-testing" rel="nofollow">U.S. Trustee Program &mdash; Means Test Data by State</a></li>
   <li><a href="https://www.nacba.org/find-an-attorney" rel="nofollow">National Association of Consumer Bankruptcy Attorneys &mdash; Attorney Directory</a></li>

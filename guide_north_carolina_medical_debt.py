@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("north-carolina-medical-debt-laws", {
     "title": "North Carolina Medical Debt Laws: No Wage Garnishment",
-    "meta_description": "North Carolina prohibits wage garnishment for medical debt by private collectors — one of only a handful of states with this protection.",
+    "meta_description": "North Carolina courts do not let hospitals or collectors garnish your wages for medical debt. Learn the 3-year limit, hospital discounts and collection rules.",
     "published": "2026-02-22",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,33 +12,33 @@ register("north-carolina-medical-debt-laws", {
     "faqs": [
         {
             "q": "Can medical debt collectors garnish my wages in North Carolina?",
-            "a": "No. North Carolina is one of the most protective states for medical debtors: NC Gen. Stat. § 1-362 prohibits wage garnishment by private creditors for consumer debt, including medical bills. Only the IRS (federal tax debt), child support enforcement, and student loan servicers have wage garnishment rights in North Carolina. Even if a hospital or collection agency wins a court judgment against you, they cannot garnish your North Carolina wages. If you receive a wage garnishment notice or threat for a medical bill, that notice is unenforceable in NC and may itself violate the Fair Debt Collection Practices Act.",
+            "a": "In general, no. The North Carolina Department of Labor says state courts are not permitted to order an employer to withhold wages for debts such as credit cards and other personal debts. The exceptions are taxes, student loans, child support, alimony, and some ambulance bills in certain counties. Courts in other states may allow garnishment under their own laws. A collector who wins a judgment can still go after other property, so never ignore a lawsuit.",
         },
         {
             "q": "What is North Carolina's statute of limitations on medical debt?",
-            "a": "North Carolina applies a 3-year statute of limitations to both open accounts and written contracts under NC Gen. Stat. § 1-52. This is one of the shorter SOLs in the country. The clock typically starts from the date of last payment or the date the debt became delinquent. After 3 years, the debt is time-barred — a collector cannot win a lawsuit if you raise the SOL defense. Making any payment or written acknowledgment of the debt can restart the 3-year clock, so verify the debt date before paying any old North Carolina medical bill.",
+            "a": "North Carolina gives a creditor 3 years to sue on a contract under NC Gen. Stat. § 1-52. After that, the debt is time-barred, and a collector should lose if you raise the time limit in your answer to the lawsuit. A payment, or a new promise to pay that you put in writing and sign, can restart the 3-year clock. Check the dates before you pay an old bill.",
         },
         {
             "q": "Does North Carolina require hospitals to offer charity care?",
-            "a": "Yes. Under NC Gen. Stat. § 131E-214.16, North Carolina nonprofit hospitals must provide free care to uninsured patients at or below 200% of the Federal Poverty Level, and must apply for Medicaid on behalf of uninsured patients before sending them a bill. Additionally, hospitals must screen patients for Medicaid and charity care eligibility before referring accounts to collections. These requirements go further than federal IRS 501(r) rules by imposing specific income thresholds and Medicaid enrollment obligations.",
+            "a": "No state statute sets an income limit for free hospital care, but there are two strong sources of help. First, all 99 eligible acute care hospitals joined a state medical debt program. Since January 1, 2025, they give discounts of 50% to 100% to patients at or below 300% of the Federal Poverty Level. Second, federal 501(r) rules require every tax-exempt hospital to have a written financial assistance policy.",
         },
         {
             "q": "How does North Carolina's 2023 Medicaid expansion affect my medical bills?",
-            "a": "North Carolina expanded Medicaid in late 2023 under the NC Medicaid Expansion Act, making approximately 600,000 additional low-income North Carolina adults newly eligible for Medicaid coverage. If you received hospital care after October 2023 and your income is below approximately 138% of the Federal Poverty Level, you may now be eligible for Medicaid — and retroactive coverage may apply in some cases. Under NC law, hospitals are required to screen uninsured patients for Medicaid eligibility and apply on their behalf before billing. If a hospital sent you a bill without completing this screening, that may be a violation of NC law.",
+            "a": "North Carolina expanded Medicaid on December 1, 2023. Adults 19 to 64 with income up to 138% of the Federal Poverty Level can now qualify. If you have a recent hospital bill and no insurance, apply right away. Medicaid can pay for some care you got before you applied. That window gets shorter for applications filed from January 1, 2027.",
         },
         {
             "q": "What should I do if a North Carolina hospital sends my bill to collections?",
-            "a": "Under NC law, hospitals must screen you for Medicaid and charity care eligibility before sending your account to collections. If you were not screened, contact the hospital's patient financial services department immediately and request a financial assistance application. The collection referral may be premature and potentially in violation of NC Gen. Stat. § 131E-214.16. Request that the hospital recall the account from collections while your application is reviewed. If the hospital refuses, file a complaint with the North Carolina Department of Health and Human Services (DHHS). Also send a debt validation letter to the collection agency within 30 days of first contact.",
+            "a": "Ask the hospital for its financial assistance application right away. Under NC Gen. Stat. § 131E-91, a hospital cannot send your bill to collections while your application is pending. It must also give you written notice at least 30 days before it refers the bill. If that did not happen, ask the hospital to pull the account back. Also send a debt validation letter to the collection agency within 30 days of first contact. If the hospital refuses, contact the NC Attorney General.",
         },
     ],
     "body": f"""
-<p class="lead">North Carolina prohibits wage garnishment for medical debt by private creditors under <strong>NC Gen. Stat. &sect; 1-362</strong> &mdash; one of only a handful of states with this protection.</p>
+<p class="lead">North Carolina courts <a href="https://www.labor.nc.gov/workplace-rights/employee-rights-regarding-time-worked-and-wages-earned/garnishments-north-carolina" target="_blank" rel="noopener">do not let private creditors garnish wages</a> for medical debt and most other personal debts. State law also limits how hospitals collect, and a statewide program cuts hospital bills for many patients.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
-        <li><a href="#wage-garnishment">North Carolina&rsquo;s wage garnishment prohibition</a></li>
-        <li><a href="#charity-care">NC charity care law (G.S. &sect; 131E-214.16)</a></li>
+        <li><a href="#wage-garnishment">North Carolina&rsquo;s limits on wage garnishment</a></li>
+        <li><a href="#charity-care">NC hospital discounts and fair billing law</a></li>
         <li><a href="#medicaid-expansion">The 2023 NC Medicaid expansion and your bills</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on NC medical debt</a></li>
         <li><a href="#bill-example">Annotated North Carolina hospital bill</a></li>
@@ -49,17 +49,16 @@ register("north-carolina-medical-debt-laws", {
     </ol>
 </nav>
 
-<h2 id="wage-garnishment">1. North Carolina&rsquo;s wage garnishment prohibition</h2>
+<h2 id="wage-garnishment">1. North Carolina&rsquo;s limits on wage garnishment</h2>
 
-<p>North Carolina is one of only four states in the country (along with Pennsylvania, South Carolina, and Texas) that prohibit wage garnishment by private creditors for consumer debt. The relevant statute, <strong>NC Gen. Stat. &sect; 1-362</strong>, bars private creditors &mdash; including hospitals, medical groups, and debt collection agencies &mdash; from garnishing the wages of North Carolina residents to collect consumer debt.</p>
+<p>North Carolina courts are <a href="https://www.labor.nc.gov/workplace-rights/employee-rights-regarding-time-worked-and-wages-earned/garnishments-north-carolina" target="_blank" rel="noopener">not permitted to order an employer to withhold wages</a> for debts such as car loans, credit cards and other personal debts, according to the NC Department of Labor. A separate law, <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_1/GS_1-362.pdf" target="_blank" rel="noopener">NC Gen. Stat. &sect; 1-362</a>, protects pay you earned in the 60 days before a court order if your family needs it for support.</p>
 
-<p>This protection is absolute for private consumer debt:</p>
+<p>There are limits to this protection:</p>
 
 <ul>
-    <li>It applies even after a collector wins a court judgment against you</li>
-    <li>It applies regardless of how large the medical debt is</li>
-    <li>It applies whether the debt was incurred at a North Carolina hospital or elsewhere</li>
-    <li>It applies even if the debt has been sold to an out-of-state collection agency</li>
+    <li>Some ambulance bills are an exception. In <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_44/GS_44-51.4.pdf" target="_blank" rel="noopener">certain counties</a>, a county or city can garnish wages for unpaid ambulance service.</li>
+    <li>A court in another state may allow garnishment under its own law.</li>
+    <li>A collector with a judgment can still try to take other property, such as money in a bank account.</li>
 </ul>
 
 <table>
@@ -67,83 +66,89 @@ register("north-carolina-medical-debt-laws", {
         <tr><th>Creditor Type</th><th>Can Garnish NC Wages?</th><th>Legal Basis</th></tr>
     </thead>
     <tbody>
-        <tr><td>Hospital / medical group</td><td>No</td><td>NC Gen. Stat. &sect; 1-362</td></tr>
-        <tr><td>Medical debt collection agency</td><td>No</td><td>NC Gen. Stat. &sect; 1-362</td></tr>
-        <tr><td>Credit card companies</td><td>No</td><td>NC Gen. Stat. &sect; 1-362</td></tr>
+        <tr><td>Hospital / medical group</td><td>No</td><td>NC courts are not permitted to order it</td></tr>
+        <tr><td>Medical debt collection agency</td><td>No</td><td>NC courts are not permitted to order it</td></tr>
+        <tr><td>Credit card companies</td><td>No</td><td>NC courts are not permitted to order it</td></tr>
         <tr><td>IRS (federal tax debt)</td><td>Yes</td><td>Federal law supersedes state</td></tr>
         <tr><td>Child support / alimony</td><td>Yes</td><td>Federal and state family law</td></tr>
         <tr><td>Student loan servicers</td><td>Yes</td><td>Federal Higher Education Act</td></tr>
+        <tr><td>County or city ambulance service</td><td>Sometimes</td><td>NC Gen. Stat. &sect; 44-51.4, certain counties only</td></tr>
     </tbody>
 </table>
 
-<p>If you receive a notice from a collection agency threatening to garnish your North Carolina wages for a medical bill, that threat is unenforceable. A collector who actually attempts wage garnishment for consumer debt may be violating both NC law and the federal <strong>Fair Debt Collection Practices Act (FDCPA)</strong>, which prohibits collectors from threatening actions they cannot legally take.</p>
+<p>If a collection agency threatens to garnish your North Carolina wages for a hospital bill, check whether a court in another state is involved. If not, the threat may break the federal <strong>Fair Debt Collection Practices Act (FDCPA)</strong>, which bars collectors from threatening actions they cannot legally take.</p>
 
 <div class="key-takeaway">
     <strong>Received a wage garnishment threat for a North Carolina medical bill?</strong> Document it in writing. Contact the North Carolina Attorney General&rsquo;s consumer protection division and consider consulting a consumer attorney &mdash; you may have an FDCPA claim against the collector. Use our <a href="/calculator">free calculator</a> to also check whether the underlying charges were accurate.
 </div>
 
-<h2 id="charity-care">2. North Carolina charity care law (G.S. &sect; 131E-214.16)</h2>
+<h2 id="charity-care">2. NC hospital discounts and fair billing law</h2>
 
-<p>North Carolina&rsquo;s <strong>G.S. &sect; 131E-214.16</strong> creates specific statutory obligations for North Carolina nonprofit hospitals that go beyond federal IRS 501(r) rules:</p>
-
-<ul>
-    <li><strong>Free care at or below 200% FPL:</strong> North Carolina nonprofit hospitals must provide free care to uninsured patients whose income is at or below 200% of the Federal Poverty Level ($31,300 for a single person, $64,300 for a family of four in 2026)</li>
-    <li><strong>Medicaid application requirement:</strong> Before billing an uninsured patient, hospitals must screen the patient for Medicaid eligibility and apply for Medicaid on the patient&rsquo;s behalf if they appear eligible</li>
-    <li><strong>Pre-collections screening:</strong> Hospitals must screen patients for Medicaid and financial assistance eligibility before referring accounts to collections</li>
-    <li><strong>No collections without screening:</strong> Sending an account to collections without completing the required screening is a violation of NC law</li>
-</ul>
-
-<p>After North Carolina&rsquo;s 2023 Medicaid expansion, the pool of patients who should be screened under this law grew substantially. NC has approximately <strong>700,000 uninsured residents</strong> post-expansion, down from over 1 million before October 2023.</p>
+<p>We did not find a North Carolina statute that sets an income level for free hospital care. State law does require hospitals to <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_131E/GS_131E-214.14.pdf" target="_blank" rel="noopener">share their charity care policy</a>. But most patients have a better tool: the state&rsquo;s <a href="https://www.ncdhhs.gov/about/department-initiatives/nc-medical-debt" target="_blank" rel="noopener">medical debt program</a>. All 99 eligible acute care hospitals joined it.</p>
 
 <table>
     <thead>
-        <tr><th>NC Hospital Financial Assistance Obligation</th><th>Income Threshold (2026)</th><th>Required Action</th></tr>
+        <tr><th>NC medical debt program</th><th>Who it helps</th><th>Start date</th></tr>
     </thead>
     <tbody>
-        <tr><td>Free care &mdash; uninsured patients</td><td>At or below 200% FPL ($31,300 single / $64,300 family of 4)</td><td>Entire bill written off</td></tr>
-        <tr><td>Medicaid screening</td><td>Any uninsured patient, income at or below ~138% FPL</td><td>Hospital must apply for Medicaid on patient&rsquo;s behalf before billing</td></tr>
-        <tr><td>Pre-collections screening</td><td>All uninsured patients</td><td>Screen before referring to collections</td></tr>
-        <tr><td>Sliding-scale discounts</td><td>200%&ndash;300% FPL (hospital policy)</td><td>Varies by hospital; check individual FAP</td></tr>
+        <tr><td>Discounts of 50% to 100% on hospital bills</td><td>Patients at or below 300% FPL, with or without insurance</td><td>January 1, 2025</td></tr>
+        <tr><td>No sale of medical debt</td><td>Patients at or below 300% FPL</td><td>July 1, 2025</td></tr>
+        <tr><td>Interest capped at 3%</td><td>Patients with hospital medical debt</td><td>July 1, 2025</td></tr>
+        <tr><td>No reports to credit bureaus</td><td>Patients with hospital medical debt</td><td>July 1, 2025</td></tr>
     </tbody>
 </table>
 
-<h2 id="medicaid-expansion">3. The 2023 NC Medicaid expansion and your bills</h2>
+<p>This is a program that hospitals agreed to join in return for higher Medicaid payments. Ask your hospital how it applies to you.</p>
 
-<p>North Carolina expanded Medicaid under the Affordable Care Act in October 2023, making an estimated <strong>600,000 additional North Carolina adults</strong> newly eligible for coverage. If your household income is at or below approximately 138% FPL ($22,590 for a single person; $46,440 for a family of four in 2026), you may be eligible for NC Medicaid.</p>
-
-<p>Importantly, North Carolina hospitals are required to screen uninsured patients for Medicaid eligibility and apply on their behalf before sending a bill. This means:</p>
+<p>State law also sets <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_131E/GS_131E-91.pdf" target="_blank" rel="noopener">fair billing rules (G.S. &sect; 131E-91)</a> for hospitals and outpatient surgery centers:</p>
 
 <ul>
-    <li>If you were uninsured, received care after October 2023, and were not screened for Medicaid, the hospital may have violated G.S. &sect; 131E-214.16</li>
-    <li>If Medicaid would have covered your care but the hospital billed you instead of applying for Medicaid, you may be able to have the bill retroactively submitted to Medicaid</li>
-    <li>If you are newly Medicaid-eligible but have not enrolled, you can apply through <a href="https://medicaid.ncdhhs.gov/" target="_blank" rel="noopener">NC DHHS Medicaid</a> &mdash; retroactive coverage may be available in limited circumstances</li>
+    <li><strong>Itemized bill:</strong> You can get one for free. Ask within three years after discharge, or any time while the bill is being collected.</li>
+    <li><strong>Refunds:</strong> If you overpaid, the hospital must refund you within 45 days.</li>
+    <li><strong>Pause on collections:</strong> The hospital cannot send your bill to collections while your financial assistance application is pending.</li>
+    <li><strong>Notice:</strong> You must get written notice at least 30 days before your bill goes to collections.</li>
+    <li><strong>Lawsuits:</strong> A collector needs the hospital&rsquo;s written consent before it sues you.</li>
+</ul>
+
+<p>Federal rules help too. Every tax-exempt hospital must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a>. You have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill after you leave the hospital</a> to apply.</p>
+
+<h2 id="medicaid-expansion">3. The 2023 NC Medicaid expansion and your bills</h2>
+
+<p>North Carolina <a href="https://medicaid.ncdhhs.gov/north-carolina-expands-medicaid" target="_blank" rel="noopener">expanded Medicaid on December 1, 2023</a>. Adults 19 to 64 can qualify. If your household income is at or below approximately 138% FPL ($22,590 for a single person; $46,440 for a family of four in 2026), you may be eligible for NC Medicaid.</p>
+
+<p>If you have an unpaid hospital bill:</p>
+
+<ul>
+    <li>Apply for Medicaid as soon as you can. Ask the hospital&rsquo;s financial counselor for help with the form</li>
+    <li>Ask for coverage of past bills. Medicaid can pay for some care you got <a href="https://medicaid.ncdhhs.gov/changes" target="_blank" rel="noopener">before you applied</a>. The window is up to 3 months if you apply by December 31, 2026. After that, it is one month for most adults</li>
+    <li>Apply through <a href="https://medicaid.ncdhhs.gov/" target="_blank" rel="noopener">NC DHHS Medicaid</a></li>
 </ul>
 
 {_embed(mode="markup", title="Compare your NC hospital bill to Medicare rates", subtitle="See if your charges were inflated before deciding to pay or dispute.")}
 
 <h2 id="statute-of-limitations">4. Statute of limitations on North Carolina medical debt</h2>
 
-<p>North Carolina applies a <strong>3-year statute of limitations</strong> to medical debt for both open accounts and written contracts under <strong>NC Gen. Stat. &sect; 1-52</strong>. This is one of the shortest SOLs in the country, meaning collectors have a relatively narrow window to sue.</p>
+<p>North Carolina gives a creditor <strong>3 years</strong> to sue on a contract under <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_1/GS_1-52.pdf" target="_blank" rel="noopener">NC Gen. Stat. &sect; 1-52</a>. This applies to medical debt.</p>
 
-<p>The 3-year clock typically starts from:</p>
+<p>The 3-year clock is usually counted from:</p>
 <ul>
     <li>The date of your last payment on the account, or</li>
     <li>The date the debt became delinquent (usually 30&ndash;90 days after the bill was due)</li>
 </ul>
 
-<p><strong>What restarts the clock:</strong> Any payment &mdash; even a token amount &mdash; or any written acknowledgment of the debt can restart the 3-year SOL from that date. Never make a payment on old NC medical debt without first verifying the original debt date.</p>
+<p><strong>What restarts the clock:</strong> A payment, even a small one, can restart the clock. So can a new promise to pay, but only if it is <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_1/GS_1-26.pdf" target="_blank" rel="noopener">in writing and signed by you</a>. Never pay on old NC medical debt without first checking the dates.</p>
 
 <p>After 3 years, the debt is time-barred. If a collector sues you on a time-barred North Carolina medical debt, file a written Answer to the lawsuit asserting the expired SOL as an affirmative defense. Do not ignore the summons &mdash; a default judgment will be entered if you fail to respond.</p>
 
 <h2 id="bill-example">5. Annotated North Carolina hospital bill</h2>
 
-<p>North Carolina hospital bills for patients who may be Medicaid-eligible or charity care-eligible often contain specific violations of NC law. Here is an annotated example:</p>
+<p>North Carolina hospital bills for patients who may be Medicaid-eligible or charity care-eligible can contain several problems. Here is an annotated example:</p>
 
 <div class="bill-example">
     <div class="bill-header">Itemized Statement &mdash; North Carolina Community Hospital &mdash; Date of Service: 11/08/2025 &mdash; Patient Status: Uninsured</div>
     <div class="line-item error">
-        <span>Bill sent before Medicaid eligibility determination &nbsp; &#10060; <em>Patient was uninsured at time of service with income below 138% FPL. Under NC G.S. &sect; 131E-214.16, the hospital was required to screen and apply for Medicaid before sending this bill. This bill appears to violate that requirement. Contact hospital financial services immediately and request Medicaid screening completion.</em></span>
-        <span>[BILLING PROCESS VIOLATION]</span>
+        <span>Bill sent before anyone checked for Medicaid or discounts &nbsp; &#10060; <em>Patient was uninsured at time of service with income below 138% FPL. The patient may qualify for Medicaid or for a 50% to 100% discount under the state medical debt program. Contact hospital financial services, apply for both, and ask for a hold on the account.</em></span>
+        <span>[APPLY BEFORE PAYING]</span>
     </div>
     <div class="line-item">
         <span>99291 &mdash; Critical Care, First Hour</span>
@@ -174,52 +179,52 @@ register("north-carolina-medical-debt-laws", {
         <span>$8,005.00</span>
     </div>
     <div class="line-total">
-        <span>IDENTIFIED ISSUES (premature billing, NSA balance bill, wrong copay tier, unbundled supply)</span>
+        <span>IDENTIFIED ISSUES (possible Medicaid or discount, NSA balance bill, wrong copay tier, unbundled supply)</span>
         <span>[Potential full write-off pending Medicaid determination + $2,070 in correctable charges]</span>
     </div>
 </div>
 
-<p>Think you may be Medicaid-eligible after the 2023 NC expansion? <a href="/scan">Upload your bill to BillKarma</a> &mdash; we identify income thresholds, flag process violations, and generate a dispute letter you can submit to the hospital alongside a Medicaid eligibility inquiry.</p>
+<p>Think you may be Medicaid-eligible after the 2023 NC expansion? <a href="/scan">Upload your bill to BillKarma</a> &mdash; we identify income thresholds, flag billing errors, and generate a dispute letter you can submit to the hospital alongside a Medicaid eligibility inquiry.</p>
 
 <h2 id="how-to-dispute">6. How to dispute a North Carolina hospital bill</h2>
 
 <h3>Step 1: Request an itemized bill and your records</h3>
-<p>Call the hospital&rsquo;s billing department and request a complete itemized statement and a copy of your patient financial responsibility form. You have the right to this information under NC law and federal regulations.</p>
+<p>Call the hospital&rsquo;s billing department and request a complete itemized statement and a copy of your patient financial responsibility form. Under G.S. &sect; 131E-91, the hospital must give you an itemized bill for free when you ask.</p>
 
 <h3>Step 2: Check for Medicaid eligibility</h3>
-<p>If you were uninsured at the time of service, determine whether you may be Medicaid-eligible. If so, contact the hospital&rsquo;s patient financial services and specifically ask whether they completed the G.S. &sect; 131E-214.16 Medicaid screening before billing you. If they did not, request that they complete the screening now and submit the Medicaid application.</p>
+<p>If you were uninsured at the time of service, determine whether you may be Medicaid-eligible. If so, apply right away and tell the hospital&rsquo;s patient financial services office. Ask them to hold the bill while Medicaid decides.</p>
 
 <h3>Step 3: Submit a written dispute for billing errors</h3>
 <p>Write to the billing department citing specific line items. Include supporting documentation (your insurance card showing the correct copay tier, CMS bundling guidance, No Surprises Act violation details). Request a written response within 30 days.</p>
 
 <h3>Step 4: Apply for financial assistance if eligible</h3>
-<p>If your income is below 200% FPL and you are uninsured, apply for financial assistance under G.S. &sect; 131E-214.16. Gather proof of income and household size. Ask the hospital to put your account on hold during the review period.</p>
+<p>If your income is at or below 300% FPL, ask for the discount under the state medical debt program. Higher earners can still apply under the hospital&rsquo;s own policy. Gather proof of income and household size. The hospital cannot send the bill to collections while your application is pending.</p>
 
-<h3>Step 5: Escalate to NC DHHS if needed</h3>
-<p>If the hospital refuses to comply with G.S. &sect; 131E-214.16 obligations &mdash; particularly the Medicaid screening requirement or the pre-collections screening rule &mdash; file a complaint with the <strong>North Carolina Department of Health and Human Services (NC DHHS)</strong>, which has oversight authority over hospital charitable compliance.</p>
+<h3>Step 5: Escalate if needed</h3>
+<p>If the hospital ignores the fair billing rules in G.S. &sect; 131E-91 or the medical debt program, put your complaint in writing to the hospital. Then contact the <strong>North Carolina Attorney General</strong> or the <strong>North Carolina Department of Health and Human Services (NC DHHS)</strong>, which runs the medical debt program.</p>
 
 <div class="key-takeaway">
     <strong>Has your NC bill already gone to collections?</strong> You can still fight it. Use our <a href="/hospitals/">hospital directory</a> to find your hospital&rsquo;s nonprofit status and financial assistance policy, then contact the original hospital &mdash; not just the collector &mdash; to request a retroactive financial assistance application.
 </div>
 
 <div class="key-takeaway">
-    <strong>Newly covered by NC Medicaid after the 2023 expansion?</strong> Hospitals are required by law to apply for Medicaid on your behalf before billing you. If they skipped that step, <a href="/scan">upload your bill to BillKarma</a> &mdash; we document the process violation and generate a letter requesting the hospital complete the required Medicaid screening retroactively.
+    <strong>Newly covered by NC Medicaid?</strong> Give the hospital your Medicaid ID and ask it to bill Medicaid for any covered dates. You can also <a href="/scan">upload your bill to BillKarma</a> to check the charges and create a letter to the hospital.
 </div>
 
 <h2 id="case-studies">7. Case studies</h2>
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
 <div class="case-study">
-    <h3>Case Study 1: Wage garnishment attempt stopped &mdash; NC§ 1-362 defense</h3>
+    <h3>Case Study 1: Wage garnishment attempt stopped &mdash; North Carolina</h3>
     <p><strong>Situation:</strong> A Charlotte patient received a Notice of Garnishment from a medical debt collection agency seeking to garnish her wages for a $3,400 unpaid hospital bill from 2023. The collector had obtained a civil judgment in North Carolina district court.</p>
-    <p><strong>Action:</strong> The patient&rsquo;s consumer attorney immediately filed a motion in the district court citing NC Gen. Stat. &sect; 1-362, which prohibits wage garnishment by private creditors for consumer debt in North Carolina. The attorney also sent a letter to the collection agency notifying it that the garnishment attempt violated both NC law and the FDCPA (which prohibits threatening actions a collector cannot legally take).</p>
+    <p><strong>Action:</strong> The patient&rsquo;s consumer attorney filed a motion in the district court. It said North Carolina courts are not permitted to order wage garnishment for this kind of debt. The attorney also sent a letter to the collection agency notifying it that the garnishment attempt may violate the FDCPA (which prohibits threatening actions a collector cannot legally take).</p>
     <p><strong>Outcome:</strong> The court quashed the garnishment order within 7 days. The collection agency withdrew its garnishment and subsequently accepted a negotiated settlement of $1,200 on the $3,400 debt. <strong>Wages protected; $2,200 saved on settlement.</strong></p>
 </div>
 
 <div class="case-study">
     <h3>Case Study 2: Newly Medicaid-eligible patient had $9,200 bill eliminated retroactively</h3>
-    <p><strong>Situation:</strong> A Raleigh patient was seen at a North Carolina nonprofit hospital in December 2023 &mdash; two months after NC Medicaid expansion took effect. She was uninsured, earning $24,000 per year (approximately 120% FPL for a single person). She received a bill for $9,200. The hospital had not screened her for Medicaid eligibility before billing her.</p>
-    <p><strong>Action:</strong> The patient contacted the hospital&rsquo;s patient financial services department and pointed out the G.S. &sect; 131E-214.16 requirement to screen for Medicaid before billing. The hospital completed the Medicaid application on her behalf retroactively. NC Medicaid approved her application and covered the December 2023 service as a qualifying expense.</p>
+    <p><strong>Situation:</strong> A Raleigh patient was seen at a North Carolina nonprofit hospital in December 2023 &mdash; the month NC Medicaid expansion took effect. She was uninsured, earning $24,000 per year (approximately 120% FPL for a single person). She received a bill for $9,200. No one had told her about Medicaid.</p>
+    <p><strong>Action:</strong> The patient applied for NC Medicaid and asked for coverage of her December 2023 care. She told the hospital&rsquo;s patient financial services department and asked it to hold the bill. NC Medicaid approved her application and covered the December 2023 service.</p>
     <p><strong>Outcome:</strong> Medicaid paid the hospital directly. <strong>Patient balance: $0. Savings: $9,200.</strong></p>
 </div>
 
@@ -235,34 +240,41 @@ register("north-carolina-medical-debt-laws", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Can medical debt collectors garnish my wages in North Carolina?</h3>
-        <p>No. NC Gen. Stat. &sect; 1-362 prohibits private creditors, including hospitals and medical debt collectors, from garnishing wages in North Carolina for consumer debt. This protection applies even after a court judgment. Only the IRS, child support, and student loan servicers can garnish NC wages. If a collector threatens wage garnishment for a medical bill, report it to the NC Attorney General&rsquo;s consumer protection division &mdash; the threat itself may violate the FDCPA.</p>
+        <p>In general, no. North Carolina courts are <a href="https://www.labor.nc.gov/workplace-rights/employee-rights-regarding-time-worked-and-wages-earned/garnishments-north-carolina" target="_blank" rel="noopener">not permitted to order wage withholding</a> for personal debts like hospital bills. The exceptions are taxes, child support, alimony, student loans and some county or city ambulance bills. A court in another state may have different rules. If a collector threatens your wages, report it to the NC Attorney General&rsquo;s consumer protection division.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is North Carolina&rsquo;s statute of limitations on medical debt?</h3>
-        <p>NC applies a 3-year statute of limitations to medical debt for both open accounts and written contracts (NC Gen. Stat. &sect; 1-52). The clock starts from the date of last payment or delinquency. After 3 years, the debt is time-barred and a collector cannot win a lawsuit if you raise the SOL defense. Any payment &mdash; even a partial one &mdash; can restart the 3-year clock, so always verify the debt date before paying any old NC medical bill.</p>
+        <p>It is 3 years for contracts under NC Gen. Stat. &sect; 1-52. After that, a collector should lose if you raise the time limit in your answer to the lawsuit. A payment, or a signed written promise to pay, can restart the clock. Check the dates before paying any old NC medical bill.</p>
     </div>
 
     <div class="faq-item">
         <h3>Does North Carolina require hospitals to offer charity care?</h3>
-        <p>Yes. Under NC Gen. Stat. &sect; 131E-214.16, North Carolina nonprofit hospitals must provide free care to uninsured patients at or below 200% FPL, screen uninsured patients for Medicaid eligibility and apply on their behalf before billing, and screen all uninsured patients for financial assistance before referring accounts to collections. These obligations go beyond federal IRS 501(r) rules and are enforceable by NC DHHS.</p>
+        <p>No statute sets an income limit for free care. But all 99 eligible acute care hospitals joined the state&rsquo;s <a href="https://www.ncdhhs.gov/about/department-initiatives/nc-medical-debt" target="_blank" rel="noopener">medical debt program</a>. They give 50% to 100% discounts to patients at or below 300% FPL. Tax-exempt hospitals must also have a written financial assistance policy under federal rules.</p>
     </div>
 
     <div class="faq-item">
         <h3>How does North Carolina&rsquo;s 2023 Medicaid expansion affect my medical bills?</h3>
-        <p>NC expanded Medicaid in October 2023, making approximately 600,000 additional low-income adults newly eligible. If your income is below 138% FPL ($22,590 single / $46,440 family of four in 2026) and you received care after October 2023 without insurance, you may be Medicaid-eligible. Hospitals are required by state law to screen and apply for Medicaid on your behalf before billing you. If they did not, contact patient financial services and request completion of the Medicaid screening &mdash; retroactive coverage may be available.</p>
+        <p>NC expanded Medicaid on December 1, 2023. Adults 19 to 64 with income up to 138% FPL ($22,590 single / $46,440 family of four in 2026) can qualify. Medicaid can also pay for some care you got before you applied, so apply quickly if you have a recent bill.</p>
     </div>
 
     <div class="faq-item">
         <h3>What should I do if a North Carolina hospital sends my bill to collections?</h3>
-        <p>Under NC law, hospitals must screen uninsured patients for Medicaid and charity care eligibility before sending accounts to collections. If this screening was not completed, contact the hospital&rsquo;s patient financial services and request that they recall the account and complete the required screening. Also send a debt validation letter to the collection agency within 30 days of first contact. If the hospital refuses to recall the account or complete the screening, file a complaint with NC DHHS and consult a consumer attorney.</p>
+        <p>Apply for financial assistance right away. Under <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_131E/GS_131E-91.pdf" target="_blank" rel="noopener">G.S. &sect; 131E-91</a>, a hospital cannot send your bill to collections while your application is pending, and it must give you 30 days&rsquo; written notice first. If it broke these rules, ask it to pull the account back. Also send a debt validation letter to the collection agency within 30 days of first contact.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_1/GS_1-362.pdf" target="_blank" rel="noopener">NC Gen. Stat. &sect; 1-362 &mdash; North Carolina Wage Garnishment Prohibition for Private Creditors</a></li>
+    <li><a href="https://www.labor.nc.gov/workplace-rights/employee-rights-regarding-time-worked-and-wages-earned/garnishments-north-carolina" target="_blank" rel="noopener">NC Department of Labor: Garnishments in North Carolina</a></li>
+    <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_1/GS_1-362.pdf" target="_blank" rel="noopener">NC Gen. Stat. &sect; 1-362: Property and Earnings After a Judgment</a></li>
+    <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_131E/GS_131E-91.pdf" target="_blank" rel="noopener">NC Gen. Stat. &sect; 131E-91: Fair Billing and Collections Practices</a></li>
+    <li><a href="https://www.ncdhhs.gov/about/department-initiatives/nc-medical-debt" target="_blank" rel="noopener">NC DHHS: North Carolina Medical Debt Program</a></li>
+    <li><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_1/GS_1-52.pdf" target="_blank" rel="noopener">NC Gen. Stat. &sect; 1-52: Three-Year Time Limit</a></li>
+    <li><a href="https://medicaid.ncdhhs.gov/north-carolina-expands-medicaid" target="_blank" rel="noopener">NC Medicaid: Medicaid Expansion</a></li>
+    <li><a href="https://medicaid.ncdhhs.gov/changes" target="_blank" rel="noopener">NC Medicaid: Changes in 2026-27</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital Financial Assistance Policies</a></li>
     <li><a href="https://medicaid.ncdhhs.gov/" target="_blank" rel="noopener">NC DHHS &mdash; North Carolina Medicaid Program and Expansion Information</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections for Patients</a></li>
     <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>

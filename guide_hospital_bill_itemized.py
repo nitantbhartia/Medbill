@@ -12,7 +12,7 @@ register("how-to-get-itemized-hospital-bill", {
     "faqs": [
         {
             "q": "Is a hospital required to give me an itemized bill?",
-            "a": "Yes. Under federal law and the regulations of every state, you have the right to request an itemized statement of all charges. Hospitals that participate in Medicare (virtually all of them) are required to provide one on request. Ask the billing department in writing; they must respond within a reasonable timeframe, typically 30 days. Some states require hospitals to proactively provide an itemized bill before you even ask.",
+            "a": "In many states, yes. State laws differ on who must give you one and how fast. Everywhere in the US, federal privacy law (HIPAA) gives you the right to copies of your billing records, usually within 30 days. Ask the billing department in writing; they must respond within a reasonable timeframe, typically 30 days. Some states require hospitals to proactively provide an itemized bill before you even ask.",
         },
         {
             "q": "What is the difference between a summary bill and an itemized bill?",
@@ -47,9 +47,9 @@ register("how-to-get-itemized-hospital-bill", {
 
 <h2 id="your-legal-right">Your legal right to an itemized bill</h2>
 
-<p>Federal law requires hospitals that participate in Medicare&mdash;which is virtually every hospital in the United States&mdash;to provide an itemized statement of charges upon request. This requirement is embedded in the Medicare Conditions of Participation (42 CFR &sect;482.13), which hospitals must meet to receive Medicare and Medicaid reimbursement.</p>
+<p>No single federal law makes every hospital send an itemized bill. But <a href="https://www.law.cornell.edu/cfr/text/45/164.524" target="_blank" rel="noopener">federal privacy law (HIPAA)</a> gives you the right to copies of your billing records, usually within 30 days of your request. People with Medicare can also ask in writing for an itemized statement of Medicare services.</p>
 
-<p>Beyond federal rules, many states have their own statutes requiring itemized billing. California, New York, Texas, and Florida, among others, have explicit patient billing rights laws that include the right to a detailed itemized bill. Some states require hospitals to provide it automatically, without a patient needing to ask.</p>
+<p>Some states have their own itemized bill laws. Texas providers <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_185.002" target="_blank" rel="noopener">must send an itemized bill</a> when they ask a patient to pay. Florida hospitals <a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.301.html" target="_blank" rel="noopener">must give you an itemized statement</a> within 7 days of discharge or of your request. New York hospital patients <a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-405.7" target="_blank" rel="noopener">have the right to an itemized bill</a> and an explanation of all charges.</p>
 
 <p>Additionally, the Hospital Price Transparency Rule (effective January 2021, strengthened in 2024) requires hospitals to publish their standard charges for all items and services&mdash;which means the prices hospitals actually charge are now public data. You can compare your itemized bill against a hospital&rsquo;s own published chargemaster rates.</p>
 
@@ -138,10 +138,13 @@ register("how-to-get-itemized-hospital-bill", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc/downloads/usersguide.pdf" target="_blank" rel="noopener">CMS Medicare Conditions of Participation &mdash; Patient Rights (42 CFR &sect;482.13)</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/45/164.524" target="_blank" rel="noopener">45 CFR 164.524: Right to copies of your health and billing records</a></li>
     <li><a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" target="_blank" rel="noopener">CMS: Hospital Price Transparency</a></li>
     <li><a href="https://www.kff.org/health-costs/issue-brief/surprise-medical-bills-new-protections-for-consumers-take-effect-in-2022/" target="_blank" rel="noopener">KFF: Patient Rights and Hospital Billing</a></li>
     <li><a href="https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits" target="_blank" rel="noopener">CMS: National Correct Coding Initiative (NCCI) Edits</a></li>
+    <li><a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_185.002" target="_blank" rel="noopener">Texas Health and Safety Code 185.002</a></li>
+    <li><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0395/Sections/0395.301.html" target="_blank" rel="noopener">Florida Statutes 395.301</a></li>
+    <li><a href="https://www.law.cornell.edu/regulations/new-york/10-NYCRR-405.7" target="_blank" rel="noopener">New York 10 NYCRR 405.7 &mdash; Patients&rsquo; rights</a></li>
 </ul>
 
 </article>""",

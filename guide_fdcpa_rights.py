@@ -256,7 +256,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 
 <div class="case-study">
     <h3>Case 3: Lawsuit threat on time-barred debt</h3>
-    <p>A patient received a collection letter threatening a lawsuit for a $3,100 hospital bill from 2019. The patient checked the <a href="/statute-of-limitations">statute of limitations</a> for their state (California — 4 years for written contracts) and confirmed the debt was time-barred. The collection letter threatening legal action on a time-barred debt was a clear FDCPA § 1692e(5) violation.</p>
+    <p>A patient received a collection letter threatening a lawsuit for a $3,100 hospital bill from 2019. The patient checked the <a href="/statute-of-limitations">statute of limitations</a> for their state (<a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California &mdash; 4 years for written contracts</a>) and confirmed the debt was time-barred. The collection letter threatening legal action on a time-barred debt was a clear FDCPA § 1692e(5) violation.</p>
     <p>The patient's attorney sent a demand letter citing the violation. The collector withdrew the claim, ceased all contact, and paid $1,000 in statutory damages plus attorney fees.</p>
     <p><strong>Result: $3,100 debt dropped, $1,000 statutory damages received.</strong></p>
 </div>
@@ -300,12 +300,13 @@ register("fdcpa-rights-medical-debt-collectors", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act — Full Text (15 U.S.C. § 1692)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act — Full Text (15 U.S.C. § 1692)</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/debt-collection-practices-regulation-f/" target="_blank" rel="noopener">CFPB: Regulation F — Debt Collection Practices Final Rule (2021)</a></li>
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/consumer-response-annual-report-2024/" target="_blank" rel="noopener">CFPB: Consumer Response Annual Report — Debt Collection Complaints</a></li>
     <li><a href="https://www.consumerfinance.gov/data-research/research-reports/medical-debt-burden-in-the-united-states/" target="_blank" rel="noopener">CFPB: Medical Debt Burden in the United States</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.nclc.org/topic/debt-collection/" target="_blank" rel="noopener">National Consumer Law Center: Debt Collection</a></li>
+    <li><a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California Code of Civil Procedure &mdash; Time limit on written contracts</a></li>
 </ul>
 """,
 })

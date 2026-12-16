@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("west-virginia-medical-billing", {
     "title": "West Virginia Medical Billing Laws & Rights (2026)",
-    "meta_description": "WV has the longest medical debt SOL in the US (10 yr) and the highest medical debt burden. WV Code §33-25A-8e bans surprise billing. Learn your rights as a WV patient.",
+    "meta_description": "West Virginia gives creditors 5 or 10 years to sue over medical debt. Learn your rights on surprise bills, charity care, Medicaid and wage garnishment.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,27 +12,27 @@ register("west-virginia-medical-billing", {
     "faqs": [
         {
             "q": "Does West Virginia have surprise billing protections?",
-            "a": "Yes. WV Code §33-25A-8e prohibits managed care organizations from requiring enrollees to pay out-of-network cost-sharing amounts when receiving care from an out-of-network provider at an in-network facility. The federal No Surprises Act provides additional comprehensive protections. File complaints with the WV Insurance Commission at wvinsurance.gov or call 1-888-879-9842.",
+            "a": "Yes, through the federal No Surprises Act. It bans out-of-network balance billing for emergency care and for most care at in-network facilities. West Virginia Code § 33-2-24 lets the state Insurance Commissioner enforce that law, with fines of up to $10,000 per violation. File complaints with the state insurance office at wvinsurance.gov or 1-888-879-9842, or call the federal help desk at 1-800-985-3059.",
         },
         {
             "q": "Does West Virginia require hospitals to offer charity care?",
-            "a": "Yes. West Virginia requires licensed hospitals to provide charity care to uninsured and underinsured patients. Nonprofit hospitals have additional obligations under IRS 501(r). To apply, contact the hospital's financial counseling office and request a financial assistance application. Apply before making any payment.",
+            "a": "We did not find a West Virginia law that makes every hospital give free care or sets an income limit. But a hospital that claims a property tax exemption for its charity care must have a written charity care plan and post notices about it. Tax-exempt nonprofit hospitals must also have a financial assistance policy under federal section 501(r). Ask for the application before you pay.",
         },
         {
             "q": "What is the statute of limitations on medical debt in West Virginia?",
-            "a": "Under WV Code §55-2-6, the statute of limitations on written contracts in West Virginia is 10 years — tied for the longest in the United States along with Rhode Island. After 10 years from the date of last activity, a creditor cannot successfully sue you to collect the debt. Making any partial payment or written acknowledgment can restart this clock.",
+            "a": "It depends on whether you signed a contract. Under WV Code § 55-2-6, a creditor has 10 years to sue on a written contract you signed and 5 years on any other contract. A signed written promise to pay, or a signed letter that admits the debt, can start a new period (§ 55-2-8). If you are sued, answer by the deadline and raise the time limit.",
         },
         {
             "q": "Does West Virginia have Medicaid expansion?",
-            "a": "Yes. West Virginia was among the first states to expand Medicaid under the ACA, doing so in 2014. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level — approximately $20,120 for a single person in 2026. Apply through WV DHHR at dhhr.wv.gov.",
+            "a": "Yes, since January 1, 2014. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level, about $20,120 for a single person in 2026. The program is run by the West Virginia Department of Human Services. Start at bms.wv.gov.",
         },
         {
-            "q": "Why does West Virginia have the highest medical debt burden in the US?",
-            "a": "West Virginia consistently ranks last or near-last in national health outcomes due to a combination of factors: high rates of chronic disease, low median household income, and a large rural population with limited access to in-network providers.",
+            "q": "Why is medical debt hard on West Virginia patients?",
+            "a": "Several factors add up: high rates of chronic disease, low median household income, and a large rural population with limited access to in-network providers.",
         },
     ],
     "body": f"""
-<p class="lead">West Virginia faces a medical billing crisis. At the same time, WV has a 10-year statute of limitations on medical debt (tied for longest in the US), WV Code §33-25A-8e surprise billing protections, Medicaid expansion since 2014, and required charity care. Here&rsquo;s what every West Virginia patient must know.</p>
+<p class="lead">West Virginia faces a medical billing crisis. At the same time, WV gives creditors up to 10 years to sue over a signed contract. But patients also have federal surprise billing protections that the state enforces, Medicaid expansion since 2014, a cap on wage garnishment, and hospital charity care. Here&rsquo;s what every West Virginia patient must know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -43,7 +43,7 @@ register("west-virginia-medical-billing", {
         <li><a href="#real-bill">Annotated West Virginia hospital bill</a></li>
         <li><a href="#major-hospitals">WV hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in West Virginia</a></li>
-        <li><a href="#statute-of-limitations">Statute of limitations: 10-year risk for WV patients</a></li>
+        <li><a href="#statute-of-limitations">Statute of limitations: 5 or 10 years</a></li>
         <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
@@ -52,25 +52,23 @@ register("west-virginia-medical-billing", {
 
 <h2 id="medical-debt-crisis">1. West Virginia&rsquo;s medical debt crisis</h2>
 
-<p>West Virginia consistently ranks among the worst states for medical debt by virtually every measure:</p>
+<p>Several things make large medical bills harder to handle in West Virginia:</p>
 
 <ul>
-    <li>Highest percentage of residents with medical debt in collections of any US state</li>
-    
     <li>High rates of chronic conditions (diabetes, COPD, heart disease) driving frequent hospitalizations</li>
     <li>Large rural population with limited in-network provider access, leading to higher out-of-network exposure</li>
     <li>Median household income below the national average, limiting ability to absorb high bills</li>
 </ul>
 
-<p>Understanding your rights is not optional in West Virginia &mdash; it is financially essential. The good news: WV expanded Medicaid in 2014, has strong charity care requirements, and the state&rsquo;s 10-year SOL (while a liability for those who owe) does also mean you have a full decade to resolve bills before facing a judgment.</p>
+<p>Understanding your rights is not optional in West Virginia &mdash; it is financially essential. The good news: WV <a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">expanded Medicaid in 2014</a>, many hospitals have charity care programs, and state law caps how much of your pay a creditor can take.</p>
 
 <div class="key-takeaway">
-    <strong>Dealing with a large West Virginia hospital bill?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; WV patients see some of the highest rates of duplicate charges, upcoded visits, and inflated medication markups in our national database. The average WV patient who scans their bill finds $1,200+ in disputable charges.
+    <strong>Dealing with a large West Virginia hospital bill?</strong> <a href="/scan">Upload your bill to BillKarma</a> to check it for duplicate charges and billing errors.
 </div>
 
 <h2 id="surprise-billing">2. West Virginia surprise billing protections</h2>
 
-<p>West Virginia Code §33-25A-8e requires managed care organizations to hold enrollees harmless from out-of-network cost-sharing when out-of-network providers deliver services at in-network facilities. The federal No Surprises Act (effective January 2022) strengthens and extends these protections.</p>
+<p>The federal No Surprises Act (effective January 2022) is the main protection in West Virginia. <a href="https://code.wvlegislature.gov/33-2-24/" target="_blank" rel="noopener">West Virginia Code &sect; 33-2-24</a> lets the state Insurance Commissioner enforce it against insurers, providers and facilities, with fines of up to $10,000 per violation.</p>
 
 <p>Key protections for WV patients:</p>
 
@@ -81,11 +79,13 @@ register("west-virginia-medical-billing", {
     <li><strong>Independent Dispute Resolution</strong>: Payment disputes between payers and providers go to binding federal arbitration &mdash; not passed to patients.</li>
 </ul>
 
+<p><strong>Ground ambulances:</strong> The federal law does not cover ground ambulance rides. A <a href="https://www.wvlegislature.gov/Bill_Text_HTML/2026_SESSIONS/RS/bills/sb645%20enr.htm" target="_blank" rel="noopener">2026 state law (SB 645)</a> fills part of that gap. For state-regulated health policies issued or renewed on or after January 1, 2027, an out-of-network ground ambulance cannot bill you more than your in-network cost-sharing for a covered ride.</p>
+
 <p>File surprise billing complaints with the WV Insurance Commission at wvinsurance.gov or call 1-888-879-9842. For federal violations, also file at cms.gov/nosurprises.</p>
 
 <h2 id="charity-care">3. Charity care: who qualifies and how to apply</h2>
 
-<p>West Virginia requires licensed hospitals to maintain charity care programs. Given the state&rsquo;s high medical debt burden, these programs are critically important and often underutilized because patients do not know to ask. Hospitals must notify patients of available programs in writing.</p>
+<p>We did not find a West Virginia law that makes every hospital give free care. But a hospital that claims a property tax exemption for its charity care must have a <a href="https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-110-3-24" target="_blank" rel="noopener">board-approved charity care plan</a> and post notices in its emergency and admitting areas. Tax-exempt nonprofit hospitals must also have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> under federal law. Given the state&rsquo;s high medical debt burden, these programs are critically important and often underutilized because patients do not know to ask. You have at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill</a> to apply at a nonprofit hospital.</p>
 
 <table>
     <thead>
@@ -152,7 +152,7 @@ register("west-virginia-medical-billing", {
 <p>Prices and financial help rules differ from one hospital to the next. Look up your hospital in our <a href="/hospitals/">hospital directory</a>, and ask its billing office for the current financial assistance policy before you pay.</p>
 
 <div class="key-takeaway">
-    <strong>WV hospitals in southern and eastern regions tend to have the highest markups.</strong> Use our <a href="/hospitals/">hospital directory</a> to compare billing grades, markup levels, and charity care availability for every West Virginia hospital before scheduling non-emergency care.
+    <strong>Compare hospitals before planned care.</strong> Use our <a href="/hospitals/">hospital directory</a> to compare billing grades, markup levels, and charity care availability for every West Virginia hospital before scheduling non-emergency care.
 </div>
 
 <h2 id="complaints">6. How to file a complaint in West Virginia</h2>
@@ -164,32 +164,32 @@ register("west-virginia-medical-billing", {
     <tbody>
         <tr><td>Surprise billing / balance billing</td><td>WV Insurance Commission</td><td>wvinsurance.gov &mdash; 1-888-879-9842</td></tr>
         <tr><td>Insurance claim denial</td><td>WV Insurance Commission</td><td>File online at wvinsurance.gov</td></tr>
-        <tr><td>Charity care denial</td><td>WV DHHR</td><td>dhhr.wv.gov &mdash; 1-877-716-1212</td></tr>
-        <tr><td>Medicaid billing errors</td><td>WV Medicaid / DHHR</td><td>dhhr.wv.gov/bms</td></tr>
+        <tr><td>Charity care denial</td><td>IRS (nonprofit hospitals)</td><td>irs.gov, Form 13909</td></tr>
+        <tr><td>Medicaid billing errors</td><td>WV Department of Human Services, Bureau for Medical Services</td><td>bms.wv.gov</td></tr>
         <tr><td>Hospital billing fraud</td><td>WV AG / HHS OIG</td><td>oig.hhs.gov/fraud/report-fraud</td></tr>
     </tbody>
 </table>
 
 <p>When filing a complaint, include your itemized bill, EOB, any written correspondence with the hospital or insurer, and a clear timeline. The WV Insurance Commission typically acknowledges health insurance complaints within 5 business days.</p>
 
-<h2 id="statute-of-limitations">7. Statute of limitations: 10-year risk for WV patients</h2>
+<h2 id="statute-of-limitations">7. Statute of limitations: 5 or 10 years</h2>
 
-<p>Under WV Code §55-2-6, West Virginia has a <strong>10-year statute of limitations</strong> on written contracts &mdash; tied for the longest in the United States along with Rhode Island. This cuts both ways for WV patients:</p>
+<p>Under <a href="https://code.wvlegislature.gov/55-2-6/" target="_blank" rel="noopener">WV Code &sect; 55-2-6</a>, a creditor has <strong>10 years</strong> to sue on a written contract you signed, and <strong>5 years</strong> on any other contract. Ask the hospital for a copy of anything you signed to see which limit applies.</p>
 
-<p><strong>The risk:</strong> Creditors have a full decade to sue you. Medical debt that feels old may still result in a court judgment and wage garnishment (up to 20% of disposable earnings in WV).</p>
+<p><strong>The risk:</strong> Creditors can have up to a decade to sue you. Medical debt that feels old may still result in a court judgment and wage garnishment (up to 20% of your wages in WV).</p>
 
 <p><strong>Key facts:</strong></p>
 
 <ul>
-    <li>The SOL clock typically starts on the date of service or date of last payment, whichever is later.</li>
-    <li>Any partial payment or written acknowledgment of the debt restarts the 10-year clock.</li>
-    <li>Wage garnishment in WV is capped at 20% of disposable earnings &mdash; but 20% of a modest WV income can still be financially devastating.</li>
+    <li>The clock starts when the creditor first has the right to sue, usually after you miss a payment.</li>
+    <li>A <a href="https://code.wvlegislature.gov/55-2-8/" target="_blank" rel="noopener">signed written promise to pay or admission of the debt</a> can start a new period (WV Code &sect; 55-2-8).</li>
+    <li>Wage garnishment is capped at 20% of your wages. It also cannot leave you with less than 50 times the federal minimum wage, or $362.50 a week (<a href="https://code.wvlegislature.gov/38-5A-3/" target="_blank" rel="noopener">WV Code &sect; 38-5A-3</a>).</li>
     <li>The three credit bureaus do not report medical collections under $500. This is their own policy, not a federal rule.</li>
     <li>Before making any payment on an old debt, consult a consumer law attorney to understand the SOL implications.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>West Virginia&rsquo;s 10-year SOL, combined with the state&rsquo;s high medical debt burden, makes WV one of the most difficult states for patients with unpaid medical bills.</strong> If you receive a collection notice for an old WV medical bill, verify the date of last activity before making any payment &mdash; any payment restarts the clock.
+    <strong>Find out which time limit applies before you act on an old bill.</strong> If you get a collection notice, check the dates and ask for a copy of any contract. Get legal advice before you pay or sign anything.
 </div>
 
 <h2 id="case-studies">8. Case studies</h2>
@@ -212,31 +212,35 @@ register("west-virginia-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does West Virginia have surprise billing protections?</h3>
-        <p>Yes. WV Code §33-25A-8e prohibits balance billing in managed care situations, and the federal No Surprises Act applies statewide. File complaints with the WV Insurance Commission at wvinsurance.gov or call 1-888-879-9842.</p>
+        <p>Yes, through the federal No Surprises Act. It bans out-of-network balance billing for emergency care and for most care at in-network facilities. West Virginia Code &sect; 33-2-24 lets the state Insurance Commissioner enforce that law, with fines of up to $10,000 per violation. File complaints with the state insurance office at wvinsurance.gov or 1-888-879-9842, or call the federal help desk at 1-800-985-3059.</p>
     </div>
     <div class="faq-item">
         <h3>Does West Virginia require charity care?</h3>
-        <p>Yes. WV requires licensed hospitals to provide charity care. Nonprofit hospitals have additional federal obligations under IRS 501(r). Always request a financial assistance application before making any payment on a large bill.</p>
+        <p>We did not find a West Virginia law that makes every hospital give free care or sets an income limit. But a hospital that claims a property tax exemption for its charity care must have a written charity care plan and post notices about it. Tax-exempt nonprofit hospitals must also have a financial assistance policy under federal section 501(r). Ask for the application before you pay.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in West Virginia?</h3>
-        <p>Under WV Code §55-2-6, the SOL is 10 years &mdash; tied for the longest in the US. Creditors have a full decade to sue for collection. Any partial payment or written acknowledgment restarts the clock. Never make a small payment on an old WV medical debt without understanding the SOL implications.</p>
+        <p>It depends on whether you signed a contract. Under WV Code &sect; 55-2-6, a creditor has 10 years to sue on a written contract you signed and 5 years on any other contract. A signed written promise to pay, or a signed letter that admits the debt, can start a new period (&sect; 55-2-8). If you are sued, answer by the deadline and raise the time limit.</p>
     </div>
     <div class="faq-item">
         <h3>Does West Virginia have Medicaid expansion?</h3>
-        <p>Yes, since 2014. Adults ages 19&ndash;64 with income at or below 138% FPL (approximately $20,120/year for a single person) qualify. Apply through WV DHHR at dhhr.wv.gov or call 1-877-716-1212.</p>
+        <p>Yes, since January 1, 2014. Medicaid covers adults ages 19–64 with household income at or below 138% of the federal poverty level, about $20,120 for a single person in 2026. The program is run by the West Virginia Department of Human Services. Start at bms.wv.gov.</p>
     </div>
     <div class="faq-item">
-        <h3>Why does West Virginia have the highest medical debt in the US?</h3>
-        <p>These factors make WV patients among the most financially vulnerable to large medical bills. The 10-year SOL extends this vulnerability for a full decade.</p>
+        <h3>Why is medical debt hard on West Virginia patients?</h3>
+        <p>These factors make WV patients among the most financially vulnerable to large medical bills. Creditors can also have up to 10 years to sue, which keeps old bills alive longer.</p>
     </div>
 </div>
 
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://code.wvlegislature.gov/55-2-6/" target="_blank" rel="noopener">WV Code §55-2-6: Statute of Limitations on Written Contracts (10 years)</a></li>
-    <li><a href="https://code.wvlegislature.gov/33-25A-8E/" target="_blank" rel="noopener">WV Code §33-25A-8e: Managed Care Surprise Billing Protections</a></li>
+    <li><a href="https://code.wvlegislature.gov/55-2-6/" target="_blank" rel="noopener">WV Code &sect; 55-2-6: Time Limits on Contract Claims</a></li>
+    <li><a href="https://code.wvlegislature.gov/33-2-24/" target="_blank" rel="noopener">WV Code &sect; 33-2-24: Enforcement of the Federal No Surprises Act</a></li>
+    <li><a href="https://www.wvlegislature.gov/Bill_Text_HTML/2026_SESSIONS/RS/bills/sb645%20enr.htm" target="_blank" rel="noopener">WV SB 645 (2026): Ground Ambulance Billing</a></li>
+    <li><a href="https://code.wvlegislature.gov/38-5A-3/" target="_blank" rel="noopener">WV Code &sect; 38-5A-3: Wage Garnishment Limits</a></li>
+    <li><a href="https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-110-3-24" target="_blank" rel="noopener">W. Va. Code R. &sect; 110-3-24: Charity Care Plans</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">KFF: Status of State Medicaid Expansion Decisions</a></li>
     <li><a href="https://wvinsurance.gov/Consumers/Health-Insurance" target="_blank" rel="noopener">WV Insurance Commission: Health Insurance Consumer Resources</a></li>
     <li><a href="https://bms.wv.gov/" target="_blank" rel="noopener">West Virginia Bureau for Medical Services (Medicaid)</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act Consumer Resources</a></li>

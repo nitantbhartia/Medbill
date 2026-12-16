@@ -16,7 +16,7 @@ register("fertility-treatment-billing", {
         },
         {
             "q": "Does insurance cover IVF?",
-            "a": "It depends on your state and employer. Twenty states have fertility insurance mandates, but coverage varies widely. Some mandate only diagnostic testing, not treatment. Some cover IUI but not IVF. Even in mandate states, self-insured employer plans (which cover 71% of insured workers, per KFF in 2026) are exempt from state mandates. Always call your insurer and ask specifically what fertility treatments are covered under your plan.",
+            "a": "It depends on your state and employer. About 25 states have fertility insurance laws, but coverage varies widely. Some mandate only diagnostic testing, not treatment. Some cover IUI but not IVF. Even in mandate states, self-insured employer plans (which cover 71% of insured workers, per KFF in 2026) are exempt from state mandates. Always call your insurer and ask specifically what fertility treatments are covered under your plan.",
         },
         {
             "q": "What is a multi-cycle IVF discount?",
@@ -36,7 +36,7 @@ register("fertility-treatment-billing", {
         },
     ],
     "body": f"""
-<p class="lead">The average IVF cycle in the United States costs <strong>$15,000 to $30,000</strong>, and most patients need two or more cycles to achieve a pregnancy. With medications, genetic testing, and frozen embryo transfers, a successful IVF journey often totals <strong>$40,000 to $80,000</strong>. Yet only 20 states mandate any form of fertility insurance coverage, and even those mandates are riddled with loopholes. This guide breaks down every cost, explains your coverage options, and shows you how to save thousands.</p>
+<p class="lead">The average IVF cycle in the United States costs <strong>$15,000 to $30,000</strong>, and most patients need two or more cycles to achieve a pregnancy. With medications, genetic testing, and frozen embryo transfers, a successful IVF journey often totals <strong>$40,000 to $80,000</strong>. Yet only about 25 states have any kind of fertility insurance law, and even those mandates are riddled with loopholes. This guide breaks down every cost, explains your coverage options, and shows you how to save thousands.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -82,28 +82,28 @@ register("fertility-treatment-billing", {
 
 <h2 id="state-mandates">2. State fertility insurance mandates</h2>
 
-<p>Twenty states have enacted some form of fertility insurance mandate, but the coverage they require varies enormously. "Fertility mandate" does not always mean IVF is covered.</p>
+<p>About <a href="https://resolve.org/learn/financial-resources/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">25 states have some form of fertility insurance law</a>, and 15 require IVF coverage, but the coverage they require varies enormously. "Fertility mandate" does not always mean IVF is covered.</p>
 
 <table>
     <thead>
         <tr><th>State</th><th>Mandate Type</th><th>IVF Covered?</th><th>Key Limitations</th></tr>
     </thead>
     <tbody>
-        <tr><td>Massachusetts</td><td>Cover</td><td>Yes</td><td>No lifetime dollar cap; unlimited cycles; most comprehensive mandate</td></tr>
-        <tr><td>Connecticut</td><td>Cover</td><td>Yes</td><td>Up to 2 cycles of IVF; employer size thresholds apply</td></tr>
-        <tr><td>New Jersey</td><td>Cover</td><td>Yes</td><td>Up to 4 egg retrievals; employers with 50+ employees</td></tr>
-        <tr><td>Illinois</td><td>Cover</td><td>Yes</td><td>Up to 4 egg retrievals; employers with 25+ employees</td></tr>
-        <tr><td>Maryland</td><td>Cover</td><td>Yes</td><td>Up to 3 IVF attempts; $100,000 lifetime max; employers with 50+ employees</td></tr>
-        <tr><td>New York</td><td>Cover</td><td>Yes (since 2020)</td><td>3 cycles of IVF; large group plans only</td></tr>
-        <tr><td>Colorado</td><td>Cover</td><td>Yes (since 2022)</td><td>3 cycles of IVF; 4 cycles for public employees; includes fertility preservation</td></tr>
-        <tr><td>Delaware</td><td>Cover</td><td>Yes (since 2023)</td><td>Up to 3 IVF cycles; employers with 50+ employees</td></tr>
-        <tr><td>California</td><td>Offer</td><td>Partial (2024+)</td><td>Employers must offer plans that include fertility; IVF coverage expanding</td></tr>
-        <tr><td>Texas</td><td>Offer</td><td>Limited</td><td>Employers must offer IVF; does not require employer to pay for it</td></tr>
-        <tr><td>Hawaii</td><td>Cover</td><td>Yes</td><td>One cycle only; 5-year infertility diagnosis required; restrictive criteria</td></tr>
+        <tr><td>Massachusetts</td><td>Cover</td><td>Yes</td><td><a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter175/Section47H" target="_blank" rel="noopener">State law</a> sets no limit on the number of cycles</td></tr>
+        <tr><td>Connecticut</td><td>Cover</td><td>Yes</td><td><a href="https://www.cga.ct.gov/current/pub/chap_700c.htm" target="_blank" rel="noopener">Plans may limit</a> IVF to 2 cycles per lifetime (section 38a-536)</td></tr>
+        <tr><td>New Jersey</td><td>Cover</td><td>Yes</td><td>Up to 4 egg retrievals; <a href="https://www.njleg.state.nj.us/legislative-downloads?downloadType=Statutes" target="_blank" rel="noopener">groups with more than 50 people</a> (N.J.S.A. 17B:27-46.1x)</td></tr>
+        <tr><td>Illinois</td><td>Cover</td><td>Yes</td><td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356m.htm" target="_blank" rel="noopener">Group plans with pregnancy benefits</a>; 4 egg retrieval limit in the rule for groups over 25. A 2026 update covers group plans of any size</td></tr>
+        <tr><td>Maryland</td><td>Cover</td><td>Yes</td><td><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&amp;section=15-810&amp;enactments=false" target="_blank" rel="noopener">Plans may limit</a> IVF to 3 attempts per live birth and $100,000 per lifetime</td></tr>
+        <tr><td>New York</td><td>Cover</td><td>Yes (since 2020)</td><td>3 cycles of IVF; <a href="https://newyork.public.law/laws/n.y._insurance_law_section_3221" target="_blank" rel="noopener">large group plans only</a></td></tr>
+        <tr><td>Colorado</td><td>Cover</td><td>Yes</td><td><a href="https://colorado.public.law/statutes/crs_10-16-104" target="_blank" rel="noopener">3 egg retrievals with unlimited transfers</a>; includes fertility preservation</td></tr>
+        <tr><td>Delaware</td><td>Cover</td><td>Yes</td><td><a href="https://delcode.delaware.gov/title18/c035/sc03/index.html" target="_blank" rel="noopener">Up to 6 egg retrievals per lifetime</a>; includes fertility preservation</td></tr>
+        <tr><td>California</td><td>Cover (large group)</td><td>Yes (since 2026)</td><td><a href="https://california.public.law/codes/health_and_safety_code_section_1374.55" target="_blank" rel="noopener">Large group plans cover up to 3 egg retrievals</a>; small group plans only have to offer coverage</td></tr>
+        <tr><td>Texas</td><td>Offer</td><td>Limited</td><td>Insurers <a href="https://texas.public.law/statutes/tex._ins._code_section_1366.003" target="_blank" rel="noopener">must offer IVF coverage</a>; the employer can turn it down</td></tr>
+        <tr><td>Hawaii</td><td>Cover</td><td>Yes</td><td><a href="https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0431/HRS_0431-0010A-0116_0005.htm" target="_blank" rel="noopener">One-time benefit</a>; 5 years of infertility or certain medical conditions required</td></tr>
     </tbody>
 </table>
 
-<p><strong>Critical caveat:</strong> Self-insured employer plans (ERISA plans) are exempt from state mandates. About 71% of workers with employer-sponsored insurance are in self-insured plans. Even in Massachusetts, with the strongest mandate in the country, workers at large self-insured employers may have zero fertility coverage.</p>
+<p><strong>Critical caveat:</strong> Self-insured employer plans (ERISA plans) are exempt from state mandates. About 71% of workers with employer-sponsored insurance are in self-insured plans. Even in Massachusetts, workers at large self-insured employers may have zero fertility coverage.</p>
 
 <p>Check your specific plan documents or call the number on the back of your insurance card and ask: "Does my plan include coverage for in vitro fertilization, and if so, what are the limits?"</p>
 
@@ -197,7 +197,7 @@ register("fertility-treatment-billing", {
 <div class="case-study">
     <h3>$42,000 for 2 IVF cycles: insurance denial appealed, $28,000 covered</h3>
     <p>A 36-year-old teacher in Illinois was diagnosed with unexplained infertility after 18 months of trying to conceive. Her employer-sponsored insurance denied IVF coverage, stating it was "not medically necessary." Her total cost for two IVF cycles: <strong>$42,000</strong> ($19,500 for cycle 1, $22,500 for cycle 2 including PGT-A).</p>
-    <p>She filed a first-level appeal with a letter of medical necessity from her reproductive endocrinologist, citing Illinois' fertility mandate (which requires employers with 25+ employees to cover IVF up to 4 egg retrievals). Her employer had 180 employees. The insurer reversed the denial and covered <strong>$28,000</strong> of the total charges, leaving her responsible for $14,000&mdash;primarily medications and PGT-A, which were excluded from the mandate.</p>
+    <p>She filed a first-level appeal with a letter of medical necessity from her reproductive endocrinologist, citing <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356m.htm" target="_blank" rel="noopener">Illinois' fertility mandate</a> (which requires group plans with pregnancy benefits to cover IVF). Her employer had 180 employees. The insurer reversed the denial and covered <strong>$28,000</strong> of the total charges, leaving her responsible for $14,000&mdash;primarily medications and PGT-A, which were excluded from the mandate.</p>
     <p><strong>Lesson:</strong> Know your state's mandate and whether your employer is self-insured (exempt) or fully insured (must comply). Illinois' mandate saved this patient $28,000.</p>
 </div>
 
@@ -229,7 +229,7 @@ register("fertility-treatment-billing", {
 
     <div class="faq-item">
         <h3>Does insurance cover IVF?</h3>
-        <p>Twenty states have fertility mandates, but coverage varies widely. Self-insured employer plans (71% of covered workers) are exempt from state mandates. Call your insurer directly and ask: "Does my plan cover IVF, and what are the limits?" Learn more about insurance basics in our <a href="/guides/how-health-insurance-works/">health insurance guide</a>.</p>
+        <p>About 25 states have fertility insurance laws, but coverage varies widely. Self-insured employer plans (71% of covered workers) are exempt from state mandates. Call your insurer directly and ask: "Does my plan cover IVF, and what are the limits?" Learn more about insurance basics in our <a href="/guides/how-health-insurance-works/">health insurance guide</a>.</p>
     </div>
 
     <div class="faq-item">
@@ -261,6 +261,9 @@ register("fertility-treatment-billing", {
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule (2026)</a></li>
     <li><a href="https://www.fertilityanswers.com/" target="_blank" rel="noopener">FertilityIQ: Clinic Cost Comparison Data</a></li>
     <li><a href="https://www.healthcare.gov/coverage/what-marketplace-plans-cover/" target="_blank" rel="noopener">HealthCare.gov: What Marketplace Plans Cover</a></li>
+    <li><a href="https://resolve.org/learn/financial-resources/insurance-coverage/insurance-coverage-by-state/" target="_blank" rel="noopener">RESOLVE &mdash; Insurance coverage by state</a></li>
+    <li><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/021500050K356m.htm" target="_blank" rel="noopener">Illinois Insurance Code 356m</a></li>
+    <li><a href="https://california.public.law/codes/health_and_safety_code_section_1374.55" target="_blank" rel="noopener">California Health and Safety Code 1374.55</a></li>
 </ul>
 """,
 })

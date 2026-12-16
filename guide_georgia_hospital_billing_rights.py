@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("georgia-hospital-billing-rights", {
     "title": "Georgia Hospital Billing Rights: Charity Care",
-    "meta_description": "Georgia has not expanded Medicaid and lacks a state charity care mandate — but federal 501(r) rules and the No Surprises Act still protect you.",
+    "meta_description": "Georgia has not expanded Medicaid, but many hospitals must offer free or reduced care. Learn the garnishment limits, time limits and surprise billing rules.",
     "published": "2026-02-22",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -12,32 +12,32 @@ register("georgia-hospital-billing-rights", {
     "faqs": [
         {
             "q": "Do Georgia hospitals have to provide charity care?",
-            "a": "Georgia has no state law mandating charity care income thresholds. However, most Georgia hospitals are nonprofit and therefore must comply with IRS Section 501(r), which requires them to have a written Financial Assistance Policy (FAP), offer free or discounted care to eligible low-income patients, and limit charges for qualifying patients to the amounts generally billed to insured patients. For-profit Georgia hospitals have no legal obligation to offer financial assistance, though some do. Always ask the billing department about financial assistance or hardship programs regardless of the hospital's tax status.",
+            "a": "Many do. Georgia hospitals that take Indigent Care Trust Fund money must give free care to patients below 125% of the federal poverty level, and free or reduced-price care up to at least 200%, until they have spent the amount the program requires. This comes from state Rule 111-3-6-.03. Nonprofit hospitals must also have a written Financial Assistance Policy under federal 501(r) rules. We did not find a Georgia law that sets an income limit for every hospital. Always ask the billing department about help, whatever the hospital's tax status.",
         },
         {
             "q": "Can Georgia hospitals garnish my wages for medical debt?",
-            "a": "Yes. Unlike Pennsylvania and North Carolina, Georgia allows wage garnishment for medical debt. Under O.C.G.A. § 18-4-6, creditors can garnish up to 25% of your disposable earnings after a court judgment. A creditor must first sue you and win a judgment before garnishment can begin — they cannot garnish wages simply by threatening to do so. If you receive a garnishment notice, consult a Georgia consumer attorney immediately. Negotiating a settlement or applying for financial assistance before a lawsuit is filed is far better than waiting for a judgment.",
+            "a": "Yes, but only after they sue you and win a judgment. Under O.C.G.A. § 18-4-5, a creditor can take the lesser of 25% of your weekly disposable earnings or the amount above $217.50 a week. If you take home $217.50 a week or less, nothing can be garnished. If you receive a garnishment notice, talk to a Georgia consumer attorney right away. Applying for financial assistance or settling before a lawsuit is far better than waiting for a judgment.",
         },
         {
             "q": "What is Georgia's statute of limitations on medical debt?",
-            "a": "Georgia has a 4-year statute of limitations for open accounts (O.C.G.A. § 9-3-25) and a 6-year statute of limitations for written contracts (O.C.G.A. § 9-3-24). Most hospital billing agreements are written contracts, so the 6-year SOL typically applies. After this period, the debt is time-barred and a collector cannot win a lawsuit if you raise the SOL defense. Making any payment or written acknowledgment of the debt can restart the clock.",
+            "a": "Georgia gives 6 years for a written contract (O.C.G.A. § 9-3-24) and 4 years for an open account or unwritten contract (O.C.G.A. § 9-3-25). Which one applies often depends on whether you signed a financial responsibility form. We did not find a separate time limit for medical debt. After the time limit passes, you can raise it as a defense if you are sued. A written acknowledgment of the debt, and some payments, can restart the clock.",
         },
         {
             "q": "How do I file a complaint about a Georgia hospital billing error?",
-            "a": "Start by submitting a written dispute to the hospital's billing department, asking for a corrected itemized bill. You can request your itemized bill under the Georgia Access to Medical Records Act — the hospital must provide it within 30 days. If the dispute is not resolved, you can file a complaint with the Georgia Department of Community Health (DCH), which regulates hospitals. For insurance-related disputes, file with the Georgia Office of Insurance and Safety Fire Commissioner. For unfair collection practices, file with the Georgia Attorney General's consumer protection division.",
+            "a": "Start by sending a written dispute to the hospital's billing department. After an inpatient stay, a Georgia hospital must give you an itemized bill within 6 business days of discharge. If the dispute is not resolved, you can file a complaint with the Georgia Department of Community Health (DCH), which regulates hospitals. For insurance disputes, file with the Georgia Office of Insurance and Safety Fire Commissioner. For unfair billing or collection, contact the Georgia Attorney General's Consumer Protection Division at 1-800-869-1123.",
         },
         {
             "q": "What surprise billing protections does Georgia have?",
-            "a": "Georgia patients benefit from the federal No Surprises Act, which prohibits out-of-network balance billing for emergency services at any hospital, and for non-emergency services at in-network facilities when the patient did not knowingly consent in writing to out-of-network care. Georgia also has state-level balance billing protections for patients enrolled in fully insured plans regulated by the Georgia Department of Insurance. If you receive a balance bill from an out-of-network provider at an in-network facility, dispute it immediately — the law is on your side.",
+            "a": "Georgia's Surprise Billing Consumer Protection Act (O.C.G.A. Title 33, Chapter 20E) covers state-regulated health plans. You pay only your deductible, coinsurance or copay for emergency care, and for out-of-network providers at an in-network facility. The federal No Surprises Act gives similar protection and also covers self-funded employer plans. If you get a balance bill from an out-of-network provider at an in-network facility, dispute it right away.",
         },
     ],
     "body": f"""
-<p class="lead">Georgia has approximately <strong>1.05 million uninsured residents</strong> and no state law mandating charity care income floors. Federal 501(r) rules and the No Surprises Act still give you meaningful tools to fight back. Here is what Georgia law actually requires and how to use it.</p>
+<p class="lead">Georgia has approximately <strong>1.05 million uninsured residents</strong> and has not expanded Medicaid. But many Georgia hospitals must offer free or reduced-price care under a state program, and state and federal laws limit surprise bills. Here is what Georgia law actually requires and how to use it.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
-        <li><a href="#charity-care">Charity care in Georgia: no state mandate, but federal rules apply</a></li>
+        <li><a href="#charity-care">Charity care in Georgia: state program and federal rules</a></li>
         <li><a href="#wage-garnishment">Georgia wage garnishment rules for medical debt</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on Georgia medical debt</a></li>
         <li><a href="#bill-example">Annotated Georgia ER bill</a></li>
@@ -49,38 +49,46 @@ register("georgia-hospital-billing-rights", {
     </ol>
 </nav>
 
-<h2 id="charity-care">1. Charity care in Georgia: no state mandate, but federal rules apply</h2>
+<h2 id="charity-care">1. Charity care in Georgia: state program and federal rules</h2>
 
-<p>Georgia is one of the states that has not enacted a state law requiring hospitals to provide charity care at specific income thresholds. Unlike Pennsylvania (Act 169) or North Carolina (G.S. &sect; 131E-214.16), Georgia hospitals are governed primarily by <strong>IRS Section 501(r)</strong> if they are nonprofit, and by their own internal policies otherwise.</p>
-
-<p>Under IRS Section 501(r), every nonprofit Georgia hospital must:</p>
+<p>We did not find a Georgia law that sets a free care income limit for every hospital. But many hospitals take part in the state&rsquo;s <a href="https://dch.georgia.gov/node/400" target="_blank" rel="noopener">Indigent Care Trust Fund</a>. Under <a href="https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-111-3-6-.03" target="_blank" rel="noopener">state Rule 111-3-6-.03</a>, those hospitals must:</p>
 
 <ul>
-    <li>Maintain a written <strong>Financial Assistance Policy (FAP)</strong> and post it publicly</li>
-    <li>Provide care at <strong>no more than the amounts generally billed (AGB)</strong> to insured patients for patients who qualify for financial assistance</li>
-    <li>Not engage in &ldquo;extraordinary collection actions&rdquo; (lawsuits, wage garnishment, liens) without first making reasonable efforts to notify patients of financial assistance</li>
-    <li>Accept applications for up to <strong>240 days</strong> after the first billing statement</li>
+    <li>Give <strong>free care</strong> to patients with income below <strong>125%</strong> of the federal poverty level</li>
+    <li>Give free or sliding-scale care up to at least <strong>200%</strong> of the federal poverty level</li>
+    <li>Tell the public that this help is available</li>
 </ul>
 
-<p>Georgia&rsquo;s large nonprofit hospital systems set their own thresholds. For example, Emory Healthcare offers financial assistance to patients up to 400% FPL, and Piedmont Healthcare extends eligibility up to 300% FPL. Because there is no state floor, thresholds vary widely across Georgia&rsquo;s hospitals. Always request and review your specific hospital&rsquo;s FAP.</p>
+<p>The duty lasts until the hospital has spent the amount the program requires, so apply early. Ask the billing office: &ldquo;Do you take part in the Indigent Care Trust Fund?&rdquo;</p>
+
+<p>Under IRS Section 501(r), every nonprofit Georgia hospital must also:</p>
+
+<ul>
+    <li>Maintain a written <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener"><strong>Financial Assistance Policy (FAP)</strong></a> and publicize it</li>
+    <li>Provide care at <strong>no more than the amounts generally billed (AGB)</strong> to insured patients for patients who qualify for financial assistance</li>
+    <li>Not engage in &ldquo;extraordinary collection actions&rdquo; (lawsuits, wage garnishment, liens) without first making reasonable efforts to notify patients of financial assistance</li>
+    <li>Accept applications for at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener"><strong>240 days</strong></a> after the first bill that follows your discharge</li>
+</ul>
+
+<p>Georgia&rsquo;s large nonprofit hospital systems set their own thresholds. For example, Emory Healthcare offers financial assistance to patients up to 400% FPL, and Piedmont Healthcare extends eligibility up to 300% FPL. Thresholds vary widely across Georgia&rsquo;s hospitals. Always request and review your specific hospital&rsquo;s FAP.</p>
 
 <p>Georgia also has historical <strong>Hill-Burton obligations</strong>. Some Georgia facilities that received federal Hill-Burton construction funds are required to provide a certain amount of free or reduced-cost care annually. You can search Hill-Burton obligated facilities through the Health Resources &amp; Services Administration (HRSA) database.</p>
 
 <div class="key-takeaway">
-    <strong>Don&rsquo;t assume Georgia hospitals won&rsquo;t help.</strong> Even without a state mandate, large Georgia hospital systems have substantial financial assistance programs. <a href="/hospitals/">Search your hospital in BillKarma&rsquo;s directory</a> to find nonprofit status, reported charity care spending, and financial assistance policy details before you apply.
+    <strong>Don&rsquo;t assume Georgia hospitals won&rsquo;t help.</strong> Large Georgia hospital systems have substantial financial assistance programs. <a href="/hospitals/">Search your hospital in BillKarma&rsquo;s directory</a> to find nonprofit status, reported charity care spending, and financial assistance policy details before you apply.
 </div>
 
 <h2 id="wage-garnishment">2. Georgia wage garnishment rules for medical debt</h2>
 
-<p>Unlike Pennsylvania and North Carolina, Georgia law allows wage garnishment for medical debt after a court judgment. Under <strong>O.C.G.A. &sect; 18-4-6</strong>, a creditor who wins a civil judgment can garnish up to <strong>25% of your disposable earnings</strong> per pay period.</p>
+<p>Georgia law allows wage garnishment for medical debt after a court judgment. Under <a href="https://codes.findlaw.com/ga/title-18-debtor-and-creditor/ga-code-sect-18-4-5/" target="_blank" rel="noopener">O.C.G.A. &sect; 18-4-5</a>, a creditor can take the <strong>lesser</strong> of 25% of your weekly disposable earnings or the amount above $217.50 a week. Disposable earnings are what is left after the deductions required by law.</p>
 
 <p>Key facts about Georgia wage garnishment:</p>
 
 <ul>
-    <li><strong>A lawsuit and judgment are required first</strong> &mdash; A collector cannot garnish wages without first suing you and winning in Georgia Superior or Magistrate Court</li>
-    <li><strong>Notice is required</strong> &mdash; You must receive a summons for the underlying lawsuit and have the opportunity to respond before a judgment is entered</li>
-    <li><strong>Head of household exemption</strong> &mdash; Under O.C.G.A. &sect; 18-4-6(b), if you are the head of household and earn less than $750/week in gross income, your wages may be exempt from garnishment</li>
-    <li><strong>Federal minimum wage floor</strong> &mdash; No garnishment can reduce your take-home pay below 30 times the federal minimum wage ($7.25 &times; 30 = $217.50/week)</li>
+    <li><strong>A lawsuit and judgment are required first.</strong> A collector cannot garnish wages without first suing you and winning in court</li>
+    <li><strong>Respond to the lawsuit.</strong> You must be served with the lawsuit and have the chance to answer before a judgment is entered</li>
+    <li><strong>Low pay is protected.</strong> If your disposable earnings are $217.50 a week or less, nothing can be garnished</li>
+    <li><strong>Example.</strong> If you take home $250 a week, the most a creditor can take is $32.50. If you take home $600 a week, the most is $150.</li>
 </ul>
 
 <table>
@@ -88,10 +96,9 @@ register("georgia-hospital-billing-rights", {
         <tr><th>Georgia Garnishment Factor</th><th>Rule</th></tr>
     </thead>
     <tbody>
-        <tr><td>Maximum garnishment</td><td>25% of disposable earnings</td></tr>
-        <tr><td>Head of household exemption</td><td>May be exempt if you provide &gt;50% support for a dependent and earn &lt;$750/week gross</td></tr>
-        <tr><td>Federal floor protection</td><td>Wages cannot be reduced below 30 &times; federal minimum wage ($217.50/week)</td></tr>
-        <tr><td>Pre-judgment garnishment</td><td>Not permitted for most consumer debt &mdash; judgment required first</td></tr>
+        <tr><td>Maximum garnishment</td><td>The lesser of 25% of disposable earnings or the amount above $217.50 a week</td></tr>
+        <tr><td>Take-home pay of $217.50 a week or less</td><td>Cannot be garnished</td></tr>
+        <tr><td>Garnishment before a judgment</td><td>Not allowed for medical bills. The creditor must win in court first</td></tr>
         <tr><td>Bank account levy</td><td>Permitted after judgment on funds in checking/savings accounts</td></tr>
     </tbody>
 </table>
@@ -102,23 +109,23 @@ register("georgia-hospital-billing-rights", {
 
 <h2 id="statute-of-limitations">3. Statute of limitations on Georgia medical debt</h2>
 
-<p>Georgia applies two different statutes of limitations depending on how the debt is classified:</p>
+<p>Georgia applies two different time limits depending on the type of debt. We did not find a separate limit for medical debt.</p>
 
 <ul>
-    <li><strong>Open account (most hospital billing):</strong> <strong>4 years</strong> (O.C.G.A. &sect; 9-3-25)</li>
-    <li><strong>Written contract (signed patient financial responsibility agreement):</strong> <strong>6 years</strong> (O.C.G.A. &sect; 9-3-24)</li>
+    <li><strong>Open account or unwritten contract:</strong> <strong>4 years</strong> (<a href="https://codes.findlaw.com/ga/title-9-civil-practice/ga-code-sect-9-3-25/" target="_blank" rel="noopener">O.C.G.A. &sect; 9-3-25</a>)</li>
+    <li><strong>Written contract (such as a signed patient financial responsibility agreement):</strong> <strong>6 years</strong> (<a href="https://codes.findlaw.com/ga/title-9-civil-practice/ga-code-sect-9-3-24/" target="_blank" rel="noopener">O.C.G.A. &sect; 9-3-24</a>)</li>
 </ul>
 
-<p>Because most patients sign financial responsibility agreements upon admission, the 6-year written contract SOL typically applies. After 6 years from the date of last payment or delinquency, the debt is time-barred. If a collector sues you on a time-barred Georgia medical debt, file a written response to the lawsuit asserting the SOL as an affirmative defense.</p>
+<p>Many patients sign a financial responsibility agreement at check-in, so a hospital may argue that the 6-year limit applies. If a collector sues you on an older debt, file a written answer and raise the time limit as a defense.</p>
 
 <table>
     <thead>
         <tr><th>Georgia Medical Debt SOL</th><th>Debt Type</th><th>Statute</th><th>Clock Starts</th></tr>
     </thead>
     <tbody>
-        <tr><td>4 years</td><td>Open account (no signed agreement)</td><td>O.C.G.A. &sect; 9-3-25</td><td>Date of last payment or delinquency</td></tr>
-        <tr><td>6 years</td><td>Written contract (signed patient responsibility form)</td><td>O.C.G.A. &sect; 9-3-24</td><td>Date of last payment or delinquency</td></tr>
-        <tr><td>Clock reset</td><td>Any payment or written acknowledgment</td><td>Common law</td><td>Restarts from date of payment/acknowledgment</td></tr>
+        <tr><td>4 years</td><td>Open account (no signed agreement)</td><td>O.C.G.A. &sect; 9-3-25</td><td>When the debt became due</td></tr>
+        <tr><td>6 years</td><td>Written contract (signed patient responsibility form)</td><td>O.C.G.A. &sect; 9-3-24</td><td>When the debt became due and payable</td></tr>
+        <tr><td>Clock reset</td><td>Written acknowledgment, or a payment noted on a written debt</td><td><a href="https://codes.findlaw.com/ga/title-9-civil-practice/ga-code-sect-9-3-112/" target="_blank" rel="noopener">O.C.G.A. &sect; 9-3-112</a></td><td>Counts as a new promise to pay</td></tr>
     </tbody>
 </table>
 
@@ -179,14 +186,14 @@ register("georgia-hospital-billing-rights", {
     <li><strong>Non-emergency care at in-network facilities</strong> &mdash; Out-of-network providers at in-network facilities (including anesthesiologists, radiologists, pathologists, and hospitalists) cannot balance bill without your advance written consent in a specific statutory form.</li>
 </ul>
 
-<p>Georgia also has state balance billing protections for patients enrolled in fully insured state-regulated plans (sold through Georgia-licensed insurers). Self-funded employer plans are generally governed by federal ERISA and may have different protections.</p>
+<p>Georgia has its own law too: the <a href="https://gov.georgia.gov/document/2020-signed-legislation/hb-888/download" target="_blank" rel="noopener">Surprise Billing Consumer Protection Act</a>, O.C.G.A. Title 33, Chapter 20E, <a href="https://gov.georgia.gov/document/2023-signed-legislation/hb-295/download" target="_blank" rel="noopener">updated in 2023</a>. It covers state-regulated plans. For emergency care, and for out-of-network providers at an in-network facility, you pay only your deductible, coinsurance or copay. It does not cover self-funded employer plans, but the federal law does.</p>
 
 <p>If you receive a balance bill that appears to violate the No Surprises Act, you can:</p>
 
 <ol>
     <li>Submit a complaint to the <strong>CMS No Surprises Help Desk</strong> at 1-800-985-3059 or online at cms.gov/nosurprises</li>
     <li>Contact the <strong>Georgia Office of Insurance and Safety Fire Commissioner</strong> for state-regulated plan issues</li>
-    <li>Request an <strong>independent dispute resolution (IDR)</strong> process through CMS if your insurer and the out-of-network provider cannot agree on payment</li>
+    <li>Leave the price dispute to them. Your insurer and the provider can use <strong>arbitration</strong> to settle the payment. You do not have to take part.</li>
 </ol>
 
 <div class="key-takeaway">
@@ -196,7 +203,7 @@ register("georgia-hospital-billing-rights", {
 <h2 id="how-to-dispute">6. How to dispute a Georgia hospital bill</h2>
 
 <h3>Step 1: Request an itemized bill</h3>
-<p>Georgia&rsquo;s Access to Medical Records Act gives you the right to request your itemized bill. The hospital must provide it within 30 days of your request. Review every line item against your medical records.</p>
+<p>After an inpatient stay, a Georgia hospital must give you an itemized bill within <a href="https://consumer.georgia.gov/node/1586" target="_blank" rel="noopener">6 business days of discharge</a>. The state does not set a deadline for outpatient bills, but you can still <a href="https://consumered.georgia.gov/node/911" target="_blank" rel="noopener">ask for one</a>. Review every line item against your medical records.</p>
 
 <h3>Step 2: Identify and document errors</h3>
 <p>Common Georgia hospital billing errors include: E&amp;M upcoding (Level 5 billed for a Level 3 visit), duplicate charges, unbundled supplies, and No Surprises Act violations from out-of-network providers. Use our <a href="/scan">BillKarma bill scanner</a> to flag errors automatically.</p>
@@ -236,17 +243,17 @@ register("georgia-hospital-billing-rights", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Do Georgia hospitals have to provide charity care?</h3>
-        <p>Georgia has no state law mandating specific charity care income thresholds. However, nonprofit Georgia hospitals must comply with IRS Section 501(r), which requires a written Financial Assistance Policy (FAP), limits on charges to qualifying patients, and a 240-day window to apply for assistance. Each hospital sets its own income thresholds. Always ask about financial assistance regardless of hospital type &mdash; many for-profit Georgia hospitals also have hardship programs.</p>
+        <p>Many do. Hospitals in the state&rsquo;s Indigent Care Trust Fund must give free care below 125% FPL and free or reduced-price care up to at least 200% FPL, until they have spent the required amount. Nonprofit hospitals must also have a written Financial Assistance Policy under federal 501(r) rules, and must take applications for at least 240 days. We did not find a Georgia law that sets an income limit for every hospital. Always ask, whatever the hospital type.</p>
     </div>
 
     <div class="faq-item">
         <h3>Can Georgia hospitals garnish my wages for medical debt?</h3>
-        <p>Yes, after winning a court judgment. Under O.C.G.A. &sect; 18-4-6, Georgia creditors can garnish up to 25% of disposable earnings. A lawsuit and court judgment are required first &mdash; collectors cannot garnish wages simply by threatening to do so. The head of household exemption may protect you if you earn under $750/week gross and provide more than 50% support for a dependent. Negotiate or apply for financial assistance before a lawsuit is filed to avoid a judgment.</p>
+        <p>Yes, after winning a court judgment. Under O.C.G.A. &sect; 18-4-5, a creditor can take the lesser of 25% of your weekly disposable earnings or the amount above $217.50 a week. Collectors cannot garnish wages simply by threatening to do so. Negotiate or apply for financial assistance before a lawsuit is filed to avoid a judgment.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is Georgia&rsquo;s statute of limitations on medical debt?</h3>
-        <p>Georgia applies a 4-year SOL to open accounts (O.C.G.A. &sect; 9-3-25) and a 6-year SOL to written contracts (O.C.G.A. &sect; 9-3-24). Most hospital bills involve a signed financial responsibility agreement, so the 6-year SOL typically applies. After 6 years from last payment or delinquency, a collector cannot win a lawsuit on the debt if you raise the SOL defense. Do not make any payment on old debt without first verifying the date &mdash; any payment can restart the clock.</p>
+        <p>Georgia gives 4 years for an open account or unwritten contract (O.C.G.A. &sect; 9-3-25) and 6 years for a written contract (O.C.G.A. &sect; 9-3-24). If you signed a financial responsibility agreement, the 6-year limit may apply. After that, you can raise the time limit as a defense if you are sued. Check the date before you pay an old debt, because some payments and written acknowledgments can restart the clock.</p>
     </div>
 
     <div class="faq-item">
@@ -256,7 +263,7 @@ register("georgia-hospital-billing-rights", {
 
     <div class="faq-item">
         <h3>What surprise billing protections does Georgia have?</h3>
-        <p>Georgia patients are protected by the federal No Surprises Act, which prohibits out-of-network balance billing for emergency services at any hospital and for non-emergency ancillary services (anesthesiology, radiology, pathology) at in-network facilities without prior written consent. Georgia also has state-level balance billing protections for fully insured state-regulated plans. If you receive a surprise balance bill, file a complaint with CMS and your insurer immediately.</p>
+        <p>Georgia&rsquo;s Surprise Billing Consumer Protection Act (O.C.G.A. Title 33, Chapter 20E) covers state-regulated plans. You pay only your normal cost-sharing for emergency care and for out-of-network providers at in-network facilities. The federal No Surprises Act gives similar protection and also covers self-funded employer plans. If you receive a surprise balance bill, file a complaint with the Georgia insurance commissioner or call 1-800-985-3059.</p>
     </div>
 </div>
 
@@ -264,8 +271,19 @@ register("georgia-hospital-billing-rights", {
 
 <ul class="sources-list">
     <li><a href="https://dch.georgia.gov/" target="_blank" rel="noopener">Georgia Department of Community Health &mdash; Hospital Regulation and Licensing</a></li>
-    <li><a href="https://advance.lexis.com/documentpage/?pdmfid=1000516&amp;crid=&amp;pddocfullpath=%2Fshared%2Fdocument%2Fstatutes-legislation%2Furn%3AcontentItem%3A5YXD-5971-F30T-B378-00000-00" target="_blank" rel="noopener">O.C.G.A. &sect; 18-4-6 &mdash; Georgia Wage Garnishment Statute</a></li>
-    <li><a href="https://www.irs.gov/charities-non-profits/charitable-organizations/requirements-for-501c3-hospitals-under-the-affordable-care-act-section-501r" target="_blank" rel="noopener">IRS: Requirements for 501(c)(3) Hospitals, Section 501(r)</a></li>
+    <li><a href="https://codes.findlaw.com/ga/title-18-debtor-and-creditor/ga-code-sect-18-4-5/" target="_blank" rel="noopener">O.C.G.A. &sect; 18-4-5: Garnishment limits</a></li>
+    <li><a href="https://codes.findlaw.com/ga/title-9-civil-practice/ga-code-sect-9-3-24/" target="_blank" rel="noopener">O.C.G.A. &sect; 9-3-24: Written contracts, 6 years</a></li>
+    <li><a href="https://codes.findlaw.com/ga/title-9-civil-practice/ga-code-sect-9-3-25/" target="_blank" rel="noopener">O.C.G.A. &sect; 9-3-25: Open accounts, 4 years</a></li>
+    <li><a href="https://codes.findlaw.com/ga/title-9-civil-practice/ga-code-sect-9-3-112/" target="_blank" rel="noopener">O.C.G.A. &sect; 9-3-112: Payments and written acknowledgments</a></li>
+    <li><a href="https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-111-3-6-.03" target="_blank" rel="noopener">Georgia Rule 111-3-6-.03: Indigent Care Trust Fund requirements</a></li>
+    <li><a href="https://dch.georgia.gov/node/400" target="_blank" rel="noopener">Georgia DCH: Indigent Care Trust Fund</a></li>
+    <li><a href="https://gov.georgia.gov/document/2020-signed-legislation/hb-888/download" target="_blank" rel="noopener">Georgia HB 888 (2020): Surprise Billing Consumer Protection Act</a></li>
+    <li><a href="https://gov.georgia.gov/document/2023-signed-legislation/hb-295/download" target="_blank" rel="noopener">Georgia HB 295 (2023): Surprise billing updates</a></li>
+    <li><a href="https://consumer.georgia.gov/node/1586" target="_blank" rel="noopener">Georgia Attorney General: Itemized hospital bills</a></li>
+    <li><a href="https://consumered.georgia.gov/node/911" target="_blank" rel="noopener">Georgia Attorney General Consumer Ed: Medical bills</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">26 CFR 1.501(r)-4: Hospital financial assistance policies</a></li>
+    <li><a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-6: Billing and collection limits</a></li>
+    <li><a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">KFF: State Medicaid expansion decisions</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act: Balance Billing Protections</a></li>
     <li><a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">CFPB: Debt Collection Resources and Rights</a></li>
 </ul>

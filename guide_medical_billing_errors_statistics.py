@@ -248,7 +248,7 @@ register("medical-billing-errors-statistics-2026", {
 
 <p>Call the billing department and request an itemized bill with CPT codes. A summary showing only &ldquo;Lab Services: $1,200&rdquo; is not enough. You need every individual charge on its own line with the CPT or HCPCS code, date, description, quantity, and dollar amount.</p>
 
-<div class="key-takeaway"><strong>Federal law gives you the right</strong> to an itemized statement. If the billing department resists, cite the No Surprises Act requirement for good-faith estimates and itemized billing. For a full walkthrough, see our guide on <a href="/guides/how-to-read-your-medical-bill/">how to read your medical bill</a>.</div>
+<div class="key-takeaway"><strong>Ask for an itemized statement.</strong> HIPAA gives you the right to copies of your billing records, and many states also require an itemized bill. For a full walkthrough, see our guide on <a href="/guides/how-to-read-your-medical-bill/">how to read your medical bill</a>.</div>
 
 <h3>Step 2: Compare to your Explanation of Benefits</h3>
 

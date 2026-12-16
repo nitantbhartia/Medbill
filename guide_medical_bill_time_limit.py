@@ -20,7 +20,7 @@ register("how-long-to-pay-medical-bill", {
         },
         {
             "q": "Do medical bills have late fees or interest?",
-            "a": "It depends on your state and the hospital. Many states cap interest on medical debt at 0-8%, and several prohibit late fees on medical bills entirely. Nonprofit hospitals (about 60% of US hospitals) face additional restrictions under IRS Section 501(r). Always check your state laws before paying a late fee or interest charge on a medical bill.",
+            "a": "It depends on your state and the hospital. Arizona, Colorado, New Jersey and Virginia cap interest on medical debt at 3% a year. New York caps hospital payment plans at 2%. Always check your state laws before paying a late fee or interest charge on a medical bill.",
         },
         {
             "q": "How long does medical debt stay on your credit report?",
@@ -28,7 +28,7 @@ register("how-long-to-pay-medical-bill", {
         },
         {
             "q": "What is the statute of limitations on medical bills?",
-            "a": "The statute of limitations (SOL) is the time window during which a creditor or collector can sue you for unpaid medical debt. It ranges from 3 to 10 years depending on your state and whether the debt is classified as an open account or written contract. After the SOL expires, the debt becomes time-barred and a collector cannot win a lawsuit against you if you raise the SOL as a defense.",
+            "a": "The statute of limitations (SOL) is the time window during which a creditor or collector can sue you for unpaid medical debt. It ranges from 2 to 10 years depending on your state and whether the debt is classified as an open account or written contract. After the SOL expires, the debt becomes time-barred and a collector cannot win a lawsuit against you if you raise the SOL as a defense.",
         },
         {
             "q": "Should I pay an old medical bill or wait for it to expire?",
@@ -70,7 +70,7 @@ register("how-long-to-pay-medical-bill", {
         <tr><td>Day 120&ndash;180</td><td>Sent to collections</td><td>Account transferred to external collection agency. Hospital receives 4&ndash;7 cents per dollar.</td><td><strong>Lower</strong> &mdash; now dealing with third party</td></tr>
         <tr><td>Day 180&ndash;365</td><td>Collections activity</td><td>Collector contacts you by phone and mail. Cannot report to credit bureaus until 365 days from first delinquency.</td><td><strong>Low but real</strong> &mdash; can validate and negotiate</td></tr>
         <tr><td>Year 1+</td><td>Credit reporting eligible</td><td>Debt may appear on credit reports (if over $500 and still unpaid).</td><td><strong>Still negotiable</strong> &mdash; settlements remain possible</td></tr>
-        <tr><td>Year 3&ndash;10</td><td>Statute of limitations window</td><td>Collector can sue within SOL (state-dependent, typically 3&ndash;6 years). After SOL, debt is time-barred.</td><td><strong>Increases as SOL nears</strong> &mdash; collectors more willing to settle</td></tr>
+        <tr><td>Year 2&ndash;10</td><td>Statute of limitations window</td><td>Collector can sue within SOL (state-dependent, often 3&ndash;6 years). After SOL, debt is time-barred.</td><td><strong>Increases as SOL nears</strong> &mdash; collectors more willing to settle</td></tr>
     </tbody>
 </table>
 
@@ -93,12 +93,11 @@ register("how-long-to-pay-medical-bill", {
 
 <h2 id="late-fees-interest">3. When late fees and interest can be charged</h2>
 
-<p>Late fees and interest on medical bills are governed by state law, and the rules are more favorable to patients than most people realize. Many states severely restrict what hospitals can charge on overdue medical debt.</p>
+<p>Late fees and interest on medical bills are governed by state law, and the rules are more favorable to patients than most people realize. Some states limit what hospitals can charge on overdue medical debt.</p>
 
 <ul>
-    <li><strong>Several states prohibit or cap late fees on medical bills.</strong> For example, California prohibits interest on medical debt for patients who qualify for financial assistance, and New York&rsquo;s medical debt law restricts interest and fees on hospital bills for lower-income patients.</li>
-    <li><strong>Interest rate caps vary by state.</strong> Many states cap interest on medical debt between 0% and 8%. Some states use the general &ldquo;legal rate of interest&rdquo; (often 6&ndash;10%) as the ceiling for any debt, including medical bills.</li>
-    <li><strong>Nonprofit hospital rules under IRS 501(r):</strong> Nonprofit hospitals cannot charge interest above the applicable federal rate (AFR) &mdash; currently around 4&ndash;5% &mdash; on accounts eligible for financial assistance. In practice, most nonprofit hospitals charge 0% interest on payment plans because the administrative cost of calculating interest exceeds the revenue.</li>
+    <li><strong>Some states limit interest on medical bills.</strong> New York caps interest on a hospital payment plan at <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">2%</a>. In California, a hospital can only sell a bill to a debt buyer that agrees <a href="https://california.public.law/codes/health_and_safety_code_section_127425" target="_blank" rel="noopener">not to charge interest or fees</a>.</li>
+    <li><strong>Interest rate caps vary by state.</strong> Medical debt is capped at 3% a year in <a href="https://www.azleg.gov/ars/44/01201.htm" target="_blank" rel="noopener">Arizona</a>, <a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">Colorado</a>, <a href="https://pub.njleg.gov/bills/2024/PL24/48_.PDF" target="_blank" rel="noopener">New Jersey</a> and <a href="https://law.lis.virginia.gov/vacode/title59.1/section59.1-612/" target="_blank" rel="noopener">Virginia</a>. Virginia&rsquo;s cap covers large health facilities and debt buyers, and no interest can start until 90 days after the final invoice is due. Other states use their general interest law.</li>
     <li><strong>Late fees must be disclosed.</strong> If a hospital intends to charge late fees, the fee structure must be disclosed in the original patient financial responsibility agreement. If you never signed such an agreement, the hospital may not be able to add fees retroactively.</li>
 </ul>
 
@@ -191,21 +190,21 @@ register("how-long-to-pay-medical-bill", {
         <tr><th>State</th><th>Written contract SOL</th><th>Notes</th></tr>
     </thead>
     <tbody>
-        <tr><td>California</td><td>4 years</td><td>2 years for open accounts. Short SOL favors patients.</td></tr>
-        <tr><td>Texas</td><td>4 years</td><td>Same for open accounts. No wage garnishment for medical debt.</td></tr>
-        <tr><td>Florida</td><td>5 years</td><td>Reduced from 6 years in 2023.</td></tr>
-        <tr><td>New York</td><td>6 years</td><td>3 years for open accounts.</td></tr>
-        <tr><td>Illinois</td><td>10 years</td><td>5 years for open accounts. One of the longest SOLs.</td></tr>
-        <tr><td>Pennsylvania</td><td>4 years</td><td>Same for open accounts.</td></tr>
-        <tr><td>Ohio</td><td>8 years</td><td>6 years for open accounts.</td></tr>
-        <tr><td>Georgia</td><td>6 years</td><td>4 years for open accounts.</td></tr>
-        <tr><td>North Carolina</td><td>3 years</td><td>Same for open accounts. Among the shortest SOLs.</td></tr>
-        <tr><td>Michigan</td><td>6 years</td><td>Same for open accounts.</td></tr>
-        <tr><td>New Jersey</td><td>6 years</td><td>Same for open accounts.</td></tr>
-        <tr><td>Virginia</td><td>5 years</td><td>3 years for open accounts.</td></tr>
-        <tr><td>Washington</td><td>6 years</td><td>3 years for open accounts.</td></tr>
-        <tr><td>Arizona</td><td>6 years</td><td>3 years for open accounts.</td></tr>
-        <tr><td>Colorado</td><td>6 years</td><td>3 years for open accounts.</td></tr>
+        <tr><td><a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California</a></td><td>4 years</td><td>2 years without a written contract, or 4 for a running &ldquo;book account.&rdquo;</td></tr>
+        <tr><td><a href="https://statutes.capitol.texas.gov/?tab=1&amp;code=CP&amp;chapter=CP.16&amp;artSec=16.004" target="_blank" rel="noopener">Texas</a></td><td>4 years</td><td>Same without a contract. <a href="https://texas.public.law/statutes/tex._prop._code_section_42.001" target="_blank" rel="noopener">Wages can&rsquo;t be garnished</a> for medical debt.</td></tr>
+        <tr><td><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0000-0099/0095/Sections/0095.11.html" target="_blank" rel="noopener">Florida</a></td><td>3 years for hospital bills</td><td>Counted from when the bill goes to an outside collector. Other bills: 4 years, or 5 with a written contract.</td></tr>
+        <tr><td><a href="https://www.nysenate.gov/legislation/laws/CVP/213-D" target="_blank" rel="noopener">New York</a></td><td>3 years</td><td>Medical bills: 3 years from treatment, with or without a contract.</td></tr>
+        <tr><td><a href="https://www.ilga.gov/documents/legislation/ilcs/documents/073500050K13-206.htm" target="_blank" rel="noopener">Illinois</a></td><td>10 years</td><td>5 years without a contract. One of the longest limits.</td></tr>
+        <tr><td><a href="https://www.palegis.us/WU01/LI/LI/CT/HTM/42/00.055.025.000..HTM" target="_blank" rel="noopener">Pennsylvania</a></td><td>4 years</td><td>Same without a contract.</td></tr>
+        <tr><td><a href="https://codes.ohio.gov/ohio-revised-code/section-2305.07" target="_blank" rel="noopener">Ohio</a></td><td>6 years</td><td>Consumer debts get 6 years, written or not.</td></tr>
+        <tr><td><a href="https://www.lexisnexis.com/hottopics/gacode/" target="_blank" rel="noopener">Georgia</a></td><td>6 years</td><td>4 years for open accounts.</td></tr>
+        <tr><td><a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_1/GS_1-52.html" target="_blank" rel="noopener">North Carolina</a></td><td>3 years</td><td>Same without a contract.</td></tr>
+        <tr><td><a href="https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-600-5807" target="_blank" rel="noopener">Michigan</a></td><td>6 years</td><td>Same without a contract.</td></tr>
+        <tr><td><a href="https://www.njleg.state.nj.us/legislative-downloads?downloadType=Statutes" target="_blank" rel="noopener">New Jersey</a></td><td>6 years</td><td>Same without a contract.</td></tr>
+        <tr><td><a href="https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/" target="_blank" rel="noopener">Virginia</a></td><td>3 years</td><td>Medical bills: 3 years from the due date on the final invoice.</td></tr>
+        <tr><td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=4.16.040" target="_blank" rel="noopener">Washington</a></td><td>6 years</td><td>3 years without a contract, or 6 for an account receivable.</td></tr>
+        <tr><td><a href="https://www.azleg.gov/ars/12/00543.htm" target="_blank" rel="noopener">Arizona</a></td><td>6 years</td><td>3 years for open accounts.</td></tr>
+        <tr><td><a href="https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-13.pdf" target="_blank" rel="noopener">Colorado</a></td><td>3 years</td><td>6 years when the amount owed is fixed.</td></tr>
     </tbody>
 </table>
 
@@ -285,7 +284,7 @@ register("how-long-to-pay-medical-bill", {
 
     <div class="faq-item">
         <h3>Do medical bills have late fees or interest?</h3>
-        <p>It depends on your state and the hospital. Many states cap interest on medical debt between 0% and 8%, and several prohibit late fees on medical bills entirely. Nonprofit hospitals face additional limits under IRS Section 501(r) and cannot charge interest above the applicable federal rate on financial assistance accounts. If you see a late fee, verify it is legal in your state before paying.</p>
+        <p>It depends on your state and the hospital. Arizona, Colorado, New Jersey and Virginia cap interest on medical debt at 3% a year. New York caps hospital payment plans at 2%. If you see a late fee, verify it is legal in your state before paying.</p>
     </div>
 
     <div class="faq-item">
@@ -295,7 +294,7 @@ register("how-long-to-pay-medical-bill", {
 
     <div class="faq-item">
         <h3>What is the statute of limitations on medical bills?</h3>
-        <p>The statute of limitations ranges from 3 to 10 years depending on your state. After it expires, the debt is &ldquo;time-barred&rdquo; and a collector cannot win a lawsuit against you if you raise the SOL as a defense. Use our <a href="/statute-of-limitations">statute of limitations calculator</a> to check your state&rsquo;s rules. Be careful not to reset the clock by making any payment on old debt.</p>
+        <p>The statute of limitations ranges from 2 to 10 years depending on your state. After it expires, the debt is &ldquo;time-barred&rdquo; and a collector cannot win a lawsuit against you if you raise the SOL as a defense. Use our <a href="/statute-of-limitations">statute of limitations calculator</a> to check your state&rsquo;s rules. Be careful not to reset the clock by making any payment on old debt.</p>
     </div>
 
     <div class="faq-item">
@@ -310,8 +309,10 @@ register("how-long-to-pay-medical-bill", {
     <li><a href="https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act" target="_blank" rel="noopener">CMS: Emergency Medical Treatment and Labor Act (EMTALA)</a></li>
     <li><a href="https://www.consumerfinance.gov/rules-policy/final-rules/prohibition-on-creditors-and-consumer-reporting-agencies-concerning-medical-information-regulation-v/" target="_blank" rel="noopener">CFPB &mdash; Medical debt credit reporting rule (vacated July 11, 2025)</a></li>
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS Section 501(r): Nonprofit Hospital Financial Assistance and Billing Requirements</a></li>
-    <li><a href="https://www.ftc.gov/legal-library/browse/statutes/fair-debt-collection-practices-act" target="_blank" rel="noopener">FTC: Fair Debt Collection Practices Act (FDCPA)</a></li>
+    <li><a href="https://www.law.cornell.edu/uscode/text/15/chapter-41/subchapter-V" target="_blank" rel="noopener">Fair Debt Collection Practices Act (FDCPA)</a></li>
     <li><a href="https://www.kff.org/health-costs/poll-finding/kff-health-care-debt-survey/" target="_blank" rel="noopener">KFF: Health Care Debt Survey &mdash; Medical Debt Prevalence and Impact (2024)</a></li>
+    <li>State time limits: linked in the <a href="#statute-of-limitations">table above</a></li>
+    <li>State interest caps: <a href="https://www.azleg.gov/ars/44/01201.htm" target="_blank" rel="noopener">Arizona 44-1201</a>, <a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">Colorado SB23-093</a>, <a href="https://pub.njleg.gov/bills/2024/PL24/48_.PDF" target="_blank" rel="noopener">New Jersey P.L.2024, c.48</a>, <a href="https://law.lis.virginia.gov/vacode/title59.1/section59.1-612/" target="_blank" rel="noopener">Virginia 59.1-612</a>, <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">New York Public Health Law 2807-k</a></li>
     <li><a href="https://www.experian.com/blogs/ask-experian/medical-debt-and-your-credit-score/" target="_blank" rel="noopener">Experian: Medical Debt and Credit Report Changes (2023)</a></li>
 </ul>
 """,

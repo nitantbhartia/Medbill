@@ -12,15 +12,15 @@ register("missouri-medical-billing", {
     "faqs": [
         {
             "q": "Does Missouri have state surprise billing protections?",
-            "a": "Missouri does not have its own state-level surprise billing law. The federal No Surprises Act (NSA), effective January 2022, is the primary protection for Missouri patients. The NSA prohibits out-of-network balance billing for emergency services and for non-emergency care at in-network facilities when you did not choose the out-of-network provider. File NSA complaints with the Missouri Department of Commerce and Insurance (DCI) or the CMS No Surprises Help Desk at 1-800-985-3059.",
+            "a": "Yes. Missouri has a state law for emergency visits to in-network hospitals (RSMo 376.690). If an out-of-network doctor treats you there, from the time you arrive with an emergency until you are discharged, you owe only your in-network cost-sharing. The federal No Surprises Act (NSA) goes further. It covers emergency care at any hospital and most out-of-network care at in-network facilities. File NSA complaints with the Missouri Department of Commerce and Insurance (DCI) or the CMS No Surprises Help Desk at 1-800-985-3059.",
         },
         {
             "q": "Who qualifies for MO HealthNet (Missouri Medicaid) after the 2021 expansion?",
-            "a": "Missouri expanded Medicaid in August 2021 through Amendment 2. MO HealthNet now covers adults aged 19&ndash;64 with household incomes up to 138% of the Federal Poverty Level &mdash; roughly $21,597 for a single person or $44,367 for a family of four in 2026. Children qualify at higher income levels. Apply online at mydss.mo.gov or at a local Missouri Family Support Division office. Eligibility can be retroactive up to 3 months before the application date.",
+            "a": "Missouri voters approved Medicaid expansion (Amendment 2) in August 2020, and the state began processing applications in October 2021. MO HealthNet now covers adults aged 19&ndash;64 with household incomes up to 138% of the Federal Poverty Level &mdash; roughly $21,597 for a single person or $44,367 for a family of four in 2026. Children qualify at higher income levels. Apply online at mydss.mo.gov or at a local Missouri Family Support Division office. Coverage can go back up to 3 months before you apply. For applications on or after January 1, 2027, that drops to 1 month for expansion adults and 2 months for other groups.",
         },
         {
             "q": "Do Missouri nonprofit hospitals have to provide free or reduced-cost care?",
-            "a": "Yes. All nonprofit hospitals in Missouri must comply with IRS 501(r) rules, which require a written Financial Assistance Policy (FAP), plain-language summary, and application form. Most Missouri nonprofit systems offer free care to patients below 200% FPL and sliding-scale discounts above that. Missouri has no income cap on charity care applications &mdash; hospitals must consider individual financial circumstances even for higher earners with extraordinary medical expenses.",
+            "a": "Yes. All nonprofit hospitals in Missouri must comply with IRS 501(r) rules, which require a written Financial Assistance Policy (FAP), plain-language summary, and application form. Most Missouri nonprofit systems offer free care to patients below 200% FPL and sliding-scale discounts above that. We did not find a Missouri law that sets charity care income limits. Each hospital sets its own, so ask about help with large medical bills even if you earn more.",
         },
         {
             "q": "How do I dispute a medical bill with BJC HealthCare or Mercy in Missouri?",
@@ -28,11 +28,11 @@ register("missouri-medical-billing", {
         },
         {
             "q": "What is the statute of limitations on medical debt in Missouri?",
-            "a": "Missouri has a 10-year statute of limitations for written contracts (RSMo 516.110), which includes most hospital bills where you signed a financial responsibility form. For open accounts and oral agreements, the SOL is 5 years (RSMo 516.120). After the SOL expires, a collector cannot win a lawsuit against you. Making a payment on time-barred debt can reset the clock in Missouri, so verify the SOL before paying any old medical debt.",
+            "a": "Missouri has a 10-year statute of limitations for written contracts (RSMo 516.110), which includes most hospital bills where you signed a financial responsibility form. For other contracts, such as oral agreements, it is 5 years (RSMo 516.120). After that, you can raise the time limit as a defense if you are sued. A promise to pay counts as restarting the clock only if it is in a signed writing (RSMo 516.320), but a payment can also affect it. Check the dates before paying any old medical debt.",
         },
     ],
     "body": f"""
-<p class="lead">Missouri did not expand Medicaid until August 2021, and MO HealthNet (Missouri Medicaid) still covers only a fraction of the uninsured population. But state and federal laws give Missouri patients real tools to fight back: the federal No Surprises Act, mandatory nonprofit hospital charity care under IRS 501(r), MO HealthNet for adults up to 138% FPL, and Missouri Legal Aid for low-income patients who need advocacy help.</p>
+<p class="lead">Missouri did not open its Medicaid expansion until October 2021, and MO HealthNet (Missouri Medicaid) still covers only a fraction of the uninsured population. But state and federal laws give Missouri patients real tools to fight back: a state surprise billing law for emergencies, the federal No Surprises Act, mandatory nonprofit hospital charity care under IRS 501(r), MO HealthNet for adults up to 138% FPL, and Missouri Legal Aid for low-income patients who need advocacy help.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -52,9 +52,9 @@ register("missouri-medical-billing", {
 
 <h2 id="mo-healthnet">1. MO HealthNet: Missouri Medicaid after the 2021 expansion</h2>
 
-<p>Missouri voters approved Medicaid expansion (Amendment 2) in August 2020, and MO HealthNet coverage for newly eligible adults began in October 2021. This opened coverage to an estimated 275,000 additional Missourians. Adults with household incomes up to <strong>138% FPL</strong> now qualify &mdash; roughly $21,597 for a single person and $44,367 for a family of four in 2026.</p>
+<p>Missouri voters approved Medicaid expansion (Amendment 2) in August 2020, and the state <a href="https://dss.mo.gov/adult-medicaid-expansion-faqs-providers-0" target="_blank" rel="noopener">began processing applications in October 2021</a>. This opened coverage to an estimated 275,000 additional Missourians. Adults with household incomes up to <strong>138% FPL</strong> now qualify &mdash; roughly $21,597 for a single person and $44,367 for a family of four in 2026.</p>
 
-<p>If you have an unpaid Missouri hospital bill, apply for MO HealthNet immediately. Coverage can be retroactive up to 3 months, potentially covering the visit that generated your current bill. Apply at <a href="https://mydss.mo.gov" target="_blank" rel="noopener">mydss.mo.gov</a> or through the hospital&rsquo;s financial counselor.</p>
+<p>If you have an unpaid Missouri hospital bill, apply for MO HealthNet immediately. Coverage can go back up to 3 months, which may cover the visit that led to your bill. Apply soon: for applications on or after January 1, 2027, <a href="https://dss.mo.gov/hr1-implementation" target="_blank" rel="noopener">that drops to 1 month</a> for expansion adults and 2 months for other groups. Apply at <a href="https://mydss.mo.gov" target="_blank" rel="noopener">mydss.mo.gov</a> or through the hospital&rsquo;s financial counselor.</p>
 
 <table>
     <caption>MO HealthNet (Medicaid) eligibility categories and income limits (2026)</caption>
@@ -77,9 +77,9 @@ register("missouri-medical-billing", {
 
 <h2 id="charity-care">2. Nonprofit hospital charity care in Missouri</h2>
 
-<p>Missouri does not have a state-level law mandating specific charity care thresholds for hospitals. However, all nonprofit hospitals &mdash; which make up the majority of Missouri&rsquo;s hospital market, including BJC HealthCare, Mercy, SSM Health, and CoxHealth &mdash; must comply with IRS 501(r). Under these rules, nonprofit hospitals must maintain a written Financial Assistance Policy (FAP) and cannot charge FAP-eligible patients more than the amounts generally billed (AGB) to insured patients.</p>
+<p>We did not find a Missouri law that sets charity care income limits for hospitals. However, all nonprofit hospitals &mdash; which make up the majority of Missouri&rsquo;s hospital market, including BJC HealthCare, Mercy, SSM Health, and CoxHealth &mdash; must comply with IRS 501(r). Under these rules, nonprofit hospitals must maintain a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written Financial Assistance Policy (FAP)</a> and cannot charge FAP-eligible patients more than the amounts generally billed (AGB) to insured patients.</p>
 
-<p>A key Missouri advantage: <strong>Missouri has no income cap on charity care applications.</strong> Hospitals must consider individual financial circumstances, including extraordinary medical expenses. Even patients above 400% FPL may qualify if their medical costs are catastrophic relative to income.</p>
+<p><strong>Each hospital sets its own income limits.</strong> Some policies also help people with higher incomes whose medical bills are very large. Ask the hospital for its policy and read the rules on large medical expenses.</p>
 
 <table>
     <caption>Major Missouri hospital systems &mdash; charity care policies (approximate, verify directly)</caption>
@@ -105,12 +105,14 @@ register("missouri-medical-billing", {
 
 <h2 id="surprise-billing">3. Surprise billing protections in Missouri</h2>
 
-<p>Missouri does not have a state-level surprise billing law. The federal No Surprises Act (NSA), effective January 1, 2022, is the primary protection for Missouri patients with commercial health insurance. The NSA covers employer-sponsored plans and ACA marketplace plans. Key protections:</p>
+<p>Missouri has its own law for emergency visits, <a href="https://revisor.mo.gov/main/OneSection.aspx?section=376.690" target="_blank" rel="noopener">RSMo 376.690</a>. It applies when you go to an in-network hospital with an emergency and an out-of-network doctor treats you. From the time you arrive until you are discharged, that doctor can bill you only your in-network cost-sharing. If the doctor and insurer disagree on payment, they go to arbitration. You do not have to take part.</p>
+
+<p>The federal No Surprises Act (NSA), effective January 1, 2022, goes further. It covers employer-sponsored plans and ACA marketplace plans. Key protections:</p>
 
 <ul>
     <li><strong>Emergency services:</strong> Any out-of-network provider treating you in an emergency cannot charge more than your in-network cost-sharing. This covers both emergency physicians and facility charges at out-of-network ERs.</li>
     <li><strong>Non-emergency care at in-network facilities:</strong> If your surgeon, hospital, and most providers are in-network but an anesthesiologist, radiologist, or assistant surgeon is out-of-network &mdash; and you did not actively choose that provider &mdash; the NSA prohibits balance billing. You owe only your in-network cost-sharing.</li>
-    <li><strong>Consent exception:</strong> A provider can balance bill for scheduled non-emergency out-of-network care only with written notice at least 72 hours before service and your signed written consent.</li>
+    <li><strong>Consent exception:</strong> Some providers can balance bill for scheduled care if they give you written notice and you sign a consent form. Ancillary providers, such as anesthesiologists and radiologists, cannot ask you to do this.</li>
     <li><strong>Good Faith Estimate:</strong> Uninsured and self-pay patients are entitled to a Good Faith Estimate of expected charges before any scheduled service. Request it at least 3 business days in advance.</li>
 </ul>
 
@@ -132,13 +134,12 @@ register("missouri-medical-billing", {
         <tr><th>Right</th><th>Source</th><th>How to enforce</th></tr>
     </thead>
     <tbody>
-        <tr><td>Request and receive itemized bill</td><td>Missouri billing practice standards</td><td>Written request to billing dept.; escalate to MO DCI if denied</td></tr>
+        <tr><td>Request and receive itemized bill</td><td>Good practice; we did not find a Missouri statute that requires it</td><td>Written request to billing dept.; keep a copy</td></tr>
         <tr><td>Charity care at nonprofit hospitals</td><td>IRS 501(r) / 501(c)(3)</td><td>Request FAP application; file IRS Form 13909 if FAP is denied</td></tr>
-        <tr><td>No balance billing for emergency care (commercial)</td><td>Federal No Surprises Act (2022)</td><td>File with MO DCI or CMS Help Desk 1-800-985-3059</td></tr>
+        <tr><td>No balance billing for emergency care (commercial)</td><td>RSMo 376.690 (in-network hospitals) and the federal No Surprises Act</td><td>File with MO DCI or CMS Help Desk 1-800-985-3059</td></tr>
         <tr><td>No balance billing at in-network facility (no consent)</td><td>Federal No Surprises Act (2022)</td><td>File with MO DCI or CMS Help Desk</td></tr>
         <tr><td>Good Faith Estimate before scheduled care (uninsured)</td><td>Federal No Surprises Act (2022)</td><td>Request in writing 3+ business days before service</td></tr>
         <tr><td>MO HealthNet Medicaid eligibility screening</td><td>Missouri DSS Medicaid policy</td><td>Ask financial counselor; apply at mydss.mo.gov</td></tr>
-        <tr><td>No income cap on charity care consideration</td><td>Missouri nonprofit hospital policy / IRS 501(r)</td><td>Apply regardless of income; document extraordinary expenses</td></tr>
         <tr><td>FDCPA protections for third-party debt collectors</td><td>Federal FDCPA</td><td>Send debt validation letter; file with MO AG Consumer Protection</td></tr>
     </tbody>
 </table>
@@ -166,13 +167,13 @@ register("missouri-medical-billing", {
 <h2 id="how-to-dispute">7. How to dispute a Missouri medical bill</h2>
 
 <h3>Step 1: Request an itemized bill in writing</h3>
-<p>Call the billing department and confirm your request in writing by email or certified mail. Missouri hospitals do not have a statutory deadline as strict as some other states, but most will respond within 10&ndash;15 business days. Your itemized bill should list every CPT code, revenue code, description, quantity, unit price, and total.</p>
+<p>Call the billing department and confirm your request in writing by email or certified mail. We did not find a Missouri law that sets a deadline, but most hospitals will respond within 10&ndash;15 business days. Your itemized bill should list every CPT code, revenue code, description, quantity, unit price, and total.</p>
 
 <h3>Step 2: Compare charges to Medicare rates</h3>
 <p>Use the <a href="/calculator">BillKarma calculator</a> to look up the Medicare rate for each CPT code. Flag duplicate charges (same CPT code billed more than once) and charges for services not documented in your medical records.</p>
 
 <h3>Step 3: Apply for financial assistance first</h3>
-<p>If you are uninsured or underinsured, apply for the hospital&rsquo;s FAP before disputing charges. Nonprofit hospitals cannot pursue aggressive collections while your application is under review. Submit proof of income and any documentation of extraordinary expenses. Missouri hospitals must consider individual circumstances even above standard income thresholds.</p>
+<p>If you are uninsured or underinsured, apply for the hospital&rsquo;s FAP before disputing charges. Nonprofit hospitals cannot pursue aggressive collections while your application is under review. Submit proof of income and any documentation of extraordinary expenses. If you earn too much for the standard limits, ask if the policy helps with very large medical bills.</p>
 
 <h3>Step 4: Send a formal written dispute</h3>
 <p>Write a formal dispute letter citing specific line items, CPT codes, Medicare rate comparisons, and any duplicate or unsupported charges. Send by certified mail with return receipt to the hospital billing department. Request a response within 30 days. Keep copies of everything.</p>
@@ -222,17 +223,17 @@ register("missouri-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does Missouri have state surprise billing protections?</h3>
-        <p>Missouri does not have its own state surprise billing law. The federal No Surprises Act (effective January 2022) is the primary protection. It prohibits out-of-network balance billing for emergency services and for non-emergency care at in-network facilities when you did not choose the out-of-network provider. File complaints with the Missouri DCI (573-751-4126) or the CMS No Surprises Help Desk (1-800-985-3059).</p>
+        <p>Yes. Missouri has a state law for emergency visits to in-network hospitals (RSMo 376.690). If an out-of-network doctor treats you there, from the time you arrive with an emergency until you are discharged, you owe only your in-network cost-sharing. The federal No Surprises Act also covers emergency care at any hospital and most out-of-network care at in-network facilities. File complaints with the Missouri DCI (573-751-4126) or the CMS No Surprises Help Desk (1-800-985-3059).</p>
     </div>
 
     <div class="faq-item">
         <h3>Who qualifies for MO HealthNet after the 2021 expansion?</h3>
-        <p>Missouri expanded Medicaid in August 2021. Adults 19&ndash;64 qualify at incomes up to 138% FPL &mdash; about $21,597 for a single person or $44,367 for a family of four in 2026. Apply at <a href="https://mydss.mo.gov" target="_blank" rel="noopener">mydss.mo.gov</a> or through a hospital financial counselor. Coverage can be retroactive up to 3 months.</p>
+        <p>Voters approved expansion in August 2020, and the state began processing applications in October 2021. Adults 19&ndash;64 qualify at incomes up to 138% FPL &mdash; about $21,597 for a single person or $44,367 for a family of four in 2026. Apply at <a href="https://mydss.mo.gov" target="_blank" rel="noopener">mydss.mo.gov</a> or through a hospital financial counselor. Coverage can go back up to 3 months. For applications on or after January 1, 2027, that drops to 1 month for expansion adults.</p>
     </div>
 
     <div class="faq-item">
         <h3>Do Missouri nonprofit hospitals have to provide free or reduced-cost care?</h3>
-        <p>Yes. All nonprofit hospitals must comply with IRS 501(r), requiring a written Financial Assistance Policy and application available in the billing office and online. Most Missouri systems offer free care below 200% FPL. Missouri has no income cap on charity care applications &mdash; hospitals must consider individual financial circumstances including extraordinary medical expenses, even for higher earners.</p>
+        <p>Yes. All nonprofit hospitals must comply with IRS 501(r), requiring a written Financial Assistance Policy and application available in the billing office and online. Most Missouri systems offer free care below 200% FPL. Each hospital sets its own income limits. Ask whether the policy also helps people with very large medical bills.</p>
     </div>
 
     <div class="faq-item">
@@ -242,7 +243,7 @@ register("missouri-medical-billing", {
 
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Missouri?</h3>
-        <p>Missouri has a 10-year statute of limitations for written contracts (RSMo 516.110) &mdash; which covers most hospital bills where you signed a financial responsibility form. For open accounts, the SOL is 5 years (RSMo 516.120). After the SOL expires, collectors cannot win a lawsuit against you. Making any payment may reset the clock, so verify the SOL before paying old medical debt.</p>
+        <p>Missouri has a 10-year statute of limitations for written agreements to pay money (<a href="https://revisor.mo.gov/main/OneSection.aspx?section=516.110" target="_blank" rel="noopener">RSMo 516.110</a>) &mdash; which covers most hospital bills where you signed a financial responsibility form. For other contracts, it is <a href="https://revisor.mo.gov/main/OneSection.aspx?section=516.120" target="_blank" rel="noopener">5 years (RSMo 516.120)</a>. After that, you can raise the time limit as a defense if you are sued. A payment or a signed, written promise may affect the clock, so check the dates before paying old medical debt.</p>
     </div>
 </div>
 
@@ -255,6 +256,9 @@ register("missouri-medical-billing", {
     <li><a href="https://www.irs.gov/charities-non-profits/community-health-needs-assessment-for-charitable-hospital-organizations-section-501r3" target="_blank" rel="noopener">IRS: Section 501(r) Requirements for Charitable Hospitals</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Patient Protections and Complaint Process</a></li>
     <li><a href="https://revisor.mo.gov/main/OneSection.aspx?section=516.110" target="_blank" rel="noopener">RSMo 516.110: Missouri Statute of Limitations &mdash; Written Contracts (10 years)</a></li>
+    <li><a href="https://revisor.mo.gov/main/OneSection.aspx?section=516.120" target="_blank" rel="noopener">RSMo 516.120: Other contracts (5 years)</a></li>
+    <li><a href="https://revisor.mo.gov/main/OneSection.aspx?section=376.690" target="_blank" rel="noopener">RSMo 376.690: Unanticipated out-of-network care</a></li>
+    <li><a href="https://dss.mo.gov/hr1-implementation" target="_blank" rel="noopener">Missouri DSS: H.R. 1 Medicaid changes, including retroactive coverage</a></li>
     <li><a href="https://www.kff.org/medicaid/medicaid-and-chip-eligibility-enrollment-and-renewal-policies-as-states-prepare-for-major-medicaid-policy-changes/" target="_blank" rel="noopener">KFF: Medicaid and CHIP Eligibility, Enrollment, and Renewal Policies</a></li>
 </ul>
 """,

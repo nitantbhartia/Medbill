@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("maryland-medical-billing-laws", {
     "title": "Maryland Medical Billing Laws: The All-Payer System",
-    "meta_description": "Maryland is the only state where a government commission sets all hospital rates. Learn how the HSCRC all-payer system, charity care, and debt protections.",
+    "meta_description": "Maryland sets hospital rates for every payer. Learn how the all-payer system works, who gets free care, and the rules on medical debt and credit reports.",
     "published": "2026-02-28",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -16,23 +16,23 @@ register("maryland-medical-billing-laws", {
         },
         {
             "q": "Does Maryland have charity care for hospital bills?",
-            "a": "Yes. Maryland hospitals are required by COMAR 10.37.10 and HSCRC regulations to provide financial assistance (called Medical Assistance or Reduced Cost Care) to patients who cannot afford their bills. Free care is generally available at or below 200% of the Federal Poverty Level, and sliding-scale reduced-cost care extends up to 300% FPL or higher depending on the hospital. In 2026, 300% FPL is approximately $46,950 for a single person and $96,450 for a family of four. Apply through the hospital's patient financial services department with proof of income.",
+            "a": "Yes. State law (Health-General § 19-214.1) requires hospitals to give free medically necessary care at or below 200% of the Federal Poverty Level. From 201% to 250% FPL you must get at least 75% off, and from 251% to 300% FPL at least 60% off. If your medical debt is more than 25% of your family income, discounts of 35% to 50% reach up to 500% FPL. In 2026, 300% FPL is approximately $46,950 for a single person and $96,450 for a family of four. Apply through the hospital's patient financial services department with proof of income.",
         },
         {
             "q": "What is Maryland's statute of limitations on medical debt?",
-            "a": "Maryland has a 3-year statute of limitations on medical debt under Maryland Courts and Judicial Proceedings Code Section 5-101. This is one of the shortest in the nation. The clock starts from the date of the last payment or when the debt became due. After 3 years, the debt is time-barred and a collector cannot win a lawsuit against you if you raise the defense. Any payment on old debt can restart the clock, so verify the debt age before making any payment.",
+            "a": "Maryland has a 3-year statute of limitations on medical debt under Maryland Courts and Judicial Proceedings Code Section 5-101. The clock starts when the debt became due. After 3 years, you can raise the time limit as a defense if you are sued. Contracts signed \"under seal\" can have 12 years. A payment or a written promise could affect the clock, so check the age of the debt and get advice before you pay.",
         },
         {
             "q": "Can Maryland hospitals charge me more than the HSCRC-approved rate?",
-            "a": "No. Under Maryland Health-General Article Section 19-219, hospitals may not charge any payer more than the rate approved by the HSCRC. This applies to Medicare, Medicaid, private insurers, and uninsured self-pay patients alike. If you suspect you were charged above the approved rate, you can file a complaint with the HSCRC or request the hospital's approved rate schedule for your specific services. This is a protection unique to Maryland — no other state has it.",
+            "a": "No. Under Maryland Health-General Article Section 19-219, hospitals may charge only at a rate set under the HSCRC system. This applies to Medicare, Medicaid, private insurers, and uninsured self-pay patients alike. If you suspect you were charged above the approved rate, you can file a complaint with the HSCRC or request the hospital's approved rate schedule for your specific services. This is a protection unique to Maryland — no other state has it.",
         },
         {
             "q": "How do I file a complaint about a Maryland hospital bill?",
-            "a": "Maryland patients have three main complaint pathways. First, file with the HSCRC if you believe the hospital charged above its approved rate — this is unique to Maryland and the HSCRC has direct authority over hospital pricing. Second, file with the Maryland Insurance Administration (MIA) if your insurer improperly denied a claim, failed to cover a required service, or violated network adequacy rules. Third, file with the Maryland Attorney General's Consumer Protection Division for deceptive billing practices. For the fastest resolution on hospital pricing disputes, the HSCRC complaint is typically the most effective route.",
+            "a": "Maryland patients have three main complaint pathways. First, file with the HSCRC if you believe the hospital charged above its approved rate, wrongly denied financial assistance, or broke the payment plan rules. Second, file with the Maryland Insurance Administration (MIA) if your insurer improperly denied a claim, failed to cover a required service, or violated network adequacy rules. Third, file with the Maryland Attorney General's Consumer Protection Division for deceptive billing practices. For the fastest resolution on hospital pricing disputes, the HSCRC complaint is typically the most effective route.",
         },
     ],
     "body": f"""
-<p class="lead">Maryland is unlike any other state in America when it comes to hospital billing. Since 1971, the Health Services Cost Review Commission (HSCRC) has set the rates that every hospital in the state may charge &mdash; and every payer, from Medicare to Medicaid to private insurers to self-pay patients, pays the <strong>same approved rate</strong> for the same service. There are no chargemaster games, no wildly inflated list prices, and no secret insurer-negotiated discounts. Here is what every Maryland patient needs to know.</p>
+<p class="lead">Maryland is unlike any other state in America when it comes to hospital billing. For decades, the Health Services Cost Review Commission (HSCRC) has set the rates that every hospital in the state may charge &mdash; and every payer, from Medicare to Medicaid to private insurers to self-pay patients, pays the <strong>same approved rate</strong> for the same service. There are no chargemaster games, no wildly inflated list prices, and no secret insurer-negotiated discounts. Here is what every Maryland patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -52,16 +52,16 @@ register("maryland-medical-billing-laws", {
 
 <h2 id="all-payer-system">1. Maryland&rsquo;s all-payer rate-setting system (HSCRC)</h2>
 
-<p>Maryland is the <strong>only state in the United States</strong> where a government commission sets the rates that hospitals may charge. The Health Services Cost Review Commission (HSCRC) was established in 1971 under Maryland Health-General Article &sect; 19-201 et seq. and has regulated hospital rates ever since. No other state has anything like it.</p>
+<p>Maryland has <a href="https://www.cms.gov/priorities/innovation/innovation-models/maryland-all-payer-model" target="_blank" rel="noopener">the nation&rsquo;s only all-payer hospital rate system</a>. The Health Services Cost Review Commission (HSCRC) sets the rates under Maryland Health-General Article &sect; 19-201 et seq. A hospital may <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=19-219&enactments=false" target="_blank" rel="noopener">charge only at a rate set under that law</a>.</p>
 
 <p>Here is how the HSCRC system works:</p>
 
 <ul>
-    <li><strong>Rate approval:</strong> Every Maryland hospital must submit its proposed rates to the HSCRC for approval. The commission reviews the hospital&rsquo;s costs, volume, quality metrics, and community needs before approving a rate schedule.</li>
+    <li><strong>Rate approval:</strong> The HSCRC can approve or reject the rates a hospital asks for. It checks that rates are reasonable compared with the hospital&rsquo;s costs.</li>
     <li><strong>All-payer uniformity:</strong> Once the HSCRC approves a rate, <em>every payer</em> pays that rate &mdash; Medicare, Medicaid, BlueCross BlueShield, Aetna, UnitedHealthcare, CareFirst, self-pay patients, and everyone else. There is no separate &ldquo;chargemaster&rdquo; price for the uninsured.</li>
-    <li><strong>Global budget revenue (GBR):</strong> Since 2014, Maryland hospitals operate under a Total Cost of Care (TCOC) model with global budget revenue caps. Each hospital has an annual revenue cap set by the HSCRC, which limits how much total revenue it can collect. This incentivizes hospitals to reduce unnecessary admissions and keep patients healthy rather than maximizing volume.</li>
-    <li><strong>Medicare waiver:</strong> Maryland is the only state with a federal Medicare waiver allowing it to set its own hospital payment rates instead of using the national Medicare Prospective Payment System (PPS). This waiver has been in effect since 1977 and was renewed under the TCOC model in 2019.</li>
-    <li><strong>Transparency:</strong> HSCRC-approved rates are public. You can request the approved rate schedule for any service at any Maryland hospital.</li>
+    <li><strong>Global budget revenue (GBR):</strong> Since 2014, Maryland hospitals have worked under yearly revenue limits called global budgets. On January 1, 2026, the state <a href="https://hscrc.maryland.gov/Pages/tcocmodel.aspx" target="_blank" rel="noopener">moved to a new federal model called AHEAD</a>. This incentivizes hospitals to reduce unnecessary admissions and keep patients healthy rather than maximizing volume.</li>
+    <li><strong>Medicare waiver:</strong> Maryland is the only state with a federal Medicare waiver allowing it to set its own hospital payment rates instead of using the national Medicare Prospective Payment System (PPS). The waiver dates back to the 1970s and has been updated through later agreements with Medicare.</li>
+    <li><strong>Transparency:</strong> Ask the hospital or the HSCRC for the approved rate for your service.</li>
 </ul>
 
 <div class="key-takeaway">
@@ -97,21 +97,23 @@ register("maryland-medical-billing-laws", {
 
 <h2 id="charity-care">3. Maryland charity care and reduced-cost care</h2>
 
-<p>Maryland hospitals are required to provide financial assistance under COMAR 10.37.10 (the Code of Maryland Regulations governing hospital financial assistance) and HSCRC regulations. The program is often called &ldquo;Medical Assistance&rdquo; or &ldquo;Reduced Cost Care&rdquo; depending on the hospital.</p>
+<p>State law sets the minimum help a hospital must give. The law is <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=19-214.1&enactments=false" target="_blank" rel="noopener">Health-General Article &sect; 19-214.1</a>. (&ldquo;Medical Assistance&rdquo; is a different thing: it is Maryland&rsquo;s name for Medicaid.)</p>
 
 <p>Key provisions of Maryland hospital financial assistance:</p>
 
 <ul>
-    <li><strong>Free care below 200% FPL:</strong> Patients at or below 200% of the Federal Poverty Level generally qualify for free hospital care. Some hospitals extend free care to 250% FPL.</li>
-    <li><strong>Reduced-cost care from 200% to 300% FPL:</strong> Patients between 200% and 300% FPL receive sliding-scale discounts. Many Maryland hospitals extend reduced-cost care beyond 300% FPL based on the bill&rsquo;s size relative to patient income.</li>
-    <li><strong>HSCRC-regulated:</strong> Unlike charity care in most states (which is hospital-specific and discretionary), Maryland&rsquo;s financial assistance obligations are regulated by the HSCRC. Uncompensated care costs are factored into the global budget, meaning charity care does not come at the expense of hospital solvency.</li>
-    <li><strong>All hospitals covered:</strong> Every HSCRC-regulated hospital in Maryland must participate. This includes both nonprofit and for-profit facilities (though most Maryland hospitals are nonprofit).</li>
+    <li><strong>Free care below 200% FPL:</strong> Hospitals must give free medically necessary care to patients at or below 200% of the Federal Poverty Level.</li>
+    <li><strong>Reduced-cost care from 200% to 300% FPL:</strong> At least <strong>75% off</strong> from 201% to 250% FPL, and at least <strong>60% off</strong> from 251% to 300% FPL.</li>
+    <li><strong>Financial hardship up to 500% FPL:</strong> If your medical debt over 12 months is more than 25% of your family income, the minimum discount is 50% (301% to 350% FPL), 45% (351% to 400%), 40% (401% to 450%) or 35% (451% to 500%).</li>
+    <li><strong>Savings:</strong> A hospital may count household assets only above $100,000.</li>
+    <li><strong>HSCRC-regulated:</strong> The HSCRC oversees these rules and <a href="https://hscrc.maryland.gov/Pages/consumers.aspx" target="_blank" rel="noopener">takes patient complaints</a> about them.</li>
+    <li><strong>Hospitals covered:</strong> Every acute care and chronic care hospital under the HSCRC must have a policy that meets these minimums.</li>
     <li><strong>Application period:</strong> Patients can apply for financial assistance up to 240 days from the first post-discharge billing statement.</li>
 </ul>
 
 <table>
     <thead>
-        <tr><th>Household Size</th><th>200% FPL (free care threshold)</th><th>250% FPL</th><th>300% FPL (max reduced-cost care)</th></tr>
+        <tr><th>Household Size</th><th>200% FPL (free care threshold)</th><th>250% FPL (at least 75% off)</th><th>300% FPL (at least 60% off)</th></tr>
     </thead>
     <tbody>
         <tr><td>1 person</td><td>$31,300</td><td>$39,125</td><td>$46,950</td></tr>
@@ -147,28 +149,28 @@ register("maryland-medical-billing-laws", {
 
 <p>Maryland has several strong protections for patients facing medical debt:</p>
 
-<p><strong>Statute of limitations:</strong> Maryland has a <strong>3-year statute of limitations</strong> on medical debt under Courts and Judicial Proceedings Code &sect; 5-101. This is one of the shortest in the nation &mdash; compared to 6 years in New York (written contracts), 4 years in California, and 6&ndash;10 years in many other states. After 3 years from the date of last payment or when the debt became due, the debt is time-barred. To check whether your debt may be time-barred, see our <a href="/statute-of-limitations">statute of limitations guide</a>.</p>
+<p><strong>Statute of limitations:</strong> Maryland has a <strong>3-year statute of limitations</strong> on medical debt under <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&section=5-101&enactments=false" target="_blank" rel="noopener">Courts and Judicial Proceedings Code &sect; 5-101</a>. It starts when the debt became due. After 3 years, the debt is time-barred. Contracts and notes signed under seal, and court judgments, can last <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&section=5-102&enactments=false" target="_blank" rel="noopener">12 years</a>. To check whether your debt may be time-barred, see our <a href="/statute-of-limitations">statute of limitations guide</a>.</p>
 
-<p><strong>Medical Debt Protection Act (2021):</strong> Maryland&rsquo;s Medical Debt Protection Act (HB 565 / SB 514) introduced several critical protections:</p>
+<p><strong>Medical debt law:</strong> A 2021 law (<a href="https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0565?ys=2021RS" target="_blank" rel="noopener">HB 565 / SB 514</a>) and later changes set strict limits on hospitals. The current text is <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=19-214.2&enactments=false" target="_blank" rel="noopener">Health-General Article &sect; 19-214.2</a>:</p>
 
 <ul>
-    <li><strong>Collections restrictions:</strong> Hospitals must screen patients for financial assistance eligibility before referring a bill to collections. They must also wait at least 180 days from the first billing statement before initiating extraordinary collection actions.</li>
-    <li><strong>Interest rate cap:</strong> Interest on hospital medical debt is capped at 5% per year.</li>
-    <li><strong>No body attachment:</strong> Maryland law prohibits jailing patients for unpaid medical debt (body attachment is banned for consumer debt).</li>
-    <li><strong>Credit reporting restrictions:</strong> Under federal and Maryland law, medical debt under $500 cannot be reported to credit bureaus, and medical debt resolved through insurance or financial assistance must be removed.</li>
+    <li><strong>Collections restrictions:</strong> A hospital cannot sue you until <strong>240 days</strong> after the first bill. It must first check whether you qualify for financial assistance. It cannot sue at all over a debt of <strong>$500 or less</strong>.</li>
+    <li><strong>Interest limits:</strong> If you qualify for free or reduced-cost care, the hospital cannot charge interest before a court judgment. For everyone else, interest cannot start until 240 days after the first bill. Payment plans are capped at 5% of your monthly income.</li>
+    <li><strong>No body attachment:</strong> A hospital cannot ask a court to arrest or jail you over a medical debt. It also cannot force the sale of your main home.</li>
+    <li><strong>Credit reporting ban:</strong> Hospitals and other medical providers in Maryland <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=24-2502&enactments=false" target="_blank" rel="noopener">may not report medical debt</a> to credit bureaus. This covers any amount.</li>
 </ul>
 
-<p><strong>Wage garnishment limits:</strong> Maryland Courts and Judicial Proceedings Code &sect; 11-504 limits wage garnishment for consumer debts to the lesser of 25% of disposable wages or the amount by which disposable wages exceed 30&times; the federal minimum wage per week. For medical debt specifically, Maryland&rsquo;s protections work alongside the short 3-year SOL to limit collection exposure.</p>
+<p><strong>Wage garnishment limits:</strong> <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=15-601.1&enactments=false" target="_blank" rel="noopener">Commercial Law Article &sect; 15-601.1</a> protects the greater of 75% of your disposable wages or 30 times the <strong>state</strong> minimum wage per week. A hospital cannot garnish your wages at all if you qualify for free or reduced-cost care.</p>
 
 <h2 id="insurance-protections">6. Maryland insurance protections</h2>
 
 <p>The Maryland Insurance Administration (MIA) regulates health insurance in the state and provides several important patient protections:</p>
 
 <ul>
-    <li><strong>External review:</strong> If your insurer denies a claim and you exhaust the internal appeals process, you have the right to an independent external review through the MIA. An independent reviewer examines the medical evidence and makes a binding decision. The external review is free and must be completed within 45 days (or 72 hours for urgent cases).</li>
-    <li><strong>Network adequacy:</strong> Maryland requires insurers to maintain adequate provider networks. If your plan&rsquo;s network does not include a specialist within a reasonable distance or wait time, the insurer must cover out-of-network care at in-network cost-sharing rates.</li>
+    <li><strong>Review by the state:</strong> If your insurer says care was not medically necessary and you finish its internal appeal, you can file a complaint with the MIA. It must <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=15-10A-03&enactments=false" target="_blank" rel="noopener">decide within 45 days</a>, with some extensions. In an emergency case it must decide within 24 hours.</li>
+    <li><strong>Network adequacy:</strong> Maryland requires insurers to maintain adequate provider networks. If the network has no specialist who can treat you without unreasonable delay or travel, you can ask for a <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=15-830&enactments=false" target="_blank" rel="noopener">referral to one outside the network</a> and pay only in-network cost-sharing.</li>
     <li><strong>Essential health benefits:</strong> All individual and small group plans sold in Maryland must cover the 10 essential health benefits under the ACA, including hospitalization, prescription drugs, mental health, and maternity care.</li>
-    <li><strong>Continuity of care:</strong> If your provider leaves your plan&rsquo;s network during an active course of treatment, Maryland law requires the insurer to continue covering that provider at in-network rates for a transitional period.</li>
+    <li><strong>Continuity of care:</strong> If your primary care or behavioral health provider leaves the network, you can ask to <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=15-112&enactments=false" target="_blank" rel="noopener">keep seeing them for up to 90 days</a> after the notice.</li>
     <li><strong>Complaint filing:</strong> File insurance complaints with the MIA at <a href="https://insurance.maryland.gov" target="_blank" rel="noopener">insurance.maryland.gov</a>. The MIA investigates complaints and can order insurers to reverse improper denials.</li>
 </ul>
 
@@ -187,7 +189,7 @@ register("maryland-medical-billing-laws", {
     <li>The hospital&rsquo;s financial assistance screening was inadequate</li>
 </ul>
 
-<p>File HSCRC complaints at <a href="https://hscrc.maryland.gov" target="_blank" rel="noopener">hscrc.maryland.gov</a> or by calling (410) 764-2605. The HSCRC has direct authority over hospital pricing and can order rate adjustments, refunds, and corrective action.</p>
+<p>File HSCRC complaints at <a href="https://hscrc.maryland.gov" target="_blank" rel="noopener">hscrc.maryland.gov</a> or by calling (410) 764-2605. The HSCRC <a href="https://hscrc.maryland.gov/Pages/consumers.aspx" target="_blank" rel="noopener">handles complaints</a> about hospital charges, financial assistance and payment plans for medical debt.</p>
 
 <p><strong>Pathway 2: Maryland Insurance Administration (MIA) complaint</strong></p>
 
@@ -220,7 +222,7 @@ register("maryland-medical-billing-laws", {
         <span>$3,400.00</span>
     </div>
     <div class="line-item error">
-        <span>Financial Assistance Denial &nbsp; &#10060; <em>Patient income: $42,000 (single), 268% FPL. Hospital denied charity care citing 200% FPL threshold, but COMAR 10.37.10 requires reduced-cost care to at least 300% FPL. Appeal with income documentation.</em></span>
+        <span>Financial Assistance Denial &nbsp; &#10060; <em>Patient income: $42,000 (single), 268% FPL. Hospital denied charity care citing 200% FPL threshold, but Health-General &sect; 19-214.1 requires at least 60% off from 251% to 300% FPL. Appeal with income documentation.</em></span>
         <span>DENIAL NOTED &mdash; APPEAL REQUIRED</span>
     </div>
     <div class="line-total">
@@ -233,7 +235,7 @@ register("maryland-medical-billing-laws", {
     </div>
 </div>
 
-<p>The path to the corrected liability: (1) file HSCRC complaint to enforce the approved surgical rate, reducing the hernia repair from $18,200 to $14,600; (2) challenge the recovery room charge if it is bundled into the approved rate, potentially eliminating $3,400; (3) appeal the financial assistance denial at 268% FPL under COMAR 10.37.10 for reduced-cost care. The combination brings total patient responsibility from $35,750 to an estimated $6,200 or less.</p>
+<p>The path to the corrected liability: (1) file HSCRC complaint to enforce the approved surgical rate, reducing the hernia repair from $18,200 to $14,600; (2) challenge the recovery room charge if it is bundled into the approved rate, potentially eliminating $3,400; (3) appeal the financial assistance denial, because at 268% FPL the law requires at least 60% off (Health-General &sect; 19-214.1). The combination brings total patient responsibility from $35,750 to an estimated $6,200 or less.</p>
 
 <h2 id="case-studies">8. Case studies: real Maryland patient results</h2>
 <p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
@@ -252,7 +254,7 @@ register("maryland-medical-billing-laws", {
     <p><strong>Situation:</strong> An uninsured patient in Prince George&rsquo;s County was hospitalized for 2 nights after a gallbladder emergency (cholecystectomy, CPT 47563). The total bill was $14,000 &mdash; consistent with the HSCRC-approved rate (no overcharge), but unaffordable on the patient&rsquo;s income of $28,000/year (single, 179% FPL).</p>
     <p><strong>Patient profile:</strong> Single, uninsured, income $28,000 (179% FPL). Below the 200% FPL threshold for free care under Maryland hospital financial assistance regulations.</p>
     <p><strong>Action:</strong> The patient applied for financial assistance through the hospital&rsquo;s patient financial services office, submitting pay stubs and the most recent tax return. The hospital initially processed the application slowly and sent the bill to a pre-collection notice after 60 days.</p>
-    <p><strong>Result:</strong> After the patient followed up with a written request citing COMAR 10.37.10 and the HSCRC financial assistance requirements, the hospital approved full charity care. The $14,000 bill was written off entirely. The pre-collection notice was rescinded.</p>
+    <p><strong>Result:</strong> After the patient followed up with a written request citing Health-General Article &sect; 19-214.1, the hospital approved full charity care. The $14,000 bill was written off entirely. The pre-collection notice was rescinded.</p>
     <p><strong>Savings: $14,000.</strong></p>
 </div>
 
@@ -274,17 +276,17 @@ register("maryland-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>Does Maryland have charity care for hospital bills?</h3>
-        <p>Yes. Under COMAR 10.37.10, Maryland hospitals must provide free care at or below 200% FPL and reduced-cost care up to 300% FPL or higher. In 2026, 200% FPL is $31,300 for a single person and $64,300 for a family of four. Apply through the hospital&rsquo;s patient financial services department with proof of income. You have up to 240 days from the first billing statement to apply. For step-by-step instructions, see our <a href="/charity-care">charity care guide</a>.</p>
+        <p>Yes. Under Health-General Article &sect; 19-214.1, hospitals must provide free care at or below 200% FPL, at least 75% off from 201% to 250% FPL, and at least 60% off from 251% to 300% FPL. People with large medical debts can get discounts up to 500% FPL. In 2026, 200% FPL is $31,300 for a single person and $64,300 for a family of four. Apply through the hospital&rsquo;s patient financial services department with proof of income. You have up to 240 days from the first billing statement to apply. For step-by-step instructions, see our <a href="/charity-care">charity care guide</a>.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is Maryland&rsquo;s statute of limitations on medical debt?</h3>
-        <p>Maryland has a 3-year statute of limitations on medical debt under Courts and Judicial Proceedings Code &sect; 5-101. This is one of the shortest in the nation. The clock starts from the date of the last payment or when the debt became due. After 3 years, a collector cannot win a lawsuit if you raise the SOL defense. Any payment &mdash; even a small one &mdash; restarts the clock. Verify the debt age before making any payment or written acknowledgment.</p>
+        <p>Maryland has a 3-year statute of limitations on medical debt under Courts and Judicial Proceedings Code &sect; 5-101. The clock starts when the debt became due. After 3 years, you can raise the time limit as a defense if you are sued. Check the age of the debt and get advice before you make any payment or written promise.</p>
     </div>
 
     <div class="faq-item">
         <h3>Can Maryland hospitals charge me more than the HSCRC-approved rate?</h3>
-        <p>No. Under Maryland Health-General Article &sect; 19-219, hospitals may not charge any payer more than the HSCRC-approved rate. If your bill exceeds the approved rate, the charge is illegal. Request the hospital&rsquo;s HSCRC-approved rate schedule, compare it to your itemized bill, and file a complaint with the HSCRC if there is a discrepancy. This protection applies to all patients regardless of insurance status.</p>
+        <p>No. Under Maryland Health-General Article &sect; 19-219, hospitals may charge only at a rate set under the HSCRC system. Request the hospital&rsquo;s HSCRC-approved rate schedule, compare it to your itemized bill, and file a complaint with the HSCRC if there is a discrepancy. This protection applies to all patients regardless of insurance status.</p>
     </div>
 
     <div class="faq-item">
@@ -298,7 +300,14 @@ register("maryland-medical-billing-laws", {
 <ul class="sources-list">
     <li><a href="https://hscrc.maryland.gov" target="_blank" rel="noopener">Maryland Health Services Cost Review Commission (HSCRC): Official Site and Rate Schedules</a></li>
     <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=19-201" target="_blank" rel="noopener">Maryland Health-General Article &sect; 19-201 et seq.: HSCRC Enabling Statute</a></li>
-    <li><a href="https://dsd.maryland.gov/Pages/COMARSearch.aspx" target="_blank" rel="noopener">COMAR 10.37.10: Hospital Financial Assistance Regulations</a></li>
+    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=19-214.1&enactments=false" target="_blank" rel="noopener">Md. Code, Health-General § 19-214.1: Hospital financial assistance</a></li>
+    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=19-214.2&enactments=false" target="_blank" rel="noopener">Md. Code, Health-General § 19-214.2: Hospital debt collection</a></li>
+    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=24-2502&enactments=false" target="_blank" rel="noopener">Md. Code, Health-General § 24-2502: Medical debt and credit reports</a></li>
+    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&section=19-219&enactments=false" target="_blank" rel="noopener">Md. Code, Health-General § 19-219: Hospital rates</a></li>
+    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcj&section=5-101&enactments=false" target="_blank" rel="noopener">Md. Code, Courts and Judicial Proceedings § 5-101: Three-year time limit</a></li>
+    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=15-601.1&enactments=false" target="_blank" rel="noopener">Md. Code, Commercial Law § 15-601.1: Wage garnishment limits</a></li>
+    <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=15-10A-03&enactments=false" target="_blank" rel="noopener">Md. Code, Insurance § 15-10A-03: State review of insurer decisions</a></li>
+    <li><a href="https://www.cms.gov/priorities/innovation/innovation-models/maryland-all-payer-model" target="_blank" rel="noopener">CMS: Maryland All-Payer Model</a></li>
     <li><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gin&section=14-205.2&enactments=false" target="_blank" rel="noopener">Md. Code, Insurance § 14-205.2: On-call and hospital-based physicians</a></li>
     <li><a href="https://insurance.maryland.gov" target="_blank" rel="noopener">Maryland Insurance Administration: Consumer Complaints and External Review</a></li>
     <li><a href="https://www.marylandattorneygeneral.gov/Pages/CPD/" target="_blank" rel="noopener">Maryland Attorney General: Consumer Protection Division</a></li>

@@ -20,7 +20,7 @@ register("medicaid-billing-rights", {
         },
         {
             "q": "What is retroactive Medicaid eligibility?",
-            "a": "Retroactive Medicaid eligibility allows your Medicaid coverage to apply to medical bills incurred up to three months before you applied, if you would have been eligible during that period. This can wipe out bills you received before you knew you qualified for Medicaid. You must apply for retroactive eligibility at your state Medicaid office within the time limit.",
+            "a": "Retroactive Medicaid eligibility allows your Medicaid coverage to apply to medical bills incurred up to three months before you applied, if you would have been eligible during that period. If you apply on or after January 1, 2027, the limit is 1 month for adults covered by the Medicaid expansion and 2 months for most others. This can wipe out bills you received before you knew you qualified for Medicaid. You must apply for retroactive eligibility at your state Medicaid office within the time limit.",
         },
         {
             "q": "What is a Medicaid fair hearing?",
@@ -32,7 +32,7 @@ register("medicaid-billing-rights", {
         },
     ],
     "body": f"""<article>
-<div class="answer-box"><strong>Quick Answer:</strong> Medicaid patients have strong federal billing protections. Providers cannot balance bill you, cost-sharing is zero or nominal for most enrollees, and coverage can apply retroactively up to three months. If a provider bills you incorrectly, file a complaint with your state Medicaid agency and request a fair hearing if benefits are denied.</div>
+<div class="answer-box"><strong>Quick Answer:</strong> Medicaid patients have strong federal billing protections. Providers cannot balance bill you, cost-sharing is zero or nominal for most enrollees, and coverage can reach back up to three months (one or two months if you apply from January 1, 2027). If a provider bills you incorrectly, file a complaint with your state Medicaid agency and request a fair hearing if benefits are denied.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -106,6 +106,8 @@ register("medicaid-billing-rights", {
 
 <p>Most states allow Medicaid coverage to apply retroactively for up to <strong>three months before the month you applied</strong>. This means if you were hospitalized in January, received a $40,000 bill, and applied for Medicaid in March, your January bills may be covered if you would have been eligible in January.</p>
 
+<p>The window gets shorter soon. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others.</p>
+
 <p>To claim retroactive eligibility:</p>
 <ol>
     <li>Apply for Medicaid as soon as possible. Some states require you to specifically request retroactive coverage.</li>
@@ -114,7 +116,7 @@ register("medicaid-billing-rights", {
     <li>If providers have already sent your bill to collections, notify the collection agency of your Medicaid coverage. The debt may be extinguished.</li>
 </ol>
 
-<p><strong>Note:</strong> The Affordable Care Act eliminated mandatory retroactive eligibility for expansion Medicaid populations in some states. Rules vary by state and eligibility category. Contact your state Medicaid office or a benefits navigator to confirm your state's rules.</p>
+<p><strong>Note:</strong> Some states have a federal waiver that allows a shorter look-back, so rules vary by state and eligibility category. Contact your state Medicaid office or a benefits navigator to confirm your state's rules.</p>
 
 {_embed("dispute", title="Review Your Medicaid Bill", subtitle="BillKarma checks for illegal balance billing and Medicaid billing errors.")}
 
