@@ -16,7 +16,7 @@ register("debt-validation-letter-medical-debt", {
         },
         {
             "q": "Does a debt validation letter stop collections?",
-            "a": "Yes — temporarily. Once a collector receives your written validation request (sent within the 30-day window), they must stop all collection activity until they provide adequate documentation. This means no calls, no letters, and no credit bureau reporting until they validate. If they cannot validate the debt, they must stop collecting permanently.",
+            "a": "Yes — temporarily. Once a collector receives your written validation request (sent within the 30-day window), they must stop all collection activity until they provide adequate documentation. This means no calls, no letters, and no credit bureau reporting until they validate. If they never verify the debt, they may not start collecting it again.",
         },
         {
             "q": "What happens if the debt collector ignores my validation letter?",
@@ -64,7 +64,7 @@ register("debt-validation-letter-medical-debt", {
 <ul>
     <li>Stop all collection activity (calls, letters, credit reporting) until they respond</li>
     <li>Provide written documentation of the debt</li>
-    <li>If they cannot validate, cease collection permanently</li>
+    <li>Not collect again unless they send verification</li>
 </ul>
 
 <p>This is not a dispute letter (though it can lead to one). It is a demand for proof. Many medical debts change hands multiple times — from hospital to billing company to collection agency to debt buyer — and documentation gets lost along the way.</p>
@@ -207,7 +207,7 @@ register("debt-validation-letter-medical-debt", {
 
 <h3>Scenario 2: Collector cannot validate</h3>
 
-<p>If the collector fails to provide adequate documentation within 30 days (there is no strict legal deadline for their response, but 30 days is the standard expectation), they must stop collecting. At this point:</p>
+<p>If you disputed in time, the collector may not collect until it sends verification. The law sets no deadline for its answer, and silence does not cancel the debt. If you hear nothing:</p>
 
 <ul>
     <li>Send a follow-up letter noting they failed to validate and demanding all collection activity cease</li>
@@ -240,7 +240,7 @@ register("debt-validation-letter-medical-debt", {
 
     <div class="faq-item">
         <h3>Does a debt validation letter stop collections?</h3>
-        <p>Yes — if sent within 30 days of the collector's first contact. The collector must pause all collection activity (calls, letters, credit reporting) until they provide written validation. If they cannot validate, they must stop collecting permanently. This is why sending the letter quickly is so important — the 30-day window is your strongest legal protection.</p>
+        <p>Yes — if sent within 30 days of the collector's first contact. The collector must pause all collection activity (calls, letters, credit reporting) until they provide written validation. If they never verify the debt, they may not start collecting it again. This is why sending the letter quickly is so important — the 30-day window is your strongest legal protection.</p>
     </div>
 
     <div class="faq-item">
