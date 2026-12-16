@@ -92,11 +92,11 @@ async def record_event(payload: dict, device_id: str = Depends(mobile_auth.devic
 
 @router.get("/hospitals/search")
 async def search_hospitals(q: str = "", device_id: str = Depends(mobile_auth.device_from_request)):
-    if not _check_rate_limit(f"m-search:{device_id}"):
-        raise HTTPException(429, "Too many searches. Try again in a bit.")
     query = q.strip()
     if len(query) < 2:
         return ok({"hospitals": []})
+    if not _check_rate_limit(f"m-search:{device_id}", config.MOBILE_SEARCHES_PER_HOUR):
+        raise HTTPException(429, "Too many searches. Try again in a bit.")
     token = f"%{query}%"
     with get_db() as db:
         rows = db.execute(
