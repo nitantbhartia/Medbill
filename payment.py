@@ -19,6 +19,10 @@ log = logging.getLogger(__name__)
 STRIPE_API = "https://api.stripe.com/v1"
 
 
+class CheckoutFailed(RuntimeError):
+    """Stripe did not open a checkout page."""
+
+
 def _stripe_post(path: str, params: dict) -> dict:
     """POST to Stripe REST API with form-encoded params."""
     if not config.STRIPE_SECRET_KEY:
@@ -141,6 +145,24 @@ def create_report_checkout(bill_id: int, email: str) -> dict:
         success_url=f"{app_url}/report/success?session_id={{CHECKOUT_SESSION_ID}}",
         cancel_url=f"{app_url}/results/{bill_id}#unlock",
     )
+
+
+def create_mail_checkout(order_id: str) -> dict:
+    """Stripe Checkout for one mailed letter. Stripe learns our order id and the price, nothing about the bill.
+    Cards only (this includes Apple Pay), so a finished checkout is always a finished payment."""
+    back = f"{config.APP_URL.rstrip('/')}/mail/return"
+    return _stripe_post("checkout/sessions", {
+        "mode": "payment",
+        "payment_method_types[0]": "card",
+        "line_items[0][price_data][currency]": "usd",
+        "line_items[0][price_data][unit_amount]": str(config.MAIL_LETTER_PRICE_CENTS),
+        "line_items[0][price_data][product_data][name]": "Certified letter",
+        "line_items[0][quantity]": "1",
+        "metadata[payment_purpose]": config.MAIL_PAYMENT_PURPOSE,
+        "metadata[mail_order_id]": order_id,
+        "success_url": f"{back}?result=paid",
+        "cancel_url": f"{back}?result=canceled",
+    })
 
 
 def create_subscription_checkout(

@@ -21,6 +21,7 @@ from mobile_routes import router as mobile_router
 from mobile_bill_routes import router as mobile_bill_router
 from mobile_assistance_routes import router as mobile_assistance_router
 from mobile_hold_routes import router as mobile_hold_router
+from mobile_mail_routes import router as mobile_mail_router
 from mobile_purchase_routes import router as mobile_purchase_router
 from mobile_account_routes import router as mobile_account_router
 from advocacy_api import router as advocacy_router
@@ -91,6 +92,7 @@ app.include_router(mobile_bill_router)
 app.include_router(mobile_assistance_router)
 app.include_router(mobile_hold_router)
 app.include_router(mobile_purchase_router)
+app.include_router(mobile_mail_router)
 app.include_router(mobile_account_router)
 app.include_router(advocacy_router)
 app.include_router(appeal_router)

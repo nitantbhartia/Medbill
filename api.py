@@ -8,7 +8,7 @@ import sqlite3
 import time
 from datetime import datetime
 
-from fastapi import APIRouter, UploadFile, File, Form, HTTPException, Request
+from fastapi import APIRouter, BackgroundTasks, UploadFile, File, Form, HTTPException, Request
 from fastapi.responses import JSONResponse, StreamingResponse
 
 import appeals
@@ -16,6 +16,7 @@ import config
 import line_confirmation
 import email_service
 import household
+import mail_orders
 import scan_limits
 import scan_pipeline
 import scanner
@@ -1447,7 +1448,7 @@ async def inbound_email_webhook(request: Request, token: str = ""):
 
 
 @router.post("/stripe/webhook")
-async def stripe_webhook(request: Request):
+async def stripe_webhook(request: Request, background: BackgroundTasks):
     """Handle Stripe webhook events (payment.completed, charge.refunded)."""
     payload = await request.body()
     sig_header = request.headers.get("stripe-signature", "")
@@ -1509,6 +1510,10 @@ async def stripe_webhook(request: Request):
                 if bill_id:
                     log_audit(action="report_unlocked", resource_type="bill", resource_id=str(bill_id),
                               bill_id=bill_id, metadata={"session_id": session_id})
+        elif payment_purpose == config.MAIL_PAYMENT_PURPOSE:
+            order_id = mail_orders.record_payment(data)
+            if order_id:
+                background.add_task(mail_orders.submit, order_id)  # Lob can be slow; Stripe shouldn't wait for it
         elif payment_purpose == "household":
             if household.activate_from_session(data):
                 log_audit(action="household_activated", resource_type="household_member",

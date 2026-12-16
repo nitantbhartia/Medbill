@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from datetime import datetime, timedelta
 
+import mail_orders
 from db import get_db
 
 
@@ -76,11 +77,23 @@ def export_bill_data(bill_id: int) -> dict | None:
     }
 
 
+def _delete_web_dispute(db, bill_id: int) -> None:
+    """The website's paid dispute service: its cases and payments point at the bill, so they have to go first."""
+    cases = "SELECT id FROM dispute_cases WHERE bill_id = ?"
+    db.execute(f"DELETE FROM dispute_replies WHERE case_id IN ({cases})", (bill_id,))
+    db.execute(f"DELETE FROM followup_queue WHERE case_id IN ({cases})", (bill_id,))
+    db.execute("DELETE FROM dispute_cases WHERE bill_id = ?", (bill_id,))
+    db.execute("DELETE FROM dispute_payments WHERE bill_id = ?", (bill_id,))
+    db.execute("DELETE FROM esign_records WHERE bill_id = ?", (bill_id,))
+
+
 def delete_bill_data(bill_id: int) -> bool:
+    mail_orders.forget_bill(bill_id)
     with get_db() as db:
         bill = db.execute("SELECT id FROM bills WHERE id = ?", (bill_id,)).fetchone()
         if not bill:
             return False
+        _delete_web_dispute(db, bill_id)
         # dependent tables (manual cleanup to avoid relying on ON DELETE CASCADE)
         neg_ids = [
             row["id"]
@@ -94,6 +107,8 @@ def delete_bill_data(bill_id: int) -> bool:
         db.execute("DELETE FROM hold_call_events WHERE call_id IN (SELECT id FROM hold_calls WHERE bill_id = ?)", (bill_id,))
         db.execute("DELETE FROM hold_calls WHERE bill_id = ?", (bill_id,))
         db.execute("DELETE FROM public_stories WHERE bill_id = ?", (bill_id,))
+        db.execute("DELETE FROM bill_notices WHERE bill_id = ?", (bill_id,))
+        db.execute("DELETE FROM shadow_findings WHERE bill_id = ?", (bill_id,))
         db.execute("DELETE FROM findings WHERE bill_id = ?", (bill_id,))
         db.execute("DELETE FROM line_items WHERE bill_id = ?", (bill_id,))
         db.execute("DELETE FROM consent_logs WHERE bill_id = ?", (bill_id,))
