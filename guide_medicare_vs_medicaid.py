@@ -159,18 +159,6 @@ register("medicare-vs-medicaid-explained", {
 <h3>Medicaid billing</h3>
 <p>Medicaid reimburses hospitals at the lowest rates of any major payer&mdash;typically <strong>60&ndash;70% of what Medicare pays</strong>. Patients owe little to nothing. However, not all providers accept Medicaid due to the low reimbursement rates. In some areas, finding a Medicaid-accepting specialist can be challenging.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Same hospital stay, different programs</h3>
-    <p>A 3-day hospital stay for pneumonia at a community hospital in Ohio:</p>
-    <ul>
-        <li><strong>Medicare patient:</strong> Hospital receives ~$7,200 from Medicare. Patient owes $1,736 deductible (2026) = <strong>$1,736 out of pocket</strong>.</li>
-        <li><strong>Medicaid patient:</strong> Hospital receives ~$4,800 from Medicaid. Patient owes $0&ndash;$3 copay = <strong>~$0 out of pocket</strong>.</li>
-        <li><strong>Dual eligible:</strong> Medicare pays ~$7,200, Medicaid covers the $1,736 deductible = <strong>$0 out of pocket</strong>.</li>
-        <li><strong>Uninsured:</strong> Hospital chargemaster price = <strong>$22,000+</strong>.</li>
-    </ul>
-</div>
 
 <h2 id="common-billing-issues">6. Common billing problems by program</h2>
 

@@ -43,7 +43,6 @@ register("ohio-hospital-billing-rights", {
         <li><a href="#statute-of-limitations">Statute of limitations on Ohio medical debt</a></li>
         <li><a href="#bill-example">Annotated Ohio outpatient surgery bill</a></li>
         <li><a href="#hopd-vs-asc">Hospital outpatient vs. ASC billing: a costly distinction</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -136,7 +135,8 @@ register("ohio-hospital-billing-rights", {
 <p>Ohio outpatient surgery bills frequently contain four categories of errors. Here is an annotated example from an Ohio hospital outpatient department (HOPD):</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Ohio Health System Outpatient Surgery Center &mdash; Date of Service: 02/03/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/03/2026</div>
     <div class="line-item flagged">
         <span>Facility Fee &mdash; Hospital Outpatient Department (HOPD) Rate &mdash; Revenue Code 0490 &nbsp; &#9888; <em>The procedure was performed in a freestanding ambulatory surgery center (ASC) that is billed under the hospital&rsquo;s license. ASC facility fees are substantially lower than HOPD rates &mdash; for this procedure, the Medicare ASC rate is $1,840 vs. the HOPD rate of $3,620. If the facility is truly a freestanding ASC, the HOPD rate may be incorrect.</em></span>
         <span>$3,620.00</span>
@@ -197,30 +197,6 @@ register("ohio-hospital-billing-rights", {
 
 <div class="key-takeaway">
     <strong>Ohio hospital bill with unexpected charges?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we identify HOPD vs. ASC billing discrepancies, unbundled supply charges, duplicate anesthesia, and No Surprises Act violations, then generate a dispute letter citing the rules that apply.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: $18,000 outpatient surgery bill reduced by $14,000 at Cleveland Clinic</h3>
-    <p><strong>Situation:</strong> An Ohio patient underwent elective gallbladder removal at Cleveland Clinic. Total billed: <strong>$18,000</strong>. The patient was self-employed with an income of $52,000 per year (a family of three, approximately 240% FPL). He had a high-deductible plan with a $6,500 deductible and owed the full surgical bill out of pocket.</p>
-    <p><strong>Action:</strong> The patient applied to Cleveland Clinic&rsquo;s financial assistance program. Cleveland Clinic&rsquo;s policy (publicly available on its website) offers discounts for patients up to 400% FPL on a sliding scale. At 240% FPL, the patient qualified for a 78% reduction.</p>
-    <p><strong>Outcome:</strong> Financial assistance applied a $14,040 reduction. <strong>Final bill: $3,960.</strong> Savings: $14,040.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: $2,400 HOPD facility fee disputed &mdash; procedure was performed at independent ASC</h3>
-    <p><strong>Situation:</strong> A Columbus patient had an outpatient knee procedure billed under a hospital outpatient department facility fee of $3,620. The procedure was physically performed at a facility located five miles from the main hospital campus, in a building not attached to the hospital.</p>
-    <p><strong>Action:</strong> The patient requested the facility&rsquo;s CMS certification number from the billing department and verified through the CMS Provider Enrollment lookup that the specific location was certified as an ASC, not as an HOPD. He submitted a written dispute citing the incorrect facility type and the Medicare ASC vs. HOPD rate differential.</p>
-    <p><strong>Outcome:</strong> The hospital corrected the billing to reflect the ASC rate. The facility fee was reduced from $3,620 to $1,220. <strong>Savings: $2,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: Time limit defense dismissed $7,200 Ohio medical debt lawsuit</h3>
-    <p><strong>Situation:</strong> An Akron patient was sued by a medical debt collector for $7,200 on a hospital bill from January 2015. The collector filed the lawsuit in January 2025 &mdash; ten years after the original service date. The patient&rsquo;s last payment had been made in March 2016.</p>
-    <p><strong>Action:</strong> The patient filed a written Answer and raised Ohio&rsquo;s 6-year time limit for consumer debt. The last payment was in March 2016. The lawsuit was filed in January 2025, almost nine years later. The time limit had run out.</p>
-    <p><strong>Outcome:</strong> The collector did not contest the SOL defense. The court dismissed the case. <strong>Amount saved: $7,200.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

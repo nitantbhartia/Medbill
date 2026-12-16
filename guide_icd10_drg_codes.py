@@ -54,7 +54,6 @@ register("icd10-drg-codes", {
         <li><a href="#upcoding">Upcoding: when the wrong code inflates your bill</a></li>
         <li><a href="#verify-coding">How to verify your coding</a></li>
         <li><a href="#bill-example">Reading a DRG-based hospital bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -355,6 +354,7 @@ register("icd10-drg-codes", {
 <h2 id="bill-example">6. Reading a DRG-based hospital bill</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="line-item">Principal Dx: M17.11 &mdash; Primary osteoarthritis, right knee | DRG 469</div>
     <div class="line-item flagged">Secondary Dx: N17.9 &mdash; Acute kidney failure, unspecified (MCC) | Triggers DRG 469 <span class="flag-reason">Review medical record. If patient had pre-existing CKD stage 3 (N18.3, a CC) rather than acute kidney failure, the correct DRG may be 468 or 470. Difference: $8,000&ndash;$14,000 in hospital payment.</span></div>
     <div class="line-item">Secondary Dx: I10 &mdash; Essential hypertension | No CC/MCC impact</div>
@@ -364,73 +364,7 @@ register("icd10-drg-codes", {
     <div class="line-total">DRG 469 Payment: $26,000 | Correct DRG (if MCCs unsupported): $12,000 | Potential overbilling: $14,000</div>
 </div>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Wrong DRG assignment inflated bill by $14,000</h3>
-    <p>
-        A 67-year-old Medicare patient in Texas underwent elective total knee replacement. His
-        postoperative course was uncomplicated: he was discharged on day 2 in good condition with no
-        respiratory or renal issues. His bill showed DRG 469 (major joint replacement with MCC) with
-        a Medicare payment of $26,200.
-    </p>
-    <p>
-        The patient's daughter, a nurse, requested the itemized bill and noticed two MCC diagnosis codes:
-        N17.9 (acute kidney failure) and J96.00 (acute respiratory failure). She obtained the medical
-        record and found no documentation of either condition. The patient's creatinine was stable
-        throughout the stay, and he never required supplemental oxygen. The physician's discharge summary
-        listed only osteoarthritis and controlled hypertension as diagnoses.
-    </p>
-    <p>
-        She submitted a written dispute to the hospital billing department with copies of the medical
-        record pages showing stable lab values and no respiratory events. The hospital performed a
-        coding review, removed both MCC codes, and reassigned the stay to DRG 470 (without CC/MCC).
-        The corrected Medicare payment was $12,100 &mdash; a reduction of <strong>$14,100</strong>.
-        While this savings accrued primarily to Medicare, it also corrected the patient's medical record
-        and prevented the inaccurate diagnoses from affecting future insurance underwriting.
-    </p>
-</div>
-
-<div class="case-study">
-    <h3>Commercial insurance patient saves $4,800 by challenging CC codes</h3>
-    <p>
-        A 52-year-old woman with commercial insurance was hospitalized for gallbladder removal
-        (cholecystectomy). Her insurer paid the hospital based on a DRG that included two CC diagnoses:
-        E11.65 (type 2 diabetes with hyperglycemia) and I48.91 (atrial fibrillation). Her 20%
-        coinsurance on the insurer's negotiated rate of $24,000 was $4,800.
-    </p>
-    <p>
-        She reviewed her discharge summary and found no mention of atrial fibrillation. Her medical
-        history included a single episode of palpitations three years earlier that was evaluated and found
-        to be benign. She filed a dispute with her insurer, who initiated a claim review. The atrial
-        fibrillation code was removed, the DRG was reassigned to a lower-severity group, and the
-        negotiated payment dropped to $18,800. Her coinsurance was recalculated at $3,760 &mdash; saving
-        her <strong>$1,040 out of pocket</strong>. She also requested correction of the atrial
-        fibrillation diagnosis in her medical record to prevent it from appearing on future claims.
-    </p>
-</div>
-
-<div class="case-study">
-    <h3>Pneumonia coded as pneumonia with sepsis&mdash;$14,000 reduction after coding review</h3>
-    <p>
-        A 73-year-old Medicare patient was admitted for community-acquired pneumonia. The hospital
-        billed the stay under DRG 871 (septicemia or severe sepsis with MCC), generating a Medicare
-        payment of approximately <strong>$22,000</strong>. The patient&rsquo;s family reviewed the
-        discharge summary and found no mention of sepsis, no blood cultures positive for bacteremia,
-        and no documentation that sepsis criteria (SIRS plus confirmed infection source in blood) were
-        met. The medical record supported straightforward pneumonia only.
-    </p>
-    <p>
-        The family submitted a written dispute requesting a coding review, attaching the discharge
-        summary and lab results showing no sepsis criteria. The hospital&rsquo;s coding department
-        reassigned the stay to DRG 194 (simple pneumonia without CC/MCC) at approximately
-        <strong>$8,000</strong>. The <strong>$14,000 reduction</strong> corrected the Medicare payment
-        and removed the inaccurate sepsis diagnosis from the patient&rsquo;s medical record.
-    </p>
-</div>
-
-<h2 id="faq">8. Frequently asked questions</h2>
+<h2 id="faq">7. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">

@@ -81,6 +81,7 @@ register("hospital-observation-status", {
 <p><strong>Observation example:</strong> The same 4-night stay under Part B. You pay 20% coinsurance on the total allowed amount&mdash;with <em>no out-of-pocket cap</em> for Part B alone. If the allowed amount for the stay is $18,000, your 20% share is $3,600. Additionally, any prescription drugs administered (even your regular daily medications) may not be covered under Part B, adding hundreds or thousands more. Total patient cost: $3,600 or more.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Cost Comparison &mdash; 4-Night Hospital Stay &mdash; Medicare</div>
     <div class="line-item">
         <span>Hospital allowed amount</span>
@@ -162,14 +163,6 @@ register("hospital-observation-status", {
     <li><strong>Document everything.</strong> Keep notes on every conversation: who you spoke with, what they said, and when. Request copies of your medical record, the MOON form (or document that it was not provided), and any utilization review decisions in writing.</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $9,400 at stake&mdash;won on QIO appeal</h3>
-    <p><strong>Situation:</strong> Margaret, 74, was hospitalized for 3 nights after a fall that caused a hip fracture. Her surgeon expected her to need 3&ndash;4 weeks of inpatient rehabilitation. At discharge, the hospital classified her stay as observation status. Medicare denied SNF coverage. The rehabilitation facility bill: $9,400.</p>
-    <p><strong>What she did:</strong> Margaret&rsquo;s daughter noticed she had not received a MOON form. She contacted the QIO within 30 days of discharge, submitted the attending surgeon&rsquo;s letter documenting the expected 3-night stay, and noted the missing MOON notice.</p>
-    <p><strong>Result:</strong> The QIO reclassified her stay as inpatient. Medicare covered the SNF stay. <strong>Margaret paid $0 for rehabilitation instead of $9,400.</strong></p>
-</div>
 
 <div class="cta-box" style="background:#f3f4f6;border:1px solid #d1d5db;padding:1.25rem 1.5rem;margin:2rem 0;border-radius:6px;">
     <strong>Got a hospital bill you think should have been billed as inpatient?</strong> <a href="/fight-debt">Upload it to BillKarma</a> and we&rsquo;ll review it for observation status billing issues, missing MOON notices, and incorrect Part B cost-sharing charges.

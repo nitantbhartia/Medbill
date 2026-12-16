@@ -47,7 +47,6 @@ register("hospital-financial-assistance-charity-care", {
         <li><a href="#how-to-apply">How to apply &mdash; step by step</a></li>
         <li><a href="#annotated-example">Annotated example: what a successful application looks like</a></li>
         <li><a href="#what-hospitals-dont-tell-you">What hospitals don&rsquo;t want you to know</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -186,10 +185,11 @@ register("hospital-financial-assistance-charity-care", {
 
 <h2 id="annotated-example">5. Annotated example: what a successful application looks like</h2>
 
-<p>Here&rsquo;s a real-world example of how financial assistance works from start to finish. A patient had an emergency appendectomy (surgical removal of the appendix) and received this bill:</p>
+<p>Here&rsquo;s a made-up example of how financial assistance can work from start to finish. Say a patient has an emergency appendectomy (surgical removal of the appendix) and gets this bill:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Community Medical Center &mdash; Date of Service: 12/08/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 12/08/2025</div>
     <div class="line-item">
         <span>44960 &mdash; Appendectomy</span>
         <span>$18,400.00</span>
@@ -258,7 +258,7 @@ register("hospital-financial-assistance-charity-care", {
     <li>Payment plan: $467/month for 24 months, zero interest</li>
 </ul>
 
-<p>The patient saved <strong>$20,800</strong> by filling out a single application. The entire process took 22 days from submission to approval.</p>
+<p>In this made-up example, one application takes <strong>$20,800</strong> off the bill. Real discounts depend on the hospital&rsquo;s written policy.</p>
 
 <p>Want to see how your bill compares to Medicare rates before you apply? <a href="/scan">Upload your bill to BillKarma</a> for an instant audit.</p>
 
@@ -286,39 +286,14 @@ register("hospital-financial-assistance-charity-care", {
 
 <p>A denial is not the final answer. You can appeal with additional documentation, escalate to the patient advocate, or file a complaint with your state attorney general&rsquo;s consumer protection division. Hospitals take state AG inquiries seriously because they can trigger broader investigations into billing practices.</p>
 
-<h2 id="case-studies">7. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway">
     <strong>Want to know your hospital&rsquo;s track record before you apply?</strong> Our <a href="/hospitals/">hospital directory</a> includes transparency grades, average charity care spending, and reported income thresholds so you can walk into the process knowing what to expect.
 </div>
 
-<div class="case-study">
-    <h3>Case study 1: $45,000 hospital stay reduced to $9,000</h3>
-    <p><strong>Situation:</strong> A patient was hospitalized for 5 days with severe pneumonia, including 2 days in the ICU. Total bill: <strong>$45,000</strong>.</p>
-    <p><strong>Patient profile:</strong> Single individual earning $35,000/year (225% of FPL). Uninsured.</p>
-    <p><strong>Action:</strong> Applied for financial assistance at the nonprofit hospital. Income fell in the 200&ndash;300% FPL range, qualifying for an 80% discount under this hospital&rsquo;s policy.</p>
-    <p><strong>Result:</strong> Hospital wrote off $36,000 (80%). Remaining balance: $9,000, set up on a 24-month zero-interest payment plan ($375/month).</p>
-    <p><strong>Savings: $36,000.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study 2: $4,000 deductible reduced to $1,600 (insured patient)</h3>
-    <p><strong>Situation:</strong> A patient visited the ER for chest pain. Total bill: <strong>$8,200</strong>. Insurance covered $4,200, leaving the patient responsible for a $4,000 deductible.</p>
-    <p><strong>Patient profile:</strong> Married with two children, household income $52,000/year (335% of FPL). Had insurance through employer but with a $4,000 deductible.</p>
-    <p><strong>Action:</strong> Applied for financial assistance on the patient responsibility portion ($4,000). The hospital&rsquo;s policy offered a 60% discount for patients at 300&ndash;400% FPL.</p>
-    <p><strong>Result:</strong> Patient responsibility reduced from $4,000 to $1,600.</p>
-    <p><strong>Savings: $2,400.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study 3: $12,500 surgery bill completely eliminated</h3>
-    <p><strong>Situation:</strong> A patient needed outpatient surgery to repair a hernia. Total bill: <strong>$12,500</strong>.</p>
-    <p><strong>Patient profile:</strong> Single individual earning $24,000/year (154% of FPL). Uninsured.</p>
-    <p><strong>Action:</strong> Applied for financial assistance. Income was well below the hospital&rsquo;s 200% FPL threshold for free care.</p>
-    <p><strong>Result:</strong> Entire bill written off as charity care. Patient owed $0.</p>
-    <p><strong>Savings: $12,500.</strong></p>
-</div>
 
 <p>Think you might qualify? Start by <a href="/scan">uploading your bill to BillKarma</a> for a free audit, then check your hospital&rsquo;s financial assistance policy in our <a href="/hospitals/">hospital directory</a>.</p>
 

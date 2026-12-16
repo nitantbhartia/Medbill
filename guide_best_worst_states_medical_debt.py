@@ -41,7 +41,6 @@ register("best-worst-states-medical-debt", {
         <li><a href="#top-5">Five states with strong protections</a></li>
         <li><a href="#bottom-5">Five states with few protections</a></li>
         <li><a href="#full-scorecard">State comparison (selected states)</a></li>
-        <li><a href="#case-study-18k">Case study: same $18,000 bill in California vs. Mississippi</a></li>
         <li><a href="#low-protection-strategy">What to do if you&rsquo;re in a low-protection state</a></li>
         <li><a href="#federal-floor">Federal protections that apply in every state</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
@@ -144,19 +143,7 @@ register("best-worst-states-medical-debt", {
 
 <p>Looking for another state? See our <a href="/guides/medical-debt-laws-by-state/">medical debt laws by state</a> guide and the <a href="/guides/medical-debt-statute-of-limitations/">50-state time limit table</a>.</p>
 
-<h2 id="case-study-18k">5. Case study: same $18,000 bill in California vs. Mississippi</h2>
-
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$18,000 emergency appendectomy: $0 in California, $18,000 in Mississippi</h3>
-    <p><strong>Patient A</strong> lives in California. She earns $38,000 per year (about 250% of the Federal Poverty Level) and has no health insurance. She is rushed to a nonprofit hospital for an emergency appendectomy. The hospital charges $18,000.</p>
-    <p>California law requires hospitals to have <a href="https://california.public.law/codes/health_and_safety_code_section_127405" target="_blank" rel="noopener">charity care or discount policies</a> for uninsured patients up to 400% FPL. Each hospital decides who gets free care and who gets a discount. At 250% FPL with no insurance, she qualifies for free care under this hospital&rsquo;s policy. Her bill: <strong>$0</strong>. <a href="https://california.public.law/codes/civil_code_section_1785.27" target="_blank" rel="noopener">California law</a> also bars reporting medical debt to credit bureaus. No collection agency can pursue her for it.</p>
-    <p><strong>Patient B</strong> lives in Mississippi. He also earns $38,000 per year, has no insurance, and has the same emergency appendectomy at a for-profit hospital. Mississippi <a href="https://www.kff.org/affordable-care-act/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/" target="_blank" rel="noopener">has not expanded Medicaid</a>. Federal charity care rules cover only nonprofit hospitals, and this one has no program. The full $18,000 is his responsibility. A bill collector can pursue a judgment and garnish up to <a href="https://www.law.cornell.edu/uscode/text/15/1673" target="_blank" rel="noopener">25% of his take-home pay</a>. The debt can appear on his credit report for seven years.</p>
-    <p>Same procedure. Same income. Same lack of insurance. Two different states. <strong>$18,000 difference in what each patient owes.</strong></p>
-</div>
-
-<h2 id="low-protection-strategy">6. What to do if you&rsquo;re in a low-protection state</h2>
+<h2 id="low-protection-strategy">5. What to do if you&rsquo;re in a low-protection state</h2>
 
 <p>If you live in a bottom-tier state, you still have options. These strategies apply regardless of state law:</p>
 
@@ -172,7 +159,7 @@ register("best-worst-states-medical-debt", {
     <p><strong>Facing a large hospital bill in a low-protection state?</strong> BillKarma audits every line item against Medicare rates, flags errors, and gives you a dispute script. <a href="/scan">Upload your bill free &rarr;</a></p>
 </div>
 
-<h2 id="federal-floor">7. Federal protections that apply in every state</h2>
+<h2 id="federal-floor">6. Federal protections that apply in every state</h2>
 
 <p>Even in the weakest states, federal law provides a baseline:</p>
 

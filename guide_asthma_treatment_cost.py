@@ -139,6 +139,7 @@ register("asthma-treatment-cost", {
 <p>Uncontrolled asthma that leads to an emergency is where the real financial damage happens. An ER visit for an acute asthma attack typically costs <strong>$1,500&ndash;$3,500</strong> in allowed charges. After insurance, your cost depends on your deductible status and coinsurance:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Typical Costs &mdash; Asthma ER Visit &mdash; Allowed Amount: $2,200</div>
     <div class="line-item">
         <span>ER facility fee (allowed)</span>

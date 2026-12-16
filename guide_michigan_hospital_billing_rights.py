@@ -43,7 +43,6 @@ register("michigan-hospital-billing-rights", {
         <li><a href="#wage-garnishment">Michigan wage garnishment rules for medical debt</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on Michigan medical debt</a></li>
         <li><a href="#bill-example">Annotated Michigan hospital outpatient bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -149,7 +148,8 @@ register("michigan-hospital-billing-rights", {
 <p>Michigan hospital outpatient bills frequently contain four common error patterns. Here is an annotated example:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Michigan Regional Medical Center Outpatient Clinic &mdash; Date of Service: 01/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/22/2026</div>
     <div class="line-item error">
         <span>99213 &mdash; Office/Outpatient Visit (Physician Fee) + 99213 &mdash; Office/Outpatient Visit (Facility Fee &mdash; same visit) &nbsp; &#10060; <em>Duplicate E&amp;M charge: physician bill and hospital facility bill both include an E&amp;M code for the same visit. The physician&rsquo;s professional fee and the hospital facility fee are separate, but the same E&amp;M code billed twice for one visit may constitute a duplicate. Request an explanation and documentation supporting both charges before paying.</em></span>
         <span>$640.00 &times; 2 = $1,280.00</span>
@@ -201,30 +201,6 @@ register("michigan-hospital-billing-rights", {
 
 <div class="key-takeaway">
     <strong>Michigan insurance denial for mental health or medical necessity?</strong> You can ask the state to review it under MCL 550.1901, and the DIFS decision stands unless a court changes it. <a href="/hospitals/">Check your hospital&rsquo;s billing grade</a> in BillKarma&rsquo;s directory before you appeal &mdash; prior denial rates by health system can strengthen your case.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: Michigan mental health insurance denial overturned via independent review &mdash; $7,400 covered</h3>
-    <p><strong>Situation:</strong> A Detroit-area patient was enrolled in a Michigan Blue Cross Blue Shield plan. Her insurer denied coverage for 12 weeks of individual psychotherapy sessions, citing &ldquo;lack of medical necessity.&rdquo; Total denied: <strong>$7,400</strong>. Her psychiatrist had documented a diagnosis of major depressive disorder with suicidal ideation requiring ongoing therapy.</p>
-    <p><strong>Action:</strong> The patient filed an internal appeal with her insurer, supported by her psychiatrist&rsquo;s letter of medical necessity and clinical session notes. The insurer upheld the denial after 30 days. She then filed a request for external independent review with the Michigan DIFS under MCL 550.1901. The IRO reviewed the case and advised DIFS that the insurer had applied a stricter medical necessity standard to mental health care than it applied to comparable medical/surgical conditions &mdash; a violation of the federal Mental Health Parity and Addiction Equity Act.</p>
-    <p><strong>Outcome:</strong> The DIFS director overturned the denial. The insurer was required to cover all 12 therapy sessions. <strong>Amount covered: $7,400. Patient owed only her standard copay.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: $3,800 Michigan HOPD facility fee eliminated &mdash; procedure performed at freestanding clinic</h3>
-    <p><strong>Situation:</strong> An Ann Arbor patient had a follow-up outpatient consultation at a clinic affiliated with Michigan Medicine (University of Michigan Health). Her bill included a facility fee of $3,800 billed at the Hospital Outpatient Department rate. The clinic was located in an office building approximately 2 miles from the main hospital campus.</p>
-    <p><strong>Action:</strong> The patient used the CMS Provider Enrollment lookup to verify the certification type of the specific clinic address. The lookup showed the off-campus clinic was listed as a provider-based HOPD but had been acquired after the November 2015 grandfathering cutoff established under the Bipartisan Budget Act of 2015. Off-campus HOPDs acquired after that date are generally paid at the lower physician fee schedule rate. The patient submitted a written dispute citing this CMS rule.</p>
-    <p><strong>Outcome:</strong> Michigan Medicine agreed to rebill the facility fee at the non-grandfathered OPPS rate, reducing the facility charge from $3,800 to $0 (the clinic was ultimately reclassified). <strong>Savings: $3,800.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: $24,000 Michigan hospital bill negotiated to $8,600 under Henry Ford Health financial assistance</h3>
-    <p><strong>Situation:</strong> A Detroit patient was hospitalized for 4 days for a pulmonary embolism. Total billed: <strong>$24,000</strong>. The patient was self-employed with an income of $58,000 per year for a family of two, approximately 270% FPL. She had a high-deductible plan with a $7,000 deductible, leaving her fully responsible for the first $7,000 and 20% coinsurance on the remainder.</p>
-    <p><strong>Action:</strong> After receiving the bill, the patient applied to Henry Ford Health&rsquo;s financial assistance program. Henry Ford Health&rsquo;s published policy extends discounts to patients up to 400% FPL on a sliding scale. At 270% FPL, she qualified for a 64% reduction on the patient responsibility portion of the bill.</p>
-    <p><strong>Outcome:</strong> The $24,000 total was first adjusted by insurance; the remaining patient responsibility was $13,400. Henry Ford applied a 64% financial assistance reduction to that balance. <strong>Final patient balance: $4,824. Total savings from financial assistance alone: $8,576.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

@@ -43,7 +43,6 @@ register("pay-for-delete-medical-debt", {
         <li><a href="#letter-example">Annotated pay-for-delete letter</a></li>
         <li><a href="#step-by-step">Step-by-step: sending your letter</a></li>
         <li><a href="#negotiation-tips">Negotiation tips for the best outcome</a></li>
-        <li><a href="#case-studies">Outcome examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -181,28 +180,10 @@ register("pay-for-delete-medical-debt", {
     <strong>Check your hospital's billing data.</strong> Our <a href="/hospitals/">hospital directory</a> shows markup ratios and billing grades &mdash; if the hospital charges 4x Medicare, you can argue the original bill was inflated, supporting a deeper discount.
 </div>
 
-<h2 id="case-studies">7. Outcome examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $4,800 collection settled for $1,440 with deletion</h3>
-    <p>A patient had a $4,800 medical collection from an ER visit 2 years prior. They sent a pay-for-delete letter offering $1,200 (25%). The collector countered at $2,400. The patient countered at $1,440 (30%), citing billing errors found by <a href="/scan">BillKarma's scan</a> of the original bill ($600 in unbundled charges). The collector accepted.</p>
-    <p>The patient paid $1,440 by cashier's check after receiving the written deletion agreement. The tradeline was removed from all three bureaus within 45 days.</p>
-    <p><strong>Total savings: $3,360 (70%) off the collection amount. Credit tradeline deleted.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $2,200 collection — paid in full with auto-deletion under 2023 rules</h3>
-    <p>A patient owed $2,200 in medical collections. They sent a pay-for-delete letter offering $880 (40%). The collector refused deletion but offered to accept $1,100 (50%) as a settlement. The patient accepted, knowing that under 2023 credit bureau rules, the paid medical collection would be removed automatically.</p>
-    <p>After payment, the tradeline was removed from all three bureaus within 30 days per the automatic removal policy.</p>
-    <p><strong>Total savings: $1,100 (50%). Tradeline removed automatically.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $7,500 surgery collection — settled for $1,875 after SOL warning</h3>
-    <p>A patient received a collection notice for $7,500 on a surgery from 2021. They checked the <a href="/statute-of-limitations">SOL calculator</a> — the debt was 6 months from expiring in their state (<a href="https://statutes.capitol.texas.gov/?tab=1&amp;code=CP&amp;chapter=CP.16&amp;artSec=16.004" target="_blank" rel="noopener">Texas &mdash; 4 years on open accounts</a>). They sent a pay-for-delete letter offering $1,500 (20%), noting the approaching SOL expiration. The collector accepted $1,875 (25%) with written deletion agreement.</p>
-    <p><strong>Total savings: $5,625 (75%). Collector agreed to avoid losing the ability to collect entirely.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="What's the markup on your charges?", subtitle="Enter a CPT code and amount to compare vs. Medicare.", height="420")}
 

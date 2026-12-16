@@ -44,7 +44,6 @@ register("texas-hospital-charity-care", {
         <li><a href="#collections-rights">Your rights before and during collections</a></li>
         <li><a href="#statute-of-limitations">Texas statute of limitations: 4 years</a></li>
         <li><a href="#wage-garnishment">Wage garnishment in Texas</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -150,7 +149,8 @@ register("texas-hospital-charity-care", {
 <p>The following example shows a Texas emergency room visit with four common billing problems: split facility and physician bills from the same visit, upcoded evaluation and management level, supply charge inflation, and an out-of-network ER physician balance bill.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; North Texas Regional Medical Center ER &mdash; Date of Service: 01/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/22/2026</div>
     <div class="line-item error">
         <span>99285 &mdash; E&M Emergency Dept, Level 5 (Highest Complexity) &nbsp; &#10060; <em>Patient presented for laceration repair, not a high-complexity medical decision. Level 3 (99283) is appropriate. Level 5 vs. Level 3 difference: approximately $380 at Medicare rates, but billed at $1,800 vs. $680.</em></span>
         <span>$1,800.00</span>
@@ -238,35 +238,6 @@ register("texas-hospital-charity-care", {
 
 
 <div class="key-takeaway"><strong>See what Texas hospitals actually charge.</strong> Our <a href="/hospitals/">hospital directory</a> shows charity care eligibility thresholds and billing accuracy grades for every major Texas hospital.</div>
-
-<h2 id="case-studies">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: $12,400 eliminated under Houston Methodist financial assistance &mdash; Houston</h3>
-    <p><strong>Situation:</strong> An uninsured patient in Houston underwent emergency surgery for appendicitis at Houston Methodist Hospital. Total bill: <strong>$12,400</strong>. The patient had no insurance at the time of service.</p>
-    <p><strong>Patient profile:</strong> Family of 2 (patient and spouse), combined household income $38,000/year. At approximately 227% of the Federal Poverty Level for a 2-person household.</p>
-    <p><strong>Action:</strong> The patient applied for financial assistance through Houston Methodist&rsquo;s Patient Financial Services department within 45 days of receiving the bill. Houston Methodist&rsquo;s FAP provides full write-off for patients at or below 200% FPL and a sliding scale discount to 400% FPL. At 227% FPL, the patient qualified for an 80% discount.</p>
-    <p><strong>Result:</strong> $12,400 bill reduced to $2,480. The patient set up a 12-month interest-free payment plan at $206.67/month.</p>
-    <p><strong>Savings: $9,920.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: $8,700 ER bill covered by a hospital district program &mdash; Harris County</h3>
-    <p><strong>Situation:</strong> An uninsured day laborer in Harris County was treated for a severe hand laceration at Ben Taub Hospital (Harris Health System) and received an $8,700 emergency room bill. He did not qualify for Medicaid or any other state program.</p>
-    <p><strong>Patient profile:</strong> Single individual, income approximately $12,000/year &mdash; approximately 77% of the FPL. Resident of Harris County for more than 12 months. No other government coverage.</p>
-    <p><strong>Action:</strong> A Harris Health financial counselor identified that the patient met the income threshold for the Harris County Gold Card program. The patient enrolled in the program at the time of his follow-up visit.</p>
-    <p><strong>Result:</strong> The $8,700 ER bill was covered under the program. The patient was enrolled in the Gold Card program for ongoing primary and preventive care.</p>
-    <p><strong>Savings: $8,700.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: $840 duplicate lab charge refunded after dispute &mdash; Dallas</h3>
-    <p><strong>Situation:</strong> A patient in Dallas reviewed her ER bill and noticed that a comprehensive metabolic panel (CPT 80053) had been billed twice &mdash; once under the hospital&rsquo;s revenue code 0301 and once as a standalone line item &mdash; for a total duplicate charge of $840.</p>
-    <p><strong>Action:</strong> The patient submitted a written dispute to the hospital billing department, attaching the itemized bill with the two identical lab charges highlighted. She cited the specific CPT codes, quantities, and revenue codes and requested a written response within 30 days.</p>
-    <p><strong>Result:</strong> The hospital billing department confirmed the duplicate charge, reversed the second $420 lab fee, and issued a credit of $420 to the patient&rsquo;s account within 21 days. Because the patient had insurance with a 20% coinsurance, she received a refund of $84 (20% of $420) toward her patient responsibility balance.</p>
-    <p><strong>Savings: $84 direct refund; $336 credited against outstanding balance.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

@@ -42,7 +42,6 @@ register("cant-afford-medical-bill", {
         <li><a href="#bill-example">Annotated bill: where the savings are</a></li>
         <li><a href="#decision-tree">Which option is right for you?</a></li>
         <li><a href="#phone-scripts">What to say when you call billing</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -154,7 +153,8 @@ register("cant-afford-medical-bill", {
 <h2 id="bill-example">3. Annotated bill: where the savings are</h2>
 
 <div class="bill-example">
-    <div class="bill-header">ITEMIZED BILL — Summit Health Medical Center</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">ITEMIZED BILL — Sample Hospital</div>
     <div class="line-item">
         <span>99284 — ER Visit Level 4</span>
         <span>$2,847</span>
@@ -231,26 +231,10 @@ register("cant-afford-medical-bill", {
     <strong>Check your hospital's charity care policy before you call.</strong> Our <a href="/hospitals/">hospital directory</a> shows each hospital's nonprofit status, financial assistance thresholds, and billing grade &mdash; go in with the facts so you know exactly what to ask for.
 </div>
 
-<h2 id="case-studies">6. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $8,200 ER bill reduced to $0 via charity care</h3>
-    <p>A patient with a household income of $28,000 (single, no dependents) received an $8,200 ER bill for a kidney stone (CPT 50590 lithotripsy, 99285 ER level 5, labs, and imaging). They applied for financial assistance at the nonprofit hospital. At 180% FPL, they qualified for 100% charity care. The entire bill was written off.</p>
-    <p><strong>Total savings: $8,200 (100%). Time to resolution: 3 weeks.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $5,400 surgery bill — negotiated to $2,100</h3>
-    <p>A patient with insurance had a $5,400 patient responsibility after an outpatient procedure (CPT 29881 — arthroscopic meniscectomy). They looked up the Medicare rate ($1,080) and called billing offering to pay $2,160 (200% of Medicare) as a lump sum. After a brief negotiation, billing accepted $2,100.</p>
-    <p><strong>Total savings: $3,300 (61%). One phone call.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $3,100 lab bill — billing error reduced it to $1,900, then payment plan</h3>
-    <p>A patient <a href="/scan">uploaded their lab bill to BillKarma</a> and found $1,200 in unbundled charges — component tests billed separately that should have been billed as a panel. After disputing with the hospital, the corrected bill was $1,900. The patient set up a 12-month, zero-interest payment plan at $158/month.</p>
-    <p><strong>Total savings: $1,200 from error correction. Manageable payments on the rest.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="How much is your hospital charging vs. Medicare?",  subtitle="Enter a CPT code and charged amount to see the markup.", height="420")}
 

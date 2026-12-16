@@ -43,7 +43,6 @@ register("rhode-island-medical-billing", {
         <li><a href="#major-hospitals">RI hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Rhode Island</a></li>
         <li><a href="#statute-of-limitations">Debt rules: 10-year limit, wages, credit and interest</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -108,7 +107,8 @@ register("rhode-island-medical-billing", {
 <p>Here&rsquo;s a sample bill from a Providence-area hospital for an outpatient surgery. The patient had in-network coverage but received an unexpected bill from an out-of-network surgeon&rsquo;s assistant.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Lifespan / Rhode Island Hospital &mdash; Date of Service: 03/03/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 03/03/2026</div>
     <div class="line-item">
         <span>27447 &mdash; Total knee arthroplasty (facility fee)</span>
         <span>$18,400</span>
@@ -192,21 +192,6 @@ register("rhode-island-medical-billing", {
 
 <div class="key-takeaway">
     <strong>Never ignore a lawsuit.</strong> Your wages are protected, but a creditor with a judgment may still try to reach other property, such as a bank account. If you have old medical debt, talk to a consumer lawyer before you pay anything.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Providence patient wins out-of-network surgical assistant dispute</h3>
-    <p>A Providence patient underwent scheduled knee surgery at an in-network hospital. She had pre-authorized the surgeon and anesthesiologist, but was later billed $3,150 by an out-of-network surgical assistant she had not consented to in writing. Under the federal No Surprises Act, this was an improper balance bill.</p>
-    <p>After filing a complaint with OHIC, the commissioner&rsquo;s office required the provider to write off the balance billing amount. <strong>Total savings: $3,150.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Uninsured Warwick resident qualifies for help with a hospital bill</h3>
-    <p>An uninsured Warwick resident earning $21,000/year (144% FPL) received a $12,600 bill after an emergency appendectomy. The hospital&rsquo;s financial counselor identified charity care eligibility and also referred the patient to RI Medicaid for retroactive enrollment.</p>
-    <p>Medicaid covered the full procedure retroactively. <strong>Total bill eliminated: $12,600.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

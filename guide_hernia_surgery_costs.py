@@ -46,7 +46,6 @@ register("hernia-surgery-costs", {
         <li><a href="#insurance">Insurance coverage and prior authorization</a></li>
         <li><a href="#bill-example">Annotated bill example</a></li>
         <li><a href="#dispute">How to dispute hernia surgery charges</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -205,6 +204,7 @@ register("hernia-surgery-costs", {
 <p>Below is a representative itemized bill for a laparoscopic inguinal hernia repair (CPT 49650) at a hospital outpatient department. Items marked as <strong>flagged</strong> warrant a closer look; items marked as <strong>errors</strong> should be disputed.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="line-item">
         <span class="service">Laparoscopic inguinal hernia repair (CPT 49650) &mdash; facility fee</span>
         <span class="charge">$9,200</span>
@@ -263,24 +263,6 @@ register("hernia-surgery-costs", {
 
 <div class="key-takeaway">
     <strong>Ready to check your hernia surgery bill for errors?</strong> <a href="/scan">Upload your itemized bill to BillKarma</a> &mdash; our system checks every line item against Medicare rates and flags common billing errors automatically.
-</div>
-
-<h2 id="case-studies">10. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case 1: Mesh implant markup dispute saves $1,800</h3>
-    <p>A 52-year-old patient in Phoenix received a bill for $2,950 for a surgical mesh device (Bard 3DMax) following a laparoscopic inguinal hernia repair (CPT 49650). BillKarma identified the manufacturer list price for the same device at $620. The patient sent a written dispute to the hospital billing department, citing the manufacturer&rsquo;s published price and requesting the invoice cost. The hospital reduced the mesh charge to $1,150 &mdash; saving <strong>$1,800</strong>.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case 2: Choosing a surgery center saves $4,200</h3>
-    <p>A 44-year-old in Dallas was initially booked for an open inguinal hernia repair (CPT 49505) at a hospital outpatient department. A BillKarma cost comparison showed the same procedure at a nearby in-network ambulatory surgery center was priced at $4,800 versus $11,000 at the hospital. The patient rescheduled. After applying her $2,000 deductible and 20% coinsurance, her final out-of-pocket cost was <strong>$2,560 instead of an estimated $6,200</strong>.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case 3: Anesthesia overbilling corrected saves $1,050</h3>
-    <p>A 61-year-old in Atlanta disputed an anesthesia charge of $2,100 for a laparoscopic ventral hernia repair (CPT 49652). The bill listed 10 anesthesia time units at $210 each. The operative report showed a total procedure time of 72 minutes, which converts to approximately 5 billing units (72 &divide; 15 = 4.8, rounded to 5). The anesthesia group acknowledged the error and reissued the bill for $1,050, saving the patient <strong>$1,050</strong>.</p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

@@ -133,6 +133,7 @@ register("explanation-of-benefits-eob", {
 </table>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">EOB Example &mdash; Chest X-Ray at In-Network Radiology Group</div>
     <div class="line-item">
         <span>Billed amount (what provider charged)</span>
@@ -247,15 +248,6 @@ register("explanation-of-benefits-eob", {
     <li><strong>Do not pay a bill that exceeds your EOB&rsquo;s patient responsibility</strong> until you have spoken with both the provider&rsquo;s billing department and your insurer to resolve the discrepancy.</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: EOB comparison prevents $1,400 overpayment</h3>
-    <p><strong>Situation:</strong> Sarah had a colonoscopy in February. Her EOB showed: billed amount $3,200, allowed amount $1,100, contractual adjustment $2,100, insurance paid $880, patient responsibility $220 (20% coinsurance, deductible already met).</p>
-    <p><strong>The bill:</strong> Three weeks later, she received a bill from the gastroenterology center for $1,620 &mdash; seven times what her EOB said she owed.</p>
-    <p><strong>The problem:</strong> The billing system had not applied the insurance payment. The $880 insurance payment had not been credited, and the remaining balance was calculated from the full billed amount rather than the allowed amount.</p>
-    <p><strong>The fix:</strong> Sarah called the billing department, referenced her EOB, and the correct bill of $220 was issued. <a href="/fight-debt">BillKarma can help you dispute overcharges like this one.</a> <strong>Savings: $1,400.</strong></p>
-</div>
 
 <h2 id="keeping-eobs">7. Keeping EOBs for taxes and records</h2>
 

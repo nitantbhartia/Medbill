@@ -47,7 +47,6 @@ register("what-are-cpt-codes", {
         <li><a href="#billing-errors">The 4 most common CPT billing errors</a></li>
         <li><a href="#audit-your-bill">How to audit your bill with CPT codes</a></li>
         <li><a href="#real-bill">An annotated bill with CPT errors</a></li>
-        <li><a href="#case-studies">Illustrative case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -180,6 +179,7 @@ register("what-are-cpt-codes", {
 <h2 id="real-bill">6. An annotated bill with CPT errors</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <h3>ER Visit Bill — What the Codes Revealed</h3>
     <p>Patient: 42-year-old with ankle sprain, treated and released from the ER.</p>
     <div class="line-item line-item-error">
@@ -202,29 +202,16 @@ register("what-are-cpt-codes", {
         <span>85025 — CBC</span>
         <span>Appropriate — lab test was performed.</span>
     </div>
-    <p><strong>Total recovered after appeal: $543</strong></p>
+    <p><strong>Amount to dispute: $543</strong></p>
 </div>
 
-<h2 id="case-studies">7. Illustrative case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway">
     <strong>Seeing a CPT code on your bill that doesn&rsquo;t add up?</strong> Check what Medicare actually pays for that procedure with our <a href="/calculator">free calculator</a> &mdash; knowing the benchmark is the first step to a successful dispute.
 </div>
 
-<div class="case-study">
-    <h3>Case Study 1: E/M Upcoding — $1,200 Recovered</h3>
-    <p>A patient with a high-deductible health plan received a bill for $1,850 after seeing a specialist for knee pain over three consecutive appointments. All three visits were billed at 99215 (highest complexity). Her deductible applied, so she owed the full amount.</p>
-    <p>She requested her medical records and compared them to the codes. Her records described each visit as a routine follow-up with no change in treatment plan — classic 99213 territory. She wrote to the billing department citing the documentation mismatch and requested a code review. The practice reclassified all three visits to 99213, reducing her total bill by $1,200.</p>
-    <p><strong>Lesson:</strong> Specialists routinely default to high-complexity codes for established patients. Compare the visit notes to the E/M code level — brief, straightforward visits rarely justify 99215.</p>
-</div>
 
-<div class="case-study">
-    <h3>Case Study 2: Unbundled Lab Panel — $473 Recovered</h3>
-    <p>A patient received a hospital lab bill showing 14 individual line items for blood tests, each billed separately, totaling $891. The correct billing for a comprehensive metabolic panel (80053) — which includes all 14 tests — was $83 at the Medicare rate.</p>
-    <p>The patient identified the unbundling by noticing that many tests (sodium, potassium, CO2, etc.) are components of a panel. She cited NCCI bundling rules in her dispute letter. The hospital re-billed as a single panel. Her insurance renegotiated and her share dropped from $312 to $29 — a saving of $283. The insurer recovered $473 in total overcharges.</p>
-    <p><strong>Lesson:</strong> If you see individual component tests billed separately (sodium, potassium, BUN, creatinine, glucose all as line items), check whether they should be bundled into a panel code.</p>
-</div>
 
 {_embed(mode="cost", title="Check Your CPT Code", subtitle="Compare your billed amount to the Medicare benchmark")}
 

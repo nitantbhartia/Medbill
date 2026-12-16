@@ -44,7 +44,6 @@ register("oklahoma-medical-billing", {
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
         <li><a href="#how-to-dispute">How to dispute an Oklahoma hospital bill</a></li>
         <li><a href="#bill-example">Annotated Oklahoma hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -180,7 +179,8 @@ register("oklahoma-medical-billing", {
 <h2 id="bill-example">7. Annotated Oklahoma hospital bill</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Sooner Valley Medical Center &mdash; Emergency Department &mdash; Date of Service: 03/05/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Emergency Department &mdash; Date of Service: 03/05/2026</div>
     <div class="line-item error">
         <span>99285 &mdash; ED Visit Level 5, High Severity &nbsp; &#10060; <em>Level 5 ED requires high medical decision complexity and a high-severity presenting problem. A visit for mild abdominal pain typically supports a Level 3 (99283) or Level 4 (99284). Request the physician&rsquo;s notes to verify the documented complexity level.</em></span>
         <span>$2,100.00</span>
@@ -207,33 +207,10 @@ register("oklahoma-medical-billing", {
     </div>
 </div>
 
-<h2 id="case-study">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $9,800 ER bill reduced to $0 via SoonerCare retroactive coverage &mdash; Oklahoma City</h3>
-    <p><strong>Situation:</strong> An uninsured Oklahoma City retail worker visited the ER for a kidney stone episode. Total bill: $9,800 from an Integris Health nonprofit hospital.</p>
-    <p><strong>Patient profile:</strong> Single, annual income $20,200 &mdash; approximately 129% FPL. Under the 138% SoonerCare limit.</p>
-    <p><strong>Action:</strong> The patient was unaware of SoonerCare eligibility. BillKarma identified the gap and guided the patient through the application at mysoonercare.org. The patient applied the month after the ER visit and asked for retroactive coverage.</p>
-    <p><strong>Result:</strong> SoonerCare approved retroactive coverage. The hospital billed Medicaid and the patient&rsquo;s balance was zeroed out.</p>
-    <p><strong>Savings: $9,800.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $5,200 financial assistance approval at Tulsa hospital</h3>
-    <p><strong>Situation:</strong> An uninsured Tulsa resident earning $36,000/year (230% FPL) received a $5,200 outpatient surgical bill from Saint Francis Hospital.</p>
-    <p><strong>Action:</strong> The patient applied for financial assistance under the hospital&rsquo;s IRS 501(r) program. Income of 230% FPL qualified for a 50% discount under the hospital&rsquo;s sliding-scale policy.</p>
-    <p><strong>Result:</strong> The hospital approved a 50% discount ($2,600 reduction) and offered a 24-month, 0% interest payment plan for the remaining $2,600.</p>
-    <p><strong>Savings: $2,600 plus zero-interest financing.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $780 surprise radiology bill eliminated under the No Surprises Act &mdash; Tulsa</h3>
-    <p><strong>Situation:</strong> A Tulsa patient received a separate $780 bill from an out-of-network radiology group that interpreted imaging at an in-network hospital. No advance consent was obtained.</p>
-    <p><strong>Action:</strong> Dispute filed citing the federal No Surprises Act.</p>
-    <p><strong>Result:</strong> The radiology group withdrew the bill within 21 days.</p>
-    <p><strong>Savings: $780.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Oklahoma has strong protection for your home.</strong> Even if a collector wins a judgment for medical debt, the home you live in is generally safe from a forced sale, within the land limits above. Focus on lowering the bill through discounts, charity care or negotiation.

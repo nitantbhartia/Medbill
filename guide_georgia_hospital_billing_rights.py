@@ -43,7 +43,6 @@ register("georgia-hospital-billing-rights", {
         <li><a href="#bill-example">Annotated Georgia ER bill</a></li>
         <li><a href="#surprise-billing">Surprise billing and No Surprises Act protections</a></li>
         <li><a href="#how-to-dispute">How to dispute a Georgia hospital bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -138,7 +137,8 @@ register("georgia-hospital-billing-rights", {
 <p>Georgia ER bills frequently carry four specific error categories. Here is an annotated example:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Georgia Regional Emergency Services &mdash; Date of Service: 12/20/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 12/20/2025</div>
     <div class="line-item">
         <span>99285 &mdash; Emergency Department Visit, High Complexity (Facility Fee)</span>
         <span>$2,840.00</span>
@@ -213,30 +213,6 @@ register("georgia-hospital-billing-rights", {
 
 <h3>Step 4: Escalate if needed</h3>
 <p>If the hospital does not respond or denies your dispute without explanation, file a complaint with the <strong>Georgia Department of Community Health (DCH)</strong> for billing violations, or the <strong>Georgia Attorney General&rsquo;s consumer protection division</strong> for collection abuses.</p>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: $28,000 ER bill reduced to $2,800 under hospital financial assistance program</h3>
-    <p><strong>Situation:</strong> An uninsured Atlanta patient presented to Emory University Hospital&rsquo;s emergency department with a severe asthma exacerbation. She was treated and discharged after 18 hours. Total billed: <strong>$28,000</strong>.</p>
-    <p><strong>Action:</strong> The patient applied to Emory Healthcare&rsquo;s financial assistance program. Emory&rsquo;s policy (published on its website) offers free care below 200% FPL and discounts up to 400% FPL. The patient&rsquo;s income was 180% FPL, qualifying her for a 90% discount under Emory&rsquo;s sliding scale.</p>
-    <p><strong>Outcome:</strong> Bill reduced from $28,000 to $2,800 (90% discount). <strong>Savings: $25,200.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: $4,100 out-of-network anesthesiologist balance bill eliminated under No Surprises Act</h3>
-    <p><strong>Situation:</strong> A Savannah patient underwent a scheduled knee arthroscopy at an in-network surgical facility. His surgeon was in-network with his Blue Cross Blue Shield plan. The anesthesiologist was from an out-of-network group and sent a separate balance bill for <strong>$4,100</strong>.</p>
-    <p><strong>Action:</strong> The patient filed a complaint with the CMS No Surprises Help Desk, noting that (1) the procedure was performed at an in-network facility, (2) no written advance consent for out-of-network anesthesia was provided, and (3) the balance bill was issued in violation of the No Surprises Act.</p>
-    <p><strong>Outcome:</strong> CMS contacted the provider. The anesthesiology group withdrew the balance bill. <strong>Savings: $4,100.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: $680 E&amp;M upcoding recovered on Georgia ER bill</h3>
-    <p><strong>Situation:</strong> An Augusta patient visited a Georgia hospital ER for a minor laceration on his forearm. The physician note documented a straightforward wound evaluation and 2-layer closure with no comorbidities. The bill listed CPT 99285 (Level 5, high complexity E&amp;M) with a charge of $980.</p>
-    <p><strong>Action:</strong> The patient reviewed CMS E&amp;M coding guidelines. Level 5 requires either high-complexity medical decision-making or 60+ minutes of total physician time. The documentation described a straightforward visit warranting Level 3 (99213, $300 charge). The patient submitted a written dispute with a copy of the physician note and the CMS E&amp;M documentation guidelines.</p>
-    <p><strong>Outcome:</strong> The hospital corrected the code to 99213. <strong>Savings: $680.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

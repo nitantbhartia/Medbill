@@ -53,7 +53,6 @@ register("rehabilitation-billing", {
         <li><a href="#case-mix-groups">Case-mix groups and how they set your bill</a></li>
         <li><a href="#common-denials">Common reasons for rehab billing denials</a></li>
         <li><a href="#appeal-process">How to appeal a rehab denial</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -327,6 +326,7 @@ register("rehabilitation-billing", {
 </p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="line-item">Room &amp; board &mdash; IRF semi-private, 14 days | $33,600</div>
     <div class="line-item">Physical therapy &mdash; 97110/97140, 42 sessions | $8,400</div>
     <div class="line-item">Occupational therapy &mdash; 97530/97535, 38 sessions | $7,600</div>
@@ -336,78 +336,7 @@ register("rehabilitation-billing", {
     <div class="line-total">Total Billed: $62,200 | Medicare CMG Payment: $24,500 | Potential overcharges: $4,600</div>
 </div>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$38,000 rehab stay denied for not meeting 3-hour rule &mdash; appealed and won</h3>
-    <p>
-        A 71-year-old stroke patient in Illinois was admitted to an IRF for intensive rehabilitation.
-        Medicare initially covered the stay, but a retrospective review by the patient's Medicare Advantage
-        plan denied the claim after discharge, stating that therapy records showed the patient averaged
-        only 2 hours and 40 minutes of therapy per day during the first week &mdash; below the 3-hour
-        requirement. The total billed charge was $38,000.
-    </p>
-    <p>
-        The patient's family filed a Level 1 appeal with documentation from the rehabilitation physician
-        explaining that the patient experienced post-stroke fatigue during the first 4 days, which limited
-        therapy tolerance. The physician noted that the patient averaged 3 hours and 15 minutes per day
-        during days 5 through 14, and that the overall weekly average met the 15-hour threshold. The
-        Level 1 appeal was denied.
-    </p>
-    <p>
-        At Level 2, the family submitted additional documentation: the therapy team's daily session logs
-        showing exact minutes per discipline, a letter from the neurologist confirming that post-stroke
-        fatigue during the acute phase is medically expected and does not disqualify the patient from IRF
-        care, and a functional assessment showing the patient improved from total dependence in mobility
-        to supervised walking at discharge. The QIC overturned the denial in full. <strong>Total saved:
-        $38,000 in billed charges that the patient would have been responsible for without insurance
-        coverage.</strong>
-    </p>
-</div>
-
-<div class="case-study">
-    <h3>IRF vs. SNF decision saves family $18,000</h3>
-    <p>
-        A 68-year-old woman with a hip fracture was recommended for an IRF stay by her orthopedic surgeon.
-        The estimated billed charge was $34,000 for a 12-day stay. Her family consulted with a patient
-        advocate who reviewed her therapy needs: she required physical therapy only (one discipline) and
-        could tolerate approximately 2 hours of therapy per day &mdash; below the 3-hour IRF threshold.
-    </p>
-    <p>
-        The advocate recommended a skilled nursing facility instead, where her rehabilitation needs could
-        be met without the 3-hour requirement. The SNF stay lasted 22 days at a total cost of $16,000
-        under Medicare, with the first 20 days fully covered and 2 days of coinsurance at $204.50 each
-        ($409 total out of pocket). Had she been admitted to the IRF and failed to meet the therapy
-        threshold, the entire $34,000 claim could have been denied retroactively. <strong>By choosing
-        the appropriate setting, the family avoided an $18,000 cost difference and eliminated denial
-        risk.</strong>
-    </p>
-    <p>
-        For more on skilled nursing facility coverage, see our
-        <a href="/guides/skilled-nursing-facility-billing/">SNF billing guide</a>.
-    </p>
-</div>
-
-<div class="case-study">
-    <h3>Therapy hours overbilled: $6,200 adjustment after documentation review</h3>
-    <p>
-        A 74-year-old man recovering from a hip fracture was admitted to an IRF for 14 days. His
-        itemized bill reflected charges for 3 hours of therapy per day across all 14 days. However,
-        when his daughter reviewed the daily therapy logs in the medical record, the documentation
-        consistently showed 2.5 hours per day&mdash;the therapists recorded exact start and end times
-        for each session.
-    </p>
-    <p>
-        The family filed a written dispute with the billing department, attaching copies of the daily
-        therapy logs showing the discrepancy between documented and billed hours. The facility
-        acknowledged the billing error and adjusted the charges downward by <strong>$6,200</strong>,
-        reflecting the actual therapy time provided. <strong>Total savings: $6,200.</strong> This case
-        illustrates why requesting daily therapy logs is essential when auditing an IRF bill.
-    </p>
-</div>
-
-<h2 id="faq">8. Frequently asked questions</h2>
+<h2 id="faq">7. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">

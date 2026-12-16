@@ -91,15 +91,6 @@ register("medical-debt-after-death", {
 
 <p>In the remaining <strong>41 common-law states</strong>, a surviving spouse is often not responsible for the deceased spouse&rsquo;s medical debt unless they co-signed or guaranteed payment. But the rules differ. Illinois lets creditors <a href="https://www.ilga.gov/documents/legislation/ilcs/documents/075000650K15.htm" target="_blank" rel="noopener">charge family expenses to both spouses</a>, while Minnesota says a spouse <a href="https://www.revisor.mn.gov/statutes/cite/519.05" target="_blank" rel="noopener">is not liable for the other&rsquo;s debts</a>. Check your state before you pay.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $47,000 in medical debt after a spouse&rsquo;s death in California</h3>
-    <p><strong>Situation:</strong> Robert, age 72, died after a three-month hospital stay in California. His medical bills totaled <strong>$47,000</strong> after Medicare payments. His wife Patricia had not signed any hospital financial agreements.</p>
-    <p><strong>The outcome:</strong> California makes a spouse <a href="https://california.public.law/codes/family_code_section_914" target="_blank" rel="noopener">liable for necessaries of life</a> (Family Code 914), which can include medical care, so Patricia faced liability for the bills. However, she hired a patient advocate who reviewed the itemized bills and found <strong>$9,200 in billing errors</strong>&mdash;duplicate charges for daily room rates and unbundled lab tests. The corrected balance was $37,800.</p>
-    <p><strong>Resolution:</strong> Patricia applied for the hospital&rsquo;s financial assistance program (the hospital was nonprofit). Based on her income of $34,000/year, she qualified for a 70% reduction. <strong>Final amount owed: $11,340, paid over 24 months at $472.50/month with zero interest. Total savings: $35,660.</strong></p>
-    <p>Check whether a hospital is nonprofit and review its billing track record in our <a href="/hospitals/">hospital pricing directory</a>. For more on financial assistance programs, see <a href="/guides/hospital-charity-care-financial-assistance/">our guide to charity care</a>.</p>
-</div>
 
 <h2 id="exceptions">3. Other exceptions: when family IS responsible</h2>
 

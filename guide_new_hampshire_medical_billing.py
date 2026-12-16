@@ -43,7 +43,6 @@ register("new-hampshire-medical-billing", {
         <li><a href="#major-hospitals">NH hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in New Hampshire</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -107,7 +106,8 @@ register("new-hampshire-medical-billing", {
 <p>Here&rsquo;s a sample ER bill from a Manchester-area hospital for a patient treated for chest pain. The patient had in-network coverage but received services from an out-of-network cardiologist.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Concord Hospital &mdash; Date of Service: 02/14/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/14/2026</div>
     <div class="line-item">
         <span>99285 &mdash; Emergency Department Level 5 visit (facility)</span>
         <span>$4,180</span>
@@ -179,21 +179,6 @@ register("new-hampshire-medical-billing", {
 
 <div class="key-takeaway">
     <strong>Dealing with a medical debt collector in New Hampshire?</strong> Know your rights under <a href="https://gc.nh.gov/rsa/html/XXXI/358-C/358-C-mrg.htm" target="_blank" rel="noopener">RSA 358-C</a> (Unfair, Deceptive or Unreasonable Collection Practices) and the federal Fair Debt Collection Practices Act. Send any dispute in writing and keep copies.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Manchester patient wins surprise anesthesia dispute under RSA 358-T</h3>
-    <p>A patient at an in-network Manchester hospital for an elective procedure received a $3,200 bill from an out-of-network anesthesiologist after surgery. Under NH RSA 358-T and the federal No Surprises Act, the anesthesiologist could not bill beyond the patient&rsquo;s in-network cost-sharing.</p>
-    <p>The patient filed a complaint with the NH Insurance Department. The department confirmed the violation and required the claim to be reprocessed at in-network rates. <strong>Total savings: $2,800.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Concord uninsured patient qualifies for full charity care</h3>
-    <p>An uninsured Concord resident earning $18,500/year (127% FPL) received a $9,800 bill after a two-day hospital stay for appendicitis. After being informed of Granite Advantage Medicaid eligibility by a hospital financial counselor, the patient applied for both Medicaid and the hospital&rsquo;s charity care program.</p>
-    <p>The patient was enrolled in Granite Advantage, which retroactively covered the hospitalization. <strong>Total bill eliminated: $9,800.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

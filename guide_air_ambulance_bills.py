@@ -221,7 +221,8 @@ register("air-ambulance-bills", {
 <p>For NSA violations, file a formal complaint with CMS at <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a>. If the provider has sent the bill to collections or is engaging in unfair debt collection, file a complaint with the Consumer Financial Protection Bureau (CFPB).</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; SkyMed Air Ambulance &mdash; Date of Service: 06/12/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 06/12/2025</div>
     <div class="line-item flagged">
         <span>A0436 &mdash; Rotary-wing air transport, base rate &nbsp; &#9888; <em>Medicare base rate is ~$6,515</em></span>
         <span>$28,500.00</span>
@@ -246,19 +247,7 @@ register("air-ambulance-bills", {
 
 <p><strong>Medicare comparison for this flight:</strong> Medicare would reimburse approximately $6,515 (base) + $1,488 (62 miles &times; ~$24/mile) = <strong>$8,003</strong>. The billed amount of $52,220 represents a <strong>552% markup</strong> over what Medicare pays.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>NSA dispute: $47,000 balance bill eliminated</h3>
-    <p>A 34-year-old construction worker in Montana was airlifted to a trauma center after a worksite accident in August 2023. His insurer paid $8,200 toward the $55,200 bill. The air ambulance company billed him $47,000 for the balance. He submitted a written dispute citing the No Surprises Act, noting that as an insured patient transported in an emergency after January 2022, the provider could not balance bill him beyond his in-network deductible and coinsurance.</p>
-    <p>After reviewing the claim, the air ambulance company confirmed the NSA applied and reduced his patient responsibility to his $2,500 deductible plus 20% coinsurance on the insurer&rsquo;s allowed amount &mdash; a total of $4,140. <strong>Savings: $42,860.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Charity care: $39,000 bill reduced to $0</h3>
-    <p>An uninsured 58-year-old woman in rural Arizona was airlifted after a cardiac event in 2024. The air ambulance company billed $39,400. She applied for the company&rsquo;s financial hardship program, providing her tax return showing household income of $31,000 (approximately 250% of the federal poverty level). The company approved a full write-off under its charity care policy, reducing the bill to <strong>$0</strong>. She was never sent to collections.</p>
-    <p><strong>Key lesson:</strong> Always ask for financial assistance before assuming you must pay. Most major air ambulance companies have charity care programs for patients below 300&ndash;400% of the federal poverty level.</p>
-</div>
 
 <h2 id="insurance-coverage">7. When your insurance must pay</h2>
 

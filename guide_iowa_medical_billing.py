@@ -45,7 +45,6 @@ register("iowa-medical-billing", {
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
         <li><a href="#how-to-dispute">How to dispute an Iowa hospital bill</a></li>
         <li><a href="#bill-example">Annotated Iowa hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -198,7 +197,8 @@ register("iowa-medical-billing", {
 <h2 id="bill-example">8. Annotated Iowa hospital bill</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Hawkeye Regional Medical Center &mdash; Emergency Department &mdash; Date of Service: 02/28/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Emergency Department &mdash; Date of Service: 02/28/2026</div>
     <div class="line-item error">
         <span>99284 &mdash; ED Visit Level 4, billed with separate E&amp;M code 99213 same day &nbsp; &#10060; <em>Billing a separate E&amp;M code on the same day as an ED visit for the same condition is typically not permitted under CMS guidelines. Only one E&amp;M should be billed per provider per date. Request the chart notes to verify both visits were separate and independent.</em></span>
         <span>$1,450.00 + $280.00</span>
@@ -225,33 +225,10 @@ register("iowa-medical-billing", {
     </div>
 </div>
 
-<h2 id="case-study">9. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $14,800 hospital bill eliminated via Iowa Medicaid &mdash; Des Moines</h3>
-    <p><strong>Situation:</strong> An uninsured Des Moines warehouse worker was hospitalized for pneumonia for 3 days at UnityPoint Health &ndash; Iowa Methodist Medical Center. Total bill: $14,800.</p>
-    <p><strong>Patient profile:</strong> Single adult, annual income $19,800 &mdash; approximately 127% FPL. Under Iowa&rsquo;s 138% Medicaid limit.</p>
-    <p><strong>Action:</strong> BillKarma identified IHAWP Medicaid eligibility and helped the patient apply at hhs.iowa.gov in the same month as the hospital stay.</p>
-    <p><strong>Result:</strong> Iowa Medicaid approved coverage from the first day of that month, which included the hospital stay. The hospital wrote off the patient&rsquo;s balance.</p>
-    <p><strong>Savings: $14,800.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: Duplicate E&amp;M charges removed &mdash; Cedar Rapids</h3>
-    <p><strong>Situation:</strong> A Cedar Rapids patient received an ER bill that included both a Level 4 ED visit (99284, $1,450) and a separate established patient office visit (99213, $280) billed on the same date of service by the same physician group.</p>
-    <p><strong>Action:</strong> The patient disputed the duplicate E&amp;M charge by citing CMS National Correct Coding Initiative (NCCI) guidelines, which prohibit billing a separate E&amp;M code with an ED visit for the same condition on the same day. A dispute letter was sent to the billing department with the relevant CMS NCCI reference.</p>
-    <p><strong>Result:</strong> The hospital removed the duplicate $280 office visit charge within 14 days.</p>
-    <p><strong>Savings: $280.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $6,200 self-pay surgery bill reduced 65% via Iowa charity care &mdash; Iowa City</h3>
-    <p><strong>Situation:</strong> An uninsured Iowa City resident earning $48,000/year (single, 307% FPL) received a $6,200 outpatient surgery bill from the University of Iowa Hospitals.</p>
-    <p><strong>Action:</strong> Applied under the hospital&rsquo;s financial assistance policy. The hospital&rsquo;s policy provided a 35% discount for patients between 300% and 350% FPL.</p>
-    <p><strong>Result:</strong> Hospital approved $2,170 discount, reducing the balance to $4,030, with a 12-month, 0% interest payment plan.</p>
-    <p><strong>Savings: $2,170.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Iowa&rsquo;s Iowa Consumer Credit Code gives you extra protection against abusive collectors.</strong> If a debt collector uses threats, false statements, or deceptive practices, you may be able to sue under the Iowa code and the federal FDCPA. Document all collector communications and report violations to the <a href="https://www.iowaattorneygeneral.gov/for-consumers" target="_blank" rel="noopener">Iowa Attorney General</a>.

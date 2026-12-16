@@ -93,12 +93,6 @@ register("medical-billing-coding-mistakes", {
     <li>Compare the time spent with you (ask front-desk staff or check your patient portal) against the code billed. Level 5 visits typically require 40+ minutes of physician time.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Upcoding caught and reversed &mdash; $1,240 refund</h3>
-    <p>A 38-year-old woman in Virginia visited her primary care physician for a routine follow-up on controlled hypertension. The visit lasted 12 minutes. Her bill showed CPT 99215 (Level 5, high-complexity visit) at $410 per visit &mdash; for three consecutive visits over six months, totaling $1,230 in professional fees. She requested her visit notes, which documented stable blood pressure, no medication changes, and a simple &ldquo;continue current plan&rdquo; assessment. She filed a dispute citing that the documentation supported a 99213 (Level 3) code. The practice recoded all three visits, applied the 99213 rate of $185, and issued a refund of <strong>$1,240</strong> (including a duplicate charge on one visit).</p>
-</div>
 
 <h2 id="unbundling">3. Mistake #2: Unbundling</h2>
 
@@ -116,10 +110,6 @@ register("medical-billing-coding-mistakes", {
     <strong>Unbundling red flag:</strong> If your bill shows 5 or more individual lab test codes on the same date of service, check whether a panel code (CPT 80048, 80050, 80053, or 80076) would cover them. Panel codes are almost always 50&ndash;70% cheaper than the sum of individual tests. Use our <a href="/calculator">calculator</a> to look up the Medicare rate for each code.
 </div>
 
-<div class="case-study">
-    <h3>Case study: Unbundling dispute won &mdash; $780 reduced to $95</h3>
-    <p>A 55-year-old man in Ohio received a lab bill for $780 after a routine annual physical. The bill listed 14 individual lab test codes. His doctor had ordered a comprehensive metabolic panel and a lipid panel &mdash; two tests that should have been billed under CPT 80053 and CPT 80061. He contacted the lab billing department with a printout of the NCCI edit pairs showing that the individual codes were components of the panel codes. The lab recoded the claim and the corrected bill was <strong>$95</strong>. Savings: <strong>$685</strong>.</p>
-</div>
 
 <h2 id="duplicate-charges">4. Mistake #3: Duplicate charges</h2>
 
@@ -232,7 +222,8 @@ register("medical-billing-coding-mistakes", {
 <h2 id="bill-example">Example bill: three coding errors on one statement</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Regional Medical Center &mdash; Date of Service: 02/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/10/2026</div>
     <div class="line-item flagged">
         <span>99215 &mdash; Office visit, established patient, Level 5 &nbsp; &#9888; <em>Upcoding: visit notes document a 15-min follow-up (supports 99213, not 99215)</em></span>
         <span>$420.00</span>

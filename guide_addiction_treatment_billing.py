@@ -44,7 +44,6 @@ register("addiction-treatment-billing", {
         <li><a href="#insurer-tactics">Common insurer denial tactics</a></li>
         <li><a href="#how-to-appeal">How to appeal a SUD treatment denial</a></li>
         <li><a href="#charity-care">Charity care at nonprofit treatment centers</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -106,7 +105,8 @@ register("addiction-treatment-billing", {
 <p>SUD treatment bills are often more complex than standard medical bills because they involve multiple billing entities, daily service codes, and bundled per-diem rates. Here is what a typical residential treatment bill looks like:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Ridgeline Recovery Center (Residential, 21 days) &mdash; Date of Service: 01/05/2026&ndash;01/26/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 01/05/2026&ndash;01/26/2026</div>
     <div class="line-item flagged"><span>H0018 &mdash; Residential SUD treatment, per diem x 21 days @ $680/day &nbsp; &#9888; <em>Verify days authorized vs. days billed</em></span><span>$14,280.00</span></div>
     <div class="line-item flagged"><span>H0010 &mdash; Subacute detox, per diem x 5 days @ $750/day &nbsp; &#9888; <em>Confirm detox days billed separately from residential days</em></span><span>$3,750.00</span></div>
     <div class="line-item error"><span>99214 &mdash; Office visit, established patient x 21 &nbsp; &#10060; <em>Error: daily physician visits already bundled in H0018 per diem&mdash;verify these are not duplicates</em></span><span>$2,856.00</span></div>
@@ -183,15 +183,8 @@ register("addiction-treatment-billing", {
     <li><strong>Manufacturer patient assistance programs:</strong> For medication-assisted treatment (buprenorphine, naltrexone), pharmaceutical manufacturers offer patient assistance programs that provide medication at low or no cost to uninsured patients who qualify.</li>
 </ul>
 
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Parity law appeal overturns residential SUD denial &mdash; $28,000 claim paid</h3>
-    <p>A 38-year-old project manager in Colorado had commercial insurance through her employer and was admitted to a 28-day residential treatment program for opioid use disorder following a near-fatal overdose. Her insurer denied the residential claim (CPT H0018, $700/day, 28 days = $19,600), approving only 5 days of detox followed by intensive outpatient. Denial reason: &ldquo;Residential level of care not medically necessary; patient can be safely treated at a less intensive level.&rdquo;</p>
-    <p>Her treatment team submitted clinical documentation using ASAM Level 3 criteria: high overdose risk (three prior overdoses), unstable housing, prior IOP failures (two episodes in the past 18 months), and co-occurring PTSD. The internal appeal was denied.</p>
-    <p>Her patient advocate filed a parity complaint with the Colorado Division of Insurance, noting that the employer&rsquo;s plan covered inpatient medical rehabilitation for stroke without prior authorization or step therapy requirements. The state opened a parity investigation. Within 30 days, the insurer reversed the denial and paid the full residential claim. <strong>Amount recovered: $19,600 in residential treatment plus $8,400 in associated services denied alongside the residential claim.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Dealing with a SUD treatment billing dispute?</strong> <a href="/scan">Upload your denial or bill to BillKarma</a>&mdash;we identify parity violations, generate ASAM-based appeal language, and provide a state-specific parity complaint template.

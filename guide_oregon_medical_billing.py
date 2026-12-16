@@ -43,7 +43,6 @@ register("oregon-medical-billing", {
         <li><a href="#consumer-assistance">Free help from the Oregon insurance regulator</a></li>
         <li><a href="#major-hospitals">Oregon hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Oregon</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -95,7 +94,8 @@ register("oregon-medical-billing", {
 <p>Here&rsquo;s a sample bill from an Oregon hospital for a patient who had a scheduled knee MRI followed by a cortisone injection, with an out-of-network radiologist reading the scan.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Providence St. Vincent Medical Center &mdash; Date of Service: 03/20/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 03/20/2026</div>
     <div class="line-item">
         <span>73721 &mdash; MRI knee without contrast</span>
         <span>$3,100</span>
@@ -162,27 +162,6 @@ register("oregon-medical-billing", {
         <tr><td>Oregon Health Plan (Medicaid)</td><td>Oregon Health Authority</td><td>1-800-273-0557</td></tr>
     </tbody>
 </table>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Portland ER surprise bill eliminated under ORS 743B.287</h3>
-    <p>A Portland patient treated at an in-network hospital ER received a $3,200 bill from an out-of-network emergency physician. The patient&rsquo;s insurer had paid $420 (the in-network rate); the provider billed the patient for the $2,780 difference. This is prohibited under ORS 743B.287.</p>
-    <p>The patient filed a complaint with the Oregon Division of Financial Regulation. The complaint was resolved in 18 days, with the provider required to write off the balance. <strong>Total savings: $2,780.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>OHSU charity care approved for Eugene resident</h3>
-    <p>An uninsured Eugene resident earning $38,000/year (261% FPL) received a $22,400 bill after surgery at OHSU for a ruptured appendix. The patient applied for OHSU&rsquo;s financial assistance program, which follows the state minimum discounts.</p>
-    <p>At 261% FPL, the patient qualified for a 75% discount, the state minimum at that income. <strong>Bill reduced from $22,400 to $5,600. Savings: $16,800.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Out-of-network specialist dispute resolved with a state complaint</h3>
-    <p>A Salem patient received non-emergency knee surgery at an in-network Legacy Health facility. An out-of-network assistant surgeon billed $1,850 beyond the patient&rsquo;s in-network cost-sharing. The patient had not chosen this surgeon and called the Oregon Division of Financial Regulation.</p>
-    <p>The patient filed a complaint that cited ORS 743B.287, and the provider dropped the extra charge. <strong>Patient owed only their $250 in-network specialist copay &mdash; savings of $1,600.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

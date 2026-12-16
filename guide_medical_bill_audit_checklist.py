@@ -41,7 +41,6 @@ register("medical-bill-audit-checklist", {
         <li><a href="#checklist">The 12-point audit checklist</a></li>
         <li><a href="#annotated-bill">Annotated bill example with flagged items</a></li>
         <li><a href="#after-audit">What to do after your audit</a></li>
-        <li><a href="#case-study">Case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -146,44 +145,44 @@ register("medical-bill-audit-checklist", {
     </tbody>
 </table>
 
-<p>Now let us walk through each check in detail.</p>
+<p>Now let us walk through each check in detail. The examples are made up to show what each error looks like.</p>
 
 <h3>Check 1: Verify patient information</h3>
-<p>Look at the top of your bill for your name, date of birth, address, and insurance information. A single wrong digit in your insurance ID, an incorrect date of birth, or a misspelled name can cause your insurance claim to be denied — which means the full charge comes to you. <strong>Example:</strong> A patient's insurance ID was entered as 12345678<strong>9</strong> instead of 12345678<strong>0</strong>. The claim was denied, and the patient received a $6,400 bill. A two-minute phone call to the billing department corrected the digit, the claim was reprocessed, and the patient owed $840.</p>
+<p>Look at the top of your bill for your name, date of birth, address, and insurance information. A single wrong digit in your insurance ID, an incorrect date of birth, or a misspelled name can cause your insurance claim to be denied — which means the full charge comes to you. <strong>Made-up example:</strong> A patient's insurance ID was entered as 12345678<strong>9</strong> instead of 12345678<strong>0</strong>. The claim was denied, and the patient received a $6,400 bill. A two-minute phone call to the billing department corrected the digit, the claim was reprocessed, and the patient owed $840.</p>
 
 <h3>Check 2: Check dates of service</h3>
-<p>Verify that every date on the bill matches your actual treatment dates. For hospital stays, check the admission and discharge dates against your discharge paperwork. Hospitals sometimes bill for the discharge day or include an extra day. <strong>Example:</strong> A patient was discharged at 9 a.m. on a Thursday but billed for room and board through Thursday night — an extra $1,840.</p>
+<p>Verify that every date on the bill matches your actual treatment dates. For hospital stays, check the admission and discharge dates against your discharge paperwork. Hospitals sometimes bill for the discharge day or include an extra day. <strong>Made-up example:</strong> A patient was discharged at 9 a.m. on a Thursday but billed for room and board through Thursday night — an extra $1,840.</p>
 
 <h3>Check 3: Match CPT codes to services received</h3>
-<p>Look up each CPT code on your bill to verify it matches the service you actually received. You can search any CPT code at <a href="/calculator">our calculator</a>. Pay special attention to imaging codes (did you get a CT with or without contrast?), surgical codes (was the correct procedure billed?), and evaluation codes (does the visit level match your experience?). <strong>Example:</strong> A patient had a CT without contrast (CPT 74176, Medicare rate ~$122) but was billed for CT with contrast (CPT 74178, billed at $2,400). The correct code billed at the hospital's rate would have been $1,600 — a $800 overcharge from the wrong code alone.</p>
+<p>Look up each CPT code on your bill to verify it matches the service you actually received. You can search any CPT code at <a href="/calculator">our calculator</a>. Pay special attention to imaging codes (did you get a CT with or without contrast?), surgical codes (was the correct procedure billed?), and evaluation codes (does the visit level match your experience?). <strong>Made-up example:</strong> A patient had a CT without contrast (CPT 74176, Medicare rate ~$122) but was billed for CT with contrast (CPT 74178, billed at $2,400). The correct code billed at the hospital's rate would have been $1,600 — a $800 overcharge from the wrong code alone.</p>
 
 <h3>Check 4: Look for duplicate charges</h3>
-<p>Sort your bill by date and CPT code. Look for the same code appearing on the same date without clinical justification. Duplicates are especially common on multi-day stays where billing systems may log charges from different departments independently. <strong>Example:</strong> A complete blood count (CPT 85025) billed once by the lab and once by the nursing floor for the same date — a $280 duplicate.</p>
+<p>Sort your bill by date and CPT code. Look for the same code appearing on the same date without clinical justification. Duplicates are especially common on multi-day stays where billing systems may log charges from different departments independently. <strong>Made-up example:</strong> A complete blood count (CPT 85025) billed once by the lab and once by the nursing floor for the same date — a $280 duplicate.</p>
 
 <h3>Check 5: Verify insurance was billed correctly</h3>
-<p>Check whether the bill reflects insurance processing. If you see the full gross charge with no insurance adjustment or "insurance pending," your insurance may not have been billed. This can happen when the provider has outdated or incorrect insurance information. <strong>Example:</strong> A patient received an $8,000 bill with no insurance adjustment. The provider had the patient's old insurance on file. Once the correct insurer was billed, the patient's responsibility dropped to $1,600.</p>
+<p>Check whether the bill reflects insurance processing. If you see the full gross charge with no insurance adjustment or "insurance pending," your insurance may not have been billed. This can happen when the provider has outdated or incorrect insurance information. <strong>Made-up example:</strong> A patient received an $8,000 bill with no insurance adjustment. The provider had the patient's old insurance on file. Once the correct insurer was billed, the patient's responsibility dropped to $1,600.</p>
 
 <h3>Check 6: Check the math</h3>
-<p>Add up every line item on the bill and compare to the stated total. Billing systems occasionally produce math errors, or adjustments may not be reflected in the total. This takes five minutes with a calculator and catches errors that no one else is checking for. <strong>Example:</strong> A bill with 14 line items totaling $3,840, but the stated total was $4,340 — a $500 discrepancy traced to an adjustment that was not applied.</p>
+<p>Add up every line item on the bill and compare to the stated total. Billing systems occasionally produce math errors, or adjustments may not be reflected in the total. This takes five minutes with a calculator and catches errors that no one else is checking for. <strong>Made-up example:</strong> A bill with 14 line items totaling $3,840, but the stated total was $4,340 — a $500 discrepancy traced to an adjustment that was not applied.</p>
 
 <div class="key-takeaway">
     <strong>Want to automate these checks?</strong> <a href="/scan">Upload your bill to BillKarma</a> and our analyzer automatically checks for duplicates, upcoding, unbundling, and compares every CPT code against Medicare rates. You will get a flagged line-item report in minutes.
 </div>
 
 <h3>Check 7: Compare bill to your Explanation of Benefits</h3>
-<p>Your EOB shows what your insurance company processed. Compare the patient responsibility on the EOB to the amount on the provider's bill. If they do not match, one of them is wrong. The most common discrepancy: the provider bills you for the full charge before insurance has finished processing, or the provider does not reflect an insurance adjustment that the EOB shows. <strong>Example:</strong> EOB shows patient responsibility of $1,200 after insurance paid $3,800. Provider bill shows $2,400 patient responsibility — the $1,200 difference was an in-network discount that the billing department had not applied.</p>
+<p>Your EOB shows what your insurance company processed. Compare the patient responsibility on the EOB to the amount on the provider's bill. If they do not match, one of them is wrong. The most common discrepancy: the provider bills you for the full charge before insurance has finished processing, or the provider does not reflect an insurance adjustment that the EOB shows. <strong>Made-up example:</strong> EOB shows patient responsibility of $1,200 after insurance paid $3,800. Provider bill shows $2,400 patient responsibility — the $1,200 difference was an in-network discount that the billing department had not applied.</p>
 
 <h3>Check 8: Check for unbundling</h3>
-<p>Unbundling means billing component procedures separately when a single bundled code should cover all of them. The bundled code is always cheaper. CMS publishes NCCI edits listing over 200,000 code pairs that cannot be billed together. <strong>Example:</strong> A colonoscopy with biopsy correctly billed as CPT 45380 (Medicare: $198). Unbundled, it might appear as CPT 45378 (colonoscopy) plus a separate biopsy code — each with its own charge, totaling more than the bundled rate.</p>
+<p>Unbundling means billing component procedures separately when a single bundled code should cover all of them. The bundled code is always cheaper. CMS publishes NCCI edits listing over 200,000 code pairs that cannot be billed together. <strong>Made-up example:</strong> A colonoscopy with biopsy correctly billed as CPT 45380 (Medicare: $198). Unbundled, it might appear as CPT 45378 (colonoscopy) plus a separate biopsy code — each with its own charge, totaling more than the bundled rate.</p>
 
 <h3>Check 9: Verify units and quantities</h3>
-<p>Check that the number of units on each line item matches what you actually received. Medications are particularly prone to unit errors — billed for four doses when you received two, or billed at a higher dosage than administered. <strong>Example:</strong> A patient received 2 units of IV ondansetron (anti-nausea) but was billed for 4 units. At $85 per unit, that is a $170 overcharge.</p>
+<p>Check that the number of units on each line item matches what you actually received. Medications are particularly prone to unit errors — billed for four doses when you received two, or billed at a higher dosage than administered. <strong>Made-up example:</strong> A patient received 2 units of IV ondansetron (anti-nausea) but was billed for 4 units. At $85 per unit, that is a $170 overcharge.</p>
 
 <h3>Check 10: Check facility fees</h3>
-<p>Hospital-owned physician practices can charge a facility fee on top of the professional fee — sometimes called a "site-of-service" charge. This is legal but can double your cost compared to a freestanding office. Verify whether the facility fee is legitimate and whether your insurance covered it. You can <a href="/hospitals/">look up your hospital's billing grade</a> in our directory to see how its facility fees compare to regional averages. <strong>Example:</strong> A routine office visit at a hospital-owned clinic billed as 99214 ($128 professional fee) plus a separate facility fee of $340 — total $468. The same visit at a freestanding office: $128 total.</p>
+<p>Hospital-owned physician practices can charge a facility fee on top of the professional fee — sometimes called a "site-of-service" charge. This is legal but can double your cost compared to a freestanding office. Verify whether the facility fee is legitimate and whether your insurance covered it. You can <a href="/hospitals/">look up your hospital's billing grade</a> in our directory to see how its facility fees compare to regional averages. <strong>Made-up example:</strong> A routine office visit at a hospital-owned clinic billed as 99214 ($128 professional fee) plus a separate facility fee of $340 — total $468. The same visit at a freestanding office: $128 total.</p>
 
 <h3>Check 11: Look for upcoding</h3>
-<p>Upcoding means billing for a higher-cost service level than was actually performed. The most common example is ER visit levels: a straightforward visit billed at Level 5 instead of Level 3. Compare the billed visit level to the complexity of your actual experience. <strong>Example:</strong> A patient visited the ER for a minor laceration requiring three stitches. The bill showed CPT 99285 (Level 5, billed at $4,800). The patient requested a coding review, and it was downgraded to 99283 (Level 3, billed at $1,200) — a $3,600 reduction.</p>
+<p>Upcoding means billing for a higher-cost service level than was actually performed. The most common example is ER visit levels: a straightforward visit billed at Level 5 instead of Level 3. Compare the billed visit level to the complexity of your actual experience. <strong>Made-up example:</strong> A patient visited the ER for a minor laceration requiring three stitches. The bill showed CPT 99285 (Level 5, billed at $4,800). The patient requested a coding review, and it was downgraded to 99283 (Level 3, billed at $1,200) — a $3,600 reduction.</p>
 
 <h3>Check 12: Compare charges to Medicare rates</h3>
 <p>Medicare rates are a useful benchmark for what a procedure should cost. While hospitals charge more than Medicare pays, the ratio gives you a negotiation reference point. A charge that is 10 to 15 times the Medicare rate is worth questioning. Use our calculator to look up any CPT code:</p>
@@ -195,7 +194,8 @@ register("medical-bill-audit-checklist", {
 <p>Here is a sample hospital bill for a 2-day stay after an appendectomy, with the 12-point checklist applied. Five items are flagged:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; St. Mary&rsquo;s Medical Center &mdash; Stay: 02/10/2026&ndash;02/12/2026<br>Patient: Appendectomy (Laparoscopic) &mdash; CPT 44970</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Stay: 02/10/2026&ndash;02/12/2026<br>Patient: Appendectomy (Laparoscopic) &mdash; CPT 44970</div>
     <div class="line-item">
         <span>99285 &mdash; ER Visit Level 5 (02/10)</span>
         <span>$4,680.00</span>
@@ -266,22 +266,7 @@ register("medical-bill-audit-checklist", {
     <strong>The effort is worth it.</strong> Patients who audit their bills and dispute errors save an average of $800 to $3,000 on hospital bills, according to medical billing advocate industry data. A 30-minute review of your bill is one of the highest-value uses of your time when facing a medical bill.
 </div>
 
-<h2 id="case-study">5. Case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>12-point audit on a $22,000 knee surgery bill saves $4,200</h3>
-    <p>A 52-year-old patient in Virginia had an arthroscopic knee surgery (CPT 29881, Medicare rate: $458) at an in-network outpatient surgery center. The bill totaled $22,000. Using this checklist, the patient found four issues:</p>
-    <ul>
-        <li><strong>Check #4 (duplicates):</strong> Two charges for CPT 29881 on the same date — the surgery was billed twice. Duplicate charge: $3,400.</li>
-        <li><strong>Check #9 (units):</strong> Billed for 6 units of IV ketorolac (30mg each) but only 2 were documented in the medical record. Overcharge: $340.</li>
-        <li><strong>Check #7 (bill vs. EOB):</strong> The bill showed $22,000 total, but the EOB showed the insurance-negotiated rate was $14,800. The billing department had not applied the $7,200 insurance adjustment. After correction, the patient's 20% coinsurance was $2,960 instead of $4,400.</li>
-        <li><strong>Check #11 (upcoding):</strong> The facility charged a Level 5 anesthesia complexity code. The anesthesia record showed standard general anesthesia with no complications — consistent with a lower level.</li>
-    </ul>
-    <p>The patient called the billing department with all four items documented. The duplicate surgery charge and medication overcharge were removed immediately. The insurance adjustment was applied. The anesthesia coding was sent for internal review and subsequently downgraded. <strong>Total savings: $4,200 in patient responsibility.</strong> Before your next procedure, <a href="/hospitals/">check the facility's billing grade</a> in our hospital directory to know what to expect.</p>
-</div>
-
-<h2 id="faq">6. Frequently asked questions</h2>
+<h2 id="faq">5. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">
@@ -310,7 +295,7 @@ register("medical-bill-audit-checklist", {
     </div>
 </div>
 
-<h2 id="sources">7. Sources</h2>
+<h2 id="sources">6. Sources</h2>
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS &mdash; Physician Fee Schedule</a></li>

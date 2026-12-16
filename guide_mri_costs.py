@@ -45,7 +45,6 @@ register("mri-costs", {
         <li><a href="#price-transparency">How to compare prices using transparency data</a></li>
         <li><a href="#insurance-coverage">How insurance covers MRI costs</a></li>
         <li><a href="#dispute-charges">How to dispute inflated MRI charges</a></li>
-        <li><a href="#case-studies">Illustrative case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -113,7 +112,8 @@ register("mri-costs", {
 <p>Hospital MRI bills often split the charges into two separate line items&mdash;or even two separate bills from two different providers. Here&rsquo;s what a typical hospital outpatient MRI bill looks like:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Riverside Medical Center Outpatient &mdash; Date of Service: 03/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 03/15/2026</div>
     <div class="line-item flagged"><span>70553 &mdash; MRI Brain w/ &amp; w/o Contrast (Technical Component) &nbsp; &#9888; <em>Warning: markup 9.4x Medicare rate of $344</em></span><span>$3,240.00</span></div>
     <div class="line-item"><span>70553 &mdash; MRI Brain w/ &amp; w/o Contrast (Professional/Radiology Read)</span><span>$410.00</span></div>
     <div class="line-item flagged"><span>A4217 &mdash; Sterile water / IV supplies &nbsp; &#9888; <em>Warning: contrast supply fee, verify quantity billed</em></span><span>$185.00</span></div>
@@ -188,26 +188,10 @@ register("mri-costs", {
     <li><strong>Ask about financial assistance.</strong> Nonprofit hospitals are required to have charity care programs. If your income qualifies, you may be eligible for a significant reduction or even forgiveness. See our guide on <a href="/guides/hospital-financial-assistance/">hospital financial assistance</a>.</li>
 </ol>
 
-<h2 id="case-studies">9. Illustrative case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Lumbar spine MRI &mdash; switching to an imaging center saves $2,100</h3>
-    <p>A 44-year-old teacher in Ohio was referred for a lumbar spine MRI (CPT 72148) for lower back pain. The orthopedic group&rsquo;s scheduler booked her at the affiliated hospital outpatient center. The hospital&rsquo;s listed charge: <strong>$2,650</strong>. Her insurance&rsquo;s allowed amount: $1,100. With $1,800 left on her deductible, she owed the full $1,100.</p>
-    <p>She called the BillKarma helpline, found a freestanding imaging center four miles away in-network with her plan, and rescheduled. The imaging center&rsquo;s allowed amount: <strong>$389</strong>. She owed $389 toward her deductible instead of $1,100. <strong>Total savings: $711</strong>&mdash;plus she preserved $711 more of her deductible for future care.</p>
-</div>
 
-<div class="case-study">
-    <h3>Brain MRI dispute &mdash; supply charges reduced after audit</h3>
-    <p>A 62-year-old retiree in Florida received a brain MRI with contrast (CPT 70553) at a hospital. His itemized bill included <strong>$780 in IV and contrast supply charges</strong> on top of the $3,200 technical fee. He uploaded the bill to BillKarma, which flagged the supply charges as 8.7x the typical rate for contrast administration.</p>
-    <p>He called the billing department, referenced the Medicare allowable for contrast administration, and requested documentation of the supplies used. The hospital reduced the supply charges to $145 without requiring a formal written dispute. <strong>Total savings: $635.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Shoulder MRI &mdash; cash pay beats insurance out-of-pocket</h3>
-    <p>A 31-year-old freelancer in Texas had a high-deductible health plan ($4,000 deductible) and needed a shoulder MRI (CPT 73221) for a suspected rotator cuff tear. The in-network hospital&rsquo;s allowed amount was $920&mdash;she would owe all of it since her deductible was untouched.</p>
-    <p>She found a freestanding center offering the scan for <strong>$310 cash</strong>. She paid cash, saved $610 compared to her insurance route, and got the images to her orthopedist within 24 hours. The only trade-off: the $310 did not count toward her deductible. She calculated it was still worth it. <strong>Total savings: $610.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Already have an MRI bill that looks too high?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we flag every line item where your charge exceeds the Medicare rate by more than 3x and show you exactly what to dispute.

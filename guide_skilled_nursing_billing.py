@@ -43,7 +43,6 @@ register("skilled-nursing-facility-billing", {
         <li><a href="#common-denials">Common reasons for SNF coverage denials</a></li>
         <li><a href="#appeals">How to appeal a Medicare SNF denial</a></li>
         <li><a href="#medicaid">Medicaid as a last resort for long-term care</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -178,11 +177,6 @@ register("skilled-nursing-facility-billing", {
 
 <p><strong>While the appeal is pending:</strong> If you file a timely appeal (before the SNF stops providing services), Medicare may be required to continue coverage during the appeal process. Ask the SNF about continuing coverage pending appeal — this is your right under the expedited review process if your care is being terminated.</p>
 
-<div class="case-study">
-    <h3>Case study: 82-year-old denied at day 22 — appeal recovers $14,500</h3>
-    <p>An 82-year-old patient in Pennsylvania was admitted to a SNF after hip replacement surgery. Medicare covered days 1 through 22, then denied continued coverage, stating the patient no longer required skilled rehabilitation. The denial came from a Medicare Advantage plan via prior authorization review. The patient's physical therapist documented that the patient could not walk independently, could not transfer from bed to wheelchair without assistance, and was at high risk for falls. The family filed a Level 1 appeal with a letter from the orthopedic surgeon and the PT's functional assessment. The appeal was denied. At Level 2 reconsideration, they submitted video documentation of the patient's mobility limitations and updated progress notes showing incremental but measurable improvement in walking distance (from 10 feet to 45 feet over 14 days). The QIC overturned the denial and authorized coverage through day 85. <strong>Total coinsurance saved: $12,800. Total private-pay charges avoided: $14,500.</strong></p>
-    <p>If you are facing a similar situation, <a href="/scan">scan your SNF bill with BillKarma</a> to identify line-item errors or overcharges before starting the appeal process.</p>
-</div>
 
 <h2 id="medicaid">6. Medicaid as a last resort for long-term care</h2>
 
@@ -200,20 +194,7 @@ register("skilled-nursing-facility-billing", {
 
 <p><strong>The application process</strong> typically takes 45 to 90 days. During the gap between Medicare coverage ending and Medicaid approval, the SNF may require private pay. Many facilities will accept a "Medicaid pending" status, meaning they will bill Medicaid retroactively once the application is approved. However, not all facilities accept Medicaid patients, and Medicaid beds may be limited. Before choosing a SNF, check whether the facility accepts Medicaid and review its billing practices in our <a href="/hospitals/">hospital directory</a>.</p>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Observation status blocks SNF coverage — family pays $9,600 out of pocket</h3>
-    <p>A 76-year-old woman in Ohio was hospitalized for three nights after a fall that fractured her wrist and aggravated a chronic back condition. She was discharged to a SNF for rehabilitation. After 8 days, the SNF informed the family that Medicare had denied coverage because the hospital stay was classified as observation status — not inpatient admission. Despite spending three nights in the hospital, the observation classification meant she had zero qualifying inpatient days. The family was billed $320 per day for the 8 days already spent in the SNF ($2,560) plus the remaining 22 days of rehabilitation at the same rate ($7,040). <strong>Total private-pay cost: $9,600</strong> for care that would have been fully covered under Medicare if the hospital had classified the stay as inpatient. <a href="/scan">Upload your SNF or hospital bill to BillKarma</a> to catch observation status issues and other coverage problems early.</p>
-</div>
-
-<div class="case-study">
-    <h3>Medigap policy covers $16,360 in SNF coinsurance</h3>
-    <p>A 79-year-old man in Florida was admitted to a SNF after knee replacement surgery. His Medicare coverage was approved for the full 100 days. Without supplemental insurance, his coinsurance for days 21 through 100 would have been $204.50 &times; 80 = $16,360. Because he had a Medigap Plan G policy (monthly premium: $185), the plan covered the entire SNF coinsurance amount. His total out-of-pocket cost for 100 days of skilled nursing care: <strong>$0 beyond his Medigap premium</strong>. The annual cost of his Medigap policy ($2,220) was less than one-seventh of the coinsurance it covered.</p>
-</div>
-
-<h2 id="faq">8. Frequently asked questions</h2>
+<h2 id="faq">7. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">
@@ -242,7 +223,7 @@ register("skilled-nursing-facility-billing", {
     </div>
 </div>
 
-<h2 id="sources">9. Sources</h2>
+<h2 id="sources">8. Sources</h2>
 
 <ul class="sources-list">
     <li><a href="https://www.medicare.gov/coverage/skilled-nursing-facility-care" target="_blank" rel="noopener">Medicare.gov &mdash; Skilled nursing facility care</a></li>

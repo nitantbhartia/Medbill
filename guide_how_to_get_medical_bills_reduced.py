@@ -210,10 +210,11 @@ register("how-to-get-medical-bills-reduced", {
     <strong>Always appeal a denial.</strong> Most patients accept insurance denials without questioning them. But nearly half of all appeals result in a reversal. The appeal process is free, and if you win, the insurer pays &mdash; reducing or eliminating your out-of-pocket balance.
 </div>
 
-<h2 id="bill-example">Example: $12,000 ER bill reduced to $3,200</h2>
+<h2 id="bill-example">Made-up example: how reductions on a $12,000 ER bill could stack</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Regional Medical Center &mdash; Date of Service: 01/22/2026 &mdash; Emergency Department Visit</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/22/2026 &mdash; Emergency Department Visit</div>
     <div class="line-item flagged">
         <span>99285 &mdash; ER visit, Level 5 &nbsp; &#9888; <em>Patient presented with abdominal pain; Level 4 (99284) may be more appropriate</em></span>
         <span>$4,200.00</span>
@@ -256,7 +257,7 @@ register("how-to-get-medical-bills-reduced", {
     </div>
 </div>
 
-<h3>How this bill was reduced step by step</h3>
+<h3>How each step could reduce this bill</h3>
 
 <table>
     <thead>
@@ -271,24 +272,14 @@ register("how-to-get-medical-bills-reduced", {
     </tbody>
 </table>
 
-<p><strong>Final bill: $3,161.81</strong> &mdash; a 74% reduction from the original $12,000 charge, achieved by combining error correction, rate negotiation, a prompt-pay discount, and financial assistance. The patient paid $3,200 (rounded) on a 12-month, 0% interest payment plan.</p>
+<p><strong>Final bill in this example: $3,161.81.</strong> The numbers are made up to show how error correction, rate negotiation, a prompt-pay discount and financial assistance add up. Your hospital may agree to less, or to none of these.</p>
 
 {_embed(mode="cost", cpt="99285", title="Check your ER bill against Medicare rates", subtitle="Enter the CPT code from your emergency room bill to see the Medicare benchmark.")}
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: Single mother reduces $8,400 orthopedic bill to $1,200</h3>
-    <p>Maria, a single mother of two in Ohio earning $42,000/year, received an $8,400 bill after her son broke his arm. Insurance covered the surgery but applied $8,400 to her deductible and coinsurance. She requested an itemized bill and found a $650 duplicate charge for casting supplies. She called the billing department, cited Medicare rates for the procedure, and asked about financial assistance. The hospital corrected the duplicate, applied a 30% negotiated discount, and then approved her for their charity care program at 200&ndash;300% of the federal poverty level, which reduced the remaining balance by 75%. Her final bill: <strong>$1,200 on a 24-month payment plan at 0% interest.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study: Retiree saves $6,300 by appealing an insurance denial</h3>
-    <p>Robert, a 67-year-old retiree in Florida, received a $9,800 bill after a cardiac stress test and echocardiogram. His Medicare Advantage plan denied the echocardiogram as &ldquo;not medically necessary,&rdquo; leaving him with $6,300 after the plan paid for the stress test. His cardiologist wrote a letter of medical necessity explaining that the echocardiogram was required based on the stress test results. Robert filed an internal appeal with his plan. The appeal was approved within 21 days, and the plan covered the echocardiogram at the in-network rate. His remaining balance dropped to <strong>$3,500</strong>, which the hospital then reduced to <strong>$2,800</strong> with a prompt-pay discount. <strong>Total savings: $7,000.</strong></p>
-</div>
 
 <div class="key-takeaway">
-    <strong>Every strategy stacks.</strong> The patients who save the most don&rsquo;t rely on a single approach. They request itemized bills, catch errors, negotiate rates, apply for financial assistance, and appeal insurance denials &mdash; all on the same bill. <a href="/scan">Upload your bill to BillKarma</a> and we&rsquo;ll identify every opportunity to reduce what you owe.
+    <strong>The strategies stack.</strong> You can request an itemized bill, dispute errors, negotiate rates, apply for financial assistance and appeal an insurance denial on the same bill. <a href="/scan">Upload your bill to BillKarma</a> and we&rsquo;ll identify every opportunity to reduce what you owe.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

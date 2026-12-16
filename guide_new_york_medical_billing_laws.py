@@ -44,7 +44,6 @@ register("new-york-medical-billing-laws", {
         <li><a href="#bill-example">Annotated New York inpatient hospital bill</a></li>
         <li><a href="#statute-of-limitations">New York statute of limitations on medical debt</a></li>
         <li><a href="#wage-garnishment">Wage garnishment rules in New York</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -140,7 +139,8 @@ register("new-york-medical-billing-laws", {
 <p>The following example shows a New York inpatient stay with four billing problems: charges above NY allowed amounts, a balance bill from an out-of-network surgeon at an in-network hospital (banned under NY law), a room misclassification, and a charity care denial that should have been approved under PHL &sect; 2807-k.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Hudson Valley Medical Center &mdash; Date of Service: 01/28/2026 &ndash; 02/01/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/28/2026 &ndash; 02/01/2026</div>
     <div class="line-item error">
         <span>Revenue Code 0200 &mdash; ICU Room &amp; Board (4 nights &times; $9,200/night) &nbsp; &#10060; <em>Medical records document step-down/telemetry unit, not ICU. ICU coding inflates per-diem by approximately $5,800/night. Request medical records and nursing assignment logs to document actual care level.</em></span>
         <span>$36,800.00</span>
@@ -208,34 +208,6 @@ register("new-york-medical-billing-laws", {
 
 <div class="key-takeaway">
     <strong>New York patient with a large hospital bill?</strong> Use our <a href="/calculator">free calculator</a> to see the Medicare benchmark for every charge on your bill &mdash; then check your hospital in our <a href="/hospitals/">hospital directory</a> for markup data and charity care policy details. Knowing the numbers before you apply for PHL &sect; 2807-k assistance is your strongest negotiating tool.
-</div>
-
-<h2 id="case-studies">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: $6,500 deductible cut to $1,300 after charity care appeal &mdash; New York City</h3>
-    <p><strong>Situation:</strong> A single patient in New York City earned $58,000/year (approximately 373% of FPL for a single person in 2026) and was hospitalized for 3 days after a cardiac event. Her total inpatient bill was $22,000. The hospital initially denied her charity care application, citing income slightly above their standard threshold.</p>
-    <p><strong>Patient profile:</strong> Single individual, no dependents, income $58,000 (373% of FPL). Had insurance but with a $6,500 deductible, leaving her owing $6,500. That is more than 10% of her income, so she counts as underinsured under PHL &sect; 2807-k. Discounts apply up to 400% FPL.</p>
-    <p><strong>Action:</strong> The patient appealed the denial in writing, citing the specific requirement in PHL &sect; 2807-k that underinsured patients get discounts through 400% FPL. She included a copy of the statute, her income documentation, and a letter from her primary care physician documenting ongoing treatment needs. The hospital&rsquo;s patient advocate reviewed the appeal and confirmed the error in the original denial.</p>
-    <p><strong>Result:</strong> At 373% FPL, the law caps an underinsured patient at 20% of cost-sharing. The hospital cut her $6,500 share to $1,300.</p>
-    <p><strong>Savings: $5,200 in charity care reduction.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: $8,900 surgeon balance bill eliminated &mdash; White Plains</h3>
-    <p><strong>Situation:</strong> A patient in White Plains had knee replacement surgery at an in-network hospital. Her primary surgeon was in-network, but the assistant surgeon was from a separate group not in her Empire BlueCross plan. After surgery, the assistant surgeon&rsquo;s group sent an $8,900 balance bill for surgical assistant services.</p>
-    <p><strong>Action:</strong> The patient filed a complaint with the New York Department of Financial Services citing Financial Services Law Article 6. She included the explanation of benefits showing the in-network facility designation, the assistant surgeon&rsquo;s out-of-network bill, and documentation that she had not been informed of the out-of-network status or signed a consent form before the procedure.</p>
-    <p><strong>Result:</strong> The DFS found the balance bill to be a violation of Article 6. The assistant surgeon&rsquo;s group was ordered to withdraw the bill and accept the plan&rsquo;s allowed amount directly from the insurer. Patient liability: $0 above her in-network surgical copay.</p>
-    <p><strong>Savings: $8,900.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: ICU misclassification corrected, $3,600 removed &mdash; Buffalo</h3>
-    <p><strong>Situation:</strong> A patient in Buffalo spent 4 nights in the hospital after hip surgery. His itemized bill included 4 nights at the ICU rate ($8,200/night), but his medical records showed he was in the orthopedic step-down unit for 3 of those 4 nights ($2,300/night). The difference: $5,900 per night &times; 3 nights = $3,600 in inflated charges after insurance co-insurance was applied at 20%.</p>
-    <p><strong>Action:</strong> The patient requested his medical records and compared the room assignments in the nursing notes to the revenue codes on his itemized bill. He submitted a formal dispute to the hospital billing department with the relevant nursing notes attached.</p>
-    <p><strong>Result:</strong> The hospital corrected the room classification for 3 nights, reducing the room charge by $17,700 (pre-insurance). At the patient&rsquo;s 20% coinsurance rate, this saved him $3,540 in out-of-pocket costs.</p>
-    <p><strong>Savings: $3,540.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

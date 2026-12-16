@@ -160,15 +160,6 @@ register("allergy-testing-cost", {
 
 <p><strong>Bundling skin testing with the wrong E&M level:</strong> Allergy testing performed at the same visit as an office evaluation (E&M code) must follow correct billing guidelines. Both the E&M code and the testing CPT codes are billable, but the E&M level must reflect only the work performed independently of the testing interpretation. Upcoding the E&M when the visit was primarily for testing is a common audit trigger.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $1,800 allergy bill reduced to $210</h3>
-    <p><strong>Situation:</strong> Nina received a bill of $1,840 after a new-patient allergy visit. She had expected to pay her $40 specialist copay plus modest testing costs.</p>
-    <p><strong>The problem:</strong> The allergist&rsquo;s billing department had submitted 46 units of CPT 86003 (IgE specific blood test, per allergen) at the non-contracted rate of $38 each ($1,748), plus a 99204 new patient E&M at $400. Insurance paid a contracted rate of $4.50 per 86003 unit (total: $207), leaving Nina with a balance bill claiming she owed $1,548 for the testing alone.</p>
-    <p><strong>What she did:</strong> Nina <a href="/fight-debt">filed a dispute with BillKarma</a>. We identified that the provider was in-network and that the balance bill violated the in-network contracted rate agreement&mdash;in-network providers cannot charge patients more than the contracted rate. The billing department corrected the claim.</p>
-    <p><strong>Result:</strong> Nina&rsquo;s bill was reduced to $210 total ($40 copay plus coinsurance on the E&M). <strong>She saved $1,630 by disputing the bill.</strong></p>
-</div>
 
 
 <h2 id="step-by-step">7. How to get allergy testing covered</h2>

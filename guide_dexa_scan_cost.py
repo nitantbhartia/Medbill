@@ -44,7 +44,6 @@ register("dexa-scan-cost", {
         <li><a href="#vfa-unnecessary">When VFA (CPT 77085) is unnecessary</a></li>
         <li><a href="#cash-pay">How to get a cash-pay rate</a></li>
         <li><a href="#insurance-coverage">Insurance coverage rules by plan type</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -118,7 +117,8 @@ register("dexa-scan-cost", {
 <p>A DEXA scan bill from a hospital outpatient department often looks like this&mdash;with the problematic add-on charge highlighted:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Lakeview Hospital Radiology &mdash; Date of Service: 01/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/22/2026</div>
     <div class="line-item flagged"><span>77080 &mdash; DEXA Scan, Axial Skeleton (Spine/Hip) &nbsp; &#9888; <em>Warning: charged $490; Medicare rate $125; markup 3.9x</em></span><span>$490.00</span></div>
     <div class="line-item error"><span>77085 &mdash; DEXA with Vertebral Fracture Assessment &nbsp; &#10060; <em>Flag: patient is 67-year-old woman with no back pain, no height loss; VFA may not meet ISCD clinical criteria</em></span><span>$215.00</span></div>
     <div class="line-item"><span>Radiologist interpretation &mdash; Dr. A. Patel, MD</span><span>$65.00</span></div>
@@ -182,17 +182,6 @@ register("dexa-scan-cost", {
         <tr><td>Grandfathered / non-ACA plan</td><td>May not be free</td><td>Deductible + coinsurance</td><td>Plan-specific</td></tr>
     </tbody>
 </table>
-
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Hospital overbilling on a preventive DEXA &mdash; $490 reduced to $0</h3>
-    <p>A 68-year-old retired teacher in Michigan received a routine bone density screening referral from her primary care physician. She had no prior DEXA scan, no symptoms, and no fracture history. Her physician&rsquo;s office scheduled the scan at the affiliated hospital outpatient radiology department without informing her of alternatives.</p>
-    <p>Her bill arrived at <strong>$770</strong>: $490 for CPT 77080, $215 for CPT 77085 (VFA add-on), and $65 for the radiologist read. Her insurance applied $385 to her deductible as a diagnostic service.</p>
-    <p>She uploaded the bill to BillKarma. Our review identified two issues: (1) the claim was submitted under a diagnostic diagnosis code rather than the preventive screening code (Z13.820), and (2) the VFA add-on did not meet ISCD criteria&mdash;she was 68 (not 70+), had no height loss, and had no prior fractures or steroid use.</p>
-    <p>She filed an appeal with her insurer citing ACA preventive care requirements and submitted a request to the billing department to remove CPT 77085. The insurer reprocessed the claim as preventive under Z13.820. The VFA charge was removed. <strong>Final patient responsibility: $0. Total savings: $385 (her deductible obligation).</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

@@ -44,7 +44,6 @@ register("alabama-medical-billing", {
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
         <li><a href="#how-to-dispute">How to dispute an Alabama hospital bill</a></li>
         <li><a href="#bill-example">Annotated Alabama hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -182,7 +181,8 @@ register("alabama-medical-billing", {
 <p>The following example shows a common pattern at Alabama hospitals: an upcoded inpatient diagnosis, duplicate lab charges, and charges well above Medicare benchmarks.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Magnolia Regional Medical Center &mdash; Inpatient Admission &mdash; Date of Service: 02/08/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Inpatient Admission &mdash; Date of Service: 02/08/2026</div>
     <div class="line-item error">
         <span>DRG 291 &mdash; Heart Failure with MCC &nbsp; &#10060; <em>MCC (Major Complication/Comorbidity) DRGs pay significantly more than standard DRGs. If your chart notes don&rsquo;t document a major complication, this diagnosis code may be upcoded. Request your Discharge Summary and compare documented diagnoses to the DRG billed.</em></span>
         <span>$28,400.00</span>
@@ -212,25 +212,9 @@ register("alabama-medical-billing", {
     <li><strong>Charity care eligibility:</strong> With a $31,425 bill, any patient earning under 200&ndash;300% FPL should ask for the hospital&rsquo;s financial assistance application. A patient who qualifies could owe little or nothing.</li>
 </ul>
 
-<h2 id="case-study">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $18,700 hospital bill reduced by 85% in Birmingham</h3>
-    <p><strong>Situation:</strong> An uninsured Birmingham resident was hospitalized for pneumonia for 3 days at a UAB-affiliated nonprofit hospital. The total bill was $18,700, including room charges, IV antibiotics, chest X-rays, and multiple lab panels.</p>
-    <p><strong>Patient profile:</strong> Single adult, annual income $24,000 &mdash; approximately 153% FPL. Below the hospital&rsquo;s 200% FPL charity care threshold.</p>
-    <p><strong>Action:</strong> The patient uploaded the bill to BillKarma, which identified duplicate lab charges and confirmed charity care eligibility under the hospital&rsquo;s policy. BillKarma generated both a charity care application and a dispute letter for the duplicate charges.</p>
-    <p><strong>Result:</strong> The hospital approved the charity care application and wrote off $16,000. The duplicate lab charges ($700) were removed following the dispute. The patient owed $2,000, which was set up as a no-interest payment plan of $50/month.</p>
-    <p><strong>Savings: $16,700.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $3,200 time-barred debt dismissed in Huntsville</h3>
-    <p><strong>Situation:</strong> A Huntsville resident received a collections notice for a $3,200 medical bill from 2019. A debt buyer had purchased the account and was threatening to sue.</p>
-    <p><strong>Action:</strong> The patient used BillKarma&rsquo;s SOL lookup tool. The last payment on the account was in January 2020, making the debt exactly at Alabama&rsquo;s longer 6-year limit for written contracts in January 2026. The patient sent a debt validation letter and informed the collector that any lawsuit would be met with an SOL defense.</p>
-    <p><strong>Result:</strong> The debt buyer ceased contact. The account was too close to the SOL boundary to make litigation economically viable.</p>
-    <p><strong>Savings: $3,200.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Don&rsquo;t pay old bills without checking the SOL first.</strong> Alabama&rsquo;s limit is 3 years for open accounts and 6 years for written contracts. Use our <a href="/statute-of-limitations">free SOL tool</a> before making any payment. A partial payment before the limit runs out can restart the clock.

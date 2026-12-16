@@ -54,7 +54,6 @@ register("allergy-testing-billing", {
         <li><a href="#out-of-network-labs">Out-of-network lab risks</a></li>
         <li><a href="#food-allergy-panels">Food allergy panels: often not covered</a></li>
         <li><a href="#bill-example">Reading an allergy testing bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -305,6 +304,7 @@ register("allergy-testing-billing", {
 <h2 id="bill-example">6. Reading an allergy testing bill</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="line-item">Office visit &mdash; 99213 (established patient, moderate) | $120</div>
     <div class="line-item">Skin prick tests &mdash; 95004 &times; 50 allergens | $380</div>
     <div class="line-item flagged">Allergen-specific IgE &mdash; 86003 &times; 72 allergens (blood panel) | $4,200 <span class="flag-reason">Blood IgE panel ordered in addition to skin prick testing. If skin prick testing was already performed, blood testing is duplicative for most allergens. Medicare rate for 72 allergens: $864. Billed rate is 386% of Medicare. Dispute basis: medical necessity of duplicate testing.</span></div>
@@ -313,78 +313,7 @@ register("allergy-testing-billing", {
     <div class="line-total">Total Billed: $5,125 | Skin prick alone would have cost: $500 | Potential overcharge: $4,625</div>
 </div>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$4,200 allergy panel when skin prick ($380) was clinically appropriate</h3>
-    <p>
-        A 34-year-old woman in Georgia visited an allergist for seasonal nasal congestion and sneezing. The
-        allergist performed a skin prick test with 50 environmental allergens ($380) and also ordered a blood
-        draw for an IgE panel of 72 allergens, including 30 foods. The blood panel was sent to an
-        out-of-network reference lab.
-    </p>
-    <p>
-        The skin prick test identified 8 positive environmental allergens (dust mites, several tree pollens,
-        cat dander), which was sufficient to guide immunotherapy treatment. The blood panel results arrived
-        two weeks later showing the same 8 environmental positives plus 12 food "sensitizations" &mdash; all
-        for foods the patient ate regularly without symptoms.
-    </p>
-    <p>
-        The blood panel bill was $4,200 ($58 per allergen at the out-of-network rate). Her insurance denied
-        the claim as medically unnecessary because skin testing had already been performed. The patient
-        filed a dispute arguing that she was not informed the blood panel would be sent to an out-of-network
-        lab and that the skin prick results made the blood panel clinically redundant. After escalating to
-        her state insurance commissioner, the lab agreed to accept the in-network rate of $14 per allergen
-        ($1,008 total), and her insurer covered the claim at 80%. <strong>Her out-of-pocket dropped from
-        $4,200 to $201.60.</strong>
-    </p>
-</div>
-
-<div class="case-study">
-    <h3>Food allergy panel denied: $2,800 bill reversed on appeal</h3>
-    <p>
-        A 28-year-old man in Colorado asked his primary care doctor about food sensitivities after
-        experiencing occasional bloating. The doctor ordered a 90-food IgE blood panel (CPT 86003 &times; 90)
-        at an in-network lab. The billed charge was $2,800 ($31 per allergen). His insurer denied the entire
-        claim as not medically necessary, stating that the patient had no documented history of food-related
-        allergic reactions and that the ordering physician did not provide clinical justification.
-    </p>
-    <p>
-        The patient was billed $2,800 out of pocket. He filed an appeal with a letter from a board-certified
-        allergist stating that large food IgE screening panels are not recommended by the AAAAI for patients
-        without food allergy symptoms, that his bloating was more consistent with a functional GI condition
-        than food allergy, and that the results (which showed 14 positive IgE results for commonly tolerated
-        foods) were clinically meaningless without confirmatory oral food challenges.
-    </p>
-    <p>
-        The insurer upheld the denial. The patient then negotiated directly with the lab, which agreed to
-        reduce the bill to $560 (the Medicare rate equivalent) as a self-pay discount. <strong>Total savings:
-        $2,240.</strong> The patient subsequently saw a gastroenterologist who identified lactose intolerance
-        as the cause of his symptoms &mdash; a diagnosis that required a $25 hydrogen breath test rather than
-        a $2,800 blood panel.
-    </p>
-</div>
-
-<div class="case-study">
-    <h3>96-allergen IgE panel ($3,800) denied&mdash;patient got targeted skin prick test for $380</h3>
-    <p>
-        A 41-year-old man in Texas visited an allergist for chronic nasal congestion and itchy eyes
-        during spring. The allergist ordered a 96-allergen IgE blood panel at <strong>$3,800</strong>
-        ($39.58 per allergen) through a reference lab. His insurance denied the claim as medically
-        unnecessary, citing clinical guidelines that recommend targeted testing based on the patient&rsquo;s
-        exposure history and symptom pattern rather than broad screening panels.
-    </p>
-    <p>
-        Facing the $3,800 bill, the patient sought a second opinion from a board-certified allergist who
-        performed a targeted 20-allergen skin prick test focused on regional tree pollens, grasses, dust
-        mites, and mold&mdash;the most likely culprits for his symptoms. The skin prick test cost
-        <strong>$380</strong>, identified 5 actionable allergens, and provided the same clinical
-        information needed to start immunotherapy. <strong>Total savings: $3,420.</strong>
-    </p>
-</div>
-
-<h2 id="faq">8. Frequently asked questions</h2>
+<h2 id="faq">7. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">

@@ -49,7 +49,6 @@ register("how-to-dispute-a-medical-bill", {
         <li><a href="#what-to-dispute">What&rsquo;s worth disputing (and what isn&rsquo;t)</a></li>
         <li><a href="#escalation">How to escalate when billing says no</a></li>
         <li><a href="#timeline">Dispute timeline: what to expect</a></li>
-        <li><a href="#real-examples">Dispute examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -86,19 +85,6 @@ register("how-to-dispute-a-medical-bill", {
     <li>What you&rsquo;re requesting (removal, reduction to a specific amount, or review)</li>
 </ul>
 
-<div class="case-study">
-    <h3>Sample dispute letter</h3>
-    <p><em>[Your Name]<br>[Your Address]<br>[Date]</em></p>
-    <p><em>RE: Account #[ACCOUNT NUMBER], Date of Service [DATE]</em></p>
-    <p>Dear Billing Department,</p>
-    <p>I am writing to dispute the following charges on my itemized statement:</p>
-    <p><strong>1. CPT 85025 &mdash; Complete Blood Count &mdash; $182.00</strong><br>This test appears twice on my bill for the same date of service. I received one CBC, not two. I am requesting removal of the duplicate charge ($182.00).</p>
-    <p><strong>2. CPT 80048 &mdash; Basic Metabolic Panel &mdash; $294.00</strong><br>My bill also includes CPT 80053 (Comprehensive Metabolic Panel) on the same date. Per CMS NCCI edits, CPT 80048 is bundled into 80053 and should not be billed separately. I am requesting removal of this charge ($294.00).</p>
-    <p><strong>3. CPT 71046 &mdash; Chest X-ray, 2 views &mdash; $940.00</strong><br>The Medicare allowable rate for this service in my area is approximately $127. The charged amount is 7.4x the Medicare rate. I am requesting a reduction to a reasonable rate.</p>
-    <p>Total disputed amount: <strong>$1,416.00</strong></p>
-    <p>Please review these charges and provide a corrected statement within 30 days. I am happy to pay the undisputed portion of my bill promptly.</p>
-    <p><em>Sincerely,<br>[Your Name]</em></p>
-</div>
 
 <p><strong>How to send it:</strong> Use the hospital&rsquo;s patient portal if available (it creates a timestamped record). Otherwise, send via certified mail with return receipt. Keep a copy of everything.</p>
 
@@ -106,14 +92,6 @@ register("how-to-dispute-a-medical-bill", {
 
 <p>Sometimes a phone call resolves things faster than a letter. Here&rsquo;s a script you can read from:</p>
 
-<div class="case-study">
-    <h3>Phone script</h3>
-    <p>&ldquo;Hi, I&rsquo;m calling about account number [NUMBER], date of service [DATE]. I&rsquo;ve reviewed my itemized bill and found some charges I&rsquo;d like to discuss.</p>
-    <p>First, CPT 85025 appears twice on my statement. I only received one blood draw. Can you confirm whether this is a duplicate?</p>
-    <p>Second, I see both CPT 80048 and 80053 billed on the same date. The comprehensive panel includes all tests in the basic panel, so these shouldn&rsquo;t be billed separately under NCCI rules.</p>
-    <p>Third, CPT 71046 is billed at $940. The Medicare rate for a two-view chest X-ray is about $127. I&rsquo;d like to discuss a more reasonable rate.</p>
-    <p>I&rsquo;ve also sent a written dispute to your department. Can you tell me what the next steps are for reviewing these charges?&rdquo;</p>
-</div>
 
 <div class="key-takeaway">
     <strong>Wondering how much you could realistically recover?</strong> Use the <a href="/calculator">BillKarma cost calculator</a> to compare each disputed charge against the Medicare rate and estimate your potential savings before you make the call.
@@ -187,27 +165,14 @@ register("how-to-dispute-a-medical-bill", {
 
 <p><strong>During the dispute:</strong> Pay the undisputed portion of your bill on time. Request in writing that the disputed amount not be sent to collections while the review is active. Most hospitals will agree to this.</p>
 
-<h2 id="real-examples">7. Dispute examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway">
     <strong>Want to see what errors are hiding in your bill before you dispute?</strong> <a href="/scan">Run your bill through BillKarma</a> &mdash; our scanner automatically identifies billing errors like the ones below and generates a dispute-ready summary you can send directly to the hospital.
 </div>
 
-<div class="case-study">
-    <h3>Example 1: ER visit &mdash; $1,289 in errors found, $940 reduced</h3>
-    <p>A patient received a $5,323 ER bill for abdominal pain. <a href="/scan">BillKarma&rsquo;s scanner</a> identified a duplicate CBC ($182), an unbundled lab panel ($294), and a chest X-ray billed at 7.4x Medicare rates ($813 above 3x benchmark). The patient sent a dispute letter citing all three findings. The hospital removed the duplicate and unbundled charge and reduced the X-ray to $450. <strong>Total reduction: $940.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Example 2: Outpatient surgery &mdash; upcoded anesthesia</h3>
-    <p>A patient had a 45-minute outpatient knee arthroscopy but was billed for 90 minutes of anesthesia time (CPT 01382). At $150 per 15-minute unit, the extra 45 minutes added <strong>$450</strong> to the bill. After disputing with the surgical center and providing the actual procedure duration from the operative report, the anesthesia charge was corrected. <strong>Total reduction: $450.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Example 3: Lab work &mdash; balance billing after insurance</h3>
-    <p>A patient&rsquo;s in-network lab billed $1,200 for a panel of tests. Insurance paid the contracted rate of $340, but the lab sent the patient a bill for the remaining $860. Under in-network agreements, the lab cannot balance bill the patient for the difference. The patient cited their EOB and the balance was written off. <strong>Total reduction: $860.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

@@ -70,6 +70,7 @@ register("out-of-network-emergency-room-bill", {
 <p>Here is a concrete example of how the NSA works when you visit an out-of-network ER:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Example: Out-of-Network ER Visit &mdash; Post-NSA Calculation</div>
     <div class="line-item">
         <span>ER facility billed amount</span>

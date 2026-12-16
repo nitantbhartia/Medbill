@@ -45,7 +45,6 @@ register("open-enrollment-health-insurance", {
         <li><a href="#common-mistakes">5 common open enrollment mistakes</a></li>
         <li><a href="#aca-subsidies">ACA subsidies and who qualifies</a></li>
         <li><a href="#losing-job">Losing your job: COBRA vs. marketplace</a></li>
-        <li><a href="#case-study">Case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -203,6 +202,7 @@ register("open-enrollment-health-insurance", {
 <h2 id="losing-job">8. Losing your job: COBRA vs. marketplace</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Sample Annual Cost Comparison &mdash; Employer Plan Options &mdash; 2026 Open Enrollment</div>
     <div class="line-item"><span>Option A: PPO Gold &mdash; Monthly premium $420 &times; 12</span><span>$5,040/yr</span></div>
     <div class="line-item"><span>Option A: Estimated out-of-pocket (moderate use)</span><span>$1,200/yr</span></div>
@@ -234,16 +234,6 @@ register("open-enrollment-health-insurance", {
 </table>
 
 <p><strong>Key COBRA tip:</strong> You have 60 days to elect COBRA, and if you elect it, coverage is retroactive to the day it lapsed. You can strategically wait to elect COBRA until you actually incur a medical expense, then elect and pay back premiums retroactively. Only do this if you are confident you can afford the retroactive premiums and are comfortable with the gap risk.</p>
-
-<h2 id="case-study">9. Case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Switching from PPO to HDHP + HSA&mdash;$3,200 saved in year one</h3>
-    <p>A 41-year-old marketing director in Illinois had been on her employer&rsquo;s PPO plan for four years at <strong>$420/month</strong> in premiums ($5,040/year). During 2025 open enrollment, her employer added an HDHP option at <strong>$185/month</strong> ($2,220/year), with a $1,500 individual deductible and a $5,500 out-of-pocket maximum. The employer also contributed $750 to the HSA for anyone who enrolled in the HDHP.</p>
-    <p>She reviewed her prior year&rsquo;s EOBs and found she had used $980 in healthcare that year (four primary care visits, one dermatology visit, two generic prescriptions). She ran the total cost calculation: PPO total = $5,040 premium + $980 expected OOP = <strong>$6,020</strong>. HDHP total = $2,220 premium + $980 expected OOP &minus; $750 employer HSA contribution = <strong>$2,450</strong>.</p>
-    <p>She enrolled in the HDHP, opened an HSA, and contributed an additional $3,550 of her own money (reaching the $4,300 individual max). She invested the full HSA balance in a low-cost index fund. First-year savings vs. PPO: <strong>$3,570</strong>. She also confirmed all three of her regular providers were in-network for the HDHP product before enrolling. <strong>Projected 5-year benefit including HSA investment growth: over $20,000</strong>.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

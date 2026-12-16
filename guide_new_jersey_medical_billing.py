@@ -44,7 +44,7 @@ register("new-jersey-medical-billing-laws", {
         <li><a href="#hospital-billing">Hospital billing and transparency in NJ</a></li>
         <li><a href="#insurance-complaints">NJ insurance complaint process</a></li>
         <li><a href="#dispute-bill">How to dispute a NJ hospital bill step by step</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
+        <li><a href="#sample-bill">A sample New Jersey hospital bill</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -187,11 +187,11 @@ register("new-jersey-medical-billing-laws", {
     <strong>NJ patients: start with your itemized bill and a Medicare rate comparison.</strong> <a href="/scan">Upload your bill to BillKarma</a> to get an instant audit of every line item against Medicare rates, check for common billing errors, and generate a customized dispute letter citing the correct NJ statutes. Most NJ hospital bills contain at least one correctable error or overcharge.
 </div>
 
-<h2 id="case-studies">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+<h2 id="sample-bill">8. A sample New Jersey hospital bill</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Central NJ Medical Center &mdash; Date of Service: 01/15/2026 &ndash; 01/17/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/15/2026 &ndash; 01/17/2026</div>
     <div class="line-item">
         <span>Revenue Code 0120 &mdash; Semi-Private Room &amp; Board (2 nights &times; $4,800/night)</span>
         <span>$9,600.00</span>
@@ -228,30 +228,8 @@ register("new-jersey-medical-billing-laws", {
 
 <p>In this example, the patient qualifies for full charity care below 200% FPL, the upcoded cholangiography charge is unsupported by the operative report, and the anesthesiologist balance bill violates P.L. 2018, c.32. Even if charity care were not applicable, removing the unsupported charge and the illegal balance bill would reduce the total by $10,500.</p>
 
-<div class="case-study">
-    <h3>Case study 1: $34,000 hospital bill reduced to $0 through NJ charity care &mdash; Newark</h3>
-    <p><strong>Situation:</strong> A single mother of two in Newark earning $48,000 per year (approximately 180% FPL for a family of three in 2026) was hospitalized for emergency gallbladder surgery. Her total bill was $34,000. She had no health insurance. The hospital&rsquo;s billing department sent her a payment plan offer of $850/month for 40 months without mentioning charity care eligibility.</p>
-    <p><strong>Patient profile:</strong> Single parent, two dependents, household income $48,000 (180% FPL for family of 3). Uninsured. Under NJ charity care rules, patients below 200% FPL qualify for 100% write-off.</p>
-    <p><strong>Action:</strong> The patient contacted BillKarma after receiving the payment plan offer. We identified that her income placed her well below the 200% FPL threshold for free care under New Jersey&rsquo;s charity care rules. She submitted a charity care application with her tax return, pay stubs, and proof of household size. We also flagged that the hospital had failed to screen her for charity care eligibility as required by N.J.A.C. 10:52.</p>
-    <p><strong>Result:</strong> The hospital approved the charity care application and wrote off the entire $34,000 bill. The hospital also retroactively applied charity care to a previous $2,100 outpatient bill from six months earlier.</p>
-    <p><strong>Savings: $36,100.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study 2: $6,200 surprise anesthesiologist bill eliminated through arbitration &mdash; Cherry Hill</h3>
-    <p><strong>Situation:</strong> A patient in Cherry Hill had scheduled knee surgery at an in-network hospital. The surgeon was in-network, but the anesthesiologist assigned by the hospital was out-of-network. After surgery, the anesthesiologist&rsquo;s group sent a $6,200 balance bill &mdash; the difference between their charge and the insurer&rsquo;s out-of-network payment. The patient had never been informed that the anesthesiologist was out-of-network and had not signed any consent form.</p>
-    <p><strong>Action:</strong> The patient filed a complaint with NJ DOBI citing P.L. 2018, c.32. She showed that the hospital assigned the anesthesiologist and that she never chose an out-of-network provider. Under the Act, she owed only in-network cost-sharing.</p>
-    <p><strong>Result:</strong> DOBI confirmed the violation. The anesthesiologist&rsquo;s group was required to withdraw the $6,200 balance bill. The payment dispute between the anesthesiology group and the insurer went to binding arbitration. The patient&rsquo;s liability was limited to her in-network copay of $250.</p>
-    <p><strong>Savings: $6,200.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study 3: $3,920 sliding-scale charity care reduction &mdash; Trenton</h3>
-    <p><strong>Situation:</strong> A married couple in Trenton with a combined household income of $82,000 (approximately 255% FPL for a family of four in 2026) faced a $19,000 inpatient bill after the husband was hospitalized for a cardiac catheterization. They had insurance with a $7,500 deductible and 20% coinsurance, leaving them with approximately $9,800 in out-of-pocket responsibility after insurance payments.</p>
-    <p><strong>Action:</strong> The couple applied for NJ charity care, documenting their income at 255% FPL. At this level, they qualified for sliding-scale assistance between 200% and 300% FPL. Under the state scale, households at 251&ndash;275% FPL pay 60% of the charge. Their assets were under the $15,000 family limit.</p>
-    <p><strong>Result:</strong> The hospital applied the 60% patient share to the $9,800 they owed, reducing it to $5,880. The couple set up a 12-month interest-free payment plan for the remaining balance.</p>
-    <p><strong>Savings: $3,920 in charity care reduction plus interest-free payment terms.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

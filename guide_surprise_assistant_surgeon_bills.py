@@ -43,7 +43,6 @@ register("surprise-assistant-surgeon-bills", {
         <li><a href="#your-rights">Your rights under the No Surprises Act</a></li>
         <li><a href="#medical-necessity">When an assistant surgeon is not medically necessary</a></li>
         <li><a href="#dispute">How to dispute an assistant surgeon bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -183,23 +182,7 @@ register("surprise-assistant-surgeon-bills", {
     <li><strong>Escalate if necessary.</strong> File a complaint with your state insurance commissioner, with CMS at cms.gov/nosurprises, or with your state attorney general's consumer protection office. For insurance denials, file a formal appeal with your insurer.</li>
 </ol>
 
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$4,000 assistant surgeon bill for a knee replacement the patient never consented to</h3>
-    <p>A 58-year-old patient in Texas had a scheduled total knee replacement (CPT 27447) at an in-network hospital with an in-network orthopedic surgeon. The surgery went smoothly and the patient was discharged after two days. Three weeks later, a separate bill arrived from a physician the patient had never met: $4,000 for assistant surgeon services (27447-80). The assistant surgeon was out-of-network. The patient had signed only a standard hospital consent form — no specific written consent for out-of-network assistant surgeon services.</p>
-    <p>The patient contacted their insurer and cited the No Surprises Act, noting the surgery was at an in-network facility and they had not signed a provider-specific out-of-network consent. The insurer reprocessed the claim at in-network rates. The assistant surgeon's allowed amount was recalculated at $520 (approximately 16% of the primary surgeon's in-network rate of $3,250). The patient's 20% coinsurance on the in-network amount: <strong>$104</strong>. The original $4,000 bill was reduced to $104 — a savings of <strong>$3,896</strong>.</p>
-    <p>Facing a similar situation? <a href="/scan">Upload your surgical bill to BillKarma</a> to automatically flag out-of-network assistant surgeon charges and compare them to Medicare benchmarks.</p>
-</div>
-
-<div class="case-study">
-    <h3>Assistant surgeon billed for a laparoscopic procedure Medicare says does not require one</h3>
-    <p>A 45-year-old patient in Georgia received a $2,200 bill from an assistant surgeon after a laparoscopic cholecystectomy (gallbladder removal, CPT 47562). The patient's insurance paid $380 and left $1,820 as patient responsibility. When the patient checked the Medicare Physician Fee Schedule, CPT 47562 had an assistant surgeon indicator of 0 — meaning Medicare does not pay for assistant surgeon services for this procedure because an assistant is not typically medically necessary. The patient filed a written dispute with the assistant surgeon's billing office, citing the Medicare indicator and requesting the operative report. The operative report showed the assistant's documented role was limited to holding a retractor. The billing office reduced the charge to $0 after failing to provide documentation supporting medical necessity. <strong>Total saved: $2,200.</strong></p>
-    <p><a href="/scan">Scan your bill with BillKarma</a> to check whether your procedure code supports assistant surgeon billing under Medicare guidelines.</p>
-</div>
-
-<h2 id="faq">8. Frequently asked questions</h2>
+<h2 id="faq">7. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">
@@ -228,7 +211,7 @@ register("surprise-assistant-surgeon-bills", {
     </div>
 </div>
 
-<h2 id="sources">9. Sources</h2>
+<h2 id="sources">8. Sources</h2>
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS &mdash; Physician Fee Schedule</a></li>

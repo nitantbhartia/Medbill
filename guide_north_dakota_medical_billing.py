@@ -43,7 +43,6 @@ register("north-dakota-medical-billing", {
         <li><a href="#major-hospitals">ND hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in North Dakota</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -100,7 +99,8 @@ register("north-dakota-medical-billing", {
 <p>Here&rsquo;s a sample ER bill from a Fargo-area hospital for a patient treated for a broken wrist. The patient had in-network coverage but the orthopedic specialist was out-of-network.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Sanford Medical Center Fargo &mdash; Date of Service: 01/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/22/2026</div>
     <div class="line-item">
         <span>99283 &mdash; Emergency Department Level 3 visit (facility)</span>
         <span>$2,640</span>
@@ -173,21 +173,6 @@ register("north-dakota-medical-billing", {
 
 <div class="key-takeaway">
     <strong>Being contacted by a medical debt collector in North Dakota?</strong> Know your rights under the federal Fair Debt Collection Practices Act (FDCPA). You can request debt validation in writing within 30 days of first contact, and collectors must cease contact if you send a written cease-and-desist letter.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Fargo patient resolves out-of-network lab billing under No Surprises Act</h3>
-    <p>A Fargo patient had a scheduled outpatient procedure at an in-network hospital. The hospital sent lab samples to an out-of-network laboratory, which billed the patient $1,100 beyond her in-network deductible. Under the federal No Surprises Act, ancillary services at in-network facilities cannot generate balance bills without prior written consent.</p>
-    <p>The patient filed a complaint with the ND Insurance Department. The department confirmed the violation and required reprocessing at in-network rates. <strong>Total savings: $1,100.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Bismarck resident qualifies for retroactive Medicaid after hospitalization</h3>
-    <p>An uninsured Bismarck resident earning $16,800/year (115% FPL) was hospitalized for three days following a car accident, resulting in a $22,400 bill. A hospital social worker identified Medicaid eligibility. The patient applied for ND Medicaid and was enrolled retroactively to the date of hospitalization.</p>
-    <p>Medicaid covered the full hospitalization cost. <strong>Total bill eliminated: $22,400.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

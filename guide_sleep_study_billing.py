@@ -44,7 +44,6 @@ register("sleep-study-billing", {
         <li><a href="#cpap-rental">CPAP equipment billing: the rental-to-purchase trap</a></li>
         <li><a href="#interpretation-fee">The &ldquo;interpretation fee&rdquo; you didn&rsquo;t expect</a></li>
         <li><a href="#how-to-dispute">How to dispute a sleep study billing error</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -212,6 +211,7 @@ register("sleep-study-billing", {
 <p>Here is an annotated example of what a real sleep study bill might look like, with two common billing problems highlighted. This bill is for a patient who had an overnight sleep study, was diagnosed with obstructive sleep apnea during the first four hours, and had CPAP titration performed during the remainder of the night &mdash; a classic <strong>split-night study</strong>.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Sleep Medicine Center at Regional Hospital &mdash; Patient Bill &mdash; DOS: 01/14/2026</div>
     <div class="line-item">
         <span>Facility fee &mdash; Sleep lab room and monitoring services (overnight)</span>
@@ -363,35 +363,16 @@ register("sleep-study-billing", {
 
 <p>If the billing department does not resolve your dispute, you can file an appeal through your insurer&rsquo;s formal appeals process, file a complaint with your state insurance commissioner, or for Medicare beneficiaries, request a Medicare redetermination. See <a href="/guides/dispute-bill/">our complete bill dispute guide</a> for templates and escalation steps. Use <a href="/hospitals/">our hospital directory</a> to see other patients&rsquo; billing experiences at your sleep lab.</p>
 
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway">
     <strong>Choosing a sleep center?</strong> Our <a href="/hospitals/">hospital directory</a> shows pricing transparency grades and billing accuracy data for sleep centers near you.
 </div>
 
-<div class="case-study">
-    <h3>Case Study 1: CPAP rental billed 18 months past purchase cap &mdash; $2,160 recovered</h3>
-    <p>A retired teacher in Ohio began CPAP therapy in February 2024 after an in-lab study confirmed moderate obstructive sleep apnea (AHI of 22). Her DME supplier, a national chain, set her up with a CPAP machine (E0601), mask (A7030), and supplies under her Medicare Advantage plan. Her monthly cost-sharing for the rental was $40 per month.</p>
-    <p>In December 2025 &mdash; 22 months after her first rental claim &mdash; her daughter helped her review her Medicare Summary Notices and noticed that the E0601 rental charge had never stopped. The patient had paid $40 per month for 22 months instead of 13, totaling $880 in patient cost-sharing. Her Medicare Advantage plan had paid an additional $80 per month on her behalf for the same 22 months, totaling $1,760 in plan payments &mdash; all improper after month 13.</p>
-    <p>She contacted the DME supplier, who initially claimed a &ldquo;system error.&rdquo; After she filed a complaint with her Medicare Advantage plan and cited the CMS Capped Rental policy, the supplier issued a refund of $880 to her and a corrected accounting to the plan. The total improper billing reversed: <strong>$2,640 across all parties ($880 patient refund + $1,760 plan adjustment).</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case Study 2: Split-night study billed as full polysomnography &mdash; $1,800 dispute resolved</h3>
-    <p>A 44-year-old software engineer in Texas scheduled an in-lab sleep study at a hospital-based sleep center after his wife noticed he stopped breathing during sleep. The technician confirmed significant apnea events in the first four hours, woke him, applied a CPAP mask, and titrated the pressure for the remaining three hours. Total study time: seven hours. This was a textbook split-night protocol.</p>
-    <p>When his bill arrived, the facility had submitted CPT 95810 (full diagnostic polysomnography) at a billed charge of $5,800. His insurer processed it as a diagnostic study. The problem: CPT 95811 (polysomnography with CPAP titration) should have been billed, and his insurer&rsquo;s benefit structure applied a different cost-sharing tier to titration studies.</p>
-    <p>More critically, his insurer&rsquo;s prior authorization for the CPAP device required that the diagnosis come from a 95811 split-night or titration study &mdash; not a diagnostic-only 95810. The CPAP authorization was initially denied because the claim showed a diagnostic code. He requested his sleep study report, confirmed the split-night notation, and called the sleep lab billing department. The lab resubmitted with 95811. His CPAP was authorized, and the corrected cost-sharing saved him <strong>$1,800 on the facility bill</strong>.</p>
-</div>
 
-<div class="case-study">
-    <h3>Case Study 3: Surprise $640 interpretation bill from physician patient never met &mdash; NSA dispute successful</h3>
-    <p>A 55-year-old teacher in Georgia scheduled a home sleep test through her primary care doctor. The test was administered by a local DME company that contracted with a remote sleep medicine physician group for study interpretations. The DME company and the sleep physician group were listed as separate entities &mdash; the DME company was in-network with her insurer, but the interpreting physician group was not.</p>
-    <p>Six weeks after her study, she received a $640 bill from &ldquo;Nationwide Sleep Diagnostics, LLC&rdquo; &mdash; a company she had never heard of. The bill was for CPT 95806-26 (home sleep test, professional interpretation). She called her insurer, which confirmed the interpreting group was out-of-network and had processed the claim at out-of-network rates, leaving her with $640 in patient responsibility.</p>
-    <p>She filed a No Surprises Act complaint, noting the study was scheduled, the DME company was in-network, and she had never received the required 72-hour advance notice that an out-of-network physician would be interpreting her study. Her insurer reprocessed the claim at in-network rates. Her actual responsibility: her $30 specialist copay. <strong>Savings: $610.</strong></p>
-</div>
 
-<h2 id="faq">9. Frequently asked questions</h2>
+<h2 id="faq">8. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">
@@ -420,7 +401,7 @@ register("sleep-study-billing", {
     </div>
 </div>
 
-<h2 id="sources">10. Sources</h2>
+<h2 id="sources">9. Sources</h2>
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS: Physician Fee Schedule &mdash; CPT 95806, 95810, 95811 Payment Rates (2026)</a></li>

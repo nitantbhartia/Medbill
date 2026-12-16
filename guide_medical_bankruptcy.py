@@ -48,7 +48,6 @@ register("medical-bankruptcy-guide", {
     <li><a href="#comparison-table">Chapter 7 vs. Chapter 13 Comparison</a></li>
     <li><a href="#alternatives">Alternatives to Try First</a></li>
     <li><a href="#bill-example">Bill Example: When Bankruptcy May or May Not Make Sense</a></li>
-    <li><a href="#case-studies">Case Studies</a></li>
     <li><a href="#find-attorney">How to Find a Bankruptcy Attorney</a></li>
     <li><a href="#automatic-stay">The Automatic Stay: What Happens After Filing</a></li>
     <li><a href="#faqs">Frequently Asked Questions</a></li>
@@ -308,7 +307,8 @@ register("medical-bankruptcy-guide", {
 
 <h2 id="bill-example">7. Bill Example: $87,000 Medical Debt Situation</h2>
 <div class="bill-example">
-    <div class="bill-header">Medical Debt Summary &mdash; Patient: D. Rivera &mdash; Income: $38,000/yr</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Medical Debt Summary &mdash; Sample patient &mdash; Income: $38,000/yr</div>
     <div class="line-item flagged">
         <span>44205 &mdash; Inpatient stay, 6 days &mdash; St. Regional Hospital &nbsp; &#9888; <em>Chargemaster rate 4.1x Medicare &mdash; charity care not applied</em></span>
         <span>$54,200</span>
@@ -342,78 +342,17 @@ register("medical-bankruptcy-guide", {
   care application should be filed first &mdash; it may eliminate the bill entirely without bankruptcy.
 </p>
 
-<h2 id="case-studies">8. Case Studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 <div class="key-takeaway">
   <strong>Key Takeaway 3:</strong> The moment a bankruptcy petition is filed, the automatic stay stops all collection
   activity immediately. If you are being harassed by collectors, facing wage garnishment, or at risk of a bank
   levy on medical debt, filing bankruptcy ends those actions on the day of filing.
   Before that point, check our <a href="/hospitals/">hospital directory</a> to see if your provider has a history of billing errors or an above-average markup &mdash; information that can strengthen a charity care or dispute claim.
 </div>
-<div class="case-study">
-  <h3>Chapter 7 Discharges $124,000 in Medical Debt: The Right Call</h3>
-  <p>
-    A 51-year-old self-employed contractor suffered a heart attack. Uninsured at the time, he accumulated $124,000
-    in hospital bills across three facilities. His income of $42,000/year was insufficient to pay even minimum
-    payments on the debt. He had no home equity, no savings above $1,500, and one vehicle worth $8,000 (below
-    his state&rsquo;s vehicle exemption of $10,000).
-  </p>
-  <p>
-    He applied for charity care at two of the three hospitals. One approved a 75% reduction ($18,000 remaining).
-    The other denied the application. Combined remaining debt: $76,000. He filed Chapter 7. The trustee found
-    no non-exempt assets. All $76,000 in remaining medical debt was discharged in 5 months. Total cost: $2,800
-    in attorney fees plus $338 filing fee. He rebuilt his credit over three years and was approved for a car
-    loan 18 months after discharge.
-  </p>
-  <p>
-    <strong>Lesson:</strong> When the debt-to-income ratio makes repayment genuinely impossible and assets are
-    below exemption limits, Chapter 7 is a legally sound and financially rational decision. But exhaust charity
-    care first.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Patient Avoids Bankruptcy Through Charity Care and Negotiation: The Right Call</h3>
-  <p>
-    A 44-year-old single mother of two with $52,000 in income received a $68,000 bill after a three-week hospitalization
-    for a serious infection. A bankruptcy attorney quoted her $2,200 to file Chapter 7. She hesitated and called
-    the hospital financial counseling office first.
-  </p>
-  <p>
-    The hospital&rsquo;s charity care policy provided 100% forgiveness for patients under 250% of the federal poverty
-    level. At $52,000 for a family of three, she was at 210% FPL &mdash; within the threshold. She submitted an
-    application with two months of pay stubs and tax returns. Four weeks later, the $68,000 bill was reduced to
-    zero. She did not file bankruptcy. Her credit was unaffected.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Apply for charity care before engaging a bankruptcy attorney. A patient who files
-    bankruptcy when charity care would have resolved the debt has incurred unnecessary costs and a decade-long
-    credit impact.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Patient Filed Chapter 13 When Chapter 7 Was Available: The Wrong Choice</h3>
-  <p>
-    A 39-year-old nurse with $72,000 in income faced $95,000 in medical bills from treatment for a car accident
-    (personal injury claim pending). An attorney filed a Chapter 13 plan for her, reasoning that the pending
-    personal injury settlement would be an asset the Chapter 7 trustee could claim. Her Chapter 13 plan required
-    payments of $1,200/month for 5 years &mdash; $72,000 total.
-  </p>
-  <p>
-    Her personal injury case settled for $40,000, 18 months into the plan. Under Chapter 13, the settlement
-    went to the plan. Under Chapter 7, the personal injury claim for a post-petition accident would likely have
-    been hers to keep in most jurisdictions. The attorney&rsquo;s analysis was overly conservative. The patient
-    ultimately paid $72,000 through the plan for debts that Chapter 7 would have eliminated for $3,000 in total.
-  </p>
-  <p>
-    <strong>Lesson:</strong> Get a second opinion before filing Chapter 13, especially if you believe you might
-    qualify for Chapter 7. The difference in outcome can be enormous. Always ask your attorney to specifically
-    evaluate whether Chapter 7 is available before defaulting to Chapter 13.
-  </p>
-</div>
 
-<h2 id="find-attorney">9. How to Find a Bankruptcy Attorney</h2>
+<h2 id="find-attorney">8. How to Find a Bankruptcy Attorney</h2>
 <p>
   <strong>Legal Aid organizations:</strong> If your income is below 200&ndash;250% of the federal poverty level,
   you likely qualify for free legal assistance through a local Legal Aid organization. Find your nearest office
@@ -437,7 +376,7 @@ register("medical-bankruptcy-guide", {
   planning) that a form preparer cannot.
 </p>
 
-<h2 id="automatic-stay">10. The Automatic Stay: What Happens After Filing</h2>
+<h2 id="automatic-stay">9. The Automatic Stay: What Happens After Filing</h2>
 <p>
   The moment a bankruptcy petition is filed, the automatic stay takes effect. This is one of the most powerful
   protections in bankruptcy law. The automatic stay immediately stops all collection activity on pre-petition debts.

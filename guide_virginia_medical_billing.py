@@ -44,7 +44,6 @@ register("virginia-medical-billing-laws", {
         <li><a href="#insurance-protections">Virginia insurance protections</a></li>
         <li><a href="#dispute-steps">How to dispute a Virginia hospital bill</a></li>
         <li><a href="#bill-example">Annotated Virginia hospital bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -202,13 +201,14 @@ register("virginia-medical-billing-laws", {
 <p>Virginia hospital bills frequently contain several common error patterns. Here is an annotated example from a Northern Virginia emergency department visit:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Virginia Regional Medical Center Emergency Department &mdash; Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item error">
         <span>99285 &mdash; Emergency Dept Visit, High Severity &nbsp; &#10060; <em>E&amp;M upcoding: Patient presented with a minor laceration (2 cm, no complications). A 99285 (high-severity) code is typically reserved for conditions presenting a significant threat to life or function. A 99283 (moderate severity) is more appropriate for an uncomplicated laceration. Difference: approximately $800&ndash;$1,200 in facility charges.</em></span>
         <span>$2,840.00</span>
     </div>
     <div class="line-item error">
-        <span>Dr. James Smith (OON Anesthesiologist) &mdash; Balance Bill for $1,650 above insurance payment &nbsp; &#10060; <em>Balance billing violation under Virginia HB 1251 (Virginia Code &sect; 38.2-3445.01). Patient visited an in-network facility and was treated by an out-of-network anesthesiologist. Under HB 1251, the patient owes only the in-network cost-sharing amount. The provider must resolve the payment dispute with the insurer through Virginia&rsquo;s arbitration process, not bill the patient.</em></span>
+        <span>Sample Provider (out-of-network Anesthesiologist) &mdash; Balance Bill for $1,650 above insurance payment &nbsp; &#10060; <em>Balance billing violation under Virginia HB 1251 (Virginia Code &sect; 38.2-3445.01). Patient visited an in-network facility and was treated by an out-of-network anesthesiologist. Under HB 1251, the patient owes only the in-network cost-sharing amount. The provider must resolve the payment dispute with the insurer through Virginia&rsquo;s arbitration process, not bill the patient.</em></span>
         <span>$1,650.00</span>
     </div>
     <div class="line-item flagged">
@@ -238,30 +238,6 @@ register("virginia-medical-billing-laws", {
 </div>
 
 <p>To identify errors on your Virginia hospital bill and generate a dispute letter citing Virginia law, <a href="/scan">upload your bill to BillKarma</a>.</p>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: $4,200 surprise balance bill eliminated under Virginia HB 1251 &mdash; Northern Virginia emergency room</h3>
-    <p><strong>Situation:</strong> A Fairfax County patient visited an in-network Inova emergency department for chest pain. During the visit, she was evaluated by an out-of-network emergency physician and an out-of-network cardiologist who performed a bedside echocardiogram. Three weeks later, she received separate bills from both providers totaling <strong>$4,200</strong> above what her insurer paid &mdash; a classic surprise balance bill.</p>
-    <p><strong>Action:</strong> The patient recognized this as a Virginia HB 1251 violation. She submitted a written dispute to both providers citing <strong>Virginia Code &sect; 38.2-3445.01</strong>, stating that she received emergency services at an in-network facility and did not consent to out-of-network providers. She also filed a complaint with the <strong>Virginia Bureau of Insurance</strong>. The providers were required to accept the insurer&rsquo;s payment or enter Virginia&rsquo;s arbitration process &mdash; not bill the patient.</p>
-    <p><strong>Outcome:</strong> Both providers withdrew the balance bills within 30 days. The payment dispute between the providers and the insurer was resolved through Virginia&rsquo;s arbitration process. <strong>Patient savings: $4,200. Final patient responsibility: $350 (in-network ER copay only).</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: $31,000 Richmond hospital bill reduced to $6,200 through VCU Health financial assistance</h3>
-    <p><strong>Situation:</strong> A Richmond patient was admitted to VCU Medical Center for emergency appendectomy surgery and a 3-day hospital stay. Total billed: <strong>$31,000</strong>. The patient was self-employed with an annual income of $52,000 for a family of three &mdash; approximately 240% FPL. He had a marketplace plan with a $8,500 deductible, leaving him responsible for the full deductible plus 30% coinsurance on the remainder.</p>
-    <p><strong>Action:</strong> After receiving the bill, the patient applied to VCU Health&rsquo;s financial assistance program within the 240-day application window. He provided two months of pay stubs, the prior year&rsquo;s tax return, and a brief hardship letter. At 240% FPL, he qualified for VCU Health&rsquo;s sliding-scale discount. A line-by-line review also identified an E&amp;M upcoding error on the admission evaluation ($1,400 overcharge) and a duplicate pharmacy charge ($380).</p>
-    <p><strong>Outcome:</strong> VCU Health corrected the billing errors (&minus;$1,780) and applied a 72% financial assistance discount to the remaining patient responsibility. <strong>Final patient balance: $6,200. Total savings: $24,800.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: Time-barred Virginia medical debt &mdash; $8,900 collection lawsuit dismissed</h3>
-    <p><strong>Situation:</strong> A Hampton Roads patient was sued by a debt collection agency for an <strong>$8,900</strong> hospital bill from a Sentara facility. The original date of service was March 2019, and the patient had made no payments since July 2020. The lawsuit was filed in November 2025 &mdash; more than 5 years after the last payment.</p>
-    <p><strong>Action:</strong> The patient filed a written Answer to the lawsuit asserting Virginia&rsquo;s 3-year limit for medical debt under <strong>Virginia Code &sect; 8.01-246</strong> as an affirmative defense. She documented the original service date (March 2019) and the last payment date (July 2020), showing that more than 3 years had elapsed. She had not made any interim payments or written acknowledgments that could have restarted the clock.</p>
-    <p><strong>Outcome:</strong> The court granted a motion to dismiss based on the expired statute of limitations. <strong>The $8,900 debt was eliminated. The patient owed nothing.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

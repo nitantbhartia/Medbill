@@ -45,7 +45,6 @@ register("medicare-part-d-explained", {
         <li><a href="#extra-help">Extra Help (Low Income Subsidy) program</a></li>
         <li><a href="#formulary-appeals">How to appeal a formulary denial</a></li>
         <li><a href="#step-therapy">Step therapy and biosimilar substitution</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -90,6 +89,7 @@ register("medicare-part-d-explained", {
 </div>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Sample Part D Cost Tracking &mdash; Beneficiary on Eliquis (Tier 3) &mdash; Plan Year 2026</div>
     <div class="line-item"><span>January: $615 deductible met (first fill of Eliquis)</span><span>OOP: $615</span></div>
     <div class="line-item"><span>February&ndash;May: Tier 3 coinsurance ~$106/mo x 4 months</span><span>OOP: $424</span></div>
@@ -184,6 +184,7 @@ register("medicare-part-d-explained", {
 <p><strong>Biosimilar substitution</strong> is an increasingly common formulary practice. When a biosimilar (a near-identical copy of a biologic drug) becomes available, plans may move the reference biologic to a higher tier or remove it from the formulary entirely, forcing a switch. As of 2026, biosimilars are available for adalimumab (Humira), etanercept (Enbrel), and insulin products, among others. In most states, pharmacists can substitute an interchangeable biosimilar without physician consent unless the prescriber has indicated otherwise. Know your rights: you can ask your prescriber to mark &ldquo;dispense as written&rdquo; to prevent automatic substitution.</p>
 
 <div class="case-study">
+    <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example: asking for a step therapy exception</h3>
     <p>A doctor can ask the plan for an exception and include notes showing which drugs have already failed. Plans must answer an expedited request within 24 hours and a standard one within 72 hours. Once the exception is approved, the yearly cap still applies: no more than $2,100 in 2026 for covered drugs.</p>
 </div>

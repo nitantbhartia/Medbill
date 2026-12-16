@@ -133,6 +133,7 @@ register("coordination-of-benefits-dual-insurance", {
 <p>Understanding the math behind dual coverage shows why COB matters so much. Here&rsquo;s how a <strong>$5,000 medical bill</strong> flows through two insurance plans:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">COB Payment Flow &mdash; $5,000 Specialist Visit &mdash; Dual Coverage</div>
     <div class="line-item">
         <span>Provider billed amount</span>

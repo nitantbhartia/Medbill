@@ -44,7 +44,6 @@ register("california-medical-billing-laws", {
         <li><a href="#bill-example">Annotated California hospital bill</a></li>
         <li><a href="#statute-of-limitations">California statute of limitations on medical debt</a></li>
         <li><a href="#how-to-dispute">How to dispute a California hospital bill</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -147,7 +146,8 @@ register("california-medical-billing-laws", {
 <p>The following example shows a 2-day inpatient hospital stay in California with four common billing problems: a upcoded room classification, split physician and hospital bills, a facility fee, and a balance billing charge from an out-of-network anesthesiologist.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; California General Hospital &mdash; Date of Service: 01/14/2026 &ndash; 01/16/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/14/2026 &ndash; 01/16/2026</div>
     <div class="line-item error">
         <span>Revenue Code 0200 &mdash; ICU Room &amp; Board (2 days &times; $8,400/day) &nbsp; &#10060; <em>Patient was in step-down unit, not ICU. ICU rate is 3&times; the step-down rate. Request medical records to verify room assignment.</em></span>
         <span>$16,800.00</span>
@@ -237,34 +237,6 @@ register("california-medical-billing-laws", {
 
 <div class="key-takeaway">
     <strong>Ready to dispute your California bill?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; our system flags every charge above Medicare rates, identifies balance billing violations, and generates a dispute letter ready to mail. Takes under two minutes.
-</div>
-
-<h2 id="case-studies">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: $18,000 ER bill cut to $2,484 under California&rsquo;s charity care law &mdash; San Jose</h3>
-    <p><strong>Situation:</strong> A family of three in San Jose received an $18,000 emergency room bill after the mother was treated for a severe asthma attack. The family had no insurance at the time of service.</p>
-    <p><strong>Patient profile:</strong> Family of 3, combined household income $72,000/year. At 270% of FPL &mdash; above this hospital&rsquo;s free-care cutoff but below the state&rsquo;s 400% FPL limit, so eligible for a discounted payment.</p>
-    <p><strong>Action:</strong> The family applied for charity care under AB 1020 within 60 days of receiving the bill. Because the hospital was a nonprofit subject to both AB 1020 and IRS 501(r), the hospital&rsquo;s policy provided an 85% discount at 270% FPL. Additionally, BillKarma&rsquo;s bill audit identified a duplicate lab charge ($340) and an upcoded E&M level that reduced the base bill by an additional $1,100 before the discount was applied.</p>
-    <p><strong>Result:</strong> Original bill $18,000, adjusted to $16,560 after error corrections, then reduced to $2,484 after the 85% AB 1020 discount. The family set up a 24-month payment plan at $103.50/month, zero interest.</p>
-    <p><strong>Savings: $15,516.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: Illegal credit report entry removed &mdash; Sacramento</h3>
-    <p><strong>Situation:</strong> A patient in Sacramento received a $4,200 hospital bill in August 2025. By January 2026 &mdash; just 140 days after the first billing statement &mdash; the hospital had referred the debt to a collections agency, which reported it to Equifax. Reporting medical debt to a credit bureau broke California Civil Code 1785.27 and Health and Safety Code 127425.</p>
-    <p><strong>Action:</strong> The patient filed a complaint with the state&rsquo;s Hospital Bill Complaint Program (HCAI), attaching the billing statement and the Equifax collections entry. The patient also sent the collector a letter citing Civil Code 1785.27. The hospital pulled the account back and the collector asked Equifax to delete the entry.</p>
-    <p><strong>Result:</strong> Collections entry removed from credit report within 45 days of the complaint. The patient then applied for charity care and received a 60% discount on the balance.</p>
-    <p><strong>Savings: Collections removed; $2,520 in charity care discount.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: $3,200 anesthesiologist balance bill eliminated &mdash; Los Angeles</h3>
-    <p><strong>Situation:</strong> A patient in Los Angeles underwent a scheduled cholecystectomy (gallbladder removal) at an in-network hospital. The facility, surgeon, and anesthesiologist were all presented as in-network before the procedure. After surgery, the patient received a separate $5,800 bill from the anesthesiologist&rsquo;s group, of which insurance paid $2,600, leaving a $3,200 balance bill.</p>
-    <p><strong>Action:</strong> The patient submitted a dispute to the anesthesiologist&rsquo;s billing department citing the federal No Surprises Act and California Health and Safety Code 1371.9. The patient also filed a complaint with the DMHC. The DMHC found that the anesthesiologist had never properly notified the patient of out-of-network status, and the balance bill was prohibited.</p>
-    <p><strong>Result:</strong> The $3,200 balance bill was withdrawn within 30 days of the DMHC complaint. The patient&rsquo;s total liability was capped at their in-network copay: $250.</p>
-    <p><strong>Savings: $3,200.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

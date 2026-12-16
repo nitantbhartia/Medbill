@@ -232,12 +232,6 @@ register("patient-rights-emergency-room", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: ER demanded insurance card before treating chest pain</h3>
-    <p>A 54-year-old patient arrived at a hospital ER with chest pain and shortness of breath. The registration desk told him he needed to provide his insurance card before being seen. He waited 25 minutes at the desk while staff processed his insurance information before a nurse began his screening exam. Under EMTALA, the hospital was required to begin the medical screening exam promptly regardless of insurance status. The patient filed a complaint with his CMS regional office, and the hospital was investigated and required to implement corrective measures. <strong>If this happens to you, insist on being seen immediately and document the delay&mdash;it is an EMTALA violation.</strong></p>
-</div>
 
 <h2 id="hospitals-can-do">6. What hospitals CAN do that surprises patients</h2>
 

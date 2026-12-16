@@ -44,7 +44,6 @@ register("south-dakota-medical-billing", {
         <li><a href="#major-hospitals">SD hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in South Dakota</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations on medical debt</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -126,7 +125,8 @@ register("south-dakota-medical-billing", {
 <p>Here&rsquo;s a sample bill from a Sioux Falls hospital for a patient treated for gallbladder removal. The patient was uninsured and received the bill before learning they qualified for Medicaid expansion.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Sanford USD Medical Center &mdash; Date of Service: 09/15/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 09/15/2025</div>
     <div class="line-item">
         <span>47562 &mdash; Laparoscopic cholecystectomy (facility fee)</span>
         <span>$14,800</span>
@@ -194,21 +194,6 @@ register("south-dakota-medical-billing", {
 </ul>
 
 <p><strong>Wage garnishment.</strong> If a creditor wins a judgment, <a href="https://sdlegislature.gov/api/Statutes/21-18-51.html" target="_blank" rel="noopener">SDCL &sect; 21-18-51</a> limits what it can take from your pay each week. The limit is the lesser of 20% of your disposable earnings or the amount above 40 times the federal minimum wage. It drops by $25 a week for each dependent family member who lives with you.</p>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Aberdeen patient retroactively covered by Medicaid expansion</h3>
-    <p>An Aberdeen resident earning $17,200/year had gallbladder surgery in October 2023 without insurance, receiving a $28,000 bill. A hospital social worker noted that SD Medicaid expansion had taken effect July 1, 2023 and the patient likely qualified. The patient applied for Medicaid retroactively.</p>
-    <p>SD Medicaid confirmed eligibility and covered the full procedure. <strong>Total bill eliminated: $28,000.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Rapid City patient disputes No Surprises Act violation</h3>
-    <p>A Rapid City patient had a scheduled outpatient procedure at an in-network facility. He later received a $2,600 bill from an out-of-network radiologist who read his imaging. Under the federal No Surprises Act, ancillary providers at in-network facilities cannot balance bill without prior written consent.</p>
-    <p>The patient filed a complaint with CMS. The agency confirmed the violation and required the radiologist group to write off the balance. <strong>Total savings: $2,600.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

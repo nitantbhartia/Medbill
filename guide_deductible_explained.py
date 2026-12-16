@@ -65,6 +65,7 @@ register("what-is-a-deductible", {
 </div>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Example &mdash; $250 Office Visit &mdash; $3,000 Deductible, Not Yet Met</div>
     <div class="line-item">
         <span>Provider billed amount</span>
@@ -187,15 +188,6 @@ register("what-is-a-deductible", {
     <li><strong>Out-of-pocket max phase:</strong> Once your total payments (deductible + coinsurance + copays) reach your OOP max, insurance covers 100% for the rest of the year.</li>
 </ol>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: High-cost year on a $3,000 deductible / 20% coinsurance / $8,000 OOP max plan</h3>
-    <p><strong>Situation:</strong> Maria has a cancer diagnosis in March. She has a $3,000 deductible, 20% coinsurance, and an $8,000 out-of-pocket maximum. She has $0 applied toward any of these at the start of the year.</p>
-    <p><strong>Total covered treatment cost (allowed amounts): $85,000</strong></p>
-    <p>Step 1: Maria pays first $3,000 (deductible). Step 2: She pays 20% of the next $25,000 = $5,000 (coinsurance). Step 3: She has now paid $8,000 total, hitting her OOP max. The remaining $57,000 in treatment costs is covered 100% by insurance.</p>
-    <p><strong>Maria&rsquo;s total cost: $8,000</strong> — not $85,000. The OOP max is a catastrophic cost ceiling. Without it, 20% of $85,000 would be $17,000. She also <a href="/scan">scanned her hospital bill</a> and found $3,400 in overcharges that were corrected before insurance processed the claim, preventing her from paying 20% on inflated charges.</p>
-</div>
 
 <p>For a deeper dive, see <a href="/guides/out-of-pocket-maximum/">our complete guide to out-of-pocket maximums</a> and <a href="/guides/what-is-coinsurance/">how coinsurance is calculated</a>.</p>
 

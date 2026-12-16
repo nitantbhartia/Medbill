@@ -43,7 +43,6 @@ register("settle-medical-debt-collections", {
         <li><a href="#settlement-letter">Settlement letter annotated</a></li>
         <li><a href="#negotiation-scripts">Negotiation scripts that work</a></li>
         <li><a href="#protecting-yourself">Protecting yourself during settlement</a></li>
-        <li><a href="#case-studies">Real settlement outcomes</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -191,27 +190,6 @@ register("settle-medical-debt-collections", {
 
 <div class="key-takeaway">
     <strong>Research the original hospital.</strong> Our <a href="/hospitals/">hospital directory</a> shows billing grades, markups, and charity care details &mdash; if the hospital charges 4x Medicare rates, you can argue the original bill was inflated, which supports a lower settlement.
-</div>
-
-<h2 id="case-studies">7. Real settlement outcomes</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case 1: $6,200 ER collection — settled for $1,860 (30%)</h3>
-    <p>A patient's ER visit for chest pain (CPT 99285, 71046, 80053, 93010) was billed at $6,200 and sent to collections. They <a href="/scan">uploaded the original bill to BillKarma</a> and found the total Medicare value was $980. They sent a settlement letter offering $1,240 (20%), citing the Medicare comparison. The collector countered at $2,480. They agreed at $1,860 (30%).</p>
-    <p><strong>Total savings: $4,340 (70%). Paid via cashier's check after written agreement received.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case 2: $3,400 lab collection — settled for $680 (20%) near SOL</h3>
-    <p>A $3,400 lab bill from 2022 was in collections. The patient checked the <a href="/statute-of-limitations">SOL calculator</a> — the debt was 8 months from expiring in their state (<a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California &mdash; 4 years on written contracts</a>). They sent a settlement letter offering $510 (15%), citing the approaching SOL. The collector accepted $680 (20%).</p>
-    <p><strong>Total savings: $2,720 (80%). SOL leverage made the difference.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case 3: $8,900 surgery collection — charity care + settlement = $890 total</h3>
-    <p>A $8,900 surgery bill went to collections. The patient applied for <a href="/guides/hospital-financial-assistance-charity-care/">charity care</a> at the original nonprofit hospital. With a household income at 240% FPL, they received a 60% write-off, reducing the valid balance to $3,560. They then sent a settlement letter to the collector for the corrected amount, offering $890 (25% of $3,560). The collector accepted.</p>
-    <p><strong>Total paid: $890 on an $8,900 original collection. Total savings: $8,010 (90%).</strong></p>
 </div>
 
 {_embed(mode="cost", title="What does Medicare pay for your services?", subtitle="Enter a CPT code to see the fair rate.")}

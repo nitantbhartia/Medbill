@@ -43,7 +43,6 @@ register("nursing-home-billing", {
         <li><a href="#common-errors">7 most common nursing home billing errors</a></li>
         <li><a href="#how-to-audit">How to audit a nursing home bill</a></li>
         <li><a href="#how-to-dispute">How to dispute nursing home charges</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -94,7 +93,8 @@ register("nursing-home-billing", {
 <p>Here&rsquo;s a sample monthly statement for a Medicare patient in a skilled nursing facility after hip replacement surgery.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Monthly Statement &mdash; Sunrise Skilled Nursing &amp; Rehab &mdash; Billing Period: 03/01&ndash;03/31/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Monthly Statement &mdash; Sample Provider &mdash; Billing Period: 03/01&ndash;03/31/2026</div>
     <div class="line-item">
         <span>Revenue 0119 &mdash; Semi-private room &amp; board (31 days &times; $485/day)</span>
         <span>$15,035</span>
@@ -170,21 +170,6 @@ register("nursing-home-billing", {
 </ol>
 
 <p>For non-Medicare billing disputes, send a written dispute letter to the facility&rsquo;s billing department with a copy of the itemized statement, your notes on what was and wasn&rsquo;t provided, and a request for a line-by-line review. See our <a href="/guides/dispute-letter-template/">dispute letter template</a> for a starting point.</p>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Therapy upcoding: 14 overbilled PT units reversed</h3>
-    <p>A family member of a nursing home patient noticed that the monthly statement showed 42 physical therapy units, but the care plan specified a maximum of 30 units per week and the patient had been hospitalized for 3 days mid-month. They requested the daily therapy logs.</p>
-    <p>The logs showed 28 units provided, not 42. The family filed a Medicare redetermination request. The facility credited the 14-unit overage. <strong>Total savings: $840.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Chronic medications billed to Medicare Part A instead of Part D</h3>
-    <p>A Medicare patient&rsquo;s monthly SNF statement included $620 in maintenance medications (lisinopril, atorvastatin, metformin) that she had been taking prior to her SNF admission. These are Part D drugs and cannot be billed to Part A.</p>
-    <p>The patient&rsquo;s daughter disputed the charges with documentation showing the medications were on the pre-admission medication list. The facility reversed the charges. <strong>Refund: $620.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

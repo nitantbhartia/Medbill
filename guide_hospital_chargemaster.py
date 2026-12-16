@@ -47,7 +47,6 @@ register("hospital-chargemaster-explained", {
         <li><a href="#affects-your-bill">How the chargemaster affects your bill</a></li>
         <li><a href="#price-transparency">The price transparency revolution</a></li>
         <li><a href="#negotiate-with-data">How to use chargemaster data to negotiate</a></li>
-        <li><a href="#case-study">Case study: $16,000 bill negotiated to $3,800</a></li>
         <li><a href="#future-pricing">The future of hospital pricing</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
@@ -150,6 +149,7 @@ register("hospital-chargemaster-explained", {
 <p><strong>If you&rsquo;re out-of-network:</strong> This is where the chargemaster causes the most damage. Your insurer pays its allowed amount (which may be based on Medicare rates, median in-network rates, or some other formula). The hospital can then balance-bill you for the difference between the chargemaster price and the allowed amount. On a $20,000 chargemaster charge where your insurer&rsquo;s allowed amount is $5,000, you could receive a bill for $15,000.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">How the chargemaster flows to your bill &mdash; ER visit example</div>
     <div class="line-item">
         <span>ER visit level 4 (CPT 99284) &mdash; chargemaster price</span>
@@ -233,38 +233,7 @@ register("hospital-chargemaster-explained", {
 
 <p><strong>Step 6: Escalate if needed.</strong> If the first billing representative cannot approve a significant discount, ask for a supervisor or the patient financial services manager. Reference the hospital&rsquo;s financial assistance policy (required for all nonprofit hospitals under IRS 501(r)) and ask whether you qualify for additional reductions.</p>
 
-<h2 id="case-study">7. Case study: $16,000 bill negotiated to $3,800</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Uninsured patient uses chargemaster + Medicare comparison to negotiate 76% off</h3>
-    <p>Maria, a 34-year-old freelance graphic designer in Georgia, had no health insurance when she went to the ER with severe abdominal pain. She was diagnosed with appendicitis and underwent a laparoscopic appendectomy. Ten days later, she received the bill.</p>
-    <p><strong>The original bill (chargemaster rates):</strong></p>
-    <ul>
-        <li>ER visit level 5 (CPT 99285): $5,200</li>
-        <li>CT scan abdomen/pelvis with contrast (CPT 74178): $4,800</li>
-        <li>Laparoscopic appendectomy (CPT 44970): $3,600</li>
-        <li>Anesthesia, general (base + time units): $1,400</li>
-        <li>IV fluids, medications, supplies: $1,000</li>
-    </ul>
-    <p><strong>Total billed: $16,000</strong></p>
-    <p>Maria uploaded her bill to <a href="/scan">BillKarma</a> and saw the Medicare comparison for the same services:</p>
-    <ul>
-        <li>ER visit level 5: Medicare pays $481</li>
-        <li>CT abdomen/pelvis with contrast: Medicare pays $176</li>
-        <li>Laparoscopic appendectomy: Medicare pays $870 (facility fee, DRG-based equivalent)</li>
-        <li>Anesthesia: Medicare pays $320</li>
-        <li>IV fluids, medications, supplies: Medicare pays approximately $95</li>
-    </ul>
-    <p><strong>Total Medicare would pay: approximately $1,942</strong></p>
-    <p>The chargemaster total of $16,000 was <strong>8.2x what Medicare would pay</strong> for the same services. Maria called the billing department with this data and offered to pay 2x the Medicare rate &mdash; approximately $3,880 &mdash; as a lump sum within two weeks.</p>
-    <p>After two calls and an escalation to the patient financial services manager, the hospital accepted $3,800 &mdash; a <strong>76% reduction</strong> from the original bill. The hospital also informed her that she could apply for financial assistance for additional forgiveness, but the $3,800 settlement was sufficient for her income level.</p>
-    <p><strong>Original chargemaster bill: $16,000. Final payment: $3,800. Savings: $12,200.</strong></p>
-</div>
-
-<p>Maria&rsquo;s case illustrates why the Medicare rate is such a powerful negotiation anchor. The hospital was not losing money at $3,800 &mdash; that amount was roughly 2x what Medicare would have paid, and hospitals accept Medicare patients at Medicare rates every day without going bankrupt. The chargemaster price of $16,000 was never a reflection of cost; it was a negotiating position.</p>
-
-<h2 id="future-pricing">8. The future of hospital pricing</h2>
+<h2 id="future-pricing">7. The future of hospital pricing</h2>
 
 <p>The chargemaster&rsquo;s days as a secret price list are over, but the system that created it &mdash; where hospitals set arbitrarily high list prices and negotiate down from there &mdash; remains largely intact. Several forces are pushing for further change:</p>
 

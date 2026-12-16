@@ -44,7 +44,6 @@ register("indiana-medical-billing-laws", {
         <li><a href="#hospital-pricing">Hospital pricing in Indiana</a></li>
         <li><a href="#hip-2">HIP 2.0: Indiana&rsquo;s Healthy Indiana Plan</a></li>
         <li><a href="#dispute">How to dispute an Indiana hospital bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -225,30 +224,6 @@ register("indiana-medical-billing-laws", {
         </ul>
     </li>
 </ol>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: $480 facility fee refund under IC 16-51-1 at IU Health off-campus clinic</h3>
-    <p><strong>Situation:</strong> An Indianapolis patient visited an IU Health primary care clinic for a routine follow-up appointment (CPT 99214). The clinic was located in a strip mall three miles from the nearest IU Health hospital campus. The patient received two bills: a <strong>$185 physician fee</strong> and a <strong>$480 facility fee</strong> coded as a hospital outpatient department visit. Total billed: <strong>$665</strong> for a routine office visit.</p>
-    <p><strong>Action:</strong> The patient identified the facility fee on the itemized bill and confirmed the clinic&rsquo;s off-campus location. She submitted a written dispute to IU Health citing IC 16-51-1, which bars large nonprofit hospital systems from using the hospital claim form for care in an office setting more than 250 yards from the hospital. She included the clinic address, the date of service, and a copy of the relevant statutory text.</p>
-    <p><strong>Outcome:</strong> IU Health reversed the facility fee within 21 days and issued a <strong>$480 refund</strong>. The patient&rsquo;s final cost was the $185 physician fee, consistent with what an independent physician&rsquo;s office would charge. <strong>Savings: $480.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: HIP 2.0 enrollment eliminated $12,400 emergency surgery bill</h3>
-    <p><strong>Situation:</strong> A Terre Haute resident earning $14,800/year (98% FPL) underwent emergency appendectomy at a Community Health Network hospital. He was uninsured at the time of admission and received a bill for <strong>$12,400</strong> at commercial self-pay rates.</p>
-    <p><strong>Action:</strong> A hospital financial counselor screened the patient for Medicaid eligibility during the post-discharge follow-up. The patient qualified for HIP 2.0 and enrolled through Indiana FSSA. In this example, FSSA set a coverage start date that included the emergency surgery. That does not always happen, so apply right away. The hospital rebilled at Medicaid rates.</p>
-    <p><strong>Outcome:</strong> The $12,400 commercial bill was replaced with the Medicaid-rate bill of approximately $2,800, which HIP Basic covered except for the $75 inpatient copay. <strong>Patient&rsquo;s final cost: $75.</strong> Savings: $12,325.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: Charity care at Ascension St. Vincent reduced $8,200 bill to $0</h3>
-    <p><strong>Situation:</strong> A single mother in Fort Wayne with two children and an annual income of $28,000 (approximately 140% FPL) received an $8,200 bill from Ascension St. Vincent for a three-day hospital stay related to pneumonia. She had employer-sponsored insurance with a $5,000 deductible, and insurance paid $3,200 &mdash; leaving her responsible for <strong>$5,000</strong> (her full deductible).</p>
-    <p><strong>Action:</strong> The patient applied to Ascension St. Vincent&rsquo;s financial assistance program. Ascension&rsquo;s published FAP offers full write-off of patient responsibility for families below 200% FPL and sliding-scale discounts up to 400% FPL. At 140% FPL, the patient qualified for a complete write-off of her out-of-pocket balance.</p>
-    <p><strong>Outcome:</strong> Ascension St. Vincent applied financial assistance to eliminate the remaining <strong>$5,000 patient balance</strong>. The patient owed $0. <strong>Savings: $5,000.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

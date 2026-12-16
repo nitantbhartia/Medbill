@@ -179,6 +179,7 @@ register(
 </p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
   <h3>Sample Newborn Hospital Bill With Flagged Errors</h3>
   <div class="line-item">
     <span class="desc">Newborn Nursery &mdash; Day 1 (Admission Day)</span>
@@ -313,44 +314,8 @@ register(
   </p>
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-  <h3>Case Study: NICU Billing Error &mdash; $8,400 Overbill Caught</h3>
-  <p>
-    A family in Houston received a $94,000 NICU bill after their premature daughter spent 23 days in the
-    NICU. When they requested the itemized bill, they discovered 3 days had been billed at Level IV
-    intensive care rates ($6,200/day) when the medical record showed those days were spent in the Level III
-    unit ($3,400/day). The difference: $8,400 in incorrect charges. The family also found two days of
-    duplicate respiratory therapy charges totaling $1,800. After submitting a formal dispute with the
-    medical records as evidence, the hospital reversed $10,200 in charges. With 20% coinsurance, the family&rsquo;s
-    corrected out-of-pocket obligation dropped by $2,040.
-  </p>
-</div>
 
-<div class="case-study">
-  <h3>Case Study: Wrong Nursery Day Count &mdash; $1,200 Overcharge</h3>
-  <p>
-    A family in Atlanta received a newborn bill showing 4 days of well-baby nursery care at $720/day ($2,880).
-    The mother&rsquo;s discharge paperwork showed a 3-day vaginal delivery stay. The baby was discharged
-    the same day as the mother. The correct nursery charge was 2 days (admission day and day 2;
-    discharge day not billed). The hospital had billed 4 days in error&mdash;a $1,440 overcharge.
-    After the family disputed with the itemized bill and discharge records, the hospital corrected the
-    nursery days and reprocessed the claim. With 20% coinsurance, the net savings was $288.
-  </p>
-</div>
-
-<div class="case-study">
-  <h3>Case Study: Retroactive Medicaid for the Newborn</h3>
-  <p>
-    An uninsured mother in Texas delivered a healthy baby at a county hospital. The mother did not qualify
-    for Texas Medicaid, but a social worker informed her that her newborn automatically qualified for
-    CHIP (the Children&rsquo;s Health Insurance Program) from the moment of birth.
-    The family applied within 30 days of birth, and CHIP coverage was applied retroactively to the birth date.
-    The baby&rsquo;s $3,200 hospital bill was covered entirely. The mother&rsquo;s $11,800 bill remained
-    her responsibility, but the hospital&rsquo;s charity care program covered 80% after a financial hardship application.
-  </p>
-</div>
 
 <h2 id="financial-assistance">7. Medicaid Retroactive Coverage and Financial Assistance</h2>
 <p>

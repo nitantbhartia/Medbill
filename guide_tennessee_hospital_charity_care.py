@@ -43,7 +43,6 @@ register("tennessee-hospital-charity-care", {
         <li><a href="#real-bill">Annotated Tennessee hospital bill</a></li>
         <li><a href="#if-denied">What to do if you&rsquo;re denied</a></li>
         <li><a href="#tenncare">TennCare eligibility and enrollment</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -115,7 +114,8 @@ register("tennessee-hospital-charity-care", {
 <p>Here&rsquo;s a sample bill from a Tennessee hospital for an uninsured patient treated in the emergency department for chest pain, with a 6-hour observation period.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; TriStar Skyline Medical Center &mdash; Date of Service: 02/14/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/14/2026</div>
     <div class="line-item flagged">
         <span>99285 &mdash; Emergency Department Level 5 (facility) &nbsp; &#9888; <em>Level 5 for chest pain workup &mdash; verify clinical documentation supports highest severity</em></span>
         <span>$5,840</span>
@@ -177,27 +177,6 @@ register("tennessee-hospital-charity-care", {
 <p>Most adults without children or a disability do not qualify for TennCare, no matter how low their income is. If you fall in the coverage gap, you may qualify for cost-sharing reductions on the ACA marketplace if your income is at least 100% FPL. Apply at healthcare.gov during open enrollment or after a qualifying life event. Use BillKarma&rsquo;s <a href="/hospitals/">hospital directory</a> to find Tennessee hospitals with the most generous charity care policies before scheduling care.</p>
 
 <p><strong>Have insurance and got a surprise bill?</strong> The federal No Surprises Act limits you to in-network cost-sharing for most emergency care and most out-of-network care at in-network facilities. Call 1-800-985-3059 for help. Tennessee also has <a href="https://publications.tnsosfiles.com/acts/110/pub/pc0840.pdf" target="_blank" rel="noopener">a 2018 law</a> that requires health care facilities to give written notice, and get your signature, before they collect out-of-network charges. The <a href="https://www.tn.gov/content/dam/tn/commerce/documents/insurance/interpretiveopinions/IO_100518.pdf" target="_blank" rel="noopener">Tennessee Department of Commerce and Insurance</a> takes questions at 615-741-2218.</p>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Vanderbilt charity care eliminates $28,000 surgery bill</h3>
-    <p>An uninsured Nashville resident earning $19,500/year (134% FPL) required emergency gallbladder surgery at Vanderbilt University Medical Center. The total bill was $28,400. Within 3 days of hospitalization, a financial counselor offered to screen the patient for assistance.</p>
-    <p>At 134% FPL, the patient qualified for 100% charity care. <strong>Bill eliminated: $28,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>HCA TriStar payment plan negotiation</h3>
-    <p>A Nashville-area patient earning $52,000/year (356% FPL) received a $14,800 bill for an appendectomy. Too high to qualify for the maximum sliding-scale discount, the patient requested a payment plan and cited financial hardship based on existing student loan and car payments.</p>
-    <p>TriStar agreed to a 24-month interest-free payment plan and a 20% &ldquo;prompt pay&rdquo; discount for setting up automatic payments. <strong>Effective bill reduced to $11,840, paid at $493/month.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Balance bill dispute under federal No Surprises Act</h3>
-    <p>A Knoxville patient with employer insurance received surgery at an in-network Ballad Health facility. An out-of-network assistant surgeon billed $2,600 above the patient&rsquo;s in-network cost-sharing. The federal No Surprises Act applied.</p>
-    <p>The patient disputed the charge citing the NSA. The provider was required to reduce the bill to the in-network cost-sharing amount. <strong>Savings: $2,350.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

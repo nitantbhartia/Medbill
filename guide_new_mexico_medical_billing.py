@@ -45,7 +45,6 @@ register("new-mexico-medical-billing", {
         <li><a href="#debt-collection">Debt collection rules and patient protections</a></li>
         <li><a href="#how-to-dispute">How to dispute a New Mexico hospital bill</a></li>
         <li><a href="#bill-example">Annotated New Mexico hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -188,7 +187,8 @@ register("new-mexico-medical-billing", {
 <h2 id="bill-example">8. Annotated New Mexico hospital bill</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Sangre de Cristo Medical Center &mdash; Emergency Department &mdash; Date of Service: 03/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Emergency Department &mdash; Date of Service: 03/22/2026</div>
     <div class="line-item error">
         <span>99285 &mdash; ED Visit Level 5, listed for a minor laceration repair &nbsp; &#10060; <em>A minor laceration repair (12001&ndash;12018) is typically treated at Level 2&ndash;3 complexity unless significant complicating factors are documented. Request physician notes to verify Level 5 complexity documentation.</em></span>
         <span>$2,350.00</span>
@@ -215,33 +215,10 @@ register("new-mexico-medical-billing", {
     </div>
 </div>
 
-<h2 id="case-study">9. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $9,400 ER bill zeroed via retroactive Medicaid &mdash; Albuquerque</h3>
-    <p><strong>Situation:</strong> An uninsured Albuquerque resident received a $9,400 ER bill from Presbyterian Hospital after a severe asthma attack. She did not know she qualified for Medicaid.</p>
-    <p><strong>Patient profile:</strong> Single adult, annual income $18,500 &mdash; approximately 118% FPL. Well under the 138% Medicaid limit.</p>
-    <p><strong>Action:</strong> BillKarma identified Medicaid eligibility and guided the patient through the Medicaid application. She applied within 30 days of the ER visit.</p>
-    <p><strong>Result:</strong> Medicaid approved retroactive coverage. The hospital billed Medicaid and the patient&rsquo;s balance was reduced to zero.</p>
-    <p><strong>Savings: $9,400.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: Collector stops after proof of low income &mdash; Santa Fe</h3>
-    <p><strong>Situation:</strong> A Santa Fe resident with a $2,800 medical debt got a notice that a collector planned to sue. The household income was below 200% of the poverty level.</p>
-    <p><strong>Action:</strong> The patient sent the collector the state&rsquo;s Attestation of Indigency form and proof of income. The letter cited the Patients&rsquo; Debt Collection Protection Act.</p>
-    <p><strong>Result:</strong> The collector found that the patient qualified and stopped all collection actions.</p>
-    <p><strong>Result in dollars: no lawsuit, lien or garnishment on the $2,800 debt.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $920 surprise neurology bill eliminated &mdash; Las Cruces</h3>
-    <p><strong>Situation:</strong> A Las Cruces patient received a $920 bill from an out-of-network neurology group that had consulted on their case during an ER visit at an in-network hospital. No advance consent was obtained.</p>
-    <p><strong>Action:</strong> Dispute filed under the federal No Surprises Act. CMS confirmed the NSA violation.</p>
-    <p><strong>Result:</strong> The neurology group withdrew the bill within 21 days.</p>
-    <p><strong>Savings: $920.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Debt protection depends on your income.</strong> If you earn more than 200% FPL, the hospital can still sue you for payment. Use Medicaid, charity care, and negotiation to resolve the bill early. <a href="/scan">BillKarma can help you find every available discount.</a>

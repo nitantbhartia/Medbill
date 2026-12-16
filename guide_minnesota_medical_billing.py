@@ -44,7 +44,6 @@ register("minnesota-medical-billing-laws", {
         <li><a href="#pricing-transparency">Hospital pricing and cost transparency in MN</a></li>
         <li><a href="#insurance-complaints">Minnesota insurance complaint process</a></li>
         <li><a href="#dispute-steps">How to dispute a Minnesota hospital bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -212,7 +211,8 @@ register("minnesota-medical-billing-laws", {
 </ol>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Twin Cities Regional Medical Center &mdash; Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item error">
         <span>99285 &mdash; Emergency Dept Visit, High Severity + Balance Bill from OON Emergency Physician &nbsp; &#10060; <em>Balance billing for emergency services violates MN Statute 62Q.556. You owe only in-network cost-sharing regardless of the physician&rsquo;s network status.</em></span>
         <span>$2,400.00 (balance billed: $1,600)</span>
@@ -237,30 +237,6 @@ register("minnesota-medical-billing-laws", {
         <span>IDENTIFIED ERRORS (illegal balance bill, excessive ultrasound markup)</span>
         <span>Up to &minus;$3,251 in correctable charges</span>
     </div>
-</div>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: Charity care screening eliminates $14,200 ER bill</h3>
-    <p><strong>Situation:</strong> A Minneapolis resident working as a freelance graphic designer was uninsured when she visited Hennepin Healthcare&rsquo;s emergency department for severe abdominal pain. She was diagnosed with acute appendicitis and underwent an emergency appendectomy. Total billed: <strong>$14,200</strong>. Her annual income was $28,000 &mdash; approximately 179% FPL for a single adult.</p>
-    <p><strong>Action:</strong> A patient financial counselor at Hennepin Healthcare screened her, as Minnesota Statutes 144.587 requires. She qualified for MinnesotaCare, but that coverage does not go back to cover past care. So the counselor also helped her apply for the hospital&rsquo;s charity care, and signed her up for MinnesotaCare through MNsure for the future.</p>
-    <p><strong>Outcome:</strong> The hospital&rsquo;s charity care program wrote off the full bill, because her income was under 200% FPL. <strong>Savings: $14,200.</strong> She now pays $28/month in MinnesotaCare premiums for comprehensive coverage including dental and mental health.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: Surprise billing arbitration &mdash; $6,800 anesthesiology balance bill eliminated under 62Q.556</h3>
-    <p><strong>Situation:</strong> A St. Paul patient had a scheduled knee arthroscopy at an in-network surgical center. The surgeon and facility were both in-network with her HealthPartners plan. After the procedure, she received a separate bill of <strong>$6,800</strong> from the anesthesiologist, who was out of network. The anesthesiologist&rsquo;s practice balance-billed her for the difference between their charge and the amount HealthPartners paid.</p>
-    <p><strong>Action:</strong> The patient filed a complaint with the Minnesota Department of Commerce citing MN Statute 62Q.556. She documented that she had not been notified before the procedure that the anesthesiologist was out of network and had no meaningful choice of anesthesia provider. The Commerce Department opened an investigation and contacted both HealthPartners and the anesthesiology practice.</p>
-    <p><strong>Outcome:</strong> The Commerce Department determined the balance bill violated 62Q.556. The anesthesiologist&rsquo;s practice was required to withdraw the $6,800 balance bill. The patient owed only her in-network copay of $150. <strong>Savings: $6,650.</strong> HealthPartners and the anesthesiology group resolved the payment dispute between themselves, as the statute requires.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: Mayo Clinic affiliate charity care &mdash; $31,000 cardiac bill reduced to $4,200</h3>
-    <p><strong>Situation:</strong> A Rochester-area patient was admitted to Mayo Clinic Hospital &ndash; Saint Marys Campus for a cardiac catheterization and stent placement after presenting with chest pain. Total billed: <strong>$31,000</strong>. The patient had a high-deductible health plan with a $6,500 deductible and 20% coinsurance. After insurance adjustments, patient responsibility was $12,400. The patient was a self-employed carpenter earning $52,000 annually for a household of three &mdash; approximately 215% FPL.</p>
-    <p><strong>Action:</strong> The patient applied to Mayo Clinic&rsquo;s financial assistance program within 30 days of the first billing statement. He submitted his most recent tax return, three months of bank statements, and a letter documenting seasonal income variability. Mayo&rsquo;s financial counselor determined he qualified for a 66% reduction under Mayo&rsquo;s sliding-scale FAP for patients between 200% and 300% FPL.</p>
-    <p><strong>Outcome:</strong> The $12,400 patient responsibility was reduced by 66% to <strong>$4,216</strong>. Mayo also offered a 12-month interest-free payment plan. <strong>Savings from financial assistance: $8,184.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

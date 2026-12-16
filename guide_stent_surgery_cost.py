@@ -97,12 +97,6 @@ register("stent-surgery-cost", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Emergency stent: $68,000 bill, $9,200 patient cost</h3>
-    <p>A 61-year-old teacher in Ohio had an emergency single-vessel PCI after a heart attack. The hospital&rsquo;s total charges were $68,000. His PPO paid the contracted rate of roughly $32,000, and his responsibility was his annual out-of-pocket maximum of $9,200&mdash;which he hit entirely on this one event. His deductible had not been met prior to this emergency.</p>
-</div>
 
 <h2 id="medicare-coverage">3. Medicare coverage and rates</h2>
 

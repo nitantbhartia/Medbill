@@ -198,13 +198,6 @@ register("medical-billing-rights-overview", {
 
 <p>If you receive a bill that seems unreasonably old, check both deadlines. A bill that arrives three years after service may violate your state's timely billing requirement even if it falls within the statute of limitations for lawsuits. See our <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations guide</a> for state-by-state details.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $8,400 ER bill arrives 14 months late in California</h3>
-    <p>A patient in California received an $8,400 emergency room bill 14 months after the date of service. The patient had been insured at the time of the visit, and the hospital was in the plan's network. But the hospital had failed to bill the insurance company within the insurer's timely filing window (typically 90 to 180 days). Under California law (<a href="https://california.public.law/codes/health_and_safety_code_section_1379" target="_blank" rel="noopener">Health and Safety Code Section 1379</a>), a contracted provider cannot collect from a patient what the health plan owes. The patient sent a written response citing the law and noting the hospital missed the plan's deadline. The hospital withdrew the bill entirely. <strong>Result: $8,400 bill eliminated.</strong></p>
-    <p>Have an old or suspicious bill? <a href="/scan">Scan it with BillKarma</a> to check for timing issues, coding errors, and overcharges before you pay.</p>
-</div>
 
 <h2 id="transparency">6. Price transparency requirements</h2>
 

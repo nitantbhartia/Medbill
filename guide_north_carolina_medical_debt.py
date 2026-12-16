@@ -43,7 +43,6 @@ register("north-carolina-medical-debt-laws", {
         <li><a href="#statute-of-limitations">Statute of limitations on NC medical debt</a></li>
         <li><a href="#bill-example">Annotated North Carolina hospital bill</a></li>
         <li><a href="#how-to-dispute">How to dispute a North Carolina hospital bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -145,7 +144,8 @@ register("north-carolina-medical-debt-laws", {
 <p>North Carolina hospital bills for patients who may be Medicaid-eligible or charity care-eligible can contain several problems. Here is an annotated example:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; North Carolina Community Hospital &mdash; Date of Service: 11/08/2025 &mdash; Patient Status: Uninsured</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 11/08/2025 &mdash; Patient Status: Uninsured</div>
     <div class="line-item error">
         <span>Bill sent before anyone checked for Medicaid or discounts &nbsp; &#10060; <em>Patient was uninsured at time of service with income below 138% FPL. The patient may qualify for Medicaid or for a 50% to 100% discount under the state medical debt program. Contact hospital financial services, apply for both, and ask for a hold on the account.</em></span>
         <span>[APPLY BEFORE PAYING]</span>
@@ -209,30 +209,6 @@ register("north-carolina-medical-debt-laws", {
 
 <div class="key-takeaway">
     <strong>Newly covered by NC Medicaid?</strong> Give the hospital your Medicaid ID and ask it to bill Medicaid for any covered dates. You can also <a href="/scan">upload your bill to BillKarma</a> to check the charges and create a letter to the hospital.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case Study 1: Wage garnishment attempt stopped &mdash; North Carolina</h3>
-    <p><strong>Situation:</strong> A Charlotte patient received a Notice of Garnishment from a medical debt collection agency seeking to garnish her wages for a $3,400 unpaid hospital bill from 2023. The collector had obtained a civil judgment in North Carolina district court.</p>
-    <p><strong>Action:</strong> The patient&rsquo;s consumer attorney filed a motion in the district court. It said North Carolina courts are not permitted to order wage garnishment for this kind of debt. The attorney also sent a letter to the collection agency notifying it that the garnishment attempt may violate the FDCPA (which prohibits threatening actions a collector cannot legally take).</p>
-    <p><strong>Outcome:</strong> The court quashed the garnishment order within 7 days. The collection agency withdrew its garnishment and subsequently accepted a negotiated settlement of $1,200 on the $3,400 debt. <strong>Wages protected; $2,200 saved on settlement.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 2: Newly Medicaid-eligible patient had $9,200 bill eliminated retroactively</h3>
-    <p><strong>Situation:</strong> A Raleigh patient was seen at a North Carolina nonprofit hospital in December 2023 &mdash; the month NC Medicaid expansion took effect. She was uninsured, earning $24,000 per year (approximately 120% FPL for a single person). She received a bill for $9,200. No one had told her about Medicaid.</p>
-    <p><strong>Action:</strong> The patient applied for NC Medicaid and asked for coverage of her December 2023 care. She told the hospital&rsquo;s patient financial services department and asked it to hold the bill. NC Medicaid approved her application and covered the December 2023 service.</p>
-    <p><strong>Outcome:</strong> Medicaid paid the hospital directly. <strong>Patient balance: $0. Savings: $9,200.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case Study 3: 3-year SOL defense dismissed stale NC medical debt lawsuit</h3>
-    <p><strong>Situation:</strong> A Greensboro patient received a collections lawsuit summons in January 2026 for a $2,800 hospital bill originally incurred in November 2021. The patient&rsquo;s last payment was in January 2022.</p>
-    <p><strong>Action:</strong> The patient filed a written Answer asserting the NC Gen. Stat. &sect; 1-52 3-year statute of limitations. The last payment was January 2022. The lawsuit was filed January 2026 &mdash; exactly 4 years after the last payment. The SOL had expired in January 2025.</p>
-    <p><strong>Outcome:</strong> The court dismissed the case, citing the expired SOL. The collector did not appeal. <strong>Amount saved: $2,800.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

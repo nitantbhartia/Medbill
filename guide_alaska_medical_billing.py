@@ -44,7 +44,6 @@ register("alaska-medical-billing", {
         <li><a href="#medicaid">Alaska Medicaid and coverage options</a></li>
         <li><a href="#complaints">How to file a complaint in Alaska</a></li>
         <li><a href="#sol">Statute of limitations and debt collection</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -102,10 +101,11 @@ register("alaska-medical-billing", {
 
 <h2 id="real-bill">4. Annotated Alaska hospital bill</h2>
 
-<p>Here&rsquo;s a sample bill from an Anchorage hospital for a patient admitted for chest pain evaluation. This patient was insured but received bills from multiple providers.</p>
+<p>Here&rsquo;s a sample bill from an Anchorage hospital for a patient admitted for chest pain evaluation. It shows an insured patient billed by more than one provider.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Alaska Regional Hospital &mdash; Anchorage &mdash; Date of Service: 02/14/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/14/2026</div>
     <div class="line-item">
         <span>99285 &mdash; Emergency Department Level 5 visit (facility)</span>
         <span>$6,420</span>
@@ -175,21 +175,6 @@ register("alaska-medical-billing", {
     <li>Home: up to $72,900 of your home&rsquo;s value is protected under the same rule.</li>
     <li>Before paying or acknowledging an old debt, consult Alaska Legal Services Corporation at alsc-law.org (free for income-qualifying Alaskans).</li>
 </ul>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Anchorage patient disputes $6,420 duplicate ER charge</h3>
-    <p>An Anchorage resident was billed twice for the same Level 5 ER visit after a chest pain evaluation at Alaska Regional Hospital. Both line items appeared on the same itemized bill with identical dates and CPT codes. The patient contacted the hospital billing department, pointed out the duplicate charge in writing, and requested correction.</p>
-    <p>The hospital confirmed the billing error within 5 business days and issued a corrected statement. <strong>Total savings: $6,420.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Fairbanks family qualifies for Providence charity care</h3>
-    <p>An uninsured Fairbanks family of four earning $58,000/year (approximately 186% FPL) received a $34,000 bill after a parent was hospitalized for three days with pneumonia at Fairbanks Memorial Hospital, a Providence affiliate. The family applied for financial assistance with two months of pay stubs and their most recent tax return.</p>
-    <p>Providence&rsquo;s policy covers 100% of charges for patients under 200% FPL. The application was approved in 14 days. <strong>Total bill eliminated: $34,000.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

@@ -44,7 +44,6 @@ register("medical-debt-statute-of-limitations", {
         <li><a href="#zombie-debt">Zombie debt: what to watch for</a></li>
         <li><a href="#sued">What to do if you&rsquo;re sued for old medical debt</a></li>
         <li><a href="#your-options">Your options when facing medical debt</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -184,6 +183,7 @@ register("medical-debt-statute-of-limitations", {
 <p>Here is an example of a zombie debt collection notice with the red flags an informed consumer should catch:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">NOTICE OF DEBT &mdash; ACME COLLECTIONS LLC &mdash; Account #: 7724918</div>
     <div class="line-item flagged">
         <span>Original creditor: &ldquo;City Medical Group&rdquo; &nbsp; &#9888; <em>Third-party debt buyer — not the original provider. Verify the original creditor name.</em></span>
@@ -247,24 +247,6 @@ register("medical-debt-statute-of-limitations", {
 
 <div class="key-takeaway">
     <strong>Facing a large medical debt?</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare actually pays for the services on your bill — if the original charges were inflated, that&rsquo;s leverage for negotiation even after the bill goes to collections.
-</div>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Time-barred debt lawsuit dismissed: $4,800 saved</h3>
-    <p>A patient in California received a lawsuit summons for a $4,800 medical debt from a 2019 hospitalization. California&rsquo;s longest limit for a bill like this is <a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">4 years</a>. The last payment on the account was in 2020, making the debt time-barred as of 2024. The patient filed a written Answer citing the expired SOL. The collector did not contest it, and the case was dismissed. <strong>Outcome: $0 paid on a $4,800 debt.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Zombie debt validation reveals debt already paid: $1,200 saved</h3>
-    <p>A patient in Texas received a letter from a debt collector for $1,200 in hospital services from 2021. He did not recognize the collector. He sent a debt validation letter by certified mail within 30 days. The collector&rsquo;s validation showed an account number. Cross-referencing his own records, he found the original account had been paid in full by his insurer — the debt buyer had purchased erroneous account data. The collector withdrew the claim. <strong>Outcome: $0 paid; potential credit harassment avoided.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Settlement on $9,000 collections debt: 35 cents on the dollar</h3>
-    <p>A patient in Florida had a $9,000 hospital bill from 2022 go to collections. The debt was within the SOL. Unable to pay the full amount, she contacted the collections agency and offered a lump-sum settlement. After two rounds of negotiation, the agency accepted $3,150 (35% of the balance) as payment in full. The agreement was put in writing before payment was sent. <strong>Recovery: $5,850 below the original balance.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

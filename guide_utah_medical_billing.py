@@ -45,7 +45,6 @@ register("utah-medical-billing", {
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
         <li><a href="#how-to-dispute">How to dispute a Utah hospital bill</a></li>
         <li><a href="#bill-example">Annotated Utah hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -186,7 +185,8 @@ register("utah-medical-billing", {
 <h2 id="bill-example">8. Annotated Utah hospital bill</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Wasatch Valley Medical Center &mdash; Outpatient Surgery Center &mdash; Date of Service: 02/14/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Outpatient Surgery Center &mdash; Date of Service: 02/14/2026</div>
     <div class="line-item error">
         <span>27130 &mdash; Total Hip Arthroplasty &nbsp; &#10060; <em>Medicare pays approximately $9,000 for this code in an outpatient setting. At $58,000 billed, this is 6.4&times; Medicare. Any patient earning under 250% FPL should apply for charity care before paying a dollar.</em></span>
         <span>$58,000.00</span>
@@ -213,25 +213,9 @@ register("utah-medical-billing", {
     </div>
 </div>
 
-<h2 id="case-study">9. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $42,000 surgical bill reduced 80% via Utah charity care &mdash; Salt Lake City</h3>
-    <p><strong>Situation:</strong> An uninsured Salt Lake City resident underwent emergency appendectomy surgery at an Intermountain Health nonprofit hospital. Total bill: $42,000.</p>
-    <p><strong>Patient profile:</strong> Married couple, two children, household income $58,000 (approximately 180% FPL for a family of four). Above Utah Medicaid limit but within charity care range.</p>
-    <p><strong>Action:</strong> BillKarma identified the applicable charity care threshold (100% write-off up to 200% FPL at this specific hospital). The patient applied with documentation.</p>
-    <p><strong>Result:</strong> The hospital approved full charity care at 180% FPL, writing off the entire $42,000 balance.</p>
-    <p><strong>Savings: $42,000.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $5,200 anesthesia surprise bill dismissed &mdash; Provo</h3>
-    <p><strong>Situation:</strong> A Provo patient had orthopedic surgery at an in-network hospital. The hospital and surgeon were in-network, but the anesthesiologist was out-of-network. No advance written consent was obtained.</p>
-    <p><strong>Action:</strong> The patient disputed the $5,200 balance bill under the federal No Surprises Act. A complaint was filed with CMS.</p>
-    <p><strong>Result:</strong> CMS confirmed the NSA violation. The anesthesiology group withdrew the balance bill within 30 days. The patient owed only their in-network cost-sharing.</p>
-    <p><strong>Savings: $5,200.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Always ask for the financial assistance policy.</strong> Nonprofit hospitals must give it to you for free. For-profit hospitals may have their own programs. <a href="/scan">Upload your bill to BillKarma</a> to check eligibility and get a pre-filled application.

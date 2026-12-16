@@ -95,12 +95,6 @@ register("knee-arthroscopy-cost", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Same surgery: $18,000 at hospital vs. $7,200 at ASC</h3>
-    <p>A 34-year-old with a medial meniscus tear received a hospital quote of $18,400 for a partial meniscectomy. Her orthopedic surgeon also operated at an ASC two miles away, which quoted $7,200 for the same procedure. Both were in-network with her insurer. She chose the ASC and paid $1,440 (20% coinsurance) instead of an estimated $3,680 at the hospital&mdash;saving $2,240 in cost-sharing on a lower total bill.</p>
-</div>
 
 <h2 id="hospital-vs-asc">3. Hospital vs. ambulatory surgery center</h2>
 

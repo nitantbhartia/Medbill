@@ -44,7 +44,6 @@ register("washington-state-medical-billing-laws", {
         <li><a href="#pricing-transparency">WA hospital pricing and transparency</a></li>
         <li><a href="#insurance-protections">WA insurance protections</a></li>
         <li><a href="#how-to-dispute">How to dispute a WA hospital bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -270,33 +269,6 @@ register("washington-state-medical-billing-laws", {
     <li><strong>Charity care denial:</strong> Contact the <a href="https://doh.wa.gov/data-and-statistical-reports/healthcare-washington/hospital-and-patient-data/hospital-financial-data" target="_blank" rel="noopener">WA Department of Health</a> hospital financial data program.</li>
     <li><strong>Federal No Surprises Act violations:</strong> File with the <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS No Surprises Help Desk</a> (1-800-985-3059).</li>
 </ul>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: $7,400 ER anesthesiology balance bill eliminated via BBPA arbitration &mdash; Seattle</h3>
-    <p><strong>Situation:</strong> A Seattle patient underwent emergency surgery for a ruptured appendix at an in-network hospital. The surgeon and facility were in-network, but the anesthesiologist was out-of-network. The patient received a $9,200 anesthesiology bill, of which insurance paid $1,800, leaving a $7,400 balance bill.</p>
-    <p><strong>Action:</strong> The patient filed a complaint with the WA OIC, citing the Balance Billing Protection Act. Because the anesthesiologist provided services at an in-network facility during an emergency, the BBPA prohibited any balance billing. The dispute went to baseball-style arbitration: the insurer offered $3,400 (the median in-network rate) and the anesthesiologist&rsquo;s group submitted $6,100. The arbitrator selected the insurer&rsquo;s offer of $3,400 as the more reasonable amount.</p>
-    <p><strong>Result:</strong> The patient&rsquo;s liability was capped at their in-network copay of $250. The $7,400 balance bill was eliminated entirely. The anesthesiologist&rsquo;s group received $3,400 total from the insurer (an additional $1,600 beyond the initial payment).</p>
-    <p><strong>Savings: $7,150.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: $32,000 hospital bill written off under charity care at Providence &mdash; Spokane</h3>
-    <p><strong>Situation:</strong> A single mother in Spokane was hospitalized for 4 days with pneumonia. She was uninsured at the time and received a $32,000 bill from Providence Sacred Heart Medical Center. Her annual household income was $41,000 (family of 2), which placed her at approximately 194% of FPL &mdash; well below the 300% FPL threshold for free charity care in Washington.</p>
-    <p><strong>Action:</strong> The patient contacted Providence&rsquo;s financial counseling department and submitted a charity care application with her two most recent pay stubs and a signed income affidavit. Providence confirmed her eligibility within 3 weeks.</p>
-    <p><strong>Result:</strong> The entire $32,000 bill was written off as charity care under RCW 70.170. Providence also retroactively applied charity care to a $1,800 outpatient radiology bill from 6 weeks prior. The patient owed $0.</p>
-    <p><strong>Savings: $33,800.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: Apple Health retroactive coverage saved $14,500 after ER visit &mdash; Tacoma</h3>
-    <p><strong>Situation:</strong> A 24-year-old Tacoma resident visited the ER for severe abdominal pain and was admitted for 2 days. He had no insurance at the time and received a combined bill of $14,500 from the hospital and treating physicians. His annual income was $19,000, putting him below the Apple Health eligibility threshold of 138% FPL.</p>
-    <p><strong>Action:</strong> A hospital social worker helped him apply for Apple Health within a week of discharge. Because Apple Health can cover care from before an application, his ER visit and hospitalization (which occurred within that window) were eligible for coverage.</p>
-    <p><strong>Result:</strong> Apple Health approved his application and covered the hospitalization retroactively at Medicaid rates. The hospital accepted the Medicaid reimbursement as payment in full. The patient&rsquo;s out-of-pocket cost was $0.</p>
-    <p><strong>Savings: $14,500.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

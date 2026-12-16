@@ -107,7 +107,8 @@ register("genetic-testing-billing", {
 <p>Here is a bill received by a patient who was told her BRCA test would be covered by insurance. The doctor ordered a multi-gene hereditary cancer panel.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Precision Genetics Lab &mdash; Date of Service: 09/12/2025</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 09/12/2025</div>
     <div class="line-item flagged">
         <span>81162 &mdash; BRCA1/BRCA2 full gene sequencing &nbsp; &#9888; <em>Billed at $4,800; Medicare rate is ~$2,400</em></span>
         <span>$4,800.00</span>
@@ -132,14 +133,6 @@ register("genetic-testing-billing", {
 
 <p>The insurer paid $2,100 toward the BRCA analysis (81162) and denied the other two genetic codes as "not pre-authorized." The lab sent the patient a bill for <strong>$5,700</strong>.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $7,800 BRCA test bill reduced to $250</h3>
-    <p>A 42-year-old woman with a family history of breast cancer (mother diagnosed at 47, maternal aunt at 52) was referred for BRCA testing by her gynecologist. Her doctor's office told her the test was "covered by insurance." The lab billed <strong>$7,800</strong> for BRCA full sequencing (81162) plus a 20-gene supplemental panel (81479). Her insurer covered $2,400 for the BRCA analysis but denied the supplemental panel as "investigational."</p>
-    <p>The lab sent her a bill for <strong>$5,400</strong>. She called the lab and asked for their self-pay price. They offered <strong>$250</strong> for the entire test&mdash;a price the lab routinely charges uninsured patients. She asked the lab to write off the insurance-denied amount and bill her at the self-pay rate. They agreed. <strong>Final cost: $250 instead of $5,400.</strong></p>
-    <p><strong>Lesson:</strong> Always ask labs for their self-pay or cash price. Many genetic testing labs charge $250&ndash;$500 cash for tests they bill insurance $5,000&ndash;$10,000. If your insurance denies the claim, the cash price is almost always available to you.</p>
-</div>
 
 <div class="key-takeaway">
     <strong>Critical step:</strong> If a lab bills you after an insurance denial, call and ask for the "self-pay" or "patient responsibility" price. Most labs will reduce a $5,000+ bill to $250&ndash;$500. Check your hospital's billing practices in our <a href="/hospitals/">hospital pricing directory</a>.
@@ -157,19 +150,7 @@ register("genetic-testing-billing", {
 
 <p><strong>Step 5: File a complaint if necessary.</strong> If the lab engaged in deceptive billing (told you the test was covered, failed to obtain pre-authorization, or billed at inflated rates), file a complaint with your state's attorney general consumer protection division and your state insurance commissioner.</p>
 
-<div class="case-study">
-    <h3>Case study: $3,200 prenatal screening bill eliminated through insurer appeal</h3>
-    <p>A 33-year-old pregnant woman received a bill for <strong>$3,200</strong> from Natera for a Panorama NIPT (prenatal cell-free DNA screening). Her OB's office had ordered the test during a routine prenatal visit. Her insurer denied the claim because she was under 35 and classified as "low risk."</p>
-    <p>She filed an appeal citing the American College of Obstetricians and Gynecologists (ACOG) 2020 guideline recommending NIPT be offered to all pregnant patients regardless of age. She included her OB's letter supporting the test as standard of care. The insurer overturned the denial and covered the test at the in-network rate. She also contacted Natera, which confirmed it would accept the insurance payment as payment in full with no balance billing. <strong>Final patient cost: $0.</strong></p>
-    <p><strong>Lesson:</strong> For NIPT bills, cite ACOG guidelines in your appeal. The standard of care has shifted to recommending NIPT for all pregnancies, and many insurers have not updated their age-based restrictions.</p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $5,600 prenatal genetic screening reclassified as preventive&mdash;covered at 100%</h3>
-    <p>A 29-year-old pregnant woman received a bill for <strong>$5,600</strong> from a genetics lab after her OB ordered a comprehensive prenatal screening panel that included carrier screening and an expanded NIPT. Her insurer processed the claim as diagnostic testing, applying her $3,000 deductible and 30% coinsurance, leaving her with <strong>$4,780</strong> in patient responsibility.</p>
-    <p>She filed an appeal arguing that the tests were preventive in nature&mdash;ordered as part of routine prenatal care with no prior indication of a genetic abnormality. She included ACOG guidelines recommending carrier screening and NIPT for all pregnancies, her OB&rsquo;s letter confirming the tests were ordered as standard preventive screening, and the ACA requirement that insurers cover USPSTF-recommended preventive services at no cost. The insurer reclassified the claim as preventive care and covered the full <strong>$5,600</strong> with zero patient cost-sharing. <strong>Savings: $4,780.</strong></p>
-    <p><strong>Lesson:</strong> If prenatal genetic screening is coded as diagnostic rather than preventive, appeal with ACOG guidelines and ACA preventive care rules. The coding distinction alone can mean the difference between $0 and thousands out of pocket.</p>
-</div>
 
 {_embed(mode="cost", cpt="81162", title="Look up genetic testing costs", subtitle="Enter the CPT code from your bill to see Medicare reimbursement rates.")}
 

@@ -173,15 +173,6 @@ register("botox-covered-by-insurance", {
     <li><strong>Missing modifier or diagnosis code.</strong> Some payers require modifier 22 (increased complexity) for extensive sessions or specific ICD-10 diagnosis codes. Missing these causes rejections.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Overturning a denied migraine Botox claim</h3>
-    <p><strong>Situation:</strong> Maria, 38, had been diagnosed with chronic migraine by her neurologist. Her insurer denied her Botox prior authorization, claiming insufficient documentation of failed preventive medications.</p>
-    <p><strong>The problem:</strong> Her neurologist&rsquo;s notes mentioned &ldquo;multiple failed medications&rdquo; but did not specify drug names, doses, or dates. The insurer&rsquo;s clinical reviewers could not verify the two-medication failure requirement.</p>
-    <p><strong>What she did:</strong> Maria worked with BillKarma to <a href="/fight-debt">dispute the denial</a>. Her neurologist amended the prior auth with a detailed medication history: topiramate 100mg (tried 6 months, discontinued due to cognitive side effects), propranolol 80mg (tried 4 months, inadequate response), and ajovy 225mg (tried 3 months, partial response only). A peer-to-peer review was requested.</p>
-    <p><strong>Result:</strong> The denial was overturned within 8 days. Maria&rsquo;s Botox sessions are now covered every 12 weeks, with a $45 specialist copay per visit. <strong>Annual savings: approximately $2,100.</strong></p>
-</div>
 
 <p>Our team identifies billing errors and helps you build appeals backed by medical billing expertise.</p>
 

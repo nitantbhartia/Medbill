@@ -43,7 +43,7 @@ register("freestanding-er-billing", {
     <ol>
         <li><a href="#what-are-freestanding-ers">What are freestanding ERs?</a></li>
         <li><a href="#why-bills-are-higher">Why freestanding ER bills are so much higher</a></li>
-        <li><a href="#real-bill-breakdown">A real freestanding ER bill, annotated</a></li>
+        <li><a href="#sample-bill">A sample freestanding ER bill, annotated</a></li>
         <li><a href="#state-regulations">States that regulate freestanding ERs</a></li>
         <li><a href="#how-to-dispute">How to dispute a freestanding ER bill</a></li>
         <li><a href="#alternatives">Alternatives: urgent care vs. freestanding ER</a></li>
@@ -88,12 +88,13 @@ register("freestanding-er-billing", {
 
 <p>Check how facilities in your area compare using our <a href="/hospitals/">hospital pricing directory</a>.</p>
 
-<h2 id="real-bill-breakdown">3. A real freestanding ER bill, annotated</h2>
+<h2 id="sample-bill">3. A sample freestanding ER bill, annotated</h2>
 
-<p>Here is an actual bill from a patient who visited a freestanding ER in suburban Texas for a <strong>sprained ankle</strong>. Total time in the facility: 90 minutes. Treatment: X-ray, ice pack, ACE bandage, prescription for ibuprofen.</p>
+<p>Here is what a bill can look like after a freestanding ER visit for a <strong>sprained ankle</strong>. Total time in the facility: 90 minutes. Treatment: X-ray, ice pack, ACE bandage, prescription for ibuprofen.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Premier Emergency Center &mdash; Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item flagged">
         <span>99284 &mdash; ER Visit Level 4 &nbsp; &#9888; <em>Sprained ankle is typically Level 2&ndash;3; Level 4 adds ~$1,500 to this bill</em></span>
         <span>$4,200.00</span>
@@ -122,14 +123,6 @@ register("freestanding-er-billing", {
 
 <p>Compare this to what the same visit would cost at urgent care: an office visit ($150&ndash;$250), ankle X-ray ($75&ndash;$150), and bandage (included). <strong>Total at urgent care: $225&ndash;$400.</strong> The freestanding ER billed <strong>18&ndash;32 times more</strong> for identical clinical care.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $8,400 sprained ankle at a freestanding ER</h3>
-    <p>A 34-year-old woman twisted her ankle playing soccer and drove to the nearest facility with an "Emergency" sign. She did not realize it was a freestanding ER rather than a hospital-affiliated urgent care. After a 90-minute visit involving an X-ray (no fracture), an ACE bandage, and a prescription for naproxen, she received a bill for <strong>$8,400</strong>.</p>
-    <p>The bill included a Level 4 ER visit ($4,200), a trauma activation fee ($1,800), an ankle X-ray ($890), and supply charges ($310). She requested an itemized bill, compared it against Medicare rates, and found the Medicare-equivalent cost was <strong>$340</strong>. She disputed the ER level (downgraded to Level 2), got the trauma fee removed entirely, and negotiated the remaining balance. <strong>Final payment: $1,200.</strong> Savings: $7,200.</p>
-    <p>Had she driven two miles further to an urgent care clinic, the entire visit would have cost <strong>$280</strong>.</p>
-</div>
 
 <div class="key-takeaway">
     <strong>Have your bill handy?</strong> <a href="/scan">Scan it with BillKarma</a>&mdash;we flag facility fee overcharges, upcoded ER levels, and bogus trauma fees in seconds.
@@ -167,18 +160,7 @@ register("freestanding-er-billing", {
 
 <p><strong>Step 5: File an insurance appeal.</strong> If your insurance paid based on ER rates but your condition did not require emergency care, appeal to have the claim reprocessed at urgent care rates.</p>
 
-<div class="case-study">
-    <h3>Case study: $5,600 strep throat visit reduced to $350</h3>
-    <p>A father brought his 12-year-old son to a freestanding ER in Colorado for a sore throat and fever. The visit lasted 45 minutes. A rapid strep test was positive. The doctor prescribed amoxicillin. The bill: <strong>$5,600</strong>&mdash;including a Level 3 ER visit ($2,400), facility fee ($1,800), rapid strep test ($380), and supply charges ($220).</p>
-    <p>The father <a href="/scan">uploaded the bill to BillKarma</a>, which flagged the facility fee as 8x the Medicare rate and identified the supply charges as inflated. He filed a dispute citing Medicare rate comparisons and requested downgrading to urgent care&ndash;equivalent coding. After two rounds of negotiation, the facility accepted <strong>$350</strong> as payment in full. <strong>Savings: $5,250.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $12,500 chest pain visit at a freestanding ER&mdash;then transferred to a hospital anyway</h3>
-    <p>A 58-year-old man experiencing mild chest tightness drove to the nearest open facility at 10 PM, which turned out to be a freestanding ER in suburban Houston. After an EKG, basic blood work, and a chest X-ray, the physician determined he needed a cardiac catheterization and transferred him by ambulance to a hospital ER 12 miles away. Total time at the freestanding ER: 75 minutes.</p>
-    <p>The freestanding ER billed <strong>$12,500</strong> for a Level 5 ER visit, EKG, troponin labs, and a chest X-ray. The hospital ER then billed an additional <strong>$3,700</strong> for the receiving evaluation before admitting him for the catheterization. His combined ER charges totaled <strong>$16,200</strong>&mdash;with the freestanding ER accounting for 77% of that amount despite providing no definitive treatment. After filing a dispute and citing Medicare rate comparisons, he got the freestanding ER bill reduced to <strong>$3,800</strong>. <strong>Savings: $8,700.</strong></p>
-    <p>Had he driven directly to the hospital ER, he would have avoided the freestanding ER charges entirely.</p>
-</div>
 
 {_embed(mode="markup", title="Compare your freestanding ER charges", subtitle="Enter the CPT code from your bill to see Medicare rates vs. what you were charged.", height="420")}
 

@@ -103,15 +103,6 @@ register("critical-illness-insurance", {
     <li>Self-inflicted conditions</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $45,000 breast cancer treatment &mdash; $5,800 in uncovered costs</h3>
-    <p><strong>Situation:</strong> Sandra was diagnosed with early-stage breast cancer. She had good employer health insurance with a $3,000 deductible and $7,500 out-of-pocket maximum. Her total treatment (surgery, radiation, oncology visits) had allowed charges of $65,000.</p>
-    <p><strong>Health insurance covered:</strong> All allowed amounts after her $3,000 deductible and coinsurance capped at her $7,500 OOP max. Her total medical out-of-pocket: $7,500.</p>
-    <p><strong>What health insurance did not cover:</strong> $1,200 in travel costs to a cancer center 90 miles away; $800 in parking fees over 3 months; $1,400 in lost wages from missed work; $400 in wigs and prosthetics (partially covered); $2,000 in childcare during treatment. Total non-covered costs: <strong>$5,800</strong>.</p>
-    <p><strong>If Sandra had a $25,000 critical illness policy</strong> at $38/month ($456/year), the lump-sum payment would have covered all $5,800 in non-covered costs and left $19,200 for other needs. Break-even on the premium: 56 years of premiums to equal the benefit &mdash; which is why critical illness insurance pays off so heavily if a covered condition occurs.</p>
-</div>
 
 {_embed(mode="cost", cpt="99213", title="Look up medical costs by procedure", subtitle="See what Medicare pays for common office visits and procedures.")}
 

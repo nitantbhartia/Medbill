@@ -45,7 +45,6 @@ register("montana-medical-billing", {
         <li><a href="#medicaid">Montana Medicaid HELP Act expansion</a></li>
         <li><a href="#complaints">How to file a complaint in Montana</a></li>
         <li><a href="#sol">Statute of limitations and debt collection</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -101,7 +100,8 @@ register("montana-medical-billing", {
 <p>Here&rsquo;s a sample ER bill from a Billings hospital for a patient treated for a kidney stone. The patient had in-network commercial insurance.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Billings Clinic &mdash; Date of Service: 02/20/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 02/20/2026</div>
     <div class="line-item">
         <span>99284 &mdash; Emergency Department Level 4 visit (facility)</span>
         <span>$3,480</span>
@@ -198,21 +198,6 @@ register("montana-medical-billing", {
 </ul>
 
 <p>Contact Montana Legal Services Association at montanalegalservices.org (1-800-666-6899) for free legal help if you are facing collection, garnishment, or need help understanding an old debt.</p>
-
-<h2 id="case-studies">9. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Billings patient disputes 885× promethazine markup</h3>
-    <p>A Billings patient with commercial insurance received a $13,400 ER bill that included $460 for a single promethazine injection &mdash; 885 times the Medicare allowable of $0.52. After uploading the bill to BillKarma and identifying the markup, the patient sent a written dispute to Billings Clinic billing, citing the Medicare rate, the 885&times; markup, and requesting an itemized cost justification.</p>
-    <p>The hospital reduced the promethazine charge to a reasonable cost-based amount. Combined with correction of a duplicate ER charge, <strong>total bill reduction: $4,680.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Rural Montana CAH patient applies for HELP Act Medicaid after hospitalization</h3>
-    <p>An uninsured Havre resident earning $19,500/year (approximately 130% FPL) was hospitalized for two days at Northern Montana Hospital (a CAH) after a diabetic emergency and received a $26,000 bill. A hospital financial counselor recommended applying for Montana Medicaid under the HELP Act expansion.</p>
-    <p>The patient applied through DPHHS and qualified under Medicaid expansion. Because the application was submitted within 90 days of the hospitalization, Medicaid was approved retroactively and the entire bill was covered. <strong>Total bill covered: $26,000.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

@@ -44,7 +44,6 @@ register("home-health-billing", {
         <li><a href="#annotated-bill">Annotated bill example — post-surgery home health episode</a></li>
         <li><a href="#visit-log">How to request and check your visit log</a></li>
         <li><a href="#billing-errors">Common home health billing errors and how to dispute them</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -213,6 +212,7 @@ register("home-health-billing", {
 <p>This is a sample itemized bill for a 30-day home health episode following hip replacement surgery. The patient received 8 visits total. The bill includes two items worth questioning — one billed at the wrong service level and one supply charge that appears to be bundled in the PDGM episode rate.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Home Health Agency Itemized Statement — 30-Day Episode &mdash; Jan 3, 2026 to Feb 2, 2026<br>Patient: Post-Hip Replacement Recovery &mdash; Medicare Part A</div>
     <div class="line-item">
         <span>G0151 &mdash; Physical therapy visit &times; 4 (Jan 5, 10, 17, 24)</span>
@@ -295,29 +295,16 @@ register("home-health-billing", {
     <li><strong>Escalate to the OIG hotline for potential fraud:</strong> If the discrepancy is significant and the agency is unresponsive, you can report suspected billing irregularities to the HHS OIG hotline at 1-800-HHS-TIPS.</li>
 </ol>
 
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
+
 
 <div class="key-takeaway">
     <strong>Facing a home health billing dispute?</strong> See how other patients' home health agencies are rated on billing accuracy in our <a href="/hospitals/">facility directory</a> — and find out if yours has a history of billing irregularities flagged by Medicare audits.
 </div>
 
-<div class="case-study">
-    <h3>Post-hip-replacement: 18 visits billed, 12 in the log — $2,400 recovered</h3>
-    <p>A 74-year-old patient in Ohio received home health after a total hip replacement. Her Medicare Summary Notice showed 18 skilled nursing and physical therapy visits billed over a 60-day period (two 30-day episodes). When her daughter requested the clinical visit log, it documented 12 visits. Six visits billed by the agency — at roughly $140 each — had no corresponding entry in the clinical record. The family submitted a written dispute referencing the specific dates and HCPCS codes billed versus what the log showed. The agency resubmitted corrected claims to Medicare. The patient's share of costs was adjusted downward by <strong>$2,400</strong> in total episode billing.</p>
-</div>
 
-<div class="case-study">
-    <h3>Six months of aide visits billed at skilled nursing rates — $8,800 potential overcharge identified</h3>
-    <p>A family in Florida noticed that their father's home health bills consistently showed G0162 (skilled nursing, complex) for every visit over a six-month period — 52 visits total. The agency employed a mix of RNs and home health aides, and the clinical notes for approximately 38 of those visits described personal care tasks: bathing assistance, meal preparation oversight, and companionship. G0162 bills at approximately $155 per visit; G0156 (home health aide) bills at approximately $68. The difference across 38 visits: <strong>$3,306 in per-visit overcharges</strong> — plus the PDGM episode inflations that resulted. After reporting the discrepancy to 1-800-MEDICARE and filing a formal dispute, Medicare initiated a review and the agency submitted corrected claims. The total billing adjustment on the six-month period was approximately $8,800.</p>
-</div>
 
-<div class="case-study">
-    <h3>Medicare Summary Notice reveals supply charges the agency's own itemized bill doesn't explain — $1,200 questioned</h3>
-    <p>A patient in Illinois recovering from a diabetic foot wound received home health for wound care over two 30-day episodes. Her quarterly MSN from Medicare showed that the agency had billed for dressing supply codes (A6216, A6257) as separate line items totaling $1,200 across both episodes — in addition to the standard PDGM episode payments. When she requested the agency's itemized bill, those supply line items did not appear on the statement the agency had given her, but were visible on the MSN as separately submitted claims. The patient contacted Medicare.gov, was connected with her Medicare Administrative Contractor, and reported the discrepancy. Under PDGM rules, routine wound dressings are included in the episode payment. The MAC initiated a claim review, and the $1,200 in duplicate supply claims was reversed. The patient owed nothing on those charges.</p>
-</div>
 
-<h2 id="faq">9. Frequently asked questions</h2>
+<h2 id="faq">8. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">
@@ -347,7 +334,7 @@ register("home-health-billing", {
 </div>
 
 
-<h2 id="sources">10. Sources</h2>
+<h2 id="sources">9. Sources</h2>
 
 <ul class="sources-list">
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/home-health/home-health-patient-driven-groupings-model" target="_blank" rel="noopener">CMS: Home Health Patient-Driven Groupings Model</a></li>

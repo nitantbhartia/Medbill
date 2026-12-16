@@ -44,7 +44,6 @@ register("delaware-medical-billing", {
         <li><a href="#complaints">How to file a complaint in Delaware</a></li>
         <li><a href="#garnishment">Wage garnishment and debt collection rules</a></li>
         <li><a href="#sol">Statute of limitations on medical debt</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -101,7 +100,8 @@ register("delaware-medical-billing", {
 <p>Here&rsquo;s a sample ER bill from a Wilmington-area hospital for a patient treated for a broken wrist. The patient had in-network coverage but received bills from an out-of-network radiologist.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; ChristianaCare Wilmington Hospital &mdash; Date of Service: 01/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/22/2026</div>
     <div class="line-item">
         <span>99283 &mdash; Emergency Department Level 3 visit (facility)</span>
         <span>$2,180</span>
@@ -177,21 +177,6 @@ register("delaware-medical-billing", {
 <p>Under <a href="https://delcode.delaware.gov/title10/c081/index.html" target="_blank" rel="noopener">10 Del. C. &sect; 8106</a>, the time limit to sue on most contract debts in Delaware is <strong>3 years</strong>. The clock starts when the right to sue arises, usually when the bill goes unpaid. We did not find a separate time limit for medical debt. After 3 years, you can raise the time limit as a defense if you are sued.</p>
 
 <p>A payment or a written promise to pay may restart the clock. If you are contacted about an old medical debt, contact Delaware Volunteer Legal Services at dvls.org or the Consumer Financial Protection Bureau at consumerfinance.gov before taking any action.</p>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Wilmington patient overturns an ER balance bill</h3>
-    <p>A patient treated at Christiana Hospital&rsquo;s in-network ER received a $1,900 balance bill from an out-of-network emergency physician. The patient had a state-regulated health plan. Under 18 Del. C. &sect; 3349, an out-of-network provider may not balance bill an insured patient for emergency care.</p>
-    <p>The patient filed a complaint with the Delaware Department of Insurance. The physician group then reprocessed the claim at the in-network rate. <strong>Total savings: $1,650.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Dover family approved for Bayhealth charity care</h3>
-    <p>An uninsured Dover family of three earning $52,000/year (approximately 221% FPL) received a $28,000 bill after a hospitalization at Bayhealth Kent General. The family applied for financial assistance and submitted two months of pay stubs and a prior-year tax return.</p>
-    <p>Bayhealth&rsquo;s sliding-scale program provided a 55% discount for patients at 200&ndash;250% FPL. The application was approved in 12 days. <strong>Bill reduced from $28,000 to $12,600.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

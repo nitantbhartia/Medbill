@@ -126,14 +126,6 @@ register("birth-control-insurance-coverage", {
     <li>If the IUD is being used to treat a non-contraceptive condition (e.g., endometriosis, heavy periods), the claim may be coded as a treatment rather than preventive contraception, triggering cost-sharing. Ask your provider which diagnosis code they will use on the claim.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $1,100 IUD charge reversed</h3>
-    <p><strong>Situation:</strong> Sarah had a Paragard copper IUD inserted at her OB-GYN&rsquo;s office. She received a bill for $1,100: $850 for the device and $250 for the insertion procedure. Her plan had a $2,500 deductible and the insurer applied the charges against her deductible.</p>
-    <p><strong>What went wrong:</strong> The claim was coded as a diagnostic procedure rather than a preventive contraceptive service. The provider&rsquo;s billing department used an incorrect diagnosis code that triggered Sarah&rsquo;s deductible.</p>
-    <p><strong>What Sarah did:</strong> She called her insurer, cited the ACA contraception mandate, and asked for the claim to be reviewed. The insurer requested a corrected claim from the provider&rsquo;s office. The provider resubmitted with the correct preventive care code. <strong>The $1,100 bill was zeroed out.</strong></p>
-</div>
 
 <h2 id="otc-contraception">5. Over-the-counter contraception (Opill and Plan B)</h2>
 

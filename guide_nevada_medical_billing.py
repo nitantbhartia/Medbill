@@ -43,7 +43,6 @@ register("nevada-medical-billing", {
         <li><a href="#major-hospitals">Nevada hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in Nevada</a></li>
         <li><a href="#payment-plans">Payment plans and financial assistance</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -106,7 +105,8 @@ register("nevada-medical-billing", {
 <p>Here&rsquo;s a sample ER bill from a Las Vegas&ndash;area hospital for a patient treated for kidney stones. The patient had a high-deductible plan with an out-of-network anesthesiologist.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Desert Regional Medical Center &mdash; Date of Service: 03/08/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 03/08/2026</div>
     <div class="line-item">
         <span>99284 &mdash; Emergency Department Level 4 visit (facility)</span>
         <span>$3,240</span>
@@ -174,27 +174,6 @@ register("nevada-medical-billing", {
 
 <div class="key-takeaway">
     <strong>Not sure what your bill should cost?</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare pays for any procedure on your Nevada hospital bill &mdash; then use that as your baseline for negotiation.
-</div>
-
-<h2 id="case-studies">7. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Las Vegas ER balance bill overturned under Nevada law</h3>
-    <p>A patient treated at a Las Vegas in-network hospital received a $2,800 bill from an out-of-network emergency physician. Under NRS 439B.745, out-of-network providers of emergency care cannot bill beyond the patient&rsquo;s in-network cost-sharing. The patient filed a complaint with the Nevada Division of Insurance.</p>
-    <p>The DOI confirmed the violation and required the provider to reprocess the claim at the in-network rate. <strong>Total savings: $2,400.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Reno patient approved for Renown Health charity care</h3>
-    <p>An uninsured Reno resident earning $22,000/year (151% FPL) received a $14,200 bill after a three-day hospitalization for pneumonia. After submitting two pay stubs and a utility bill, the patient applied for Renown&rsquo;s financial assistance program, which covers 100% for patients under 200% FPL.</p>
-    <p>The application was approved in 11 days. <strong>Total bill eliminated: $14,200.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Surprise anesthesia bill resolved through arbitration</h3>
-    <p>A Las Vegas patient received a scheduled knee surgery at an in-network facility. The anesthesiologist was out-of-network and billed $4,100 beyond the patient&rsquo;s in-network cost-sharing. The patient&rsquo;s insurer and the anesthesiologist were required to settle the payment through the federal independent dispute resolution process.</p>
-    <p>The arbitrator sided with the insurer&rsquo;s payment rate. <strong>Patient liability reduced to in-network copay: savings of $3,650.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

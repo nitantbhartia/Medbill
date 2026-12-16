@@ -91,12 +91,6 @@ register("how-much-does-xray-cost", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Same ankle X-ray: $180 vs. $890</h3>
-    <p>A runner in Colorado twisted her ankle and her doctor ordered an X-ray. The hospital outpatient department quoted $890 (imaging $340 + facility fee $550). A freestanding imaging center 2 miles away charged <strong>$180</strong> total. Same 3-view ankle X-ray (CPT 73610), same radiologist group reading the images. <strong>Savings: $710.</strong></p>
-</div>
 
 <h2 id="why-prices-vary">3. Why X-ray prices vary so much</h2>
 

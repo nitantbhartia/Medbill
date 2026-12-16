@@ -175,14 +175,6 @@ register("how-drug-formulary-tiers-work", {
     <li>You are close to your out-of-pocket maximum and every dollar of drug spend counts</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $4,800/year saved by switching tiers at open enrollment</h3>
-    <p><strong>Situation:</strong> James takes a Tier 5 specialty biologic for rheumatoid arthritis, costing him $650/month in coinsurance. His insurer uses an accumulator program, so the manufacturer&rsquo;s copay card had no effect on his OOP max.</p>
-    <p><strong>What he did:</strong> During open enrollment, he used the Medicare Plan Finder equivalent (his employer plan&rsquo;s formulary comparison tool) and found that a competing employer plan placed the same drug on Tier 4 with a $150/month copay cap. He switched plans during open enrollment.</p>
-    <p><strong>Result:</strong> $650 &rarr; $150 per month. <strong>Annual savings: $6,000.</strong> He also found the new plan had no accumulator program, so his manufacturer copay card now counted toward his OOP max. Total benefit: over $8,000/year.</p>
-</div>
 
 <h2 id="medicare-extra-help">8. Medicare Extra Help for low-income beneficiaries</h2>
 

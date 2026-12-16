@@ -43,7 +43,6 @@ register("uninsured-hospital-bill", {
         <li><a href="#charity-care">Financial assistance for uninsured patients</a></li>
         <li><a href="#good-faith">Your right to a good faith estimate</a></li>
         <li><a href="#negotiate">How to negotiate an uninsured hospital bill</a></li>
-        <li><a href="#case-studies">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -82,7 +81,8 @@ register("uninsured-hospital-bill", {
 <h2 id="bill-example">3. Annotated bill: uninsured vs. fair rate</h2>
 
 <div class="bill-example">
-    <div class="bill-header">ITEMIZED BILL — Riverside General Hospital (Uninsured Patient)</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">ITEMIZED BILL — Sample Hospital</div>
     <div class="line-item flagged">
         <span>99285 — ER Visit Level 5 &nbsp; &#9888; <em>Medicare pays $684. Markup: 5.5x</em></span>
         <span>$3,780</span>
@@ -178,26 +178,10 @@ register("uninsured-hospital-bill", {
     <strong>Check your hospital's pricing grade.</strong> Our <a href="/hospitals/">hospital directory</a> shows markup ratios, billing accuracy grades, and charity care details for hospitals near you &mdash; some hospitals routinely charge 5x Medicare while others charge 2x. Know where yours falls.
 </div>
 
-<h2 id="case-studies">7. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case 1: $14,200 appendectomy — charity care reduced to $0</h3>
-    <p>An uninsured patient earning $24,000/year had emergency appendix surgery billed at $14,200 (chargemaster rate). They applied for charity care at the nonprofit hospital. At ~154% FPL, they qualified for 100% free care. The entire bill was written off. They also applied for Medicaid retroactively to cover potential follow-up visits.</p>
-    <p><strong>Total savings: $14,200 (100%).</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 2: $6,800 ER visit — negotiated to $1,800 using Medicare rates</h3>
-    <p>An uninsured patient received a $6,800 ER bill. They <a href="/scan">uploaded it to BillKarma</a>, which showed the total Medicare value was $890. They called billing, cited the Medicare rates, and offered $1,780 (200% of Medicare) as a lump sum. The hospital accepted $1,800 after brief negotiation.</p>
-    <p><strong>Total savings: $5,000 (74%). One phone call plus data.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case 3: $3,200 imaging bill — self-pay discount plus payment plan</h3>
-    <p>An uninsured patient's MRI was billed at $3,200. They asked for the self-pay discount (40% at this hospital), reducing the bill to $1,920. They then set up a 12-month, zero-interest <a href="/guides/hospital-payment-plans/">payment plan</a> at $160/month.</p>
-    <p><strong>Total savings: $1,280 (40%) from self-pay discount alone. Manageable payments on the rest.</strong></p>
-</div>
+
 
 {_embed(mode="markup", title="What would Medicare pay for your charges?", subtitle="Enter a CPT code and amount to see the markup.", height="420")}
 

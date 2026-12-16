@@ -80,6 +80,7 @@ register("endoscopy-cost", {
 <p>This creates the most common endoscopy billing problem: <strong>your gastroenterologist and the facility are in-network, but the anesthesia provider is out-of-network.</strong> Under the No Surprises Act, if you had no ability to choose the anesthesia provider (which you typically do not in a GI suite), this out-of-network billing is prohibited. But the bill may still arrive, and you may still need to dispute it.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Endoscopy Bill Breakdown &mdash; Colonoscopy at Hospital Outpatient</div>
     <div class="line-item">
         <span>Facility fee (hospital outpatient)</span>

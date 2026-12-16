@@ -49,7 +49,6 @@ register("medical-device-billing", {
         <li><a href="#drg-bundling">DRG bundling vs. itemized billing</a></li>
         <li><a href="#bill-example">Reading a device-heavy hospital bill</a></li>
         <li><a href="#how-to-dispute">How to dispute inflated device charges</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#reduce-costs">How to reduce device costs before surgery</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
@@ -207,6 +206,7 @@ register("medical-device-billing", {
 <h2 id="bill-example">4. Reading a device-heavy hospital bill</h2>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="line-item">Surgeon fee &mdash; 27447 total knee arthroplasty | $5,200</div>
     <div class="line-item">Anesthesia &mdash; 01402 knee arthroplasty | $1,840</div>
     <div class="line-item flagged">Implant &mdash; knee system (tibial, femoral, patellar) | $47,000 <span class="flag-reason">Manufacturer list price for this system: $7,500&ndash;$9,000. Hospital acquisition cost estimated at $3,500&ndash;$5,500. Markup: 750&ndash;1,200%. Request catalog number from operative report.</span></div>
@@ -254,74 +254,7 @@ register("medical-device-billing", {
     attorney general or health care cost transparency office.
 </p>
 
-<h2 id="case-studies">6. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$47,000 knee implant when manufacturer price is $3,500</h3>
-    <p>
-        A 64-year-old retired firefighter underwent total knee replacement at a large urban hospital. His
-        itemized bill listed "total knee prosthetic system" at $47,000 with no manufacturer details. The
-        facility fee was $22,000 and surgeon fee $5,200, bringing the total to $74,200.
-    </p>
-    <p>
-        He requested his operative report and identified the implant as a standard Zimmer Biomet Persona
-        system. Research showed the manufacturer's list price for the complete system was approximately
-        $8,500, and industry analyses estimated hospital acquisition costs at $3,500 to $4,500 for
-        high-volume purchasers. The hospital was charging 950% above its estimated acquisition cost.
-    </p>
-    <p>
-        He submitted a written dispute to the billing department citing the published list price and
-        requesting the charge be reduced to 200% of list price ($17,000). After two rounds of
-        negotiation, the hospital reduced the implant charge to $19,500 &mdash; a $27,500 reduction.
-        His 20% coinsurance dropped from $9,400 to $3,900, saving him <strong>$5,500 out of pocket</strong>.
-        His insurer's share also decreased by $22,000.
-    </p>
-</div>
-
-<div class="case-study">
-    <h3>Spinal fusion hardware: $52,000 in device charges on a $148,000 bill</h3>
-    <p>
-        A 56-year-old teacher had a two-level lumbar spinal fusion. The hospital bill totaled $148,000,
-        with $52,000 in device charges: 8 pedicle screws at $4,200 each ($33,600), 2 titanium rods at
-        $3,800 each ($7,600), and 2 interbody cages at $5,400 each ($10,800). No catalog numbers were
-        provided.
-    </p>
-    <p>
-        After obtaining the operative report, the patient identified all hardware by catalog number.
-        Published manufacturer list prices totaled approximately $12,000 for the complete hardware set.
-        Estimated hospital acquisition cost: $6,000 to $8,000. The hospital was billing $52,000 for
-        hardware that cost it under $8,000 &mdash; a markup of over 550%.
-    </p>
-    <p>
-        The patient's insurer initiated a claim review after the patient shared the pricing research.
-        The insurer renegotiated the device charges down to $22,000, reducing the total bill to $118,000.
-        The patient's out-of-pocket maximum had already been reached, so the savings accrued entirely
-        to the insurer &mdash; but the patient's premium costs are ultimately affected by claims like
-        this across the system.
-    </p>
-</div>
-
-<div class="case-study">
-    <h3>Premium IOL lens billed at $4,500 without informed consent on cost</h3>
-    <p>
-        A 70-year-old Medicare patient underwent cataract surgery and received a premium multifocal
-        intraocular lens (IOL) billed at <strong>$4,500</strong>. Medicare covers the standard
-        monofocal IOL at no additional cost to the patient, but the surgeon&rsquo;s office upgraded
-        her to a premium lens without clearly explaining the out-of-pocket cost difference. The patient
-        assumed the lens was covered because Medicare covered the surgery itself.
-    </p>
-    <p>
-        After receiving the bill, the patient contacted the surgery center and pointed out that she
-        was never informed the premium lens would cost $4,500 more than the covered standard lens,
-        and no written cost disclosure or upgrade consent form had been signed. The surgery center
-        waived the $4,500 upcharge and billed the standard IOL rate instead. <strong>Total savings:
-        $4,500.</strong> Always ask your surgeon whether a standard device option is covered by
-        insurance before agreeing to a premium upgrade.
-    </p>
-</div>
-
-<h2 id="reduce-costs">7. How to reduce device costs before surgery</h2>
+<h2 id="reduce-costs">6. How to reduce device costs before surgery</h2>
 
 <p>
     The best time to address device costs is before surgery, not after. These strategies can reduce your
@@ -391,7 +324,7 @@ register("medical-device-billing", {
     <a href="/calculator">cost calculator</a> to look up Medicare rates for your procedure as a benchmark.
 </div>
 
-<h2 id="faq">8. Frequently asked questions</h2>
+<h2 id="faq">7. Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">

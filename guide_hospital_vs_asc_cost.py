@@ -43,7 +43,6 @@ register("hospital-vs-asc-cost", {
         <li><a href="#how-to-find-asc">How to find an accredited ASC</a></li>
         <li><a href="#hidden-gotcha">The hidden gotcha: out-of-network surgeon at an in-network ASC</a></li>
         <li><a href="#insurance-coverage">How insurance covers ASC costs</a></li>
-        <li><a href="#case-study">Illustrative case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -123,12 +122,13 @@ register("hospital-vs-asc-cost", {
 <p>This is the most common and costly surprise in ASC billing. Here is how it happens:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Scenario: Knee Arthroscopy at Oakdale Surgery Center</div>
-    <div class="line-item"><span>Oakdale Surgery Center (ASC) &mdash; in-network with Blue Shield &mdash; Facility fee</span><span>$3,100 billed</span></div>
-    <div class="line-item"><span>Blue Shield pays 80% of allowed amount ($2,200)</span><span>&minus;$1,760 paid by insurance</span></div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Scenario: Knee arthroscopy at a surgery center</div>
+    <div class="line-item"><span>Surgery center (ASC) &mdash; in-network with the health plan &mdash; Facility fee</span><span>$3,100 billed</span></div>
+    <div class="line-item"><span>The health plan pays 80% of allowed amount ($2,200)</span><span>&minus;$1,760 paid by insurance</span></div>
     <div class="line-item"><span>Patient ASC coinsurance (20%)</span><span>$440</span></div>
-    <div class="line-item flagged"><span>Dr. Reynolds, Orthopedic Surgeon &mdash; <strong>out-of-network</strong> with Blue Shield &nbsp; &#9888; <em>Warning: billed at full charge, no negotiated rate</em></span><span>$2,800 billed</span></div>
-    <div class="line-item error"><span>Blue Shield pays out-of-network rate (50% of UCR $1,800)</span><span>&minus;$900 paid by insurance</span></div>
+    <div class="line-item flagged"><span>Orthopedic surgeon &mdash; <strong>out-of-network</strong> with the health plan &nbsp; &#9888; <em>Warning: billed at full charge, no negotiated rate</em></span><span>$2,800 billed</span></div>
+    <div class="line-item error"><span>The health plan pays out-of-network rate (50% of UCR $1,800)</span><span>&minus;$900 paid by insurance</span></div>
     <div class="line-item error"><span>Patient owes surgeon balance &nbsp; &#10060; <em>Balance billing allowed in this state</em></span><span>$1,900</span></div>
     <div class="line-total"><span>Total patient cost (expected: ~$440)</span><span>$2,340</span></div>
 </div>
@@ -150,20 +150,9 @@ register("hospital-vs-asc-cost", {
     <li><strong>Medicare:</strong> Medicare Part B covers 80% of the ASC facility payment after the Part B deductible. The patient owes 20%&mdash;which is why the cost difference between ASC and hospital settings translates directly into lower Part B coinsurance for Medicare beneficiaries.</li>
 </ul>
 
-<h2 id="case-study">7. Illustrative case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Cataract surgery: patient saves $1,400 by switching from hospital to ASC</h3>
-    <p>A 68-year-old Medicare beneficiary in Arizona was scheduled for cataract surgery (CPT 66984) at a hospital outpatient department affiliated with her ophthalmologist&rsquo;s practice. The hospital&rsquo;s Medicare facility rate was $2,800. Her 20% coinsurance: $560.</p>
-    <p>Her ophthalmologist also had privileges at a certified ASC four miles away. The ASC&rsquo;s Medicare facility rate was $1,100. Her 20% coinsurance: $220. She rescheduled. Same surgeon, same lens implant, same procedure. <strong>Total savings: $340 in direct coinsurance, plus $1,700 preserved in Medicare spending.</strong> She had both eyes done at the ASC and saved $680 out of pocket compared to both eyes at the hospital.</p>
-</div>
 
-<div class="case-study">
-    <h3>ACL reconstruction: $4,900 ASC savings on a high-deductible plan</h3>
-    <p>A 29-year-old recreational soccer player in Tennessee with a $5,000 deductible health plan tore his ACL. His orthopedic surgeon operated out of both the regional hospital ($10,100 Medicare rate; commercial allowed ~$18,000) and a specialty ASC ($5,200 Medicare rate; commercial allowed ~$9,200).</p>
-    <p>At the hospital: $18,000 allowed amount, $5,000 deductible applied, leaving $13,000 at 20% coinsurance = $2,600 + $5,000 = $7,600 total patient cost. At the ASC: $9,200 allowed, $5,000 deductible applied, $4,200 at 20% = $840 + $5,000 = $5,840 total. <strong>ASC savings: $1,760 in out-of-pocket costs on the same deductible structure.</strong> He also recovered faster because the ASC scheduled him six weeks earlier than the hospital OR calendar allowed.</p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Before any elective surgery, ask your surgeon: &ldquo;Can this be done at a surgery center?&rdquo;</strong> If the answer is yes, compare the in-network ASC facility fee against the hospital&rsquo;s allowed amount for the same CPT code. The math almost always favors the ASC for patients with any remaining deductible exposure.

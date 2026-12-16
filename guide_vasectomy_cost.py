@@ -44,7 +44,6 @@ register("vasectomy-cost", {
         <li><a href="#insurance-coverage">How to verify insurance coverage in advance</a></li>
         <li><a href="#low-cost-options">Low-cost and sliding-scale options</a></li>
         <li><a href="#hsa-fsa">Using HSA or FSA funds</a></li>
-        <li><a href="#case-study">Illustrative case study</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -114,7 +113,8 @@ register("vasectomy-cost", {
 <p>A vasectomy bill from a urology office should be straightforward. Watch for these potential errors:</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Metro Urology Associates &mdash; Date of Service: 03/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Provider &mdash; Date of Service: 03/10/2026</div>
     <div class="line-item"><span>99204 &mdash; New patient office visit (pre-procedure consultation)</span><span>$220.00</span></div>
     <div class="line-item"><span>55250 &mdash; Vasectomy, bilateral, including post-op semen examination</span><span>$650.00</span></div>
     <div class="line-item flagged"><span>89300 &mdash; Semen analysis &nbsp; &#9888; <em>Warning: post-vasectomy semen analysis is bundled into 55250; billing separately may be an unbundling error</em></span><span>$145.00</span></div>
@@ -178,16 +178,6 @@ register("vasectomy-cost", {
 
 <div class="key-takeaway">
     <strong>If you have an HSA and no insurance coverage for vasectomies,</strong> paying with pre-tax HSA dollars is functionally equivalent to getting a 22%&ndash;37% discount on the procedure cost, depending on your federal and state marginal tax rates. Max your HSA contributions and use them for this procedure.
-</div>
-
-<h2 id="case-study">8. Illustrative case study</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Verifying coverage saves $650 &mdash; and catches an unbundling error</h3>
-    <p>A 36-year-old software engineer in Colorado with an employer-sponsored PPO called his insurer before scheduling a vasectomy. The first representative told him vasectomies were &ldquo;not covered as contraception.&rdquo; He called back, referenced CPT 55250 specifically, and asked a second representative to check his Summary of Benefits. The second call confirmed coverage at 80% after his deductible, with no prior authorization required.</p>
-    <p>He scheduled with a urology practice in-network with his plan. The total charge was $875. His insurance applied $423 to his deductible balance ($423 remaining) and paid $361 (80% of the remaining $452). His out-of-pocket cost: <strong>$514</strong>.</p>
-    <p>His itemized bill also included a separate $145 line for a post-procedure semen analysis (CPT 89300). BillKarma flagged this as a likely unbundling error since CPT 55250 includes post-op semen examination. He disputed it with the billing department. The $145 charge was removed. <strong>Additional savings: $145. Total out-of-pocket: $369.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

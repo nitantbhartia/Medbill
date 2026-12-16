@@ -121,12 +121,6 @@ register("how-to-apply-for-medicaid", {
 
 <p>In non-expansion states, childless adults without a disability often fall into a &ldquo;coverage gap&rdquo; &mdash; they earn too much for traditional Medicaid but too little for Marketplace subsidies. If you are in this situation, check whether your state offers any limited benefit programs or <a href="/guides/uninsured-hospital-bill/">see our guide on managing hospital bills without insurance</a>.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Maria in Texas vs. Maria in California</h3>
-    <p>Maria is a 34-year-old single adult earning $18,000 per year as a part-time retail worker. In <strong>California</strong> (expansion state), she qualifies for Medi-Cal with zero premiums and zero copays. In <strong>Texas</strong> (non-expansion state), she does not qualify for Medicaid because Texas does not cover childless adults regardless of income. Her only option is a Marketplace plan &mdash; but at her income, she would qualify for substantial subsidies through the ACA. The difference in coverage access is entirely determined by which state she lives in.</p>
-</div>
 
 <h2 id="how-to-apply">4. Step-by-step application process</h2>
 
@@ -237,10 +231,6 @@ register("how-to-apply-for-medicaid", {
 
 <p>Medicaid can cover medical expenses from up to <strong>3 months before your application date</strong>, provided you would have been eligible during that time. If you apply on or after January 1, 2027, <a href="https://www.law.cornell.edu/uscode/text/42/1396a" target="_blank" rel="noopener">federal law</a> cuts this to 1 month for adults covered by the Medicaid expansion and 2 months for most others. This is critical if you have outstanding hospital bills. When you apply, tell your caseworker about any unpaid medical expenses from before you applied so they can apply retroactive coverage.</p>
 
-<div class="case-study">
-    <h3>Case study: Retroactive coverage saves $14,200</h3>
-    <p>James, a 28-year-old in Ohio, was hospitalized after a car accident in January. He had no insurance and received a $14,200 bill. In March, a hospital financial counselor helped him apply for Medicaid. Because Ohio is an expansion state and James earned $19,000 per year, he qualified. Medicaid applied retroactive coverage to the January hospitalization, and the entire bill was covered. James paid $0 out of pocket.</p>
-</div>
 
 <h2 id="denied">8. What to do if you&rsquo;re denied</h2>
 

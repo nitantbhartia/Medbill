@@ -44,7 +44,6 @@ register("maryland-medical-billing-laws", {
         <li><a href="#medical-debt">Maryland medical debt protections</a></li>
         <li><a href="#insurance-protections">Maryland insurance protections</a></li>
         <li><a href="#dispute-bill">How to dispute a Maryland hospital bill</a></li>
-        <li><a href="#case-studies">Case studies: real Maryland patient results</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -200,7 +199,8 @@ register("maryland-medical-billing-laws", {
 <p>For deceptive or unfair billing practices (misleading collection notices, failure to provide itemized bills, billing for services not rendered), file a complaint with the Maryland Attorney General&rsquo;s Consumer Protection Division at <a href="https://www.marylandattorneygeneral.gov/Pages/CPD/" target="_blank" rel="noopener">marylandattorneygeneral.gov</a>.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Chesapeake Regional Medical Center &mdash; Date of Service: 01/15/2026 &ndash; 01/18/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/15/2026 &ndash; 01/18/2026</div>
     <div class="line-item">
         <span>Revenue Code 0120 &mdash; Semi-Private Room &amp; Board (3 nights &times; $2,800/night)</span>
         <span>$8,400.00</span>
@@ -236,35 +236,6 @@ register("maryland-medical-billing-laws", {
 </div>
 
 <p>The path to the corrected liability: (1) file HSCRC complaint to enforce the approved surgical rate, reducing the hernia repair from $18,200 to $14,600; (2) challenge the recovery room charge if it is bundled into the approved rate, potentially eliminating $3,400; (3) appeal the financial assistance denial, because at 268% FPL the law requires at least 60% off (Health-General &sect; 19-214.1). The combination brings total patient responsibility from $35,750 to an estimated $6,200 or less.</p>
-
-<h2 id="case-studies">8. Case studies: real Maryland patient results</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: $3,600 overcharge reversed after HSCRC rate dispute &mdash; Baltimore</h3>
-    <p><strong>Situation:</strong> A patient in Baltimore underwent an outpatient endoscopy (CPT 43239) at a local hospital. The hospital billed $6,200 for the procedure. The patient requested the HSCRC-approved rate schedule and discovered the approved rate for the procedure was $2,600 &mdash; more than $3,600 below what was billed.</p>
-    <p><strong>Patient profile:</strong> Insured through employer-sponsored CareFirst plan. After insurance adjustment, patient responsibility was quoted at $2,100 based on the inflated charge.</p>
-    <p><strong>Action:</strong> The patient filed a formal complaint with the HSCRC, attaching the itemized bill showing the $6,200 charge alongside the HSCRC-approved rate of $2,600. The patient also sent a copy of the complaint to the hospital&rsquo;s billing department.</p>
-    <p><strong>Result:</strong> The HSCRC investigated and confirmed the overcharge. The hospital corrected the bill to the approved rate and resubmitted to CareFirst. The patient&rsquo;s out-of-pocket responsibility dropped from $2,100 to $780 &mdash; a savings of $1,320 in direct patient costs, plus $2,280 in insurer savings.</p>
-    <p><strong>Savings: $1,320 out-of-pocket ($3,600 total overcharge corrected).</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: $14,000 bill reduced to $0 after charity care approval &mdash; Prince George&rsquo;s County</h3>
-    <p><strong>Situation:</strong> An uninsured patient in Prince George&rsquo;s County was hospitalized for 2 nights after a gallbladder emergency (cholecystectomy, CPT 47563). The total bill was $14,000 &mdash; consistent with the HSCRC-approved rate (no overcharge), but unaffordable on the patient&rsquo;s income of $28,000/year (single, 179% FPL).</p>
-    <p><strong>Patient profile:</strong> Single, uninsured, income $28,000 (179% FPL). Below the 200% FPL threshold for free care under Maryland hospital financial assistance regulations.</p>
-    <p><strong>Action:</strong> The patient applied for financial assistance through the hospital&rsquo;s patient financial services office, submitting pay stubs and the most recent tax return. The hospital initially processed the application slowly and sent the bill to a pre-collection notice after 60 days.</p>
-    <p><strong>Result:</strong> After the patient followed up with a written request citing Health-General Article &sect; 19-214.1, the hospital approved full charity care. The $14,000 bill was written off entirely. The pre-collection notice was rescinded.</p>
-    <p><strong>Savings: $14,000.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: 3-year statute of limitations defense stops $9,400 collections lawsuit &mdash; Montgomery County</h3>
-    <p><strong>Situation:</strong> A patient in Montgomery County received a collections lawsuit in 2025 for a $9,400 hospital bill from December 2021. The patient had made no payments on the debt and had not acknowledged it in writing. The 3-year statute of limitations under Maryland C&amp;JP &sect; 5-101 had expired in December 2024.</p>
-    <p><strong>Action:</strong> The patient filed an answer to the lawsuit raising the statute of limitations as an affirmative defense. The patient cited Maryland Courts and Judicial Proceedings Code &sect; 5-101 and provided documentation showing the last date of service (December 2021) and the absence of any payment or written acknowledgment since that date.</p>
-    <p><strong>Result:</strong> The court granted the patient&rsquo;s motion to dismiss. The debt was time-barred and the collector could not obtain a judgment. The patient owed nothing.</p>
-    <p><strong>Savings: $9,400.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

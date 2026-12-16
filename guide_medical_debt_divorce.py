@@ -91,12 +91,6 @@ register("medical-debt-and-divorce", {
     </tbody>
 </table>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>$87,000 cancer treatment bill in a community property state</h3>
-    <p>Sarah was diagnosed with breast cancer during her marriage in California. Treatment cost $87,000 after insurance. Two years later, the couple divorced. Because the debt was incurred during the marriage, the court treated it as community debt&mdash;even though only Sarah received the treatment. Sarah&rsquo;s attorney successfully argued for a 60/40 split based on income disparity, reducing Sarah&rsquo;s share to <strong>$34,800</strong>.</p>
-</div>
 
 <h2 id="equitable-distribution">3. Equitable distribution states: how courts decide</h2>
 
@@ -144,10 +138,6 @@ register("medical-debt-and-divorce", {
     </tbody>
 </table>
 
-<div class="case-study">
-    <h3>Pre-marriage medical debt surprise</h3>
-    <p>Michael married Lisa, not knowing she had $34,000 in medical debt from a car accident before they met. During divorce proceedings in Ohio (equitable distribution), Michael&rsquo;s attorney successfully argued the debt was Lisa&rsquo;s separate pre-marital obligation. The court assigned 100% of the pre-marriage debt to Lisa. However, $8,200 in medical bills from during the marriage was split 60/40 based on income.</p>
-</div>
 
 <h2 id="protect-yourself">6. 5 ways to protect yourself</h2>
 
@@ -200,10 +190,6 @@ register("medical-debt-and-divorce", {
     <li><strong>Enforcement:</strong> Failure to pay court-ordered medical expenses is enforceable through contempt proceedings.</li>
 </ul>
 
-<div class="case-study">
-    <h3>$12,000 orthodontics dispute</h3>
-    <p>After divorce, a mother in Virginia started orthodontic treatment for their 13-year-old ($12,000 total) without consulting the father. The custody agreement required mutual consent for non-emergency expenses over $500. The father argued he shouldn&rsquo;t have to pay his 50% share ($6,000) because he wasn&rsquo;t consulted. The court ruled that orthodontics, while not an emergency, was a &ldquo;reasonable and necessary&rdquo; medical expense and ordered the father to pay&mdash;but also admonished the mother for not consulting him first.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

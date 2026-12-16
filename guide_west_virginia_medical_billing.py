@@ -44,7 +44,6 @@ register("west-virginia-medical-billing", {
         <li><a href="#major-hospitals">WV hospital prices and financial help</a></li>
         <li><a href="#complaints">How to file a complaint in West Virginia</a></li>
         <li><a href="#statute-of-limitations">Statute of limitations: 5 or 10 years</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -116,7 +115,8 @@ register("west-virginia-medical-billing", {
 <p>Here&rsquo;s a sample bill from a Charleston-area hospital for a patient treated for pneumonia. The patient had Medicaid but also received services from out-of-network providers.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; CAMC General Hospital &mdash; Date of Service: 01/10/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/10/2026</div>
     <div class="line-item">
         <span>99233 &mdash; Subsequent hospital care, high complexity (per day, 4 days)</span>
         <span>$4,840</span>
@@ -190,21 +190,6 @@ register("west-virginia-medical-billing", {
 
 <div class="key-takeaway">
     <strong>Find out which time limit applies before you act on an old bill.</strong> If you get a collection notice, check the dates and ask for a copy of any contract. Get legal advice before you pay or sign anything.
-</div>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Charleston patient eliminates $16,000 bill through Medicaid and charity care</h3>
-    <p>An uninsured Charleston resident earning $21,000/year (144% FPL) was hospitalized for four days with pneumonia, accumulating a $16,290 bill. A hospital social worker noted that at 144% FPL the patient was just above the Medicaid threshold but below the charity care free-care cutoff.</p>
-    <p>The patient applied for both WV Medicaid (which covered the admission retroactively, as the income verification placed them at 136% FPL after deductions) and the hospital&rsquo;s charity care program as backup. Medicaid covered the full hospitalization. <strong>Total bill eliminated: $16,290.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Beckley patient disputes $8,320 antibiotic markup</h3>
-    <p>A Raleigh County patient received a $14,800 hospital bill that included $8,320 in ceftriaxone antibiotic charges based on a per-unit rate 54 times the Medicare allowable. The patient uploaded the bill to BillKarma, which flagged the medication markup and provided the Medicare allowable rate.</p>
-    <p>Armed with that data, the patient negotiated directly with the hospital billing department and also filed a complaint with the WV Insurance Commission. The hospital agreed to reprice the antibiotic charges to a reasonable rate. <strong>Total savings on medication line items alone: $7,940.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

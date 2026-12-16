@@ -178,14 +178,6 @@ register("kidney-stone-treatment-cost", {
 
 <p><strong>The cost of prevention vs. recurrence:</strong> If you have had one kidney stone, you are more likely to have another. A $400 urine test and $20/month potassium citrate or thiazide diuretic is dramatically cheaper than another ER visit and procedure. Follow through with your urologist&rsquo;s recommended prevention workup&mdash;it is both medically and financially the right decision.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: $1,100 overcharge found on kidney stone ER bill</h3>
-    <p><strong>Situation:</strong> A 44-year-old patient went to the ER for severe flank pain. CT confirmed a 5mm right ureteral stone. He was given IV ketorolac and tamsulosin and discharged. He received a combined bill of $6,800 from the hospital.</p>
-    <p><strong>What the bill review found:</strong> The ER visit was coded 99285 (high complexity) when the medical record documented a straightforward moderate-complexity presentation with no comorbidities and a clear diagnosis. Additionally, the CT scan was billed with a separate radiology reading fee (professional component) that the hospital had already included in its facility charge for a globally billed imaging department.</p>
-    <p><strong>The outcome:</strong> After requesting a coding review, the E&M was corrected from 99285 to 99284 (saving $380 in coinsurance on the allowed amount difference), and the duplicate CT professional component charge of $720 was removed. <strong>Total savings: $1,100.</strong></p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

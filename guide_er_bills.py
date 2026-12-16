@@ -77,7 +77,8 @@ register("why-emergency-room-bills-are-so-high", {
 <p>Here&rsquo;s a real ER bill for a patient who came in with a <strong>sprained ankle</strong>. Total time in the ER: 2 hours. Treatment: X-ray, ice pack, ACE bandage, and ibuprofen.</p>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Regional Medical Center &mdash; Date of Service: 01/22/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Date of Service: 01/22/2026</div>
     <div class="line-item flagged">
         <span>99284 &mdash; ER Visit Level 4 &nbsp; &#9888; <em>Likely upcoded&mdash;sprained ankle is typically Level 2-3</em></span>
         <span>$2,890.00</span>
@@ -155,22 +156,8 @@ register("why-emergency-room-bills-are-so-high", {
     <strong>Think you were upcoded?</strong> <a href="/scan">Scan your ER bill</a> &mdash; BillKarma compares your visit level against the clinical complexity documented in your bill and flags if the coding doesn&rsquo;t add up.
 </div>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Sprained ankle billed as Level 4</h3>
-    <p>An X-ray and an ACE bandage is Level 2 (CPT 99282, ~$137 Medicare) or Level 3 (CPT 99283, ~$221 Medicare). Being coded at Level 4 (CPT 99284, ~$371 Medicare) means the hospital charges $1,800&ndash;$3,200 instead of $600&ndash;$1,800. <strong>Potential overcharge: $700&ndash;$1,500.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>UTI billed as Level 4</h3>
-    <p>A urinalysis and antibiotic prescription is Level 2 or 3. One patient was billed <strong>$2,400</strong> for a UTI visit coded as Level 4. After requesting a level review and pointing out the visit involved a single urine test and a 5-minute doctor exam, the hospital downgraded to Level 2 at <strong>$780</strong>. <strong>Savings: $1,620.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Stitches billed as Level 4</h3>
-    <p>Simple laceration repair (3 stitches, no complications) is a Level 2 or 3 visit. A patient billed at Level 4 (<strong>$2,890</strong>) for 4 stitches on a finger <a href="/guides/how-to-dispute-a-medical-bill/">disputed the ER level</a> with the clinical notes showing a 15-minute visit with no imaging or labs. The hospital adjusted to Level 3 (<strong>$1,400</strong>). <strong>Savings: $1,490.</strong></p>
-</div>
 
 <p>Look up the ER visit code from your bill to see what Medicare pays:</p>
 

@@ -44,7 +44,6 @@ register("massachusetts-medical-billing-laws", {
         <li><a href="#debt-protections">Medical debt protections</a></li>
         <li><a href="#pricing-transparency">Hospital pricing and cost transparency</a></li>
         <li><a href="#how-to-dispute">How to dispute a Massachusetts hospital bill</a></li>
-        <li><a href="#case-studies">Case studies</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -212,34 +211,6 @@ register("massachusetts-medical-billing-laws", {
 
 <div class="key-takeaway">
     <strong>Chapter 93A can help when a bill is false or misleading.</strong> Send a clear demand letter that lists the exact charges and what you want fixed. The provider has 30 days to make a reasonable offer. <a href="/scan">Upload your bill to BillKarma</a> to identify the specific charges to cite in your demand letter.
-</div>
-
-<h2 id="case-studies">8. Case studies</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study 1: $14,500 ER bill covered by Health Safety Net &mdash; Worcester</h3>
-    <p><strong>Situation:</strong> A single mother of two in Worcester visited the emergency room after her child suffered a severe asthma attack requiring overnight observation. The family had no insurance at the time due to a gap between jobs. The hospital billed $14,500 for the ER visit, observation stay, respiratory treatments, and lab work.</p>
-    <p><strong>Patient profile:</strong> Family of 3, household income $36,000/year &mdash; approximately 135% of FPL, below the 150% threshold for Full HSN coverage.</p>
-    <p><strong>Action:</strong> The hospital&rsquo;s financial counselor helped the family complete an HSN application during the visit. The application was submitted to the Health Safety Net Office with proof of income (two recent pay stubs and the prior year&rsquo;s tax return). The family was determined eligible for Full HSN within 3 weeks.</p>
-    <p><strong>Result:</strong> The entire $14,500 bill was covered by the Health Safety Net with $0 patient responsibility. The family also received assistance enrolling in MassHealth for ongoing coverage.</p>
-    <p><strong>Savings: $14,500.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 2: Chapter 93A demand letter triggers $9,200 bill reduction &mdash; Boston</h3>
-    <p><strong>Situation:</strong> A patient in Boston received a $12,800 bill for an outpatient endoscopy procedure (CPT 43239). The patient had insurance with a $4,000 deductible and 20% coinsurance, leaving a patient responsibility of $9,200 after insurance adjustments. The patient discovered that the same procedure at a nearby facility was priced at $3,400 and that the Medicare rate was $1,850. The hospital&rsquo;s charge was 6.9&times; Medicare.</p>
-    <p><strong>Action:</strong> The patient sent a Chapter 93A demand letter to the hospital&rsquo;s billing department, citing: (1) the 6.9&times; Medicare markup as evidence of unfair pricing, (2) CHIA data showing the hospital&rsquo;s relative price level was 40% above the state median, (3) the hospital&rsquo;s failure to provide a Good Faith Estimate before the procedure, and (4) a demand for the bill to be reduced to 3&times; Medicare ($5,550 total, reducing patient responsibility to approximately $3,100). The letter noted that failure to respond within 30 days would result in a formal 93A complaint with the AG&rsquo;s office and potential litigation seeking treble damages.</p>
-    <p><strong>Result:</strong> The hospital responded within 18 days, offering to reduce the total charge to $5,800 (3.1&times; Medicare). After insurance adjustments, the patient&rsquo;s responsibility dropped from $9,200 to $2,960. No lawsuit was filed.</p>
-    <p><strong>Savings: $6,240.</strong></p>
-</div>
-
-<div class="case-study">
-    <h3>Case study 3: MassHealth retroactive coverage eliminates $7,800 hospital bill &mdash; Springfield</h3>
-    <p><strong>Situation:</strong> A patient in Springfield lost his job and employer-sponsored insurance on January 15, 2026. On January 20, he was hospitalized for acute appendicitis requiring an emergency appendectomy. The hospital billed $7,800 for the surgery and 2-night stay. The patient had no insurance at the time of service.</p>
-    <p><strong>Action:</strong> While still in the hospital, the patient applied for MassHealth with assistance from the hospital&rsquo;s financial counselor. His income from the prior month was below 138% FPL (his last paycheck had been received before the job loss, but his projected annual income qualified). The MassHealth application was filed on January 22 &mdash; just 2 days after the hospitalization began.</p>
-    <p><strong>Result:</strong> MassHealth approved the application with a start date before January 20, covering the entire hospitalization. The $7,800 bill was paid by MassHealth, and the patient&rsquo;s liability was $0. The patient remained enrolled in MassHealth for ongoing coverage while job searching.</p>
-    <p><strong>Savings: $7,800.</strong></p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

@@ -68,6 +68,7 @@ register("out-of-network-medical-bills", {
 <p>The gap between the provider&rsquo;s charge and what your insurance pays is called the <strong>balance</strong> &mdash; and the provider can bill you for it. This is the core problem with out-of-network care.</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">In-Network vs. Out-of-Network: Same Service, Different Cost</div>
     <div class="line-item">
         <span><strong>In-network scenario</strong></span>
@@ -224,6 +225,7 @@ register("out-of-network-medical-bills", {
 <h3>Why the method matters</h3>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Same Service, Three Reimbursement Methods &mdash; CPT 27447 (Knee Replacement)</div>
     <div class="line-item">
         <span>Provider&rsquo;s charge</span>
@@ -278,14 +280,6 @@ register("out-of-network-medical-bills", {
 <h3>Step 7: File a complaint</h3>
 <p>If the provider refuses to negotiate or is violating the No Surprises Act, file a complaint with CMS at <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a> (federal) and with your state insurance commissioner. If you&rsquo;re being pursued for debt you don&rsquo;t owe, visit our <a href="/fight-debt">fight debt resources</a> for tools to protect yourself.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Case study: Fighting a $14,200 out-of-network surgery bill</h3>
-    <p>A patient had scheduled shoulder surgery at an in-network surgical center. The surgeon was in-network, but the anesthesiologist was out-of-network. The anesthesiologist billed <strong>$6,200</strong> (CPT 01630). The patient&rsquo;s insurer processed it out-of-network, allowing only $1,800 and leaving the patient with a $4,400 balance bill plus $200 in coinsurance.</p>
-    <p>The patient followed the steps above: she confirmed the surgical center was in-network and she had not chosen the anesthesiologist. She cited the No Surprises Act to her insurer, which reprocessed the claim at in-network rates. Her final cost: a <strong>$50 in-network copay</strong>. Total savings: <strong>$4,550</strong>.</p>
-    <p>Had the NSA not applied (e.g., if she had chosen to go to an out-of-network facility), she could still have negotiated: the Medicare rate for CPT 01630 is approximately $900, and the FAIR Health 80th percentile is approximately $2,100 &mdash; both far below the $6,200 billed charge.</p>
-</div>
 
 <h2 id="in-network-exception">7. Getting an in-network exception</h2>
 
@@ -310,10 +304,6 @@ register("out-of-network-medical-bills", {
 
 <h3>Template language for your request</h3>
 
-<div class="case-study">
-    <h3>Sample in-network exception request language</h3>
-    <p>&ldquo;I am writing to request an in-network exception for [Provider Name], [specialty], NPI [number]. I have been unable to locate an in-network provider within [X] miles of my home who can provide [specific treatment/service]. I searched your provider directory on [date] and contacted [number] listed providers, [X] of whom are not accepting new patients and [X] of whom do not treat my condition ([diagnosis]). My treating physician, Dr. [Name], has confirmed that [out-of-network provider] is the appropriate specialist for my care. I am attaching Dr. [Name]&rsquo;s letter of medical necessity. I respectfully request that [Provider Name] be approved as an in-network provider for this course of treatment.&rdquo;</p>
-</div>
 
 <p>Use our <a href="/calculator">cost calculator</a> to estimate what you&rsquo;d save if the claim is reprocessed at in-network rates versus out-of-network rates.</p>
 

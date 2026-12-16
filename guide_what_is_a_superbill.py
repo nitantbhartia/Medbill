@@ -101,9 +101,10 @@ register("what-is-a-superbill", {
 <p>A superbill is only useful if it contains every field your insurer requires. Missing even one element &mdash; especially the NPI or diagnosis code &mdash; will result in a denied claim. Here is what a complete superbill looks like:</p>
 
 <div class="bill-example">
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
     <div class="bill-header">Superbill &mdash; Sample &mdash; Date of Service: 02/15/2026</div>
     <div class="line-item">
-        <span><strong>Provider Name:</strong> Dr. Sarah Chen, PhD, Licensed Psychologist</span>
+        <span><strong>Provider Name:</strong> Sample Provider, PhD, Licensed Psychologist</span>
         <span></span>
     </div>
     <div class="line-item">
@@ -115,11 +116,11 @@ register("what-is-a-superbill", {
         <span></span>
     </div>
     <div class="line-item">
-        <span><strong>Office Address:</strong> 450 Park Ave, Suite 301, New York, NY 10022</span>
+        <span><strong>Office Address:</strong> 123 Sample Street</span>
         <span></span>
     </div>
     <div class="line-item">
-        <span><strong>Patient Name:</strong> Jane Smith &nbsp;|&nbsp; <strong>DOB:</strong> 04/12/1988</span>
+        <span><strong>Patient Name:</strong> Sample Patient &nbsp;|&nbsp; <strong>DOB:</strong> 04/12/1988</span>
         <span></span>
     </div>
     <div class="line-item">
@@ -236,17 +237,7 @@ register("what-is-a-superbill", {
     <li><strong>Out-of-network out-of-pocket maximum</strong> &mdash; The most you&rsquo;ll pay in a year for out-of-network care. After you hit this cap, your plan pays 100%. Not all plans have an out-of-network out-of-pocket maximum &mdash; check your Summary of Benefits.</li>
 </ul>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: therapy patient getting reimbursed through superbills</h3>
-    <p>Maria, a 34-year-old in Chicago, sees an out-of-network therapist weekly at $200 per session (CPT 90837). Her PPO plan has a $1,500 out-of-network deductible and 60% coinsurance with a UCR of $165 for 90837 in her zip code. For the first 10 sessions ($2,000 total), she met her deductible. Starting with session 10, her insurer began reimbursing 60% of $165 = <strong>$99 per session</strong>. Over the remaining 42 sessions in the year, Maria was reimbursed <strong>$4,158</strong> on $8,400 in therapy costs. Her effective cost dropped from $200 to $101 per session &mdash; a 50% savings.</p>
-</div>
-
-<div class="case-study">
-    <h3>Case study: specialist visit reimbursement with a superbill</h3>
-    <p>David, a 52-year-old in Denver, saw an out-of-network dermatologist for a suspicious mole evaluation and biopsy. The visit included CPT 99203 (new patient office visit, Level 3, $325) and CPT 11102 (tangential biopsy of skin, $285) &mdash; total $610. His PPO plan had already met the $2,000 out-of-network deductible from earlier claims. His plan&rsquo;s UCR for 99203 was $195 and for 11102 was $165 &mdash; total allowed amount of $360. With 50% out-of-network coinsurance, David was reimbursed <strong>$180</strong>. His final cost was $430 instead of $610 &mdash; a <strong>$180 savings</strong> for 15 minutes of paperwork.</p>
-</div>
 
 <h2 id="common-mistakes">7. Common superbill mistakes that cause claim denials</h2>
 

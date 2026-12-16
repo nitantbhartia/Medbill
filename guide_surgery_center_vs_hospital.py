@@ -102,12 +102,6 @@ register("surgery-center-vs-hospital-cost", {
 <h3>d) Better implant pricing</h3>
 <p>High-volume ASCs negotiate directly with implant and device manufacturers. A knee implant that costs a hospital $8,000 might cost a specialized orthopedic ASC $4,500 due to volume discounts and competitive bidding.</p>
 
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
-
-<div class="case-study">
-    <h3>Colonoscopy: $4,200 at a hospital vs. $1,400 at an ASC</h3>
-    <p>A 55-year-old with a PPO plan needed a screening colonoscopy. Her gastroenterologist operated at both the local hospital and an ASC 10 minutes away. At the hospital, the total charge was <strong>$4,200</strong> ($1,800 surgeon + $2,400 facility fee). At the ASC, the total was <strong>$1,400</strong> ($1,000 surgeon + $400 facility). Same doctor, same sedation, same 25-minute procedure. She saved <strong>$2,800</strong> by asking one question: &ldquo;Do you also operate at a surgery center?&rdquo;</p>
-</div>
 
 <h2 id="medicare-rates">4. Medicare ASC vs. hospital rates</h2>
 
@@ -186,10 +180,6 @@ register("surgery-center-vs-hospital-cost", {
     <li><strong>Your insurance company:</strong> Call the number on your card and ask for in-network ASCs near you</li>
 </ul>
 
-<div class="case-study">
-    <h3>Rotator cuff repair: $18,400 saved by choosing an ASC</h3>
-    <p>A 45-year-old with a high-deductible health plan ($6,000 deductible) needed rotator cuff repair. His orthopedic surgeon operated at both the hospital ($24,500 total charge) and an ASC ($8,200 total charge). At the hospital, he&rsquo;d owe his full $6,000 deductible. At the ASC, the negotiated insurance rate was $6,100, so he owed $6,000 deductible either way&mdash;but the ASC&rsquo;s lower total meant his insurer paid less, and the surgeon confirmed identical equipment and staff at both facilities. For patients with coinsurance (not just deductible), ASC savings flow directly to the patient.</p>
-</div>
 
 <h2 id="faq">Frequently asked questions</h2>
 

@@ -44,7 +44,6 @@ register("arkansas-medical-billing", {
         <li><a href="#debt-collection">Debt collection and wage garnishment</a></li>
         <li><a href="#how-to-dispute">How to dispute an Arkansas hospital bill</a></li>
         <li><a href="#bill-example">Annotated Arkansas hospital bill</a></li>
-        <li><a href="#case-study">Illustrative examples</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -179,7 +178,8 @@ register("arkansas-medical-billing", {
 <h2 id="bill-example">7. Annotated Arkansas hospital bill</h2>
 
 <div class="bill-example">
-    <div class="bill-header">Itemized Statement &mdash; Natural State Medical Center &mdash; Inpatient Admission &mdash; Date of Service: 01/15/2026</div>
+    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
+    <div class="bill-header">Itemized Statement &mdash; Sample Hospital &mdash; Inpatient Admission &mdash; Date of Service: 01/15/2026</div>
     <div class="line-item error">
         <span>99233 &mdash; Subsequent Hospital Care, High Complexity, billed 4 consecutive days &nbsp; &#10060; <em>Daily subsequent hospital care requires separate documentation for each day. If the provider notes are templated or copied day-to-day without new clinical information, these charges may not be individually supportable. Request the daily physician notes.</em></span>
         <span>$1,420.00 (&times;4 days)</span>
@@ -206,33 +206,10 @@ register("arkansas-medical-billing", {
     </div>
 </div>
 
-<h2 id="case-study">8. Illustrative examples</h2>
-<p><em>Illustrative examples: they show how the process can work. They are not verified patient cases, and results vary.</em></p>
 
-<div class="case-study">
-    <h3>Case study: $20,000 inpatient bill reduced to $0 through ARHOME and charity care &mdash; Little Rock</h3>
-    <p><strong>Situation:</strong> An uninsured Little Rock resident was hospitalized for 4 days with a cardiac event. Total bill: $20,000 from a Baptist Health nonprofit hospital.</p>
-    <p><strong>Patient profile:</strong> Married, two children, household income $41,000 (approximately 128% FPL for a family of four). Just within ARHOME Medicaid eligibility.</p>
-    <p><strong>Action:</strong> BillKarma identified ARHOME eligibility and guided the patient through the application process. The patient applied within two weeks of discharge.</p>
-    <p><strong>Result:</strong> ARHOME approved coverage reaching back 30 days before the application, which included the hospital stay. The hospital billed Medicaid and the patient&rsquo;s balance was zeroed out.</p>
-    <p><strong>Savings: $20,000.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: Duplicate daily charges removed &mdash; Fort Smith</h3>
-    <p><strong>Situation:</strong> A Fort Smith patient received a $12,400 inpatient bill that included 5 days of daily physician notes billed at the highest complexity level (99233), along with daily comprehensive metabolic panels. BillKarma flagged these as potential documentation issues.</p>
-    <p><strong>Action:</strong> The patient requested the complete inpatient medical chart. The notes showed templated physician documentation with minimal daily changes and no new clinical information justifying high-complexity coding. A dispute letter was sent with the specific physician notes attached, citing CMS E&amp;M documentation guidelines.</p>
-    <p><strong>Result:</strong> The hospital&rsquo;s coding department reviewed the chart and downgraded 3 of the 5 daily visits from 99233 to 99231 (lowest complexity), reducing the bill by $1,890. The duplicate daily lab charges ($825) were also removed.</p>
-    <p><strong>Savings: $2,715.</strong></p>
-</div>
 
-<div class="case-study">
-    <h3>Case study: $7,600 charity care approval for self-pay surgery &mdash; Fayetteville</h3>
-    <p><strong>Situation:</strong> A self-pay Fayetteville resident earning $44,000/year (single adult, 281% FPL) received a $7,600 bill for outpatient knee surgery at a Washington Regional nonprofit hospital.</p>
-    <p><strong>Action:</strong> Applied for charity care under the hospital&rsquo;s policy. Income of 281% FPL qualified for a 40% discount under the hospital&rsquo;s sliding-scale policy.</p>
-    <p><strong>Result:</strong> Hospital approved $3,040 discount, reducing the balance to $4,560. A 12-month, 0% interest payment plan was arranged.</p>
-    <p><strong>Savings: $3,040.</strong></p>
-</div>
+
 
 <div class="key-takeaway">
     <strong>Arkansas ARHOME covers 138% FPL and reaches back 30 days.</strong> If you had a hospital visit while uninsured and your income is under $20,783 (single) or $44,367 (family of four), apply for ARHOME at <a href="https://access.arkansas.gov" target="_blank" rel="noopener">access.arkansas.gov</a> immediately. If the visit was in the 30 days before you apply, coverage may pay the bill.
