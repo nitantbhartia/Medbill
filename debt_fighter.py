@@ -8,6 +8,8 @@ import urllib.request
 from datetime import date
 
 import config
+from debt_limits import (DEBT_LIMITS, STATE_NAMES, add_years, describe_limit,
+                         describe_payment_rule, limit_status, years_label)
 
 log = logging.getLogger(__name__)
 
@@ -33,78 +35,6 @@ def _validate_amount(value: str) -> str:
     if num > 10_000_000:
         raise ValueError("Amount exceeds reasonable limit")
     return f"{num:,.2f}"
-
-
-# ── SOL data ─────────────────────────────────────────────────────────────────
-SOL_BY_STATE = {
-    "AL": {"years": 6, "partial_resets_sol": True},
-    "AK": {"years": 3, "partial_resets_sol": False},
-    "AZ": {"years": 6, "partial_resets_sol": True},
-    "AR": {"years": 5, "partial_resets_sol": True},
-    "CA": {"years": 4, "partial_resets_sol": True},
-    "CO": {"years": 6, "partial_resets_sol": True},
-    "CT": {"years": 6, "partial_resets_sol": False},
-    "DE": {"years": 3, "partial_resets_sol": True},
-    "FL": {"years": 5, "partial_resets_sol": True},
-    "GA": {"years": 6, "partial_resets_sol": True},
-    "HI": {"years": 6, "partial_resets_sol": True},
-    "ID": {"years": 5, "partial_resets_sol": True},
-    "IL": {"years": 5, "partial_resets_sol": True},
-    "IN": {"years": 6, "partial_resets_sol": True},
-    "IA": {"years": 5, "partial_resets_sol": True},
-    "KS": {"years": 5, "partial_resets_sol": True},
-    "KY": {"years": 5, "partial_resets_sol": True},
-    "LA": {"years": 3, "partial_resets_sol": True},
-    "ME": {"years": 6, "partial_resets_sol": True},
-    "MD": {"years": 3, "partial_resets_sol": True},
-    "MA": {"years": 6, "partial_resets_sol": False},
-    "MI": {"years": 6, "partial_resets_sol": True},
-    "MN": {"years": 6, "partial_resets_sol": True},
-    "MS": {"years": 3, "partial_resets_sol": True},
-    "MO": {"years": 5, "partial_resets_sol": True},
-    "MT": {"years": 5, "partial_resets_sol": True},
-    "NE": {"years": 5, "partial_resets_sol": True},
-    "NV": {"years": 6, "partial_resets_sol": True},
-    "NH": {"years": 3, "partial_resets_sol": True},
-    "NJ": {"years": 6, "partial_resets_sol": True},
-    "NM": {"years": 6, "partial_resets_sol": True},
-    "NY": {"years": 6, "partial_resets_sol": True},
-    "NC": {"years": 3, "partial_resets_sol": True},
-    "ND": {"years": 6, "partial_resets_sol": True},
-    "OH": {"years": 6, "partial_resets_sol": True},
-    "OK": {"years": 5, "partial_resets_sol": True},
-    "OR": {"years": 6, "partial_resets_sol": True},
-    "PA": {"years": 4, "partial_resets_sol": True},
-    "RI": {"years": 10, "partial_resets_sol": True},
-    "SC": {"years": 3, "partial_resets_sol": True},
-    "SD": {"years": 6, "partial_resets_sol": True},
-    "TN": {"years": 6, "partial_resets_sol": True},
-    "TX": {"years": 4, "partial_resets_sol": True},
-    "UT": {"years": 6, "partial_resets_sol": True},
-    "VT": {"years": 6, "partial_resets_sol": True},
-    "VA": {"years": 5, "partial_resets_sol": True},
-    "WA": {"years": 6, "partial_resets_sol": True},
-    "WV": {"years": 10, "partial_resets_sol": True},
-    "WI": {"years": 6, "partial_resets_sol": True},
-    "WY": {"years": 8, "partial_resets_sol": True},
-    "DC": {"years": 3, "partial_resets_sol": True},
-}
-
-STATE_NAMES = {
-    "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",
-    "CA": "California", "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware",
-    "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho",
-    "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas",
-    "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MD": "Maryland",
-    "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi",
-    "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada",
-    "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York",
-    "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma",
-    "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina",
-    "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah",
-    "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia",
-    "WI": "Wisconsin", "WY": "Wyoming", "DC": "District of Columbia",
-}
 
 
 LEGAL_DISCLAIMER = (
@@ -141,7 +71,7 @@ LETTER_TYPES = {
             {"day": "Day 1", "event": "You send the letter via certified mail."},
             {"day": "Day 3-5", "event": "Collector receives your letter (keep tracking receipt)."},
             {"day": "Day 5-35", "event": "Collector has 30 days from receipt to respond with validation."},
-            {"day": "Day 35+", "event": "If no response, the debt is likely not collectible. Save all records."},
+            {"day": "Day 35+", "event": "If no response, they still may not collect until they verify the debt. Save all records."},
         ],
     },
     "cease_desist": {
@@ -344,9 +274,9 @@ CHARITY_CARE_PROCESS = [
 # ── SOL calculator ───────────────────────────────────────────────────────────
 
 def check_sol(state: str, start_date: str) -> dict:
-    """Check statute of limitations for a medical debt."""
+    """Check the time limit to sue. "expired" is true only past every limit that could apply."""
     code = state.upper().strip()
-    if code not in SOL_BY_STATE:
+    if code not in DEBT_LIMITS:
         return {"status": "error", "message": f"Unknown state: {state}"}
 
     try:
@@ -360,24 +290,27 @@ def check_sol(state: str, start_date: str) -> dict:
     if dt < _MIN_DATE:
         return {"status": "error", "message": "Date must be after 1990."}
 
-    info = SOL_BY_STATE[code]
-    sol_years = info["years"]
-    try:
-        expiry = date(dt.year + sol_years, dt.month, dt.day)
-    except ValueError:
-        expiry = date(dt.year + sol_years, dt.month, dt.day - 1)
-    expired = today >= expiry
-
+    limit = DEBT_LIMITS[code]
+    expiry = add_years(dt, limit["longest"])
+    result = limit_status(code, dt, today)
     return {
         "status": "ok",
         "state": code,
-        "state_name": STATE_NAMES.get(code, code),
-        "sol_years": sol_years,
+        "state_name": STATE_NAMES[code],
+        "result": result,
+        "sol_years": limit["longest"],
+        "sol_years_shortest": limit["shortest"],
+        "sol_years_label": years_label(code),
+        "limit_text": describe_limit(code),
+        "payment_text": describe_payment_rule(code),
+        "law": limit["law"],
+        "law_url": limit["url"],
         "start_date": start_date,
+        "earliest_expiry_date": add_years(dt, limit["shortest"]).isoformat(),
         "expiry_date": expiry.isoformat(),
-        "expired": expired,
+        "expired": result == "past",
         "days_remaining": max(0, (expiry - today).days),
-        "partial_resets_sol": info["partial_resets_sol"],
+        "partial_resets_sol": limit["payment_restarts"] is not False,
         "disclaimer": LEGAL_DISCLAIMER,
     }
 
@@ -984,7 +917,7 @@ Sincerely,
         "disclaimer": LEGAL_DISCLAIMER,
         "warnings": [
             "Do NOT send payment until you have written confirmation of the agreement.",
-            "Making any payment may reset the statute of limitations in your state. Check the SOL calculator first.",
+            "A payment can restart the time limit to sue in many states. Check the time limit tool first.",
             "'Pay for delete' is not guaranteed enforceable. Some collectors will agree, others will not.",
         ],
     }

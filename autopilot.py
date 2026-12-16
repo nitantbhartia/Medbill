@@ -23,9 +23,9 @@ import config
 import email_service
 from analyzer import get_bill_results, compute_case_summary
 from db import get_db
+from debt_limits import DEBT_LIMITS, years_label
 from dispute_workflow import build_dispute_letter, build_phone_script
 from state_rights import (
-    STATE_SOL_YEARS,
     BALANCE_BILLING_LAWS,
     CHARITY_CARE_LAWS,
     COLLECTION_PROTECTIONS,
@@ -61,7 +61,7 @@ def generate_strategy(bill_id: int) -> dict:
     # Determine state protections
     zip_code = bill.get("zip_code", "")
     state_code = _zip_to_state(zip_code)
-    sol_years = STATE_SOL_YEARS.get(state_code, 6) if state_code else 6
+    sol_years = years_label(state_code) if state_code in DEBT_LIMITS else None
     has_balance_billing = bool(state_code and BALANCE_BILLING_LAWS.get(state_code))
     has_charity_care = bool(state_code and CHARITY_CARE_LAWS.get(state_code))
     has_collection_protections = bool(state_code and COLLECTION_PROTECTIONS.get(state_code))

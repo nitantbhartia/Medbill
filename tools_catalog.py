@@ -298,9 +298,21 @@ TOOLS: list[dict[str, Any]] = [
                 "primary_label": "Upload My Bill - Check for Errors",
                 "primary_url": "/scan",
             },
+            "unknown": {
+                "headline": "We need a state and a date of service.",
+                "body": "Meanwhile, you can check the bill itself for errors.",
+                "primary_label": "Upload My Bill - Check for Errors",
+                "primary_url": "/scan",
+            },
+            "depends": {
+                "headline": "The time limit depends on your debt.",
+                "body": "Ask the collector what you signed and when the clock started. Avoid paying until you know.",
+                "primary_label": "Send a Debt Validation Letter",
+                "primary_url": "/collection-notice",
+            },
             "expired": {
-                "headline": "Debt may be outside the statute of limitations.",
-                "body": "Collectors may still contact you, but legal options may be limited.",
+                "headline": "The time limit to sue may have passed.",
+                "body": "Collectors may still contact you. If you are sued, answer the court and raise the time limit.",
                 "primary_label": "Upload My Bill",
                 "primary_url": "/scan",
                 "secondary_label": "Download Cease & Desist Letter Template",
