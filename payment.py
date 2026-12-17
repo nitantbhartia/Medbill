@@ -290,19 +290,16 @@ def issue_refund(payment_id: int) -> bool:
 def issue_refund_for_checkout_session(session_id: str) -> bool:
     """Issue a refund using a Stripe Checkout session id.
 
-    Safe for retries: if a refund already exists for the payment intent, returns True.
+    Safe for retries: only what hasn't been returned yet is refunded.
     """
     session = get_session(session_id)
     pi_id = session.get("payment_intent")
     if not pi_id:
         raise RuntimeError("Cannot issue refund: payment intent ID not found for session")
 
-    try:
-        existing = _stripe_get(f"refunds?payment_intent={urllib.parse.quote(pi_id)}&limit=1")
-    except RuntimeError:
-        existing = {"data": []}
-    if (existing.get("data") or []):
-        return True
-
-    _stripe_post("refunds", {"payment_intent": pi_id})
+    refunds = _stripe_get(f"refunds?payment_intent={urllib.parse.quote(pi_id)}&limit=100").get("data") or []
+    returned = sum(refund["amount"] for refund in refunds if refund.get("status") not in ("failed", "canceled"))
+    left = session["amount_total"] - returned
+    if left > 0:
+        _stripe_post("refunds", {"payment_intent": pi_id, "amount": str(left)})
     return True

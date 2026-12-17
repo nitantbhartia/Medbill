@@ -131,35 +131,41 @@ def submit(order_id: int) -> None:
     order = _by_id(order_id)
     if not move(order, ("paid",), "submitting", attempts=order["attempts"] + 1):
         return
-    if not order["letter_text"]:  # its bill was deleted first
-        return _give_up(order, "bill_deleted")
     try:
-        pdf = mail_letter.make_pdf(order["letter_text"])
-    except Exception:  # any rendering problem means we can't mail it, so the person gets their money back
-        log.exception("Mail order %s could not be turned into a PDF", order["public_id"])
-        return _give_up(order, "pdf_failed")
-    try:
-        # After a timeout, look before mailing again: Lob forgets idempotency keys after a day.
-        letter = (lob_client.find_letter(order["public_id"]) if order["attempts"] else None) or lob_client.create_letter(
-            pdf, json.loads(order["sender_json"]), json.loads(order["recipient_json"]), order["public_id"])
+        # After a timeout, look before mailing again or giving money back: Lob may have made the letter,
+        # and it forgets idempotency keys after a day.
+        letter = lob_client.find_letter(order["public_id"]) if order["attempts"] else None
+        if not letter:
+            if reason := _why_not_mail(order):
+                return _give_up(order, reason)
+            try:
+                pdf = mail_letter.make_pdf(order["letter_text"])
+            except Exception:  # any rendering problem means we can't mail it, so the person gets their money back
+                log.exception("Mail order %s could not be turned into a PDF", order["public_id"])
+                return _give_up(order, "pdf_failed")
+            letter = lob_client.create_letter(pdf, json.loads(order["sender_json"]), json.loads(order["recipient_json"]), order["public_id"])
     except lob_client.LobRejected as exc:
         return _give_up(order, str(exc))
     except lob_client.LobUnavailable as exc:
-        if order["paid_at"] > hours_ago(config.MAIL_GIVE_UP_HOURS):
-            move(order, ("submitting",), "paid", last_error_code=str(exc))
-            return
-        letter = _letter_after_timeout(order)
-        if not letter:
-            return _give_up(order, str(exc))
+        move(order, ("submitting",), "paid", last_error_code=str(exc))
+        return
     _mailed(order, letter)
+    order = _by_id(order_id)
+    if order["cancel_requested_at"]:  # asked for while we didn't know whether Lob had the letter
+        try:
+            finish_cancel(order)
+        except lob_client.LobUnavailable:
+            pass  # tried again every few minutes
 
 
-def _letter_after_timeout(order: dict) -> dict | None:
-    """Before refunding an order that kept timing out, make sure Lob didn't make the letter after all."""
-    try:
-        return lob_client.find_letter(order["public_id"])
-    except (lob_client.LobRejected, lob_client.LobUnavailable):
-        return None
+def _why_not_mail(order: dict) -> str | None:
+    if _by_id(order["id"])["cancel_requested_at"]:
+        return "canceled"
+    if not order["letter_text"]:
+        return "bill_deleted"
+    if order["attempts"] and order["paid_at"] < hours_ago(config.MAIL_GIVE_UP_HOURS):
+        return "printer_unavailable"
+    return None
 
 
 def _mailed(order: dict, letter: dict) -> None:
@@ -193,7 +199,8 @@ def refund(order_id: int) -> None:
         return
     if move(order, ("refund_pending",), "refunded"):
         add_event(order["bill_id"], "refunded", "stripe", order["id"], external_id=f"{order['public_id']}:refunded")
-        _restore_sent_date(order["bill_id"])
+        if order["lob_id"]:  # an order that never reached the printer says nothing about the letters that did
+            _restore_sent_date(order["bill_id"])
 
 
 def _restore_sent_date(bill_id: int | None) -> None:
@@ -208,7 +215,14 @@ def _restore_sent_date(bill_id: int | None) -> None:
 def cancel(order: dict) -> bool:
     """Stop a letter that hasn't been printed yet. True when it was stopped; the refund follows.
     Raises LobUnavailable when the printer didn't answer: the request is kept and tried again every few minutes."""
-    if move(order, ("paid",), "refund_pending", last_error_code="canceled"):
+    order = _by_id(order["id"])
+    if order["status"] == "paid" and order["attempts"]:  # Lob may have the letter without us knowing
+        move(order, ("paid",), "paid", cancel_requested_at=stamp())
+        submit(order["id"])
+        order = _by_id(order["id"])
+        if order["status"] == "paid" or order["cancel_requested_at"] and order["status"] not in MONEY_BACK:
+            raise lob_client.LobUnavailable("unreachable")
+    elif move(order, ("paid",), "refund_pending", last_error_code="canceled"):
         refund(order["id"])
         return True
     order = _by_id(order["id"])
@@ -248,6 +262,7 @@ def record_outside_refund(charge: dict) -> None:
     if not row or not charge.get("refunded") or row["status"] in MONEY_BACK:  # `refunded` is only true for the full amount
         return
     order = dict(row)
+    move(order, ("submitting",), "submitting", cancel_requested_at=stamp())  # stopped as soon as Lob answers
     try:
         if cancel(order):
             return
@@ -266,6 +281,7 @@ def forget_bill(bill_id: int) -> bool:
         move(order, ("awaiting_payment",), "expired")
         if order["status"] not in IN_PROGRESS:
             continue
+        move(order, ("submitting",), "submitting", cancel_requested_at=stamp())  # stopped as soon as Lob answers
         try:
             still_going = not cancel(order) or still_going
         except lob_client.LobUnavailable:

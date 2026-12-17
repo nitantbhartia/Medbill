@@ -688,3 +688,71 @@ def test_a_slow_printer_does_not_hold_up_other_pages(bill, lob, stripe, monkeypa
             assert not deleting.done()
             assert (await deleting).json()["data"]["letter_on_its_way"] is False
     asyncio.run(both())
+
+
+def lost_letter(bill, lob, stripe):
+    """Lob made the letter, but its answer never reached us."""
+    order_id = new_order(bill)
+    lob.fail = lob_client.LobUnavailable("unreachable")
+    pay(stripe, order_id)
+    lob.created[order_id] = {"id": f"ltr_{order_id}", "tracking_number": "94", "send_date": "2030-01-01T12:00:00Z"}
+    lob.fail = None
+    return order_id
+
+
+def test_canceling_after_a_lost_answer_stops_the_letter_lob_made(bill, lob, stripe):
+    order_id = lost_letter(bill, lob, stripe)
+    assert client.post(f"/api/m/mail-orders/{order_id}/cancel", headers=bill[1]).status_code == 200
+    assert stored_order()["status"] == "refunded" and lob.canceled == [f"ltr_{order_id}"] and len(stripe.refunds) == 1
+
+
+def test_no_refund_until_lob_says_whether_it_made_the_letter(bill, lob, stripe, monkeypatch):
+    order_id = lost_letter(bill, lob, stripe)
+    with get_db() as db:
+        db.execute("UPDATE mail_orders SET paid_at = datetime('now', '-25 hours')")
+    with monkeypatch.context() as patch:
+        patch.setattr(lob_client, "find_letter", lambda _: (_ for _ in ()).throw(lob_client.LobUnavailable("unreachable")))
+        mail_tracking.run_hourly()
+        assert client.post(f"/api/m/mail-orders/{order_id}/cancel", headers=bill[1]).json()["data"]["cancel_pending"] is True
+        assert stripe.refunds == []
+    mail_tracking.retry_cancellations()
+    assert stored_order()["status"] == "refunded" and lob.canceled == [f"ltr_{order_id}"] and len(stripe.refunds) == 1
+
+
+def test_deleting_the_bill_after_a_lost_answer_stops_the_letter(bill, lob, stripe):
+    order_id = lost_letter(bill, lob, stripe)
+    assert client.delete(f"/api/m/bills/{bill[0]}", headers=bill[1]).json()["data"]["letter_on_its_way"] is False
+    assert stored_order()["status"] == "refunded" and lob.canceled == [f"ltr_{order_id}"]
+
+
+def test_a_stripe_refund_while_the_letter_is_being_handed_over_stops_it(bill, lob, stripe):
+    order_id = new_order(bill)
+    create = lob.create_letter
+
+    def refunded_meanwhile(*args):
+        refunded_in_stripe()
+        return create(*args)
+
+    lob_client.create_letter = refunded_meanwhile  # the lob fixture puts the real one back
+    pay(stripe, order_id)
+    assert stored_order()["status"] == "refunded" and lob.canceled == [f"ltr_{order_id}"]
+
+
+def test_a_partial_refund_is_topped_up_to_the_full_amount(monkeypatch):
+    monkeypatch.setattr(payment, "get_session", lambda _: {"payment_intent": "pi_1", "amount_total": 1499})
+    refunds = [{"amount": 500, "status": "succeeded"}, {"amount": 999, "status": "failed"}]
+    monkeypatch.setattr(payment, "_stripe_get", lambda _: {"data": refunds})
+    posted = []
+    monkeypatch.setattr(payment, "_stripe_post", lambda path, fields: posted.append(fields["amount"]))
+    payment.issue_refund_for_checkout_session("cs_1")
+    refunds.append({"amount": 999, "status": "pending"})
+    payment.issue_refund_for_checkout_session("cs_1")
+    assert posted == ["999"]
+
+
+def test_nothing_is_printed_under_lobs_address_box():
+    from io import BytesIO
+    from pypdf import PdfReader
+    pages = PdfReader(BytesIO(mail_letter.make_pdf("\n".join(["December 16, 2026", "Jordan Lee"] * 60)))).pages
+    top = [page.images[0].image.convert("L").crop((0, 0, mail_letter.PAGE[0], 3 * mail_letter.DPI)).getextrema() for page in pages[:2]]
+    assert top[0][0] == top[0][1] and top[1][0] != top[1][1]  # one flat color on page 1, text on page 2
