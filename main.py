@@ -2458,9 +2458,7 @@ async def core_sitemap():
         (f"{base}/ai", "0.7"),
         (f"{base}/tools/", "0.8"),
         (f"{base}/fight-debt", "0.9"),
-        (f"{base}/savings", "0.8"),
         (f"{base}/shop", "0.8"),
-        (f"{base}/watch", "0.7"),
         (f"{base}/estimate", "0.9"),
         (f"{base}/rights/", "0.8"),
         (f"{base}/quiz", "0.9"),
@@ -3191,28 +3189,11 @@ async def bill_score_public(request: Request, share_token: str):
     )
 
 
-# --- Community Savings Feed ---
-
-
-@app.get("/savings", response_class=HTMLResponse)
-async def savings_feed_page(request: Request):
-    """Community savings feed showing anonymized recent savings."""
-    from savings_feed import get_recent_savings, get_aggregate_stats
-    feed = get_recent_savings(30)
-    stats = get_aggregate_stats()
-    canonical_url = f"{config.APP_URL.rstrip('/')}/savings"
-    return templates.TemplateResponse(
-        "savings_feed.html",
-        {
-            "request": request,
-            "feed": feed,
-            "stats": stats,
-            "canonical_url": canonical_url,
-            "og_title": "Community Savings Feed | BillKarma",
-            "og_description": f"BillKarma users have found ${stats.get('total_savings_found', 0):,.0f} in billing errors. See real-time savings.",
-            "meta_robots": "index, follow",
-        },
-    )
+@app.get("/savings")
+@app.get("/watch")
+async def retired_page():
+    """The savings feed showed details of people's bills, and the price watch never sent its alerts."""
+    return RedirectResponse("/scan", status_code=301)
 
 
 # --- Pre-Care Price Shopper ---
@@ -3250,25 +3231,6 @@ async def price_shopper_page(
             "canonical_url": canonical_url,
             "og_title": f"Find Best Price for {proc_name} | BillKarma" if cpt else "Pre-Care Price Shopper | BillKarma",
             "og_description": f"Compare prices for {proc_name} near {zip_city}, {zip_state}. Find the cheapest provider." if cpt else "Compare procedure prices across hospitals, surgery centers, and imaging centers before scheduling.",
-            "meta_robots": "index, follow",
-        },
-    )
-
-
-# --- Bill Watch / Price Alerts ---
-
-
-@app.get("/watch", response_class=HTMLResponse)
-async def bill_watch_page(request: Request):
-    """Price watch subscription page."""
-    canonical_url = f"{config.APP_URL.rstrip('/')}/watch"
-    return templates.TemplateResponse(
-        "bill_watch.html",
-        {
-            "request": request,
-            "canonical_url": canonical_url,
-            "og_title": "Price Watch — Get Hospital Pricing Alerts | BillKarma",
-            "og_description": "Set alerts for hospitals, procedures, or ZIP codes. Get notified when pricing data changes.",
             "meta_robots": "index, follow",
         },
     )

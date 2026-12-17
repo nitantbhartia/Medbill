@@ -17,6 +17,7 @@ DPI = 600  # sharp black and white; the PDF library in requirements needs system
 PAGE, MARGIN = (int(8.5 * DPI), 11 * DPI), DPI
 MISSING = "\U0010ffff"  # never assigned, so the font draws its empty box for it
 FONT_SIZE, LINE_HEIGHT = int(10.5 / 72 * DPI), int(15 / 72 * DPI)
+FIRST_TOP = int(3.1 * DPI)  # Lob prints both addresses in a white box on page 1, down to 2.84 inches
 
 
 def address_lines(address: dict) -> str:
@@ -73,9 +74,10 @@ def _wrap(line: str, font: ImageFont.FreeTypeFont, width: int) -> list[str]:
 def _layout(text: str) -> tuple[list[list[str]], ImageFont.FreeTypeFont]:
     """The printed lines of each page."""
     font = ImageFont.truetype(str(FONT), FONT_SIZE)
-    width, per_page = PAGE[0] - 2 * MARGIN, (PAGE[1] - 2 * MARGIN) // LINE_HEIGHT
+    width = PAGE[0] - 2 * MARGIN
+    first, per_page = ((PAGE[1] - MARGIN - top) // LINE_HEIGHT for top in (FIRST_TOP, MARGIN))
     rows = [row for line in text.splitlines() for row in ([line] if RULE.fullmatch(line.strip()) else _wrap(line.replace("\t", "    "), font, width))]
-    return [rows[start:start + per_page] for start in range(0, len(rows), per_page)], font
+    return [rows[:first], *(rows[start:start + per_page] for start in range(first, len(rows), per_page))], font
 
 
 def page_count(text: str) -> int:
@@ -85,11 +87,11 @@ def page_count(text: str) -> int:
 def make_pdf(text: str) -> bytes:
     pages, font = _layout(text)
     images = []
-    for rows in pages:
+    for page, rows in enumerate(pages):
         image = Image.new("1", PAGE, 1)
         draw = ImageDraw.Draw(image)
         for number, row in enumerate(rows):
-            top = MARGIN + number * LINE_HEIGHT
+            top = (MARGIN if page else FIRST_TOP) + number * LINE_HEIGHT
             if RULE.fullmatch(row.strip()):
                 middle = top + LINE_HEIGHT // 2
                 draw.line((MARGIN, middle, PAGE[0] - MARGIN, middle), fill=0, width=DPI // 120)

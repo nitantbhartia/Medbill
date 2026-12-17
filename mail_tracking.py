@@ -108,6 +108,8 @@ def alert_team() -> None:
 
 def retry_cancellations() -> None:
     """Letters someone canceled while the printer wasn't answering."""
+    for order in _orders("status = 'paid' AND cancel_requested_at IS NOT NULL"):
+        mail_orders.submit(order["id"])
     for order in _orders("status = 'printing' AND cancel_requested_at IS NOT NULL"):
         try:
             mail_orders.finish_cancel(order)

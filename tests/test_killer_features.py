@@ -1,5 +1,6 @@
 """Tests for killer features: Bill Score, Savings Feed, Price Shopper, Bill Watch."""
 
+import pytest
 from fastapi.testclient import TestClient
 
 from main import app
@@ -110,51 +111,6 @@ def test_public_share_page():
     assert "Bill Health Score" in resp.text
 
 
-# --- Savings Feed Tests ---
-
-
-def test_aggregate_stats():
-    from savings_feed import get_aggregate_stats
-    stats = get_aggregate_stats()
-    assert "bills_analyzed" in stats
-    assert "total_savings_found" in stats
-    assert "total_issues_found" in stats
-    assert "top_finding_types" in stats
-
-
-def test_recent_savings():
-    _seed_bill_with_findings()
-    from savings_feed import get_recent_savings
-    feed = get_recent_savings(10)
-    assert isinstance(feed, list)
-    if feed:
-        item = feed[0]
-        assert "finding_label" in item
-        assert "savings" in item
-        assert "provider_hint" in item
-
-
-def test_savings_feed_page():
-    resp = client.get("/savings")
-    assert resp.status_code == 200
-    assert "Community Savings" in resp.text
-
-
-def test_savings_api_stats():
-    resp = client.get("/api/savings/stats")
-    assert resp.status_code == 200
-    data = resp.json()
-    assert data["status"] == "ok"
-
-
-def test_savings_api_feed():
-    resp = client.get("/api/savings/feed?limit=5")
-    assert resp.status_code == 200
-    data = resp.json()
-    assert data["status"] == "ok"
-    assert isinstance(data["data"], list)
-
-
 # --- Price Shopper Tests ---
 
 
@@ -187,98 +143,16 @@ def test_shop_api_with_params():
     assert data["status"] == "ok"
 
 
-# --- Bill Watch Tests ---
+# --- Retired pages ---
 
 
-def test_create_watch():
-    from bill_watch import add_watch
-    result = add_watch("test@example.com", "provider", "Memorial Hospital")
-    assert result["ok"] is True
+@pytest.mark.parametrize("path", ["/savings", "/watch"])
+def test_retired_pages_go_to_the_scan(path):
+    response = client.get(path, follow_redirects=False)
+    assert (response.status_code, response.headers["location"]) == (301, "/scan")
+    assert f"{path}<" not in client.get("/sitemap-core.xml").text
 
 
-def test_create_watch_invalid_email():
-    from bill_watch import add_watch
-    result = add_watch("not-an-email", "provider", "Memorial Hospital")
-    assert result["ok"] is False
-
-
-def test_create_watch_invalid_type():
-    from bill_watch import add_watch
-    result = add_watch("test@example.com", "invalid_type", "test")
-    assert result["ok"] is False
-
-
-def test_create_watch_empty_value():
-    from bill_watch import add_watch
-    result = add_watch("test@example.com", "provider", "")
-    assert result["ok"] is False
-
-
-def test_list_watches():
-    from bill_watch import add_watch, get_watches_for_email
-    add_watch("list@example.com", "procedure", "99284")
-    watches = get_watches_for_email("list@example.com")
-    assert isinstance(watches, list)
-    assert len(watches) >= 1
-
-
-def test_duplicate_watch_rejected():
-    from bill_watch import add_watch
-    add_watch("dup@example.com", "provider", "Same Hospital")
-    result = add_watch("dup@example.com", "provider", "Same Hospital")
-    assert result["ok"] is False
-
-
-def test_remove_watch():
-    from bill_watch import add_watch, get_watches_for_email, remove_watch
-    add_watch("remove@example.com", "procedure", "99284")
-    watches = get_watches_for_email("remove@example.com")
-    assert len(watches) == 1
-    result = remove_watch(watches[0]["id"], "remove@example.com")
-    assert result["ok"] is True
-    watches_after = get_watches_for_email("remove@example.com")
-    assert len(watches_after) == 0
-
-
-def test_max_watches_limit():
-    from bill_watch import add_watch, MAX_WATCHES_PER_EMAIL
-    for i in range(MAX_WATCHES_PER_EMAIL):
-        add_watch("limit@example.com", "provider", f"Hospital {i}")
-    result = add_watch("limit@example.com", "provider", "One Too Many")
-    assert result["ok"] is False
-    assert "Maximum" in result["error"]
-
-
-def test_watch_page_renders():
-    resp = client.get("/watch")
-    assert resp.status_code == 200
-    assert "Price Watch" in resp.text
-
-
-def test_watch_api_create():
-    resp = client.post("/api/watch", json={
-        "email": "api@example.com",
-        "watch_type": "provider",
-        "watch_value": "API Hospital",
-    })
-    assert resp.status_code == 200
-    data = resp.json()
-    assert data["status"] == "ok"
-
-
-def test_watch_api_list():
-    client.post("/api/watch", json={
-        "email": "api2@example.com",
-        "watch_type": "provider",
-        "watch_value": "API Hospital 2",
-    })
-    resp = client.get("/api/watches?email=api2@example.com")
-    assert resp.status_code == 200
-    data = resp.json()
-    assert data["status"] == "ok"
-    assert len(data["watches"]) >= 1
-
-
-def test_watch_api_list_no_email():
-    resp = client.get("/api/watches")
-    assert resp.status_code == 400
+@pytest.mark.parametrize("path", ["/api/savings/feed", "/api/savings/stats", "/api/watches?email=a@example.com"])
+def test_nothing_serves_details_of_peoples_bills_or_watches(path):
+    assert client.get(path).status_code == 404
