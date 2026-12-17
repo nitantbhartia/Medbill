@@ -11,6 +11,7 @@ import time
 from collections import defaultdict
 
 from config import APP_URL, ENABLE_FREE_MAPS, GRADED_LETTERS, SEO_META_MAX_CHARS, SEO_TITLE_MAX_CHARS
+import price_screen
 from db import get_db
 
 log = logging.getLogger(__name__)
@@ -1553,6 +1554,7 @@ def _grade_from_avg_markup(avg_markup: float | None) -> str:
 
 
 def recompute_benchmarks() -> int:
+    price_screen.screen_prices()
     with get_db() as db:
         db.execute("DELETE FROM benchmark_averages")
         rows = db.execute(
@@ -1625,6 +1627,7 @@ def recompute_benchmarks() -> int:
 
 def recompute_billing_metrics(only_facility_ids: set[str] | None = None) -> int:
     """Grade every hospital, or just the given ones; state rank and national percentile are always refreshed for all."""
+    price_screen.screen_prices(only_facility_ids)
     with get_db() as db:
         facilities = db.execute("SELECT facility_id, state FROM hospitals").fetchall()
         if only_facility_ids is not None:

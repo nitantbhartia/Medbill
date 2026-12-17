@@ -21,6 +21,10 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL = "gemini-2.5-flash"
 
 # Analysis thresholds
+# A hospital's posted surgery price under this share of Medicare's payment is a surgeon's fee or one part of the surgery.
+WHOLE_PRICE_MIN_MULTIPLE = 0.75
+FEE_LIST_MIN_MULTIPLE = 1.5  # when half of a hospital's surgery prices are that low, the whole list is doctors' fees
+SURGERY_CODES = (10000, 69999)
 MEDICARE_MARKUP_THRESHOLD = 3.0  # flag charges > 3x Medicare rate
 HIGH_MARKUP_THRESHOLD = 5.0  # high severity if > 5x Medicare
 HIGH_CHARGE_FLAG = 50000  # flag individual charges over $50k for review

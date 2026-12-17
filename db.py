@@ -381,6 +381,8 @@ def _run_migrations(db):
             "medicare_benchmark_rate": "REAL",
             "source_url": "TEXT",
             "source_updated_on": "DATE",
+            "set_aside_gross": "REAL",
+            "set_aside_cash": "REAL",
         },
     )
     db.execute(

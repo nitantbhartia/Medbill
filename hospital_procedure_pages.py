@@ -3,6 +3,7 @@
 import json
 
 import config
+import price_screen
 from db import get_db
 from procedure_pages import _friendly_name
 from hospital_seo import _display_city, _display_name, state_display_name
@@ -114,6 +115,13 @@ def get_hospital_procedure_page(state_slug: str, city_slug: str, hospital_slug: 
         "canonical_url": f"{base}{cpt_code}/",
         "hospital_url": base,
     }
+
+
+def has_set_aside_price(state_slug: str, city_slug: str, hospital_slug: str, cpt_code: str) -> bool:
+    with get_db() as db:
+        hospital = db.execute("SELECT facility_id FROM hospitals WHERE state_slug = ? AND city_slug = ? AND slug = ?",
+                              (state_slug, city_slug, hospital_slug)).fetchone()
+    return bool(hospital) and price_screen.is_set_aside(hospital["facility_id"], cpt_code.upper())
 
 
 def get_hospital_procedure_sitemap_paths() -> list[str]:

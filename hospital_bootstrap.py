@@ -230,7 +230,7 @@ def ensure_full_medicare_rates() -> bool:
         return False
 
 
-OPPS_BENCHMARK_SOURCE = "opps_benchmark_v2"
+OPPS_BENCHMARK_SOURCE = "opps_benchmark_v3"  # v3: surgeons' fees no longer count as hospital prices
 
 
 def apply_opps_benchmark_once() -> bool:
