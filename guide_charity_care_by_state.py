@@ -191,7 +191,7 @@ register("hospital-charity-care-by-state", {
             <td><a href="/guides/vermont-medical-billing/">Vermont</a></td>
             <td>Up to 250% FPL</td>
             <td>250&ndash;400% FPL</td>
-            <td><a href="https://legislature.vermont.gov/statutes/section/18/221/09482" target="_blank" rel="noopener">18 V.S.A. &sect; 9482</a>; state residents</td>
+            <td><a href="https://legislature.vermont.gov/statutes/section/18/221/09482" target="_blank" rel="noopener">18 V.S.A. &sect; 9482</a>; uninsured state residents</td>
         </tr>
         <tr>
             <td>Washington, D.C.</td>
