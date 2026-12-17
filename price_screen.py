@@ -44,6 +44,10 @@ def screen_prices(only_facility_ids: set[str] | None = None) -> int:
                 if row["id"] in aside and not row["was_aside"]:
                     db.execute("UPDATE hospital_prices SET set_aside_gross = gross_charge, set_aside_cash = cash_price, "
                                "gross_charge = NULL, cash_price = NULL, markup_vs_medicare = NULL WHERE id = ?", (row["id"],))
+                    # Search and procedure pages read this copy first.
+                    db.execute("UPDATE procedure_prices SET gross_charge = NULL, cash_price = NULL, markup_vs_medicare = NULL "
+                               "WHERE facility_id = ? AND cpt_code = ? AND data_year = ? AND gross_charge = ?",
+                               (row["facility_id"], row["cpt_code"], row["data_year"], row["gross"]))
                     # The older copy of this table fills gaps in hospital_prices at startup, so it must not keep the price either.
                     db.execute("UPDATE hospital_procedure_prices SET gross_charge = NULL, cash_price = NULL "
                                "WHERE facility_id = ? AND cpt_code = ? AND gross_charge = ?", (row["facility_id"], row["cpt_code"], row["gross"]))
@@ -51,6 +55,9 @@ def screen_prices(only_facility_ids: set[str] | None = None) -> int:
                     db.execute("UPDATE hospital_prices SET gross_charge = set_aside_gross, cash_price = set_aside_cash, "
                                "set_aside_gross = NULL, set_aside_cash = NULL, markup_vs_medicare = ? WHERE id = ?",
                                (row["gross"] / row["rate"], row["id"]))
+                    db.execute("UPDATE procedure_prices SET gross_charge = ?, cash_price = (SELECT cash_price FROM hospital_prices WHERE id = ?), "
+                               "markup_vs_medicare = ? WHERE facility_id = ? AND cpt_code = ? AND data_year = ? AND gross_charge IS NULL",
+                               (row["gross"], row["id"], row["gross"] / row["rate"], row["facility_id"], row["cpt_code"], row["data_year"]))
     return total
 
 

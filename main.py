@@ -603,6 +603,12 @@ def startup():
             apply_opps_benchmark_once()
         except Exception:
             logging.exception("OPPS re-benchmark failed; it will retry on the next deploy")
+        import published_data  # after the regrade, so the two never recompute grades at the same time
+        for load in (published_data.load_zip_locations_once, published_data.load_hospital_prices_once):
+            try:
+                load()
+            except Exception:
+                logging.exception("%s failed; it will retry on the next deploy", load.__name__)
     def _load_san_diego_prices():
         from price_file_loader import load_san_diego_prices_once, refresh_san_diego_page_text_once
         try:
