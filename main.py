@@ -35,7 +35,7 @@ from hospital_downloads import build_embed_snippet
 from es_pages import router as es_router, hreflang_links_for_english
 from analyzer import compute_case_summary, get_bill_results, get_stats
 from compliance import log_audit
-from hospital_procedure_pages import get_hospital_procedure_page, get_hospital_procedure_sitemap_paths
+from hospital_procedure_pages import get_hospital_procedure_page, get_hospital_procedure_sitemap_paths, has_set_aside_price
 from hospital_seo import (
     GRADE_THRESHOLDS,
     find_hospitals,
@@ -1992,6 +1992,8 @@ async def hospital_profile_page(request: Request, state_slug: str, city_slug: st
 @app.get("/hospitals/{state_slug}/{city_slug}/{hospital_slug}/{cpt_code}/", response_class=HTMLResponse)
 async def hospital_procedure_page(request: Request, state_slug: str, city_slug: str, hospital_slug: str, cpt_code: str):
     page = get_hospital_procedure_page(state_slug, city_slug, hospital_slug, cpt_code)
+    if not page and has_set_aside_price(state_slug, city_slug, hospital_slug, cpt_code):
+        return RedirectResponse(f"/hospitals/{state_slug}/{city_slug}/{hospital_slug}/", status_code=302)
     if not page:
         return templates.TemplateResponse("error.html", {"request": request, "message": "Price not found"}, status_code=404)
     return templates.TemplateResponse(

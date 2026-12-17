@@ -59,6 +59,8 @@ register("hospital-billing-grades-explained", {
 
 <p>The result is a <strong>markup ratio</strong>: how many times the Medicare rate the hospital charges. A 3.0x markup means the hospital lists three times what Medicare pays it. BillKarma averages this ratio across the comparable procedures in the hospital&rsquo;s file, after removing extreme outliers, and needs at least five to give a grade.</p>
 
+<p>We leave out a surgery price when it&rsquo;s far below what Medicare pays hospitals for that surgery. Some hospitals post only the surgeon&rsquo;s fee under the procedure&rsquo;s code, and counting that as the hospital&rsquo;s price would earn it a better grade than it deserves.</p>
+
 <div class="key-takeaway">
     <strong>The grade is based on gross charges, not what you actually pay.</strong> Insurance companies negotiate discounts off the gross charge. But your deductible, coinsurance, and any uninsured bill are often calculated as a percentage of that gross charge &mdash; so a high-markup hospital still costs you more, even with insurance.
 </div>
@@ -120,65 +122,65 @@ register("hospital-billing-grades-explained", {
 
 <p>The difference between an A-grade and F-grade hospital can be thousands of dollars on a single procedure, even with the same insurance plan.</p>
 
-<p>Here&rsquo;s the same four procedures at hospitals in each grade tier, using Medicare rates from the 2026 Outpatient Prospective Payment System:</p>
+<p>Here&rsquo;s the same two procedures at hospitals in each grade tier, using Medicare rates from the 2026 Outpatient Prospective Payment System:</p>
 
 <div class="bill-example">
     <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
-    <div class="bill-header">MRI Lumbar Spine (CPT 72148) &mdash; Medicare rate: $97</div>
+    <div class="bill-header">MRI Lumbar Spine (CPT 72148) &mdash; Medicare rate: $244</div>
     <div class="line-item">
         <span>A-grade hospital (2.0x markup)</span>
-        <span>$194</span>
+        <span>$488</span>
     </div>
     <div class="line-item">
         <span>B-grade hospital (2.7x markup)</span>
-        <span>$262</span>
+        <span>$659</span>
     </div>
     <div class="line-item flagged">
         <span>C-grade hospital (4.2x markup) &nbsp; &#9888; <em>Above national median</em></span>
-        <span>$407</span>
+        <span>$1,025</span>
     </div>
     <div class="line-item flagged">
         <span>D-grade hospital (6.5x markup) &nbsp; &#9888; <em>High markup</em></span>
-        <span>$631</span>
+        <span>$1,586</span>
     </div>
     <div class="line-item error">
         <span>F-grade hospital (10x markup) &nbsp; &#10060; <em>Very aggressive</em></span>
-        <span>$970</span>
+        <span>$2,440</span>
     </div>
     <div class="line-total">
         <span>Difference: A-grade vs. F-grade</span>
-        <span>$776</span>
+        <span>$1,952</span>
     </div>
 </div>
 
-<p>Scale that to a knee replacement (CPT 27447, Medicare rate: $1,576) and the gap is dramatic:</p>
+<p>Scale that to a knee replacement (CPT 27447, Medicare rate: $13,117) and the gap is dramatic:</p>
 
 <div class="bill-example">
     <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
-    <div class="bill-header">Total Knee Replacement (CPT 27447) &mdash; Medicare rate: $1,576</div>
+    <div class="bill-header">Total Knee Replacement (CPT 27447) &mdash; Medicare rate: $13,117</div>
     <div class="line-item">
         <span>A-grade hospital (2.0x)</span>
-        <span>$3,152</span>
+        <span>$26,234</span>
     </div>
     <div class="line-item">
         <span>B-grade hospital (2.7x)</span>
-        <span>$4,255</span>
+        <span>$35,416</span>
     </div>
     <div class="line-item flagged">
         <span>C-grade hospital (4.2x) &nbsp; &#9888;</span>
-        <span>$6,619</span>
+        <span>$55,091</span>
     </div>
     <div class="line-item flagged">
         <span>D-grade hospital (6.5x) &nbsp; &#9888;</span>
-        <span>$10,244</span>
+        <span>$85,261</span>
     </div>
     <div class="line-item error">
         <span>F-grade hospital (10x) &nbsp; &#10060;</span>
-        <span>$15,760</span>
+        <span>$131,170</span>
     </div>
     <div class="line-total">
         <span>Difference: A-grade vs. F-grade</span>
-        <span>$12,608</span>
+        <span>$104,936</span>
     </div>
 </div>
 
@@ -212,7 +214,7 @@ register("hospital-billing-grades-explained", {
 
 <p><strong>Step 2: Compare each charge to Medicare.</strong> Use the BillKarma calculator to look up the Medicare rate for each CPT code. Flag any charge that exceeds the hospital&rsquo;s grade-implied markup. A D-grade hospital charging 12x Medicare on a specific procedure is more anomalous than its average suggests.</p>
 
-<p><strong>Step 3: Dispute line items, not the total.</strong> Call the billing department and dispute specific line items with the Medicare rate as your reference point. Phrasing: &ldquo;I can see that CPT 72148 has a Medicare rate of $97. You&rsquo;ve billed $1,200, which is 12.4x the Medicare rate. I&rsquo;d like to discuss an adjustment.&rdquo;</p>
+<p><strong>Step 3: Dispute line items, not the total.</strong> Call the billing department and dispute specific line items with the Medicare rate as your reference point. Phrasing: &ldquo;I can see that CPT 72148 has a Medicare hospital rate of $244. You&rsquo;ve billed $1,200, which is 4.9x the Medicare rate. I&rsquo;d like to discuss an adjustment.&rdquo;</p>
 
 <p><strong>Step 4: Ask about financial assistance.</strong> All nonprofit hospitals and many for-profit hospitals have financial assistance programs. Ask specifically: &ldquo;What is your charity care income threshold?&rdquo; Many programs cover patients up to 400% of the Federal Poverty Level.</p>
 
