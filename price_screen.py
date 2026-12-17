@@ -58,3 +58,12 @@ def is_set_aside(facility_id: str, cpt_code: str) -> bool:
     with get_db() as db:
         return db.execute("SELECT 1 FROM hospital_prices WHERE facility_id = ? AND cpt_code = ? AND set_aside_gross IS NOT NULL",
                           (facility_id, cpt_code)).fetchone() is not None
+
+
+def too_few_left_to_grade() -> set[str]:
+    """Hospitals with more prices set aside than left. What's left is mostly scans, which carry far higher markups than
+    surgery, so grading on it would be unfair to them."""
+    with get_db() as db:
+        return {r["facility_id"] for r in db.execute(
+            "SELECT facility_id FROM hospital_prices GROUP BY facility_id HAVING SUM(set_aside_gross IS NOT NULL) > "
+            "SUM(gross_charge IS NOT NULL AND markup_vs_medicare IS NOT NULL)")}
