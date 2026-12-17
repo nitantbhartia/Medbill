@@ -29,8 +29,8 @@ from hospital_seo import (
 
 log = logging.getLogger(__name__)
 
-PRICES_SOURCE = "published_hospital_prices_2026_12d"  # d: hospitals that had been matched to another hospital's file
-DETAILS_SOURCE = "hospital_details_2026_12"
+PRICES_SOURCE = "published_hospital_prices_2026_12e"  # e: hundreds more hospitals, from zipped and larger files
+DETAILS_SOURCE = "hospital_details_2026_12b"
 ZIP_SOURCE = "zip_locations_census_2024"
 
 
