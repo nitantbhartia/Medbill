@@ -6,9 +6,9 @@ register(
     "newborn-hospital-bill-guide",
     {
         "title": "Newborn Hospital Bills: What to Expect and How to Audit",
-        "meta_description": "The average hospital birth costs $13,811. Parents get 2 separate bills—one for mom, one for baby—and miss errors in both. Here's how to catch them.",
+        "meta_description": "Parents often get two hospital bills, one for mom and one for baby. What each should show, common errors, and when Medicaid can cover your newborn.",
         "published": "2026-02-23",
-        "reviewed_on": "2026-12-15",
+        "reviewed_on": "2026-12-16",
         "author": "BillKarma Team",
         "category": "Procedure Costs",
         "faqs": [
@@ -18,7 +18,7 @@ register(
             },
             {
                 "q": "What is a newborn well-baby charge?",
-                "a": "A newborn well-baby charge covers the routine care every newborn receives in the hospital: daily nursing assessments, vital signs monitoring, feeding support, and the required newborn screening tests. These screenings include the metabolic panel (PKU and other disorders), hearing test, and pulse oximetry for congenital heart defects. Well-baby charges typically run $400&ndash;$800 per day depending on the facility. They are generally covered by insurance under preventive care provisions with no cost-sharing."
+                "a": "A newborn well-baby charge covers the routine care every newborn receives in the hospital: daily nursing assessments, vital signs monitoring, feeding support, and the required newborn screening tests. These screenings include the metabolic panel (PKU and other disorders), hearing test, and pulse oximetry for congenital heart defects. On most plans the screenings are free preventive care in network, but your hospital deductible and coinsurance can apply to the nursery stay itself."
             },
             {
                 "q": "How long does a baby stay as an inpatient after birth?",
@@ -26,7 +26,7 @@ register(
             },
             {
                 "q": "Can my newborn qualify for Medicaid even if I don&rsquo;t?",
-                "a": "Yes. In every state, a baby born to a Medicaid-eligible mother is automatically enrolled in Medicaid from the moment of birth. Additionally, many states extend newborn Medicaid eligibility based on the baby&rsquo;s own income (which is $0 at birth), regardless of the parents&rsquo; income or insurance status. In some states, parents have up to 60 days after birth to apply for retroactive Medicaid coverage for their newborn&mdash;retroactive to the birth date."
+                "a": "Possibly. If the mother was eligible for Medicaid and received Medicaid-covered care on the day of birth, the baby is covered until the first birthday with no separate application. Otherwise Medicaid looks at household income, not the baby&rsquo;s own income. Income limits for infants are often higher than for adults, so a baby can qualify when the parents don&rsquo;t. You can apply at any time of year. Medicaid can also pay for care in the three months before the month you apply. For most applications made on or after January 1, 2027, that drops to two months."
             },
             {
                 "q": "What should I do if my baby&rsquo;s NICU bill seems wrong?",
@@ -36,8 +36,7 @@ register(
         "body": f"""
 <p class="lead">
   The arrival of a newborn is one of life&rsquo;s most joyful events&mdash;and one of its most expensive.
-  The average hospital birth in the United States costs $13,811 before insurance, and parents routinely
-  receive two separate billing statements they didn&rsquo;t expect: one for the mother, one for the baby.</p>
+  Parents often receive two separate billing statements they didn&rsquo;t expect: one for the mother, one for the baby.</p>
 
 <nav class="toc">
   <strong>In this guide</strong>
@@ -76,65 +75,28 @@ register(
 <h2 id="average-costs">2. What Newborn Hospitalization Actually Costs</h2>
 <p>
   The cost of a hospital birth varies enormously by delivery type, geography, and whether complications arise.
-  These are national averages before insurance; your out-of-pocket will depend on your plan&rsquo;s cost-sharing.
+  Your own cost depends on your plan&rsquo;s deductible, coinsurance and out-of-pocket maximum.
 </p>
 
 <table>
   <thead>
-    <tr>
-      <th>Delivery/Care Type</th>
-      <th>Average Total Charge</th>
-      <th>Average Patient OOP (with insurance)</th>
-    </tr>
+    <tr><th>Large employer plans, 2021&ndash;2023</th><th>Average total cost</th><th>Average you pay</th></tr>
   </thead>
   <tbody>
-    <tr>
-      <td>Vaginal delivery &mdash; mother&rsquo;s bill</td>
-      <td>$11,200</td>
-      <td>$1,800&ndash;$3,200</td>
-    </tr>
-    <tr>
-      <td>C-section &mdash; mother&rsquo;s bill</td>
-      <td>$22,600</td>
-      <td>$2,400&ndash;$4,800</td>
-    </tr>
-    <tr>
-      <td>Well-baby nursery (per day)</td>
-      <td>$600&ndash;$900</td>
-      <td>Usually $0 (preventive care)</td>
-    </tr>
-    <tr>
-      <td>Newborn metabolic screening</td>
-      <td>$120&ndash;$240</td>
-      <td>Usually $0 (preventive care)</td>
-    </tr>
-    <tr>
-      <td>Hearing screen</td>
-      <td>$80&ndash;$150</td>
-      <td>Usually $0 (preventive care)</td>
-    </tr>
-    <tr>
-      <td>Hepatitis B vaccine</td>
-      <td>$40&ndash;$80</td>
-      <td>Usually $0 (preventive care)</td>
-    </tr>
-    <tr>
-      <td>Circumcision</td>
-      <td>$400&ndash;$800</td>
-      <td>$200&ndash;$800 (often not covered)</td>
-    </tr>
-    <tr>
-      <td>NICU admission (per day, Level II)</td>
-      <td>$2,500&ndash;$3,500</td>
-      <td>$500&ndash;$1,500/day (after deductible)</td>
-    </tr>
-    <tr>
-      <td>NICU admission (per day, Level III/IV)</td>
-      <td>$4,000&ndash;$6,000+</td>
-      <td>Up to out-of-pocket maximum</td>
-    </tr>
+    <tr><td>Mother: pregnancy, birth and postpartum care</td><td>$20,416</td><td>$2,743</td></tr>
+    <tr><td>Newborn: health care in the first three months</td><td>$5,820</td><td>$475</td></tr>
   </tbody>
 </table>
+<p>
+  These are <a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF averages</a> of what plans and patients paid, not the hospital&rsquo;s list prices. A C-section,
+  a NICU stay or a high deductible can push your share well above them.
+</p>
+<p>
+  Some newborn services are <a href="https://www.healthcare.gov/preventive-care-children/" target="_blank" rel="noopener">free preventive care</a> on most plans when you use an in-network provider. The list includes
+  hearing screening, screening for conditions such as PKU and sickle cell, and the hepatitis B vaccine. The nursery stay
+  itself is not on that list, so your plan&rsquo;s hospital deductible and coinsurance can apply to it. Circumcision
+  coverage varies, so ask your plan first.
+</p>
 
 <div class="key-takeaway">
   <h3>Key Takeaway 1</h3>
@@ -233,11 +195,11 @@ register(
   <strong>Wrong nursery day count:</strong> The most common newborn billing error. Hospitals sometimes
   bill for the discharge day or miscalculate the total days in the nursery. Always verify by counting
   the days from admission to (but not including) discharge on the mother&rsquo;s discharge paperwork.
-  At $600&ndash;$900 per day, even one extra day is a significant error.
+  Even one extra day can be a significant error.
 </p>
 <p>
-  <strong>NICU billed when baby was in regular nursery:</strong> NICU charges ($2,500&ndash;$6,000/day)
-  are dramatically higher than well-baby nursery charges ($600&ndash;$900/day). A coding mistake that
+  <strong>NICU billed when baby was in regular nursery:</strong> NICU charges
+  are usually much higher than well-baby nursery charges. A coding mistake that
   places a healthy newborn in the NICU for even one day creates a thousands-dollar billing error.
   Verify by requesting the medical records and confirming where the baby was physically located and
   what level of monitoring was actually provided.
@@ -305,10 +267,10 @@ register(
 <div class="key-takeaway">
   <h3>Key Takeaway 3</h3>
   <p>
-    If you are uninsured or underinsured, apply for Medicaid or CHIP for your newborn within 60 days
-    of delivery. Retroactive coverage can eliminate the baby&rsquo;s hospital bill entirely.
-    Apply even if you think you don&rsquo;t qualify&mdash;newborn eligibility rules are more generous
-    than adult eligibility in most states. Read our full guide on
+    If you are uninsured or underinsured, apply for Medicaid or CHIP for your newborn as soon as
+    you can. If the baby qualifies, Medicaid may cover the hospital bill from the date of birth.
+    Apply even if you don&rsquo;t qualify yourself, because income limits for infants are often higher
+    than for adults. Read our full guide on
     <a href="/guides/hospital-financial-assistance-guide/">hospital financial assistance programs</a>
     to see what else you may qualify for.
   </p>
@@ -319,14 +281,10 @@ register(
 
 <h2 id="financial-assistance">7. Medicaid Retroactive Coverage and Financial Assistance</h2>
 <p>
-  Even if you did not have Medicaid during your pregnancy, your newborn may qualify independently.
-  In all 50 states, children born to Medicaid-eligible mothers are automatically enrolled in Medicaid
-  from birth. In many states, newborns qualify for Medicaid or CHIP based solely on the child&rsquo;s
-  own income (which is zero), regardless of parental income or insurance status.
+  If the mother was eligible for Medicaid and received Medicaid-covered care on the day of birth, the baby is <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec435-117.pdf" target="_blank" rel="noopener">covered until the first birthday without an application</a>. Otherwise Medicaid looks at <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec435-118.pdf" target="_blank" rel="noopener">household income</a>, not the baby&rsquo;s own income. Income limits for infants are often higher than for adults, so a baby can qualify when the parents don&rsquo;t.
 </p>
 <p>
-  Apply as soon as possible after birth. Most states allow retroactive enrollment up to 60 days after delivery,
-  with coverage backdated to the birth date. This can wipe out the entire newborn hospital bill.
+  You can apply at any time of year. If the baby would have qualified, Medicaid can pay for care in the <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec435-915.pdf" target="_blank" rel="noopener">three months before the month you apply</a>. For most applications made on or after January 1, 2027, <a href="https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.htm" target="_blank" rel="noopener">a 2025 federal law</a> cuts that to two months. CHIP, the program for children in families that earn too much for Medicaid, has its own start dates, which vary by state. Apply soon after the birth.
 </p>
 <p>
   If Medicaid is not available, contact the hospital&rsquo;s financial counseling office before discharge.
@@ -376,9 +334,9 @@ register(
       <td>Usually a small bill ($30&ndash;$80); verify insurer coverage</td>
     </tr>
     <tr>
-      <td>By 60 days post-birth</td>
-      <td>Medicaid enrollment deadline (if applicable)</td>
-      <td>Apply for retroactive newborn Medicaid if uninsured or underinsured</td>
+      <td>As soon as possible after birth</td>
+      <td>Medicaid or CHIP application (if you need it)</td>
+      <td>No enrollment deadline, but Medicaid only looks back a few months from the month you apply</td>
     </tr>
   </tbody>
 </table>
@@ -404,8 +362,8 @@ register(
     <p>
       A newborn well-baby charge covers the routine care every newborn receives: daily nursing assessments,
       vital signs monitoring, feeding support, and required screening tests including the metabolic panel,
-      hearing test, and pulse oximetry for congenital heart defects. These charges typically run $400&ndash;$800
-      per day and are generally covered by insurance under preventive care provisions with no cost-sharing.
+      hearing test, and pulse oximetry for congenital heart defects. On most plans the screenings
+      are free preventive care in network, but your hospital deductible and coinsurance can apply to the nursery stay itself.
     </p>
   </div>
 
@@ -422,10 +380,7 @@ register(
   <div class="faq-item">
     <h3>Can my newborn qualify for Medicaid even if I don&rsquo;t?</h3>
     <p>
-      Yes. In every state, a baby born to a Medicaid-eligible mother is automatically enrolled in Medicaid
-      from the moment of birth. Many states extend newborn Medicaid eligibility based on the baby&rsquo;s
-      own income (which is $0), regardless of parental income or insurance status. Parents typically have
-      up to 60 days after birth to apply for retroactive coverage backdated to the birth date.
+      Possibly. If the mother was eligible for Medicaid and received Medicaid-covered care on the day of birth, the baby is covered until the first birthday with no separate application. Otherwise Medicaid looks at household income, not the baby&rsquo;s own income. Income limits for infants are often higher than for adults, so a baby can qualify when the parents don&rsquo;t. You can apply at any time of year. Medicaid can also pay for care in the three months before the month you apply. For most applications made on or after January 1, 2027, that drops to two months.
     </p>
   </div>
 
@@ -443,6 +398,9 @@ register(
 
 <ul class="sources-list">
   <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
+  <li><a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec435-117.pdf" target="_blank" rel="noopener">42 CFR 435.117: Medicaid coverage for newborns</a></li>
+  <li><a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec435-915.pdf" target="_blank" rel="noopener">42 CFR 435.915: Medicaid effective date</a></li>
+  <li><a href="https://www.healthcare.gov/preventive-care-children/" target="_blank" rel="noopener">HealthCare.gov: Preventive care benefits for children</a></li>
   <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>
 </ul>
 """,

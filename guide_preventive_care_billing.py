@@ -6,7 +6,7 @@ register("preventive-care-billing", {
     "title": "Preventive Care Billing: What's Free Under Insurance",
     "meta_description": "The ACA requires insurers to cover preventive care at no cost. Learn which services are free, when preventive turns diagnostic, and how to fight.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-16",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -106,7 +106,7 @@ register("preventive-care-billing", {
         <tr><td>Annual wellness exam, no complaints discussed</td><td>Preventive (99395)</td><td>$0</td></tr>
         <tr><td>Annual wellness exam + &ldquo;I&rsquo;ve had headaches lately&rdquo;</td><td>Preventive (99395) + Diagnostic (99213)</td><td>$0 + copay/deductible for 99213</td></tr>
         <tr><td>Screening mammogram, no abnormalities</td><td>Preventive (77067)</td><td>$0</td></tr>
-        <tr><td>Screening mammogram, abnormality found, additional imaging</td><td>Preventive (77067) + Diagnostic (77066)</td><td>$0 + cost-sharing for 77066</td></tr>
+        <tr><td>Screening mammogram, abnormality found, additional imaging</td><td>Preventive (77067) + Diagnostic (77066)</td><td>$0 for both on most plans, for plan years that began on or after December 30, 2025 (<a href="/guides/mammogram-callback-diagnostic-bill/">callback rules</a>)</td></tr>
         <tr><td>Screening colonoscopy, no polyps</td><td>Preventive (45378)</td><td>$0</td></tr>
         <tr><td>Screening colonoscopy, polyps removed</td><td>Should still be preventive (45378/45385)</td><td>$0 (if plan complies with ACA update)</td></tr>
     </tbody>

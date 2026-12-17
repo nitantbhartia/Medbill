@@ -6,7 +6,7 @@ register("nicu-bills-explained", {
     "title": "NICU Bills Explained: Why They're High & How to Lower Them",
     "meta_description": "NICU stays average $3,000-$10,000+ per day. Understand every line item, spot common billing errors, and find financial assistance for your baby's care.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-16",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -24,7 +24,7 @@ register("nicu-bills-explained", {
         },
         {
             "q": "Can my baby qualify for Medicaid to cover NICU costs?",
-            "a": "Yes. In every state, a baby born to a Medicaid-eligible mother is automatically enrolled in Medicaid from birth. Many states also extend Medicaid or CHIP eligibility to newborns based on the baby&rsquo;s own income (which is $0), regardless of parental income. Medicaid can be applied retroactively to the date of birth in most states if you apply within 60 days of delivery. This can eliminate the baby&rsquo;s entire NICU bill. Contact your state Medicaid office or the hospital social worker immediately."
+            "a": "Possibly. If the mother was eligible for Medicaid and received Medicaid-covered care on the day of birth, the baby is covered until the first birthday with no separate application. Otherwise Medicaid looks at household income, not the baby&rsquo;s own income. Income limits for infants are often higher than for adults, so a baby can qualify when the parents don&rsquo;t. You can apply at any time of year. Medicaid can also pay for care in the three months before the month you apply. For most applications made on or after January 1, 2027, that drops to two months. Ask the NICU social worker to help you apply."
         },
         {
             "q": "What should I do if I think my NICU bill has errors?",
@@ -178,11 +178,7 @@ register("nicu-bills-explained", {
   baby within that window to maintain coverage beyond the initial period.
 </p>
 <p>
-  <strong>Medicaid automatic enrollment:</strong> In all 50 states, a baby born to a mother
-  receiving Medicaid is automatically enrolled in Medicaid from birth. No separate application
-  is needed. For families not currently on Medicaid, the baby may still qualify independently
-  based on the baby&rsquo;s own income ($0 at birth). Many states allow retroactive Medicaid
-  enrollment for newborns up to 60 days after birth, backdated to the date of delivery.
+  <strong>Medicaid for newborns:</strong> If the mother was eligible for Medicaid and received Medicaid-covered care on the day of birth, the baby is <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec435-117.pdf" target="_blank" rel="noopener">covered until the first birthday without an application</a>. Otherwise Medicaid looks at <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec435-118.pdf" target="_blank" rel="noopener">household income</a>, not the baby&rsquo;s own income. Income limits for infants are often higher than for adults, so a baby can qualify when the parents don&rsquo;t.
 </p>
 
 
@@ -400,8 +396,7 @@ register("nicu-bills-explained", {
   <strong>Medicaid for the baby:</strong> Even if the parents don&rsquo;t qualify for Medicaid,
   the baby may qualify independently. Medicaid eligibility for children extends to higher income
   levels than for adults in most states (often up to 200&ndash;300% of the federal poverty level).
-  Medicaid can be applied retroactively to the baby&rsquo;s date of birth if you apply within
-  60 days of delivery. Retroactive Medicaid enrollment can wipe out the baby&rsquo;s entire NICU bill.
+  You can apply at any time of year. If the baby would have qualified, Medicaid can pay for care in the <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/pdf/CFR-2025-title42-vol4-sec435-915.pdf" target="_blank" rel="noopener">three months before the month you apply</a>. For most applications made on or after January 1, 2027, <a href="https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.htm" target="_blank" rel="noopener">a 2025 federal law</a> cuts that to two months. CHIP, the program for children in families that earn too much for Medicaid, has its own start dates, which vary by state. Apply soon after the birth.
 </p>
 <p>
   <strong>SSI for severely ill newborns:</strong> Babies born with significant medical conditions
@@ -548,11 +543,7 @@ register("nicu-bills-explained", {
   <div class="faq-item">
     <h3>Can my baby qualify for Medicaid to cover NICU costs?</h3>
     <p>
-      Yes. In every state, a baby born to a Medicaid-eligible mother is automatically enrolled in
-      Medicaid from birth. Many states also extend Medicaid or CHIP eligibility to newborns based
-      on the baby&rsquo;s own income (which is $0), regardless of parental income. Medicaid can be
-      applied retroactively to the date of birth in most states if you apply within 60 days of
-      delivery. This can eliminate the baby&rsquo;s entire NICU bill.
+      Possibly. If the mother was eligible for Medicaid and received Medicaid-covered care on the day of birth, the baby is covered until the first birthday with no separate application. Otherwise Medicaid looks at household income, not the baby&rsquo;s own income. Income limits for infants are often higher than for adults, so a baby can qualify when the parents don&rsquo;t. You can apply at any time of year. Medicaid can also pay for care in the three months before the month you apply. For most applications made on or after January 1, 2027, that drops to two months.
     </p>
   </div>
   <div class="faq-item">
