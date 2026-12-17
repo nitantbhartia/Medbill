@@ -82,6 +82,7 @@ def _run_migrations(db):
                                         "rule_ids": "TEXT", "facility_id": "TEXT",
                                         "rejected_rule_ids": "TEXT", "reason_category": "TEXT"})
     ensure_columns("mobile_entitlements", {"reward_plus_until": "TIMESTAMP"})
+    ensure_columns("mail_orders", {"chargeback_at": "TIMESTAMP"})
     ensure_columns("line_items", {"needs_confirm": "INTEGER DEFAULT 0", "issue_kind": "TEXT", "issue_field": "TEXT", "modifiers": "TEXT",
                                   "code_source": "TEXT", "issue_choices": "TEXT", "patient_share_estimated": "INTEGER DEFAULT 0"})
     ensure_columns("bills", {
@@ -2300,6 +2301,7 @@ CREATE TABLE IF NOT EXISTS mail_orders (
     expected_delivery DATE,
     cancel_until TIMESTAMP,
     cancel_requested_at TIMESTAMP,
+    chargeback_at TIMESTAMP,
     alerted_status TEXT,
     attempts INTEGER NOT NULL DEFAULT 0,
     last_error_code TEXT,

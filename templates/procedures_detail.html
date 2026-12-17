@@ -411,11 +411,14 @@ async function searchByZip(e) {
         const resp = await fetch(`/api/procedures/{{ data.cpt_code }}/providers?zip=${zip}&facility_type=${encodeURIComponent(facilityType)}&sort=${encodeURIComponent(sort)}&grade_ab_only=${gradeOnly}&radius_miles=${encodeURIComponent(radius)}`);
         const json = await resp.json();
         if (!json.found || !json.providers.length) {
-            resultsDiv.innerHTML = '<p class="text-gray-500">No providers with pricing data for this procedure found within 75 miles. ' +
+            resultsDiv.innerHTML = '<p class="text-gray-500">We have no prices for this procedure near that ZIP. ' +
                 'Try a different ZIP or <a href="/hospitals/" class="underline">browse the full directory</a>.</p>';
             return;
         }
-        let html = '<p class="text-xs text-gray-500 mb-3">Providers within 75 miles, sorted by your selected option.</p>' +
+        // Without the ZIP's location, or with nobody that close, the server sends providers from the same state.
+        const isNear = json.providers.every(p => p.distance_miles !== null && p.distance_miles <= Number(radius));
+        const where = isNear ? `within ${radius} miles` : 'in the same state as your ZIP, which can be far away';
+        let html = `<p class="text-xs text-gray-500 mb-3">Providers ${where}, sorted by your selected option.</p>` +
             '<div class="rounded-lg border border-gray-200 overflow-hidden">' +
             '<table class="min-w-full text-sm">' +
             '<thead><tr class="text-left text-gray-500 bg-gray-50 border-b border-gray-200">' +

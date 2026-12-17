@@ -193,7 +193,8 @@ def refund(order_id: int) -> None:
     if order["status"] != "refund_pending":
         return
     try:
-        payment.issue_refund_for_checkout_session(order["stripe_session_id"])
+        if not order["chargeback_at"]:  # the bank has already taken that money back, and Stripe won't refund it twice
+            payment.issue_refund_for_checkout_session(order["stripe_session_id"])
     except (RuntimeError, OSError) as exc:
         log.error("Refund for mail order %s failed: %s", order["public_id"], type(exc).__name__)
         return
@@ -257,11 +258,9 @@ def _stop_at_lob(lob_id: str) -> None:
 
 def record_outside_refund(charge: dict) -> None:
     """Someone refunded a letter in Stripe's dashboard. Stop it if we still can; otherwise the timeline says the money went back."""
-    with get_db() as db:
-        row = db.execute("SELECT * FROM mail_orders WHERE stripe_payment_intent_id = ?", (charge.get("payment_intent"),)).fetchone()
-    if not row or not charge.get("refunded") or row["status"] in MONEY_BACK:  # `refunded` is only true for the full amount
+    order = _for_payment(charge.get("payment_intent"))
+    if not order or not charge.get("refunded") or order["status"] in MONEY_BACK:  # `refunded` is only true for the full amount
         return
-    order = dict(row)
     move(order, ("submitting",), "submitting", cancel_requested_at=stamp())  # stopped as soon as Lob answers
     try:
         if cancel(order):
@@ -269,6 +268,41 @@ def record_outside_refund(charge: dict) -> None:
     except lob_client.LobUnavailable:
         pass  # tried again every few minutes
     add_event(order["bill_id"], "money_back", "stripe", order["id"], external_id=f"{order['public_id']}:money_back")
+
+
+def _for_payment(payment_intent: str | None) -> dict | None:
+    with get_db() as db:
+        row = db.execute("SELECT * FROM mail_orders WHERE stripe_payment_intent_id = ?", (payment_intent,)).fetchone()
+    return dict(row) if row else None
+
+
+def record_chargeback(dispute: dict) -> None:
+    """The person's bank took the payment back. Stop the letter if we still can; one that is on its way stays on its way."""
+    order = _for_payment(dispute.get("payment_intent"))
+    if not order or order["status"] not in (*IN_PROGRESS, "refund_pending"):
+        return
+    if not str(dispute.get("status")).startswith("warning"):  # a warning is only a question so far: no money has moved
+        with get_db() as db:
+            db.execute("UPDATE mail_orders SET chargeback_at = ? WHERE id = ?", (stamp(), order["id"]))
+    log.warning("Mail order %s was charged back", order["public_id"])
+    if order["status"] == "refund_pending":
+        return refund(order["id"])
+    move(order, ("submitting",), "submitting", cancel_requested_at=stamp())  # stopped as soon as Lob answers
+    try:
+        cancel(order)
+    except lob_client.LobUnavailable:
+        pass  # tried again every few minutes
+
+
+def record_chargeback_closed(dispute: dict) -> None:
+    """We won, so the bank gave us the money. If the letter was never mailed, it belongs to the person."""
+    order = _for_payment(dispute.get("payment_intent"))
+    if not order or not order["chargeback_at"] or dispute.get("status") != "won":
+        return
+    with get_db() as db:
+        db.execute("UPDATE mail_orders SET chargeback_at = NULL WHERE id = ?", (order["id"],))
+    if move(order, ("refunded",), "refund_pending"):
+        refund(order["id"])
 
 
 def forget_bill(bill_id: int) -> bool:

@@ -43,7 +43,6 @@ from compliance import (
     record_consent,
     log_audit,
     export_bill_data,
-    delete_bill_data,
     purge_old_data,
 )
 from ocr_benchmark import run_manifest
@@ -1231,23 +1230,6 @@ async def export_bill(request: Request, bill_id: int):
     return {"status": "ok", "data": payload}
 
 
-@router.delete("/bills/{bill_id}")
-def delete_bill(request: Request, bill_id: int):
-    _require_admin_access(request)
-    deleted = delete_bill_data(bill_id)
-    if not deleted:
-        raise HTTPException(404, "Bill not found")
-    # Bill row is deleted above, so avoid FK violations in audit_logs.bill_id.
-    log_audit(
-        action="delete_bill",
-        resource_type="bill",
-        resource_id=str(bill_id),
-        bill_id=None,
-        metadata={"deleted_bill_id": bill_id},
-    )
-    return {"status": "ok", "data": {"deleted": True}}
-
-
 @router.post("/compliance/purge-old")
 def purge_old(request: Request, days: int = Form(365)):
     _require_admin_access(request)
@@ -1435,6 +1417,10 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
                           resource_id=session_id, metadata={"bill_id": bill_id})
     elif event_type == "charge.refunded":
         await run_in_threadpool(mail_orders.record_outside_refund, data)
+    elif event_type == "charge.dispute.created":
+        await run_in_threadpool(mail_orders.record_chargeback, data)
+    elif event_type == "charge.dispute.closed":
+        await run_in_threadpool(mail_orders.record_chargeback_closed, data)
     elif event_type in ("customer.subscription.updated", "customer.subscription.deleted"):
         household.sync_subscription(data)
 

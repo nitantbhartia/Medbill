@@ -23,6 +23,7 @@ from mobile_bill_routes import router as mobile_bill_router
 from mobile_assistance_routes import router as mobile_assistance_router
 from mobile_hold_routes import router as mobile_hold_router
 from mobile_mail_routes import router as mobile_mail_router
+from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
 from mobile_purchase_routes import router as mobile_purchase_router
 from mobile_account_routes import router as mobile_account_router
 from advocacy_api import router as advocacy_router
@@ -88,6 +89,7 @@ _docs = {} if config.ENV != "production" else {"docs_url": None, "redoc_url": No
 app = FastAPI(title=config.APP_NAME, **_docs)
 app.add_middleware(GZipMiddleware, minimum_size=1000)
 app.include_router(api_router)
+app.include_router(web_bill_router)
 app.include_router(mobile_router)
 app.include_router(mobile_bill_router)
 app.include_router(mobile_assistance_router)
@@ -779,6 +781,7 @@ async def results_page(request: Request, bill_id: int):
         "report_price": report_module.price_text(),
         "checkout_error": request.query_params.get("checkout_error", ""),
         "just_unlocked": request.query_params.get("unlocked") == "1",
+        **page_context(bill_id, unlocked),
         "meta_robots": "noindex, nofollow",
     }
     if unlocked:
@@ -3284,6 +3287,7 @@ async def my_bills_page(request: Request):
             "request": request,
             "bills": bills,
             "summary": summary,
+            "dispute_titles": DISPUTE_TITLES,
             "canonical_url": canonical_url,
             "og_title": "My Bills | BillKarma",
             "og_description": "Track all your scanned medical bills and savings in one place.",

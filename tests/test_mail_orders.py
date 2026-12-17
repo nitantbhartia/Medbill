@@ -654,6 +654,49 @@ def test_a_refund_in_stripe_after_mailing_shows_on_the_timeline(bill, lob, strip
     assert data["state"] == "in_transit" and [s["kind"] for s in data["steps"]].count("money_back") == 1
 
 
+def dispute_in_stripe(event, status):
+    data = {"payment_intent": stored_order()["stripe_payment_intent_id"], "status": status}
+    assert client.post("/api/stripe/webhook", json={"type": f"charge.dispute.{event}", "data": {"object": data}}).status_code == 200
+
+
+def test_a_chargeback_stops_the_letter_without_paying_twice(bill, lob, stripe):
+    order_id = paid_order(bill, stripe)
+    dispute_in_stripe("created", "needs_response")
+    assert stored_order()["status"] == "refunded" and lob.canceled == [f"ltr_{order_id}"] and stripe.refunds == []
+    dispute_in_stripe("closed", "lost")
+    assert stripe.refunds == []
+
+
+def test_a_won_chargeback_for_a_stopped_letter_is_refunded(bill, lob, stripe):
+    paid_order(bill, stripe)
+    dispute_in_stripe("created", "needs_response")
+    dispute_in_stripe("closed", "won")
+    dispute_in_stripe("closed", "won")
+    assert stored_order()["status"] == "refunded" and len(stripe.refunds) == 1
+
+
+def test_a_question_from_the_bank_gets_a_normal_refund(bill, lob, stripe):
+    paid_order(bill, stripe)
+    dispute_in_stripe("created", "warning_needs_response")
+    assert stored_order()["status"] == "refunded" and len(stripe.refunds) == 1
+
+
+def test_a_chargeback_after_mailing_changes_nothing(bill, lob, stripe):
+    lob_event(paid_order(bill, stripe), "letter.certified.in_transit")
+    dispute_in_stripe("created", "needs_response")
+    dispute_in_stripe("closed", "won")
+    assert stored_order()["status"] == "in_transit" and stripe.refunds == []
+
+
+def test_a_letter_lob_could_not_print_is_refunded_within_the_hour(bill, lob, stripe, monkeypatch):
+    paid_order(bill, stripe)
+    mail_tracking.run_hourly()
+    assert stored_order()["status"] == "printing"
+    monkeypatch.setattr(lob_client, "get_letter", lambda _: {"status": "failed"})
+    mail_tracking.run_hourly()
+    assert stored_order()["status"] == "refunded" and len(stripe.refunds) == 1
+
+
 def test_printing_shows_once_after_a_refund_that_came_too_late(bill, lob, stripe):
     paid_order(bill, stripe)
     with get_db() as db:
