@@ -6,7 +6,7 @@ register("wyoming-medical-billing", {
     "title": "Wyoming Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Wyoming did not expand Medicaid. Learn your rights, charity care options, and how to dispute WY bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -85,16 +85,18 @@ register("wyoming-medical-billing", {
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount at Nonprofit Hospitals</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;150% FPL</td><td>$15,960&ndash;$23,940</td><td>$33,000&ndash;$49,500</td><td>75&ndash;100% discount (varies by hospital)</td></tr>
-        <tr><td>150&ndash;200% FPL</td><td>$23,940&ndash;$31,920</td><td>$49,500&ndash;$66,000</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>25&ndash;50% discount (varies by hospital)</td></tr>
-        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td><td>Payment plans; negotiate directly</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td></tr>
+        <tr><td>100&ndash;150% FPL</td><td>$15,960&ndash;$23,940</td><td>$33,000&ndash;$49,500</td></tr>
+        <tr><td>150&ndash;200% FPL</td><td>$23,940&ndash;$31,920</td><td>$49,500&ndash;$66,000</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td></tr>
+        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td></tr>
     </tbody>
 </table>
+
+<p>The table only turns percentages into dollars. It is not a promise of free care. Each hospital sets its own income limits, so compare yours with its written policy.</p>
 
 <p><strong>How to ask:</strong> Contact the hospital&rsquo;s financial counseling or patient accounts office immediately. Ask specifically: &ldquo;Do you have a financial assistance policy or charity care program?&rdquo; Even for-profit hospitals in Wyoming often offer some assistance. You will typically need:</p>
 

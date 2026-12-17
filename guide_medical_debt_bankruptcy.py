@@ -6,7 +6,7 @@ register("medical-debt-bankruptcy", {
     "title": "Medical Debt & Bankruptcy: When It Makes Sense (2026 Guide)",
     "meta_description": "Medical debt is the #1 cause of US bankruptcies. Learn when Chapter 7 or Chapter 13 makes sense, what it costs, alternatives that may eliminate debt without filing, and free legal resources.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -168,7 +168,7 @@ register("medical-debt-bankruptcy", {
 <p>Before filing, exhaust these options. Any one of them may eliminate or dramatically reduce your medical debt without the credit impact or legal costs of bankruptcy:</p>
 
 <ol>
-    <li><strong>Hospital charity care (financial assistance programs).</strong> By law, all nonprofit hospitals must offer charity care to patients who cannot afford their bills. Income eligibility typically covers patients up to 200&ndash;400% of the federal poverty level (FPL). At 100% FPL, most hospitals provide 100% forgiveness. This is the single most underutilized resource in medical debt. <a href="/fight-debt">Use BillKarma</a> to apply for charity care at your hospital.</li>
+    <li><strong>Hospital charity care (financial assistance programs).</strong> By law, all nonprofit hospitals must offer charity care to patients who cannot afford their bills. Each hospital sets its own income limits, so read its policy. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>. This is the single most underutilized resource in medical debt. <a href="/fight-debt">Use BillKarma</a> to apply for charity care at your hospital.</li>
     <li><strong>Medical debt negotiation.</strong> Hospitals and medical practices routinely settle debts for 40&ndash;60 cents on the dollar, especially if the debt is in collections. Call the billing department and ask for a &ldquo;settlement offer&rdquo; for a lump sum payment. Start your offer at 25&ndash;30% of the balance and negotiate up.</li>
     <li><strong>Interest-free payment plans.</strong> Most hospitals are required to offer interest-free payment plans for patients who cannot pay in full. Even small monthly payments ($25&ndash;$50) typically prevent the account from going to collections.</li>
     <li><strong>CFPB complaints against collectors.</strong> If a medical debt has been sold to a collection agency, file a CFPB complaint at consumerfinance.gov/complaint if the collector is using illegal collection tactics. Many collection agencies will resolve disputed accounts rather than face regulatory scrutiny.</li>

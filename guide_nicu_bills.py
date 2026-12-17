@@ -4,15 +4,15 @@ from guides import register, _embed
 
 register("nicu-bills-explained", {
     "title": "NICU Bills Explained: Why They're High & How to Lower Them",
-    "meta_description": "NICU stays average $3,000-$10,000+ per day. Understand every line item, spot common billing errors, and find financial assistance for your baby's care.",
+    "meta_description": "The average NICU admission cost $71,158 in 2021 for families with job-based insurance. See what's on the bill, spot errors and find help paying.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-16",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "How much does a NICU stay cost per day?",
-            "a": "NICU costs vary dramatically by the level of care provided. A Level II special care nursery averages $2,500 per day. Level III intensive care averages $3,500 per day. Level IV surgical NICUs can exceed $5,000 per day. These are facility charges only &mdash; physician fees, labs, imaging, and medications are billed separately. A premature baby who spends the average 25 days in the NICU can generate a total bill of $75,000&ndash;$200,000 before insurance."
+            "a": "For people with job-based insurance, the average NICU admission cost $71,158 in 2021, counting what insurers and patients paid together, according to the Health Care Cost Institute. The range was wide: about $4,500 at the low end to $162,000 at the high end. The average stay was 14 days. At the highest level of care (Level IV), the hospital portion averaged $3,741 a day. Doctors&rsquo; bills were extra. The price billed before insurance can be higher."
         },
         {
             "q": "Does insurance cover NICU stays?",
@@ -38,7 +38,7 @@ register("nicu-bills-explained", {
     "body": f"""
 <p class="lead">
   A NICU stay is one of the most expensive events in American healthcare &mdash; averaging
-  <strong>$3,000 per day</strong> and often totaling <strong>$50,000 to $500,000+</strong>.
+  <strong>$71,158 per admission</strong> in 2021 for families with job-based insurance, according to the <a href="https://healthcostinstitute.org/hcci-research/nicu-use-and-spending-1" target="_blank" rel="noopener">Health Care Cost Institute</a>.
   For parents already dealing with the stress of a sick newborn, the bills can be devastating.
   But NICU bills are also among the most error-prone in hospital billing, and there are more
   financial protections available than most families realize. This guide walks you through every component of a NICU bill, shows you how to
@@ -65,92 +65,35 @@ register("nicu-bills-explained", {
 <p>
   NICU costs depend primarily on the level of care your baby requires and the length of stay.
   Hospitals classify their neonatal units into four levels, each with dramatically different
-  staffing ratios, equipment, and daily rates. The following table shows average daily charges
-  by NICU level.
+  staffing ratios, equipment, and daily rates. The table shows what insurers and patients together
+  paid in 2021 under job-based insurance, from the <a href="https://healthcostinstitute.org/hcci-research/nicu-use-and-spending-1" target="_blank" rel="noopener">Health Care Cost Institute</a>. The price billed before insurance can be higher.
 </p>
 
 <table>
   <thead>
-    <tr>
-      <th>NICU Level</th>
-      <th>Description</th>
-      <th>Average Daily Cost</th>
-    </tr>
+    <tr><th>2021, job-based insurance</th><th>Amount</th></tr>
   </thead>
   <tbody>
-    <tr>
-      <td>Level I (well-baby nursery)</td>
-      <td>Routine newborn care, observation, stable infants</td>
-      <td>$1,500/day</td>
-    </tr>
-    <tr>
-      <td>Level II (special care nursery)</td>
-      <td>Moderately ill, IV fluids, oxygen, phototherapy</td>
-      <td>$2,500/day</td>
-    </tr>
-    <tr>
-      <td>Level III (intensive care)</td>
-      <td>Critically ill, ventilators, advanced monitoring</td>
-      <td>$3,500/day</td>
-    </tr>
-    <tr>
-      <td>Level IV (surgical NICU)</td>
-      <td>Complex surgery, ECMO, congenital defect repair</td>
-      <td>$5,000+/day</td>
-    </tr>
+    <tr><td>Average NICU admission, hospital and doctors</td><td>$71,158</td></tr>
+    <tr><td>Lower-cost admissions (10th percentile)</td><td>$4,488</td></tr>
+    <tr><td>Higher-cost admissions (90th percentile)</td><td>$161,929</td></tr>
+    <tr><td>Average stay that reached Level IV, the highest level</td><td>Over $128,000</td></tr>
+    <tr><td>Hospital portion per day, Level IV</td><td>$3,741</td></tr>
+    <tr><td>Hospital portion per day, regular newborn nursery</td><td>$1,203</td></tr>
   </tbody>
 </table>
 
 <p>
-  Premature babies &mdash; born before 37 weeks &mdash; average 25 days in the NICU, according
-  to the March of Dimes. But length of stay varies enormously depending on gestational age and
-  medical complications. The following table shows estimated total charges by length of stay
-  at a Level III NICU.
+  The average NICU stay in that data was 14 days. One in ten lasted 3 days or less, and one in ten
+  lasted 34 days or more. The most you pay is set by your plan&rsquo;s out-of-pocket limit, not by the size
+  of the bill, as long as the care is covered and in network. A stay that runs into a new plan year can
+  count toward two years&rsquo; limits.
 </p>
-
-<table>
-  <thead>
-    <tr>
-      <th>Length of Stay</th>
-      <th>Estimated Total Bill (Level III)</th>
-      <th>Typical Out-of-Pocket (with insurance)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>3 days</td>
-      <td>$10,500&ndash;$18,000</td>
-      <td>$2,000&ndash;$5,000</td>
-    </tr>
-    <tr>
-      <td>7 days</td>
-      <td>$24,500&ndash;$42,000</td>
-      <td>$4,000&ndash;$8,000</td>
-    </tr>
-    <tr>
-      <td>14 days</td>
-      <td>$49,000&ndash;$84,000</td>
-      <td>Often hits out-of-pocket max</td>
-    </tr>
-    <tr>
-      <td>30 days</td>
-      <td>$105,000&ndash;$180,000</td>
-      <td>Out-of-pocket max ($9,200 individual / $18,400 family in 2026)</td>
-    </tr>
-    <tr>
-      <td>60+ days</td>
-      <td>$210,000&ndash;$500,000+</td>
-      <td>Out-of-pocket max (may span two plan years)</td>
-    </tr>
-  </tbody>
-</table>
 
 <div class="key-takeaway">
   <h3>Key Takeaway</h3>
   <p>
-    These are facility charges only. Neonatologist fees, lab work, imaging, respiratory therapy,
-    and medications are billed separately and can add 30&ndash;50% to the total. A 30-day NICU
-    stay that generates a $150,000 facility bill may produce $200,000&ndash;$250,000 in total charges.
+    Expect more than one bill. Neonatologists and other doctors often bill separately from the hospital.
     Use our <a href="/calculator">cost calculator</a> to estimate what your insurance should
     actually pay for common NICU services.
   </p>
@@ -187,8 +130,8 @@ register("nicu-bills-explained", {
   NICU billing is among the most complex in hospital medicine, and complexity breeds errors.</p>
 <p>
   <strong>a) Duplicate daily charges:</strong> Hospital billing systems sometimes enter the
-  admission day twice, creating a duplicate room-and-board charge on day one. At $2,500&ndash;$5,000
-  per day, a single duplicate charge is a significant error. This happens most often when a baby
+  admission day twice, creating a duplicate room-and-board charge on day one. One extra day can add
+  thousands of dollars. This happens most often when a baby
   is admitted to the NICU directly from the delivery room and the system logs both the birth
   admission and the NICU admission as separate billable events on the same calendar date.
 </p>
@@ -208,9 +151,8 @@ register("nicu-bills-explained", {
 </p>
 <p>
   <strong>d) Room-level upcoding:</strong> This occurs when Level II (special care) is billed
-  at Level III (intensive care) rates, or Level III care is billed at Level IV rates. The
-  difference between Level II and Level III daily charges can be $1,000 or more per day. Over a
-  multi-week stay, room-level upcoding can inflate the bill by $15,000&ndash;$30,000. The only
+  at Level III (intensive care) rates, or Level III care is billed at Level IV rates. The higher level has a
+  higher daily rate, so the error grows with every day of the stay. The only
   way to verify is to compare the revenue codes on the itemized bill against the medical record&rsquo;s
   documentation of where the baby was physically located and what level of monitoring was provided.
 </p>
@@ -299,11 +241,10 @@ register("nicu-bills-explained", {
   billed by the neonatologist &mdash; not the facility daily rate.
 </p>
 <p>
-  <strong>Intensive care by birth weight:</strong> CPT 99477 covers initial hospital care of a
-  neonate requiring intensive care. CPT 99478 is for subsequent intensive care of a very low
-  birth weight infant (1,500&ndash;2,500g). CPT 99479 covers infants weighing 1,000&ndash;1,500g,
-  and CPT 99480 covers the smallest infants under 1,000g. These codes determine how much the
-  neonatologist bills per day based on the baby&rsquo;s weight category.
+  <strong>Intensive care by current weight:</strong> CPT 99477 covers initial hospital care of a
+  neonate requiring intensive care. After the first day, the code depends on the
+  baby&rsquo;s weight that day, according to the <a href="https://www.aafp.org/family-physician/practice-and-career/getting-paid/coding/newborn-care-services.html" target="_blank" rel="noopener">American Academy of Family Physicians</a>: CPT 99478 for under 1,500 grams, 99479 for
+  1,500&ndash;2,500 grams, and 99480 for 2,501&ndash;5,000 grams.
 </p>
 <p>
   <strong>Revenue codes for NICU room and board:</strong> Revenue code 0173 is used for NICU
@@ -357,11 +298,11 @@ register("nicu-bills-explained", {
 </p>
 <p>
   <strong>Max out-of-pocket (MOOP):</strong> Most families with a NICU baby hit their annual
-  out-of-pocket maximum within days. In 2026, the ACA out-of-pocket maximum is $9,200 for
-  individual coverage and $18,400 for family coverage. Once you reach this limit, your plan
+  out-of-pocket maximum within days. For 2026 Marketplace plans, the <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">highest limit allowed</a> is $10,600 for
+  one person and $21,200 for a family. In 2027 it is $12,000 and $24,000. Once you reach this limit, your plan
   pays 100% of covered services for the rest of the plan year. This means a $300,000 NICU bill
-  may cost you no more than $18,400 out of pocket if you have family coverage &mdash; but only
-  if your baby is properly enrolled on the plan.
+  could cost you no more than your family limit &mdash; but only if your baby is enrolled on the plan
+  and the care is covered and in network.
 </p>
 
 <div class="key-takeaway">
@@ -385,10 +326,9 @@ register("nicu-bills-explained", {
 <p>
   <strong>Nonprofit hospital charity care:</strong> This is especially important for NICU families.
   Under IRS Section 501(r), every nonprofit hospital is legally required to offer a Financial
-  Assistance Policy (charity care) to patients who cannot afford their bills. Most nonprofit
-  hospitals will reduce or eliminate bills for families earning below 200&ndash;400% of the federal
-  poverty level. Since the majority of children&rsquo;s hospitals and academic medical centers with
-  Level III/IV NICUs are nonprofit institutions, most NICU families are eligible to apply. Use our
+  Assistance Policy (charity care) to patients who cannot afford their bills. Each
+  hospital sets its own income limits, and some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>. Since the majority of children&rsquo;s hospitals and academic medical centers with
+  Level III/IV NICUs are nonprofit institutions, most NICU families can apply. Use our
   <a href="/charity-care">charity care eligibility tool</a> to check whether your hospital offers
   financial assistance and what income limits apply.
 </p>
@@ -437,11 +377,8 @@ register("nicu-bills-explained", {
   <a href="/guides/how-to-get-itemized-hospital-bill/">how to get an itemized hospital bill</a>.
 </p>
 <p>
-  <strong>Compare the daily rate to Medicare DRG payment:</strong> Medicare publishes what it pays
-  for NICU stays through its Diagnosis-Related Group (DRG) system. DRG 791 (prematurity with major
-  problems) pays hospitals approximately $65,000&ndash;$85,000 for the full stay. DRG 793
-  (full-term neonate with major problems) pays $20,000&ndash;$35,000. If your itemized bill is
-  3x or more what Medicare would pay for the same DRG, you have strong leverage for negotiation.
+  <strong>Ask how your insurer&rsquo;s price was set:</strong> Hospitals must post the prices they have agreed with
+  insurers. If you are uninsured, ask for the cash price in writing, and compare it with those rates when you negotiate.
 </p>
 <p>
   <strong>Challenge charges after the discharge date:</strong> Cross-reference every line item&rsquo;s
@@ -512,11 +449,7 @@ register("nicu-bills-explained", {
   <div class="faq-item">
     <h3>How much does a NICU stay cost per day?</h3>
     <p>
-      NICU costs vary dramatically by the level of care provided. A Level II special care nursery
-      averages $2,500 per day. Level III intensive care averages $3,500 per day. Level IV surgical
-      NICUs can exceed $5,000 per day. These are facility charges only &mdash; physician fees, labs,
-      imaging, and medications are billed separately. A premature baby who spends the average 25
-      days in the NICU can generate a total bill of $75,000&ndash;$200,000 before insurance.
+      For people with job-based insurance, the average NICU admission cost $71,158 in 2021, counting what insurers and patients paid together, according to the Health Care Cost Institute. The range was wide: about $4,500 at the low end to $162,000 at the high end. The average stay was 14 days. At the highest level of care (Level IV), the hospital portion averaged $3,741 a day. Doctors&rsquo; bills were extra. The price billed before insurance can be higher.
     </p>
   </div>
   <div class="faq-item">
@@ -572,8 +505,8 @@ register("nicu-bills-explained", {
 
 <h2 id="sources">Sources</h2>
 <ul class="sources-list">
-  <li><a href="https://www.marchofdimes.org/peristats/data?top=8" target="_blank" rel="noopener">March of Dimes &mdash; Perinatal Data Center: NICU Admissions and Length of Stay</a></li>
-  <li><a href="https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/AcuteInpatientPPS" target="_blank" rel="noopener">CMS &mdash; Acute Inpatient PPS: DRG Payments for Neonatal Care</a></li>
+  <li><a href="https://healthcostinstitute.org/hcci-research/nicu-use-and-spending-1" target="_blank" rel="noopener">Health Care Cost Institute: NICU Admissions and Spending, 2017&ndash;2021</a></li>
+  <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov: Out-of-pocket maximum/limit</a></li>
   <li><a href="https://publications.aap.org/pediatrics/article/149/1/e2021052641/183898" target="_blank" rel="noopener">American Academy of Pediatrics &mdash; Levels of Neonatal Care (Policy Statement)</a></li>
   <li><a href="https://www.kff.org/health-costs/health-costs-associated-with-pregnancy-childbirth-and-postpartum-care/" target="_blank" rel="noopener">KFF: Health Costs Associated with Pregnancy, Childbirth, and Infant Care</a></li>
   <li><a href="https://www.medicaid.gov/medicaid/eligibility-policy" target="_blank" rel="noopener">Medicaid.gov: Eligibility Policy</a></li>

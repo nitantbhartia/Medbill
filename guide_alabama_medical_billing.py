@@ -6,7 +6,7 @@ register("alabama-medical-billing", {
     "title": "Alabama Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Nonprofit Alabama hospitals must have a charity care policy under federal law. Learn the 3- and 6-year debt time limits and the wage garnishment cap.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -62,7 +62,7 @@ register("alabama-medical-billing", {
 
 <table>
     <thead>
-        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>200% FPL (typical free care threshold)</th><th>300% FPL (typical discount threshold)</th></tr>
+        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>200% FPL</th><th>300% FPL</th></tr>
     </thead>
     <tbody>
         <tr><td>1 person</td><td>$15,960</td><td>$31,920</td><td>$47,880</td></tr>

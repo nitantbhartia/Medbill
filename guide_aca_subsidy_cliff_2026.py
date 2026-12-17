@@ -6,7 +6,7 @@ register("aca-subsidy-cliff-2026", {
     "title": "ACA Subsidy Cliff 2026: What to Do If Your Premium Doubled",
     "meta_description": "Enhanced ACA subsidies expired in 2026, raising premiums for 22 million Americans. Learn your coverage options, how to appeal bills, and financial help.",
     "published": "2026-02-27",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -167,14 +167,14 @@ register("aca-subsidy-cliff-2026", {
 
 <p><strong>Good Faith Estimate requirement.</strong> Under the <a href="/guides/good-faith-estimate-rights/">No Surprises Act</a>, uninsured and self-pay patients have the right to a written good faith estimate of expected charges before any scheduled service. If the final bill exceeds the estimate by $400 or more, you can dispute it through the federal patient-provider dispute resolution process.</p>
 
-<p><strong>Hospital financial assistance.</strong> Nonprofit hospitals (about 60% of all U.S. hospitals) are required by IRS Section 501(r) to offer charity care programs. Many offer 100% free care for patients under 200% FPL and significant discounts up to 300&ndash;400% FPL. <a href="/charity-care">Check if you qualify for hospital financial assistance</a>.</p>
+<p><strong>Hospital financial assistance.</strong> Nonprofit hospitals (about 60% of all U.S. hospitals) are required by IRS Section 501(r) to offer charity care programs. Each hospital sets its own income limits for free and discounted care. <a href="/charity-care">Check if you qualify for hospital financial assistance</a>.</p>
 
 <p><strong>Self-pay discounts.</strong> Most hospitals offer a cash-pay or self-pay discount of 20&ndash;50% off the chargemaster rate. Some apply it automatically; others require you to ask. Always ask billing: &ldquo;What is your uninsured or self-pay discount?&rdquo;</p>
 
 <p><strong>No Surprises Act.</strong> Even without insurance, the No Surprises Act protects you from surprise bills for emergency services at hospitals and from out-of-network providers at in-network facilities. Emergency services must be billed at in-network rates or a reasonable amount&mdash;not the inflated chargemaster price.</p>
 
 <div class="key-takeaway">
-    <strong>First step if you&rsquo;re newly uninsured:</strong> <a href="/charity-care">Check your eligibility for hospital financial assistance</a> before you receive any non-emergency care. Many people who lost ACA coverage due to the subsidy expiration will qualify for charity care at income levels up to 300&ndash;400% FPL&mdash;the same income range hit hardest by the premium increases.
+    <strong>First step if you&rsquo;re newly uninsured:</strong> <a href="/charity-care">Check your eligibility for hospital financial assistance</a> before you receive any non-emergency care. Each hospital sets its own income limits, and some help people with moderate incomes.
 </div>
 
 <h2 id="handle-bills">5. How to handle medical bills without insurance</h2>
@@ -249,7 +249,7 @@ register("aca-subsidy-cliff-2026", {
 
 <p><strong>CHIP (Children&rsquo;s Health Insurance Program).</strong> Even if you can&rsquo;t afford coverage for yourself, your children may qualify for CHIP. Income limits are typically 200&ndash;300% FPL, and many states cover children up to 400% FPL. Premiums are minimal or zero. Apply at <a href="https://www.insurekidsnow.gov/" target="_blank" rel="noopener">InsureKidsNow.gov</a> or through your state&rsquo;s Medicaid office.</p>
 
-<p><strong>Hospital charity care.</strong> Nonprofit hospitals must offer financial assistance programs. Income thresholds are often generous&mdash;many hospitals provide free care up to 200% FPL and discounted care up to 400% FPL. This is separate from insurance and applies to specific bills. <a href="/charity-care">Check if you qualify for hospital financial assistance</a> and read our <a href="/guides/hospital-financial-assistance-guide/">step-by-step guide to applying</a>.</p>
+<p><strong>Hospital charity care.</strong> Nonprofit hospitals must offer financial assistance programs. Each hospital sets its own income limits for free and discounted care. This is separate from insurance and applies to specific bills. <a href="/charity-care">Check if you qualify for hospital financial assistance</a> and read our <a href="/guides/hospital-financial-assistance-guide/">step-by-step guide to applying</a>.</p>
 
 <p><strong>State-level programs.</strong> Many states have additional programs for uninsured residents:</p>
 
@@ -263,7 +263,7 @@ register("aca-subsidy-cliff-2026", {
 <p><strong>Community health centers.</strong> Federally Qualified Health Centers (FQHCs) serve patients regardless of insurance status and charge on a sliding fee scale based on income. Find one at <a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">FindAHealthCenter.hrsa.gov</a>.</p>
 
 <div class="key-takeaway">
-    <strong>Don&rsquo;t assume you don&rsquo;t qualify.</strong> Many people who earned too much for Medicaid while employed now qualify after a job change or income reduction. Charity care thresholds at nonprofit hospitals often extend to 300&ndash;400% FPL&mdash;the same income range hardest hit by the subsidy expiration. <a href="/charity-care">Check your eligibility now</a>.
+    <strong>Don&rsquo;t assume you don&rsquo;t qualify.</strong> Many people who earned too much for Medicaid while employed now qualify after a job change or income reduction. Each hospital sets its own income limits for charity care, and some help people with moderate incomes. <a href="/charity-care">Check your eligibility now</a>.
 </div>
 
 <h2 id="political-outlook">8. The political outlook: will subsidies be renewed?</h2>

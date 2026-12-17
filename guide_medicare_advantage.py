@@ -6,7 +6,7 @@ register("medicare-advantage-billing", {
     "title": "Medicare Advantage Billing: What's Different",
     "meta_description": "Learn how Medicare Advantage billing differs from Original Medicare, common billing traps, and how to appeal denials when claims are not paid correctly.",
     "published": "2026-02-19",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -32,7 +32,7 @@ register("medicare-advantage-billing", {
         },
         {
             "q": "What should I do if my Medicare Advantage plan denies a claim or prior authorization?",
-            "a": "You have the right to appeal any denial. For prior authorization denials, request a written denial notice and file an internal appeal within 60 days. If the internal appeal fails, you can request an independent review by a Qualified Independent Contractor (QIC). For urgent situations, you can request an expedited appeal with a 72-hour decision timeline. CMS requires MA plans to follow the same coverage rules as Original Medicare — if a service is covered by Original Medicare and medically necessary, it should be covered by your MA plan.",
+            "a": "You have the right to appeal any denial. For prior authorization denials, request a written denial notice and file an internal appeal within 65 days of the date on the notice. If the internal appeal fails, you can request an independent review by a Qualified Independent Contractor (QIC). For urgent situations, you can request an expedited appeal with a 72-hour decision timeline. CMS requires MA plans to follow the same coverage rules as Original Medicare — if a service is covered by Original Medicare and medically necessary, it should be covered by your MA plan.",
         },
     ],
     "body": f"""
@@ -51,7 +51,7 @@ register("medicare-advantage-billing", {
 
     <div class="faq-item">
         <h3>What should I do if my Medicare Advantage plan denies a claim or prior authorization?</h3>
-        <p>Request the written denial, then file an internal appeal (Level 1) within 60 days. For urgent situations, request an expedited appeal &mdash; the plan must respond within 72 hours. If denied at Level 1, escalate to the QIC (Level 2). Your strongest appeals cite Original Medicare coverage rules and include physician documentation of medical necessity. See our <a href="/guides/how-to-appeal-an-insurance-denial/">appeal guide</a> for a full walkthrough.</p>
+        <p>Request the written denial, then file an internal appeal (Level 1) <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/health-plans" target="_blank" rel="noopener">within 65 days of the date on the notice</a>. For urgent situations, request an expedited appeal &mdash; the plan must respond within 72 hours. If denied at Level 1, escalate to the QIC (Level 2). Your strongest appeals cite Original Medicare coverage rules and include physician documentation of medical necessity. See our <a href="/guides/how-to-appeal-an-insurance-denial/">appeal guide</a> for a full walkthrough.</p>
     </div>
 </div>
 

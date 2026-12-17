@@ -6,7 +6,7 @@ register("cancer-treatment-billing", {
     "title": "Cancer Treatment Billing: Navigating the Most Complex Medical Bills (2026)",
     "meta_description": "Understand how oncology, surgery, radiation, and drug billing works, and how to dispute every charge.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -242,8 +242,7 @@ register("cancer-treatment-billing", {
   pharmaceutical assistance programs. Search by drug name or diagnosis to find programs you qualify for.
 </p>
 <p>
-  <strong>Hospital charity care:</strong> If your income is below 200&ndash;400% of the federal poverty level
-  (thresholds vary by hospital), nonprofit hospitals are required to offer free or reduced-cost care. Request
+  <strong>Hospital charity care:</strong> Nonprofit hospitals must have a written policy for free or reduced-cost care. Each hospital sets its own income limits. Request
   a charity care application from the hospital financial counseling office. Apply before your first bill is due.
 </p>
 
@@ -259,7 +258,7 @@ register("cancer-treatment-billing", {
   <tbody>
     <tr>
       <td>Hospital Charity Care</td>
-      <td>Income below 200&ndash;400% FPL (varies by hospital); uninsured or underinsured</td>
+      <td>Income under the hospital&rsquo;s own limit</td>
       <td>100% of bill (full forgiveness at many nonprofit hospitals)</td>
       <td>Request financial counselor at hospital billing office; apply before first bill is due</td>
     </tr>

@@ -6,7 +6,7 @@ register("medicare-part-d-explained", {
     "title": "Medicare Part D Explained: Drug Coverage in 2026",
     "meta_description": "Medicare Part D caps out-of-pocket drug costs at $2,100 in 2026. Learn formulary tiers, the late enrollment penalty, Extra Help, and how to appeal a denial.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -171,9 +171,9 @@ register("medicare-part-d-explained", {
 <ol>
     <li><strong>Coverage Determination Request:</strong> First, ask your plan for a formal coverage determination in writing. Plans must respond within 72 hours (standard) or 24 hours (expedited, for urgent medical need).</li>
     <li><strong>Formulary Exception:</strong> If the drug is not on the formulary, your doctor can submit a statement explaining why the formulary alternatives are not appropriate for your condition.</li>
-    <li><strong>Redetermination (Appeal Level 1):</strong> If the coverage determination is unfavorable, file a redetermination request with your plan within 60 days. Plans must decide within 7 days (standard) or 72 hours (expedited).</li>
+    <li><strong>Redetermination (Appeal Level 1):</strong> If the coverage determination is unfavorable, file a redetermination request with your plan <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/drug-plans" target="_blank" rel="noopener">within 65 days of the date on the denial notice</a>. Plans must decide within 7 days (standard) or 72 hours (expedited).</li>
     <li><strong>Independent Review Entity (IRE):</strong> If the plan upholds the denial, escalate to the Independent Review Entity contracted by CMS. The IRE makes its decision within 7 days (standard) or 72 hours (expedited).</li>
-    <li><strong>ALJ Hearing and beyond:</strong> If your drug costs exceed $180 (2026 threshold), you can escalate further to an Administrative Law Judge hearing, the Medicare Appeals Council, and federal district court.</li>
+    <li><strong>ALJ Hearing and beyond:</strong> If your drug costs exceed $200 (2026 threshold), you can escalate further to an Administrative Law Judge hearing, the Medicare Appeals Council, and federal district court.</li>
 </ol>
 
 <h2 id="step-therapy">8. Step therapy and biosimilar substitution</h2>
@@ -213,7 +213,7 @@ register("medicare-part-d-explained", {
     </div>
     <div class="faq-item">
         <h3>How do I appeal a Part D formulary denial?</h3>
-        <p>Request a formulary exception with physician documentation stating why formulary alternatives are not appropriate. If denied, file a redetermination request within 60 days. If still denied, escalate to the Independent Review Entity contracted by CMS. Plans must respond within 7 days (standard) or 72 hours (expedited).</p>
+        <p>Request a formulary exception with physician documentation stating why formulary alternatives are not appropriate. If denied, file a redetermination request within 65 days of the date on the denial notice. If still denied, escalate to the Independent Review Entity contracted by CMS. Plans must respond within 7 days (standard) or 72 hours (expedited).</p>
     </div>
 </div>
 

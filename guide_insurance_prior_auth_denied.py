@@ -5,7 +5,7 @@ register("insurance-prior-authorization-denied", {
     "title": "Prior Authorization Denied: How to Appeal and Get Your Procedure Covered",
     "meta_description": "What to do when insurance denies prior authorization—peer-to-peer review, the internal and IRO appeals ladder, No Surprises Act timelines, and how to escalate to your state insurance commissioner.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -179,7 +179,7 @@ register("insurance-prior-authorization-denied", {
 <h2 id="contacts">Key Contacts and Deadlines</h2>
 
 <ul>
-    <li><strong>Internal appeal deadline:</strong> 180 days from denial (commercial) / 60 days from denial (Medicare Advantage)</li>
+    <li><strong>Internal appeal deadline:</strong> 180 days from denial (commercial) / 65 days from the date on the denial notice (Medicare Advantage)</li>
     <li><strong>IRO external review deadline:</strong> 4 months from final internal denial</li>
     <li><strong>Insurer's utilization management line:</strong> Printed on your insurance card or denial letter</li>
     <li><strong>No Surprises Help Desk:</strong> 1-800-985-3059 (for federal NSA violations)</li>

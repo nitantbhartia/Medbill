@@ -6,7 +6,7 @@ register("how-to-get-medical-bills-reduced", {
     "title": "How to Get Medical Bills Reduced After Insurance Pays",
     "meta_description": "Still owe thousands after insurance? 7 proven strategies to reduce your medical bills after insurance pays, with negotiation scripts and aid.",
     "published": "2026-03-01",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -146,7 +146,7 @@ register("how-to-get-medical-bills-reduced", {
         <tr><td>Correcting billing errors</td><td>10&ndash;30%</td><td>Bills with duplicate charges, upcoding, or unbundling</td></tr>
         <tr><td>Medicare rate comparison negotiation</td><td>30&ndash;60%</td><td>Bills with charges exceeding 3x Medicare rate</td></tr>
         <tr><td>Prompt-pay or cash-pay discount</td><td>20&ndash;40%</td><td>Patients who can pay a lump sum within 30 days</td></tr>
-        <tr><td>Financial assistance / charity care</td><td>50&ndash;100%</td><td>Patients earning under 400% of the federal poverty level</td></tr>
+        <tr><td>Financial assistance / charity care</td><td>Up to 100%</td><td>Patients under the hospital&rsquo;s income limit</td></tr>
         <tr><td>Insurance appeal (overturned denial)</td><td>Varies (full coverage possible)</td><td>Claims denied for medical necessity or coding errors</td></tr>
         <tr><td>Combined strategies</td><td>60&ndash;80%</td><td>Patients who use multiple approaches on the same bill</td></tr>
     </tbody>
@@ -163,9 +163,8 @@ register("how-to-get-medical-bills-reduced", {
 <h3>Who qualifies</h3>
 
 <ul>
-    <li><strong>Most generous programs:</strong> Income below 200% of the federal poverty level (about $31,920 for an individual, $66,000 for a family of four in 2026) &mdash; many hospitals write off 100% of the bill.</li>
-    <li><strong>Partial assistance:</strong> Income between 200&ndash;400% of the federal poverty level &mdash; bills are typically reduced by 50&ndash;75%.</li>
-    <li><strong>Some hospitals go further:</strong> Major health systems like Cleveland Clinic, Kaiser Permanente, and Providence Health offer assistance to patients earning up to 400&ndash;500% of the federal poverty level.</li>
+    <li><strong>Free care:</strong> Each hospital sets its own income limit. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>.</li>
+    <li><strong>Partial help:</strong> Many policies give a smaller discount above the free care limit.</li>
 </ul>
 
 <p>To apply, ask the billing department for a financial assistance application. You&rsquo;ll need to provide proof of income (pay stubs, tax return, or a letter from your employer) and sometimes a bank statement. Most hospitals process applications within 30&ndash;45 days.</p>

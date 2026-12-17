@@ -6,7 +6,7 @@ register("south-dakota-medical-billing", {
     "title": "South Dakota Medical Billing Laws & Rights (2026)",
     "meta_description": "South Dakota expanded Medicaid in 2023. Learn about the 6-year limit on debt lawsuits, the 20% cap on wage garnishment, and hospital and county help with bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -83,20 +83,22 @@ register("south-dakota-medical-billing", {
 
 <h2 id="charity-care">3. Charity care: what SD hospitals offer and how to ask</h2>
 
-<p>We did not find a South Dakota law that makes hospitals give free care based on income. Nonprofit hospitals must have a written financial assistance policy under <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">federal 501(r) rules</a>. The rules set no income limit, so each hospital chooses its own. The table shows typical policies, not legal limits.</p>
+<p>We did not find a South Dakota law that makes hospitals give free care based on income. Nonprofit hospitals must have a written financial assistance policy under <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">federal 501(r) rules</a>. The rules set no income limit, so each hospital chooses its own.</p>
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount at Nonprofit Hospitals</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;138% FPL</td><td>$15,960&ndash;$22,025</td><td>$33,000&ndash;$45,540</td><td>100% (now Medicaid eligible)</td></tr>
-        <tr><td>138&ndash;200% FPL</td><td>$22,025&ndash;$31,920</td><td>$45,540&ndash;$66,000</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>25&ndash;50% discount (varies by hospital)</td></tr>
-        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td><td>Payment plans; some hospitals offer additional assistance</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td></tr>
+        <tr><td>100&ndash;138% FPL</td><td>$15,960&ndash;$22,025</td><td>$33,000&ndash;$45,540</td></tr>
+        <tr><td>138&ndash;200% FPL</td><td>$22,025&ndash;$31,920</td><td>$45,540&ndash;$66,000</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td></tr>
+        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td></tr>
     </tbody>
 </table>
+
+<p>The table only turns percentages into dollars. It is not a promise of free care. Each hospital sets its own income limits, so compare yours with its written policy.</p>
 
 <p><strong>How to ask:</strong> Contact the hospital&rsquo;s financial counseling or patient accounts office. Ask specifically: &ldquo;Do you have a financial assistance program or charity care policy?&rdquo; Even for-profit hospitals often say yes. Have ready:</p>
 

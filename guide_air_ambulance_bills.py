@@ -6,7 +6,7 @@ register("air-ambulance-bills", {
     "title": "Air Ambulance Bills: $50,000+ Costs and How to Fight Back",
     "meta_description": "Air ambulance bills average $36,400 and can exceed $100,000. Learn how the No Surprises Act protects you, plus 5 strategies to reduce or eliminate air.",
     "published": "2026-03-01",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -210,7 +210,7 @@ register("air-ambulance-bills", {
 
 <h3>Strategy 3 &mdash; Charity care and financial hardship programs</h3>
 
-<p>Most air ambulance companies have financial assistance programs, though they do not always advertise them. Request a financial hardship application. Provide proof of income (pay stubs, tax return). Patients earning below 300&ndash;400% of the federal poverty level often qualify for full write-offs or reductions of 70&ndash;90%. If you <a href="/guides/cant-afford-medical-bill/">can&rsquo;t afford your medical bill</a>, this is often the most effective path.</p>
+<p>Most air ambulance companies have financial assistance programs, though they do not always advertise them. Request a financial hardship application. Provide proof of income (pay stubs, tax return). Each provider sets its own rules, so ask what income qualifies. If you <a href="/guides/cant-afford-medical-bill/">can&rsquo;t afford your medical bill</a>, this is often the most effective path.</p>
 
 <h3>Strategy 4 &mdash; State attorney general complaint</h3>
 
@@ -310,7 +310,7 @@ register("air-ambulance-bills", {
 
     <div class="faq-item">
         <h3>What should I do if I get an air ambulance bill I cannot afford?</h3>
-        <p>First, check whether the No Surprises Act applies (insured, post-January 2022). If so, you should only owe in-network cost-sharing. If uninsured, request an itemized bill, compare against Medicare rates, and apply for the provider&rsquo;s charity care or financial hardship program. Many providers write off 70&ndash;100% of bills for patients below 300&ndash;400% of the federal poverty level. See our <a href="/guides/cant-afford-medical-bill/">guide on affording medical bills</a> for more options.</p>
+        <p>First, check whether the No Surprises Act applies (insured, post-January 2022). If so, you should only owe in-network cost-sharing. If uninsured, request an itemized bill, compare against Medicare rates, and apply for the provider&rsquo;s charity care or financial hardship program. Each provider sets its own income rules. See our <a href="/guides/cant-afford-medical-bill/">guide on affording medical bills</a> for more options.</p>
     </div>
 </div>
 

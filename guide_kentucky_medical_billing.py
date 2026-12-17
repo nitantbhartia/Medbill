@@ -6,7 +6,7 @@ register("kentucky-medical-billing", {
     "title": "Kentucky Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Kentucky patient rights: Medicaid through kynect, federal charity care rules, free itemized bills, 5- and 10-year debt limits and how to cut your bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -64,7 +64,7 @@ register("kentucky-medical-billing", {
 
 <table>
     <thead>
-        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid limit)</th><th>200% FPL (common charity care threshold)</th><th>300% FPL (common discount limit)</th></tr>
+        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid limit)</th><th>200% FPL</th><th>300% FPL</th></tr>
     </thead>
     <tbody>
         <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td><td>$47,880</td></tr>
@@ -91,12 +91,7 @@ register("kentucky-medical-billing", {
     <li><strong>Wait at least 120 days</strong> before strong collection steps such as a lawsuit, and make reasonable efforts to find out if you qualify.</li>
 </ul>
 
-<p>Typical charity care thresholds at Kentucky hospitals (check each hospital&rsquo;s specific policy):</p>
-<ul>
-    <li><strong>100% write-off:</strong> Generally available to patients at or below 200% FPL.</li>
-    <li><strong>Sliding-scale discount:</strong> Generally available to patients between 200% and 300% FPL.</li>
-    <li><strong>Payment plans:</strong> Most hospitals offer interest-free payment plans at 0% interest for patients who do not qualify for full charity care.</li>
-</ul>
+<p>The federal rule sets no income limit. Each hospital decides who gets free care and who gets a discount, so read its policy. If you don&rsquo;t qualify, ask about an interest-free payment plan.</p>
 
 {_embed(mode="markup", title="Compare your Kentucky hospital bill to Medicare rates", subtitle="Enter a CPT code and charged amount to see the markup over Medicare.", height="420")}
 

@@ -6,7 +6,7 @@ register("hospital-financial-assistance-programs", {
     "title": "Hospital Financial Assistance Programs: How to Qualify and Apply",
     "meta_description": "Nonprofit hospitals must offer financial assistance under IRS 501(r) rules. Learn income thresholds, required documents, how to apply, and what happens if you don't.",
     "published": "2026-04-06",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -26,7 +26,7 @@ register("hospital-financial-assistance-programs", {
     "body": f"""<article>
 
 <div class="answer-box" style="border-left: 4px solid #22c55e; padding: 1rem 1.25rem; background: #f0fdf4; margin-bottom: 1.5rem;">
-    <strong>The short answer:</strong> If you received care at a nonprofit hospital and your household income is below 400% of the federal poverty level (about $132,000 for a family of four in 2026), you likely qualify for financial assistance that could reduce your bill by 50&ndash;100%. The hospital is legally required to have this program. Ask for it by name.
+    <strong>The short answer:</strong> If you received care at a nonprofit hospital and your income is low or moderate, you may qualify for free or discounted care. Each hospital sets its own income limits, and some states set a minimum. The hospital is legally required to have this program. Ask for it by name.
 </div>
 
 <p class="lead">Roughly 60% of U.S. hospitals are nonprofit organizations. Every one of them is required by federal tax law to have a financial assistance program and to make it available to patients who qualify. Most patients never apply&mdash;either because they don&rsquo;t know the program exists, because the application process seems intimidating, or because the hospital didn&rsquo;t tell them about it. This guide explains exactly who qualifies, what you need to apply, and how to navigate the process before and after your bill goes to collections.</p>
@@ -61,16 +61,9 @@ register("hospital-financial-assistance-programs", {
 
 <h2 id="income-thresholds">Income thresholds and the Federal Poverty Level</h2>
 
-<p>Most hospital financial assistance programs use the Federal Poverty Level (FPL) as the basis for eligibility. The specific thresholds vary by hospital, but a common structure looks like this:</p>
+<p>Most hospital financial assistance programs use the Federal Poverty Level (FPL) as the basis for eligibility. The limits vary by hospital:</p>
 
-<ul>
-    <li><strong>0&ndash;200% FPL:</strong> Full charity care&mdash;bill reduced to $0 or to a nominal amount</li>
-    <li><strong>200&ndash;300% FPL:</strong> Significant discount, typically 50&ndash;75% reduction</li>
-    <li><strong>300&ndash;400% FPL:</strong> Partial discount, typically 25&ndash;50% reduction</li>
-    <li><strong>Above 400% FPL:</strong> Not eligible at most hospitals (some extend to 500% or 600%)</li>
-</ul>
-
-<p>Some hospitals cap charges at the AGB rate (Medicare/Medicaid equivalent) for all patients below 400% FPL, regardless of the sliding scale structure. This can mean reductions of 60&ndash;80% compared to the chargemaster rate even at the higher income tiers.</p>
+<p><strong>What these incomes get you depends on the hospital.</strong> Federal law makes tax-exempt hospitals <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">put their rules in writing</a>, but it sets no income limit. In <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">a study of nonprofit hospitals&rsquo; 2018 policies</a>, about two in three of those using the poverty level had a free care limit above 200% of the poverty level. The rest stopped at 200% or lower. Some hospitals also look at savings or where you live. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>.</p>
 
 <h2 id="fpl-table">2026 FPL income reference table</h2>
 

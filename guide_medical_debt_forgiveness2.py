@@ -6,7 +6,7 @@ register("medical-debt-forgiveness", {
     "title": "Medical Debt Forgiveness: Hospital Programs, RIP Medical Debt, and State Initiatives",
     "meta_description": "Nonprofit charity care, RIP Medical Debt, state relief programs in NY, CO, CA, and WA. Learn how to request debt forgiveness before collectors come calling.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -58,8 +58,8 @@ register("medical-debt-forgiveness", {
 <p>What forgiveness looks like under 501(r):</p>
 
 <ul>
-    <li><strong>Full forgiveness (charity care):</strong> For patients below 200% of the Federal Poverty Level (about $31,920 for a single person in 2026), most nonprofit hospitals will reduce the bill to zero or to a nominal administrative fee.</li>
-    <li><strong>Partial forgiveness (sliding-scale discount):</strong> For patients at 200&ndash;400% FPL, hospitals typically offer 25&ndash;75% discounts. Charges are also capped at the &ldquo;amounts generally billed&rdquo; (AGB) rate&mdash;what Medicare or Medicaid would pay&mdash;which is usually 20&ndash;40% of the chargemaster price.</li>
+    <li><strong>Full forgiveness (charity care):</strong> Patients under the hospital&rsquo;s free care income limit owe nothing, or a small fee at some hospitals. <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">Federal rules set no limit</a>, so each hospital picks its own, and some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>.</li>
+    <li><strong>Partial forgiveness (sliding-scale discount):</strong> Many policies give a smaller discount to people above the free care limit. Charges are also capped at the &ldquo;amounts generally billed&rdquo; (AGB) rate&mdash;what Medicare or Medicaid would pay&mdash;which is usually 20&ndash;40% of the chargemaster price.</li>
     <li><strong>Insurance balance forgiveness:</strong> Many patients with insurance qualify for assistance on their remaining balance (deductibles and coinsurance) after their insurer pays. Income, not insurance status, is the eligibility factor.</li>
 </ul>
 

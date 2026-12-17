@@ -6,13 +6,13 @@ register("wisconsin-medical-billing", {
     "title": "Wisconsin Medical Billing Rights: What Patients Need to Know",
     "meta_description": "Learn how Wisconsin patients can use hospital charity care, BadgerCare Plus and federal surprise billing rules to lower a medical bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
         {
             "q": "How do I get free or reduced-cost care at a Wisconsin nonprofit hospital?",
-            "a": "Ask the hospital billing department for a Financial Assistance Policy (FAP) application. Under IRS 501(r) rules, all nonprofit hospitals must have one. Most Wisconsin nonprofit systems offer free care to patients at or below 200% FPL and sliding-scale discounts up to 300% FPL. Submit your application with pay stubs or a recent tax return. The hospital cannot pursue aggressive collection action while your application is pending.",
+            "a": "Ask the hospital billing department for a Financial Assistance Policy (FAP) application. Under IRS 501(r) rules, all nonprofit hospitals must have one. Each hospital sets its own income limits. Submit your application with pay stubs or a recent tax return. The hospital cannot pursue aggressive collection action while your application is pending.",
         },
         {
             "q": "How long does a Wisconsin hospital have to provide an itemized bill?",
@@ -204,7 +204,7 @@ register("wisconsin-medical-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How do I get free or reduced-cost care at a Wisconsin nonprofit hospital?</h3>
-        <p>Ask the billing department for the Financial Assistance Policy (FAP) application. All nonprofit hospitals must have one under IRS 501(r) rules. Most Wisconsin systems offer free care below 200% FPL and sliding-scale discounts to 300% FPL. Submit with proof of income &mdash; pay stubs or a recent tax return. The hospital cannot pursue collections while your application is pending.</p>
+        <p>Ask the billing department for the Financial Assistance Policy (FAP) application. All nonprofit hospitals must have one under IRS 501(r) rules. Each hospital sets its own income limits. Submit with proof of income &mdash; pay stubs or a recent tax return. The hospital cannot pursue collections while your application is pending.</p>
     </div>
 
     <div class="faq-item">

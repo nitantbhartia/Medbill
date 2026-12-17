@@ -6,7 +6,7 @@ register("how-long-to-pay-medical-bill", {
     "title": "How Long Do You Have to Pay a Medical Bill? Deadlines, Grace",
     "meta_description": "Medical bill due dates are not as final as they look. Learn the real timeline from billing to collections, grace periods, and how to use time strategically.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -253,7 +253,7 @@ register("how-long-to-pay-medical-bill", {
         <tr>
             <td><strong>Can&rsquo;t afford to pay anything</strong></td>
             <td>Apply for <a href="/charity-care">charity care</a>, explore <a href="/guides/cant-afford-medical-bill/">all 7 options</a> for unaffordable bills</td>
-            <td>Patients under 200% FPL often qualify for 100% free care at nonprofit hospitals</td>
+            <td>Free or discounted care if your income is under the hospital&rsquo;s limit</td>
         </tr>
     </tbody>
 </table>

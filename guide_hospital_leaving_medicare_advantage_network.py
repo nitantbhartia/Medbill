@@ -6,7 +6,7 @@ register("hospital-leaving-medicare-advantage-network", {
     "title": "Hospital Leaving Your Medicare Advantage Plan? 2027 Steps",
     "meta_description": "If your hospital is leaving your Medicare Advantage network, you can switch plans by Dec. 7, ask about a special enrollment period, and still get ER care.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -32,7 +32,7 @@ register("hospital-leaving-medicare-advantage-network", {
         },
         {
             "q": "What should I do if I got an out-of-network bill from my old hospital?",
-            "a": "Compare it with your Explanation of Benefits. Appeal any denial within 60 days, point out if it was an emergency, and if you got no notice, ask in writing for in-network cost sharing."
+            "a": "Compare it with your Explanation of Benefits. Appeal any denial within 65 days of the date on the notice, point out if it was an emergency, and if you got no notice, ask in writing for in-network cost sharing."
         },
     ],
     "body": f"""
@@ -197,7 +197,7 @@ register("hospital-leaving-medicare-advantage-network", {
     <li><strong>Check the date of service.</strong> If the care happened before the contract ended, it should have been processed as in network. Ask the plan to reprocess it.</li>
     <li><strong>Was it an emergency?</strong> If so, your cost sharing should be no more than in network. Ask the plan to reprocess the claim as an emergency.</li>
     <li><strong>Did you get the notice?</strong> If you were a regular patient and never got the written notice, or it came less than 30 days (45 for primary care) before the end date, tell the plan in writing. Ask it to pay the claim at in-network cost sharing. Send the hospital a copy and ask it to hold the bill during the review. Neither has to agree, but you will have a record.</li>
-    <li><strong>Appeal a denial.</strong> If the plan denied payment, ask it to reconsider. Under 42 CFR 422.582, you have 60 calendar days from when you receive the written denial. Our <a href="/guides/how-to-appeal-insurance-denial/">insurance appeal guide</a> covers how to write one.</li>
+    <li><strong>Appeal a denial.</strong> If the plan denied payment, ask it to reconsider. You have <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/health-plans" target="_blank" rel="noopener">65 days from the date on the denial notice</a>. Our <a href="/guides/how-to-appeal-insurance-denial/">insurance appeal guide</a> covers how to write one.</li>
     <li><strong>Know the payment limit.</strong> A hospital with no contract with your plan generally must accept, as payment in full, what it could collect under Original Medicare (42 CFR 422.214). If the total being collected seems higher than that, ask the plan and the hospital to explain.</li>
     <li><strong>Check the charges.</strong> Ask for an itemized bill and look for duplicates.</li>
     <li><strong>Get help if you are stuck.</strong> Call 1-800-MEDICARE (1-800-633-4227). For legal questions, consider talking to a consumer attorney or legal aid.</li>
@@ -237,7 +237,7 @@ register("hospital-leaving-medicare-advantage-network", {
         </tr>
         <tr>
             <td>Got an out-of-network bill with no prior notice</td>
-            <td>Ask the plan and hospital in writing for in-network cost sharing; appeal any denial within 60 days</td>
+            <td>Ask the plan and hospital in writing for in-network cost sharing; appeal any denial within 65 days of the date on the notice</td>
         </tr>
         <tr>
             <td>Want Original Medicare plus Medigap</td>
@@ -271,7 +271,7 @@ register("hospital-leaving-medicare-advantage-network", {
     </div>
     <div class="faq-item">
         <h3>What should I do if I got an out-of-network bill from my old hospital?</h3>
-        <p>Compare it with your Explanation of Benefits. Appeal any denial within 60 days, point out if it was an emergency, and if you got no notice, ask in writing for in-network cost sharing.</p>
+        <p>Compare it with your Explanation of Benefits. Appeal any denial within 65 days of the date on the notice, point out if it was an emergency, and if you got no notice, ask in writing for in-network cost sharing.</p>
     </div>
 </div>
 

@@ -88,3 +88,12 @@ Not fixed, needs a person (details in the audit report): unsourced statistics an
 - Same day: corrected older guides against primary sources. mammogram-cost and preventive-care-billing (callback imaging is free on most plans for plan years from December 30, 2025; 2026 Medicare rates), medicare-part-d-drug-coverage (30 days' notice, not 60; 2026 and 2027 Extra Help copays; monthly plan changes; premium; manufacturer discounts don't count toward the cap), newborn-hospital-bill-guide and nicu-bills-explained (Medicaid uses household income, not the baby's own; look-back months; KFF cost averages replace unsourced ones).
 - Still unsourced: price ranges without insurance in mammogram-cost, and daily NICU prices in nicu-bills-explained. medicare-part-d-explained gives 60 days for a redetermination; check it against the current rule.
 - Search Console, data to December 10: 146 pages indexed, 10,191 discovered but not crawled, 4,787 "not found" left from the April to November outage and falling. 24 guides are indexed, 8 of them from the 20 published on December 4.
+
+## 2026-12-17 (free care limits, Medicare appeal deadlines, mammogram and NICU prices)
+- Free care "typically below 200% of the poverty level" removed from every guide that said it. Federal rules (26 CFR 1.501(r)-4) set no income limit. Guides now say the hospital sets it and some states set a minimum. KFF's study of 2018 policies is the only national figure used.
+- hospital-charity-care-by-state: added Delaware, Georgia, Maine, Maryland, New Jersey, Oregon, Rhode Island, Vermont and Washington, D.C.
+- Limits for named hospitals now come from each hospital's own policy, opened this day. Hospitals we could not confirm were removed: HCA TriStar, Ballad, Regional One, Erlanger, Ascension Michigan, and the Virginia table.
+- First appeals for Part D and Medicare Advantage: 65 days from the date on the notice (Medicare.gov). Original Medicare deadlines did not change. Hearing minimum $200 in 2026 and 2027; federal court $1,960 in 2026.
+- mammogram-cost: hospital cash prices from BillKarma's price lists. Refresh when the next price batch loads.
+- nicu-bills-explained: Health Care Cost Institute 2021 figures replace unsourced daily rates. Corrected the 2026 out-of-pocket limit and the birth-weight codes.
+- Re-check in January 2027: poverty-level dollar amounts, and hospital policies that change with them.

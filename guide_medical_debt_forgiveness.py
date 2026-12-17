@@ -6,7 +6,7 @@ register("medical-debt-forgiveness-programs", {
     "title": "Medical Debt Forgiveness Programs: 7 Real Options for 2026",
     "meta_description": "Charity care, RIP Medical Debt, state-specific programs, hospital financial assistance, and more. Find debt forgiveness you actually qualify for.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -16,7 +16,7 @@ register("medical-debt-forgiveness-programs", {
         },
         {
             "q": "How do I get my medical debt forgiven?",
-            "a": "The most accessible path is hospital financial assistance (charity care). If the hospital is nonprofit (60% of US hospitals), they are legally required to offer it. Apply through the hospital's patient financial services department. You'll need your tax return, pay stubs, and household information. If your income is under 200% of the Federal Poverty Level ($31,920 individual), you likely qualify for 100% forgiveness. If your income is under 400% FPL ($63,840 individual), you may qualify for 25-80% forgiveness.",
+            "a": "The most accessible path is hospital financial assistance (charity care). If the hospital is nonprofit (60% of US hospitals), they are legally required to offer it. Apply through the hospital's patient financial services department. You'll need your tax return, pay stubs, and household information. Each hospital sets its own income limits, and some states require free care below a set income. Depending on the policy, the hospital may forgive part or all of the bill.",
         },
         {
             "q": "Does RIP Medical Debt forgive all medical debt?",
@@ -60,7 +60,7 @@ register("medical-debt-forgiveness-programs", {
         <tr><th>Type</th><th>Who qualifies</th><th>How much is forgiven</th><th>How to apply</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>Hospital charity care</strong></td><td>Income under 200-400% FPL at nonprofit hospitals</td><td>50-100%</td><td>Application to hospital billing</td></tr>
+        <tr><td><strong>Hospital charity care</strong></td><td>Low or moderate income; each hospital sets its limit</td><td>Up to 100%</td><td>Application to hospital billing</td></tr>
         <tr><td><strong>Nonprofit debt buyback</strong> (Undue Medical Debt)</td><td>Income under 4x FPL or debt exceeds 5% of income</td><td>100%</td><td>No application — they find you</td></tr>
         <tr><td><strong>Medicaid retroactive coverage</strong></td><td>Income under 138% FPL in expansion states</td><td>Up to 100%</td><td>State Medicaid office</td></tr>
         <tr><td><strong>State forgiveness programs</strong></td><td>Varies by state</td><td>25-100%</td><td>State program or hospital</td></tr>
@@ -77,14 +77,16 @@ register("medical-debt-forgiveness-programs", {
 
 <table>
     <thead>
-        <tr><th>Income tier (% of FPL)</th><th>Individual income</th><th>Family of 4</th><th>Typical forgiveness</th></tr>
+        <tr><th>Income tier (% of FPL)</th><th>Individual income</th><th>Family of 4</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% — entire bill forgiven</td></tr>
-        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td><td>50-80% forgiven</td></tr>
-        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% forgiven</td></tr>
+        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td></tr>
+        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td></tr>
     </tbody>
 </table>
+
+<p><strong>What these incomes get you depends on the hospital.</strong> Federal law makes tax-exempt hospitals <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">put their rules in writing</a>, but it sets no income limit. In <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">a study of nonprofit hospitals&rsquo; 2018 policies</a>, about two in three of those using the poverty level had a free care limit above 200% of the poverty level. The rest stopped at 200% or lower. Some hospitals also look at savings or where you live. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>.</p>
 
 <p><strong>Key facts most patients don't know:</strong></p>
 

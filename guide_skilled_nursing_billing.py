@@ -6,7 +6,7 @@ register("skilled-nursing-facility-billing", {
     "title": "Skilled Nursing Facility Billing: Costs",
     "meta_description": "Medicare covers up to 100 days in a skilled nursing facility, but coinsurance starts at day 21. Learn SNF costs, coverage rules, and how to appeal denials.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -24,7 +24,7 @@ register("skilled-nursing-facility-billing", {
         },
         {
             "q": "Can I appeal a Medicare SNF coverage denial?",
-            "a": "Yes. You have the right to appeal any Medicare coverage denial. Start by filing a redetermination with your Medicare Administrative Contractor within 120 days of the denial notice. If denied again, you can request a reconsideration by a Qualified Independent Contractor, then escalate to an Administrative Law Judge hearing if the amount in dispute exceeds $180. Most successful appeals include a detailed letter from the treating physician explaining why skilled care remains medically necessary."
+            "a": "Yes. You have the right to appeal any Medicare coverage denial. Start by filing a redetermination with your Medicare Administrative Contractor within 120 days of the denial notice. If denied again, you can request a reconsideration by a Qualified Independent Contractor, then escalate to an Administrative Law Judge hearing if the amount in dispute exceeds $200. Most successful appeals include a detailed letter from the treating physician explaining why skilled care remains medically necessary."
         },
         {
             "q": "Does Medicaid cover skilled nursing facility costs?",
@@ -170,9 +170,9 @@ register("skilled-nursing-facility-billing", {
 <ol>
     <li><strong>Level 1 — Redetermination.</strong> File with your Medicare Administrative Contractor (MAC) within 120 days of the denial notice. Include a detailed letter from the treating physician explaining exactly what skilled services are needed and why they can only be provided in a SNF. Success rate at this level: approximately 30&ndash;40%.</li>
     <li><strong>Level 2 — Reconsideration.</strong> If the redetermination is denied, request a reconsideration by a Qualified Independent Contractor (QIC) within 180 days. The QIC is an independent organization, not the same entity that made the initial decision. Provide any additional medical records or physician statements.</li>
-    <li><strong>Level 3 — Administrative Law Judge (ALJ) hearing.</strong> If the amount in dispute exceeds $180 (2026 threshold), you can request a hearing before an ALJ within 60 days.</li>
+    <li><strong>Level 3 — Administrative Law Judge (ALJ) hearing.</strong> If the amount in dispute exceeds $200 (2026 threshold), you can request a hearing before an ALJ within 60 days.</li>
     <li><strong>Level 4 — Medicare Appeals Council.</strong> If the ALJ rules against you, request review by the Medicare Appeals Council within 60 days.</li>
-    <li><strong>Level 5 — Federal court.</strong> For amounts exceeding $1,840 (2026), you can file in federal district court within 60 days of the Council decision.</li>
+    <li><strong>Level 5 — Federal court.</strong> For amounts exceeding $1,960 (2026), you can file in federal district court within 60 days of the Council decision.</li>
 </ol>
 
 <p><strong>While the appeal is pending:</strong> If you file a timely appeal (before the SNF stops providing services), Medicare may be required to continue coverage during the appeal process. Ask the SNF about continuing coverage pending appeal — this is your right under the expedited review process if your care is being terminated.</p>

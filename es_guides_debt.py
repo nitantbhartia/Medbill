@@ -36,18 +36,18 @@ FINANCIAL_ASSISTANCE = {
 <p>La asistencia se puede aplicar <strong>de forma retroactiva</strong>. Es decir, puede solicitarla aunque ya haya recibido la factura, haya hecho pagos parciales o facturación ya se haya comunicado con usted. Muchos hospitales aceptan solicitudes hasta 240 días después del primer estado de cuenta.</p>
 
 <h2 id="quien-califica">2. Quién califica</h2>
-<p>La elegibilidad depende principalmente de los ingresos de su hogar en comparación con el <strong>Nivel Federal de Pobreza (Federal Poverty Level, FPL)</strong>. El FPL es una cifra que el gobierno fija cada año como referencia para varios programas de ayuda. Cada hospital decide sus propios límites, pero la mayoría sigue un patrón parecido:</p>
+<p>La elegibilidad depende principalmente de los ingresos de su hogar en comparación con el <strong>Nivel Federal de Pobreza (Federal Poverty Level, FPL)</strong>. El FPL es una cifra que el gobierno fija cada año como referencia para varios programas de ayuda. Cada hospital decide sus propios límites. Esta tabla muestra los porcentajes en dólares:</p>
 <table>
     <thead>
-        <tr><th>Ingresos (% del FPL)</th><th>Persona sola (2026)</th><th>Familia de 4 (2026)</th><th>Ayuda típica</th></tr>
+        <tr><th>Ingresos (% del FPL)</th><th>Persona sola (2026)</th><th>Familia de 4 (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Menos de 200% del FPL</td><td>Menos de $31,920</td><td>Menos de $66,000</td><td>Atención gratuita: se cancela toda la factura</td></tr>
-        <tr><td>200% a 300% del FPL</td><td>$31,920 a $47,880</td><td>$66,000 a $99,000</td><td>Descuento de 50% a 80%</td></tr>
-        <tr><td>300% a 400% del FPL</td><td>$47,880 a $63,840</td><td>$99,000 a $132,000</td><td>Descuento de 25% a 50%</td></tr>
+        <tr><td>Menos de 200% del FPL</td><td>Menos de $31,920</td><td>Menos de $66,000</td></tr>
+        <tr><td>200% a 300% del FPL</td><td>$31,920 a $47,880</td><td>$66,000 a $99,000</td></tr>
+        <tr><td>300% a 400% del FPL</td><td>$47,880 a $63,840</td><td>$99,000 a $132,000</td></tr>
     </tbody>
 </table>
-<p><strong>Importante:</strong> estos son límites típicos. Algunos hospitales son más generosos. Grandes sistemas de salud como Kaiser Permanente, Providence y CommonSpirit ofrecen ayuda hasta 400% del FPL o más, y unos pocos hospitales dan descuentos parciales hasta 500% del FPL. Revise la política de su hospital.</p>
+<p><strong>Importante:</strong> la tabla no promete atención gratuita. La ley federal exige que los hospitales exentos de impuestos <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">tengan una política por escrito</a>, pero no fija un límite de ingresos. En <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">un estudio de las políticas de 2018 de hospitales sin fines de lucro</a>, cerca de dos de cada tres de los que usaban el FPL tenían un límite para la atención gratuita superior a 200% del FPL. Los demás se quedaban en 200% o menos. Algunos estados fijan un mínimo por ley. Revise la política de su hospital.</p>
 <p>Además de los ingresos, los hospitales pueden considerar:</p>
 <ul>
     <li><strong>Bienes y ahorros (asset tests):</strong> algunos hospitales los revisan y muchos no. Si su hospital los cuenta, la vivienda principal y las cuentas de jubilación normalmente se excluyen.</li>
@@ -172,7 +172,7 @@ CANT_AFFORD = {
 <p>Pida su <a href="/es/guias/como-obtener-factura-detallada-hospital/">factura detallada</a> o <a href="/es/escanear/">vea cómo funciona la revisión de BillKarma</a> (en inglés).</p>
 
 <h3>Opción 2: Solicite asistencia financiera del hospital (charity care)</h3>
-<p>Si el hospital es sin fines de lucro (alrededor del 60% de los hospitales de Estados Unidos lo son), debe ofrecer asistencia financiera según la Sección 501(r) del IRS. Los límites de ingresos suelen ser más amplios de lo que la gente espera. Por ejemplo, con ingresos menores de 200% del Nivel Federal de Pobreza (FPL) (menos de $31,920 para una persona sola o menos de $66,000 para una familia de 4), la ayuda típica es atención gratuita. Con ingresos de 200% a 300% del FPL, el descuento típico es de 50% a 80%, y con 300% a 400%, de 25% a 50%. Puede solicitarla aunque ya tenga la factura: muchos hospitales aceptan solicitudes hasta 240 días después. Vea nuestra guía de <a href="/es/guias/asistencia-financiera-hospital/">asistencia financiera</a>.</p>
+<p>Si el hospital es sin fines de lucro (alrededor del 60% de los hospitales de Estados Unidos lo son), debe ofrecer asistencia financiera según la Sección 501(r) del IRS. Cada hospital fija sus propios límites de ingresos para la atención gratuita o con descuento, y algunos estados fijan un mínimo por ley. Puede solicitarla aunque ya tenga la factura: muchos hospitales aceptan solicitudes hasta 240 días después. Vea nuestra guía de <a href="/es/guias/asistencia-financiera-hospital/">asistencia financiera</a>.</p>
 
 <h3>Opción 3: Negocie el total</h3>
 <p>Llame a facturación y negocie. El precio de lista no es el precio final. Algunas estrategias:</p>
@@ -368,7 +368,7 @@ CREDIT_REPORT = {
 <p>Lo mejor es que la deuda médica no llegue a su informe. Tiene una ventana de 12 meses desde el primer atraso antes de que la deuda pueda siquiera aparecer. Úsela bien:</p>
 <ol>
     <li><strong>Revise y dispute primero la factura original.</strong> Pida la factura detallada dentro de los 30 días de cualquier servicio médico y revise si hay cargos duplicados, códigos de nivel más alto, cargos separados que deberían ir juntos y servicios que no recibió. Vea <a href="/es/guias/como-disputar-factura-medica/">cómo disputar una factura médica</a>.</li>
-    <li><strong>Solicite asistencia financiera antes de que pase a cobros.</strong> Los hospitales sin fines de lucro (60% de los hospitales de Estados Unidos) deben ofrecer estos programas. Si sus ingresos son menores de 200% del FPL ($31,920 para una persona sola en 2026), es probable que califique para la cancelación total. Vea la <a href="/es/guias/asistencia-financiera-hospital/">guía de asistencia financiera</a>.</li>
+    <li><strong>Solicite asistencia financiera antes de que pase a cobros.</strong> Los hospitales sin fines de lucro (60% de los hospitales de Estados Unidos) deben ofrecer estos programas. Cada hospital fija sus propios límites de ingresos. Según la política, puede cancelar parte o toda la factura. Vea la <a href="/es/guias/asistencia-financiera-hospital/">guía de asistencia financiera</a>.</li>
     <li><strong>Negocie antes de cobros.</strong> Llame a facturación y pida un plan de pagos o un descuento por pago en efectivo. La mayoría de los hospitales prefieren recibir $50 al mes directamente que vender la deuda a un cobrador por 4 a 7 centavos por dólar. Los planes de pago generalmente evitan que la cuenta pase a cobros.</li>
     <li><strong>Pida todo por escrito.</strong> Si hace un plan de pagos, disputa un cargo o le aprueban asistencia financiera, pida confirmación escrita. Si el hospital envía la cuenta a cobros a pesar del acuerdo, esos documentos son su evidencia.</li>
     <li><strong>Vigile su crédito.</strong> Use el monitoreo gratuito de su banco o de AnnualCreditReport.com. Si aparece una cuenta médica en cobros, actúe de inmediato: mientras más pronto disputa, menos daño hace.</li>

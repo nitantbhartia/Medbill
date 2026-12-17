@@ -6,7 +6,7 @@ register("heart-bypass-surgery-cost", {
     "title": "How Much Does Heart Bypass Surgery Cost in 2026?",
     "meta_description": "Heart bypass surgery (CABG) costs $70,000–$200,000+. Medicare pays $25,000–$40,000. Learn what drives costs, CPT codes, and how to check your bill for errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -154,7 +154,7 @@ register("heart-bypass-surgery-cost", {
 <p>If you are uninsured or underinsured, significant financial assistance is available for cardiac surgery. The high cost of bypass surgery means hospitals and manufacturers have strong incentives to help patients access care rather than generate uncollectable debt.</p>
 
 <ul>
-    <li><strong>Hospital charity care:</strong> All nonprofit hospitals (which file as 501(c)(3) organizations) must provide charity care to qualifying patients. Income thresholds vary but typically cover patients earning up to 200 to 400% of the federal poverty level. Ask the hospital&rsquo;s financial counselor before or immediately after surgery.</li>
+    <li><strong>Hospital charity care:</strong> All nonprofit hospitals (which file as 501(c)(3) organizations) must provide charity care to qualifying patients. Each hospital sets its own income limits. Ask the hospital&rsquo;s financial counselor before or immediately after surgery.</li>
     <li><strong>Medicaid emergency enrollment:</strong> If you are uninsured and a U.S. resident, you may qualify for emergency Medicaid coverage. Contact your state Medicaid office immediately following cardiac surgery.</li>
     <li><strong>Hospital payment plans:</strong> Most hospitals offer zero-interest payment plans for balances that cannot be paid in full. Never pay a large medical bill in a lump sum without first negotiating a payment plan or reduction.</li>
     <li><strong>American Heart Association patient support:</strong> The AHA provides resources to connect patients with local financial assistance programs (heart.org).</li>

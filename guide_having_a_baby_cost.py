@@ -6,7 +6,7 @@ register("how-much-does-it-cost-to-have-a-baby", {
     "title": "How Much Does It Cost to Have a Baby in 2026?",
     "meta_description": "Vaginal delivery averages $13,000–$25,000 without insurance; C-sections run $19,000–$35,000. See what you'll actually pay out of pocket and how to handle surprise bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -35,7 +35,7 @@ register("how-much-does-it-cost-to-have-a-baby", {
 <p class="lead">Having a baby is one of the most expensive medical events most Americans will face. A vaginal delivery averages <strong>$13,000&ndash;$25,000</strong> without insurance; a C-section runs <strong>$19,000&ndash;$35,000</strong>. With insurance, most new parents still pay <strong>$3,000&ndash;$7,000</strong> out of pocket. This guide breaks down every charge, explains what the CPT codes mean, and shows you how to prepare before your due date.</p>
 
 <div class="answer-box">
-    <strong>Quick answer:</strong> Vaginal delivery total cost: $13,000&ndash;$25,000 without insurance, $3,000&ndash;$7,000 OOP with insurance. C-section: $19,000&ndash;$35,000 without, $4,000&ndash;$7,000 OOP with. NICU adds $3,000&ndash;$5,000 per day if needed. Add newborn to insurance within 30 days of birth.
+    <strong>Quick answer:</strong> Vaginal delivery total cost: $13,000&ndash;$25,000 without insurance, $3,000&ndash;$7,000 OOP with insurance. C-section: $19,000&ndash;$35,000 without, $4,000&ndash;$7,000 OOP with. A NICU stay costs much more: $71,158 on average in 2021 for people with job-based insurance. Add newborn to insurance within 30 days of birth.
 </div>
 
 <nav class="toc">
@@ -71,7 +71,7 @@ register("how-much-does-it-cost-to-have-a-baby", {
         <tr><td>Vaginal delivery (global)</td><td>$13,000&ndash;$25,000</td><td>$3,000&ndash;$6,000</td><td>59400</td></tr>
         <tr><td>C-section (global)</td><td>$19,000&ndash;$35,000</td><td>$4,000&ndash;$7,000</td><td>59510</td></tr>
         <tr><td>Vaginal delivery only (no prenatal)</td><td>$8,000&ndash;$16,000</td><td>$2,500&ndash;$5,000</td><td>59409</td></tr>
-        <tr><td>NICU stay (per day)</td><td>$3,000&ndash;$5,000/day</td><td>Varies; avg stay $50,000+</td><td>99477&ndash;99480</td></tr>
+        <tr><td>NICU stay (whole stay)</td><td>Varies widely</td><td>Up to your plan&rsquo;s out-of-pocket limit</td><td>99477&ndash;99480</td></tr>
     </tbody>
 </table>
 
@@ -148,20 +148,19 @@ register("how-much-does-it-cost-to-have-a-baby", {
 
 <h2 id="nicu-costs">5. NICU costs</h2>
 
-<p>If your baby requires neonatal intensive care, costs escalate dramatically. NICU care ranges from <strong>$3,000 to $5,000 per day</strong>, and the average NICU stay for a premature infant exceeds $50,000. Longer stays for very premature infants (under 28 weeks) can reach $500,000 or more.</p>
+<p>If your baby requires neonatal intensive care, costs climb fast: the average NICU admission cost $71,158 in 2021 for people with job-based insurance, according to the <a href="https://healthcostinstitute.org/hcci-research/nicu-use-and-spending-1" target="_blank" rel="noopener">Health Care Cost Institute</a>. Most fell between about $4,500 and $162,000, and the average stay was 14 days.</p>
 
 <table>
     <thead>
         <tr>
             <th>NICU Level</th>
-            <th>Typical Daily Cost</th>
             <th>Common Conditions</th>
         </tr>
     </thead>
     <tbody>
-        <tr><td>Level II (Special Care Nursery)</td><td>$1,500&ndash;$3,000/day</td><td>Mild prematurity, feeding difficulties</td></tr>
-        <tr><td>Level III (NICU)</td><td>$3,000&ndash;$5,000/day</td><td>Moderate-severe prematurity, respiratory distress</td></tr>
-        <tr><td>Level IV (Regional NICU)</td><td>$4,000&ndash;$8,000/day</td><td>Extremely premature, complex surgery</td></tr>
+        <tr><td>Level II (Special Care Nursery)</td><td>Mild prematurity, feeding difficulties</td></tr>
+        <tr><td>Level III (NICU)</td><td>Moderate-severe prematurity, respiratory distress</td></tr>
+        <tr><td>Level IV (Regional NICU)</td><td>Extremely premature, complex surgery</td></tr>
     </tbody>
 </table>
 
@@ -192,7 +191,7 @@ register("how-much-does-it-cost-to-have-a-baby", {
     <li><strong>Pre-authorize your delivery.</strong> Call your insurer before your due date to confirm the planned delivery is pre-authorized. Ask for a reference number. If you have a C-section, the pre-authorization for vaginal delivery may not automatically cover it&mdash;clarify this in advance.</li>
     <li><strong>Time genetic testing to your plan year.</strong> If you are having a baby late in the year, expensive genetic tests may push you to your out-of-pocket maximum, making the rest of your care &ldquo;free.&rdquo; Conversely, scheduling at the start of a plan year means you start fresh on your deductible.</li>
     <li><strong>Apply for Medicaid.</strong> Pregnancy is a qualifying event for Medicaid in all states. Income limits are more generous for pregnant women than for the general population. If your income is under 200% of the federal poverty level, apply immediately.</li>
-    <li><strong>Ask about charity care.</strong> Nonprofit hospitals must have charity care programs. If your household income qualifies (typically under 200&ndash;400% FPL), significant portions of your bill may be forgiven. Apply before or shortly after delivery.</li>
+    <li><strong>Ask about charity care.</strong> Nonprofit hospitals must have charity care programs. If your income is under the hospital&rsquo;s limit, part or all of your bill may be forgiven. Apply before or shortly after delivery.</li>
     <li><strong>Use an FSA or HSA.</strong> Maternity expenses are FSA/HSA-eligible. If you have a high-deductible health plan, maximizing your HSA before your due date reduces your effective out-of-pocket cost with pre-tax dollars.</li>
 </ul>
 

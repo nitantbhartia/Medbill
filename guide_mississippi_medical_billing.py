@@ -6,7 +6,7 @@ register("mississippi-medical-billing", {
     "title": "Mississippi Medical Billing Laws & Rights (2026)",
     "meta_description": "Mississippi has the highest uninsured rate in the US at 18%+ and did not expand Medicaid. See charity care, the 3-year time limit, and billing rights.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -86,20 +86,22 @@ register("mississippi-medical-billing", {
 
 <p><strong>University of Mississippi Medical Center (UMMC)</strong> in Jackson is the state&rsquo;s primary public academic medical center. As a public institution, UMMC provides care to all patients regardless of ability to pay and has an Indigent Care program for patients who cannot afford their bills.</p>
 
-<p>Federal rules require every tax-exempt hospital to have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written, public financial assistance policy</a>. Each hospital sets its own income limits. These are typical ranges:</p>
+<p>Federal rules require every tax-exempt hospital to have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written, public financial assistance policy</a>. Each hospital sets its own income limits.</p>
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care) at most nonprofits</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td><td>100% at UMMC and some systems; varies elsewhere</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>25&ndash;60% discount (varies widely by hospital)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>Varies; negotiate directly</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td><td>Negotiate; payment plans available</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td></tr>
     </tbody>
 </table>
+
+<p>The table only turns percentages into dollars. It is not a promise of free care. Each hospital sets its own income limits, so compare yours with its written policy.</p>
 
 <p><strong>How to apply:</strong> Contact the hospital&rsquo;s financial counseling or social services department before paying anything. At UMMC, ask specifically for the &ldquo;Indigent Care Program Application.&rdquo; At private hospitals, ask for the &ldquo;Financial Assistance Application.&rdquo; Bring two recent pay stubs or a tax return and proof of Mississippi residency.</p>
 
@@ -136,7 +138,7 @@ register("mississippi-medical-billing", {
     </div>
 </div>
 
-<p>This uninsured patient&rsquo;s bill has a duplicate ER charge and extreme supply/drug markups. At an income below 200% FPL, the patient may qualify for charity care that eliminates the entire bill. Even without charity care, disputing the duplicate and negotiating the markups could reduce the bill by $3,000&ndash;$4,000.</p>
+<p>This uninsured patient&rsquo;s bill has a duplicate ER charge and extreme supply/drug markups. If the patient&rsquo;s income is under the hospital&rsquo;s limit, charity care could erase the whole bill. Even without charity care, disputing the duplicate and negotiating the markups could reduce the bill by $3,000&ndash;$4,000.</p>
 
 {_embed(mode="markup", title="Is your Mississippi hospital charge too high?", subtitle="Enter a CPT code and the amount charged to compare against Medicare rates.", height="420")}
 

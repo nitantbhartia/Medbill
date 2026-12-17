@@ -6,7 +6,7 @@ register("south-carolina-medical-billing", {
     "title": "South Carolina Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "South Carolina has not expanded Medicaid. Learn who qualifies, how hospital financial aid works, the 3-year limit on debt lawsuits, and how wages are protected.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -66,7 +66,7 @@ register("south-carolina-medical-billing", {
 
 <table>
     <thead>
-        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL</th><th>200% FPL (common free care threshold)</th><th>300% FPL (common discount threshold)</th></tr>
+        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL</th><th>200% FPL</th><th>300% FPL</th></tr>
     </thead>
     <tbody>
         <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td><td>$47,880</td></tr>
@@ -182,7 +182,7 @@ register("south-carolina-medical-billing", {
 <p>Common errors include: duplicate charges, charges for services not rendered, upcoded procedure codes (billing a more complex procedure than was actually performed), and unbundling (breaking a single procedure into multiple smaller codes to inflate the total). Our <a href="/calculator">Medicare rate calculator</a> shows you the benchmark for every CPT code on your bill.</p>
 
 <h3>Step 3: Apply for charity care if eligible</h3>
-<p>If your income is at or below 200&ndash;300% FPL (thresholds vary by hospital), apply for financial assistance. Ask the billing department for the application form. A nonprofit hospital must give it to you for free.</p>
+<p>Apply for financial assistance. Each hospital sets its own income limits. Ask the billing department for the application form. A nonprofit hospital must give it to you for free.</p>
 
 <h3>Step 4: Negotiate the balance</h3>
 <p>If you do not qualify for full charity care, you can negotiate a reduced lump-sum settlement. Hospitals routinely accept 40&ndash;60 cents on the dollar for self-pay patients who can pay promptly. Always get any settlement agreement in writing before sending payment.</p>

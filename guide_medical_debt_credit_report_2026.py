@@ -6,7 +6,7 @@ register("medical-debt-credit-report-2026", {
     "title": "Medical Debt and Your Credit Report in 2026: What’s Changed",
     "meta_description": "Medical debt credit report rules changed in 2025-2026. Learn what\u2019s reported, state protections, and 4 ways to remove medical debt from your credit report.",
     "published": "2026-02-27",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -379,7 +379,7 @@ register("medical-debt-credit-report-2026", {
 
 <p><strong>Step 1: Dispute the underlying bill first.</strong> Request an itemized bill within 30 days of any medical service. <a href="/scan">Upload it to BillKarma</a> to check for duplicate charges, upcoding, unbundling errors, and charges for services not received.</p>
 
-<p><strong>Step 2: Apply for financial assistance before the debt goes to collections.</strong> If you&rsquo;re struggling to pay, apply for the hospital&rsquo;s <a href="/charity-care">charity care or financial assistance program</a>. Nonprofit hospitals (60% of US hospitals) are legally required to offer these programs. If your income is under 200% of the Federal Poverty Level ($31,920 for an individual in 2026), you likely qualify for 100% forgiveness. Even patients above that threshold often qualify for significant discounts.</p>
+<p><strong>Step 2: Apply for financial assistance before the debt goes to collections.</strong> If you&rsquo;re struggling to pay, apply for the hospital&rsquo;s <a href="/charity-care">charity care or financial assistance program</a>. Nonprofit hospitals (60% of US hospitals) are legally required to offer these programs. Each hospital sets its own income limits, and some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>. Depending on the policy, you may get a discount or have the whole bill forgiven.</p>
 
 <p><strong>Step 3: Negotiate before collections.</strong> Call the hospital&rsquo;s billing department and request a payment plan or a cash-pay discount. Most hospitals prefer receiving $50/month directly over selling the debt to a collector for 4&ndash;7 cents on the dollar. Payment plans generally prevent the account from being sent to collections.</p>
 

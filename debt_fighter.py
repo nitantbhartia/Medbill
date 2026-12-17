@@ -255,8 +255,8 @@ CHARITY_CARE_PROCESS = [
         "title": "If Approved: Bill Reduced or Eliminated",
         "detail": (
             "If approved, the hospital will adjust your bill according to their sliding scale. "
-            "At 200% FPL or below, most hospitals write off the entire bill. Above that, you may "
-            "get a 25-75% discount. Get the approval in writing."
+            "Depending on the policy and your income, it may write off part or all of the bill. "
+            "Get the approval in writing."
         ),
     },
     {

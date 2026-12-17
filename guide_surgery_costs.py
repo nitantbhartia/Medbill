@@ -6,7 +6,7 @@ register("how-much-does-surgery-cost", {
     "title": "How Much Does Surgery Cost? Common Procedure Prices (2026)",
     "meta_description": "Surgery costs range from $3,500 to $100,000+ depending on procedure and location. Learn what drives costs, compare prices, and find ways to save thousands.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -230,7 +230,7 @@ register("how-much-does-surgery-cost", {
 
 <h3>e) Check if you qualify for financial assistance</h3>
 
-<p>All nonprofit hospitals (roughly 60% of US hospitals) are required to have <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance programs</a>. If your income is below 200&ndash;400% of the federal poverty level, you may qualify for free or significantly reduced-cost care&mdash;even for elective surgery. Apply before the procedure if possible. Check your hospital&rsquo;s financial assistance policy in our <a href="/hospitals/">hospital directory</a>.</p>
+<p>All nonprofit hospitals (roughly 60% of US hospitals) are required to have <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance programs</a>. Each sets its own income limits, and you may qualify for free or reduced-cost care&mdash;even for elective surgery. Apply before the procedure if possible. Check your hospital&rsquo;s financial assistance policy in our <a href="/hospitals/">hospital directory</a>.</p>
 
 {_embed(mode="cost", title="Compare your surgery cost to Medicare", subtitle="Enter the CPT code from your estimate or bill to see the Medicare rate.", height="380")}
 

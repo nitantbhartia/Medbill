@@ -6,7 +6,7 @@ register("pediatric-billing", {
     "title": "Children's Hospital Bills: Pediatric Billing",
     "meta_description": "Children's hospitals charge 2-3x more than adult facilities. Learn CHIP eligibility, NICU billing, vaccine coverage under the ACA, and how to dispute.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -32,7 +32,7 @@ register("pediatric-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Children&rsquo;s hospitals charge an average of <strong>6&ndash;8 times the Medicare rate</strong> for commercially insured patients&mdash;the highest markup of any hospital type in the country. A three-day NICU stay averages <strong>$45,000</strong>, and even routine pediatric ER visits regularly exceed $3,000. Yet parents, exhausted and anxious, rarely scrutinize these bills. Here is how pediatric billing works, what CHIP covers, and how to fight overcharges on your child&rsquo;s hospital bill.</p>
+<p class="lead">Children&rsquo;s hospitals charge an average of <strong>6&ndash;8 times the Medicare rate</strong> for commercially insured patients&mdash;the highest markup of any hospital type in the country. Even routine pediatric ER visits regularly exceed $3,000. Yet parents, exhausted and anxious, rarely scrutinize these bills. Here is how pediatric billing works, what CHIP covers, and how to fight overcharges on your child&rsquo;s hospital bill.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -69,7 +69,6 @@ register("pediatric-billing", {
         <tr><td>Appendectomy (laparoscopic)</td><td>$18,000&ndash;$28,000</td><td>$12,000&ndash;$18,000</td><td>~$8,200</td></tr>
         <tr><td>ER visit (moderate complexity)</td><td>$2,500&ndash;$4,500</td><td>$1,800&ndash;$3,200</td><td>~$450</td></tr>
         <tr><td>Tonsillectomy</td><td>$8,000&ndash;$15,000</td><td>$5,000&ndash;$10,000</td><td>~$3,400</td></tr>
-        <tr><td>NICU (per day, Level III)</td><td>$4,500&ndash;$12,000</td><td>$3,000&ndash;$8,000</td><td>~$2,100</td></tr>
         <tr><td>Inpatient day (general peds)</td><td>$3,500&ndash;$6,000</td><td>$2,500&ndash;$4,000</td><td>~$1,800</td></tr>
     </tbody>
 </table>
@@ -136,7 +135,7 @@ register("pediatric-billing", {
 
 <h2 id="nicu-costs">4. NICU costs and how to audit them</h2>
 
-<p>Neonatal Intensive Care Unit (NICU) bills are among the highest in all of healthcare. The average NICU stay costs <strong>$3,000&ndash;$12,000 per day</strong> depending on the level of care, and stays can last days to months. Even a brief 3-day NICU admission can produce a $45,000 bill.</p>
+<p>Neonatal Intensive Care Unit (NICU) bills are among the highest in all of healthcare. The average NICU admission cost $71,158 in 2021 for people with job-based insurance, according to the <a href="https://healthcostinstitute.org/hcci-research/nicu-use-and-spending-1" target="_blank" rel="noopener">Health Care Cost Institute</a>. Most fell between about $4,500 and $162,000. Stays averaged 14 days.</p>
 
 
 <p>NICU billing errors are common because the billing is complex&mdash;multiple daily charges for room, nursing, respiratory, pharmacy, lab, and monitoring. Here is an example of a NICU bill with common errors:</p>
@@ -206,13 +205,13 @@ register("pediatric-billing", {
 <ol>
     <li><strong>Request an itemized bill with CPT codes.</strong> Children&rsquo;s hospitals are particularly prone to bundling errors where services that should be included in a daily room rate are billed separately. <a href="/scan">Upload the itemized bill to BillKarma</a> to identify these errors.</li>
     <li><strong>Compare charges to Medicare rates.</strong> Even though Medicare does not typically cover children, Medicare rates serve as a benchmark for fair pricing. Use our <a href="/calculator">cost calculator</a> to look up any CPT code. If the children&rsquo;s hospital is charging 8&ndash;10x the Medicare rate, that is the basis for a negotiation.</li>
-    <li><strong>Apply for financial assistance.</strong> Nonprofit children&rsquo;s hospitals (which is most of them) are required to have financial assistance programs under IRS Section 501(r). Income limits are often generous&mdash;many cover families earning up to 300&ndash;400% FPL. Apply even if you have insurance, as financial assistance can cover the portion insurance did not pay.</li>
+    <li><strong>Apply for financial assistance.</strong> Nonprofit children&rsquo;s hospitals (which is most of them) are required to have financial assistance programs under IRS Section 501(r). Each hospital sets its own income limits. Apply even if you have insurance, as financial assistance can cover the portion insurance did not pay.</li>
     <li><strong>Check for CHIP eligibility.</strong> If your child is uninsured or underinsured, CHIP coverage may be available retroactively. Many states allow CHIP enrollment with coverage backdated to the first day of the month of application.</li>
     <li><strong>Negotiate a cash-pay rate.</strong> If you are paying out of pocket, ask for the hospital&rsquo;s self-pay rate. Many children&rsquo;s hospitals offer 40&ndash;60% discounts from chargemaster prices for uninsured families who do not qualify for full financial assistance.</li>
 </ol>
 
 <div class="key-takeaway">
-    <strong>Nonprofit children&rsquo;s hospitals must offer financial assistance.</strong> If your family earns less than 300&ndash;400% of the federal poverty level (roughly $99,000&ndash;$132,000 for a family of four), you likely qualify for a significant discount. Check the hospital&rsquo;s billing policies in our <a href="/hospitals/">hospital directory</a> before you assume you must pay the full amount.
+    <strong>Nonprofit children&rsquo;s hospitals must offer financial assistance.</strong> Each sets its own income limits for free or discounted care. Check the hospital&rsquo;s billing policies in our <a href="/hospitals/">hospital directory</a> before you assume you must pay the full amount.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

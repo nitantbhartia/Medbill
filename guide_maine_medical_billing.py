@@ -6,7 +6,7 @@ register("maine-medical-billing", {
     "title": "Maine Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Maine hospitals must give free care up to 200% FPL, and state law bans wage garnishment for medical debt. Learn surprise bill rules and the 6-year limit.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -72,13 +72,13 @@ register("maine-medical-billing", {
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Help with the bill</th></tr>
     </thead>
     <tbody>
         <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care required by state law)</td></tr>
         <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td><td>100% (free care required by state law)</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>20&ndash;50% discount (varies)</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>Set by each hospital</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>Set by each hospital</td></tr>
         <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td><td>Negotiate directly; payment plans available</td></tr>
     </tbody>
 </table>

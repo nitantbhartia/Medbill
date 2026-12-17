@@ -6,13 +6,13 @@ register("how-to-negotiate-medical-bill-to-zero", {
     "title": "How to Negotiate a Medical Bill Down to Zero (or Close)",
     "meta_description": "Uninsured discounts, charity care, and lump-sum settlements can cut a medical bill by 60-100%. Follow this exact sequence to get the best result on your bill.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
         {
             "q": "Can you really negotiate a hospital bill to zero?",
-            "a": "Yes, for patients who qualify for charity care at a nonprofit hospital. If your household income is below 200% of the Federal Poverty Level (about $31,920 for a single person in 2026), most nonprofit hospitals will eliminate the bill entirely or reduce it to a nominal amount. Even above that threshold, combinations of the self-pay discount, financial assistance, and lump-sum settlement can often eliminate 60&ndash;90% of the original bill.",
+            "a": "Yes, for patients who qualify for charity care at a nonprofit hospital. If your income is under the hospital&rsquo;s free care limit, it can forgive the whole bill. Each hospital sets its own limit, and some states set a minimum. Even above the limit, combinations of the self-pay discount, financial assistance, and lump-sum settlement can often eliminate 60&ndash;90% of the original bill.",
         },
         {
             "q": "What is a self-pay discount and how do I get it?",
@@ -90,11 +90,11 @@ register("how-to-negotiate-medical-bill-to-zero", {
 
 <p>The application requires income documentation (most recent tax return, pay stubs) and a short form. Processing time is typically 2&ndash;4 weeks. The hospital must accept applications for at least 240 days from the first billing statement.</p>
 
-<p>Income thresholds at most nonprofit hospitals:</p>
+<p>What the policy can give you:</p>
 <ul>
-    <li><strong>Below 200% FPL:</strong> Full charity care (bill reduced to $0 or a nominal amount)</li>
-    <li><strong>200&ndash;400% FPL:</strong> Sliding-scale discount of 25&ndash;75%</li>
-    <li><strong>Any income level:</strong> Charges capped at Medicare/Medicaid equivalent (AGB rate) for qualifying patients</li>
+    <li><strong>Free care:</strong> if your income is under the hospital&rsquo;s limit. <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">Federal rules set no number</a>, but some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a></li>
+    <li><strong>A partial discount:</strong> at many hospitals, for incomes above that limit</li>
+    <li><strong>A cap on charges:</strong> anyone who qualifies can&rsquo;t be charged more than the amounts generally billed to insured patients for emergency and medically necessary care</li>
 </ul>
 
 <p>The charity care application and the self-pay discount are not mutually exclusive. You can receive both. Apply for charity care even if you&rsquo;ve already received the self-pay discount, because the charity care application may reduce your balance further.</p>
@@ -208,7 +208,7 @@ register("how-to-negotiate-medical-bill-to-zero", {
         </tr>
         <tr>
             <td>Full charity care</td>
-            <td>Below 200% FPL</td>
+            <td>Income under the hospital&rsquo;s limit</td>
             <td>90&ndash;100%</td>
             <td>2&ndash;4 weeks</td>
         </tr>

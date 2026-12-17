@@ -6,7 +6,7 @@ register("louisiana-medical-billing", {
     "title": "Louisiana Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Louisiana patient rights: Medicaid up to 138% FPL, a 3-year limit on medical debt, public hospital care, garnishment limits and how to cut your bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -62,7 +62,7 @@ register("louisiana-medical-billing", {
 
 <table>
     <thead>
-        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid limit)</th><th>200% FPL (common charity care threshold)</th></tr>
+        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid limit)</th><th>200% FPL</th></tr>
     </thead>
     <tbody>
         <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td></tr>

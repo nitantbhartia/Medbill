@@ -6,13 +6,13 @@ register("tennessee-hospital-charity-care", {
     "title": "Tennessee Hospital Charity Care: How to Apply (2026)",
     "meta_description": "Tennessee has not expanded Medicaid. Learn how to apply for hospital charity care, who can get TennCare, and the state cap on bills for uninsured patients.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
         {
             "q": "Do Tennessee hospitals have to provide free care?",
-            "a": "Nonprofit hospitals must have a written financial assistance policy under federal 501(r) rules. The rules do not set an income limit, so each hospital chooses who gets free or discounted care. Many use 200% of the federal poverty level (about $31,920 for a single person in 2026) for free care. For-profit hospitals are not covered by the federal rules. But a Tennessee law, Tenn. Code § 68-11-262, says hospitals cannot require an uninsured patient to pay more than 175% of the cost of the care.",
+            "a": "Nonprofit hospitals must have a written financial assistance policy under federal 501(r) rules. The rules do not set an income limit, so each hospital chooses who gets free or discounted care. For-profit hospitals are not covered by the federal rules. But a Tennessee law, Tenn. Code § 68-11-262, says hospitals cannot require an uninsured patient to pay more than 175% of the cost of the care.",
         },
         {
             "q": "How do I apply for charity care at a Tennessee hospital?",
@@ -28,7 +28,7 @@ register("tennessee-hospital-charity-care", {
         },
         {
             "q": "What hospitals in Nashville offer the best charity care?",
-            "a": "Vanderbilt University Medical Center provides free care under 200% FPL and discounts up to 400% FPL. Regional One Health in Memphis operates as a safety-net hospital with the most generous charity care in the state. Ascension Saint Thomas and HCA TriStar hospitals generally offer free care under 200% FPL and discounts to 300% FPL. Always ask specifically for the Financial Assistance Policy.",
+            "a": "Vanderbilt gives free care up to 300% FPL (350% at its Clarksville hospital) and a discount up to 350%. Ascension Saint Thomas gives free care up to 250% FPL and discounts up to 400%. Both can apply other rules, such as a check of savings or where you live. Regional One Health in Memphis is a safety-net hospital. We could not confirm HCA TriStar&rsquo;s limits, so ask for its policy.",
         },
     ],
     "body": f"""
@@ -50,22 +50,24 @@ register("tennessee-hospital-charity-care", {
 
 <h2 id="who-qualifies">1. Who qualifies for Tennessee charity care</h2>
 
-<p>Every nonprofit hospital in Tennessee must have a written Financial Assistance Policy (FAP) under <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">federal 501(r) rules</a>. The rules <strong>do not set an income limit</strong>. Each hospital decides who gets free or discounted care. The table shows common ranges, not legal limits.</p>
+<p>Every nonprofit hospital in Tennessee must have a written Financial Assistance Policy (FAP) under <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">federal 501(r) rules</a>. The rules <strong>do not set an income limit</strong>. Each hospital decides who gets free or discounted care.</p>
 
 <table>
     <thead>
-        <tr><th>Income (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Benefit</th></tr>
+        <tr><th>Income (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% free care</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td><td>100% free at most TN nonprofits</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>50&ndash;75% discount (varies by hospital)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>25&ndash;50% discount (select hospitals)</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td><td>Payment plans; hardship review</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td></tr>
     </tbody>
 </table>
 
-<p>Even if your income exceeds these thresholds, Tennessee hospitals may grant assistance based on extraordinary medical expenses relative to income &mdash; a concept called &ldquo;medical hardship.&rdquo; A $40,000 bill for someone earning $55,000/year may still qualify as hardship under many hospital policies.</p>
+<p>The table only turns percentages into dollars. It is not a promise of free care. Each hospital sets its own income limits, so compare yours with its written policy.</p>
+
+<p>Even if your income is above a hospital&rsquo;s limit, Tennessee hospitals may grant assistance based on extraordinary medical expenses relative to income &mdash; a concept called &ldquo;medical hardship.&rdquo; A $40,000 bill for someone earning $55,000/year may still qualify as hardship under many hospital policies.</p>
 
 <h3>No insurance? State law caps your bill</h3>
 
@@ -98,12 +100,8 @@ register("tennessee-hospital-charity-care", {
         <tr><th>Hospital System</th><th>Free Care FPL Threshold</th><th>Discount Extends To</th><th>Application Deadline</th></tr>
     </thead>
     <tbody>
-        <tr><td>Vanderbilt University Medical Center</td><td>200% FPL</td><td>400% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
-        <tr><td>HCA TriStar Health</td><td>200% FPL</td><td>300% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
-        <tr><td>Ascension Saint Thomas</td><td>200% FPL</td><td>350% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
-        <tr><td>Ballad Health</td><td>200% FPL</td><td>400% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
-        <tr><td>Regional One Health (Memphis)</td><td>250% FPL</td><td>400% FPL + hardship review</td><td>240 days from first bill</td></tr>
-        <tr><td>Erlanger Health (Chattanooga)</td><td>200% FPL</td><td>350% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
+        <tr><td><a href="https://files.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf" target="_blank" rel="noopener">Vanderbilt University Medical Center</a></td><td>300% FPL (350% at Clarksville)</td><td>350% FPL</td><td>240 days from first bill</td></tr>
+        <tr><td><a href="https://healthcare.ascension.org/-/media/healthcare/financial-assistance/tennessee/tnnas/fap/runningfile_tnnas_english_financial-assistance-policy.pdf" target="_blank" rel="noopener">Ascension Saint Thomas</a></td><td>250% FPL</td><td>400% FPL</td><td>240 days from first bill</td></tr>
     </tbody>
 </table>
 
@@ -142,7 +140,7 @@ register("tennessee-hospital-charity-care", {
     </div>
 </div>
 
-<p>An uninsured patient would face the full $9,420 chargemaster price. Under Vanderbilt&rsquo;s or TriStar&rsquo;s financial assistance programs, a patient earning $25,000/year (157% FPL) would owe $0. Even without charity care, disputing the ER level, drug markup, and observation room coding could reduce the bill by $3,000&ndash;$4,000.</p>
+<p>An uninsured patient would face the full $9,420 chargemaster price. Under Vanderbilt&rsquo;s policy, a patient earning $25,000/year (157% FPL) could owe $0. Even without charity care, disputing the ER level, drug markup, and observation room coding could reduce the bill by $3,000&ndash;$4,000.</p>
 
 {_embed(mode="markup", title="What should your Tennessee hospital charge cost?", subtitle="Enter a CPT code and billed amount to compare against Medicare rates.", height="420")}
 
@@ -183,7 +181,7 @@ register("tennessee-hospital-charity-care", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Do Tennessee hospitals have to provide free care?</h3>
-        <p>Nonprofit hospitals must have a written financial assistance policy under federal 501(r) rules, but the rules set no income limit. Many give free care under 200% FPL (about $31,920 for a single person in 2026). For-profit hospitals are not covered by the federal rules. For uninsured patients, Tenn. Code &sect; 68-11-262 caps what any hospital can require you to pay at 175% of cost.</p>
+        <p>Nonprofit hospitals must have a written financial assistance policy under federal 501(r) rules, but the rules set no income limit. For-profit hospitals are not covered by the federal rules. For uninsured patients, Tenn. Code &sect; 68-11-262 caps what any hospital can require you to pay at 175% of cost.</p>
     </div>
     <div class="faq-item">
         <h3>How do I apply for charity care at a Tennessee hospital?</h3>
@@ -199,7 +197,7 @@ register("tennessee-hospital-charity-care", {
     </div>
     <div class="faq-item">
         <h3>What hospitals in Nashville offer the best charity care?</h3>
-        <p>Vanderbilt University Medical Center provides free care under 200% FPL and discounts up to 400% FPL. Regional One Health in Memphis has the most generous charity care in the state. Ascension Saint Thomas and HCA TriStar hospitals offer free care under 200% FPL and discounts to 300&ndash;350% FPL. Always ask specifically for the Financial Assistance Policy.</p>
+        <p>Vanderbilt gives free care up to 300% FPL (350% at its Clarksville hospital) and a discount up to 350%. Ascension Saint Thomas gives free care up to 250% FPL and discounts up to 400%. Both can apply other rules, such as a check of savings or where you live. Regional One Health in Memphis is a safety-net hospital. We could not confirm HCA TriStar&rsquo;s limits, so ask for its policy.</p>
     </div>
 </div>
 

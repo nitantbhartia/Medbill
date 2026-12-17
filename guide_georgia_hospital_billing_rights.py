@@ -6,7 +6,7 @@ register("georgia-hospital-billing-rights", {
     "title": "Georgia Hospital Billing Rights: Charity Care",
     "meta_description": "Georgia has not expanded Medicaid, but many hospitals must offer free or reduced care. Learn the garnishment limits, time limits and surprise billing rules.",
     "published": "2026-02-22",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -69,7 +69,7 @@ register("georgia-hospital-billing-rights", {
     <li>Accept applications for at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener"><strong>240 days</strong></a> after the first bill that follows your discharge</li>
 </ul>
 
-<p>Georgia&rsquo;s large nonprofit hospital systems set their own thresholds. For example, Emory Healthcare offers financial assistance to patients up to 400% FPL, and Piedmont Healthcare extends eligibility up to 300% FPL. Thresholds vary widely across Georgia&rsquo;s hospitals. Always request and review your specific hospital&rsquo;s FAP.</p>
+<p>Georgia&rsquo;s large nonprofit hospital systems set their own thresholds. For example, <a href="https://www.emoryhealthcare.org/-/media/Project/EH/Emory/ui/pdfs/financial-information/13-hospitals-policies-regarding-charity-care-reduced-cost-services/financial-assistance-policy-20260521.pdf" target="_blank" rel="noopener">Emory Healthcare</a> gives free care up to 200% FPL, or up to 350% FPL if you are uninsured. <a href="https://www.piedmont.org/-/media/files/patients-and-visitors/financial-assistance/2025-01-phc-financial-assistance-policy-english.pdf" target="_blank" rel="noopener">Piedmont Healthcare</a> gives free care to uninsured residents of its area up to 300% FPL. Thresholds vary widely across Georgia&rsquo;s hospitals. Always request and review your specific hospital&rsquo;s FAP.</p>
 
 <p>Georgia also has historical <strong>Hill-Burton obligations</strong>. Some Georgia facilities that received federal Hill-Burton construction funds are required to provide a certain amount of free or reduced-cost care annually. You can search Hill-Burton obligated facilities through the Health Resources &amp; Services Administration (HRSA) database.</p>
 
