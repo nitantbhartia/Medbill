@@ -5,13 +5,9 @@ from tests.conftest import SAMPLE_BILL_EMERGENCY_HIGH_OOP
 
 
 class TestNoSurprisesAct:
-    def test_emergency_high_oop_flagged(self):
-        result = check_no_surprises_act({**SAMPLE_BILL_EMERGENCY_HIGH_OOP, "insurer_name": "Aetna"})
-        assert result is not None
-        assert result["type"] == "no_surprises_act"
-        assert result["severity"] == "high"
-        assert result["potential_savings"] > 0
-        assert "No Surprises Act" in result["message"]
+    def test_a_large_share_alone_is_not_flagged(self):
+        # A deductible does the same thing, so this isn't evidence of an out-of-network bill.
+        assert check_no_surprises_act({**SAMPLE_BILL_EMERGENCY_HIGH_OOP, "insurer_name": "Aetna"}) is None
 
     def test_non_emergency_not_flagged(self):
         bill = {
@@ -43,7 +39,8 @@ class TestNoSurprisesAct:
             ],
         }
         result = check_no_surprises_act(bill)
-        assert result is not None
+        assert result["type"] == "no_surprises_act" and "No Surprises Act" in result["message"]
+        assert result["potential_savings"] == 0  # nothing on the bill says how much
 
     def test_empty_bill_not_flagged(self):
         assert check_no_surprises_act({"line_items": []}) is None
@@ -68,7 +65,7 @@ class TestNoSurprisesAct:
         }
         assert check_no_surprises_act(bill) is None
 
-    def test_insured_emergency_bill_with_payments_flagged(self):
+    def test_insured_emergency_bill_with_payments_not_flagged(self):
         bill = {
             "total_charged": 6609.40,
             "total_patient_owes": 5200.00,
@@ -77,4 +74,4 @@ class TestNoSurprisesAct:
                  "charged_amount": 1910.00, "insurance_paid": 150.00, "insurance_adjustment": 300.00},
             ],
         }
-        assert check_no_surprises_act(bill) is not None
+        assert check_no_surprises_act(bill) is None

@@ -83,3 +83,55 @@ def get_region(user_zip: str | None = None, provider_address: str | None = None)
     if not preferred_zip:
         return "national"
     return ZIP_DIGIT_TO_REGION.get(preferred_zip[0], "national")
+
+
+def state_of_zip(zip_code: str | None) -> str | None:
+    clean = (zip_code or "").strip()[:5]
+    if len(clean) != 5 or not clean.isdigit():
+        return None
+    prefix = clean[:3]
+    with get_db() as db:
+        # Prefer explicit ZIP centroid mapping when available.
+        row = db.execute(
+            "SELECT state FROM zip_latlon WHERE zip = ? AND state IS NOT NULL AND trim(state) <> '' LIMIT 1",
+            (clean,),
+        ).fetchone()
+        if row and row["state"]:
+            return str(row["state"]).strip().upper()
+
+        # Fallback to ZIP prefix -> state mapping used by locality benchmarks.
+        row = db.execute(
+            "SELECT state FROM zip_locality_map WHERE zip_prefix = ? AND state IS NOT NULL AND trim(state) <> '' LIMIT 1",
+            (prefix,),
+        ).fetchone()
+        if row and row["state"]:
+            return str(row["state"]).strip().upper()
+
+        # Last resort: infer from facilities/hospitals that carry this exact ZIP.
+        row = db.execute(
+            """
+            SELECT state, COUNT(*) AS cnt
+            FROM (
+                SELECT UPPER(state) AS state
+                FROM facilities
+                WHERE zip IS NOT NULL
+                  AND substr(zip, 1, 5) = ?
+                  AND state IS NOT NULL
+                  AND trim(state) <> ''
+                UNION ALL
+                SELECT UPPER(state) AS state
+                FROM hospitals
+                WHERE zip IS NOT NULL
+                  AND substr(zip, 1, 5) = ?
+                  AND state IS NOT NULL
+                  AND trim(state) <> ''
+            ) s
+            GROUP BY state
+            ORDER BY cnt DESC, state ASC
+            LIMIT 1
+            """,
+            (clean, clean),
+        ).fetchone()
+        if row and row["state"]:
+            return str(row["state"]).strip().upper()
+    return None

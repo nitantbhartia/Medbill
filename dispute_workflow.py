@@ -68,7 +68,7 @@ def build_dispute_letter(
     rows = [row for row in rows if row["finding_type"] != "price_info"]  # information, never in a letter
     if not rows:
         return None
-    paragraphs = []
+    paragraphs, dates = [], []
     for row in rows:
         detail = json.loads(row["details"] or "{}")
         li = detail.get("line_item") or {}
@@ -77,14 +77,19 @@ def build_dispute_letter(
         billed = float(li.get("charged_amount") or 0.0)
         medicare = float(detail.get("medicare_rate") or 0.0)
         finding_type = row["finding_type"] or "pricing"
+        line_date = _readable_date(li.get("date_of_service")) or service_date
+        if line_date not in dates:
+            dates.append(line_date)
         worth_asking = row["severity"] in ("low", "informational") or finding_type in ("quantity_question", "upcoding")
         if worth_asking and finding_type not in ("eob_mismatch", "upcoding"):
-            paragraphs.append(_request_paragraph(finding_type, cpt, desc, billed, service_date))
+            paragraphs.append(_request_paragraph(finding_type, cpt, desc, billed, line_date))
         else:
-            paragraphs.append(_finding_paragraph(finding_type, cpt, desc, billed, medicare, service_date, detail, bill))
+            paragraphs.append(_finding_paragraph(finding_type, cpt, desc, billed, medicare, line_date, detail, bill))
 
     body = "\n\n".join(f"  {i+1}. {p}" for i, p in enumerate(paragraphs))
     sources = _source_footnotes(rows)
+    known = [day for day in dates if not day.startswith("[")] or dates
+    services = known[0] if len(known) == 1 else f"{', '.join(known[:-1])} and {known[-1]}"
 
     letter = (
         f"{today}\n\n"
@@ -95,13 +100,12 @@ def build_dispute_letter(
         f"{provider}\n"
         f"[Hospital Address]\n\n"
         f"Re: Formal Billing Dispute — Account: {account_number}\n"
-        f"    Date of Service: {service_date}\n\n"
+        f"    Date{'s' if len(known) > 1 else ''} of Service: {services}\n\n"
         f"Dear {provider} Billing Department,\n\n"
         f"I am writing to formally dispute the following charges on my account "
-        f"({account_number}) for services received on {service_date}. "
-        f"I have reviewed my itemized bill and compared each charge against the 2026 "
-        f"Medicare Outpatient Prospective Payment System (OPPS) rates, which are the "
-        f"nationally recognized benchmark for medically necessary services. "
+        f"({account_number}) for services received on {services}. "
+        f"I have reviewed my bill and checked its charges against published Medicare rates and "
+        f"billing rules. "
         f"I am requesting a formal billing review and written response within 30 days.\n\n"
         f"DISPUTED CHARGES\n"
         f"{'─' * 60}\n\n"
@@ -208,9 +212,18 @@ def _finding_paragraph(
             f"records that show why this level was assigned."
         )
 
+    if finding_type == "no_surprises_act":
+        return (
+            "EMERGENCY CARE FROM AN OUT-OF-NETWORK PROVIDER\n\n"
+            "     My bill shows emergency care from an out-of-network provider. The No Surprises Act limits what an insured "
+            "patient owes for emergency care to the in-network share. Please confirm how this claim was handled, and correct "
+            "my balance if it is more than my in-network share."
+        )
+
     # Default: pricing markup
+    units = int(detail.get("units") or 1)
     medicare_line = (
-        f"The current Medicare rate for this procedure is {medicare_fmt}"
+        f"The current Medicare rate for {f'{units} units of ' if units > 1 else ''}this procedure is {medicare_fmt}"
         f"{f', representing a {markup}x markup' if markup else ''}. "
         if medicare_fmt
         else ""
@@ -357,7 +370,8 @@ def build_phone_script(bill_id: int) -> str | None:
         finding_type = row["finding_type"] or "pricing"
         if finding_type == "price_info":
             continue
-        block = _phone_finding_block(finding_type, cpt, desc, billed, medicare, service_date)
+        block = _phone_finding_block(finding_type, cpt, desc, billed, medicare,
+                                     _readable_date(li.get("date_of_service")) or service_date)
         reply = reply_for(detail.get("innocent_reason"))
         if reply:
             block += f'\n\nThey may say: {reply["may_say"]}\nWhat to say back: "{reply["say_back"]}"'
@@ -405,6 +419,9 @@ def _phone_finding_block(
 ) -> str:
     billed_fmt = f"${billed:,.2f}" if billed else "[charge amount]"
     medicare_fmt = f"${medicare:,.2f}" if medicare else None
+    if finding_type == "no_surprises_act":
+        return ('"My bill shows emergency care from an out-of-network provider. Under the No Surprises Act I should owe only my '
+                'in-network share. How was this claim handled, and can you correct my balance if it is more than that?"')
 
     opening = (
         f'"On {service_date}, I was billed {billed_fmt} for CPT code {cpt} '

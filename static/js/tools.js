@@ -97,7 +97,7 @@
       } else {
         ctaSecondary.hidden = true;
       }
-      if (ctaFootnote) ctaFootnote.textContent = result.cta.footnote || 'Free audit. $29-149 to fight it. No savings? Full refund.';
+      if (ctaFootnote) ctaFootnote.textContent = result.cta.footnote || 'Free to check. You send the dispute yourself.';
     }
   }
 

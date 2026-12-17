@@ -13,8 +13,8 @@ def get_session_bills(session_id: str) -> list[dict]:
         rows = db.execute(
             """
             SELECT b.id, b.provider_name, b.total_charged,
-                   b.total_patient_owes, b.finding_count,
-                   b.potential_savings, b.created_at,
+                   b.total_patient_owes, b.total_findings AS finding_count,
+                   b.total_potential_savings AS potential_savings, b.created_at,
                    dc.id AS case_id, dc.status AS case_status,
                    dc.realized_savings
             FROM bills b

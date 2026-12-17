@@ -46,13 +46,16 @@ def _over_daily_limit(device_id: str) -> bool:
 
 
 def process(email_id: str, to_addresses: list[str]) -> str:
-    """Make a bill from an email's attachments. Returns 'created', 'dropped' (unknown address), 'rate_limited' or 'no_attachment'."""
+    """Make a bill from an email's attachments. Returns 'created', 'duplicate' (already handled), 'dropped' (unknown address), 'rate_limited' or 'no_attachment'."""
     token = token_from(to_addresses)
     with get_db() as db:
         device = db.execute("SELECT device_id, zip_code FROM mobile_devices WHERE inbound_token = ?", (token,)).fetchone() if token else None
     if not device:
         log.warning("Dropped inbound email %s: no device has that address", email_id)
         return "dropped"
+    with get_db() as db:
+        if not db.execute("INSERT OR IGNORE INTO inbound_emails_seen (email_id) VALUES (?)", (email_id,)).rowcount:
+            return "duplicate"
     if _over_daily_limit(device["device_id"]):
         log.warning("Dropped inbound email %s: device is over %d bills a day", email_id, config.INBOUND_MAX_PER_DAY)
         return "rate_limited"
@@ -61,9 +64,14 @@ def process(email_id: str, to_addresses: list[str]) -> str:
     except HTTPException:
         log.warning("Dropped inbound email %s: the site-wide scan ceiling is reached", email_id)
         return "rate_limited"
-    email = reply_reader.fetch_inbound_email(email_id)
-    wanted = [a for a in email["attachments"] if a.get("content_type") in config.UPLOAD_MIME_TYPES][:config.MOBILE_SCAN_MAX_PAGES]
-    images = [(reply_reader.fetch_attachment(email_id, a["id"]), a["content_type"]) for a in wanted]
+    try:
+        email = reply_reader.fetch_inbound_email(email_id)
+        wanted = [a for a in email["attachments"] if a.get("content_type") in config.UPLOAD_MIME_TYPES][:config.MOBILE_SCAN_MAX_PAGES]
+        images = [(reply_reader.fetch_attachment(email_id, a["id"]), a["content_type"]) for a in wanted]
+    except RuntimeError:  # nothing was read yet, so the webhook's next try may work
+        with get_db() as db:
+            db.execute("DELETE FROM inbound_emails_seen WHERE email_id = ?", (email_id,))
+        raise
     max_bytes = config.MAX_UPLOAD_SIZE_MB * 1024 * 1024
     images = [(data, mime) for data, mime in images if len(data) <= max_bytes]
     if not images:

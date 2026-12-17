@@ -14,7 +14,7 @@ from tools_deadlines import run_financial_assistance_deadline, run_medicaid_retr
 from validators.benchmarks import get_benchmark
 from validators.duplicates import find_duplicates
 from validators.geo import get_medicare_locality, get_region
-from validators.pricing import get_medicare_rate, get_opps_rate
+from validators.pricing import get_medicare_rate, get_opps_rate, medicare_total, units_of
 from validators.unbundling import check_unbundling
 
 
@@ -93,7 +93,7 @@ def _build_cta(tool: dict[str, Any], state_key: str) -> dict[str, Any]:
         "primary_url": cta.get("primary_url", "/scan"),
         "secondary_label": cta.get("secondary_label"),
         "secondary_url": cta.get("secondary_url"),
-        "footnote": cta.get("footnote", "Free audit. $29-149 to fight it. No savings? Full refund."),
+        "footnote": cta.get("footnote", "Free to check. You send the dispute yourself."),
     }
 
 
@@ -215,7 +215,8 @@ def _run_medical_bill_error_checker(payload: dict[str, Any]) -> tuple[str, str, 
         if not item.get("cpt_code"):
             continue
         locality = get_medicare_locality(zip_code)
-        medicare_rate = get_medicare_rate(item["cpt_code"], locality)
+        rates = medicare_total(item["cpt_code"], locality)
+        medicare_rate = rates["total"] * units_of(item) if rates else None
         if medicare_rate and item["charged_amount"] > (medicare_rate * 3):
             savings = max(0.0, item["charged_amount"] - (medicare_rate * 3))
             issues.append(

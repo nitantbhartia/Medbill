@@ -24,7 +24,9 @@
     {% if config.GOOGLE_SITE_VERIFICATION %}<meta name="google-site-verification" content="{{ config.GOOGLE_SITE_VERIFICATION }}">{% endif %}
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    {% if config.GA_MEASUREMENT_ID %}
+    {# Pages about one person's bill send nothing to Google. #}
+    {% set personal_page = request is defined and request.url.path.split("/")[1] in ("confirm", "results", "report", "my-report", "my-bills", "dispute") %}
+    {% if config.GA_MEASUREMENT_ID and not personal_page %}
     <link rel="preconnect" href="https://www.googletagmanager.com">
     <script async src="https://www.googletagmanager.com/gtag/js?id={{ config.GA_MEASUREMENT_ID }}"></script>
     <script>
@@ -164,6 +166,7 @@
                     <a href="/guides/">Guides<span class="bk-chev"></span></a>
                     <a href="/hospitals/">Hospitals<span class="bk-chev"></span></a>
                     <a href="/rights/">Your rights by state<span class="bk-chev"></span></a>
+                    <a href="/my-bills">My bills<span class="bk-chev"></span></a>
                     <a href="/itemized-bill">Get your itemized bill<span class="bk-chev"></span></a>
                     <a href="/tools/">Free tools<span class="bk-chev"></span></a>
                     {% if config.ES_PAGES_ENABLED %}<a href="/es/" lang="es" hreflang="es">Espa&ntilde;ol<span class="bk-chev"></span></a>{% endif %}
@@ -189,7 +192,9 @@
                 <h2>Your bill</h2>
                 <ul>
                     <li><a href="/scan">Check a bill</a></li>
+                    <li><a href="/my-bills">My bills</a></li>
                     <li><a href="/itemized-bill">Get your itemized bill</a></li>
+                    {% if config.APP_STORE_ID %}<li><a href="https://apps.apple.com/app/id{{ config.APP_STORE_ID }}">BillKarma for iPhone</a></li>{% endif %}
                 </ul>
             </div>
             <div>

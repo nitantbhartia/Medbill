@@ -116,7 +116,8 @@ def create_checkout_session(bill_id: int, email: str, amount_cents: int) -> dict
 
 
 def create_payment_checkout(
-    product_name: str, amount_cents: int, email: str, metadata: dict, success_url: str, cancel_url: str
+    product_name: str, amount_cents: int, email: str, metadata: dict, success_url: str, cancel_url: str,
+    cards_only: bool = False,
 ) -> dict:
     """Create a one-time Stripe Checkout session. Returns the session (id, url)."""
     params = {
@@ -129,6 +130,9 @@ def create_payment_checkout(
         "success_url": success_url,
         "cancel_url": cancel_url,
     }
+    if cards_only:
+        params["payment_method_types[0]"] = "card"
+        params["wallet_options[link][display]"] = "never"
     for key, value in metadata.items():
         params[f"metadata[{key}]"] = str(value)
     return _stripe_post("checkout/sessions", params)
@@ -144,6 +148,7 @@ def create_report_checkout(bill_id: int, email: str) -> dict:
         metadata={"payment_purpose": config.REPORT_PAYMENT_PURPOSE, "bill_id": bill_id},
         success_url=f"{app_url}/report/success?session_id={{CHECKOUT_SESSION_ID}}",
         cancel_url=f"{app_url}/results/{bill_id}#unlock",
+        cards_only=True,  # a bank debit settles days later, and a report opens at once
     )
 
 

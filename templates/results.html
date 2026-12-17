@@ -6,6 +6,7 @@
 {% set cs = charge_summary %}
 {% set issue_count = cs.charges | length %}
 {% set total_savings = cs.total_savings %}
+{% set has_codes = data.line_items | selectattr("cpt_code") | list | length > 0 %}
 {% set patient_balance = data.bill.total_patient_owes if data.bill and data.bill.total_patient_owes else 0 %}
 {% set has_patient_data = data.has_patient_data if data.has_patient_data is defined else false %}
 
@@ -14,6 +15,8 @@
         <p class="bk-crumbs"><a href="/scan">Upload</a> / <a href="/confirm/{{ data.bill.id }}">Confirm</a> / Results</p>
         {% if issue_count %}
         <h1>{% if cs.strong_count %}{{ cs.strong_count }} charge{{ 's' if cs.strong_count != 1 }} on this bill look{{ 's' if cs.strong_count == 1 }} wrong{% else %}{{ issue_count }} charge{{ 's' if issue_count != 1 }} worth questioning{% endif %}</h1>
+        {% elif not has_codes %}
+        <h1>We couldn&rsquo;t check the prices on this bill</h1>
         {% else %}
         <h1>Your bill looks clean</h1>
         {% endif %}
@@ -65,7 +68,7 @@
                     {% if free_charge.charged %}<span class="bk-charge-amt">${{ "{:,.2f}".format(free_charge.charged) }}</span>{% endif %}
                 </div>
                 {% if free_charge.medicare_rate %}
-                <p class="bk-charge-compare">Medicare pays ${{ "{:,.2f}".format(free_charge.medicare_rate) }} for this code{% if free_charge.markup %}. This charge is {{ "%.1f" | format(free_charge.markup) }}&times; that{% endif %}.</p>
+                <p class="bk-charge-compare">Medicare pays ${{ "{:,.2f}".format(free_charge.medicare_rate) }} for {% if (free_charge.units or 1) > 1 %}{{ free_charge.units }} units of {% endif %}this code{% if free_charge.markup %}. This charge is {{ "%.1f" | format(free_charge.markup) }}&times; that{% endif %}.</p>
                 {% endif %}
                 <p class="bk-charge-reason"><strong>{{ free_charge.reason_label }}.</strong> {{ free_charge.reason_message or "" }}</p>
             </li>
@@ -99,7 +102,7 @@
                     {% if c.charged %}<span class="bk-charge-amt">${{ "{:,.2f}".format(c.charged) }}</span>{% endif %}
                 </div>
                 {% if c.medicare_rate %}
-                <p class="bk-charge-compare">Medicare pays ${{ "{:,.2f}".format(c.medicare_rate) }} for this code{% if c.markup %}. This charge is {{ "%.1f" | format(c.markup) }}&times; that{% endif %}.</p>
+                <p class="bk-charge-compare">Medicare pays ${{ "{:,.2f}".format(c.medicare_rate) }} for {% if c.units > 1 %}{{ c.units }} units of {% endif %}this code{% if c.markup %}. This charge is {{ "%.1f" | format(c.markup) }}&times; that{% endif %}.</p>
                 {% endif %}
                 {% set first = c.reasons[0] %}
                 <p class="bk-charge-reason"><strong>{{ first.label }}.</strong> {{ first.message }}</p>
@@ -122,7 +125,11 @@
         {% endif %}
         {% else %}
         <div class="bk-result-summary">
+            {% if not has_codes %}
+            <p style="margin: 0; font-size: 17px">It doesn&rsquo;t list billing codes, and we need those to compare a charge with what Medicare pays. <a href="/itemized-bill">Ask the hospital for an itemized bill</a>, then check that one. It&rsquo;s free, and they have to give it to you when you ask.</p>
+            {% else %}
             <p style="margin: 0; font-size: 17px">We didn&rsquo;t find duplicates or charges far above Medicare rates, so there is nothing to unlock and nothing to pay. If the total still seems wrong, <a href="/itemized-bill">ask the hospital for an itemized bill</a> or <a href="/guides/hospital-payment-plans/">ask about a payment plan</a>.</p>
+            {% endif %}
         </div>
         {% endif %}
 
@@ -131,7 +138,7 @@
         <div class="bk-card bk-results-hospital">
             <div>
                 <strong>{% if h.slug and h.state_slug and h.city_slug %}<a href="/hospitals/{{ h.state_slug }}/{{ h.city_slug }}/{{ h.slug }}/">{{ h.name }}</a>{% else %}{{ h.name }}{% endif %}</strong>
-                <span>{{ h.city }}, {{ h.state }}{% if h.phone %}. Billing {{ h.phone }}{% endif %}</span>
+                <span>{{ h.city }}, {{ h.state }}{% if h.phone %}. Main phone {{ h.phone }}{% endif %}</span>
                 {% if h.avg_markup_vs_medicare %}<span>List prices average {{ "%.1f" | format(h.avg_markup_vs_medicare) }}&times; Medicare{% if h.billing_grade %} (grade {{ h.billing_grade }}){% endif %}.</span>{% endif %}
                 {% if h.has_financial_assistance and h.fa_application_url %}<span>This hospital has a financial assistance program. <a href="{{ h.fa_application_url }}" target="_blank" rel="noopener">Apply</a></span>{% endif %}
             </div>
@@ -161,7 +168,7 @@
                 <input id="unlock-email" name="email" type="email" class="bk-input" placeholder="you@example.com" autocomplete="email" required style="margin-bottom: 10px">
                 <button type="submit" class="bk-btn bk-btn-block">Unlock my report for ${{ report_price }}</button>
             </form>
-            <p class="bk-decide-note">Secure payment with Stripe. We use your email only for this purchase. No subscription. We can&rsquo;t promise the hospital will lower your bill; the report shows you exactly what to ask for.</p>
+            <p class="bk-decide-note">Secure payment with Stripe. We email you a private link to your report and use your email for nothing else. No subscription. We can&rsquo;t promise the hospital will lower your bill; the report shows you exactly what to ask for.</p>
         </div>
     </aside>
     {% endif %}
@@ -231,6 +238,7 @@
 
 <div class="bk-wrap text-center" style="padding-bottom: 40px">
     <a href="/scan" class="text-sm text-accent-700 font-medium hover:text-accent-800 transition-colors">Check another bill</a>
+    &middot; <a href="/my-bills" class="text-sm text-accent-700 font-medium hover:text-accent-800 transition-colors">My bills</a>
 </div>
 {% endblock %}
 
@@ -277,6 +285,7 @@
 
     function downloadPdf(letterContent) {
         var w = window.open('', '_blank');
+        if (!w) { showError('This browser blocks printing. Copy the letter, or open this page in Safari or Chrome.'); return; }
         var safe = letterContent.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
         w.document.write('<html><head><title>Dispute Letter</title><style>body{font-family:Georgia,serif;max-width:700px;margin:40px auto;font-size:12pt}pre{white-space:pre-wrap;font-family:inherit;line-height:1.6}</style></head><body><pre>' + safe + '</pre></body></html>');
         w.document.close(); w.focus();
@@ -286,10 +295,17 @@
     document.getElementById('gen-letter-btn').addEventListener('click', function() { generateLetter(); });
 
     document.getElementById('copy-letter-btn').addEventListener('click', function() {
-        navigator.clipboard.writeText(document.getElementById('letter-text').textContent.trim()).then(function() {
-            document.getElementById('copy-letter-text').textContent = 'Copied';
-            setTimeout(function() { document.getElementById('copy-letter-text').textContent = 'Copy'; }, 2000);
-        });
+        var letter = document.getElementById('letter-text');
+        var label = document.getElementById('copy-letter-text');
+        function selectIt() {  // in-app browsers often refuse the clipboard
+            window.getSelection().selectAllChildren(letter);
+            label.textContent = document.execCommand('copy') ? 'Copied' : 'Press and hold to copy';
+        }
+        if (!navigator.clipboard) { selectIt(); return; }
+        navigator.clipboard.writeText(letter.textContent.trim()).then(function() {
+            label.textContent = 'Copied';
+            setTimeout(function() { label.textContent = 'Copy'; }, 2000);
+        }, selectIt);
     });
 
     document.getElementById('download-pdf-btn').addEventListener('click', function() {
@@ -321,7 +337,7 @@
         }
         sendBtn.disabled = true; sendBtn.textContent = 'Sending...'; errorBox.classList.add('hidden');
         fetch('/api/email-report', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({bill_id: billId, email: email}) })
-        .then(function(r) { if (!r.ok) return r.json().then(function(d) { throw new Error(d.detail || 'Failed'); }); return r.json(); })
+        .then(function(r) { if (!r.ok) return r.text().then(function(text) { var detail = 'We could not send it. Please try again.'; try { detail = JSON.parse(text).detail || detail; } catch (e) {} throw new Error(detail); }); return r.json(); })
         .then(function() {
             document.getElementById('email-form-section').classList.add('hidden');
             document.getElementById('email-success').classList.remove('hidden');

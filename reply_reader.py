@@ -129,7 +129,10 @@ def process_reply(inbound_email_id: str) -> str:
     case_id = find_case_id(email["subject"], email["body"])
     case = dispute_service.get_case(case_id) if case_id else None
     if not case:
-        log.warning("Inbound email %s matches no dispute case (subject %r)", inbound_email_id, email["subject"])
+        log.warning("Inbound email %s matches no dispute case", inbound_email_id)
+        return "ignored"
+    if not _from_hospital(email["sender"], case["hospital_billing_email"]):
+        log.warning("Inbound email %s for case %d is not from the hospital's billing address", inbound_email_id, case_id)
         return "ignored"
 
     result = classify_reply(email["body"])
@@ -146,11 +149,11 @@ def process_reply(inbound_email_id: str) -> str:
 
     dispute_service.add_strategy_note(case_id, f"Hospital replied: {result['summary']}")
     savings = _savings(case_id, result["outcome"], result["new_balance"])
-    can_resolve = case["status"] in OPEN_CASE_STATUSES and _from_hospital(email["sender"], case["hospital_billing_email"])
+    can_resolve = case["status"] in OPEN_CASE_STATUSES
     if result["outcome"] in ("reduced", "forgiven") and savings and can_resolve:
         dispute_service.mark_resolved(case_id, result["outcome"], savings)
     elif result["outcome"] in ("reduced", "forgiven"):
-        dispute_service.add_strategy_note(case_id, "Reply not applied automatically: sender is not the hospital billing office or the case is closed.")
+        dispute_service.add_strategy_note(case_id, "Reply not applied automatically: the case is closed or the amount isn't clear.")
     if result["outcome"] == "denied":
         _record_rejection(case, result["reason"])
     _notify_patient(case, result)

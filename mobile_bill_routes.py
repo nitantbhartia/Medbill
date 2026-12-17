@@ -90,12 +90,12 @@ async def scan(
         raise HTTPException(429, f"Too many scans. Max {config.RATE_LIMIT_REQUESTS} per hour.")
     if len(eob_pages) > config.MOBILE_SCAN_MAX_PAGES:
         raise HTTPException(400, f"Send at most {config.MOBILE_SCAN_MAX_PAGES} insurance statement pages.")
-    scan_limits.check_and_count(f"device:{device_id}", f"device-ip:{_request_client_key(request)}",
-                                config.SCAN_DAILY_LIMIT_PER_DEVICE, config.SCAN_DAILY_LIMIT_PER_DEVICE_IP)
     images = await _read_pages(pages)
     eob_images = await _read_pages(eob_pages)
+    scan_limits.check_and_count(f"device:{device_id}", f"device-ip:{_request_client_key(request)}",
+                                config.SCAN_DAILY_LIMIT_PER_DEVICE, config.SCAN_DAILY_LIMIT_PER_DEVICE_IP)
     try:
-        bill_id, extracted, analysis = scan_pipeline.run_scan(images, zip_code.strip(), None, None, eob_images or None, eob_observations.consented(device_id),
+        bill_id, extracted, analysis = await scan_pipeline.in_background(scan_pipeline.run_scan, images, zip_code.strip(), None, None, eob_images or None, eob_observations.consented(device_id),
                                                            text_layer, _input_kind(images, text_layer))
     except scanner.ScannerNotConfigured as exc:
         raise HTTPException(503, "Bill reading is unavailable right now. Please try again later.") from exc
@@ -196,10 +196,10 @@ async def verify_outcome(bill_id: int, pages: list[UploadFile] = File(...),
         raise HTTPException(400, f"Send between 1 and {config.MOBILE_SCAN_MAX_PAGES} pages.")
     if not _check_rate_limit(f"m-scan:{device_id}"):
         raise HTTPException(429, f"Too many scans. Max {config.RATE_LIMIT_REQUESTS} per hour.")
-    scan_limits.count_extra_read()
     images = await _read_pages(pages)
+    scan_limits.count_extra_read()
     try:
-        result = outcome_verification.verify_with_statement(bill_id, device_id, images)
+        result = await scan_pipeline.in_background(outcome_verification.verify_with_statement, bill_id, device_id, images)
     except scanner.ScannerNotConfigured as exc:
         raise HTTPException(503, "Bill reading is unavailable right now. Please try again later.") from exc
     except ValueError as exc:
@@ -220,10 +220,10 @@ async def add_eob(bill_id: int, eob_pages: list[UploadFile] = File(...),
         raise HTTPException(400, f"Send between 1 and {config.MOBILE_SCAN_MAX_PAGES} pages.")
     if not _check_rate_limit(f"m-scan:{device_id}"):
         raise HTTPException(429, f"Too many scans. Max {config.RATE_LIMIT_REQUESTS} per hour.")
-    scan_limits.count_extra_read()
     images = await _read_pages(eob_pages)
+    scan_limits.count_extra_read()
     try:
-        scan_pipeline.add_eob(bill_id, images, eob_observations.consented(device_id))
+        await scan_pipeline.in_background(scan_pipeline.add_eob, bill_id, images, eob_observations.consented(device_id))
     except scan_pipeline.CannotRebuild as exc:
         raise HTTPException(409, "Rescan the bill together with the statement.") from exc
     except scanner.ScannerNotConfigured as exc:
