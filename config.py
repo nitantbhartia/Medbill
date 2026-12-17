@@ -6,6 +6,8 @@ APP_URL = os.getenv("APP_URL", "https://billkarma.app")
 # Sitemap <lastmod> for every page. Bump it when a deploy changes pages site-wide,
 # so Google recrawls them. 2026-11-11: relaunch, redesign and hospital regrade.
 SITE_UPDATED = "2026-11-11"
+# The same, for hospital and price pages. Bump it with each release of data/published.
+HOSPITAL_DATA_UPDATED = "2026-12-17"
 SECRET_KEY = os.getenv("SECRET_KEY", "change-me-in-production")
 DEBUG = os.getenv("DEBUG", "false").lower() == "true"
 ENV = os.getenv("ENV", "development").lower()
@@ -645,6 +647,9 @@ PRICE_FILE_TIMEOUT_SECONDS = 120
 PRICE_FILE_USER_AGENT = "BillKarma data loader (billkarma.app)"
 LOCATION_MISMATCH_LOG_LIMIT = 40
 PUBLISHED_DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "published")
+PRICE_LIST_LOWEST_SHOWN = 10
+PRICE_LIST_NEAR_SHOWN = 15
+PRICE_LIST_RADIUS_MILES = 60
 PUBLISHED_PRICES_YEAR = 2026  # the year the prices in data/published were read
 CMS_HPT_MAX_BYTES = 1_000_000  # cms-hpt.txt is a few kilobytes; anything larger is not that file
 PRICE_LOAD_MAX_TARGETS = 25  # hospitals per POST /ops/load-hospital-prices

@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% from "_money.html" import money, spread %}
+{% block title %}{{ og_title }}{% endblock %}
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{% endblock %}
+{% block content %}
+<section class="bk-hero">
+    <div class="bk-wrap">
+        <nav aria-label="Breadcrumb" style="font-size: 14px"><a href="/prices/">Hospital prices</a> <span aria-hidden="true">/</span> {{ p.group }}</nav>
+        <h1>{{ p.name }}: what hospitals charge</h1>
+        <p class="bk-lede">A typical US hospital lists it at {{ money(p.us.typical) }}. The middle half of hospitals fall between {{ money(p.us.low) }} and {{ money(p.us.high) }}{% if p.us.cash %}, and the typical cash price is {{ money(p.us.cash) }}{% endif %}.</p>
+    </div>
+</section>
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 48px">
+    <section aria-labelledby="near">
+        <h2 id="near" class="bk-h2">Hospitals near you</h2>
+        <form method="get" action="/prices/{{ p.code }}/#near" style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; align-items: end">
+            <label style="font-size: 14px; font-weight: 600">ZIP code<br>
+                <input name="zip" value="{{ zip }}" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required autocomplete="postal-code" style="margin-top: 6px; width: 140px; padding: 12px 14px; font-size: 16px; border: 1px solid var(--ink); border-radius: 4px; background: #fff"></label>
+            <button type="submit" class="bk-btn">Compare prices</button>
+        </form>
+        {% if zip and near is none %}<p role="alert" style="margin: 14px 0 0">We don't know that ZIP code. Check the five digits.</p>
+        {% elif zip and not near %}<p role="status" style="margin: 14px 0 0">No hospital within {{ radius }} miles has a clear price for this yet. The lowest prices in the country are below.</p>
+        {% elif near %}{% set rows = near %}{% set show_miles = true %}{% include "_price_hospitals.html" %}{% endif %}
+    </section>
+    <section aria-labelledby="by-state">
+        <h2 id="by-state" class="bk-h2">Typical price by state</h2>
+        <div class="bk-table-box">
+            <table class="bk-table">
+                <thead><tr><th scope="col">State</th><th scope="col">Typical list price</th><th scope="col">Middle half</th><th scope="col">Typical cash price</th><th scope="col">Hospitals</th></tr></thead>
+                <tbody>
+                    {% for s in p.states %}
+                    <tr><td>{% if s.state_slug %}<a href="/hospitals/{{ s.state_slug }}/">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</td><td class="bk-num">{{ money(s.typical) }}</td><td class="bk-num">{{ spread(s.low, s.high) }}</td><td class="bk-num">{{ money(s.cash) }}</td><td class="bk-num">{{ s.hospitals }}</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <section aria-labelledby="lowest">
+        <h2 id="lowest" class="bk-h2">Lowest list prices we found</h2>
+        {% set rows = p.lowest %}{% set show_miles = false %}{% include "_price_hospitals.html" %}
+    </section>
+    <section aria-labelledby="before">
+        <h2 id="before" class="bk-h2">Before you book</h2>
+        <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6">Code {{ p.code }} covers the hospital's part. Ask for the total with the doctor's fee, lab work and any contrast or sedation.
+        {% if p.insurer_low %}Insurance plans have typically agreed to pay between {{ money(p.insurer_low) }} and {{ money(p.insurer_high) }} for this at a hospital.{% endif %}
+        If you are paying cash, ask for the cash price in writing: a hospital must give you a good-faith estimate, and you can dispute a bill that runs $400 or more over it.</p>
+        <p style="margin: 14px 0 0; font-size: 16px"><a href="/good-faith-estimate/check">Check an estimate you were given</a></p>
+    </section>
+    <section aria-labelledby="related">
+        <h2 id="related" class="bk-h2">Related prices</h2>
+        <ul class="bk-rows">{% for r in p.related %}<li style="padding: 12px 0"><a href="/prices/{{ r.code }}/">{{ r.name }}</a> <span class="bk-muted bk-num" style="font-size: 13px">{{ r.code }}</span></li>{% endfor %}</ul>
+    </section>
+    <p class="bk-muted" style="margin: 0; font-size: 14px; line-height: 1.55">From price files {{ p.us.hospitals }} hospitals publish under federal law. List prices are before insurance or discounts; your own cost depends on your plan.</p>
+</div>
+{% endblock %}

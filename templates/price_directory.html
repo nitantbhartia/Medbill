@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% from "_money.html" import money, spread %}
+{% block title %}{{ og_title }}{% endblock %}
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{% endblock %}
+{% block content %}
+<section class="bk-hero">
+    <div class="bk-wrap">
+        <h1>What hospitals charge</h1>
+        <p class="bk-lede">Typical prices for {{ total }} services, from the price files {{ "{:,}".format(hospitals) }} hospitals publish themselves. Pick one to compare hospitals near you.</p>
+    </div>
+</section>
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
+    {% for group in groups %}
+    <section aria-labelledby="g{{ loop.index }}" style="margin-bottom: 44px">
+        <h2 id="g{{ loop.index }}" class="bk-h2">{{ group.name }}</h2>
+        <div class="bk-table-box">
+            <table class="bk-table">
+                <thead><tr><th scope="col">Service</th><th scope="col">Typical list price</th><th scope="col">Middle half of hospitals</th><th scope="col">Typical cash price</th></tr></thead>
+                <tbody>
+                    {% for r in group.rows %}
+                    <tr><td><a href="/prices/{{ r.cpt_code }}/">{{ r.name }}</a> <span class="bk-muted bk-num" style="font-size: 13px">{{ r.cpt_code }}</span></td><td class="bk-num">{{ money(r.typical) }}</td><td class="bk-num">{{ spread(r.low, r.high) }}</td><td class="bk-num">{{ money(r.cash) }}</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+    {% endfor %}
+</div>
+{% endblock %}

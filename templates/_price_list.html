@@ -1,0 +1,65 @@
+{# The hospital's full price list, grouped the way a bill reads. Expects price_list and h. #}
+{% from "_money.html" import money, spread %}
+<section id="full-price-list" aria-labelledby="full-list-heading">
+    <h2 id="full-list-heading" class="bk-h2">Full price list: {{ price_list.count }} services</h2>
+    <p style="margin: 10px 0 0; font-size: 16px; color: var(--ink-2); line-height: 1.6">
+        {% if price_list.above > price_list.below %}This hospital's list price is above the typical US hospital for {{ price_list.above }} of them, and below it for {{ price_list.below }}.
+        {% else %}This hospital's list price is below the typical US hospital for {{ price_list.below }} of them, and above it for {{ price_list.above }}.{% endif %}
+        {% if price_list.has_insurers %}"Insurers pay" runs from the lowest to the highest rate its insurance plans have agreed to.{% endif %}
+    </p>
+    <label for="price-filter" style="display: block; margin: 18px 0 6px; font-size: 14px; font-weight: 600">Find a service or code</label>
+    <input id="price-filter" type="search" placeholder="MRI, blood test, 99284" autocomplete="off" style="width: 100%; max-width: 420px; padding: 12px 14px; font-size: 16px; border: 1px solid var(--ink); border-radius: 4px; background: #fff">
+    <p id="price-filter-none" role="status" hidden style="margin: 14px 0 0; font-size: 15px">Nothing on this hospital's list matches. Try a shorter word or the code from your bill.</p>
+    {% for group in price_list.groups %}
+    <details class="bk-price-group" style="border-bottom: 1px solid var(--rule)"{% if loop.first %} open{% endif %}>
+        <summary style="padding: 16px 0; font-size: 17px; font-weight: 700; cursor: pointer">{{ group.name }} <span class="bk-muted" style="font-weight: 400">({{ group.rows | length }})</span></summary>
+        <div class="bk-table-box" style="margin: 0 0 20px">
+            <table class="bk-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Service</th>
+                        <th scope="col">List price</th>
+                        <th scope="col">Cash price</th>
+                        {% if price_list.has_insurers %}<th scope="col">Insurers pay</th>{% endif %}
+                        <th scope="col">Next to US hospitals</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for row in group.rows %}
+                    <tr data-price-row="{{ (row.name ~ ' ' ~ row.cpt_code) | lower }}">
+                        <td><a href="/prices/{{ row.cpt_code }}/">{{ row.name }}</a> <span class="bk-muted bk-num" style="font-size: 13px">{{ row.cpt_code }}</span></td>
+                        <td class="bk-num">{{ spread(row.gross, row.gross_high) }}</td>
+                        <td class="bk-num">{{ money(row.cash) }}</td>
+                        {% if price_list.has_insurers %}<td class="bk-num">{{ spread(row.insurer_low, row.insurer_high) }}</td>{% endif %}
+                        <td>{% if row.compare %}{% if row.compare.kind == "above" %}<span class="bk-mark">{{ row.compare.text }}</span>{% else %}{{ row.compare.text }}{% endif %}{% else %}—{% endif %}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </details>
+    {% endfor %}
+    <p class="bk-muted" style="margin: 14px 0 0; font-size: 14px; line-height: 1.55">
+        Copied from <a href="{{ price_list.source_url }}" target="_blank" rel="noopener nofollow">the hospital's own price file</a>,
+        {% if price_list.starts_later %}which takes effect on{% else %}dated{% endif %} {{ price_list.updated_on }}.
+        A price range means departments charge differently. Doctors often bill separately. Services the file lists at several very different prices are left out.
+    </p>
+</section>
+<script>
+(function () {
+    var box = document.getElementById("price-filter"), none = document.getElementById("price-filter-none");
+    var groups = Array.prototype.slice.call(document.querySelectorAll(".bk-price-group")), wasOpen = groups.map(function (g) { return g.open; });
+    box.addEventListener("input", function () {
+        var words = box.value.trim().toLowerCase().split(/\s+/).filter(Boolean), shown = 0;
+        groups.forEach(function (group, i) {
+            var here = 0;
+            group.querySelectorAll("[data-price-row]").forEach(function (row) {
+                var text = row.getAttribute("data-price-row"), hit = words.every(function (w) { return text.indexOf(w) !== -1; });
+                row.hidden = !hit; if (hit) here++;
+            });
+            group.hidden = !here; group.open = words.length ? here > 0 : wasOpen[i]; shown += here;
+        });
+        none.hidden = shown > 0;
+    });
+})();
+</script>

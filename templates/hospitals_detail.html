@@ -189,6 +189,8 @@
                 {% endif %}
             </section>
 
+            {% if price_list %}{% include '_price_list.html' %}{% endif %}
+
             {% if (h.billing_grade in ["D", "F"]) and data.surgery_center_alternatives %}
             <section aria-labelledby="alternatives">
                 <h2 id="alternatives" class="bk-h2">Lower-cost alternatives for elective procedures</h2>

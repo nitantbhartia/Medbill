@@ -87,3 +87,18 @@ def test_a_zip_without_its_own_hospital_still_finds_its_state():
         db.execute("DELETE FROM zip_locality_map")
     found = {z: state_of_zip(z) for z in ("30304", "75299", "73344", "02112", "80299", "86599", "00999", "00099")}
     assert found == {"30304": "GA", "75299": "TX", "73344": "TX", "02112": "MA", "80299": "CO", "86599": "AZ", "00999": "PR", "00099": None}
+
+
+def test_prices_from_a_replaced_file_do_not_linger(monkeypatch, tmp_path):
+    hospital("100029", c70551=5000)
+    page = page_of("100029")
+    publish(monkeypatch, tmp_path, [{"hospital": page, "cpt_code": c, "gross_charge": 900, "source_url": "https://example.org/wrong.csv"} for c in ("70551", "74177")])
+    published_data.load_hospital_prices_once()
+    with get_db() as db:
+        db.execute("DELETE FROM data_refresh_log WHERE source = ?", (published_data.PRICES_SOURCE,))
+    publish(monkeypatch, tmp_path, [{"hospital": page, "cpt_code": "70551", "gross_charge": 1200}])
+    published_data.load_hospital_prices_once()
+    with get_db() as db:
+        for table in ("hospital_prices", "procedure_prices"):
+            rows = db.execute(f"SELECT cpt_code, gross_charge FROM {table} WHERE facility_id = '100029' AND data_year = 2026").fetchall()
+            assert [tuple(r) for r in rows] == [("70551", 1200)]

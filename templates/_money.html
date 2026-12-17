@@ -1,0 +1,2 @@
+{% macro money(v) %}{% if v is none %}—{% elif v < 100 %}${{ "{:,.2f}".format(v) }}{% else %}${{ "{:,.0f}".format(v) }}{% endif %}{% endmacro %}
+{% macro spread(low, high) %}{{ money(low) }}{% if high and high != low %}–{{ money(high) }}{% endif %}{% endmacro %}
