@@ -244,16 +244,17 @@ PITCH_OUTPUT_DIR = "seo/outreach"
 ASSET_VERSION = (os.getenv("RAILWAY_GIT_COMMIT_SHA") or os.getenv("ASSET_VERSION") or "dev")[:8]
 
 # Example itemized bill on the homepage (illustrative charges; Medicare rates are looked up live)
+# Services people most often price ahead, with a shorter name than the price list uses
+HOMEPAGE_PRICES = {"99284": "ER visit, level 4", "73721": "Knee or hip MRI", "74177": "CT of the abdomen",
+                   "45378": "Colonoscopy", "85025": "Blood count", "77067": "Mammogram"}
 HOMEPAGE_EXAMPLE_BILL = (
-    {"code": "99285", "desc": "Emergency visit, level 5", "amount": 4500.00, "flag": "Level 5 is for life-threatening problems. This visit ended with a splint.", "type": "upcoding", "tag": "Visit level"},
+    {"code": "99285", "desc": "Emergency visit, level 5", "amount": 4500.00, "flag": "Level 5 is for life-threatening problems. This visit ended with a splint."},
     {"code": "73610", "desc": "X-ray, ankle, 3 views", "amount": 610.00, "flag": ""},
     {"code": "80053", "desc": "Comprehensive metabolic panel", "amount": 198.00, "flag": ""},
-    {"code": "80048", "desc": "Basic metabolic panel", "amount": 142.00, "flag": "Already included in the comprehensive panel.", "type": "unbundling", "bundled": "80053", "tag": "Overlap"},
+    {"code": "80048", "desc": "Basic metabolic panel", "amount": 142.00, "flag": "Already included in the comprehensive panel."},
     {"code": "36415", "desc": "Blood draw", "amount": 38.00, "flag": ""},
-    {"code": "36415", "desc": "Blood draw", "amount": 38.00, "flag": "Billed twice for one draw.", "type": "duplicate", "tag": "Duplicate"},
+    {"code": "36415", "desc": "Blood draw", "amount": 38.00, "flag": "Billed twice for one draw."},
 )
-HOMEPAGE_EXAMPLE_CLEAR_ERRORS = ("80048", "36415")
-HOMEPAGE_EXAMPLE_SERVICE_DATE = "2026-03-03"
 
 # Itemized-bill requests: HIPAA right of access gives the hospital 30 days (45 CFR 164.524(b)(2))
 ITEMIZED_RESPONSE_DAYS = 30

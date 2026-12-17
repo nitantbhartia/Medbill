@@ -103,7 +103,7 @@ def test_locked_results_name_no_other_product(flagged_bill):
 def test_the_price_comes_from_config(flagged_bill, monkeypatch):
     monkeypatch.setattr(config, "REPORT_PRICE_CENTS", 2500)
     assert "Unlock my report for $25" in text_of(client.get(f"/results/{flagged_bill}"))
-    assert "$25 once" in text_of(client.get("/"))
+    assert "$25</span>" in text_of(client.get("/"))
 
 
 # ── The paywall on every endpoint that carries findings ───────────────────────

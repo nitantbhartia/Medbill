@@ -51,7 +51,7 @@ from hospital_seo import (
     state_display_name,
 )
 from compare_pages import build_comparison_seo, get_comparison_data, search_hospitals_for_compare
-from dispute_workflow import _finding_paragraph, build_phone_script, get_outcome_stats
+from dispute_workflow import build_phone_script, get_outcome_stats
 from facility_pages import get_facility_profile, get_facilities_in_scope, get_facility_sitemap_paths, get_facility_state_index, get_landing_stats
 from procedure_pages import (
     get_hospitals_near_zip_for_cpt,
@@ -643,52 +643,30 @@ def _dispute_tier_labels() -> list[dict]:
     return rows
 
 
-def _example_letter_paragraph(line: dict) -> dict:
-    """The paragraph the dispute letter generator writes for one flagged line of the homepage example."""
-    text = _finding_paragraph(
-        line["type"], line["code"], line["desc"], line["amount"], 0.0,
-        config.HOMEPAGE_EXAMPLE_SERVICE_DATE, {"bundled_code": line.get("bundled")},
-    )
-    title, meta, body = [part.strip() for part in text.split("\n") if part.strip()]
-    return {"title": title, "meta": meta, "body": body}
-
-
 def _homepage_example_bill() -> dict:
-    """The illustrative statement on the homepage, with the Medicare rate for the flagged visit."""
-    from validators.pricing import get_medicare_rate, get_opps_rate
-    lines = [dict(line) for line in config.HOMEPAGE_EXAMPLE_BILL]
-    total = sum(line["amount"] for line in lines)
-    clear_errors = sum(
-        line["amount"] for line in lines
-        if line["flag"] and line["code"] in config.HOMEPAGE_EXAMPLE_CLEAR_ERRORS
-    )
-    visit = lines[0]
+    """The example report on the homepage: the bill's total, and what is worth questioning."""
+    flagged = [line for line in config.HOMEPAGE_EXAMPLE_BILL if line["flag"]]
     return {
-        "lines": lines,
-        "total": total,
-        "clear_errors": clear_errors,
-        "fee": dispute_service.calculate_fee(total) // 100,
-        "letter": [_example_letter_paragraph(line) for line in lines if line["flag"]],
-        "visit_amount": visit["amount"],
-        "visit_medicare": (get_medicare_rate(visit["code"]) or 0) + (get_opps_rate(visit["code"]) or 0) or None,
+        "total": sum(line["amount"] for line in config.HOMEPAGE_EXAMPLE_BILL),
+        "flagged": flagged,
+        "flagged_total": sum(line["amount"] for line in flagged),
     }
 
 
 @app.get("/", response_class=HTMLResponse)
 async def landing(request: Request):
+    import price_list
     canonical_url = f"{config.APP_URL.rstrip('/')}/"
-    with db.get_db() as conn:
-        hospital_count = conn.execute("SELECT COUNT(*) AS n FROM hospitals").fetchone()["n"]
-
     return templates.TemplateResponse(
         "landing.html",
         {
             "request": request,
             "canonical_url": canonical_url,
             "hreflang_links": hreflang_links_for_english("/"),
-            "hospital_count": hospital_count,
             "report_price": report_module.price_text(),
             "example": _homepage_example_bill(),
+            "mail_price": f"{config.MAIL_LETTER_PRICE_CENTS / 100:.2f}",
+            "common_prices": price_list.typical_prices(config.HOMEPAGE_PRICES),
             "og_title": "BillKarma: Is your hospital bill wrong? Check it free",
             "og_description": "Upload your itemized bill. We compare every charge to what Medicare pays and flag errors for free. Unlock the full report, dispute letter and phone script for $" + report_module.price_text() + ".",
             "meta_robots": "index, follow",
