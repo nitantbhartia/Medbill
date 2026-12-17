@@ -974,6 +974,21 @@ import guide_undue_medical_debt_letter_real  # noqa: F401
 import guide_use_cash_price_instead_of_insurance  # noqa: F401
 import guide_who_is_this_medical_bill_from  # noqa: F401
 import guide_zynex_tens_unit_supplies_bill  # noqa: F401
+import guide_can_medical_debt_take_tax_refund  # noqa: F401
+import guide_copay_card_not_counting_toward_deductible  # noqa: F401
+import guide_direct_primary_care_hsa_2026_rules  # noqa: F401
+import guide_doctor_charging_for_fmla_disability_forms  # noqa: F401
+import guide_er_stitches_cost  # noqa: F401
+import guide_form_1095_a_missing_or_wrong  # noqa: F401
+import guide_fracture_care_billed_as_surgery  # noqa: F401
+import guide_full_body_mri_cost  # noqa: F401
+import guide_insurance_stopped_covering_medication_january_2027  # noqa: F401
+import guide_mammogram_callback_diagnostic_bill  # noqa: F401
+import guide_medicare_prescription_payment_plan_2027  # noqa: F401
+import guide_newborn_insurance_birthday_rule  # noqa: F401
+import guide_no_show_fee_doctor_missed_appointment  # noqa: F401
+import guide_saw_nurse_practitioner_billed_as_doctor  # noqa: F401
+import guide_trumprx_count_toward_deductible  # noqa: F401
 
 
 def _extend_link_map_from_guides():

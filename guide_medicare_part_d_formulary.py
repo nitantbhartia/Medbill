@@ -6,7 +6,7 @@ register("medicare-part-d-drug-coverage", {
     "title": "Medicare Part D Drug Coverage: Formulary Tiers, the Donut Hole, and Extra Help",
     "meta_description": "Medicare Part D drug coverage explained: formulary tiers 1-5, coverage gap status, catastrophic threshold, formulary exceptions, Extra Help LIS program, and comparing Part D plans in 2026.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-16",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -20,7 +20,7 @@ register("medicare-part-d-drug-coverage", {
         },
         {
             "q": "What is the Extra Help program for Medicare Part D?",
-            "a": "Extra Help (also called the Low Income Subsidy or LIS) is a federal program that pays most or all of your Part D premium, deductible, and copays if you have limited income and resources. Qualifying saves an average of $5,000 per year in drug costs. You qualify automatically if you receive full Medicaid, SSI, or Medicare Savings Program benefits. Others can apply through Social Security.",
+            "a": "Extra Help (also called the Low Income Subsidy or LIS) is a federal program that pays most or all of your Part D premium, deductible, and copays if you have limited income and resources. You qualify automatically if you receive full Medicaid, SSI, or Medicare Savings Program benefits. Others can apply through Social Security.",
         },
         {
             "q": "How do I request a formulary exception for a drug not on my plan's formulary?",
@@ -28,11 +28,11 @@ register("medicare-part-d-drug-coverage", {
         },
         {
             "q": "When can I change my Medicare Part D plan?",
-            "a": "You can change Part D plans during Medicare's Annual Enrollment Period (October 15 &ndash; December 7), with changes effective January 1. If you have Extra Help (LIS), you can switch Part D plans once per quarter in the first three quarters of the year.",
+            "a": "You can change Part D plans during Medicare's Annual Enrollment Period (October 15 &ndash; December 7), with changes effective January 1. If you have Extra Help (LIS) or Medicaid, you can generally change your drug coverage once a calendar month.",
         },
     ],
     "body": f"""<article>
-<div class="answer-box"><strong>Quick Answer:</strong> Medicare Part D covers outpatient prescription drugs through private plans using a tiered formulary system. In 2026, your out-of-pocket drug costs are capped at $2,100/year after which you pay nothing. If you have low income, the Extra Help program can save you $5,000+ per year. Comparing Part D plans annually during open enrollment is essential because formularies change every year.</div>
+<div class="answer-box"><strong>Quick Answer:</strong> Medicare Part D covers outpatient prescription drugs through private plans using a tiered formulary system. In 2026, your out-of-pocket drug costs are capped at $2,100/year after which you pay nothing. If you have a low income, the Extra Help program can cut your premium, deductible and copays. Comparing Part D plans annually during open enrollment is essential because formularies change every year.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -66,7 +66,7 @@ register("medicare-part-d-drug-coverage", {
     <tbody>
         <tr><td>Annual Deductible (standard maximum)</td><td>$615</td></tr>
         <tr><td>Out-of-Pocket Cap (catastrophic threshold)</td><td>$2,100</td></tr>
-        <tr><td>Standard Monthly Premium (national average)</td><td>~$46/month</td></tr>
+        <tr><td>Average premium, stand-alone drug plan (CMS projection)</td><td><a href="https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2026" target="_blank" rel="noopener">$34.50/month</a></td></tr>
         <tr><td>Late Enrollment Penalty</td><td>1% per month without coverage</td></tr>
     </tbody>
 </table>
@@ -91,7 +91,9 @@ register("medicare-part-d-drug-coverage", {
 <p>A drug that costs you $10/month on one plan may cost $100/month on another if it's in a higher tier. This is why comparing plans annually using Medicare's Plan Finder tool is essential&mdash;formularies change every year and your drug may move to a more expensive tier.</p>
 
 <h3>Formulary changes and transition fills</h3>
-<p>Part D plans can change their formularies mid-year for certain drugs. If your drug is removed from the formulary or moved to a higher tier mid-year, your plan must provide a 60-day notice and give you a 30-day transition fill (one fill at the current cost-sharing) to allow time to find an alternative.</p>
+<p>Part D plans can change their formularies mid-year for certain drugs. If your plan drops your drug or moves it to a higher tier mid-year, it generally must either <a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec423-120.pdf" target="_blank" rel="noopener">send you written notice at least 30 days before</a> the change, or give you a month&rsquo;s supply on the old terms, with written notice, when you ask for a refill. Some changes can happen sooner, such as swapping in a new generic or pulling a drug from the market.</p>
+
+<p>Transition fills are a separate protection. They are a temporary supply of at least a month for people who are new to a plan, or whose plan changed its drug list for the new year. See <a href="/guides/insurance-stopped-covering-medication-january-2027/">what to do if your plan stops covering a drug in January</a>.</p>
 
 <h2 id="donut-hole">The Coverage Gap: 2026 Status</h2>
 
@@ -101,7 +103,7 @@ register("medicare-part-d-drug-coverage", {
 <ul>
     <li>The catastrophic out-of-pocket cap is <strong>$2,100 in 2026</strong> and $2,400 in 2027. Once you spend $2,100 out-of-pocket on covered Part D drugs, you pay <strong>$0</strong> for the rest of the year.</li>
     <li>The traditional "donut hole" gap is gone. There is no longer a period where you suddenly pay 25&ndash;100% of drug costs after reaching a certain spending threshold.</li>
-    <li>Manufacturers of brand-name drugs are required to provide discounts that count toward your out-of-pocket total, so you reach the $2,100 cap sooner.</li>
+    <li>Drug makers must give discounts on many brand-name drugs, but since 2025 those discounts <a href="https://www.govinfo.gov/content/pkg/FR-2025-11-28/html/2025-21456.htm" target="_blank" rel="noopener">do not count toward your out-of-pocket total</a>.</li>
     <li>For beneficiaries on expensive specialty drugs (e.g., cancer medications, MS drugs, biologics), the $2,100 cap provides enormous protection compared to the previous system.</li>
 </ul>
 
@@ -117,12 +119,12 @@ register("medicare-part-d-drug-coverage", {
 <ul>
     <li>Your actual copays and coinsurance for covered drugs</li>
     <li>Your annual deductible payments</li>
-    <li>Manufacturer discounts on brand-name drugs (counts toward your total)</li>
 </ul>
 
 <p>What does <em>not</em> count:</p>
 <ul>
     <li>Your monthly premium</li>
+    <li>Discounts drug makers pay under the Manufacturer Discount Program</li>
     <li>Costs for drugs not on your plan's formulary</li>
     <li>Costs for drugs you pay for outside your plan (e.g., using GoodRx instead of your Part D)</li>
 </ul>
@@ -152,13 +154,13 @@ register("medicare-part-d-drug-coverage", {
 
 <h2 id="extra-help">Extra Help / Low Income Subsidy</h2>
 
-<p>Extra Help (also called the Low Income Subsidy or LIS) is a federal program that virtually eliminates Part D drug costs for qualifying low-income Medicare beneficiaries. In 2026, Extra Help is worth an average of <strong>$5,000 per year</strong>.</p>
+<p>Extra Help (also called the Low Income Subsidy or LIS) is a federal program that sharply lowers Part D drug costs for qualifying low-income Medicare beneficiaries.</p>
 
 <p>With full Extra Help, your Part D costs are:</p>
 <ul>
-    <li>Premium: $0 (plan premium paid by Extra Help)</li>
+    <li>Premium: $0 if your plan&rsquo;s premium is within the Extra Help limit for your area</li>
     <li>Annual deductible: $0</li>
-    <li>Copays: $1.10&ndash;$3.40 for generics; $3.40&ndash;$10.35 for brand-name drugs (2026 amounts)</li>
+    <li>Copays: <a href="https://www.cms.gov/files/document/2026-announcement.pdf" target="_blank" rel="noopener">up to $5.10 for generics and $12.65 for brand-name drugs in 2026</a>, and <a href="https://www.medicare.gov/basics/costs/help/drug-costs" target="_blank" rel="noopener">up to $5.80 and $14.40 in 2027</a>. People with full Medicaid can pay less.</li>
     <li>Catastrophic phase: $0</li>
 </ul>
 
@@ -171,7 +173,7 @@ register("medicare-part-d-drug-coverage", {
 </ul>
 
 <h3>Who can apply for Extra Help</h3>
-<p>Even if you don't get Medicaid or SSI, you may qualify for Extra Help if your annual income is below approximately $23,940 (individual) or $32,460 (married couple) in 2026, and your assets are limited. Apply through Social Security at ssa.gov/extrahelp or call 1-800-772-1213.</p>
+<p>Even if you don't get Medicaid or SSI, you may qualify for Extra Help if your annual income is below approximately $23,940 (individual) or $32,460 (married couple) in 2026, and your resources are below <a href="https://www.medicare.gov/basics/costs/help/drug-costs" target="_blank" rel="noopener">$18,090 (individual) or $36,100 (married couple)</a>. The limits may go up each year. Apply through Social Security at ssa.gov/extrahelp or call 1-800-772-1213.</p>
 
 <h2 id="prior-auth">Prior Authorization for Specialty Drugs</h2>
 
@@ -209,6 +211,8 @@ register("medicare-part-d-drug-coverage", {
 <ul class="sources-list">
     <li><a href="https://www.medicare.gov/drug-coverage-part-d" target="_blank" rel="noopener">Medicare.gov &mdash; Drug Coverage (Part D)</a></li>
     <li><a href="https://www.cms.gov/medicare/coverage/prescription-drug-coverage" target="_blank" rel="noopener">CMS &mdash; Prescription Drug Coverage</a></li>
+    <li><a href="https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol3/pdf/CFR-2025-title42-vol3-sec423-120.pdf" target="_blank" rel="noopener">42 CFR 423.120: formulary changes and transition fills</a></li>
+    <li><a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods" target="_blank" rel="noopener">Medicare.gov: Special Enrollment Periods</a></li>
     <li><a href="https://www.ssa.gov/medicare/part-d-extra-help" target="_blank" rel="noopener">SSA &mdash; Extra Help with Part D Costs</a></li>
     <li><a href="https://www.kff.org/medicare/key-facts-about-medicare-drug-price-negotiation/" target="_blank" rel="noopener">KFF: Key Facts About Medicare Drug Price Negotiation</a></li>
 </ul>
