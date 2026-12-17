@@ -125,16 +125,18 @@ def has_set_aside_price(state_slug: str, city_slug: str, hospital_slug: str, cpt
 
 
 def get_hospital_procedure_sitemap_paths() -> list[str]:
-    """Pages for codes many hospitals price, most widely priced codes first."""
+    """Pages for codes many hospitals price, most widely priced codes first.
+
+    Only prices we can trace to a hospital's own file, and no pages for duplicate hospitals."""
     with get_db() as db:
         rows = db.execute(
             "WITH popular AS ("
             f"  SELECT hp.cpt_code, COUNT(DISTINCT hp.facility_id) AS hospital_count FROM hospital_prices hp "
             f"  WHERE {HAS_COMPARABLE_PRICE} GROUP BY hp.cpt_code HAVING hospital_count >= ?) "
             "SELECT h.state_slug, h.city_slug, h.slug, hp.cpt_code "
-            "FROM hospital_prices hp JOIN hospitals h ON h.facility_id = hp.facility_id "
+            "FROM hospital_prices hp JOIN listed_hospitals h ON h.facility_id = hp.facility_id "
             "JOIN popular ON popular.cpt_code = hp.cpt_code "
-            f"WHERE h.state_slug IS NOT NULL AND h.city_slug IS NOT NULL AND h.slug IS NOT NULL AND {HAS_COMPARABLE_PRICE} "
+            f"WHERE hp.source_url IS NOT NULL AND h.state_slug IS NOT NULL AND h.city_slug IS NOT NULL AND h.slug IS NOT NULL AND {HAS_COMPARABLE_PRICE} "
             "GROUP BY h.state_slug, h.city_slug, h.slug, hp.cpt_code "
             "ORDER BY popular.hospital_count DESC, h.state_slug, h.city_slug, h.slug LIMIT ?",
             (config.HOSPITAL_PROCEDURE_MIN_HOSPITALS, config.HOSPITAL_PROCEDURE_SITEMAP_MAX),
