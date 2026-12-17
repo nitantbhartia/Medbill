@@ -150,6 +150,21 @@ NEW_GUIDES = (
     "use-cash-price-instead-of-insurance",
     "who-is-this-medical-bill-from",
     "zynex-tens-unit-supplies-bill",
+    "can-medical-debt-take-tax-refund",
+    "copay-card-not-counting-toward-deductible",
+    "direct-primary-care-hsa-2026-rules",
+    "doctor-charging-for-fmla-disability-forms",
+    "er-stitches-cost",
+    "form-1095-a-missing-or-wrong",
+    "fracture-care-billed-as-surgery",
+    "full-body-mri-cost",
+    "insurance-stopped-covering-medication-january-2027",
+    "mammogram-callback-diagnostic-bill",
+    "medicare-prescription-payment-plan-2027",
+    "newborn-insurance-birthday-rule",
+    "no-show-fee-doctor-missed-appointment",
+    "saw-nurse-practitioner-billed-as-doctor",
+    "trumprx-count-toward-deductible",
 )
 
 
