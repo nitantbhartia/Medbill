@@ -6,7 +6,7 @@ register("how-to-dispute-medicare-bill", {
     "title": "How to Dispute a Medicare Bill: Appeals, Deadlines & the 4-Level Process",
     "meta_description": "Learn how to dispute a Medicare bill using the MSN vs EOB, file a formal appeal, meet the 120-day deadline, and use QIO fast-track appeals for inpatient stays.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -95,10 +95,10 @@ register("how-to-dispute-medicare-bill", {
 <p>For Medicare Advantage appeals, the equivalent of Level 2 is an external review organization rather than a QIC.</p>
 
 <h3>Level 3: ALJ Hearing</h3>
-<p>If denied at Level 2, you may request a hearing before an <strong>Administrative Law Judge (ALJ)</strong> within <strong>60 days</strong> of the QIC decision. A threshold applies: the amount in dispute must be at least <strong>$180 in 2026</strong>. ALJ hearings can be conducted in person, by phone, or by video. You can present witnesses, submit evidence, and be represented by an attorney or advocate.</p>
+<p>If denied at Level 2, you may request a hearing before an <strong>Administrative Law Judge (ALJ)</strong> within <strong>60 days</strong> of the QIC decision. A threshold applies: the amount in dispute must be at least <strong>$200 in 2026 and 2027</strong>. ALJ hearings can be conducted in person, by phone, or by video. You can present witnesses, submit evidence, and be represented by an attorney or advocate.</p>
 
 <h3>Level 4: Medicare Appeals Council</h3>
-<p>If the ALJ rules against you, you can appeal to the <strong>Medicare Appeals Council</strong> within <strong>60 days</strong>. The Council reviews the record without a new hearing. Federal court review is available after the Council exhausts its review, for disputes meeting a higher dollar threshold ($1,870 in 2026).</p>
+<p>If the ALJ rules against you, you can appeal to the <strong>Medicare Appeals Council</strong> within <strong>60 days</strong>. The Council reviews the record without a new hearing. Federal court review is available after the Council exhausts its review, for disputes meeting a higher dollar threshold ($1,960 in 2026, $2,000 in 2027).</p>
 
 <table>
     <thead>

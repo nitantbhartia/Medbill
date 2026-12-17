@@ -6,7 +6,7 @@ register("rehabilitation-billing", {
     "title": "Inpatient Rehab Billing: Costs",
     "meta_description": "Inpatient rehab stays average $38,000. Medicare requires the 60% rule and 3 hours of daily therapy. Learn IRF vs SNF costs, coverage rules, and how to appeal.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -312,7 +312,7 @@ register("rehabilitation-billing", {
 </p>
 
 <p>
-    <strong>Level 3 &mdash; Administrative Law Judge:</strong> If the amount in dispute exceeds $180 (2026),
+    <strong>Level 3 &mdash; Administrative Law Judge:</strong> If the amount in dispute exceeds $200 (2026),
     you can request an ALJ hearing within 60 days. ALJ hearings have historically high overturn rates for
     rehabilitation denials because the judge reviews the complete clinical picture.
 </p>

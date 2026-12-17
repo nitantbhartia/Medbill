@@ -6,7 +6,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     "title": "For-Profit vs. Nonprofit Hospitals",
     "meta_description": "For-profit hospitals charge higher markups on average — but nonprofit doesn't mean fair billing. Learn how ownership type affects your bill and your rights.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -177,7 +177,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     <li><strong>No shareholder return requirement.</strong> Public hospitals aren&rsquo;t optimizing for profit margin, which removes the main incentive for aggressive chargemaster inflation.</li>
     <li><strong>Public funding supplements revenue.</strong> Tax appropriations and public subsidies mean government hospitals are less dependent on chargemaster revenue to cover costs.</li>
     <li><strong>Safety-net mission.</strong> Most government hospitals serve high proportions of Medicaid and uninsured patients, which creates institutional culture around accessible pricing.</li>
-    <li><strong>Broader charity care eligibility.</strong> Many county and public hospitals have financial assistance programs that cover patients up to 300&ndash;400% of the Federal Poverty Level, sometimes more.</li>
+    <li><strong>Broader charity care eligibility.</strong> Many county and public hospitals have financial assistance programs. Each sets its own income limits.</li>
 </ul>
 
 <p>If you&rsquo;re uninsured or have a high deductible, a government/public hospital with an A or B billing grade is often the most cost-effective option for non-emergency care. Check availability in the <a href="/hospitals/">BillKarma directory</a> &mdash; filter by ownership type to see government hospitals near you.</p>

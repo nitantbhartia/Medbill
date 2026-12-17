@@ -6,7 +6,7 @@ register("hospital-billing-grades-explained", {
     "title": "Hospital Billing Grades Explained: What A Through F Means",
     "meta_description": "BillKarma grades every hospital A–F based on how much they charge vs. Medicare. Learn what each grade means, how it's calculated, and how to use it before.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -216,7 +216,7 @@ register("hospital-billing-grades-explained", {
 
 <p><strong>Step 3: Dispute line items, not the total.</strong> Call the billing department and dispute specific line items with the Medicare rate as your reference point. Phrasing: &ldquo;I can see that CPT 72148 has a Medicare hospital rate of $244. You&rsquo;ve billed $1,200, which is 4.9x the Medicare rate. I&rsquo;d like to discuss an adjustment.&rdquo;</p>
 
-<p><strong>Step 4: Ask about financial assistance.</strong> All nonprofit hospitals and many for-profit hospitals have financial assistance programs. Ask specifically: &ldquo;What is your charity care income threshold?&rdquo; Many programs cover patients up to 400% of the Federal Poverty Level.</p>
+<p><strong>Step 4: Ask about financial assistance.</strong> All nonprofit hospitals and many for-profit hospitals have financial assistance programs. Ask specifically: &ldquo;What is your charity care income threshold?&rdquo; Limits differ from one hospital to the next.</p>
 
 <p><strong>Step 5: Negotiate the cash settlement.</strong> If you have an outstanding balance, offer a cash settlement at 30&ndash;50% of the remaining bill. Hospitals routinely accept this, especially on self-pay balances, because they know the actual cost of the procedure is far below the chargemaster price.</p>
 

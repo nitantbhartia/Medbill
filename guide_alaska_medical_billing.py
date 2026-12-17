@@ -6,7 +6,7 @@ register("alaska-medical-billing", {
     "title": "Alaska Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Alaska medical bill rights: written estimates, surprise bill protections, a 3-year limit on debt lawsuits, wage garnishment rules and hospital charity care.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -80,20 +80,22 @@ register("alaska-medical-billing", {
 
 <h2 id="charity-care">3. Charity care and financial assistance in Alaska</h2>
 
-<p>We did not confirm any Alaska law that sets charity care income limits. The duty comes from federal tax law: every tax-exempt hospital must have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">a written financial assistance policy</a> and tell patients about it. You have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill after discharge</a> to apply. The largest system, Providence Health &amp; Services Alaska, provides free care to patients under 200% FPL and discounted care on a sliding scale.</p>
+<p>We did not confirm any Alaska law that sets charity care income limits. The duty comes from federal tax law: every tax-exempt hospital must have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">a written financial assistance policy</a> and tell patients about it. You have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill after discharge</a> to apply. The largest system, Providence Health &amp; Services Alaska, <a href="https://www.providence.org/-/media/project/psjh/shared/files/financial-assistance/policy/ak/fa-policy-english.pdf?rev=ffc65c3229f749a98fcceb43225241cd" target="_blank" rel="noopener">gives free care up to 300% FPL</a> and a discount up to 350% FPL. It may count savings above $100,000.</p>
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $19,950</td><td>Under $41,250</td><td>100% (free care) at most nonprofits</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$19,950&ndash;$39,900</td><td>$41,250&ndash;$82,500</td><td>100% at Providence; varies elsewhere</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$39,900&ndash;$59,850</td><td>$82,500&ndash;$123,750</td><td>25&ndash;60% discount (varies by hospital)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$59,850&ndash;$79,800</td><td>$123,750&ndash;$165,000</td><td>10&ndash;25% discount (varies by hospital)</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $79,800</td><td>Over $165,000</td><td>Negotiate directly; payment plans available</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $19,950</td><td>Under $41,250</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$19,950&ndash;$39,900</td><td>$41,250&ndash;$82,500</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$39,900&ndash;$59,850</td><td>$82,500&ndash;$123,750</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$59,850&ndash;$79,800</td><td>$123,750&ndash;$165,000</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $79,800</td><td>Over $165,000</td></tr>
     </tbody>
 </table>
+
+<p>The table only turns percentages into dollars. It is not a promise of free care. Each hospital sets its own income limits, so compare yours with its written policy.</p>
 
 <p><strong>Note:</strong> Alaska FPL thresholds are slightly higher than the contiguous 48 states due to the Alaska Cost of Living Adjustment in federal poverty guidelines.</p>
 

@@ -5,7 +5,7 @@ register("humana-billing-disputes-guide", {
     "title": "Humana Billing Disputes: Medicare Advantage, Denials, and Appeals",
     "meta_description": "How to dispute Humana Medicare Advantage billing denials, file grievances vs. appeals, request expedited appeals for urgent care, and navigate prior auth for Part C benefits.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -15,7 +15,7 @@ register("humana-billing-disputes-guide", {
         },
         {
             "q": "How do I file an appeal with Humana Medicare Advantage?",
-            "a": "Call the Member Services number on your Humana ID card or log in to MyHumana at humana.com. You can file an appeal by phone, online, or in writing. For Medicare Advantage plans, you have 60 days from the denial notice to file a standard appeal.",
+            "a": "Call the Member Services number on your Humana ID card or log in to MyHumana at humana.com. You can file an appeal by phone, online, or in writing. For Medicare Advantage plans, you have 65 days from the date on the denial notice to file a standard appeal.",
         },
         {
             "q": "What is an expedited appeal and when can I use it?",
@@ -27,11 +27,11 @@ register("humana-billing-disputes-guide", {
         },
         {
             "q": "What if Humana denies my Medicare Advantage claim as not medically necessary?",
-            "a": "File an appeal within 60 days and ask your physician to submit a letter documenting the medical necessity. Cite applicable Medicare coverage guidelines (CMS national and local coverage determinations) in your appeal, as Humana's Medicare Advantage plan must follow Medicare coverage rules for most services.",
+            "a": "File an appeal within 65 days of the date on the denial notice and ask your physician to submit a letter documenting the medical necessity. Cite applicable Medicare coverage guidelines (CMS national and local coverage determinations) in your appeal, as Humana's Medicare Advantage plan must follow Medicare coverage rules for most services.",
         },
     ],
     "body": """<article>
-<div class="answer-box"><strong>Quick Answer:</strong> For Humana Medicare Advantage billing disputes, file a written appeal within 60 days of the denial notice—faster than commercial plans. If medically urgent, request an expedited appeal for a 72-hour decision. Know that Humana's Part C plan must follow Medicare's coverage rules, so citing CMS coverage guidelines in your appeal is a powerful strategy. Grievances and appeals are separate processes with different timelines.</div>
+<div class="answer-box"><strong>Quick Answer:</strong> For Humana Medicare Advantage billing disputes, file a written appeal within 65 days of the date on the denial notice—faster than commercial plans. If medically urgent, request an expedited appeal for a 72-hour decision. Know that Humana's Part C plan must follow Medicare's coverage rules, so citing CMS coverage guidelines in your appeal is a powerful strategy. Grievances and appeals are separate processes with different timelines.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -52,7 +52,7 @@ register("humana-billing-disputes-guide", {
 
 <p>The appeal process differs significantly between plan types:</p>
 <ul>
-    <li><strong>Medicare Advantage (Part C):</strong> Governed by CMS regulations. Appeal deadlines are shorter (60 days), and the appeals ladder leads through Humana, then a Qualified Independent Contractor (QIC), then an Administrative Law Judge (ALJ)—the same structure as Original Medicare but administered by Humana as the plan sponsor.</li>
+    <li><strong>Medicare Advantage (Part C):</strong> Governed by CMS regulations. Appeal deadlines are shorter (65 days), and the appeals ladder leads through Humana, then a Qualified Independent Contractor (QIC), then an Administrative Law Judge (ALJ)—the same structure as Original Medicare but administered by Humana as the plan sponsor.</li>
     <li><strong>Commercial plans:</strong> Governed by ACA and ERISA rules. You have 180 days to file an internal appeal, and external review is handled by an Independent Review Organization (IRO).</li>
 </ul>
 
@@ -95,9 +95,9 @@ register("humana-billing-disputes-guide", {
 <p>Medicare Advantage appeals follow a structured multi-level process identical to Original Medicare's structure but administered through Humana and CMS contractors:</p>
 
 <ol>
-    <li><strong>Level 1 &mdash; Organization Determination Appeal (Humana):</strong> File within 60 days of denial. Humana must decide within 30 days for coverage requests (pre-service) and 60 days for payment requests (post-service). Expedited: 72 hours.</li>
+    <li><strong>Level 1 &mdash; Organization Determination Appeal (Humana):</strong> File <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/health-plans" target="_blank" rel="noopener">within 65 days of the date on the denial notice</a>. Humana must decide within 30 days for coverage requests (pre-service) and 60 days for payment requests (post-service). Expedited: 72 hours.</li>
     <li><strong>Level 2 &mdash; Reconsideration by a Qualified Independent Contractor (QIC):</strong> If Humana upholds its denial, request QIC review within 60 days. The QIC is independent of Humana. Decision within 30 days standard, 72 hours expedited.</li>
-    <li><strong>Level 3 &mdash; Administrative Law Judge (ALJ) Hearing:</strong> Request within 60 days of QIC denial. Amount in controversy threshold applies ($180 in 2026). Hearing can be in person, by phone, or video.</li>
+    <li><strong>Level 3 &mdash; Administrative Law Judge (ALJ) Hearing:</strong> Request within 60 days of QIC denial. Amount in controversy threshold applies ($200 in 2026). Hearing can be in person, by phone, or video.</li>
     <li><strong>Level 4 &mdash; Medicare Appeals Council:</strong> Request within 60 days of ALJ decision.</li>
     <li><strong>Level 5 &mdash; Federal Court:</strong> Available if the amount in controversy exceeds the threshold ($1,870 in 2026).</li>
 </ol>
@@ -170,7 +170,7 @@ register("humana-billing-disputes-guide", {
 <h2 id="contacts">Timelines and Key Contacts</h2>
 
 <ul>
-    <li><strong>Level 1 appeal deadline:</strong> 60 days from denial notice (Medicare Advantage)</li>
+    <li><strong>Level 1 appeal deadline:</strong> 65 days from the date on the denial notice (Medicare Advantage)</li>
     <li><strong>Humana response (standard pre-service):</strong> 30 days</li>
     <li><strong>Humana response (standard post-service):</strong> 60 days</li>
     <li><strong>Expedited appeal response:</strong> 72 hours</li>

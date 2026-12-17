@@ -4,15 +4,15 @@ from guides import register, _embed
 
 register("income-based-medical-bill-discounts", {
     "title": "Income-Based Medical Bill Discounts: Do You Qualify",
-    "meta_description": "Earn under $63,840? You may qualify for 25-100% off hospital bills through income-based discounts. Learn the FPL thresholds, how to apply, and what to expect.",
+    "meta_description": "Hospitals set their own income limits for free or discounted care. See what the poverty-level percentages mean in dollars, how to find your hospital's policy, and how to apply.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
         {
             "q": "What income qualifies for hospital bill discounts?",
-            "a": "Income thresholds are based on the Federal Poverty Level (FPL) and vary by hospital. Most nonprofit hospitals offer 100% free care for incomes under 200% FPL ($31,920 individual / $66,000 family of four in 2026), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some hospitals extend partial discounts up to 500% FPL ($79,800 individual). Use BillKarma's charity care checker to see your specific hospital's thresholds.",
+            "a": "Income thresholds are based on the Federal Poverty Level (FPL) and vary by hospital. No federal law sets a number. In a study of nonprofit hospitals' 2018 policies, about two in three of those using the poverty level had a free care limit above 200% FPL ($31,920 for one person in 2026), and the rest stopped at 200% or lower. Some states set a minimum. Ask the hospital for its written policy.",
         },
         {
             "q": "What is the Federal Poverty Level and how is it calculated?",
@@ -68,25 +68,27 @@ register("income-based-medical-bill-discounts", {
     </tbody>
 </table>
 
-<p><strong>Key point:</strong> Household size matters as much as income. A single person earning $35,000 is at 219% FPL — above the free-care threshold at most hospitals. But that same person with two dependents (household of 3) is at 128% FPL — well within the range for 100% free care at most facilities.</p>
+<p><strong>Key point:</strong> Household size matters as much as income. A single person earning $35,000 is at 219% FPL. With two dependents (a household of 3), the same income is 128% FPL, which fits under many more hospitals&rsquo; limits.</p>
 
 <h2 id="income-table">2. Income thresholds for medical bill discounts (2026)</h2>
 
-<p>Policies differ by hospital. This table shows how income tiers often work, so check your hospital&rsquo;s own policy:</p>
+<p>Policies differ by hospital. Use this table to find your income level, then look it up in the hospital&rsquo;s policy:</p>
 
 <table>
     <thead>
-        <tr><th>Income tier</th><th>Individual</th><th>Family of 4</th><th>Typical discount</th></tr>
+        <tr><th>Income tier</th><th>Individual</th><th>Family of 4</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 150% FPL</td><td>Under $23,940</td><td>Under $49,500</td><td>100% free care</td></tr>
-        <tr><td>150-200% FPL</td><td>$23,940-$31,920</td><td>$49,500-$66,000</td><td>100% free care</td></tr>
-        <tr><td>200-250% FPL</td><td>$31,920-$39,900</td><td>$66,000-$82,500</td><td>75-100% discount</td></tr>
-        <tr><td>250-300% FPL</td><td>$39,900-$47,880</td><td>$82,500-$99,000</td><td>50-75% discount</td></tr>
-        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% discount</td></tr>
-        <tr><td>400-500% FPL</td><td>$63,840-$79,800</td><td>$132,000-$165,000</td><td>10-25% discount</td></tr>
+        <tr><td>Under 150% FPL</td><td>Under $23,940</td><td>Under $49,500</td></tr>
+        <tr><td>150-200% FPL</td><td>$23,940-$31,920</td><td>$49,500-$66,000</td></tr>
+        <tr><td>200-250% FPL</td><td>$31,920-$39,900</td><td>$66,000-$82,500</td></tr>
+        <tr><td>250-300% FPL</td><td>$39,900-$47,880</td><td>$82,500-$99,000</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td></tr>
+        <tr><td>400-500% FPL</td><td>$63,840-$79,800</td><td>$132,000-$165,000</td></tr>
     </tbody>
 </table>
+
+<p><strong>What these incomes get you depends on the hospital.</strong> Federal law makes tax-exempt hospitals <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">put their rules in writing</a>, but it sets no income limit. In <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">a study of nonprofit hospitals&rsquo; 2018 policies</a>, about two in three of those using the poverty level had a free care limit above 200% of the poverty level. The rest stopped at 200% or lower. Some hospitals also look at savings or where you live. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>.</p>
 
 
 <div class="key-takeaway">
@@ -175,7 +177,7 @@ register("income-based-medical-bill-discounts", {
     <li><strong>Copays</strong> — Fixed amounts per service or visit</li>
 </ul>
 
-<p>If your insurance leaves you with a $5,000 out-of-pocket bill and your income qualifies, you can apply for financial assistance on that $5,000. At 250% FPL, a 75% discount would reduce your out-of-pocket to $1,250.</p>
+<p>If your insurance leaves you with a $5,000 out-of-pocket bill and your income qualifies, you can apply for financial assistance on that $5,000. For example, a 75% discount would cut it to $1,250.</p>
 
 
 <div class="key-takeaway">
@@ -194,12 +196,12 @@ register("income-based-medical-bill-discounts", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What income qualifies for hospital bill discounts?</h3>
-        <p>Most nonprofit hospitals offer 100% free care under 200% FPL ($31,920 individual / $66,000 family of four), 50-80% discounts at 200-300% FPL, and 25-50% discounts at 300-400% FPL. Some extend partial discounts to 500% FPL. Use our <a href="/charity-care">charity care checker</a> to see your specific hospital's thresholds.</p>
+        <p>No federal law sets a number. In <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">a study of nonprofit hospitals' 2018 policies</a>, about two in three of those using the poverty level had a free care limit above 200% FPL ($31,920 for one person in 2026), and the rest stopped at 200% or lower. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>. Ask the hospital for its written policy.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is the Federal Poverty Level and how is it calculated?</h3>
-        <p>The FPL is an income measure set annually by HHS. For 2026, 100% FPL is ~$15,960 for an individual and ~$33,000 for a family of four. Hospital discount thresholds use multiples of the FPL. Household size matters — a family of 4 earning $60,000 is at ~182% FPL and likely qualifies for 100% free care.</p>
+        <p>The FPL is an income measure set annually by HHS. For 2026, 100% FPL is ~$15,960 for an individual and ~$33,000 for a family of four. Hospital discount thresholds use multiples of the FPL. Household size matters — a family of 4 earning $60,000 is at ~182% FPL.</p>
     </div>
 
     <div class="faq-item">

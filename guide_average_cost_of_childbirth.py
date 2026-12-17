@@ -6,7 +6,7 @@ register("average-cost-of-childbirth-2026", {
     "title": "Average Cost of Childbirth in 2026: State-by-State Breakdown",
     "meta_description": "The average cost of childbirth in the U.S. is $18,865 for vaginal delivery and $26,280 for C-section in 2026. See costs by state, what insurance covers, and.",
     "published": "2026-03-01",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -69,10 +69,10 @@ register("average-cost-of-childbirth-2026", {
     </tbody>
 </table>
 
-<p>These figures include the facility charge, professional fees, anesthesia, labs, and standard newborn care. They do not include prenatal care ($2,000&ndash;$4,000 over the pregnancy) or the separate pediatrician bill for the baby&rsquo;s hospital stay. If your baby requires NICU time, costs escalate rapidly &mdash; a single day in the NICU averages $3,500&ndash;$5,000.</p>
+<p>These figures include the facility charge, professional fees, anesthesia, labs, and standard newborn care. They do not include prenatal care ($2,000&ndash;$4,000 over the pregnancy) or the separate pediatrician bill for the baby&rsquo;s hospital stay. If your baby requires NICU time, costs climb fast: the average NICU admission cost $71,158 in 2021 for people with job-based insurance, according to the <a href="https://healthcostinstitute.org/hcci-research/nicu-use-and-spending-1" target="_blank" rel="noopener">Health Care Cost Institute</a>.</p>
 
 <div class="key-takeaway">
-    <strong>Insurance matters enormously.</strong> The difference between an insured and uninsured vaginal delivery can be $15,000 or more. If you&rsquo;re uninsured or on a high-deductible plan, apply for <a href="/guides/hospital-financial-assistance-charity-care/">hospital financial assistance (charity care)</a> before delivery. Most hospitals are legally required to offer discounts to patients below 300&ndash;400% of the federal poverty level. You don&rsquo;t need to be broke to qualify.
+    <strong>Insurance matters enormously.</strong> The difference between an insured and uninsured vaginal delivery can be $15,000 or more. If you&rsquo;re uninsured or on a high-deductible plan, apply for <a href="/guides/hospital-financial-assistance-charity-care/">hospital financial assistance (charity care)</a> before delivery. Tax-exempt hospitals must have a written financial assistance policy, and each sets its own income limits. You don&rsquo;t need to be broke to qualify.
 </div>
 
 <h2 id="vaginal-vs-csection">2. Vaginal delivery vs. C-section costs</h2>
@@ -268,7 +268,7 @@ register("average-cost-of-childbirth-2026", {
 
 <h3>e) Apply for financial assistance early</h3>
 
-<p>If your household income is below 300% of the federal poverty level ($99,000 for a family of four in 2026), you may qualify for hospital financial assistance that covers 50&ndash;100% of the bill. Apply before delivery &mdash; most hospitals have dedicated maternity financial counselors. See our <a href="/guides/hospital-financial-assistance-charity-care/">charity care guide</a> for eligibility details and application tips.</p>
+<p>You may qualify for hospital financial assistance that covers part or all of the bill. Each hospital sets its own income limits. Apply before delivery &mdash; most hospitals have dedicated maternity financial counselors. See our <a href="/guides/hospital-financial-assistance-charity-care/">charity care guide</a> for eligibility details and application tips.</p>
 
 <h3>f) Negotiate after delivery</h3>
 

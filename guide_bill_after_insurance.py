@@ -6,7 +6,7 @@ register("why-you-owe-after-insurance-paid", {
     "title": "Why Do I Still Owe Money After Insurance Paid? (2026)",
     "meta_description": "You had insurance and they paid — so why is there still a balance? Learn the 7 reasons you owe after insurance, spot billing errors, and fight back.",
     "published": "2026-02-27",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -318,7 +318,7 @@ register("why-you-owe-after-insurance-paid", {
     </thead>
     <tbody>
         <tr><td><strong>Payment plan</strong></td><td>Most providers offer 0% interest plans spreading the balance over 6&ndash;24 months</td><td>Anyone &mdash; just ask</td></tr>
-        <tr><td><strong>Financial assistance / charity care</strong></td><td>Nonprofit hospitals are required by law to offer financial assistance. Discounts of 50&ndash;100% are common for patients under 400% of the federal poverty level.</td><td>Income-based &mdash; typically under $63,840/year for an individual (2026)</td></tr>
+        <tr><td><strong>Financial assistance / charity care</strong></td><td>Nonprofit hospitals are required by law to offer financial assistance. If you qualify, it can cover part or all of the balance.</td><td>Income-based &mdash; each hospital sets its limit</td></tr>
         <tr><td><strong>Hardship discount</strong></td><td>Even for-profit providers often offer 20&ndash;40% discounts for financial hardship. Ask for the &ldquo;prompt pay&rdquo; or &ldquo;uninsured&rdquo; discount even if you have insurance.</td><td>Anyone experiencing hardship</td></tr>
         <tr><td><strong>Negotiate the balance</strong></td><td>Offer to pay a lump sum that&rsquo;s less than the full balance. Providers often accept 40&ndash;60% of the bill to avoid sending it to collections.</td><td>Anyone &mdash; works best if the bill is 90+ days old</td></tr>
         <tr><td><strong>Medical credit card (use caution)</strong></td><td>Cards like CareCredit offer 0% intro periods, but deferred interest kicks in if not paid in full by the end of the promo period</td><td>Anyone approved &mdash; but read the terms carefully</td></tr>

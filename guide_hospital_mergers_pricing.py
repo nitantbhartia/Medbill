@@ -250,7 +250,7 @@ register("hospital-mergers-higher-prices", {
     <li>Get the itemized bill. Every CPT code should be listed separately. Consolidated hospitals are not more careful about billing accuracy &mdash; they are often less careful, because patients have fewer alternatives.</li>
     <li>Look up the Medicare rate for each CPT code and compare it to what the hospital charged. Flag anything above the hospital&rsquo;s typical markup ratio.</li>
     <li>Dispute specific line items, not the total. Use the Medicare rate as your anchor: &ldquo;CPT 45380 has a Medicare rate of $198. You billed $1,480. I&rsquo;d like to discuss an adjustment to the median commercial rate for this market.&rdquo;</li>
-    <li>Apply for charity care. All nonprofit hospitals &mdash; even those in consolidated systems &mdash; are required to offer financial assistance programs. Many programs extend to patients with incomes up to 400% of the Federal Poverty Level.</li>
+    <li>Apply for charity care. All nonprofit hospitals &mdash; even those in consolidated systems &mdash; are required to offer financial assistance programs. Each hospital sets its own income limits.</li>
     <li>Offer a cash settlement. Consolidated or not, hospitals routinely accept 30&ndash;50% of outstanding self-pay balances as payment in full. The hospital&rsquo;s actual cost of the procedure is far below the chargemaster price.</li>
 </ol>
 

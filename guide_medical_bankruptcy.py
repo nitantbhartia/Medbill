@@ -6,7 +6,7 @@ register("medical-bankruptcy-guide", {
     "title": "Medical Bankruptcy: When It Makes Sense (2026 Guide)",
     "meta_description": "Chapter 7 can eliminate medical debt in 4 months, but it's not right for everyone. Learn when it makes sense.",
     "published": "2026-02-23",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -209,7 +209,7 @@ register("medical-bankruptcy-guide", {
 </table>
 <div class="key-takeaway">
   <strong>Key Takeaway 1:</strong> Before considering bankruptcy, apply for hospital charity care. If your income
-  is below 200&ndash;400% of the federal poverty level, you may qualify for complete bill forgiveness &mdash;
+  is under the hospital&rsquo;s limit, it may forgive the whole bill,
   eliminating the debt without the credit impact, attorney fees, or long-term consequences of bankruptcy.
   <a href="/scan">Upload your bill to BillKarma</a> to check for billing errors and overcharges that may reduce your balance before you apply for charity care.
 </div>
@@ -272,7 +272,7 @@ register("medical-bankruptcy-guide", {
 
 <p>
   <strong>1. Apply for hospital charity care.</strong> Nonprofit hospitals are required to have charity care
-  policies. If your income is below 200&ndash;400% of the federal poverty level (thresholds vary), you may
+  policies. Each hospital sets its own income limits, and you may
   qualify for free or deeply discounted care. Apply before paying anything. Approval can eliminate 100% of
   the bill without bankruptcy.
 </p>

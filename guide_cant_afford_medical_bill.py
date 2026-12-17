@@ -6,7 +6,7 @@ register("cant-afford-medical-bill", {
     "title": "Can't Afford Your Medical Bill? 7 Options Before It Goes to",
     "meta_description": "Can't pay your medical bill? You have 7 real options — from charity care to payment plans to negotiation. Act before collections and save 50-100% on what you.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -83,18 +83,20 @@ register("cant-afford-medical-bill", {
 
 <h3>Option 2: Apply for hospital financial assistance (charity care)</h3>
 
-<p>If the hospital is nonprofit (about 60% of US hospitals are), it is <strong>legally required</strong> to offer financial assistance under IRS Section 501(r). Income thresholds are more generous than most people expect:</p>
+<p>If the hospital is nonprofit (about 60% of US hospitals are), it is <strong>legally required</strong> to offer financial assistance under IRS Section 501(r). Each hospital sets its own income limits. This table shows what the percentages mean in dollars:</p>
 
 <table>
     <thead>
-        <tr><th>Income level (% of Federal Poverty Level)</th><th>Individual income</th><th>Family of 4</th><th>Typical benefit</th></tr>
+        <tr><th>Income level (% of Federal Poverty Level)</th><th>Individual income</th><th>Family of 4</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% free care</td></tr>
-        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td><td>50-80% discount</td></tr>
-        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% discount</td></tr>
+        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td></tr>
+        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td></tr>
     </tbody>
 </table>
+
+<p><strong>What these incomes get you depends on the hospital.</strong> Federal law makes tax-exempt hospitals <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">put their rules in writing</a>, but it sets no income limit. In <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">a study of nonprofit hospitals&rsquo; 2018 policies</a>, about two in three of those using the poverty level had a free care limit above 200% of the poverty level. The rest stopped at 200% or lower. Some hospitals also look at savings or where you live. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>.</p>
 
 <p>Check if you qualify using our <a href="/charity-care">charity care eligibility checker</a>. You can apply even after receiving the bill — most hospitals accept applications for up to 240 days.</p>
 
@@ -190,7 +192,7 @@ register("cant-afford-medical-bill", {
 <ul>
     <li><strong>$198 billing error</strong> — Basic Metabolic Panel billed alongside Comprehensive Panel (duplicate)</li>
     <li><strong>$1,200+ in markup savings</strong> — if you negotiate down to 200% of Medicare on the flagged items</li>
-    <li><strong>100% free if you qualify for charity care</strong> — at 200% FPL, this entire bill could be written off</li>
+    <li><strong>100% free if you qualify for charity care</strong> — your hospital&rsquo;s policy says at what income</li>
 </ul>
 
 <div class="key-takeaway">

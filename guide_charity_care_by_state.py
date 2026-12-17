@@ -6,7 +6,7 @@ register("hospital-charity-care-by-state", {
     "title": "Hospital Charity Care by State: Income Limits, How to Apply, and What to Say",
     "meta_description": "Federal law requires nonprofit hospitals to offer charity care. See income thresholds by state, what documents to bring, and exactly what to say to get help.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -34,7 +34,7 @@ register("hospital-charity-care-by-state", {
     "body": f"""<article>
 
 <div class="answer-box" style="border-left: 4px solid #22c55e; padding: 1rem 1.25rem; background: #f0fdf4; margin-bottom: 1.5rem;">
-    <strong>Quick Answer:</strong> If you received care at a nonprofit hospital and your household income is below 200&ndash;400% of the Federal Poverty Level (roughly $32,000&ndash;$64,000 for a single person in 2026), you likely qualify for free or reduced-cost care. Federal law requires nonprofit hospitals to have this program. Say the words &ldquo;I would like to apply for financial assistance&rdquo;&mdash;that triggers their legal obligation to help you.
+    <strong>Quick Answer:</strong> If you received care at a nonprofit hospital and you have a low or moderate income, you may qualify for free or reduced-cost care. Some states require free care below a set income. Elsewhere, each hospital sets its own limit. Federal law requires nonprofit hospitals to have this program. Say the words &ldquo;I would like to apply for financial assistance&rdquo;&mdash;that triggers their legal obligation to help you.
 </div>
 
 <p class="lead">More than 2,600 nonprofit hospitals operate in the United States. Every one of them must maintain a written charity care program under IRS Section 501(r) rules&mdash;or risk losing federal tax-exempt status. This guide covers exactly how charity care works, how it varies by state, and what to say when you call.</p>
@@ -43,8 +43,8 @@ register("hospital-charity-care-by-state", {
     <h2>In this guide</h2>
     <ol>
         <li><a href="#federal-requirement">The federal 501(r) requirement</a></li>
-        <li><a href="#income-thresholds">Typical income thresholds (FPL percentages)</a></li>
-        <li><a href="#state-table">Charity care thresholds: 10 major states</a></li>
+        <li><a href="#income-thresholds">How hospitals set income limits</a></li>
+        <li><a href="#state-table">Charity care minimums by state</a></li>
         <li><a href="#find-the-policy">How to find your hospital&rsquo;s policy</a></li>
         <li><a href="#documents">Documents to bring</a></li>
         <li><a href="#what-to-say">Exactly what to say when you call</a></li>
@@ -65,22 +65,15 @@ register("hospital-charity-care-by-state", {
 
 <p>These are federal minimums. Many states layer additional protections on top&mdash;mandatory income thresholds, time limits on billing, limits on interest charges, and expanded eligibility rules.</p>
 
-<h2 id="income-thresholds">Typical income thresholds (FPL percentages)</h2>
+<h2 id="income-thresholds">How hospitals set income limits</h2>
 
-<p>Most hospital charity care programs use the Federal Poverty Level as the eligibility benchmark. The FPL for a single person in 2026 is $15,960; for a family of four, it is $33,000 (contiguous U.S.). Here is what assistance typically looks like at different income levels:</p>
+<p>Most hospital charity care programs use the Federal Poverty Level as the eligibility benchmark. The FPL for a single person in 2026 is $15,960; for a family of four, it is $33,000 (contiguous U.S.). What that gets you depends on the hospital and the state.</p>
 
-<ul>
-    <li><strong>0&ndash;200% FPL:</strong> Full charity care. Bill reduced to zero or to a nominal administrative amount (some hospitals charge $20&ndash;$50).</li>
-    <li><strong>200&ndash;300% FPL:</strong> Significant discount, commonly 50&ndash;75% off the remaining balance.</li>
-    <li><strong>300&ndash;400% FPL:</strong> Partial discount, typically 25&ndash;50% off. At minimum, charges are capped at the AGB rate.</li>
-    <li><strong>Above 400% FPL:</strong> Most hospitals stop here, though some large systems extend to 500% or even 600% FPL with smaller discounts.</li>
-</ul>
+<p><strong>What these incomes get you depends on the hospital.</strong> Federal law makes tax-exempt hospitals <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">put their rules in writing</a>, but it sets no income limit. In <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">a study of nonprofit hospitals&rsquo; 2018 policies</a>, about two in three of those using the poverty level had a free care limit above 200% of the poverty level. The rest stopped at 200% or lower. Some hospitals also look at savings or where you live. Some states set a minimum by law, shown in the table below.</p>
 
-<p>These are typical ranges. Each hospital sets its own thresholds within (and sometimes beyond) these parameters. Always look at the specific hospital&rsquo;s FAP rather than assuming.</p>
+<h2 id="state-table">Charity care minimums by state</h2>
 
-<h2 id="state-table">Charity care thresholds: 10 major states</h2>
-
-<p>Several states have enacted laws that set minimum charity care standards for hospitals. The table below shows the <em>state legal minimum</em> where we confirmed one, with a link to each law. In every state, a nonprofit hospital must have its own written policy, and it can be more generous than the state minimum.</p>
+<p>Several states set minimum charity care rules for hospitals. This table covers the states where we checked the law. It isn&rsquo;t a full list. It shows the <em>state legal minimum</em> where we confirmed one, with a link to each law. In every state, a nonprofit hospital must have its own written policy, and it can be more generous than the state minimum.</p>
 
 <table>
     <thead>
@@ -111,8 +104,8 @@ register("hospital-charity-care-by-state", {
             <td><a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">C.R.S. 25.5-3-501</a> and <a href="https://colorado.public.law/statutes/crs_25.5-3-503" target="_blank" rel="noopener">25.5-3-503</a>; payments capped at 4% of monthly income for the hospital bill</td>
         </tr>
         <tr>
-            <td>Texas</td>
-            <td>No state income level</td>
+            <td><a href="/guides/texas-hospital-charity-care/">Texas</a></td>
+            <td>Hospital&rsquo;s cutoff can&rsquo;t be below 21% FPL</td>
             <td>No state income level</td>
             <td>Nonprofit hospitals must <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_311.045" target="_blank" rel="noopener">provide charity care and community benefits</a></td>
         </tr>
@@ -151,6 +144,60 @@ register("hospital-charity-care-by-state", {
             <td>Up to 100% FPL</td>
             <td>No state minimum confirmed</td>
             <td><a href="https://codes.ohio.gov/ohio-revised-code/section-5168.14" target="_blank" rel="noopener">R.C. 5168.14</a>; Ohio residents not on Medicaid, for basic, medically necessary hospital care</td>
+        </tr>
+        <tr>
+            <td><a href="/guides/delaware-medical-billing/">Delaware</a></td>
+            <td>Up to 300% FPL, from January 1, 2027</td>
+            <td>300&ndash;400% FPL</td>
+            <td><a href="https://delcode.delaware.gov/title16/c099/sc07/index.html" target="_blank" rel="noopener">16 Del. C. &sect; 9962</a>; most hospitals; state residents</td>
+        </tr>
+        <tr>
+            <td><a href="/guides/georgia-hospital-billing-rights/">Georgia</a></td>
+            <td>Below 125% FPL at hospitals in the state trust fund</td>
+            <td>Up to at least 200% FPL at the same hospitals</td>
+            <td><a href="https://www.law.cornell.edu/regulations/georgia/Ga-Comp-R-Regs-R-111-3-6-.03" target="_blank" rel="noopener">Rule 111-3-6-.03</a>; until the hospital has spent the required amount</td>
+        </tr>
+        <tr>
+            <td><a href="/guides/maine-medical-billing/">Maine</a></td>
+            <td>Up to 200% FPL</td>
+            <td>No state minimum confirmed</td>
+            <td><a href="https://legislature.maine.gov/statutes/22/title22sec1716-A.html" target="_blank" rel="noopener">22 MRS &sect; 1716-A</a>; state residents</td>
+        </tr>
+        <tr>
+            <td><a href="/guides/maryland-medical-billing-laws/">Maryland</a></td>
+            <td>Up to 200% FPL</td>
+            <td>200&ndash;300% FPL, or 500% in a financial hardship</td>
+            <td><a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=ghg&amp;section=19-214.1&amp;enactments=false" target="_blank" rel="noopener">Health-Gen. &sect; 19-214.1</a></td>
+        </tr>
+        <tr>
+            <td><a href="/guides/new-jersey-medical-billing-laws/">New Jersey</a></td>
+            <td>Up to 200% FPL</td>
+            <td>200&ndash;300% FPL</td>
+            <td><a href="https://www.nj.gov/health/hcf/charity-care/overview/" target="_blank" rel="noopener">Hospital Care Payment Assistance Program</a>; all acute care hospitals; asset limits</td>
+        </tr>
+        <tr>
+            <td><a href="/guides/oregon-medical-billing/">Oregon</a></td>
+            <td>Up to 200% FPL</td>
+            <td>200&ndash;400% FPL</td>
+            <td><a href="https://www.oregonlegislature.gov/bills_laws/ors/ors442.html" target="_blank" rel="noopener">ORS chapter 442</a>; nonprofit hospitals</td>
+        </tr>
+        <tr>
+            <td><a href="/guides/rhode-island-medical-billing/">Rhode Island</a></td>
+            <td>Up to 200% FPL</td>
+            <td>200&ndash;300% FPL</td>
+            <td><a href="https://webserver.rilegislature.gov/Statutes/TITLE23/23-17.14/23-17.14-15.htm" target="_blank" rel="noopener">R.I. Gen. Laws &sect; 23-17.14-15</a>; uninsured residents; asset limits</td>
+        </tr>
+        <tr>
+            <td><a href="/guides/vermont-medical-billing/">Vermont</a></td>
+            <td>Up to 250% FPL</td>
+            <td>250&ndash;400% FPL</td>
+            <td><a href="https://legislature.vermont.gov/statutes/section/18/221/09482" target="_blank" rel="noopener">18 V.S.A. &sect; 9482</a>; uninsured state residents</td>
+        </tr>
+        <tr>
+            <td>Washington, D.C.</td>
+            <td>Up to 200% FPL</td>
+            <td>200&ndash;500% FPL</td>
+            <td><a href="https://code.dccouncil.gov/us/dc/council/laws/26-172" target="_blank" rel="noopener">D.C. Law 26-172</a>, in force since October 2026; patients in the facility&rsquo;s main service area</td>
         </tr>
     </tbody>
 </table>

@@ -6,7 +6,7 @@ register("nursing-home-billing", {
     "title": "Nursing Home Billing: Common Errors and How to Dispute Them",
     "meta_description": "Nursing homes average $8,929/month. Medicare covers only days 1–100. Learn common billing errors like therapy upcoding and phantom charges, and how to dispute.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -164,7 +164,7 @@ register("nursing-home-billing", {
 <ol>
     <li><strong>Redetermination</strong>: Submit within 120 days to the Medicare Administrative Contractor (MAC). Free. Resolved within 60 days.</li>
     <li><strong>Reconsideration</strong>: Submit within 180 days to a Qualified Independent Contractor (QIC). Free. Resolved within 60 days.</li>
-    <li><strong>ALJ Hearing</strong>: Submit within 60 days if the amount in dispute exceeds $180 (2026). Free.</li>
+    <li><strong>ALJ Hearing</strong>: Submit within 60 days if the amount in dispute exceeds $200 (2026). Free.</li>
     <li><strong>Medicare Appeals Council</strong>: Submit within 60 days of ALJ decision.</li>
     <li><strong>Federal Court</strong>: For amounts over $1,870 (2026).</li>
 </ol>

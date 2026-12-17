@@ -6,7 +6,7 @@ register("new-mexico-medical-billing", {
     "title": "New Mexico Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "New Mexico bars medical debt lawsuits, liens and wage garnishment if your income is at or below 200% of the poverty level. Learn your rights and deadlines.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -82,7 +82,7 @@ register("new-mexico-medical-billing", {
 
 <table>
     <thead>
-        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid)</th><th>200% FPL (typical free care)</th><th>300% FPL (typical discount limit)</th></tr>
+        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid)</th><th>200% FPL</th><th>300% FPL</th></tr>
     </thead>
     <tbody>
         <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$31,920</td><td>$47,880</td></tr>

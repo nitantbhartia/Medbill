@@ -6,7 +6,7 @@ register("idaho-medical-billing", {
     "title": "Idaho Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Idaho's Patient Act makes hospitals bill on time before they can sue you. Learn your rights, charity care options, and how to dispute an Idaho hospital bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -68,20 +68,22 @@ register("idaho-medical-billing", {
 
 <h2 id="charity-care">2. Charity care and financial assistance in Idaho</h2>
 
-<p>We did not find an Idaho law that sets a free care income limit for hospitals. Under federal 501(r) rules, each nonprofit hospital must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> and publicize it. You have at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill</a> after discharge to apply. The largest Idaho health systems &mdash; St. Luke&rsquo;s Health System and St. Alphonsus Regional Medical Center (Trinity Health) &mdash; both operate financial assistance programs, though their thresholds and sliding scale percentages differ. The table shows typical ranges, not legal minimums.</p>
+<p>We did not find an Idaho law that sets a free care income limit for hospitals. Under federal 501(r) rules, each nonprofit hospital must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> and publicize it. You have at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days from the first bill</a> after discharge to apply. The largest Idaho health systems &mdash; St. Luke&rsquo;s Health System and St. Alphonsus Regional Medical Center (Trinity Health) &mdash; both have programs. <a href="https://assets.slhs.org/download/assets/Summary+of+Financial+Care+Policy_EN.pdf/18f9e0304b0d11f1ba3bba59b6ece182" target="_blank" rel="noopener">St. Luke&rsquo;s</a> accepts applications from people with income up to 400% FPL. <a href="https://www.saintalphonsus.org/sites/default/files/2026-12/Financial-Assistance-to%20-Patients.pdf" target="_blank" rel="noopener">Saint Alphonsus</a> gives uninsured patients free care up to 200% FPL and discounts up to 400% FPL.</p>
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care) at most nonprofits</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td><td>100% at St. Luke&rsquo;s and St. Alphonsus</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>40&ndash;65% discount (varies by hospital)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>20&ndash;40% discount (varies by hospital)</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td><td>Negotiate directly; payment plans available</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$15,960&ndash;$31,920</td><td>$33,000&ndash;$66,000</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $63,840</td><td>Over $132,000</td></tr>
     </tbody>
 </table>
+
+<p>The table only turns percentages into dollars. It is not a promise of free care. Each hospital sets its own income limits, so compare yours with its written policy.</p>
 
 <p><strong>How to apply:</strong> Contact the hospital billing or financial counseling department before paying anything. Ask specifically for the &ldquo;Financial Assistance Application&rdquo; or &ldquo;Charity Care Application.&rdquo; You will typically need two recent pay stubs or your most recent federal tax return, plus proof of Idaho residency. Most Idaho nonprofit hospitals process applications within 10&ndash;21 business days.</p>
 

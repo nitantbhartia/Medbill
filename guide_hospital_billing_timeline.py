@@ -6,7 +6,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
     "title": "How Long Before a Medical Bill Goes to Collections? (2026)",
     "meta_description": "Most hospitals wait 90–180 days before sending bills to collections. Here's the exact timeline, your rights under ACA and CFPB rules, and how to stop it.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -149,7 +149,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
 <ol>
     <li><strong>Request an itemized bill immediately.</strong> You cannot negotiate effectively without knowing what you're being charged for. Ask for the bill with CPT codes included.</li>
     <li><strong>Check for billing errors first.</strong> <a href="/scan">Upload your bill to BillKarma</a>. Paying the wrong amount — even on a payment plan — is a waste. Correct errors before negotiating the balance.</li>
-    <li><strong>Ask about charity care.</strong> If your income is below 200–400% of the federal poverty level, you may qualify for a significant discount or full write-off. Ask the billing department directly: "Do you have a financial assistance or charity care program, and how do I apply?"</li>
+    <li><strong>Ask about charity care.</strong> Each hospital sets its own income limits. If yours is under them, you may get a discount or a full write-off. Ask the billing department directly: "Do you have a financial assistance or charity care program, and how do I apply?"</li>
     <li><strong>Request a self-pay or prompt-pay discount.</strong> Even if you have insurance, once your deductible is exhausted you are paying out of pocket. Ask: "What is your self-pay rate?" — discounts of 20–50% are common.</li>
     <li><strong>Set up a payment plan on the corrected amount.</strong></li>
 </ol>

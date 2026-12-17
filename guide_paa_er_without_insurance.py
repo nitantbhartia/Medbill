@@ -4,7 +4,7 @@ GUIDE = {
     "meta_description": "Going to the ER without insurance? Expect a large bill — but EMTALA requires treatment regardless of ability to pay. Here's what to do before, during, and after.",
     "category": "Medical Debt",
     "published": "2026-04-15",
-    "reviewed_on": "2026-04-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "faqs": [
         {"q": "Will the ER treat me if I have no insurance?", "a": "Yes. Federal law (EMTALA — the Emergency Medical Treatment and Labor Act) requires all hospital emergency departments that accept Medicare to provide a medical screening exam and stabilizing treatment regardless of insurance status or ability to pay. You cannot be turned away or asked for payment before receiving emergency care."},
@@ -25,7 +25,7 @@ GUIDE = {
 <h2>What to do when the bill arrives</h2>
 <ol>
   <li><strong>Audit the bill first.</strong> ER bills are among the most error-prone. Common issues: facility level upcoded (level 5 vs. level 3), duplicate charges for supplies, physician charge billed separately from facility. Use BillKarma to check every CPT code against Medicare rates.</li>
-  <li><strong>Apply for charity care.</strong> Nonprofit hospitals are required to have financial assistance programs. Income limits are often 200–400% of the federal poverty level — much higher than people expect. A family of four earning $75,000/year may qualify.</li>
+  <li><strong>Apply for charity care.</strong> Nonprofit hospitals are required to have financial assistance programs. Each hospital sets its own income limits, so ask for the policy even if you think you earn too much.</li>
   <li><strong>Request the self-pay / uninsured discount.</strong> Most hospitals have a standing discount of 20–50% for uninsured patients who ask. You don't have to qualify for charity care to get this.</li>
   <li><strong>Negotiate to Medicare rates.</strong> The Medicare rate for a level 3 ER visit (CPT 99283) is approximately $130 facility + $95 physician. If your bill shows $2,500 for the same, cite the CMS rate in a formal dispute letter.</li>
   <li><strong>Set up a payment plan.</strong> Most hospitals offer 12–24 month 0% interest payment plans. This keeps your account current while you dispute and negotiate.</li>

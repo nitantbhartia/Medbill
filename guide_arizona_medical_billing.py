@@ -6,7 +6,7 @@ register("arizona-medical-billing-laws", {
     "title": "Arizona Medical Billing Laws: Patient Rights",
     "meta_description": "Arizona patient rights: surprise bill dispute resolution, a 10% wage garnishment cap, a 3% interest cap on medical debt, AHCCCS and charity care.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -94,7 +94,7 @@ register("arizona-medical-billing-laws", {
     <li>Make <strong>reasonable efforts</strong> to inform patients about the FAP before initiating extraordinary collection actions (lawsuits, liens, wage garnishment, credit reporting)</li>
 </ul>
 
-<p>Most major Arizona nonprofit systems offer free care to patients at or below 200% FPL and sliding-scale discounts up to 300&ndash;400% FPL. The specific thresholds vary by hospital.</p>
+<p>Those rules set no income limit. Each hospital chooses its own cutoffs for free and discounted care, so ask for the written policy.</p>
 
 <h3>AHCCCS / Medicaid enrollment at the hospital</h3>
 

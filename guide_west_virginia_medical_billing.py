@@ -6,7 +6,7 @@ register("west-virginia-medical-billing", {
     "title": "West Virginia Medical Billing Laws & Rights (2026)",
     "meta_description": "West Virginia gives creditors 5 or 10 years to sue over medical debt. Learn your rights on surprise bills, charity care, Medicaid and wage garnishment.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -88,16 +88,18 @@ register("west-virginia-medical-billing", {
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;138% FPL</td><td>$15,960&ndash;$22,025</td><td>$33,000&ndash;$45,540</td><td>100% (Medicaid eligible)</td></tr>
-        <tr><td>138&ndash;200% FPL</td><td>$22,025&ndash;$31,920</td><td>$45,540&ndash;$66,000</td><td>75&ndash;100% discount</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>25&ndash;75% discount</td></tr>
-        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td><td>Payment plans; some hospitals offer additional assistance</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $15,960</td><td>Under $33,000</td></tr>
+        <tr><td>100&ndash;138% FPL</td><td>$15,960&ndash;$22,025</td><td>$33,000&ndash;$45,540</td></tr>
+        <tr><td>138&ndash;200% FPL</td><td>$22,025&ndash;$31,920</td><td>$45,540&ndash;$66,000</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td></tr>
+        <tr><td>Over 300% FPL</td><td>Over $47,880</td><td>Over $99,000</td></tr>
     </tbody>
 </table>
+
+<p>The table only turns percentages into dollars. It is not a promise of free care. Each hospital sets its own income limits, so compare yours with its written policy.</p>
 
 <p><strong>How to apply:</strong> Contact the hospital&rsquo;s financial counseling or patient accounts office immediately after receiving your bill. Request the &ldquo;Financial Assistance Application&rdquo; or &ldquo;Charity Care Application.&rdquo; You will need:</p>
 

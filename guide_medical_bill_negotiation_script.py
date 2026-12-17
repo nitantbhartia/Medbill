@@ -6,13 +6,13 @@ register("medical-bill-negotiation-script", {
     "title": "Medical Bill Negotiation Script: Word-for-Word What to Say",
     "meta_description": "Exact phone scripts for negotiating your medical bill. How to open the call, reference Medicare rates, request charity care, and escalate when the first rep says no.",
     "published": "2026-04-06",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Negotiating Bills",
     "faqs": [
         {
             "q": "What percentage will hospitals typically reduce a medical bill?",
-            "a": "Reductions vary widely, but uninsured patients who ask directly for a self-pay discount typically receive 30&ndash;50% off the billed amount at the first call. Patients who reference Medicare rates and apply for charity care can sometimes get 60&ndash;80% reductions or a complete write-off. Nonprofit hospitals are required by the IRS (under 501(r) rules) to have financial assistance programs and must offer them to eligible patients&mdash;which often means amounts near or below Medicare rates for patients at 200&ndash;400% of the federal poverty level.",
+            "a": "Reductions vary widely, but uninsured patients who ask directly for a self-pay discount typically receive 30&ndash;50% off the billed amount at the first call. Patients who reference Medicare rates and apply for charity care can sometimes get 60&ndash;80% reductions or a complete write-off. Nonprofit hospitals are required by the IRS (under 501(r) rules) to have financial assistance programs and must offer them to eligible patients. Each hospital sets its own income limits.",
         },
         {
             "q": "Should I negotiate before or after insurance processes my bill?",
@@ -116,7 +116,7 @@ register("medical-bill-negotiation-script", {
 
 <h2 id="charity-care">Asking about charity care and financial assistance</h2>
 
-<p>Nonprofit hospitals are legally required under IRS 501(r) rules to offer financial assistance programs. If your income is below 400% of the federal poverty level, you may qualify for significant reductions or a complete write-off of the balance.</p>
+<p>Nonprofit hospitals are legally required under IRS 501(r) rules to offer financial assistance programs. Each hospital sets its own income limits. If you qualify, it may cut the balance or write it off.</p>
 
 <blockquote style="border-left: 4px solid #6366f1; background: #f5f3ff; padding: 1rem 1.25rem; margin: 1rem 0; font-style: normal;">
 <strong>Script &mdash; Asking for charity care:</strong><br><br>

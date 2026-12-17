@@ -6,7 +6,7 @@ register("texas-hospital-charity-care", {
     "title": "Texas Hospital Charity Care: Free & Reduced Care (2026)",
     "meta_description": "Texas has more uninsured residents than any state — but nonprofit hospitals must provide charity care. Learn income limits, how to apply, and your rights.",
     "published": "2026-02-22",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -16,7 +16,7 @@ register("texas-hospital-charity-care", {
         },
         {
             "q": "What is the income limit for charity care at Texas hospitals?",
-            "a": "Limits vary by hospital. Texas law only sets a very low floor, 21% of the Federal Poverty Level. Most major nonprofit health systems in Texas offer free or reduced-cost care to patients earning 200% to 300% of the Federal Poverty Level, but some go higher. Houston Methodist, UT Southwestern, and Baylor Scott & White all maintain financial assistance programs with varying thresholds. Call the billing department of your specific hospital and ask for their Financial Assistance Policy — they are required by IRS rules to provide it.",
+            "a": "Limits vary by hospital. Texas law only sets a very low floor, 21% of the Federal Poverty Level. Each hospital sets its own cutoff above that. Houston Methodist, UT Southwestern, and Baylor Scott & White all maintain financial assistance programs with varying thresholds. Call the billing department of your specific hospital and ask for their Financial Assistance Policy — they are required by IRS rules to provide it.",
         },
         {
             "q": "Can Texas hospitals garnish my wages for medical debt?",
@@ -105,18 +105,18 @@ register("texas-hospital-charity-care", {
 
 <table>
     <thead>
-        <tr><th>Major Texas Nonprofit Health System</th><th>Charity Care Policy Notes</th><th>How to Apply</th></tr>
+        <tr><th>Texas Health System</th><th>Free care up to</th><th>Discounts up to</th></tr>
     </thead>
     <tbody>
-        <tr><td>Baylor Scott &amp; White Health</td><td>Free care &le;200% FPL; sliding scale to 300% FPL for most facilities</td><td>bswhealth.com/billing or call billing dept.</td></tr>
-        <tr><td>Houston Methodist</td><td>Free care &le;200% FPL; discounts to 400% FPL at some locations</td><td>houstonmethodist.org/financial-assistance</td></tr>
-        <tr><td>UT Southwestern Medical Center</td><td>Free care &le;200% FPL; sliding scale to 400% FPL</td><td>utswmed.org/billing</td></tr>
-        <tr><td>Christus Health</td><td>Free care &le;200% FPL; sliding scale to 350% FPL</td><td>christushealth.org/financial-assistance</td></tr>
-        <tr><td>Texas Children&rsquo;s Hospital</td><td>Free care &le;200% FPL; generous sliding scale for pediatric patients</td><td>texaschildrens.org/financial-assistance</td></tr>
+        <tr><td><a href="https://www.bswhealth.com/patient-tools/registration-and-billing/financial-assistance/program" target="_blank" rel="noopener">Baylor Scott &amp; White Health</a></td><td>200% FPL</td><td>500% FPL, if the balance is over 5% of yearly income</td></tr>
+        <tr><td><a href="https://www.houstonmethodist.org/-/media/pdf/for-patients/bill_pay/english/fa_full.ashx" target="_blank" rel="noopener">Houston Methodist</a></td><td>200% FPL</td><td>500% FPL; higher if the balance is over 10% of income</td></tr>
+        <tr><td><a href="https://utswmed.org/patient-resources/billing-and-insurance/financial-assistance/" target="_blank" rel="noopener">UT Southwestern Medical Center</a></td><td>400% FPL, uninsured or underinsured</td><td>No income limit, if the balance is more than a year&rsquo;s income</td></tr>
+        <tr><td><a href="https://www.christushealth.org/-/media/christus-health/plan-care/files/bill-pay/financial-assistance/financial-language-documents/2026/financial-assistance-policy.ashx" target="_blank" rel="noopener">CHRISTUS Health</a></td><td>300% FPL</td><td>400% FPL</td></tr>
+        <tr><td><a href="https://www.texaschildrens.org/sites/tc/files/uploads/documents/Plain%20Language%20Summary%20-%20English%20and%20Spanish%2010-2-25.pdf" target="_blank" rel="noopener">Texas Children&rsquo;s Hospital</a></td><td>Below 250% FPL</td><td>400% FPL</td></tr>
     </tbody>
 </table>
 
-<p><em>Policy thresholds are subject to change. Always verify directly with the hospital billing department before applying.</em></p>
+<p><em>Read from each hospital&rsquo;s own policy in December 2026. Many also look at savings, where you live, or whether you have insurance. Policies change, so ask for the current one before you apply.</em></p>
 
 <h2 id="ihca">3. Texas Indigent Health Care Act (IHCA)</h2>
 
@@ -249,7 +249,7 @@ register("texas-hospital-charity-care", {
 
     <div class="faq-item">
         <h3>What is the income limit for charity care at Texas hospitals?</h3>
-        <p>It varies by hospital. Texas law only sets a very low floor, 21% FPL. Most major nonprofit systems in Texas provide free care at or below 200% FPL and sliding-scale discounts up to 300%&ndash;400% FPL. Check the specific hospital&rsquo;s Financial Assistance Policy on its website or call patient financial services. Our <a href="/hospitals/">hospital directory</a> lists charity care thresholds for major Texas facilities.</p>
+        <p>It varies by hospital. Texas law only sets a very low floor, 21% FPL. Each hospital sets its own cutoff above that. Check the specific hospital&rsquo;s Financial Assistance Policy on its website or call patient financial services. Our <a href="/hospitals/">hospital directory</a> lists charity care thresholds for major Texas facilities.</p>
     </div>
 
     <div class="faq-item">

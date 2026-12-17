@@ -8,7 +8,7 @@ register(
         "title": "How Medicare Billing Works: Part A, Part B, and What You Owe",
         "meta_description": "Medicare covers 67 million Americans. Learn how Part A and Part B billing work, what you'll owe, and how to catch and fix errors.",
         "published": "2026-02-23",
-        "reviewed_on": "2026-12-15",
+        "reviewed_on": "2026-12-17",
         "author": "BillKarma Team",
         "category": "Insurance Basics",
         "faqs": [
@@ -365,7 +365,7 @@ register(
   within 180 days. This is an independent review outside the original MAC.
 </p>
 <p>
-  <strong>Level 3: ALJ Hearing.</strong> If the disputed amount exceeds $180 (2026 threshold), you can request
+  <strong>Level 3: ALJ Hearing.</strong> If the disputed amount exceeds $200 (2026 threshold), you can request
   a hearing before an Administrative Law Judge within 60 days of the QIC decision.
 </p>
 <p>

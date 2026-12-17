@@ -6,7 +6,7 @@ register("indiana-medical-billing-laws", {
     "title": "Indiana Medical Billing Laws: Facility Fee Restrictions",
     "meta_description": "Indiana limits hospital-style billing for office visits at large nonprofit systems. Learn your rights on charity care, surprise bills and medical debt.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -92,7 +92,7 @@ register("indiana-medical-billing-laws", {
     <li><strong>Hoosier Care Connect</strong> &mdash; covers individuals who are aged, blind, or disabled and qualify for Medicaid</li>
 </ul>
 
-<p>Major Indiana hospital systems also maintain their own charity care programs. IU Health, the state&rsquo;s largest system, offers financial assistance for patients up to 400% FPL on a sliding scale. Community Health Network and Ascension St. Vincent have similar programs, though income thresholds and discount levels vary. Check your hospital&rsquo;s FAP at <a href="/hospitals/">BillKarma&rsquo;s hospital directory</a> or call the hospital&rsquo;s financial counselor directly.</p>
+<p>Major Indiana hospital systems also maintain their own charity care programs. IU Health, the state&rsquo;s largest system, <a href="https://cdn.iuhealth.org/resources/pls-2026.pdf" target="_blank" rel="noopener">may cover the full bill</a> up to 200% FPL, or up to 250% or 300% FPL if you have dependents. Above that, it may cut a bill that is more than 5% of your yearly income. Other systems set their own limits. Check your hospital&rsquo;s FAP at <a href="/hospitals/">BillKarma&rsquo;s hospital directory</a> or call the hospital&rsquo;s financial counselor directly.</p>
 
 <h2 id="surprise-billing">3. Indiana surprise billing protections</h2>
 

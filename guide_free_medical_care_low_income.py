@@ -6,13 +6,13 @@ register("free-medical-care-low-income", {
     "title": "Free Medical Care for Low-Income Patients: 12 Programs (2026)",
     "meta_description": "12 programs that provide free or heavily discounted medical care to low-income patients in 2026 — including Medicaid, FQHCs, Hill-Burton hospitals, and charity care.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
         {
             "q": "Who qualifies for free medical care?",
-            "a": "Eligibility varies by program. Medicaid generally covers adults up to 138% of the federal poverty level (FPL) in expansion states, or lower in non-expansion states. Federally Qualified Health Centers (FQHCs) use a sliding fee scale — anyone under 200% FPL pays reduced fees and those under 100% FPL typically pay nothing. Hospital charity care programs vary by institution but often cover patients up to 200–400% FPL. You don't need to be destitute to qualify for help — a family of four earning up to $60,000–$80,000 may qualify for significant discounts.",
+            "a": "Eligibility varies by program. Medicaid generally covers adults up to 138% of the federal poverty level (FPL) in expansion states, or lower in non-expansion states. Federally Qualified Health Centers (FQHCs) use a sliding fee scale — anyone under 200% FPL pays reduced fees and those under 100% FPL typically pay nothing. Hospital charity care limits are set by each hospital, and by law in some states. You don't need to be destitute to qualify for help — a family of four earning up to $60,000–$80,000 may qualify for significant discounts.",
         },
         {
             "q": "What is the Hill-Burton Act and am I eligible?",
@@ -60,7 +60,7 @@ register("free-medical-care-low-income", {
         <tr><td>2</td><td>CHIP</td><td>Up to 200–300% FPL (varies by state)</td><td>Children in families who earn too much for Medicaid</td></tr>
         <tr><td>3</td><td>Federally Qualified Health Centers (FQHCs)</td><td>Sliding scale; free under 100% FPL</td><td>Anyone regardless of insurance or immigration status</td></tr>
         <tr><td>4</td><td>Free Clinics</td><td>Varies; many have no income limit</td><td>Uninsured adults, typically</td></tr>
-        <tr><td>5</td><td>Hospital Charity Care (IRS 501r)</td><td>Typically 200–400% FPL</td><td>Patients of nonprofit hospitals with outstanding bills</td></tr>
+        <tr><td>5</td><td>Hospital Charity Care (IRS 501r)</td><td>Set by each hospital</td><td>Patients of nonprofit hospitals with outstanding bills</td></tr>
         <tr><td>6</td><td>Hill-Burton Act facilities</td><td>Up to 100–200% FPL</td><td>Patients near federally obligated hospitals or clinics</td></tr>
         <tr><td>7</td><td>Ryan White HIV/AIDS Program</td><td>Up to 500% FPL for some services</td><td>People living with HIV who are uninsured or underinsured</td></tr>
         <tr><td>8</td><td>Indian Health Service (IHS)</td><td>No income limit</td><td>American Indians and Alaska Natives</td></tr>
@@ -116,11 +116,8 @@ register("free-medical-care-low-income", {
 <h2 id="hospital-charity">4. Hospital charity care and Hill-Burton</h2>
 
 <h3>5. Hospital Charity Care (IRS 501r)</h3>
-<p>Every nonprofit hospital — about 60% of US hospitals — must maintain a financial assistance program (FAP) under IRS Section 501(r). These programs can reduce or entirely eliminate your bill. Income thresholds vary, but many cover patients up to <strong>200–400% of the federal poverty level</strong>.</p>
+<p>Every nonprofit hospital — about 60% of US hospitals — must maintain a financial assistance program (FAP) under IRS Section 501(r). These programs can reduce or entirely eliminate your bill. Each hospital sets its own income limits for free and discounted care, and some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>.</p>
 <ul>
-    <li><strong>Income under 100–138% FPL:</strong> Many hospitals provide 100% write-off (free care)</li>
-    <li><strong>Income 138–300% FPL:</strong> Discounts typically range from 40–80% of the billed amount</li>
-    <li><strong>Income 300–400% FPL:</strong> Discounts of 10–40% at many facilities</li>
     <li><strong>How to apply:</strong> Ask the hospital billing department for their financial assistance application; you typically need recent tax returns, pay stubs, and a bank statement</li>
     <li><strong>Key rule:</strong> The hospital must pause collection activity while your application is being reviewed</li>
 </ul>

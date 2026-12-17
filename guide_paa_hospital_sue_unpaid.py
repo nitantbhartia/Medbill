@@ -4,7 +4,7 @@ GUIDE = {
     "meta_description": "Yes — hospitals can and do sue patients for unpaid medical bills, but most won't if you communicate. Here's what actually happens and how to protect yourself.",
     "category": "Medical Debt",
     "published": "2026-04-15",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "faqs": [
         {"q": "Can a hospital take you to court over a medical bill?", "a": "Yes. Hospitals can file a civil lawsuit to collect unpaid medical debt. If they win, a court can issue a judgment allowing wage garnishment (up to 25% of disposable income in most states), bank account levies, or liens on property. However, most hospitals prefer to negotiate payment plans or sell the debt to collections rather than litigate."},
@@ -37,7 +37,7 @@ GUIDE = {
 <h2>How to protect yourself</h2>
 <ol>
   <li><strong>Don't ignore bills.</strong> Call the billing department within 30 days of receiving a bill.</li>
-  <li><strong>Apply for financial assistance.</strong> Income limits are often surprisingly high — many programs cover patients earning up to 400% of the federal poverty level.</li>
+  <li><strong>Apply for financial assistance.</strong> Each hospital sets its own income limits, so check the policy even if you think you earn too much.</li>
   <li><strong>Request an itemized bill</strong> and dispute errors before paying. Audit first.</li>
   <li><strong>Negotiate a payment plan.</strong> Any amount in good faith shows you're engaging.</li>
   <li><strong>If sued, respond.</strong> Never let a medical bill lawsuit go to default judgment. File a response, even if it's just requesting more time. Then negotiate.</li>

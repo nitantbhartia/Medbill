@@ -6,7 +6,7 @@ register("uninsured-hospital-bill", {
     "title": "Uninsured and Got a Hospital Bill? How to Cut It by 50-80%",
     "meta_description": "Uninsured patients are billed 2-4x more than insured patients for the same care. Learn how to get the self-pay discount, charity care, and negotiate your.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -20,7 +20,7 @@ register("uninsured-hospital-bill", {
         },
         {
             "q": "Can an uninsured patient apply for hospital charity care?",
-            "a": "Yes — uninsured patients are the primary beneficiaries of hospital charity care programs. At nonprofit hospitals (60% of all US hospitals), financial assistance under IRS Section 501(r) is designed specifically for patients who cannot afford to pay. Income thresholds are generous: many hospitals offer 100% free care for patients under 200% FPL ($31,920 individual / $66,000 family of four) and partial discounts up to 300-400% FPL.",
+            "a": "Yes — uninsured patients are the primary beneficiaries of hospital charity care programs. At nonprofit hospitals (60% of all US hospitals), financial assistance under IRS Section 501(r) is designed specifically for patients who cannot afford to pay. Each hospital sets its own income limits for free and discounted care, and some states set a minimum.",
         },
         {
             "q": "What is a good faith estimate under the No Surprises Act?",
@@ -123,7 +123,7 @@ register("uninsured-hospital-bill", {
         <tr><td>Chargemaster price (uninsured, no discount)</td><td>$5,326</td><td>—</td></tr>
         <tr><td>With 40% self-pay discount</td><td>$3,196</td><td>$2,130 (40%)</td></tr>
         <tr><td>At 200% of Medicare rates</td><td>$1,742</td><td>$3,584 (67%)</td></tr>
-        <tr><td>With charity care (100% FPL)</td><td>$0</td><td>$5,326 (100%)</td></tr>
+        <tr><td>With full charity care</td><td>$0</td><td>$5,326 (100%)</td></tr>
     </tbody>
 </table>
 
@@ -200,7 +200,7 @@ register("uninsured-hospital-bill", {
 
     <div class="faq-item">
         <h3>Can an uninsured patient apply for hospital charity care?</h3>
-        <p>Yes — uninsured patients are the primary beneficiaries. At nonprofit hospitals, <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance</a> is legally required under IRS Section 501(r). Many hospitals offer 100% free care for patients under 200% FPL and partial discounts up to 300-400% FPL. Use our <a href="/charity-care">eligibility checker</a> to see what you may qualify for.</p>
+        <p>Yes — uninsured patients are the primary beneficiaries. At nonprofit hospitals, <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance</a> is legally required under IRS Section 501(r). Each hospital sets its own income limits, and some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>. Use our <a href="/charity-care">eligibility checker</a> to see what you may qualify for.</p>
     </div>
 
     <div class="faq-item">

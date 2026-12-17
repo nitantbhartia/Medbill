@@ -6,7 +6,7 @@ register("hawaii-medical-billing", {
     "title": "Hawaii Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Hawaii requires most employers to offer health insurance. Learn your surprise billing rights, garnishment limits, and how to dispute Hawaii medical bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -80,20 +80,22 @@ register("hawaii-medical-billing", {
 
 <h2 id="charity-care">3. Charity care: who qualifies and how to apply</h2>
 
-<p>We did not find a Hawaii statute that sets a free care income limit for hospitals. Under federal 501(r) rules, each nonprofit hospital must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> and publicize it. Each hospital sets its own income limits. The Queen&rsquo;s Health Systems and Hawaii Pacific Health both operate financial assistance programs. The table shows typical ranges, not legal minimums.</p>
+<p>We did not find a Hawaii statute that sets a free care income limit for hospitals. Under federal 501(r) rules, each nonprofit hospital must have a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a> and publicize it. Each hospital sets its own income limits. The Queen&rsquo;s Health Systems and Hawaii Pacific Health both operate financial assistance programs.</p>
 
 <table>
     <thead>
-        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th><th>Typical Discount</th></tr>
+        <tr><th>Income Level (% FPL)</th><th>Single Person (2026)</th><th>Family of Four (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 100% FPL</td><td>Under $18,360</td><td>Under $37,950</td><td>100% (free care)</td></tr>
-        <tr><td>100&ndash;200% FPL</td><td>$18,360&ndash;$36,720</td><td>$37,950&ndash;$75,900</td><td>100% at most nonprofits</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$36,720&ndash;$55,080</td><td>$75,900&ndash;$113,850</td><td>40&ndash;70% discount (varies)</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$55,080&ndash;$73,440</td><td>$113,850&ndash;$151,800</td><td>20&ndash;40% discount (varies)</td></tr>
-        <tr><td>Over 400% FPL</td><td>Over $73,440</td><td>Over $151,800</td><td>Negotiate directly; payment plans available</td></tr>
+        <tr><td>Under 100% FPL</td><td>Under $18,360</td><td>Under $37,950</td></tr>
+        <tr><td>100&ndash;200% FPL</td><td>$18,360&ndash;$36,720</td><td>$37,950&ndash;$75,900</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$36,720&ndash;$55,080</td><td>$75,900&ndash;$113,850</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$55,080&ndash;$73,440</td><td>$113,850&ndash;$151,800</td></tr>
+        <tr><td>Over 400% FPL</td><td>Over $73,440</td><td>Over $151,800</td></tr>
     </tbody>
 </table>
+
+<p>The table only turns percentages into dollars. It is not a promise of free care. Each hospital sets its own income limits, so compare yours with its written policy.</p>
 
 <p><strong>How to apply:</strong> Contact the hospital&rsquo;s financial counseling or patient accounts department. Ask for their &ldquo;Financial Assistance Application.&rdquo; You will need proof of income (two recent pay stubs or most recent tax return) and proof of Hawaii residency. Apply before making any payments. Nonprofit hospitals must accept applications for at least <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">240 days after the first bill</a> that follows your discharge, and must pause extraordinary collection while they review a complete application.</p>
 

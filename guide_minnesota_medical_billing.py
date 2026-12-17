@@ -6,7 +6,7 @@ register("minnesota-medical-billing-laws", {
     "title": "Minnesota Medical Billing Laws: Surprise Billing",
     "meta_description": "Minnesota bans surprise bills (62Q.556), makes hospitals screen for charity care, and keeps medical debt off credit reports. Learn how to use these rules.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -24,7 +24,7 @@ register("minnesota-medical-billing-laws", {
         },
         {
             "q": "Are Minnesota hospitals required to provide charity care or financial assistance?",
-            "a": "Minnesota law (144.587) requires hospitals to screen uninsured patients for charity care and help them apply. The hospital cannot send the bill to collections until that is done. The law does not set an income limit for free care. Another law (144.589) limits what hospitals can charge for uninsured care if your household income is under $125,000. Nonprofit hospitals must also follow IRS Section 501(r), which requires a written Financial Assistance Policy and a 240-day application window. Major Minnesota systems like Hennepin Healthcare offer charity care up to 300% FPL, and Mayo Clinic Health System extends financial assistance on a sliding scale. The Minnesota Attorney General can enforce the $125,000 charge limit.",
+            "a": "Minnesota law (144.587) requires hospitals to screen uninsured patients for charity care and help them apply. The hospital cannot send the bill to collections until that is done. The law does not set an income limit for free care. Another law (144.589) limits what hospitals can charge for uninsured care if your household income is under $125,000. Nonprofit hospitals must also follow IRS Section 501(r), which requires a written Financial Assistance Policy and a 240-day application window. Hennepin Healthcare gives free care up to 300% FPL. Mayo Clinic gives free care up to 200% FPL and a 50% discount up to 400%, and it also counts savings. The Minnesota Attorney General can enforce the $125,000 charge limit.",
         },
         {
             "q": "How do I file an insurance complaint in Minnesota?",
@@ -129,10 +129,10 @@ register("minnesota-medical-billing-laws", {
 <p><strong>Major Minnesota hospital financial assistance programs:</strong></p>
 
 <ul>
-    <li><strong>Hennepin Healthcare</strong> (Minneapolis) &mdash; Offers charity care up to 300% FPL with full write-off below 200% FPL and sliding-scale discounts from 200% to 300% FPL. As a public safety-net hospital, Hennepin Healthcare provides more uncompensated care than any other Minnesota hospital.</li>
-    <li><strong>Mayo Clinic Health System</strong> (Rochester and affiliates) &mdash; Financial assistance on a sliding scale for patients demonstrating inability to pay. Mayo&rsquo;s published FAP covers patients up to 400% FPL depending on the specific facility and financial circumstances.</li>
-    <li><strong>Allina Health</strong> (Abbott Northwestern, United Hospital, others) &mdash; Financial assistance up to 300% FPL with full write-off for patients below 200% FPL.</li>
-    <li><strong>M Health Fairview</strong> (University of Minnesota Medical Center) &mdash; Offers financial assistance up to 300% FPL on a sliding scale.</li>
+    <li><strong>Hennepin Healthcare</strong> (Minneapolis) &mdash; Free care up to 300% FPL, after other coverage is used (<a href="https://hennepinhealthcare.org/sites/default/files/2025-07/financial-assistance-policy-5-28-25.pdf" target="_blank" rel="noopener">policy</a>).</li>
+    <li><strong>Mayo Clinic</strong> (Rochester and affiliates) &mdash; Free care up to 200% FPL and 50% off up to 400% FPL. Mayo counts savings as well as income (<a href="https://mcforms.mayo.edu/mc5800-mc5899/mc5815-03.pdf" target="_blank" rel="noopener">policy</a>).</li>
+    <li><strong>Allina Health</strong> (Abbott Northwestern, United Hospital, others) &mdash; Free care up to 275% FPL, with a limit on savings (<a href="https://assets.allinahealth.org/asset/1bbc01ab-eb6c-4755-a423-9f12d48c9e38/Billing_Allina-Partners-Care_Policy.pdf" target="_blank" rel="noopener">policy</a>).</li>
+    <li><strong>M Health Fairview</strong> (University of Minnesota Medical Center) &mdash; Free care up to 200% FPL and discounts up to 400% FPL, with a limit on savings (<a href="https://www.mhealthfairview.org/sites/default/files/2026-02/Financial-Assistance-Policy_FINAL.pdf" target="_blank" rel="noopener">policy</a>).</li>
 </ul>
 
 {_embed(mode="markup", title="How does your Minnesota hospital bill compare to Medicare?", subtitle="Enter a CPT code and amount from your bill to see the Medicare benchmark.")}
@@ -261,7 +261,7 @@ register("minnesota-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>Are Minnesota hospitals required to provide charity care or financial assistance?</h3>
-        <p>Minnesota sets no income limit for free care. But hospitals must screen uninsured patients for charity care and help them apply before using collections (144.587). Charges for uninsured care are limited if your household income is under $125,000 (144.589). Nonprofit hospitals must also follow IRS Section 501(r), with a written policy and a 240-day application window. Major systems include Hennepin Healthcare (up to 300% FPL), Mayo Clinic (up to 400% FPL), Allina Health (up to 300% FPL), and M Health Fairview (up to 300% FPL). The Minnesota AG can enforce the $125,000 charge limit.</p>
+        <p>Minnesota sets no income limit for free care. But hospitals must screen uninsured patients for charity care and help them apply before using collections (144.587). Charges for uninsured care are limited if your household income is under $125,000 (144.589). Nonprofit hospitals must also follow IRS Section 501(r), with a written policy and a 240-day application window. Hennepin Healthcare gives free care up to 300% FPL. Mayo Clinic gives free care up to 200% FPL and a 50% discount up to 400%, and it also counts savings. The Minnesota AG can enforce the $125,000 charge limit.</p>
     </div>
 
     <div class="faq-item">

@@ -6,7 +6,7 @@ register("missouri-medical-billing", {
     "title": "Missouri Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Learn 7 patient rights, MO HealthNet Medicaid eligibility, charity care options, and how to dispute your bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -20,7 +20,7 @@ register("missouri-medical-billing", {
         },
         {
             "q": "Do Missouri nonprofit hospitals have to provide free or reduced-cost care?",
-            "a": "Yes. All nonprofit hospitals in Missouri must comply with IRS 501(r) rules, which require a written Financial Assistance Policy (FAP), plain-language summary, and application form. Most Missouri nonprofit systems offer free care to patients below 200% FPL and sliding-scale discounts above that. We did not find a Missouri law that sets charity care income limits. Each hospital sets its own, so ask about help with large medical bills even if you earn more.",
+            "a": "Yes. All nonprofit hospitals in Missouri must comply with IRS 501(r) rules, which require a written Financial Assistance Policy (FAP), plain-language summary, and application form. We did not find a Missouri law that sets charity care income limits. Each hospital sets its own, so ask about help with large medical bills even if you earn more.",
         },
         {
             "q": "How do I dispute a medical bill with BJC HealthCare or Mercy in Missouri?",
@@ -81,22 +81,22 @@ register("missouri-medical-billing", {
 <p><strong>Each hospital sets its own income limits.</strong> Some policies also help people with higher incomes whose medical bills are very large. Ask the hospital for its policy and read the rules on large medical expenses.</p>
 
 <table>
-    <caption>Major Missouri hospital systems &mdash; charity care policies (approximate, verify directly)</caption>
+    <caption>Income limits in Missouri hospital policies</caption>
     <thead>
-        <tr><th>Hospital system</th><th>Free care below (% FPL)</th><th>Sliding scale up to (% FPL)</th><th>Application resource</th></tr>
+        <tr><th>Hospital system</th><th>Free care up to</th><th>Discounts up to</th></tr>
     </thead>
     <tbody>
-        <tr><td>BJC HealthCare (St. Louis)</td><td>200%</td><td>400%</td><td>bjc.org/billing or financial counselor</td></tr>
-        <tr><td>Mercy Health (Missouri)</td><td>200%</td><td>400%</td><td>mercy.net/billing or patient access</td></tr>
-        <tr><td>SSM Health Missouri</td><td>200%</td><td>350%</td><td>ssmhealth.com/billing or in person</td></tr>
-        <tr><td>CoxHealth (Springfield)</td><td>200%</td><td>300%</td><td>coxhealth.com/billing</td></tr>
-        <tr><td>Children&rsquo;s Mercy (Kansas City)</td><td>200%</td><td>300%</td><td>childrensmercy.org/billing</td></tr>
-        <tr><td>Barnes-Jewish Hospital (BJC)</td><td>200%</td><td>400%</td><td>bjc.org/billing</td></tr>
-        <tr><td>University of Missouri Health</td><td>200%</td><td>300%</td><td>muhealth.org/billing</td></tr>
+        <tr><td><a href="https://www.bjc.org/sites/bjc/files/2026-02/3259250-Financial-Assistance-Policy-Large.pdf" target="_blank" rel="noopener">BJC HealthCare</a> (includes Barnes-Jewish)</td><td>200% FPL</td><td>300% FPL</td></tr>
+        <tr><td><a href="https://www.mercy.net/patients-visitors/billing/financial-assistance/" target="_blank" rel="noopener">Mercy</a></td><td>200% FPL</td><td>300% FPL</td></tr>
+        <tr><td><a href="https://www.ssmhealth.com/SSMHealth/media/Documents/patients-and-visitors/financial-assistance/english-charity-care.pdf" target="_blank" rel="noopener">SSM Health</a></td><td>200% FPL</td><td>400% FPL</td></tr>
+        <tr><td><a href="https://www.coxhealth.com/patients-and-visitors/financial-assistance/schedule-2/" target="_blank" rel="noopener">CoxHealth</a> (Springfield)</td><td>None listed; 95% off up to 100% FPL</td><td>300% FPL; 600% FPL for very large bills</td></tr>
+        <tr><td><a href="https://www.childrensmercy.org/siteassets/media-documents-for-depts-section/documents-for-your-visit/billing-and-insurance/financial-assistance-income-guidelines.pdf" target="_blank" rel="noopener">Children&rsquo;s Mercy</a> (Kansas City)</td><td>300% FPL</td><td>None listed</td></tr>
+        <tr><td><a href="https://www.muhealth.org/billing/financial-assistance" target="_blank" rel="noopener">MU Health Care</a> hospital bills</td><td>250% FPL</td><td>400% FPL</td></tr>
+        <tr><td>MU Health Care doctor bills</td><td>150% FPL</td><td>250% FPL</td></tr>
     </tbody>
 </table>
 
-<p><em>Income thresholds are approximate. Policies change &mdash; always request the current FAP application directly from the hospital. Missouri hospitals must make FAP applications available at no charge.</em></p>
+<p><em>Read from each hospital&rsquo;s own policy in December 2026. Many also look at savings, where you live, or whether you have insurance. Policies change, so ask for the current one before you apply.</em></p>
 
 <div class="key-takeaway">
     <strong>Think you might qualify for charity care at a Missouri hospital?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we identify your likely eligibility, flag charges above Medicare rates, and draft a charity care application letter with the right income documentation checklist.
@@ -202,7 +202,7 @@ register("missouri-medical-billing", {
 
     <div class="faq-item">
         <h3>Do Missouri nonprofit hospitals have to provide free or reduced-cost care?</h3>
-        <p>Yes. All nonprofit hospitals must comply with IRS 501(r), requiring a written Financial Assistance Policy and application available in the billing office and online. Most Missouri systems offer free care below 200% FPL. Each hospital sets its own income limits. Ask whether the policy also helps people with very large medical bills.</p>
+        <p>Yes. All nonprofit hospitals must comply with IRS 501(r), requiring a written Financial Assistance Policy and application available in the billing office and online. Each hospital sets its own income limits. Ask whether the policy also helps people with very large medical bills.</p>
     </div>
 
     <div class="faq-item">

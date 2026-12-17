@@ -6,7 +6,7 @@ register("federal-poverty-level-medical-bills-2026", {
     "title": "Federal Poverty Level (FPL) and Medical Bills: What the Thresholds Mean for You",
     "meta_description": "2026 FPL income tables by family size. See how 100%, 138%, 200%, 250%, and 400% FPL thresholds affect Medicaid, ACA subsidies, and hospital charity care eligibility.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -24,7 +24,7 @@ register("federal-poverty-level-medical-bills-2026", {
         },
         {
             "q": "How does the FPL affect hospital charity care?",
-            "a": "Most nonprofit hospitals use FPL percentages to determine charity care eligibility: below 200% FPL typically means free care, 200&ndash;400% FPL typically means a sliding-scale discount. The exact thresholds are set by each hospital in its Financial Assistance Policy, within the bounds required by IRS 501(r) rules and applicable state law. The AGB rate cap (charging no more than Medicare/Medicaid rates) applies to patients who qualify for financial assistance at any level.",
+            "a": "Many hospitals compare your income with the FPL to decide who gets free or discounted care. Federal rules set no limit, so each hospital picks its own percentages and puts them in its Financial Assistance Policy. Some states set a minimum by law. The AGB rate cap (charging no more than Medicare/Medicaid rates) applies to patients who qualify for financial assistance at any level.",
         },
         {
             "q": "Does income from Social Security or disability count toward FPL?",
@@ -34,7 +34,7 @@ register("federal-poverty-level-medical-bills-2026", {
     "body": f"""<article>
 
 <div class="answer-box" style="border-left: 4px solid #22c55e; padding: 1rem 1.25rem; background: #f0fdf4; margin-bottom: 1.5rem;">
-    <strong>Quick Answer:</strong> The 2026 Federal Poverty Level is $15,960 for one person ($33,000 for a family of four). This single number determines whether you qualify for Medicaid (138% FPL), ACA subsidies (100&ndash;400% FPL), and hospital charity care (typically 200&ndash;400% FPL). Knowing your FPL percentage is the first step in understanding every financial assistance option available to you.
+    <strong>Quick Answer:</strong> The 2026 Federal Poverty Level is $15,960 for one person ($33,000 for a family of four). This single number determines whether you qualify for Medicaid (138% FPL), ACA subsidies (100&ndash;400% FPL), and, at many hospitals, charity care (each hospital sets its own percentage). Knowing your FPL percentage is the first step in understanding every financial assistance option available to you.
 </div>
 
 <p class="lead">The Federal Poverty Level is not just an abstract statistic&mdash;it is the benchmark that determines your eligibility for Medicaid, ACA health insurance subsidies, hospital charity care, Medicare cost-sharing assistance, and dozens of other programs. A household earning slightly different amounts relative to the FPL can face dramatically different healthcare costs. This guide gives you the 2026 numbers, explains what each percentage threshold unlocks, and shows you how to use them to lower your medical bills.</p>
@@ -47,7 +47,7 @@ register("federal-poverty-level-medical-bills-2026", {
         <li><a href="#threshold-meanings">What each FPL percentage threshold means</a></li>
         <li><a href="#medicaid">138% FPL: Medicaid eligibility</a></li>
         <li><a href="#aca-subsidies">100&ndash;400% FPL: ACA marketplace subsidies</a></li>
-        <li><a href="#charity-care">200&ndash;400% FPL: Hospital charity care</a></li>
+        <li><a href="#charity-care">Hospital charity care: limits vary</a></li>
         <li><a href="#alaska-hawaii">Alaska and Hawaii: higher thresholds</a></li>
         <li><a href="#how-to-calculate">How to calculate your FPL percentage</a></li>
     </ol>
@@ -167,7 +167,7 @@ register("federal-poverty-level-medical-bills-2026", {
 <p>Each percentage threshold is tied to a specific program or protection. Here is a plain-language summary of what each one unlocks:</p>
 
 <h3>Below 100% FPL</h3>
-<p>At this income level, Medicaid is typically available (in expansion states). If you live in a non-expansion state, you may fall in the &ldquo;coverage gap&rdquo;&mdash;earning too much for traditional Medicaid but below the ACA marketplace subsidy floor. Hospital charity care is almost universally available at 100% FPL, typically at no cost.</p>
+<p>At this income level, Medicaid is typically available (in expansion states). If you live in a non-expansion state, you may fall in the &ldquo;coverage gap&rdquo;&mdash;earning too much for traditional Medicaid but below the ACA marketplace subsidy floor. Ask about hospital charity care too. Each hospital sets its own income limit.</p>
 
 <h3>138% FPL</h3>
 <p>This is the upper boundary of Medicaid expansion eligibility in the 40 states (plus D.C.) that have expanded Medicaid under the ACA. If your income is below this threshold in an expansion state, you qualify for Medicaid regardless of whether you have children. Medicaid covers most medical costs at zero or very low cost.</p>
@@ -176,13 +176,13 @@ register("federal-poverty-level-medical-bills-2026", {
 <p>Below this level, ACA marketplace help is at its most generous. The extra subsidies that made benchmark Silver plans free at 150% FPL <a href="/guides/aca-subsidy-cliff-2026/">ended on December 31, 2025</a>, so most people now pay part of the premium. Cost-sharing reductions (lower deductibles and out-of-pocket maximums) are available at their most generous level.</p>
 
 <h3>200% FPL</h3>
-<p>The typical threshold for full (100%) charity care at most nonprofit hospitals. If your income is below 200% FPL, you can generally have your hospital bill eliminated entirely by applying for financial assistance. Also the threshold where cost-sharing reductions on ACA Silver plans are still significant.</p>
+<p>Several states, including Illinois, Maine, Maryland and New York, require hospitals to give some or all patients free care up to about this level. Elsewhere it depends on the hospital: in <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">a study of nonprofit hospitals&rsquo; 2018 policies</a>, about two in three of those using the poverty level had a free care limit above 200% FPL, and the rest stopped at 200% or lower. This is also a level where cost-sharing reductions on ACA Silver plans are still significant.</p>
 
 <h3>250% FPL</h3>
-<p>The upper limit for cost-sharing reductions on ACA marketplace plans. Above this income, you can still get premium subsidies but won&rsquo;t qualify for reduced deductibles and copays within the plan. Some hospitals use 250% FPL as an intermediate charity care tier.</p>
+<p>The upper limit for cost-sharing reductions on ACA marketplace plans. Above this income, you can still get premium subsidies but won&rsquo;t qualify for reduced deductibles and copays within the plan.</p>
 
 <h3>400% FPL</h3>
-<p>The upper limit for ACA premium tax credits (the &ldquo;subsidy cliff&rdquo;). It was lifted from 2021 through 2025 and returned in 2026. This is also the typical upper boundary for hospital financial assistance programs&mdash;above this level, most hospitals offer no income-based discount, though the self-pay rate may still apply.</p>
+<p>The upper limit for ACA premium tax credits (the &ldquo;subsidy cliff&rdquo;). It was lifted from 2021 through 2025 and returned in 2026. In the same study, about three in five nonprofit hospitals stopped discounts at 400% FPL or lower.</p>
 
 <h2 id="medicaid">138% FPL: Medicaid eligibility</h2>
 
@@ -196,9 +196,9 @@ register("federal-poverty-level-medical-bills-2026", {
 
 <p>Key planning consideration: If your income hovers near the 138% FPL Medicaid threshold in an expansion state, a small increase in income (such as a bonus or freelance payment) can shift you from Medicaid to marketplace insurance. Plan accordingly when estimating your annual income for enrollment purposes.</p>
 
-<h2 id="charity-care">200&ndash;400% FPL: Hospital charity care</h2>
+<h2 id="charity-care">Hospital charity care: limits vary</h2>
 
-<p>Hospital charity care programs are the most direct way FPL affects out-of-pocket medical costs. The 240-day application window, the zero-interest payment plan requirement for qualified patients, and the AGB rate cap all flow from where your income falls relative to the FPL.</p>
+<p>Tax-exempt hospitals must <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">say in writing who qualifies</a> for free or discounted care. No federal rule sets the income level, but some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>. If you qualify, the hospital can&rsquo;t charge you more than the amounts it generally bills insured patients for emergency or medically necessary care.</p>
 
 <p>Even if you earn above 400% FPL, you may still qualify for the hospital&rsquo;s self-pay discount, which reduces charges to the AGB rate without income documentation. Ask for it by name.</p>
 
@@ -216,7 +216,7 @@ register("federal-poverty-level-medical-bills-2026", {
     <li><strong>Divide your annual income by the 100% FPL for your household size.</strong> Then multiply by 100 to get your percentage.</li>
 </ol>
 
-<p><strong>Example:</strong> A household of 3 with $40,000 annual income: $40,000 &divide; $27,320 = 1.46 &times; 100 = <strong>146% FPL</strong>. This household qualifies for ACA cost-sharing reductions and likely for hospital charity care up to the hospital&rsquo;s threshold (typically 200&ndash;400% FPL).</p>
+<p><strong>Example:</strong> A household of 3 with $40,000 annual income: $40,000 &divide; $27,320 = 1.46 &times; 100 = <strong>146% FPL</strong>. This household qualifies for ACA cost-sharing reductions and may qualify for hospital charity care, depending on the hospital&rsquo;s limit.</p>
 
 <h2 id="sources">Sources</h2>
 

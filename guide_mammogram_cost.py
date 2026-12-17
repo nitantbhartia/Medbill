@@ -6,7 +6,7 @@ register("mammogram-cost", {
     "title": "Mammogram Cost: 2026 Pricing With & Without Insurance",
     "meta_description": "Screening mammograms are free on most plans, and most must now cover callback imaging too. See 2026 Medicare rates, billing codes and how to dispute a charge.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-16",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -16,7 +16,7 @@ register("mammogram-cost", {
         },
         {
             "q": "What does a mammogram cost without insurance?",
-            "a": "Without insurance, a standard 2D screening mammogram costs $250 to $600 at a hospital outpatient center and $150 to $350 at a freestanding imaging center or women&rsquo;s health clinic. A diagnostic mammogram runs $300 to $1,000 depending on facility type. A 3D mammogram (tomosynthesis) adds $50 to $200 to these figures. The National Breast Cancer Foundation and many state programs offer free or low-cost mammograms to uninsured women who meet income guidelines.",
+            "a": "At hospitals, the typical (median) cash price for a screening mammogram is about $270, and half charge between $180 and $380. A 3D add-on is typically about $70 more. For a diagnostic mammogram, the typical cash price is about $270 for one breast and $350 for both. These figures come from price lists that about 900 to 1,100 hospitals published, gathered by BillKarma in December 2026. They may not include the radiologist&rsquo;s separate fee. Imaging centers set their own prices, so get a quote from one too. The CDC&rsquo;s breast cancer screening program offers free or low-cost mammograms to people who qualify.",
         },
         {
             "q": "What CPT codes appear on a mammogram bill?",
@@ -66,7 +66,7 @@ register("mammogram-cost", {
 
 <h2 id="cost-table">2. Mammogram costs by type and facility (2026)</h2>
 
-<p>Medicare rates are 2026 national amounts for the scan and the reading together, from the <a href="https://www.cms.gov/medicare/physician-fee-schedule/search/overview" target="_blank" rel="noopener">CMS physician fee schedule</a>. Your area&rsquo;s rate will differ a little. Prices without insurance are rough ranges, so ask for a quote.</p>
+<p>Medicare rates are 2026 national amounts for the scan and the reading together, from the <a href="https://www.cms.gov/medicare/physician-fee-schedule/search/overview" target="_blank" rel="noopener">CMS physician fee schedule</a>. Your area&rsquo;s rate will differ a little. Cash prices come from hospitals&rsquo; published price lists, gathered by BillKarma in December 2026. Each shows the middle half of the hospitals that listed one (885 to 1,063 hospitals, depending on the test), rounded to $10. They may not include the radiologist&rsquo;s separate fee.</p>
 
 <table>
     <thead>
@@ -75,14 +75,14 @@ register("mammogram-cost", {
             <th>CPT Code(s)</th>
             <th>Medicare Rate</th>
             <th>With Insurance (ACA plan)</th>
-            <th>Without Insurance</th>
+            <th>Hospital Cash Price</th>
         </tr>
     </thead>
     <tbody>
-        <tr><td>Screening mammogram (2D bilateral)</td><td>77067</td><td>$126.26</td><td><strong>$0</strong> (preventive care)</td><td>$150&ndash;$600</td></tr>
-        <tr><td>Diagnostic mammogram, unilateral</td><td>77065</td><td>$123.92</td><td>$0 to finish a screening*; otherwise your deductible and coinsurance</td><td>$250&ndash;$700</td></tr>
-        <tr><td>Diagnostic mammogram, bilateral</td><td>77066</td><td>$156.98</td><td>$0 to finish a screening*; otherwise your deductible and coinsurance</td><td>$300&ndash;$1,000</td></tr>
-        <tr><td>Screening tomosynthesis (3D add-on)</td><td>77063</td><td>$51.10</td><td>$0&ndash;$200 (coverage varies)</td><td>$50&ndash;$200 added to base</td></tr>
+        <tr><td>Screening mammogram (2D bilateral)</td><td>77067</td><td>$126.26</td><td><strong>$0</strong> (preventive care)</td><td><a href="/prices/77067/">$180&ndash;$380</a></td></tr>
+        <tr><td>Diagnostic mammogram, unilateral</td><td>77065</td><td>$123.92</td><td>$0 to finish a screening*; otherwise your deductible and coinsurance</td><td><a href="/prices/77065/">$160&ndash;$380</a></td></tr>
+        <tr><td>Diagnostic mammogram, bilateral</td><td>77066</td><td>$156.98</td><td>$0 to finish a screening*; otherwise your deductible and coinsurance</td><td><a href="/prices/77066/">$220&ndash;$500</a></td></tr>
+        <tr><td>Screening tomosynthesis (3D add-on)</td><td>77063</td><td>$51.10</td><td>Often $0; confirm with your plan</td><td><a href="/prices/77063/">$40&ndash;$110</a> added</td></tr>
     </tbody>
 </table>
 
@@ -164,7 +164,7 @@ register("mammogram-cost", {
         <tr><td>Medicare Part B (Original)</td><td>$0 annually (age 40+)</td><td>$283 deductible (2026) + 20%</td><td>$0 with screening</td></tr>
         <tr><td>Medicare Advantage</td><td>$0 (required)</td><td>Plan-specific copay</td><td>$0 with screening</td></tr>
         <tr><td>Medicaid</td><td>$0 (most states)</td><td>Minimal or $0</td><td>Varies by state</td></tr>
-        <tr><td>No insurance</td><td>$150&ndash;$600</td><td>$250&ndash;$1,000</td><td>+$50&ndash;$200</td></tr>
+        <tr><td>No insurance</td><td>$180&ndash;$380 at half of hospitals</td><td>$160&ndash;$500 at half of hospitals</td><td>+$40&ndash;$110</td></tr>
     </tbody>
 </table>
 
@@ -197,7 +197,7 @@ register("mammogram-cost", {
     </div>
     <div class="faq-item">
         <h3>What does a mammogram cost without insurance?</h3>
-        <p>Without insurance, a standard 2D screening mammogram costs $250 to $600 at a hospital outpatient center and $150 to $350 at a freestanding imaging center or women&rsquo;s health clinic. A diagnostic mammogram runs $300 to $1,000 depending on facility type. A 3D mammogram (tomosynthesis) adds $50 to $200 to these figures. The National Breast Cancer Foundation and many state programs offer free or low-cost mammograms to uninsured women who meet income guidelines.</p>
+        <p>At hospitals, the typical (median) cash price for a screening mammogram is about $270, and half charge between $180 and $380. A 3D add-on is typically about $70 more. For a diagnostic mammogram, the typical cash price is about $270 for one breast and $350 for both. These figures come from price lists that about 900 to 1,100 hospitals published, gathered by BillKarma in December 2026. They may not include the radiologist&rsquo;s separate fee. Imaging centers set their own prices, so get a quote from one too. The CDC&rsquo;s breast cancer screening program offers free or low-cost mammograms to people who qualify.</p>
     </div>
     <div class="faq-item">
         <h3>What CPT codes appear on a mammogram bill?</h3>
@@ -216,6 +216,7 @@ register("mammogram-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="/prices/">BillKarma: Hospital prices by procedure, from hospitals&rsquo; own price lists</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers" target="_blank" rel="noopener">U.S. Department of Labor: Affordable Care Act Guidance for Plans</a></li>
     <li><a href="https://www.healthcare.gov/coverage/preventive-care-benefits/" target="_blank" rel="noopener">Healthcare.gov: Preventive Care Benefits for Women</a></li>
     <li><a href="https://www.govinfo.gov/content/pkg/FR-2024-12-30/html/2024-31228.htm" target="_blank" rel="noopener">Federal Register: Update to the Women&rsquo;s Preventive Services Guidelines (December 30, 2024)</a></li>

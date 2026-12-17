@@ -6,7 +6,7 @@ register("maternity-hospital-bill", {
     "title": "Maternity Hospital Bill: What Every Charge Means",
     "meta_description": "A vaginal delivery costs a median of $15,728 with insurance. Learn what every charge means and how to dispute mistakes.",
     "published": "2026-02-22",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -62,7 +62,7 @@ register("maternity-hospital-bill", {
         <tr><td>Anesthesiologist</td><td>Epidural or other anesthesia</td><td>$1,000&ndash;$3,000</td></tr>
         <tr><td>Pediatrician</td><td>Newborn exam(s) during hospital stay</td><td>$200&ndash;$600</td></tr>
         <tr><td>Lab</td><td>Blood tests, Group B strep, newborn screening</td><td>$200&ndash;$800</td></tr>
-        <tr><td>Neonatologist (if needed)</td><td>NICU care or neonatal specialist visit</td><td>$500&ndash;$10,000+</td></tr>
+        <tr><td>Neonatologist (if needed)</td><td>NICU care or neonatal specialist visit</td><td>Varies; billed separately from the hospital</td></tr>
     </tbody>
 </table>
 

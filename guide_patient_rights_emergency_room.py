@@ -6,7 +6,7 @@ register("patient-rights-emergency-room", {
     "title": "Your Rights in the Emergency Room: What Hospitals Can",
     "meta_description": "Federal law guarantees your right to ER care regardless of insurance. Learn what EMTALA protects, what hospitals can't do, and how to fight an ER bill.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -304,7 +304,7 @@ register("patient-rights-emergency-room", {
 
 <h3>d) Ask for financial assistance information</h3>
 
-<p>Before you leave the ER, ask for the hospital&rsquo;s financial assistance application. All nonprofit hospitals (about 60% of U.S. hospitals) are required to have a financial assistance policy under IRS Section 501(r). Many patients qualify even with moderate incomes&mdash;thresholds often extend to 300&ndash;400% of the federal poverty level. Don&rsquo;t assume you won&rsquo;t qualify; apply and find out. See our <a href="/guides/hospital-financial-assistance-guide/">hospital financial assistance guide</a> for more details.</p>
+<p>Before you leave the ER, ask for the hospital&rsquo;s financial assistance application. All nonprofit hospitals (about 60% of U.S. hospitals) are required to have a financial assistance policy under IRS Section 501(r). Each hospital sets its own income limits. Don&rsquo;t assume you won&rsquo;t qualify; apply and find out. See our <a href="/guides/hospital-financial-assistance-guide/">hospital financial assistance guide</a> for more details.</p>
 
 <h3>e) Don&rsquo;t sign anything you don&rsquo;t understand</h3>
 

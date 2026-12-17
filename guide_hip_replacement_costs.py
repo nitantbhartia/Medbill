@@ -6,7 +6,7 @@ register("hip-replacement-surgery-cost", {
     "title": "Hip Replacement Cost in 2026: What You'll Actually Pay",
     "meta_description": "Total hip replacement averages $32,000-$52,000. With insurance you'll pay $3,000-$8,000. See the full cost breakdown, Medicare rates, and 5 ways to save.",
     "published": "2026-04-04",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -169,7 +169,7 @@ register("hip-replacement-surgery-cost", {
 <p>Ask whether a standard implant ($5K&ndash;$8K) will perform as well as a premium one ($10K&ndash;$14K) for your specific case. Most patients do well with standard implants.</p>
 
 <h3>e) Apply for financial assistance</h3>
-<p>Nonprofit hospitals must offer charity care. Many cover 50&ndash;100% of costs for patients below 300&ndash;400% of the federal poverty level. Apply <em>before</em> surgery. See our <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance guide</a>.</p>
+<p>Nonprofit hospitals must offer charity care. Each sets its own income limits. Apply <em>before</em> surgery. See our <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance guide</a>.</p>
 
 
 <h2 id="faq">Frequently asked questions</h2>

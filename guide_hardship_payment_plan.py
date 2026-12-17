@@ -6,7 +6,7 @@ register("medical-bill-hardship-payment-plan", {
     "title": "Medical Bill Hardship Payment Plans: How to Negotiate Zero-Interest Installments",
     "meta_description": "The ACA requires nonprofit hospitals to offer interest-free payment plans to patients under 400% FPL. Learn how to request hardship status and what to do if they refuse.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -59,7 +59,7 @@ register("medical-bill-hardship-payment-plan", {
 <p>What this means in practice:</p>
 
 <ul>
-    <li>If you qualify for full or partial charity care (typically below 200&ndash;400% FPL), the hospital cannot layer interest charges on top of your agreed balance.</li>
+    <li>If you qualify for full or partial charity care, the hospital cannot layer interest charges on top of your agreed balance.</li>
     <li>Several states have enacted stronger rules. California hospitals must offer <a href="https://california.public.law/codes/health_and_safety_code_section_127425" target="_blank" rel="noopener">interest-free payment plans</a> to patients who qualify for financial assistance. New York <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">caps interest at 2%</a> on hospital financial assistance payment plans. Colorado <a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">caps medical debt interest at 3%</a>.</li>
     <li>Even if you are above the charity care threshold, you can often negotiate a 0% plan by framing it as a hardship situation and offering consistent on-time payments.</li>
 </ul>

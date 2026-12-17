@@ -6,7 +6,7 @@ register("nebraska-medical-billing", {
     "title": "Nebraska Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Nebraska bans surprise bills for emergency care and gives you a free itemized bill in 14 days. Learn the 5-year time limit and how to cut your bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -24,7 +24,7 @@ register("nebraska-medical-billing", {
         },
         {
             "q": "Are Nebraska hospitals required to offer charity care?",
-            "a": "We did not find a Nebraska law that requires nonprofit hospitals to give charity care. However, federal IRS rules (Section 501(r)) require all 501(c)(3) nonprofit hospitals to maintain a written financial assistance policy as a condition of their tax-exempt status. You can apply for at least 240 days after the first bill you get once you leave the hospital. Most Nebraska nonprofit hospitals provide free care up to 200% FPL and discounts up to 300% FPL.",
+            "a": "We did not find a Nebraska law that requires nonprofit hospitals to give charity care. However, federal IRS rules (Section 501(r)) require all 501(c)(3) nonprofit hospitals to maintain a written financial assistance policy as a condition of their tax-exempt status. You can apply for at least 240 days after the first bill you get once you leave the hospital. The rules set no income limit, so each hospital chooses its own.",
         },
         {
             "q": "Does Nebraska protect patients from surprise medical bills?",
@@ -102,7 +102,7 @@ register("nebraska-medical-billing", {
 
 <ul>
     <li><strong>Federal IRS 501(r) rules.</strong> All 501(c)(3) nonprofit hospitals must maintain a <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">written financial assistance policy</a>, use reasonable efforts to determine patient eligibility before taking collection action, and limit charges to eligible patients to amounts generally billed (AGB) to insured patients.</li>
-    <li><strong>Voluntary programs.</strong> Many Nebraska hospitals, including those in the Nebraska Health Network, offer free care up to 200% FPL and sliding-scale discounts up to 300% FPL.</li>
+    <li><strong>Voluntary programs.</strong> <a href="https://www.nebraskamed.com/sites/default/files/documents/patients-visitors/charity-scale-2026.pdf" target="_blank" rel="noopener">Nebraska Medicine</a> and <a href="https://bestcare.org/sites/default/files/FAPolicy_9-16-26.pdf" target="_blank" rel="noopener">Methodist Health System</a> both give free care up to 200% FPL and discounts up to 400% FPL. Both also look at savings.</li>
 </ul>
 
 <p><strong>How to apply:</strong></p>
@@ -247,7 +247,7 @@ register("nebraska-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Are Nebraska hospitals required to offer charity care?</h3>
-        <p>We did not find a Nebraska law that requires charity care, but federal IRS 501(r) rules require all 501(c)(3) nonprofit hospitals to maintain a financial assistance policy. Most Nebraska nonprofit hospitals provide free care up to 200% FPL and discounts up to 300% FPL. Always ask for the application before paying.</p>
+        <p>We did not find a Nebraska law that requires charity care, but federal IRS 501(r) rules require all 501(c)(3) nonprofit hospitals to maintain a financial assistance policy. The rules set no income limit, so each hospital chooses its own. Always ask for the application before paying.</p>
     </div>
     <div class="faq-item">
         <h3>What is the statute of limitations on medical debt in Nebraska?</h3>

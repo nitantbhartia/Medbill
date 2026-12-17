@@ -6,7 +6,7 @@ register("er-visit-denied-not-emergency", {
     "title": "ER Visit Denied as Not an Emergency? How to Appeal",
     "meta_description": "Insurers must judge an ER visit by your symptoms, not the final diagnosis. Learn the prudent layperson rule and how to appeal a denied ER claim.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -20,7 +20,7 @@ register("er-visit-denied-not-emergency", {
         },
         {
             "q": "How long do I have to appeal a denied ER claim?",
-            "a": "It depends on your coverage. Employer and individual plans must give you at least 180 days from the denial notice to file an internal appeal. Medicare Advantage gives you 60 calendar days to ask for a reconsideration. Medicaid managed care gives you 60 calendar days to appeal to the plan. Check your denial letter for your exact deadline and file well before it.",
+            "a": "It depends on your coverage. Employer and individual plans must give you at least 180 days from the denial notice to file an internal appeal. Medicare Advantage gives you 65 days from the date on the notice to ask for a reconsideration. Medicaid managed care gives you 60 calendar days to appeal to the plan. Check your denial letter for your exact deadline and file well before it.",
         },
         {
             "q": "What should I put in my appeal letter?",
@@ -197,7 +197,7 @@ register("er-visit-denied-not-emergency", {
     </div>
     <div class="faq-item">
         <h3>How long do I have to appeal a denied ER claim?</h3>
-        <p>It depends on your coverage. Employer and individual plans must give you at least 180 days from the denial notice to file an internal appeal. Medicare Advantage gives you 60 calendar days to ask for a reconsideration. Medicaid managed care gives you 60 calendar days to appeal to the plan. Check your denial letter for your exact deadline and file well before it.</p>
+        <p>It depends on your coverage. Employer and individual plans must give you at least 180 days from the denial notice to file an internal appeal. Medicare Advantage gives you 65 days from the date on the notice to ask for a reconsideration. Medicaid managed care gives you 60 calendar days to appeal to the plan. Check your denial letter for your exact deadline and file well before it.</p>
     </div>
     <div class="faq-item">
         <h3>What should I put in my appeal letter?</h3>

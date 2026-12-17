@@ -6,7 +6,7 @@ register("medicare-advantage-billing-problems", {
     "title": "Medicare Advantage Billing Problems: Prior Auth, Denials & How to Fight Back",
     "meta_description": "Medicare Advantage billing problems explained: prior auth delays, plan denials, out-of-network billing, CMS complaints, appeals, and when switching to Original Medicare makes sense.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -98,7 +98,7 @@ register("medicare-advantage-billing-problems", {
     <tbody>
         <tr><td>Criteria used</td><td>National Coverage Determination (NCD) or Local Coverage Determination (LCD)</td><td>Plan's internal medical necessity criteria (may exceed Medicare's)</td></tr>
         <tr><td>Appeal body</td><td>MAC, then QIC, then ALJ</td><td>Plan first, then IRO (Independent Review Organization)</td></tr>
-        <tr><td>Deadline to appeal</td><td>120 days from MSN</td><td>60 days from plan denial notice</td></tr>
+        <tr><td>Deadline to appeal</td><td>120 days from MSN</td><td>65 days from the date on the plan&rsquo;s denial notice</td></tr>
         <tr><td>Expedited appeal</td><td>QIO fast-track for inpatient discharge</td><td>72-hour expedited review from plan</td></tr>
         <tr><td>Transparency</td><td>Criteria publicly posted on cms.gov</td><td>Plan criteria may not be fully public</td></tr>
     </tbody>
@@ -128,9 +128,9 @@ register("medicare-advantage-billing-problems", {
 <p>MA appeals follow a parallel structure to Original Medicare appeals but with different entities:</p>
 
 <ol>
-    <li><strong>Level 1 &mdash; Plan Reconsideration:</strong> File within 60 days of the denial. The plan has 30 days for non-urgent appeals and 72 hours for expedited appeals. Request expedited review if delay would seriously jeopardize your health.</li>
+    <li><strong>Level 1 &mdash; Plan Reconsideration:</strong> File <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/health-plans" target="_blank" rel="noopener">within 65 days of the date on the denial notice</a>. The plan has 30 days for non-urgent appeals and 72 hours for expedited appeals. Request expedited review if delay would seriously jeopardize your health.</li>
     <li><strong>Level 2 &mdash; Independent Review Organization (IRO):</strong> If the plan upholds the denial, the case automatically goes to a CMS-contracted IRO. You do not need to file a separate request&mdash;the plan is required to forward it. The IRO issues an independent decision within 30 days (72 hours for expedited).</li>
-    <li><strong>Level 3 &mdash; ALJ Hearing:</strong> If the IRO upholds the denial and the disputed amount is at least $180, you can request an ALJ hearing within 60 days.</li>
+    <li><strong>Level 3 &mdash; ALJ Hearing:</strong> If the IRO upholds the denial and the disputed amount is at least $200, you can request an ALJ hearing within 60 days.</li>
     <li><strong>Level 4 &mdash; Medicare Appeals Council:</strong> Same as Original Medicare. Federal court is the final option for high-dollar disputes.</li>
 </ol>
 

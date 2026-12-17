@@ -6,7 +6,7 @@ register("knee-replacement-surgery-cost", {
     "title": "Knee Replacement Cost in 2026: What You'll Actually Pay",
     "meta_description": "Total knee replacement averages $30,000-$50,000. With insurance you'll pay $3,000-$8,000. See the full cost breakdown, Medicare rates, and how to save.",
     "published": "2026-04-04",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -179,7 +179,7 @@ register("knee-replacement-surgery-cost", {
 <p>Ask your surgeon whether a standard implant will provide the same outcome as a premium/custom one. Many surgeons have implant preferences based on training rather than clinical evidence. A $6,000 implant may work just as well as a $12,000 one for your situation.</p>
 
 <h3>e) Apply for financial assistance</h3>
-<p>If you&rsquo;re uninsured or underinsured, apply for the hospital&rsquo;s financial assistance program before surgery. Nonprofit hospitals are required to have charity care policies. Many offer 50&ndash;100% discounts for patients below 300&ndash;400% of the federal poverty level. See our <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance guide</a>.</p>
+<p>If you&rsquo;re uninsured or underinsured, apply for the hospital&rsquo;s financial assistance program before surgery. Nonprofit hospitals are required to have charity care policies. Each sets its own income limits. See our <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance guide</a>.</p>
 
 
 <h2 id="hidden-costs">8. Recovery costs people forget</h2>

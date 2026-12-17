@@ -8,7 +8,7 @@ register("private-equity-hospital-billing", {
     "title": "Private Equity Hospitals",
     "meta_description": "Private equity firms own hundreds of US hospitals. Learn how to tell if yours is one, what a change in ownership can mean for your bill, and how to check it.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -191,7 +191,7 @@ register("private-equity-hospital-billing", {
 
 <p><strong>Dispute specific line items:</strong> Call the billing department and dispute individual high-markup charges with the Medicare rate as your reference. The phrase &ldquo;I see CPT [code] has a 2026 Medicare rate of $[amount]. Your charge of $[amount] is [X]x that rate. I would like to request an adjustment to the negotiated rate&rdquo; is direct and effective.</p>
 
-<p><strong>Request financial assistance:</strong> Even PE-owned for-profit hospitals often have financial assistance programs, either by policy or by state requirement. Ask specifically: &ldquo;What is your financial assistance program income threshold?&rdquo; Many programs reduce or eliminate balances for patients at 200&ndash;400% of the Federal Poverty Level.</p>
+<p><strong>Request financial assistance:</strong> Even PE-owned for-profit hospitals often have financial assistance programs, either by policy or by state requirement. Ask specifically: &ldquo;What is your financial assistance program income threshold?&rdquo; Limits differ from one hospital to the next.</p>
 
 <p><strong>File a price transparency complaint:</strong> If the hospital&rsquo;s posted price transparency file is incomplete, non-machine-readable, or missing required data, you can file a complaint with CMS. Hospitals face fines of up to $300 per day for non-compliance. CMS has escalated enforcement since 2023.</p>
 

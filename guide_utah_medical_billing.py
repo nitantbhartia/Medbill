@@ -6,13 +6,13 @@ register("utah-medical-billing", {
     "title": "Utah Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Learn how Utah hospital charity care works, the 45-day notice before medical debt hits your credit, the 6-year limit on lawsuits, and how to cut your bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
         {
             "q": "Are Utah hospitals required to provide charity care?",
-            "a": "Nonprofit hospitals must have a written financial assistance policy under a federal tax rule, section 501(r). The rule sets no income limit, so each hospital chooses its own. We did not find a Utah statute that makes hospitals give free care based on income. For-profit hospitals are not covered by the federal rule, but many offer help. Many Utah nonprofit hospitals give free care at or below 150% of the Federal Poverty Level and discounts up to 200–250% FPL. Ask for the written policy.",
+            "a": "Nonprofit hospitals must have a written financial assistance policy under a federal tax rule, section 501(r). The rule sets no income limit, so each hospital chooses its own. We did not find a Utah statute that makes hospitals give free care based on income. For-profit hospitals are not covered by the federal rule, but many offer help. Ask for the written policy.",
         },
         {
             "q": "What is the statute of limitations on medical debt in Utah?",
@@ -58,12 +58,12 @@ register("utah-medical-billing", {
     <li><strong>Written policy.</strong> The hospital must have a written financial assistance policy that says who qualifies and how to apply.</li>
     <li><strong>Public notice.</strong> The policy and application must be free on the hospital&rsquo;s website and on paper if you ask.</li>
     <li><strong>Time to apply.</strong> You have <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">at least 240 days from the first bill after discharge</a>. The hospital must wait at least 120 days before steps such as suing you or reporting the debt to a credit bureau.</li>
-    <li><strong>No set income limit.</strong> Each hospital chooses its own cutoff. The table shows common ones.</li>
+    <li><strong>No set income limit.</strong> Each hospital chooses its own cutoff. The table shows what some levels mean in dollars.</li>
 </ul>
 
 <table>
     <thead>
-        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid)</th><th>150% FPL (common free care threshold)</th><th>250% FPL (common discount limit)</th></tr>
+        <tr><th>Household Size</th><th>100% FPL (2026)</th><th>138% FPL (Medicaid)</th><th>150% FPL</th><th>250% FPL</th></tr>
     </thead>
     <tbody>
         <tr><td>1 person</td><td>$15,960</td><td>$22,025</td><td>$23,940</td><td>$39,900</td></tr>

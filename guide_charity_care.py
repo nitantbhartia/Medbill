@@ -6,7 +6,7 @@ register("hospital-financial-assistance-charity-care", {
     "title": "Hospital Charity Care: Do You Qualify? (2026 Guide)",
     "meta_description": "Most nonprofit hospitals must offer free or reduced-cost care by law. Check income limits, get the application steps, and see what your hospital offers.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -75,20 +75,20 @@ register("hospital-financial-assistance-charity-care", {
 
 <h2 id="who-qualifies">2. Who qualifies?</h2>
 
-<p>Eligibility is based primarily on your household income relative to the <strong>Federal Poverty Level (FPL)</strong>. The FPL is a number set by the government each year that defines the income threshold for various assistance programs. Each hospital sets its own cutoffs, but most follow a similar pattern:</p>
+<p>Eligibility is based primarily on your household income relative to the <strong>Federal Poverty Level (FPL)</strong>. The FPL is a number set by the government each year that defines the income threshold for various assistance programs. Each hospital sets its own cutoffs. This table turns the percentages into dollars:</p>
 
 <table>
     <thead>
-        <tr><th>Income Level (% of FPL)</th><th>Individual Income (2026)</th><th>Family of 4 Income (2026)</th><th>Typical Assistance</th></tr>
+        <tr><th>Income Level (% of FPL)</th><th>Individual Income (2026)</th><th>Family of 4 Income (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Below 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% free care &mdash; entire bill written off</td></tr>
-        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td><td>50&ndash;80% discount</td></tr>
-        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td><td>25&ndash;50% discount</td></tr>
+        <tr><td>Below 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td></tr>
+        <tr><td>200&ndash;300% FPL</td><td>$31,920&ndash;$47,880</td><td>$66,000&ndash;$99,000</td></tr>
+        <tr><td>300&ndash;400% FPL</td><td>$47,880&ndash;$63,840</td><td>$99,000&ndash;$132,000</td></tr>
     </tbody>
 </table>
 
-<p><strong>Important:</strong> These are typical thresholds. Some hospitals are more generous. Major health systems like Kaiser Permanente, Providence, and CommonSpirit offer assistance up to 400% FPL or higher. A few hospitals extend partial discounts up to 500% FPL. Always check your specific hospital&rsquo;s policy.</p>
+<p><strong>What these incomes get you depends on the hospital.</strong> Federal law makes tax-exempt hospitals <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">put their rules in writing</a>, but it sets no income limit. In <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">a study of nonprofit hospitals&rsquo; 2018 policies</a>, about two in three of those using the poverty level had a free care limit above 200% of the poverty level. The rest stopped at 200% or lower. Some hospitals also look at savings or where you live. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>.</p>
 
 <div class="key-takeaway">
     <strong>Not sure what your hospital offers?</strong> Browse our <a href="/hospitals/">hospital directory</a> &mdash; every listing shows the hospital&rsquo;s nonprofit status, income thresholds, and financial assistance policy details so you know exactly what you&rsquo;re eligible for before you apply.

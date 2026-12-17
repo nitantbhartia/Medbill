@@ -6,7 +6,7 @@ register("virginia-medical-billing-laws", {
     "title": "Virginia Medical Billing Laws: Balance Billing Protections",
     "meta_description": "Virginia's HB 1251 bans surprise balance bills. Learn charity care rules, the time limit on medical debt, wage garnishment limits and how to dispute.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -96,22 +96,7 @@ register("virginia-medical-billing-laws", {
 
 <p><strong>Virginia&rsquo;s hospital rules:</strong> Virginia law does not set an income limit for free care. But <a href="https://law.lis.virginia.gov/vacode/32.1-137.010/" target="_blank" rel="noopener">Virginia Code &sect; 32.1-137.010</a> says every hospital must make reasonable efforts to screen uninsured patients for Medicaid and for the hospital&rsquo;s own aid. If you are uninsured and qualify for aid, the hospital must tell you about a payment plan based on what you can pay, with no plan fees. The hospital must do this screening before lawsuits, wage garnishment or other harsh collection steps. Hospitals must also <a href="https://law.lis.virginia.gov/vacode/32.1-137.01/" target="_blank" rel="noopener">post their charity care policy</a> and include it with bills sent to uninsured patients.</p>
 
-<p>Major Virginia health systems publish generous financial assistance programs:</p>
-
-<table>
-    <thead>
-        <tr><th>Virginia Health System</th><th>Free Care Threshold</th><th>Reduced-Cost Threshold</th><th>Application Window</th></tr>
-    </thead>
-    <tbody>
-        <tr><td>Inova Health System (Northern VA)</td><td>Up to 200% FPL</td><td>201&ndash;400% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
-        <tr><td>Sentara Healthcare (Hampton Roads)</td><td>Up to 200% FPL</td><td>201&ndash;300% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
-        <tr><td>VCU Health (Richmond)</td><td>Up to 200% FPL</td><td>201&ndash;300% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
-        <tr><td>Ballad Health (Southwest VA)</td><td>Up to 200% FPL</td><td>201&ndash;300% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
-        <tr><td>UVA Health (Charlottesville)</td><td>Up to 300% FPL</td><td>301&ndash;400% FPL (sliding scale)</td><td>240 days from first bill</td></tr>
-    </tbody>
-</table>
-
-<p>For 2026, <strong>200% FPL</strong> is approximately $66,000 for a family of four. At <strong>400% FPL</strong>, the threshold is approximately $132,000 for a family of four. Many Virginia families earning moderate incomes qualify for substantial discounts.</p>
+<p>Ask for the policy at your own hospital, because each one sets its own income limits. For 2026, <strong>200% FPL</strong> is approximately $66,000 for a family of four. At <strong>400% FPL</strong>, the threshold is approximately $132,000 for a family of four.</p>
 
 <p>Learn more about financial assistance eligibility and how to apply: <a href="/charity-care">BillKarma&rsquo;s Charity Care and Financial Assistance Guide</a>.</p>
 

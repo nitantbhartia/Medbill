@@ -6,7 +6,7 @@ register("medical-bill-financial-hardship", {
     "title": "Financial Hardship and Medical Bills",
     "meta_description": "Struggling with medical bills? 9 programs can help — from charity care to Medicaid to state aid. Learn who qualifies and how to apply for free assistance.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -56,7 +56,7 @@ register("medical-bill-financial-hardship", {
         <tr><th>Program</th><th>Who qualifies</th><th>Potential savings</th><th>How to apply</th></tr>
     </thead>
     <tbody>
-        <tr><td>Hospital charity care (501(r))</td><td>Income under 200-400% FPL at nonprofit hospitals</td><td>50-100% of bill</td><td>Application through hospital billing</td></tr>
+        <tr><td>Hospital charity care (501(r))</td><td>Low or moderate income; each hospital sets its limit</td><td>Up to 100% of bill</td><td>Application through hospital billing</td></tr>
         <tr><td>Medicaid (retroactive)</td><td>Income under 138% FPL in expansion states</td><td>Covers most or all charges</td><td>State Medicaid office or healthcare.gov</td></tr>
         <tr><td>State hospital discount programs</td><td>Varies by state — some cover up to 600% FPL</td><td>25-100% of bill</td><td>Through hospital or state program</td></tr>
         <tr><td>Hospital hardship programs</td><td>Bill exceeds 20-30% of annual income</td><td>50-100% of bill</td><td>Request through patient financial services</td></tr>
@@ -74,18 +74,20 @@ register("medical-bill-financial-hardship", {
 
 <p>This is the single most powerful program available. Under IRS Section 501(r), every nonprofit hospital must have a written <strong>Financial Assistance Policy (FAP)</strong> and must make it available to patients. About 60% of all US hospitals are nonprofit.</p>
 
-<p>Typical income thresholds:</p>
+<p>Hospitals set limits as a percentage of the Federal Poverty Level (FPL). In dollars:</p>
 
 <table>
     <thead>
-        <tr><th>Income level</th><th>Individual (2026)</th><th>Family of 4 (2026)</th><th>Typical assistance</th></tr>
+        <tr><th>Income level</th><th>Individual (2026)</th><th>Family of 4 (2026)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td><td>100% free care</td></tr>
-        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td><td>50-80% discount</td></tr>
-        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td><td>25-50% discount</td></tr>
+        <tr><td>Under 200% FPL</td><td>Under $31,920</td><td>Under $66,000</td></tr>
+        <tr><td>200-300% FPL</td><td>$31,920-$47,880</td><td>$66,000-$99,000</td></tr>
+        <tr><td>300-400% FPL</td><td>$47,880-$63,840</td><td>$99,000-$132,000</td></tr>
     </tbody>
 </table>
+
+<p><strong>What these incomes get you depends on the hospital.</strong> Federal law makes tax-exempt hospitals <a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-4" target="_blank" rel="noopener">put their rules in writing</a>, but it sets no income limit. In <a href="https://www.kff.org/health-costs/hospital-charity-care-how-it-works-and-why-it-matters/" target="_blank" rel="noopener">a study of nonprofit hospitals&rsquo; 2018 policies</a>, about two in three of those using the poverty level had a free care limit above 200% of the poverty level. The rest stopped at 200% or lower. Some hospitals also look at savings or where you live. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>.</p>
 
 <p>Check your eligibility using our <a href="/charity-care">charity care eligibility checker</a>. You can apply even after receiving the bill — most hospitals accept applications for up to 240 days after the first billing statement. You can apply even if you have insurance (charity care covers the patient-responsibility portion) and even if the bill has already gone to <a href="/guides/medical-bill-collections-rights/">collections</a>.</p>
 
