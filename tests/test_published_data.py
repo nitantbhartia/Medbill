@@ -78,3 +78,18 @@ def test_shipped_zip_file_gives_a_distance_search():
     assert any(p["gross_charge"] == 1500 and p["distance_miles"] < 5 for p in near)
     far = get_providers_near_zip_for_cpt("70551", "98101", limit=50)
     assert not any(p["gross_charge"] == 1500 for p in far)
+
+
+def test_a_zip_without_its_own_hospital_still_finds_its_state():
+    from validators.geo import state_of_zip
+    with get_db() as db:
+        db.execute("DELETE FROM zip_latlon")
+        db.execute("DELETE FROM zip_locality_map")
+    for facility_id, zip_code, state in (("100031", "75390", "TX"), ("100032", "86515", "AZ"), ("100033", "86520", "NM")):
+        hospital(facility_id, c70551=1500)
+        with get_db() as db:
+            for table in ("hospitals", "facilities"):
+                db.execute(f"UPDATE {table} SET zip = ?, state = ? WHERE facility_id = ?", (zip_code, state, facility_id))
+    assert state_of_zip("75101") is None  # a different area
+    assert state_of_zip("75399") == "TX"
+    assert state_of_zip("86599") is None  # our hospitals in that area are in two states

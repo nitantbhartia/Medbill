@@ -800,6 +800,9 @@ def _get_nearest_same_state_providers_for_cpt(
                 else "AND UPPER(COALESCE(f.state, h.state)) = ?"
             )
             params: list = [cpt_code, scope_value, *type_params]
+            if scope == "county" and state:  # many states share county names, such as Orange or Washington
+                scope_predicate += " AND UPPER(COALESCE(f.state, h.state)) = ?"
+                params.insert(2, state)
             rows = db.execute(
                 f"""
                 {_ALL_PRICES_CTE}
