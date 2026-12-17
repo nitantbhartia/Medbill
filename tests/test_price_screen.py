@@ -88,3 +88,21 @@ def test_its_page_sends_people_to_the_hospital_and_search_skips_it():
     assert gone.status_code == 302 and gone.headers["location"].endswith("/hospitals/fl/tampa/h-100007/")
     kept = client.get("/hospitals/fl/tampa/h-100008/27447/")
     assert kept.status_code == 200 and "4,332" not in kept.text
+
+
+def test_a_hospital_left_with_a_few_scans_gets_no_grade():
+    """Its remaining prices are real, but scans carry higher markups, so a grade from them would be unfair."""
+    from hospital_seo import recompute_billing_metrics, recompute_facility_billing_metrics
+    with get_db() as db:
+        for code in ("70551", "70552", "72148", "72141", "72146"):
+            db.execute("INSERT OR REPLACE INTO hospital_opps_rates (cpt_code, national_payment_rate, effective_year) VALUES (?, 240, 2026)", (code,))
+        for code in ("22551", "22630", "23472", "44970"):
+            db.execute("INSERT OR REPLACE INTO hospital_opps_rates (cpt_code, national_payment_rate, effective_year) VALUES (?, 15000, 2026)", (code,))
+    scans = dict(c70551=6000, c70552=6000, c72148=6000, c72141=6000, c72146=6000)
+    hospital("100009", c27447=4332, c27130=4338, c22551=5577, c22630=5146, c23472=4636, c44970=1955, **scans)
+    hospital("100010", **scans)
+    recompute_billing_metrics()
+    recompute_facility_billing_metrics()
+    with get_db() as db:
+        grades = {r["facility_id"]: (r["billing_grade"], r["ungraded_reason"]) for r in db.execute("SELECT * FROM billing_metrics")}
+    assert grades["100009"] == ("N/A", "mostly_surgeons_fees") and grades["100010"][0] == "F"
