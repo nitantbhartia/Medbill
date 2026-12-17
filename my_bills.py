@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import dispute_timeline
 from db import get_db
 
 
@@ -26,7 +27,10 @@ def get_session_bills(session_id: str) -> list[dict]:
             """,
             (session_id,),
         ).fetchall()
-    return [dict(r) for r in rows]
+    bills = [dict(r) for r in rows]
+    for bill in bills:
+        bill["dispute"] = dispute_timeline.summary(bill["id"])
+    return bills
 
 
 def get_session_summary(bills: list[dict]) -> dict:
@@ -35,7 +39,7 @@ def get_session_summary(bills: list[dict]) -> dict:
     total_savings = sum(b.get("potential_savings") or 0 for b in bills)
     total_issues = sum(b.get("finding_count") or 0 for b in bills)
     total_realized = sum(b.get("realized_savings") or 0 for b in bills)
-    disputed = sum(1 for b in bills if b.get("case_id"))
+    disputed = sum(1 for b in bills if b.get("case_id") or b.get("dispute"))
     resolved = sum(1 for b in bills if b.get("case_status") == "resolved")
 
     return {
