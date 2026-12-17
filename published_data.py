@@ -1,6 +1,8 @@
 """Loads the data files shipped in data/published, each once per version.
 
 hospital_prices.csv.gz  list prices copied from hospitals' own standard-charges files, one clear price per procedure
+price_lists.csv.gz      the same hospitals' full lists, about 460 procedures (loaded by price_list.py)
+hospital_details.csv.gz exact map positions and facts from the federal hospital directory, and which of our pages are the same hospital
 zip_locations.csv.gz    ZIP code centers from the US Census Bureau's 2024 ZCTA gazetteer
 
 Both are prepared offline: hospitals' files run to hundreds of megabytes each, too much for the web server to read."""
@@ -26,13 +28,19 @@ from hospital_seo import (
 
 log = logging.getLogger(__name__)
 
-PRICES_SOURCE = "published_hospital_prices_2026_12b"  # b: big systems in NYC, Dallas, Atlanta and Florida added
+PRICES_SOURCE = "published_hospital_prices_2026_12c"  # c: every hospital whose price file we could find and read, with what insurers pay
+DETAILS_SOURCE = "hospital_details_2026_12"
 ZIP_SOURCE = "zip_locations_census_2024"
 
 
-def _read(name: str) -> list[dict]:
+def _rows(name: str):
+    """One row at a time: the big files would not fit comfortably in the server's memory."""
     with gzip.open(os.path.join(config.PUBLISHED_DATA_DIR, name), "rt", newline="", encoding="utf-8") as f:
-        return list(csv.DictReader(f))
+        yield from csv.DictReader(f)
+
+
+def _read(name: str) -> list[dict]:
+    return list(_rows(name))
 
 
 def _done(source: str) -> bool:
@@ -59,6 +67,49 @@ def load_zip_locations_once() -> int | None:
     return len(rows)
 
 
+def load_hospital_details_once() -> dict | None:
+    """Exact map positions and website, for hospitals the federal directory has, and pages that are the same hospital."""
+    if _done(DETAILS_SOURCE):
+        return None
+    rows = _read("hospital_details.csv.gz")
+    with get_db() as db:
+        ids = {f"{r['state_slug']}/{r['city_slug']}/{r['slug']}": r["facility_id"]
+               for r in db.execute("SELECT facility_id, state_slug, city_slug, slug FROM hospitals")}
+        placed = [(float(r["lat"]), float(r["lon"]), ids[r["hospital"]]) for r in rows if r["lat"] and r["hospital"] in ids]
+        for table in ("hospitals", "facilities"):
+            db.executemany(f"UPDATE {table} SET lat = ?, lon = ? WHERE facility_id = ?", placed)
+        db.executemany("UPDATE hospitals SET bed_count = COALESCE(bed_count, ?) WHERE facility_id = ?",
+                       [(int(r["beds"]), ids[r["hospital"]]) for r in rows if r["beds"] and r["hospital"] in ids])
+        same = [(ids[r["hospital"]], r["same_as"]) for r in rows if r["same_as"] and r["hospital"] in ids and r["same_as"] in ids]
+        db.execute("DELETE FROM hospital_duplicates")
+        db.executemany("INSERT INTO hospital_duplicates (facility_id, same_as) VALUES (?, ?)", same)
+    result = {"placed": len(placed), "duplicates": len(same)}
+    log_refresh(DETAILS_SOURCE, len(placed), "success", json.dumps(result))
+    log.warning("Hospital details loaded: %s", json.dumps(result))
+    return result
+
+
+def same_hospital_path(state_slug: str, city_slug: str, slug: str) -> str | None:
+    """Where to send a page that is the same hospital as another one."""
+    with get_db() as db:
+        row = db.execute("SELECT d.same_as FROM hospital_duplicates d JOIN hospitals h ON h.facility_id = d.facility_id "
+                         "WHERE h.state_slug = ? AND h.city_slug = ? AND h.slug = ?", (state_slug, city_slug, slug)).fetchone()
+    return f"/hospitals/{row['same_as']}/" if row else None
+
+
+def _drop_replaced_prices(facility_id: str, source_urls: set[str]) -> None:
+    """When a hospital's prices now come from a different file, drop the ones left over from the old file."""
+    marks = ", ".join("?" * len(source_urls))
+    with get_db() as db:
+        old = [r["cpt_code"] for r in db.execute(
+            f"SELECT cpt_code FROM hospital_prices WHERE facility_id = ? AND data_year = ? AND source_url IS NOT NULL AND source_url NOT IN ({marks})",
+            (facility_id, config.PUBLISHED_PRICES_YEAR, *source_urls))]
+        for code in old:
+            for table in ("hospital_prices", "procedure_prices"):
+                db.execute(f"DELETE FROM {table} WHERE facility_id = ? AND cpt_code = ? AND data_year = ?", (facility_id, code, config.PUBLISHED_PRICES_YEAR))
+            db.execute("DELETE FROM hospital_procedure_prices WHERE facility_id = ? AND cpt_code = ?", (facility_id, code))
+
+
 def load_hospital_prices_once() -> dict | None:
     """Save each hospital's published prices, then regrade. A hospital is found by its page address on this site."""
     if _done(PRICES_SOURCE):
@@ -80,11 +131,12 @@ def load_hospital_prices_once() -> dict | None:
                 "SELECT cpt_code, min_negotiated_rate, max_negotiated_rate, avg_negotiated_rate FROM hospital_prices "
                 "WHERE facility_id = ? AND data_year = ?", (facility_id, config.PUBLISHED_PRICES_YEAR))}
         for p in prices:
-            upsert_facility_procedure_price(facility_id, {**negotiated.get(p["cpt_code"], {}), **p, "cash_price": p["cash_price"] or None, "cpt_modifier": None},
+            upsert_facility_procedure_price(facility_id, {**negotiated.get(p["cpt_code"], {}), **{k: v for k, v in p.items() if v}, "cpt_modifier": None},
                                             "hospital", data_year=config.PUBLISHED_PRICES_YEAR)
             with get_db() as db:
                 db.execute("UPDATE hospital_prices SET source_url = ?, source_updated_on = ? WHERE facility_id = ? AND cpt_code = ? AND data_year = ?",
                            (p["source_url"], p["updated_on"], facility_id, p["cpt_code"], config.PUBLISHED_PRICES_YEAR))
+        _drop_replaced_prices(facility_id, {p["source_url"] for p in prices})
         loaded.add(facility_id)
     recompute_billing_metrics()
     recompute_facility_billing_metrics()

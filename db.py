@@ -1973,6 +1973,42 @@ CREATE TABLE IF NOT EXISTS hospital_prices (
 CREATE INDEX IF NOT EXISTS idx_hospital_prices2_facility ON hospital_prices(facility_id);
 CREATE INDEX IF NOT EXISTS idx_hospital_prices2_cpt ON hospital_prices(cpt_code);
 
+-- Pages of ours that are the same hospital as another page: kept, but sent on to it and left out of lists
+CREATE TABLE IF NOT EXISTS hospital_duplicates (
+    facility_id TEXT PRIMARY KEY,
+    same_as TEXT NOT NULL
+) WITHOUT ROWID;
+CREATE VIEW IF NOT EXISTS listed_hospitals AS
+    SELECT * FROM hospitals WHERE facility_id NOT IN (SELECT facility_id FROM hospital_duplicates);
+
+-- Full price lists, see price_list.py
+CREATE TABLE IF NOT EXISTS price_list (
+    facility_id TEXT NOT NULL,
+    cpt_code TEXT NOT NULL,
+    gross REAL NOT NULL,
+    gross_high REAL,
+    cash REAL,
+    insurer_low REAL,
+    insurer_high REAL,
+    PRIMARY KEY (facility_id, cpt_code)
+) WITHOUT ROWID;
+CREATE INDEX IF NOT EXISTS idx_price_list_code ON price_list(cpt_code, gross);
+CREATE TABLE IF NOT EXISTS price_list_files (
+    facility_id TEXT PRIMARY KEY,
+    source_url TEXT NOT NULL,
+    updated_on TEXT NOT NULL
+) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS price_typical (
+    scope TEXT NOT NULL,
+    cpt_code TEXT NOT NULL,
+    hospitals INTEGER NOT NULL,
+    low REAL NOT NULL,
+    typical REAL NOT NULL,
+    high REAL NOT NULL,
+    cash REAL,
+    PRIMARY KEY (scope, cpt_code)
+) WITHOUT ROWID;
+
 CREATE TABLE IF NOT EXISTS billing_metrics (
     facility_id TEXT PRIMARY KEY REFERENCES hospitals(facility_id),
     avg_markup_vs_medicare REAL,

@@ -671,7 +671,7 @@ def get_state_index_stats() -> list[dict]:
         rows = db.execute(
             """
             SELECT state_slug, state, COUNT(*) AS hospitals
-            FROM hospitals
+            FROM listed_hospitals
             GROUP BY state_slug, state
             ORDER BY hospitals DESC, state
             """
@@ -689,7 +689,7 @@ def get_cities_for_state(state_slug: str) -> list[dict]:
         rows = db.execute(
             """
             SELECT city_slug, city, COUNT(*) AS hospitals
-            FROM hospitals
+            FROM listed_hospitals
             WHERE state_slug = ?
             GROUP BY city_slug, city
             ORDER BY hospitals DESC, city
@@ -732,7 +732,7 @@ def get_state_hospitals(
     where_sql = " AND ".join(where)
     with get_db() as db:
         total = db.execute(
-            f"SELECT COUNT(*) AS c FROM hospitals h WHERE {where_sql}",
+            f"SELECT COUNT(*) AS c FROM listed_hospitals h WHERE {where_sql}",
             params,
         ).fetchone()["c"]
         rows = db.execute(
@@ -740,7 +740,7 @@ def get_state_hospitals(
             SELECT h.facility_id, h.name, h.city, h.state, h.ownership, h.cms_star_rating,
                    h.slug, h.state_slug, h.city_slug,
                    m.billing_grade, m.avg_markup_vs_medicare
-            FROM hospitals h
+            FROM listed_hospitals h
             LEFT JOIN billing_metrics m ON m.facility_id = h.facility_id
             WHERE {where_sql}
             ORDER BY {order_by}
@@ -780,7 +780,7 @@ def get_city_hospitals(
 
     with get_db() as db:
         total = db.execute(
-            "SELECT COUNT(*) AS c FROM hospitals h WHERE h.state_slug = ? AND h.city_slug = ?",
+            "SELECT COUNT(*) AS c FROM listed_hospitals h WHERE h.state_slug = ? AND h.city_slug = ?",
             (state_slug, city_slug),
         ).fetchone()["c"]
         rows = db.execute(
@@ -788,7 +788,7 @@ def get_city_hospitals(
             SELECT h.facility_id, h.name, h.city, h.state, h.ownership, h.cms_star_rating,
                    h.slug, h.state_slug, h.city_slug,
                    m.billing_grade, m.avg_markup_vs_medicare
-            FROM hospitals h
+            FROM listed_hospitals h
             LEFT JOIN billing_metrics m ON m.facility_id = h.facility_id
             WHERE h.state_slug = ? AND h.city_slug = ?
             ORDER BY {order_by}
@@ -1216,7 +1216,7 @@ def _get_nearby_by_coords(facility_id: str, lat: float, lon: float, limit: int) 
             """
             SELECT h.facility_id, h.name, h.slug, h.city, h.state_slug, h.city_slug,
                    h.lat, h.lon, m.billing_grade, m.avg_markup_vs_medicare
-            FROM hospitals h
+            FROM listed_hospitals h
             LEFT JOIN billing_metrics m ON m.facility_id = h.facility_id
             WHERE h.facility_id != ?
               AND h.lat BETWEEN ? AND ?
@@ -1262,7 +1262,7 @@ def _get_nearby_by_state(
             f"""
             SELECT h.facility_id, h.name, h.slug, h.city, h.state_slug, h.city_slug,
                    h.cms_star_rating, h.lat, h.lon, m.billing_grade, m.avg_markup_vs_medicare
-            FROM hospitals h
+            FROM listed_hospitals h
             LEFT JOIN billing_metrics m ON m.facility_id = h.facility_id
             WHERE h.state_slug = ?
               {state_filter}
@@ -1481,7 +1481,7 @@ def find_hospitals(query: str, limit: int = 20) -> list[dict]:
             """
             SELECT h.name, h.city, h.state, h.slug, h.state_slug, h.city_slug,
                    m.billing_grade
-            FROM hospitals h
+            FROM listed_hospitals h
             LEFT JOIN billing_metrics m ON m.facility_id = h.facility_id
             WHERE h.name LIKE ? OR h.city LIKE ? OR h.state LIKE ?
             ORDER BY
@@ -2188,13 +2188,13 @@ def generate_and_save_hospital_content(limit: int | None = None, only_facility_i
 def get_hospital_sitemap_paths() -> list[str]:
     with get_db() as db:
         states = db.execute(
-            "SELECT DISTINCT state_slug FROM hospitals WHERE state_slug IS NOT NULL ORDER BY state_slug"
+            "SELECT DISTINCT state_slug FROM listed_hospitals WHERE state_slug IS NOT NULL ORDER BY state_slug"
         ).fetchall()
         cities = db.execute(
-            "SELECT DISTINCT state_slug, city_slug FROM hospitals WHERE state_slug IS NOT NULL AND city_slug IS NOT NULL ORDER BY state_slug, city_slug"
+            "SELECT DISTINCT state_slug, city_slug FROM listed_hospitals WHERE state_slug IS NOT NULL AND city_slug IS NOT NULL ORDER BY state_slug, city_slug"
         ).fetchall()
         hospitals = db.execute(
-            "SELECT state_slug, city_slug, slug FROM hospitals WHERE state_slug IS NOT NULL AND city_slug IS NOT NULL AND slug IS NOT NULL ORDER BY state_slug, city_slug, slug"
+            "SELECT state_slug, city_slug, slug FROM listed_hospitals WHERE state_slug IS NOT NULL AND city_slug IS NOT NULL AND slug IS NOT NULL ORDER BY state_slug, city_slug, slug"
         ).fetchall()
 
     paths = ["/hospitals/"]

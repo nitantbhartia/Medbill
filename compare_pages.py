@@ -56,7 +56,7 @@ def search_hospitals_for_compare(query: str, limit: int = 10) -> list[dict]:
             """
             SELECT h.facility_id, h.name, h.city, h.state, h.slug, h.state_slug, h.city_slug,
                    m.billing_grade, m.avg_markup_vs_medicare
-            FROM hospitals h
+            FROM listed_hospitals h
             LEFT JOIN billing_metrics m ON m.facility_id = h.facility_id
             WHERE h.name LIKE ? OR h.city LIKE ? OR h.state LIKE ?
             ORDER BY

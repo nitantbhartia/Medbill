@@ -603,8 +603,10 @@ def startup():
             apply_opps_benchmark_once()
         except Exception:
             logging.exception("OPPS re-benchmark failed; it will retry on the next deploy")
+        import price_list
         import published_data  # after the regrade, so the two never recompute grades at the same time
-        for load in (published_data.load_zip_locations_once, published_data.load_hospital_prices_once):
+        for load in (published_data.load_zip_locations_once, published_data.load_hospital_details_once,
+                     published_data.load_hospital_prices_once, price_list.load_price_lists_once):
             try:
                 load()
             except Exception:
@@ -1407,6 +1409,39 @@ async def guides_category(request: Request, slug: str):
     )
 
 
+@app.get("/prices/", response_class=HTMLResponse)
+async def price_directory_page(request: Request):
+    import price_list
+    groups = price_list.directory()
+    if not groups:
+        return RedirectResponse(url="/procedures/", status_code=302)
+    total, hospitals = sum(len(g["rows"]) for g in groups), price_list.hospital_count()
+    return templates.TemplateResponse("price_directory.html", {
+        "request": request, "groups": groups, "total": total, "hospitals": hospitals,
+        "canonical_url": f"{config.APP_URL.rstrip('/')}/prices/",
+        "og_title": f"What Hospitals Charge for {total} Services | BillKarma",
+        "meta_description": f"Typical list and cash prices for {total} hospital services, from {hospitals:,} hospitals' own price files. Compare hospitals near you.",
+        "meta_robots": "index, follow",
+    })
+
+
+@app.get("/prices/{cpt_code}/", response_class=HTMLResponse)
+async def price_procedure_page(request: Request, cpt_code: str, zip: str = ""):
+    import price_list
+    procedure = price_list.for_procedure(cpt_code.upper())
+    if not procedure:
+        return templates.TemplateResponse("error.html", {"request": request, "message": "We don't have prices for that code yet"}, status_code=404)
+    zip = zip.strip()[:5]
+    return templates.TemplateResponse("price_procedure.html", {
+        "request": request, "p": procedure, "zip": zip, "near": price_list.near_zip(procedure["code"], zip) if zip else None,
+        "radius": config.PRICE_LIST_RADIUS_MILES,
+        "canonical_url": f"{config.APP_URL.rstrip('/')}/prices/{procedure['code']}/",
+        "og_title": f"{procedure['name']} Cost at Hospitals ({procedure['code']}) | BillKarma",
+        "meta_description": f"{procedure['name']}: ${procedure['us']['typical']:,.0f} is the typical US hospital list price. See cash prices, what insurers pay, and hospitals near you.",
+        "meta_robots": "index, follow",
+    })
+
+
 @app.get("/procedures/", response_class=HTMLResponse)
 async def procedures_index(request: Request):
     """Index of all procedure cost hub pages."""
@@ -1966,6 +2001,11 @@ async def hospital_profile_page(request: Request, state_slug: str, city_slug: st
     if canonical_slug and canonical_slug != hospital_slug:
         return RedirectResponse(url=f"/hospitals/{state_slug}/{city_slug}/{canonical_slug}/", status_code=301)
 
+    import price_list
+    from published_data import same_hospital_path
+    same_as = same_hospital_path(state_slug, city_slug, canonical_slug or hospital_slug)
+    if same_as:
+        return RedirectResponse(url=same_as, status_code=301)
     profile = get_hospital_profile(state_slug, city_slug, canonical_slug or hospital_slug)
     if not profile:
         from hospital_locations import moved_profile_path
@@ -1981,6 +2021,7 @@ async def hospital_profile_page(request: Request, state_slug: str, city_slug: st
         {
             "request": request,
             "data": profile,
+            "price_list": price_list.for_hospital(profile["hospital"]["facility_id"]),
             "canonical_url": canonical_url,
             "og_title": seo["page_title"],
             "og_description": seo["meta_description"],
@@ -2456,7 +2497,7 @@ async def sitemap_index():
     if config.ES_PAGES_ENABLED:
         sitemap_urls.append(f"{base}/sitemap-es.xml")
     entries = "".join(
-        f"<sitemap><loc>{loc}</loc><lastmod>{config.SITE_UPDATED}</lastmod></sitemap>"
+        f"<sitemap><loc>{loc}</loc><lastmod>{config.HOSPITAL_DATA_UPDATED if 'hospital' in loc or 'procedures' in loc or 'cpt' in loc else config.SITE_UPDATED}</lastmod></sitemap>"
         for loc in sitemap_urls
     )
     xml = (
@@ -2578,7 +2619,7 @@ async def legacy_cost_pages_sitemap():
 async def cpt_pages_sitemap():
     base = config.APP_URL.rstrip("/")
     procedure_entries = "".join(
-        f"<url><loc>{base}/procedures/{p['cpt_code']}/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.6</priority></url>"
+        f"<url><loc>{base}/procedures/{p['cpt_code']}/</loc><lastmod>{config.HOSPITAL_DATA_UPDATED}</lastmod><priority>0.6</priority></url>"
         for p in get_top_cpt_codes()
     )
     xml = (
@@ -2594,7 +2635,7 @@ async def hospital_sitemap_v2():
     base = config.APP_URL.rstrip("/")
     hospital_paths = get_hospital_sitemap_paths()
     urlset = "".join(
-        f"<url><loc>{base}{path}</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.5</priority></url>"
+        f"<url><loc>{base}{path}</loc><lastmod>{config.HOSPITAL_DATA_UPDATED}</lastmod><priority>0.5</priority></url>"
         for path in hospital_paths
     )
     xml = (
@@ -2609,7 +2650,7 @@ async def hospital_sitemap_v2():
 async def hospital_procedure_sitemap():
     base = config.APP_URL.rstrip("/")
     urlset = "".join(
-        f"<url><loc>{base}{path}</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.4</priority></url>"
+        f"<url><loc>{base}{path}</loc><lastmod>{config.HOSPITAL_DATA_UPDATED}</lastmod><priority>0.4</priority></url>"
         for path in get_hospital_procedure_sitemap_paths()
     )
     xml = (
@@ -2685,7 +2726,10 @@ async def costs_sitemap():
 async def procedures_sitemap():
     """Sitemap for procedure hub pages."""
     base = config.APP_URL.rstrip("/")
-    entries = (
+    import price_list
+    entries = "".join(
+        f"<url><loc>{base}{path}</loc><lastmod>{config.HOSPITAL_DATA_UPDATED}</lastmod><priority>0.7</priority></url>" for path in price_list.sitemap_paths()
+    ) + (
         f'<url><loc>{base}/procedures/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.9</priority></url>'
         + "".join(
             f"<url><loc>{base}/procedures/{slug}/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.8</priority></url>"

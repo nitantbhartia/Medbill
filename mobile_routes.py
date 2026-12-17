@@ -100,7 +100,7 @@ async def search_hospitals(q: str = "", device_id: str = Depends(mobile_auth.dev
     token = f"%{query}%"
     with get_db() as db:
         rows = db.execute(
-            "SELECT facility_id, name, city, state FROM hospitals "
+            "SELECT facility_id, name, city, state FROM listed_hospitals "
             "WHERE name LIKE ? OR city LIKE ? "
             "ORDER BY CASE WHEN lower(name) LIKE lower(?) THEN 0 ELSE 1 END, name LIMIT ?",
             (token, token, f"{query}%", config.MOBILE_HOSPITAL_SEARCH_LIMIT),
