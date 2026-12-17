@@ -7,26 +7,40 @@ from main import app
 client = TestClient(app)
 
 
-def test_landing_leads_with_the_free_check_and_one_price():
-    text = re.sub(r"\s+", " ", client.get("/").text)
+def _home() -> str:
+    return re.sub(r"\s+", " ", client.get("/").text)
+
+
+def test_landing_leads_with_the_free_check_and_says_what_costs_money():
+    text = _home()
     assert "Is your hospital bill wrong?" in text and "Find out free." in text
     assert 'href="/scan"' in text
-    assert "Free" in text and "$19.99 once" in text
+    assert '<span class="bk-flow-price">$19.99</span> <h3>We write it</h3>' in text
     assert "You pay nothing" in text
-
-
-def test_landing_sells_only_the_report_and_names_no_other_product():
-    text = re.sub(r"\s+", " ", client.get("/").text)
-    assert "What&rsquo;s in your $19.99 report" in text
-    assert "One price: $19.99 per bill" in text
-    for stale in ("we dispute it for you", "Bills under $1,000", "Full refund", "Follow-ups", "household", "Household"):
+    for stale in ("we dispute it for you", "Bills under $1,000", "Full refund", "household", "Household"):
         assert stale not in text
 
 
-def test_landing_states_what_we_dont_do():
-    r = client.get("/")
-    assert "What we don&rsquo;t do" in r.text
-    assert 'href="/household"' not in r.text.split("<footer")[0]
+def test_landing_offers_mailing_only_when_it_is_switched_on(monkeypatch):
+    import config
+    monkeypatch.setattr(config, "MAIL_LETTERS_ENABLED", True)
+    assert "+$14.99" in _home() and "Certified Mail" in _home()
+    monkeypatch.setattr(config, "MAIL_LETTERS_ENABLED", False)
+    assert "$14.99" not in _home() and "You send it" in _home()
+
+
+def test_landing_promises_no_reduction_and_no_legal_help():
+    text = _home()
+    assert "we can&rsquo;t promise it" in text and "not a law firm" in text
+
+
+def test_landing_shows_typical_prices_for_people_without_a_bill(monkeypatch):
+    import price_list
+    monkeypatch.setattr(price_list, "typical_prices", lambda names: [{"code": "45378", "name": "Colonoscopy", "typical": 3228.0}])
+    text = _home()
+    assert 'href="/prices/45378/"' in text and "$3,228" in text
+    monkeypatch.setattr(price_list, "typical_prices", lambda names: [])
+    assert "Typical US list prices" not in _home() and 'id="hospital-search"' in _home()
 
 
 def test_search_console_tag_renders_only_when_configured(monkeypatch):
@@ -34,13 +48,6 @@ def test_search_console_tag_renders_only_when_configured(monkeypatch):
     assert "google-site-verification" not in client.get("/").text
     monkeypatch.setattr(config, "GOOGLE_SITE_VERIFICATION", "abc123")
     assert '<meta name="google-site-verification" content="abc123">' in client.get("/").text
-
-
-def test_landing_shows_the_real_dispute_letter_the_report_contains():
-    text = client.get("/").text
-    assert "DUPLICATE BILLING — CPT 36415 (Blood Draw)" in text
-    assert "CPT 80048 is not normally billed separately when CPT 80053 applies" in text
-    assert "A dispute letter" in text and "A phone script" in text
 
 
 def test_landing_hero_upload_posts_to_the_scan_api_and_falls_back_to_the_scan_page():

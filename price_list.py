@@ -111,6 +111,13 @@ def directory() -> list[dict]:
     return groups
 
 
+def typical_prices(names: dict[str, str]) -> list[dict]:
+    """Typical US list prices for these {code: name} services, in order, leaving out any we don't have."""
+    with get_db() as db:
+        found = {r["cpt_code"]: r["typical"] for r in db.execute("SELECT cpt_code, typical FROM price_typical WHERE scope = 'US'")}
+    return [{"code": c, "name": name, "typical": found[c]} for c, name in names.items() if c in found]
+
+
 def hospital_count() -> int:
     with get_db() as db:
         return db.execute("SELECT COUNT(*) FROM price_list_files").fetchone()[0]

@@ -46,10 +46,9 @@ def test_no_green_brand_color_left_in_templates():
 def test_homepage_shows_example_bill_with_flagged_errors_upfront():
     html = client.get("/").text
     hero = html.split('id="how"')[0]
-    assert 'class="bk-statement"' in hero
+    assert "Example of a full report" in hero
     assert "Billed twice for one draw." in hero
-    assert "Flagged, 3 charges" in hero and "$4,680.00" in hero
-    assert "to unlock" in hero
+    assert "$4,680" in hero and "worth questioning" in hero
 
 
 def test_guides_index_has_filter_and_labeled_start_path():
