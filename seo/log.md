@@ -97,3 +97,4 @@ Not fixed, needs a person (details in the audit report): unsourced statistics an
 - mammogram-cost: hospital cash prices from BillKarma's price lists. Refresh when the next price batch loads.
 - nicu-bills-explained: Health Care Cost Institute 2021 figures replace unsourced daily rates. Corrected the 2026 out-of-pocket limit and the birth-weight codes.
 - Re-check in January 2027: poverty-level dollar amounts, and hospital policies that change with them.
+- Same day: the hospital price page sitemap now lists only prices traced to a hospital's own file, and no duplicate hospitals. Takes out 1,682 of 40,000 pages. The pages still load.

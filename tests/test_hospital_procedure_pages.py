@@ -27,6 +27,11 @@ def _seed_price():
     _seed_hospital()
 
 
+def _run(sql: str):
+    with get_db() as db:
+        db.execute(sql)
+
+
 def test_procedure_page_shows_charge_fair_price_and_cheaper_alternative():
     _seed_price()
     _seed_cheaper_hospital()
@@ -54,11 +59,23 @@ def test_procedure_page_404_for_unknown_code_and_hospital():
 
 def test_sitemap_lists_only_widely_priced_codes(monkeypatch):
     _seed_price()
+    _run("UPDATE hospital_prices SET source_url = 'https://example.org/charges.csv'")
     assert get_hospital_procedure_sitemap_paths() == []
     monkeypatch.setattr(config, "HOSPITAL_PROCEDURE_MIN_HOSPITALS", 1)
     assert f"{HOSPITAL_PATH}/99285/" in get_hospital_procedure_sitemap_paths()
     assert f"{HOSPITAL_PATH}/99285/" in client.get("/sitemap-hospital-procedures.xml").text
     assert "sitemap-hospital-procedures.xml" in client.get("/sitemap.xml").text
+
+
+def test_sitemap_leaves_out_untraced_prices_and_duplicate_hospitals(monkeypatch):
+    _seed_price()
+    monkeypatch.setattr(config, "HOSPITAL_PROCEDURE_MIN_HOSPITALS", 1)
+    _run("UPDATE hospital_prices SET source_url = NULL")
+    assert get_hospital_procedure_sitemap_paths() == []
+    _run("UPDATE hospital_prices SET source_url = 'https://example.org/charges.csv'")
+    assert f"{HOSPITAL_PATH}/99285/" in get_hospital_procedure_sitemap_paths()
+    _run("INSERT INTO hospital_duplicates (facility_id, same_as) SELECT facility_id, 'fl/miami/other' FROM hospitals")
+    assert get_hospital_procedure_sitemap_paths() == []
 
 
 def test_rare_code_is_noindex_and_title_uses_plain_name(monkeypatch):
