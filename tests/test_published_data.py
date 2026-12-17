@@ -21,11 +21,13 @@ def fresh(monkeypatch, tmp_path):
             db.execute("INSERT OR REPLACE INTO hospital_opps_rates (cpt_code, national_payment_rate, effective_year) VALUES (?, ?, 2026)", (code, rate))
 
 
-def publish(monkeypatch, tmp_path, rows):
+def publish(monkeypatch, tmp_path, rows, withdrawn=()):
     with gzip.open(tmp_path / "hospital_prices.csv.gz", "wt", newline="") as f:
         writer = csv.DictWriter(f, FIELDS)
         writer.writeheader()
         writer.writerows({"description": "X", "cash_price": "", "source_url": URL, "updated_on": "2026-04-01", **r} for r in rows)
+    with gzip.open(tmp_path / "withdrawn_prices.csv.gz", "wt") as f:
+        f.write("\n".join(["hospital", *withdrawn]) + "\n")
     monkeypatch.setattr(config, "PUBLISHED_DATA_DIR", str(tmp_path))
 
 
@@ -102,3 +104,21 @@ def test_prices_from_a_replaced_file_do_not_linger(monkeypatch, tmp_path):
         for table in ("hospital_prices", "procedure_prices"):
             rows = db.execute(f"SELECT cpt_code, gross_charge FROM {table} WHERE facility_id = '100029' AND data_year = 2026").fetchall()
             assert [tuple(r) for r in rows] == [("70551", 1200)]
+
+
+def test_another_hospitals_prices_come_off_the_page_and_its_grade(monkeypatch, tmp_path):
+    hospital("100030", c70551=5000)
+    page = page_of("100030")
+    wrong = [{"hospital": page, "cpt_code": c, "gross_charge": 3000, "source_url": "https://example.org/childrens.csv"}
+             for c in ("70551", "70553", "74177", "99284", "99285", "71046")]
+    publish(monkeypatch, tmp_path, wrong)
+    published_data.load_hospital_prices_once()
+    with get_db() as db:
+        assert db.execute("SELECT billing_grade FROM billing_metrics WHERE facility_id = '100030'").fetchone()["billing_grade"] != "N/A"
+        db.execute("DELETE FROM data_refresh_log WHERE source = ?", (published_data.PRICES_SOURCE,))
+    publish(monkeypatch, tmp_path, [], withdrawn=[page])
+    assert published_data.load_hospital_prices_once()["withdrawn"] == 1
+    with get_db() as db:
+        for table in ("hospital_prices", "procedure_prices"):
+            assert not db.execute(f"SELECT 1 FROM {table} WHERE facility_id = '100030' AND data_year = 2026").fetchall()
+        assert db.execute("SELECT billing_grade FROM billing_metrics WHERE facility_id = '100030'").fetchone()["billing_grade"] == "N/A"

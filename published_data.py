@@ -2,6 +2,7 @@
 
 hospital_prices.csv.gz  list prices copied from hospitals' own standard-charges files, one clear price per procedure
 price_lists.csv.gz      the same hospitals' full lists, about 460 procedures (loaded by price_list.py)
+withdrawn_prices.csv.gz hospitals whose earlier prices turned out to be another hospital's, so they come off the site
 hospital_details.csv.gz exact map positions and facts from the federal hospital directory, and which of our pages are the same hospital
 zip_locations.csv.gz    ZIP code centers from the US Census Bureau's 2024 ZCTA gazetteer
 
@@ -28,7 +29,7 @@ from hospital_seo import (
 
 log = logging.getLogger(__name__)
 
-PRICES_SOURCE = "published_hospital_prices_2026_12c"  # c: every hospital whose price file we could find and read, with what insurers pay
+PRICES_SOURCE = "published_hospital_prices_2026_12d"  # d: hospitals that had been matched to another hospital's file
 DETAILS_SOURCE = "hospital_details_2026_12"
 ZIP_SOURCE = "zip_locations_census_2024"
 
@@ -98,7 +99,7 @@ def same_hospital_path(state_slug: str, city_slug: str, slug: str) -> str | None
 
 
 def _drop_replaced_prices(facility_id: str, source_urls: set[str]) -> None:
-    """When a hospital's prices now come from a different file, drop the ones left over from the old file."""
+    """Keep only the prices that came from these files. With none given, every price that came from a file goes."""
     marks = ", ".join("?" * len(source_urls))
     with get_db() as db:
         old = [r["cpt_code"] for r in db.execute(
@@ -138,10 +139,13 @@ def load_hospital_prices_once() -> dict | None:
                            (p["source_url"], p["updated_on"], facility_id, p["cpt_code"], config.PUBLISHED_PRICES_YEAR))
         _drop_replaced_prices(facility_id, {p["source_url"] for p in prices})
         loaded.add(facility_id)
+    withdrawn = {ids[h] for h in (r["hospital"] for r in _read("withdrawn_prices.csv.gz")) if h in ids and h not in by_hospital}
+    for facility_id in withdrawn:
+        _drop_replaced_prices(facility_id, set())
     recompute_billing_metrics()
     recompute_facility_billing_metrics()
-    generate_and_save_hospital_content(only_facility_ids=loaded)
-    result = {"hospitals": len(loaded), "prices": sum(map(len, by_hospital.values())), "unknown": unknown}
+    generate_and_save_hospital_content(only_facility_ids=loaded | withdrawn)
+    result = {"hospitals": len(loaded), "prices": sum(map(len, by_hospital.values())), "withdrawn": len(withdrawn), "unknown": unknown}
     log_refresh(PRICES_SOURCE, len(loaded), "success", json.dumps(result))
     log.warning("Published hospital prices loaded: %s", json.dumps(result))
     return result
