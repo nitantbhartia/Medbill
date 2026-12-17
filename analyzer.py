@@ -10,7 +10,8 @@ from code_lookup import CODE_SOURCE, fill_codes
 from db import get_db
 from rule_learning import demoted_rules
 from rule_sources import RULES
-from validators.pricing import check_pricing, get_medicare_locality, get_medicare_rate, validate_geo_match
+from validators.geo import state_of_zip
+from validators.pricing import units_of, check_pricing, get_medicare_locality, get_medicare_rate, validate_geo_match
 from validators.llm_review import review_findings
 from validators.innocent_explanations import apply_innocent_explanations
 from validators.duplicates import find_duplicates
@@ -48,18 +49,20 @@ def merge_eob_into_extracted(extracted: dict, eob_data: dict) -> dict:
         eob_by_cpt.setdefault(code, []).append((i, row))
 
     used_indices: set[int] = set()
+    matched: dict[int, dict] = {}
     for idx, item in enumerate(bill_items):
-        candidate = None
         code = (item.get("cpt_code") or "").strip()
-        if code and eob_by_cpt.get(code):
-            for eob_idx, eob in eob_by_cpt[code]:
-                if eob_idx not in used_indices:
-                    candidate = eob
-                    used_indices.add(eob_idx)
-                    break
-        if candidate is None and idx < len(eob_items) and idx not in used_indices:
-            candidate = eob_items[idx]
-
+        for eob_idx, eob in eob_by_cpt.get(code, []) if code else []:
+            if eob_idx not in used_indices:
+                matched[idx] = eob
+                used_indices.add(eob_idx)
+                break
+    for idx, item in enumerate(bill_items):
+        # With two different codes the same position means nothing, so it only counts when a code is missing.
+        if idx not in matched and idx < len(eob_items) and idx not in used_indices and not (item.get("cpt_code") and eob_items[idx].get("cpt_code")):
+            matched[idx] = eob_items[idx]
+            used_indices.add(idx)
+        candidate = matched.get(idx)
         if candidate is None:
             continue
         for fld in ("insurance_paid", "insurance_adjustment", "patient_responsibility"):
@@ -804,9 +807,9 @@ def replace_findings_and_insurance_fields(bill_id: int, extracted: dict, analysi
         for row, item in zip(stored, extracted.get("line_items", [])):
             db.execute(
                 "UPDATE line_items SET insurance_paid = ?, insurance_adjustment = ?, patient_responsibility = ?, "
-                "date_of_service = ? WHERE id = ?",
+                "date_of_service = ?, patient_share_estimated = ? WHERE id = ?",
                 (item.get("insurance_paid"), item.get("insurance_adjustment"), item.get("patient_responsibility"),
-                 item.get("date_of_service"), row["id"]),
+                 item.get("date_of_service"), 1 if item.get("_patient_resp_prorated") else 0, row["id"]),
             )
         db.execute("UPDATE bills SET total_findings = ?, total_potential_savings = ?, rules_version = ?, dataset_versions = ? WHERE id = ?",
                    (analysis["total_findings"], analysis["total_potential_savings"], config.RULES_VERSION,
@@ -860,7 +863,7 @@ def save_bill_and_findings(
         for item in extracted.get("line_items", []):
             medicare_rate = get_medicare_rate(item.get("cpt_code", "")) if item.get("cpt_code") else None
             markup = (
-                round(item["charged_amount"] / medicare_rate, 2)
+                round(item["charged_amount"] / (medicare_rate * units_of(item)), 2)
                 if medicare_rate and item.get("charged_amount")
                 else None
             )
@@ -868,8 +871,8 @@ def save_bill_and_findings(
                 "INSERT INTO line_items (bill_id, date_of_service, cpt_code, description, "
                 "quantity, charged_amount, insurance_paid, insurance_adjustment, "
                 "patient_responsibility, medicare_rate, markup_multiple, extraction_confidence, "
-                "needs_confirm, issue_kind, issue_field, modifiers, code_source, issue_choices) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                "needs_confirm, issue_kind, issue_field, modifiers, code_source, issue_choices, patient_share_estimated) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (
                     bill_id,
                     item.get("date_of_service"),
@@ -889,6 +892,7 @@ def save_bill_and_findings(
                     json.dumps(item.get("modifiers") or []),
                     item.get("code_source"),
                     item.get("issue_choices"),
+                    1 if item.get("_patient_resp_prorated") else 0,
                 ),
             )
 
@@ -928,14 +932,17 @@ def find_hospital_match(provider_name: str, zip_code: str | None) -> dict | None
         LEFT JOIN hospital_financials f ON f.facility_id = h.facility_id
         WHERE h.name LIKE ?
     """
+    state = state_of_zip(zip_code)
     with get_db() as db:
         candidates = []
         if zip_code:
-            rows = db.execute(base_query + " AND h.zip = ? LIMIT 10", (pattern, zip_code)).fetchall()
-            candidates = [dict(r) for r in rows]
-        if not candidates:
-            rows = db.execute(base_query + " LIMIT 30", (pattern,)).fetchall()
-            candidates = [dict(r) for r in rows]
+            candidates = [dict(r) for r in db.execute(base_query + " AND h.zip = ?", (pattern, zip_code)).fetchall()]
+        if not candidates and state:
+            candidates = [dict(r) for r in db.execute(base_query + " AND h.state = ?", (pattern, state)).fetchall()]
+        elif not candidates:
+            candidates = [dict(r) for r in db.execute(base_query, (pattern,)).fetchall()]
+    # Many hospitals share a name, so without a state only a near-exact name counts.
+    needed = config.HOSPITAL_MATCH_MIN if state else config.HOSPITAL_MATCH_MIN_NO_STATE
 
     if not candidates:
         return None
@@ -947,7 +954,7 @@ def find_hospital_match(provider_name: str, zip_code: str | None) -> dict | None
         if score > best_score:
             best_score, best = score, c
 
-    if best_score < 0.45:
+    if best_score < needed:
         return None
 
     best["match_confidence"] = round(best_score, 2)

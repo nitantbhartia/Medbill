@@ -114,6 +114,35 @@ def get_opps_rate(cpt_code: str, date_of_service: str | None = None) -> float | 
         return row["national_payment_rate"] if row else None
 
 
+def medicare_total(cpt_code: str, locality: str = "0000000", date_of_service: str | None = None) -> dict | None:
+    """The most Medicare pays for one unit: {"doctor", "hospital", "total"}. A hospital line is mostly the facility charge,
+    so when Medicare has a hospital outpatient (OPPS) rate for the code it is added to the physician fee; the physician
+    fee alone would overstate a markup several-fold. With no hospital rate, the doctor's office fee may be the higher one."""
+    doctor = get_medicare_rate(cpt_code, locality, date_of_service)
+    if not doctor:
+        return None
+    hospital = get_opps_rate(cpt_code, date_of_service) or 0
+    if not hospital:
+        doctor = max(doctor, get_office_rate(cpt_code, locality) or 0)
+    return {"doctor": doctor, "hospital": hospital, "total": doctor + hospital}
+
+
+def get_office_rate(cpt_code: str, locality: str) -> float | None:
+    """Medicare's fee when the same service is given in a doctor's office, which pays for the room and staff too."""
+    with get_db() as db:
+        row = db.execute("SELECT non_facility_rate AS rate FROM medicare_rates WHERE cpt_code = ? AND non_facility_rate > 0 "
+                         "ORDER BY locality = ? DESC, effective_year DESC LIMIT 1", (cpt_code, locality)).fetchone()
+    return row["rate"] if row else None
+
+
+def units_of(item: dict) -> int:
+    """How many units the line's amount covers. Medicare's rates are for one."""
+    try:
+        return max(1, int(float(item.get("quantity") or 1)))
+    except (TypeError, ValueError):
+        return 1
+
+
 def check_pricing(
     item: dict,
     locality: str,
@@ -124,17 +153,12 @@ def check_pricing(
     if not item.get("cpt_code") or not item.get("charged_amount"):
         return None
 
-    medicare_rate = get_medicare_rate(
-        item["cpt_code"], locality, item.get("date_of_service")
-    )
-    if not medicare_rate:
+    units = units_of(item)
+    rates = medicare_total(item["cpt_code"], locality, item.get("date_of_service"))
+    if not rates:
         return None
-    # A hospital line is mostly the facility charge. When Medicare has a hospital outpatient
-    # (OPPS) rate for the code, compare against the physician fee plus that rate: the most
-    # Medicare pays in total for the service. Comparing with the physician fee alone would
-    # overstate the markup several-fold.
-    opps_rate = get_opps_rate(item["cpt_code"], item.get("date_of_service"))
-    benchmark = medicare_rate + (opps_rate or 0)
+    medicare_rate, opps_rate = rates["doctor"] * units, rates["hospital"] * units
+    benchmark = medicare_rate + opps_rate
 
     markup = item["charged_amount"] / benchmark
 
@@ -156,6 +180,8 @@ def check_pricing(
 
     patient_resp = item.get("patient_responsibility")
     description = item.get("description") or "this service"
+    if units > 1:
+        description = f"{units} units of {description}"
     paid_for = (
         f"${benchmark:,.2f} in total (${medicare_rate:,.2f} to the doctor and ${opps_rate:,.2f} to the hospital)"
         if opps_rate else f"${medicare_rate:,.2f}"
@@ -182,6 +208,7 @@ def check_pricing(
         "charged": item["charged_amount"],
         "medicare_rate": round(benchmark, 2),
         "physician_rate": medicare_rate,
+        "units": units,
         "markup_multiple": round(markup, 1),
         "potential_savings": max(0, round(savings, 2)),
         "message": message,

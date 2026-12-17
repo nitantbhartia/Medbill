@@ -1,7 +1,7 @@
 import logging
 import re
 
-from fastapi import FastAPI, Form, Query, Request
+from fastapi import BackgroundTasks, FastAPI, Form, Query, Request
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from fastapi.responses import HTMLResponse, RedirectResponse, Response, JSONResponse
@@ -15,6 +15,7 @@ import dispute_service
 import esign as esign_module
 import payment as payment_module
 import report as report_module
+import report_links
 import slim_launch
 from api import router as api_router
 from mobile_routes import router as mobile_router
@@ -22,6 +23,7 @@ from mobile_bill_routes import router as mobile_bill_router
 from mobile_assistance_routes import router as mobile_assistance_router
 from mobile_hold_routes import router as mobile_hold_router
 from mobile_mail_routes import router as mobile_mail_router
+from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
 from mobile_purchase_routes import router as mobile_purchase_router
 from mobile_account_routes import router as mobile_account_router
 from advocacy_api import router as advocacy_router
@@ -33,7 +35,7 @@ from hospital_downloads import build_embed_snippet
 from es_pages import router as es_router, hreflang_links_for_english
 from analyzer import compute_case_summary, get_bill_results, get_stats
 from compliance import log_audit
-from hospital_procedure_pages import get_hospital_procedure_page, get_hospital_procedure_sitemap_paths
+from hospital_procedure_pages import get_hospital_procedure_page, get_hospital_procedure_sitemap_paths, has_set_aside_price
 from hospital_seo import (
     GRADE_THRESHOLDS,
     find_hospitals,
@@ -61,7 +63,7 @@ from procedure_content import get_content_page_data
 from hospital_rankings import get_ranked_state_slugs, get_state_ranking, ranking_description, ranking_title
 from tools_catalog import list_tools, get_tool
 import access_control
-from access_control import require_bill_access, require_case_access
+from access_control import get_or_create_session_id, grant_bill_access, require_bill_access, require_case_access, set_session_cookie
 from referrals import valid_referral
 import traffic
 
@@ -87,6 +89,7 @@ _docs = {} if config.ENV != "production" else {"docs_url": None, "redoc_url": No
 app = FastAPI(title=config.APP_NAME, **_docs)
 app.add_middleware(GZipMiddleware, minimum_size=1000)
 app.include_router(api_router)
+app.include_router(web_bill_router)
 app.include_router(mobile_router)
 app.include_router(mobile_bill_router)
 app.include_router(mobile_assistance_router)
@@ -600,6 +603,12 @@ def startup():
             apply_opps_benchmark_once()
         except Exception:
             logging.exception("OPPS re-benchmark failed; it will retry on the next deploy")
+        import published_data  # after the regrade, so the two never recompute grades at the same time
+        for load in (published_data.load_zip_locations_once, published_data.load_hospital_prices_once):
+            try:
+                load()
+            except Exception:
+                logging.exception("%s failed; it will retry on the next deploy", load.__name__)
     def _load_san_diego_prices():
         from price_file_loader import load_san_diego_prices_once, refresh_san_diego_page_text_once
         try:
@@ -778,6 +787,7 @@ async def results_page(request: Request, bill_id: int):
         "report_price": report_module.price_text(),
         "checkout_error": request.query_params.get("checkout_error", ""),
         "just_unlocked": request.query_params.get("unlocked") == "1",
+        **page_context(bill_id, unlocked),
         "meta_robots": "noindex, nofollow",
     }
     if unlocked:
@@ -787,7 +797,7 @@ async def results_page(request: Request, bill_id: int):
 
 
 @app.post("/report/checkout")
-async def report_checkout(request: Request, bill_id: int = Form(...), email: str = Form(...)):
+async def report_checkout(request: Request, background: BackgroundTasks, bill_id: int = Form(...), email: str = Form(...)):
     """Start the Stripe checkout for one bill, then send the browser to Stripe."""
     require_bill_access(request, bill_id)
     back = f"/results/{bill_id}"
@@ -800,7 +810,8 @@ async def report_checkout(request: Request, bill_id: int = Form(...), email: str
     for pending_id in report_module.pending_session_ids(bill_id)[:3]:
         try:
             if payment_module.get_session(pending_id).get("payment_status") == "paid":
-                report_module.mark_paid(pending_id)
+                if report_module.mark_paid(pending_id):
+                    background.add_task(report_links.email_buyer, bill_id)
                 return RedirectResponse(f"{back}?unlocked=1", status_code=303)
         except RuntimeError as exc:
             logging.getLogger(__name__).error("Could not check pending report payment %s: %s", pending_id, exc)
@@ -814,8 +825,23 @@ async def report_checkout(request: Request, bill_id: int = Form(...), email: str
     return RedirectResponse(session["url"], status_code=303)
 
 
+@app.get("/my-report/{token}", response_class=HTMLResponse)
+async def open_report_link(request: Request, token: str):
+    """The private link from the receipt email: lets this browser open the report, on any device."""
+    bill_id = report_links.bill_for(token) if len(token) <= 100 else None
+    if not bill_id or not get_bill_results(bill_id):
+        return templates.TemplateResponse("error.html", {"request": request, "meta_robots": "noindex, nofollow",
+                                                         "message": "This link doesn't work anymore. Write to support@billkarma.app and we'll help."}, status_code=404)
+    session_id, _ = get_or_create_session_id(request)
+    grant_bill_access(session_id, bill_id)
+    response = RedirectResponse(f"/results/{bill_id}", status_code=303)
+    set_session_cookie(response, session_id)
+    response.headers["Referrer-Policy"] = "no-referrer"
+    return response
+
+
 @app.get("/report/success", response_class=HTMLResponse)
-async def report_success(request: Request, session_id: str = ""):
+async def report_success(request: Request, background: BackgroundTasks, session_id: str = ""):
     """Where Stripe sends the buyer back. Confirms payment (the webhook may be a moment behind) and opens the report."""
     bill_id = report_module.bill_for_session(session_id) if 0 < len(session_id) <= 200 else None
     if not bill_id:
@@ -823,7 +849,8 @@ async def report_success(request: Request, session_id: str = ""):
     if not report_module.is_paid(bill_id):
         try:
             if payment_module.get_session(session_id).get("payment_status") == "paid":
-                report_module.mark_paid(session_id)
+                if report_module.mark_paid(session_id):
+                    background.add_task(report_links.email_buyer, bill_id)
         except RuntimeError as exc:
             logging.getLogger(__name__).error("Could not confirm report payment %s: %s", session_id, exc)
     if report_module.is_paid(bill_id):
@@ -1715,6 +1742,11 @@ async def good_faith_estimate_check_page(request: Request):
     )
 
 
+@app.get("/tools/charity-care/")
+async def charity_care_tool_redirect():
+    return RedirectResponse("/tools/hospital-financial-assistance-calculator/", status_code=301)
+
+
 @app.get("/tools/{slug}/", response_class=HTMLResponse)
 async def tool_detail(request: Request, slug: str):
     tool = get_tool(slug)
@@ -1777,20 +1809,6 @@ async def annual_report_2026(request: Request):
         "og_title": "2026 Hospital Price Report: Same Procedure, Different Price | BillKarma",
         "meta_description": "What U.S. hospitals list for the same procedure in their own price files, how far prices spread between hospitals, and how states compare. Free to cite.",
         "meta_robots": "index, follow",
-    })
-
-
-@app.get("/tools/charity-care/", response_class=HTMLResponse)
-async def charity_care_tool(request: Request):
-    canonical_url = f"{config.APP_URL.rstrip('/')}/tools/charity-care/"
-    return templates.TemplateResponse("charity_care_tool.html", {
-        "request": request,
-        "canonical_url": canonical_url,
-        "og_title": "Charity Care Eligibility Checker — Free Hospital Care (2026) | BillKarma",
-        "meta_description": "Find out if you qualify for free or reduced hospital care. Enter your state, household size, and income to check your charity care eligibility instantly.",
-        "meta_robots": "index, follow",
-        "fpl_base": config.FPL_ONE_PERSON,
-        "fpl_add": config.FPL_EACH_ADDITIONAL_PERSON,
     })
 
 
@@ -1980,6 +1998,8 @@ async def hospital_profile_page(request: Request, state_slug: str, city_slug: st
 @app.get("/hospitals/{state_slug}/{city_slug}/{hospital_slug}/{cpt_code}/", response_class=HTMLResponse)
 async def hospital_procedure_page(request: Request, state_slug: str, city_slug: str, hospital_slug: str, cpt_code: str):
     page = get_hospital_procedure_page(state_slug, city_slug, hospital_slug, cpt_code)
+    if not page and has_set_aside_price(state_slug, city_slug, hospital_slug, cpt_code):
+        return RedirectResponse(f"/hospitals/{state_slug}/{city_slug}/{hospital_slug}/", status_code=302)
     if not page:
         return templates.TemplateResponse("error.html", {"request": request, "message": "Price not found"}, status_code=404)
     return templates.TemplateResponse(
@@ -2458,9 +2478,7 @@ async def core_sitemap():
         (f"{base}/ai", "0.7"),
         (f"{base}/tools/", "0.8"),
         (f"{base}/fight-debt", "0.9"),
-        (f"{base}/savings", "0.8"),
         (f"{base}/shop", "0.8"),
-        (f"{base}/watch", "0.7"),
         (f"{base}/estimate", "0.9"),
         (f"{base}/rights/", "0.8"),
         (f"{base}/quiz", "0.9"),
@@ -2850,6 +2868,7 @@ async def robots_txt():
         "Disallow: /confirm/\n"
         "Disallow: /advocacy/\n"
         "Disallow: /my-bills\n"
+        "Disallow: /my-report/\n"
         "Disallow: /ops/\n\n"
         f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap.xml\n"
         f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-core.xml\n"
@@ -3191,28 +3210,11 @@ async def bill_score_public(request: Request, share_token: str):
     )
 
 
-# --- Community Savings Feed ---
-
-
-@app.get("/savings", response_class=HTMLResponse)
-async def savings_feed_page(request: Request):
-    """Community savings feed showing anonymized recent savings."""
-    from savings_feed import get_recent_savings, get_aggregate_stats
-    feed = get_recent_savings(30)
-    stats = get_aggregate_stats()
-    canonical_url = f"{config.APP_URL.rstrip('/')}/savings"
-    return templates.TemplateResponse(
-        "savings_feed.html",
-        {
-            "request": request,
-            "feed": feed,
-            "stats": stats,
-            "canonical_url": canonical_url,
-            "og_title": "Community Savings Feed | BillKarma",
-            "og_description": f"BillKarma users have found ${stats.get('total_savings_found', 0):,.0f} in billing errors. See real-time savings.",
-            "meta_robots": "index, follow",
-        },
-    )
+@app.get("/savings")
+@app.get("/watch")
+async def retired_page():
+    """The savings feed showed details of people's bills, and the price watch never sent its alerts."""
+    return RedirectResponse("/scan", status_code=301)
 
 
 # --- Pre-Care Price Shopper ---
@@ -3250,25 +3252,6 @@ async def price_shopper_page(
             "canonical_url": canonical_url,
             "og_title": f"Find Best Price for {proc_name} | BillKarma" if cpt else "Pre-Care Price Shopper | BillKarma",
             "og_description": f"Compare prices for {proc_name} near {zip_city}, {zip_state}. Find the cheapest provider." if cpt else "Compare procedure prices across hospitals, surgery centers, and imaging centers before scheduling.",
-            "meta_robots": "index, follow",
-        },
-    )
-
-
-# --- Bill Watch / Price Alerts ---
-
-
-@app.get("/watch", response_class=HTMLResponse)
-async def bill_watch_page(request: Request):
-    """Price watch subscription page."""
-    canonical_url = f"{config.APP_URL.rstrip('/')}/watch"
-    return templates.TemplateResponse(
-        "bill_watch.html",
-        {
-            "request": request,
-            "canonical_url": canonical_url,
-            "og_title": "Price Watch — Get Hospital Pricing Alerts | BillKarma",
-            "og_description": "Set alerts for hospitals, procedures, or ZIP codes. Get notified when pricing data changes.",
             "meta_robots": "index, follow",
         },
     )
@@ -3312,6 +3295,7 @@ async def my_bills_page(request: Request):
             "request": request,
             "bills": bills,
             "summary": summary,
+            "dispute_titles": DISPUTE_TITLES,
             "canonical_url": canonical_url,
             "og_title": "My Bills | BillKarma",
             "og_description": "Track all your scanned medical bills and savings in one place.",

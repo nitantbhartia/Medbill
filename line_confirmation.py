@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 import re
 
 import analyzer
@@ -12,6 +13,7 @@ from db import get_db
 
 CODE = re.compile(r"[0-9A-Z]{5}")
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
+ZIP = re.compile(r"\d{5}")
 NUMBER_FIELDS = {"charged_amount", "insurance_paid", "insurance_adjustment", "patient_responsibility"}
 EDITABLE_FIELDS = NUMBER_FIELDS | {"quantity", "cpt_code", "date_of_service"}
 
@@ -68,15 +70,79 @@ def apply_confirmations(bill_id: int, confirmations: list[dict]) -> None:
     analyzer.replace_findings_and_insurance_fields(bill_id, extracted, analysis)
 
 
-def record_web_corrections(bill_id: int, original_rows, edited_items: list[dict]) -> None:
-    """Corrections made on the web confirm page, compared with what the scan read, line by line."""
-    pairs = (("cpt_code", "cpt_code"), ("charged_amount", "billed_amount"), ("quantity", "quantity"))
+WEB_FIELDS = (("cpt_code", "cpt_code"), ("description", "description"), ("charged_amount", "billed_amount"),
+              ("quantity", "quantity"), ("patient_responsibility", "patient_responsibility"))
+
+
+def _web_value(field: str, value):
+    if field in ("cpt_code", "description"):
+        text = str(value or "").strip()[:500]
+        return (text.upper() if field == "cpt_code" else text) or None
+    if value is None:
+        return 1 if field == "quantity" else None
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
+        raise InvalidConfirmation("Amounts must be numbers.")
+    return max(1, int(value)) if field == "quantity" else float(value)
+
+
+def _web_lines(edited) -> list[dict]:
+    """The lines from the confirm page, by stored column. A field the page didn't send isn't there."""
+    if not isinstance(edited, list) or not all(isinstance(item, dict) for item in edited):
+        raise InvalidConfirmation("line_items must be a list")
+    lines = []
+    for item in edited:
+        line = {column: _web_value(column, item[key]) for column, key in WEB_FIELDS if key in item}
+        if any(line.get(key) is not None for key in ("cpt_code", "description", "charged_amount", "patient_responsibility")):
+            lines.append({"id": item.get("id"), **line})
+    if not lines:
+        raise InvalidConfirmation("Keep at least one line on the bill.")
+    return lines
+
+
+def apply_web_edits(bill_id: int, edited, zip_code: str) -> None:
+    """Save the confirm page's edits onto the scanned lines, then check the bill again. Dates, quantities, modifiers and the
+    insurer's amounts stay with their line, because the checks need them and the page doesn't show them."""
+    lines = _web_lines(edited)
     with get_db() as db:
-        for index, (row, edited) in enumerate(zip(original_rows, edited_items)):
-            for stored_field, edited_field in pairs:
-                if edited.get(edited_field) is not None and edited[edited_field] != row[stored_field]:
-                    db.execute(
-                        "INSERT INTO extraction_corrections (bill_id, line_index, field, extracted_value, confirmed_value, issue_kind) "
-                        "VALUES (?, ?, ?, ?, ?, ?)",
-                        (bill_id, index, stored_field, str(row[stored_field]), str(edited[edited_field]), "web_edit"),
-                    )
+        rows = {row["id"]: dict(row) for row in db.execute("SELECT * FROM line_items WHERE bill_id = ? ORDER BY id", (bill_id,))}
+        if not db.execute("SELECT 1 FROM bills WHERE id = ?", (bill_id,)).fetchone():
+            raise scan_pipeline.CannotRebuild("no such bill")
+        if ZIP.fullmatch(zip_code):
+            db.execute("UPDATE bills SET zip_code = ? WHERE id = ?", (zip_code, bill_id))
+        order, left = list(rows), dict(rows)
+        matches = [left.pop(line["id"], None) if isinstance(line["id"], int) else None for line in lines]
+        for position, line in enumerate(lines):
+            row = matches[position]
+            if row is None and line["id"] is None and line.get("cpt_code"):  # a caller that doesn't send ids
+                row = next((r for r in left.values() if r["cpt_code"] == line["cpt_code"]), None)
+                if row:
+                    left.pop(row["id"])
+            _save_web_line(db, bill_id, row, line, order.index(row["id"]) if row else None)
+        for row_id in left:
+            db.execute("DELETE FROM line_items WHERE id = ?", (row_id,))
+    bill, extracted = scan_pipeline.rebuild_extracted(bill_id)
+    analysis = analyzer.analyze_bill(extracted, bill["zip_code"] or "00000")
+    analyzer.replace_findings_and_insurance_fields(bill_id, extracted, analysis)
+    with get_db() as db:
+        db.execute("UPDATE bills SET status = 'analyzed' WHERE id = ?", (bill_id,))
+
+
+def _save_web_line(db, bill_id: int, row: dict | None, line: dict, index: int | None) -> None:
+    values = {column: value for column, value in line.items() if column != "id"}
+    if row is None:
+        values = {"quantity": 1, **values}
+        if values.get("charged_amount") is None:
+            values["charged_amount"] = values.get("patient_responsibility")
+        columns = ["bill_id", *values, "extraction_confidence"]
+        db.execute(f"INSERT INTO line_items ({', '.join(columns)}) VALUES ({', '.join('?' * len(columns))})",
+                   (bill_id, *values.values(), "high"))
+        return
+    changed = {column: value for column, value in values.items() if value != (row[column] or None if column in ("cpt_code", "description") else row[column])}
+    for column in changed:
+        if column != "description" and changed[column] is not None:
+            db.execute("INSERT INTO extraction_corrections (bill_id, line_index, field, extracted_value, confirmed_value, issue_kind) "
+                       "VALUES (?, ?, ?, ?, ?, 'web_edit')", (bill_id, index, column, str(row[column]), str(changed[column])))
+    if "patient_responsibility" in changed:
+        changed["patient_share_estimated"] = 0  # now it's the patient's own figure
+    changed.update(needs_confirm=0, extraction_confidence="high")
+    db.execute(f"UPDATE line_items SET {', '.join(f'{column} = ?' for column in changed)} WHERE id = ?", (*changed.values(), row["id"]))

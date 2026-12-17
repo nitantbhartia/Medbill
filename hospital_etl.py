@@ -522,8 +522,8 @@ def rebenchmark_hospital_prices() -> int:
             rate = opps.get(row["cpt_code"])
             markup = (row["gross_charge"] / rate) if rate and row["gross_charge"] else None
             db.execute(
-                "UPDATE hospital_prices SET medicare_rate = ?, markup_vs_medicare = ? WHERE id = ?",
-                (rate, markup, row["id"]),
+                "UPDATE hospital_prices SET medicare_rate = ?, medicare_benchmark_rate = ?, medicare_benchmark_type = 'opps', markup_vs_medicare = ? WHERE id = ?",
+                (rate, rate, markup, row["id"]),
             )
     return len(rows)
 
@@ -563,6 +563,8 @@ def upsert_hospital_price(facility_id: str, row: dict, data_year: int | None = N
                 avg_negotiated_rate=excluded.avg_negotiated_rate,
                 medicare_rate=excluded.medicare_rate,
                 markup_vs_medicare=excluded.markup_vs_medicare,
+                set_aside_gross=NULL,
+                set_aside_cash=NULL,
                 facility_type='hospital',
                 medicare_benchmark_type='opps',
                 medicare_benchmark_rate=excluded.medicare_rate

@@ -9,6 +9,7 @@ import re
 
 from config import APP_URL
 from db import get_db
+from validators.geo import state_of_zip
 
 _PROCEDURE_RADIUS_MILES = 75.0
 _EARTH_RADIUS_MILES = 3958.8
@@ -257,58 +258,6 @@ def get_zip_latlon(zip_code: str) -> tuple[float, float] | None:
         except Exception:
             return None
     return (float(row["lat"]), float(row["lon"])) if row else None
-
-
-def _resolve_state_from_zip(zip_code: str) -> str | None:
-    clean = (zip_code or "").strip()[:5]
-    if len(clean) != 5 or not clean.isdigit():
-        return None
-    prefix = clean[:3]
-    with get_db() as db:
-        # Prefer explicit ZIP centroid mapping when available.
-        row = db.execute(
-            "SELECT state FROM zip_latlon WHERE zip = ? AND state IS NOT NULL AND trim(state) <> '' LIMIT 1",
-            (clean,),
-        ).fetchone()
-        if row and row["state"]:
-            return str(row["state"]).strip().upper()
-
-        # Fallback to ZIP prefix -> state mapping used by locality benchmarks.
-        row = db.execute(
-            "SELECT state FROM zip_locality_map WHERE zip_prefix = ? AND state IS NOT NULL AND trim(state) <> '' LIMIT 1",
-            (prefix,),
-        ).fetchone()
-        if row and row["state"]:
-            return str(row["state"]).strip().upper()
-
-        # Last resort: infer from facilities/hospitals that carry this exact ZIP.
-        row = db.execute(
-            """
-            SELECT state, COUNT(*) AS cnt
-            FROM (
-                SELECT UPPER(state) AS state
-                FROM facilities
-                WHERE zip IS NOT NULL
-                  AND substr(zip, 1, 5) = ?
-                  AND state IS NOT NULL
-                  AND trim(state) <> ''
-                UNION ALL
-                SELECT UPPER(state) AS state
-                FROM hospitals
-                WHERE zip IS NOT NULL
-                  AND substr(zip, 1, 5) = ?
-                  AND state IS NOT NULL
-                  AND trim(state) <> ''
-            ) s
-            GROUP BY state
-            ORDER BY cnt DESC, state ASC
-            LIMIT 1
-            """,
-            (clean, clean),
-        ).fetchone()
-        if row and row["state"]:
-            return str(row["state"]).strip().upper()
-    return None
 
 
 def _resolve_county_from_zip(zip_code: str) -> str | None:
@@ -825,7 +774,7 @@ def _get_nearest_same_state_providers_for_cpt(
     grade_ab_only: bool,
     sort_by: str,
 ) -> list[dict]:
-    state = _resolve_state_from_zip(zip_code)
+    state = state_of_zip(zip_code)
     county = _resolve_county_from_zip(zip_code)
     if not state and not county:
         return []
@@ -851,6 +800,9 @@ def _get_nearest_same_state_providers_for_cpt(
                 else "AND UPPER(COALESCE(f.state, h.state)) = ?"
             )
             params: list = [cpt_code, scope_value, *type_params]
+            if scope == "county" and state:  # many states share county names, such as Orange or Washington
+                scope_predicate += " AND UPPER(COALESCE(f.state, h.state)) = ?"
+                params.insert(2, state)
             rows = db.execute(
                 f"""
                 {_ALL_PRICES_CTE}
@@ -933,7 +885,7 @@ def _get_providers_without_zip_coords(
     if normalized_type not in allowed:
         normalized_type = "all"
     zip_clean = (zip_code or "").strip()[:5]
-    state = _resolve_state_from_zip(zip_clean)
+    state = state_of_zip(zip_clean)
     if zip_clean and state is None:
         # Avoid showing misleading nationwide "nearby" results when geo resolution fails.
         return []

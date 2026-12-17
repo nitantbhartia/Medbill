@@ -138,7 +138,7 @@
             <h2>Have a bill like this?</h2>
             <p>Upload it and see each charge next to what Medicare pays. Free, no account.</p>
             <a href="/scan" class="bk-btn bk-btn-block">Check my bill free</a>
-            <p class="bk-side-small">Want us to dispute it? Flat fee from $29, refunded if the bill isn&rsquo;t reduced.</p>
+            {% if not config.SLIM_LAUNCH %}<p class="bk-side-small">Want us to dispute it? Flat fee from $29, refunded if the bill isn&rsquo;t reduced.</p>{% endif %}
         </div>
     </aside>
 </div>

@@ -56,9 +56,9 @@ def _refund_unmailed(order: dict, reason: str) -> None:
         mail_orders.refund(order["id"])
 
 
-def catch_up() -> None:
-    """Daily: read each open letter's scans from Lob, in case a webhook never arrived."""
-    for order in _orders("status IN ('printing', 'in_transit') AND paid_at > ?", (mail_orders.hours_ago(config.MAIL_KEEP_TEXT_DAYS * 24),)):
+def _read_from_lob(orders: list[dict]) -> None:
+    """Each letter's own record at Lob, in case a webhook never arrived."""
+    for order in orders:
         try:
             letter = lob_client.get_letter(order["lob_id"])
         except (lob_client.LobRejected, lob_client.LobUnavailable):
@@ -66,10 +66,18 @@ def catch_up() -> None:
         if letter.get("deleted"):
             _refund_unmailed(order, "letter.deleted")
             continue
+        if letter.get("status") == "failed":  # Lob couldn't turn it into a printable letter, so it is never mailed
+            _refund_unmailed(order, "letter.failed")
+            continue
         for scan in letter.get("tracking_events") or []:
             step = SCAN_STEPS.get(str(scan.get("name") or "").lower())
             if step:
                 _record_step(order, step, _utc(scan.get("time")))
+
+
+def catch_up() -> None:
+    """Daily: every open letter."""
+    _read_from_lob(_orders("status IN ('printing', 'in_transit') AND paid_at > ?", (mail_orders.hours_ago(config.MAIL_KEEP_TEXT_DAYS * 24),)))
     for order in orders_needing_attention():
         log.warning("Mail order %s needs attention: %s", order["public_id"], order["status"])
 
@@ -108,6 +116,8 @@ def alert_team() -> None:
 
 def retry_cancellations() -> None:
     """Letters someone canceled while the printer wasn't answering."""
+    for order in _orders("status = 'paid' AND cancel_requested_at IS NOT NULL"):
+        mail_orders.submit(order["id"])
     for order in _orders("status = 'printing' AND cancel_requested_at IS NOT NULL"):
         try:
             mail_orders.finish_cancel(order)
@@ -137,6 +147,8 @@ def run_hourly() -> None:
         mail_orders.submit(order["id"])
     for order in _orders("status = 'refund_pending'"):
         mail_orders.refund(order["id"])
+    # A letter that fails does so before it is printed, so the new ones are read every hour. Reading is free.
+    _read_from_lob(_orders("status = 'printing' AND paid_at > ?", (mail_orders.hours_ago(config.MAIL_WATCH_HOURS),)))
     alert_team()
 
 

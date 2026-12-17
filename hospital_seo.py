@@ -11,6 +11,7 @@ import time
 from collections import defaultdict
 
 from config import APP_URL, ENABLE_FREE_MAPS, GRADED_LETTERS, SEO_META_MAX_CHARS, SEO_TITLE_MAX_CHARS
+import price_screen
 from db import get_db
 
 log = logging.getLogger(__name__)
@@ -206,9 +207,9 @@ def normalize_state_code(state: str | None, zip_code: str | None) -> str | None:
         return txt
     if txt in STATE_CODE_FOR_NAME:
         return STATE_CODE_FOR_NAME[txt]
-    from procedure_pages import _resolve_state_from_zip
+    from validators.geo import state_of_zip
 
-    inferred = _resolve_state_from_zip(zip_code or "")
+    inferred = state_of_zip(zip_code or "")
     return inferred if inferred in VALID_STATE_CODES else None
 
 
@@ -1553,6 +1554,7 @@ def _grade_from_avg_markup(avg_markup: float | None) -> str:
 
 
 def recompute_benchmarks() -> int:
+    price_screen.screen_prices()
     with get_db() as db:
         db.execute("DELETE FROM benchmark_averages")
         rows = db.execute(
@@ -1625,6 +1627,8 @@ def recompute_benchmarks() -> int:
 
 def recompute_billing_metrics(only_facility_ids: set[str] | None = None) -> int:
     """Grade every hospital, or just the given ones; state rank and national percentile are always refreshed for all."""
+    price_screen.screen_prices(only_facility_ids)
+    unfair_mix = price_screen.too_few_left_to_grade()
     with get_db() as db:
         facilities = db.execute("SELECT facility_id, state FROM hospitals").fetchall()
         if only_facility_ids is not None:
@@ -1654,8 +1658,10 @@ def recompute_billing_metrics(only_facility_ids: set[str] | None = None) -> int:
                 (f["facility_id"],),
             ).fetchall()
 
-            if len(rows) < min_points:
-                if not tf:
+            if len(rows) < min_points or f["facility_id"] in unfair_mix:
+                if f["facility_id"] in unfair_mix:
+                    ungraded_reason = "mostly_surgeons_fees"
+                elif not tf:
                     ungraded_reason = "missing_transparency_file"
                 elif tf["parse_status"] == "not_found":
                     ungraded_reason = "transparency_file_not_found"
@@ -1788,6 +1794,7 @@ def recompute_billing_metrics(only_facility_ids: set[str] | None = None) -> int:
 
 def recompute_facility_billing_metrics() -> int:
     """Compute billing metrics across hospitals, ASCs, and imaging centers."""
+    unfair_mix = price_screen.too_few_left_to_grade()
     with get_db() as db:
         facilities = db.execute(
             """
@@ -1840,7 +1847,7 @@ def recompute_facility_billing_metrics() -> int:
             markups = _filter_markup_outliers(raw_markups)
 
             min_points = 10 if facility_type == "hospital" else 5
-            if len(markups) < min_points:
+            if len(markups) < min_points or facility_id in unfair_mix:
                 db.execute(
                     """
                     INSERT INTO facility_billing_metrics (
@@ -1930,15 +1937,13 @@ def _generate_ungraded_intro(hospital: dict) -> str:
 
     if procedures > 0:
         intro += (
-            f" BillKarma was unable to compute a billing grade for this hospital because"
-            f" their published price transparency file contains only {procedures}"
-            f" procedure{'s' if procedures != 1 else ''}"
-            " — insufficient for a representative markup analysis."
+            f" BillKarma doesn't grade this hospital because we have only {procedures}"
+            f" price{'s' if procedures != 1 else ''} from it that we can fairly compare with what Medicare pays hospitals."
         )
     else:
         intro += (
-            " BillKarma was unable to compute a billing grade for this hospital because"
-            " no usable pricing data was found in their published price transparency file."
+            " BillKarma doesn't grade this hospital because we have no prices from it that we can"
+            " fairly compare with what Medicare pays hospitals."
         )
 
     if compliance == "Non-compliant":
@@ -2050,8 +2055,8 @@ def generate_deterministic_tips(hospital: dict, financials: dict, comparison: di
             )
 
         para1 = (
-            f"{name} does not have enough pricing data in their published file for BillKarma"
-            " to compute a billing grade. However, you can still dispute individual charges"
+            f"We don't have enough comparable prices from {name} to give it a billing grade."
+            " You can still dispute individual charges"
             f" using Medicare rates as your benchmark.{markup_hint}"
         )
 

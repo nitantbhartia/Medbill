@@ -135,7 +135,9 @@ def unlock_with_purchase(device_id: str, bill_id: int, transaction_id: str) -> N
     existing = report.bill_for_session(key)
     if existing == bill_id:
         return
-    if existing is not None:
+    with get_db() as db:
+        spent = db.execute("SELECT 1 FROM spent_purchases WHERE purchase_key = ?", (key,)).fetchone()
+    if existing is not None or spent:
         raise HTTPException(409, "This purchase was already used for another bill")
     if not _transaction_is_genuine(device_id, transaction_id):
         raise HTTPException(402, "We couldn't verify that purchase")
@@ -170,16 +172,17 @@ def grant_reward_plus(device_id: str, days: int) -> None:
             (device_id, f"+{days} days"))
 
 
-def _reward_plus_active(device_id: str) -> bool:
+def reward_plus_until(device_id: str) -> str | None:
+    """When free Plus ends, or None when there is none running."""
     with get_db() as db:
-        row = db.execute("SELECT 1 FROM mobile_entitlements WHERE device_id = ? AND reward_plus_until > datetime('now')",
+        row = db.execute("SELECT reward_plus_until FROM mobile_entitlements WHERE device_id = ? AND reward_plus_until > datetime('now')",
                          (device_id,)).fetchone()
-    return row is not None
+    return row["reward_plus_until"] if row else None
 
 
 def plus_is_active(device_id: str, force_refresh: bool = False) -> bool:
     """Cached Plus status; refreshed from RevenueCat when older than MOBILE_PLUS_CACHE_SECONDS or when forced."""
-    if _reward_plus_active(device_id):
+    if reward_plus_until(device_id):
         return True
     with get_db() as db:
         row = db.execute(

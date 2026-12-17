@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 
 from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Request
 from fastapi.concurrency import run_in_threadpool
@@ -19,7 +20,9 @@ import mail_orders
 import mail_tracking
 import mobile_auth
 import mobile_purchases
-from api import _check_rate_limit
+import report
+import spend_limits
+from api import _check_rate_limit, _request_client_key
 from compliance import log_audit
 from db import get_db
 from mobile_routes import ok
@@ -30,6 +33,9 @@ ADDRESS_FIELDS = {"name": config.MAIL_NAME_MAX_LEN, "line1": config.MAIL_LINE_MA
 CHECK_THE_UNIT = {"deliverable_unnecessary_unit", "deliverable_incorrect_unit", "deliverable_missing_unit"}
 PO_BOX = re.compile(r"\bP\.?\s*O\.?\s*Box\b", re.IGNORECASE)
 ONE_LINE_ADDRESS = re.compile(r"(?P<street>.+?),\s*(?P<city>[^,]+),\s*(?P<state>[A-Za-z]{2})\.?,?\s+(?P<zip>\d{5}(?:-\d{4})?)\s*$", re.DOTALL)
+
+
+_checked: dict[tuple, tuple[dict, float]] = {}  # in memory only
 
 
 def _open_bill(device_id: str, bill_id: int) -> dict:
@@ -66,7 +72,28 @@ def _split_address(text: str | None) -> dict | None:
     return {"line1": street.strip(), "line2": unit.strip(), "city": match["city"].strip(), "state": match["state"].upper(), "zip": match["zip"]}
 
 
-def _check_with_lob(address: dict) -> dict:
+def _came_back_from(bill_id: int, address: dict | None) -> bool:
+    with get_db() as db:
+        rows = db.execute("SELECT recipient_json FROM mail_orders WHERE bill_id = ? AND status = 'returned'", (bill_id,)).fetchall()
+    failed = [json.loads(row["recipient_json"] or "{}") for row in rows]
+    return any(address and all(str(old.get(key) or "").lower() == address[key].lower() for key in ("line1", "city", "state")) for old in failed)
+
+
+def _check_with_lob(address: dict, device_id: str, request: Request) -> dict:
+    """Lob charges for each look, so an address checked in the last hour isn't looked up again. The name isn't part of the check."""
+    now = time.monotonic()
+    for old in [key for key, (_, at) in list(_checked.items()) if now - at > config.MAIL_CHECK_REUSE_SECONDS]:
+        _checked.pop(old, None)
+    key = tuple(address[field].lower() for field in ("line1", "line2", "city", "state", "zip"))
+    found = _checked.get(key, (None, now))[0]
+    if not found:
+        spend_limits.count_lookup(device_id, _request_client_key(request))
+        found = _ask_lob(address)
+        _checked[key] = (found, now)
+    return {"result": found["result"], "normalized": {**found["normalized"], "name": address["name"]}}
+
+
+def _ask_lob(address: dict) -> dict:
     try:
         found = lob_client.verify_address(address)
     except lob_client.LobRejected:
@@ -81,6 +108,20 @@ def _check_with_lob(address: dict) -> dict:
 def _require_enabled() -> None:
     if not mail_orders.is_enabled():
         raise HTTPException(503, "Mailing isn't available right now.")
+
+
+def _has_charges(bill_id: int) -> bool:
+    with get_db() as db:
+        return bool(db.execute("SELECT 1 FROM findings WHERE bill_id = ? AND finding_type != 'price_info' LIMIT 1", (bill_id,)).fetchone())
+
+
+def _require_a_mailable_bill(device_id: str) -> None:
+    """Address checks cost us money, so they are only for someone who could mail a letter. A bill with nothing to dispute is
+    unlocked for free, so it doesn't count."""
+    with get_db() as db:
+        bills = [row["bill_id"] for row in db.execute("SELECT bill_id FROM bill_access_sessions WHERE session_id = ? ORDER BY bill_id DESC", (device_id,))]
+    if not any(_has_charges(bill_id) and report.is_unlocked(bill_id) for bill_id in bills):
+        raise HTTPException(403, "Unlock a bill with charges to dispute before mailing a letter.")
 
 
 @router.get("/api/m/bills/{bill_id}/timeline")
@@ -121,6 +162,8 @@ def mail_options(bill_id: int, device_id: str = Depends(mobile_auth.device_from_
                    "recipient": None, "recipient_text": None, "recipient_source": None, "po_box": False, "phone": None})
     contact = bill_contact.contact_for(bill)
     text = contact["address"]
+    if text and _came_back_from(bill_id, _split_address(text)):
+        text = None  # the last letter to this address was returned, so the person types the right one
     source = None if not text else "bill" if bill.get("billing_address") else "directory"
     return ok({"enabled": True, "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
                "recipient": _split_address(text), "recipient_text": text, "recipient_source": source,
@@ -128,14 +171,15 @@ def mail_options(bill_id: int, device_id: str = Depends(mobile_auth.device_from_
 
 
 @router.post("/api/m/mail/check-address")
-def check_address(payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+def check_address(request: Request, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     """Nothing is stored. The address goes to Lob, so the person must have agreed first."""
     _require_enabled()
     if payload.get("agreed_to_share") is not True:
         raise HTTPException(400, "The person must agree before an address is shared with Lob")
+    _require_a_mailable_bill(device_id)
     if not _check_rate_limit(f"m-mail-check:{device_id}", config.MAIL_CHECKS_PER_HOUR):
         raise HTTPException(429, "Too many address checks. Try again later.")
-    return ok(_check_with_lob(_address(payload.get("address"), "The")))
+    return ok(_check_with_lob(_address(payload.get("address"), "The"), device_id, request))
 
 
 def _letter_for_paper(payload: dict) -> tuple[str, dict, dict]:
@@ -169,9 +213,7 @@ def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
         raise HTTPException(400, "Update the app to mail a letter.")
     if payload["kind"] == "follow_up" and not follow_up_letter.first_letter(bill_id):
         raise HTTPException(409, "Send your first letter before a follow-up.")
-    with get_db() as db:
-        charges = db.execute("SELECT COUNT(*) FROM findings WHERE bill_id = ? AND finding_type != 'price_info'", (bill_id,)).fetchone()[0]
-    if not charges:
+    if not _has_charges(bill_id):
         raise HTTPException(409, "This bill has no charges to dispute.")
     if dispute_timeline.is_being_mailed(bill_id):
         raise HTTPException(409, "A letter for this bill is already being mailed.")
@@ -180,7 +222,7 @@ def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
 
 
 @router.post("/api/m/bills/{bill_id}/mail-orders")
-def create_order(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+def create_order(request: Request, bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     """The person approved this exact text and recipient. Everything the app checked is checked again here."""
     _open_bill(device_id, bill_id)
     _require_enabled()
@@ -198,7 +240,7 @@ def create_order(bill_id: int, payload: dict, device_id: str = Depends(mobile_au
         raise HTTPException(400, f"Letters can be at most {config.MAIL_MAX_PAGES} pages. Choose fewer charges.")
     for address, confirmed, who in ((sender, payload.get("sender_unit_confirmed"), "your"),
                                     (recipient, payload.get("recipient_unit_confirmed"), "the hospital's")):
-        result = _check_with_lob(address)["result"]
+        result = _check_with_lob(address, device_id, request)["result"]
         if result == "undeliverable" or (result == "check_unit" and confirmed is not True):
             raise HTTPException(400, f"USPS can't deliver to {who} address. Check it and try again.")
     disputed = payload.get("disputed")

@@ -230,13 +230,14 @@ def ensure_full_medicare_rates() -> bool:
         return False
 
 
-OPPS_BENCHMARK_SOURCE = "opps_benchmark_v1"
+OPPS_BENCHMARK_SOURCE = "opps_benchmark_v4"  # v4: surgeons' fees no longer count as hospital prices
 
 
 def apply_opps_benchmark_once() -> bool:
     """One-time regrade after switching hospital markups from the physician fee to OPPS.
     Recorded in data_refresh_log so it runs on one deploy only. Returns True if it ran."""
     from hospital_etl import rebenchmark_hospital_prices
+    from hospital_seo import recompute_facility_billing_metrics
     with get_db() as db:
         done = db.execute(
             "SELECT 1 FROM data_refresh_log WHERE source = ? AND status = 'success' LIMIT 1",
@@ -247,6 +248,7 @@ def apply_opps_benchmark_once() -> bool:
     rows = rebenchmark_hospital_prices()
     recompute_benchmarks()
     graded = recompute_billing_metrics()
+    recompute_facility_billing_metrics()
     generate_and_save_hospital_content()
     log_refresh(OPPS_BENCHMARK_SOURCE, rows, "success", f"hospitals regraded={graded}")
     log.warning("Hospital markups re-benchmarked to OPPS: rows=%s hospitals=%s", rows, graded)

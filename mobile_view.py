@@ -34,7 +34,7 @@ def free_charge(results: dict) -> dict | None:
         return {"code": best["code"], "description": best["description"], "reason_label": reason["label"]}
     return {
         "code": best["code"], "description": best["description"], "date": best["date"],
-        "charged": best["charged"], "medicare_rate": best["medicare_rate"], "markup": best["markup"],
+        "charged": best["charged"], "medicare_rate": best["medicare_rate"], "units": best["units"], "markup": best["markup"],
         "savings": best["savings"], "severity": best["severity"], "strong": True,
         "reason_label": reason["label"], "reason_message": reason["message"], "basis": reason["basis"],
     }

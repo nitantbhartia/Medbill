@@ -8,6 +8,7 @@ import urllib.request
 from email.utils import parseaddr
 from html import escape
 
+from fastapi import HTTPException
 from google import genai
 from google.genai import types
 
@@ -15,6 +16,7 @@ import config
 import dispute_service
 import email_service
 import outcome_verification
+import spend_limits
 from db import get_db
 
 log = logging.getLogger(__name__)
@@ -76,13 +78,14 @@ def classify_reply(body: str) -> dict:
     """Ask Gemini what the hospital decided. Falls back to 'unclear' if it can't be read."""
     unclear = {"outcome": "unclear", "reason": None, "new_balance": None, "summary": "The hospital replied. Read their message below."}
     try:
+        spend_limits.count_ai_text()
         response = genai.Client(api_key=config.GEMINI_API_KEY).models.generate_content(
             model=config.GEMINI_MODEL,
             contents=CLASSIFY_PROMPT + body[:MAX_REPLY_CHARS],
             config=types.GenerateContentConfig(response_mime_type="application/json"),
         )
         result = json.loads(response.text)
-    except (ValueError, TypeError, OSError, genai.errors.APIError) as exc:
+    except (ValueError, TypeError, OSError, HTTPException, genai.errors.APIError) as exc:
         log.error("Could not classify hospital reply: %s", exc)
         return unclear
     if result.get("outcome") not in OUTCOMES:
@@ -126,7 +129,10 @@ def process_reply(inbound_email_id: str) -> str:
     case_id = find_case_id(email["subject"], email["body"])
     case = dispute_service.get_case(case_id) if case_id else None
     if not case:
-        log.warning("Inbound email %s matches no dispute case (subject %r)", inbound_email_id, email["subject"])
+        log.warning("Inbound email %s matches no dispute case", inbound_email_id)
+        return "ignored"
+    if not _from_hospital(email["sender"], case["hospital_billing_email"]):
+        log.warning("Inbound email %s for case %d is not from the hospital's billing address", inbound_email_id, case_id)
         return "ignored"
 
     result = classify_reply(email["body"])
@@ -143,11 +149,11 @@ def process_reply(inbound_email_id: str) -> str:
 
     dispute_service.add_strategy_note(case_id, f"Hospital replied: {result['summary']}")
     savings = _savings(case_id, result["outcome"], result["new_balance"])
-    can_resolve = case["status"] in OPEN_CASE_STATUSES and _from_hospital(email["sender"], case["hospital_billing_email"])
+    can_resolve = case["status"] in OPEN_CASE_STATUSES
     if result["outcome"] in ("reduced", "forgiven") and savings and can_resolve:
         dispute_service.mark_resolved(case_id, result["outcome"], savings)
     elif result["outcome"] in ("reduced", "forgiven"):
-        dispute_service.add_strategy_note(case_id, "Reply not applied automatically: sender is not the hospital billing office or the case is closed.")
+        dispute_service.add_strategy_note(case_id, "Reply not applied automatically: the case is closed or the amount isn't clear.")
     if result["outcome"] == "denied":
         _record_rejection(case, result["reason"])
     _notify_patient(case, result)

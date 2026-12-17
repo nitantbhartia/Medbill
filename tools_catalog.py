@@ -32,14 +32,14 @@ TOOLS: list[dict[str, Any]] = [
                 "primary_url": "/scan",
                 "secondary_label": "Upload My Bill Instead",
                 "secondary_url": "/scan",
-                "footnote": "Free audit. $29-149 to fight it. No savings? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             },
             "none_found": {
                 "headline": "No obvious coding errors found based on the codes you entered.",
                 "body": "Coding errors are only one type of overcharge. Upload your full bill and our AI also checks for prices above published rates, assistance eligibility, and No Surprises Act violations.",
                 "primary_label": "Upload My Bill for a Full Audit - Free",
                 "primary_url": "/scan",
-                "footnote": "Free audit. $29-149 to fight it. No savings? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             },
         },
     },
@@ -64,24 +64,24 @@ TOOLS: list[dict[str, Any]] = [
         "ctas": {
             "likely_eligible": {
                 "headline": "Good news - you likely qualify for financial assistance.",
-                "body": "You could receive 50-100% off your bill. We handle the entire application, dispute overcharges, and follow up until resolved.",
-                "primary_label": "Upload My Bill - We'll File for You",
+                "body": "You could receive 50-100% off your bill. Ask the hospital for its financial assistance application, and check the bill for errors before you pay.",
+                "primary_label": "Check My Bill for Errors",
                 "primary_url": "/scan",
-                "footnote": "Free audit. $29-149 to fight it. No savings? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             },
             "may_not_qualify": {
                 "headline": "You may not qualify for financial assistance based on standard thresholds.",
                 "body": "That does not mean you should pay full price. Hospitals often overcharge versus Medicare rates.",
                 "primary_label": "Upload My Bill - See What You Actually Owe",
                 "primary_url": "/scan",
-                "footnote": "Free audit. $29-149 to fight it. No savings? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             },
             "for_profit": {
                 "headline": "This appears to be a for-profit hospital and not required to offer 501(r) charity care.",
                 "body": "You still have options: dispute billing errors, request prompt-pay discounts, and negotiate.",
                 "primary_label": "Upload My Bill - Find Your Overcharges",
                 "primary_url": "/scan",
-                "footnote": "Free audit. $29-149 to fight it. No savings? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             },
         },
     },
@@ -108,12 +108,12 @@ TOOLS: list[dict[str, Any]] = [
         "ctas": {
             "generated": {
                 "headline": "Your dispute letter is ready.",
-                "body": "What happens next matters more than the letter itself. Want us to send this and handle day 7, 14, 30, and 45 follow-ups?",
-                "primary_label": "Upload My Bill - We Handle Everything",
+                "body": "What happens next matters more than the letter itself. Send it by certified mail, keep a copy, and follow up in 30 days if you hear nothing.",
+                "primary_label": "Check My Bill",
                 "primary_url": "/scan",
                 "secondary_label": "Upload My Bill for a Stronger Dispute",
                 "secondary_url": "/scan",
-                "footnote": "$29-149 flat fee. No savings in 45 days? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             }
         },
     },
@@ -138,24 +138,24 @@ TOOLS: list[dict[str, Any]] = [
         "ctas": {
             "protected": {
                 "headline": "Your bill is likely protected under the No Surprises Act.",
-                "body": "If you are being billed above in-network cost-sharing, this may be illegal. We can file the dispute on your behalf.",
+                "body": "If you are being billed above in-network cost-sharing, this may be illegal. You can file a complaint at cms.gov/nosurprises.",
                 "primary_label": "Upload My Bill - File a No Surprises Act Dispute",
                 "primary_url": "/scan",
-                "footnote": "Free audit. $29-149 to fight it. No savings? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             },
             "not_protected": {
                 "headline": "Your situation may not fall under the No Surprises Act.",
                 "body": "That does not mean the bill is fair. We can still check for overcharges, coding errors, and assistance eligibility.",
                 "primary_label": "Upload My Bill - Free Audit",
                 "primary_url": "/scan",
-                "footnote": "Free audit. $29-149 to fight it. No savings? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             },
             "unclear": {
                 "headline": "We cannot determine eligibility from the information provided.",
                 "body": "Upload your full bill and EOB and we will analyze No Surprises Act applicability and alternatives.",
                 "primary_label": "Upload My Bill - We'll Figure It Out",
                 "primary_url": "/scan",
-                "footnote": "Free audit. $29-149 to fight it. No savings? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             },
         },
     },
@@ -165,7 +165,7 @@ TOOLS: list[dict[str, Any]] = [
         "category": "Check your bill",
         "description": "Generate negotiation scripts for phone or written billing conversations.",
         "keywords": ["how to negotiate hospital bill", "medical bill negotiation script"],
-        "inline_nudge": "Don't want to make the call? We can handle dispute follow-ups in writing.",
+        "inline_nudge": "Don't want to make the call? You can dispute in writing instead.",
         "form_fields": [
             {"name": "bill_amount", "label": "Bill amount", "type": "number"},
             {"name": "hospital_type", "label": "Hospital type", "type": "select", "options": ["nonprofit", "for_profit", "government", "unknown"]},
@@ -180,10 +180,10 @@ TOOLS: list[dict[str, Any]] = [
         "ctas": {
             "generated": {
                 "headline": "Your negotiation script is ready.",
-                "body": "Hate making that call? Upload your bill and we handle the dispute in writing with formal follow-ups.",
+                "body": "Hate making that call? Upload your bill to get a dispute letter you can send instead.",
                 "primary_label": "Upload My Bill - Skip the Phone Call",
                 "primary_url": "/scan",
-                "footnote": "$29-149. No savings? Full refund. Zero phone calls required from you.",
+                "footnote": "Free to check. You make the call or send the letter yourself.",
             }
         },
     },
@@ -399,9 +399,9 @@ TOOLS: list[dict[str, Any]] = [
             "generated": {
                 "headline": "Appeal letter generated.",
                 "body": "Important: internal appeals are commonly due within 180 days from denial date.",
-                "primary_label": "Upload My Bill & Denial Letter - We Handle the Appeal",
+                "primary_label": "Check My Bill for Errors Too",
                 "primary_url": "/scan",
-                "footnote": "$29-149. No savings? Full refund.",
+                "footnote": "Free to check. You send the dispute yourself.",
             }
         },
     },

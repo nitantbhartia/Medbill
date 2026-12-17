@@ -6,6 +6,7 @@
 {% set cs = charge_summary %}
 {% set issue_count = cs.charges | length %}
 {% set total_savings = cs.total_savings %}
+{% set has_codes = data.line_items | selectattr("cpt_code") | list | length > 0 %}
 {% set patient_balance = data.bill.total_patient_owes if data.bill and data.bill.total_patient_owes else 0 %}
 {% set has_patient_data = data.has_patient_data if data.has_patient_data is defined else false %}
 
@@ -14,6 +15,8 @@
         <p class="bk-crumbs"><a href="/scan">Upload</a> / <a href="/confirm/{{ data.bill.id }}">Confirm</a> / Results</p>
         {% if issue_count %}
         <h1>{% if cs.strong_count %}{{ cs.strong_count }} charge{{ 's' if cs.strong_count != 1 }} on this bill look{{ 's' if cs.strong_count == 1 }} wrong{% else %}{{ issue_count }} charge{{ 's' if issue_count != 1 }} worth questioning{% endif %}</h1>
+        {% elif not has_codes %}
+        <h1>We couldn&rsquo;t check the prices on this bill</h1>
         {% else %}
         <h1>Your bill looks clean</h1>
         {% endif %}
@@ -65,7 +68,7 @@
                     {% if free_charge.charged %}<span class="bk-charge-amt">${{ "{:,.2f}".format(free_charge.charged) }}</span>{% endif %}
                 </div>
                 {% if free_charge.medicare_rate %}
-                <p class="bk-charge-compare">Medicare pays ${{ "{:,.2f}".format(free_charge.medicare_rate) }} for this code{% if free_charge.markup %}. This charge is {{ "%.1f" | format(free_charge.markup) }}&times; that{% endif %}.</p>
+                <p class="bk-charge-compare">Medicare pays ${{ "{:,.2f}".format(free_charge.medicare_rate) }} for {% if (free_charge.units or 1) > 1 %}{{ free_charge.units }} units of {% endif %}this code{% if free_charge.markup %}. This charge is {{ "%.1f" | format(free_charge.markup) }}&times; that{% endif %}.</p>
                 {% endif %}
                 <p class="bk-charge-reason"><strong>{{ free_charge.reason_label }}.</strong> {{ free_charge.reason_message or "" }}</p>
             </li>
@@ -99,7 +102,7 @@
                     {% if c.charged %}<span class="bk-charge-amt">${{ "{:,.2f}".format(c.charged) }}</span>{% endif %}
                 </div>
                 {% if c.medicare_rate %}
-                <p class="bk-charge-compare">Medicare pays ${{ "{:,.2f}".format(c.medicare_rate) }} for this code{% if c.markup %}. This charge is {{ "%.1f" | format(c.markup) }}&times; that{% endif %}.</p>
+                <p class="bk-charge-compare">Medicare pays ${{ "{:,.2f}".format(c.medicare_rate) }} for {% if c.units > 1 %}{{ c.units }} units of {% endif %}this code{% if c.markup %}. This charge is {{ "%.1f" | format(c.markup) }}&times; that{% endif %}.</p>
                 {% endif %}
                 {% set first = c.reasons[0] %}
                 <p class="bk-charge-reason"><strong>{{ first.label }}.</strong> {{ first.message }}</p>
@@ -122,16 +125,36 @@
         {% endif %}
         {% else %}
         <div class="bk-result-summary">
+            {% if not has_codes %}
+            <p style="margin: 0; font-size: 17px">It doesn&rsquo;t list billing codes, and we need those to compare a charge with what Medicare pays. <a href="/itemized-bill">Ask the hospital for an itemized bill</a>, then check that one. It&rsquo;s free, and they have to give it to you when you ask.</p>
+            {% else %}
             <p style="margin: 0; font-size: 17px">We didn&rsquo;t find duplicates or charges far above Medicare rates, so there is nothing to unlock and nothing to pay. If the total still seems wrong, <a href="/itemized-bill">ask the hospital for an itemized bill</a> or <a href="/guides/hospital-payment-plans/">ask about a payment plan</a>.</p>
+            {% endif %}
         </div>
         {% endif %}
+
+        <div class="bk-card" id="insurance" style="margin: 24px 0">
+            {% if insurance and insurance.status == "mismatch" %}
+            <h2 class="bk-h3" style="margin: 0 0 8px">This bill asks for more than your insurer says you owe</h2>
+            <p style="margin: 0">Your insurance statement{% if insurance.eob_date %} dated {{ insurance.eob_date }}{% endif %} says you owe <strong>${{ "{:,.2f}".format(insurance.eob_owed) }}</strong>. This bill asks for <strong>${{ "{:,.2f}".format(insurance.bill_owed) }}</strong>, which is <strong>${{ "{:,.2f}".format(insurance.difference) }} more</strong>. If the hospital is in your insurer&rsquo;s network, it generally can&rsquo;t bill you more than the statement says.</p>
+            {% elif insurance and insurance.status == "match" %}
+            <p style="margin: 0"><strong>Matches your insurance statement.</strong> This bill asks for what your insurer says you owe.</p>
+            {% else %}
+            <h2 class="bk-h3" style="margin: 0 0 8px">Have insurance? Check the bill against your statement</h2>
+            <p class="bk-muted" style="margin: 0 0 12px">{% if insurance %}We couldn&rsquo;t find what you owe on that statement. Try a clearer photo of the page that shows it.{% else %}Your insurer sends an &ldquo;Explanation of Benefits&rdquo; that says what you owe. Find it in your insurer&rsquo;s app or website under Claims. It&rsquo;s free to add.{% endif %}</p>
+            <label for="statement-files" class="bk-label">Photos or PDF of your insurance statement</label>
+            <input id="statement-files" type="file" accept="image/*,.pdf" multiple style="display: block; margin: 6px 0 12px; max-width: 100%">
+            <button type="button" id="statement-btn" class="bk-btn-outline bk-btn-sm">Check my statement</button>
+            <p id="statement-error" class="hidden" role="alert" style="margin: 10px 0 0; color: #b00020"></p>
+            {% endif %}
+        </div>
 
         {% set h = data.hospital_match %}
         {% if h %}
         <div class="bk-card bk-results-hospital">
             <div>
                 <strong>{% if h.slug and h.state_slug and h.city_slug %}<a href="/hospitals/{{ h.state_slug }}/{{ h.city_slug }}/{{ h.slug }}/">{{ h.name }}</a>{% else %}{{ h.name }}{% endif %}</strong>
-                <span>{{ h.city }}, {{ h.state }}{% if h.phone %}. Billing {{ h.phone }}{% endif %}</span>
+                <span>{{ h.city }}, {{ h.state }}{% if h.phone %}. Main phone {{ h.phone }}{% endif %}</span>
                 {% if h.avg_markup_vs_medicare %}<span>List prices average {{ "%.1f" | format(h.avg_markup_vs_medicare) }}&times; Medicare{% if h.billing_grade %} (grade {{ h.billing_grade }}){% endif %}.</span>{% endif %}
                 {% if h.has_financial_assistance and h.fa_application_url %}<span>This hospital has a financial assistance program. <a href="{{ h.fa_application_url }}" target="_blank" rel="noopener">Apply</a></span>{% endif %}
             </div>
@@ -161,7 +184,7 @@
                 <input id="unlock-email" name="email" type="email" class="bk-input" placeholder="you@example.com" autocomplete="email" required style="margin-bottom: 10px">
                 <button type="submit" class="bk-btn bk-btn-block">Unlock my report for ${{ report_price }}</button>
             </form>
-            <p class="bk-decide-note">Secure payment with Stripe. We use your email only for this purchase. No subscription. We can&rsquo;t promise the hospital will lower your bill; the report shows you exactly what to ask for.</p>
+            <p class="bk-decide-note">Secure payment with Stripe. We email you a private link to your report and use your email for nothing else. No subscription. We can&rsquo;t promise the hospital will lower your bill; the report shows you exactly what to ask for.</p>
         </div>
     </aside>
     {% endif %}
@@ -169,6 +192,51 @@
 
 {% if issue_count and unlocked %}
 <div class="bk-wrap bk-results-more">
+    {% if dispute %}
+    <section id="dispute" class="bk-card" style="margin-bottom: 32px">
+        <p class="bk-label" style="margin: 0 0 6px">Your dispute</p>
+        <h2 class="bk-h3" style="margin: 0 0 10px">{{ dispute.title }}</h2>
+        {% if dispute.savings %}<p style="margin: 0 0 10px">You owed ${{ "{:,.2f}".format(dispute.savings.original or 0) }} and now owe ${{ "{:,.2f}".format(dispute.savings.now or 0) }}. That&rsquo;s <strong>${{ "{:,.2f}".format(dispute.savings.saved or 0) }} less</strong>.</p>{% endif %}
+        <ol style="margin: 0 0 14px; padding-left: 20px; list-style: decimal; line-height: 1.7">
+            {% for step in dispute.done %}<li>{{ step.title }} <span class="bk-muted">&middot; {{ step.on }}</span></li>{% endfor %}
+        </ol>
+        {% if dispute.reply_due %}
+        <p style="margin: 0 0 4px">{% if dispute.state == "overdue" %}The date for a reply, <strong>{{ dispute.reply_due }}</strong>, has passed.{% else %}Look for a reply by <strong>{{ dispute.reply_due }}</strong>.{% endif %}</p>
+        <p class="bk-muted" style="margin: 0 0 14px; font-size: 14.5px">{{ dispute.due_note }}</p>
+        {% endif %}
+        {% if dispute.next_action == "complaint" %}
+        <p style="margin: 0 0 14px">You&rsquo;ve asked in writing more than once. Your state&rsquo;s attorney general or health department can look into it, and filing is free. For a surprise or out-of-network bill, use the federal <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Help Desk</a>.</p>
+        {% elif dispute.state in ("said_no", "plan_offered", "replied") %}
+        <p style="margin: 0 0 14px">You can write again and ask them to explain each charge, <a href="/tools/hospital-financial-assistance-calculator/">check if you qualify for financial assistance</a>, or <a href="/guides/hospital-payment-plans/">ask about a payment plan</a>.</p>
+        {% elif dispute.state == "needs_info" %}
+        <p style="margin: 0 0 14px">Call the billing office and ask exactly what they need, then send it in writing and keep a copy.</p>
+        {% endif %}
+        <div class="flex gap-2" style="flex-wrap: wrap">
+            {% if dispute.state != "resolved" %}<button type="button" id="reply-open" class="bk-btn bk-btn-sm">They replied</button>{% endif %}
+            {% if dispute.letters %}<button type="button" id="follow-up-btn" class="bk-btn-outline bk-btn-sm">Write a follow-up</button>{% endif %}
+            {% if dispute.reply_due %}<a href="/api/bills/{{ data.bill.id }}/reminder.ics" class="bk-btn-outline bk-btn-sm">Add a reminder to my calendar</a>{% endif %}
+        </div>
+        <form id="reply-form" class="hidden" style="margin-top: 18px">
+            <label for="reply-kind" class="bk-label">What did they say?</label>
+            <select id="reply-kind" class="bk-input" style="margin-bottom: 10px">
+                <option value="lowered">They lowered the bill</option>
+                <option value="no_change">They said no change</option>
+                <option value="needs_info">They need more information</option>
+                <option value="payment_plan">They offered a payment plan</option>
+                <option value="other">Something else</option>
+            </select>
+            <div id="now-owed-row">
+                <label for="now-owed" class="bk-label">What do you owe now?</label>
+                <input id="now-owed" type="text" inputmode="decimal" class="bk-input" placeholder="1,220" style="margin-bottom: 10px">
+            </div>
+            <label for="reply-date" class="bk-label">When did they reply?</label>
+            <input id="reply-date" type="date" class="bk-input" style="margin-bottom: 12px">
+            <button type="submit" class="bk-btn bk-btn-sm">Save</button>
+            <p class="bk-muted" style="margin: 8px 0 0; font-size: 14px">We keep this with your bill. The hospital doesn&rsquo;t see it.</p>
+            <p id="reply-error" class="hidden" role="alert" style="margin: 8px 0 0; color: #b00020"></p>
+        </form>
+    </section>
+    {% endif %}
     <div id="toolkit" class="mb-10">
         <h2 class="bk-h3" style="margin-bottom: 8px">Your next steps</h2>
         <ol class="bk-steps-list" style="margin: 0 0 20px; padding-left: 22px; line-height: 1.6; list-style: decimal">
@@ -192,12 +260,20 @@
                 </div>
                 <button id="gen-letter-btn" class="w-full px-3 py-2 bg-accent-700 text-white text-sm font-medium rounded-md hover:bg-accent-800 transition-colors">Write my letter</button>
                 <div id="letter-output" class="hidden mt-3">
-                    <div class="bg-gray-50 border border-gray-200 rounded-md p-3 mb-2 max-h-60 overflow-y-auto">
-                        <pre id="letter-text" class="text-sm text-gray-700 whitespace-pre-wrap font-sans leading-relaxed"></pre>
-                    </div>
+                    <label for="letter-text" class="block text-sm text-gray-600 mb-1">You can change anything. Fill in the parts in [brackets].</label>
+                    <textarea id="letter-text" rows="14" class="w-full text-sm text-gray-700 leading-relaxed" style="padding: 12px; height: auto; resize: vertical; border: 1.5px solid var(--rule-strong); border-radius: 8px"></textarea>
                     <div class="flex gap-2">
                         <button id="copy-letter-btn" class="text-sm px-2 py-1 border border-gray-300 rounded-md hover:bg-gray-50"><span id="copy-letter-text">Copy</span></button>
                         <button id="download-pdf-btn" class="text-sm px-2 py-1 border border-gray-300 rounded-md hover:bg-gray-50">Print / PDF</button>
+                    </div>
+                    {% if contact and (contact.address or contact.email) %}
+                    <p class="text-sm text-gray-700" style="margin: 14px 0 0"><strong>Where to send it.</strong> {% if contact.address %}{{ contact.address }}{% endif %}{% if contact.email %}{% if contact.address %}, or {% endif %}{{ contact.email }}{% endif %}. Check it against your bill first.</p>
+                    {% endif %}
+                    <p class="text-sm text-gray-700" style="margin: 14px 0 6px"><strong>Sent it?</strong> Tell us how, and we&rsquo;ll track when a reply is due.</p>
+                    <div class="flex gap-2" style="flex-wrap: wrap">
+                        <button type="button" data-sent="mail" class="text-sm px-2 py-1 border border-gray-300 rounded-md hover:bg-gray-50">By mail</button>
+                        <button type="button" data-sent="email" class="text-sm px-2 py-1 border border-gray-300 rounded-md hover:bg-gray-50">By email</button>
+                        <button type="button" data-sent="portal" class="text-sm px-2 py-1 border border-gray-300 rounded-md hover:bg-gray-50">On their website</button>
                     </div>
                 </div>
             </div>
@@ -209,6 +285,7 @@
                     <div class="bg-gray-50 border border-gray-200 rounded-md p-3 max-h-60 overflow-y-auto">
                         <pre id="phone-text" class="text-sm text-gray-700 whitespace-pre-wrap font-sans leading-relaxed"></pre>
                     </div>
+                    <button type="button" data-sent="call" class="mt-3 text-sm px-2 py-1 border border-gray-300 rounded-md hover:bg-gray-50">I made the call</button>
                 </div>
             </div>
         </div>
@@ -231,12 +308,44 @@
 
 <div class="bk-wrap text-center" style="padding-bottom: 40px">
     <a href="/scan" class="text-sm text-accent-700 font-medium hover:text-accent-800 transition-colors">Check another bill</a>
+    &middot; <a href="/my-bills" class="text-sm text-accent-700 font-medium hover:text-accent-800 transition-colors">My bills</a>
 </div>
 {% endblock %}
 
 {% block scripts %}
 <script>
     bkTrack('{{ "purchase" if just_unlocked else "results_viewed" }}', { flagged: {{ charge_summary.charges | length }}{% if just_unlocked %}, value: {{ config.REPORT_PRICE_CENTS / 100 }}, currency: 'USD', transaction_id: 'bill-{{ data.bill.id }}'{% endif %} });
+</script>
+<script>
+    /* Sends JSON (or a form) and gives back the data, or an error in words people can act on. */
+    function bkSend(url, body, method) {
+        var isForm = body instanceof FormData;
+        return fetch(url, { method: method || 'POST', headers: isForm ? {} : { 'Content-Type': 'application/json' }, body: isForm ? body : JSON.stringify(body || {}) })
+            .catch(function() { throw new Error('You seem to be offline. Please try again.'); })
+            .then(function(r) {
+                return r.json().catch(function() { return {}; }).then(function(d) {
+                    if (!r.ok) throw new Error(typeof d.detail === 'string' ? d.detail : 'Something went wrong. Please try again.');
+                    return d.data;
+                });
+            });
+    }
+    function bkProblem(id, message) {
+        var box = document.getElementById(id);
+        box.textContent = message || '';
+        box.classList.toggle('hidden', !message);
+    }
+    var statementBtn = document.getElementById('statement-btn');
+    if (statementBtn) statementBtn.addEventListener('click', function() {
+        var files = document.getElementById('statement-files').files;
+        bkProblem('statement-error', files.length ? '' : 'Choose a photo or PDF first.');
+        if (!files.length) return;
+        var form = new FormData();
+        Array.from(files).forEach(function(file) { form.append('pages', file); });
+        statementBtn.disabled = true; statementBtn.textContent = 'Checking, about a minute...';
+        bkSend('/api/bills/{{ data.bill.id }}/statement', form)
+            .then(function() { location.hash = 'insurance'; location.reload(); })
+            .catch(function(err) { bkProblem('statement-error', err.message); statementBtn.disabled = false; statementBtn.textContent = 'Check my statement'; });
+    });
 </script>
 {% if unlocked and charge_summary.charges %}
 <script>
@@ -252,9 +361,58 @@
 
     function showError(message) { alert(message); }
 
+    var letterText = document.getElementById('letter-text');
+    var letterOutput = document.getElementById('letter-output');
+    var disputed = null;
+
+    function showLetter(letter) {
+        letterText.value = letter.letter;
+        disputed = letter.total_disputed;
+        delete letterOutput.dataset.edited;
+        letterOutput.classList.remove('hidden');
+    }
+    letterText.addEventListener('input', function() { letterOutput.dataset.edited = '1'; });
+
+    document.querySelectorAll('[data-sent]').forEach(function(button) {
+        button.addEventListener('click', function() {
+            button.disabled = true;
+            bkSend('/api/bills/' + billId + '/sent', { channel: button.dataset.sent, disputed: disputed })
+                .then(function() { location.hash = 'dispute'; location.reload(); })
+                .catch(function(err) { button.disabled = false; showError(err.message); });
+        });
+    });
+
+    var replyForm = document.getElementById('reply-form');
+    if (replyForm) {
+        var kind = document.getElementById('reply-kind');
+        var day = document.getElementById('reply-date');
+        var now = new Date();
+        day.value = day.max = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+        kind.addEventListener('change', function() { document.getElementById('now-owed-row').classList.toggle('hidden', kind.value !== 'lowered'); });
+        var open = document.getElementById('reply-open');
+        if (open) open.addEventListener('click', function() { replyForm.classList.toggle('hidden'); });
+        replyForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            var typed = document.getElementById('now-owed').value.replace(/[$,\s]/g, '');
+            if (kind.value === 'lowered' && !/^\d+(\.\d+)?$/.test(typed)) { bkProblem('reply-error', 'Enter what you owe now, as a number.'); return; }
+            bkSend('/api/bills/' + billId + '/reply', { kind: kind.value, received_on: day.value || null, now_owed: typed ? Number(typed) : null })
+                .then(function() { location.hash = 'dispute'; location.reload(); })
+                .catch(function(err) { bkProblem('reply-error', err.message); });
+        });
+    }
+
+    var followUpBtn = document.getElementById('follow-up-btn');
+    if (followUpBtn) followUpBtn.addEventListener('click', function() {
+        if (letterOutput.dataset.edited && !confirm('Replace the letter below with a follow-up? Your changes will be lost.')) return;
+        bkSend('/api/bills/' + billId + '/follow-up-letter', {
+            requestor_name: document.getElementById('requestor-name').value.trim(), account_number: document.getElementById('account-number').value.trim()
+        }).then(function(letter) { showLetter(letter); letterText.scrollIntoView({ block: 'center' }); letterText.focus(); })
+          .catch(function(err) { showError(err.message); });
+    });
+
     function generateLetter(onSuccess) {
         var genBtn = document.getElementById('gen-letter-btn');
-        var letterText = document.getElementById('letter-text');
+        if (letterOutput.dataset.edited && !confirm('Write it again? Your changes to the letter will be lost.')) return;
         if (genBtn) { genBtn.disabled = true; genBtn.textContent = 'Writing...'; }
         fetch('/api/dispute-letter/' + billId, {
             method: 'POST',
@@ -267,8 +425,7 @@
         })
         .then(function(r) { if (!r.ok) throw new Error('Could not write the letter. Please try again.'); return r.json(); })
         .then(function(d) {
-            letterText.textContent = d.data.letter;
-            document.getElementById('letter-output').classList.remove('hidden');
+            showLetter(d.data);
             if (onSuccess) onSuccess(d.data.letter);
         })
         .catch(function(err) { showError(err.message); })
@@ -277,6 +434,7 @@
 
     function downloadPdf(letterContent) {
         var w = window.open('', '_blank');
+        if (!w) { showError('This browser blocks printing. Copy the letter, or open this page in Safari or Chrome.'); return; }
         var safe = letterContent.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
         w.document.write('<html><head><title>Dispute Letter</title><style>body{font-family:Georgia,serif;max-width:700px;margin:40px auto;font-size:12pt}pre{white-space:pre-wrap;font-family:inherit;line-height:1.6}</style></head><body><pre>' + safe + '</pre></body></html>');
         w.document.close(); w.focus();
@@ -286,14 +444,21 @@
     document.getElementById('gen-letter-btn').addEventListener('click', function() { generateLetter(); });
 
     document.getElementById('copy-letter-btn').addEventListener('click', function() {
-        navigator.clipboard.writeText(document.getElementById('letter-text').textContent.trim()).then(function() {
-            document.getElementById('copy-letter-text').textContent = 'Copied';
-            setTimeout(function() { document.getElementById('copy-letter-text').textContent = 'Copy'; }, 2000);
-        });
+        var letter = document.getElementById('letter-text');
+        var label = document.getElementById('copy-letter-text');
+        function selectIt() {  // in-app browsers often refuse the clipboard
+            letter.select();
+            label.textContent = document.execCommand('copy') ? 'Copied' : 'Press and hold to copy';
+        }
+        if (!navigator.clipboard) { selectIt(); return; }
+        navigator.clipboard.writeText(letter.value.trim()).then(function() {
+            label.textContent = 'Copied';
+            setTimeout(function() { label.textContent = 'Copy'; }, 2000);
+        }, selectIt);
     });
 
     document.getElementById('download-pdf-btn').addEventListener('click', function() {
-        var letter = document.getElementById('letter-text').textContent;
+        var letter = letterText.value;
         if (letter.trim()) { downloadPdf(letter); } else { generateLetter(downloadPdf); }
     });
 
@@ -321,7 +486,7 @@
         }
         sendBtn.disabled = true; sendBtn.textContent = 'Sending...'; errorBox.classList.add('hidden');
         fetch('/api/email-report', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({bill_id: billId, email: email}) })
-        .then(function(r) { if (!r.ok) return r.json().then(function(d) { throw new Error(d.detail || 'Failed'); }); return r.json(); })
+        .then(function(r) { if (!r.ok) return r.text().then(function(text) { var detail = 'We could not send it. Please try again.'; try { detail = JSON.parse(text).detail || detail; } catch (e) {} throw new Error(detail); }); return r.json(); })
         .then(function() {
             document.getElementById('email-form-section').classList.add('hidden');
             document.getElementById('email-success').classList.remove('hidden');

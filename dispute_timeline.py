@@ -215,7 +215,7 @@ def _mail_info(found: dict) -> dict | None:
 
 
 def public_order(order: dict) -> dict:
-    cancel_pending = order["status"] == "printing" and bool(order["cancel_requested_at"])
+    cancel_pending = order["status"] in ("paid", "submitting", "printing") and bool(order["cancel_requested_at"])
     can_cancel = not cancel_pending and (order["status"] == "paid" or (order["status"] == "printing" and order["cancel_until"] > mail_orders.stamp()))
     no_scan = order["status"] in ("printing", "in_transit") and order["paid_at"] < mail_orders.hours_ago(config.MAIL_NO_SCAN_DAYS * 24)
     return {"order_id": order["public_id"], "kind": order["kind"], "status": order["status"], "amount_cents": order["amount_cents"],

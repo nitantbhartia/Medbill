@@ -116,7 +116,8 @@ def create_checkout_session(bill_id: int, email: str, amount_cents: int) -> dict
 
 
 def create_payment_checkout(
-    product_name: str, amount_cents: int, email: str, metadata: dict, success_url: str, cancel_url: str
+    product_name: str, amount_cents: int, email: str, metadata: dict, success_url: str, cancel_url: str,
+    cards_only: bool = False,
 ) -> dict:
     """Create a one-time Stripe Checkout session. Returns the session (id, url)."""
     params = {
@@ -129,6 +130,9 @@ def create_payment_checkout(
         "success_url": success_url,
         "cancel_url": cancel_url,
     }
+    if cards_only:
+        params["payment_method_types[0]"] = "card"
+        params["wallet_options[link][display]"] = "never"
     for key, value in metadata.items():
         params[f"metadata[{key}]"] = str(value)
     return _stripe_post("checkout/sessions", params)
@@ -144,6 +148,7 @@ def create_report_checkout(bill_id: int, email: str) -> dict:
         metadata={"payment_purpose": config.REPORT_PAYMENT_PURPOSE, "bill_id": bill_id},
         success_url=f"{app_url}/report/success?session_id={{CHECKOUT_SESSION_ID}}",
         cancel_url=f"{app_url}/results/{bill_id}#unlock",
+        cards_only=True,  # a bank debit settles days later, and a report opens at once
     )
 
 
@@ -219,13 +224,14 @@ def verify_webhook_signature(payload: bytes, sig_header: str, secret: str) -> bo
 
 
 def record_payment_success(session_id: str) -> int | None:
-    """Mark a payment as paid and return bill_id. Returns None if already processed."""
+    """Mark a payment as paid and return bill_id. Returns None if already processed.
+    Stripe still calls a refunded checkout "paid", so a refunded payment must stay refunded."""
     with get_db() as db:
         row = db.execute(
             "SELECT id, bill_id, status FROM dispute_payments WHERE stripe_session_id = ?",
             (session_id,),
         ).fetchone()
-        if not row or row["status"] == "paid":
+        if not row or row["status"] in ("paid", "refunded"):
             return None
         db.execute(
             "UPDATE dispute_payments SET status = 'paid' WHERE id = ?",
@@ -289,19 +295,16 @@ def issue_refund(payment_id: int) -> bool:
 def issue_refund_for_checkout_session(session_id: str) -> bool:
     """Issue a refund using a Stripe Checkout session id.
 
-    Safe for retries: if a refund already exists for the payment intent, returns True.
+    Safe for retries: only what hasn't been returned yet is refunded.
     """
     session = get_session(session_id)
     pi_id = session.get("payment_intent")
     if not pi_id:
         raise RuntimeError("Cannot issue refund: payment intent ID not found for session")
 
-    try:
-        existing = _stripe_get(f"refunds?payment_intent={urllib.parse.quote(pi_id)}&limit=1")
-    except RuntimeError:
-        existing = {"data": []}
-    if (existing.get("data") or []):
-        return True
-
-    _stripe_post("refunds", {"payment_intent": pi_id})
+    refunds = _stripe_get(f"refunds?payment_intent={urllib.parse.quote(pi_id)}&limit=100").get("data") or []
+    returned = sum(refund["amount"] for refund in refunds if refund.get("status") not in ("failed", "canceled"))
+    left = session["amount_total"] - returned
+    if left > 0:
+        _stripe_post("refunds", {"payment_intent": pi_id, "amount": str(left)})
     return True
