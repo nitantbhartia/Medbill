@@ -104,8 +104,8 @@ register("hospital-charity-care-by-state", {
             <td><a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">C.R.S. 25.5-3-501</a> and <a href="https://colorado.public.law/statutes/crs_25.5-3-503" target="_blank" rel="noopener">25.5-3-503</a>; payments capped at 4% of monthly income for the hospital bill</td>
         </tr>
         <tr>
-            <td>Texas</td>
-            <td>No state income level</td>
+            <td><a href="/guides/texas-hospital-charity-care/">Texas</a></td>
+            <td>Hospital&rsquo;s cutoff can&rsquo;t be below 21% FPL</td>
             <td>No state income level</td>
             <td>Nonprofit hospitals must <a href="https://texas.public.law/statutes/tex._health_and_safety_code_section_311.045" target="_blank" rel="noopener">provide charity care and community benefits</a></td>
         </tr>
