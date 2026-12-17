@@ -16,7 +16,7 @@ def get_session_bills(session_id: str) -> list[dict]:
                    b.total_patient_owes, b.total_findings AS finding_count,
                    b.total_potential_savings AS potential_savings, b.created_at,
                    dc.id AS case_id, dc.status AS case_status,
-                   dc.realized_savings
+                   dc.actual_savings AS realized_savings
             FROM bills b
             JOIN bill_access_sessions bas ON bas.bill_id = b.id
             LEFT JOIN dispute_cases dc ON dc.bill_id = b.id
