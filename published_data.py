@@ -26,7 +26,7 @@ from hospital_seo import (
 
 log = logging.getLogger(__name__)
 
-PRICES_SOURCE = "published_hospital_prices_2026_12"
+PRICES_SOURCE = "published_hospital_prices_2026_12b"  # b: big systems in NYC, Dallas, Atlanta and Florida added
 ZIP_SOURCE = "zip_locations_census_2024"
 
 
