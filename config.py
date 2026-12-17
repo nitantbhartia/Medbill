@@ -644,6 +644,8 @@ PRICE_FILE_MAX_BYTES = 3 * 1024**3
 PRICE_FILE_TIMEOUT_SECONDS = 120
 PRICE_FILE_USER_AGENT = "BillKarma data loader (billkarma.app)"
 LOCATION_MISMATCH_LOG_LIMIT = 40
+PUBLISHED_DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "published")
+PUBLISHED_PRICES_YEAR = 2026  # the year the prices in data/published were read
 CMS_HPT_MAX_BYTES = 1_000_000  # cms-hpt.txt is a few kilobytes; anything larger is not that file
 PRICE_LOAD_MAX_TARGETS = 25  # hospitals per POST /ops/load-hospital-prices
 
