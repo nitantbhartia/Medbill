@@ -13,6 +13,8 @@ def find_duplicates(item: dict, all_items: list[dict]) -> dict | None:
         return None
     if not item.get("date_of_service"):
         return None  # can't confirm duplicates without a date
+    if not item.get("charged_amount"):
+        return None  # a line with no price, or $0, costs nobody anything twice
 
     matches = [
         other
@@ -20,7 +22,7 @@ def find_duplicates(item: dict, all_items: list[dict]) -> dict | None:
         if other is not item
         and other.get("cpt_code") == item["cpt_code"]
         and other.get("date_of_service") == item["date_of_service"]  # both non-null (item checked above)
-        and other.get("quantity") == item["quantity"]
+        and other.get("quantity") == item.get("quantity")
         and other.get("charged_amount") == item["charged_amount"]
     ]
 

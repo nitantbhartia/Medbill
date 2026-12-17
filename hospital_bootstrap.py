@@ -230,7 +230,7 @@ def ensure_full_medicare_rates() -> bool:
         return False
 
 
-OPPS_BENCHMARK_SOURCE = "opps_benchmark_v1"
+OPPS_BENCHMARK_SOURCE = "opps_benchmark_v2"
 
 
 def apply_opps_benchmark_once() -> bool:

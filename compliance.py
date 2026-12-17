@@ -101,7 +101,10 @@ DELETE_BILL_ROWS = (
     "DELETE FROM consent_logs WHERE bill_id = ?",
     "DELETE FROM audit_logs WHERE bill_id = ?",
     "DELETE FROM evidence_uploads WHERE bill_id = ?",
+    "INSERT OR IGNORE INTO spent_purchases (purchase_key) SELECT stripe_session_id FROM report_unlocks "
+    "WHERE bill_id = ? AND stripe_session_id LIKE 'iap:%'",
     "DELETE FROM report_unlocks WHERE bill_id = ?",
+    "DELETE FROM report_links WHERE bill_id = ?",
     "DELETE FROM bill_access_sessions WHERE bill_id = ?",
     # An organization's case is its own record, so it stays without the bill.
     "UPDATE advocacy_cases SET bill_id = NULL WHERE bill_id = ?",

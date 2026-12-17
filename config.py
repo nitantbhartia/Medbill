@@ -315,7 +315,7 @@ AI_TEXTS_PER_DAY = int(os.getenv("AI_TEXTS_PER_DAY", "500"))  # chat, strategy, 
 EMAILS_PER_DAY = int(os.getenv("EMAILS_PER_DAY", "500"))
 # Free-scan limits (see scan_limits.py). All are counts over the last 24 hours.
 SCAN_DAILY_LIMIT_PER_VISITOR = int(os.getenv("SCAN_DAILY_LIMIT_PER_VISITOR", "3"))  # web: successful scans per browser
-SCAN_DAILY_LIMIT_PER_IP = int(os.getenv("SCAN_DAILY_LIMIT_PER_IP", "8"))  # web: attempts per network address
+SCAN_DAILY_LIMIT_PER_IP = int(os.getenv("SCAN_DAILY_LIMIT_PER_IP", "20"))  # web: attempts per network address; phone carriers share them
 SCAN_DAILY_LIMIT_PER_DEVICE = int(os.getenv("SCAN_DAILY_LIMIT_PER_DEVICE", "6"))  # app: successful scans per phone
 SCAN_DAILY_LIMIT_PER_DEVICE_IP = int(os.getenv("SCAN_DAILY_LIMIT_PER_DEVICE_IP", "20"))  # app: attempts per address; carriers share them
 SCAN_DAILY_LIMIT_TOTAL = int(os.getenv("SCAN_DAILY_LIMIT_TOTAL", "400"))  # every scan, web and app
@@ -573,6 +573,10 @@ DESCRIPTION_ABBREVIATIONS = {
 }
 HCAI_CHARGEMASTER_PAGE = "https://hcai.ca.gov/data-and-reports/cost-transparency/hospital-chargemasters/"
 HCAI_NAME_MATCH_MIN = 0.8
+HOSPITAL_MATCH_MIN = 0.6  # a bill's provider name against hospitals in the same state
+HOSPITAL_MATCH_MIN_NO_STATE = 0.85  # anywhere in the country
+SCANS_AT_ONCE = 6  # bill reads running side by side; the rest wait their turn
+AI_READ_TIMEOUT_SECONDS = 120
 
 # B14.9: insurer rates learned from bill + EOB pairs
 MRF_MATCH_TOLERANCE_PCT = 10

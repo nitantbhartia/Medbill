@@ -3,9 +3,14 @@
 from __future__ import annotations
 
 import logging
+from functools import partial
+
+import anyio
+import anyio.to_thread
 
 import analyzer
 import bill_contact
+import config
 import eob_observations
 import extraction_selfcheck
 import insurance_check
@@ -19,6 +24,14 @@ log = logging.getLogger(__name__)
 
 class AnalysisFailed(Exception):
     """Raised when extraction worked but analyzing or saving the bill did not."""
+
+
+_slots = anyio.CapacityLimiter(config.SCANS_AT_ONCE)
+
+
+async def in_background(work, *args):
+    """Run a slow read in a thread, so everyone else's pages and the payment webhooks keep answering."""
+    return await anyio.to_thread.run_sync(partial(work, *args), limiter=_slots)
 
 
 def extract_pages(images: list[tuple[bytes, str]], text_layer: str | None = None) -> dict:
@@ -86,7 +99,8 @@ def rebuild_extracted(bill_id: int) -> tuple[dict, dict]:
         raise CannotRebuild("no stored line items")
     extracted = {key: bill[key] for key in ("provider_name", "provider_address", "bill_date",
                                             "total_charged", "total_patient_owes", "insurer_name")}
-    extracted["line_items"] = [dict(item) for item in items]
+    # A patient share we worked out ourselves is worked out again, never taken for the insurer's figure.
+    extracted["line_items"] = [{**dict(item), **({"patient_responsibility": None} if item["patient_share_estimated"] else {})} for item in items]
     return dict(bill), extracted
 
 

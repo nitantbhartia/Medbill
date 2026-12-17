@@ -206,9 +206,9 @@ def normalize_state_code(state: str | None, zip_code: str | None) -> str | None:
         return txt
     if txt in STATE_CODE_FOR_NAME:
         return STATE_CODE_FOR_NAME[txt]
-    from procedure_pages import _resolve_state_from_zip
+    from validators.geo import state_of_zip
 
-    inferred = _resolve_state_from_zip(zip_code or "")
+    inferred = state_of_zip(zip_code or "")
     return inferred if inferred in VALID_STATE_CODES else None
 
 

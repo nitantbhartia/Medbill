@@ -19,10 +19,10 @@ from mobile_routes import ok
 router = APIRouter(prefix="/api/m")
 
 
-def _account_view(account: dict | None) -> dict:
-    if not account:
-        return {"signed_in": False, "email": None}
-    return {"signed_in": True, "email": account.get("email")}
+def _account_view(account: dict | None, device_id: str) -> dict:
+    """reward_plus_until: free Plus earned with a verified saving. The app only knows about Plus that was bought."""
+    return {"signed_in": bool(account), "email": account.get("email") if account else None,
+            "reward_plus_until": mobile_purchases.reward_plus_until(device_id)}
 
 
 @router.post("/auth/apple")
@@ -31,12 +31,12 @@ async def sign_in_with_apple(payload: dict, device_id: str = Depends(mobile_auth
     if not identity_token:
         raise HTTPException(400, "identity_token is required")
     account = mobile_accounts.sign_in(device_id, identity_token, str(payload.get("authorization_code") or ""))
-    return ok(_account_view(account))
+    return ok(_account_view(account, device_id))
 
 
 @router.get("/account")
 async def get_account(device_id: str = Depends(mobile_auth.device_from_request)):
-    return ok(_account_view(mobile_accounts.account_for_device(device_id)))
+    return ok(_account_view(mobile_accounts.account_for_device(device_id), device_id))
 
 
 @router.delete("/account")
@@ -65,12 +65,16 @@ async def email_letter(bill_id: int, payload: dict, device_id: str = Depends(mob
     )
     if not letter:
         raise HTTPException(404, "Bill not found or no findings available")
-    body = html.escape(letter["letter"])
+    edited = payload.get("letter_text")  # what the person changed in the app; older versions don't send it
+    text = edited if isinstance(edited, str) and edited.strip() else letter["letter"]
+    if len(text) > config.MAIL_MAX_TEXT_LEN:
+        raise HTTPException(400, "This letter is too long to email. Use Share as PDF instead.")
+    body = html.escape(text)
     sent = email_service.send_email(
         to=account["email"], subject=f"Your dispute letter for {letter['provider']}",
         html_body=f"<p>Your BillKarma dispute letter is below. Fill in anything in [brackets] before you send it.</p>"
                   f"<pre style='font-family:serif;white-space:pre-wrap;'>{body}</pre>",
-        text_body=letter["letter"],
+        text_body=text,
     )
     if not sent:
         raise HTTPException(503, "Email isn't available right now. Use Share as PDF instead.")

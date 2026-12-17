@@ -50,10 +50,9 @@ class TestAnalyzeBill:
         markups = [f for f in result["findings"] if f["type"] == "price_markup"]
         assert len(markups) >= 1
 
-    def test_nsa_detected_for_emergency_high_oop(self):
-        result = analyze_bill({**SAMPLE_BILL_EMERGENCY_HIGH_OOP, "insurer_name": "Aetna"}, "33021")
-        nsa = [f for f in result["findings"] if f["type"] == "no_surprises_act"]
-        assert len(nsa) >= 1
+    def test_nsa_detected_when_the_emergency_line_says_out_of_network(self):
+        bill = {"total_charged": 5000.0, "line_items": [{"cpt_code": "99285", "description": "ER visit, out of network", "charged_amount": 5000.0}]}
+        assert [f for f in analyze_bill(bill, "33021")["findings"] if f["type"] == "no_surprises_act"]
 
     def test_empty_bill_no_findings(self):
         result = analyze_bill({"line_items": []}, "33021")

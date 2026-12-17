@@ -2,6 +2,7 @@
 
 from db import get_db
 from validators.geo import get_region
+from validators.pricing import units_of
 
 
 def _get_region(zip_code: str) -> str:
@@ -50,15 +51,17 @@ def check_benchmark(
         return None
 
     charged = item["charged_amount"]
-    median = benchmark["median_charged"]
-    p75 = benchmark.get("p75_charged") or median
-    p25 = benchmark.get("p25_charged") or median
+    units = units_of(item)  # the benchmarks are for one
+    median = benchmark["median_charged"] * units
+    p75 = (benchmark.get("p75_charged") or benchmark["median_charged"]) * units
+    p25 = (benchmark.get("p25_charged") or benchmark["median_charged"]) * units
+    highest = benchmark["max_charged"] * units if benchmark.get("max_charged") else charged
 
     if charged <= (p75 * percentile_multiplier):
         return None
 
     # Determine percentile bucket
-    if charged > benchmark.get("max_charged", charged):
+    if charged > highest:
         percentile_label = "above the highest reported price"
     elif charged > (p75 * percentile_multiplier):
         percentile_label = "above the 75th percentile"

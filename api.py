@@ -28,6 +28,7 @@ import report as report_module
 import dispute_service
 import inbound_bills
 import reply_reader
+import report_links
 import esign as esign_module
 from dispute_workflow import build_dispute_letter, build_phone_script, get_outcome_stats
 from db import get_db
@@ -141,13 +142,13 @@ def _request_client_key(request: Request) -> str:
     forwarded = (request.headers.get("cf-connecting-ip") or "").strip()
     if forwarded:
         return forwarded
+    xri = (request.headers.get("x-real-ip") or "").strip()
+    if xri:
+        return xri
     xff = (request.headers.get("x-forwarded-for") or "").strip()
     if xff:
         # First hop is the original client in standard XFF format.
         return xff.split(",", 1)[0].strip()
-    xri = (request.headers.get("x-real-ip") or "").strip()
-    if xri:
-        return xri
     return request.client.host if request.client else "unknown"
 
 
@@ -298,8 +299,6 @@ async def scan_bill(
     if not _check_rate_limit(client_ip):
         raise HTTPException(429, "Too many scans in a short time. Please wait a few minutes and try again.")
     session_id, created_session = get_or_create_session_id(request)
-    scan_limits.check_and_count(f"visitor:{session_id}", f"ip:{client_ip}",
-                                config.SCAN_DAILY_LIMIT_PER_VISITOR, config.SCAN_DAILY_LIMIT_PER_IP)
 
     # Validate each uploaded file
     max_bytes = config.MAX_UPLOAD_SIZE_MB * 1024 * 1024
@@ -316,6 +315,9 @@ async def scan_bill(
             raise HTTPException(400, f"File '{upload.filename}' exceeds {config.MAX_UPLOAD_SIZE_MB} MB limit.")
         # Rewind for later reading
         await upload.seek(0)
+
+    scan_limits.check_and_count(f"visitor:{session_id}", f"ip:{client_ip}",
+                                config.SCAN_DAILY_LIMIT_PER_VISITOR, config.SCAN_DAILY_LIMIT_PER_IP)
 
     # Get or create user
     user_id = None
@@ -337,7 +339,7 @@ async def scan_bill(
     eob_list = [(await f.read(), f.content_type or "image/jpeg") for f in eob_uploads]
     referral_code = valid_referral(request.cookies.get(config.REFERRAL_COOKIE_NAME))
     try:
-        bill_id, extracted, analysis = scan_pipeline.run_scan(image_list, zip_code, user_id, referral_code, eob_list)
+        bill_id, extracted, analysis = await scan_pipeline.in_background(scan_pipeline.run_scan, image_list, zip_code, user_id, referral_code, eob_list)
     except scanner.ScannerNotConfigured as e:
         log.error("Scan refused: %s", e)
         raise HTTPException(503, "Bill reading is unavailable right now. Please try again later, or email support@billkarma.app.")
@@ -414,126 +416,18 @@ async def scan_bill(
 
 @router.post("/analyze/{bill_id}")
 async def analyze_confirmed(request: Request, bill_id: int, payload: dict):
-    """Re-analyze a bill after user confirms/edits line items."""
+    """Re-analyze a bill after the user checks its lines."""
     require_bill_access(request, bill_id)
-    with get_db() as db:
-        bill = db.execute("SELECT * FROM bills WHERE id = ?", (bill_id,)).fetchone()
-        if not bill:
-            raise HTTPException(404, "Bill not found")
-
-        zip_code = bill["zip_code"] or "00000"
-        confirmed_zip = str(payload.get("zip_code") or "").strip()
-        if re.fullmatch(r"\d{5}", confirmed_zip):
-            zip_code = confirmed_zip
-            db.execute("UPDATE bills SET zip_code = ? WHERE id = ?", (zip_code, bill_id))
-
-        # Preserve insurance data from original line items before replacing
-        original_items = db.execute(
-            "SELECT cpt_code, date_of_service, insurance_paid, "
-            "insurance_adjustment, patient_responsibility "
-            "FROM line_items WHERE bill_id = ?",
-            (bill_id,),
-        ).fetchall()
-        insurance_by_cpt = {}
-        for orig in original_items:
-            if orig["cpt_code"]:
-                insurance_by_cpt[orig["cpt_code"]] = {
-                    "insurance_paid": orig["insurance_paid"],
-                    "insurance_adjustment": orig["insurance_adjustment"],
-                    "patient_responsibility": orig["patient_responsibility"],
-                    "date_of_service": orig["date_of_service"],
-                }
-
-        originals = db.execute("SELECT * FROM line_items WHERE bill_id = ? ORDER BY id", (bill_id,)).fetchall()
-        line_confirmation.record_web_corrections(bill_id, originals, payload.get("line_items", []))
-
-        # Update line items with user-confirmed data
-        db.execute("DELETE FROM line_items WHERE bill_id = ?", (bill_id,))
-        db.execute("DELETE FROM findings WHERE bill_id = ?", (bill_id,))
-
-        items = payload.get("line_items", [])
-        for item in items:
-            ins = insurance_by_cpt.get(item.get("cpt_code"), {})
-            patient_responsibility = item.get("patient_responsibility")
-            if patient_responsibility is None:
-                patient_responsibility = ins.get("patient_responsibility")
-            charged_amount = item.get("billed_amount")
-            if charged_amount is None:
-                charged_amount = patient_responsibility
-            db.execute(
-                "INSERT INTO line_items (bill_id, cpt_code, description, "
-                "charged_amount, quantity, date_of_service, insurance_paid, "
-                "insurance_adjustment, patient_responsibility, extraction_confidence) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'high')",
-                (
-                    bill_id,
-                    item.get("cpt_code"),
-                    item.get("description"),
-                    charged_amount,
-                    item.get("quantity", 1),
-                    ins.get("date_of_service"),
-                    ins.get("insurance_paid"),
-                    ins.get("insurance_adjustment"),
-                    patient_responsibility,
-                ),
-            )
-
-    # Re-analyze with confirmed items, including insurance context
-    extracted = {
-        "provider_name": bill["provider_name"],
-        "provider_address": bill["provider_address"],
-        "bill_date": bill["bill_date"],
-        "total_charged": bill["total_charged"],
-        "total_patient_owes": bill["total_patient_owes"],
-        "line_items": [
-            {
-                "cpt_code": item.get("cpt_code"),
-                "description": item.get("description"),
-                "charged_amount": (
-                    item.get("billed_amount")
-                    if item.get("billed_amount") is not None
-                    else item.get("patient_responsibility")
-                ),
-                "patient_responsibility": item.get("patient_responsibility"),
-                "quantity": item.get("quantity", 1),
-                **insurance_by_cpt.get(item.get("cpt_code"), {}),
-            }
-            for item in items
-        ],
-    }
-
     try:
-        analysis = analyzer.analyze_bill(extracted, zip_code)
-    except Exception as e:
-        log.error("Re-analysis failed: %s", e, exc_info=True)
-        raise HTTPException(500, f"Analysis failed: {e}")
-
-    # Save findings and update bill totals
-    with get_db() as db:
-        for finding in analysis.get("findings", []):
-            db.execute(
-                "INSERT INTO findings (bill_id, finding_type, rule_id, severity, confidence, "
-                "evidence_source, evidence_json, potential_savings, message, details) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                (
-                    bill_id,
-                    finding["type"],
-                    finding.get("rule_id"),
-                    finding["severity"],
-                    finding.get("confidence"),
-                    (finding.get("evidence") or {}).get("source"),
-                    json.dumps(finding.get("evidence") or {}),
-                    finding.get("potential_savings", 0),
-                    finding["message"],
-                    json.dumps(finding),
-                ),
-            )
-        db.execute(
-            "UPDATE bills SET total_findings = ?, total_potential_savings = ?, status = 'analyzed' "
-            "WHERE id = ?",
-            (analysis["total_findings"], analysis["total_potential_savings"], bill_id),
-        )
-
+        await scan_pipeline.in_background(line_confirmation.apply_web_edits, bill_id, payload.get("line_items"),
+                                          str(payload.get("zip_code") or "").strip())
+    except line_confirmation.InvalidConfirmation as exc:
+        raise HTTPException(400, str(exc)) from exc
+    except scan_pipeline.CannotRebuild as exc:
+        raise HTTPException(404, "Bill not found") from exc
+    except Exception as exc:
+        log.error("Re-analysis failed for bill %s: %s", bill_id, exc, exc_info=True)
+        raise HTTPException(500, "We couldn't check those lines. Please try again.") from exc
     return {"status": "ok", "data": {"bill_id": bill_id}}
 
 
@@ -673,6 +567,12 @@ def _build_report_html(results: dict) -> str:
     bill_id = bill.get("id", "")
     results_url = f"{config.APP_URL.rstrip('/')}/results/{bill_id}"
     fee_dollars = payment_module.calculate_fee(float(total_owes or total_charged or 0)) / 100
+    dispute_offer = "" if config.SLIM_LAUNCH else (
+        '<p style="margin:24px 0 0;font-size:14px;line-height:1.5;color:#3B4658">Want us to dispute these for you? We send the letter '
+        f"to the billing office and follow up for a flat ${fee_dollars:,.0f}, refunded if the bill isn&rsquo;t reduced in {config.DISPUTE_MAX_DAYS} days.</p>")
+    has_codes = any(item.get("cpt_code") for item in results.get("line_items") or [])
+    nothing_found = ("No duplicates or charges far above Medicare rates found." if has_codes else
+                     "This bill has no billing codes, so we couldn&rsquo;t compare its prices. Ask the hospital for an itemized bill and check that one.")
 
     severity_colors = {"high": "#b91c1c", "medium": "#b45309", "low": "#1d4ed8"}
 
@@ -729,8 +629,8 @@ def _build_report_html(results: dict) -> str:
           <td style="font-size:14px;color:#0E1726;font-weight:700;padding:4px 0">${savings:,.2f}</td>
         </tr>
       </table>
-      {"<h2 style='font-size:14px;font-weight:600;color:#111827;margin:0 0 12px'>Issues found</h2><table style='width:100%;border-collapse:collapse;border:1px solid #e5e7eb;border-radius:6px;overflow:hidden'><thead><tr><th style='padding:8px 12px;background:#f9fafb;text-align:left;font-size:11px;color:#6b7280;font-weight:600;text-transform:uppercase'>Severity</th><th style='padding:8px 12px;background:#f9fafb;text-align:left;font-size:11px;color:#6b7280;font-weight:600;text-transform:uppercase'>Finding</th><th style='padding:8px 12px;background:#f9fafb;text-align:left;font-size:11px;color:#6b7280;font-weight:600;text-transform:uppercase'>Est. savings</th></tr></thead><tbody>" + finding_rows + "</tbody></table>" if findings else "<p style='color:#0E1726;font-weight:600'>No significant issues found — your bill looks clean.</p>"}
-      <p style="margin:24px 0 0;font-size:14px;line-height:1.5;color:#3B4658">Want us to dispute these for you? We send the letter to the billing office and follow up for a flat ${fee_dollars:,.0f}, refunded if the bill isn&rsquo;t reduced in {config.DISPUTE_MAX_DAYS} days.</p>
+      {"<h2 style='font-size:14px;font-weight:600;color:#111827;margin:0 0 12px'>Issues found</h2><table style='width:100%;border-collapse:collapse;border:1px solid #e5e7eb;border-radius:6px;overflow:hidden'><thead><tr><th style='padding:8px 12px;background:#f9fafb;text-align:left;font-size:11px;color:#6b7280;font-weight:600;text-transform:uppercase'>Severity</th><th style='padding:8px 12px;background:#f9fafb;text-align:left;font-size:11px;color:#6b7280;font-weight:600;text-transform:uppercase'>Finding</th><th style='padding:8px 12px;background:#f9fafb;text-align:left;font-size:11px;color:#6b7280;font-weight:600;text-transform:uppercase'>Est. savings</th></tr></thead><tbody>" + finding_rows + "</tbody></table>" if findings else "<p style='color:#0E1726;font-weight:600'>" + nothing_found + "</p>"}
+      {dispute_offer}
       <div style="margin-top:16px;text-align:center">
         <a href="{results_url}" style="display:inline-block;background:#0E1726;color:#fff;text-decoration:none;padding:10px 24px;border-radius:6px;font-size:14px;font-weight:600">View full report &amp; dispute tools →</a>
       </div>
@@ -1131,13 +1031,12 @@ async def calculator_markup_check(cpt_code: str, charged: float, zip_code: str =
     if charged <= 0:
         raise HTTPException(400, "charged must be positive")
 
-    from validators.pricing import get_medicare_rate, get_opps_rate
+    from validators.pricing import medicare_total
     from validators.geo import get_medicare_locality, get_region
     from validators.benchmarks import get_benchmark
 
     locality = get_medicare_locality(zip_code) if zip_code else "0000000"
-    medicare_rate = get_medicare_rate(cpt_code, locality)
-    opps_rate = get_opps_rate(cpt_code)
+    rates = medicare_total(cpt_code, locality)
     benchmark = get_benchmark(cpt_code, zip_code)
 
     with get_db() as db:
@@ -1155,19 +1054,15 @@ async def calculator_markup_check(cpt_code: str, charged: float, zip_code: str =
         "description": description,
     }
 
-    if medicare_rate:
-        markup = round(charged / medicare_rate, 1)
-        fair_price = round(medicare_rate * config.MEDICARE_MARKUP_THRESHOLD, 2)
+    if rates:
+        markup = round(charged / rates["total"], 1)
+        fair_price = round(rates["total"] * config.MEDICARE_MARKUP_THRESHOLD, 2)
         potential_savings = round(max(0, charged - fair_price), 2)
 
-        total_medicare = None
-        if opps_rate:
-            total_medicare = round(medicare_rate + opps_rate, 2)
-
         result["medicare"] = {
-            "rate": medicare_rate,
-            "opps_rate": opps_rate,
-            "total_medicare": total_medicare,
+            "rate": round(rates["total"], 2),
+            "opps_rate": rates["hospital"] or None,
+            "total_medicare": round(rates["total"], 2) if rates["hospital"] else None,
             "markup": markup,
             "fair_estimate": fair_price,
             "potential_savings": potential_savings,
@@ -1227,9 +1122,9 @@ async def run_tool_endpoint(slug: str, request: Request):
             (
                 slug,
                 hash_payload(payload),
-                json.dumps(payload),
+                "{}",  # what people type can include names, account numbers and income, so it isn't kept
                 result.get("result_state"),
-                json.dumps(result),
+                "{}",
             ),
         )
     return result
@@ -1451,9 +1346,9 @@ async def inbound_email_webhook(request: Request, token: str = ""):
     to_addresses = (event.get("data") or {}).get("to") or []
     try:
         if inbound_bills.token_from(to_addresses):
-            outcome = inbound_bills.process(email_id, to_addresses)
+            outcome = await scan_pipeline.in_background(inbound_bills.process, email_id, to_addresses)
         else:
-            outcome = reply_reader.process_reply(email_id)
+            outcome = await scan_pipeline.in_background(reply_reader.process_reply, email_id)
     except RuntimeError as exc:
         log.error("Inbound email %s failed: %s", email_id, exc)
         raise HTTPException(502, "Could not read the email")
@@ -1523,6 +1418,7 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
                 if bill_id:
                     log_audit(action="report_unlocked", resource_type="bill", resource_id=str(bill_id),
                               bill_id=bill_id, metadata={"session_id": session_id})
+                    background.add_task(report_links.email_buyer, bill_id)
         elif payment_purpose == config.MAIL_PAYMENT_PURPOSE:
             order_id = await run_in_threadpool(mail_orders.record_payment, data)  # may refund, which calls Stripe
             if order_id:

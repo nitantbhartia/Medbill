@@ -72,6 +72,13 @@ def _split_address(text: str | None) -> dict | None:
     return {"line1": street.strip(), "line2": unit.strip(), "city": match["city"].strip(), "state": match["state"].upper(), "zip": match["zip"]}
 
 
+def _came_back_from(bill_id: int, address: dict | None) -> bool:
+    with get_db() as db:
+        rows = db.execute("SELECT recipient_json FROM mail_orders WHERE bill_id = ? AND status = 'returned'", (bill_id,)).fetchall()
+    failed = [json.loads(row["recipient_json"] or "{}") for row in rows]
+    return any(address and all(str(old.get(key) or "").lower() == address[key].lower() for key in ("line1", "city", "state")) for old in failed)
+
+
 def _check_with_lob(address: dict, device_id: str, request: Request) -> dict:
     """Lob charges for each look, so an address checked in the last hour isn't looked up again. The name isn't part of the check."""
     now = time.monotonic()
@@ -155,6 +162,8 @@ def mail_options(bill_id: int, device_id: str = Depends(mobile_auth.device_from_
                    "recipient": None, "recipient_text": None, "recipient_source": None, "po_box": False, "phone": None})
     contact = bill_contact.contact_for(bill)
     text = contact["address"]
+    if text and _came_back_from(bill_id, _split_address(text)):
+        text = None  # the last letter to this address was returned, so the person types the right one
     source = None if not text else "bill" if bill.get("billing_address") else "directory"
     return ok({"enabled": True, "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
                "recipient": _split_address(text), "recipient_text": text, "recipient_source": source,

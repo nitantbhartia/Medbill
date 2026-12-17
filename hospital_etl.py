@@ -522,8 +522,8 @@ def rebenchmark_hospital_prices() -> int:
             rate = opps.get(row["cpt_code"])
             markup = (row["gross_charge"] / rate) if rate and row["gross_charge"] else None
             db.execute(
-                "UPDATE hospital_prices SET medicare_rate = ?, markup_vs_medicare = ? WHERE id = ?",
-                (rate, markup, row["id"]),
+                "UPDATE hospital_prices SET medicare_rate = ?, medicare_benchmark_rate = ?, medicare_benchmark_type = 'opps', markup_vs_medicare = ? WHERE id = ?",
+                (rate, rate, markup, row["id"]),
             )
     return len(rows)
 

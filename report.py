@@ -114,10 +114,10 @@ def mark_paid(session_id: str) -> int | None:
         ).fetchone()
         if not row or row["status"] == PAID:
             return None
-        db.execute(
-            "UPDATE report_unlocks SET status = ?, paid_at = CURRENT_TIMESTAMP WHERE id = ?", (PAID, row["id"])
-        )
-        return row["bill_id"]
+        changed = db.execute(
+            "UPDATE report_unlocks SET status = ?, paid_at = CURRENT_TIMESTAMP WHERE id = ? AND status != ?", (PAID, row["id"], PAID)
+        ).rowcount  # the webhook and the return page can arrive together; only one of them sends the receipt
+        return row["bill_id"] if changed else None
 
 
 def bill_for_session(session_id: str) -> int | None:

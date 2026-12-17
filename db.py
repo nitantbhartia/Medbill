@@ -83,7 +83,7 @@ def _run_migrations(db):
                                         "rejected_rule_ids": "TEXT", "reason_category": "TEXT"})
     ensure_columns("mobile_entitlements", {"reward_plus_until": "TIMESTAMP"})
     ensure_columns("line_items", {"needs_confirm": "INTEGER DEFAULT 0", "issue_kind": "TEXT", "issue_field": "TEXT", "modifiers": "TEXT",
-                                  "code_source": "TEXT", "issue_choices": "TEXT"})
+                                  "code_source": "TEXT", "issue_choices": "TEXT", "patient_share_estimated": "INTEGER DEFAULT 0"})
     ensure_columns("bills", {
         "eob_patient_owes": "REAL", "eob_date": "TEXT", "eob_status": "TEXT",
         "billing_phone": "TEXT", "billing_email": "TEXT", "billing_address": "TEXT", "account_number": "TEXT",
@@ -1504,6 +1504,12 @@ CREATE TABLE IF NOT EXISTS inbound_mail_log (
 );
 CREATE INDEX IF NOT EXISTS idx_inbound_mail_device ON inbound_mail_log(device_id, created_at);
 
+-- Received emails already turned into a bill, so a repeated webhook doesn't read the same bill twice.
+CREATE TABLE IF NOT EXISTS inbound_emails_seen (
+    email_id TEXT PRIMARY KEY,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
 CREATE TABLE IF NOT EXISTS bill_notices (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     bill_id INTEGER NOT NULL REFERENCES bills(id),
@@ -2084,6 +2090,19 @@ CREATE TABLE IF NOT EXISTS report_unlocks (
     paid_at TIMESTAMP
 );
 CREATE INDEX IF NOT EXISTS idx_report_unlocks_bill ON report_unlocks(bill_id, status);
+
+-- App purchases whose bill was deleted: spent, with nothing left that says on what.
+CREATE TABLE IF NOT EXISTS spent_purchases (
+    purchase_key TEXT PRIMARY KEY
+);
+
+-- Private links that open one paid report on any device. Only a hash of the link is kept.
+CREATE TABLE IF NOT EXISTS report_links (
+    token_hash TEXT PRIMARY KEY,
+    bill_id INTEGER NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_report_links_bill ON report_links(bill_id);
 
 CREATE TABLE IF NOT EXISTS scan_attempts (
     id INTEGER PRIMARY KEY AUTOINCREMENT,

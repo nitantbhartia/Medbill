@@ -124,7 +124,7 @@ def _get_client() -> genai.Client:
         spend_limits.count_ai_read()
     except HTTPException as exc:
         raise ScannerNotConfigured("The daily limit on AI reads is reached") from exc
-    return genai.Client(api_key=config.GEMINI_API_KEY)
+    return genai.Client(api_key=config.GEMINI_API_KEY, http_options=types.HttpOptions(timeout=config.AI_READ_TIMEOUT_SECONDS * 1000))
 
 
 def _coerce_numeric(value):

@@ -64,6 +64,7 @@ def group_findings_by_charge(findings: list[dict], amount_owed: float | None = N
             "date": item.get("date_of_service"),
             "charged": item.get("charged_amount"),
             "medicare_rate": None,
+            "units": 1,
             "markup": None,
             "savings": 0.0,
             "error_savings": 0.0,
@@ -81,6 +82,7 @@ def group_findings_by_charge(findings: list[dict], amount_owed: float | None = N
         if details.get("medicare_rate") and not charge["medicare_rate"]:
             charge["medicare_rate"] = details["medicare_rate"]
             charge["markup"] = details.get("markup_multiple")
+            charge["units"] = details.get("units") or 1
         severity = finding.get("severity") or "low"
         if _SEVERITY_RANK.get(severity, 0) > _SEVERITY_RANK[charge["severity"]]:
             charge["severity"] = severity
