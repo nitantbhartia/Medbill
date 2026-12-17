@@ -3,6 +3,7 @@
 import re
 
 from db import get_db
+from validators.zip_states import state_of_prefix
 
 # Conservative fallback when no mapping exists in DB.
 ZIP_DIGIT_TO_REGION = {
@@ -134,15 +135,4 @@ def state_of_zip(zip_code: str | None) -> str | None:
         ).fetchone()
         if row and row["state"]:
             return str(row["state"]).strip().upper()
-
-        # No hospital has this exact ZIP, as in most downtowns. ZIPs that share their first three digits are almost always
-        # in one state; where the facilities we know disagree, say nothing rather than guess.
-        states = db.execute(
-            "SELECT DISTINCT UPPER(TRIM(state)) AS state FROM ("
-            "SELECT state FROM facilities WHERE zip LIKE ? UNION SELECT state FROM hospitals WHERE zip LIKE ?"
-            ") WHERE TRIM(COALESCE(state, '')) <> '' LIMIT 2",
-            (prefix + "%", prefix + "%"),
-        ).fetchall()
-        if len(states) == 1:
-            return states[0]["state"]
-    return None
+    return state_of_prefix(clean)  # no hospital has this exact ZIP, as in most downtowns

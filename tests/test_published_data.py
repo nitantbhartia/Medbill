@@ -85,11 +85,5 @@ def test_a_zip_without_its_own_hospital_still_finds_its_state():
     with get_db() as db:
         db.execute("DELETE FROM zip_latlon")
         db.execute("DELETE FROM zip_locality_map")
-    for facility_id, zip_code, state in (("100031", "75390", "TX"), ("100032", "86515", "AZ"), ("100033", "86520", "NM")):
-        hospital(facility_id, c70551=1500)
-        with get_db() as db:
-            for table in ("hospitals", "facilities"):
-                db.execute(f"UPDATE {table} SET zip = ?, state = ? WHERE facility_id = ?", (zip_code, state, facility_id))
-    assert state_of_zip("75101") is None  # a different area
-    assert state_of_zip("75399") == "TX"
-    assert state_of_zip("86599") is None  # our hospitals in that area are in two states
+    found = {z: state_of_zip(z) for z in ("30304", "75299", "73344", "02112", "80299", "86599", "00999", "00099")}
+    assert found == {"30304": "GA", "75299": "TX", "73344": "TX", "02112": "MA", "80299": "CO", "86599": "AZ", "00999": "PR", "00099": None}
