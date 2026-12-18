@@ -29,7 +29,7 @@ from hospital_seo import (
 
 log = logging.getLogger(__name__)
 
-PRICES_SOURCE = "published_hospital_prices_2026_12f"  # f: more hospitals; files that were cut short, joined or dated at the end now read
+PRICES_SOURCE = "published_hospital_prices_2026_12g"  # g: about 80 more hospitals from the largest files, and direct source links
 DETAILS_SOURCE = "hospital_details_2026_12c"
 ZIP_SOURCE = "zip_locations_census_2024"
 
