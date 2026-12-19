@@ -16,6 +16,7 @@ import appeal_reader
 import appeal_rules as rules
 import config
 import device_appeals
+import fax_client
 import feature_flags
 import insurer_stats
 import lob_client
@@ -33,9 +34,11 @@ from compliance import log_audit
 from mobile_routes import ok
 
 router = APIRouter(prefix="/api/m/appeals")
+callback_router = APIRouter()  # called by the fax service, not the app
 PAGE_TYPES = {"image/jpeg", "image/png"}  # kept pages must print, so the app sends photos and turns PDFs into pages
 READ_TYPES = PAGE_TYPES | {"application/pdf", "image/heic", "image/webp"}
-EVENTS = {"doctor_asked", "provider_called", "sent", "decision", "next_level"}
+EVENTS = {"doctor_asked", "provider_called", "sent", "decision", "next_level", "billing_hold_asked"}
+TEXTS = {"next_level", "billing_hold", "urgent_call", "representative"}
 
 
 def _require_enabled(device_id: str) -> None:
@@ -226,6 +229,69 @@ def doctor_request(appeal_id: int, payload: dict, device_id: str = Depends(mobil
     return ok({"text": appeal_case_letter.doctor_request({**case, "category_title": view["category_title"]}, name, by)})
 
 
+def _short(payload: dict, key: str, limit: int) -> str:
+    return " ".join(str(payload.get(key) or "").split())[:limit]
+
+
+@router.post("/{appeal_id}/texts/{kind}")
+def text_for(appeal_id: int, kind: str, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """Free texts for the steps around the appeal. Names and full IDs are used for this text only and not kept."""
+    if kind not in TEXTS:
+        raise HTTPException(404, "Not found")
+    case = _case(device_id, appeal_id)
+    name, member_id, claim = _short(payload, "name", 80), _short(payload, "member_id", 40), _short(payload, "claim_number", 40)
+    if kind == "next_level":
+        if case.get("decision") != "no":
+            raise HTTPException(409, "This is for after they say no again.")
+        text = appeal_case_letter.next_level_request(case, name=name, member_id=member_id, claim_number=claim)
+    elif kind == "billing_hold":
+        text = appeal_case_letter.billing_hold(case, name=name, claim_number=claim)
+    elif kind == "urgent_call":
+        text = appeal_case_letter.urgent_call_script(case)
+    else:
+        text = appeal_case_letter.representative(case, name=name, helper_name=_short(payload, "helper_name", 80),
+                                                 relationship=_short(payload, "relationship", 40), member_id=member_id)
+    return ok({"text": text})
+
+
+@router.post("/{appeal_id}/invite")
+def invite_helper(appeal_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    """A one-time code a family member types in their own app to help with this appeal."""
+    case = _case(device_id, appeal_id)
+    if not case["is_owner"]:
+        raise HTTPException(403, "Only the person who started this appeal can invite helpers.")
+    if not _check_rate_limit(f"m-appeal-invite:{device_id}", 10):
+        raise HTTPException(429, "Too many codes. Try again in an hour.")
+    try:
+        code, expires = device_appeals.invite(appeal_id)
+    except ValueError as exc:
+        raise HTTPException(409, str(exc)) from exc
+    log_audit(action="appeal_invite", resource_type="device_appeal", resource_id=str(appeal_id))
+    return ok({"code": code, "expires_at": expires, "days": device_appeals.INVITE_DAYS})
+
+
+@router.post("/join")
+def join_appeal(payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    if not _check_rate_limit(f"m-appeal-join:{device_id}", 10):
+        raise HTTPException(429, "Too many tries. Try again in an hour.")
+    code = "".join(ch for ch in str(payload.get("code") or "").upper() if ch.isalnum())
+    appeal_id = device_appeals.join(device_id, code) if len(code) == 8 else None
+    if not appeal_id:
+        raise HTTPException(404, "That code didn't work. Codes work once and last 7 days.")
+    log_audit(action="appeal_helper_joined", resource_type="device_appeal", resource_id=str(appeal_id))
+    return ok(device_appeals.view(_case(device_id, appeal_id)))
+
+
+@router.delete("/{appeal_id}/helpers")
+def remove_helpers(appeal_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    """The owner stops sharing: every helper loses access, and unused codes stop working."""
+    case = _case(device_id, appeal_id)
+    if not case["is_owner"]:
+        raise HTTPException(403, "Only the person who started this appeal can do this.")
+    device_appeals.remove_all_helpers(appeal_id)
+    return ok(device_appeals.view(_case(device_id, appeal_id)))
+
+
 @router.post("/{appeal_id}/events")
 def add_event(appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     """Something the person did or heard: asked the doctor, called the provider, sent it, got a decision, asked for review."""
@@ -258,6 +324,8 @@ def add_event(appeal_id: int, payload: dict, device_id: str = Depends(mobile_aut
         paid = payload.get("amount_paid")
         paid = round(float(paid), 2) if isinstance(paid, (int, float)) and not isinstance(paid, bool) and paid >= 0 else None
         fields = {"decision": decision, "decision_on": on.isoformat(), "amount_paid": paid if decision in ("paid", "partial") else None}
+    elif kind == "billing_hold_asked":
+        fields = {"billing_hold_asked_on": on.isoformat()}
     elif kind == "next_level":
         if case.get("decision") != "no":
             raise HTTPException(409, "This is for after they say no again.")
@@ -457,8 +525,11 @@ def create_order(request: Request, appeal_id: int, payload: dict, device_id: str
 
 @router.delete("/{appeal_id}")
 def delete(appeal_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
-    """The case, its pages and its history. A letter already with the printer still goes out; one waiting to print is stopped."""
-    _case(device_id, appeal_id)
+    """The case, its pages and its history. A letter already with the printer still goes out; one waiting to print is stopped.
+    A helper only removes it from their own phone."""
+    if not _case(device_id, appeal_id)["is_owner"]:
+        device_appeals.remove_helper(appeal_id, device_id)
+        return ok({"deleted": True, "letter_still_mailing": False})
     still_going = False
     for order in device_appeals.mail_orders_for(appeal_id):
         mail_orders.move(order, ("awaiting_payment",), "expired")
@@ -471,3 +542,81 @@ def delete(appeal_id: int, device_id: str = Depends(mobile_auth.device_from_requ
     device_appeals.delete(appeal_id)
     log_audit(action="appeal_deleted", resource_type="device_appeal", resource_id=str(appeal_id))
     return ok({"deleted": True, "letter_still_mailing": still_going})
+
+
+
+# ---------------------------------------------------------------- fax
+
+
+def _fax_on(device_id: str) -> bool:
+    return (fax_client.is_configured() and mail_orders.is_enabled() and feature_flags.is_on("appeals", device_id)
+            and feature_flags.is_on("appeal_fax", device_id))
+
+
+def _fax_paper(case: dict, payload: dict) -> tuple[str, str, list[dict], int]:
+    to = fax_client.to_e164(str(payload.get("fax") or ""))
+    if not to:
+        raise HTTPException(400, "Enter the insurer's 10-digit fax number.")
+    text = payload.get("letter_text")
+    if not isinstance(text, str) or not text.strip():
+        raise HTTPException(400, "letter_text is missing")
+    if len(text) > config.MAIL_MAX_TEXT_LEN:
+        raise HTTPException(400, "This letter is too long to fax.")
+    chosen = _chosen_files(case["id"], payload.get("attachments") or [])
+    text = text.strip()
+    return text, to, chosen, mail_letter.page_count(text) + len(chosen)
+
+
+@router.get("/{appeal_id}/fax-options")
+def fax_options(appeal_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    case = _case(device_id, appeal_id)
+    return ok({"enabled": _fax_on(device_id), "price_cents": config.FAX_PRICE_CENTS, "max_pages": config.FAX_MAX_PAGES,
+               "fax": case.get("appeal_fax"), "consent_version": config.MAIL_CONSENT_VERSION})
+
+
+@router.post("/{appeal_id}/fax-orders")
+def create_fax_order(appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """The person approved this exact text, these pages and this number. Paid first; refunded if the fax doesn't go through."""
+    case = _case(device_id, appeal_id)
+    if not _fax_on(device_id):
+        raise HTTPException(503, "Faxing appeals isn't available right now. You can send the PDF yourself.")
+    if not case.get("unlocked_at"):
+        raise HTTPException(402, "Unlock this appeal first")
+    if payload.get("consent_version") != config.MAIL_CONSENT_VERSION:
+        raise HTTPException(400, "Update the app to fax a letter.")
+    if case.get("sent_on"):
+        raise HTTPException(409, "This appeal is already marked as sent.")
+    if any(order["status"] in mail_orders.IN_PROGRESS for order in device_appeals.mail_orders_for(appeal_id)):
+        raise HTTPException(409, "This appeal is already on its way.")
+    if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
+        raise HTTPException(429, f"You can send {config.MAIL_LETTERS_PER_DAY} letters a day.")
+    if not _check_rate_limit(f"m-fax-order:{device_id}", config.MAIL_CHECKS_PER_HOUR):
+        raise HTTPException(429, "Too many tries. Try again later.")
+    text, to, chosen, pages = _fax_paper(case, payload)
+    if mail_letter.blanks_left(text):
+        raise HTTPException(400, "Fill in the blanks in your letter first.")
+    if pages > config.FAX_MAX_PAGES:
+        raise HTTPException(400, f"We can fax up to {config.FAX_MAX_PAGES} pages. Attach fewer pages.")
+    if payload.get("price_cents") != config.FAX_PRICE_CENTS:
+        raise HTTPException(409, "The price changed. Review it again before you pay.")
+    try:
+        created = mail_orders.create(device_id, None, "appeal", text, {}, {"fax": to}, case.get("amount_denied"), appeal_id=appeal_id,
+                                     attachments=[item["id"] for item in chosen], pages=pages, amount_cents=config.FAX_PRICE_CENTS,
+                                     channel="fax")
+    except mail_orders.payment.CheckoutFailed as exc:
+        raise HTTPException(502, "We couldn't open the payment page. You haven't been charged.") from exc
+    log_audit(action="fax_order_created", resource_type="mail_order", resource_id=created["order_id"],
+              metadata={"appeal_id": appeal_id, "pages": pages})
+    return ok(created)
+
+
+@callback_router.post("/api/fax/status/{public_id}/{key}")
+def fax_status(public_id: str, key: str):
+    """Sinch says a fax finished. The link carries a key only we can make, and we ask Sinch for the result ourselves."""
+    import hmac
+    if not hmac.compare_digest(key, mail_orders.fax_callback_key(public_id)):
+        raise HTTPException(404, "Not found")
+    order = mail_orders.get_order(public_id)
+    if order:
+        mail_orders.check_fax(order)
+    return {"status": "ok"}

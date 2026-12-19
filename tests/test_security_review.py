@@ -297,3 +297,26 @@ def test_emails_are_not_written_to_the_logs(monkeypatch, caplog):
     with caplog.at_level(logging.WARNING):
         email_service.send_email("someone@example.com", "Hi", "<p>Hi</p>")
     assert "someone@example.com" not in caplog.text
+
+
+# ── Later hardening ──
+
+def test_pages_send_a_content_security_policy():
+    page = client.get("/")
+    assert "object-src 'none'" in page.headers["content-security-policy"] and "frame-ancestors 'none'" in page.headers["content-security-policy"]
+    embed = client.get("/calculator/embed")
+    assert "frame-ancestors 'self'" in embed.headers["content-security-policy"] and embed.headers["x-frame-options"] == "SAMEORIGIN"
+
+
+def test_apple_refresh_tokens_are_stored_encrypted():
+    import mobile_accounts
+    sealed = mobile_accounts.seal("r.apple-token")
+    assert sealed.startswith(mobile_accounts.SEALED) and "apple-token" not in sealed
+    assert mobile_accounts.unseal(sealed) == "r.apple-token"
+    assert mobile_accounts.unseal("plain-old-token") == "plain-old-token"
+    with get_db() as db:
+        db.execute("INSERT INTO mobile_accounts (apple_sub, apple_refresh_token) VALUES ('sub-1', 'plain-old-token')")
+    assert mobile_accounts.seal_stored_tokens() == 1
+    with get_db() as db:
+        stored = db.execute("SELECT apple_refresh_token FROM mobile_accounts WHERE apple_sub = 'sub-1'").fetchone()[0]
+    assert stored.startswith(mobile_accounts.SEALED) and mobile_accounts.unseal(stored) == "plain-old-token"

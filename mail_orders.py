@@ -13,13 +13,14 @@ from datetime import datetime, timedelta, timezone
 
 import config
 import device_appeals
+import fax_client
 import lob_client
 import mail_letter
 import payment
 from db import get_db
 
 log = logging.getLogger(__name__)
-IN_PROGRESS = ("paid", "submitting", "printing", "in_transit")
+IN_PROGRESS = ("paid", "submitting", "printing", "in_transit", "faxing")
 FINISHED = ("delivered", "returned", "refunded", "expired")
 MONEY_BACK = ("refund_pending", "refunded")
 
@@ -83,7 +84,7 @@ def mailed_today(device_id: str) -> int:
 
 def create(device_id: str, bill_id: int | None, kind: str, text: str, sender: dict, recipient: dict, disputed: float | None,
            appeal_id: int | None = None, attachments: list[int] | None = None, pages: int | None = None,
-           amount_cents: int | None = None) -> dict:
+           amount_cents: int | None = None, channel: str = "mail") -> dict:
     """Save the approved letter and open Stripe Checkout. Returns {"order_id", "checkout_url"}.
     An appeal's order has no bill: it names the appeal, the files mailed with the letter and their page count."""
     public_id = secrets.token_urlsafe(config.MAIL_ORDER_ID_BYTES)
@@ -96,12 +97,12 @@ def create(device_id: str, bill_id: int | None, kind: str, text: str, sender: di
             db.execute("UPDATE mail_orders SET status = 'expired' WHERE bill_id = ? AND status = 'awaiting_payment'", (bill_id,))
         db.execute(
             "INSERT INTO mail_orders (public_id, bill_id, appeal_id, device_id, kind, status, letter_text, sender_json, recipient_json, "
-            "consent_version, approved_at, amount_cents, disputed, attachments_json, pages) "
-            "VALUES (?, ?, ?, ?, ?, 'awaiting_payment', ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            "consent_version, approved_at, amount_cents, disputed, attachments_json, pages, channel) "
+            "VALUES (?, ?, ?, ?, ?, 'awaiting_payment', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             (public_id, bill_id, appeal_id, device_id, kind, text, json.dumps(sender), json.dumps(recipient),
-             config.MAIL_CONSENT_VERSION, stamp(), amount, disputed, json.dumps(attachments) if attachments else None, pages))
+             config.MAIL_CONSENT_VERSION, stamp(), amount, disputed, json.dumps(attachments) if attachments else None, pages, channel))
     try:
-        session = payment.create_mail_checkout(public_id, amount)
+        session = payment.create_mail_checkout(public_id, amount, "Fax to your insurer" if channel == "fax" else "Certified letter")
     except (RuntimeError, OSError) as exc:
         move(get_order(public_id), ("awaiting_payment",), "expired", last_error_code="checkout_failed")
         raise payment.CheckoutFailed from exc
@@ -138,6 +139,8 @@ def _by_id(order_id: int) -> dict:
 def submit(order_id: int) -> None:
     """Hand a paid letter to Lob. Safe to call again: only one caller can take the order, and Lob sees one key."""
     order = _by_id(order_id)
+    if order.get("channel") == "fax":
+        return submit_fax(order)
     if not move(order, ("paid",), "submitting", attempts=order["attempts"] + 1):
         return
     try:
@@ -357,3 +360,56 @@ def forget_bill(bill_id: int) -> bool:
         db.execute("UPDATE mail_orders SET bill_id = NULL, device_id = NULL, letter_text = NULL, sender_json = NULL, "
                    "recipient_json = NULL, disputed = NULL WHERE bill_id = ?", (bill_id,))
     return still_going
+
+
+# ---------------------------------------------------------------- faxed appeals: same payment, refund and chargeback handling
+
+def fax_callback_key(public_id: str) -> str:
+    import hashlib
+    import hmac
+    return hmac.new(config.SECRET_KEY.encode(), f"fax:{public_id}".encode(), hashlib.sha256).hexdigest()[:32]
+
+
+def submit_fax(order: dict) -> None:
+    """Hand a paid fax to Sinch once. A fax can't be called back, so after a failed start we look before sending again."""
+    if order.get("fax_id") or not move(order, ("paid",), "submitting", attempts=order["attempts"] + 1):
+        return
+    if reason := _why_not_mail(order):
+        return _give_up(order, reason)
+    to = json.loads(order["recipient_json"] or "{}").get("fax")
+    try:
+        pdf = mail_letter.make_pdf(order["letter_text"], _attachment_paths(order), top_margin_for_address=False)
+    except Exception:
+        log.exception("Fax order %s could not be turned into a PDF", order["public_id"])
+        return _give_up(order, "pdf_failed")
+    callback = f"{config.APP_URL.rstrip('/')}/api/fax/status/{order['public_id']}/{fax_callback_key(order['public_id'])}"
+    try:
+        fax = fax_client.send(pdf, to, callback, header="Insurance appeal")
+    except fax_client.FaxRejected as exc:
+        return _give_up(order, str(exc))
+    except fax_client.FaxUnavailable as exc:
+        # Sinch may have taken it anyway; the person sees "sending" and the hourly job asks a person to check.
+        move(order, ("submitting",), "submitting", last_error_code=str(exc))
+        return
+    move(order, ("submitting",), "faxing", fax_id=fax.get("id"), last_error_code=None)
+
+
+def check_fax(order: dict) -> None:
+    """Read the fax's status from Sinch and act on it: delivered marks the appeal sent; failed gives the money back."""
+    if order.get("status") != "faxing" or not order.get("fax_id"):
+        return
+    try:
+        fax = fax_client.get(order["fax_id"])
+    except (fax_client.FaxRejected, fax_client.FaxUnavailable):
+        return
+    outcome = fax_client.DONE.get(str(fax.get("status") or "").upper())
+    if outcome == "delivered" and move(order, ("faxing",), "delivered"):
+        if order.get("appeal_id"):
+            with get_db() as db:
+                us_day = (datetime.now(timezone.utc) - timedelta(hours=config.US_DAY_OFFSET_HOURS)).date().isoformat()
+                db.execute("UPDATE device_appeals SET sent_on = ?, sent_channel = 'fax' WHERE id = ? AND sent_on IS NULL",
+                           (us_day, order["appeal_id"]))
+            device_appeals.add_event(order["appeal_id"], "faxed")
+            device_appeals.remove_denial_pages(order["appeal_id"])  # the insurer has every page now
+    elif outcome == "failed" and move(order, ("faxing",), "refund_pending", last_error_code=f"fax_{fax.get('errorType') or 'failed'}".lower()):
+        refund(order["id"])

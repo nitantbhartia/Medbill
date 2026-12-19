@@ -219,6 +219,7 @@ def public_order(order: dict) -> dict:
     can_cancel = not cancel_pending and (order["status"] == "paid" or (order["status"] == "printing" and order["cancel_until"] > mail_orders.stamp()))
     no_scan = order["status"] in ("printing", "in_transit") and order["paid_at"] < mail_orders.hours_ago(config.MAIL_NO_SCAN_DAYS * 24)
     return {"order_id": order["public_id"], "kind": order["kind"], "status": order["status"], "amount_cents": order["amount_cents"],
+            "channel": order.get("channel") or "mail",
             "tracking_number": order["tracking_number"], "expected_delivery": order["expected_delivery"],
             "cancel_until": order["cancel_until"] if can_cancel else None, "can_cancel": can_cancel,
             "cancel_pending": cancel_pending, "no_recent_scan": no_scan}

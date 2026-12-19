@@ -14,6 +14,7 @@ ROLE_LABELS = {
     "doctor_letter": "Letter from my doctor",
     "records": "Medical records",
     "plan_page": "Page from my plan's benefits description",
+    "coverage_policy": "Your published coverage policy for this service",
     "other": "Other supporting documents",
 }
 
@@ -49,6 +50,9 @@ def _reason(case: dict, attached: set[str], doctor: str | None) -> list[str]:
                    else f"A letter from my doctor explaining why I needed {service} is attached.") if "doctor_letter" in attached else None
     records_part = "My medical records are attached and show the treatment I received and why." if "records" in attached else None
     plan_part = "The page of my plan's benefits description that covers this care is attached." if "plan_page" in attached else None
+    policy_part = ("Your own published coverage policy for this service is attached. If you still believe this care does not meet "
+                   "it, please tell me exactly which of its criteria you believe I do not meet, and what information would show that I do."
+                   if "coverage_policy" in attached else None)
     paragraphs = {
         "necessity": [
             f"You decided {service} was not medically necessary. I disagree. My doctor ordered it to diagnose or treat my condition.",
@@ -99,6 +103,8 @@ def _reason(case: dict, attached: set[str], doctor: str | None) -> list[str]:
             "send a corrected claim. Please reprocess it when it arrives, and treat this letter as a timely appeal so my rights "
             "are kept in the meantime.",
         ]
+    if policy_part and category not in ("provider_paperwork", "duplicate", "timely_filing", "bundled"):
+        paragraphs.append(policy_part)
     return [p for p in [says, *paragraphs] if p]
 
 
@@ -198,3 +204,117 @@ def doctor_request(case: dict, name: str, deadline: date | None) -> str:
         lines.append(f"My appeal deadline is {deadline.strftime('%B %-d, %Y')}.")
     lines.append(f"Thank you!\n{name}" if name else "Thank you!")
     return "\n".join(lines)
+
+
+# ---------------------------------------------------------------- after the letter: other things people need to write
+
+def _who(case: dict, name: str) -> str:
+    return name or "[Your name]"
+
+
+def _refs(case: dict, member_id: str = "", claim_number: str = "") -> str:
+    lines = [f"Member ID: {member_id}" if member_id else (f"Member ID ending {case['member_id_last4']}" if case.get("member_id_last4") else None),
+             f"Claim or reference number: {claim_number}" if claim_number else
+             (f"Claim ending {case['claim_number_last4']}" if case.get("claim_number_last4") else None),
+             f"Provider: {case['provider_name']}" if case.get("provider_name") else None,
+             f"Date of service: {_when(case.get('service_date'))}" if _when(case.get("service_date")) else None]
+    return "\n".join(line for line in lines if line)
+
+
+def next_level_request(case: dict, *, name: str, member_id: str = "", claim_number: str = "", today: date | None = None) -> str:
+    """After the plan says no again: ask for the independent review, or the hearing, the person's plan type allows."""
+    today = today or device_appeals._today()
+    service = _in_sentence(case.get("service_description")) or "the care listed above"
+    decided = _when(case.get("decision_on"))
+    insurer = case.get("insurer_name") or "[Insurance company]"
+    plan = case.get("plan_type")
+    if plan == "medicaid":
+        heading, to = "Request for a State fair hearing", "[Your state Medicaid agency's fair hearing office]"
+        ask = (f"I ask for a State fair hearing about {insurer}'s decision{f' dated {decided}' if decided else ''} upholding its "
+               f"denial of {service}. I completed my plan's internal appeal. Please schedule a hearing and send me the documents "
+               "the plan relied on.")
+    elif plan == "medicare":
+        heading, to = "Request for reconsideration", "[The Qualified Independent Contractor named in your redetermination notice]"
+        ask = (f"I ask for a reconsideration of the redetermination{f' dated {decided}' if decided else ''} that upheld the denial "
+               f"of {service}. I am including form CMS-20033 or the information it asks for, and a copy of the redetermination notice.")
+    elif plan == "medicare_advantage":
+        heading, to = "Confirming my case goes to the Independent Review Entity", insurer + "\nAttn: Appeals"
+        ask = (f"Your reconsideration{f' dated {decided}' if decided else ''} upheld the denial of {service}. Medicare rules "
+               "require you to send my case to the Independent Review Entity automatically. Please confirm in writing that you "
+               "have done so, and the date you sent it.")
+    else:
+        heading, to = "Request for external review", insurer + "\nAttn: Appeals"
+        ask = (f"I ask for an independent external review of your final decision{f' dated {decided}' if decided else ''} upholding "
+               f"the denial of {service}. I have completed your internal appeal. Please send my case, with all the documents and "
+               "information you relied on, to an independent review organization, and tell me which one and when.")
+    paragraphs = [today.strftime("%B %-d, %Y"), to, "RE: " + heading + "\n" + _refs(case, member_id, claim_number),
+                  "To whom it may concern:", ask,
+                  "I still believe this care was medically necessary and covered for the reasons in my appeal, which is enclosed with "
+                  "any new information I have." if plan != "medicare_advantage" else "",
+                  "Sincerely,\n\n" + _who(case, name)]
+    return "\n\n".join(p for p in paragraphs if p)
+
+
+def billing_hold(case: dict, *, name: str, claim_number: str = "", today: date | None = None) -> str:
+    """To the provider's billing office: pause the bill while the insurer reconsiders it."""
+    today = today or device_appeals._today()
+    service = _in_sentence(case.get("service_description")) or "my care"
+    when = _when(case.get("service_date"))
+    insurer = case.get("insurer_name") or "my insurer"
+    amount = _money(case.get("patient_owes") or case.get("amount_denied"))
+    paragraphs = [
+        today.strftime("%B %-d, %Y"),
+        f"{case.get('provider_name') or '[Provider]'}\nAttn: Patient Billing",
+        "RE: Request to hold my account during an insurance appeal\n" + _refs(case, "", claim_number),
+        "To the Billing Office:",
+        f"{insurer} denied the claim for {service}{f' on {when}' if when else ''}, and I have appealed. "
+        f"{f'The amount in question is {amount}. ' if amount else ''}"
+        "Please place this part of my account on hold while the appeal is decided: please don't send it to collections or report "
+        "it to a credit bureau, and please don't add late fees.",
+        "If the appeal is approved, please bill the insurer again. Once I have the decision I will tell you, and I will pay what "
+        "I owe under my plan.",
+        "Please confirm in writing that the account is on hold, and let me know if you need anything from me.",
+        "Thank you,\n\n" + _who(case, name),
+    ]
+    return "\n\n".join(paragraphs)
+
+
+def urgent_call_script(case: dict) -> str:
+    """What to say when calling the plan to ask for an expedited (72-hour) appeal."""
+    service = _in_sentence(case.get("service_description")) or "the care my doctor ordered"
+    claim = f" The reference ends {case['claim_number_last4']}." if case.get("claim_number_last4") else ""
+    return "\n".join([
+        f"\u201cHi, I'm calling about a denial of {service}.{claim}",
+        "I want to file an expedited appeal. My doctor believes waiting the standard time could seriously jeopardize my health.",
+        "Can you start the expedited appeal now, on this call?",
+        "Please also offer my doctor a peer-to-peer review with your medical reviewer.",
+        "What is the reference number for this request, and when will I hear back?\u201d",
+        "",
+        "Write down: the date and time, the name of the person you spoke to, and the reference number.",
+        "Plans must decide an expedited appeal within 72 hours. Your doctor can also call and ask for it themselves.",
+    ])
+
+
+def representative(case: dict, *, name: str, helper_name: str, relationship: str = "", member_id: str = "",
+                   today: date | None = None) -> str:
+    """The patient names a family member or friend to handle this appeal for them."""
+    today = today or device_appeals._today()
+    insurer = case.get("insurer_name") or "[Insurance company]"
+    helper = helper_name or "[Helper's name]"
+    who = f"{helper}{f', my {relationship},' if relationship else ''}"
+    medicare = case.get("plan_type") in ("medicare", "medicare_advantage")
+    paragraphs = [
+        today.strftime("%B %-d, %Y"),
+        insurer + "\nAttn: Appeals",
+        "RE: Appointment of authorized representative\n" + _refs(case, member_id, ""),
+        f"I, {_who(case, name)}, appoint {who} as my authorized representative for my appeal of this claim and any further "
+        "review of it. Please discuss this claim and appeal with them, send them copies of notices and decisions, and accept "
+        "documents and requests from them on my behalf.",
+        "This appointment covers this claim and its appeals only. I can end it at any time by telling you in writing.",
+        "Signed: ______________________________   Date: ____________\n" + _who(case, name),
+        f"Accepted: ______________________________   Date: ____________\n{helper}",
+    ]
+    if medicare:
+        paragraphs.append("Medicare plans usually ask for form CMS-1696, Appointment of Representative, instead of a letter. "
+                          "If yours does, use that form; it asks for the same information.")
+    return "\n\n".join(paragraphs)

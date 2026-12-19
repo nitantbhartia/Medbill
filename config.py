@@ -430,6 +430,15 @@ US_DAY_OFFSET_HOURS = 8  # stored times are UTC; dates shown to people are US da
 # "Mail it for me": certified letters through Lob. Off until the Lob account, the terms and a pilot are done.
 MAIL_LETTERS_ENABLED = os.getenv("MAIL_LETTERS_ENABLED", "0") == "1"
 MAIL_LETTER_PRICE_CENTS = int(os.getenv("MAIL_LETTER_PRICE_CENTS", "1499"))
+# Faxing an appeal through Sinch. Off until the keys are set and the appeal_fax flag is on at /ops/flags.
+SINCH_PROJECT_ID = os.getenv("SINCH_PROJECT_ID", "")
+SINCH_KEY_ID = os.getenv("SINCH_KEY_ID", "")
+SINCH_KEY_SECRET = os.getenv("SINCH_KEY_SECRET", "")
+FAX_FROM_NUMBER = os.getenv("FAX_FROM_NUMBER", "")  # Sinch uses the account's first number when empty
+FAX_PRICE_CENTS = int(os.getenv("FAX_PRICE_CENTS", "599"))
+FAX_MAX_PAGES = int(os.getenv("FAX_MAX_PAGES", "40"))
+FAX_MAX_RETRIES = 3  # Sinch redials a busy or failed line this many times before giving up
+FAX_WATCH_MINUTES = 10  # a fax with no answer after this long is looked up every hour
 MAIL_PAYMENT_PURPOSE = "mail_letter"
 MAIL_CONSENT_VERSION = "2026-12"
 MAIL_KINDS = {"dispute", "follow_up"}

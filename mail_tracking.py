@@ -96,12 +96,12 @@ def _orders(where: str, params: tuple = ()) -> list[dict]:
 def orders_needing_attention() -> list[dict]:
     """Returned letters, letters with no delivery scan for two weeks, refunds that keep failing, and paid letters the printer hasn't taken."""
     return _orders("status = 'returned' OR (status IN ('printing', 'in_transit') AND paid_at < ?) OR (status = 'refund_pending' AND updated_at < ?) "
-                   "OR (status IN ('paid', 'submitting') AND paid_at < ?)",
+                   "OR (status IN ('paid', 'submitting') AND paid_at < ?) OR (status = 'faxing' AND paid_at < ?)",
                    (mail_orders.hours_ago(config.MAIL_NO_SCAN_DAYS * 24), mail_orders.hours_ago(config.MAIL_GIVE_UP_HOURS),
-                    mail_orders.hours_ago(config.MAIL_ALERT_HOURS)))
+                    mail_orders.hours_ago(config.MAIL_ALERT_HOURS), mail_orders.hours_ago(24)))
 
 
-ALERTS = {"returned": "came back to the sender", "refund_pending": "is owed a refund that keeps failing",
+ALERTS = {"returned": "came back to the sender", "faxing": "is a fax with no result after a day", "refund_pending": "is owed a refund that keeps failing",
           "printing": "has no delivery scan after two weeks", "in_transit": "has no delivery scan after two weeks",
           "paid": "is paid but the printer hasn't taken it", "submitting": "is paid but the printer hasn't taken it"}
 
@@ -146,10 +146,12 @@ def run_hourly() -> None:
         check_payment(order)
         if order["created_at"] < mail_orders.hours_ago(config.MAIL_CHECKOUT_HOURS):
             mail_orders.move(order, ("awaiting_payment",), "expired")
-    for order in _orders("status = 'submitting' AND updated_at < ?", (mail_orders.hours_ago(config.MAIL_STUCK_MINUTES / 60),)):
-        mail_orders.move(order, ("submitting",), "paid")  # the process stopped mid-request
+    for order in _orders("status = 'submitting' AND channel = 'mail' AND updated_at < ?", (mail_orders.hours_ago(config.MAIL_STUCK_MINUTES / 60),)):
+        mail_orders.move(order, ("submitting",), "paid")  # the process stopped mid-request; Lob's idempotency key stops a double letter
     for order in _orders("status = 'paid'"):
         mail_orders.submit(order["id"])
+    for order in _orders("status = 'faxing' AND updated_at < ?", (mail_orders.hours_ago(config.FAX_WATCH_MINUTES / 60),)):
+        mail_orders.check_fax(order)  # in case Sinch's callback never arrived
     for order in _orders("status = 'refund_pending'"):
         mail_orders.refund(order["id"])
     # A letter that fails does so before it is printed, so the new ones are read every hour. Reading is free.
