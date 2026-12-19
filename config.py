@@ -291,6 +291,12 @@ REPORT_CODES = ("99283", "99284", "99285", "71046", "74177", "70551", "73721", "
 REPORT_MIN_HOSPITALS = 20
 REPORT_STATE_CODE = "99284"
 REPORT_MIN_STATE_HOSPITALS = 5
+# The 2026 Insurer Denial Report (/research/2026-insurer-denial-report/): pinned to one CMS claims year so cited numbers don't move.
+INSURER_REPORT_YEAR = 2025
+INSURER_REPORT_PRIOR_YEAR = 2024
+INSURER_REPORT_PUBLISHED = "2026-12-18"
+INSURER_REPORT_MIN_CLAIMS = 1_000_000  # an insurer or state needs this many in-network claims to be ranked
+INSURER_REPORT_MIN_APPEALS = 20  # the same floor the insurer pages use before showing an overturn rate
 
 # Billing contact discovery (scripts/discover_billing_contacts.py)
 BILLING_CONTACT_USER_AGENT = "BillKarmaBot/1.0 (+https://billkarma.app/about/)"

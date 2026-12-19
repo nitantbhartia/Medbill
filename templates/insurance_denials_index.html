@@ -37,6 +37,8 @@
     </div>
     <p style="margin-top: 12px; font-size: 14px; color: var(--muted)">Source: <a href="{{ source_url }}" rel="noopener">{{ source }}</a>{% if national %}, claims year {{ national.year }}{% endif %}. HealthCare.gov plans only, not job-based, Medicare or Medicaid plans. Insurers with fewer than 1,000 in-network claims, or whose numbers CMS suppressed, are left out. A denial rate describes the past and says nothing about any one claim.</p>
 
+    <p style="margin-top: 24px">Insurers and states ranked, with year-over-year changes and a CSV: <a href="/research/2026-insurer-denial-report/">The 2026 Insurer Denial Report</a>.</p>
+
     {% set appeal_url = "/appeals/start" %}
     {% include "_appeal_cta.html" %}
 

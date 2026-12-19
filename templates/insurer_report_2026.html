@@ -1,0 +1,216 @@
+{% extends "base.html" %}
+{% import "_macros.html" as seo with context %}
+{% set n = f.national %}
+{% set p = f.prior %}
+{% set base = site %}
+{% set report_url = canonical_url %}
+{% macro pct(value) %}{{ "%.1f"|format(value * 100) }}%{% endmacro %}
+{% macro names(items) %}{% for item in items %}{{ item.name }}{% if not loop.last %} and {% endif %}{% endfor %}{% endmacro %}
+{% macro rate_cell(item, top) %}<td class="bk-num" data-sort="{{ item.denial_rate }}"><span class="bk-bar" style="width: {{ (item.denial_rate / top * 72) | round(1) }}px" aria-hidden="true"></span>{{ pct(item.denial_rate) }}</td>{% endmacro %}
+{% macro change_cells(item) %}
+<td class="bk-num" data-sort="{{ item.prior_rate if item.prior_rate is not none else '' }}">{{ pct(item.prior_rate) if item.prior_rate is not none else "New" }}</td>
+<td class="bk-num" data-sort="{{ item.change if item.change is not none else '' }}">{% if item.change is not none %}{{ "%+.1f"|format(item.change) if item.change else "0.0" }}{% if not item.same_states %}<sup title="Sold in different states in {{ f.prior_year }}">&dagger;</sup>{% endif %}{% endif %}</td>
+{% endmacro %}
+{% macro appeal_cells(item) %}
+<td class="bk-num" data-sort="{{ item.appeals_per_1000 if item.appeals_per_1000 is not none else '' }}">{{ "%.1f"|format(item.appeals_per_1000) if item.appeals_per_1000 is not none else "" }}</td>
+<td class="bk-num" data-sort="{{ item.overturn_rate if item.overturn_rate is not none else '' }}">{{ "%.0f"|format(item.overturn_rate * 100) ~ "%" if item.overturn_rate is not none else "Not reported" }}</td>
+{% endmacro %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Press", "/press/"), (og_title, request.url.path)]) }}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article",
+ "headline": {{ "The 2026 Insurer Denial Report" | tojson }},
+ "description": {{ meta_description | tojson }},
+ "url": "{{ report_url }}", "mainEntityOfPage": "{{ report_url }}", "image": "{{ og_image }}",
+ "datePublished": "{{ published }}", "dateModified": "{{ published }}",
+ "author": {"@type": "Organization", "name": "BillKarma", "url": "{{ base }}/"},
+ "publisher": {"@type": "Organization", "name": "BillKarma", "url": "{{ base }}/"},
+ "isBasedOn": "{{ f.source_url }}"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Dataset",
+ "name": {{ ("HealthCare.gov insurer claim denial rates, claims year " ~ f.year) | tojson }},
+ "description": {{ ("In-network claim denial rates, internal appeals and appeal overturns for " ~ f.insurers_listed ~ " insurers and " ~ f.states_listed ~ " states selling HealthCare.gov marketplace plans, claims years " ~ f.prior_year ~ " and " ~ f.year ~ ", computed from " ~ f.source ~ ".") | tojson }},
+ "url": "{{ report_url }}",
+ "creator": {"@type": "Organization", "name": "BillKarma", "url": "{{ base }}/"},
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isAccessibleForFree": true,
+ "datePublished": "{{ published }}",
+ "temporalCoverage": "{{ f.prior_year }}/{{ f.year }}",
+ "spatialCoverage": {"@type": "Place", "name": "United States"},
+ "isBasedOn": "{{ f.source_url }}",
+ "variableMeasured": ["In-network claims", "In-network claims denied", "In-network denial rate", "Internal appeals filed", "Internal appeals overturned"],
+ "distribution": [
+  {"@type": "DataDownload", "encodingFormat": "text/csv", "name": "Denial rates by insurer", "contentUrl": "{{ report_url }}{{ csv_files.insurers }}"},
+  {"@type": "DataDownload", "encodingFormat": "text/csv", "name": "Denial rates by state", "contentUrl": "{{ report_url }}{{ csv_files.states }}"}
+ ]}
+</script>
+{% endblock %}
+
+{% block content %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="/press/">Press</a> / Research</p>
+        <h1>The 2026 Insurer Denial Report</h1>
+        <p class="bk-lede">How often each insurer selling HealthCare.gov plans denied in-network claims, state by state, and how rarely people appeal. Every figure is computed from what insurers reported to CMS for claims year {{ f.year }}, the newest year CMS has released.</p>
+        <p class="bk-article-meta"><span>Published {{ published_text }}</span><span>CMS data, claims year {{ f.year }}</span><span>HealthCare.gov plans only</span></p>
+    </div>
+</header>
+
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
+    <h2 class="bk-h2">Key findings</h2>
+    <ol class="bk-report-findings">
+        <li><strong>{{ pct(n.denial_rate) }} of in-network claims were denied.</strong> HealthCare.gov insurers reported denying {{ "{:,}".format(n.denied) }} of {{ "{:,}".format(n.claims) }} in-network claims in {{ f.year }}.</li>
+        {% if p %}<li><strong>That is {{ "%.1f"|format(f.change | abs) }} percentage points {{ "lower" if f.change < 0 else "higher" }} than {{ f.prior_year }}</strong>, when the rate was {{ pct(p.denial_rate) }}. Of the {{ f.compared }} ranked insurers that reported both years, {{ f.fell }} denied a smaller share of claims and {{ f.rose }} a larger share.</li>{% endif %}
+        {% if f.highest %}<li><strong>Among the {{ f.ranked_insurers }} insurers with at least {{ "{:,}".format(f.min_claims) }} in-network claims, {{ names(f.highest) }} reported the highest denial rate, {{ pct(f.highest[0].denial_rate) }}</strong>, and {{ names(f.lowest) }} the lowest, {{ pct(f.lowest[0].denial_rate) }}.</li>{% endif %}
+        {% if f.highest_states %}<li><strong>By state, {{ names(f.highest_states) }} had the highest rate, {{ pct(f.highest_states[0].denial_rate) }}, and {{ names(f.lowest_states) }} the lowest, {{ pct(f.lowest_states[0].denial_rate) }}</strong>, among {{ f.ranked_states }} states with at least {{ "{:,}".format(f.min_claims) }} in-network claims.</li>{% endif %}
+        <li><strong>About {{ "%.0f"|format(n.appeal_rate * 1000) }} in every 1,000 denied claims were appealed.</strong> Insurers reported {{ "{:,}".format(n.appeals_filed) }} internal appeals of claim denials, and {{ pct(n.overturn_rate) }} of them were overturned in whole or in part{% if p %} ({{ pct(p.overturn_rate) }} in {{ f.prior_year }}){% endif %}.</li>
+    </ol>
+    <p class="bk-muted" style="max-width: 72ch">Source: <a href="{{ f.source_url }}" rel="noopener">{{ f.source }}</a>, claims years {{ f.prior_year }} and {{ f.year }}. These are marketplace plans only, not job-based plans, Medicare or Medicaid. A higher denial rate is not proof that an insurer did anything wrong, and none of these numbers says what will happen with any one claim.</p>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="insurers">Denial rates by insurer</h2>
+    <p class="bk-muted" style="margin: 8px 0 0; max-width: 72ch">Each insurer&rsquo;s HealthCare.gov plans in every state where it reported, claims year {{ f.year }}. Insurers with at least {{ "{:,}".format(f.min_claims) }} in-network claims are ranked; smaller ones are listed after them without a rank. Select a column heading to sort. <a href="{{ csv_files.insurers }}" download>Download this table (CSV)</a></p>
+    {% set top = insurers | map(attribute="denial_rate") | max %}
+    <div class="bk-table-box">
+        <table class="bk-table" data-sortable>
+            <thead><tr>
+                <th aria-sort="ascending" data-asc><button type="button">Rank</button></th>
+                <th data-asc><button type="button">Insurer</button></th>
+                <th data-asc><button type="button">States</button></th>
+                <th><button type="button">In-network claims</button></th>
+                <th><button type="button">Denial rate</button></th>
+                <th><button type="button">{{ f.prior_year }}</button></th>
+                <th><button type="button">Change (pts)</button></th>
+                <th><button type="button">Appeals per 1,000 denials</button></th>
+                <th><button type="button">Overturned on appeal</button></th>
+            </tr></thead>
+            <tbody>
+                {% for item in insurers %}
+                <tr>
+                    <td class="bk-num" data-sort="{{ item.rank or 9999 }}">{{ item.rank or "&ndash;" | safe }}</td>
+                    <td data-sort="{{ item.name }}">{% if item.page_url %}<a href="{{ item.page_url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</td>
+                    <td data-sort="{{ item.states | length }}">{{ item.states | join(", ") }}</td>
+                    <td class="bk-num" data-sort="{{ item.claims }}">{{ "{:,}".format(item.claims) }}</td>
+                    {{ rate_cell(item, top) }}
+                    {{ change_cells(item) }}
+                    {{ appeal_cells(item) }}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <p class="bk-muted" style="font-size: 14px">&dagger; The insurer sold plans in a different set of states in {{ f.prior_year }}, so part of the change can come from that. &ldquo;New&rdquo; means no {{ f.prior_year }} figure. &ldquo;Not reported&rdquo; means CMS suppressed a count under 10 or fewer than {{ config.INSURER_REPORT_MIN_APPEALS }} appeals were filed.</p>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="states">Denial rates by state</h2>
+    <p class="bk-muted" style="margin: 8px 0 0; max-width: 72ch">Every insurer in the table above, pooled by state. States with fewer than {{ "{:,}".format(f.min_claims) }} in-network claims are listed without a rank. Only states that use HealthCare.gov appear. <a href="{{ csv_files.states }}" download>Download this table (CSV)</a></p>
+    {% set top_state = states | map(attribute="denial_rate") | max %}
+    <div class="bk-table-box">
+        <table class="bk-table" data-sortable>
+            <thead><tr>
+                <th aria-sort="ascending" data-asc><button type="button">Rank</button></th>
+                <th data-asc><button type="button">State</button></th>
+                <th><button type="button">Insurers</button></th>
+                <th><button type="button">In-network claims</button></th>
+                <th><button type="button">Denial rate</button></th>
+                <th><button type="button">{{ f.prior_year }}</button></th>
+                <th><button type="button">Change (pts)</button></th>
+                <th><button type="button">Appeals per 1,000 denials</button></th>
+                <th><button type="button">Overturned on appeal</button></th>
+            </tr></thead>
+            <tbody>
+                {% for item in states %}
+                <tr>
+                    <td class="bk-num" data-sort="{{ item.rank or 9999 }}">{{ item.rank or "&ndash;" | safe }}</td>
+                    <td data-sort="{{ item.name }}">{{ item.name }}</td>
+                    <td class="bk-num" data-sort="{{ item.insurers }}">{{ item.insurers }}</td>
+                    <td class="bk-num" data-sort="{{ item.claims }}">{{ "{:,}".format(item.claims) }}</td>
+                    {{ rate_cell(item, top_state) }}
+                    {{ change_cells(item) }}
+                    {{ appeal_cells(item) }}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <section class="bk-cta-band" style="margin-top: 56px">
+        <div>
+            <h2>Got a denial?</h2>
+            <p>These numbers describe all claims, not yours. Start from your own denial letter: see the reason, your deadline and what to send.</p>
+        </div>
+        <a href="/appeals/" class="bk-btn" data-cta="report-check-denial">Check your denial free</a>
+    </section>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="method">Methodology</h2>
+    <div class="bk-findings">
+        <div>
+            <h3>What the data covers</h3>
+            <p>CMS&rsquo;s Transparency in Coverage public use files, in which each insurer selling individual plans on HealthCare.gov reports its claims, denials and appeals. The file CMS released in 2026 covers claims from {{ f.year }}; the one before it covers {{ f.prior_year }}. Only HealthCare.gov marketplace plans are included: not job-based plans, Medicare, Medicaid, or states that run their own exchange (California and New York, for example).</p>
+        </div>
+        <div>
+            <h3>How rates are computed</h3>
+            <p>A denial rate is in-network claims denied divided by in-network claims received. Insurer and state rates pool the underlying counts, so large insurers weigh more. The national figure ({{ pct(n.denial_rate) }}) pools every insurer&rsquo;s counts as published, with suppressed cells counted as zero, as KFF does. Appeals per 1,000 denials divides internal appeals filed by in-network denials.</p>
+        </div>
+        <div>
+            <h3>Small insurers and ties</h3>
+            <p>An insurer&rsquo;s row in a state is left out when it had fewer than {{ "{:,}".format(f.min_row_claims) }} in-network claims or CMS suppressed its counts. Only insurers and states with at least {{ "{:,}".format(f.min_claims) }} in-network claims are ranked. Rates are ranked as printed, to one decimal place; equal rates share a rank and the next rank is skipped (1, 2, 2, 4). An overturn rate needs at least {{ config.INSURER_REPORT_MIN_APPEALS }} appeals.</p>
+        </div>
+        <div>
+            <h3>Limits</h3>
+            <p>The numbers are self-reported, and CMS says they are not necessarily a sign of plan quality. A &ldquo;denied claim&rdquo; counts any reason, including duplicates, billing errors and missing paperwork, so it is not the same as a denied treatment. {% for item in f.withheld %}{{ item.name }} ({{ item.state }}) is left out of the tables because its {{ f.year }} counts imply a {{ "%.0f"|format(item.implied_rate * 100) }}% denial rate, likely a reporting error; its counts stay in the national total. {% endfor %} In {{ f.year }} CMS began reporting prior-authorization appeals separately, so the {{ f.year }} appeal counts cover claims only. Insurers that have left the marketplace are not in the files.</p>
+        </div>
+        <div>
+            <h3>Insurer names</h3>
+            <p>Insurers are grouped under the brand people know (for example, Centene&rsquo;s companies as Ambetter). A brand&rsquo;s rate covers only the states where it reported, and a state with one or two insurers mostly reflects those insurers.</p>
+        </div>
+        <div>
+            <h3>What it doesn&rsquo;t tell you</h3>
+            <p>A higher denial rate is not proof of wrongdoing; insurers differ in who they cover, where and how claims are sent to them. Past rates don&rsquo;t say what will happen with any one claim or appeal.</p>
+        </div>
+    </div>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="share">Share and embed</h2>
+    <p class="bk-muted" style="max-width: 72ch">Free to use under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> with a link to this page.</p>
+    <div class="bk-report-shares">
+        <figure><img src="{{ share_images.summary }}" alt="{{ pct(n.denial_rate) }} of in-network claims were denied on HealthCare.gov plans in {{ f.year }}" width="600" height="315" loading="lazy"><figcaption><a href="{{ og_image }}">Summary image (SVG)</a></figcaption></figure>
+        {% set chart = base ~ share_images.insurers %}
+        <figure><img src="{{ share_images.insurers }}" alt="Denial rates for the five highest and five lowest ranked insurers, {{ f.year }}" width="600" height="315" loading="lazy"><figcaption><a href="{{ chart }}">Insurer chart (SVG)</a></figcaption></figure>
+    </div>
+    <label for="embed-code" style="display: block; margin-top: 16px; font-weight: 600">Embed code</label>
+    <textarea id="embed-code" class="bk-report-code" rows="3" readonly>&lt;a href="{{ report_url }}"&gt;&lt;img src="{{ chart }}" alt="HealthCare.gov insurer claim denial rates, {{ f.year }} (BillKarma, CMS data)" width="600"&gt;&lt;/a&gt;</textarea>
+
+    <aside class="bk-report-cite" id="cite">
+        <h2>Cite this report</h2>
+        <p>BillKarma. &ldquo;The 2026 Insurer Denial Report.&rdquo; Published {{ published_text }}. {{ report_url }}. Data: {{ f.source }}, claims year {{ f.year }}.</p>
+        <p class="bk-muted">Questions or a cut for your state? <a href="/press/">Contact us from the press page</a>. Data for all insurers: <a href="{{ csv_files.insurers }}" download>insurers CSV</a>, <a href="{{ csv_files.states }}" download>states CSV</a>. Each insurer&rsquo;s state-by-state numbers are on its page under <a href="/insurance-denials/">claim denial rates by insurer</a>.</p>
+    </aside>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.querySelectorAll("table[data-sortable]").forEach(function (table) {
+    var heads = table.querySelectorAll("th");
+    heads.forEach(function (th, column) {
+        th.querySelector("button").addEventListener("click", function () {
+            var current = th.getAttribute("aria-sort");
+            var ascending = current ? current !== "ascending" : th.hasAttribute("data-asc");
+            heads.forEach(function (other) { other.removeAttribute("aria-sort"); });
+            th.setAttribute("aria-sort", ascending ? "ascending" : "descending");
+            var body = table.tBodies[0];
+            var rows = Array.prototype.slice.call(body.rows);
+            rows.sort(function (a, b) {
+                var x = a.cells[column].dataset.sort, y = b.cells[column].dataset.sort;
+                if (x === "" || y === "") return (x === "") - (y === "");
+                var diff = isNaN(x) || isNaN(y) ? x.localeCompare(y) : x - y;
+                return ascending ? diff : -diff;
+            });
+            rows.forEach(function (row) { body.appendChild(row); });
+        });
+    });
+});
+</script>
+{% endblock %}
