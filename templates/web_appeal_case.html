@@ -5,7 +5,7 @@
 {% block content %}
 <div class="bk-wrap bk-narrow" style="padding-top: 40px; padding-bottom: 80px; max-width: 760px">
     <p class="bk-crumbs"><a href="/appeals/">Appeals</a></p>
-    {% if case.lang == "es" and config.ES_PAGES_ENABLED %}<p class="bk-box" lang="es" style="margin: 0 0 16px; font-size: 15px"><strong>En español:</strong> esta página y la carta de apelación están en inglés, porque las aseguradoras procesan las apelaciones en inglés. Puede pedirle a su plan ayuda gratis en español. <a href="/es/apelaciones/su-caso/">Lea qué significa cada parte de esta página</a>.</p>{% endif %}
+    {% if case.lang == "es" and config.ES_PAGES_ENABLED %}<p class="bk-box bk-m0 bk-mb-16 bk-text-sm" lang="es"><strong>En español:</strong> esta página y la carta de apelación están en inglés, porque las aseguradoras procesan las apelaciones en inglés. Puede pedirle a su plan ayuda gratis en español. <a href="/es/apelaciones/su-caso/">Lea qué significa cada parte de esta página</a>.</p>{% endif %}
     {% if message %}<div role="status" class="bk-box" style="border-left: 4px solid var(--ink); margin-bottom: 16px">{{ message }}</div>{% endif %}
     {% if error %}<div role="alert" class="bk-box" style="border: 2px solid var(--ink); margin-bottom: 16px">{{ error }}</div>{% endif %}
 
@@ -15,19 +15,19 @@
                 <p style="margin: 2px 0 0; font-weight: 600">{{ a.service_description or "Denied claim" }}</p></div>
             {% if a.amount_denied %}<p style="font-size: 28px; font-weight: 800; margin: 0">${{ '{:,.0f}'.format(a.amount_denied) }}</p>{% endif %}
         </div>
-        <h1 class="bk-h2" style="margin-top: 18px">
+        <h1 class="bk-h2 bk-mt-20">
             {% if a.result == "urgent" %}Ask for a fast decision. They have 72 hours.
             {% elif a.result == "provider_fix" %}This one's for {{ a.provider_name or "the provider" }} to fix
             {% elif a.result == "not_a_denial" %}Your plan paid its part
             {% else %}{{ a.category_title }}{% endif %}</h1>
-        <p class="bk-lede" style="margin-top: 8px">{{ a.category_explanation }}</p>
+        <p class="bk-lede bk-mt-8">{{ a.category_explanation }}</p>
         {% if a.result != "not_a_denial" and not a.decision %}
         <hr style="border: 0; border-top: 1px dashed var(--rule, #ccc); margin: 20px 0">
         {% if a.sent_on and a.decision_due %}
-        <p style="margin: 0"><strong style="font-size: 30px">{{ a.decision_due|day }}</strong> is when their decision is due.</p>
+        <p class="bk-m0"><strong class="bk-figure">{{ a.decision_due|day }}</strong> is when their decision is due.</p>
         {% elif a.deadline.date %}
-        <p style="margin: 0"><strong style="font-size: 30px">{% if a.deadline.days_left is not none and a.deadline.days_left >= 0 %}{{ a.deadline.days_left }} days{% else %}Passed{% endif %}</strong> left to appeal, by {{ a.deadline.date|day }}.</p>
-        <p class="bk-muted" style="margin: 4px 0 0; font-size: 14px">{{ a.deadline.why }}</p>
+        <p class="bk-m0"><strong class="bk-figure">{% if a.deadline.days_left is not none and a.deadline.days_left >= 0 %}{{ a.deadline.days_left }} days{% else %}Passed{% endif %}</strong> left to appeal, by {{ a.deadline.date|day }}.</p>
+        <p class="bk-muted bk-m0 bk-mt-4 bk-text-sm">{{ a.deadline.why }}</p>
         {% else %}<p class="bk-muted">{{ a.deadline.why }}</p>{% endif %}
         {% endif %}
     </section>
@@ -47,7 +47,7 @@
         <p class="bk-muted">Say your doctor believes waiting could seriously harm your health. Ask your doctor to call too.{% if a.recipient.phone %} Their number: <strong>{{ a.recipient.phone }}</strong>.{% endif %}</p>
         <p><a href="/appeals/case/{{ a.id }}/text/urgent_call" target="_blank" rel="noopener">What to say on the call</a></p>
         {% if not a.sent_on %}
-        <form method="post" action="/appeals/case/{{ a.id }}/timing" style="margin: 0">
+        <form class="bk-m0" method="post" action="/appeals/case/{{ a.id }}/timing">
             <input type="hidden" name="timing" value="pre_service">
             <button type="submit" style="background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font-size: 13px">It can wait for the usual 30-day decision</button>
         </form>
@@ -56,7 +56,7 @@
     {% endif %}
 
     {% if a.result == "provider_fix" %}
-    <section class="bk-box" style="margin-top: 20px">
+    <section class="bk-box bk-mt-20">
         <p class="bk-eyebrow">Call {{ a.provider_name or "the provider" }}'s billing office</p>
         <p style="font-size: 18px; font-weight: 600">“My insurer denied this claim{% if a.denial_codes %} with code {{ a.denial_codes[0] }}{% endif %}. It looks like a billing problem. Can you fix it and send a corrected claim?”</p>
         {% if a.provider_responsible %}<p class="bk-muted">The statement puts this amount on the provider (code group CO), so you shouldn't be billed for it while they fix it.</p>{% endif %}
@@ -65,7 +65,7 @@
     {% endif %}
 
     {% if not a.unlocked and a.result in ("appeal", "urgent", "provider_fix") %}
-    <section id="choose" style="margin-top: 28px">
+    <section class="bk-mt-28" id="choose">
         <h2 class="bk-h2">{% if a.result == "provider_fix" %}If they won't fix it, appeal{% else %}Send your appeal{% endif %}</h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 12px">
             <form method="post" action="/appeals/case/{{ a.id }}/checkout" class="bk-box" onsubmit="bkTrack('begin_checkout', {item_id: 'web_appeal_letter'})">
@@ -82,7 +82,7 @@
             {% if sending.mail or sending.fax %}
             <form method="post" action="/appeals/case/{{ a.id }}/checkout" class="bk-box" style="border: 2px solid var(--ink)" onsubmit="bkTrack('begin_checkout', {item_id: 'web_appeal_all_in'})">
                 <input type="hidden" name="plan" value="all_in">
-                <p class="bk-eyebrow" style="margin: 0">Most helpful</p>
+                <p class="bk-eyebrow bk-m0">Most helpful</p>
                 <h3 class="bk-h3">Done for you</h3>
                 <p style="font-size: 30px; font-weight: 800; margin: 4px 0">${{ '%.0f'|format(all_in_price) }}</p>
                 <ul class="bk-muted" style="padding-left: 18px">
@@ -95,7 +95,7 @@
             </form>
             {% endif %}
         </div>
-        <p class="bk-muted" style="font-size: 13px; margin-top: 10px">Paid securely with Stripe. If we can't mail or fax it, that part is refunded. BillKarma isn't a law firm; the letter goes in your name.</p>
+        <p class="bk-muted bk-text-xs bk-mt-12">Paid securely with Stripe. If we can't mail or fax it, that part is refunded. BillKarma isn't a law firm; the letter goes in your name.</p>
 
         {% if not has_email %}
         <form method="post" action="/appeals/case/{{ a.id }}/email" class="bk-box" style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: end">
@@ -106,7 +106,7 @@
         {% endif %}
     </section>
     {% elif a.unlocked %}
-    <section class="bk-box" style="margin-top: 28px">
+    <section class="bk-box bk-mt-28">
         <p class="bk-eyebrow">{% if plan == "all_in" %}Done for you{% else %}Your letter{% endif %}</p>
         {% set order_failed = a.mail_order and a.mail_order.status in ("refund_pending", "refunded", "returned") %}
         {% if a.mail_order and not order_failed %}
@@ -141,10 +141,10 @@
             <button class="bk-btn-outline" type="submit">Save</button>
         </form>
         {% endif %}
-        {% if a.decision == "no" %}<p class="bk-muted" style="margin-top: 12px"><strong>{{ a.next_level.title }}.</strong> {{ a.next_level.detail }}</p>{% endif %}
+        {% if a.decision == "no" %}<p class="bk-muted bk-mt-12"><strong>{{ a.next_level.title }}.</strong> {{ a.next_level.detail }}</p>{% endif %}
     </section>
     {% if plan == "letter" and not a.sent_on and not a.mail_order and (sending.mail or sending.fax) %}
-    <form method="post" action="/appeals/case/{{ a.id }}/checkout" class="bk-box" style="margin-top: 16px" onsubmit="bkTrack('begin_checkout', {item_id: 'web_appeal_all_in'})">
+    <form method="post" action="/appeals/case/{{ a.id }}/checkout" class="bk-box bk-mt-16" onsubmit="bkTrack('begin_checkout', {item_id: 'web_appeal_all_in'})">
         <input type="hidden" name="plan" value="all_in">
         <h2 class="bk-h3">Want us to send it for you?</h2>
         <p class="bk-muted">Done for you is ${{ '%.0f'|format(all_in_price) }}: we send it {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %}, with the note asking the provider to hold the bill, the next-level request and reminders. Your ${{ '%.2f'|format(letter_price) }} letter payment is refunded once it goes through.</p>
@@ -157,12 +157,12 @@
             <input class="bk-input" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
         <button class="bk-btn-outline" type="submit">Send the link</button>
     </form>
-    <p class="bk-muted" style="font-size: 13px">Without it, this appeal opens only in this browser.</p>
+    <p class="bk-muted bk-text-xs">Without it, this appeal opens only in this browser.</p>
     {% endif %}
     {% endif %}
 
     {% if a.coverage_policy and a.result in ("appeal", "urgent") %}
-    <section class="bk-box" style="margin-top: 20px">
+    <section class="bk-box bk-mt-20">
         <p class="bk-eyebrow">Their own rules</p>
         <h2 class="bk-h3">Find {{ a.coverage_policy.insurer }}'s policy for this care</h2>
         <p class="bk-muted">{{ a.coverage_policy.tip }}</p>
@@ -171,32 +171,32 @@
     {% endif %}
 
     {% if a.result in ("appeal", "urgent") %}
-    <section class="bk-box" style="margin-top: 20px">
+    <section class="bk-box bk-mt-20">
         <p class="bk-eyebrow">Make your case strong</p>
         {% for item in a.strong_case %}
-        <p style="margin: 12px 0 0"><strong>{% if item.have %}✓ {% endif %}{{ item.title }}</strong><br><span class="bk-muted">{{ item.detail }}</span></p>
+        <p class="bk-m0 bk-mt-12"><strong>{% if item.have %}✓ {% endif %}{{ item.title }}</strong><br><span class="bk-muted">{{ item.detail }}</span></p>
         {% endfor %}
     </section>
     {% endif %}
 
-    <section class="bk-box" style="margin-top: 20px">
+    <section class="bk-box bk-mt-20">
         <p class="bk-eyebrow">What they said</p>
-        {% if a.denial_reason_text %}<p style="font-style: italic">“{{ a.denial_reason_text }}”</p>{% endif %}
+        {% if a.denial_reason_text %}<p class="bk-italic">“{{ a.denial_reason_text }}”</p>{% endif %}
         {% if a.denial_codes %}<p>{% for c in a.denial_codes %}<a class="bk-mono" href="/denial-codes/{{ c|lower }}/" style="margin-right: 8px">{{ c }}</a>{% endfor %}</p>{% endif %}
-        <p class="bk-muted" style="font-size: 14px">{% if a.provider_name %}Provider: {{ a.provider_name }} · {% endif %}{% if a.service_date %}Date of care: {{ a.service_date|day }} · {% endif %}{% if a.letter_date %}Letter dated {{ a.letter_date|day }}{% endif %}</p>
+        <p class="bk-muted bk-text-sm">{% if a.provider_name %}Provider: {{ a.provider_name }} · {% endif %}{% if a.service_date %}Date of care: {{ a.service_date|day }} · {% endif %}{% if a.letter_date %}Letter dated {{ a.letter_date|day }}{% endif %}</p>
     </section>
 
     {% if a.insurer_stats %}{% set s = a.insurer_stats %}
-    <section class="bk-box" style="margin-top: 20px">
+    <section class="bk-box bk-mt-20">
         <p class="bk-eyebrow">What {{ s.insurer }} reported{% if s.year %} for {{ s.year }}{% endif %}</p>
-        <p><strong style="font-size: 30px">{{ (s.denial_rate * 100)|round|int }}%</strong> of in-network claims denied{% if s.national_denial_rate %}, against {{ (s.national_denial_rate * 100)|round|int }}% for all HealthCare.gov insurers{% endif %}.</p>
+        <p><strong class="bk-figure">{{ (s.denial_rate * 100)|round|int }}%</strong> of in-network claims denied{% if s.national_denial_rate %}, against {{ (s.national_denial_rate * 100)|round|int }}% for all HealthCare.gov insurers{% endif %}.</p>
         {% if s.appeals_filed and s.appeals_overturned is not none %}<p>People filed {{ '{:,}'.format(s.appeals_filed) }} appeals with them{% if s.state %} in {{ s.state }}{% endif %}, and {{ '{:,}'.format(s.appeals_overturned) }} of those decisions were overturned.</p>{% endif %}
-        <p class="bk-muted" style="font-size: 12px">{{ s.scope }}. Your plan may differ. Every appeal is decided on its own facts. <a href="{{ s.source_url }}" rel="noopener noreferrer" target="_blank">Source: {{ s.source }}</a></p>
+        <p class="bk-muted bk-text-xs">{{ s.scope }}. Your plan may differ. Every appeal is decided on its own facts. <a href="{{ s.source_url }}" rel="noopener noreferrer" target="_blank">Source: {{ s.source }}</a></p>
     </section>
     {% endif %}
 
     {% if a.state_help %}{% set h = a.state_help %}
-    <section class="bk-box" style="margin-top: 20px">
+    <section class="bk-box bk-mt-20">
         <p class="bk-eyebrow">Free help in {{ h.state }}</p>
         <h2 class="bk-h3">{{ h.regulator or "Your state insurance office" }}</h2>
         {% if h.external_review_process %}<p class="bk-muted">{{ h.external_review_process }}</p>{% endif %}
@@ -204,7 +204,7 @@
     </section>
     {% endif %}
 
-    <p class="bk-muted" style="font-size: 13px; margin-top: 28px">BillKarma gives general information, not legal or medical advice. Deadlines come from federal rules; your plan's own letter wins if it gives a different date. This page opens only in this browser{% if a.unlocked and has_email %}, or from the link we emailed you{% endif %}.</p>
+    <p class="bk-muted bk-text-xs bk-mt-28">BillKarma gives general information, not legal or medical advice. Deadlines come from federal rules; your plan's own letter wins if it gives a different date. This page opens only in this browser{% if a.unlocked and has_email %}, or from the link we emailed you{% endif %}.</p>
     <form method="post" action="/appeals/case/{{ a.id }}/delete" onsubmit="return confirm('Delete this appeal and its pages? This can\'t be undone.')">
         <button type="submit" style="background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font-size: 13px">Delete this appeal</button>
     </form>

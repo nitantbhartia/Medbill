@@ -60,15 +60,15 @@
             {% if appeal and appeal.contacts %}
             <p>Where {{ info.insurer }}&rsquo;s own website or plan documents say members send an appeal. Each entry links to the page we read it on.</p>
             {% for item in appeal.contacts %}
-            <div class="bk-side-card" style="margin: 0 0 14px">
-                <h3 style="margin: 0 0 8px; font-size: 17px">{{ item.plan }}{% if item.states %} ({{ item.states | join(", ") }}){% endif %}</h3>
+            <div class="bk-side-card bk-m0 bk-mb-16">
+                <h3 class="bk-m0 bk-mb-8 bk-text-lg">{{ item.plan }}{% if item.states %} ({{ item.states | join(", ") }}){% endif %}</h3>
                 <dl style="margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px">
-                    {% if item.mail %}<dt>Mail</dt><dd style="margin: 0">{{ item.mail }}</dd>{% endif %}
-                    {% if item.fax %}<dt>Fax</dt><dd style="margin: 0">{{ item.fax }}</dd>{% endif %}
-                    {% if item.phone %}<dt>Phone</dt><dd style="margin: 0">{{ item.phone }}{% if item.phone_label %} <small style="color: var(--muted)">({{ item.phone_label }})</small>{% endif %}</dd>{% endif %}
-                    {% if item.portal %}<dt>Online</dt><dd style="margin: 0"><a href="{{ item.portal }}" rel="noopener" target="_blank">{{ item.portal | replace("https://", "") | replace("www.", "") }}</a></dd>{% endif %}
+                    {% if item.mail %}<dt>Mail</dt><dd class="bk-m0">{{ item.mail }}</dd>{% endif %}
+                    {% if item.fax %}<dt>Fax</dt><dd class="bk-m0">{{ item.fax }}</dd>{% endif %}
+                    {% if item.phone %}<dt>Phone</dt><dd class="bk-m0">{{ item.phone }}{% if item.phone_label %} <small style="color: var(--muted)">({{ item.phone_label }})</small>{% endif %}</dd>{% endif %}
+                    {% if item.portal %}<dt>Online</dt><dd class="bk-m0"><a href="{{ item.portal }}" rel="noopener" target="_blank">{{ item.portal | replace("https://", "") | replace("www.", "") }}</a></dd>{% endif %}
                 </dl>
-                {% if item.note %}<p style="margin: 8px 0 0; font-size: 14.5px">{{ item.note }}</p>{% endif %}
+                {% if item.note %}<p class="bk-m0 bk-mt-8 bk-text-sm">{{ item.note }}</p>{% endif %}
                 <p class="bk-side-small" style="margin: 8px 0 0; font-size: 13.5px; color: var(--muted)">Source: <a href="{{ item.source }}" rel="noopener" target="_blank">{{ item.source_title }}</a>, checked {{ item.checked_label }}.</p>
             </div>
             {% endfor %}

@@ -45,11 +45,11 @@
                 <a href="#unlock" class="bk-btn bk-btn-block">{% if free_charge and issue_count > 1 %}See the other {{ issue_count - 1 }}, for ${{ report_price }}{% else %}See which charges, for ${{ report_price }}{% endif %}</a>
             </div>
             {% endif %}
-            <p class="bk-muted" style="margin: 14px 0 0; font-size: 14.5px">Each charge is counted once, at its largest estimate{% if patient_balance %}, and the total never exceeds what you owe{% endif %}. The hospital decides what it will change.</p>
+            <p class="bk-muted bk-m0 bk-mt-16 bk-text-sm">Each charge is counted once, at its largest estimate{% if patient_balance %}, and the total never exceeds what you owe{% endif %}. The hospital decides what it will change.</p>
         </div>
 
         {% if not unlocked %}
-        <h2 class="bk-h3" style="margin: 36px 0 12px">What we found</h2>
+        <h2 class="bk-h3 bk-m0 bk-mt-40 bk-mb-12">What we found</h2>
         <ul class="bk-found">
             {% for reason in teaser.reason_counts %}
             <li>{{ reason.label }}: <strong>{{ reason.count }}</strong></li>
@@ -57,7 +57,7 @@
         </ul>
         {% set locked_count = issue_count - (1 if free_charge else 0) %}
         {% if free_charge %}
-        <h3 class="bk-label" style="margin: 18px 0 8px">Free preview &middot; 1 of {{ issue_count }}</h3>
+        <h3 class="bk-label bk-m0 bk-mt-20 bk-mb-8">Free preview &middot; 1 of {{ issue_count }}</h3>
         <ol class="bk-charges">
             <li class="bk-charge strong">
                 <div class="bk-charge-head">
@@ -74,7 +74,7 @@
             </li>
         </ol>
         {% endif %}
-        <p class="bk-muted" style="margin: 10px 0 18px">{% if free_charge and locked_count %}Unlock the report to see the other {{ locked_count }}, the Medicare rate for each, and what to say to the billing office.{% elif free_charge %}Unlock the report for the amounts, the dispute letter and what to say to the billing office.{% else %}Unlock the report to see the exact charges, the Medicare rate for each, and what to say to the billing office.{% endif %}</p>
+        <p class="bk-muted bk-m0 bk-mt-12 bk-mb-20">{% if free_charge and locked_count %}Unlock the report to see the other {{ locked_count }}, the Medicare rate for each, and what to say to the billing office.{% elif free_charge %}Unlock the report for the amounts, the dispute letter and what to say to the billing office.{% else %}Unlock the report to see the exact charges, the Medicare rate for each, and what to say to the billing office.{% endif %}</p>
         {% if locked_count %}
         <ol class="bk-charges bk-charges-locked" aria-label="Flagged charges, hidden until you unlock the report">
             {% for n in range([locked_count, 4] | min) %}
@@ -89,7 +89,7 @@
         </ol>
         {% endif %}
         {% else %}
-        <h2 class="bk-h3" style="margin: 36px 0 12px">Charges we flagged</h2>
+        <h2 class="bk-h3 bk-m0 bk-mt-40 bk-mb-12">Charges we flagged</h2>
         <ol class="bk-charges">
             {% for c in cs.charges %}
             <li class="bk-charge {{ 'strong' if c.strong }}">
@@ -106,7 +106,7 @@
                 {% endif %}
                 {% set first = c.reasons[0] %}
                 <p class="bk-charge-reason"><strong>{{ first.label }}.</strong> {{ first.message }}</p>
-                {% if first.label_es %}<p class="bk-muted" lang="es" style="margin: 4px 0 0; font-size: 14px">En español: {{ first.label_es }}.</p>{% endif %}
+                {% if first.label_es %}<p class="bk-muted bk-m0 bk-mt-4 bk-text-sm" lang="es">En español: {{ first.label_es }}.</p>{% endif %}
                 {% if c.reasons | length > 1 %}
                 <details class="bk-charge-more">
                     <summary>{{ c.reasons | length - 1 }} more reason{{ 's' if c.reasons | length > 2 }}: {{ c.reasons[1:] | map(attribute='label') | join('; ') }}</summary>
@@ -126,34 +126,34 @@
         {% else %}
         <div class="bk-result-summary">
             {% if not has_codes %}
-            <p style="margin: 0; font-size: 17px">It doesn&rsquo;t list billing codes, and we need those to compare a charge with what Medicare pays. <a href="/itemized-bill">Ask the hospital for an itemized bill</a>, then check that one. It&rsquo;s free, and they have to give it to you when you ask.</p>
+            <p class="bk-m0 bk-text-lg">It doesn&rsquo;t list billing codes, and we need those to compare a charge with what Medicare pays. <a href="/itemized-bill">Ask the hospital for an itemized bill</a>, then check that one. It&rsquo;s free, and they have to give it to you when you ask.</p>
             {% else %}
-            <p style="margin: 0; font-size: 17px">We didn&rsquo;t find duplicates or charges far above Medicare rates, so there is nothing to unlock and nothing to pay. If the total still seems wrong, <a href="/itemized-bill">ask the hospital for an itemized bill</a> or <a href="/guides/hospital-payment-plans/">ask about a payment plan</a>.</p>
+            <p class="bk-m0 bk-text-lg">We didn&rsquo;t find duplicates or charges far above Medicare rates, so there is nothing to unlock and nothing to pay. If the total still seems wrong, <a href="/itemized-bill">ask the hospital for an itemized bill</a> or <a href="/guides/hospital-payment-plans/">ask about a payment plan</a>.</p>
             {% endif %}
         </div>
         {% endif %}
 
         {% if denial_code and appeals_open() %}
-        <div class="bk-card" id="denial" style="margin: 24px 0">
-            <h2 class="bk-h3" style="margin: 0 0 8px">Your insurer denied part of this. You can appeal it.</h2>
-            <p style="margin: 0 0 12px">Your statement shows code {{ denial_code }}. That&rsquo;s a decision your plan made, not a hospital price, so it&rsquo;s appealed to the insurer. See what it means and your deadline, free.</p>
+        <div class="bk-card bk-m0 bk-mt-24 bk-mb-24" id="denial">
+            <h2 class="bk-h3 bk-m0 bk-mb-8">Your insurer denied part of this. You can appeal it.</h2>
+            <p class="bk-m0 bk-mb-12">Your statement shows code {{ denial_code }}. That&rsquo;s a decision your plan made, not a hospital price, so it&rsquo;s appealed to the insurer. See what it means and your deadline, free.</p>
             <a href="/appeals/start?code={{ denial_code | urlencode }}" class="bk-btn-outline bk-btn-sm" onclick="bkTrack('results_appeal_link', {code: '{{ denial_code }}'})">Appeal it</a>
         </div>
         {% endif %}
 
-        <div class="bk-card" id="insurance" style="margin: 24px 0">
+        <div class="bk-card bk-m0 bk-mt-24 bk-mb-24" id="insurance">
             {% if insurance and insurance.status == "mismatch" %}
-            <h2 class="bk-h3" style="margin: 0 0 8px">This bill asks for more than your insurer says you owe</h2>
-            <p style="margin: 0">Your insurance statement{% if insurance.eob_date %} dated {{ insurance.eob_date }}{% endif %} says you owe <strong>${{ "{:,.2f}".format(insurance.eob_owed) }}</strong>. This bill asks for <strong>${{ "{:,.2f}".format(insurance.bill_owed) }}</strong>, which is <strong>${{ "{:,.2f}".format(insurance.difference) }} more</strong>. If the hospital is in your insurer&rsquo;s network, it generally can&rsquo;t bill you more than the statement says.</p>
+            <h2 class="bk-h3 bk-m0 bk-mb-8">This bill asks for more than your insurer says you owe</h2>
+            <p class="bk-m0">Your insurance statement{% if insurance.eob_date %} dated {{ insurance.eob_date }}{% endif %} says you owe <strong>${{ "{:,.2f}".format(insurance.eob_owed) }}</strong>. This bill asks for <strong>${{ "{:,.2f}".format(insurance.bill_owed) }}</strong>, which is <strong>${{ "{:,.2f}".format(insurance.difference) }} more</strong>. If the hospital is in your insurer&rsquo;s network, it generally can&rsquo;t bill you more than the statement says.</p>
             {% elif insurance and insurance.status == "match" %}
-            <p style="margin: 0"><strong>Matches your insurance statement.</strong> This bill asks for what your insurer says you owe.</p>
+            <p class="bk-m0"><strong>Matches your insurance statement.</strong> This bill asks for what your insurer says you owe.</p>
             {% else %}
-            <h2 class="bk-h3" style="margin: 0 0 8px">Have insurance? Check the bill against your statement</h2>
-            <p class="bk-muted" style="margin: 0 0 12px">{% if insurance %}We couldn&rsquo;t find what you owe on that statement. Try a clearer photo of the page that shows it.{% else %}Your insurer sends an &ldquo;Explanation of Benefits&rdquo; that says what you owe. Find it in your insurer&rsquo;s app or website under Claims. It&rsquo;s free to add.{% endif %}</p>
+            <h2 class="bk-h3 bk-m0 bk-mb-8">Have insurance? Check the bill against your statement</h2>
+            <p class="bk-muted bk-m0 bk-mb-12">{% if insurance %}We couldn&rsquo;t find what you owe on that statement. Try a clearer photo of the page that shows it.{% else %}Your insurer sends an &ldquo;Explanation of Benefits&rdquo; that says what you owe. Find it in your insurer&rsquo;s app or website under Claims. It&rsquo;s free to add.{% endif %}</p>
             <label for="statement-files" class="bk-label">Photos or PDF of your insurance statement</label>
             <input id="statement-files" type="file" accept="image/*,.pdf" multiple style="display: block; margin: 6px 0 12px; max-width: 100%">
             <button type="button" id="statement-btn" class="bk-btn-outline bk-btn-sm">Check my statement</button>
-            <p id="statement-error" class="hidden" role="alert" style="margin: 10px 0 0; color: #b00020"></p>
+            <p id="statement-error" class="hidden bk-m0 bk-mt-12 bk-error-text" role="alert"></p>
             {% endif %}
         </div>
 
@@ -172,9 +172,9 @@
 
     {% if issue_count and not unlocked %}
     <aside class="bk-results-side" id="unlock">
-        <h2 class="bk-h3">Unlock your full report</h2>
+        <h2 class="bk-h3">Get the full report: every flagged charge, the letter and the script</h2>
         {% if config.ES_PAGES_ENABLED %}
-        <p class="bk-muted" lang="es" style="margin: 0 0 12px; font-size: 14px">En español: la carta de disputa está escrita en inglés, que es el idioma de la oficina de facturación. <a href="/es/guias/como-disputar-factura-medica/">Lea cómo funciona una disputa</a>.</p>
+        <p class="bk-muted bk-m0 bk-mb-12 bk-text-sm" lang="es">En español: la carta de disputa está escrita en inglés, que es el idioma de la oficina de facturación. <a href="/es/guias/como-disputar-factura-medica/">Lea cómo funciona una disputa</a>.</p>
         {% endif %}
         <div class="bk-decide bk-decide-main">
             <p class="bk-decide-label">Bill Check Report</p>
@@ -185,11 +185,11 @@
                 <li>A phone script for the billing office</li>
                 <li>Yours to keep. You send it, so you stay in control</li>
             </ul>
-            {% if checkout_error == "email" %}<p class="bk-error" role="alert" style="margin: 0 0 10px; color: #b00020">Please enter a valid email address.</p>{% elif checkout_error == "unavailable" %}<p class="bk-error" role="alert" style="margin: 0 0 10px; color: #b00020">Checkout isn&rsquo;t available right now. Please try again in a few minutes.</p>{% endif %}
+            {% if checkout_error == "email" %}<p class="bk-error bk-m0 bk-mb-12 bk-error-text" role="alert">Please enter a valid email address.</p>{% elif checkout_error == "unavailable" %}<p class="bk-error bk-m0 bk-mb-12 bk-error-text" role="alert">Checkout isn&rsquo;t available right now. Please try again in a few minutes.</p>{% endif %}
             <form method="post" action="/report/checkout" onsubmit="bkTrack('begin_checkout', { value: {{ config.REPORT_PRICE_CENTS / 100 }}, currency: 'USD' })">
                 <input type="hidden" name="bill_id" value="{{ data.bill.id }}">
                 <label for="unlock-email" class="bk-label">Your email</label>
-                <input id="unlock-email" name="email" type="email" class="bk-input" placeholder="you@example.com" autocomplete="email" required style="margin-bottom: 10px">
+                <input id="unlock-email" name="email" type="email" class="bk-input bk-mb-12" placeholder="you@example.com" autocomplete="email" required>
                 <button type="submit" class="bk-btn bk-btn-block">Unlock my report for ${{ report_price }}</button>
             </form>
             <p class="bk-decide-note">Secure payment with Stripe. We email you a private link to your report and use your email for nothing else. No subscription. We can&rsquo;t promise the hospital will lower your bill; the report shows you exactly what to ask for.</p>
@@ -201,32 +201,32 @@
 {% if issue_count and unlocked %}
 <div class="bk-wrap bk-results-more">
     {% if dispute %}
-    <section id="dispute" class="bk-card" style="margin-bottom: 32px">
-        <p class="bk-label" style="margin: 0 0 6px">Your dispute</p>
-        <h2 class="bk-h3" style="margin: 0 0 10px">{{ dispute.title }}</h2>
-        {% if dispute.savings %}<p style="margin: 0 0 10px">You owed ${{ "{:,.2f}".format(dispute.savings.original or 0) }} and now owe ${{ "{:,.2f}".format(dispute.savings.now or 0) }}. That&rsquo;s <strong>${{ "{:,.2f}".format(dispute.savings.saved or 0) }} less</strong>.</p>{% endif %}
+    <section id="dispute" class="bk-card bk-mb-32">
+        <p class="bk-label bk-m0 bk-mb-8">Your dispute</p>
+        <h2 class="bk-h3 bk-m0 bk-mb-12">{{ dispute.title }}</h2>
+        {% if dispute.savings %}<p class="bk-m0 bk-mb-12">You owed ${{ "{:,.2f}".format(dispute.savings.original or 0) }} and now owe ${{ "{:,.2f}".format(dispute.savings.now or 0) }}. That&rsquo;s <strong>${{ "{:,.2f}".format(dispute.savings.saved or 0) }} less</strong>.</p>{% endif %}
         <ol style="margin: 0 0 14px; padding-left: 20px; list-style: decimal; line-height: 1.7">
             {% for step in dispute.done %}<li>{{ step.title }} <span class="bk-muted">&middot; {{ step.on }}</span></li>{% endfor %}
         </ol>
         {% if dispute.reply_due %}
-        <p style="margin: 0 0 4px">{% if dispute.state == "overdue" %}The date for a reply, <strong>{{ dispute.reply_due }}</strong>, has passed.{% else %}Look for a reply by <strong>{{ dispute.reply_due }}</strong>.{% endif %}</p>
-        <p class="bk-muted" style="margin: 0 0 14px; font-size: 14.5px">{{ dispute.due_note }}</p>
+        <p class="bk-m0 bk-mb-4">{% if dispute.state == "overdue" %}The date for a reply, <strong>{{ dispute.reply_due }}</strong>, has passed.{% else %}Look for a reply by <strong>{{ dispute.reply_due }}</strong>.{% endif %}</p>
+        <p class="bk-muted bk-m0 bk-mb-16 bk-text-sm">{{ dispute.due_note }}</p>
         {% endif %}
         {% if dispute.next_action == "complaint" %}
-        <p style="margin: 0 0 14px">You&rsquo;ve asked in writing more than once. Your state&rsquo;s attorney general or health department can look into it, and filing is free. For a surprise or out-of-network bill, use the federal <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Help Desk</a>.</p>
+        <p class="bk-m0 bk-mb-16">You&rsquo;ve asked in writing more than once. Your state&rsquo;s attorney general or health department can look into it, and filing is free. For a surprise or out-of-network bill, use the federal <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">No Surprises Help Desk</a>.</p>
         {% elif dispute.state in ("said_no", "plan_offered", "replied") %}
-        <p style="margin: 0 0 14px">You can write again and ask them to explain each charge, <a href="/tools/hospital-financial-assistance-calculator/">check if you qualify for financial assistance</a>, or <a href="/guides/hospital-payment-plans/">ask about a payment plan</a>.</p>
+        <p class="bk-m0 bk-mb-16">You can write again and ask them to explain each charge, <a href="/tools/hospital-financial-assistance-calculator/">check if you qualify for financial assistance</a>, or <a href="/guides/hospital-payment-plans/">ask about a payment plan</a>.</p>
         {% elif dispute.state == "needs_info" %}
-        <p style="margin: 0 0 14px">Call the billing office and ask exactly what they need, then send it in writing and keep a copy.</p>
+        <p class="bk-m0 bk-mb-16">Call the billing office and ask exactly what they need, then send it in writing and keep a copy.</p>
         {% endif %}
         <div class="flex gap-2" style="flex-wrap: wrap">
             {% if dispute.state != "resolved" %}<button type="button" id="reply-open" class="bk-btn bk-btn-sm">They replied</button>{% endif %}
             {% if dispute.letters %}<button type="button" id="follow-up-btn" class="bk-btn-outline bk-btn-sm">Write a follow-up</button>{% endif %}
             {% if dispute.reply_due %}<a href="/api/bills/{{ data.bill.id }}/reminder.ics" class="bk-btn-outline bk-btn-sm">Add a reminder to my calendar</a>{% endif %}
         </div>
-        <form id="reply-form" class="hidden" style="margin-top: 18px">
+        <form id="reply-form" class="hidden bk-mt-20">
             <label for="reply-kind" class="bk-label">What did they say?</label>
-            <select id="reply-kind" class="bk-input" style="margin-bottom: 10px">
+            <select id="reply-kind" class="bk-input bk-mb-12">
                 <option value="lowered">They lowered the bill</option>
                 <option value="no_change">They said no change</option>
                 <option value="needs_info">They need more information</option>
@@ -235,18 +235,18 @@
             </select>
             <div id="now-owed-row">
                 <label for="now-owed" class="bk-label">What do you owe now?</label>
-                <input id="now-owed" type="text" inputmode="decimal" class="bk-input" placeholder="1,220" style="margin-bottom: 10px">
+                <input id="now-owed" type="text" inputmode="decimal" class="bk-input bk-mb-12" placeholder="1,220">
             </div>
             <label for="reply-date" class="bk-label">When did they reply?</label>
-            <input id="reply-date" type="date" class="bk-input" style="margin-bottom: 12px">
+            <input id="reply-date" type="date" class="bk-input bk-mb-12">
             <button type="submit" class="bk-btn bk-btn-sm">Save</button>
-            <p class="bk-muted" style="margin: 8px 0 0; font-size: 14px">We keep this with your bill. The hospital doesn&rsquo;t see it.</p>
-            <p id="reply-error" class="hidden" role="alert" style="margin: 8px 0 0; color: #b00020"></p>
+            <p class="bk-muted bk-m0 bk-mt-8 bk-text-sm">We keep this with your bill. The hospital doesn&rsquo;t see it.</p>
+            <p id="reply-error" class="hidden bk-m0 bk-mt-8 bk-error-text" role="alert"></p>
         </form>
     </section>
     {% endif %}
     <div id="toolkit" class="mb-10">
-        <h2 class="bk-h3" style="margin-bottom: 8px">Your next steps</h2>
+        <h2 class="bk-h3 bk-mb-8">Your next steps</h2>
         <ol class="bk-steps-list" style="margin: 0 0 20px; padding-left: 22px; line-height: 1.6; list-style: decimal">
             <li>Call the billing office and ask for a hold on collections while you dispute.</li>
             <li>Send the dispute letter below by mail or email and keep a copy.</li>
@@ -275,9 +275,9 @@
                         <button id="download-pdf-btn" class="text-sm px-2 py-1 border border-gray-300 rounded-md hover:bg-gray-50">Print / PDF</button>
                     </div>
                     {% if contact and (contact.address or contact.email) %}
-                    <p class="text-sm text-gray-700" style="margin: 14px 0 0"><strong>Where to send it.</strong> {% if contact.address %}{{ contact.address }}{% endif %}{% if contact.email %}{% if contact.address %}, or {% endif %}{{ contact.email }}{% endif %}. Check it against your bill first.</p>
+                    <p class="text-sm text-gray-700 bk-m0 bk-mt-16"><strong>Where to send it.</strong> {% if contact.address %}{{ contact.address }}{% endif %}{% if contact.email %}{% if contact.address %}, or {% endif %}{{ contact.email }}{% endif %}. Check it against your bill first.</p>
                     {% endif %}
-                    <p class="text-sm text-gray-700" style="margin: 14px 0 6px"><strong>Sent it?</strong> Tell us how, and we&rsquo;ll track when a reply is due.</p>
+                    <p class="text-sm text-gray-700 bk-m0 bk-mt-16 bk-mb-8"><strong>Sent it?</strong> Tell us how, and we&rsquo;ll track when a reply is due.</p>
                     <div class="flex gap-2" style="flex-wrap: wrap">
                         <button type="button" data-sent="mail" class="text-sm px-2 py-1 border border-gray-300 rounded-md hover:bg-gray-50">By mail</button>
                         <button type="button" data-sent="email" class="text-sm px-2 py-1 border border-gray-300 rounded-md hover:bg-gray-50">By email</button>
