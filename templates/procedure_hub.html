@@ -43,7 +43,7 @@
             <h2 class="bk-h3" style="margin-top: 40px">By city, lowest first</h2>
             <div class="bk-table-box">
                 <table class="bk-table">
-                    <thead><tr><th>City</th><th>Estimated charge</th></tr></thead>
+                    <thead><tr><th>City</th><th class="bk-num">Estimated charge</th></tr></thead>
                     <tbody>
                         {% for c in city_costs %}
                         <tr><td><a href="/costs/{{ procedure.slug }}/{{ c.slug }}/">{{ c.name }}, {{ c.state }}</a></td><td class="bk-num">${{ "{:,}".format(c.avg_charge) }}</td></tr>

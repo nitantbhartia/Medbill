@@ -51,9 +51,9 @@
           <div class="result-name">{{ p.description or p.cpt_code }}</div>
           <div class="result-sub">CPT {{ p.cpt_code }}</div>
           <div class="result-sub">
-            {% if p.hospital_avg %}<span class="pill">🏥 {{ "${:,.0f}".format(p.hospital_avg) }}</span>{% endif %}
-            {% if p.asc_avg %}<span class="pill">⚕ {{ "${:,.0f}".format(p.asc_avg) }}</span>{% endif %}
-            {% if p.imaging_avg %}<span class="pill">🩻 {{ "${:,.0f}".format(p.imaging_avg) }}</span>{% endif %}
+            {% if p.hospital_avg %}<span class="pill">Hospital {{ "${:,.0f}".format(p.hospital_avg) }}</span>{% endif %}
+            {% if p.asc_avg %}<span class="pill">Surgery center {{ "${:,.0f}".format(p.asc_avg) }}</span>{% endif %}
+            {% if p.imaging_avg %}<span class="pill">Imaging center {{ "${:,.0f}".format(p.imaging_avg) }}</span>{% endif %}
           </div>
         </a>
         {% endfor %}

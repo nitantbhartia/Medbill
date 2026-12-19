@@ -9,167 +9,48 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"CollectionPage","name":"US Hospital Billing Report Cards","url":"{{ request.url.scheme }}://{{ request.url.netloc }}/hospitals/","description":"Search US hospital billing report cards by state and city. Compare billing grades, markup ratios, and patient experience.","isPartOf":{"@type":"WebSite","name":"BillKarma","url":"{{ request.url.scheme }}://{{ request.url.netloc }}/"}}
 </script>
-<style>
-    .hospital-hero {
-        background: var(--bk-green, #0E1726);
-        color: #fff;
-        padding: 56px 0 72px;
-        border-radius: 0 0 32px 32px;
-        margin-bottom: 48px;
-    }
-    .hospital-hero h1 {
-        font-size: 2.75rem;
-        font-weight: 500;
-        letter-spacing: -0.02em;
-        line-height: 1.1;
-        margin-bottom: 12px;
-    }
-    .hospital-hero p {
-        color: rgba(255,255,255,0.75);
-        font-size: 1rem;
-        max-width: 480px;
-    }
-    .hero-search-form {
-        margin-top: 28px;
-        max-width: 560px;
-        display: flex;
-        gap: 8px;
-    }
-    .hero-search-input {
-        flex: 1;
-        padding: 16px 24px;
-        border-radius: 999px;
-        border: none;
-        font-size: 1rem;
-        font-weight: 500;
-        outline: none;
-        font-family: inherit;
-        box-shadow: 0 8px 32px rgba(0,0,0,0.1);
-    }
-    .hero-search-input::placeholder { color: #999; }
-    .hero-search-btn {
-        padding: 14px 28px;
-        border-radius: 999px;
-        background: var(--action);
-        color: #fff;
-        font-size: 0.875rem;
-        font-weight: 600;
-        border: none;
-        cursor: pointer;
-        transition: background 0.15s;
-    }
-    .hero-search-btn:hover { background: #333; }
-
-    .state-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-        gap: 12px;
-    }
-    .state-card {
-        display: block;
-        background: #fff;
-        border: 1px solid var(--bk-gray-border, #E3E6EB);
-        border-radius: 16px;
-        padding: 20px 24px;
-        text-decoration: none;
-        color: var(--bk-black, #0E1726);
-        transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
-    }
-    .state-card:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 8px 24px rgba(0,0,0,0.06);
-        border-color: var(--bk-green, #0E1726);
-    }
-    .state-card-name {
-        font-size: 0.95rem;
-        font-weight: 600;
-        color: var(--bk-black, #0E1726);
-    }
-    .state-card-count {
-        font-size: 0.8rem;
-        color: var(--bk-gray-text, #666);
-        margin-top: 4px;
-    }
-
-    .search-result-card {
-        display: block;
-        border: 1px solid var(--bk-gray-border, #E3E6EB);
-        border-radius: 16px;
-        padding: 16px 20px;
-        text-decoration: none;
-        color: var(--bk-black, #0E1726);
-        background: #fff;
-        transition: border-color 0.15s, box-shadow 0.15s;
-    }
-    .search-result-card:hover {
-        border-color: var(--bk-green, #0E1726);
-        box-shadow: 0 4px 16px rgba(0,0,0,0.04);
-    }
-
-    @media (max-width: 640px) {
-        .hospital-hero { padding: 40px 0 56px; }
-        .hospital-hero h1 { font-size: 2rem; }
-        .hero-search-form { flex-direction: column; }
-        .state-grid { grid-template-columns: 1fr 1fr; }
-    }
-</style>
 {% endblock %}
 
 {% block content %}
-<section class="hospital-hero">
-    <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+<section class="bk-hero">
+    <div class="bk-wrap">
         <h1>Hospital Billing Report Cards</h1>
-        <p>Search {{ "{:,}".format(states|sum(attribute='hospitals')) if states else "6,000+" }} hospitals by state or name. Every grade is based on publicly available Medicare pricing data.</p>
-
-        <form method="get" action="/hospitals/" class="hero-search-form">
-            <input
-                id="hospital-search"
-                name="q"
-                value="{{ search_query or '' }}"
-                placeholder="Search by hospital, city, or state..."
-                class="hero-search-input"
-            />
-            <button type="submit" class="hero-search-btn">Search</button>
+        <p class="bk-lede">Search {{ "{:,}".format(states|sum(attribute='hospitals')) if states else "6,000+" }} hospitals by state or name. Every grade is based on publicly available Medicare pricing data.</p>
+        <form method="get" action="/hospitals/" class="bk-search bk-hero-search" role="search">
+            <label class="bk-sr-only" for="hospital-search">Hospital, city or state</label>
+            <input id="hospital-search" name="q" value="{{ search_query or '' }}" placeholder="Search by hospital, city, or state..." class="bk-input"/>
+            <button type="submit" class="bk-btn">Search</button>
         </form>
     </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 64px;">
+<section class="bk-wrap bk-listing">
     {% if search_query %}
-    <div style="margin-bottom: 40px;">
-        <h2 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 16px;">
-            Search results{% if search_results %} ({{ search_results|length }}){% endif %}
-        </h2>
+    <div class="bk-listing-block">
+        <h2 class="bk-h3">Search results{% if search_results %} ({{ search_results|length }}){% endif %}</h2>
         {% if search_results %}
-        <div style="display: flex; flex-direction: column; gap: 8px;">
+        <ul class="bk-rows">
             {% for row in search_results %}
-            <a class="search-result-card" href="/hospitals/{{ row.state_slug }}/{{ row.city_slug }}/{{ row.slug }}/">
-                <div style="font-size: 0.95rem; font-weight: 600;">{{ row.name }}</div>
-                <div style="font-size: 0.8rem; color: var(--bk-gray-text, #666); margin-top: 2px;">{{ row.city }}, {{ row.state }}</div>
-            </a>
+            <li><a class="bk-row-link" href="/hospitals/{{ row.state_slug }}/{{ row.city_slug }}/{{ row.slug }}/"><span class="bk-row-title">{{ row.name }}</span><span class="bk-row-sub">{{ row.city }}, {{ row.state }}</span></a></li>
             {% endfor %}
-        </div>
+        </ul>
         {% else %}
-        <p style="font-size: 0.9rem; color: var(--bk-gray-text, #666);">No hospitals found for "{{ search_query }}".</p>
+        <p class="bk-muted">No hospitals found for "{{ search_query }}".</p>
         {% endif %}
     </div>
     {% endif %}
 
-    <h2 style="font-size: 1.5rem; font-weight: 500; letter-spacing: -0.02em; margin-bottom: 20px;">Browse by state</h2>
-    <div class="state-grid">
+    <h2 class="bk-h3">Browse by state</h2>
+    {% if states %}
+    <ul class="bk-state-list">
         {% for row in states %}
-        <a href="/hospitals/{{ row.state_slug }}/" class="state-card">
-            <div class="state-card-name">{{ row.state or row.state_slug|upper }}</div>
-            <div class="state-card-count">{{ row.hospitals }} hospitals</div>
-        </a>
+        <li><a href="/hospitals/{{ row.state_slug }}/"><span>{{ row.state or row.state_slug|upper }}</span><span class="bk-num">{{ row.hospitals }} hospitals</span></a></li>
         {% endfor %}
-        {% if not states %}
-        <p style="font-size: 0.9rem; color: var(--bk-gray-text, #666);">No hospital data loaded yet.</p>
-        {% endif %}
-    </div>
+    </ul>
+    {% else %}
+    <p class="bk-muted">No hospital data loaded yet.</p>
+    {% endif %}
 
-    <div style="margin-top: 48px; padding: 20px 24px; border-radius: 16px; border: 1px solid var(--bk-gray-border, #E3E6EB); background: #F4F5F7; font-size: 0.8rem; color: var(--bk-gray-text, #666);">
-        Data sourced from CMS and hospital-published transparency files. Actual charges vary by plan and clinical complexity.
-    </div>
+    <p class="bk-table-note bk-listing-note">Data sourced from CMS and hospital-published transparency files. Actual charges vary by plan and clinical complexity.</p>
 </section>
 {% endblock %}

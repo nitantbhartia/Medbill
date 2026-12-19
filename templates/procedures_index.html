@@ -26,12 +26,12 @@
 <div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
     <div class="bk-table-box" style="margin-top: 0">
         <table class="bk-table bk-proc-table">
-            <thead><tr><th>Procedure</th><th>Code</th><th>Estimated charge</th><th>Medicare surgeon fee</th></tr></thead>
+            <thead><tr><th>Procedure</th><th>Code</th><th class="bk-num">Estimated charge</th><th class="bk-num">Medicare surgeon fee</th></tr></thead>
             <tbody>
                 {% for p in procedures %}
                 <tr>
                     <td><a href="/procedures/{{ p.slug }}/"><strong>{{ p.name }}</strong></a></td>
-                    <td class="bk-num">{{ p.cpt }}</td>
+                    <td class="bk-mono">{{ p.cpt }}</td>
                     <td class="bk-num">{% if p.avg_charge %}${{ "{:,}".format(p.avg_charge) }}{% endif %}</td>
                     <td class="bk-num">{% if p.medicare_rate %}${{ "{:,}".format(p.medicare_rate) }}{% endif %}</td>
                 </tr>

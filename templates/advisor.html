@@ -43,7 +43,7 @@
     @keyframes typing { 0%,60%,100%{opacity:0.3;transform:translateY(0)} 30%{opacity:1;transform:translateY(-4px)} }
 
     .suggestion-chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
-    .suggestion-chip { padding:6px 14px; border:1px solid #D1D5DB; border-radius:999px; font-size:0.78rem; color:#3B4658; cursor:pointer; background:#fff; transition:all 0.15s; white-space:nowrap; }
+    .suggestion-chip { padding:6px 14px; border:1px solid #D1D5DB; border-radius:999px; font-size:0.78rem; color:#3B4658; cursor:pointer; background:#fff; transition:border-color .15s ease, color .15s ease, background-color .15s ease; white-space:nowrap; }
     .suggestion-chip:hover { border-color:#0E1726; color:#0E1726; background:#EEF0F3; }
 </style>
 {% endblock %}
@@ -67,7 +67,7 @@
             <div class="chat-msg">
                 <div class="chat-avatar ai">AI</div>
                 <div class="chat-bubble ai">
-                    <p>Hi! I&rsquo;m your BillKarma AI Advisor. I&rsquo;ve loaded your full bill analysis{% if provider_name %} from <strong>{{ provider_name }}</strong>{% endif %}{% if total_savings > 0 %} &mdash; I found <strong>${{ "{:,.0f}".format(total_savings) }}</strong> in potential savings across <strong>{{ finding_count }}</strong> issue{{ "s" if finding_count != 1 else "" }}{% endif %}.</p>
+                    <p>Hi, I&rsquo;m your BillKarma AI Advisor. I&rsquo;ve loaded your full bill analysis{% if provider_name %} from <strong>{{ provider_name }}</strong>{% endif %}{% if total_savings > 0 %} &mdash; I found <strong>${{ "{:,.0f}".format(total_savings) }}</strong> in potential savings across <strong>{{ finding_count }}</strong> issue{{ "s" if finding_count != 1 else "" }}{% endif %}.</p>
                     <p>I can help you:</p>
                     <ul>
                         <li>Understand any charge on your bill</li>

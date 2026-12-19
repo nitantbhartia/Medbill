@@ -55,7 +55,7 @@
             <p class="bk-muted" style="margin: 6px 0 0; font-size: 15px">List prices from each hospital&rsquo;s published price file. What you pay depends on your insurance.</p>
             <div class="bk-table-box">
                 <table class="bk-table">
-                    <thead><tr><th>Hospital</th><th>List price</th></tr></thead>
+                    <thead><tr><th>Hospital</th><th class="bk-num">List price</th></tr></thead>
                     <tbody>
                         {% for h in hospitals %}
                         {% if h.facility_type and 'surgery' in h.facility_type | lower %}{% set provider_url = "/surgery-centers/" ~ h.state_slug ~ "/" ~ h.city_slug ~ "/" ~ h.slug ~ "/" %}{% else %}{% set provider_url = "/hospitals/" ~ h.state_slug ~ "/" ~ h.city_slug ~ "/" ~ h.slug ~ "/" %}{% endif %}

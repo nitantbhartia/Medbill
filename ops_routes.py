@@ -29,6 +29,7 @@ log = logging.getLogger(__name__)
 router = APIRouter()
 templates = Jinja2Templates(directory="templates")
 templates.env.globals["config"] = config
+templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 
 ADMIN_COOKIE_NAME = "bk_admin"
 PRICE_LOAD_TARGET_KEYS = ("facility_id", "name_phrase", "site", "location_name")

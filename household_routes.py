@@ -9,6 +9,7 @@ from fastapi.templating import Jinja2Templates
 
 import auth
 import config
+import feature_flags
 import household
 import payment
 from advocacy_api import AUTH_COOKIE_NAME, _set_auth_cookie
@@ -18,6 +19,7 @@ log = logging.getLogger(__name__)
 router = APIRouter()
 templates = Jinja2Templates(directory="templates")
 templates.env.globals["config"] = config
+templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 
 
 def _base_url() -> str:

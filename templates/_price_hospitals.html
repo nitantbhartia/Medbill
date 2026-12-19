@@ -1,7 +1,7 @@
 {% from "_money.html" import money, spread %}
 <div class="bk-table-box">
     <table class="bk-table">
-        <thead><tr><th scope="col">Hospital</th>{% if show_miles %}<th scope="col">Distance</th>{% endif %}<th scope="col">List price</th><th scope="col">Cash price</th><th scope="col">Insurers pay</th></tr></thead>
+        <thead><tr><th scope="col">Hospital</th>{% if show_miles %}<th scope="col" class="bk-num">Distance</th>{% endif %}<th scope="col" class="bk-num">List price</th><th scope="col" class="bk-num">Cash price</th><th scope="col" class="bk-num">Insurers pay</th></tr></thead>
         <tbody>
             {% for r in rows %}
             <tr><td><a href="/hospitals/{{ r.state_slug }}/{{ r.city_slug }}/{{ r.slug }}/">{{ r.name }}</a> <span class="bk-muted" style="font-size: 13px">{{ r.city }}, {{ r.state }}</span></td>
