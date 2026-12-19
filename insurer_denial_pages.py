@@ -22,8 +22,8 @@ def slugify(name: str) -> str:
 def _state_row(row: dict) -> dict | None:
     number = insurer_stats._number
     claims, denied = number(row.get("in_network_claims")), number(row.get("in_network_denied"))
-    if not claims or claims < insurer_stats.MIN_CLAIMS or denied is None:
-        return None
+    if not claims or claims < insurer_stats.MIN_CLAIMS or denied is None or not row.get("in_network_denial_rate"):
+        return None  # a blank rate with counts present is one the data file withheld as a likely reporting error
     filed, overturned = number(row.get("internal_appeals_filed")), number(row.get("internal_appeals_overturned"))
     return {
         "state": row["state"],
@@ -39,11 +39,11 @@ def _state_row(row: dict) -> dict | None:
     }
 
 
-@lru_cache(maxsize=1)
-def _pages() -> dict[str, dict]:
-    rows, year = insurer_stats._rows()
+@lru_cache(maxsize=4)
+def brands(year: int) -> dict[str, dict]:
+    """Each brand's state rows and totals for one claims year, keyed by slug."""
     pages: dict[str, dict] = {}
-    for row in rows:
+    for row in insurer_stats.rows_for_year(year):
         brand = (row.get("marketplace_brand") or row.get("issuer_name") or "").strip()
         state_row = _state_row(row) if brand else None
         if not state_row:
@@ -56,6 +56,11 @@ def _pages() -> dict[str, dict]:
         denied = sum(item["denied"] for item in page["states"])
         page["claims"], page["denied"], page["denial_rate"] = claims, denied, denied / claims
     return dict(sorted(pages.items()))
+
+
+def _pages() -> dict[str, dict]:
+    _, year = insurer_stats._rows()
+    return brands(year) if year else {}
 
 
 def all_pages() -> list[dict]:

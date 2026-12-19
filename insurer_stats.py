@@ -35,19 +35,28 @@ def _number(value: str | None) -> float | None:
 
 
 @lru_cache(maxsize=1)
-def _rows() -> tuple[list[dict], int | None]:
+def _all_rows() -> tuple[dict, ...]:
     if not DENIALS.exists():
-        return [], None
+        return ()
     with DENIALS.open(newline="") as handle:
-        rows = list(csv.DictReader(handle))
-    years = [int(row["year"]) for row in rows if (row.get("year") or "").isdigit()]
-    latest = max(years) if years else None
-    return [row for row in rows if not latest or row.get("year") == str(latest)], latest
+        return tuple(csv.DictReader(handle))
+
+
+def rows_for_year(year: int) -> list[dict]:
+    return [row for row in _all_rows() if row.get("year") == str(year)]
 
 
 @lru_cache(maxsize=1)
-def national() -> dict | None:
-    rows, year = _rows()
+def _rows() -> tuple[list[dict], int | None]:
+    years = [int(row["year"]) for row in _all_rows() if (row.get("year") or "").isdigit()]
+    latest = max(years) if years else None
+    return (rows_for_year(latest) if latest else list(_all_rows())), latest
+
+
+@lru_cache(maxsize=4)
+def national_for(year: int) -> dict | None:
+    """Every issuer's counts for the year pooled as published, suppressed cells counted as 0 (as KFF does)."""
+    rows = rows_for_year(year)
     claims = sum(_number(row.get("in_network_claims")) or 0 for row in rows)
     denied = sum(_number(row.get("in_network_denied")) or 0 for row in rows)
     appealed = sum(_number(row.get("internal_appeals_filed")) or 0 for row in rows)
@@ -55,7 +64,13 @@ def national() -> dict | None:
     if not claims:
         return None
     return {"year": year, "denial_rate": round(denied / claims, 4), "appeal_rate": round(appealed / denied, 4) if denied else None,
-            "overturn_rate": round(overturned / appealed, 4) if appealed else None, "insurers": len(rows)}
+            "overturn_rate": round(overturned / appealed, 4) if appealed else None, "insurers": len(rows),
+            "claims": int(claims), "denied": int(denied), "appeals_filed": int(appealed), "appeals_overturned": int(overturned)}
+
+
+def national() -> dict | None:
+    _, year = _rows()
+    return national_for(year) if year else None
 
 
 def _score(row: dict, words: set[str]) -> float:
@@ -76,8 +91,8 @@ def for_insurer(name: str | None, state: str | None) -> dict | None:
     row = scored[0][1]
     claims, denied = _number(row.get("in_network_claims")), _number(row.get("in_network_denied"))
     appealed, overturned = _number(row.get("internal_appeals_filed")), _number(row.get("internal_appeals_overturned"))
-    if not claims or claims < MIN_CLAIMS or denied is None:
-        return None
+    if not claims or claims < MIN_CLAIMS or denied is None or not row.get("in_network_denial_rate"):
+        return None  # a blank rate with counts present was withheld in the data file as a likely reporting error
     rate = denied / claims
     overall = national()
     comparison = None
