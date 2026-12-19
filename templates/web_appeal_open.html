@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Open your appeal | BillKarma{% endblock %}
+
+{% block content %}
+<div class="bk-wrap bk-narrow" style="padding-top: 56px; padding-bottom: 80px; max-width: 560px">
+    <h1 class="bk-h2">Open your appeal</h1>
+    {% if error %}<div role="alert" class="bk-box" style="border: 2px solid var(--ink); margin: 12px 0">{{ error }}</div>{% endif %}
+    {% if token %}
+    <p class="bk-lede">This opens the appeal you bought from BillKarma in this browser.</p>
+    <form method="post" action="/appeals/open/{{ token }}">
+        <button class="bk-btn" type="submit" style="width: 100%">Open my appeal</button>
+    </form>
+    {% endif %}
+    <p class="bk-muted" style="font-size: 13px; margin-top: 20px"><a href="/appeals/">Appeals</a></p>
+</div>
+{% endblock %}

@@ -705,3 +705,4 @@ WEB_APPEAL_SCANS_PER_IP_PER_DAY = int(os.getenv("WEB_APPEAL_SCANS_PER_IP_PER_DAY
 WEB_APPEAL_MAX_FILES = 10
 WEB_APPEAL_NUDGE_AFTER_DAYS = 2  # one email to someone who saw their result and gave an email but didn't buy
 WEB_APPEAL_REMIND_DAYS_BEFORE = (14, 3)
+WEB_APPEAL_LINK_DAYS = 60  # the emailed link that opens a paid web appeal on another device
