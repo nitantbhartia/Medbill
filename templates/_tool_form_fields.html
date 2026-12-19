@@ -6,7 +6,7 @@
     {% elif field.type == 'select' %}
     <select id="field-{{ field.name }}" name="{{ field.name }}">
         {% for opt in field.options %}
-        <option value="{{ opt }}">{{ opt.replace('_', ' ')|title }}</option>
+        <option value="{{ opt }}">{{ field.option_labels[opt] if field.option_labels else opt.replace('_', ' ')|title }}</option>
         {% endfor %}
     </select>
     {% else %}

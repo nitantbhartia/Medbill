@@ -11,6 +11,7 @@ from debt_limits import (CHECKED_ON, DEBT_LIMITS, STATE_NAMES, describe_limit,
                          describe_payment_rule, limit_status, years_label)
 from tools_catalog import get_tool
 from tools_deadlines import run_financial_assistance_deadline, run_medicaid_retro_checker
+from tools_denials import DEADLINE_SLUG, LOOKUP_SLUG, run_appeal_deadline, run_denial_code_lookup
 from validators.benchmarks import get_benchmark
 from validators.duplicates import find_duplicates
 from validators.geo import get_medicare_locality, get_region
@@ -170,15 +171,20 @@ def run_tool(slug: str, payload: dict[str, Any]) -> dict[str, Any]:
         "medicare-rate-lookup": _run_medicare_rate_lookup,
         "hospital-financial-assistance-deadline": run_financial_assistance_deadline,
         "medicaid-retroactive-coverage-checker": run_medicaid_retro_checker,
+        LOOKUP_SLUG: run_denial_code_lookup,
+        DEADLINE_SLUG: run_appeal_deadline,
     }
     state_key, summary, details = handlers[slug](payload)
+    cta = _build_cta(tool, state_key)
+    if details.get("appeal_url"):  # the appeal link carries the code the person typed
+        cta["primary_url"] = details.pop("appeal_url")
     return {
         "status": "ok",
         "tool_slug": slug,
         "result_state": state_key,
         "summary": summary,
         "details": details,
-        "cta": _build_cta(tool, state_key),
+        "cta": cta,
         "lead_magnet": tool.get("lead_magnet", {}),
     }
 

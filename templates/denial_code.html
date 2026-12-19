@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+{% import "_macros.html" as seo with context %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Denial codes", "/denial-codes/"), (info.code, "/denial-codes/" ~ info.slug ~ "/")]) }}
+{% include "_faq_schema.html" %}
+{% endblock %}
+
+{% block content %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="/denial-codes/">Denial codes</a> / {{ info.code }}</p>
+        <h1>{{ info.code }}: {{ info.name }}</h1>
+        <p class="bk-article-meta"><span>{{ info.result_title }}</span><span>Sources listed at the end</span></p>
+    </div>
+</header>
+
+<div class="bk-article-layout bk-wrap">
+    <article class="bk-article">
+        <div class="answer-box">
+            <strong>Short answer</strong>
+            {{ info.plain }}
+        </div>
+        <div class="article-body">
+            <h2 id="meaning">What {{ info.code }} means</h2>
+            <p>In the X12 code list, reason {{ info.number }} says, in our words: {{ info.meaning[0] | lower }}{{ info.meaning[1:] }}</p>
+            <p>A code like {{ info.code }} has two parts. <strong>{{ info.number }}</strong> is the reason (a Claim Adjustment Reason Code). <strong>{{ info.group }}</strong> is the group code: {{ info.group_name }}. {{ info.group_detail }}</p>
+
+            <h2 id="who-acts">{{ info.result_title }}</h2>
+            <p>{{ info.result_detail }}</p>
+            {% if info.category_explanation %}
+            <div class="key-takeaway">
+                <h3>{{ info.category_title }}</h3>
+                <p>{{ info.category_explanation }}</p>
+            </div>
+            {% endif %}
+            <p>Plans can pair the same reason with a different group. If your statement shows another group in front of {{ info.number }}, the group decides who the plan says owes the amount:</p>
+            <ul>
+                {% for key, value in groups.items() %}<li><strong>{{ key }}</strong> ({{ value[0] }}): {{ value[1] }}</li>{% endfor %}
+            </ul>
+
+            <h2 id="next">What to do next</h2>
+            <ol>
+                {% for step in info.steps %}<li>{{ step }}</li>{% endfor %}
+                {% if info.result != "not_a_denial" %}<li>Check the appeal deadline on your letter. Most job-based and marketplace plans give 180 days; our <a href="/tools/appeal-deadline-calculator/">appeal deadline calculator</a> works it out.</li>{% endif %}
+            </ol>
+
+            <h2 id="documents">Documents that make your case</h2>
+            <ul>
+                {% for doc in info.documents %}<li><strong>{{ doc.title }}.</strong> {{ doc.detail }}.</li>{% endfor %}
+            </ul>
+            <p>Your plan must give you, free, the rule or criteria it used to deny the claim. Asking for it in writing is often the first step.</p>
+        </div>
+
+        {% set appeal_url = info.appeal_url %}
+        {% include "_appeal_cta.html" %}
+
+        <div class="article-body">
+            <h2 id="faq">Frequently asked questions</h2>
+            <div class="faq-section">
+                {% for faq in faqs %}
+                <div class="faq-item">
+                    <h3>{{ faq.q }}</h3>
+                    <p>{{ faq.a }}</p>
+                </div>
+                {% endfor %}
+            </div>
+
+            {% if related %}
+            <h2 id="related">Related codes</h2>
+            <ul>
+                {% for item in related %}<li><a href="/denial-codes/{{ item.slug }}/">{{ item.code }}: {{ item.name }}</a></li>{% endfor %}
+            </ul>
+            {% endif %}
+            <p><a href="/denial-codes/">All denial codes</a> &middot; <a href="/guides/eob-denial-codes-explained/">How to read the codes on your EOB</a> &middot; <a href="/tools/denial-code-lookup/">Denial code lookup</a></p>
+
+            <h2 id="sources">Sources</h2>
+            <ul class="sources-list">
+                <li><a href="https://x12.org/codes/claim-adjustment-reason-codes" target="_blank" rel="noopener">X12 &mdash; Claim Adjustment Reason Codes</a> (the meaning above is our plain-English summary)</li>
+                <li><a href="https://x12.org/codes/claim-adjustment-group-codes" target="_blank" rel="noopener">X12 &mdash; Claim Adjustment Group Codes</a></li>
+                <li><a href="https://www.law.cornell.edu/cfr/text/29/2560.503-1" target="_blank" rel="noopener">29 CFR 2560.503-1 &mdash; Claims procedure for job-based plans</a></li>
+                <li><a href="https://www.law.cornell.edu/cfr/text/45/147.136" target="_blank" rel="noopener">45 CFR 147.136 &mdash; Internal appeals and external review</a></li>
+            </ul>
+        </div>
+
+        <aside class="bk-article-about">
+            <h2>About this page</h2>
+            <p>Written by BillKarma from the X12 code lists and federal appeal rules. It&rsquo;s general information, not legal or medical advice. Found a mistake? Email <a href="mailto:corrections@billkarma.app">corrections@billkarma.app</a>.</p>
+        </aside>
+    </article>
+
+    <aside class="bk-article-side">
+        <div class="bk-side-card">
+            <h2>Got a {{ info.code }} denial?</h2>
+            <p>Start from your denial letter. We help you work out the deadline and write the appeal letter.</p>
+            <a href="{{ info.appeal_url }}" class="bk-btn bk-btn-block">Appeal this denial</a>
+            {% if app_link %}<p class="bk-side-small"><a href="{{ app_link }}">Get the BillKarma iPhone app</a></p>{% endif %}
+        </div>
+    </aside>
+</div>
+{% endblock %}
