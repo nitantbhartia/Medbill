@@ -41,8 +41,8 @@ register("how-to-appeal-insurance-denial", {
 
 <div class="guide-cta-inline">
     <h3>Got a denial notice like this?</h3>
-    <p>Upload your bill or EOB and generate an appeal letter draft in minutes.</p>
-    <a href="/scan">Scan My Bill &rarr;</a>
+    <p>Upload the denial letter or EOB. In about a minute you&rsquo;ll see why they said no, your deadline and what to gather. Free.</p>
+    <a href="/appeals/">Check my denial free &rarr;</a>
 </div>
 
 <nav class="toc">
@@ -225,8 +225,8 @@ register("how-to-appeal-insurance-denial", {
 
 <div class="guide-cta-inline">
     <h3>Don&rsquo;t want to write this letter yourself?</h3>
-    <p>Generate your appeal letter automatically with BillKarma, then review and edit before sending.</p>
-    <a href="/scan">Generate My Appeal Letter &rarr;</a>
+    <p>BillKarma writes it around the reason on your denial and your plan&rsquo;s rules. You review it, edit it and send it in your name.</p>
+    <a href="/appeals/">Start with my denial letter &rarr;</a>
 </div>
 
 <h2 id="external-review">6. External review &mdash; your ace in the hole</h2>
@@ -312,8 +312,8 @@ register("how-to-appeal-insurance-denial", {
 
 <div class="guide-cta-inline">
     <h3>Ready to dispute your denial?</h3>
-    <p>Upload your documents, check for coding issues, and generate your appeal letter now.</p>
-    <a href="/scan">Generate Your Letter &rarr;</a>
+    <p>Upload the denial and see your reason, your deadline and the pages that make a strong appeal, then get the letter if you want it.</p>
+    <a href="/appeals/">Check my denial free &rarr;</a>
 </div>
 """,
 })
