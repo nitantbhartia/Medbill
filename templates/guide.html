@@ -134,30 +134,52 @@
     </article>
 
     <aside class="bk-article-side">
+        {% if denial_guide %}
+        <div class="bk-side-card">
+            <h2>Got a denial like this?</h2>
+            <p>Upload the denial letter or EOB. See why they said no, your deadline and what makes a strong appeal. Free.</p>
+            <a href="/appeals/" class="bk-btn bk-btn-block" onclick="bkTrack('guide_appeal_cta', {place: 'side'})">Check my denial free</a>
+        </div>
+        {% else %}
         <div class="bk-side-card">
             <h2>Have a bill like this?</h2>
             <p>Upload it and see each charge next to what Medicare pays. Free, no account.</p>
             <a href="/scan" class="bk-btn bk-btn-block">Check my bill free</a>
             {% if not config.SLIM_LAUNCH %}<p class="bk-side-small">Want us to dispute it? Flat fee from $29, refunded if the bill isn&rsquo;t reduced.</p>{% endif %}
         </div>
+        {% endif %}
     </aside>
 </div>
 
 {% if not guide.hide_default_cta %}
 <section class="bk-wrap" style="padding-top: 24px; padding-bottom: 88px">
     <div class="bk-cta-band">
+        {% if denial_guide %}
+        <div>
+            <h2>Insurance said no? Appeal it tonight.</h2>
+            <p>Upload the denial and see the reason, your deadline and what to send. Free to check.</p>
+        </div>
+        <a href="/appeals/" class="bk-btn" onclick="bkTrack('guide_appeal_cta', {place: 'band'})">Check my denial free</a>
+        {% else %}
         <div>
             <h2>See what&rsquo;s wrong with your bill before you pay it.</h2>
             <p>Every charge compared with Medicare&rsquo;s rate. Free, and you decide what happens next.</p>
         </div>
         <a href="/scan" class="bk-btn">Check my bill free</a>
+        {% endif %}
     </div>
 </section>
 {% endif %}
 
+{% if denial_guide %}
+<div id="sticky-scan-bar" class="sticky-scan-bar" role="complementary" aria-label="Check your denial">
+    <span class="sticky-scan-bar-text">See why they denied it and your deadline, free.</span>
+    <a href="/appeals/" class="sticky-scan-bar-btn" onclick="bkTrack('guide_appeal_cta', {place: 'bar'})">Check my denial</a>
+{% else %}
 <div id="sticky-scan-bar" class="sticky-scan-bar" role="complementary" aria-label="Check your bill">
     <span class="sticky-scan-bar-text">Check your bill against Medicare rates, free.</span>
     <a href="/scan" class="sticky-scan-bar-btn">Check my bill</a>
+{% endif %}
     <button class="sticky-scan-bar-close" onclick="this.closest('.sticky-scan-bar').remove()" aria-label="Dismiss">&times;</button>
 </div>
 {% endblock %}

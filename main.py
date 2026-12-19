@@ -1072,7 +1072,11 @@ async def guide_page(request: Request, slug: str):
     canonical_url = f"{config.APP_URL.rstrip('/')}/guides/{slug}/"
     word_count = len(re.sub(r"<[^>]+>", "", guide["body"]).split())
     reading_time = max(1, round(word_count / 250))
-    linked_body = inject_scan_cta(inject_internal_links(guide["body"], slug))
+    # A guide about an insurance denial sends readers to Appeals, not the bill checker
+    denial_guide = 'href="/appeals/' in guide["body"] and feature_flags.is_on("appeals")
+    linked_body = inject_internal_links(guide["body"], slug)
+    if not denial_guide:
+        linked_body = inject_scan_cta(linked_body)
     return templates.TemplateResponse(
         "guide.html",
         {
@@ -1088,6 +1092,7 @@ async def guide_page(request: Request, slug: str):
             "meta_robots": "index, follow",
             "related_guides": get_related_guides(slug),
             "reading_time": reading_time,
+            "denial_guide": denial_guide,
             "howto_schema": _extract_howto_schema({**guide, "slug": slug}),
         },
     )

@@ -605,7 +605,7 @@ input, select, textarea { font: inherit; min-width: 0; max-width: 100%; }
 main img, main video { max-width: 100%; height: auto; }
 main table { max-width: 100%; }
 @media (max-width: 760px) { main table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } }
-main pre { overflow-x: auto; max-width: 100%; }
+main pre { overflow-x: auto; max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
 main h1, main h2, main h3 { overflow-wrap: break-word; }
 main h1, main h2, main h3, main h4 { font-family: var(--display) !important; }
 
