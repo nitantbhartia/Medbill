@@ -40,8 +40,8 @@ def faqs(letter_price: float, all_in_price: float) -> list[tuple[str, str]]:
          "Porque las aseguradoras procesan las apelaciones en inglés. Una carta en inglés llega directo a quien decide, sin esperar "
          "una traducción. Usted puede pedirle a su plan ayuda gratis en español, como un intérprete por teléfono y avisos en español."),
         ("¿Cuánto tiempo tengo para apelar?",
-         "La mayoría de los planes de trabajo y del mercado de seguros (marketplace) le dan 180 días desde la negación. Medicare y "
-         "Medicare Advantage le dan 65 días. En Medicaid depende de su estado. Si su carta dice otra fecha, vale la de su carta."),
+         "La mayoría de los planes de trabajo y del mercado de seguros (marketplace) le dan 180 días desde la negación. Medicare Original "
+         "le da 120 días y Medicare Advantage, 65 días. En Medicaid depende de su estado. Si su carta dice otra fecha, vale la de su carta."),
         ("¿Esto es asesoría legal?",
          "No. BillKarma no es un bufete de abogados. Le damos información general y escribimos una carta que usted envía a su "
          "propio nombre. No lo representamos."),
