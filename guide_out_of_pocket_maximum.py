@@ -12,7 +12,7 @@ register("out-of-pocket-maximum", {
     "faqs": [
         {
             "q": "What is the out-of-pocket maximum for 2026?",
-            "a": "Under the ACA, the 2026 out-of-pocket maximum limits are $9,450 for an individual and $18,900 for a family on marketplace and most employer plans. These are federal ceilings — your plan's actual OOP max may be lower, but it cannot be higher for covered in-network services.",
+            "a": "Under the ACA, the 2026 out-of-pocket maximum limits are $10,600 for an individual and $21,200 for a family on marketplace and most employer plans. These are federal ceilings — your plan's actual OOP max may be lower, but it cannot be higher for covered in-network services.",
         },
         {
             "q": "What happens after I reach my out-of-pocket maximum?",
@@ -32,7 +32,7 @@ register("out-of-pocket-maximum", {
         },
     ],
     "body": f"""
-<p class="lead">Your out-of-pocket maximum is the single most important number in your health insurance plan &mdash; yet most people only discover it after a major diagnosis or hospitalization. It is the <strong>absolute most you will pay in a year</strong> for covered in-network services. After you hit it, insurance pays 100% for the rest of the year. In 2026, the ACA caps this at <strong>$9,450 for individuals and $18,900 for families</strong>. But billing errors can push patients past their legitimate maximum.</p>
+<p class="lead">Your out-of-pocket maximum is the single most important number in your health insurance plan &mdash; yet most people only discover it after a major diagnosis or hospitalization. It is the <strong>absolute most you will pay in a year</strong> for covered in-network services. After you hit it, insurance pays 100% for the rest of the year. In 2026, the ACA caps this at <strong>$10,600 for individuals and $21,200 for families</strong>. But billing errors can push patients past their legitimate maximum.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -96,8 +96,8 @@ register("out-of-pocket-maximum", {
         <tr><th>Coverage Type</th><th>2026 ACA OOP Max Limit</th><th>2025 Limit</th><th>Change</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>Individual</strong></td><td>$9,450</td><td>$9,200</td><td>+$250</td></tr>
-        <tr><td><strong>Family</strong></td><td>$18,900</td><td>$18,400</td><td>+$500</td></tr>
+        <tr><td><strong>Individual</strong></td><td>$10,600</td><td>$9,200</td><td>+$1,400</td></tr>
+        <tr><td><strong>Family</strong></td><td>$21,200</td><td>$18,400</td><td>+$2,800</td></tr>
     </tbody>
 </table>
 
@@ -184,7 +184,7 @@ register("out-of-pocket-maximum", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the out-of-pocket maximum for 2026?</h3>
-        <p>The ACA 2026 limits are $9,450 for an individual and $18,900 for a family. These are the maximum allowed limits &mdash; your plan may set a lower OOP max. Check your Summary of Benefits and Coverage for your specific number.</p>
+        <p>The ACA 2026 limits are $10,600 for an individual and $21,200 for a family. These are the maximum allowed limits &mdash; your plan may set a lower OOP max. Check your Summary of Benefits and Coverage for your specific number.</p>
     </div>
 
     <div class="faq-item">

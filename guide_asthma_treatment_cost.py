@@ -167,7 +167,7 @@ register("asthma-treatment-cost", {
     </div>
 </div>
 
-<p>Hospitalization for a severe asthma exacerbation costs <strong>$15,000&ndash;$30,000</strong> in allowed charges for a 2&ndash;3 day stay. For patients who have met their deductible, this typically means paying 20% coinsurance until reaching the out-of-pocket maximum. For patients with a $9,200 out-of-pocket maximum who have not yet met their deductible, a hospitalization can mean paying the full OOP max in a single admission.</p>
+<p>Hospitalization for a severe asthma exacerbation costs <strong>$15,000&ndash;$30,000</strong> in allowed charges for a 2&ndash;3 day stay. For patients who have met their deductible, this typically means paying 20% coinsurance until reaching the out-of-pocket maximum. For patients on a plan with the highest out-of-pocket maximum allowed in 2026 ($10,600 for one person) who have not yet met their deductible, a hospitalization can mean paying the full OOP max in a single admission.</p>
 
 <h2 id="cost-reduction">6. How to reduce your asthma costs</h2>
 
@@ -221,5 +221,10 @@ register("asthma-treatment-cost", {
     </div>
 </div>
 
+<h2 id="sources">Sources</h2>
+
+<ul class="sources-list">
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family)</a></li>
+</ul>
 """,
 })

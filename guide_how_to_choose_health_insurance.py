@@ -122,7 +122,7 @@ register("how-to-choose-health-insurance", {
     <tbody>
         <tr><td>1</td><td><strong>Is your doctor in-network?</strong></td><td>Out-of-network visits can cost 2&ndash;5x more. Check every doctor you see regularly.</td></tr>
         <tr><td>2</td><td><strong>Are your medications on the formulary?</strong></td><td>A plan that doesn&rsquo;t cover your $300/month medication costs you $3,600/year extra.</td></tr>
-        <tr><td>3</td><td><strong>What&rsquo;s the out-of-pocket maximum?</strong></td><td>This is your worst-case annual cost (plus premiums). The 2026 ACA max is $9,200 individual, $18,400 family.</td></tr>
+        <tr><td>3</td><td><strong>What&rsquo;s the out-of-pocket maximum?</strong></td><td>This is your worst-case annual cost (plus premiums). The 2026 ACA max is $10,600 individual, $21,200 family (HealthCare.gov).</td></tr>
         <tr><td>4</td><td><strong>What&rsquo;s the total annual cost in 3 scenarios?</strong></td><td>Run healthy, typical, and worst-case calculations for each plan.</td></tr>
         <tr><td>5</td><td><strong>Are the hospitals you&rsquo;d use in-network?</strong></td><td>Check your local hospitals in our <a href="/hospitals/">hospital directory</a> and verify network status.</td></tr>
     </tbody>
@@ -201,6 +201,7 @@ register("how-to-choose-health-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family)</a></li>
     <li><a href="https://www.healthcare.gov/choose-a-plan/" target="_blank" rel="noopener noreferrer">HealthCare.gov: How to Choose a Health Insurance Plan</a></li>
     <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
     <li><a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener noreferrer">IRS Publication 969: HSA Contribution Limits (2026)</a></li>

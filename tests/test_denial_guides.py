@@ -1,0 +1,79 @@
+"""Guides for people holding an insurance denial: each renders, sends readers to /appeals/ and cites sources."""
+import os
+import re
+import sys
+from unittest.mock import MagicMock
+
+sys.modules.setdefault("google", MagicMock())
+sys.modules.setdefault("google.genai", MagicMock())
+sys.modules.setdefault("google.genai.types", MagicMock())
+os.environ["DB_PATH"] = ":memory:"
+
+import pytest  # noqa: E402
+from fastapi.testclient import TestClient  # noqa: E402
+
+import config  # noqa: E402
+import guide_seo  # noqa: E402
+from guides import GUIDES  # noqa: E402
+from main import app  # noqa: E402
+
+client = TestClient(app)
+
+DENIAL_GUIDES = (
+    "wegovy-zepbound-denied-appeal",
+    "mri-ct-scan-denied-insurance-appeal",
+    "physical-therapy-visits-denied-limit",
+    "residential-mental-health-treatment-denied",
+    "ivf-fertility-treatment-denied-appeal",
+    "emergency-claim-denied-out-of-network",
+    "ambulance-claim-denied-appeal",
+    "genetic-testing-denied-appeal",
+    "specialty-drug-biologic-denied-appeal",
+    "medicare-skilled-nursing-home-health-ending-appeal",
+    "not-medically-necessary-denial",
+    "experimental-investigational-denial-appeal",
+    "claim-denied-no-prior-authorization",
+    "out-of-network-claim-denied-appeal",
+    "duplicate-claim-denial",
+    "coding-error-or-real-denial",
+    "timely-filing-denial-co-29",
+    "internal-appeal-vs-external-review",
+    "urgent-expedited-insurance-appeal-72-hours",
+    "medicare-appeal-redetermination-levels",
+    "medicare-advantage-denial-appeal",
+    "medicaid-denial-fair-hearing",
+    "sample-appeal-letter-medical-necessity",
+    "sample-appeal-letter-prior-authorization-denial",
+    "ask-doctor-for-letter-of-medical-necessity",
+)
+
+
+@pytest.mark.parametrize("slug", DENIAL_GUIDES)
+def test_denial_guide_renders_links_to_appeals_and_cites_sources(slug):
+    r = client.get(f"/guides/{slug}/")
+    assert r.status_code == 200
+    assert 'href="/appeals/"' in r.text and "Check your denial free" in r.text
+    sources = r.text.split('id="sources"', 1)[1]
+    assert re.search(r'<li><a href="https://', sources)
+    assert 'id="faq"' in r.text and "{{" not in r.text
+
+
+@pytest.mark.parametrize("slug", DENIAL_GUIDES)
+def test_denial_guide_title_and_description_fit_search_results(slug):
+    guide = GUIDES[slug]
+    assert len(guide_seo.seo_title(guide)) <= config.SEO_TITLE_MAX_CHARS
+    assert len(guide_seo.seo_description(guide)) <= config.SEO_META_MAX_CHARS
+
+
+def test_denial_guides_are_in_the_index_and_sitemap():
+    index = client.get("/guides/").text
+    sitemap = client.get("/sitemap-guides.xml").text
+    for slug in DENIAL_GUIDES:
+        assert f"/guides/{slug}/" in index, slug
+        assert f"/guides/{slug}/</loc>" in sitemap, slug
+
+
+def test_denial_guides_make_no_promises():
+    for slug in DENIAL_GUIDES:
+        text = " ".join([GUIDES[slug]["body"], str(GUIDES[slug]["faqs"])])
+        assert not re.search(r"you (?:don['’]t|do not) owe|don&rsquo;t owe|chance of winning|success rate", text, re.I), slug

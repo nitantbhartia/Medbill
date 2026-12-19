@@ -16,7 +16,7 @@ register("knee-replacement-surgery-cost", {
         },
         {
             "q": "How much does a knee replacement cost with insurance?",
-            "a": "With insurance, most patients pay $3,000-$8,000 out of pocket for a knee replacement, depending on their deductible and coinsurance. If you've already met your annual deductible, you'll pay your coinsurance (typically 20%) up to your out-of-pocket maximum. Many patients hit their out-of-pocket max with this surgery, which caps your total cost at $8,050-$9,200 for most plans in 2026.",
+            "a": "With insurance, most patients pay $3,000-$8,000 out of pocket for a knee replacement, depending on their deductible and coinsurance. If you've already met your annual deductible, you'll pay your coinsurance (typically 20%) up to your out-of-pocket maximum. Many patients hit their out-of-pocket max with this surgery, which caps your in-network cost for covered care at your plan's limit. For 2026, ACA-compliant plans can set that limit no higher than $10,600 for one person.",
         },
         {
             "q": "Does Medicare cover knee replacement surgery?",
@@ -215,7 +215,7 @@ register("knee-replacement-surgery-cost", {
 
     <div class="faq-item">
         <h3>How much does a knee replacement cost with insurance?</h3>
-        <p>Most insured patients pay $3,000&ndash;$8,000 out of pocket (deductible + 20% coinsurance up to their out-of-pocket maximum). Many patients hit their annual OOP max with this surgery, capping costs at $8,050&ndash;$9,200 for most 2026 plans.</p>
+        <p>Most insured patients pay $3,000&ndash;$8,000 out of pocket (deductible + 20% coinsurance up to their out-of-pocket maximum). Many patients hit their annual OOP max with this surgery, capping in-network costs at the plan&rsquo;s limit, which for 2026 can be no higher than $10,600 for one person on ACA-compliant plans.</p>
     </div>
 
     <div class="faq-item">
@@ -237,6 +237,7 @@ register("knee-replacement-surgery-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener noreferrer">CMS: Acute Inpatient PPS &mdash; DRG Rates (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (CPT 27447)</a></li>
     <li><a href="https://www.rand.org/health-care/projects/hospital-pricing.html" target="_blank" rel="noopener noreferrer">RAND Corporation: Hospital Price Transparency Analysis</a></li>
