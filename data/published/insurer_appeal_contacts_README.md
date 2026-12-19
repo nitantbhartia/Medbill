@@ -32,3 +32,7 @@ sends only to the address or fax printed on the person's own denial letter.
 - **Conflicts**: Ambetter Florida fax (web page vs 2026 form), Florida Blue HMO P.O. Box, Blue KC ZIP+4, University of Utah
   street address, Imperial and Antidote appeal addresses, AmeriHealth Caritas Next P.O. Boxes by year.
 - Highmark's commercial appeal address appears only in its provider manual, so it isn't listed.
+
+## Capital Health Plan
+
+Its contacts were verified, but its insurer page is withheld: its 2025 CMS counts imply a 96.2% denial rate, a likely reporting error (see the 2026 insurer denial report). Add its contacts back if the page returns.

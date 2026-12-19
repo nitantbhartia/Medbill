@@ -1,1750 +1,1715 @@
 {
- "checked": "2026-12-18",
- "insurers": {
-  "ambetter": {
-   "domains": [
-    "ambetterhealth.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "AZ"
-     ],
-     "mail": "Ambetter from Arizona Complete Health, Attention: Ambetter Appeals & Grievances, PO Box 10341, Van Nuys, CA 91410-0341",
-     "fax": "877-615-7734",
-     "phone": "1-888-926-5057",
-     "phone_label": "Member Services (TTY 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/en/az/resources/handbooks-forms/member-appeals/",
-     "source_title": "Ambetter from Arizona Complete Health member appeals page",
-     "checked": "2026-12-18"
+  "checked": "2026-12-18",
+  "insurers": {
+    "ambetter": {
+      "domains": [
+        "ambetterhealth.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "AZ"
+          ],
+          "mail": "Ambetter from Arizona Complete Health, Attention: Ambetter Appeals & Grievances, PO Box 10341, Van Nuys, CA 91410-0341",
+          "fax": "877-615-7734",
+          "phone": "1-888-926-5057",
+          "phone_label": "Member Services (TTY 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/en/az/resources/handbooks-forms/member-appeals/",
+          "source_title": "Ambetter from Arizona Complete Health member appeals page",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "FL"
+          ],
+          "mail": "Ambetter Health, ATTN: Appeals Department, P.O. Box 459087, Fort Lauderdale, FL 33345-9087",
+          "fax": null,
+          "phone": "1-877-687-1169",
+          "phone_label": "Member appeals line; you can appeal by phone",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/en/fl/member-provider-appeals-processes/",
+          "source_title": "Ambetter Florida appeals page",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "AL"
+          ],
+          "mail": "Ambetter of Alabama, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-800-442-1623",
+          "phone_label": "Member Services (Relay 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/ambetterofalabama/pdfs/AL-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter Alabama member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "IA"
+          ],
+          "mail": "Ambetter Health, Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-833-919-3213",
+          "phone_label": "Iowa Members (TTY 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/ambetter-iowa/pdf/AMB-IA-Grievance-Appeal-Concern.pdf",
+          "source_title": "Ambetter Iowa member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "IN"
+          ],
+          "mail": "Ambetter Health, Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-877-687-1182",
+          "phone_label": "Indiana Members (TTY 1-800-743-3333)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/mhsindiana/Ambetter/PDFs/Amb-MbrGrievanceAppeal.pdf",
+          "source_title": "Ambetter Indiana member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "KS"
+          ],
+          "mail": "Ambetter from Sunflower Health Plan, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-844-518-9505",
+          "phone_label": "Member Services (TTY 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/sunflower/ambetter/pdfs/KS_MemGrievanceAppealForm.pdf",
+          "source_title": "Ambetter Kansas member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "LA"
+          ],
+          "mail": "Ambetter from Louisiana Healthcare Connections, Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-833-635-0450",
+          "phone_label": "Member Services (Relay 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/louisiana-health-connect/ambetter/pdf/LA-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter Louisiana member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "MI"
+          ],
+          "mail": "Ambetter from Meridian, Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-833-993-2426",
+          "phone_label": "Member Services (Relay 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/ambetter-from-meridian/PDFs/MI-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter Michigan member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "MS"
+          ],
+          "mail": "Ambetter Health, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-877-687-1187",
+          "phone_label": "Mississippi Members (Relay 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/Magnolia/Ambetter/PDFs/MS-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter Mississippi member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "NC"
+          ],
+          "mail": "Ambetter of North Carolina Inc., Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-833-863-1310",
+          "phone_label": "Member Services (Relay 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/ambetternc/pdfs/NC-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter North Carolina member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "OK"
+          ],
+          "mail": "Ambetter of Oklahoma, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-833-492-0679",
+          "phone_label": "Member Services (Relay 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/ambetter-of-oklahoma/pdf/OK-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter Oklahoma member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "SC"
+          ],
+          "mail": "Ambetter from Absolute Total Care, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-833-270-5443",
+          "phone_label": "Member Services (Relay 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/absolute-total-care/ambetter/pdfs/SC-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter South Carolina member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "TN"
+          ],
+          "mail": "Ambetter of Tennessee, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-833-886-7956",
+          "phone": "1-833-709-4735",
+          "phone_label": "Member Services (Relay 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/ambettertn/pdfs/TN-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter Tennessee member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "MO"
+          ],
+          "mail": "Ambetter Health, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
+          "fax": "1-855-805-9812",
+          "phone": "1-855-650-3789",
+          "phone_label": "Missouri Members (TTY 711)",
+          "portal": null,
+          "note": null,
+          "source": "https://www.ambetterhealth.com/content/dam/centene/home-state-health/ambetter/pdfs/MO-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter Missouri member grievance and appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "OH"
+          ],
+          "mail": "Ambetter from Buckeye Health Plan, Attn: Appeals Department, 4349 Easton Way, Suite 120, Columbus, OH 43219",
+          "fax": "1-866-719-5404",
+          "phone": "1-877-687-1189",
+          "phone_label": "Member Services (TTY 1-877-941-9236)",
+          "portal": null,
+          "note": "Appeals go to this Columbus address. Grievances go to the Van Nuys address used in other states.",
+          "source": "https://www.ambetterhealth.com/content/dam/centene/Buckeye/Ambetter/PDFs/OH-MbrGrievanceApealConcrn.pdf",
+          "source_title": "Ambetter from Buckeye Health Plan member grievance and appeal form",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "FL"
-     ],
-     "mail": "Ambetter Health, ATTN: Appeals Department, P.O. Box 459087, Fort Lauderdale, FL 33345-9087",
-     "fax": null,
-     "phone": "1-877-687-1169",
-     "phone_label": "Member appeals line; you can appeal by phone",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/en/fl/member-provider-appeals-processes/",
-     "source_title": "Ambetter Florida appeals page",
-     "checked": "2026-12-18"
+    "molina-healthcare": {
+      "domains": [
+        "molinahealthcare.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "TX"
+          ],
+          "mail": "Molina Healthcare of Texas, Inc., Attn: Member Complaints and Appeals, P.O. Box 182273, Chattanooga, TN 37422",
+          "fax": "(877) 816-6416",
+          "phone": "(888) 560-2025",
+          "phone_label": "Member line for appeals and grievances, TTY 711",
+          "portal": "https://member.molinahealthcare.com/",
+          "note": null,
+          "source": "https://www.molinahealthcare.com/en/ifp/tx/appeals",
+          "source_title": "Molina Texas marketplace appeals page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "AL"
-     ],
-     "mail": "Ambetter of Alabama, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-800-442-1623",
-     "phone_label": "Member Services (Relay 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/ambetterofalabama/pdfs/AL-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter Alabama member grievance and appeal form",
-     "checked": "2026-12-18"
+    "wellpoint": {
+      "domains": [
+        "wellpoint.com"
+      ],
+      "note": "No fax is published for standard appeals. You can also appeal by calling the Member Services number on your ID card.",
+      "note_source": "https://www.wellpoint.com/individual-family/complaints-grievances",
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "TX"
+          ],
+          "mail": "Wellpoint Grievances and Appeals Department, P.O. Box 105568, Atlanta, GA 30348-5568",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.wellpoint.com/content/dam/digital/wellpoint/documents/global/texas-appeals.pdf",
+          "source_title": "Wellpoint Texas appeals notice",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "FL"
+          ],
+          "mail": "Wellpoint, Attention: Appeals, P.O. Box 105568, Atlanta, GA 30348-5568",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.wellpoint.com/content/dam/digital/wellpoint/documents/global/florida-complaints-appeals.pdf",
+          "source_title": "Wellpoint Florida complaints and appeals notice",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans, urgent (expedited) appeals only",
+          "states": [
+            "FL"
+          ],
+          "mail": null,
+          "fax": "855-298-4264",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.wellpoint.com/content/dam/digital/wellpoint/documents/global/florida-complaints-appeals.pdf",
+          "source_title": "Wellpoint Florida complaints and appeals notice",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "IA"
-     ],
-     "mail": "Ambetter Health, Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-833-919-3213",
-     "phone_label": "Iowa Members (TTY 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/ambetter-iowa/pdf/AMB-IA-Grievance-Appeal-Concern.pdf",
-     "source_title": "Ambetter Iowa member grievance and appeal form",
-     "checked": "2026-12-18"
+    "amerihealth-caritas-next": {
+      "domains": [
+        "amerihealthcaritasnext.com"
+      ],
+      "note": "AmeriHealth Caritas Next says to use the Appeal Request Form that comes with your denial notice and send it to the address or fax printed on that form, or call Member Services to appeal by phone.",
+      "note_source": "https://www.amerihealthcaritasnext.com/fl/transparency-in-coverage-2027",
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "FL"
+          ],
+          "mail": null,
+          "fax": null,
+          "phone": "1-833-999-3567",
+          "phone_label": "Member Services; you can ask for an appeal by phone, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://www.amerihealthcaritasnext.com/fl/transparency-in-coverage-2027",
+          "source_title": "AmeriHealth Caritas Next Florida transparency in coverage page",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "DE"
+          ],
+          "mail": null,
+          "fax": null,
+          "phone": "1-833-590-3300",
+          "phone_label": "Member Services; you can ask for an appeal by phone, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://www.amerihealthcaritasnext.com/de/transparency-in-coverage-2027",
+          "source_title": "AmeriHealth Caritas Next Delaware transparency in coverage page",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "NC"
+          ],
+          "mail": null,
+          "fax": null,
+          "phone": "1-833-613-2262",
+          "phone_label": "Member Services; you can ask for an appeal by phone, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://www.amerihealthcaritasnext.com/nc/transparency-in-coverage-2026",
+          "source_title": "AmeriHealth Caritas Next North Carolina transparency in coverage page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "IN"
-     ],
-     "mail": "Ambetter Health, Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-877-687-1182",
-     "phone_label": "Indiana Members (TTY 1-800-743-3333)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/mhsindiana/Ambetter/PDFs/Amb-MbrGrievanceAppeal.pdf",
-     "source_title": "Ambetter Indiana member grievance and appeal form",
-     "checked": "2026-12-18"
+    "imperial-insurance": {
+      "domains": [
+        "imperialhealthplan.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "TX"
+          ],
+          "mail": null,
+          "fax": null,
+          "phone": "866-899-8885",
+          "phone_label": "Member Services, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://exchange.imperialhealthplan.com/members/",
+          "source_title": "Imperial Insurance member page",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "AZ"
+          ],
+          "mail": null,
+          "fax": null,
+          "phone": "866-778-8988",
+          "phone_label": "Member Services, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://exchange.imperialhealthplan.com/members/",
+          "source_title": "Imperial Insurance member page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "KS"
-     ],
-     "mail": "Ambetter from Sunflower Health Plan, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-844-518-9505",
-     "phone_label": "Member Services (TTY 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/sunflower/ambetter/pdfs/KS_MemGrievanceAppealForm.pdf",
-     "source_title": "Ambetter Kansas member grievance and appeal form",
-     "checked": "2026-12-18"
+    "christus-health-plan": {
+      "domains": [
+        "christushealthplan.org"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "TX",
+            "LA"
+          ],
+          "mail": "CHRISTUS Health Plan, Attn: Appeal and Grievance Dept., PO Box 169009, Irving, TX 75016",
+          "fax": "1-866-416-2840",
+          "phone": "1-844-282-0380",
+          "phone_label": "Grievances and fast (urgent) appeals by phone, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://www.christushealthplan.org/privacy-and-patient-rights/appeals-and-grievances",
+          "source_title": "CHRISTUS Health Plan appeals and grievances page",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Job-based (employer) plans",
+          "states": [],
+          "mail": "CHRISTUS Health Plan, Attn: Appeal and Grievance Dept., PO Box 169009, Irving, TX 75016",
+          "fax": "1-866-416-2840",
+          "phone": "1-844-282-0380",
+          "phone_label": "Grievances and fast (urgent) appeals by phone, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://www.christushealthplan.org/privacy-and-patient-rights/appeals-and-grievances",
+          "source_title": "CHRISTUS Health Plan appeals and grievances page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "LA"
-     ],
-     "mail": "Ambetter from Louisiana Healthcare Connections, Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-833-635-0450",
-     "phone_label": "Member Services (Relay 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/louisiana-health-connect/ambetter/pdf/LA-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter Louisiana member grievance and appeal form",
-     "checked": "2026-12-18"
+    "community-first-insurance-plans": {
+      "domains": [
+        "communityfirsthealthplans.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "TX"
+          ],
+          "mail": "Community First Insurance Plans, Attention: Member Services, 12238 Silicon Drive, Suite 100, San Antonio, TX 78249",
+          "fax": null,
+          "phone": "1-888-512-2347",
+          "phone_label": "Member Services",
+          "portal": null,
+          "note": null,
+          "source": "https://exchange.communityfirsthealthplans.com/wp-content/uploads/sites/4/2025/10/UCCP_MemberHandbook_EN_2026.pdf",
+          "source_title": "Community First 2026 marketplace member handbook",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "MI"
-     ],
-     "mail": "Ambetter from Meridian, Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-833-993-2426",
-     "phone_label": "Member Services (Relay 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/ambetter-from-meridian/PDFs/MI-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter Michigan member grievance and appeal form",
-     "checked": "2026-12-18"
+    "community-health-choice": {
+      "domains": [
+        "communityhealthchoice.org"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "TX"
+          ],
+          "mail": "Community Health Choice, Attention: Appeals Coordinator, 4888 Loop Central Dr. Suite 600, Houston, Texas 77081",
+          "fax": "713.295.7033",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.communityhealthchoice.org/wp-content/uploads/2021/03/Member-Appeal-Form-Marketplace-English.pdf",
+          "source_title": "Community Health Choice marketplace member appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "TX"
+          ],
+          "mail": null,
+          "fax": "713-295-7033",
+          "phone": "713.295.6704 or 1.855.315.5386",
+          "phone_label": "Member Services",
+          "portal": null,
+          "note": null,
+          "source": "https://www.communityhealthchoice.org/wp-content/uploads/2025/05/eoc-deductible-2026.pdf",
+          "source_title": "Community Health Choice 2026 evidence of coverage",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "MS"
-     ],
-     "mail": "Ambetter Health, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-877-687-1187",
-     "phone_label": "Mississippi Members (Relay 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/Magnolia/Ambetter/PDFs/MS-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter Mississippi member grievance and appeal form",
-     "checked": "2026-12-18"
+    "sendero-health-plans": {
+      "domains": [
+        "senderohealth.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans, 2027 plan year: appeals of denied claims",
+          "states": [
+            "TX"
+          ],
+          "mail": "Sendero Health Plans, Attention: Member Claim Appeals, P.O. Box 17247, Austin, TX 78760",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://senderohealth.com/files/2027/SND_2027_ConsumerChoice_EOC.pdf",
+          "source_title": "Sendero 2027 evidence of coverage",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans, 2026 plan year",
+          "states": [
+            "TX"
+          ],
+          "mail": "Sendero Health Plans, Attn: Member Advocate, 1111 E. Cesar Chavez St., Austin, TX 78702",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://senderohealth.com/files/2026/SND_2026_ConsumerChoice_EOC.pdf",
+          "source_title": "Sendero 2026 evidence of coverage",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "NC"
-     ],
-     "mail": "Ambetter of North Carolina Inc., Attn: Grievances and Appeals Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-833-863-1310",
-     "phone_label": "Member Services (Relay 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/ambetternc/pdfs/NC-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter North Carolina member grievance and appeal form",
-     "checked": "2026-12-18"
+    "anthem-blue-cross-and-blue-shield": {
+      "domains": [
+        "anthem.com"
+      ],
+      "note": "Anthem's contracts also say you can use the appeal address printed on your denial notice.",
+      "note_source": "https://eoc.anthem.com/eocdps/97ULIND01012026",
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "IN"
+          ],
+          "mail": "Anthem Appeals, P.O. Box 105568, Atlanta, GA 30348-5568, ATTN: Appeals Specialist",
+          "fax": "888-859-3046",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://eoc.anthem.com/eocdps/8XSJIND01012026",
+          "source_title": "Anthem Indiana 2026 individual contract",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "OH"
+          ],
+          "mail": "Anthem Blue Cross and Blue Shield, P.O. Box 105568, Atlanta, GA 30348-5568",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://eoc.anthem.com/eocdps/97ULIND01012026",
+          "source_title": "Anthem Ohio 2026 individual contract",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "WI"
+          ],
+          "mail": "Anthem Blue Cross and Blue Shield, Attn: Grievance Department, P.O. Box 105568, Atlanta, GA 30348-5568",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://eoc.anthem.com/eocdps/8XXUIND01012026",
+          "source_title": "Anthem Wisconsin 2026 individual contract",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "MO"
+          ],
+          "mail": "Anthem Blue Cross Blue Shield, Grievances and Appeals, P.O. Box 105568, Atlanta GA 30348-5568",
+          "fax": "877-333-7488",
+          "phone": "800-992-5498",
+          "phone_label": "urgent appeals only",
+          "portal": null,
+          "note": "The fax and phone are for urgent (expedited) appeals only. Standard appeals go in writing to the mailing address.",
+          "source": "https://eoc.anthem.com/eocdps/8XUEIND01012026",
+          "source_title": "Anthem Missouri 2026 individual contract",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "NH"
+          ],
+          "mail": "Anthem Blue Cross and Blue Shield, Grievances and Appeals, P.O. Box 518, North Haven, CT 06473-0518",
+          "fax": null,
+          "phone": "855-748-1804",
+          "phone_label": "Member Services; you can call to start an appeal",
+          "portal": null,
+          "note": null,
+          "source": "https://eoc.anthem.com/eocdps/8Y66IND01012026",
+          "source_title": "Anthem New Hampshire 2026 individual contract",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "OK"
-     ],
-     "mail": "Ambetter of Oklahoma, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-833-492-0679",
-     "phone_label": "Member Services (Relay 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/ambetter-of-oklahoma/pdf/OK-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter Oklahoma member grievance and appeal form",
-     "checked": "2026-12-18"
+    "florida-blue": {
+      "domains": [
+        "floridablue.com",
+        "guidewell.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Non-HMO plans for people under 65 (such as BlueOptions and BlueSelect)",
+          "states": [],
+          "mail": "Florida Blue Health Plan Appeals, P.O. Box 44197, Jacksonville, FL 32231-4197",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://files.guidewell.com/m/5ea6e374d12e2fce/original/member-forms-grievance-appeal-non-hmo-eng.pdf",
+          "source_title": "Florida Blue grievance and appeal form (non-HMO), from its member forms page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "SC"
-     ],
-     "mail": "Ambetter from Absolute Total Care, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-833-270-5443",
-     "phone_label": "Member Services (Relay 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/absolute-total-care/ambetter/pdfs/SC-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter South Carolina member grievance and appeal form",
-     "checked": "2026-12-18"
+    "blue-cross-blue-shield-of-texas": {
+      "domains": [
+        "bcbstx.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans (MyBlue Health)",
+          "states": [
+            "TX"
+          ],
+          "mail": "Claim Review Section, Blue Cross and Blue Shield of Texas, P. O. Box 660044, Dallas, Texas 75266-0044",
+          "fax": null,
+          "phone": "1-888-697-0683",
+          "phone_label": "Customer service, for questions about the claim review process",
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbstx.com/bb/ind/bb_sh2a03bftitxp_tx_2026.pdf",
+          "source_title": "BCBS Texas 2026 MyBlue Health evidence of coverage",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "TN"
-     ],
-     "mail": "Ambetter of Tennessee, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-833-886-7956",
-     "phone": "1-833-709-4735",
-     "phone_label": "Member Services (Relay 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/ambettertn/pdfs/TN-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter Tennessee member grievance and appeal form",
-     "checked": "2026-12-18"
+    "blue-cross-blue-shield-of-oklahoma": {
+      "domains": [
+        "bcbsok.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans (MyBlue)",
+          "states": [
+            "OK"
+          ],
+          "mail": "Appeal Coordinator - Member Services Department, Blue Cross and Blue Shield of Oklahoma, P. O. Box 655924, Dallas, TX 75265-5924",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbsok.com/bb/ind/bb_bh2e41baviokp_ok_2026.pdf",
+          "source_title": "BCBS Oklahoma 2026 MyBlue individual contract",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "MO"
-     ],
-     "mail": "Ambetter Health, Attn: Appeals and Grievances Department, PO Box 10341, Van Nuys, CA 91410",
-     "fax": "1-855-805-9812",
-     "phone": "1-855-650-3789",
-     "phone_label": "Missouri Members (TTY 711)",
-     "portal": null,
-     "note": null,
-     "source": "https://www.ambetterhealth.com/content/dam/centene/home-state-health/ambetter/pdfs/MO-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter Missouri member grievance and appeal form",
-     "checked": "2026-12-18"
+    "blue-cross-blue-shield-of-michigan": {
+      "domains": [
+        "bcbsm.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "PPO and traditional plans (Blue Cross Blue Shield of Michigan), individual and group",
+          "states": [
+            "MI"
+          ],
+          "mail": "Blue Cross and Blue Shield of Michigan, 600 E. Lafayette Blvd., M.C. 1620, Detroit, MI 48226-2998",
+          "fax": "877-522-4767",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbsm.com/amslibs/content/dam/public/consumer/forms-documents/bcbsm-appeal-form.pdf",
+          "source_title": "BCBSM member appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "HMO plans (Blue Care Network), individual and group",
+          "states": [
+            "MI"
+          ],
+          "mail": "Appeals and Grievance Unit, Blue Care Network, P.O. Box 44200, Detroit, MI 48244",
+          "fax": "1-866-522-7345",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbsm.com/amslibs/content/dam/public/consumer/forms-documents/bcn-hmo-appeal-grievance-form.pdf",
+          "source_title": "Blue Care Network member appeal and grievance form",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "OH"
-     ],
-     "mail": "Ambetter from Buckeye Health Plan, Attn: Appeals Department, 4349 Easton Way, Suite 120, Columbus, OH 43219",
-     "fax": "1-866-719-5404",
-     "phone": "1-877-687-1189",
-     "phone_label": "Member Services (TTY 1-877-941-9236)",
-     "portal": null,
-     "note": "Appeals go to this Columbus address. Grievances go to the Van Nuys address used in other states.",
-     "source": "https://www.ambetterhealth.com/content/dam/centene/Buckeye/Ambetter/PDFs/OH-MbrGrievanceApealConcrn.pdf",
-     "source_title": "Ambetter from Buckeye Health Plan member grievance and appeal form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "molina-healthcare": {
-   "domains": [
-    "molinahealthcare.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "TX"
-     ],
-     "mail": "Molina Healthcare of Texas, Inc., Attn: Member Complaints and Appeals, P.O. Box 182273, Chattanooga, TN 37422",
-     "fax": "(877) 816-6416",
-     "phone": "(888) 560-2025",
-     "phone_label": "Member line for appeals and grievances, TTY 711",
-     "portal": "https://member.molinahealthcare.com/",
-     "note": null,
-     "source": "https://www.molinahealthcare.com/en/ifp/tx/appeals",
-     "source_title": "Molina Texas marketplace appeals page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "wellpoint": {
-   "domains": [
-    "wellpoint.com"
-   ],
-   "note": "No fax is published for standard appeals. You can also appeal by calling the Member Services number on your ID card.",
-   "note_source": "https://www.wellpoint.com/individual-family/complaints-grievances",
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "TX"
-     ],
-     "mail": "Wellpoint Grievances and Appeals Department, P.O. Box 105568, Atlanta, GA 30348-5568",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.wellpoint.com/content/dam/digital/wellpoint/documents/global/texas-appeals.pdf",
-     "source_title": "Wellpoint Texas appeals notice",
-     "checked": "2026-12-18"
+    "blue-cross-and-blue-shield-of-north-carolina": {
+      "domains": [
+        "bcbsnc.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Medical appeals, Blue Cross NC members",
+          "states": [
+            "NC"
+          ],
+          "mail": "Member Rights and Appeals, Blue Cross and Blue Shield of North Carolina, PO Box 30055, Durham, NC 27702-3055",
+          "fax": "919-765-4409",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbsnc.com/blog/insurance-basics/understanding-appeals-process",
+          "source_title": "Blue Cross NC guide to the appeals process",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "FL"
-     ],
-     "mail": "Wellpoint, Attention: Appeals, P.O. Box 105568, Atlanta, GA 30348-5568",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.wellpoint.com/content/dam/digital/wellpoint/documents/global/florida-complaints-appeals.pdf",
-     "source_title": "Wellpoint Florida complaints and appeals notice",
-     "checked": "2026-12-18"
+    "blue-cross-and-blue-shield-of-alabama": {
+      "domains": [
+        "bcbsal.org"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans, appeals of claims already received",
+          "states": [
+            "AL"
+          ],
+          "mail": "Blue Cross and Blue Shield of Alabama, Attention: Customer Service Department - Appeals, P. O. Box 12185, Birmingham, Alabama 35202-2185",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbsal.org/bb/2027sts.pdf",
+          "source_title": "BCBS Alabama 2027 individual plan booklet",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans, urgent (expedited) appeals only",
-     "states": [
-      "FL"
-     ],
-     "mail": null,
-     "fax": "855-298-4264",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.wellpoint.com/content/dam/digital/wellpoint/documents/global/florida-complaints-appeals.pdf",
-     "source_title": "Wellpoint Florida complaints and appeals notice",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "amerihealth-caritas-next": {
-   "domains": [
-    "amerihealthcaritasnext.com"
-   ],
-   "note": "AmeriHealth Caritas Next says to use the Appeal Request Form that comes with your denial notice and send it to the address or fax printed on that form, or call Member Services to appeal by phone.",
-   "note_source": "https://www.amerihealthcaritasnext.com/fl/transparency-in-coverage-2027",
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "FL"
-     ],
-     "mail": null,
-     "fax": null,
-     "phone": "1-833-999-3567",
-     "phone_label": "Member Services; you can ask for an appeal by phone, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://www.amerihealthcaritasnext.com/fl/transparency-in-coverage-2027",
-     "source_title": "AmeriHealth Caritas Next Florida transparency in coverage page",
-     "checked": "2026-12-18"
+    "bluecross-blueshield-of-tennessee": {
+      "domains": [
+        "bcbst.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Commercial plans (individual and employer)",
+          "states": [
+            "TN"
+          ],
+          "mail": "BlueCross BlueShield of Tennessee, Commercial Member Grievance, 1 Cameron Hill Circle Ste 0019, Chattanooga, TN 37402-0019",
+          "fax": null,
+          "phone": "1-800-565-9140",
+          "phone_label": "Member Service, TTY 1-800-848-0298",
+          "portal": null,
+          "note": null,
+          "source": "https://content.bcbst.com/api/public/content/comm-member-grievance-form.pdf",
+          "source_title": "BCBST commercial member grievance form",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "DE"
-     ],
-     "mail": null,
-     "fax": null,
-     "phone": "1-833-590-3300",
-     "phone_label": "Member Services; you can ask for an appeal by phone, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://www.amerihealthcaritasnext.com/de/transparency-in-coverage-2027",
-     "source_title": "AmeriHealth Caritas Next Delaware transparency in coverage page",
-     "checked": "2026-12-18"
+    "blue-cross-and-blue-shield-of-south-carolina": {
+      "domains": [
+        "southcarolinablues.com"
+      ],
+      "note": "BlueCross BlueShield of South Carolina says to send your appeal to the mailing address in the appeal rights section of your explanation of benefits.",
+      "note_source": "https://www.southcarolinablues.com/en/home/members/manage-your-plan/claims/appeal-a-denied-claim.html",
+      "contacts": []
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "NC"
-     ],
-     "mail": null,
-     "fax": null,
-     "phone": "1-833-613-2262",
-     "phone_label": "Member Services; you can ask for an appeal by phone, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://www.amerihealthcaritasnext.com/nc/transparency-in-coverage-2026",
-     "source_title": "AmeriHealth Caritas Next North Carolina transparency in coverage page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "imperial-insurance": {
-   "domains": [
-    "imperialhealthplan.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "TX"
-     ],
-     "mail": null,
-     "fax": null,
-     "phone": "866-899-8885",
-     "phone_label": "Member Services, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://exchange.imperialhealthplan.com/members/",
-     "source_title": "Imperial Insurance member page",
-     "checked": "2026-12-18"
+    "blue-cross-and-blue-shield-of-louisiana": {
+      "domains": [
+        "lablue.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Medical appeals (not medically necessary or investigational denials)",
+          "states": [
+            "LA"
+          ],
+          "mail": "Blue Cross and Blue Shield of Louisiana, Attn: Medical Appeals, P.O. Box 98022, Baton Rouge, LA 70898-9022",
+          "fax": "(225) 298-1837",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.lablue.com/-/media/Files/Forms%20and%20Tools/AppealsForm%20pdf.pdf",
+          "source_title": "Louisiana Blue member medical appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Administrative appeals (benefits, exclusions, cost sharing)",
+          "states": [
+            "LA"
+          ],
+          "mail": "Blue Cross and Blue Shield of Louisiana, Appeals and Grievance Coordinator, P.O. Box 98045, Baton Rouge, LA 70898-9045",
+          "fax": "225-298-1635",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.lablue.com/-/media/Files/Forms%20and%20Tools/Administrative_Appeal_Request%20pdf.pdf",
+          "source_title": "Louisiana Blue member administrative appeal form",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "AZ"
-     ],
-     "mail": null,
-     "fax": null,
-     "phone": "866-778-8988",
-     "phone_label": "Member Services, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://exchange.imperialhealthplan.com/members/",
-     "source_title": "Imperial Insurance member page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "christus-health-plan": {
-   "domains": [
-    "christushealthplan.org"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "TX",
-      "LA"
-     ],
-     "mail": "CHRISTUS Health Plan, Attn: Appeal and Grievance Dept., PO Box 169009, Irving, TX 75016",
-     "fax": "1-866-416-2840",
-     "phone": "1-844-282-0380",
-     "phone_label": "Grievances and fast (urgent) appeals by phone, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://www.christushealthplan.org/privacy-and-patient-rights/appeals-and-grievances",
-     "source_title": "CHRISTUS Health Plan appeals and grievances page",
-     "checked": "2026-12-18"
+    "arkansas-blue-cross-and-blue-shield": {
+      "domains": [
+        "arkansasbluecross.com"
+      ],
+      "note": "Arkansas Blue Cross says the address, fax and email for appeals depend on your plan, and to use your plan's appeal form.",
+      "note_source": "https://www.arkansasbluecross.com/members/tools-resources/rights/file-appeal",
+      "contacts": []
     },
-    {
-     "plan": "Job-based (employer) plans",
-     "states": [],
-     "mail": "CHRISTUS Health Plan, Attn: Appeal and Grievance Dept., PO Box 169009, Irving, TX 75016",
-     "fax": "1-866-416-2840",
-     "phone": "1-844-282-0380",
-     "phone_label": "Grievances and fast (urgent) appeals by phone, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://www.christushealthplan.org/privacy-and-patient-rights/appeals-and-grievances",
-     "source_title": "CHRISTUS Health Plan appeals and grievances page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "community-first-insurance-plans": {
-   "domains": [
-    "communityfirsthealthplans.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "TX"
-     ],
-     "mail": "Community First Insurance Plans, Attention: Member Services, 12238 Silicon Drive, Suite 100, San Antonio, TX 78249",
-     "fax": null,
-     "phone": "1-888-512-2347",
-     "phone_label": "Member Services",
-     "portal": null,
-     "note": null,
-     "source": "https://exchange.communityfirsthealthplans.com/wp-content/uploads/sites/4/2025/10/UCCP_MemberHandbook_EN_2026.pdf",
-     "source_title": "Community First 2026 marketplace member handbook",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "community-health-choice": {
-   "domains": [
-    "communityhealthchoice.org"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "TX"
-     ],
-     "mail": "Community Health Choice, Attention: Appeals Coordinator, 4888 Loop Central Dr. Suite 600, Houston, Texas 77081",
-     "fax": "713.295.7033",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.communityhealthchoice.org/wp-content/uploads/2021/03/Member-Appeal-Form-Marketplace-English.pdf",
-     "source_title": "Community Health Choice marketplace member appeal form",
-     "checked": "2026-12-18"
+    "highmark-blue-cross-blue-shield-delaware": {
+      "domains": [
+        "highmark.com"
+      ],
+      "note": "Highmark doesn't publish a mailing address or fax for marketplace appeals in Delaware. Call the number on your ID card or use the address on your denial letter.",
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "DE"
+          ],
+          "mail": null,
+          "fax": null,
+          "phone": "1-888-601-2242",
+          "phone_label": "Listed for questions about grievance and appeal rights",
+          "portal": null,
+          "note": null,
+          "source": "https://shop.highmark.com/content/sbcs/2026/DE/Individual/I_76168DE0700007-01_20260101_SBC.pdf",
+          "source_title": "Highmark Delaware 2026 individual summary of benefits and coverage",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Medicare Advantage (Highmark Health Options Duals)",
+          "states": [
+            "DE"
+          ],
+          "mail": null,
+          "fax": "1-833-560-1828",
+          "phone": "1-855-401-8251",
+          "phone_label": "TTY 711",
+          "portal": "https://www.highmark.com/health-options-de/legal/dsnp-appeals-grievances",
+          "note": null,
+          "source": "https://www.highmark.com/health-options-de/legal/dsnp-appeals-grievances",
+          "source_title": "Highmark Health Options Duals appeals and grievances page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "TX"
-     ],
-     "mail": null,
-     "fax": "713-295-7033",
-     "phone": "713.295.6704 or 1.855.315.5386",
-     "phone_label": "Member Services",
-     "portal": null,
-     "note": null,
-     "source": "https://www.communityhealthchoice.org/wp-content/uploads/2025/05/eoc-deductible-2026.pdf",
-     "source_title": "Community Health Choice 2026 evidence of coverage",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "sendero-health-plans": {
-   "domains": [
-    "senderohealth.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans, 2027 plan year: appeals of denied claims",
-     "states": [
-      "TX"
-     ],
-     "mail": "Sendero Health Plans, Attention: Member Claim Appeals, P.O. Box 17247, Austin, TX 78760",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://senderohealth.com/files/2027/SND_2027_ConsumerChoice_EOC.pdf",
-     "source_title": "Sendero 2027 evidence of coverage",
-     "checked": "2026-12-18"
+    "highmark-blue-cross-blue-shield-west-virginia": {
+      "domains": [
+        "highmark.com"
+      ],
+      "note": "Highmark doesn't publish a mailing address or fax for marketplace appeals in West Virginia. Call the number on your ID card or use the address on your denial letter.",
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "WV"
+          ],
+          "mail": null,
+          "fax": null,
+          "phone": "1-888-601-2109",
+          "phone_label": "Listed for questions about grievance and appeal rights",
+          "portal": null,
+          "note": null,
+          "source": "https://shop.highmark.com/content/sbcs/2026/WV/Individual/I_31274WV0570001-01_20260101_SBC.pdf",
+          "source_title": "Highmark West Virginia 2026 individual summary of benefits and coverage",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Medicare Advantage (Highmark Health Options Duals West Virginia)",
+          "states": [
+            "WV"
+          ],
+          "mail": "Highmark Health Options Duals West Virginia, Attn: Appeals and Grievances, P.O. Box 890416, Camp Hill, PA 17089-0416",
+          "fax": "1-833-560-1828",
+          "phone": "1-833-957-0025",
+          "phone_label": "TTY 711",
+          "portal": "https://www.highmark.com/health-options-wv/legal/dsnp-appeals-grievances",
+          "note": null,
+          "source": "https://www.highmark.com/health-options-wv/legal/dsnp-appeals-grievances",
+          "source_title": "Highmark Health Options Duals West Virginia appeals and grievances page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans, 2026 plan year",
-     "states": [
-      "TX"
-     ],
-     "mail": "Sendero Health Plans, Attn: Member Advocate, 1111 E. Cesar Chavez St., Austin, TX 78702",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://senderohealth.com/files/2026/SND_2026_ConsumerChoice_EOC.pdf",
-     "source_title": "Sendero 2026 evidence of coverage",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "anthem-blue-cross-and-blue-shield": {
-   "domains": [
-    "anthem.com"
-   ],
-   "note": "Anthem's contracts also say you can use the appeal address printed on your denial notice.",
-   "note_source": "https://eoc.anthem.com/eocdps/97ULIND01012026",
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "IN"
-     ],
-     "mail": "Anthem Appeals, P.O. Box 105568, Atlanta, GA 30348-5568, ATTN: Appeals Specialist",
-     "fax": "888-859-3046",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://eoc.anthem.com/eocdps/8XSJIND01012026",
-     "source_title": "Anthem Indiana 2026 individual contract",
-     "checked": "2026-12-18"
+    "wellmark-blue-cross-and-blue-shield": {
+      "domains": [
+        "wellmark.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Medical plans (individual and employer, not Medicare Advantage or pharmacy)",
+          "states": [],
+          "mail": "Wellmark Blue Cross and Blue Shield, Special Inquiries and Appeals, PO Box 9232, Des Moines, IA 50306-9232",
+          "fax": "515-376-9073",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://digital-assets.wellmark.com/adobe/assets/urn:aaid:aem:320b98d5-5806-4622-828e-009fc4e454d0/original/as/member-appeal-form.pdf",
+          "source_title": "Wellmark medical member appeal form",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "OH"
-     ],
-     "mail": "Anthem Blue Cross and Blue Shield, P.O. Box 105568, Atlanta, GA 30348-5568",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://eoc.anthem.com/eocdps/97ULIND01012026",
-     "source_title": "Anthem Ohio 2026 individual contract",
-     "checked": "2026-12-18"
+    "premera-blue-cross-blue-shield-of-alaska": {
+      "domains": [
+        "premera.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "AK"
+          ],
+          "mail": "Premera Blue Cross Blue Shield of Alaska, Attn: Appeals Coordinator, PO Box 21762, Eagan, MN 55121",
+          "fax": "866-903-9899",
+          "phone": "800-809-9361",
+          "phone_label": "Customer service; you can also appeal by phone",
+          "portal": null,
+          "note": null,
+          "source": "https://www.premera.com/documents/055208_2026.pdf",
+          "source_title": "Premera Alaska 2026 individual contract",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Other Premera Alaska plans (the notice doesn't name a plan type)",
+          "states": [
+            "AK"
+          ],
+          "mail": "Premera Blue Cross Blue Shield of Alaska, Attn: Member Appeals, P.O. Box 91102, Seattle, WA 98111-9202",
+          "fax": "425-918-5592",
+          "phone": "1-800-508-4722",
+          "phone_label": "Customer service",
+          "portal": null,
+          "note": null,
+          "source": "https://www.premera.com/documents/014034.pdf",
+          "source_title": "Premera Alaska appeal rights notice",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "WI"
-     ],
-     "mail": "Anthem Blue Cross and Blue Shield, Attn: Grievance Department, P.O. Box 105568, Atlanta, GA 30348-5568",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://eoc.anthem.com/eocdps/8XXUIND01012026",
-     "source_title": "Anthem Wisconsin 2026 individual contract",
-     "checked": "2026-12-18"
+    "regence-bluecross-blueshield": {
+      "domains": [
+        "regence.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "UT"
+          ],
+          "mail": "Attn: Member Appeals, Regence BlueCross BlueShield of Utah, P.O. Box 1106, Lewiston, ID 83501-1106",
+          "fax": "1-888-496-1542",
+          "phone": "1-888-231-8424",
+          "phone_label": "Customer service, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://www.regence.com/go/2026/policy/UT/BronzeHSA7000IndividualConnectEx",
+          "source_title": "Regence Utah 2026 individual policy",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "MO"
-     ],
-     "mail": "Anthem Blue Cross Blue Shield, Grievances and Appeals, P.O. Box 105568, Atlanta GA 30348-5568",
-     "fax": "877-333-7488",
-     "phone": "800-992-5498",
-     "phone_label": "urgent appeals only",
-     "portal": null,
-     "note": "The fax and phone are for urgent (expedited) appeals only. Standard appeals go in writing to the mailing address.",
-     "source": "https://eoc.anthem.com/eocdps/8XUEIND01012026",
-     "source_title": "Anthem Missouri 2026 individual contract",
-     "checked": "2026-12-18"
+    "bridgespan-health": {
+      "domains": [
+        "bridgespanhealth.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "UT"
+          ],
+          "mail": "Attn: Member Appeals, BridgeSpan Health Company, P.O. Box 1106, Lewiston, ID 83501-1106",
+          "fax": "1-888-496-1542",
+          "phone": "1-855-857-9944",
+          "phone_label": "Customer service, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://apis.bridgespanhealth.com/v1/publicdocuments/sales/individual/productId/UMB00190/docType/OM/pdf?brand=bsh",
+          "source_title": "BridgeSpan Utah 2026 individual policy",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "NH"
-     ],
-     "mail": "Anthem Blue Cross and Blue Shield, Grievances and Appeals, P.O. Box 518, North Haven, CT 06473-0518",
-     "fax": null,
-     "phone": "855-748-1804",
-     "phone_label": "Member Services; you can call to start an appeal",
-     "portal": null,
-     "note": null,
-     "source": "https://eoc.anthem.com/eocdps/8Y66IND01012026",
-     "source_title": "Anthem New Hampshire 2026 individual contract",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "florida-blue": {
-   "domains": [
-    "floridablue.com",
-    "guidewell.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Non-HMO plans for people under 65 (such as BlueOptions and BlueSelect)",
-     "states": [],
-     "mail": "Florida Blue Health Plan Appeals, P.O. Box 44197, Jacksonville, FL 32231-4197",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://files.guidewell.com/m/5ea6e374d12e2fce/original/member-forms-grievance-appeal-non-hmo-eng.pdf",
-     "source_title": "Florida Blue grievance and appeal form (non-HMO), from its member forms page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-blue-shield-of-texas": {
-   "domains": [
-    "bcbstx.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans (MyBlue Health)",
-     "states": [
-      "TX"
-     ],
-     "mail": "Claim Review Section, Blue Cross and Blue Shield of Texas, P. O. Box 660044, Dallas, Texas 75266-0044",
-     "fax": null,
-     "phone": "1-888-697-0683",
-     "phone_label": "Customer service, for questions about the claim review process",
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbstx.com/bb/ind/bb_sh2a03bftitxp_tx_2026.pdf",
-     "source_title": "BCBS Texas 2026 MyBlue Health evidence of coverage",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-blue-shield-of-oklahoma": {
-   "domains": [
-    "bcbsok.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans (MyBlue)",
-     "states": [
-      "OK"
-     ],
-     "mail": "Appeal Coordinator - Member Services Department, Blue Cross and Blue Shield of Oklahoma, P. O. Box 655924, Dallas, TX 75265-5924",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbsok.com/bb/ind/bb_bh2e41baviokp_ok_2026.pdf",
-     "source_title": "BCBS Oklahoma 2026 MyBlue individual contract",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-blue-shield-of-michigan": {
-   "domains": [
-    "bcbsm.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "PPO and traditional plans (Blue Cross Blue Shield of Michigan), individual and group",
-     "states": [
-      "MI"
-     ],
-     "mail": "Blue Cross and Blue Shield of Michigan, 600 E. Lafayette Blvd., M.C. 1620, Detroit, MI 48226-2998",
-     "fax": "877-522-4767",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbsm.com/amslibs/content/dam/public/consumer/forms-documents/bcbsm-appeal-form.pdf",
-     "source_title": "BCBSM member appeal form",
-     "checked": "2026-12-18"
+    "hmsa-blue-cross-blue-shield-of-hawaii": {
+      "domains": [
+        "hmsa.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "HI"
+          ],
+          "mail": "HMSA Member Advocacy and Appeals, P.O. Box 1958, Honolulu, HI 96805-1958",
+          "fax": "(808) 952-7546 or (808) 948-8206",
+          "phone": "(808) 948-5090 or 1-800-462-2085",
+          "phone_label": "Questions about appeals",
+          "portal": null,
+          "note": null,
+          "source": "https://hmsa.com/content/assets/2026-silver-ppo-csr-94-gtb.pdf",
+          "source_title": "HMSA 2026 Silver PPO guide to benefits",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Employer and other commercial plans",
+          "states": [
+            "HI"
+          ],
+          "mail": "HMSA Member Advocacy & Appeals, Appeals Coordinator, P.O. Box 1958, Honolulu, HI 96805-1958",
+          "fax": "808-952-7546 or 808-948-8206 on Oahu",
+          "phone": null,
+          "phone_label": null,
+          "portal": "https://www.hmsa.com/help-center/how-to-appeal-an-hmsa-decision/",
+          "note": null,
+          "source": "https://www.hmsa.com/help-center/how-to-appeal-an-hmsa-decision/",
+          "source_title": "HMSA how to appeal page",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Medicare Advantage (HMSA Akamai Advantage)",
+          "states": [
+            "HI"
+          ],
+          "mail": "HMSA Akamai Advantage, Attn: Appeals Coordinator, P.O. Box 1958, Honolulu, HI 96805-1958",
+          "fax": "808-952-7546",
+          "phone": "808-948-5090 or 1-800-462-2085",
+          "phone_label": "Appeal questions",
+          "portal": "https://www.hmsa.com/help-center/forms/medicare-member-appeal/",
+          "note": null,
+          "source": "https://www.hmsa.com/help-center/forms/medicare-member-appeal/",
+          "source_title": "HMSA Medicare member appeal page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "HMO plans (Blue Care Network), individual and group",
-     "states": [
-      "MI"
-     ],
-     "mail": "Appeals and Grievance Unit, Blue Care Network, P.O. Box 44200, Detroit, MI 48244",
-     "fax": "1-866-522-7345",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbsm.com/amslibs/content/dam/public/consumer/forms-documents/bcn-hmo-appeal-grievance-form.pdf",
-     "source_title": "Blue Care Network member appeal and grievance form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-and-blue-shield-of-north-carolina": {
-   "domains": [
-    "bcbsnc.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Medical appeals, Blue Cross NC members",
-     "states": [
-      "NC"
-     ],
-     "mail": "Member Rights and Appeals, Blue Cross and Blue Shield of North Carolina, PO Box 30055, Durham, NC 27702-3055",
-     "fax": "919-765-4409",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbsnc.com/blog/insurance-basics/understanding-appeals-process",
-     "source_title": "Blue Cross NC guide to the appeals process",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-and-blue-shield-of-alabama": {
-   "domains": [
-    "bcbsal.org"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans, appeals of claims already received",
-     "states": [
-      "AL"
-     ],
-     "mail": "Blue Cross and Blue Shield of Alabama, Attention: Customer Service Department - Appeals, P. O. Box 12185, Birmingham, Alabama 35202-2185",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbsal.org/bb/2027sts.pdf",
-     "source_title": "BCBS Alabama 2027 individual plan booklet",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "bluecross-blueshield-of-tennessee": {
-   "domains": [
-    "bcbst.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Commercial plans (individual and employer)",
-     "states": [
-      "TN"
-     ],
-     "mail": "BlueCross BlueShield of Tennessee, Commercial Member Grievance, 1 Cameron Hill Circle Ste 0019, Chattanooga, TN 37402-0019",
-     "fax": null,
-     "phone": "1-800-565-9140",
-     "phone_label": "Member Service, TTY 1-800-848-0298",
-     "portal": null,
-     "note": null,
-     "source": "https://content.bcbst.com/api/public/content/comm-member-grievance-form.pdf",
-     "source_title": "BCBST commercial member grievance form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-and-blue-shield-of-south-carolina": {
-   "domains": [
-    "southcarolinablues.com"
-   ],
-   "note": "BlueCross BlueShield of South Carolina says to send your appeal to the mailing address in the appeal rights section of your explanation of benefits.",
-   "note_source": "https://www.southcarolinablues.com/en/home/members/manage-your-plan/claims/appeal-a-denied-claim.html",
-   "contacts": []
-  },
-  "blue-cross-and-blue-shield-of-louisiana": {
-   "domains": [
-    "lablue.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Medical appeals (not medically necessary or investigational denials)",
-     "states": [
-      "LA"
-     ],
-     "mail": "Blue Cross and Blue Shield of Louisiana, Attn: Medical Appeals, P.O. Box 98022, Baton Rouge, LA 70898-9022",
-     "fax": "(225) 298-1837",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.lablue.com/-/media/Files/Forms%20and%20Tools/AppealsForm%20pdf.pdf",
-     "source_title": "Louisiana Blue member medical appeal form",
-     "checked": "2026-12-18"
+    "blue-cross-and-blue-shield-of-kansas": {
+      "domains": [
+        "bcbsks.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and employer plans (not Medicare)",
+          "states": [
+            "KS"
+          ],
+          "mail": "Blue Cross and Blue Shield of Kansas, 1133 SW Topeka Blvd., Topeka, KS 66629",
+          "fax": "785-290-0785",
+          "phone": "(800) 432-3990",
+          "phone_label": "Customer Service Center",
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbsks.com/documents/claim-appeal-rights-and-form-34-730web",
+          "source_title": "BCBS Kansas claim appeal rights and appeal form",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Administrative appeals (benefits, exclusions, cost sharing)",
-     "states": [
-      "LA"
-     ],
-     "mail": "Blue Cross and Blue Shield of Louisiana, Appeals and Grievance Coordinator, P.O. Box 98045, Baton Rouge, LA 70898-9045",
-     "fax": "225-298-1635",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.lablue.com/-/media/Files/Forms%20and%20Tools/Administrative_Appeal_Request%20pdf.pdf",
-     "source_title": "Louisiana Blue member administrative appeal form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "arkansas-blue-cross-and-blue-shield": {
-   "domains": [
-    "arkansasbluecross.com"
-   ],
-   "note": "Arkansas Blue Cross says the address, fax and email for appeals depend on your plan, and to use your plan's appeal form.",
-   "note_source": "https://www.arkansasbluecross.com/members/tools-resources/rights/file-appeal",
-   "contacts": []
-  },
-  "highmark-blue-cross-blue-shield-delaware": {
-   "domains": [
-    "highmark.com"
-   ],
-   "note": "Highmark doesn't publish a mailing address or fax for marketplace appeals in Delaware. Call the number on your ID card or use the address on your denial letter.",
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "DE"
-     ],
-     "mail": null,
-     "fax": null,
-     "phone": "1-888-601-2242",
-     "phone_label": "Listed for questions about grievance and appeal rights",
-     "portal": null,
-     "note": null,
-     "source": "https://shop.highmark.com/content/sbcs/2026/DE/Individual/I_76168DE0700007-01_20260101_SBC.pdf",
-     "source_title": "Highmark Delaware 2026 individual summary of benefits and coverage",
-     "checked": "2026-12-18"
+    "blue-cross-and-blue-shield-of-kansas-city-blue-kc": {
+      "domains": [
+        "bluekc.com"
+      ],
+      "note": "Blue KC's member guide for individual and family plans says your denial letter explains how to appeal.",
+      "note_source": "https://www.bluekc.com/memberguide",
+      "contacts": []
     },
-    {
-     "plan": "Medicare Advantage (Highmark Health Options Duals)",
-     "states": [
-      "DE"
-     ],
-     "mail": null,
-     "fax": "1-833-560-1828",
-     "phone": "1-855-401-8251",
-     "phone_label": "TTY 711",
-     "portal": "https://www.highmark.com/health-options-de/legal/dsnp-appeals-grievances",
-     "note": null,
-     "source": "https://www.highmark.com/health-options-de/legal/dsnp-appeals-grievances",
-     "source_title": "Highmark Health Options Duals appeals and grievances page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "highmark-blue-cross-blue-shield-west-virginia": {
-   "domains": [
-    "highmark.com"
-   ],
-   "note": "Highmark doesn't publish a mailing address or fax for marketplace appeals in West Virginia. Call the number on your ID card or use the address on your denial letter.",
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "WV"
-     ],
-     "mail": null,
-     "fax": null,
-     "phone": "1-888-601-2109",
-     "phone_label": "Listed for questions about grievance and appeal rights",
-     "portal": null,
-     "note": null,
-     "source": "https://shop.highmark.com/content/sbcs/2026/WV/Individual/I_31274WV0570001-01_20260101_SBC.pdf",
-     "source_title": "Highmark West Virginia 2026 individual summary of benefits and coverage",
-     "checked": "2026-12-18"
+    "blue-cross-and-blue-shield-of-montana": {
+      "domains": [
+        "bcbsmt.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "MT"
+          ],
+          "mail": "Blue Cross Blue Shield of Montana (Commercial/Group Medical Claims), PO Box 660255, Dallas, TX 75266-0255",
+          "fax": "1-866-589-8256",
+          "phone": "1-855-258-8471",
+          "phone_label": "Customer service, also for urgent appeals",
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbsmt.com/bb/ind/bb_sp5a57ppoimtp_mt_2026.pdf",
+          "source_title": "BCBS Montana 2026 individual contract",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Medicare Advantage (Highmark Health Options Duals West Virginia)",
-     "states": [
-      "WV"
-     ],
-     "mail": "Highmark Health Options Duals West Virginia, Attn: Appeals and Grievances, P.O. Box 890416, Camp Hill, PA 17089-0416",
-     "fax": "1-833-560-1828",
-     "phone": "1-833-957-0025",
-     "phone_label": "TTY 711",
-     "portal": "https://www.highmark.com/health-options-wv/legal/dsnp-appeals-grievances",
-     "note": null,
-     "source": "https://www.highmark.com/health-options-wv/legal/dsnp-appeals-grievances",
-     "source_title": "Highmark Health Options Duals West Virginia appeals and grievances page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "wellmark-blue-cross-and-blue-shield": {
-   "domains": [
-    "wellmark.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Medical plans (individual and employer, not Medicare Advantage or pharmacy)",
-     "states": [],
-     "mail": "Wellmark Blue Cross and Blue Shield, Special Inquiries and Appeals, PO Box 9232, Des Moines, IA 50306-9232",
-     "fax": "515-376-9073",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://digital-assets.wellmark.com/adobe/assets/urn:aaid:aem:320b98d5-5806-4622-828e-009fc4e454d0/original/as/member-appeal-form.pdf",
-     "source_title": "Wellmark medical member appeal form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "premera-blue-cross-blue-shield-of-alaska": {
-   "domains": [
-    "premera.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "AK"
-     ],
-     "mail": "Premera Blue Cross Blue Shield of Alaska, Attn: Appeals Coordinator, PO Box 21762, Eagan, MN 55121",
-     "fax": "866-903-9899",
-     "phone": "800-809-9361",
-     "phone_label": "Customer service; you can also appeal by phone",
-     "portal": null,
-     "note": null,
-     "source": "https://www.premera.com/documents/055208_2026.pdf",
-     "source_title": "Premera Alaska 2026 individual contract",
-     "checked": "2026-12-18"
+    "blue-cross-and-blue-shield-of-nebraska": {
+      "domains": [
+        "nebraskablue.com",
+        "mynebraskablue.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and employer plans (not Medicare)",
+          "states": [
+            "NE"
+          ],
+          "mail": "Appeals Department, BCBSNE, P.O. Box 3248, Omaha, NE 68180-0001",
+          "fax": "402-548-4684 or 888-492-4944",
+          "phone": null,
+          "phone_label": null,
+          "portal": "https://www.mynebraskablue.com",
+          "note": null,
+          "source": "https://www.nebraskablue.com/-/media/Files/NebraskaBlueDotCom/Member-Services/Member-Forms/Member_Claims_Appeal_Form_46261_fillable.pdf",
+          "source_title": "BCBS Nebraska member appeal request form",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Other Premera Alaska plans (the notice doesn't name a plan type)",
-     "states": [
-      "AK"
-     ],
-     "mail": "Premera Blue Cross Blue Shield of Alaska, Attn: Member Appeals, P.O. Box 91102, Seattle, WA 98111-9202",
-     "fax": "425-918-5592",
-     "phone": "1-800-508-4722",
-     "phone_label": "Customer service",
-     "portal": null,
-     "note": null,
-     "source": "https://www.premera.com/documents/014034.pdf",
-     "source_title": "Premera Alaska appeal rights notice",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "regence-bluecross-blueshield": {
-   "domains": [
-    "regence.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "UT"
-     ],
-     "mail": "Attn: Member Appeals, Regence BlueCross BlueShield of Utah, P.O. Box 1106, Lewiston, ID 83501-1106",
-     "fax": "1-888-496-1542",
-     "phone": "1-888-231-8424",
-     "phone_label": "Customer service, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://www.regence.com/go/2026/policy/UT/BronzeHSA7000IndividualConnectEx",
-     "source_title": "Regence Utah 2026 individual policy",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "bridgespan-health": {
-   "domains": [
-    "bridgespanhealth.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "UT"
-     ],
-     "mail": "Attn: Member Appeals, BridgeSpan Health Company, P.O. Box 1106, Lewiston, ID 83501-1106",
-     "fax": "1-888-496-1542",
-     "phone": "1-855-857-9944",
-     "phone_label": "Customer service, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://apis.bridgespanhealth.com/v1/publicdocuments/sales/individual/productId/UMB00190/docType/OM/pdf?brand=bsh",
-     "source_title": "BridgeSpan Utah 2026 individual policy",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "hmsa-blue-cross-blue-shield-of-hawaii": {
-   "domains": [
-    "hmsa.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "HI"
-     ],
-     "mail": "HMSA Member Advocacy and Appeals, P.O. Box 1958, Honolulu, HI 96805-1958",
-     "fax": "(808) 952-7546 or (808) 948-8206",
-     "phone": "(808) 948-5090 or 1-800-462-2085",
-     "phone_label": "Questions about appeals",
-     "portal": null,
-     "note": null,
-     "source": "https://hmsa.com/content/assets/2026-silver-ppo-csr-94-gtb.pdf",
-     "source_title": "HMSA 2026 Silver PPO guide to benefits",
-     "checked": "2026-12-18"
+    "blue-cross-blue-shield-of-north-dakota": {
+      "domains": [
+        "bcbsnd.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Members (the form doesn't name a plan type)",
+          "states": [
+            "ND"
+          ],
+          "mail": "Blue Cross Blue Shield of North Dakota, PO Box 1570, Fargo, ND 58107-1570",
+          "fax": "(701) 277-2209",
+          "phone": "1-844-363-8457",
+          "phone_label": "Member Services",
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbsnd.com/content/dam/bcbsnd/documents/forms/Appeal_Form.pdf",
+          "source_title": "BCBS North Dakota appeal form, member instructions",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Employer and other commercial plans",
-     "states": [
-      "HI"
-     ],
-     "mail": "HMSA Member Advocacy & Appeals, Appeals Coordinator, P.O. Box 1958, Honolulu, HI 96805-1958",
-     "fax": "808-952-7546 or 808-948-8206 on Oahu",
-     "phone": null,
-     "phone_label": null,
-     "portal": "https://www.hmsa.com/help-center/how-to-appeal-an-hmsa-decision/",
-     "note": null,
-     "source": "https://www.hmsa.com/help-center/how-to-appeal-an-hmsa-decision/",
-     "source_title": "HMSA how to appeal page",
-     "checked": "2026-12-18"
+    "blue-cross-blue-shield-of-wyoming": {
+      "domains": [
+        "bcbswy.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Members (the page doesn't name a plan type)",
+          "states": [
+            "WY"
+          ],
+          "mail": "Member Services, Blue Cross Blue Shield of Wyoming, PO Box 2266, Cheyenne, WY 82003-2266",
+          "fax": "307-432-2942",
+          "phone": "1-800-442-2376",
+          "phone_label": "Member Services",
+          "portal": null,
+          "note": null,
+          "source": "https://www.bcbswy.com/providers/preadmin/appeals_peer_to_peer/",
+          "source_title": "BCBS Wyoming appeals page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Medicare Advantage (HMSA Akamai Advantage)",
-     "states": [
-      "HI"
-     ],
-     "mail": "HMSA Akamai Advantage, Attn: Appeals Coordinator, P.O. Box 1958, Honolulu, HI 96805-1958",
-     "fax": "808-952-7546",
-     "phone": "808-948-5090 or 1-800-462-2085",
-     "phone_label": "Appeal questions",
-     "portal": "https://www.hmsa.com/help-center/forms/medicare-member-appeal/",
-     "note": null,
-     "source": "https://www.hmsa.com/help-center/forms/medicare-member-appeal/",
-     "source_title": "HMSA Medicare member appeal page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-and-blue-shield-of-kansas": {
-   "domains": [
-    "bcbsks.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and employer plans (not Medicare)",
-     "states": [
-      "KS"
-     ],
-     "mail": "Blue Cross and Blue Shield of Kansas, 1133 SW Topeka Blvd., Topeka, KS 66629",
-     "fax": "785-290-0785",
-     "phone": "(800) 432-3990",
-     "phone_label": "Customer Service Center",
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbsks.com/documents/claim-appeal-rights-and-form-34-730web",
-     "source_title": "BCBS Kansas claim appeal rights and appeal form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-and-blue-shield-of-kansas-city-blue-kc": {
-   "domains": [
-    "bluekc.com"
-   ],
-   "note": "Blue KC's member guide for individual and family plans says your denial letter explains how to appeal.",
-   "note_source": "https://www.bluekc.com/memberguide",
-   "contacts": []
-  },
-  "blue-cross-and-blue-shield-of-montana": {
-   "domains": [
-    "bcbsmt.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "MT"
-     ],
-     "mail": "Blue Cross Blue Shield of Montana (Commercial/Group Medical Claims), PO Box 660255, Dallas, TX 75266-0255",
-     "fax": "1-866-589-8256",
-     "phone": "1-855-258-8471",
-     "phone_label": "Customer service, also for urgent appeals",
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbsmt.com/bb/ind/bb_sp5a57ppoimtp_mt_2026.pdf",
-     "source_title": "BCBS Montana 2026 individual contract",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-and-blue-shield-of-nebraska": {
-   "domains": [
-    "nebraskablue.com",
-    "mynebraskablue.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and employer plans (not Medicare)",
-     "states": [
-      "NE"
-     ],
-     "mail": "Appeals Department, BCBSNE, P.O. Box 3248, Omaha, NE 68180-0001",
-     "fax": "402-548-4684 or 888-492-4944",
-     "phone": null,
-     "phone_label": null,
-     "portal": "https://www.mynebraskablue.com",
-     "note": null,
-     "source": "https://www.nebraskablue.com/-/media/Files/NebraskaBlueDotCom/Member-Services/Member-Forms/Member_Claims_Appeal_Form_46261_fillable.pdf",
-     "source_title": "BCBS Nebraska member appeal request form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-blue-shield-of-north-dakota": {
-   "domains": [
-    "bcbsnd.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Members (the form doesn't name a plan type)",
-     "states": [
-      "ND"
-     ],
-     "mail": "Blue Cross Blue Shield of North Dakota, PO Box 1570, Fargo, ND 58107-1570",
-     "fax": "(701) 277-2209",
-     "phone": "1-844-363-8457",
-     "phone_label": "Member Services",
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbsnd.com/content/dam/bcbsnd/documents/forms/Appeal_Form.pdf",
-     "source_title": "BCBS North Dakota appeal form, member instructions",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "blue-cross-blue-shield-of-wyoming": {
-   "domains": [
-    "bcbswy.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Members (the page doesn't name a plan type)",
-     "states": [
-      "WY"
-     ],
-     "mail": "Member Services, Blue Cross Blue Shield of Wyoming, PO Box 2266, Cheyenne, WY 82003-2266",
-     "fax": "307-432-2942",
-     "phone": "1-800-442-2376",
-     "phone_label": "Member Services",
-     "portal": null,
-     "note": null,
-     "source": "https://www.bcbswy.com/providers/preadmin/appeals_peer_to_peer/",
-     "source_title": "BCBS Wyoming appeals page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "priority-health": {
-   "domains": [
-    "priorityhealth.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual plans (MyPriority)",
-     "states": [
-      "MI"
-     ],
-     "mail": null,
-     "fax": null,
-     "phone": "800.528.8762",
-     "phone_label": "Customer service",
-     "portal": null,
-     "note": null,
-     "source": "https://www.priorityhealth.com/-/media/62A5B5030B724B8E8E268861EE62EDAF.pdf",
-     "source_title": "Priority Health individual appeal process",
-     "checked": "2026-12-18"
+    "priority-health": {
+      "domains": [
+        "priorityhealth.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual plans (MyPriority)",
+          "states": [
+            "MI"
+          ],
+          "mail": null,
+          "fax": null,
+          "phone": "800.528.8762",
+          "phone_label": "Customer service",
+          "portal": null,
+          "note": null,
+          "source": "https://www.priorityhealth.com/-/media/62A5B5030B724B8E8E268861EE62EDAF.pdf",
+          "source_title": "Priority Health individual appeal process",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Fully insured employer plans",
+          "states": [
+            "MI"
+          ],
+          "mail": "Priority Health, Appeal Analyst, MS 1145, 1231 E Beltline NE, Grand Rapids, MI 49525",
+          "fax": "616.975.8894",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://www.priorityhealth.com/-/media/B5AE012EB52D4CDDA5F10C6CF0933DB6.pdf",
+          "source_title": "Priority Health employer group appeal process",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Fully insured employer plans",
-     "states": [
-      "MI"
-     ],
-     "mail": "Priority Health, Appeal Analyst, MS 1145, 1231 E Beltline NE, Grand Rapids, MI 49525",
-     "fax": "616.975.8894",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://www.priorityhealth.com/-/media/B5AE012EB52D4CDDA5F10C6CF0933DB6.pdf",
-     "source_title": "Priority Health employer group appeal process",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "mclaren-health-plan-community": {
-   "domains": [
-    "mclarenhealthplan.org"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans (on and off the exchange)",
-     "states": [
-      "MI"
-     ],
-     "mail": "McLaren Health Plan Community, Attn: Member Appeals, G-3245 Beecher Road, Flint, Michigan 48532",
-     "fax": "810-600-7984",
-     "phone": "(888) 327-0671",
-     "phone_label": "Customer Service, TTY 711, also for urgent appeals",
-     "portal": null,
-     "note": null,
-     "source": "https://www.mclarenhealthplan.org/mclaren-health-plan/compliants-appeals",
-     "source_title": "McLaren Health Plan complaints and appeals page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "healthpartners-insurance": {
-   "domains": [
-    "healthpartners.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual, family and employer plans (not Medicare or Medical Assistance)",
-     "states": [],
-     "mail": "HealthPartners Appeals, MS 21104G, P.O. Box 1309, Minneapolis, MN 55440-1309",
-     "fax": "952-883-9646",
-     "phone": "800-331-8643",
-     "phone_label": "Appeals of denied authorizations for future care",
-     "portal": null,
-     "note": null,
-     "source": "https://www.healthpartners.com/insurance/members/appeals/",
-     "source_title": "HealthPartners member appeals page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "quartz-health-benefit-plans": {
-   "domains": [
-    "quartzbenefits.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans (Wisconsin individual HMO)",
-     "states": [
-      "WI"
-     ],
-     "mail": "Quartz, Attn: Appeals Specialists, 2650 Novation Pkwy., Fitchburg, WI 53713",
-     "fax": "(608) 644-3500",
-     "phone": "(866)569-3426",
-     "phone_label": "Urgent (expedited) grievances",
-     "portal": null,
-     "note": null,
-     "source": "https://quartzbenefits.com/wp-content/uploads/docs/members/Certificates/2027/QA00543-WI-Individual-HMO-Cert.pdf",
-     "source_title": "Quartz Wisconsin individual HMO certificate of coverage",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "network-health-plan": {
-   "domains": [
-    "networkhealth.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans (2026 individual HMO)",
-     "states": [
-      "WI"
-     ],
-     "mail": "Network Health Plan, 1570 Midway Pl., Menasha, WI 54952",
-     "fax": null,
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": "For phone, call the Member Experience number on your ID card.",
-     "source": "https://www.networkhealth.com/__assets/pdf/individual-benefits-2026/individualpolicy-dv.pdf",
-     "source_title": "Network Health 2026 individual policy",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "common-ground-healthcare-cooperative": {
-   "domains": [
-    "caresource.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans (now under the CareSource name)",
-     "states": [
-      "WI"
-     ],
-     "mail": "CareSource, Attention: WI Member Appeals, P.O. Box 1947, Dayton, OH 45401",
-     "fax": null,
-     "phone": "1-877-514-2442",
-     "phone_label": "Member Services, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://www.caresource.com/wi/members/tools-resources/grievance-appeal/marketplace/",
-     "source_title": "CareSource Wisconsin marketplace grievance and appeal page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "aspirus-health-plan": {
-   "domains": [
-    "aspirushealthplan.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual, family and fully insured employer plans",
-     "states": [
-      "WI"
-     ],
-     "mail": "Aspirus Health Plan, Attn: Nondiscrimination Grievance Coordinator, PO Box 1890, Southampton, PA 18966",
-     "fax": "763.847.4010",
-     "phone": "866.631.5404",
-     "phone_label": "Questions, or urgent (expedited) appeals by phone",
-     "portal": null,
-     "note": null,
-     "source": "https://aspirushealthplan.com/insurance/Grievance",
-     "source_title": "Aspirus Health Plan grievance page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "group-health-cooperative-of-south-central-wisconsin": {
-   "domains": [
-    "ghcscw.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Members (the form doesn't name a plan type)",
-     "states": [
-      "WI"
-     ],
-     "mail": "GHC-SCW Member Appeals, PO Box 44971, Madison WI 53744-4971",
-     "fax": "(608) 662-4980",
-     "phone": "(608) 828-4853",
-     "phone_label": "Member Services",
-     "portal": null,
-     "note": null,
-     "source": "https://ghcscw.com/wp-content/uploads/2023/06/Member_Appeal_Form.pdf",
-     "source_title": "GHC-SCW member appeal form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "selecthealth": {
-   "domains": [
-    "selecthealth.org"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Commercial plans (individual and employer)",
-     "states": [],
-     "mail": "Select Health, P.O. Box 30192, Salt Lake City, UT 84130-0192",
-     "fax": "801-442-0762",
-     "phone": "844-208-9012",
-     "phone_label": "Appeals and grievances",
-     "portal": null,
-     "note": null,
-     "source": "https://selecthealth.org/content/dam/selecthealth/forms/common/appeal-commercial-form.pdf",
-     "source_title": "Select Health commercial appeal form",
-     "checked": "2026-12-18"
+    "mclaren-health-plan-community": {
+      "domains": [
+        "mclarenhealthplan.org"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans (on and off the exchange)",
+          "states": [
+            "MI"
+          ],
+          "mail": "McLaren Health Plan Community, Attn: Member Appeals, G-3245 Beecher Road, Flint, Michigan 48532",
+          "fax": "810-600-7984",
+          "phone": "(888) 327-0671",
+          "phone_label": "Customer Service, TTY 711, also for urgent appeals",
+          "portal": null,
+          "note": null,
+          "source": "https://www.mclarenhealthplan.org/mclaren-health-plan/compliants-appeals",
+          "source_title": "McLaren Health Plan complaints and appeals page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Medicare Advantage",
-     "states": [],
-     "mail": "Attn: Appeals Dept., Select Health, P.O. Box 30196, Salt Lake City, UT 84130",
-     "fax": "801-442-0762",
-     "phone": "844-208-9012",
-     "phone_label": "Appeals, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://selecthealth.org/medicare/resources/appeals-and-grievances",
-     "source_title": "Select Health Medicare appeals and grievances page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "university-of-utah-health-insurance-plans": {
-   "domains": [
-    "utah.edu"
-   ],
-   "note": "The plan's own pages give two different appeals street addresses, so we don't list one.",
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual plans",
-     "states": [],
-     "mail": null,
-     "fax": "801-281-6121",
-     "phone": "833-981-0213",
-     "phone_label": "Appeals",
-     "portal": "https://app.secure.uuhsc.utah.edu/uhealthPlans/forms/appeal",
-     "note": null,
-     "source": "https://uhealthplan.utah.edu/individual/claims",
-     "source_title": "University of Utah Health Plans individual claims page",
-     "checked": "2026-12-18"
+    "healthpartners-insurance": {
+      "domains": [
+        "healthpartners.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual, family and employer plans (not Medicare or Medical Assistance)",
+          "states": [],
+          "mail": "HealthPartners Appeals, MS 21104G, P.O. Box 1309, Minneapolis, MN 55440-1309",
+          "fax": "952-883-9646",
+          "phone": "800-331-8643",
+          "phone_label": "Appeals of denied authorizations for future care",
+          "portal": null,
+          "note": null,
+          "source": "https://www.healthpartners.com/insurance/members/appeals/",
+          "source_title": "HealthPartners member appeals page",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Job-based (employer) plans",
-     "states": [],
-     "mail": null,
-     "fax": "801-281-6121",
-     "phone": null,
-     "phone_label": null,
-     "portal": null,
-     "note": null,
-     "source": "https://uhealthplan.utah.edu/employer-groups/claims",
-     "source_title": "University of Utah Health Plans employer claims page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "sanford-health-plan": {
-   "domains": [
-    "sanfordhealthplan.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual, family and commercial plans",
-     "states": [
-      "ND",
-      "SD"
-     ],
-     "mail": "Sanford Health Plan Attention: Appeals PO Box 91110 Sioux Falls, SD 57109-1110",
-     "fax": "(605) 312-8910",
-     "phone": "(888) 425-1480",
-     "phone_label": null,
-     "portal": "https://www.sanfordhealthplan.com/memberlogin",
-     "note": null,
-     "source": "https://www.sanfordhealthplan.com/-/media/files/documents/members/my-rights/hp0251-commercial-individual-pers-appeal-rights.pdf",
-     "source_title": "Sanford Health Plan commercial and individual appeal rights notice",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "montana-health-cooperative": {
-   "domains": [
-    "mountainhealth.coop"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Members (member appeal form)",
-     "states": [],
-     "mail": "Mountain Health CO-OP PO Box 5358 Helena, MT 59604",
-     "fax": "406-513-1045",
-     "phone": "833-412-4144",
-     "phone_label": "Oral and urgent appeals",
-     "portal": null,
-     "note": null,
-     "source": "https://mountainhealth.coop/wp-content/uploads/MHC-Member-Appeal-Form-8.6.26.pdf",
-     "source_title": "Mountain Health CO-OP member appeal form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "moda-health-plan": {
-   "domains": [
-    "modahealth.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Alaska commercial plans",
-     "states": [
-      "AK"
-     ],
-     "mail": "Moda Health: Attn: Appeal unit, P.O. Box 40384, Portland, OR 97240",
-     "fax": "503-412-4003 or 866-923-0412",
-     "phone": "855-294-1668",
-     "phone_label": "Customer service",
-     "portal": null,
-     "note": null,
-     "source": "https://www.modahealth.com/-/media/modahealth/shared/Forms/grievance-form.pdf",
-     "source_title": "Moda Health appeal and complaint form, from its Alaska member forms page",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "boston-medical-center-health-plan": {
-   "domains": [
-    "wellsense.org"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans (WellSense Clarity, New Hampshire)",
-     "states": [
-      "NH"
-     ],
-     "mail": "WellSense Health Plan Attention: Member Appeals 100 City Square, Suite 200 Charlestown, MA 02129",
-     "fax": "617-897-0805",
-     "phone": "855-833-8122",
-     "phone_label": "Member Service; you can appeal by phone",
-     "portal": null,
-     "note": null,
-     "source": "https://www.wellsense.org/hubfs/Plans/NH_Clarity/2026/2026_NH_Clarity_Plans_Evidence_of_Coverage.pdf?hsLang=en",
-     "source_title": "WellSense 2026 NH Clarity evidence of coverage",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "summa-insurance-company": {
-   "domains": [
-    "summacare.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans (on-exchange HMO)",
-     "states": [
-      "OH"
-     ],
-     "mail": "SummaCare Appeals Department P.O. Box 1107 Akron, Ohio 44309-1107",
-     "fax": "330.996.8545",
-     "phone": "330.996.8671 or 833.443.0818",
-     "phone_label": "Member Services, TTY 711",
-     "portal": null,
-     "note": null,
-     "source": "https://www.summacare.com/-/media/project/summacare/website/document-library/eocs-individual/hmo-individual-on-eoc-2026.pdf",
-     "source_title": "SummaCare 2026 individual HMO evidence of coverage",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "qca-health-plan": {
-   "domains": [
-    "qualchoice.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Employer, self-funded and federal employee plans",
-     "states": [
-      "AR"
-     ],
-     "mail": "QualChoice, ATTN: Appeals Rep, P.O. Box 25610, Little Rock, AR 72221-5610",
-     "fax": "833-744-1736",
-     "phone": "501.228.7111 or 800.235.7111",
-     "phone_label": "Customer Service, TTY 711; oral and urgent appeals",
-     "portal": null,
-     "note": null,
-     "source": "https://www.qualchoice.com/!userfiles/pdfs/forms/508_QCA26-AR-H-058_QCA-Member-Apeal-Request-Form.pdf",
-     "source_title": "QualChoice 2026 member appeal request form",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "capital-health-plan": {
-   "domains": [
-    "capitalhealth.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual, family and employer plans (not Medicare)",
-     "states": [],
-     "mail": "CHP Appeals, P. O. Box 15349, Tallahassee, FL 32317",
-     "fax": "850-383-3413",
-     "phone": "850-383-3311",
-     "phone_label": "Help understanding a denial",
-     "portal": null,
-     "note": null,
-     "source": "https://capitalhealth.com/legal/transparency-in-coverage/",
-     "source_title": "Capital Health Plan transparency in coverage page",
-     "checked": "2026-12-18"
+    "quartz-health-benefit-plans": {
+      "domains": [
+        "quartzbenefits.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans (Wisconsin individual HMO)",
+          "states": [
+            "WI"
+          ],
+          "mail": "Quartz, Attn: Appeals Specialists, 2650 Novation Pkwy., Fitchburg, WI 53713",
+          "fax": "(608) 644-3500",
+          "phone": "(866)569-3426",
+          "phone_label": "Urgent (expedited) grievances",
+          "portal": null,
+          "note": null,
+          "source": "https://quartzbenefits.com/wp-content/uploads/docs/members/Certificates/2027/QA00543-WI-Individual-HMO-Cert.pdf",
+          "source_title": "Quartz Wisconsin individual HMO certificate of coverage",
+          "checked": "2026-12-18"
+        }
+      ]
     },
-    {
-     "plan": "Medicare Advantage",
-     "states": [],
-     "mail": "Attention: Grievances/Appeals, P.O. Box 15349, Tallahassee, FL 32317-5349",
-     "fax": "850-383-3413",
-     "phone": "(850) 523-7441 or 1 (877) 247-6512",
-     "phone_label": "Medicare Member Services, also for fast appeals",
-     "portal": null,
-     "note": null,
-     "source": "https://capitalhealth.com/?p=533",
-     "source_title": "Capital Health Plan Medicare appeals page",
-     "checked": "2026-12-18"
+    "network-health-plan": {
+      "domains": [
+        "networkhealth.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans (2026 individual HMO)",
+          "states": [
+            "WI"
+          ],
+          "mail": "Network Health Plan, 1570 Midway Pl., Menasha, WI 54952",
+          "fax": null,
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": "For phone, call the Member Experience number on your ID card.",
+          "source": "https://www.networkhealth.com/__assets/pdf/individual-benefits-2026/individualpolicy-dv.pdf",
+          "source_title": "Network Health 2026 individual policy",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "common-ground-healthcare-cooperative": {
+      "domains": [
+        "caresource.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans (now under the CareSource name)",
+          "states": [
+            "WI"
+          ],
+          "mail": "CareSource, Attention: WI Member Appeals, P.O. Box 1947, Dayton, OH 45401",
+          "fax": null,
+          "phone": "1-877-514-2442",
+          "phone_label": "Member Services, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://www.caresource.com/wi/members/tools-resources/grievance-appeal/marketplace/",
+          "source_title": "CareSource Wisconsin marketplace grievance and appeal page",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "aspirus-health-plan": {
+      "domains": [
+        "aspirushealthplan.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual, family and fully insured employer plans",
+          "states": [
+            "WI"
+          ],
+          "mail": "Aspirus Health Plan, Attn: Nondiscrimination Grievance Coordinator, PO Box 1890, Southampton, PA 18966",
+          "fax": "763.847.4010",
+          "phone": "866.631.5404",
+          "phone_label": "Questions, or urgent (expedited) appeals by phone",
+          "portal": null,
+          "note": null,
+          "source": "https://aspirushealthplan.com/insurance/Grievance",
+          "source_title": "Aspirus Health Plan grievance page",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "group-health-cooperative-of-south-central-wisconsin": {
+      "domains": [
+        "ghcscw.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Members (the form doesn't name a plan type)",
+          "states": [
+            "WI"
+          ],
+          "mail": "GHC-SCW Member Appeals, PO Box 44971, Madison WI 53744-4971",
+          "fax": "(608) 662-4980",
+          "phone": "(608) 828-4853",
+          "phone_label": "Member Services",
+          "portal": null,
+          "note": null,
+          "source": "https://ghcscw.com/wp-content/uploads/2023/06/Member_Appeal_Form.pdf",
+          "source_title": "GHC-SCW member appeal form",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "selecthealth": {
+      "domains": [
+        "selecthealth.org"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Commercial plans (individual and employer)",
+          "states": [],
+          "mail": "Select Health, P.O. Box 30192, Salt Lake City, UT 84130-0192",
+          "fax": "801-442-0762",
+          "phone": "844-208-9012",
+          "phone_label": "Appeals and grievances",
+          "portal": null,
+          "note": null,
+          "source": "https://selecthealth.org/content/dam/selecthealth/forms/common/appeal-commercial-form.pdf",
+          "source_title": "Select Health commercial appeal form",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Medicare Advantage",
+          "states": [],
+          "mail": "Attn: Appeals Dept., Select Health, P.O. Box 30196, Salt Lake City, UT 84130",
+          "fax": "801-442-0762",
+          "phone": "844-208-9012",
+          "phone_label": "Appeals, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://selecthealth.org/medicare/resources/appeals-and-grievances",
+          "source_title": "Select Health Medicare appeals and grievances page",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "university-of-utah-health-insurance-plans": {
+      "domains": [
+        "utah.edu"
+      ],
+      "note": "The plan's own pages give two different appeals street addresses, so we don't list one.",
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual plans",
+          "states": [],
+          "mail": null,
+          "fax": "801-281-6121",
+          "phone": "833-981-0213",
+          "phone_label": "Appeals",
+          "portal": "https://app.secure.uuhsc.utah.edu/uhealthPlans/forms/appeal",
+          "note": null,
+          "source": "https://uhealthplan.utah.edu/individual/claims",
+          "source_title": "University of Utah Health Plans individual claims page",
+          "checked": "2026-12-18"
+        },
+        {
+          "plan": "Job-based (employer) plans",
+          "states": [],
+          "mail": null,
+          "fax": "801-281-6121",
+          "phone": null,
+          "phone_label": null,
+          "portal": null,
+          "note": null,
+          "source": "https://uhealthplan.utah.edu/employer-groups/claims",
+          "source_title": "University of Utah Health Plans employer claims page",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "sanford-health-plan": {
+      "domains": [
+        "sanfordhealthplan.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual, family and commercial plans",
+          "states": [
+            "ND",
+            "SD"
+          ],
+          "mail": "Sanford Health Plan Attention: Appeals PO Box 91110 Sioux Falls, SD 57109-1110",
+          "fax": "(605) 312-8910",
+          "phone": "(888) 425-1480",
+          "phone_label": null,
+          "portal": "https://www.sanfordhealthplan.com/memberlogin",
+          "note": null,
+          "source": "https://www.sanfordhealthplan.com/-/media/files/documents/members/my-rights/hp0251-commercial-individual-pers-appeal-rights.pdf",
+          "source_title": "Sanford Health Plan commercial and individual appeal rights notice",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "montana-health-cooperative": {
+      "domains": [
+        "mountainhealth.coop"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Members (member appeal form)",
+          "states": [],
+          "mail": "Mountain Health CO-OP PO Box 5358 Helena, MT 59604",
+          "fax": "406-513-1045",
+          "phone": "833-412-4144",
+          "phone_label": "Oral and urgent appeals",
+          "portal": null,
+          "note": null,
+          "source": "https://mountainhealth.coop/wp-content/uploads/MHC-Member-Appeal-Form-8.6.26.pdf",
+          "source_title": "Mountain Health CO-OP member appeal form",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "moda-health-plan": {
+      "domains": [
+        "modahealth.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Alaska commercial plans",
+          "states": [
+            "AK"
+          ],
+          "mail": "Moda Health: Attn: Appeal unit, P.O. Box 40384, Portland, OR 97240",
+          "fax": "503-412-4003 or 866-923-0412",
+          "phone": "855-294-1668",
+          "phone_label": "Customer service",
+          "portal": null,
+          "note": null,
+          "source": "https://www.modahealth.com/-/media/modahealth/shared/Forms/grievance-form.pdf",
+          "source_title": "Moda Health appeal and complaint form, from its Alaska member forms page",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "boston-medical-center-health-plan": {
+      "domains": [
+        "wellsense.org"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans (WellSense Clarity, New Hampshire)",
+          "states": [
+            "NH"
+          ],
+          "mail": "WellSense Health Plan Attention: Member Appeals 100 City Square, Suite 200 Charlestown, MA 02129",
+          "fax": "617-897-0805",
+          "phone": "855-833-8122",
+          "phone_label": "Member Service; you can appeal by phone",
+          "portal": null,
+          "note": null,
+          "source": "https://www.wellsense.org/hubfs/Plans/NH_Clarity/2026/2026_NH_Clarity_Plans_Evidence_of_Coverage.pdf?hsLang=en",
+          "source_title": "WellSense 2026 NH Clarity evidence of coverage",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "summa-insurance-company": {
+      "domains": [
+        "summacare.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans (on-exchange HMO)",
+          "states": [
+            "OH"
+          ],
+          "mail": "SummaCare Appeals Department P.O. Box 1107 Akron, Ohio 44309-1107",
+          "fax": "330.996.8545",
+          "phone": "330.996.8671 or 833.443.0818",
+          "phone_label": "Member Services, TTY 711",
+          "portal": null,
+          "note": null,
+          "source": "https://www.summacare.com/-/media/project/summacare/website/document-library/eocs-individual/hmo-individual-on-eoc-2026.pdf",
+          "source_title": "SummaCare 2026 individual HMO evidence of coverage",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "qca-health-plan": {
+      "domains": [
+        "qualchoice.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Employer, self-funded and federal employee plans",
+          "states": [
+            "AR"
+          ],
+          "mail": "QualChoice, ATTN: Appeals Rep, P.O. Box 25610, Little Rock, AR 72221-5610",
+          "fax": "833-744-1736",
+          "phone": "501.228.7111 or 800.235.7111",
+          "phone_label": "Customer Service, TTY 711; oral and urgent appeals",
+          "portal": null,
+          "note": null,
+          "source": "https://www.qualchoice.com/!userfiles/pdfs/forms/508_QCA26-AR-H-058_QCA-Member-Apeal-Request-Form.pdf",
+          "source_title": "QualChoice 2026 member appeal request form",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "florida-health-care-plan": {
+      "domains": [
+        "fhcp.com"
+      ],
+      "note": null,
+      "note_source": null,
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans",
+          "states": [
+            "FL"
+          ],
+          "mail": "Florida Health Care Plans, Attention: Grievance / Appeals, P.O. Box 9910, Daytona Beach, FL 32120-9910",
+          "fax": "1-386-676-7149",
+          "phone": "1-877-615-4022",
+          "phone_label": "Grievance/Appeals and Member Services",
+          "portal": null,
+          "note": null,
+          "source": "https://www.fhcp.com/documents/coc/qhp-ind-2026.pdf",
+          "source_title": "Florida Health Care Plans 2026 individual certificate of coverage",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "select-health-of-south-carolina": {
+      "domains": [
+        "firstchoicenext.com"
+      ],
+      "note": "The member handbook says the appeal fax number is on the Appeal Request Form that comes with your denial notice.",
+      "note_source": "https://www.firstchoicenext.com/content/dam/first-choice/next/pdf/2027/member/member-handbook.pdf.coredownload.inline.pdf",
+      "contacts": [
+        {
+          "plan": "Individual and family (marketplace) plans (First Choice Next)",
+          "states": [
+            "SC"
+          ],
+          "mail": "First Choice Next, P.O. Box 7100, London, KY 40742-7100",
+          "fax": null,
+          "phone": "1-833-983-7272",
+          "phone_label": "Member Services, TTY 711; you can ask for an appeal by phone",
+          "portal": null,
+          "note": null,
+          "source": "https://www.firstchoicenext.com/content/dam/first-choice/next/pdf/2027/member/member-handbook.pdf.coredownload.inline.pdf",
+          "source_title": "First Choice Next 2027 member handbook",
+          "checked": "2026-12-18"
+        }
+      ]
+    },
+    "instil-health-insurance": {
+      "domains": [
+        "instilhealth.com"
+      ],
+      "note": "InStil says your summary explanation of benefits explains your appeal rights, and to contact Member Services.",
+      "note_source": "https://www.instilhealth.com/web/public/brands/ih/transparency/",
+      "contacts": []
     }
-   ]
-  },
-  "florida-health-care-plan": {
-   "domains": [
-    "fhcp.com"
-   ],
-   "note": null,
-   "note_source": null,
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans",
-     "states": [
-      "FL"
-     ],
-     "mail": "Florida Health Care Plans, Attention: Grievance / Appeals, P.O. Box 9910, Daytona Beach, FL 32120-9910",
-     "fax": "1-386-676-7149",
-     "phone": "1-877-615-4022",
-     "phone_label": "Grievance/Appeals and Member Services",
-     "portal": null,
-     "note": null,
-     "source": "https://www.fhcp.com/documents/coc/qhp-ind-2026.pdf",
-     "source_title": "Florida Health Care Plans 2026 individual certificate of coverage",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "select-health-of-south-carolina": {
-   "domains": [
-    "firstchoicenext.com"
-   ],
-   "note": "The member handbook says the appeal fax number is on the Appeal Request Form that comes with your denial notice.",
-   "note_source": "https://www.firstchoicenext.com/content/dam/first-choice/next/pdf/2027/member/member-handbook.pdf.coredownload.inline.pdf",
-   "contacts": [
-    {
-     "plan": "Individual and family (marketplace) plans (First Choice Next)",
-     "states": [
-      "SC"
-     ],
-     "mail": "First Choice Next, P.O. Box 7100, London, KY 40742-7100",
-     "fax": null,
-     "phone": "1-833-983-7272",
-     "phone_label": "Member Services, TTY 711; you can ask for an appeal by phone",
-     "portal": null,
-     "note": null,
-     "source": "https://www.firstchoicenext.com/content/dam/first-choice/next/pdf/2027/member/member-handbook.pdf.coredownload.inline.pdf",
-     "source_title": "First Choice Next 2027 member handbook",
-     "checked": "2026-12-18"
-    }
-   ]
-  },
-  "instil-health-insurance": {
-   "domains": [
-    "instilhealth.com"
-   ],
-   "note": "InStil says your summary explanation of benefits explains your appeal rights, and to contact Member Services.",
-   "note_source": "https://www.instilhealth.com/web/public/brands/ih/transparency/",
-   "contacts": []
   }
- }
 }
