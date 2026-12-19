@@ -169,6 +169,12 @@ register("mental-health-parity-billing", {
 
 {_embed(mode="fight", title="Denied mental health coverage?", subtitle="BillKarma can help identify parity violations in your EOB and denial letters.")}
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your mental health denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">

@@ -1,0 +1,11 @@
+{% set n = f.national %}<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="HealthCare.gov insurers denied {{ "%.1f"|format(n.denial_rate * 100) }}% of in-network claims in {{ f.year }}">
+  <rect width="1200" height="630" fill="#F4F5F7"/>
+  <text x="72" y="96" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0E1726">BillKarma &#183; The 2026 Insurer Denial Report</text>
+  <rect x="66" y="150" width="{{ 420 if n.denial_rate < 0.1 else 440 }}" height="150" fill="#FFE14D"/>
+  <text x="72" y="276" font-family="Arial, Helvetica, sans-serif" font-size="150" font-weight="800" fill="#0E1726">{{ "%.1f"|format(n.denial_rate * 100) }}%</text>
+  <text x="72" y="356" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#0E1726">of in-network claims denied on HealthCare.gov plans, {{ f.year }}</text>
+  <text x="72" y="420" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#3B4658">{{ "{:,}".format(n.denied) }} denied claims. About {{ "%.0f"|format(n.appeal_rate * 1000) }} in every 1,000 denials were appealed,</text>
+  <text x="72" y="462" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#3B4658">and {{ "%.1f"|format(n.overturn_rate * 100) }}% of internal appeals were overturned in whole or in part.</text>
+  <text x="72" y="560" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6676">Source: CMS Transparency in Coverage data, claims year {{ f.year }}. Marketplace plans only.</text>
+  <text x="72" y="592" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6676">{{ url }}</text>
+</svg>

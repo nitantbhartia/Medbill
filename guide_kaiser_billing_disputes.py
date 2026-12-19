@@ -108,6 +108,12 @@ register("kaiser-permanente-billing-disputes", {
     <li><strong>Kaiser's response time:</strong> Standard grievances <a href="https://california.public.law/codes/health_and_safety_code_section_1368.01" target="_blank" rel="noopener">must be resolved within 30 days</a> in California. Urgent grievances (a serious threat to your health) require a response within 3 days in California; other states vary.</li>
 </ol>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your Kaiser Permanente denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="imr-california">California's IMR Process (DMHC)</h2>
 
 <p>California's Independent Medical Review (IMR) program is one of the most consumer-friendly external review processes in the country. It is administered by the California Department of Managed Health Care (DMHC) and is available to all Kaiser members in California.</p>

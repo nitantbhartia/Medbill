@@ -161,6 +161,12 @@ register("mental-health-billing-and-parity-rights", {
     <strong>Wondering how much your insurer should have paid for your denied therapy sessions?</strong> Use the <a href="/calculator">BillKarma cost calculator</a> &mdash; enter the CPT code from your denial letter to see the Medicare benchmark rate and gauge how far off your insurer's reimbursement actually was.
 </div>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your mental health denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="out-of-network">6. Out-of-network mental health rights</h2>
 
 <p>Finding an in-network mental health provider can be genuinely difficult—therapist and psychiatrist networks are notoriously thin. Many patients end up going out-of-network. Here's what you're entitled to:</p>

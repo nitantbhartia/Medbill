@@ -161,6 +161,12 @@ register("how-to-dispute-medicare-bill", {
 
 {_embed("dispute", title="Dispute a Medicare Bill", subtitle="BillKarma checks your bill against Medicare rates automatically.")}
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your Medicare Summary Notice, denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="1800medicare">Using 1-800-MEDICARE</h2>
 
 <p>The 1-800-MEDICARE line (1-800-633-4227) is available 24 hours a day, 7 days a week. Use it to:</p>

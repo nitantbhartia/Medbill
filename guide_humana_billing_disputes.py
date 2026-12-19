@@ -102,6 +102,12 @@ register("humana-billing-disputes-guide", {
     <li><strong>Level 5 &mdash; Federal Court:</strong> Available if the amount in controversy exceeds the threshold ($1,870 in 2026).</li>
 </ol>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your Humana denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="expedited">Expedited Appeals for Urgent Situations</h2>
 
 <p>An expedited appeal is appropriate when the standard timeline would jeopardize your life, health, or ability to regain maximum function. Examples include:</p>

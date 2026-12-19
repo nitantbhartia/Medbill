@@ -134,6 +134,12 @@ register("medicare-advantage-billing-problems", {
     <li><strong>Level 4 &mdash; Medicare Appeals Council:</strong> Same as Original Medicare. Federal court is the final option for high-dollar disputes.</li>
 </ol>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your Medicare Advantage denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="cms-complaints">Filing CMS Complaints Against MA Plans</h2>
 
 <p>Beyond the formal appeals process, you can file complaints directly with CMS:</p>

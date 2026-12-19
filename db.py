@@ -65,6 +65,8 @@ def _run_migrations(db):
                                       # Web appeals: the plan bought, the payment, and an email the person gave for reminders.
                                       "web_plan": "TEXT", "web_session_id": "TEXT", "web_payment_intent": "TEXT",
                                       "web_email": "TEXT", "web_email_token": "TEXT", "web_emails_sent": "TEXT",
+                                      # "es" when started from the Spanish page: its English pages link the Spanish guide to them.
+                                      "lang": "TEXT",
                                       # The browser key, encrypted, from checkout until the email with the link back goes out.
                                       "web_link": "TEXT"})
     # The partner code (config.PARTNER_REF_PATTERN) that sent a web appeal, for /ops/partners. Nothing else about the referral.
@@ -102,6 +104,7 @@ def _run_migrations(db):
         "billing_phone": "TEXT", "billing_email": "TEXT", "billing_address": "TEXT", "account_number": "TEXT",
         "sent_at": "TIMESTAMP", "sent_channel": "TEXT",
     })
+    ensure_columns("bills", {"eob_denial_code": "TEXT"})
     db.execute("CREATE INDEX IF NOT EXISTS idx_bills_referral ON bills(referral_code, created_at)")
     db.execute("CREATE INDEX IF NOT EXISTS idx_device_appeals_referral ON device_appeals(referral_code, created_at)")
     ensure_columns(

@@ -188,6 +188,7 @@ input, select, textarea { font: inherit; min-width: 0; max-width: 100%; }
 .bk-home-hero .bk-lede { margin-top: 24px; max-width: 54ch; }
 .bk-home-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 28px; }
 .bk-home-note { margin: 14px 0 0; font-size: 14.5px; color: var(--muted); }
+.bk-home-alt { margin: 28px 0 0; padding-top: 18px; border-top: 1px solid var(--rule); max-width: 520px; font-size: 16px; color: var(--ink-2); }
 .bk-promise { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 26px 0 0; padding: 0; list-style: none; font-size: 15.5px; color: var(--ink-2); }
 .bk-promise li { display: flex; align-items: center; gap: 8px; }
 .bk-promise li::before { content: ""; width: 7px; height: 12px; border-right: 2.5px solid var(--action); border-bottom: 2.5px solid var(--action); transform: rotate(45deg) translateY(-2px); }
@@ -243,6 +244,20 @@ input, select, textarea { font: inherit; min-width: 0; max-width: 100%; }
 .bk-findings div { padding: 22px 0; border-bottom: 1px solid var(--rule); }
 .bk-findings h3 { margin: 0 0 6px; font-size: 19px; }
 .bk-findings p { margin: 0; color: var(--ink-2); }
+
+/* ---------- Data report (insurer denial report): findings, sortable tables, bars, cite box ---------- */
+.bk-report-findings { margin: 20px 0; padding-left: 22px; list-style: decimal; max-width: 72ch; font-size: 17px; line-height: 1.55; }
+.bk-report-findings li { margin-bottom: 12px; }
+.bk-table th button { all: unset; cursor: pointer; }
+.bk-table th button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.bk-table th[aria-sort="ascending"] button::after { content: " \2191"; }
+.bk-table th[aria-sort="descending"] button::after { content: " \2193"; }
+.bk-bar { display: inline-block; height: 10px; margin-right: 8px; background: var(--ink); border-radius: 2px; vertical-align: middle; }
+.bk-report-shares { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 16px; }
+.bk-report-shares img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: var(--r-card); }
+.bk-report-code { width: 100%; font-family: var(--mono); font-size: 13px; padding: 10px; border: 1px solid var(--rule); border-radius: var(--r-control); }
+.bk-report-cite { margin-top: 48px; padding: 22px 24px; background: var(--mark-soft); border-radius: var(--r-card); }
+.bk-report-cite h2 { margin: 0 0 8px; font-size: 19px; }
 .bk-price { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 64px; align-items: start; }
 .bk-price-table { background: var(--paper); border: 1px solid var(--rule-strong); border-radius: var(--r-card); overflow: hidden; }
 .bk-price-table div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 22px; border-bottom: 1px solid var(--rule); font-size: 16.5px; }

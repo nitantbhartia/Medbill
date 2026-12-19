@@ -134,6 +134,12 @@ register("insurance-claim-denied-what-to-do", {
 
 <p><strong>Peer-to-peer review:</strong> Before or during the internal appeal, your doctor can request a peer-to-peer review&mdash;a direct conversation with the insurer&rsquo;s medical reviewer. Many denials are overturned at this stage when a physician speaks directly to another physician. Ask your doctor to request this immediately upon denial.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="erisa-plans">5. ERISA plans: employer insurance appeals</h2>
 
 <p>If your health insurance comes through your employer and is self-funded (the employer pays claims directly using an administrator like Cigna or Aetna as a third-party processor), your plan is governed by <strong>ERISA</strong> rather than state insurance law:</p>

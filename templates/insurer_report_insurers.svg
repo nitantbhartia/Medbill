@@ -1,0 +1,11 @@
+{% set ranked = insurers | selectattr("rank") | list %}{% set shown = ranked[:5] + ranked[-5:] %}{% set top = shown[0].denial_rate %}<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="In-network denial rates for the five highest and five lowest ranked HealthCare.gov insurers, claims year {{ f.year }}">
+  <rect width="1200" height="630" fill="#F4F5F7"/>
+  <text x="60" y="70" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#0E1726">In-network claim denial rates, HealthCare.gov plans, {{ f.year }}</text>
+  <text x="60" y="106" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#5B6676">Five highest and five lowest of {{ f.ranked_insurers }} insurers with at least {{ "{:,}".format(f.min_claims) }} claims. All insurers: {{ "%.1f"|format(f.national.denial_rate * 100) }}%.</text>
+  {% for item in shown %}{% set y = 140 + loop.index0 * 42 + (16 if loop.index0 >= 5 else 0) %}
+  <text x="60" y="{{ y + 22 }}" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#0E1726">{{ item.name | truncate(40, True, "...") }}</text>
+  <rect x="520" y="{{ y + 4 }}" width="{{ (item.denial_rate / top * 540) | round(1) }}" height="24" fill="{{ '#0E1726' if loop.index0 < 5 else '#5B6676' }}"/>
+  <text x="{{ 530 + (item.denial_rate / top * 540) | round(1) }}" y="{{ y + 22 }}" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0E1726">{{ "%.1f"|format(item.denial_rate * 100) }}%</text>
+  {% endfor %}
+  <text x="60" y="600" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#5B6676">Source: CMS Transparency in Coverage data. A higher rate is not proof of wrongdoing. {{ url }}</text>
+</svg>

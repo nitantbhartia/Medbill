@@ -1,4 +1,7 @@
-"""Search pages for people who just got an insurance denial: /denial-codes/ and /insurance-denials/, and their sitemap."""
+"""Search pages for people who just got an insurance denial: /denial-codes/, /insurance-denials/, the 2026 Insurer Denial
+Report and their sitemap."""
+
+from datetime import date
 
 from fastapi import APIRouter, Request
 from fastapi.responses import HTMLResponse, RedirectResponse, Response
@@ -7,6 +10,7 @@ from fastapi.templating import Jinja2Templates
 import config
 import denial_codes
 import insurer_denial_pages
+import insurer_report
 import insurer_stats
 
 router = APIRouter()
@@ -85,8 +89,50 @@ async def insurance_denials_page(request: Request, slug: str):
                    info=info, faqs=insurer_denial_pages.faqs(info))
 
 
+@router.get(insurer_report.PATH, response_class=HTMLResponse)
+async def insurer_report_page(request: Request):
+    findings = insurer_report.findings()
+    if not findings:
+        return _not_found(request, "The insurer denial report is being refreshed.")
+    national = findings["national"]
+    published = date.fromisoformat(config.INSURER_REPORT_PUBLISHED)
+    return _render(request, "insurer_report_2026.html", insurer_report.PATH,
+                   f"{insurer_report.TITLE}: Claim Denial Rates by Insurer and State",
+                   f"HealthCare.gov insurers denied {national['denial_rate']:.1%} of in-network claims in {findings['year']}, per CMS data. "
+                   "Every insurer and state ranked, how rarely people appeal, and a free CSV.",
+                   f=findings, insurers=insurer_report.insurers(), states=insurer_report.states(),
+                   csv_files=insurer_report.CSV_FILES, share_images=insurer_report.SHARE_IMAGES, site=_base(),
+                   published=config.INSURER_REPORT_PUBLISHED, published_text=f"{published:%B} {published.day}, {published.year}",
+                   og_image=f"{_base()}{insurer_report.SHARE_IMAGES['summary']}")
+
+
+@router.get(insurer_report.PATH + "{filename}")
+async def insurer_report_csv(filename: str):
+    table = next((table for table, name in insurer_report.CSV_FILES.items() if name == filename), None)
+    if not table:
+        return Response("Not found", status_code=404, media_type="text/plain")
+    return Response(insurer_report.csv_text(table), media_type="text/csv",
+                    headers={"Content-Disposition": f'attachment; filename="{filename}"'})
+
+
+def _share_image(kind: str) -> Response:
+    svg = templates.get_template(f"insurer_report_{kind}.svg").render(f=insurer_report.findings(), insurers=insurer_report.insurers(),
+                                                                      url=f"{_base()}{insurer_report.PATH}".split("://")[-1])
+    return Response(content=svg, media_type="image/svg+xml", headers={"Cache-Control": "public, max-age=86400"})
+
+
+@router.get(insurer_report.SHARE_IMAGES["summary"])
+async def insurer_report_summary_image():
+    return _share_image("summary")
+
+
+@router.get(insurer_report.SHARE_IMAGES["insurers"])
+async def insurer_report_insurers_image():
+    return _share_image("insurers")
+
+
 def sitemap_paths() -> list[str]:
-    return (["/denial-codes/"] + [f"/denial-codes/{item['slug']}/" for item in denial_codes.all_pages()]
+    return ([insurer_report.PATH, "/denial-codes/"] + [f"/denial-codes/{item['slug']}/" for item in denial_codes.all_pages()]
             + ["/insurance-denials/"] + [f"/insurance-denials/{item['slug']}/" for item in insurer_denial_pages.all_pages()])
 
 

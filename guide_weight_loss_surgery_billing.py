@@ -199,6 +199,12 @@ register("weight-loss-surgery-billing", {
 
 <p>For a detailed walkthrough of the insurance appeal process, including letter templates, see our <a href="/guides/how-to-appeal-insurance-denial/">guide to appealing insurance denials</a>.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="coe-discounts">6. Centers of Excellence and bundled pricing</h2>
 
 <p>A bariatric Center of Excellence (COE) is a facility accredited by the Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program (MBSAQIP). These centers meet strict volume, outcomes, and safety standards. Many insurers require surgery at an MBSAQIP-accredited center for coverage.</p>

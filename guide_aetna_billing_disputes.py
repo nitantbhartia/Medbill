@@ -83,6 +83,12 @@ register("aetna-insurance-billing-disputes", {
     </tbody>
 </table>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your Aetna denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="iro">The IRO External Review Process</h2>
 
 <p>After exhausting Aetna's internal appeal levels, you have the right to request independent external review. The IRO is accredited by URAC or similar body and has no financial relationship with Aetna. Its decision is <strong>legally binding on Aetna</strong> in most states under the ACA and applicable state law.</p>

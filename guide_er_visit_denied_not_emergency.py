@@ -154,6 +154,12 @@ register("er-visit-denied-not-emergency", {
 
 <div class="key-takeaway"><h3>Key takeaway</h3><p>An insurance appeal settles what the plan pays. It does not check whether the hospital charged correctly. While your appeal is open, you can <a href="/scan">check your ER bill free</a> for duplicate charges and line items priced far above Medicare rates.</p></div>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your ER denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="letter">6. Short appeal letter wording</h2>
 
 <p>Keep your letter to one page. Fill in the brackets and attach your records. Use the regulation for your plan type from the table above.</p>

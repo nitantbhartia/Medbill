@@ -141,6 +141,12 @@ register("aba-therapy-insurance-coverage", {
     <li><strong>File a state insurance department complaint.</strong> For fully-insured plans, your state insurance commissioner can investigate parity violations and mandate coverage.</li>
 </ul>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your ABA denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="medicaid-epsdt">6. Medicaid EPSDT: ABA for children regardless of state mandate</h2>
 
 <p>If your child is covered by Medicaid, the Early and Periodic Screening, Diagnostic and Treatment (EPSDT) benefit applies. Under EPSDT, Medicaid must cover any medically necessary treatment for children under 21&mdash;including ABA therapy&mdash;regardless of whether the state has a specific autism mandate and regardless of any benefit limits that apply to adult Medicaid beneficiaries.</p>

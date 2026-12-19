@@ -115,7 +115,7 @@ register("internal-appeal-vs-external-review", {
     <li><strong>Grandfathered plans</strong> (older plans that have kept their grandfathered status under the Affordable Care Act). These are generally exempt from section 147.136. The external review rules do apply to them for certain surprise billing disputes (45 CFR 147.136(a)(1)(ii)).</li>
 </ul>
 
-<p>Not sure which you have? Your denial notice should say how to request external review. You can also call your plan or your state insurance department and ask.</p>
+<p>Not sure which you have? Your denial notice should say how to request external review. You can also call your plan or your state insurance department and ask. Our <a href="/external-review/">external review by state</a> pages list who runs it, the deadline and any fee in each state.</p>
 
 <p>Medicare and Medicaid use different systems. For Original Medicare, see <a href="/guides/how-to-dispute-medicare-bill/">how to dispute a Medicare bill</a>. Medicaid uses plan appeals and state fair hearings, and details vary by state.</p>
 

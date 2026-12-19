@@ -129,6 +129,12 @@ register("ai-insurance-claim-denials-appeal", {
 
 <div class="key-takeaway"><h3>Key takeaway</h3><p>While your appeal is open, the hospital bill can still contain its own mistakes, like duplicate charges. <a href="/scan">Check your hospital bill free</a> to compare each line with Medicare rates.</p></div>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="what-to-write">6. What to write in your appeal</h2>
 
 <p>Keep it short and factual. A clear letter usually covers:</p>

@@ -356,6 +356,12 @@ complaint with your state insurance commissioner can accelerate resolution. Insu
 to respond to commissioner inquiries within a set timeframe, and the complaint creates a formal
 record. Your state&rsquo;s insurance department website has the complaint filing form.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your drug denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="documentation">7. Documentation you need for a successful appeal</h2>
 
 <p>The most common reason GLP-1 appeals fail is insufficient documentation &mdash; not because the

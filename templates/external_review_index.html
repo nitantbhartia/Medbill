@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+{% import "_macros.html" as seo with context %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("External review", "/external-review/")]) }}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":{{ og_title | tojson }},"url":"{{ canonical_url }}","description":{{ meta_description | tojson }},"isPartOf":{"@type":"WebSite","name":"BillKarma","url":"{{ request.url.scheme }}://{{ request.url.netloc }}/"}}
+</script>
+{% endblock %}
+
+{% block content %}
+<section class="bk-hero">
+    <div class="bk-wrap">
+        <h1>Health insurance external review by state</h1>
+        <p class="bk-lede">When your plan still says no after your internal appeal, you can ask for an independent external review. A reviewer outside your plan decides, and the plan must follow the decision. Most states run their own process for plans they regulate; CMS lists {{ states | selectattr("federal") | list | length }} that use the federal process instead. The federal minimum gives you at least 4 months to ask.</p>
+    </div>
+</section>
+
+<div class="bk-wrap" style="padding-top: 8px; padding-bottom: 88px">
+    <div class="bk-table-box">
+        <table class="bk-table">
+            <thead><tr><th>State</th><th>Process</th><th>Deadline to ask</th><th>Expedited decision</th><th>Fee</th></tr></thead>
+            <tbody>
+                {% for item in states %}
+                <tr>
+                    <td><a href="/external-review/{{ item.slug }}/">{{ item.name }}</a></td>
+                    <td>{% if item.federal %}Federal{% else %}State{% endif %}</td>
+                    <td>{{ item.deadline or "Not confirmed; at least 4 months federally" }}</td>
+                    <td>{{ item.expedited or "Not confirmed; 72 hours federally" }}</td>
+                    <td>{{ item.fee or "Not confirmed; $25 at most federally" }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <p style="margin-top: 12px; font-size: 14px; color: var(--muted)">From state insurance department pages, state law and <a href="{{ cms_url }}" rel="noopener">CMS&rsquo;s list of state external review processes</a>, checked {{ checked_on }}. Each state page names its sources. These rules cover individual plans and job-based plans bought from an insurer. Self-funded employer plans, Medicaid and Medicare have their own processes. BillKarma is not a law firm, and this is general information, not legal advice.</p>
+
+    <section class="bk-cta-band" style="margin-top: 40px">
+        <div>
+            <h2>Check your denial free</h2>
+            <p>Start from your denial letter. We help you work out the reason, the deadline and the next step.</p>
+        </div>
+        <div><a href="/appeals/" class="bk-btn" data-cta="external-review-check-denial">Check your denial free</a></div>
+    </section>
+
+    <p style="margin-top: 32px">New to this? Read <a href="/guides/internal-appeal-vs-external-review/">internal appeal vs. external review</a>, see <a href="/insurance-denials/">denial rates by insurer</a>, or <a href="/denial-codes/">look up a denial code</a>.</p>
+</div>
+{% endblock %}

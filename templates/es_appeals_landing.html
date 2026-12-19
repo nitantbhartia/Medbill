@@ -1,0 +1,67 @@
+{% extends "es_base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+<script type="application/ld+json">{{ faq_json | safe }}</script>
+{% endblock %}
+
+{% block content %}
+<div class="bk-wrap" style="padding-top: 56px; padding-bottom: 80px">
+    <p class="bk-eyebrow">Apelaciones al seguro m&eacute;dico</p>
+    <h1 style="margin: 0; max-width: 860px; font-size: clamp(36px, 5vw, 56px); line-height: 1.06; letter-spacing: -0.03em; font-weight: 800">
+        &iquest;Su seguro neg&oacute; su reclamo? <span class="bk-mark">Apele hoy mismo.</span></h1>
+    <p class="bk-lede" style="max-width: 660px; margin-top: 18px">Suba la carta de negaci&oacute;n (denial letter) o el estado de cuenta que dice &ldquo;denied&rdquo;. En m&aacute;s o menos un minuto ver&aacute; por qu&eacute; dijeron que no, su fecha l&iacute;mite y qu&eacute; hace fuerte una apelaci&oacute;n. Es gratis.</p>
+
+    <div class="bk-box" style="max-width: 720px; margin-top: 28px; border-left: 4px solid var(--ink)">
+        <strong>Importante: la carta de apelaci&oacute;n se escribe en ingl&eacute;s.</strong>
+        Las aseguradoras procesan las apelaciones en ingl&eacute;s, as&iacute; que la carta que usted env&iacute;a est&aacute; en ingl&eacute;s. Las p&aacute;ginas de su caso tambi&eacute;n est&aacute;n en ingl&eacute;s; esta otra p&aacute;gina le explica cada parte en espa&ntilde;ol: <a href="/es/apelaciones/su-caso/">gu&iacute;a de su caso</a>. Usted tiene derecho a pedirle a su plan ayuda gratis en espa&ntilde;ol, como un int&eacute;rprete por tel&eacute;fono.
+    </div>
+
+    <section id="empezar" style="margin-top: 32px; max-width: 720px">
+        {% if error %}<div role="alert" class="bk-box" style="border: 2px solid var(--ink); margin-bottom: 16px">{{ error }}</div>{% endif %}
+        {% if open %}
+        <form method="post" action="/appeals/start" enctype="multipart/form-data" class="bk-box" style="padding: 28px" onsubmit="this.querySelector('button').disabled=true;this.querySelector('button').textContent='Leyendo su carta…';bkTrack('web_appeal_upload')">
+            <input type="hidden" name="lang" value="es">
+            <label class="bk-label" for="pages">Su carta de negaci&oacute;n o el estado de cuenta del seguro (EOB)</label>
+            <input class="bk-input" id="pages" name="pages" type="file" accept="image/jpeg,image/png,image/heic,image/webp,application/pdf" multiple required style="padding: 14px">
+            <p class="bk-muted" style="margin: 10px 0 0; font-size: 14px">Fotos de cada p&aacute;gina, capturas de pantalla de la aplicaci&oacute;n de su seguro o el PDF. Hasta {{ config.WEB_APPEAL_MAX_FILES }} archivos.</p>
+            <button class="bk-btn" type="submit" style="margin-top: 20px; width: 100%">Revisar mi negaci&oacute;n gratis</button>
+            <p class="bk-muted" style="margin: 12px 0 0; font-size: 13px">No guardamos su nombre ni su n&uacute;mero de miembro completo. Borramos nuestra copia de su carta de negaci&oacute;n cuando su apelaci&oacute;n se env&iacute;a.</p>
+        </form>
+        <p class="bk-muted" style="font-size: 14px">&iquest;Ya empez&oacute; una apelaci&oacute;n? Encu&eacute;ntrela en <a href="/appeals/" lang="en" hreflang="en">sus apelaciones</a> (en ingl&eacute;s).</p>
+        {% else %}
+        <div class="bk-box"><strong>Las apelaciones en la web abren pronto.</strong> Mientras tanto, lea nuestras gu&iacute;as en espa&ntilde;ol sobre <a href="/es/#negaciones">qu&eacute; hacer si su seguro le neg&oacute; un reclamo</a>.</div>
+        {% endif %}
+    </section>
+
+    <section style="margin-top: 64px">
+        <h2 class="bk-h2">C&oacute;mo funciona</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 16px">
+            <div class="bk-box"><p class="bk-num">1</p><h3 class="bk-h3">Vea por qu&eacute; dijeron que no</h3><p class="bk-muted">Leemos la raz&oacute;n y los c&oacute;digos, y le decimos en palabras sencillas si le toca a usted apelar o si es un error de facturaci&oacute;n que debe corregir el proveedor.</p></div>
+            <div class="bk-box"><p class="bk-num">2</p><h3 class="bk-h3">Arme un caso fuerte</h3><p class="bk-muted">Su fecha l&iacute;mite, lo que su plan le tiene que enviar y los papeles que cambian estas decisiones, como una carta de su m&eacute;dico.</p></div>
+            <div class="bk-box"><p class="bk-num">3</p><h3 class="bk-h3">Env&iacute;e la apelaci&oacute;n</h3><p class="bk-muted">Una carta en ingl&eacute;s escrita seg&uacute;n la raz&oacute;n que le dieron y las reglas de su plan. Desc&aacute;rguela, o la enviamos por correo o por fax por usted y llevamos la cuenta de las fechas.</p></div>
+        </div>
+    </section>
+
+    <section style="margin-top: 64px">
+        <h2 class="bk-h2">Precios</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 16px">
+            <div class="bk-box"><h3 class="bk-h3">La revisi&oacute;n</h3><p style="font-size: 32px; font-weight: 800; margin: 4px 0">Gratis</p><p class="bk-muted">Qu&eacute; significa la negaci&oacute;n, su fecha l&iacute;mite y qu&eacute; papeles juntar.</p></div>
+            <div class="bk-box"><h3 class="bk-h3">Su carta de apelaci&oacute;n</h3><p style="font-size: 32px; font-weight: 800; margin: 4px 0">${{ '%.2f'|format(letter_price) }}</p><p class="bk-muted">En ingl&eacute;s, escrita seg&uacute;n la raz&oacute;n que le dieron y las reglas de su plan, con sus p&aacute;ginas en un solo PDF. Usted la env&iacute;a.</p></div>
+            <div class="bk-box" style="border: 2px solid var(--ink)"><h3 class="bk-h3">Todo por usted</h3><p style="font-size: 32px; font-weight: 800; margin: 4px 0">${{ '%.0f'|format(all_in_price) }}</p><p class="bk-muted">La carta, enviada por usted por correo certificado de USPS o por fax, una nota para pedir al proveedor que detenga el cobro, la solicitud para el siguiente nivel si vuelven a decir que no y recordatorios de su fecha l&iacute;mite.</p></div>
+        </div>
+        <p class="bk-muted" style="font-size: 14px; margin-top: 12px">El pago, las cartas y los correos electr&oacute;nicos de recordatorio est&aacute;n en ingl&eacute;s.</p>
+    </section>
+
+    <section style="margin-top: 64px; max-width: 760px">
+        <h2 class="bk-h2">Preguntas frecuentes</h2>
+        {% for q, a in faqs %}
+        <h3 class="bk-h3">{{ q }}</h3>
+        <p class="bk-muted">{{ a }}</p>
+        {% endfor %}
+        <p style="margin-top: 24px">{% if open %}<a class="bk-btn-outline" href="#empezar">Revisar mi negaci&oacute;n</a> &nbsp; {% endif %}<a href="/es/#negaciones">Gu&iacute;as sobre negaciones del seguro</a></p>
+    </section>
+</div>
+{% endblock %}
