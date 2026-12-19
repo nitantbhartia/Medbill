@@ -48,7 +48,7 @@ def _box(slug: str) -> str:
 @pytest.mark.parametrize("slug", CROSS_LINKED_GUIDES)
 def test_denial_guides_get_one_appeals_box_with_no_promises(slug, monkeypatch):
     _appeals(monkeypatch, True)
-    assert GUIDES[slug]["body"].count('href="/appeals/"') == 1
+    assert GUIDES[slug]["body"].count("Check your denial free") == 1  # one "What BillKarma does" box per guide
     box = _box(slug)
     assert "not a law firm" in box and "Check your denial free" in box
     assert not re.search(r"owe|win|chance|success|guarantee", box, re.I)
@@ -110,3 +110,22 @@ def test_results_page_hides_the_denial_link_while_appeals_is_off(monkeypatch):
     _appeals(monkeypatch, False)
     page = client.get(f"/results/{_bill_with_denial('CO-50')}").text
     assert page and "Your insurer denied part of this" not in page
+
+
+def test_denial_guide_boxes_send_people_to_the_denial_check_not_the_bill_scanner():
+    import re
+    from guides import get_guide
+    for slug in ("how-to-appeal-insurance-denial", "addiction-treatment-billing"):
+        body = get_guide(slug)["body"]
+        for box in re.findall(r'<div class="guide-cta-inline">(.*?)</div>', body, re.S):
+            if "denial" in box.lower():
+                assert 'href="/scan' not in box, (slug, box[:80])
+    body = get_guide("addiction-treatment-billing")["body"]
+    assert "ASAM-based appeal language" not in body and "identify parity violations" not in body
+
+
+def test_guide_calculator_frames_size_to_their_content():
+    from fastapi.testclient import TestClient
+    from main import app
+    page = TestClient(app).get("/guides/how-to-appeal-insurance-denial/").text
+    assert 'iframe[src^="/calculator/embed"]' in page and "ResizeObserver" in page

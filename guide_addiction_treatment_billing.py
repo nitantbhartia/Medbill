@@ -145,7 +145,7 @@ register("addiction-treatment-billing", {
 </div>
 
 <div class="guide-cta-inline">
-    <p><strong>Facing a SUD treatment coverage denial?</strong> <a href="/scan">Upload your denial letter to BillKarma</a>&mdash;we analyze the denial against your plan&rsquo;s medical benefits, identify potential parity violations, and generate an appeal letter citing the specific MHPAEA requirements that apply to your plan.</p>
+    <p><strong>Facing a SUD treatment coverage denial?</strong> <a href="/appeals/">Upload your denial letter to BillKarma</a>. You&rsquo;ll see why they said no and your deadline, free, and can get an appeal letter that asks your plan for the criteria it used, which parity rules let you request.</p>
 </div>
 
 <h2 id="insurer-tactics">5. Common insurer denial tactics</h2>
@@ -193,7 +193,7 @@ register("addiction-treatment-billing", {
 
 
 <div class="key-takeaway">
-    <strong>Dealing with a SUD treatment billing dispute?</strong> <a href="/scan">Upload your denial or bill to BillKarma</a>&mdash;we identify parity violations, generate ASAM-based appeal language, and provide a state-specific parity complaint template.
+    <strong>Dealing with a SUD treatment billing dispute?</strong> If it&rsquo;s a denial, <a href="/appeals/">upload the denial letter</a> to see why they said no and your deadline. If it&rsquo;s a bill, <a href="/scan">check the bill</a> for duplicate charges and prices far above Medicare.
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

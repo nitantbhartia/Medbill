@@ -199,6 +199,25 @@
         if (bar && !barShown && pct > 0.28) { bar.classList.add('shown'); barShown = true; }
     }, { passive: true });
 
+    // Calculator frames come from this site: size each to its content, and again when results appear, so no empty band shows
+    document.querySelectorAll('.article-body iframe[src^="/calculator/embed"]').forEach(function(frame) {
+        function fit() {
+            try {
+                var doc = frame.contentDocument;
+                if (!doc || !doc.body) return;
+                var r = doc.body.getBoundingClientRect(), cs = doc.defaultView.getComputedStyle(doc.body);
+                var h = Math.ceil(r.height + parseFloat(cs.marginTop) + parseFloat(cs.marginBottom));  // the content, not the frame's own height
+                if (h > 0) frame.style.height = h + 'px';
+            } catch (e) { /* leave the fixed height */ }
+        }
+        function watch() {
+            fit();
+            try { if (window.ResizeObserver) new ResizeObserver(fit).observe(frame.contentDocument.body); } catch (e) {}
+        }
+        frame.addEventListener('load', watch);
+        try { if (frame.contentDocument && frame.contentDocument.readyState === 'complete' && frame.contentDocument.body.childElementCount) watch(); } catch (e) {}
+    });
+
     // Appeals links inside the article, so the funnel shows which guides send people to Appeals
     document.querySelectorAll('.article-body a[href^="/appeals/"]').forEach(function(link) {
         link.addEventListener('click', function() { bkTrack('guide_inline_appeal', {guide: '{{ guide.slug }}'}); });
