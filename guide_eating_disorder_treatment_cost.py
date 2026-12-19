@@ -167,6 +167,12 @@ register("eating-disorder-treatment-insurance", {
 
 {_embed(mode="cost", title="Look up Medicare rates for eating disorder treatment codes", subtitle="Enter a CPT or HCPCS code to see the Medicare benchmark rate.")}
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="resources">7. Organizations that help with insurance navigation</h2>
 
 <table>

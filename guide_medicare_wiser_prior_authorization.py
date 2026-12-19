@@ -180,6 +180,12 @@ register("medicare-wiser-prior-authorization", {
 
 <p><strong>Who to call:</strong> 1-800-MEDICARE (1-800-633-4227; TTY 1-877-486-2048), or your <strong>State Health Insurance Assistance Program (SHIP)</strong>, which Medicare.gov says gives free help with denials and appeals (find yours at shiphelp.org). If a bill goes to collections or ends up in court, consider talking to a consumer attorney or legal aid.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your Medicare Summary Notice, denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="news">7. The debate: what critics and CMS say</h2>
 
 <p>The figures below come from news reports and advocacy groups, not CMS audits, and some are disputed.</p>

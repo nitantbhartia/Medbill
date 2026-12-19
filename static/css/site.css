@@ -188,6 +188,7 @@ input, select, textarea { font: inherit; min-width: 0; max-width: 100%; }
 .bk-home-hero .bk-lede { margin-top: 24px; max-width: 54ch; }
 .bk-home-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 28px; }
 .bk-home-note { margin: 14px 0 0; font-size: 14.5px; color: var(--muted); }
+.bk-home-alt { margin: 28px 0 0; padding-top: 18px; border-top: 1px solid var(--rule); max-width: 520px; font-size: 16px; color: var(--ink-2); }
 .bk-promise { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 26px 0 0; padding: 0; list-style: none; font-size: 15.5px; color: var(--ink-2); }
 .bk-promise li { display: flex; align-items: center; gap: 8px; }
 .bk-promise li::before { content: ""; width: 7px; height: 12px; border-right: 2.5px solid var(--action); border-bottom: 2.5px solid var(--action); transform: rotate(45deg) translateY(-2px); }

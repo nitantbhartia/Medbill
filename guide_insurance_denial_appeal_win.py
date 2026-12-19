@@ -273,6 +273,12 @@ register("how-to-appeal-insurance-denial-and-win", {
     <strong>Coding errors are the easiest wins.</strong> <a href="/scan">Upload your denied bill to BillKarma</a> to check whether a CPT or ICD-10 coding error caused the denial. A corrected code resubmission has the highest success rate of any appeal type and often resolves within days.
 </div>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="expedited-appeals">6. Expedited appeals for urgent care</h2>
 
 <p>If waiting for the standard 30-day appeal timeline would seriously jeopardize your health, you have the right to an <strong>expedited (urgent) appeal</strong>. The insurer must respond within <strong>72 hours</strong>.</p>

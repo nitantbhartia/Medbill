@@ -203,6 +203,12 @@ register("how-to-appeal-insurance-denial", {
     <strong>Wondering what the denied service actually should have cost?</strong> Use the <a href="/calculator">BillKarma pricing calculator</a> to see the Medicare benchmark for your CPT code &mdash; knowing that number before you write your appeal letter gives you a concrete figure to reference.
 </div>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="appeal-letter">5. Appeal letter template</h2>
 
 <p>Here&rsquo;s a complete sample appeal letter for a &ldquo;not medically necessary&rdquo; MRI denial. Adapt this to your situation by replacing the bracketed information:</p>

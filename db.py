@@ -102,6 +102,7 @@ def _run_migrations(db):
         "billing_phone": "TEXT", "billing_email": "TEXT", "billing_address": "TEXT", "account_number": "TEXT",
         "sent_at": "TIMESTAMP", "sent_channel": "TEXT",
     })
+    ensure_columns("bills", {"eob_denial_code": "TEXT"})
     db.execute("CREATE INDEX IF NOT EXISTS idx_bills_referral ON bills(referral_code, created_at)")
     db.execute("CREATE INDEX IF NOT EXISTS idx_device_appeals_referral ON device_appeals(referral_code, created_at)")
     ensure_columns(

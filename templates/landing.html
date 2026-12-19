@@ -20,6 +20,9 @@
         </div>
         <p class="bk-drop-status" id="bill-status" role="status"></p>
         <p class="bk-home-note">No account, no card.{% if config.APP_STORE_ID %} <a href="https://apps.apple.com/app/id{{ config.APP_STORE_ID }}">Get the iPhone app</a>{% endif %}</p>
+        {% if appeals_open() %}
+        <p class="bk-home-alt">Insurance denied your claim? <a href="/appeals/" class="bk-link" onclick="bkTrack('home_appeal_path')">Check the denial free</a></p>
+        {% endif %}
     </div>
 
     <figure class="bk-found" aria-label="Example result">
@@ -102,7 +105,11 @@
         </details>
         <details>
             <summary>Does this work if I have insurance?</summary>
+            {% if appeals_open() %}
+            <p>Yes, for what the hospital billed you. If your insurer denied the claim, that&rsquo;s an appeal to the insurer. <a href="/appeals/" onclick="bkTrack('home_faq_appeal')">Upload the denial</a> to see why they said no and your deadline, free.</p>
+            {% else %}
             <p>Yes, for what the hospital billed you. If your insurer denied the claim, that&rsquo;s an appeal to the insurer, which we don&rsquo;t handle; see <a href="/guides/how-to-appeal-insurance-denial/">how to appeal a denial</a>.</p>
+            {% endif %}
         </details>
         <details>
             <summary>Will the hospital lower my bill?</summary>

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import appeal_rules
 import config
 from db import get_db
 
@@ -26,6 +27,28 @@ def record(bill_id: int, eob_data: dict, bill_owed: float | None) -> None:
     with get_db() as db:
         db.execute("UPDATE bills SET eob_patient_owes = ?, eob_date = ?, eob_status = ? WHERE id = ?",
                    (owed, eob_data.get("bill_date"), status, bill_id))
+
+
+def appealable_denial_code(*documents: dict | None) -> str | None:
+    """The first code on a statement line that is a decision the plan made and the patient can appeal, like CO-50 or
+    PR-204, as "CO-50". Cost sharing (PR-1), the network discount (CO-45) and claim paperwork the provider fixes don't count."""
+    for document in documents:
+        for line in (document or {}).get("line_items") or []:
+            codes = line.get("adjustment_codes")
+            for raw in codes if isinstance(codes, list) else []:
+                match = appeal_rules.CODE.fullmatch("-".join(str(raw).upper().split()))
+                if not match:
+                    continue
+                category = appeal_rules.CODE_CATEGORY.get(match[2])
+                if category and appeal_rules.result_for(category, "post_service") == "appeal":
+                    return f"{match[1]}-{match[2]}" if match[1] else match[2]
+    return None
+
+
+def record_denial(bill_id: int, *documents: dict | None) -> None:
+    """Keep the appealable denial code the bill or its statement shows, so the results page can point to Appeals."""
+    with get_db() as db:
+        db.execute("UPDATE bills SET eob_denial_code = ? WHERE id = ?", (appealable_denial_code(*documents), bill_id))
 
 
 def view(bill: dict) -> dict | None:

@@ -149,6 +149,12 @@ register("insurers-not-paying-er-bills-no-surprises-act", {
 
 <p>Our <a href="/guides/how-to-appeal-insurance-denial/">insurance appeal guide</a> covers letters and deadlines in more detail.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your ER denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="whats-next">8. What&rsquo;s still moving (as of November 2026)</h2>
 
 <ul>

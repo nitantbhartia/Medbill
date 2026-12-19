@@ -94,7 +94,8 @@ Return a JSON object with this exact structure:
       "allowed_amount": 400.00,
       "insurance_paid": 300.00,
       "insurance_adjustment": 100.00,
-      "patient_responsibility": 100.00
+      "patient_responsibility": 100.00,
+      "adjustment_codes": ["CO-45"]
     }
   ]
 }
@@ -105,6 +106,7 @@ CRITICAL RULES:
 - If a field is not visible or unclear, use null.
 - modifiers: the 2-character modifier codes printed next to the procedure code (for example 91, RT, 26, 59), as a list; [] if none.
 - allowed_amount: on an insurance statement, the amount the plan allowed for the line; null on a hospital bill.
+- adjustment_codes: on an insurance statement, every claim adjustment reason or remark code printed for the line, with its group letters (for example CO-45, PR-1, CO-50, N130), as a list; [] if none is printed. Copy only printed codes.
 - unit_price: the price per unit, only when the bill prints one. page: the page number the line is on (1 for a single page).
 - insurer_name, billing_phone, billing_email and billing_address: copy only what is printed. Never guess or look anything up.
 - For total_patient_owes, look for labels including: "Outstanding balance", "Amount due", "Remaining responsibility", "Patient responsibility", "You owe", "Balance due".

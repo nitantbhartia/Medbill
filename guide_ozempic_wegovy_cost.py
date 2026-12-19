@@ -194,6 +194,12 @@ register("ozempic-wegovy-cost", {
     <strong>Need help fighting a GLP-1 denial?</strong> <a href="/fight-debt">BillKarma&rsquo;s advocacy team</a> has helped hundreds of patients win coverage for Wegovy and Zepbound. Get started for free.
 </div>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your drug denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">

@@ -184,6 +184,12 @@ register("prior-authorization", {
 <h3>Step 5: External appeal</h3>
 <p>If the internal appeal is denied and the amount in dispute is significant, you have the right to an external independent review. An independent organization (not your insurer) reviews the denial. Under federal law, plans must cover the service if the external reviewer approves it.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your prior authorization denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="expedited">6. Expedited appeals and urgent care situations</h2>
 
 <p>If waiting for a standard appeal timeline would seriously jeopardize your health or your ability to regain maximum function, you can request an <strong>expedited (urgent) appeal</strong>. The plan must respond within 72 hours. To qualify for expedited review, your physician typically needs to document that the standard timeline poses a health risk.</p>

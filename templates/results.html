@@ -133,6 +133,14 @@
         </div>
         {% endif %}
 
+        {% if denial_code and appeals_open() %}
+        <div class="bk-card" id="denial" style="margin: 24px 0">
+            <h2 class="bk-h3" style="margin: 0 0 8px">Your insurer denied part of this. You can appeal it.</h2>
+            <p style="margin: 0 0 12px">Your statement shows code {{ denial_code }}. That&rsquo;s a decision your plan made, not a hospital price, so it&rsquo;s appealed to the insurer. See what it means and your deadline, free.</p>
+            <a href="/appeals/start?code={{ denial_code | urlencode }}" class="bk-btn-outline bk-btn-sm" onclick="bkTrack('results_appeal_link', {code: '{{ denial_code }}'})">Appeal it</a>
+        </div>
+        {% endif %}
+
         <div class="bk-card" id="insurance" style="margin: 24px 0">
             {% if insurance and insurance.status == "mismatch" %}
             <h2 class="bk-h3" style="margin: 0 0 8px">This bill asks for more than your insurer says you owe</h2>

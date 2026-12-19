@@ -151,6 +151,12 @@ register("prior-authorization-for-medication", {
     <strong>Don&rsquo;t wait to start the appeal.</strong> PA approval timelines and appeal timelines both count as days you&rsquo;re without medication. Submit your appeal on day 1 of a denial. Apply for manufacturer assistance simultaneously. Your doctor&rsquo;s peer-to-peer review request can happen in parallel. These are not sequential steps&mdash;run them concurrently.
 </div>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your drug denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="gold-carding">6. Gold carding: exemptions for high-approval prescribers</h2>
 
 <p>Gold carding exempts a prescriber from prior authorization requirements for specific drug classes based on their historical approval rate. If a doctor&rsquo;s PA requests for a drug class are approved 90%+ of the time, requiring PA for that physician wastes everyone&rsquo;s time.</p>

@@ -109,6 +109,12 @@ register("blue-cross-blue-shield-billing-disputes", {
     <li><strong>Step 4 &mdash; Request IRO external review</strong> if Level 1 is denied. Most plans must offer this after one internal level; some require two internal levels first. Your denial letter will specify.</li>
 </ol>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your Blue Cross Blue Shield denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="denial-strategies">Common Denial Types and Appeal Strategies</h2>
 
 <table>
