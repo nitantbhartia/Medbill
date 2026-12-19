@@ -58,6 +58,11 @@
         </div>
     </div>
 
+    <div class="bk-box" style="margin-top: 40px">
+        <h2 class="bk-h3" style="margin-top: 0">Your members have hospital bills, too?</h2>
+        <p>The same code works for our free bill check, which compares each charge with what Medicare pays. Share <span class="bk-mono">{{ config.APP_URL.rstrip('/') }}/scan?ref={{ org or "your-org" }}</span> and the checks started from it are counted for you.</p>
+    </div>
+
     <h2 class="bk-h2" id="snippet" style="margin-top: 56px">Get your widget</h2>
     <p>Choose a short code for your organization: lowercase letters, digits and hyphens, 2 to 40 characters. It goes on every link so we can tell you how many people you sent.</p>
     <form class="bk-partner-form" method="get" action="/partners/#snippet">
