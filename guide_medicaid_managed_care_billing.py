@@ -97,6 +97,12 @@ register("medicaid-managed-care-billing-disputes", {
 
 <p>Your MCO must decide your standard appeal within <strong>30 days</strong> (or 45 days in some states with approved extensions). If the MCO misses this deadline, you may be able to escalate directly to a fair hearing.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your Medicaid plan&rsquo;s denial notice or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="aid-paid-pending">Aid Paid Pending: Keep Services While You Appeal</h2>
 
 <p>This is one of the most important and least-known Medicaid protections. If your MCO is reducing or terminating a service you are <em>currently receiving</em>, you can request that the service continue at the current level while your appeal is pending—this is called <strong>aid paid pending</strong> or continuation of benefits.</p>

@@ -136,6 +136,12 @@ register("insurance-stopped-covering-medication-january-2027", {
 
 <p>Our <a href="/guides/health-insurance-denial-appeal-guide/">denial appeal guide</a> has letter wording.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your drug denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="meanwhile">Paying cash while you wait</h2>
 
 <p>Ask for a short supply, such as 7 or 10 days, and compare prices at two or three pharmacies. Keep the receipt: if the exception is approved, ask the plan to pay you back. Cash bought with a coupon may not be refundable or <a href="/guides/trumprx-count-toward-deductible/">count toward your deductible</a>, so read the terms. More options are in <a href="/guides/prescription-drug-cost-without-insurance/">how to pay less for prescriptions</a>.</p>

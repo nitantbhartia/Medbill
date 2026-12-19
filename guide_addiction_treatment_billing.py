@@ -171,6 +171,12 @@ register("addiction-treatment-billing", {
     <li><strong>Consult a patient advocate or attorney.</strong> For high-dollar denials, organizations like the Substance Abuse and Mental Health Services Administration (SAMHSA) helpline (1-800-662-4357) and state legal aid organizations can provide free guidance.</li>
 </ol>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="charity-care">7. Charity care at nonprofit treatment centers</h2>
 
 <p>Approximately 55% of U.S. addiction treatment facilities are nonprofit organizations. Like nonprofit hospitals, these facilities are required to provide some level of charity care or sliding-scale fees in exchange for their tax-exempt status. However, the rules are less structured than hospital charity care requirements.</p>

@@ -211,6 +211,12 @@ register("explanation-of-benefits-eob", {
     </tbody>
 </table>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload an EOB that says &ldquo;denied&rdquo;, or the denial letter and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="spot-errors">5. How to spot billing errors on your EOB</h2>
 
 <p>Your EOB is your primary tool for catching billing errors. Here is what to look for:</p>

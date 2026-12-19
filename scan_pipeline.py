@@ -69,6 +69,7 @@ def run_scan(
         with get_db() as db:
             db.execute("UPDATE bills SET input_kind = ? WHERE id = ?", (input_kind, bill_id))
         bill_contact.store_from_extraction(bill_id, extracted)
+        insurance_check.record_denial(bill_id, extracted, eob_data)
         if eob_data:
             insurance_check.record(bill_id, eob_data, extracted.get("total_patient_owes"))
             if share_observations:
@@ -113,6 +114,7 @@ def add_eob(bill_id: int, eob_images: list[tuple[bytes, str]], share_observation
         analysis = analyzer.analyze_bill(merged, bill["zip_code"] or "")
         analyzer.replace_findings_and_insurance_fields(bill_id, merged, analysis)
         insurance_check.record(bill_id, eob_data, bill["total_patient_owes"])
+        insurance_check.record_denial(bill_id, eob_data)
         if share_observations:
             _share_observations(bill_id, eob_data, extracted, bill["zip_code"] or "")
     except Exception as exc:

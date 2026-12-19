@@ -300,6 +300,12 @@ Please send me, free of charge:
     <p>A denial code is the start of a conversation, not the end. Get the full reason and criteria in writing, then follow our <a href="/guides/how-to-appeal-insurance-denial/">step-by-step appeal guide</a> if the plan&rsquo;s decision still looks wrong. Our <a href="/tools/appeal-deadline-calculator/">appeal deadline calculator</a> shows the last day to file, and our <a href="/insurance-denials/">denial rates by insurer</a> show how often each HealthCare.gov insurer denies claims.</p>
 </div>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="appeal-rights">8. Your appeal rights</h2>
 
 <p>Two federal rules set the floor for most plans as of November 2026:</p>

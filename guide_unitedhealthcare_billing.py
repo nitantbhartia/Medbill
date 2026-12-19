@@ -119,6 +119,12 @@ register("unitedhealthcare-billing-disputes", {
 <p>If the IRO upholds the denial, or if UHC failed to follow proper appeals procedures, file a complaint with your state insurance commissioner. For self-funded employer plans (ERISA plans), the U.S. Department of Labor's Employee Benefits Security Administration (EBSA) handles complaints at 1-866-444-3272.</p>
 <p>Federal court is an option for ERISA plan appeals after exhausting internal remedies.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your UnitedHealthcare denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="prior-auth">Prior Authorization Denials</h2>
 
 <p>Prior authorization (prior auth) denials are the most common—and most winnable—category of UHC disputes. When UHC denies a prior auth request, you have two immediate options before filing a formal appeal:</p>

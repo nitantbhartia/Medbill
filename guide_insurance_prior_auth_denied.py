@@ -176,6 +176,12 @@ register("insurance-prior-authorization-denied", {
     <li><strong>Requested relief:</strong> State explicitly: "I request that [INSURER] approve prior authorization for [SERVICE] effective [DATE]."</li>
 </ol>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your prior authorization denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="contacts">Key Contacts and Deadlines</h2>
 
 <ul>

@@ -65,6 +65,12 @@ register("wrong-info-hospital-bill-claim-denied", {
 
 <p>Medicare&rsquo;s claims manual says a claim returned as unprocessable for incomplete or invalid information &ldquo;is not denied, and, as such, is not afforded appeal rights.&rdquo; It can be corrected and resubmitted instead. Private plans use their own terms, but the idea is similar: a data error is fixed with a corrected claim, not an appeal. That&rsquo;s good news. You just need the right data on the form.</p>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Not sure whether you have a data error or a real denial? Upload your EOB or denial letter and BillKarma&rsquo;s free check reads the reason and the codes, and tells you whether it looks like something for the provider to fix or a denial you can appeal, with your appeal deadline. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="why-typos-matter">2. Why one wrong letter can stop a claim</h2>
 
 <p>An insurer&rsquo;s first check is simple: is this person our member? It matches the member ID, name and birth date against its enrollment file. If they don&rsquo;t line up, the claim can stop there.</p>

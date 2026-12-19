@@ -139,6 +139,12 @@ register("cigna-billing-disputes-guide", {
     <li>If denied at Level 1, request <strong>Level 2 internal review</strong> if available, then proceed to IRO external review.</li>
 </ol>
 
+<div class="guide-cta-inline">
+    <h3>What BillKarma does</h3>
+    <p>Upload your Cigna denial letter or EOB and BillKarma&rsquo;s free check reads the reason and the codes, and shows what the denial means, your appeal deadline and what to gather. If you want, it can also write an appeal letter you send in your own name. BillKarma is not a law firm and is not acting as your legal representative.</p>
+    <a href="/appeals/">Check your denial free</a>
+</div>
+
 <h2 id="iro">External Review (IRO)</h2>
 
 <p>After exhausting internal appeals, you have the right to Independent Review Organization (IRO) external review. The IRO is neutral and its decision is binding on Cigna. Request IRO review within <strong>4 months</strong> of Cigna's final internal denial. Cigna's denial letter will provide contact information for the approved IRO process in your state.</p>

@@ -72,7 +72,8 @@ def page_context(bill_id: int, unlocked: bool) -> dict:
     bill = _bill_row(bill_id)
     return {"dispute": timeline_for_page(bill_id) if unlocked else None,
             "contact": bill_contact.contact_for(bill) if unlocked else None,
-            "insurance": insurance_check.view(bill)}
+            "insurance": insurance_check.view(bill),
+            "denial_code": bill.get("eob_denial_code")}
 
 
 def _owned(request: Request, bill_id: int) -> dict:
