@@ -18,7 +18,7 @@
 <div class="bk-wrap bk-narrow" style="padding-top: 40px; padding-bottom: 80px; max-width: 760px">
     <p class="bk-crumbs"><a href="/appeals/">Appeals</a> / <a href="/appeals/case/{{ a.id }}">{{ a.insurer_name or "Your appeal" }}</a></p>
     <h1 class="bk-h2">Your appeal letter</h1>
-    {% if case.lang == "es" and config.ES_PAGES_ENABLED %}<p class="bk-box" lang="es" style="margin: 12px 0; font-size: 15px"><strong>En español:</strong> la carta está en inglés porque su aseguradora la va a leer en inglés. Léala antes de enviarla y llene lo que esté entre corchetes, como [date]. <a href="/es/apelaciones/su-caso/#pagina-de-la-carta">Qué significa cada parte de esta página</a>.</p>{% endif %}
+    {% if case.lang == "es" and config.ES_PAGES_ENABLED and config.ES_APPEALS_ENABLED %}<p class="bk-box" lang="es" style="margin: 12px 0; font-size: 15px"><strong>En español:</strong> la carta está en inglés porque su aseguradora la va a leer en inglés. Léala antes de enviarla y llene lo que esté entre corchetes, como [date]. <a href="/es/apelaciones/su-caso/#pagina-de-la-carta">Qué significa cada parte de esta página</a>.</p>{% endif %}
     {% if error %}<div role="alert" class="bk-box" style="border: 2px solid var(--ink); margin: 12px 0">{{ error }}</div>{% endif %}
 
     {% if prepaid and prepaid.status not in ("refunded", "expired", "failed") %}

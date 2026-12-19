@@ -103,7 +103,7 @@ def _cross_site(request: Request) -> bool:
 
 
 def _landing(request: Request, error: str = "", status_code: int = 200) -> HTMLResponse:
-    if getattr(request.state, "lang", "") == "es" and config.ES_PAGES_ENABLED:
+    if getattr(request.state, "lang", "") == "es" and config.ES_PAGES_ENABLED and config.ES_APPEALS_ENABLED:
         return es_appeals.landing_after_error(request, status_code)
     owner = _owner(request)
     mine = [device_appeals.summary(case) for case in device_appeals.for_device(owner)] if owner else []
