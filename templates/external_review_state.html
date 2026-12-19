@@ -1,0 +1,122 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+{% import "_macros.html" as seo with context %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("External review", "/external-review/"), (info.name, "/external-review/" ~ info.slug ~ "/")]) }}
+{% include "_faq_schema.html" %}
+{% endblock %}
+
+{% block content %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="/external-review/">External review</a> / {{ info.name }}</p>
+        <h1>External review in {{ info.name }}</h1>
+        <p class="bk-article-meta"><span>{% if info.federal %}Federal process state{% else %}State-run process{% endif %}</span><span>Checked {{ checked_on }}</span></p>
+    </div>
+</header>
+
+<div class="bk-article-layout bk-wrap">
+    <article class="bk-article">
+        <div class="answer-box">
+            <strong>In short</strong>
+            If your health plan says no again after your internal appeal, you can ask for an independent external review. A reviewer outside your plan decides, and the plan must follow the decision.
+            {% if info.who %}{{ info.who }}{% else %}We couldn&rsquo;t confirm how external review works in {{ info.name }} from an official page. Ask {{ info.contact }}{% if info.phone %} ({{ info.phone }}){% endif %}.{% endif %}
+        </div>
+
+        <div class="article-body">
+            <h2 id="facts">Deadlines, timing and fees</h2>
+            <div class="bk-table-box">
+                <table class="bk-table">
+                    <tbody>
+                        {% for fact in info.facts %}
+                        <tr>
+                            <th scope="row">{{ fact.label }}</th>
+                            <td>{{ fact.value }}{% if fact.check %}<br><small style="color: var(--muted)">{{ fact.check }}</small>{% endif %}
+                                <br><small><a href="{{ fact.source }}" rel="noopener" target="_blank">Source</a></small></td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% if info.note %}<p>{{ info.note }}</p>{% endif %}
+            <p>Your plan&rsquo;s final denial letter must explain how to ask for external review. If it gives an earlier date, go by the letter, and don&rsquo;t wait until the last day.</p>
+
+            <h2 id="how">How to ask</h2>
+            <ul>
+                {% if info.request_url %}<li><a href="{{ info.request_url }}" rel="noopener" target="_blank">Official request form or instructions</a></li>{% endif %}
+                {% if info.phone %}<li>Phone: {{ info.phone }}</li>{% endif %}
+                {% if info.federal %}<li>Federal external review (HHS-administered process): {{ federal_phone }}, or see <a href="{{ healthcare_gov_url }}" rel="noopener" target="_blank">HealthCare.gov&rsquo;s external review page</a></li>{% endif %}
+            </ul>
+
+            <h2 id="plans">Which plans this covers</h2>
+            {% if info.federal %}
+            <p>CMS lists {{ info.name }} as a state where insured plans use the federal process: the HHS-administered external review, or an accredited independent review organization the insurer contracts with. That covers individual plans, including HealthCare.gov plans, and job-based plans your employer buys from an insurer (fully insured plans).</p>
+            {% else %}
+            <p>CMS lists {{ info.name }} as running its own external review process. It covers health plans the state regulates: individual plans, including Marketplace plans, and job-based plans your employer buys from an insurer (fully insured plans).</p>
+            {% endif %}
+            <p><strong>Self-funded job-based plans are different.</strong> Many larger employers pay claims themselves. Those plans fall under the federal law ERISA, not state insurance law, so the state process doesn&rsquo;t apply. They must still offer external review under federal rules, through an independent review organization the plan contracts with (self-funded government plans can use the HHS-administered process). Your plan documents or HR can tell you which kind of plan you have. The U.S. Department of Labor helps with job-based plans: {{ labor_phone }}, <a href="{{ labor_url }}" rel="noopener" target="_blank">dol.gov/ebsa</a>.</p>
+
+            <h2 id="medicaid-medicare">Medicaid and Medicare work differently</h2>
+            <ul>
+                <li><strong>Medicaid:</strong> after your plan&rsquo;s appeal, the next step is a state fair hearing, not external review. See <a href="/guides/medicaid-denial-fair-hearing/">how a Medicaid fair hearing works</a>.</li>
+                <li><strong>Original Medicare:</strong> appeals go through Medicare&rsquo;s own levels. See <a href="/guides/medicare-appeal-redetermination-levels/">Medicare appeal levels</a>.</li>
+                <li><strong>Medicare Advantage:</strong> the plan sends a denied appeal to Medicare&rsquo;s independent reviewer. See <a href="/guides/medicare-advantage-denial-appeal/">appealing a Medicare Advantage denial</a>.</li>
+            </ul>
+        </div>
+
+        <section class="bk-cta-band" style="margin-top: 40px">
+            <div>
+                <h2>Check your denial free</h2>
+                <p>Start from your denial letter. We help you work out the reason, the deadline and the next step. You sign and send any letter as yourself.</p>
+            </div>
+            <div>
+                <a href="/appeals/" class="bk-btn" data-cta="external-review-check-denial">Check your denial free</a>
+            </div>
+        </section>
+
+        <div class="article-body">
+            {% if info.insurers %}
+            <h2 id="insurers">Insurers in {{ info.name }}</h2>
+            <p>Denial numbers reported to CMS for HealthCare.gov plans sold in {{ info.name }}:</p>
+            <ul>
+                {% for item in info.insurers %}<li><a href="/insurance-denials/{{ item.slug }}/">{{ item.insurer }} claim denials</a></li>{% endfor %}
+            </ul>
+            {% endif %}
+
+            <h2 id="guides">Denial guides</h2>
+            <ul>
+                <li><a href="/guides/internal-appeal-vs-external-review/">Internal appeal vs. external review</a></li>
+                <li><a href="/guides/how-to-appeal-insurance-denial/">How to appeal an insurance denial</a></li>
+                <li><a href="/guides/urgent-expedited-insurance-appeal-72-hours/">Urgent and expedited appeals</a></li>
+                <li><a href="/denial-codes/">Denial codes explained</a></li>
+                <li><a href="/rights/{{ info.slug }}/">Medical billing rights in {{ info.name }}</a></li>
+            </ul>
+
+            <h2 id="faq">Frequently asked questions</h2>
+            <div class="faq-section">
+                {% for faq in faqs %}
+                <div class="faq-item"><h3>{{ faq.q }}</h3><p>{{ faq.a }}</p></div>
+                {% endfor %}
+            </div>
+
+            <h2 id="sources">Sources</h2>
+            <p style="font-size: 14px; color: var(--muted)">Checked {{ checked_on }}. Rules change, so confirm with {{ info.contact }} before you rely on a date. BillKarma is not a law firm, and this page is general information, not legal advice.</p>
+            <ul style="font-size: 14px">
+                {% for url in info.sources %}<li><a href="{{ url }}" rel="noopener" target="_blank">{{ url }}</a></li>{% endfor %}
+            </ul>
+            <p><a href="/external-review/">All states</a></p>
+        </div>
+    </article>
+
+    <aside class="bk-article-side">
+        <div class="bk-side-card">
+            <h2>Got a denial?</h2>
+            <p>Check what it means and what to do next, free.</p>
+            <a href="/appeals/" class="bk-btn bk-btn-block">Check your denial free</a>
+        </div>
+    </aside>
+</div>
+{% endblock %}

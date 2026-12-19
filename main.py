@@ -36,6 +36,7 @@ from household_routes import router as household_router
 from ops_routes import router as ops_router
 from data_routes import router as data_router
 from denial_routes import router as denial_router
+from external_review_routes import router as external_review_router
 from hospital_downloads import build_embed_snippet
 from es_pages import router as es_router, hreflang_links_for_english
 from analyzer import compute_case_summary, get_bill_results, get_stats
@@ -111,6 +112,7 @@ app.include_router(household_router)
 app.include_router(ops_router)
 app.include_router(data_router)
 app.include_router(denial_router)
+app.include_router(external_review_router)
 app.include_router(es_router)
 app.mount("/static", _CachedStaticFiles(directory="static"), name="static")
 
@@ -2507,6 +2509,7 @@ async def sitemap_index():
         f"{base}/sitemap-compare.xml",
         f"{base}/sitemap-data-guides.xml",
         f"{base}/sitemap-denials.xml",
+        f"{base}/sitemap-external-review.xml",
     ]
     if config.ES_PAGES_ENABLED:
         sitemap_urls.append(f"{base}/sitemap-es.xml")
