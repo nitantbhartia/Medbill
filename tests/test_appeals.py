@@ -662,3 +662,86 @@ def test_appeal_mailing_has_its_own_switch(mailing, ops):
     assert client.get("/api/m/appeals/intro", headers=mailing["headers"]).json()["data"]["enabled"] is True  # appeals stay on
     switch("appeal_mail", "on")
     assert client.get(f"/api/m/appeals/{appeal_id}/mail-options", headers=mailing["headers"]).json()["data"]["enabled"] is True
+
+
+# ── A bill that shows a denial becomes an appeal ───────────────────────────────
+
+def _scanned_bill_with_denial(headers, code):
+    import insurance_check
+    bill_id = scan(headers)["bill_id"]
+    with get_db() as db:
+        db.execute("UPDATE bills SET insurer_name = ? WHERE id = ?", ("Ambetter from Superior HealthPlan", bill_id))
+    insurance_check.record_denial(bill_id, {"line_items": [
+        {"cpt_code": "99213", "description": "Office visit", "charged_amount": 600.0, "adjustment_codes": ["CO-45"]},
+        {"cpt_code": "72148", "description": "MRI lumbar spine without contrast", "date_of_service": "2026-11-02",
+         "charged_amount": 2840.0, "patient_responsibility": 2840.0, "adjustment_codes": [code]}]})
+    return bill_id
+
+
+def test_a_bill_with_a_denial_offers_an_appeal_and_starts_one(device):
+    _, headers = device
+    bill_id = _scanned_bill_with_denial(headers, "CO-50")
+    view = client.get(f"/api/m/bills/{bill_id}", headers=headers).json()["data"]
+    assert view["denial"] == {"code": "CO-50", "title": "They said it wasn't medically necessary",
+                              "insurer_name": "Ambetter from Superior HealthPlan"}
+    response = client.post(f"/api/m/appeals/from-bill/{bill_id}", headers=headers)
+    assert response.status_code == 200, response.text
+    appeal = response.json()["data"]
+    assert appeal["denial_codes"] == ["CO-50"] and appeal["category"] == "necessity"
+    assert appeal["insurer_name"] == "Ambetter from Superior HealthPlan" and appeal["source"] == "bill"
+    assert appeal["service_description"] == "MRI lumbar spine without contrast" and appeal["amount_denied"] == 2840.0
+    assert appeal["service_date"] == "2026-11-02"
+    again = client.post(f"/api/m/appeals/from-bill/{bill_id}", headers=headers).json()["data"]
+    assert again["id"] == appeal["id"]  # a second tap opens the same appeal
+    assert len(client.get("/api/m/appeals", headers=headers).json()["data"]["appeals"]) == 1
+
+
+def test_only_the_bills_owner_can_start_an_appeal_from_it(device):
+    _, headers = device
+    bill_id = _scanned_bill_with_denial(headers, "CO-50")
+    _, other = new_device()
+    assert client.post(f"/api/m/appeals/from-bill/{bill_id}", headers=other).status_code in (403, 404)
+
+
+def test_no_denial_means_no_offer(device):
+    _, headers = device
+    bill_id = _scanned_bill_with_denial(headers, "CO-45")  # the network discount, not a denial
+    assert client.get(f"/api/m/bills/{bill_id}", headers=headers).json()["data"]["denial"] is None
+    assert client.post(f"/api/m/appeals/from-bill/{bill_id}", headers=headers).status_code == 400
+
+
+def test_no_offer_while_appeals_is_off(monkeypatch):
+    monkeypatch.setattr(config, "APP_APPEALS_ENABLED", False)
+    _, headers = new_device()
+    bill_id = _scanned_bill_with_denial(headers, "CO-50")
+    assert client.get(f"/api/m/bills/{bill_id}", headers=headers).json()["data"]["denial"] is None
+
+
+def test_a_spending_cap_refusal_from_google_says_try_later_not_a_server_error(monkeypatch):
+    import scanner
+
+    class SpendingCap(Exception):  # shaped like google.genai's ClientError, which carries the HTTP status as .code
+        code = 429
+
+    class Refusing:
+        class models:
+            @staticmethod
+            def generate_content(**kwargs):
+                raise SpendingCap("429 RESOURCE_EXHAUSTED: spending cap")
+    monkeypatch.setattr(config, "GEMINI_API_KEY", "test-key")
+    monkeypatch.setattr(scanner.genai, "Client", lambda **kwargs: Refusing())
+    # The mobile tests stub the bill reader; send this scan through the real call to Google instead.
+    monkeypatch.setattr(scanner, "process_bill_with_verification", lambda *a, **k: scanner._run_vision_extraction(jpeg(), "image/jpeg", "read"))
+    _, headers = new_device()
+    response = client.post("/api/m/scan", files=[("pages", ("bill.jpg", jpeg(), "image/jpeg"))], data={"zip_code": "33021"}, headers=headers)
+    assert response.status_code == 503 and "try again later" in response.json()["detail"].lower()
+
+
+def test_each_appeal_in_the_list_says_when_its_current_step_is_due(device):
+    _, headers = device
+    data = scan_denial(headers)
+    row = client.get("/api/m/appeals", headers=headers).json()["data"]["appeals"][0]
+    assert row["step_title"] == "Send your appeal" and row["step_due"] == data["deadline"]["date"]
+    event(headers, data["id"], kind="sent", channel="fax")
+    row = client.get("/api/m/appeals", headers=headers).json()["data"]["appeals"][0]
+    assert row["step_due"] and row["step_due"] != data["deadline"]["date"]  # now the decision's due date

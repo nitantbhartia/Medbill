@@ -164,8 +164,8 @@ def read(pages: list[tuple[bytes, str]], kind: str | None = None) -> dict:
         contents += [f"Page {number} of {len(pages)}:", types.Part.from_bytes(data=data, mime_type=mime_type)]
     hint = f"\nThe person says this is: {kind.replace('_', ' ')}." if kind in KINDS else ""
     contents.append(PROMPT + hint)
-    response = client.models.generate_content(
-        model=config.GEMINI_MODEL, contents=contents,
+    response = scanner.generate(
+        client, model=config.GEMINI_MODEL, contents=contents,
         config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0),
     )
     found = clean(scanner._parse_json_response(response.text or ""))

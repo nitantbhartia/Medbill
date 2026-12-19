@@ -54,7 +54,7 @@ def _date(value) -> date | None:
         return None
 
 
-def create(device_id: str, found: dict, source: str = "scan", referral_code: str | None = None) -> int:
+def create(device_id: str, found: dict, source: str = "scan", referral_code: str | None = None, from_bill_id: int | None = None) -> int:
     """A new case from what the reader found. Names and full IDs are not stored; `referral_code` is a partner's code."""
     timing = "pre_service" if found.get("is_prior_authorization") and not found.get("service_date") else "post_service"
     category, confidence, basis = rules.classify(found.get("denial_codes") or [], found.get("denial_reason_text") or "",
@@ -79,7 +79,8 @@ def create(device_id: str, found: dict, source: str = "scan", referral_code: str
              found.get("appeal_address"), found.get("appeal_fax"), found.get("appeal_phone"), last4(found.get("member_id")),
              last4(found.get("claim_number"))))
         appeal_id = cursor.lastrowid
-        db.execute("UPDATE device_appeals SET source = ?, referral_code = ? WHERE id = ?", (source, referral_code, appeal_id))
+        db.execute("UPDATE device_appeals SET source = ?, referral_code = ?, from_bill_id = ? WHERE id = ?",
+                   (source, referral_code, from_bill_id, appeal_id))
     add_event(appeal_id, "scanned" if source == "scan" else source)
     return appeal_id
 
@@ -91,6 +92,14 @@ def get(device_id: str, appeal_id: int) -> dict | None:
                          "(SELECT 1 FROM appeal_helpers h WHERE h.appeal_id = a.id AND h.device_id = ?))",
                          (device_id, appeal_id, device_id, device_id)).fetchone()
     return dict(row) if row else None
+
+
+def from_bill(device_id: str, bill_id: int) -> int | None:
+    """The appeal this device already started from this bill, so a second tap opens it instead of making another."""
+    with get_db() as db:
+        row = db.execute("SELECT id FROM device_appeals WHERE device_id = ? AND from_bill_id = ? ORDER BY id LIMIT 1",
+                         (device_id, bill_id)).fetchone()
+    return row["id"] if row else None
 
 
 def for_device(device_id: str) -> list[dict]:
@@ -446,7 +455,20 @@ def summary(case: dict) -> dict:
         "decision": case.get("decision"), "deadline": _iso(appeal_by), "days_left": _days_left(appeal_by),
         "step_title": step["title"], "step_detail": step["detail"], "step_state": step["state"], "timing": case["timing"],
         "created_at": case["created_at"], "is_owner": bool(case.get("is_owner", True)), "source": case.get("source") or "scan",
+        "step_due": step_due(step, appeal_by),
     }
+
+
+def step_due(step: dict, appeal_by) -> str | None:
+    """The date the current step is due, for reminders and the Home Screen widget: the appeal deadline while it still
+    has to be sent, then when the decision is due, then the next level's deadline. None when nothing is waiting."""
+    if step["state"] not in ("now", "late"):
+        return None
+    if step["key"] == "send":
+        return _iso(appeal_by)
+    if step["key"] in ("decision", "next_level"):
+        return step.get("on")
+    return None
 
 
 def purge_old(days: int) -> int:

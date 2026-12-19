@@ -90,6 +90,7 @@ Return a JSON object with this exact structure:
       "unit_price": 500.00,
       "modifiers": ["91"],
       "page": 1,
+      "box": [412, 48, 440, 952],
       "charged_amount": 500.00,
       "allowed_amount": 400.00,
       "insurance_paid": 300.00,
@@ -108,6 +109,7 @@ CRITICAL RULES:
 - allowed_amount: on an insurance statement, the amount the plan allowed for the line; null on a hospital bill.
 - adjustment_codes: on an insurance statement, every claim adjustment reason or remark code printed for the line, with its group letters (for example CO-45, PR-1, CO-50, N130), as a list; [] if none is printed. Copy only printed codes.
 - unit_price: the price per unit, only when the bill prints one. page: the page number the line is on (1 for a single page).
+- box: where the whole printed line sits on its page, as [ymin, xmin, ymax, xmax] scaled 0 to 1000 across that page's image; null if unsure.
 - insurer_name, billing_phone, billing_email and billing_address: copy only what is printed. Never guess or look anything up.
 - For total_patient_owes, look for labels including: "Outstanding balance", "Amount due", "Remaining responsibility", "Patient responsibility", "You owe", "Balance due".
 - CPT codes may be labeled "Procedure Code", "Service Code", "HCPCS", or just a 5-digit code.
@@ -127,6 +129,18 @@ def _get_client() -> genai.Client:
     except HTTPException as exc:
         raise ScannerNotConfigured("The daily limit on AI reads is reached") from exc
     return genai.Client(api_key=config.GEMINI_API_KEY, http_options=types.HttpOptions(timeout=config.AI_READ_TIMEOUT_SECONDS * 1000))
+
+
+def generate(client: genai.Client, **kwargs):
+    """client.models.generate_content, with Google refusing for quota or the project's spending cap (HTTP 429) raised as
+    ScannerNotConfigured, so people get "try again later" instead of a server error."""
+    try:
+        return client.models.generate_content(**kwargs)
+    except Exception as exc:  # google.genai's ClientError carries the HTTP status as .code
+        if getattr(exc, "code", None) == 429:
+            log.error("Gemini refused the read: quota or spending cap reached")
+            raise ScannerNotConfigured("The AI reading service is over its limit") from exc
+        raise
 
 
 def _coerce_numeric(value):
@@ -242,8 +256,8 @@ def _run_vision_extraction(image_bytes: bytes, mime_type: str, prompt: str) -> d
     # Temperature 0 keeps repeat reads of the same bill consistent.
     generation = types.GenerateContentConfig(response_mime_type="application/json", temperature=0)
     for attempt in range(OCR_JSON_ATTEMPTS):
-        response = client.models.generate_content(
-            model=config.GEMINI_MODEL, contents=[image_part, prompt], config=generation,
+        response = generate(
+            client, model=config.GEMINI_MODEL, contents=[image_part, prompt], config=generation,
         )
         try:
             return _add_confidence_flags(_parse_json_response(response.text))
@@ -553,7 +567,8 @@ def process_multi_page_bill(images: list[tuple[bytes, str]], text_layer: str | N
     )
     contents.append(multi_page_prompt)
 
-    response = client.models.generate_content(
+    response = generate(
+        client,
         model=config.GEMINI_MODEL,
         contents=contents,
         config=types.GenerateContentConfig(
