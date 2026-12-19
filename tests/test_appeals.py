@@ -7,6 +7,7 @@ from datetime import date, timedelta
 
 import pytest
 from PIL import Image
+from pypdf import PdfReader
 
 import appeal_case_letter
 import appeal_reader
@@ -424,7 +425,7 @@ def test_paying_mails_the_letter_with_its_pages_and_marks_the_appeal_sent(mailin
     assert len(pdf.pages) == mail_orders.get_order(order_id)["pages"]
     data = client.get(f"/api/m/appeals/{mailing['appeal']['id']}", headers=mailing["headers"]).json()["data"]
     assert data["sent_on"] == device_appeals._today().isoformat() and data["sent_channel"] == "mail"
-    assert place_order(mailing, [first_page]).status_code == 409  # already sent
+    assert place_order(mailing, []).status_code == 409  # already sent (and the denial photos are gone)
 
 
 def test_a_changed_price_or_missing_consent_is_refused(mailing):
@@ -493,7 +494,7 @@ def test_refunding_a_stale_checkout_leaves_the_mailed_letter_sent(mailing):
     assert mail_orders.get_order(stale)["status"] == "refunded"
     data = client.get(f"/api/m/appeals/{mailing['appeal']['id']}", headers=mailing["headers"]).json()["data"]
     assert data["sent_on"] and data["sent_channel"] == "mail"
-    assert place_order(mailing, [first_page]).status_code == 409
+    assert place_order(mailing, []).status_code == 409
 
 
 def test_a_letter_returned_to_sender_can_be_mailed_again(mailing, monkeypatch):
@@ -506,7 +507,7 @@ def test_a_letter_returned_to_sender_can_be_mailed_again(mailing, monkeypatch):
     assert mail_orders.get_order(order_id)["status"] == "returned"
     data = client.get(f"/api/m/appeals/{mailing['appeal']['id']}", headers=mailing["headers"]).json()["data"]
     assert data["sent_on"] is None and data["decision_due"] is None
-    assert place_order(mailing, [first_page]).status_code == 200
+    assert place_order(mailing, []).status_code == 200  # the denial photos went with the first letter
 
 
 def test_medicaid_plans_decide_in_30_days():
@@ -556,3 +557,28 @@ def test_a_purchase_already_claimed_cannot_unlock_a_bill_too(device):
     used = client.post(f"/api/m/bills/{bill_id}/unlock", json={"transaction_id": "test_race"}, headers=device[1])
     assert used.status_code == 409
     assert unlock(device[1], appeal_id, "test_race").status_code == 409
+
+
+# ── The denial's photos go once the letter has gone out ───────────────────────
+
+def test_sharing_the_pdf_deletes_the_denial_photos_but_not_other_pages(device):
+    appeal = scan_denial(device[1])
+    denial_path = device_appeals.files(appeal["id"])[0]["path"]
+    add_pages(device[1], appeal["id"])
+    assert client.post(f"/api/m/appeals/{appeal['id']}/shared", headers=device[1]).status_code == 402  # nothing to share yet
+    unlock(device[1], appeal["id"])
+    data = client.post(f"/api/m/appeals/{appeal['id']}/shared", headers=device[1]).json()["data"]
+    assert [item["role"] for item in data["files"]] == ["doctor_letter"]
+    assert data["denial_pages_removed_on"] == device_appeals._today().isoformat()
+    assert not os.path.exists(denial_path)
+    assert client.post(f"/api/m/appeals/{appeal['id']}/shared", headers=device[1]).status_code == 200  # sharing again is fine
+
+
+def test_mailing_deletes_the_denial_photos_once_lob_has_the_letter(mailing):
+    first_page = mailing["appeal"]["files"][0]["id"]
+    path = device_appeals.files(mailing["appeal"]["id"])[0]["path"]
+    order_id = place_order(mailing, [first_page]).json()["data"]["order_id"]
+    assert os.path.exists(path)  # still needed until it's paid for and printed
+    pay(mailing["stripe"], order_id)
+    assert len(PdfReader(io.BytesIO(mailing["lob"].pdfs[order_id])).pages) == mail_orders.get_order(order_id)["pages"]
+    assert not os.path.exists(path) and device_appeals.files(mailing["appeal"]["id"]) == []

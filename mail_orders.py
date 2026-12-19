@@ -12,6 +12,7 @@ import secrets
 from datetime import datetime, timedelta, timezone
 
 import config
+import device_appeals
 import lob_client
 import mail_letter
 import payment
@@ -206,6 +207,7 @@ def _mailed(order: dict, letter: dict) -> None:
         with get_db() as db:
             us_day = (datetime.now(timezone.utc) - timedelta(hours=config.US_DAY_OFFSET_HOURS)).date().isoformat()
             db.execute("UPDATE device_appeals SET sent_on = ?, sent_channel = 'mail' WHERE id = ? AND sent_on IS NULL", (us_day, order["appeal_id"]))
+        device_appeals.remove_denial_pages(order["appeal_id"])  # Lob has its own copy of every page now
 
 
 def _give_up(order: dict, code: str) -> None:

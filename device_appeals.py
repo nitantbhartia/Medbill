@@ -172,6 +172,19 @@ def remove_file(appeal_id: int, file_id: int) -> bool:
     return True
 
 
+def remove_denial_pages(appeal_id: int) -> int:
+    """The scanned denial shows the full name, member ID and claim number, so its photos go once the letter has gone out
+    (mailed, or the PDF shared). Other pages the person added stay until they delete them or the appeal."""
+    with get_db() as db:
+        rows = db.execute("SELECT id, path FROM appeal_files WHERE appeal_id = ? AND role = 'denial'", (appeal_id,)).fetchall()
+        db.execute("DELETE FROM appeal_files WHERE appeal_id = ? AND role = 'denial'", (appeal_id,))
+        db.execute("UPDATE device_appeals SET denial_pages_removed_on = ? WHERE id = ? AND denial_pages_removed_on IS NULL",
+                   (_today().isoformat(), appeal_id))
+    for row in rows:
+        _unlink(row["path"])
+    return len(rows)
+
+
 def _unlink(path: str) -> None:
     try:
         os.remove(path)
@@ -313,6 +326,7 @@ def view(case: dict) -> dict:
         "deadline": {"date": _iso(appeal_by), "why": why, "days_left": _days_left(appeal_by),
                      "printed": case.get("printed_deadline")},
         "recipient": {"address": case.get("appeal_address"), "fax": case.get("appeal_fax"), "phone": case.get("appeal_phone")},
+        "denial_pages_removed_on": case.get("denial_pages_removed_on"),
         "strong_case": [{**item, "have": item["key"] in have or item["key"] == "criteria"} for item in rules.strong_case(case["category"])],
         "files": [{"id": item["id"], "role": item["role"], "mime_type": item["mime_type"]} for item in attached],
         "own_words": case.get("own_words"),

@@ -336,6 +336,16 @@ def pdf(appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.devi
     return Response(data, media_type="application/pdf", headers={"Content-Disposition": 'attachment; filename="appeal.pdf"'})
 
 
+@router.post("/{appeal_id}/shared")
+def shared(appeal_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    """The person shared or saved the PDF, so their phone has the denial pages; the server's copies of them go."""
+    case = _case(device_id, appeal_id)
+    if not case.get("unlocked_at"):
+        raise HTTPException(402, "Unlock this appeal to get your letter")
+    device_appeals.remove_denial_pages(appeal_id)
+    return ok(device_appeals.view(_case(device_id, appeal_id)))
+
+
 # ------------------------------------------------------------------ mailing it for them
 
 

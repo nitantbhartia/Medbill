@@ -2404,6 +2404,7 @@ CREATE TABLE IF NOT EXISTS device_appeals (
     doctor_asked_on DATE,
     provider_called_on DATE,
     sent_on DATE,
+    denial_pages_removed_on DATE,
     sent_channel TEXT,
     decision TEXT,
     decision_on DATE,
