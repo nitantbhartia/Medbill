@@ -27,6 +27,16 @@
             {% endfor %}
         </ul>
         {% endif %}
+
+        {% if appeal_guides %}
+        <h2 id="negaciones">Si su seguro le neg&oacute; un reclamo</h2>
+        {% if appeals_open() %}<p>Suba la carta de negaci&oacute;n y vea por qu&eacute; dijeron que no y su fecha l&iacute;mite: <a href="/es/apelaciones/">apelar una negaci&oacute;n del seguro</a>.</p>{% endif %}
+        <ul class="bk-guide-list">
+            {% for g in appeal_guides %}
+            <li><a href="/es/guias/{{ g.slug }}/">{{ g.title }}<span class="bk-chev"></span></a></li>
+            {% endfor %}
+        </ul>
+        {% endif %}
     </div>
 </div>
 {% endblock %}

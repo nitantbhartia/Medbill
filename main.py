@@ -38,6 +38,7 @@ from partner_routes import router as partner_router
 from data_routes import router as data_router
 from denial_routes import router as denial_router
 from hospital_downloads import build_embed_snippet
+from es_appeals import router as es_appeals_router
 from es_pages import router as es_router, hreflang_links_for_english
 from analyzer import compute_case_summary, get_bill_results, get_stats
 from compliance import log_audit
@@ -114,6 +115,7 @@ app.include_router(partner_router)
 app.include_router(data_router)
 app.include_router(denial_router)
 app.include_router(es_router)
+app.include_router(es_appeals_router)
 app.mount("/static", _CachedStaticFiles(directory="static"), name="static")
 
 

@@ -14,6 +14,7 @@ from starlette.datastructures import UploadFile as StarletteUpload
 import appeal_reader
 import config
 import device_appeals
+import es_appeals
 import feature_flags
 import insurer_stats
 import mail_letter
@@ -28,6 +29,7 @@ import scanner
 import web_appeals
 from api import _check_rate_limit, _request_client_key
 from compliance import log_audit
+from es_pages import hreflang_links_for_english
 
 log = logging.getLogger(__name__)
 router = APIRouter()
@@ -100,6 +102,8 @@ def _cross_site(request: Request) -> bool:
 
 
 def _landing(request: Request, error: str = "", status_code: int = 200) -> HTMLResponse:
+    if getattr(request.state, "lang", "") == "es" and config.ES_PAGES_ENABLED:
+        return es_appeals.landing_after_error(request, status_code)
     owner = _owner(request)
     mine = [device_appeals.summary(case) for case in device_appeals.for_device(owner)] if owner else []
     return templates.TemplateResponse("web_appeals_landing.html", {
@@ -107,7 +111,7 @@ def _landing(request: Request, error: str = "", status_code: int = 200) -> HTMLR
         "open": feature_flags.is_on("appeals", owner or ""), "code": request.query_params.get("code", "")[:12],
         "letter_price": config.WEB_APPEAL_LETTER_CENTS / 100, "all_in_price": config.WEB_APPEAL_ALL_IN_CENTS / 100,
         "sending": _sending(owner),
-        "canonical_url": f"{_base()}/appeals/",
+        "canonical_url": f"{_base()}/appeals/", "hreflang_links": hreflang_links_for_english("/appeals/"),
         "og_title": "Appeal an Insurance Denial | BillKarma",
         "og_description": "Upload your denial letter. See why they said no, your deadline, and get an appeal letter written for you.",
         "meta_description": "Upload your insurance denial letter. BillKarma finds the reason, your deadline and what to send, then writes your appeal letter.",
@@ -141,6 +145,8 @@ async def start(request: Request):
         return _landing(request, f"Choose between 1 and {config.WEB_APPEAL_MAX_FILES} photos or a PDF of your letter.", 400)
     # A form sent with no file chosen has an empty part, which arrives as text rather than a file.
     pages = [page for page in form.getlist("pages") if isinstance(page, StarletteUpload)]
+    lang = str(form.get("lang") or "")
+    request.state.lang = lang  # from /es/apelaciones/: errors go back to the Spanish page
     key = request.cookies.get(config.WEB_APPEAL_COOKIE)
     owner = web_appeals.owner_for(key)
     if not owner:
@@ -173,6 +179,8 @@ async def start(request: Request):
         return _landing(request, "We couldn't read that. Try clearer photos in good light, or the PDF.", 400)
     partner = referrals.valid_partner_ref(request.cookies.get(config.REFERRAL_COOKIE_NAME))
     appeal_id = device_appeals.create(owner, found, source="web", referral_code=partner)
+    if lang == "es":
+        es_appeals.remember_spanish(appeal_id)
     try:
         app_routes._keep(appeal_id, "denial", images)
     except HTTPException:
