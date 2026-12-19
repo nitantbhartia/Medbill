@@ -20,16 +20,27 @@ def _require_enabled() -> None:
         raise HTTPException(404)
 
 
+def es_appeals_on() -> bool:
+    """Spanish appeals pages and guides: their own switch, on top of the Spanish pages' and appeals' own."""
+    return config.ES_PAGES_ENABLED and config.ES_APPEALS_ENABLED and feature_flags.is_on("appeals")
+
+
+def _require_appeals_enabled() -> None:
+    if not (config.ES_PAGES_ENABLED and config.ES_APPEALS_ENABLED):
+        raise HTTPException(404)
+
+
 router = APIRouter(dependencies=[Depends(_require_enabled)])
 templates = Jinja2Templates(directory="templates")
 templates.env.globals["config"] = config
-templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
+templates.env.globals["appeals_open"] = lambda: es_appeals_on()  # on Spanish pages, "appeals open" means the Spanish ones
 
 # Order shown on the /es/ home page.
 GUIDES = [BILL_GUIDES[0], BILL_GUIDES[1], DEBT_GUIDES[0], DEBT_GUIDES[1], DEBT_GUIDES[2], BILL_GUIDES[2]]
 APPEAL_GUIDES = [DENIAL_GUIDES[0], DENIAL_GUIDES[1], APPEAL_STEP_GUIDES[0], APPEAL_STEP_GUIDES[1],
                  APPEAL_STEP_GUIDES[2], APPEAL_STEP_GUIDES[3], DENIAL_GUIDES[2], DENIAL_GUIDES[3]]
 GUIDES_BY_SLUG = {g["slug"]: g for g in GUIDES + APPEAL_GUIDES}
+APPEAL_GUIDE_SLUGS = {g["slug"] for g in APPEAL_GUIDES}
 
 # English path -> Spanish path. The English paths match each English page's canonical URL.
 APPEALS_EN_PATH = "/appeals/"
@@ -39,9 +50,10 @@ ES_PATH_FOR_EN_PATH.update({f"/guides/{g['en_slug']}/": f"/es/guias/{g['slug']}/
 
 def live_paths() -> dict[str, str]:
     """The pairs that are up right now: the appeals pages pair only while appeals are open, like the English sitemap."""
-    if feature_flags.is_on("appeals"):
+    if config.ES_APPEALS_ENABLED and feature_flags.is_on("appeals"):
         return ES_PATH_FOR_EN_PATH
-    return {en: es for en, es in ES_PATH_FOR_EN_PATH.items() if en != APPEALS_EN_PATH}
+    hidden = {f"/es/guias/{slug}/" for slug in APPEAL_GUIDE_SLUGS} if not config.ES_APPEALS_ENABLED else set()
+    return {en: es for en, es in ES_PATH_FOR_EN_PATH.items() if en != APPEALS_EN_PATH and es not in hidden}
 
 
 def _absolute(path: str) -> str:
@@ -103,7 +115,7 @@ def _structured_data(guide: dict, published: str, modified: str, url: str) -> tu
 @router.get("/es/", response_class=HTMLResponse)
 async def es_home(request: Request):
     context = spanish_context(
-        request, "/", page=HOME, guides=GUIDES, appeal_guides=APPEAL_GUIDES, og_title=HOME["title"], og_description=HOME["description"],
+        request, "/", page=HOME, guides=GUIDES, appeal_guides=APPEAL_GUIDES if config.ES_APPEALS_ENABLED else [], og_title=HOME["title"], og_description=HOME["description"],
     )
     return templates.TemplateResponse("es_page.html", context)
 
@@ -119,6 +131,8 @@ async def es_scan(request: Request):
 @router.get("/es/guias/{slug}/", response_class=HTMLResponse)
 async def es_guide(request: Request, slug: str):
     guide = GUIDES_BY_SLUG.get(slug)
+    if slug in APPEAL_GUIDE_SLUGS and not config.ES_APPEALS_ENABLED:
+        guide = None
     if not guide:
         return templates.TemplateResponse(
             "error.html", {"request": request, "lang": "es", "message": "Guía no encontrada"}, status_code=404

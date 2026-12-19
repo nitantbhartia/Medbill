@@ -19,6 +19,7 @@ GUIDE_PATHS = [(f"/guides/{g['en_slug']}/", f"/es/guias/{g['slug']}/") for g in 
 @pytest.fixture
 def spanish(web, monkeypatch):  # noqa: F811
     monkeypatch.setattr(config, "ES_PAGES_ENABLED", True)
+    monkeypatch.setattr(config, "ES_APPEALS_ENABLED", True)
     return web
 
 
@@ -137,3 +138,18 @@ def test_with_the_spanish_section_off_nothing_spanish_shows(web, monkeypatch):  
     started = page.post("/appeals/start", data={"lang": "es"}, files=[("pages", ("carta.jpg", jpeg(), "image/jpeg"))],
                         follow_redirects=False)
     assert "En español:" not in page.get(started.headers["location"]).text
+
+
+def test_spanish_appeals_have_their_own_switch_until_reviewed(web, monkeypatch):  # noqa: F811
+    """The Spanish home page can be live while the Spanish appeals pages and guides wait for a native speaker's review."""
+    monkeypatch.setattr(config, "ES_PAGES_ENABLED", True)
+    monkeypatch.setattr(config, "ES_APPEALS_ENABLED", False)
+    page = browser()
+    assert page.get("/es/").status_code == 200
+    assert "/es/apelaciones/" not in page.get("/es/").text
+    assert page.get("/es/apelaciones/").status_code == 404
+    for _, es_path in GUIDE_PATHS:
+        assert page.get(es_path).status_code == 404
+    sitemap = page.get("/sitemap-es.xml").text
+    assert "/es/apelaciones/" not in sitemap and not any(es_path in sitemap for _, es_path in GUIDE_PATHS)
+    assert "/es/apelaciones/" not in page.get("/appeals/").text

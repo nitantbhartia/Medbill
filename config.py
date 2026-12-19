@@ -312,6 +312,8 @@ BILLING_CONTACT_MAIL_CUE_CHARS = 80
 
 # Spanish section (/es/). Machine-drafted: leave off until a native speaker has reviewed it.
 ES_PAGES_ENABLED = os.getenv("ES_PAGES_ENABLED", "false").lower() == "true"
+# The Spanish appeals pages and Spanish denial/appeal guides, separately, until a native speaker has reviewed them.
+ES_APPEALS_ENABLED = os.getenv("ES_APPEALS_ENABLED", "false").lower() == "true"
 
 # Partner referral links (/scan?ref=partner-slug)
 REFERRAL_COOKIE_NAME = "bk_ref"
