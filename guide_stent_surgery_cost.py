@@ -16,7 +16,7 @@ register("stent-surgery-cost", {
         },
         {
             "q": "How much does stent surgery cost with insurance?",
-            "a": "With employer insurance, most patients pay $3,000–$10,000 out of pocket after insurance pays 80% of the contracted rate. If you've already met your deductible and out-of-pocket maximum (typically $8,050–$9,200 in 2026), you may owe nothing. Emergency stent placements often push patients to their OOP max quickly due to the high total cost.",
+            "a": "With employer insurance, most patients pay $3,000–$10,000 out of pocket after insurance pays 80% of the contracted rate. If you've already met your deductible and out-of-pocket maximum (no more than $10,600 for one person in 2026 on ACA-compliant plans), you may owe nothing. Emergency stent placements often push patients to their OOP max quickly due to the high total cost.",
         },
         {
             "q": "Does Medicare cover heart stent surgery?",
@@ -89,7 +89,7 @@ register("stent-surgery-cost", {
     </thead>
     <tbody>
         <tr><td>Employer insurance (PPO, single vessel)</td><td>$25,000&ndash;$45,000</td><td>$3,000&ndash;$8,000 (deductible + 20% coinsurance to OOP max)</td></tr>
-        <tr><td>Employer insurance (multi-vessel)</td><td>$40,000&ndash;$60,000+</td><td>OOP max ($8,050&ndash;$9,200 for most 2026 plans)</td></tr>
+        <tr><td>Employer insurance (multi-vessel)</td><td>$40,000&ndash;$60,000+</td><td>Your plan&rsquo;s OOP max (no more than $10,600 for one person in 2026)</td></tr>
         <tr><td>Medicare (inpatient)</td><td>$8,000&ndash;$15,000 (DRG payment)</td><td>$1,736 Part A deductible (2026); $0 for days 1&ndash;60</td></tr>
         <tr><td>Medicare (outpatient)</td><td>APC payment</td><td>20% of approved amount after Part B deductible</td></tr>
         <tr><td>Medicare Advantage</td><td>Varies by plan</td><td>$250&ndash;$3,500 (plan-specific copay)</td></tr>
@@ -217,6 +217,7 @@ register("stent-surgery-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener noreferrer">CMS: Acute Inpatient PPS &mdash; DRG Rates (2026)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener noreferrer">CMS: Medicare Physician Fee Schedule (CPT 92928, 92929)</a></li>
     <li><a href="https://www.hcup-us.ahrq.gov/" target="_blank" rel="noopener noreferrer">AHRQ HCUP: Hospital Costs by Procedure</a></li>

@@ -70,7 +70,7 @@ def _data(result: dict) -> dict:
 def _facts() -> list[dict]:
     overall = insurer_stats.national()
     return [
-        {"number": f"{round(overall['denial_rate'] * 100)}%" if overall else "19%",
+        {"number": f"{round(overall['denial_rate'] * 100)}%" if overall else "20%",
          "text": "of in-network claims were denied by HealthCare.gov insurers" + (f" in {overall['year']}" if overall else " in 2023"),
          "source": insurer_stats.SOURCE if overall else "KFF analysis of CMS data"},
         {"number": "Under 1%", "text": "of denied claims were appealed", "source": "KFF analysis of CMS data"},

@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("hospital-payment-plans", {
     "title": "Hospital Payment Plans: 0% Interest Options (2026)",
-    "meta_description": "Most hospitals offer interest-free payment plans but don't advertise them. Here's how to get one, what to negotiate, and traps to avoid.",
+    "meta_description": "Many hospitals offer interest-free payment plans if you ask, but not all do. How to get one, what to negotiate, and traps to avoid.",
     "published": "2026-02-24",
     "reviewed_on": "2026-12-15",
     "author": "BillKarma Team",
@@ -16,7 +16,7 @@ register("hospital-payment-plans", {
         },
         {
             "q": "Are hospital payment plans interest-free?",
-            "a": "Most hospital payment plans are 0% interest. Under IRS rules, nonprofit hospitals cannot charge interest above the applicable federal rate (currently around 4-5%) on accounts eligible for financial assistance. In practice, the vast majority of hospitals — both nonprofit and for-profit — offer interest-free installment plans. Always confirm in writing that your plan is zero-interest before making the first payment.",
+            "a": "Not always. No federal rule makes hospital payment plans interest-free. Some states require it for certain patients: California, for example, requires interest-free extended payment plans for patients who qualify for the hospital's financial help. Many hospitals offer 0% plans anyway if you ask. Always confirm in writing that your plan is zero-interest before making the first payment.",
         },
         {
             "q": "Can a hospital send my bill to collections while I'm on a payment plan?",
@@ -206,7 +206,7 @@ register("hospital-payment-plans", {
 
     <div class="faq-item">
         <h3>Are hospital payment plans interest-free?</h3>
-        <p>Under IRS rules, nonprofit hospitals cannot charge more than the applicable federal rate on financial assistance accounts. Always confirm the 0% rate in writing before making your first payment.</p>
+        <p>Not always. No federal rule makes hospital payment plans interest-free. Some states require it for certain patients: California, for example, requires interest-free extended payment plans for patients who qualify for the hospital&rsquo;s financial help. Many hospitals offer 0% plans anyway if you ask. Always confirm the rate in writing before making your first payment.</p>
     </div>
 
     <div class="faq-item">

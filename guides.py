@@ -989,6 +989,32 @@ import guide_newborn_insurance_birthday_rule  # noqa: F401
 import guide_no_show_fee_doctor_missed_appointment  # noqa: F401
 import guide_saw_nurse_practitioner_billed_as_doctor  # noqa: F401
 import guide_trumprx_count_toward_deductible  # noqa: F401
+# Denial and appeal guides (Dec 2026): for people holding a denial; they point to /appeals/
+import guide_ambulance_claim_denied  # noqa: F401
+import guide_ask_doctor_letter_of_medical_necessity  # noqa: F401
+import guide_coding_error_or_real_denial  # noqa: F401
+import guide_duplicate_claim_denial  # noqa: F401
+import guide_emergency_claim_out_of_network_denied  # noqa: F401
+import guide_expedited_urgent_appeal  # noqa: F401
+import guide_experimental_investigational_denial  # noqa: F401
+import guide_genetic_testing_denied  # noqa: F401
+import guide_glp1_denied_appeal  # noqa: F401
+import guide_internal_appeal_vs_external_review  # noqa: F401
+import guide_ivf_fertility_denied  # noqa: F401
+import guide_medicaid_fair_hearing  # noqa: F401
+import guide_medicare_advantage_denial_appeal  # noqa: F401
+import guide_medicare_redetermination_levels  # noqa: F401
+import guide_medicare_snf_home_health_denied  # noqa: F401
+import guide_mri_ct_denied_appeal  # noqa: F401
+import guide_not_medically_necessary_denial  # noqa: F401
+import guide_out_of_network_claim_denied  # noqa: F401
+import guide_physical_therapy_visit_limit  # noqa: F401
+import guide_prior_auth_missing_claim_denied  # noqa: F401
+import guide_residential_treatment_denied  # noqa: F401
+import guide_sample_appeal_letter_medical_necessity  # noqa: F401
+import guide_sample_appeal_letter_prior_authorization  # noqa: F401
+import guide_specialty_drug_prior_auth_denied  # noqa: F401
+import guide_timely_filing_denial  # noqa: F401
 
 
 def _extend_link_map_from_guides():

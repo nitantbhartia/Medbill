@@ -1122,7 +1122,6 @@ _CATEGORY_META = {
     "procedure-costs": {
         "icon": "🏥",
         "intro": "Medical procedures can cost anywhere from a few hundred to tens of thousands of dollars depending on where you go. Our procedure cost guides break down what hospitals actually charge, what Medicare pays, and how to find fair prices before you book.",
-        "stat": {"value": "4.2x", "label": "average hospital markup over Medicare"},
         "faqs": [
             {"question": "Why do hospitals charge so much more than Medicare rates?", "answer": "Hospitals set their own chargemaster prices, which can be 3–10x the Medicare-approved rate. Medicare rates represent what the government considers fair payment. The difference is negotiable — and BillKarma helps you do exactly that."},
             {"question": "How do I find out what a procedure costs before I have it?", "answer": "Under the Hospital Price Transparency Rule (effective 2021), hospitals must publish their prices online. BillKarma aggregates this data so you can compare costs across providers before you schedule."},
@@ -1133,7 +1132,6 @@ _CATEGORY_META = {
     "state-guides": {
         "icon": "🗺️",
         "intro": "Your state determines much of what protections you have against surprise billing, aggressive debt collection, and unaffordable hospital charges. These state-by-state guides explain your specific rights and what to do when hospitals don't follow the rules.",
-        "stat": {"value": "51", "label": "states covered"},
         "faqs": [
             {"question": "Do state laws protect me from surprise medical bills?", "answer": "The federal No Surprises Act (2022) covers most out-of-network situations, but many states have additional protections. Some states cap what providers can charge, require more charity care, or limit medical debt collection."},
             {"question": "What state has the best medical billing protections?", "answer": "There is no official ranking. California, New York, Illinois, Maryland and Washington all require hospitals to offer free or discounted care based on income, and keep medical debt off credit reports. Check your state's guide for the details."},
@@ -1143,9 +1141,8 @@ _CATEGORY_META = {
     "insurance-coverage": {
         "icon": "📋",
         "intro": "Health insurance is designed to protect you — but the fine print often works against you. These guides decode the jargon, explain your rights when insurers deny coverage, and show you how to fight back when you're wrongly billed.",
-        "stat": {"value": "30%", "label": "of insurance denials are overturned on appeal"},
         "faqs": [
-            {"question": "What can I do if my insurance denies a claim?", "answer": "You have the right to appeal any denial. First request the denial reason in writing, then file an internal appeal with your insurer. If that fails, request an external review — an independent organization reviews the denial. Roughly 30% of externally appealed denials are reversed."},
+            {"question": "What can I do if my insurance denies a claim?", "answer": "You have the right to appeal any denial. First request the denial reason in writing, then file an internal appeal with your insurer. If that fails, request an external review — an independent organization reviews the denial."},
             {"question": "Am I protected from surprise out-of-network bills?", "answer": "The federal No Surprises Act protects you from surprise out-of-network bills for emergency care and from certain providers at in-network facilities (like anesthesiologists). Your cost share is limited to in-network amounts."},
             {"question": "What is prior authorization and when is it required?", "answer": "Prior authorization is approval your insurer requires before you receive certain services. If you skip it, your claim may be denied. Always verify auth requirements before elective procedures, specialty visits, or high-cost imaging."},
         ],
@@ -1153,7 +1150,6 @@ _CATEGORY_META = {
     "insurance-basics": {
         "icon": "📘",
         "intro": "Health insurance has its own language — deductibles, copays, coinsurance, networks — and misunderstanding one term can cost you thousands. These guides explain every concept in plain English so you can choose the right plan and use it wisely.",
-        "stat": {"value": "60%", "label": "of patients don't understand their EOB"},
         "faqs": [
             {"question": "What is the difference between a deductible and an out-of-pocket maximum?", "answer": "Your deductible is what you pay before insurance kicks in. Your out-of-pocket maximum is the most you'll pay in a year — after that, insurance covers 100%. Premiums don't count toward either."},
             {"question": "What does coinsurance mean?", "answer": "Coinsurance is your share of costs after you've met your deductible, expressed as a percentage. If your coinsurance is 20% and a procedure costs $1,000, you pay $200 and insurance pays $800."},
@@ -1163,7 +1159,6 @@ _CATEGORY_META = {
     "understanding-your-bill": {
         "icon": "🧾",
         "intro": "Medical bills are among the most confusing documents Americans receive. Studies show 1 in 5 contains errors. These guides teach you to read an itemized bill, spot overcharges, and understand the codes that determine what you owe.",
-        "stat": {"value": "1 in 5", "label": "medical bills contains an error"},
         "faqs": [
             {"question": "How do I get an itemized medical bill?", "answer": "Ask the hospital billing department for one in writing. Federal privacy law (HIPAA) gives you a right to copies of your billing records, and some states also require an itemized bill. The summary bill you receive by default doesn't show individual charges. Review each line item and CPT code."},
             {"question": "What are CPT codes?", "answer": "CPT (Current Procedural Terminology) codes are 5-digit numbers that identify every medical service. Each code has a Medicare-set price. If you're billed for a CPT code you don't recognize, look it up — you may have been charged for a service you didn't receive."},
@@ -1173,17 +1168,15 @@ _CATEGORY_META = {
     "appeals-disputes": {
         "icon": "⚖️",
         "intro": "Disputing a medical bill or insurance denial feels overwhelming — but the process is more straightforward than you think. These guides walk you through every step, from writing a dispute letter to requesting an external review.",
-        "stat": {"value": "40%", "label": "of disputed bills are reduced or eliminated"},
         "faqs": [
             {"question": "How do I dispute a medical bill?", "answer": "Start by getting an itemized bill and comparing each charge to the Medicare rate. For errors, write a formal dispute letter to the billing department citing the specific codes and discrepancies. Follow up in writing and keep copies of everything."},
-            {"question": "How long do I have to dispute a medical bill?", "answer": "There's no federal deadline for disputing billing errors, but do it quickly — ideally within 30–60 days of receiving the bill. Your insurer typically has 30-day deadlines for claim appeals from the date of denial."},
+            {"question": "How long do I have to dispute a medical bill?", "answer": "There's no federal deadline for disputing billing errors, but do it quickly — ideally within 30–60 days of receiving the bill. Insurance denials are different: most job-based and individual plans must give you at least 180 days after you receive the denial to file an appeal (29 CFR 2560.503-1 and 45 CFR 147.136), and your denial letter lists your deadline."},
             {"question": "Can I dispute a bill that's already in collections?", "answer": "Yes. Under the Fair Debt Collection Practices Act, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. Use the end date printed on the notice. If you dispute in time, the collector must stop collecting until it sends verification. You can also dispute billing errors with the original provider even after the account has been sent to collections."},
         ],
     },
     "medical-debt": {
         "icon": "💳",
         "intro": "Medical debt is the leading cause of personal bankruptcy in the US. But it's also one of the most negotiable forms of debt — with options ranging from payment plans to charity care to debt settlement. These guides show you every path out.",
-        "stat": {"value": "#1", "label": "cause of US personal bankruptcy"},
         "faqs": [
             {"question": "Does medical debt affect my credit score?", "answer": "Medical debt under $500 is excluded from credit reports (as of 2023). The three major bureaus now remove paid medical collections immediately. Unpaid medical debt over $500 can still appear after 1 year, but new rules have significantly reduced medical debt's credit impact."},
             {"question": "Can a hospital sue me over unpaid medical debt?", "answer": "Yes, but this is rare for smaller debts. Hospitals more commonly sell debt to collectors. You have legal rights under the FDCPA, and many states have additional protections against wage garnishment for medical debt."},
@@ -1193,7 +1186,6 @@ _CATEGORY_META = {
     "negotiating-bills": {
         "icon": "🤝",
         "intro": "Every medical bill is negotiable. Hospital billing departments have discretion to reduce charges, set up payment plans, and apply discounts — but they almost never volunteer it. These guides give you the scripts and strategies to get a lower bill.",
-        "stat": {"value": "35%", "label": "average reduction when patients negotiate"},
         "faqs": [
             {"question": "Is it really possible to negotiate a hospital bill?", "answer": "Yes — hospital billing staff expect negotiation, especially from self-pay patients or those with high deductibles. Hospitals typically accept 30–60% of billed charges from commercial payers, so there's significant room to negotiate."},
             {"question": "What's the best negotiation strategy for a medical bill?", "answer": "Get an itemized bill, look up Medicare rates for each CPT code, and offer to pay 1.5–2x the Medicare rate as a lump sum. Be polite but persistent. Ask specifically for the 'prompt pay discount' or 'self-pay rate.'"},
@@ -1203,9 +1195,8 @@ _CATEGORY_META = {
     "financial-assistance": {
         "icon": "🏦",
         "intro": "Nonprofit hospitals are required by the IRS to offer charity care programs, but most don't advertise them. Many patients who qualify never apply. These guides show you how to access hospital financial assistance, Medicaid, and other programs.",
-        "stat": {"value": "$42B", "label": "in charity care provided annually"},
         "faqs": [
-            {"question": "What is hospital charity care?", "answer": "Nonprofit hospitals must provide free or discounted care to low-income patients to maintain their tax-exempt status. Income eligibility typically ranges from 200% to 400% of the federal poverty level, depending on the hospital."},
+            {"question": "What is hospital charity care?", "answer": "To keep their tax-exempt status, nonprofit hospitals must have a written financial assistance policy under IRS section 501(r). Federal rules don't set an income limit, so each hospital sets its own, and some states set a minimum (California, for example, requires help for eligible patients at or below 400% of the federal poverty level). Read your hospital's policy for its exact limits."},
             {"question": "How do I apply for hospital financial assistance?", "answer": "Ask the billing department for a 'financial assistance application' or 'charity care application.' You'll typically need to provide income documentation (pay stubs, tax returns) and proof of expenses. Apply before the bill goes to collections."},
             {"question": "Can I get financial assistance if I have insurance?", "answer": "Yes — many hospitals offer assistance for the portion not covered by insurance, especially for patients with high deductibles or copays. Don't assume having insurance disqualifies you."},
         ],
@@ -1213,7 +1204,6 @@ _CATEGORY_META = {
     "patient-rights": {
         "icon": "🛡️",
         "intro": "Patients have more legal rights than most realize — from the right to copies of your billing records, to protections against balance billing, to the right to appeal any insurance denial. These guides document exactly what you're entitled to under federal and state law.",
-        "stat": {"value": "80%", "label": "of patients don't know their full billing rights"},
         "faqs": [
             {"question": "What are my rights under the No Surprises Act?", "answer": "The No Surprises Act (2022) protects you from unexpected out-of-network bills for emergency care and from certain providers at in-network facilities. Your cost share can't exceed your in-network rate. Disputes go to independent arbitration."},
             {"question": "Do I have the right to see my medical records?", "answer": "Yes — under HIPAA, you have the right to access your medical records within 30 days of request. Providers can charge a reasonable copying fee but cannot deny access. Electronic records must be provided electronically if requested."},
@@ -1223,11 +1213,10 @@ _CATEGORY_META = {
     "prior-authorization": {
         "icon": "📝",
         "intro": "Prior authorization — the requirement to get insurer approval before receiving care — causes treatment delays and denials that harm patients. These guides explain when auth is required, how to get it approved, and what to do when it's denied.",
-        "stat": {"value": "93%", "label": "of physicians say prior auth delays necessary care"},
         "faqs": [
             {"question": "What is prior authorization?", "answer": "Prior authorization (PA) is your insurer's requirement to approve certain procedures, medications, or specialist visits before you receive them. Without approval, the claim may be denied. PAs are most common for specialty drugs, imaging, surgery, and mental health services."},
             {"question": "How long does prior authorization take?", "answer": "Standard PA requests must be decided within 15 days under federal rules (or 72 hours for urgent cases). Many states have faster requirements. If your insurer takes longer, escalate to your HR department or state insurance commissioner."},
-            {"question": "What do I do if prior authorization is denied?", "answer": "Request the specific denial reason and clinical criteria in writing. Your doctor can submit a peer-to-peer review (doctor calls the insurer's medical director directly) — this reverses roughly 50% of denials. If that fails, file a formal appeal."},
+            {"question": "What do I do if prior authorization is denied?", "answer": "Request the specific denial reason and clinical criteria in writing. Your doctor can submit a peer-to-peer review (doctor calls the insurer's medical director directly). If that doesn't change the decision, file a formal appeal."},
         ],
     },
 }

@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("medical-bill-hardship-payment-plan", {
     "title": "Medical Bill Hardship Payment Plans: How to Negotiate Zero-Interest Installments",
-    "meta_description": "The ACA requires nonprofit hospitals to offer interest-free payment plans to patients under 400% FPL. Learn how to request hardship status and what to do if they refuse.",
+    "meta_description": "No federal law makes hospital payment plans interest-free, but some states do and you can ask. How to request a hardship plan and what to do if refused.",
     "published": "2026-04-10",
     "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
@@ -12,7 +12,7 @@ register("medical-bill-hardship-payment-plan", {
     "faqs": [
         {
             "q": "Are hospitals required to offer payment plans?",
-            "a": "Nonprofit hospitals are required under IRS 501(r) rules to offer payment plans as part of their financial assistance obligations, and those plans must not charge &ldquo;extraordinary&rdquo; interest or fees for patients who qualify for financial assistance. While the law does not set a specific interest cap for all patients, some state laws do. California requires interest-free plans for patients who qualify for hospital aid, New York caps hospital plan interest at 2%, and Colorado caps medical debt interest at 3%. For-profit hospitals have no federal obligation to offer payment plans but most do as a business matter.",
+            "a": "No federal law requires every hospital to offer a payment plan or to make it interest-free. Nonprofit hospitals must follow IRS 501(r) rules: they need a written financial assistance policy, and patients who qualify can&rsquo;t be charged more than the hospital generally bills insured patients for emergency or medically necessary care. Interest limits come from state law, and only some states have them. California requires interest-free plans for patients who qualify for hospital aid, New York caps hospital plan interest at 2%, and Colorado caps medical debt interest at 3%. For-profit hospitals have no federal obligation to offer payment plans but most do as a business matter.",
         },
         {
             "q": "What is &ldquo;hardship status&rdquo; and how do I get it?",
@@ -28,21 +28,21 @@ register("medical-bill-hardship-payment-plan", {
         },
         {
             "q": "What if the hospital wants to charge interest on the payment plan?",
-            "a": "First, ask whether you qualify for their financial assistance program&mdash;assistance-eligible patients generally cannot be charged extraordinary interest. If you don&rsquo;t qualify, negotiate: ask for a 0% interest plan in exchange for a longer payment term. Most hospitals will agree rather than risk non-payment. If they insist on interest, ask what rate and whether it can be waived if you maintain consecutive on-time payments for a set period. Get any agreement in writing before making the first payment.",
+            "a": "First, ask whether you qualify for their financial assistance program&mdash;patients who qualify can&rsquo;t be charged more than the hospital&rsquo;s amounts generally billed, and in some states, such as California, their extended payment plans must be interest-free. If you don&rsquo;t qualify, negotiate: ask for a 0% interest plan in exchange for a longer payment term. Most hospitals will agree rather than risk non-payment. If they insist on interest, ask what rate and whether it can be waived if you maintain consecutive on-time payments for a set period. Get any agreement in writing before making the first payment.",
         },
     ],
     "body": f"""<article>
 
 <div class="answer-box" style="border-left: 4px solid #22c55e; padding: 1rem 1.25rem; background: #f0fdf4; margin-bottom: 1.5rem;">
-    <strong>Quick Answer:</strong> If your household income is below 400% of the Federal Poverty Level (about $63,840 for a single person in 2026), a nonprofit hospital cannot charge you extraordinary interest or fees on a payment plan under IRS 501(r) rules. Call the financial counseling office, say &ldquo;I am requesting a hardship payment plan,&rdquo; and propose a monthly amount you can actually afford. Most hospitals will agree.
+    <strong>Quick Answer:</strong> No federal law makes hospital payment plans interest-free. Some states do for patients who qualify for financial assistance (California is one), and many hospitals will agree to 0% if you ask. First ask whether you qualify for the hospital&rsquo;s financial assistance. Then call the financial counseling office, say &ldquo;I am requesting a hardship payment plan,&rdquo; and propose a monthly amount you can actually afford. Ask for zero interest and get the terms in writing.
 </div>
 
-<p class="lead">A large hospital bill doesn&rsquo;t have to be paid all at once. Hospital payment plans are available to almost every patient who asks&mdash;and for patients who qualify for financial assistance, the law requires those plans to be interest-free. The problem is that most hospitals won&rsquo;t proactively offer the best terms; you have to ask for them. This guide covers your rights, the exact words to use, and a sample letter template you can send if the billing department is uncooperative.</p>
+<p class="lead">A large hospital bill doesn&rsquo;t have to be paid all at once. Hospital payment plans are available to almost every patient who asks&mdash;and in some states, such as California, the law requires those plans to be interest-free for patients who qualify for financial assistance. Federal law doesn&rsquo;t require that everywhere, so ask. The problem is that most hospitals won&rsquo;t proactively offer the best terms; you have to ask for them. This guide covers your rights, the exact words to use, and a sample letter template you can send if the billing department is uncooperative.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
-        <li><a href="#aca-requirement">The ACA interest-free requirement</a></li>
+        <li><a href="#aca-requirement">What the law says about interest</a></li>
         <li><a href="#hardship-status">What hardship status means and how to get it</a></li>
         <li><a href="#how-to-call">How to call and what to say</a></li>
         <li><a href="#letter-template">Sample hardship payment plan request letter</a></li>
@@ -52,14 +52,14 @@ register("medical-bill-hardship-payment-plan", {
     </ol>
 </nav>
 
-<h2 id="aca-requirement">The ACA interest-free requirement</h2>
+<h2 id="aca-requirement">What the law says about interest</h2>
 
-<p>Section 501(r) of the Internal Revenue Code, enacted as part of the Affordable Care Act, requires nonprofit hospitals to include payment plan provisions in their financial assistance policies. The key rule: hospitals cannot charge &ldquo;extraordinary collection actions&rdquo; against patients who qualify for financial assistance&mdash;and charging excessive interest or fees on payment plans can be treated as an extraordinary collection action.</p>
+<p>Section 501(r) of the Internal Revenue Code, enacted as part of the Affordable Care Act, requires nonprofit hospitals to have a written financial assistance policy, to charge patients who qualify no more than the amounts they generally bill insured patients for emergency or medically necessary care, and to make reasonable efforts to find out whether you qualify before taking &ldquo;extraordinary collection actions&rdquo; such as suing or reporting you to credit bureaus. It does not require hospitals to offer payment plans or to make them interest-free.</p>
 
 <p>What this means in practice:</p>
 
 <ul>
-    <li>If you qualify for full or partial charity care, the hospital cannot layer interest charges on top of your agreed balance.</li>
+    <li>If you qualify for full or partial charity care, ask the hospital to apply the discount before you set up any plan, so you are paying off the reduced balance.</li>
     <li>Several states have enacted stronger rules. California hospitals must offer <a href="https://california.public.law/codes/health_and_safety_code_section_127425" target="_blank" rel="noopener">interest-free payment plans</a> to patients who qualify for financial assistance. New York <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">caps interest at 2%</a> on hospital financial assistance payment plans. Colorado <a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">caps medical debt interest at 3%</a>.</li>
     <li>Even if you are above the charity care threshold, you can often negotiate a 0% plan by framing it as a hardship situation and offering consistent on-time payments.</li>
 </ul>

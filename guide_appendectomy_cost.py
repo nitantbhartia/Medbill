@@ -140,7 +140,7 @@ register("appendectomy-cost", {
 <ul>
     <li><strong>Deductible:</strong> You pay 100% of allowed charges until your deductible is met. For a $20,000 appendectomy claim, if your deductible is $3,000, you pay $3,000 and insurance covers the rest (subject to coinsurance).</li>
     <li><strong>Coinsurance:</strong> After your deductible, you typically pay 20 to 30% of allowed charges until you hit your out-of-pocket maximum.</li>
-    <li><strong>Out-of-pocket maximum:</strong> In 2026, the ACA caps individual out-of-pocket at $9,200. Once you hit your maximum, insurance covers 100% for the rest of the plan year. An appendectomy will frequently push patients to or near their out-of-pocket maximum.</li>
+    <li><strong>Out-of-pocket maximum:</strong> In 2026, the ACA caps in-network out-of-pocket costs at $10,600 for one person ($21,200 for a family), per HealthCare.gov. Once you hit your maximum, insurance covers 100% for the rest of the plan year. An appendectomy will frequently push patients to or near their out-of-pocket maximum.</li>
 </ul>
 
 <p><strong>If you are uninsured:</strong> Request charity care immediately. As an emergency patient, you are among the most likely to qualify for significant financial assistance. Federal law requires nonprofit hospitals to screen uninsured patients for charity care. Do not pay any bill before asking about financial assistance programs.</p>
@@ -218,6 +218,7 @@ register("appendectomy-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Surgery</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) 2026</a></li>

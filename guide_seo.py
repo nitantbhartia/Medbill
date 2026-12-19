@@ -130,7 +130,7 @@ SEO_OVERRIDES = {
     ),
     "hospital-payment-plans": (
         "Hospital Payment Plans: How to Get 0% Interest",
-        "Most hospitals offer interest-free payment plans if you ask. How to set one up, "
+        "Many hospitals offer interest-free payment plans if you ask, but not all. How to set one up, "
         "what monthly amount to ask for, and what to avoid.",
     ),
 }

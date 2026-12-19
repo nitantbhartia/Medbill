@@ -61,7 +61,7 @@ register("how-health-insurance-works", {
         <tr><td><strong>Deductible</strong></td><td>Amount you pay out of pocket before insurance starts paying</td><td>$500&ndash;$8,000/year</td><td>First, for most non-preventive services</td></tr>
         <tr><td><strong>Copay</strong></td><td>Flat fee for a specific service (e.g., $30 for a doctor visit)</td><td>$20&ndash;$75 per visit</td><td>At the time of service</td></tr>
         <tr><td><strong>Coinsurance</strong></td><td>Your percentage share after the deductible is met (e.g., you pay 20%)</td><td>10&ndash;40% of allowed amount</td><td>After meeting your deductible</td></tr>
-        <tr><td><strong>Out-of-pocket maximum</strong></td><td>The most you pay in a year; after this, insurance covers 100%</td><td>$3,000&ndash;$9,200/year</td><td>Caps your annual costs</td></tr>
+        <tr><td><strong>Out-of-pocket maximum</strong></td><td>The most you pay in a year; after this, insurance covers 100%</td><td>Up to $10,600/year for one person in 2026 (federal limit)</td><td>Caps your annual costs</td></tr>
     </tbody>
 </table>
 
@@ -209,6 +209,7 @@ register("how-health-insurance-works", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family)</a></li>
     <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF &mdash; 2026 Employer Health Benefits Survey</a></li>
 </ul>
 """,
