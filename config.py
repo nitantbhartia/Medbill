@@ -312,6 +312,11 @@ REFERRAL_COOKIE_NAME = "bk_ref"
 REFERRAL_COOKIE_MAX_AGE_SECONDS = 60 * 60 * 24 * 30
 REFERRAL_CODE_PATTERN = r"[a-z0-9-]{1,40}"
 PARTNER_REPORT_DAYS = 90
+# A partner's own code on the denial-check widget, its links and its appeal counts. Two characters or more, so the
+# one-letter traffic sources (x) are never taken for a partner.
+PARTNER_REF_PATTERN = r"[a-z0-9-]{2,40}"
+# Height of the denial-check widget iframe in the partner snippet, in pixels: enough for a 320px-wide phone column.
+DENIAL_WIDGET_HEIGHT = {"regular": 360, "compact": 250}
 PARTNER_CONTACT_EMAIL = os.getenv("PARTNER_CONTACT_EMAIL", "support@billkarma.app")
 
 # Hospital x procedure pages

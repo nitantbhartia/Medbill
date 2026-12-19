@@ -1,11 +1,11 @@
 {% extends "base.html" %}
 
-{% block title %}Partner scans | BillKarma ops{% endblock %}
+{% block title %}Partners | BillKarma ops{% endblock %}
 
 {% block content %}
 <div class="bk-wrap" style="padding-top: 40px; padding-bottom: 80px">
-    <h1 style="margin: 0; font-size: 36px; letter-spacing: -0.03em; font-weight: 800">Partner scans</h1>
-    <p class="bk-lede">Bill scans per referral code, last {{ days }} days.</p>
+    <h1 style="margin: 0; font-size: 36px; letter-spacing: -0.03em; font-weight: 800">Partners</h1>
+    <p class="bk-lede">Visitors, denial checks and bill scans per partner or source, last {{ days }} days.</p>
 
     <h2 style="margin: 32px 0 0; font-size: 22px">Where visitors come from</h2>
     <p class="bk-muted">New visitors per source, last {{ days }} days. A source is the <span class="bk-mono">?ref=</span> or <span class="bk-mono">?utm_source=</span> on the link, the app whose browser opened it (Instagram, TikTok, Facebook), or the referring site. Bots and direct visits are not counted.</p>
@@ -17,6 +17,21 @@
         <tbody>
         {% for row in sources %}
             <tr><td class="bk-mono">{{ row.source }}</td><td style="text-align: right">{{ row.landings }}</td><td style="text-align: right">{{ row.scans }}</td><td style="text-align: right">{{ row.last_day or "" }}</td></tr>
+        {% endfor %}
+        </tbody>
+    </table>
+    {% endif %}
+
+    <h2 style="margin: 32px 0 0; font-size: 22px">Denial checks per partner code</h2>
+    <p class="bk-muted">Appeals started on the website from a partner's widget or link (<span class="bk-mono">/partners/</span>), last {{ days }} days. Only the code is kept, never who it was.</p>
+    {% if not appeal_counts %}
+    <p class="bk-muted">No referred denial checks yet.</p>
+    {% else %}
+    <table style="margin-top: 16px">
+        <thead><tr><th style="text-align: left">Partner code</th><th style="text-align: right">Denial checks</th><th style="text-align: right">Bought a letter</th></tr></thead>
+        <tbody>
+        {% for row in appeal_counts %}
+            <tr><td class="bk-mono">{{ row.referral_code }}</td><td style="text-align: right">{{ row.appeals }}</td><td style="text-align: right">{{ row.bought or 0 }}</td></tr>
         {% endfor %}
         </tbody>
     </table>

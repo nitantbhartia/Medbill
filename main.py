@@ -34,6 +34,7 @@ from web_appeal_routes import router as web_appeal_router
 import feature_flags
 from household_routes import router as household_router
 from ops_routes import router as ops_router
+from partner_routes import router as partner_router
 from data_routes import router as data_router
 from denial_routes import router as denial_router
 from hospital_downloads import build_embed_snippet
@@ -109,6 +110,7 @@ app.include_router(appeal_router)
 app.include_router(web_appeal_router)
 app.include_router(household_router)
 app.include_router(ops_router)
+app.include_router(partner_router)
 app.include_router(data_router)
 app.include_router(denial_router)
 app.include_router(es_router)
@@ -1634,19 +1636,6 @@ async def procedure_location_page(request: Request, proc_slug: str, location_slu
         "meta_description": meta_description, "meta_robots": "index, follow",
         "nearby_procedures": [{"name": v["name"], "slug": k} for k, v in _PROCEDURE_SLUGS.items() if k != proc_slug][:8],
     })
-
-
-@app.get("/partners/", response_class=HTMLResponse)
-async def partners_page(request: Request):
-    return templates.TemplateResponse(
-        "partners.html",
-        {
-            "request": request,
-            "canonical_url": f"{config.APP_URL.rstrip('/')}/partners/",
-            "og_title": "Partners | BillKarma",
-            "meta_description": "A free scan link for medical-debt nonprofits, legal-aid groups, credit unions, employer benefits teams and patient navigators.",
-        },
-    )
 
 
 @app.get("/press/", response_class=HTMLResponse)

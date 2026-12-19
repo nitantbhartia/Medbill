@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="strict-origin">
+<title>Check your insurance denial | BillKarma</title>
+{# Self-contained on purpose: no analytics, no outside fonts or scripts, no cookies, no JavaScript. #}
+<style>
+    :root { --bg: #FFFFFF; --ink: #0E1726; --ink-2: #3B4658; --rule: #C5CCD6; --btn: #0E1726; --btn-ink: #FFFFFF; --ring: #2563EB; }
+    {% if theme == "dark" %}
+    :root { --bg: #111827; --ink: #F3F4F6; --ink-2: #C9D1DC; --rule: #4B5563; --btn: #F3F4F6; --btn-ink: #0E1726; --ring: #93C5FD; }
+    {% elif theme == "auto" %}
+    @media (prefers-color-scheme: dark) {
+        :root { --bg: #111827; --ink: #F3F4F6; --ink-2: #C9D1DC; --rule: #4B5563; --btn: #F3F4F6; --btn-ink: #0E1726; --ring: #93C5FD; }
+    }
+    {% endif %}
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: transparent; color: var(--ink); }
+    body { font: 16px/1.4 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    .card { background: var(--bg); padding: 18px; border: 1px solid var(--rule); border-radius: 12px; max-width: 440px; }
+    h1 { margin: 0; font-size: 20px; line-height: 1.2; }
+    p { margin: 6px 0 0; color: var(--ink-2); font-size: 14px; }
+    form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    label { flex-basis: 100%; font-size: 14px; font-weight: 600; }
+    input { flex: 1 1 140px; min-height: 44px; padding: 0 12px; font: inherit; color: var(--ink); background: var(--bg);
+            border: 1.5px solid var(--rule); border-radius: 8px; text-transform: uppercase; }
+    input::placeholder { color: var(--ink-2); text-transform: none; }
+    button, .alt { min-height: 44px; padding: 0 16px; font: inherit; font-weight: 600; border-radius: 8px; cursor: pointer; }
+    button { color: var(--btn-ink); background: var(--btn); border: 1.5px solid var(--btn); }
+    .alt { display: flex; align-items: center; justify-content: center; margin-top: 8px; color: var(--ink); background: transparent;
+           border: 1.5px solid var(--rule); text-decoration: none; }
+    input:focus-visible, button:focus-visible, .alt:focus-visible, .brand:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+    .fine { font-size: 12px; margin-top: 10px; }
+    .brand { color: inherit; }
+    .compact .card { padding: 12px; }
+    .compact h1 { font-size: 17px; }
+    .compact form { margin-top: 10px; }
+    .compact label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .compact .fine { margin-top: 8px; }
+    @media (max-width: 340px) { button { flex-basis: 100%; } }
+</style>
+</head>
+<body class="{{ 'compact' if compact else '' }}">
+<main class="card">
+    <h1>Check your insurance denial</h1>
+    {% if not compact %}<p>Free: see what the denial means, your deadline to appeal and what to send.</p>{% endif %}
+    <form action="{{ start_url }}" method="get" target="_blank" rel="noopener">
+        <label for="code">Denial code from your letter (optional)</label>
+        <input id="code" name="code" type="text" inputmode="text" autocomplete="off" spellcheck="false"
+               maxlength="12" pattern="[A-Za-z0-9 \-]{0,12}" placeholder="For example CO-50" aria-describedby="where">
+        {% if ref %}<input type="hidden" name="ref" value="{{ ref }}">{% endif %}
+        <button type="submit">Check my denial</button>
+    </form>
+    <a class="alt" href="{{ start_url }}{% if ref %}?ref={{ ref }}{% endif %}" target="_blank" rel="noopener">My insurer denied my claim</a>
+    <p class="fine" id="where">Opens <a class="brand" href="{{ start_url }}{% if ref %}?ref={{ ref }}{% endif %}" target="_blank" rel="noopener">BillKarma</a>
+        in a new tab. Nothing you type here is saved{% if not compact %}, and your letter is never uploaded on this page{% endif %}.</p>
+</main>
+</body>
+</html>

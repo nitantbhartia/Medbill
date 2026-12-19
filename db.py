@@ -67,6 +67,8 @@ def _run_migrations(db):
                                       "web_email": "TEXT", "web_email_token": "TEXT", "web_emails_sent": "TEXT",
                                       # The browser key, encrypted, from checkout until the email with the link back goes out.
                                       "web_link": "TEXT"})
+    # The partner code (config.PARTNER_REF_PATTERN) that sent a web appeal, for /ops/partners. Nothing else about the referral.
+    ensure_columns("device_appeals", {"referral_code": "TEXT"})
     ensure_columns("mail_orders", {"channel": "TEXT NOT NULL DEFAULT 'mail'", "fax_id": "TEXT",
                                    # Paid as part of a web appeal's all-in plan: a failure refunds only this part.
                                    "prepaid": "INTEGER NOT NULL DEFAULT 0"})
@@ -101,6 +103,7 @@ def _run_migrations(db):
         "sent_at": "TIMESTAMP", "sent_channel": "TEXT",
     })
     db.execute("CREATE INDEX IF NOT EXISTS idx_bills_referral ON bills(referral_code, created_at)")
+    db.execute("CREATE INDEX IF NOT EXISTS idx_device_appeals_referral ON device_appeals(referral_code, created_at)")
     ensure_columns(
         "billing_metrics",
         {

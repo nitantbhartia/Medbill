@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="{{ meta_robots }}">
+<title>Insurance denied your claim? | BillKarma flyer</title>
+<style>
+    @page { size: letter; margin: 0.6in; }
+    body { margin: 0; color: #0E1726; font: 18px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    .sheet { max-width: 7.3in; margin: 0 auto; padding: 32px 24px; }
+    h1 { margin: 0; font-size: 46px; line-height: 1.05; letter-spacing: -0.02em; }
+    .lede { font-size: 22px; margin: 18px 0 28px; }
+    ol { padding-left: 1.2em; margin: 0 0 28px; }
+    li { margin: 8px 0; }
+    .link { padding: 20px; border: 3px solid #0E1726; border-radius: 12px; text-align: center; }
+    .link span { display: block; font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+    .link strong { display: block; margin-top: 6px; font-size: 24px; word-break: break-all; }
+    .fine { font-size: 13px; color: #3B4658; margin-top: 28px; }
+    .print { margin: 16px auto; display: block; min-height: 44px; padding: 0 20px; font: inherit; font-weight: 600; border-radius: 8px;
+             color: #fff; background: #0E1726; border: 0; cursor: pointer; }
+    @media print { .print { display: none; } .sheet { padding: 0; } }
+</style>
+</head>
+<body>
+<button class="print" type="button" onclick="window.print()">Print this flyer</button>
+<main class="sheet">
+    <h1>Did your insurance deny a claim?</h1>
+    <p class="lede">You have the right to appeal. Check your denial for free first.</p>
+    <ol>
+        <li>Go to the link below on your phone or computer.</li>
+        <li>Upload a photo of your denial letter or insurance statement.</li>
+        <li>See what the denial means, your deadline to appeal and what to send.</li>
+    </ol>
+    <div class="link"><span>Check your denial free at</span><strong>{{ short_link }}</strong></div>
+    <p class="fine">The check is free. BillKarma can also write the appeal letter for a fee, which you decide on after the check.
+        BillKarma doesn&rsquo;t keep your name or full member ID and deletes its copy of your denial pages once your appeal is sent.
+        BillKarma gives general information, not legal advice.</p>
+</main>
+</body>
+</html>

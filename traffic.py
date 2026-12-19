@@ -48,7 +48,8 @@ def source_of(request: Request) -> str | None:
 def is_page_visit(request: Request) -> bool:
     """A person loading a page: not a bot, an API call, a static file or a link-preview fetch."""
     path = request.url.path
-    return (request.method == "GET" and not path.startswith(("/api/", "/static/", "/.well-known/", "/badge/", "/mcp"))
+    # /embed/ pages load inside other sites' iframes: not a visit to us, and they must never set a cookie there.
+    return (request.method == "GET" and not path.startswith(("/api/", "/static/", "/.well-known/", "/badge/", "/mcp", "/embed/"))
             and "." not in path.rsplit("/", 1)[-1] and not BOT_RE.search(request.headers.get("user-agent") or "bot"))
 
 
