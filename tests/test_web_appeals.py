@@ -496,3 +496,49 @@ def test_pages_about_one_persons_appeal_are_not_cached_and_escape_what_they_type
     assert "<script>alert(1)" not in written.text and '"><b>x' not in written.text
     empty = page.post(f"/appeals/case/{appeal_id}/send", data={"letter_text": " ", "channel": "mail", "consent": "yes", **address_fields()})
     assert empty.status_code == 400 and "Your letter is empty" in empty.text
+
+
+# ── Steps the app has: picking the reason, and dating what happened ──
+
+def test_an_unclear_reason_can_be_picked_and_the_letter_follows_it(web):
+    page = browser()
+    appeal_id = upload(page)
+    device_appeals.update(appeal_id, {"category": "other", "category_confidence": 0.4})
+    shown = page.get(f"/appeals/case/{appeal_id}").text
+    assert "Which one fits best?" in shown and 'value="prior_auth"' in shown
+    assert page.post(f"/appeals/case/{appeal_id}/reason", data={"category": "made_up"}).status_code == 400
+    assert page.post(f"/appeals/case/{appeal_id}/reason", data={"category": "prior_auth"}, follow_redirects=False).status_code == 303
+    row = case(appeal_id)
+    assert row["category"] == "prior_auth" and row["category_chosen_by_person"] == 1
+    assert "Which one fits best?" not in page.get(f"/appeals/case/{appeal_id}").text
+    assert browser().post(f"/appeals/case/{appeal_id}/reason", data={"category": "necessity"}).status_code == 404  # another browser
+
+
+def test_a_clear_reason_isnt_questioned(web):
+    page = browser()
+    appeal_id = upload(page)  # CO-50: medically necessary, read with confidence
+    assert "Which one fits best?" not in page.get(f"/appeals/case/{appeal_id}").text
+
+
+def test_i_sent_it_and_their_answer_keep_the_date_given(web):
+    page = browser()
+    appeal_id = upload(page)
+    buy(page, web["stripe"], appeal_id, "letter")
+    shown = page.get(f"/appeals/case/{appeal_id}").text
+    assert 'type="date"' in shown and f'max="{device_appeals._today().isoformat()}"' in shown
+    future = (device_appeals._today() + timedelta(days=5)).isoformat()
+    assert page.post(f"/appeals/case/{appeal_id}/event", data={"kind": "sent", "channel": "fax", "on": future}).status_code == 400
+    sent = (device_appeals._today() - timedelta(days=3)).isoformat()
+    page.post(f"/appeals/case/{appeal_id}/event", data={"kind": "sent", "channel": "fax", "on": sent})
+    assert str(case(appeal_id)["sent_on"])[:10] == sent
+    answered = (device_appeals._today() - timedelta(days=1)).isoformat()
+    page.post(f"/appeals/case/{appeal_id}/event", data={"kind": "decision", "decision": "paid", "on": answered})
+    row = case(appeal_id)
+    assert row["decision"] == "paid" and str(row["decision_on"])[:10] == answered
+
+
+def test_the_prior_auth_guide_doesnt_credit_the_no_surprises_act_with_deadlines():
+    from guides import get_guide
+    body = get_guide("insurance-prior-authorization-denied")["body"]
+    assert "doesn't set prior authorization deadlines" in body and "CMS-0057-F" in body
+    assert "Under the No Surprises Act, standard" not in body and "No Surprises Act rules" not in body

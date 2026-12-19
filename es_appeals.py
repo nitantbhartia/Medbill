@@ -10,9 +10,9 @@ from fastapi.responses import HTMLResponse, RedirectResponse
 import config
 import feature_flags
 from db import get_db
-from es_pages import APPEALS_EN_PATH, _absolute, _require_enabled, json_ld, spanish_context, templates
+from es_pages import APPEALS_EN_PATH, _absolute, _require_appeals_enabled, json_ld, spanish_context, templates
 
-router = APIRouter(dependencies=[Depends(_require_enabled)])
+router = APIRouter(dependencies=[Depends(_require_appeals_enabled)])
 
 LANDING_PATH = "/es/apelaciones/"
 CASE_HELP_PATH = "/es/apelaciones/su-caso/"
