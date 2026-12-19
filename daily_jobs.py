@@ -8,6 +8,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import config
+import compliance
 import dispute_service
 import hold_calls
 import mail_tracking
@@ -39,6 +40,10 @@ def run_daily_jobs() -> None:
         mail_tracking.forget_old_letters()
     except Exception:
         log.exception("Daily jobs: mailed letters failed")
+    try:
+        log.info("Daily jobs: %d old records purged", compliance.purge_old_data())
+    except Exception:
+        log.exception("Daily jobs: retention purge failed")
     try:
         rule_learning.nightly_update()
     except Exception:

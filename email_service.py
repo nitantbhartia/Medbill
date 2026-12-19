@@ -19,7 +19,7 @@ def send_email(to: str, subject: str, html_body: str, text_body: str = "") -> bo
     Raises RuntimeError if configured but delivery fails.
     """
     if not config.RESEND_API_KEY:
-        log.warning("RESEND_API_KEY not set — email to %s not sent", to)
+        log.warning("RESEND_API_KEY not set; an email was not sent")
         return False
 
     import spend_limits  # it sends its alerts through this module
@@ -49,9 +49,9 @@ def send_email(to: str, subject: str, html_body: str, text_body: str = "") -> bo
                 return True
             raise RuntimeError(f"Resend returned unexpected status {resp.status}")
     except urllib.error.HTTPError as e:
-        body = e.read().decode(errors="replace")
-        log.error("Resend HTTP error %s: %s", e.code, body)
-        raise RuntimeError(f"Resend error {e.code}: {body}") from e
+        e.read()  # Resend's error body can repeat the address, so it isn't logged
+        log.error("Resend HTTP error %s", e.code)
+        raise RuntimeError(f"Resend error {e.code}") from e
     except OSError as e:
         log.error("Resend network error: %s", e)
         raise RuntimeError(f"Email delivery failed: {e}") from e

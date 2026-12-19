@@ -16,6 +16,7 @@ import appeal_reader
 import appeal_rules as rules
 import config
 import device_appeals
+import feature_flags
 import insurer_stats
 import lob_client
 import mail_letter
@@ -37,8 +38,9 @@ READ_TYPES = PAGE_TYPES | {"application/pdf", "image/heic", "image/webp"}
 EVENTS = {"doctor_asked", "provider_called", "sent", "decision", "next_level"}
 
 
-def _require_enabled() -> None:
-    if not config.APP_APPEALS_ENABLED:
+def _require_enabled(device_id: str) -> None:
+    """Off (from /ops/flags) stops new appeals and new purchases; people with an appeal keep what they have."""
+    if not feature_flags.is_on("appeals", device_id):
         raise HTTPException(503, "Appeals aren't available yet.")
 
 
@@ -92,7 +94,9 @@ def intro(device_id: str = Depends(mobile_auth.device_from_request)):
     """Numbers for the first screens: real ones from CMS when loaded, else the published KFF figures."""
     overall = insurer_stats.national()
     return ok({
-        "enabled": config.APP_APPEALS_ENABLED,
+        "enabled": feature_flags.is_on("appeals", device_id),
+        "has_appeals": bool(device_appeals.for_device(device_id)),
+        "tester_code": feature_flags.tester_code(device_id),
         "national": overall,
         "facts": [
             {"number": f"{round(overall['denial_rate'] * 100)}%" if overall else "19%",
@@ -109,7 +113,7 @@ def intro(device_id: str = Depends(mobile_auth.device_from_request)):
 @router.post("/scan")
 async def scan(request: Request, pages: list[UploadFile] = File(...), kind: str = Form(default=""),
                device_id: str = Depends(mobile_auth.device_from_request)):
-    _require_enabled()
+    _require_enabled(device_id)
     if not _check_rate_limit(f"m-appeal-scan:{device_id}"):
         raise HTTPException(429, "Too many scans. Try again in an hour.")
     images = await _pages(pages, READ_TYPES)
@@ -135,7 +139,7 @@ async def scan(request: Request, pages: list[UploadFile] = File(...), kind: str 
 @router.post("/manual")
 def manual(payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     """No letter to scan: the person types the basics."""
-    _require_enabled()
+    _require_enabled(device_id)
     if not _check_rate_limit(f"m-appeal-manual:{device_id}"):
         raise HTTPException(429, "Too many tries. Try again in an hour.")
     found = appeal_reader.clean({**payload, "document_kind": "denial_letter"})
@@ -153,7 +157,7 @@ def manual(payload: dict, device_id: str = Depends(mobile_auth.device_from_reque
 @router.get("")
 def list_appeals(device_id: str = Depends(mobile_auth.device_from_request)):
     return ok({"appeals": [device_appeals.summary(case) for case in device_appeals.for_device(device_id)],
-               "enabled": config.APP_APPEALS_ENABLED})
+               "enabled": feature_flags.is_on("appeals", device_id)})
 
 
 @router.get("/{appeal_id}")
@@ -179,7 +183,6 @@ def edit(appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.dev
 @router.post("/{appeal_id}/files")
 async def add_files(appeal_id: int, pages: list[UploadFile] = File(...), role: str = Form(...),
                     device_id: str = Depends(mobile_auth.device_from_request)):
-    _require_enabled()
     _case(device_id, appeal_id)
     if role not in device_appeals.ROLES:
         raise HTTPException(400, "Choose what this document is.")
@@ -362,11 +365,22 @@ def _split_appeal_address(text: str | None) -> dict | None:
     return mail_routes._split_address(", ".join(parts))
 
 
+def _mail_on(device_id: str) -> bool:
+    return mail_orders.is_enabled() and feature_flags.is_on("appeals", device_id) and feature_flags.is_on("appeal_mail", device_id)
+
+
+def _require_mail(device_id: str) -> None:
+    mail_routes._require_enabled()
+    _require_enabled(device_id)
+    if not feature_flags.is_on("appeal_mail", device_id):
+        raise HTTPException(503, "Mailing appeals isn't available right now. You can send the PDF yourself.")
+
+
 @router.get("/{appeal_id}/mail-options")
 def mail_options(appeal_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
     case = _case(device_id, appeal_id)
     text = case.get("appeal_address")
-    return ok({"enabled": mail_orders.is_enabled() and config.APP_APPEALS_ENABLED, "price_cents": config.MAIL_LETTER_PRICE_CENTS,
+    return ok({"enabled": _mail_on(device_id), "price_cents": config.MAIL_LETTER_PRICE_CENTS,
                "large_price_cents": config.APPEAL_MAIL_LARGE_PRICE_CENTS, "large_from_pages": config.APPEAL_MAIL_LARGE_FROM_PAGES,
                "max_pages": config.APPEAL_MAIL_MAX_PAGES, "consent_version": config.MAIL_CONSENT_VERSION,
                "recipient": _split_appeal_address(text), "recipient_text": text,
@@ -388,8 +402,7 @@ def _paper(case: dict, payload: dict) -> tuple[str, dict, dict, list[dict], int]
 @router.post("/{appeal_id}/mail-preview")
 def mail_preview(appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     case = _case(device_id, appeal_id)
-    mail_routes._require_enabled()
-    _require_enabled()
+    _require_mail(device_id)
     if not case.get("unlocked_at"):
         raise HTTPException(402, "Unlock this appeal first")
     text, sender, recipient, chosen, pages = _paper(case, payload)
@@ -402,8 +415,7 @@ def mail_preview(appeal_id: int, payload: dict, device_id: str = Depends(mobile_
 def create_order(request: Request, appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     """The person approved this exact text, these pages and this recipient. Everything is checked again here."""
     case = _case(device_id, appeal_id)
-    mail_routes._require_enabled()
-    _require_enabled()
+    _require_mail(device_id)
     if not case.get("unlocked_at"):
         raise HTTPException(402, "Unlock this appeal first")
     if payload.get("consent_version") != config.MAIL_CONSENT_VERSION:

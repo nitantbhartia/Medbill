@@ -308,3 +308,23 @@ def issue_refund_for_checkout_session(session_id: str) -> bool:
     if left > 0:
         _stripe_post("refunds", {"payment_intent": pi_id, "amount": str(left)})
     return True
+
+
+def revoke_refunded(charge: dict) -> None:
+    """A fully refunded or charged-back payment for a web report or the dispute service no longer unlocks anything."""
+    intent = charge.get("payment_intent")
+    if not intent or not charge.get("refunded"):
+        return
+    with get_db() as db:
+        db.execute("UPDATE dispute_payments SET status = 'refunded', refunded_at = COALESCE(refunded_at, CURRENT_TIMESTAMP) "
+                   "WHERE stripe_payment_intent_id = ?", (intent,))
+    try:
+        sessions = _stripe_get(f"checkout/sessions?payment_intent={urllib.parse.quote(str(intent))}&limit=3").get("data") or []
+    except (RuntimeError, OSError):
+        log.error("Couldn't look up the checkout for a refund")
+        return
+    with get_db() as db:
+        for session in sessions:
+            db.execute("UPDATE report_unlocks SET status = 'refunded' WHERE stripe_session_id = ?", (session.get("id"),))
+            db.execute("UPDATE dispute_payments SET status = 'refunded', refunded_at = COALESCE(refunded_at, CURRENT_TIMESTAMP) "
+                       "WHERE stripe_session_id = ?", (session.get("id"),))

@@ -3,11 +3,15 @@
 from __future__ import annotations
 
 import json
+import logging
+import os
 from datetime import datetime, timedelta
 
 import mail_orders
 import config
 from db import get_db
+
+log = logging.getLogger(__name__)
 
 
 def scrub_extracted_data(extracted: dict) -> dict:
@@ -140,4 +144,45 @@ def purge_old_data(days: int = 365) -> int:
         if delete_bill_data(bill_id):
             deleted += 1
     import device_appeals
-    return deleted + device_appeals.purge_old(max(days, config.APPEAL_KEEP_FILES_DAYS))
+    deleted += device_appeals.purge_old(max(days, config.APPEAL_KEEP_FILES_DAYS))
+    return deleted + _purge_other_records(cutoff)
+
+
+def _unlink(path: str | None) -> None:
+    if not path:
+        return
+    try:
+        os.remove(path)
+    except FileNotFoundError:
+        pass
+    except OSError as exc:
+        log.error("Couldn't delete an old upload: %s", type(exc).__name__)
+
+
+def _purge_other_records(cutoff: str) -> int:
+    """Concierge appeals, household uploads and debt letters hold names, member IDs and addresses. They go after the same
+    year as bills, and sooner when nothing came of them: an unpaid appeal case or a debt letter nobody mailed after 30 days."""
+    unpaid_cutoff = (datetime.utcnow() - timedelta(days=config.UNPAID_RECORD_DAYS)).strftime("%Y-%m-%d %H:%M:%S")
+    removed = 0
+    with get_db() as db:
+        cases = db.execute("SELECT id, denial_letter_path FROM appeal_cases WHERE created_at < ? "
+                           "OR (status = 'awaiting_payment' AND created_at < ?)", (cutoff, unpaid_cutoff)).fetchall()
+        documents = db.execute("SELECT id, file_path FROM household_documents WHERE created_at < ? ORDER BY eob_document_id IS NULL",
+                               (cutoff,)).fetchall()
+    for case in cases:
+        with get_db() as db:
+            db.execute("DELETE FROM appeal_cases WHERE id = ?", (case["id"],))
+        _unlink(case["denial_letter_path"])
+        removed += 1
+    for document in documents:
+        with get_db() as db:
+            db.execute("UPDATE household_documents SET eob_document_id = NULL WHERE eob_document_id = ?", (document["id"],))
+            db.execute("UPDATE concierge_requests SET document_id = NULL WHERE document_id = ?", (document["id"],))
+            db.execute("DELETE FROM household_documents WHERE id = ?", (document["id"],))
+        _unlink(document["file_path"])
+        removed += 1
+    with get_db() as db:
+        removed += db.execute("DELETE FROM debt_letters WHERE created_at < ? OR (status = 'generated' AND created_at < ?)",
+                              (cutoff, unpaid_cutoff)).rowcount
+        db.execute("DELETE FROM ops_sessions WHERE expires_at <= CURRENT_TIMESTAMP")
+    return removed

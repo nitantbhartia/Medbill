@@ -178,6 +178,7 @@ def test_webhook_debt_letter_failure_marks_refunded_when_retry_budget_exhausted(
             "object": {
                 "id": "cs_webhook_refund",
                 "payment_status": "paid",
+                "amount_total": 1900,
                 "metadata": {"payment_purpose": "debt_letter", "debt_letter_id": str(letter_id)},
             }
         },

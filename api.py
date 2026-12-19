@@ -1,5 +1,7 @@
 import collections
 from html import escape as _he
+import hashlib
+import ipaddress
 import json
 import secrets
 import logging
@@ -136,19 +138,59 @@ def _check_email_report_limits(client_key: str, bill_id: int, recipient_email: s
     return True
 
 
+# Cloudflare's published edge ranges (https://www.cloudflare.com/ips/).
+_CLOUDFLARE = [ipaddress.ip_network(net) for net in (
+    "173.245.48.0/20", "103.21.244.0/22", "103.22.200.0/22", "103.31.4.0/22", "141.101.64.0/18", "108.162.192.0/18",
+    "190.93.240.0/20", "188.114.96.0/20", "197.234.240.0/22", "198.41.128.0/17", "162.158.0.0/15", "104.16.0.0/13",
+    "104.24.0.0/14", "172.64.0.0/13", "131.0.72.0/22", "2400:cb00::/32", "2606:4700::/32", "2803:f800::/32",
+    "2405:b500::/32", "2405:8100::/32", "2a06:98c0::/29", "2c0f:f248::/32")]
+
+
+def _ip(text: str) -> ipaddress.IPv4Address | ipaddress.IPv6Address | None:
+    try:
+        return ipaddress.ip_address(text.strip())
+    except ValueError:
+        return None
+
+
+CHARITY_LETTER = "charity_care_application"  # debt_letters.letter_type of a charity care cover letter
+
+
+def _token_hash(token: str) -> str:
+    return hashlib.sha256(token.encode()).hexdigest()
+
+
+def _debt_letter_price(letter_type: str) -> int:
+    """What mailing a debt letter costs. Each checkout charges this, and the webhook checks Stripe took it."""
+    return config.CHARITY_CARE_APP_PRICE_CENTS if letter_type == CHARITY_LETTER else config.FDCPA_LETTER_PRICE_CENTS
+
+
+def _owned_debt_letter(db, debt_letter_id, token: str, charity: bool):
+    """The letter, if the browser that generated it sent its token and this is the right checkout for its type."""
+    row = db.execute("SELECT id, status, letter_type, owner_token_hash FROM debt_letters WHERE id = ?", (debt_letter_id,)).fetchone()
+    if not row or not row["owner_token_hash"] or not token or not secrets.compare_digest(row["owner_token_hash"], _token_hash(token)):
+        raise HTTPException(404, "Letter not found")
+    if (row["letter_type"] == CHARITY_LETTER) != charity or row["letter_type"] == "settlement_offer":
+        raise HTTPException(400, "This letter can't be mailed from here")
+    return row
+
+
 def _request_client_key(request: Request) -> str:
-    """Best-effort real client identifier across direct and proxied traffic."""
-    forwarded = (request.headers.get("cf-connecting-ip") or "").strip()
-    if forwarded:
-        return forwarded
-    xri = (request.headers.get("x-real-ip") or "").strip()
-    if xri:
-        return xri
-    xff = (request.headers.get("x-forwarded-for") or "").strip()
-    if xff:
-        # First hop is the original client in standard XFF format.
-        return xff.split(",", 1)[0].strip()
-    return request.client.host if request.client else "unknown"
+    """The address a request really came from, for rate limits.
+
+    Clients can send any forwarding header they like, so only what our own proxies add is trusted. Railway's edge appends
+    the address that connected to it as the last X-Forwarded-For entry. When that address is Cloudflare's, the request came
+    through Cloudflare, which sets CF-Connecting-IP itself; otherwise CF-Connecting-IP is the client's own claim and ignored.
+    """
+    hops = [hop.strip() for hop in (request.headers.get("x-forwarded-for") or "").split(",") if hop.strip()]
+    peer = _ip(hops[-1]) if hops else None
+    if peer is None:
+        return request.client.host if request.client else "unknown"
+    if any(peer in net for net in _CLOUDFLARE):
+        visitor = _ip(request.headers.get("cf-connecting-ip") or "")
+        if visitor is not None:
+            return str(visitor)
+    return str(peer)
 
 
 def _record_debt_send_failure(db, debt_letter_id: int, session_id: str, attempts: int, error_text: str) -> None:
@@ -1343,7 +1385,7 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
     payload = await request.body()
     sig_header = request.headers.get("stripe-signature", "")
 
-    if not config.STRIPE_WEBHOOK_SECRET and not config.DEBUG:
+    if not config.STRIPE_WEBHOOK_SECRET and not (config.DEBUG and config.ALLOW_TEST_PURCHASES and config.ENV != "production"):
         raise HTTPException(503, "Webhook secret not configured")
 
     if config.STRIPE_WEBHOOK_SECRET:
@@ -1366,6 +1408,11 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
         if payment_purpose == "debt_letter":
             # Certified mail payment — trigger Lob send
             debt_letter_id = metadata.get("debt_letter_id")
+            with get_db() as db:
+                letter = db.execute("SELECT letter_type FROM debt_letters WHERE id = ?", (debt_letter_id,)).fetchone() if debt_letter_id else None
+            if letter and int(data.get("amount_total") or 0) < _debt_letter_price(letter["letter_type"]):
+                log.error("Debt letter %s paid %s, less than its price; not mailed", debt_letter_id, data.get("amount_total"))
+                debt_letter_id = None
             if debt_letter_id and data.get("payment_status") == "paid":
                 try:
                     with get_db() as db:
@@ -1417,8 +1464,10 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
                           resource_id=session_id, metadata={"bill_id": bill_id})
     elif event_type == "charge.refunded":
         await run_in_threadpool(mail_orders.record_outside_refund, data)
+        await run_in_threadpool(payment_module.revoke_refunded, data)
     elif event_type == "charge.dispute.created":
         await run_in_threadpool(mail_orders.record_chargeback, data)
+        await run_in_threadpool(payment_module.revoke_refunded, {**data, "refunded": True})
     elif event_type == "charge.dispute.closed":
         await run_in_threadpool(mail_orders.record_chargeback_closed, data)
     elif event_type in ("customer.subscription.updated", "customer.subscription.deleted"):
@@ -1442,6 +1491,10 @@ async def get_dispute_session_context(request: Request, session_id: str):
             raise HTTPException(404, "Session not found")
 
         bill_id = int(payment_row["bill_id"])
+    # The session id is in the success URL, browser history and Referer headers, so it isn't enough on its own:
+    # only the browser that already has this bill sees the patient's details.
+    require_bill_access(request, bill_id)
+    with get_db() as db:
         case_row = db.execute(
             "SELECT id, patient_name, patient_email, patient_address, account_number "
             "FROM dispute_cases WHERE bill_id = ? ORDER BY id DESC LIMIT 1",
@@ -1848,12 +1901,15 @@ async def generate_fdcpa_letter(request: Request):
              result["account_number"], result["amount"], result["letter_text"]),
         )
         debt_letter_id = cursor.lastrowid
+        letter_token = secrets.token_urlsafe(24)  # only this browser can pay to mail it
+        db.execute("UPDATE debt_letters SET owner_token_hash = ? WHERE id = ?", (_token_hash(letter_token), debt_letter_id))
 
     result["debt_letter_id"] = debt_letter_id
+    result["letter_token"] = letter_token
     result["certified_mail_price_cents"] = config.FDCPA_LETTER_PRICE_CENTS
 
     log_audit(action="generate_fdcpa_letter", resource_type="debt_letter",
-              resource_id=result["account_number"],
+              resource_id=str(debt_letter_id),
               metadata={"letter_type": letter_type, "collector": result["collector_name"]})
     return {"status": "ok", "data": result}
 
@@ -2017,12 +2073,15 @@ async def generate_charity_application(request: Request):
              result["account_number"], result["bill_amount"], result["letter_text"]),
         )
         debt_letter_id = cursor.lastrowid
+        letter_token = secrets.token_urlsafe(24)  # only this browser can pay to mail it
+        db.execute("UPDATE debt_letters SET owner_token_hash = ? WHERE id = ?", (_token_hash(letter_token), debt_letter_id))
 
     result["debt_letter_id"] = debt_letter_id
+    result["letter_token"] = letter_token
     result["certified_mail_price_cents"] = config.CHARITY_CARE_APP_PRICE_CENTS
 
     log_audit(action="generate_charity_letter", resource_type="debt_letter",
-              resource_id=result["account_number"],
+              resource_id=str(debt_letter_id),
               metadata={"letter_type": "charity_care", "hospital": result["hospital_name"]})
     return {"status": "ok", "data": result}
 
@@ -2043,9 +2102,7 @@ async def collection_notice_checkout(request: Request):
         raise HTTPException(503, "Payment processing is not configured")
 
     with get_db() as db:
-        row = db.execute("SELECT id, status, letter_type FROM debt_letters WHERE id = ?", (debt_letter_id,)).fetchone()
-    if not row:
-        raise HTTPException(404, "Letter not found")
+        row = _owned_debt_letter(db, debt_letter_id, str(body.get("letter_token") or ""), charity=False)
     if row["status"] in ("sent", "delivered"):
         raise HTTPException(400, "This letter has already been sent")
 
@@ -2059,7 +2116,7 @@ async def collection_notice_checkout(request: Request):
         "wallet_options[link][display]": "never",
         "customer_email": email,
         "line_items[0][price_data][currency]": "usd",
-        "line_items[0][price_data][unit_amount]": str(config.FDCPA_LETTER_PRICE_CENTS),
+        "line_items[0][price_data][unit_amount]": str(_debt_letter_price(row["letter_type"])),
         "line_items[0][price_data][product_data][name]": "FDCPA Certified Mail — BillKarma",
         "line_items[0][price_data][product_data][description]": (
             "Your letter is printed and mailed via USPS Certified Mail with tracking."
@@ -2160,9 +2217,7 @@ async def charity_care_checkout(request: Request):
         raise HTTPException(503, "Payment processing is not configured")
 
     with get_db() as db:
-        row = db.execute("SELECT id, status FROM debt_letters WHERE id = ?", (debt_letter_id,)).fetchone()
-    if not row:
-        raise HTTPException(404, "Letter not found")
+        row = _owned_debt_letter(db, debt_letter_id, str(body.get("letter_token") or ""), charity=True)
     if row["status"] in ("sent", "delivered"):
         raise HTTPException(400, "This letter has already been sent")
 
@@ -2174,7 +2229,7 @@ async def charity_care_checkout(request: Request):
         "mode": "payment",
         "customer_email": email,
         "line_items[0][price_data][currency]": "usd",
-        "line_items[0][price_data][unit_amount]": str(config.CHARITY_CARE_APP_PRICE_CENTS),
+        "line_items[0][price_data][unit_amount]": str(_debt_letter_price(row["letter_type"])),
         "line_items[0][price_data][product_data][name]": "Charity Care Application — BillKarma",
         "line_items[0][price_data][product_data][description]": (
             "Your cover letter is printed and mailed via USPS Certified Mail with tracking."
@@ -2229,15 +2284,15 @@ async def generate_settlement(request: Request):
         raise HTTPException(400, str(exc))
 
     with get_db() as db:
-        db.execute(
+        settlement_id = db.execute(
             "INSERT INTO debt_letters (letter_type, user_name, collector_name, account_number, amount, letter_text) "
             "VALUES (?, ?, ?, ?, ?, ?)",
             ("settlement_offer", result["user_name"], result["collector_name"],
              result["account_number"], result["original_amount"], result["letter_text"]),
-        )
+        ).lastrowid
 
     log_audit(action="generate_settlement_letter", resource_type="debt_letter",
-              resource_id=result["account_number"],
+              resource_id=str(settlement_id),
               metadata={"letter_type": "settlement", "collector": result["collector_name"]})
     return {"status": "ok", "data": result}
 

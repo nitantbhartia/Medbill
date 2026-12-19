@@ -582,3 +582,83 @@ def test_mailing_deletes_the_denial_photos_once_lob_has_the_letter(mailing):
     pay(mailing["stripe"], order_id)
     assert len(PdfReader(io.BytesIO(mailing["lob"].pdfs[order_id])).pages) == mail_orders.get_order(order_id)["pages"]
     assert not os.path.exists(path) and device_appeals.files(mailing["appeal"]["id"]) == []
+
+
+# ── Switching appeals on and off from /ops/flags ──────────────────────────────
+
+import feature_flags  # noqa: E402
+
+OPS = {"x-admin-token": "ops-secret"}
+
+
+@pytest.fixture
+def ops(monkeypatch):
+    monkeypatch.setattr(config, "ADMIN_API_TOKEN", "ops-secret")
+
+
+def switch(name, mode):
+    assert client.post(f"/ops/flags/{name}/mode", data={"mode": mode}, headers=OPS, follow_redirects=False).status_code == 303
+
+
+def test_the_ops_page_needs_the_admin_token(monkeypatch):
+    monkeypatch.setattr(config, "ADMIN_API_TOKEN", "ops-secret")
+    assert client.get("/ops/flags").status_code == 403
+    assert client.post("/ops/flags/appeals/mode", data={"mode": "off"}).status_code == 403
+    assert feature_flags.state("appeals")["set_here"] is False
+
+
+def test_a_flag_follows_its_environment_variable_until_set_here(ops, monkeypatch):
+    monkeypatch.setattr(config, "APP_APPEALS_ENABLED", True)
+    page = client.get("/ops/flags", headers=OPS)
+    text = " ".join(page.text.split())
+    assert page.status_code == 200 and "Appeals tab: on for everyone" in text and "Following its environment variable" in text
+    switch("appeals", "off")
+    assert feature_flags.is_on("appeals", "any") is False  # takes effect at once: setting it clears the cache
+    assert "Appeals tab: off" in " ".join(client.get("/ops/flags", headers=OPS).text.split())
+    assert client.post("/ops/flags/appeals/mode", data={"mode": "sideways"}, headers=OPS).status_code == 400
+    assert client.post("/ops/flags/nonsense/mode", data={"mode": "on"}, headers=OPS).status_code == 400
+
+
+def test_off_stops_new_appeals_but_people_keep_theirs(device, ops):
+    appeal = scan_denial(device[1])
+    unlock(device[1], appeal["id"])
+    switch("appeals", "off")
+    files = [("pages", ("p.jpg", jpeg(), "image/jpeg"))]
+    assert client.post("/api/m/appeals/scan", files=files, headers=device[1]).status_code == 503
+    assert client.post("/api/m/appeals/manual", json={"insurer_name": "Aetna"}, headers=device[1]).status_code == 503
+    intro = client.get("/api/m/appeals/intro", headers=device[1]).json()["data"]
+    assert intro["enabled"] is False and intro["has_appeals"] is True
+    assert client.get(f"/api/m/appeals/{appeal['id']}", headers=device[1]).status_code == 200
+    assert add_pages(device[1], appeal["id"]).status_code == 200
+    assert write(device[1], appeal["id"])["locked"] is False  # the letter they paid for
+    assert event(device[1], appeal["id"], kind="sent", channel="fax").status_code == 200
+
+
+def test_testers_only_lets_listed_devices_in(appeals_on, ops):
+    tester, other = new_device()[1], new_device()[1]
+    code = client.get("/api/m/appeals/intro", headers=tester).json()["data"]["tester_code"]
+    assert len(code) == 8
+    switch("appeals", "testers")
+    assert client.post("/ops/flags/appeals/testers", data={"code": code.lower(), "action": "add"}, headers=OPS,
+                       follow_redirects=False).status_code == 303
+    assert client.get("/api/m/appeals/intro", headers=tester).json()["data"]["enabled"] is True
+    assert client.get("/api/m/appeals/intro", headers=other).json()["data"]["enabled"] is False
+    scan_denial(tester)
+    files = [("pages", ("p.jpg", jpeg(), "image/jpeg"))]
+    assert client.post("/api/m/appeals/scan", files=files, headers=other).status_code == 503
+    bad = client.post("/ops/flags/appeals/testers", data={"code": "nope", "action": "add"}, headers=OPS, follow_redirects=False)
+    assert "error=" in bad.headers["location"]
+    client.post("/ops/flags/appeals/testers", data={"code": code, "action": "remove"}, headers=OPS)
+    assert client.get("/api/m/appeals/intro", headers=tester).json()["data"]["enabled"] is False
+
+
+def test_appeal_mailing_has_its_own_switch(mailing, ops):
+    switch("appeal_mail", "off")
+    appeal_id = mailing["appeal"]["id"]
+    assert client.get(f"/api/m/appeals/{appeal_id}/mail-options", headers=mailing["headers"]).json()["data"]["enabled"] is False
+    payload = {"letter_text": "x", "sender": SENDER, "recipient": INSURER, "attachments": []}
+    assert client.post(f"/api/m/appeals/{appeal_id}/mail-preview", json=payload, headers=mailing["headers"]).status_code == 503
+    assert client.post(f"/api/m/appeals/{appeal_id}/mail-orders", json=payload, headers=mailing["headers"]).status_code == 503
+    assert client.get("/api/m/appeals/intro", headers=mailing["headers"]).json()["data"]["enabled"] is True  # appeals stay on
+    switch("appeal_mail", "on")
+    assert client.get(f"/api/m/appeals/{appeal_id}/mail-options", headers=mailing["headers"]).json()["data"]["enabled"] is True

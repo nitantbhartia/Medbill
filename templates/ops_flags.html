@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Feature switches | BillKarma ops{% endblock %}
+
+{% block content %}
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 80px">
+    <h1 style="margin: 0; font-size: 36px; letter-spacing: -0.03em; font-weight: 800">Feature switches</h1>
+    <p class="bk-lede">Changes take effect within a few seconds, with no redeploy. The app picks them up next time it opens.</p>
+    {% if error %}<p class="bk-muted" style="color: #b42318">{{ error }}</p>{% endif %}
+
+    {% for flag in flags %}
+    <section style="margin-top: 36px; padding-top: 24px; border-top: 1px solid #e5e2da">
+        <h2 style="margin: 0; font-size: 22px">{{ flag.title }}:
+            {% if flag.mode == "on" %}on for everyone{% elif flag.mode == "testers" %}testers only{% else %}off{% endif %}</h2>
+        <p class="bk-muted">{{ flag.detail }}
+            {% if flag.set_here %}Set here {{ flag.updated_at }} UTC.{% else %}Following its environment variable until you set it here.{% endif %}</p>
+        <form method="post" action="/ops/flags/{{ flag.name }}/mode" style="display: flex; gap: 8px; flex-wrap: wrap">
+            {% for mode, label in [("off", "Off"), ("testers", "Testers only"), ("on", "Everyone")] %}
+            <button type="submit" name="mode" value="{{ mode }}" class="bk-btn bk-btn-sm"
+                    {% if flag.mode == mode %}disabled aria-pressed="true"{% endif %}>{{ label }}</button>
+            {% endfor %}
+        </form>
+        <h3 style="margin: 20px 0 6px; font-size: 16px">Testers ({{ flag.testers | length }})</h3>
+        <p class="bk-muted" style="margin-top: 0">Each tester's code is in the app under Settings → About BillKarma.</p>
+        {% for code in flag.testers %}
+        <form method="post" action="/ops/flags/{{ flag.name }}/testers" style="display: inline-flex; gap: 6px; align-items: center; margin: 0 12px 8px 0">
+            <code>{{ code }}</code>
+            <input type="hidden" name="code" value="{{ code }}">
+            <button type="submit" name="action" value="remove" class="bk-btn bk-btn-sm">Remove</button>
+        </form>
+        {% endfor %}
+        <form method="post" action="/ops/flags/{{ flag.name }}/testers" style="display: flex; gap: 8px; align-items: center; margin-top: 8px">
+            <input name="code" placeholder="Tester code" maxlength="9" autocomplete="off" style="padding: 8px 10px; font-family: monospace">
+            <button type="submit" name="action" value="add" class="bk-btn bk-btn-sm">Add tester</button>
+        </form>
+    </section>
+    {% endfor %}
+</div>
+{% endblock %}

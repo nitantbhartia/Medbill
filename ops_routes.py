@@ -1,9 +1,11 @@
 """Concierge operations queue: paid appeals and household help requests, for the person working them."""
 
+import hashlib
 import logging
 import os
 import secrets
 import threading
+from urllib.parse import quote
 
 from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse
@@ -13,6 +15,7 @@ import appeals
 import code_lookup
 import config
 import dispute_service
+import feature_flags
 import hospital_locations
 import household
 import leftover_data
@@ -31,10 +34,21 @@ ADMIN_COOKIE_NAME = "bk_admin"
 PRICE_LOAD_TARGET_KEYS = ("facility_id", "name_phrase", "site", "location_name")
 
 
-def _require_ops(request: Request) -> None:
-    token = (config.ADMIN_API_TOKEN or "").strip()
+def _session_hash(value: str) -> str:
+    return hashlib.sha256(value.encode()).hexdigest()
+
+
+def _signed_in(request: Request) -> bool:
     cookie = request.cookies.get(ADMIN_COOKIE_NAME, "")
-    if is_admin_request(request) or (token and cookie and secrets.compare_digest(cookie, token)):
+    if not cookie or not config.ADMIN_API_TOKEN:
+        return False
+    with get_db() as db:
+        return db.execute("SELECT 1 FROM ops_sessions WHERE token_hash = ? AND expires_at > CURRENT_TIMESTAMP",
+                          (_session_hash(cookie),)).fetchone() is not None
+
+
+def _require_ops(request: Request) -> None:
+    if is_admin_request(request) or _signed_in(request):
         return
     raise HTTPException(403, "Admin token required")
 
@@ -43,17 +57,51 @@ def _back() -> RedirectResponse:
     return RedirectResponse("/ops/concierge", status_code=303)
 
 
-@router.get("/ops/login")
-async def ops_login(request: Request, token: str = ""):
-    """Exchange the admin token for a cookie so the queue works in a browser. Use once, then bookmark the queue."""
+_LOGIN_FORM = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1"><title>BillKarma ops</title></head>
+<body style="font-family: system-ui; max-width: 420px; margin: 80px auto; padding: 0 20px">
+<h1 style="font-size: 24px">BillKarma ops</h1>
+<form method="post" action="/ops/login"><label>Admin token<br>
+<input type="password" name="token" autocomplete="current-password" required style="width: 100%; padding: 10px; margin: 8px 0 16px"></label>
+<button type="submit" style="padding: 10px 18px">Sign in</button></form></body></html>"""
+
+
+@router.get("/ops/login", response_class=HTMLResponse)
+async def ops_login_form(request: Request):
+    """A form, so the token never goes in a URL (URLs end up in logs and browser history)."""
+    if request.query_params.get("token"):
+        raise HTTPException(400, "Sign in with the form. Tokens in links end up in logs.")
+    return HTMLResponse(_LOGIN_FORM, headers={"Cache-Control": "no-store"})
+
+
+@router.post("/ops/login")
+async def ops_login(request: Request):
+    """Check the admin token once, then the browser holds a random 30-day sign-in, not the token."""
     from api import _check_rate_limit, _request_client_key
     if not _check_rate_limit(f"ops-login:{_request_client_key(request)}", config.OPS_LOGIN_ATTEMPTS_PER_HOUR):
         raise HTTPException(429, "Too many attempts. Try again in an hour.")
+    token = str((await request.form()).get("token") or "")
     expected = (config.ADMIN_API_TOKEN or "").strip()
-    if not expected or not secrets.compare_digest(token, expected):
+    if not expected or not secrets.compare_digest(token.encode(), expected.encode()):
+        log.warning("Ops sign-in refused")
         raise HTTPException(403, "Invalid admin token")
+    session = secrets.token_urlsafe(32)
+    with get_db() as db:
+        db.execute("DELETE FROM ops_sessions WHERE expires_at <= CURRENT_TIMESTAMP")
+        db.execute("INSERT INTO ops_sessions (token_hash, expires_at) VALUES (?, datetime('now', '+30 days'))", (_session_hash(session),))
     response = RedirectResponse("/ops/concierge", status_code=303)
-    response.set_cookie(ADMIN_COOKIE_NAME, token, max_age=60 * 60 * 24 * 30, httponly=True, secure=not config.DEBUG, samesite="strict", path="/ops")
+    response.set_cookie(ADMIN_COOKIE_NAME, session, max_age=60 * 60 * 24 * 30, httponly=True, secure=not config.DEBUG, samesite="strict", path="/ops")
+    return response
+
+
+@router.post("/ops/logout")
+async def ops_logout(request: Request):
+    cookie = request.cookies.get(ADMIN_COOKIE_NAME, "")
+    if cookie:
+        with get_db() as db:
+            db.execute("DELETE FROM ops_sessions WHERE token_hash = ?", (_session_hash(cookie),))
+    response = RedirectResponse("/ops/login", status_code=303)
+    response.delete_cookie(ADMIN_COOKIE_NAME, path="/ops")
     return response
 
 
@@ -127,6 +175,43 @@ async def ops_partners(request: Request):
             "meta_robots": "noindex, nofollow",
         },
     )
+
+
+@router.get("/ops/flags", response_class=HTMLResponse)
+async def ops_flags(request: Request, error: str = ""):
+    _require_ops(request)
+    flags = [{"name": name, **meta, **feature_flags.state(name)} for name, meta in feature_flags.FLAGS.items()]
+    return templates.TemplateResponse(
+        "ops_flags.html",
+        {"request": request, "flags": flags, "error": error[:200], "meta_robots": "noindex, nofollow"},
+    )
+
+
+@router.post("/ops/flags/{name}/mode")
+async def ops_flag_mode(request: Request, name: str):
+    _require_ops(request)
+    form = await request.form()
+    try:
+        feature_flags.set_mode(name, str(form.get("mode", "")))
+    except ValueError as exc:
+        raise HTTPException(400, str(exc)) from exc
+    log.warning("Feature %s switched to %s", name, form.get("mode"))
+    return RedirectResponse("/ops/flags", status_code=303)
+
+
+@router.post("/ops/flags/{name}/testers")
+async def ops_flag_testers(request: Request, name: str):
+    _require_ops(request)
+    form = await request.form()
+    code, action = str(form.get("code", "")), form.get("action")
+    try:
+        if action == "remove":
+            feature_flags.remove_tester(name, code)
+        else:
+            feature_flags.add_tester(name, code)
+    except ValueError as exc:
+        return RedirectResponse(f"/ops/flags?error={quote(str(exc))}", status_code=303)
+    return RedirectResponse("/ops/flags", status_code=303)
 
 
 @router.get("/ops/leftover-data", response_class=HTMLResponse)

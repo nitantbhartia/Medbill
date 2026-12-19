@@ -164,9 +164,15 @@ def test_webhook_marks_paid_once(stripe, monkeypatch):
 def test_ops_queue_requires_admin(monkeypatch):
     monkeypatch.setattr(config, "ADMIN_API_TOKEN", "ops-secret")
     assert client.get("/ops/concierge").status_code == 403
-    assert client.get("/ops/login?token=wrong").status_code == 403
-    login = client.get("/ops/login?token=ops-secret", follow_redirects=False)
+    assert client.get("/ops/login?token=ops-secret").status_code == 400  # never in a URL
+    assert client.post("/ops/login", data={"token": "wrong"}).status_code == 403
+    login = client.post("/ops/login", data={"token": "ops-secret"}, follow_redirects=False)
     assert login.status_code == 303 and "bk_admin" in login.headers["set-cookie"]
+    assert "ops-secret" not in login.headers["set-cookie"]  # the cookie is a sign-in, not the token
+    cookie = login.cookies.get("bk_admin")
+    assert client.get("/ops/concierge", cookies={"bk_admin": cookie}).status_code == 200
+    client.post("/ops/logout", cookies={"bk_admin": cookie})
+    assert client.get("/ops/concierge", cookies={"bk_admin": cookie}).status_code == 403
 
 
 def test_mail_by_lob_uses_certified_mail(monkeypatch):

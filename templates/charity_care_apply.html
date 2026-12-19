@@ -250,6 +250,7 @@
 
     var letterText = '';
     var debtLetterId = null;
+    var letterToken = null;
     var hospitalData = null;
     var checkedDocs = {};
 
@@ -397,7 +398,7 @@
             }
             var d = json.data;
             letterText = d.letter_text;
-            debtLetterId = d.debt_letter_id || null;
+            debtLetterId = d.debt_letter_id || null; letterToken = d.letter_token || null;
             document.getElementById('letter-preview').innerHTML = formatLetterHTML(letterText);
             document.getElementById('letter-disclaimer').textContent = d.disclaimer || '';
             hide('form-section');
@@ -517,7 +518,7 @@
             var res = await fetch('/api/charity-care/checkout', {
                 method: 'POST',
                 headers: {'Content-Type': 'application/json'},
-                body: JSON.stringify({debt_letter_id: debtLetterId, email: email})
+                body: JSON.stringify({debt_letter_id: debtLetterId, letter_token: letterToken, email: email})
             });
             var json = await res.json();
             if (!res.ok) {

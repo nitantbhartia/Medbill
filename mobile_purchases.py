@@ -36,7 +36,7 @@ def _fetch_subscriber(device_id: str) -> dict:
             return _fetch_subscriber_v2(device_id)
         return _get_json(f"{config.REVENUECAT_API_URL}/{device_id}")["subscriber"]
     except (urllib.error.URLError, ValueError, KeyError, TypeError) as exc:
-        log.error("RevenueCat lookup failed for device %s: %s", device_id, exc)
+        log.error("RevenueCat lookup failed: %s", type(exc).__name__)
         raise HTTPException(503, "Could not verify your purchase right now. Please try again.") from exc
 
 
@@ -105,7 +105,7 @@ def _fetch_subscriber_v2(device_id: str) -> dict:
 
 
 def _in_mock_mode() -> bool:
-    return config.ENV != "production" and not config.REVENUECAT_SECRET_API_KEY
+    return config.ALLOW_TEST_PURCHASES and config.ENV != "production" and not config.REVENUECAT_SECRET_API_KEY
 
 
 def _transaction_is_genuine(device_id: str, transaction_id: str, products: tuple = REPORT_PRODUCTS) -> bool:
@@ -268,7 +268,7 @@ def handle_webhook_event(event: dict) -> None:
     elif kind == "CANCELLATION" and event.get("product_id") in REPORT_PRODUCTS:
         _mark_refunded(event.get("transaction_id") or event.get("original_transaction_id"))
     else:
-        log.info("Ignoring RevenueCat event %s for %s", kind, device_id)
+        log.info("Ignoring RevenueCat event %s", kind)
 
 
 def _mark_refunded(transaction_id: str | None) -> None:

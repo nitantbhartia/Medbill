@@ -69,6 +69,8 @@ def check_verification(phone: str, code: str) -> bool:
 
 def signature_is_valid(url: str, params: dict, signature: str) -> bool:
     """Twilio signs each webhook: base64(HMAC-SHA1(auth token, url + sorted key+value pairs))."""
+    if not config.TWILIO_AUTH_TOKEN:
+        return False  # an empty key would make any signature computable
     payload = url + "".join(f"{key}{params[key]}" for key in sorted(params))
     expected = base64.b64encode(hmac.new(config.TWILIO_AUTH_TOKEN.encode(), payload.encode(), hashlib.sha1).digest()).decode()
     return hmac.compare_digest(expected, signature or "")

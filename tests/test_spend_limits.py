@@ -114,9 +114,13 @@ def finished_checkout(session):
     return client.post("/api/stripe/webhook", json={"type": "checkout.session.completed", "data": {"object": session}})
 
 
+LETTER_TOKEN = "letter-token"
+
+
 def debt_letter():
     with get_db() as db:
-        return db.execute("INSERT INTO debt_letters (letter_type, letter_text) VALUES ('debt_validation', 'Hello')").lastrowid
+        return db.execute("INSERT INTO debt_letters (letter_type, letter_text, owner_token_hash) VALUES ('debt_validation', 'Hello', ?)",
+                          (api._token_hash(LETTER_TOKEN),)).lastrowid
 
 
 @pytest.mark.parametrize("payment_status, mailed", [("unpaid", 0), ("paid", 1)])
@@ -124,7 +128,7 @@ def test_a_debt_letter_is_mailed_only_once_the_money_is_in(lob, monkeypatch, pay
     sent = []
     monkeypatch.setattr(debt_fighter, "send_via_lob", lambda db, letter_id, key: sent.append(letter_id) or {})
     letter_id = debt_letter()
-    finished_checkout({"id": "cs_debt", "payment_status": payment_status,
+    finished_checkout({"id": "cs_debt", "payment_status": payment_status, "amount_total": 1900,
                        "metadata": {"payment_purpose": "debt_letter", "debt_letter_id": str(letter_id)}})
     assert len(sent) == mailed
 
@@ -189,7 +193,7 @@ def test_debt_letter_checkout_takes_cards_only(monkeypatch, every_product):
     seen = {}
     monkeypatch.setattr(config, "STRIPE_SECRET_KEY", "sk_test_x")
     monkeypatch.setattr(payment, "_stripe_post", lambda path, params: seen.update(params) or {"id": "cs_1", "url": "https://x"})
-    response = client.post("/api/collection-notice/checkout", json={"debt_letter_id": debt_letter(), "email": "a@example.com"})
+    response = client.post("/api/collection-notice/checkout", json={"debt_letter_id": debt_letter(), "letter_token": LETTER_TOKEN, "email": "a@example.com"})
     assert response.status_code == 200 and seen["payment_method_types[0]"] == "card"
 
 
