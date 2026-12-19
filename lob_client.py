@@ -78,10 +78,10 @@ def _address_fields(prefix: str, address: dict) -> dict:
     return {f"{prefix}[{key}]": value for key, value in fields.items() if value}
 
 
-def create_letter(pdf: bytes, sender: dict, recipient: dict, order_id: str) -> dict:
+def create_letter(pdf: bytes, sender: dict, recipient: dict, order_id: str, description: str = "Billing letter") -> dict:
     """Mail a PDF by certified mail. The same order_id never mails twice."""
     fields = {
-        "description": "Billing letter", "metadata[order_id]": order_id,
+        "description": description, "metadata[order_id]": order_id,
         **_address_fields("to", recipient), **_address_fields("from", sender),
         "color": "false", "double_sided": "false", "use_type": "operational", "extra_service": "certified",
     }

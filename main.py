@@ -23,6 +23,7 @@ from mobile_bill_routes import router as mobile_bill_router
 from mobile_assistance_routes import router as mobile_assistance_router
 from mobile_hold_routes import router as mobile_hold_router
 from mobile_mail_routes import router as mobile_mail_router
+from mobile_appeal_routes import router as mobile_appeal_router
 from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
 from mobile_purchase_routes import router as mobile_purchase_router
 from mobile_account_routes import router as mobile_account_router
@@ -96,6 +97,7 @@ app.include_router(mobile_assistance_router)
 app.include_router(mobile_hold_router)
 app.include_router(mobile_purchase_router)
 app.include_router(mobile_mail_router)
+app.include_router(mobile_appeal_router)
 app.include_router(mobile_account_router)
 app.include_router(advocacy_router)
 app.include_router(appeal_router)
@@ -160,7 +162,9 @@ async def security_headers(request: Request, call_next):
             request.scope["scheme"] = "https"
 
     declared = request.headers.get("content-length", "")
-    if request.url.path in ("/api/scan", "/api/m/scan") and declared.isdigit() and int(declared) > config.SCAN_MAX_REQUEST_MB * 1024 * 1024:
+    uploads = request.url.path in ("/api/scan", "/api/m/scan", "/api/m/appeals/scan") or (
+        request.url.path.startswith("/api/m/appeals/") and request.url.path.endswith("/files") and request.method == "POST")
+    if uploads and declared.isdigit() and int(declared) > config.SCAN_MAX_REQUEST_MB * 1024 * 1024:
         return JSONResponse({"status": "error", "detail": "That upload is too large. Send fewer or smaller pages."}, status_code=413)
     if request.url.path.startswith("/api/m/") and request.headers.get("content-type", "").startswith("application/json") \
             and declared.isdigit() and int(declared) > config.MOBILE_JSON_MAX_BYTES:

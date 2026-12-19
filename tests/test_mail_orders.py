@@ -55,9 +55,9 @@ class FakeStripe:
     def __init__(self):
         self.sessions, self.refunds, self.down = {}, [], False
 
-    def checkout(self, order_id):
+    def checkout(self, order_id, amount_cents=None):
         session = {"id": f"cs_{len(self.sessions)}", "url": "https://checkout.stripe.com/x", "payment_status": "unpaid", "currency": "usd",
-                   "amount_total": config.MAIL_LETTER_PRICE_CENTS, "payment_intent": f"pi_{len(self.sessions)}",
+                   "amount_total": amount_cents or config.MAIL_LETTER_PRICE_CENTS, "payment_intent": f"pi_{len(self.sessions)}",
                    "metadata": {"payment_purpose": config.MAIL_PAYMENT_PURPOSE, "mail_order_id": order_id}}
         self.sessions[session["id"]] = session
         return session

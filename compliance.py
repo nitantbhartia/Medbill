@@ -6,6 +6,7 @@ import json
 from datetime import datetime, timedelta
 
 import mail_orders
+import config
 from db import get_db
 
 
@@ -138,4 +139,5 @@ def purge_old_data(days: int = 365) -> int:
     for bill_id in old_ids:
         if delete_bill_data(bill_id):
             deleted += 1
-    return deleted
+    import device_appeals
+    return deleted + device_appeals.purge_old(max(days, config.APPEAL_KEEP_FILES_DAYS))

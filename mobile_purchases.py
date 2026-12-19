@@ -137,11 +137,49 @@ def unlock_with_purchase(device_id: str, bill_id: int, transaction_id: str) -> N
         return
     with get_db() as db:
         spent = db.execute("SELECT 1 FROM spent_purchases WHERE purchase_key = ?", (key,)).fetchone()
+        spent = spent or db.execute("SELECT 1 FROM device_appeals WHERE unlock_key = ?", (key,)).fetchone()
     if existing is not None or spent:
         raise HTTPException(409, "This purchase was already used for another bill")
     if not _transaction_is_genuine(device_id, transaction_id):
         raise HTTPException(402, "We couldn't verify that purchase")
+    if not _claim(key):
+        raise HTTPException(409, "This purchase was already used for another bill")
     _insert_unlock(bill_id, key)
+
+
+def _claim(key: str) -> bool:
+    """Mark a purchase as spent. Only one request can, so two at once can't both unlock something with it."""
+    with get_db() as db:
+        return db.execute("INSERT OR IGNORE INTO spent_purchases (purchase_key) VALUES (?)", (key,)).rowcount == 1
+
+
+def unlock_appeal(device_id: str, appeal_id: int, transaction_id: str | None) -> None:
+    """Unlock one appeal letter with Plus or with one verified report purchase. A purchase unlocks one bill or one appeal, never both."""
+    with get_db() as db:
+        case = db.execute("SELECT unlocked_at, unlock_key FROM device_appeals WHERE id = ? AND device_id = ?", (appeal_id, device_id)).fetchone()
+    if not case:
+        raise HTTPException(404, "Appeal not found")
+    if case["unlocked_at"]:
+        return
+    if not transaction_id:
+        if not plus_is_active(device_id, force_refresh=True):
+            raise HTTPException(402, "Unlock this appeal to see your letter")
+        key = f"plus:{device_id}:appeal:{appeal_id}"
+    else:
+        key = f"iap:{transaction_id}"
+        with get_db() as db:
+            used = (db.execute("SELECT 1 FROM spent_purchases WHERE purchase_key = ?", (key,)).fetchone()
+                    or db.execute("SELECT 1 FROM device_appeals WHERE unlock_key = ? AND id != ?", (key, appeal_id)).fetchone())
+        if used or report.bill_for_session(key) is not None:
+            raise HTTPException(409, "This purchase was already used")
+        if not _transaction_is_genuine(device_id, transaction_id):
+            raise HTTPException(402, "We couldn't verify that purchase")
+    # Kept after the appeal is deleted, so the same purchase can't unlock another one.
+    if not _claim(key):
+        raise HTTPException(409, "This purchase was already used")
+    with get_db() as db:
+        db.execute("UPDATE device_appeals SET unlock_key = ?, unlocked_at = CURRENT_TIMESTAMP WHERE id = ? AND unlocked_at IS NULL",
+                   (key, appeal_id))
 
 
 def _set_plus(device_id: str, active: bool, expires_at: str | None) -> None:
@@ -240,3 +278,4 @@ def _mark_refunded(transaction_id: str | None) -> None:
         db.execute(
             "UPDATE report_unlocks SET status = 'refunded' WHERE stripe_session_id = ?", (f"iap:{transaction_id}",)
         )
+        db.execute("UPDATE device_appeals SET unlocked_at = NULL WHERE unlock_key = ?", (f"iap:{transaction_id}",))

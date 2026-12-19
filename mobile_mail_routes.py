@@ -120,8 +120,12 @@ def _require_a_mailable_bill(device_id: str) -> None:
     unlocked for free, so it doesn't count."""
     with get_db() as db:
         bills = [row["bill_id"] for row in db.execute("SELECT bill_id FROM bill_access_sessions WHERE session_id = ? ORDER BY bill_id DESC", (device_id,))]
-    if not any(_has_charges(bill_id) and report.is_unlocked(bill_id) for bill_id in bills):
-        raise HTTPException(403, "Unlock a bill with charges to dispute before mailing a letter.")
+    if any(_has_charges(bill_id) and report.is_unlocked(bill_id) for bill_id in bills):
+        return
+    with get_db() as db:
+        if db.execute("SELECT 1 FROM device_appeals WHERE device_id = ? AND unlocked_at IS NOT NULL LIMIT 1", (device_id,)).fetchone():
+            return
+    raise HTTPException(403, "Unlock a bill with charges to dispute before mailing a letter.")
 
 
 @router.get("/api/m/bills/{bill_id}/timeline")
@@ -255,6 +259,8 @@ def create_order(request: Request, bill_id: int, payload: dict, device_id: str =
 
 def _own_order(order_id: str, device_id: str) -> dict:
     order = mail_orders.get_order(order_id)
+    if order and order.get("appeal_id") and order["device_id"] == device_id:
+        return order
     if not order or not order["bill_id"]:
         raise HTTPException(404, "Letter not found")
     mobile_auth.require_device_bill_access(device_id, order["bill_id"])

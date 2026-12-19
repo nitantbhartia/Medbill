@@ -659,3 +659,17 @@ PRICE_LOAD_MAX_TARGETS = 25  # hospitals per POST /ops/load-hospital-prices
 NPI_REGISTRY_URL = "https://npiregistry.cms.hhs.gov/api/"
 NPI_REGISTRY_TIMEOUT_SECONDS = 20
 NPI_REGISTRY_PAUSE_SECONDS = 0.1  # between lookups, to stay polite to the registry
+
+# The app's Appeals tab: insurance denials. Off until the app ships with it and a lawyer has read the letter.
+APP_APPEALS_ENABLED = os.getenv("APP_APPEALS_ENABLED", "0") == "1"
+APPEAL_SCANS_PER_DAY = 10  # per device: each read costs an AI call
+APPEAL_MAX_PAGES_PER_UPLOAD = 8
+APPEAL_MAX_FILES = 24  # per appeal
+APPEAL_FILE_UPLOADS_PER_HOUR = 20  # per device
+APPEAL_PAGE_MAX_SIDE = 2200  # pixels; enough to print a letter page sharply
+APPEAL_PAGE_MAX_PIXELS = 60_000_000  # anything bigger isn't a phone photo of a page
+APPEAL_KEEP_FILES_DAYS = 400  # long enough for an external review after a final no
+# A mailed appeal can carry its evidence. Lob moves letters over 6 sheets to a flat envelope and charges per extra sheet.
+APPEAL_MAIL_MAX_PAGES = 16
+APPEAL_MAIL_LARGE_FROM_PAGES = 7
+APPEAL_MAIL_LARGE_PRICE_CENTS = int(os.getenv("APPEAL_MAIL_LARGE_PRICE_CENTS", "1999"))

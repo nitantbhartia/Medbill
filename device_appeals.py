@@ -1,0 +1,360 @@
+"""Insurance denial appeals from the app's Appeals tab: saving a case, what the person sees, and deleting it."""
+
+from __future__ import annotations
+
+import json
+import logging
+import os
+from datetime import date, datetime, timedelta, timezone
+
+import appeal_rules as rules
+import config
+import insurer_stats
+from db import get_db
+
+log = logging.getLogger(__name__)
+
+ROLES = ("denial", "doctor_letter", "records", "plan_page", "other")
+DECISIONS = {
+    "paid": "They're paying it",
+    "partial": "They're paying part of it",
+    "no": "They said no again",
+    "more_info": "They asked for more information",
+}
+CHANNELS = {"mail": "By certified mail", "fax": "By fax", "portal": "On their website", "mail_self": "By mail", "email": "By email",
+            "phone": "By phone"}
+MAIL_STATUS = {"awaiting_payment": "Waiting for payment", "paid": "Paid. Sending it to the printer", "submitting": "Sending it to the printer",
+               "printing": "Printing", "in_transit": "On its way by USPS Certified Mail", "delivered": "Delivered"}
+EDITABLE = {
+    "insurer_name": 120, "insurer_state": 2, "plan_type": None, "timing": None, "provider_name": 120, "service_description": 160,
+    "service_date": None, "letter_date": None, "amount_denied": None, "printed_deadline": None, "appeal_address": 200,
+    "appeal_fax": 30, "appeal_phone": 30, "category": None, "own_words": 1200, "member_id_last4": 4, "claim_number_last4": 4,
+}
+
+
+def last4(value: str | None) -> str | None:
+    text = "".join(str(value or "").split())
+    return text[-4:] if text else None
+
+
+def _today() -> date:
+    """The US calendar day, so an evening in California isn't already tomorrow (the server runs on UTC)."""
+    return (datetime.now(timezone.utc) - timedelta(hours=config.US_DAY_OFFSET_HOURS)).date()
+
+
+def _date(value) -> date | None:
+    try:
+        return date.fromisoformat(str(value)[:10]) if value else None
+    except ValueError:
+        return None
+
+
+def create(device_id: str, found: dict) -> int:
+    """A new case from what the reader found. Names and full IDs are not stored."""
+    timing = "pre_service" if found.get("is_prior_authorization") and not found.get("service_date") else "post_service"
+    category, confidence, basis = rules.classify(found.get("denial_codes") or [], found.get("denial_reason_text") or "",
+                                                 found.get("plan_paid"), found.get("amount_denied"))
+    printed = found.get("printed_appeal_deadline")
+    if not printed and found.get("printed_appeal_days") and found.get("letter_date"):
+        start = _date(found["letter_date"])
+        printed = (start + timedelta(days=found["printed_appeal_days"])).isoformat() if start else None
+    with get_db() as db:
+        cursor = db.execute(
+            "INSERT INTO device_appeals (device_id, document_kind, insurer_name, insurer_state, plan_name, plan_type, plan_type_hint, "
+            "timing, provider_name, service_description, service_codes_json, service_date, letter_date, amount_billed, amount_denied, "
+            "plan_paid, patient_owes, is_prior_authorization, is_final_decision, denial_codes_json, denial_reason_text, category, "
+            "category_confidence, category_basis, printed_deadline, appeal_address, appeal_fax, appeal_phone, member_id_last4, "
+            "claim_number_last4) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (device_id, found.get("document_kind"), found.get("insurer_name"), found.get("insurer_state"), found.get("plan_name"),
+             found.get("plan_type_hint") or "unknown", found.get("plan_type_hint"), timing, found.get("provider_name"),
+             found.get("service_description"), json.dumps(found.get("service_codes") or []), found.get("service_date"),
+             found.get("letter_date"), found.get("amount_billed"), found.get("amount_denied"), found.get("plan_paid"),
+             found.get("patient_owes"), int(bool(found.get("is_prior_authorization"))), int(bool(found.get("is_final_decision"))),
+             json.dumps(found.get("denial_codes") or []), found.get("denial_reason_text"), category, confidence, basis, printed,
+             found.get("appeal_address"), found.get("appeal_fax"), found.get("appeal_phone"), last4(found.get("member_id")),
+             last4(found.get("claim_number"))))
+        appeal_id = cursor.lastrowid
+    add_event(appeal_id, "scanned")
+    return appeal_id
+
+
+def get(device_id: str, appeal_id: int) -> dict | None:
+    with get_db() as db:
+        row = db.execute("SELECT * FROM device_appeals WHERE id = ? AND device_id = ?", (appeal_id, device_id)).fetchone()
+    return dict(row) if row else None
+
+
+def for_device(device_id: str) -> list[dict]:
+    with get_db() as db:
+        rows = db.execute("SELECT * FROM device_appeals WHERE device_id = ? ORDER BY id DESC", (device_id,)).fetchall()
+    return [dict(row) for row in rows]
+
+
+def update(appeal_id: int, fields: dict) -> None:
+    if not fields:
+        return
+    fields = {**fields, "updated_at": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S")}
+    with get_db() as db:
+        db.execute(f"UPDATE device_appeals SET {', '.join(f'{key} = ?' for key in fields)} WHERE id = ?", (*fields.values(), appeal_id))
+
+
+def clean_edits(payload: dict) -> dict:
+    """Only fields the person may change, with sane values. Raises ValueError with a message for the person."""
+    edits = {}
+    for key, limit in EDITABLE.items():
+        if key not in payload:
+            continue
+        value = payload[key]
+        if key == "plan_type":
+            if value not in rules.PLAN_TYPES:
+                raise ValueError("Choose where your insurance comes from.")
+        elif key == "timing":
+            if value not in rules.TIMINGS:
+                raise ValueError("Tell us whether you already had this care.")
+        elif key == "category":
+            if value not in rules.CATEGORIES:
+                raise ValueError("Choose the reason they gave.")
+        elif key in ("service_date", "letter_date", "printed_deadline"):
+            if value in (None, ""):
+                value = None
+            elif not _date(value):
+                raise ValueError("Use a date like 2026-11-20.")
+            elif key != "printed_deadline" and _date(value) > _today():
+                raise ValueError("That date is in the future.")
+        elif key == "amount_denied":
+            try:
+                value = round(float(value), 2) if value not in (None, "") else None
+            except (TypeError, ValueError):
+                raise ValueError("Enter the amount as a number.") from None
+            if value is not None and not 0 <= value < 10_000_000:
+                raise ValueError("Enter the amount as a number.")
+        else:
+            value = " ".join(str(value or "").split())[:limit] or None
+            if key == "insurer_state" and value:
+                value = value.upper()
+        edits[key] = value
+    if "category" in edits:
+        edits["category_chosen_by_person"] = 1
+        edits["category_confidence"] = 1.0
+    return edits
+
+
+def add_event(appeal_id: int, kind: str, on: date | None = None, **detail) -> None:
+    with get_db() as db:
+        db.execute("INSERT INTO appeal_events (appeal_id, kind, occurred_on, detail_json) VALUES (?, ?, ?, ?)",
+                   (appeal_id, kind, (on or _today()).isoformat(), json.dumps(detail)))
+
+
+def events(appeal_id: int) -> list[dict]:
+    with get_db() as db:
+        return [dict(row) for row in db.execute("SELECT * FROM appeal_events WHERE appeal_id = ? ORDER BY occurred_on, id", (appeal_id,))]
+
+
+def files(appeal_id: int) -> list[dict]:
+    with get_db() as db:
+        return [dict(row) for row in db.execute("SELECT id, role, mime_type, path, created_at FROM appeal_files WHERE appeal_id = ? ORDER BY id",
+                                                (appeal_id,))]
+
+
+def add_file(appeal_id: int, role: str, path: str, mime_type: str) -> int:
+    with get_db() as db:
+        return db.execute("INSERT INTO appeal_files (appeal_id, role, path, mime_type) VALUES (?, ?, ?, ?)",
+                          (appeal_id, role, path, mime_type)).lastrowid
+
+
+def remove_file(appeal_id: int, file_id: int) -> bool:
+    with get_db() as db:
+        row = db.execute("SELECT path FROM appeal_files WHERE id = ? AND appeal_id = ?", (file_id, appeal_id)).fetchone()
+        if not row:
+            return False
+        db.execute("DELETE FROM appeal_files WHERE id = ?", (file_id,))
+    _unlink(row["path"])
+    return True
+
+
+def _unlink(path: str) -> None:
+    try:
+        os.remove(path)
+    except FileNotFoundError:
+        pass
+    except OSError as exc:
+        log.error("Couldn't delete an appeal file: %s", type(exc).__name__)
+
+
+def delete(appeal_id: int) -> None:
+    """The case, its files and events. A letter waiting to be mailed loses its text, so it is refunded, not mailed."""
+    for item in files(appeal_id):
+        _unlink(item["path"])
+    with get_db() as db:
+        db.execute("UPDATE mail_orders SET letter_text = NULL, attachments_json = NULL, sender_json = NULL, recipient_json = NULL, "
+                   "device_id = NULL, disputed = NULL WHERE appeal_id = ?", (appeal_id,))
+        db.execute("DELETE FROM appeal_files WHERE appeal_id = ?", (appeal_id,))
+        db.execute("DELETE FROM appeal_events WHERE appeal_id = ?", (appeal_id,))
+        db.execute("DELETE FROM device_appeals WHERE id = ?", (appeal_id,))
+
+
+def delete_for_device(device_id: str) -> None:
+    for case in for_device(device_id):
+        delete(case["id"])
+
+
+def mail_orders_for(appeal_id: int) -> list[dict]:
+    with get_db() as db:
+        return [dict(row) for row in db.execute("SELECT * FROM mail_orders WHERE appeal_id = ? ORDER BY id DESC", (appeal_id,))]
+
+
+# ---------------------------------------------------------------- what the person sees
+
+
+def _days_left(day: date | None) -> int | None:
+    return (day - _today()).days if day else None
+
+
+def _iso(day: date | None) -> str | None:
+    return day.isoformat() if day else None
+
+
+def deadline(case: dict) -> tuple[date | None, str]:
+    return rules.appeal_deadline(case["plan_type"], _date(case.get("letter_date")), _date(case.get("printed_deadline")))
+
+
+def _mail_state(case: dict) -> dict | None:
+    import dispute_timeline  # the same public view of an order the bills timeline uses
+    orders = [order for order in mail_orders_for(case["id"]) if order["status"] not in ("expired", "awaiting_payment")]
+    return dispute_timeline.public_order(orders[0]) if orders else None
+
+
+def _steps(case: dict, appeal_by: date | None, mail: dict | None) -> tuple[list[dict], dict]:
+    """The timeline, and the one next step."""
+    sent = _date(case.get("sent_on"))
+    due = rules.decision_due(case["timing"], sent, case.get("plan_type"))
+    decided = _date(case.get("decision_on"))
+    result = rules.result_for(case["category"], case["timing"])
+    steps = [{"key": "denied", "title": "Denial received", "detail": f"Letter dated {_date(case['letter_date']).strftime('%b %-d')}"
+              if case.get("letter_date") else "", "on": case.get("letter_date"), "state": "done"}]
+    if result == "provider_fix":
+        called = _date(case.get("provider_called_on"))
+        steps.append({"key": "provider", "title": "Ask the provider to fix the claim", "detail": "They send a corrected claim",
+                      "on": _iso(called), "state": "done" if called else "now"})
+    if mail and mail.get("status") not in ("refunded", "refund_pending") and not sent:
+        steps.append({"key": "mailing", "title": "Your appeal is being mailed", "detail": MAIL_STATUS.get(mail["status"], ""), "on": None, "state": "now"})
+    elif sent:
+        steps.append({"key": "sent", "title": "Appeal sent", "detail": CHANNELS.get(case.get("sent_channel"), "Sent"), "on": _iso(sent), "state": "done"})
+    elif result != "not_a_denial":
+        steps.append({"key": "send", "title": "Send your appeal", "detail": f"By {appeal_by.strftime('%b %-d, %Y')}" if appeal_by else "",
+                      "on": None, "state": "later" if result == "provider_fix" and not case.get("provider_called_on") else "now"})
+    if sent and not decided:
+        late = due and due < _today()
+        steps.append({"key": "decision", "title": "Their decision is late" if late else "Decision due",
+                      "detail": f"By {due.strftime('%b %-d, %Y')}" if due else "", "on": _iso(due), "state": "late" if late else "now"})
+    elif decided:
+        steps.append({"key": "decision", "title": DECISIONS.get(case["decision"], "They decided"),
+                      "detail": f"Paid ${case['amount_paid']:,.0f}" if case.get("amount_paid") else "", "on": _iso(decided), "state": "done"})
+    elif result != "not_a_denial":
+        steps.append({"key": "decision", "title": "They decide", "detail": "", "on": None, "state": "later"})
+    if case.get("decision") == "no":
+        title, detail = rules.NEXT_LEVEL.get(case["plan_type"], rules.NEXT_LEVEL["unknown"])
+        by = rules.next_level_deadline(case["plan_type"], decided)
+        asked = _date(case.get("next_level_on"))
+        steps.append({"key": "next_level", "title": title, "detail": f"Ask by {by.strftime('%b %-d, %Y')}" if by and not asked else
+                      ("Asked" if asked else detail), "on": _iso(asked or by), "state": "done" if asked else "now"})
+    elif case.get("decision") in ("paid", "partial"):
+        steps.append({"key": "new_bill", "title": "Watch for the new bill", "detail": "Usually 30 to 60 days", "on": None, "state": "now"})
+    current = next((step for step in steps if step["state"] in ("now", "late")), steps[-1])
+    return steps, current
+
+
+def view(case: dict) -> dict:
+    """Everything the app shows for one case."""
+    appeal_by, why = deadline(case)
+    result = rules.result_for(case["category"], case["timing"])
+    title, who, explanation = rules.CATEGORIES.get(case["category"], rules.CATEGORIES["other"])
+    codes = json.loads(case.get("denial_codes_json") or "[]")
+    attached = files(case["id"])
+    have = {item["role"] for item in attached}
+    mail = _mail_state(case)
+    steps, current = _steps(case, appeal_by, mail)
+    next_title, next_detail = rules.NEXT_LEVEL.get(case["plan_type"], rules.NEXT_LEVEL["unknown"])
+    decided = _date(case.get("decision_on"))
+    stats = insurer_stats.for_insurer(case.get("insurer_name"), case.get("insurer_state"))
+    return {
+        "id": case["id"],
+        "created_at": case["created_at"],
+        "document_kind": case.get("document_kind"),
+        "insurer_name": case.get("insurer_name"),
+        "insurer_state": case.get("insurer_state"),
+        "plan_name": case.get("plan_name"),
+        "plan_type": case["plan_type"],
+        "plan_type_hint": case.get("plan_type_hint"),
+        "plan_types": [{"key": key, "label": label} for key, label in rules.PLAN_TYPES.items()],
+        "timing": case["timing"],
+        "timings": [{"key": key, "label": label} for key, label in rules.TIMINGS.items()],
+        "provider_name": case.get("provider_name"),
+        "service_description": case.get("service_description"),
+        "service_date": case.get("service_date"),
+        "letter_date": case.get("letter_date"),
+        "amount_denied": case.get("amount_denied"),
+        "amount_billed": case.get("amount_billed"),
+        "plan_paid": case.get("plan_paid"),
+        "patient_owes": case.get("patient_owes"),
+        "member_id_last4": case.get("member_id_last4"),
+        "claim_number_last4": case.get("claim_number_last4"),
+        "denial_codes": codes,
+        "denial_reason_text": case.get("denial_reason_text"),
+        "is_prior_authorization": bool(case.get("is_prior_authorization")),
+        "category": case["category"],
+        "categories": [{"key": key, "label": value[0]} for key, value in rules.CATEGORIES.items()],
+        "category_title": title,
+        "category_explanation": explanation,
+        "who_acts": who,
+        "needs_reason_pick": (case.get("category_confidence") or 0) < 0.7 and not case.get("category_chosen_by_person"),
+        "result": result,
+        "provider_responsible": rules.provider_is_responsible(codes),
+        "deadline": {"date": _iso(appeal_by), "why": why, "days_left": _days_left(appeal_by),
+                     "printed": case.get("printed_deadline")},
+        "recipient": {"address": case.get("appeal_address"), "fax": case.get("appeal_fax"), "phone": case.get("appeal_phone")},
+        "strong_case": [{**item, "have": item["key"] in have or item["key"] == "criteria"} for item in rules.strong_case(case["category"])],
+        "files": [{"id": item["id"], "role": item["role"], "mime_type": item["mime_type"]} for item in attached],
+        "own_words": case.get("own_words"),
+        "unlocked": bool(case.get("unlocked_at")),
+        "doctor_asked_on": case.get("doctor_asked_on"),
+        "provider_called_on": case.get("provider_called_on"),
+        "sent_on": case.get("sent_on"),
+        "sent_channel": case.get("sent_channel"),
+        "decision": case.get("decision"),
+        "decision_on": case.get("decision_on"),
+        "amount_paid": case.get("amount_paid"),
+        "decision_due": _iso(rules.decision_due(case["timing"], _date(case.get("sent_on")), case.get("plan_type"))),
+        "next_level": {"title": next_title, "detail": next_detail,
+                       "deadline": _iso(rules.next_level_deadline(case["plan_type"], decided)) if case.get("decision") == "no" else None,
+                       "asked_on": case.get("next_level_on")},
+        "mail_order": mail,
+        "steps": steps,
+        "current_step": current["key"],
+        "insurer_stats": stats,
+        "state_help": insurer_stats.state_help(case.get("insurer_state")),
+        "is_final_decision": bool(case.get("is_final_decision")),
+    }
+
+
+def summary(case: dict) -> dict:
+    """One row in the list."""
+    appeal_by, _ = deadline(case)
+    mail = _mail_state(case)
+    _, step = _steps(case, appeal_by, mail)
+    return {
+        "id": case["id"], "insurer_name": case.get("insurer_name"), "service_description": case.get("service_description"),
+        "amount_denied": case.get("amount_denied"), "result": rules.result_for(case["category"], case["timing"]),
+        "decision": case.get("decision"), "deadline": _iso(appeal_by), "days_left": _days_left(appeal_by),
+        "step_title": step["title"], "step_detail": step["detail"], "step_state": step["state"], "timing": case["timing"],
+        "created_at": case["created_at"],
+    }
+
+
+def purge_old(days: int) -> int:
+    """Appeals nobody has touched in this many days go, pages and all."""
+    with get_db() as db:
+        old = [row["id"] for row in db.execute("SELECT id FROM device_appeals WHERE updated_at < datetime('now', ?)", (f"-{days} days",))]
+    for appeal_id in old:
+        delete(appeal_id)
+    return len(old)
