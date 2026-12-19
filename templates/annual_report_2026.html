@@ -44,12 +44,12 @@
     <p class="bk-muted" style="margin: 8px 0 0; max-width: 70ch">Low and high are the 10th and 90th percentiles, so a few extreme prices don&rsquo;t drive the comparison. Spread is high divided by low.</p>
     <div class="bk-table-box">
         <table class="bk-table">
-            <thead><tr><th>Procedure</th><th>Code</th><th>Hospitals</th><th>Low</th><th>Typical</th><th>High</th><th>Spread</th></tr></thead>
+            <thead><tr><th>Procedure</th><th>Code</th><th class="bk-num">Hospitals</th><th class="bk-num">Low</th><th class="bk-num">Typical</th><th class="bk-num">High</th><th class="bk-num">Spread</th></tr></thead>
             <tbody>
                 {% for s in spreads %}
                 <tr>
                     <td>{{ s.description }}</td>
-                    <td class="bk-num">{{ s.code }}</td>
+                    <td class="bk-mono">{{ s.code }}</td>
                     <td class="bk-num">{{ "{:,}".format(s.hospitals) }}</td>
                     <td class="bk-num">${{ "{:,}".format(s.p10) }}</td>
                     <td class="bk-num"><strong>${{ "{:,}".format(s.median) }}</strong></td>
@@ -66,7 +66,7 @@
     <p class="bk-muted" style="margin: 8px 0 0; max-width: 70ch">Median list price for code {{ state_code }} in each state with at least {{ config.REPORT_MIN_STATE_HOSPITALS }} hospitals reporting it, highest first.</p>
     <div class="bk-table-box">
         <table class="bk-table">
-            <thead><tr><th>State</th><th>Hospitals</th><th>Median list price</th></tr></thead>
+            <thead><tr><th>State</th><th class="bk-num">Hospitals</th><th class="bk-num">Median list price</th></tr></thead>
             <tbody>
                 {% for st in states %}
                 <tr><td>{{ st.state_name }}</td><td class="bk-num">{{ st.hospitals }}</td><td class="bk-num">${{ "{:,}".format(st.median) }}</td></tr>

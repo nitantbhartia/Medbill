@@ -10,11 +10,13 @@ from fastapi.responses import HTMLResponse
 from fastapi.templating import Jinja2Templates
 
 import config
+import feature_flags
 from referrals import valid_partner_ref
 
 router = APIRouter()
 templates = Jinja2Templates(directory="templates")
 templates.env.globals["config"] = config
+templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 
 THEMES = ("light", "dark", "auto")
 SIZES = ("regular", "compact")

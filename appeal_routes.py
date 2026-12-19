@@ -8,6 +8,7 @@ from fastapi.templating import Jinja2Templates
 
 import appeals
 import config
+import feature_flags
 import payment
 from appeal_letter import DENIAL_REASONS, PLAN_TYPES, SERVICE_TIMINGS
 from private_uploads import save_private_upload, validate_upload
@@ -16,6 +17,7 @@ log = logging.getLogger(__name__)
 router = APIRouter()
 templates = Jinja2Templates(directory="templates")
 templates.env.globals["config"] = config
+templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 
 
 def _base_url() -> str:

@@ -8,6 +8,7 @@ from fastapi.responses import HTMLResponse, RedirectResponse, Response
 from fastapi.templating import Jinja2Templates
 
 import config
+import feature_flags
 import denial_codes
 import insurer_denial_pages
 import insurer_report
@@ -16,6 +17,7 @@ import insurer_stats
 router = APIRouter()
 templates = Jinja2Templates(directory="templates")
 templates.env.globals["config"] = config
+templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 
 APP_LINK = f"https://apps.apple.com/app/id{config.APP_STORE_ID}" if config.APP_STORE_ID else None
 

@@ -151,17 +151,17 @@
                             <tr>
                                 <th scope="col">Code</th>
                                 <th scope="col">Description</th>
-                                <th scope="col">Hospital charge</th>
-                                {% if data.show_cash_column %}<th scope="col">Cash price</th>{% endif %}
-                                <th scope="col">Medicare pays hospitals</th>
-                                <th scope="col">Markup</th>
-                                <th scope="col" class="bk-oop-th hidden">Your est. cost</th>
+                                <th scope="col" class="bk-num">Hospital charge</th>
+                                {% if data.show_cash_column %}<th scope="col" class="bk-num">Cash price</th>{% endif %}
+                                <th scope="col" class="bk-num">Medicare pays hospitals</th>
+                                <th scope="col" class="bk-num">Markup</th>
+                                <th scope="col" class="bk-oop-th hidden bk-num">Your est. cost</th>
                             </tr>
                         </thead>
                         <tbody>
                             {% for row in data.prices[:30] %}
                             <tr data-charge="{{ row.gross_charge or '' }}">
-                                <td class="bk-num"><a href="/hospitals/{{ h.state_slug }}/{{ h.city_slug }}/{{ h.slug }}/{{ row.cpt_code }}/">{{ row.cpt_code }}</a></td>
+                                <td class="bk-mono"><a href="/hospitals/{{ h.state_slug }}/{{ h.city_slug }}/{{ h.slug }}/{{ row.cpt_code }}/">{{ row.cpt_code }}</a></td>
                                 <td>{{ row.description }}</td>
                                 <td class="bk-num">{{ "$%.2f"|format(row.gross_charge) if row.gross_charge is not none else "N/A" }}</td>
                                 {% if data.show_cash_column %}<td class="bk-num">{{ "$%.2f"|format(row.cash_price) if row.cash_price is not none else "N/A" }}</td>{% endif %}

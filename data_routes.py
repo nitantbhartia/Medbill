@@ -5,11 +5,13 @@ from fastapi.responses import HTMLResponse, Response, StreamingResponse
 from fastapi.templating import Jinja2Templates
 
 import config
+import feature_flags
 from hospital_downloads import get_graded_hospital, get_graded_hospitals, iter_grades_csv, render_badge_svg
 
 router = APIRouter()
 templates = Jinja2Templates(directory="templates")
 templates.env.globals["config"] = config
+templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 
 
 @router.get("/data/", response_class=HTMLResponse)

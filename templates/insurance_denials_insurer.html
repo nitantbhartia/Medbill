@@ -28,11 +28,11 @@
             <h2 id="by-state">By state</h2>
             <div class="bk-table-box">
                 <table class="bk-table">
-                    <thead><tr><th>State</th><th>In-network claims</th><th>Denied</th><th>Internal appeals filed</th><th>Reversed on appeal</th></tr></thead>
+                    <thead><tr><th scope="col">State</th><th scope="col" class="bk-num">In-network claims</th><th scope="col" class="bk-num">Denied</th><th scope="col" class="bk-num">Internal appeals filed</th><th scope="col" class="bk-num">Reversed on appeal</th></tr></thead>
                     <tbody>
                         {% for row in info.states %}
                         <tr>
-                            <td>{{ row.state }}{% if row.issuer_name and row.issuer_name != info.insurer %}<br><small style="color: var(--muted)">{{ row.issuer_name }}</small>{% endif %}</td>
+                            <td class="bk-wide"><strong>{{ row.state }}</strong>{% if row.issuer_name and row.issuer_name != info.insurer %}<small>{{ row.issuer_name }}</small>{% endif %}</td>
                             <td class="bk-num">{{ "{:,}".format(row.claims) }}</td>
                             <td class="bk-num">{{ "{:,}".format(row.denied) }} ({{ "%.1f"|format(row.denial_rate * 100) }}%)</td>
                             <td class="bk-num">{{ "{:,}".format(row.appeals_filed) if row.appeals_filed is not none else "Not reported" }}</td>
@@ -42,7 +42,7 @@
                     </tbody>
                 </table>
             </div>
-            <p style="font-size: 14px; color: var(--muted)">Source: <a href="{{ info.source_url }}" rel="noopener">{{ info.source }}</a>, claims year {{ info.year }}, as each insurer reported it. These numbers cover only {{ info.insurer }}&rsquo;s HealthCare.gov plans, not its job-based, Medicare or Medicaid plans. &ldquo;Not reported&rdquo; means CMS suppressed or didn&rsquo;t receive the number. Past numbers describe what happened across all claims; they don&rsquo;t say what will happen with yours.</p>
+            <p class="bk-table-note">Source: <a href="{{ info.source_url }}" rel="noopener">{{ info.source }}</a>, claims year {{ info.year }}, as each insurer reported it. These numbers cover only {{ info.insurer }}&rsquo;s HealthCare.gov plans, not its job-based, Medicare or Medicaid plans. &ldquo;Not reported&rdquo; means CMS suppressed or didn&rsquo;t receive the number. Past numbers describe what happened across all claims; they don&rsquo;t say what will happen with yours.</p>
 
             <h2 id="coverage-rules">Where {{ info.insurer }} publishes its coverage rules</h2>
             {% if info.policies %}

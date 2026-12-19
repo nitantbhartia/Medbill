@@ -19,29 +19,30 @@
     </div>
 </section>
 
-<div class="bk-wrap" style="padding-top: 8px; padding-bottom: 88px">
+<div class="bk-wrap bk-denials">
+    {% set top_rate = pages | map(attribute="denial_rate") | max if pages else 1 %}
     <div class="bk-table-box">
-        <table class="bk-table">
-            <thead><tr><th>Insurer</th><th>States</th><th>In-network claims</th><th>Denied</th></tr></thead>
+        <table class="bk-table bk-denials-table">
+            <thead><tr><th scope="col">Insurer</th><th scope="col">States</th><th scope="col" class="bk-num">In-network claims</th><th scope="col" class="bk-num">Denied</th></tr></thead>
             <tbody>
                 {% for item in pages %}
                 <tr>
-                    <td><a href="/insurance-denials/{{ item.slug }}/">{{ item.insurer }}</a></td>
-                    <td>{{ item.states | map(attribute="state") | join(", ") }}</td>
+                    <td class="bk-wide"><a href="/insurance-denials/{{ item.slug }}/">{{ item.insurer }}</a></td>
+                    <td class="bk-denials-states">{{ item.states | map(attribute="state") | unique | join(", ") }}</td>
                     <td class="bk-num">{{ "{:,}".format(item.claims) }}</td>
-                    <td class="bk-num">{{ "%.1f"|format(item.denial_rate * 100) }}%</td>
+                    <td class="bk-num"><span class="bk-rate-cell"><span class="bk-rate-track" aria-hidden="true"><span style="width: {{ (item.denial_rate / top_rate * 100) | round(1) }}%"></span></span><span class="bk-rate">{{ "%.1f"|format(item.denial_rate * 100) }}%</span></span></td>
                 </tr>
                 {% endfor %}
             </tbody>
         </table>
     </div>
-    <p style="margin-top: 12px; font-size: 14px; color: var(--muted)">Source: <a href="{{ source_url }}" rel="noopener">{{ source }}</a>{% if national %}, claims year {{ national.year }}{% endif %}. HealthCare.gov plans only, not job-based, Medicare or Medicaid plans. Insurers with fewer than 1,000 in-network claims, or whose numbers CMS suppressed, are left out. A denial rate describes the past and says nothing about any one claim.</p>
+    <p class="bk-table-note">Source: <a href="{{ source_url }}" rel="noopener">{{ source }}</a>{% if national %}, claims year {{ national.year }}{% endif %}. HealthCare.gov plans only, not job-based, Medicare or Medicaid plans. Insurers with fewer than 1,000 in-network claims, or whose numbers CMS suppressed, are left out. A denial rate describes the past and says nothing about any one claim.</p>
 
-    <p style="margin-top: 24px">Insurers and states ranked, with year-over-year changes and a CSV: <a href="/research/2026-insurer-denial-report/">The 2026 Insurer Denial Report</a>.</p>
+    <p class="bk-denials-more">Insurers and states ranked, with year-over-year changes and a CSV: <a href="/research/2026-insurer-denial-report/">The 2026 Insurer Denial Report</a>.</p>
 
     {% set appeal_url = "/appeals/start" %}
     {% include "_appeal_cta.html" %}
 
-    <p style="margin-top: 32px">Have a code on your statement? <a href="/denial-codes/">See what your denial code means</a>.</p>
+    <p class="bk-denials-more">Have a code on your statement? <a href="/denial-codes/">See what your denial code means</a>.</p>
 </div>
 {% endblock %}
