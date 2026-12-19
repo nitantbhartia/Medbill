@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+
+{% block title %}Your appeal letter | BillKarma{% endblock %}
+
+{% macro address(who, values, title) %}
+<fieldset style="border: 0; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px">
+    <legend class="bk-label" style="margin-bottom: 6px">{{ title }}</legend>
+    <input class="bk-input" name="{{ who }}_name" placeholder="Name" value="{{ values.name or '' }}" aria-label="{{ title }} name">
+    <input class="bk-input" name="{{ who }}_line1" placeholder="Street or PO Box" value="{{ values.line1 or '' }}" aria-label="{{ title }} street">
+    <input class="bk-input" name="{{ who }}_line2" placeholder="Apt, suite (optional)" value="{{ values.line2 or '' }}" aria-label="{{ title }} line 2">
+    <input class="bk-input" name="{{ who }}_city" placeholder="City" value="{{ values.city or '' }}" aria-label="{{ title }} city">
+    <input class="bk-input" name="{{ who }}_state" placeholder="State" maxlength="2" value="{{ values.state or '' }}" aria-label="{{ title }} state">
+    <input class="bk-input" name="{{ who }}_zip" placeholder="ZIP" value="{{ values.zip or '' }}" aria-label="{{ title }} ZIP">
+</fieldset>
+{% endmacro %}
+
+{% block content %}
+<div class="bk-wrap bk-narrow" style="padding-top: 40px; padding-bottom: 80px; max-width: 760px">
+    <p class="bk-crumbs"><a href="/appeals/">Appeals</a> / <a href="/appeals/case/{{ a.id }}">{{ a.insurer_name or "Your appeal" }}</a></p>
+    <h1 class="bk-h2">Your appeal letter</h1>
+    {% if error %}<div role="alert" class="bk-box" style="border: 2px solid var(--ink); margin: 12px 0">{{ error }}</div>{% endif %}
+
+    {% if prepaid and prepaid.status not in ("refunded", "expired", "failed") %}
+    <div class="bk-box" style="margin-top: 12px">Your letter was sent{% if prepaid.channel == "fax" %} by fax{% else %} to the printer{% endif %}. <a href="/appeals/case/{{ a.id }}">See its status</a>.</div>
+    {% endif %}
+
+    <form method="post" action="/appeals/case/{{ a.id }}/letter" class="bk-box" style="margin-top: 16px">
+        <p class="bk-muted" style="margin-top: 0">As they appear on your insurance card. We use them for this letter and don't store them.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px">
+            <div><label class="bk-label" for="name">Your name</label><input class="bk-input" id="name" name="name" autocomplete="name" value="{{ form.name }}" required></div>
+            <div><label class="bk-label" for="member_id">Member ID</label><input class="bk-input" id="member_id" name="member_id" value="{{ form.member_id }}"></div>
+            <div><label class="bk-label" for="claim_number">Claim number</label><input class="bk-input" id="claim_number" name="claim_number" value="{{ form.claim_number }}"></div>
+        </div>
+        {% if a.files %}
+        <p class="bk-label" style="margin-top: 16px">Pages to send with it</p>
+        {% for f in a.files %}<label style="display: block; margin: 4px 0"><input type="checkbox" name="attachments" value="{{ f.id }}"{% if f.id in form.attachments %} checked{% endif %}> {{ {"denial": "Denial letter", "doctor_letter": "Doctor's letter", "records": "Medical records", "plan_page": "Plan document", "coverage_policy": "Insurer's coverage policy"}.get(f.role, "Other page") }} (page {{ loop.index }})</label>{% endfor %}
+        {% endif %}
+        <p class="bk-muted" style="font-size: 13px">A letter from your doctor makes the biggest difference for most denials. You can add more pages in the BillKarma app.</p>
+        <button class="bk-btn" type="submit" style="margin-top: 8px">{% if letter_text %}Write it again{% else %}Write my letter{% endif %}</button>
+    </form>
+
+    {% if letter_text %}
+    <form method="post" class="bk-box" style="margin-top: 20px" id="letter">
+        {% for id in form.attachments %}<input type="hidden" name="attachments" value="{{ id }}">{% endfor %}
+        <label class="bk-label" for="letter_text">Read it, and change anything that isn't right</label>
+        {% if blanks %}<p role="alert" style="font-weight: 600">Fill in the parts in [brackets] before you send it.</p>{% endif %}
+        <textarea class="bk-input" id="letter_text" name="letter_text" rows="22" style="font-family: var(--serif, Georgia, serif); font-size: 15px; line-height: 1.5; width: 100%">{{ letter_text }}</textarea>
+
+        <h2 class="bk-h3" style="margin-top: 20px">Send it</h2>
+        <button class="bk-btn-outline" type="submit" formaction="/appeals/case/{{ a.id }}/pdf" onclick="bkTrack('web_appeal_pdf')">Download the PDF</button>
+        <p class="bk-muted" style="font-size: 13px">Fax it, upload it on your insurer's website, or print and mail it. Keep proof of when you sent it.{% if a.recipient.fax %} Their appeals fax: <span class="bk-mono">{{ a.recipient.fax }}</span>.{% endif %}</p>
+
+        {% if (sending.mail or sending.fax) and not (prepaid and prepaid.status not in ("refunded", "expired", "failed")) %}
+        <div style="border-top: 1px solid var(--rule, #ddd); margin-top: 20px; padding-top: 16px">
+            <p class="bk-eyebrow">Included in your plan</p>
+            {% if sending.fax %}
+            <label class="bk-label" for="fax">Their appeals fax number</label>
+            <input class="bk-input" id="fax" name="fax" value="{{ form.fax }}" inputmode="tel" placeholder="From your denial letter">
+            <p style="font-size: 13px; font-weight: 600">Check this number against your denial letter. A wrong number sends your health details to someone else.</p>
+            {% endif %}
+            {% if sending.mail %}
+            {{ address("sender", form.sender, "Your address (the return address)") }}
+            {{ address("recipient", recipient, "Their appeals address") }}
+            {% if a.recipient.address %}<p class="bk-muted" style="font-size: 13px">Printed on your letter: {{ a.recipient.address }}</p>{% endif %}
+            {% endif %}
+            <label style="display: block; margin: 12px 0"><input type="checkbox" name="consent" value="yes"> I checked the letter and where it's going, and I want BillKarma to send it in my name.</label>
+            {% if sending.fax %}<button class="bk-btn" type="submit" name="channel" value="fax" formaction="/appeals/case/{{ a.id }}/send">Fax it now</button>{% endif %}
+            {% if sending.mail %}<button class="bk-btn" type="submit" name="channel" value="mail" formaction="/appeals/case/{{ a.id }}/send">Mail it certified</button>{% endif %}
+        </div>
+        {% endif %}
+    </form>
+    {% endif %}
+    <p class="bk-muted" style="font-size: 13px; margin-top: 24px">BillKarma isn't a law firm and doesn't represent you. The letter goes in your name; read it before you send it.</p>
+</div>
+{% endblock %}

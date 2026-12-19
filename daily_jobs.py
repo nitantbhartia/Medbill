@@ -45,6 +45,11 @@ def run_daily_jobs() -> None:
     except Exception:
         log.exception("Daily jobs: retention purge failed")
     try:
+        import web_appeals
+        log.info("Daily jobs: %d web appeal emails sent", web_appeals.send_due_emails())
+    except Exception:
+        log.exception("Daily jobs: web appeal emails failed")
+    try:
         rule_learning.nightly_update()
     except Exception:
         log.exception("Daily jobs: rule demotions failed")
