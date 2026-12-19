@@ -1,0 +1,11 @@
+{# The big "Appeal this denial" band. Needs appeal_url; app_link is optional. #}
+<section class="bk-cta-band" style="margin-top: 40px">
+    <div>
+        <h2>{{ cta_headline | default("Appeal this denial") }}</h2>
+        <p>Start from your denial letter. We help you work out the deadline and write the appeal letter. You sign it and send it as yourself.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 10px; align-items: flex-start">
+        <a href="{{ appeal_url }}" class="bk-btn" data-cta="appeal-this-denial">Appeal this denial</a>
+        {% if app_link %}<a href="{{ app_link }}" style="color: #FFFFFF">Or use the BillKarma iPhone app</a>{% else %}<a href="/tools/appeal-deadline-calculator/" style="color: #FFFFFF">Check your appeal deadline</a>{% endif %}
+    </div>
+</section>

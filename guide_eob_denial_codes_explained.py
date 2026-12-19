@@ -188,6 +188,8 @@ register("eob-denial-codes-explained", {
 
 <p>Per X12, codes like 16 and 96 must come with at least one remark code. If none is shown, ask for it.</p>
 
+<p>Don&rsquo;t see your code? We have a page for each of the <a href="/denial-codes/">most common denial codes</a>, such as <a href="/denial-codes/co-50/">CO-50</a>, <a href="/denial-codes/co-197/">CO-197</a> and <a href="/denial-codes/pr-204/">PR-204</a>, or you can type any code into the <a href="/tools/denial-code-lookup/">denial code lookup</a>.</p>
+
 <h2 id="example">3. Example: one line, four codes</h2>
 
 <p><strong>Example</strong> (sample numbers, not a real bill): a hospital bills $1,200 for a service. Your EOB shows:</p>
@@ -295,7 +297,7 @@ Please send me, free of charge:
 
 <div class="key-takeaway">
     <h3>Key takeaway</h3>
-    <p>A denial code is the start of a conversation, not the end. Get the full reason and criteria in writing, then follow our <a href="/guides/how-to-appeal-insurance-denial/">step-by-step appeal guide</a> if the plan&rsquo;s decision still looks wrong.</p>
+    <p>A denial code is the start of a conversation, not the end. Get the full reason and criteria in writing, then follow our <a href="/guides/how-to-appeal-insurance-denial/">step-by-step appeal guide</a> if the plan&rsquo;s decision still looks wrong. Our <a href="/tools/appeal-deadline-calculator/">appeal deadline calculator</a> shows the last day to file, and our <a href="/insurance-denials/">denial rates by insurer</a> show how often each HealthCare.gov insurer denies claims.</p>
 </div>
 
 <h2 id="appeal-rights">8. Your appeal rights</h2>

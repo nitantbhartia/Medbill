@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+{% import "_macros.html" as seo with context %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Insurance denials", "/insurance-denials/"), (info.insurer, "/insurance-denials/" ~ info.slug ~ "/")]) }}
+{% include "_faq_schema.html" %}
+{% endblock %}
+
+{% block content %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="/insurance-denials/">Insurance denials</a> / {{ info.insurer }}</p>
+        <h1>{{ info.insurer }} claim denials</h1>
+        <p class="bk-article-meta"><span>CMS data, claims year {{ info.year }}</span><span>HealthCare.gov plans</span></p>
+    </div>
+</header>
+
+<div class="bk-article-layout bk-wrap">
+    <article class="bk-article">
+        <div class="answer-box">
+            <strong>The numbers</strong>
+            In {{ info.year }}, {{ info.insurer }} reported denying {{ "{:,}".format(info.denied) }} of {{ "{:,}".format(info.claims) }} in-network claims ({{ "%.1f"|format(info.denial_rate * 100) }}%) on its HealthCare.gov plans{% if info.national %}, {{ info.comparison }} the {{ "%.1f"|format(info.national.denial_rate * 100) }}% across all reporting insurers{% endif %}.
+        </div>
+        <div class="article-body">
+            <h2 id="by-state">By state</h2>
+            <div class="bk-table-box">
+                <table class="bk-table">
+                    <thead><tr><th>State</th><th>In-network claims</th><th>Denied</th><th>Internal appeals filed</th><th>Reversed on appeal</th></tr></thead>
+                    <tbody>
+                        {% for row in info.states %}
+                        <tr>
+                            <td>{{ row.state }}{% if row.issuer_name and row.issuer_name != info.insurer %}<br><small style="color: var(--muted)">{{ row.issuer_name }}</small>{% endif %}</td>
+                            <td class="bk-num">{{ "{:,}".format(row.claims) }}</td>
+                            <td class="bk-num">{{ "{:,}".format(row.denied) }} ({{ "%.1f"|format(row.denial_rate * 100) }}%)</td>
+                            <td class="bk-num">{{ "{:,}".format(row.appeals_filed) if row.appeals_filed is not none else "Not reported" }}</td>
+                            <td class="bk-num">{% if row.appeals_overturned is not none %}{{ "{:,}".format(row.appeals_overturned) }}{% if row.overturn_rate is not none %} ({{ "%.0f"|format(row.overturn_rate * 100) }}%){% endif %}{% else %}Not reported{% endif %}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            <p style="font-size: 14px; color: var(--muted)">Source: <a href="{{ info.source_url }}" rel="noopener">{{ info.source }}</a>, claims year {{ info.year }}, as each insurer reported it. These numbers cover only {{ info.insurer }}&rsquo;s HealthCare.gov plans, not its job-based, Medicare or Medicaid plans. &ldquo;Not reported&rdquo; means CMS suppressed or didn&rsquo;t receive the number. Past numbers describe what happened across all claims; they don&rsquo;t say what will happen with yours.</p>
+
+            <h2 id="coverage-rules">Where {{ info.insurer }} publishes its coverage rules</h2>
+            {% if info.policies %}
+            <p>A denial must name the rule it relied on. Quoting the insurer&rsquo;s own coverage policy back to it is one of the most useful things an appeal can do. Search the page for your service or its billing code and save a copy.</p>
+            <ul>
+                {% for item in info.policies %}<li><a href="{{ item.url }}" rel="noopener" target="_blank">{{ item.insurer }} coverage policies</a>{% if info.policies | length > 1 %} ({{ item.states | join(", ") }}){% endif %}</li>{% endfor %}
+            </ul>
+            {% else %}
+            <p>We haven&rsquo;t confirmed a public coverage policy page for {{ info.insurer }}. Your appeal can ask the plan to send the exact rule it used. It must give it to you free.</p>
+            {% endif %}
+
+            <h2 id="appeal">How to appeal a denial from {{ info.insurer }}</h2>
+            <ol>
+                <li><strong>Find the reason and the deadline.</strong> Your denial letter or statement gives a reason, often as a code like CO-50. <a href="/denial-codes/">Look up what it means</a>.</li>
+                <li><strong>Ask for an internal appeal in writing.</strong> HealthCare.gov plans give you at least 180 days after you get the denial. Use our <a href="/tools/appeal-deadline-calculator/">appeal deadline calculator</a>, and go by your letter if it prints an earlier date.</li>
+                <li><strong>Send evidence.</strong> A letter from your doctor, your records, and the insurer&rsquo;s coverage policy for the service.</li>
+                <li><strong>If the answer is still no,</strong> ask for an independent external review. An independent reviewer, not {{ info.insurer }}, decides.</li>
+            </ol>
+
+            {% if info.state_help %}
+            <h2 id="state-help">Free help from your state</h2>
+            <ul>
+                {% for item in info.state_help %}<li>{{ item.state }}: {% if item.complaint_url %}<a href="{{ item.complaint_url }}" rel="noopener" target="_blank">{{ item.regulator }}</a>{% else %}{{ item.regulator }}{% endif %}{% if item.phone %}, {{ item.phone }}{% endif %}</li>{% endfor %}
+            </ul>
+            {% endif %}
+        </div>
+
+        {% set appeal_url = "/appeals/start" %}
+        {% set cta_headline = "Appeal your " ~ info.insurer ~ " denial" %}
+        {% include "_appeal_cta.html" %}
+
+        <div class="article-body">
+            <h2 id="faq">Frequently asked questions</h2>
+            <div class="faq-section">
+                {% for faq in faqs %}
+                <div class="faq-item"><h3>{{ faq.q }}</h3><p>{{ faq.a }}</p></div>
+                {% endfor %}
+            </div>
+            <p><a href="/insurance-denials/">All insurers</a> &middot; <a href="/denial-codes/">Denial codes explained</a></p>
+        </div>
+    </article>
+
+    <aside class="bk-article-side">
+        <div class="bk-side-card">
+            <h2>Denied by {{ info.insurer }}?</h2>
+            <p>Start from your denial letter. We help you work out the deadline and write the appeal letter.</p>
+            <a href="/appeals/start" class="bk-btn bk-btn-block">Appeal this denial</a>
+            {% if app_link %}<p class="bk-side-small"><a href="{{ app_link }}">Get the BillKarma iPhone app</a></p>{% endif %}
+        </div>
+    </aside>
+</div>
+{% endblock %}

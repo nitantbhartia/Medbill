@@ -3,6 +3,7 @@ from __future__ import annotations
 from typing import Any
 
 from tools_deadlines_catalog import DEADLINE_TOOLS
+from tools_denials import DENIAL_TOOLS
 
 
 TOOLS: list[dict[str, Any]] = [
@@ -521,7 +522,7 @@ TOOLS: list[dict[str, Any]] = [
             },
         },
     },
-] + DEADLINE_TOOLS
+] + DEADLINE_TOOLS + DENIAL_TOOLS
 
 TOOLS_BY_SLUG = {tool["slug"]: tool for tool in TOOLS}
 
