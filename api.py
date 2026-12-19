@@ -1454,7 +1454,7 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
                 background.add_task(mail_orders.submit, order_id)  # Lob can be slow; Stripe shouldn't wait for it
         elif payment_purpose == "web_appeal":
             import web_appeals
-            appeal_id = web_appeals.record_payment(data)
+            appeal_id = await run_in_threadpool(web_appeals.record_payment, data)  # may refund or email, which call out
             if appeal_id:
                 log_audit(action="web_appeal_paid", resource_type="device_appeal", resource_id=str(appeal_id),
                           metadata={"plan": metadata.get("plan")})

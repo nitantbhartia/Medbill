@@ -5,9 +5,11 @@ from __future__ import annotations
 
 import logging
 
-from fastapi import APIRouter, BackgroundTasks, File, Form, HTTPException, Request, UploadFile
+from fastapi import APIRouter, BackgroundTasks, HTTPException, Request
 from fastapi.responses import HTMLResponse, RedirectResponse, Response
+from fastapi.concurrency import run_in_threadpool
 from fastapi.templating import Jinja2Templates
+from starlette.datastructures import UploadFile as StarletteUpload
 
 import appeal_reader
 import config
@@ -47,6 +49,7 @@ def _pretty_date(value) -> str:
 templates.env.filters["day"] = _pretty_date
 
 ALLOWED = app_routes.READ_TYPES
+PRIVATE = {"Cache-Control": "no-store, private"}  # one person's denial, name and IDs: never kept by a browser or a cache
 
 
 def _base() -> str:
@@ -81,8 +84,20 @@ def _facts() -> list[dict]:
     ]
 
 
-def _sending(owner: str) -> dict:
-    return {"mail": app_routes._mail_on(owner), "fax": app_routes._fax_on(owner)}
+def _sending(owner: str | None) -> dict:
+    return {"mail": app_routes._mail_on(owner or ""), "fax": app_routes._fax_on(owner or "")}
+
+
+def _cross_site(request: Request) -> bool:
+    """A form posted from another site. Its cookies don't come with it (SameSite=Lax), but the new cookie we'd set would
+    replace this browser's key and lose its appeals, so such a post is refused."""
+    if request.headers.get("sec-fetch-site") == "cross-site":
+        return True
+    origin = request.headers.get("origin")
+    if not origin or origin == "null":
+        return False
+    from urllib.parse import urlparse
+    return urlparse(origin).netloc not in (request.headers.get("host"), urlparse(_base()).netloc)
 
 
 def _landing(request: Request, error: str = "", status_code: int = 200) -> HTMLResponse:
@@ -94,6 +109,7 @@ def _landing(request: Request, error: str = "", status_code: int = 200) -> HTMLR
         "request": request, "error": error, "facts": _facts(), "mine": mine,
         "open": feature_flags.is_on("appeals", owner or ""), "code": request.query_params.get("code", "")[:12],
         "letter_price": config.WEB_APPEAL_LETTER_CENTS / 100, "all_in_price": config.WEB_APPEAL_ALL_IN_CENTS / 100,
+        "sending": _sending(owner),
         "canonical_url": f"{_base()}/appeals/", "hreflang_links": hreflang_links_for_english("/appeals/"),
         "og_title": "Appeal an Insurance Denial | BillKarma",
         "og_description": "Upload your denial letter. See why they said no, your deadline, and get an appeal letter written for you.",
@@ -118,8 +134,17 @@ async def start_page(request: Request):
 
 
 @router.post("/appeals/start")
-async def start(request: Request, pages: list[UploadFile] = File(default=[]), lang: str = Form(default="")):
+async def start(request: Request):
     """Read the denial the person uploaded and open their case. Nothing is charged here."""
+    if _cross_site(request):
+        return _landing(request, "Upload your letter from this page.", 403)
+    try:
+        form = await request.form(max_files=config.WEB_APPEAL_MAX_FILES + 5)
+    except Exception:  # a malformed or oversized form
+        return _landing(request, f"Choose between 1 and {config.WEB_APPEAL_MAX_FILES} photos or a PDF of your letter.", 400)
+    # A form sent with no file chosen has an empty part, which arrives as text rather than a file.
+    pages = [page for page in form.getlist("pages") if isinstance(page, StarletteUpload)]
+    lang = str(form.get("lang") or "")
     request.state.lang = lang  # from /es/apelaciones/: errors go back to the Spanish page
     key = request.cookies.get(config.WEB_APPEAL_COOKIE)
     owner = web_appeals.owner_for(key)
@@ -138,6 +163,9 @@ async def start(request: Request, pages: list[UploadFile] = File(default=[]), la
         images = await app_routes._pages(pages, ALLOWED)
         scan_limits.check_and_count(f"appeal:{owner}", f"appeal-ip:{ip}", config.APPEAL_SCANS_PER_DAY, config.WEB_APPEAL_SCANS_PER_IP_PER_DAY)
     except HTTPException as exc:
+        if exc.status_code == 429:  # the shared limits speak of bill checks
+            return _landing(request, "You've checked as many letters as we can read today. Please come back tomorrow, "
+                                     "or email support@billkarma.app if you need more.", 429)
         return _landing(request, str(exc.detail), exc.status_code)
     try:
         found = await scan_pipeline.in_background(appeal_reader.read, images, "")
@@ -175,13 +203,15 @@ def _case_page(request: Request, owner: str, case: dict, message: str = "", erro
         "letter_price": config.WEB_APPEAL_LETTER_CENTS / 100, "all_in_price": config.WEB_APPEAL_ALL_IN_CENTS / 100,
         "sending": _sending(owner), "prepaid": web_appeals.prepaid_order(case),
         "meta_robots": "noindex, nofollow",
-    }, status_code=status_code)
+    }, status_code=status_code, headers=PRIVATE)
 
 
 @router.get("/appeals/case/{appeal_id}", response_class=HTMLResponse)
 async def case_page(request: Request, appeal_id: int):
     owner, case = _case(request, appeal_id)
     messages = {"email": "Saved. We'll email you before your deadline.", "sent": "Saved.",
+                "linked": "Saved. We emailed you a link that opens this appeal on any device.",
+                "opened": "Your appeal is open in this browser now.",
                 "mailed": "Your letter is on its way to the printer. We'll update this page when USPS has it.",
                 "faxed": "Your fax is being sent. This page updates when their fax machine confirms it."}
     return _case_page(request, owner, case, messages.get(request.query_params.get("done", ""), ""))
@@ -194,6 +224,10 @@ async def save_email(request: Request, appeal_id: int):
     if not web_appeals.save_email(appeal_id, email):
         return _case_page(request, owner, case, error="Enter an email address like name@example.com.", status_code=400)
     log_audit(action="web_appeal_email_saved", resource_type="device_appeal", resource_id=str(appeal_id))
+    if case.get("unlocked_at"):  # bought without an email Stripe could give us: send the link back now
+        token = web_appeals.link_token(appeal_id, request.cookies.get(config.WEB_APPEAL_COOKIE) or "")
+        if web_appeals.email_link(appeal_id, token):
+            return RedirectResponse(f"/appeals/case/{appeal_id}?done=linked", status_code=303)
     return RedirectResponse(f"/appeals/case/{appeal_id}?done=email", status_code=303)
 
 
@@ -203,7 +237,8 @@ async def checkout(request: Request, appeal_id: int):
     plan = str((await request.form()).get("plan") or "")
     if plan not in web_appeals.PLANS:
         raise HTTPException(400, "Choose a plan")
-    if case.get("unlocked_at"):
+    upgrade = plan == "all_in" and case.get("web_plan") == "letter" and not case.get("sent_on")
+    if case.get("unlocked_at") and not upgrade:
         return RedirectResponse(f"/appeals/case/{appeal_id}/letter", status_code=303)
     if plan == "all_in" and not any(_sending(owner).values()):
         return _case_page(request, owner, case, error="Sending for you isn't available right now. The letter is.", status_code=409)
@@ -216,6 +251,7 @@ async def checkout(request: Request, appeal_id: int):
                                        cancel_url=f"{_base()}/appeals/case/{appeal_id}", email=case.get("web_email") or "")
     except (RuntimeError, OSError):
         return _case_page(request, owner, case, error="We couldn't open the payment page. You haven't been charged.", status_code=502)
+    web_appeals.remember_link(appeal_id, request.cookies.get(config.WEB_APPEAL_COOKIE) or "")
     log_audit(action="web_appeal_checkout", resource_type="device_appeal", resource_id=str(appeal_id), metadata={"plan": plan})
     return RedirectResponse(session["url"], status_code=303)
 
@@ -224,11 +260,11 @@ async def checkout(request: Request, appeal_id: int):
 async def paid(request: Request, appeal_id: int, session_id: str = ""):
     """Stripe sends the buyer here. The webhook unlocks the case too; both are safe to repeat."""
     _, case = _case(request, appeal_id)
-    if session_id and not case.get("unlocked_at"):
+    if session_id and case.get("unlock_key") != f"stripe:{session_id}":  # also an upgrade to done for you
         try:
             session = payment.get_session(session_id)
-            if int((session.get("metadata") or {}).get("appeal_id") or 0) == appeal_id:
-                web_appeals.record_payment(session)
+            if str((session.get("metadata") or {}).get("appeal_id") or "") == str(appeal_id):
+                await run_in_threadpool(web_appeals.record_payment, session)
         except (RuntimeError, OSError):
             log.error("Couldn't confirm a web appeal checkout")
     return RedirectResponse(f"/appeals/case/{appeal_id}/letter", status_code=303)
@@ -244,8 +280,9 @@ def _letter_page(request: Request, owner: str, case: dict, form: dict, letter_te
         "request": request, "a": view, "case": case, "form": form, "letter_text": letter_text, "error": error,
         "blanks": mail_letter.blanks_left(letter_text) if letter_text else [], "recipient": {**recipient, **form.get("recipient", {})},
         "sending": _sending(owner) if web_appeals.includes_sending(case) else {"mail": False, "fax": False},
+        "plan_all_in": web_appeals.includes_sending(case),
         "prepaid": web_appeals.prepaid_order(case), "meta_robots": "noindex, nofollow",
-    }, status_code=status_code)
+    }, status_code=status_code, headers=PRIVATE)
 
 
 def _form(raw) -> dict:
@@ -292,6 +329,7 @@ async def letter_pdf(request: Request, appeal_id: int):
     except HTTPException as exc:
         raise HTTPException(exc.status_code, exc.detail) from exc
     log_audit(action="web_appeal_pdf", resource_type="device_appeal", resource_id=str(appeal_id))
+    response.headers.update(PRIVATE)
     return response
 
 
@@ -314,6 +352,8 @@ async def send(request: Request, appeal_id: int, background: BackgroundTasks):
         return fail("That way of sending isn't available right now. Download the PDF instead.", 503)
     if raw.get("consent") != "yes":
         return fail("Tick the box to confirm the letter and the address are right.")
+    if not text:
+        return fail("Your letter is empty. Write it again, then send it.")
     if case.get("sent_on"):
         return fail("This appeal is already marked as sent.", 409)
     if any(order["status"] in mail_orders.IN_PROGRESS for order in device_appeals.mail_orders_for(appeal_id)):
@@ -383,11 +423,54 @@ async def record(request: Request, appeal_id: int):
     return RedirectResponse(f"/appeals/case/{appeal_id}?done=sent", status_code=303)
 
 
+@router.post("/appeals/case/{appeal_id}/timing")
+async def timing(request: Request, appeal_id: int):
+    """Care they haven't had yet, and need soon: the fast (72-hour) appeal. The same choice as the app's."""
+    owner, case = _case(request, appeal_id)
+    chosen = str((await request.form()).get("timing") or "")
+    if chosen not in ("pre_service", "urgent") or case.get("timing") not in ("pre_service", "urgent") or case.get("sent_on"):
+        return _case_page(request, owner, case, error="This is for care you haven't had yet.", status_code=400)
+    device_appeals.update(appeal_id, {"timing": chosen})
+    return RedirectResponse(f"/appeals/case/{appeal_id}", status_code=303)
+
+
 @router.post("/appeals/case/{appeal_id}/delete")
 async def delete(request: Request, appeal_id: int):
     owner, _ = _case(request, appeal_id)
     app_routes.delete(appeal_id, device_id=owner)
     return RedirectResponse("/appeals/", status_code=303)
+
+
+def _link_page(request: Request, token: str, error: str = "", status_code: int = 200) -> HTMLResponse:
+    return templates.TemplateResponse("web_appeal_open.html", {
+        "request": request, "token": token, "error": error, "meta_robots": "noindex, nofollow"},
+        status_code=status_code, headers={**PRIVATE, "Referrer-Policy": "no-referrer"})
+
+
+@router.get("/appeals/open/{token}", response_class=HTMLResponse)
+async def open_link_page(request: Request, token: str):
+    """The link from the email after buying. A button, not the visit itself, opens the appeal, so another site can't
+    quietly put its own appeals in this browser."""
+    if not web_appeals.open_link(token):
+        return _link_page(request, "", "This link has expired or doesn't work. If you still have the browser you used, "
+                                       "open billkarma.app/appeals there. Otherwise write to support@billkarma.app.", 410)
+    return _link_page(request, token)
+
+
+@router.post("/appeals/open/{token}")
+async def open_link(request: Request, token: str):
+    opened = web_appeals.open_link(token)
+    if not opened or _cross_site(request):
+        return _link_page(request, "", "This link has expired or doesn't work.", 410)
+    appeal_id, key = opened
+    current = request.cookies.get(config.WEB_APPEAL_COOKIE)
+    if current and current != key and device_appeals.owned_by(web_appeals.owner_for(current) or ""):
+        return _link_page(request, "", "This browser already has other appeals in it, and opening this one would hide them. "
+                                          "Open the link in a private window or another browser.", 409)
+    log_audit(action="web_appeal_link_opened", resource_type="device_appeal", resource_id=str(appeal_id))
+    response = RedirectResponse(f"/appeals/case/{appeal_id}?done=opened", status_code=303)
+    _set_cookie(response, config.WEB_APPEAL_COOKIE, key, config.WEB_APPEAL_COOKIE_DAYS * 86400)
+    return response
 
 
 @router.get("/appeals/unsubscribe/{token}", response_class=HTMLResponse)
