@@ -325,3 +325,174 @@ def test_ops_sales_counts_web_appeals_and_needs_sign_in(web, monkeypatch):
     assert browser().get("/ops/sales").status_code == 403
     shown = browser().get("/ops/sales", headers={"x-admin-token": "ops-secret"})
     assert shown.status_code == 200 and "Appeal done for you, web" in shown.text
+
+
+# ── Found in QA: paying twice, upgrading, getting back from another device ──
+
+@pytest.fixture
+def mails(monkeypatch):
+    sent = []
+    monkeypatch.setattr(email_service, "send_email", lambda to, subject, html, text="": sent.append((to, subject, html, text)) or True)
+    return sent
+
+
+def webhook(session: dict) -> None:
+    assert TestClient(main.app).post("/api/stripe/webhook", json={"type": "checkout.session.completed",
+                                                                  "data": {"object": session}}).status_code == 200
+
+
+def events(appeal_id: int, kind: str) -> int:
+    return len([e for e in device_appeals.events(appeal_id) if e["kind"] == kind])
+
+
+def test_the_webhook_twice_and_the_return_page_record_one_payment(web, mails):
+    page = browser()
+    appeal_id = upload(page)
+    session = buy(page, web["stripe"], appeal_id, "letter")
+    webhook(session)
+    page.get(f"/appeals/case/{appeal_id}/paid?session_id={session['id']}")
+    assert events(appeal_id, "unlocked") == 1 and len(mails) == 1 and web["stripe"].refunds == []
+
+
+def test_a_second_payment_for_a_bought_appeal_is_refunded(web, mails):
+    page = browser()
+    appeal_id = upload(page)
+    first = buy(page, web["stripe"], appeal_id, "letter")
+    second = {**first, "id": "cs_other_tab", "payment_intent": "pi_other_tab"}  # the same plan, paid in another tab
+    webhook(second)
+    row = case(appeal_id)
+    assert web["stripe"].refunds == ["cs_other_tab"] and row["web_session_id"] == first["id"] and row["web_plan"] == "letter"
+
+
+def test_a_letter_buyer_can_switch_to_done_for_you_and_the_letter_payment_is_refunded(web, mails):
+    page = browser()
+    appeal_id = upload(page)
+    letter = buy(page, web["stripe"], appeal_id, "letter")
+    assert "Switch to done for you" in page.get(f"/appeals/case/{appeal_id}").text
+    response = page.post(f"/appeals/case/{appeal_id}/checkout", data={"plan": "all_in"}, follow_redirects=False)
+    assert response.headers["location"].startswith("https://checkout.stripe.com/")
+    all_in = next(s for s in web["stripe"].sessions.values() if s["metadata"]["plan"] == "all_in")
+    all_in["payment_status"] = "paid"
+    page.get(f"/appeals/case/{appeal_id}/paid?session_id={all_in['id']}")  # the return page alone is enough
+    row = case(appeal_id)
+    assert row["web_plan"] == "all_in" and row["web_session_id"] == all_in["id"] and web["stripe"].refunds == [letter["id"]]
+    webhook(all_in)
+    webhook(letter)  # Stripe retrying the old one changes nothing
+    assert case(appeal_id)["web_plan"] == "all_in" and set(web["stripe"].refunds) == {letter["id"]}
+    assert "Switch to done for you" not in page.get(f"/appeals/case/{appeal_id}").text
+
+
+def link_from(mails) -> str:
+    return re.search(r"(http://testserver/appeals/open/\S+)", mails[-1][3]).group(1).replace("http://testserver", "")
+
+
+def test_the_paid_email_has_a_link_that_opens_the_appeal_on_another_device(web, mails, monkeypatch):
+    monkeypatch.setattr(config, "APP_URL", "http://testserver")
+    page = browser()
+    appeal_id = upload(page)
+    buy(page, web["stripe"], appeal_id, "letter")
+    to, subject, html_body, text = mails[-1]
+    assert to == "alex@example.com" and "Ambetter" not in html_body + text and "2,840" not in html_body + text
+    link = link_from(mails)
+    assert case(appeal_id)["web_link"] is None  # the key isn't kept once the email is out
+    phone = browser()
+    shown = phone.get(link)
+    assert shown.status_code == 200 and "Open my appeal" in shown.text and "set-cookie" not in shown.headers  # a visit alone opens nothing
+    opened = phone.post(link, follow_redirects=False)
+    assert opened.status_code == 303 and phone.get(f"/appeals/case/{appeal_id}").status_code == 200
+    assert browser().get(link[:-4] + "AAAA").status_code == 410
+    busy = browser()
+    upload(busy)  # this browser has its own appeal: the link won't hide it
+    assert busy.post(link).status_code == 409
+    monkeypatch.setattr(config, "WEB_APPEAL_LINK_DAYS", 0)
+    import time
+    time.sleep(1.1)
+    assert browser().get(link).status_code == 410
+
+
+def test_without_an_email_from_stripe_the_page_asks_for_one_and_sends_the_link(web, mails):
+    page = browser()
+    appeal_id = upload(page)
+    page.post(f"/appeals/case/{appeal_id}/checkout", data={"plan": "letter"}, follow_redirects=False)
+    pay(web["stripe"], appeal_id, "letter", customer_details={})
+    assert mails == [] and case(appeal_id)["web_email"] is None
+    shown = page.get(f"/appeals/case/{appeal_id}").text
+    assert "Email me a link to this appeal" in shown
+    saved = page.post(f"/appeals/case/{appeal_id}/email", data={"email": "alex@example.com"}, follow_redirects=False)
+    assert saved.headers["location"].endswith("done=linked") and "/appeals/open/" in mails[-1][3]
+
+
+def test_done_for_you_is_not_offered_anywhere_when_nothing_can_be_sent(web, monkeypatch):
+    monkeypatch.setattr(config, "MAIL_LETTERS_ENABLED", False)
+    page = browser()
+    assert "Done for you" not in page.get("/appeals/").text
+    appeal_id = upload(page)
+    assert "Do it for me" not in page.get(f"/appeals/case/{appeal_id}").text
+    assert page.post(f"/appeals/case/{appeal_id}/checkout", data={"plan": "all_in"}).status_code == 409
+
+
+def test_a_refunded_included_mailing_says_so_and_lets_them_mark_it_sent(web, mails):
+    page = browser()
+    appeal_id = upload(page)
+    buy(page, web["stripe"], appeal_id, "all_in")
+    order_id = web_appeals.send_included(case(appeal_id), "Dear Appeals Unit,\n\nPlease review.\n\nAlex Rivera", SENDER, INSURER, [], 1, "mail")
+    shown = page.get(f"/appeals/case/{appeal_id}").text
+    assert "Being printed and mailed" in shown and "I sent it" not in shown
+    mail_orders.move(mail_orders._by_id(order_id), ("paid",), "refund_pending")
+    mail_orders.refund(order_id)
+    shown = page.get(f"/appeals/case/{appeal_id}").text
+    assert "Being printed and mailed" not in shown and "We couldn't mail your letter" in shown
+    assert "$14.99 of your payment was refunded" in shown and "I sent it" in shown
+
+
+def test_a_form_from_another_site_cant_replace_this_browsers_appeals(web):
+    page = browser()
+    appeal_id = upload(page)
+    refused = page.post("/appeals/start", files=[("pages", ("l.jpg", jpeg(), "image/jpeg"))],
+                        headers={"Origin": "https://elsewhere.example"}, follow_redirects=False)
+    assert refused.status_code == 403 and "set-cookie" not in refused.headers
+    assert page.get(f"/appeals/case/{appeal_id}").status_code == 200
+
+
+def test_an_empty_upload_and_the_daily_limit_get_plain_answers(web, monkeypatch):
+    page = browser()
+    empty = page.post("/appeals/start", files=[("pages", ("", b"", "application/octet-stream"))])
+    assert empty.status_code == 400 and "Choose between 1 and" in empty.text
+    monkeypatch.setattr(config, "WEB_APPEAL_SCANS_PER_IP_PER_DAY", 0)
+    limited = page.post("/appeals/start", files=[("pages", ("l.jpg", jpeg(), "image/jpeg"))])
+    assert limited.status_code == 429 and "bill checks" not in limited.text and "come back tomorrow" in limited.text
+
+
+def test_a_billing_problem_still_offers_the_letter_if_the_provider_wont_fix_it(web, appeals_on):
+    appeals_on["value"] = denial(denial_codes=["CO-16"], denial_reason_text="Missing information.")
+    page = browser()
+    appeal_id = upload(page)
+    shown = page.get(f"/appeals/case/{appeal_id}").text
+    assert "to fix" in shown and "If they won't fix it, appeal" in shown and "Get my letter" in shown
+
+
+def test_care_not_had_yet_can_ask_for_the_fast_decision(web, appeals_on):
+    appeals_on["value"] = denial(is_prior_authorization=True, service_date=None)
+    page = browser()
+    appeal_id = upload(page)
+    assert "I need it soon" in page.get(f"/appeals/case/{appeal_id}").text
+    urgent = page.post(f"/appeals/case/{appeal_id}/timing", data={"timing": "urgent"}, follow_redirects=True)
+    assert "They have 72 hours" in urgent.text and case(appeal_id)["timing"] == "urgent"
+    page.post(f"/appeals/case/{appeal_id}/timing", data={"timing": "pre_service"})
+    assert case(appeal_id)["timing"] == "pre_service"
+    appeals_on["value"] = denial()
+    after = browser()
+    other = upload(after)  # care already had: no fast appeal
+    assert after.post(f"/appeals/case/{other}/timing", data={"timing": "urgent"}).status_code == 400
+
+
+def test_pages_about_one_persons_appeal_are_not_cached_and_escape_what_they_typed(web, mails):
+    page = browser()
+    appeal_id = upload(page)
+    assert "no-store" in page.get(f"/appeals/case/{appeal_id}").headers["cache-control"]
+    buy(page, web["stripe"], appeal_id, "all_in")
+    written = page.post(f"/appeals/case/{appeal_id}/letter", data={"name": "</textarea><script>alert(1)</script>", "member_id": '"><b>x'})
+    assert "no-store" in written.headers["cache-control"]
+    assert "<script>alert(1)" not in written.text and '"><b>x' not in written.text
+    empty = page.post(f"/appeals/case/{appeal_id}/send", data={"letter_text": " ", "channel": "mail", "consent": "yes", **address_fields()})
+    assert empty.status_code == 400 and "Your letter is empty" in empty.text

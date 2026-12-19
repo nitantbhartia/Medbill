@@ -6,7 +6,7 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
  {"@type": "Question", "name": "What does BillKarma check for free?", "acceptedAnswer": {"@type": "Answer", "text": "Upload your denial letter or insurance statement. We read the reason they gave, the denial codes and the dates, and show you what the denial means, your deadline to appeal and what makes a strong appeal. That part is free."}},
- {"@type": "Question", "name": "What do I get if I pay?", "acceptedAnswer": {"@type": "Answer", "text": "For ${{ '%.2f'|format(letter_price) }} you get an appeal letter written around the reason they gave and your plan's rules, ready to download as a PDF with your pages. For ${{ '%.0f'|format(all_in_price) }} we also send it for you by USPS Certified Mail or fax, and you get a note asking the provider to hold the bill, the next-level request if they say no again, and email reminders."}},
+ {"@type": "Question", "name": "What do I get if I pay?", "acceptedAnswer": {"@type": "Answer", "text": "For ${{ '%.2f'|format(letter_price) }} you get an appeal letter written around the reason they gave and your plan's rules, ready to download as a PDF with your pages.{% if sending.mail or sending.fax %} For ${{ '%.0f'|format(all_in_price) }} we also send it for you {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %}, and you get a note asking the provider to hold the bill, the next-level request if they say no again, and email reminders.{% endif %}"}},
  {"@type": "Question", "name": "How long do I have to appeal?", "acceptedAnswer": {"@type": "Answer", "text": "Most job-based and marketplace plans give you 180 days from the denial. Medicare and Medicare Advantage give you 65 days. Medicaid deadlines depend on your state. Your letter's own date wins if it says something different."}},
  {"@type": "Question", "name": "Is this legal advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. BillKarma gives general information and writes a letter you send in your own name. We are not lawyers and don't represent you."}}
 ]}
@@ -54,7 +54,7 @@
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 16px">
             <div class="bk-box"><p class="bk-num">1</p><h3 class="bk-h3">See why they said no</h3><p class="bk-muted">We read the reason and the codes, and tell you in plain words whether it's yours to appeal or a billing mistake for the provider to fix.</p></div>
             <div class="bk-box"><p class="bk-num">2</p><h3 class="bk-h3">Build a strong case</h3><p class="bk-muted">Your deadline, what your plan must send you, and the pages that change these decisions, like a letter from your doctor.</p></div>
-            <div class="bk-box"><p class="bk-num">3</p><h3 class="bk-h3">Send the appeal</h3><p class="bk-muted">A letter written around their reason and your plan's rules. Download it, or we mail or fax it for you and track the dates.</p></div>
+            <div class="bk-box"><p class="bk-num">3</p><h3 class="bk-h3">Send the appeal</h3><p class="bk-muted">A letter written around their reason and your plan's rules. Download it{% if sending.mail or sending.fax %}, or we {% if sending.mail and sending.fax %}mail or fax{% elif sending.mail %}mail{% else %}fax{% endif %} it for you{% endif %} and track the dates.</p></div>
         </div>
     </section>
 
@@ -72,7 +72,9 @@
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-top: 16px">
             <div class="bk-box"><h3 class="bk-h3">The check</h3><p style="font-size: 32px; font-weight: 800; margin: 4px 0">Free</p><p class="bk-muted">What the denial means, your deadline, and what to gather.</p></div>
             <div class="bk-box"><h3 class="bk-h3">Your appeal letter</h3><p style="font-size: 32px; font-weight: 800; margin: 4px 0">${{ '%.2f'|format(letter_price) }}</p><p class="bk-muted">Written around their reason and your plan's rules, with your pages in one PDF. You send it.</p></div>
-            <div class="bk-box" style="border: 2px solid var(--ink)"><h3 class="bk-h3">Done for you</h3><p style="font-size: 32px; font-weight: 800; margin: 4px 0">${{ '%.0f'|format(all_in_price) }}</p><p class="bk-muted">The letter, sent by USPS Certified Mail or fax for you, a note asking the provider to hold the bill, the next-level request if they say no again, and deadline reminders.</p></div>
+            {% if sending.mail or sending.fax %}
+            <div class="bk-box" style="border: 2px solid var(--ink)"><h3 class="bk-h3">Done for you</h3><p style="font-size: 32px; font-weight: 800; margin: 4px 0">${{ '%.0f'|format(all_in_price) }}</p><p class="bk-muted">The letter, sent {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %} for you, a note asking the provider to hold the bill, the next-level request if they say no again, and deadline reminders.</p></div>
+            {% endif %}
         </div>
     </section>
 

@@ -42,6 +42,7 @@
     {% if letter_text %}
     <form method="post" class="bk-box" style="margin-top: 20px" id="letter">
         {% for id in form.attachments %}<input type="hidden" name="attachments" value="{{ id }}">{% endfor %}
+        {% for key in ("name", "member_id", "claim_number") %}<input type="hidden" name="{{ key }}" value="{{ form[key] }}">{% endfor %}
         <label class="bk-label" for="letter_text">Read it, and change anything that isn't right</label>
         {% if blanks %}<p role="alert" style="font-weight: 600">Fill in the parts in [brackets] before you send it.</p>{% endif %}
         <textarea class="bk-input" id="letter_text" name="letter_text" rows="22" style="font-family: var(--serif, Georgia, serif); font-size: 15px; line-height: 1.5; width: 100%">{{ letter_text }}</textarea>
@@ -50,6 +51,9 @@
         <button class="bk-btn-outline" type="submit" formaction="/appeals/case/{{ a.id }}/pdf" onclick="bkTrack('web_appeal_pdf')">Download the PDF</button>
         <p class="bk-muted" style="font-size: 13px">Fax it, upload it on your insurer's website, or print and mail it. Keep proof of when you sent it.{% if a.recipient.fax %} Their appeals fax: <span class="bk-mono">{{ a.recipient.fax }}</span>.{% endif %}</p>
 
+        {% if plan_all_in and not (sending.mail or sending.fax) %}
+        <p class="bk-box" style="margin-top: 16px">Sending for you isn't available right now. Download the PDF and send it yourself, or write to support@billkarma.app and we'll refund the sending part of your payment.</p>
+        {% endif %}
         {% if (sending.mail or sending.fax) and not (prepaid and prepaid.status not in ("refunded", "expired", "failed")) %}
         <div style="border-top: 1px solid var(--rule, #ddd); margin-top: 20px; padding-top: 16px">
             <p class="bk-eyebrow">Included in your plan</p>

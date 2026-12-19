@@ -10,6 +10,7 @@ import hashlib
 import hmac
 import json
 import logging
+import re
 import secrets
 from datetime import date, timedelta
 from html import escape
@@ -86,7 +87,11 @@ def checkout(case: dict, plan: str, success_url: str, cancel_url: str, email: st
 
 
 def record_payment(session: dict) -> int | None:
-    """A paid checkout unlocks its appeal with the plan bought. Safe to repeat. Returns the appeal id when unlocked."""
+    """A paid checkout unlocks its appeal with the plan bought. Safe to repeat: the webhook, Stripe's retries of it and the
+    return page all call this, and only the first records anything. Returns the appeal id when this payment unlocked it.
+
+    A second payment for an appeal that is already bought (two tabs, or the letter and then the done-for-you plan) is never
+    kept for nothing: done-for-you over the letter becomes the plan and the letter payment is refunded; anything else is refunded."""
     metadata = session.get("metadata") or {}
     plan = metadata.get("plan")
     try:
@@ -101,17 +106,40 @@ def record_payment(session: dict) -> int | None:
     key = f"stripe:{session.get('id')}"
     email = ((session.get("customer_details") or {}).get("email") or session.get("customer_email") or "").strip()[:200]
     with get_db() as db:
-        row = db.execute("SELECT id, device_id, unlocked_at, unlock_key, web_email FROM device_appeals WHERE id = ?", (appeal_id,)).fetchone()
-        if not row or not is_web_owner(row["device_id"]):
-            return None
-        if row["unlocked_at"] and row["unlock_key"] != key:
-            return None  # already bought: a second payment is refunded below by the caller's dashboard check, not reused
-        db.execute("UPDATE device_appeals SET unlock_key = ?, unlocked_at = COALESCE(unlocked_at, CURRENT_TIMESTAMP), web_plan = ?, "
-                   "web_session_id = ?, web_payment_intent = ?, web_email = COALESCE(web_email, ?), "
-                   "web_email_token = COALESCE(web_email_token, ?), updated_at = CURRENT_TIMESTAMP WHERE id = ?",
-                   (key, plan, session.get("id"), session.get("payment_intent"), email or None, secrets.token_urlsafe(16), appeal_id))
+        row = db.execute("SELECT id, device_id, unlocked_at, unlock_key, web_plan, web_session_id, sent_on FROM device_appeals "
+                         "WHERE id = ?", (appeal_id,)).fetchone()
+    if not row or not is_web_owner(row["device_id"]):
+        return None
+    if row["unlock_key"] == key:
+        return None  # this payment was already recorded
+    upgrade = bool(row["unlocked_at"]) and row["web_plan"] == "letter" and plan == "all_in" and not row["sent_on"]
+    if row["unlocked_at"] and not upgrade:
+        _refund_extra(appeal_id, session.get("id"), "already bought")
+        return None
+    with get_db() as db:
+        # Only one caller wins: the row must still be as it was read.
+        changed = db.execute(
+            "UPDATE device_appeals SET unlock_key = ?, unlocked_at = COALESCE(unlocked_at, CURRENT_TIMESTAMP), web_plan = ?, "
+            "web_session_id = ?, web_payment_intent = ?, web_email = COALESCE(web_email, ?), "
+            "web_email_token = COALESCE(web_email_token, ?), updated_at = CURRENT_TIMESTAMP WHERE id = ? AND unlock_key IS ?",
+            (key, plan, session.get("id"), session.get("payment_intent"), email or None, secrets.token_urlsafe(16), appeal_id,
+             row["unlock_key"])).rowcount
+    if not changed:
+        return None
     device_appeals.add_event(appeal_id, "unlocked", plan=plan, channel="web")
+    if upgrade:
+        _refund_extra(appeal_id, row["web_session_id"], "upgraded to done for you")
+    email_link(appeal_id)
     return appeal_id
+
+
+def _refund_extra(appeal_id: int, session_id: str | None, why: str) -> None:
+    import payment
+    log.warning("Web appeal %s: refunding a payment (%s)", appeal_id, why)
+    try:
+        payment.issue_refund_for_checkout_session(session_id)
+    except (RuntimeError, OSError) as exc:
+        log.error("Web appeal %s: refund failed (%s); refund session %s by hand", appeal_id, type(exc).__name__, session_id)
 
 
 def revoke_refunded(charge: dict) -> None:
@@ -147,11 +175,75 @@ def send_included(case: dict, text: str, sender: dict, recipient: dict, attachme
                                       session_id=case["web_session_id"], payment_intent=case.get("web_payment_intent"))
 
 
+# ── A link back from any device ──
+# The browser key is what opens a case, and it lives only in the cookie. A person who pays and later loses the cookie
+# (a new phone, cleared cookies, an app's in-app browser) gets it back from a link in their email: the key, encrypted,
+# that sets the cookie again. The link stops working after WEB_APPEAL_LINK_DAYS.
+
+def _link_fernet():
+    from cryptography.fernet import Fernet
+    return Fernet(base64.urlsafe_b64encode(hashlib.sha256(f"web-appeal-link:{config.SECRET_KEY}".encode()).digest()))
+
+
+def link_token(appeal_id: int, browser_key: str) -> str:
+    return _link_fernet().encrypt(json.dumps({"appeal_id": appeal_id, "key": browser_key}).encode()).decode()
+
+
+def open_link(token: str) -> tuple[int, str] | None:
+    """(appeal_id, browser key) for a link that is ours, not expired, and still names the owner of a case."""
+    try:
+        details = json.loads(_link_fernet().decrypt(token.encode(), ttl=config.WEB_APPEAL_LINK_DAYS * 86400))
+        appeal_id, key = int(details["appeal_id"]), str(details["key"])
+    except Exception:  # expired, tampered with, or the secret key changed
+        return None
+    owner = owner_for(key)
+    return (appeal_id, key) if owner and device_appeals.get(owner, appeal_id) else None
+
+
+def remember_link(appeal_id: int, browser_key: str) -> None:
+    """At checkout, the browser's key (encrypted) is kept until the payment's email goes out with it."""
+    with get_db() as db:
+        db.execute("UPDATE device_appeals SET web_link = ? WHERE id = ?", (link_token(appeal_id, browser_key), appeal_id))
+
+
+def email_link(appeal_id: int, token: str | None = None) -> bool:
+    """The email after buying: the link back to this appeal from any device. The kept key is forgotten once sent."""
+    with get_db() as db:
+        row = db.execute("SELECT web_email, web_email_token, web_link FROM device_appeals WHERE id = ?", (appeal_id,)).fetchone()
+    token = token or (row["web_link"] if row else None)
+    if not row or not row["web_email"] or not token:
+        return False
+    link = f"{config.APP_URL.rstrip('/')}/appeals/open/{token}"
+    stop = f"{config.APP_URL.rstrip('/')}/appeals/unsubscribe/{row['web_email_token']}"
+    lines = ["Thanks for buying your appeal from BillKarma.",
+             "Use this link to open your appeal on any phone or computer, for example if you change browsers or clear "
+             f"your cookies. It works for {config.WEB_APPEAL_LINK_DAYS} days. Anyone with the link can open your appeal, "
+             "so keep this email to yourself."]
+    html = ("".join(f"<p>{escape(line)}</p>" for line in lines)
+            + f"<p><a href=\"{link}\" style=\"background:#111;color:#fff;padding:12px 18px;border-radius:8px;"
+              f"text-decoration:none\">Open my appeal</a></p>"
+            + f"<p style=\"color:#666;font-size:12px\">Questions? Write to support@billkarma.app. "
+              f"<a href=\"{stop}\">Stop reminder emails</a>.</p>")
+    text = "\n\n".join(lines) + f"\n\nOpen my appeal: {link}\n\nStop reminder emails: {stop}"
+    try:
+        sent = email_service.send_email(row["web_email"], "Your BillKarma appeal", html, text)
+    except Exception as exc:  # the payment went through; a failed email must never undo or hide that
+        log.error("Could not email the link for web appeal %s: %s", appeal_id, type(exc).__name__)
+        return False
+    if sent:
+        with get_db() as db:
+            db.execute("UPDATE device_appeals SET web_link = NULL WHERE id = ?", (appeal_id,))
+    return bool(sent)
+
+
 # ── Email: the deadline, and one reminder for someone who looked but didn't buy ──
+
+EMAIL = re.compile(r"[^@\s<>\"'(),;:\[\]\\]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+")
+
 
 def save_email(appeal_id: int, email: str) -> bool:
     email = email.strip()[:200]
-    if "@" not in email or "." not in email.split("@")[-1] or any(ch.isspace() for ch in email):
+    if not EMAIL.fullmatch(email):
         return False
     with get_db() as db:
         db.execute("UPDATE device_appeals SET web_email = ?, web_email_token = COALESCE(web_email_token, ?) WHERE id = ?",

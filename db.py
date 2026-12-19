@@ -64,7 +64,9 @@ def _run_migrations(db):
     ensure_columns("device_appeals", {"source": "TEXT", "billing_hold_asked_on": "DATE",
                                       # Web appeals: the plan bought, the payment, and an email the person gave for reminders.
                                       "web_plan": "TEXT", "web_session_id": "TEXT", "web_payment_intent": "TEXT",
-                                      "web_email": "TEXT", "web_email_token": "TEXT", "web_emails_sent": "TEXT"})
+                                      "web_email": "TEXT", "web_email_token": "TEXT", "web_emails_sent": "TEXT",
+                                      # The browser key, encrypted, from checkout until the email with the link back goes out.
+                                      "web_link": "TEXT"})
     # The partner code (config.PARTNER_REF_PATTERN) that sent a web appeal, for /ops/partners. Nothing else about the referral.
     ensure_columns("device_appeals", {"referral_code": "TEXT"})
     ensure_columns("mail_orders", {"channel": "TEXT NOT NULL DEFAULT 'mail'", "fax_id": "TEXT",
