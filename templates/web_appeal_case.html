@@ -31,12 +31,26 @@
         {% endif %}
     </section>
 
+    {% if a.timing == "pre_service" and a.result == "appeal" and not a.sent_on %}
+    <form method="post" action="/appeals/case/{{ a.id }}/timing" class="bk-box" style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
+        <input type="hidden" name="timing" value="urgent">
+        <span>Need this care soon, and waiting could harm your health? You can ask for a fast decision.</span>
+        <button class="bk-btn-outline" type="submit">I need it soon</button>
+    </form>
+    {% endif %}
+
     {% if a.result == "urgent" %}
     <section class="bk-box" style="margin-top: 20px; border: 2px solid var(--ink)">
         <p class="bk-eyebrow">Do this today</p>
         <h2 class="bk-h3">Call your plan and ask for an expedited appeal</h2>
         <p class="bk-muted">Say your doctor believes waiting could seriously harm your health. Ask your doctor to call too.{% if a.recipient.phone %} Their number: <strong>{{ a.recipient.phone }}</strong>.{% endif %}</p>
         <p><a href="/appeals/case/{{ a.id }}/text/urgent_call" target="_blank" rel="noopener">What to say on the call</a></p>
+        {% if not a.sent_on %}
+        <form method="post" action="/appeals/case/{{ a.id }}/timing" style="margin: 0">
+            <input type="hidden" name="timing" value="pre_service">
+            <button type="submit" style="background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font-size: 13px">It can wait for the usual 30-day decision</button>
+        </form>
+        {% endif %}
     </section>
     {% endif %}
 
@@ -49,9 +63,9 @@
     </section>
     {% endif %}
 
-    {% if not a.unlocked and a.result in ("appeal", "urgent") %}
+    {% if not a.unlocked and a.result in ("appeal", "urgent", "provider_fix") %}
     <section id="choose" style="margin-top: 28px">
-        <h2 class="bk-h2">Send your appeal</h2>
+        <h2 class="bk-h2">{% if a.result == "provider_fix" %}If they won't fix it, appeal{% else %}Send your appeal{% endif %}</h2>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 12px">
             <form method="post" action="/appeals/case/{{ a.id }}/checkout" class="bk-box" onsubmit="bkTrack('begin_checkout', {item_id: 'web_appeal_letter'})">
                 <input type="hidden" name="plan" value="letter">
@@ -93,9 +107,14 @@
     {% elif a.unlocked %}
     <section class="bk-box" style="margin-top: 28px">
         <p class="bk-eyebrow">{% if plan == "all_in" %}Done for you{% else %}Your letter{% endif %}</p>
-        {% if a.mail_order %}
-        <h2 class="bk-h3">{% if a.mail_order.status in ("delivered",) %}Delivered{% elif a.mail_order.channel == "fax" %}Sending your fax{% else %}Being printed and mailed{% endif %}</h2>
+        {% set order_failed = a.mail_order and a.mail_order.status in ("refund_pending", "refunded", "returned") %}
+        {% if a.mail_order and not order_failed %}
+        <h2 class="bk-h3">{% if a.mail_order.status == "delivered" %}{% if a.mail_order.channel == "fax" %}Fax delivered{% else %}Delivered{% endif %}{% elif a.mail_order.channel == "fax" %}Sending your fax{% elif a.mail_order.status == "in_transit" %}In the mail{% else %}Being printed and mailed{% endif %}</h2>
         {% if a.mail_order.tracking_number %}<p class="bk-muted">USPS tracking: <span class="bk-mono">{{ a.mail_order.tracking_number }}</span></p>{% endif %}
+        {% elif order_failed and not a.sent_on %}
+        <h2 class="bk-h3">{% if a.mail_order.status == "returned" %}USPS returned your letter{% else %}We couldn't {% if a.mail_order.channel == "fax" %}fax{% else %}mail{% endif %} your letter{% endif %}</h2>
+        {% if a.mail_order.status != "returned" %}<p class="bk-muted">${{ '%.2f'|format(a.mail_order.amount_cents / 100) }} of your payment {% if a.mail_order.status == "refunded" %}was refunded{% else %}is being refunded{% endif %}. Your letter is still yours.</p>{% endif %}
+        <p><a class="bk-btn" href="/appeals/case/{{ a.id }}/letter">Open your letter</a></p>
         {% elif not a.sent_on %}
         <h2 class="bk-h3">Your appeal letter is ready</h2>
         <p><a class="bk-btn" href="/appeals/case/{{ a.id }}/letter">{% if plan == "all_in" %}Review it and send{% else %}Review and download{% endif %}</a></p>
@@ -106,7 +125,7 @@
         <p><a href="/appeals/case/{{ a.id }}/text/billing_hold" target="_blank" rel="noopener">The note asking {{ a.provider_name or "the provider" }} to hold the bill</a>
         {% if a.decision == "no" %} · <a href="/appeals/case/{{ a.id }}/text/next_level" target="_blank" rel="noopener">Your request for the next level</a>{% endif %}</p>
         {% endif %}
-        {% if not a.sent_on and not a.mail_order %}
+        {% if not a.sent_on and (not a.mail_order or order_failed) %}
         <form method="post" action="/appeals/case/{{ a.id }}/event" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin-top: 12px">
             <input type="hidden" name="kind" value="sent">
             <div><label class="bk-label" for="channel">Sent it yourself?</label>
@@ -123,6 +142,22 @@
         {% endif %}
         {% if a.decision == "no" %}<p class="bk-muted" style="margin-top: 12px"><strong>{{ a.next_level.title }}.</strong> {{ a.next_level.detail }}</p>{% endif %}
     </section>
+    {% if plan == "letter" and not a.sent_on and not a.mail_order and (sending.mail or sending.fax) %}
+    <form method="post" action="/appeals/case/{{ a.id }}/checkout" class="bk-box" style="margin-top: 16px" onsubmit="bkTrack('begin_checkout', {item_id: 'web_appeal_all_in'})">
+        <input type="hidden" name="plan" value="all_in">
+        <h2 class="bk-h3">Want us to send it for you?</h2>
+        <p class="bk-muted">Done for you is ${{ '%.0f'|format(all_in_price) }}: we send it {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %}, with the note asking the provider to hold the bill, the next-level request and reminders. Your ${{ '%.2f'|format(letter_price) }} letter payment is refunded once it goes through.</p>
+        <button class="bk-btn-outline" type="submit">Switch to done for you</button>
+    </form>
+    {% endif %}
+    {% if not has_email %}
+    <form method="post" action="/appeals/case/{{ a.id }}/email" class="bk-box" style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: end">
+        <div style="flex: 1 1 260px"><label class="bk-label" for="email">Email me a link to this appeal, and reminders</label>
+            <input class="bk-input" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+        <button class="bk-btn-outline" type="submit">Send the link</button>
+    </form>
+    <p class="bk-muted" style="font-size: 13px">Without it, this appeal opens only in this browser.</p>
+    {% endif %}
     {% endif %}
 
     {% if a.coverage_policy and a.result in ("appeal", "urgent") %}
@@ -168,7 +203,7 @@
     </section>
     {% endif %}
 
-    <p class="bk-muted" style="font-size: 13px; margin-top: 28px">BillKarma gives general information, not legal or medical advice. Deadlines come from federal rules; your plan's own letter wins if it gives a different date. This page opens only in this browser.</p>
+    <p class="bk-muted" style="font-size: 13px; margin-top: 28px">BillKarma gives general information, not legal or medical advice. Deadlines come from federal rules; your plan's own letter wins if it gives a different date. This page opens only in this browser{% if a.unlocked and has_email %}, or from the link we emailed you{% endif %}.</p>
     <form method="post" action="/appeals/case/{{ a.id }}/delete" onsubmit="return confirm('Delete this appeal and its pages? This can\'t be undone.')">
         <button type="submit" style="background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font-size: 13px">Delete this appeal</button>
     </form>
