@@ -1015,6 +1015,32 @@ import guide_sample_appeal_letter_medical_necessity  # noqa: F401
 import guide_sample_appeal_letter_prior_authorization  # noqa: F401
 import guide_specialty_drug_prior_auth_denied  # noqa: F401
 import guide_timely_filing_denial  # noqa: F401
+# Named drug and procedure denial guides (Dec 2026): for people whose plan denied a specific item; they point to /appeals/
+import guide_aba_therapy_denied_appeal  # noqa: F401
+import guide_adhd_medication_denied  # noqa: F401
+import guide_bariatric_surgery_denied_appeal  # noqa: F401
+import guide_botox_chronic_migraine_denied  # noqa: F401
+import guide_breast_reduction_denied  # noqa: F401
+import guide_cataract_premium_lens_denied  # noqa: F401
+import guide_cgm_denied_appeal  # noqa: F401
+import guide_cgrp_migraine_drug_denied  # noqa: F401
+import guide_dupixent_denied_appeal  # noqa: F401
+import guide_gender_affirming_care_denied  # noqa: F401
+import guide_hearing_aids_denied  # noqa: F401
+import guide_humira_biosimilar_switch  # noqa: F401
+import guide_insulin_pump_denied_appeal  # noqa: F401
+import guide_knee_hip_replacement_denied  # noqa: F401
+import guide_mounjaro_denied_appeal  # noqa: F401
+import guide_off_label_cancer_drug_denied  # noqa: F401
+import guide_pet_scan_denied_appeal  # noqa: F401
+import guide_power_wheelchair_denied  # noqa: F401
+import guide_proton_beam_therapy_denied  # noqa: F401
+import guide_saxenda_denied_appeal  # noqa: F401
+import guide_septoplasty_rhinoplasty_denied  # noqa: F401
+import guide_skyrizi_stelara_denied_appeal  # noqa: F401
+import guide_sleep_study_cpap_denied  # noqa: F401
+import guide_spinal_fusion_denied_appeal  # noqa: F401
+import guide_varicose_vein_denied_appeal  # noqa: F401
 
 
 def _extend_link_map_from_guides():
