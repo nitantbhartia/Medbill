@@ -4,7 +4,9 @@ from __future__ import annotations
 
 from fastapi import HTTPException
 
+import appeal_rules
 import config
+import feature_flags
 import dispute_timeline
 import insurance_check
 import outcome_verification
@@ -13,7 +15,7 @@ import json
 import report
 import report_recheck
 from analyzer import get_bill_results
-from charge_summary import group_findings_by_charge
+from charge_summary import _charge_key, group_findings_by_charge
 from db import get_db
 
 HEADER_FIELDS = ("id", "provider_name", "bill_date", "total_charged", "total_patient_owes", "sent_at")
@@ -135,6 +137,36 @@ def read_check(results: dict) -> str | None:
     return f"The charges we read add up to ${lines:,.0f}, but the bill total reads ${total:,.0f}. Retake the photo if that looks wrong."
 
 
+def denial(bill: dict, device_id: str) -> dict | None:
+    """An appealable denial on the bill or its insurance statement, so the app can offer to start an appeal from it."""
+    code = bill.get("eob_denial_code")
+    if not code or not feature_flags.is_on("appeals", device_id):
+        return None
+    category = appeal_rules.category_for_code(code) or "other"
+    return {"code": code, "title": appeal_rules.CATEGORIES.get(category, appeal_rules.CATEGORIES["other"])[0],
+            "insurer_name": bill.get("insurer_name")}
+
+
+def marks(results: dict) -> list[dict]:
+    """Where each flagged charge is printed on the person's own pages, for highlighting their photo: page number and
+    [ymin, xmin, ymax, xmax] from 0 to 1000. Only positions, never why a line was flagged, so it is safe on a locked bill."""
+    lines = {(item.get("cpt_code"), item.get("description"), item.get("date_of_service"), item.get("charged_amount")): item
+             for item in results["line_items"]}
+    found, seen = [], set()
+    for finding in results["findings"]:
+        key = _charge_key(finding)
+        item = lines.get(key)
+        if key in seen or not item or not item.get("box"):
+            continue
+        seen.add(key)
+        try:
+            box = json.loads(item["box"])
+        except (TypeError, ValueError):
+            continue
+        found.append({"page": item.get("page") or 1, "box": box})
+    return found
+
+
 def build_bill_view(bill_id: int, device_id: str) -> dict:
     results = get_bill_results(bill_id)
     if not results:
@@ -163,6 +195,8 @@ def build_bill_view(bill_id: int, device_id: str) -> dict:
         "read_warning": read_check(results),
         "confirm_lines": confirm_lines(results),
         "insurance_check": insurance_check.view(bill),
+        "denial": denial(bill, device_id),
+        "marks": marks(results),
         "notices": report_recheck.notices_for(bill_id),
         "line_item_count": len(results["line_items"]),
         "has_line_item_codes": any(item.get("cpt_code") for item in results["line_items"]),

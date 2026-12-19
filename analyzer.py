@@ -773,6 +773,27 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
     }
 
 
+def _page_number(value) -> int | None:
+    try:
+        page = int(value)
+    except (TypeError, ValueError):
+        return None
+    return page if 1 <= page <= 50 else None
+
+
+def _line_box(value) -> str | None:
+    """Where the reader says a line sits on its page: [ymin, xmin, ymax, xmax] from 0 to 1000, as JSON. None if unusable."""
+    if not isinstance(value, (list, tuple)) or len(value) != 4:
+        return None
+    try:
+        y0, x0, y1, x1 = (float(v) for v in value)
+    except (TypeError, ValueError):
+        return None
+    if not (0 <= y0 < y1 <= 1000 and 0 <= x0 < x1 <= 1000):
+        return None
+    return json.dumps([round(y0), round(x0), round(y1), round(x1)])
+
+
 def _insert_findings(db, bill_id: int, analysis: dict) -> None:
     for finding in analysis.get("shadow_findings", []):
         db.execute("INSERT INTO shadow_findings (bill_id, rule_id, finding_type, severity, details) VALUES (?, ?, ?, ?, ?)",
@@ -871,8 +892,8 @@ def save_bill_and_findings(
                 "INSERT INTO line_items (bill_id, date_of_service, cpt_code, description, "
                 "quantity, charged_amount, insurance_paid, insurance_adjustment, "
                 "patient_responsibility, medicare_rate, markup_multiple, extraction_confidence, "
-                "needs_confirm, issue_kind, issue_field, modifiers, code_source, issue_choices, patient_share_estimated) "
-                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                "needs_confirm, issue_kind, issue_field, modifiers, code_source, issue_choices, patient_share_estimated, page, box) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
                 (
                     bill_id,
                     item.get("date_of_service"),
@@ -893,6 +914,8 @@ def save_bill_and_findings(
                     item.get("code_source"),
                     item.get("issue_choices"),
                     1 if item.get("_patient_resp_prorated") else 0,
+                    _page_number(item.get("page")),
+                    _line_box(item.get("box")),
                 ),
             )
 

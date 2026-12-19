@@ -31,6 +31,7 @@ import scan_pipeline
 import scanner
 from api import _check_rate_limit, _request_client_key
 from compliance import log_audit
+from analyzer import get_bill_results
 from mobile_routes import ok
 
 router = APIRouter(prefix="/api/m/appeals")
@@ -154,6 +155,40 @@ def manual(payload: dict, device_id: str = Depends(mobile_auth.device_from_reque
         raise HTTPException(400, str(exc)) from exc
     appeal_id = device_appeals.create(device_id, found)
     device_appeals.update(appeal_id, edits)
+    return ok(device_appeals.view(device_appeals.get(device_id, appeal_id)))
+
+
+@router.post("/from-bill/{bill_id}")
+def from_bill(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    """A scanned bill or insurance statement that shows a denial becomes a draft appeal, for the person to check."""
+    _require_enabled(device_id)
+    if not _check_rate_limit(f"m-appeal-manual:{device_id}"):
+        raise HTTPException(429, "Too many tries. Try again in an hour.")
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    started = device_appeals.from_bill(device_id, bill_id)
+    if started:
+        return ok(device_appeals.view(device_appeals.get(device_id, started)))
+    results = get_bill_results(bill_id)
+    bill = (results or {}).get("bill") or {}
+    if not bill.get("eob_denial_code"):
+        raise HTTPException(400, "This bill doesn't show a denial to appeal.")
+    items = results["line_items"]
+    dates = sorted(str(item["date_of_service"]) for item in items if item.get("date_of_service"))
+    descriptions = list(dict.fromkeys(item["description"] for item in items if item.get("description")))
+    found = appeal_reader.clean({
+        "document_kind": "eob",
+        "insurer_name": bill.get("insurer_name"),
+        "provider_name": bill.get("provider_name"),
+        "service_description": bill.get("eob_denial_service") or (descriptions[0] if len(descriptions) == 1 else (
+            f"Care at {bill['provider_name']}" if bill.get("provider_name") else None)),
+        "service_codes": [bill["eob_denial_cpt"]] if bill.get("eob_denial_cpt") else [item["cpt_code"] for item in items if item.get("cpt_code")],
+        "service_date": bill.get("eob_denial_date") or (dates[0] if dates else None),
+        "amount_denied": bill.get("eob_denial_amount"),
+        "letter_date": bill.get("eob_date") or bill.get("bill_date"),
+        "amount_billed": bill.get("total_charged"),
+        "denial_codes": [bill["eob_denial_code"]],
+    })
+    appeal_id = device_appeals.create(device_id, found, source="bill", from_bill_id=bill_id)
     return ok(device_appeals.view(device_appeals.get(device_id, appeal_id)))
 
 

@@ -32,6 +32,12 @@ def record(bill_id: int, eob_data: dict, bill_owed: float | None) -> None:
 def appealable_denial_code(*documents: dict | None) -> str | None:
     """The first code on a statement line that is a decision the plan made and the patient can appeal, like CO-50 or
     PR-204, as "CO-50". Cost sharing (PR-1), the network discount (CO-45) and claim paperwork the provider fixes don't count."""
+    found = appealable_denial(*documents)
+    return found[0] if found else None
+
+
+def appealable_denial(*documents: dict | None) -> tuple[str, dict] | None:
+    """The appealable code, as appealable_denial_code gives it, and the statement line it was printed on."""
     for document in documents:
         for line in (document or {}).get("line_items") or []:
             codes = line.get("adjustment_codes")
@@ -41,14 +47,29 @@ def appealable_denial_code(*documents: dict | None) -> str | None:
                     continue
                 category = appeal_rules.CODE_CATEGORY.get(match[2])
                 if category and appeal_rules.result_for(category, "post_service") == "appeal":
-                    return f"{match[1]}-{match[2]}" if match[1] else match[2]
+                    return (f"{match[1]}-{match[2]}" if match[1] else match[2]), line
     return None
 
 
+def _amount(value) -> float | None:
+    try:
+        return round(float(value), 2) if value is not None and float(value) > 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
 def record_denial(bill_id: int, *documents: dict | None) -> None:
-    """Keep the appealable denial code the bill or its statement shows, so the results page can point to Appeals."""
+    """Keep the appealable denial code the bill or its statement shows, and the line it was on, so the results page
+    can point to Appeals and an appeal started from the bill names the denied service."""
+    found = appealable_denial(*documents)
+    code, line = found if found else (None, {})
+    amount = _amount(line.get("patient_responsibility")) or _amount(line.get("charged_amount"))
+    description = str(line.get("description") or "").strip()[:160] or None
     with get_db() as db:
-        db.execute("UPDATE bills SET eob_denial_code = ? WHERE id = ?", (appealable_denial_code(*documents), bill_id))
+        db.execute("UPDATE bills SET eob_denial_code = ?, eob_denial_service = ?, eob_denial_cpt = ?, eob_denial_amount = ?, "
+                   "eob_denial_date = ? WHERE id = ?",
+                   (code, description, str(line.get("cpt_code") or "")[:12] or None, amount,
+                    str(line.get("date_of_service") or "")[:10] or None, bill_id))
 
 
 def view(bill: dict) -> dict | None:
