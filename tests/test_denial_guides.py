@@ -77,3 +77,29 @@ def test_denial_guides_make_no_promises():
     for slug in DENIAL_GUIDES:
         text = " ".join([GUIDES[slug]["body"], str(GUIDES[slug]["faqs"])])
         assert not re.search(r"you (?:don['’]t|do not) owe|don&rsquo;t owe|chance of winning|success rate", text, re.I), slug
+
+
+def test_denial_guides_send_readers_to_appeals_not_the_bill_checker(monkeypatch):
+    import feature_flags
+    monkeypatch.setattr(config, "APP_APPEALS_ENABLED", True)
+    feature_flags.set_mode("appeals", "on")
+    page = client.get("/guides/wegovy-zepbound-denied-appeal/").text
+    assert "Got a denial like this?" in page and "Check my denial" in page
+    assert 'href="/scan"' not in page.split('id="main"', 1)[-1].split("bk-footer", 1)[0]
+    assert "Have a bill like this?" not in page
+    bill_guide = client.get("/guides/hospital-payment-plans/")  # an ordinary bill guide keeps the bill checker
+    assert bill_guide.status_code == 200 and "Have a bill like this?" in bill_guide.text
+
+
+def test_denial_guides_fall_back_to_the_bill_checker_while_appeals_is_off(monkeypatch):
+    import feature_flags
+    monkeypatch.setattr(config, "APP_APPEALS_ENABLED", False)
+    feature_flags.set_mode("appeals", "off")
+    page = client.get("/guides/wegovy-zepbound-denied-appeal/").text
+    assert "Have a bill like this?" in page and "Got a denial like this?" not in page
+
+
+def test_sample_letters_wrap_instead_of_scrolling_sideways():
+    css = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "static/css/site.css")).read()
+    rule = re.search(r"main pre \{([^}]*)\}", css).group(1)
+    assert "white-space: pre-wrap" in rule
