@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     {# Pages about one person's bill send nothing to Google. #}
-    {% set personal_page = request is defined and request.url.path.split("/")[1] in ("confirm", "results", "report", "my-report", "my-bills", "dispute", "appeal", "advocacy", "household", "ops") %}
+    {% set personal_page = request is defined and (request.url.path.split("/")[1] in ("confirm", "results", "report", "my-report", "my-bills", "dispute", "appeal", "advocacy", "household", "ops") or request.url.path.startswith("/appeals/case/")) %}
     {% if personal_page %}<meta name="referrer" content="no-referrer">{% endif %}
     {% if config.GA_MEASUREMENT_ID and not personal_page %}
     <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -153,6 +153,7 @@
             <nav class="bk-nav" aria-label="Main">
                 <a href="/#how">How it works</a>
                 <a href="/prices/">Hospital prices</a>
+                {% if appeals_open is defined and appeals_open() %}<a href="/appeals/">Insurance denials</a>{% endif %}
                 <a href="/guides/">Guides</a>
                 <a href="/rights/">Your rights</a>
                 {% if config.ES_PAGES_ENABLED %}<a href="/es/" lang="es" hreflang="es">Espa&ntilde;ol</a>{% endif %}
@@ -167,6 +168,7 @@
                     <a href="/hospitals/">Hospitals<span class="bk-chev"></span></a>
                     <a href="/prices/">Hospital prices<span class="bk-chev"></span></a>
                     <a href="/rights/">Your rights by state<span class="bk-chev"></span></a>
+                    {% if appeals_open is defined and appeals_open() %}<a href="/appeals/">Appeal an insurance denial<span class="bk-chev"></span></a>{% endif %}
                     <a href="/my-bills">My bills<span class="bk-chev"></span></a>
                     <a href="/itemized-bill">Get your itemized bill<span class="bk-chev"></span></a>
                     <a href="/tools/">Free tools<span class="bk-chev"></span></a>
@@ -195,6 +197,7 @@
                     <li><a href="/scan">Check a bill</a></li>
                     <li><a href="/my-bills">My bills</a></li>
                     <li><a href="/itemized-bill">Get your itemized bill</a></li>
+                    {% if appeals_open is defined and appeals_open() %}<li><a href="/appeals/">Appeal an insurance denial</a></li>{% endif %}
                     {% if config.APP_STORE_ID %}<li><a href="https://apps.apple.com/app/id{{ config.APP_STORE_ID }}">BillKarma for iPhone</a></li>{% endif %}
                 </ul>
             </div>

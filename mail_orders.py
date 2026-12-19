@@ -111,6 +111,27 @@ def create(device_id: str, bill_id: int | None, kind: str, text: str, sender: di
     return {"order_id": public_id, "checkout_url": session["url"]}
 
 
+def create_prepaid(device_id: str, appeal_id: int, text: str, sender: dict, recipient: dict, disputed: float | None,
+                   attachments: list[int] | None, pages: int, amount_cents: int, channel: str, session_id: str,
+                   payment_intent: str | None) -> int:
+    """A web appeal's all-in plan already paid for this letter or fax. The order is saved as paid and goes straight out;
+    if it fails, only amount_cents of that payment is refunded. Returns the order's row id."""
+    public_id = secrets.token_urlsafe(config.MAIL_ORDER_ID_BYTES)
+    with get_db() as db:
+        # Each Stripe payment can stand behind one order at a time; a refunded one gives its session back.
+        db.execute("UPDATE mail_orders SET stripe_session_id = NULL, stripe_payment_intent_id = NULL "
+                   "WHERE stripe_session_id = ? AND status IN ('refunded', 'expired')", (session_id,))
+        row_id = db.execute(
+            "INSERT INTO mail_orders (public_id, bill_id, appeal_id, device_id, kind, status, letter_text, sender_json, recipient_json, "
+            "consent_version, approved_at, amount_cents, disputed, attachments_json, pages, channel, prepaid, stripe_session_id, "
+            "stripe_payment_intent_id, paid_at) VALUES (?, NULL, ?, ?, 'appeal', 'paid', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?, ?)",
+            (public_id, appeal_id, device_id, text, json.dumps(sender), json.dumps(recipient), config.MAIL_CONSENT_VERSION, stamp(),
+             amount_cents, disputed, json.dumps(attachments) if attachments else None, pages, channel, session_id, payment_intent,
+             stamp())).lastrowid
+    add_event(None, "approved", "web", row_id, {"amount": disputed}, external_id=f"{public_id}:approved")
+    return row_id
+
+
 def record_payment(session: dict) -> int | None:
     """A finished Stripe Checkout session. Returns the order's row id when it is ready to mail."""
     with get_db() as db:
@@ -226,7 +247,10 @@ def refund(order_id: int) -> None:
         return
     try:
         if not order["chargeback_at"]:  # the bank has already taken that money back, and Stripe won't refund it twice
-            payment.issue_refund_for_checkout_session(order["stripe_session_id"])
+            if order.get("prepaid"):  # part of a bigger payment: give back only this part
+                payment.issue_refund_for_checkout_session(order["stripe_session_id"], amount_cents=order["amount_cents"])
+            else:
+                payment.issue_refund_for_checkout_session(order["stripe_session_id"])
     except (RuntimeError, OSError) as exc:
         log.error("Refund for mail order %s failed: %s", order["public_id"], type(exc).__name__)
         return

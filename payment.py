@@ -292,10 +292,11 @@ def issue_refund(payment_id: int) -> bool:
     return True
 
 
-def issue_refund_for_checkout_session(session_id: str) -> bool:
-    """Issue a refund using a Stripe Checkout session id.
+def issue_refund_for_checkout_session(session_id: str, amount_cents: int | None = None) -> bool:
+    """Issue a refund using a Stripe Checkout session id: all of it, or at most amount_cents of it.
 
-    Safe for retries: only what hasn't been returned yet is refunded.
+    Safe for retries: only what hasn't been returned yet is refunded. A part refund is not repeated once
+    that much has gone back.
     """
     session = get_session(session_id)
     pi_id = session.get("payment_intent")
@@ -305,6 +306,8 @@ def issue_refund_for_checkout_session(session_id: str) -> bool:
     refunds = _stripe_get(f"refunds?payment_intent={urllib.parse.quote(pi_id)}&limit=100").get("data") or []
     returned = sum(refund["amount"] for refund in refunds if refund.get("status") not in ("failed", "canceled"))
     left = session["amount_total"] - returned
+    if amount_cents is not None:
+        left = min(left, amount_cents - returned)
     if left > 0:
         _stripe_post("refunds", {"payment_intent": pi_id, "amount": str(left)})
     return True

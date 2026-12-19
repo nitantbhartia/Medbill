@@ -61,8 +61,13 @@ def _run_migrations(db):
             if col not in existing_cols:
                 db.execute(f"ALTER TABLE {table_name} ADD COLUMN {col} {col_type}")
 
-    ensure_columns("device_appeals", {"source": "TEXT", "billing_hold_asked_on": "DATE"})
-    ensure_columns("mail_orders", {"channel": "TEXT NOT NULL DEFAULT 'mail'", "fax_id": "TEXT"})
+    ensure_columns("device_appeals", {"source": "TEXT", "billing_hold_asked_on": "DATE",
+                                      # Web appeals: the plan bought, the payment, and an email the person gave for reminders.
+                                      "web_plan": "TEXT", "web_session_id": "TEXT", "web_payment_intent": "TEXT",
+                                      "web_email": "TEXT", "web_email_token": "TEXT", "web_emails_sent": "TEXT"})
+    ensure_columns("mail_orders", {"channel": "TEXT NOT NULL DEFAULT 'mail'", "fax_id": "TEXT",
+                                   # Paid as part of a web appeal's all-in plan: a failure refunds only this part.
+                                   "prepaid": "INTEGER NOT NULL DEFAULT 0"})
     existing = {row[1] for row in db.execute("PRAGMA table_info(bills)").fetchall()}
     if "zip_code" not in existing:
         db.execute("ALTER TABLE bills ADD COLUMN zip_code TEXT")

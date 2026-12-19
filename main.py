@@ -30,6 +30,8 @@ from mobile_purchase_routes import router as mobile_purchase_router
 from mobile_account_routes import router as mobile_account_router
 from advocacy_api import router as advocacy_router
 from appeal_routes import router as appeal_router
+from web_appeal_routes import router as web_appeal_router
+import feature_flags
 from household_routes import router as household_router
 from ops_routes import router as ops_router
 from data_routes import router as data_router
@@ -103,6 +105,7 @@ app.include_router(fax_callback_router)
 app.include_router(mobile_account_router)
 app.include_router(advocacy_router)
 app.include_router(appeal_router)
+app.include_router(web_appeal_router)
 app.include_router(household_router)
 app.include_router(ops_router)
 app.include_router(data_router)
@@ -196,6 +199,7 @@ async def security_headers(request: Request, call_next):
 
 templates = Jinja2Templates(directory="templates")
 templates.env.globals["config"] = config
+templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 
 
 def _clean_fid(value):
@@ -2545,6 +2549,8 @@ async def core_sitemap():
         (f"{base}/guides/most-expensive-states-healthcare-2026/", "0.8"),
         (f"{base}/data/", "0.7"),
     ]
+    if feature_flags.is_on("appeals"):
+        core_urls.append((f"{base}/appeals/", "0.9"))
     if config.SLIM_LAUNCH:
         core_urls = [(loc, p) for loc, p in core_urls if not slim_launch.hidden_kind(loc.removeprefix(base))]
     core_entries = "".join(

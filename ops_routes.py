@@ -214,6 +214,18 @@ async def ops_flag_testers(request: Request, name: str):
     return RedirectResponse("/ops/flags", status_code=303)
 
 
+@router.get("/ops/sales", response_class=HTMLResponse)
+async def ops_sales(request: Request, start: str = ""):
+    _require_ops(request)
+    import sales
+    from datetime import date
+    try:
+        day = date.fromisoformat(start) if start else date(date.today().year, date.today().month, 1)
+    except ValueError:
+        day = date(date.today().year, date.today().month, 1)
+    return templates.TemplateResponse("ops_sales.html", {"request": request, "s": sales.since(day), "meta_robots": "noindex, nofollow"})
+
+
 @router.get("/ops/leftover-data", response_class=HTMLResponse)
 async def ops_leftover_data(request: Request):
     _require_ops(request)

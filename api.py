@@ -1452,6 +1452,12 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
             order_id = await run_in_threadpool(mail_orders.record_payment, data)  # may refund, which calls Stripe
             if order_id:
                 background.add_task(mail_orders.submit, order_id)  # Lob can be slow; Stripe shouldn't wait for it
+        elif payment_purpose == "web_appeal":
+            import web_appeals
+            appeal_id = web_appeals.record_payment(data)
+            if appeal_id:
+                log_audit(action="web_appeal_paid", resource_type="device_appeal", resource_id=str(appeal_id),
+                          metadata={"plan": metadata.get("plan")})
         elif payment_purpose == "household":
             if household.activate_from_session(data):
                 log_audit(action="household_activated", resource_type="household_member",
@@ -1465,9 +1471,13 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
     elif event_type == "charge.refunded":
         await run_in_threadpool(mail_orders.record_outside_refund, data)
         await run_in_threadpool(payment_module.revoke_refunded, data)
+        import web_appeals
+        await run_in_threadpool(web_appeals.revoke_refunded, data)
     elif event_type == "charge.dispute.created":
         await run_in_threadpool(mail_orders.record_chargeback, data)
         await run_in_threadpool(payment_module.revoke_refunded, {**data, "refunded": True})
+        import web_appeals
+        await run_in_threadpool(web_appeals.revoke_refunded, {**data, "refunded": True})
     elif event_type == "charge.dispute.closed":
         await run_in_threadpool(mail_orders.record_chargeback_closed, data)
     elif event_type in ("customer.subscription.updated", "customer.subscription.deleted"):

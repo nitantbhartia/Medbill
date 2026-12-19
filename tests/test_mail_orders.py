@@ -62,10 +62,11 @@ class FakeStripe:
         self.sessions[session["id"]] = session
         return session
 
-    def refund(self, session_id):
+    def refund(self, session_id, amount_cents=None):
         if self.down:
             raise RuntimeError("Stripe error 500")
         self.refunds.append(session_id)
+        self.partial = getattr(self, "partial", []) + ([(session_id, amount_cents)] if amount_cents is not None else [])
         return True
 
 
