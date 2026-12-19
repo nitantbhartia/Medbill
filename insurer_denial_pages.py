@@ -9,6 +9,8 @@ from __future__ import annotations
 import re
 from functools import lru_cache
 
+import config
+import insurer_appeal_contacts
 import insurer_policies
 import insurer_stats
 
@@ -74,6 +76,7 @@ def page(slug: str) -> dict | None:
     helpers = {row["state"]: row["state_help"] for row in found["states"] if row["state_help"] and row["state_help"]["regulator"]}
     return {**found, "national": overall, "comparison": _comparison(found["denial_rate"], overall),
             "policies": list(policies.values()), "state_help": list(helpers.values()),
+            "appeal_contacts": insurer_appeal_contacts.for_slug(slug), "filing_days": config.APPEAL_FILING_DAYS,
             "source": insurer_stats.SOURCE, "source_url": insurer_stats.SOURCE_URL}
 
 
@@ -92,8 +95,24 @@ def faqs(info: dict) -> list[dict]:
               f"({info['denial_rate']:.1%}) on its HealthCare.gov plans in {states}, according to {insurer_stats.SOURCE}.")
     return [
         {"q": f"How often does {info['insurer']} deny claims?", "a": answer},
-        {"q": f"How do I appeal a denial from {info['insurer']}?",
-         "a": "Ask for an internal appeal in writing before the deadline on your denial letter, usually 180 days for marketplace and "
-              "job-based plans. Include the denial, a letter from your doctor and your records. If the plan says no again, you can ask "
-              "for an independent external review."},
+        {"q": f"How do I appeal a {info['insurer']} denial?", "a": _appeal_answer(info)},
     ]
+
+
+def _appeal_answer(info: dict) -> str:
+    days = config.APPEAL_FILING_DAYS
+    answer = (f"Ask for an internal appeal in writing before the deadline on your denial letter: at least {days['individual']} days "
+              f"for marketplace and job-based plans, {days['medicare_advantage']} days for Medicare Advantage. Include the denial, "
+              "a letter from your doctor and your records. ")
+    contact = insurer_appeal_contacts.single_mail(info.get("appeal_contacts"))
+    if contact:
+        answer += (f"{info['insurer']}'s website lists this appeals address for {_plan_label(contact)}: {contact['mail']} "
+                   f"(checked {contact['checked_label']}). ")
+    answer += ("Use the address or fax on your denial letter if it's different, because plans often use different addresses for "
+               "different products. If the plan says no again, you can ask for an independent external review.")
+    return answer
+
+
+def _plan_label(contact: dict) -> str:
+    states = contact.get("states") or []
+    return f"{contact['plan']} in {', '.join(states)}" if states else contact["plan"]

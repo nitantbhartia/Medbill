@@ -54,7 +54,42 @@
             <p>We haven&rsquo;t confirmed a public coverage policy page for {{ info.insurer }}. Your appeal can ask the plan to send the exact rule it used. It must give it to you free.</p>
             {% endif %}
 
-            <h2 id="appeal">How to appeal a denial from {{ info.insurer }}</h2>
+            {% set appeal = info.appeal_contacts %}
+            <h2 id="how-to-appeal">How to appeal {{ info.insurer }}</h2>
+            <p class="bk-note" data-testid="letter-first"><strong>Use the address or fax on your denial letter if it&rsquo;s different. Plans often use different addresses for different products.</strong></p>
+            {% if appeal and appeal.contacts %}
+            <p>Where {{ info.insurer }}&rsquo;s own website or plan documents say members send an appeal. Each entry links to the page we read it on.</p>
+            {% for item in appeal.contacts %}
+            <div class="bk-side-card" style="margin: 0 0 14px">
+                <h3 style="margin: 0 0 8px; font-size: 17px">{{ item.plan }}{% if item.states %} ({{ item.states | join(", ") }}){% endif %}</h3>
+                <dl style="margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px">
+                    {% if item.mail %}<dt>Mail</dt><dd style="margin: 0">{{ item.mail }}</dd>{% endif %}
+                    {% if item.fax %}<dt>Fax</dt><dd style="margin: 0">{{ item.fax }}</dd>{% endif %}
+                    {% if item.phone %}<dt>Phone</dt><dd style="margin: 0">{{ item.phone }}{% if item.phone_label %} <small style="color: var(--muted)">({{ item.phone_label }})</small>{% endif %}</dd>{% endif %}
+                    {% if item.portal %}<dt>Online</dt><dd style="margin: 0"><a href="{{ item.portal }}" rel="noopener" target="_blank">{{ item.portal | replace("https://", "") | replace("www.", "") }}</a></dd>{% endif %}
+                </dl>
+                {% if item.note %}<p style="margin: 8px 0 0; font-size: 14.5px">{{ item.note }}</p>{% endif %}
+                <p class="bk-side-small" style="margin: 8px 0 0; font-size: 13.5px; color: var(--muted)">Source: <a href="{{ item.source }}" rel="noopener" target="_blank">{{ item.source_title }}</a>, checked {{ item.checked_label }}.</p>
+            </div>
+            {% endfor %}
+            {% if appeal.note %}<p>{{ appeal.note }}{% if appeal.note_source %} (<a href="{{ appeal.note_source }}" rel="noopener" target="_blank">source</a>){% endif %}</p>{% endif %}
+            {% else %}
+            <p data-testid="letter-fallback">We haven&rsquo;t confirmed a member appeals address or fax for {{ info.insurer }} on its own website, so we don&rsquo;t list one. Check your denial letter: it must tell you how to appeal and where to send it. The member services number on your ID card can confirm it.{% if appeal and appeal.note %} {{ appeal.note }}{% if appeal.note_source %} (<a href="{{ appeal.note_source }}" rel="noopener" target="_blank">source</a>){% endif %}{% endif %}</p>
+            {% endif %}
+
+            <h3 id="deadline">Deadline</h3>
+            <ul>
+                <li><strong>Job-based and marketplace plans:</strong> at least {{ info.filing_days.individual }} days after you get the denial (<a href="https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XXV/subchapter-F/part-2560/section-2560.503-1" rel="noopener" target="_blank">29 CFR 2560.503-1</a>, <a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-147/section-147.136" rel="noopener" target="_blank">45 CFR 147.136</a>).</li>
+                <li><strong>Medicare Advantage:</strong> {{ info.filing_days.medicare_advantage }} days from the date of the denial notice (<a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422/subpart-M/section-422.582" rel="noopener" target="_blank">42 CFR 422.582</a>).</li>
+                <li>Go by your letter if it prints a different date. Our <a href="/tools/appeal-deadline-calculator/">appeal deadline calculator</a> works out the last day.</li>
+            </ul>
+
+            <div class="answer-box" data-testid="check-denial-free">
+                <strong>Check your denial free</strong>
+                See why {{ info.insurer }} denied it and your deadline, free. <a href="/appeals/">Check my denial</a>
+            </div>
+
+            <h3 id="appeal">Steps</h3>
             <ol>
                 <li><strong>Find the reason and the deadline.</strong> Your denial letter or statement gives a reason, often as a code like CO-50. <a href="/denial-codes/">Look up what it means</a>.</li>
                 <li><strong>Ask for an internal appeal in writing.</strong> HealthCare.gov plans give you at least 180 days after you get the denial. Use our <a href="/tools/appeal-deadline-calculator/">appeal deadline calculator</a>, and go by your letter if it prints an earlier date.</li>
