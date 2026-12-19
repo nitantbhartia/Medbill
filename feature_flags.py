@@ -21,6 +21,11 @@ FLAGS = {
         "detail": "Off stops new appeals and new purchases. People with an appeal keep their case, deadlines and any letter they paid for.",
         "default": lambda: config.APP_APPEALS_ENABLED,
     },
+    "appeal_fax": {
+        "title": "Fax appeal letters",
+        "detail": "We fax the appeal to the insurer for a fee, refunded if it doesn't go through. Also needs the Sinch keys and Stripe.",
+        "default": lambda: False,
+    },
     "appeal_mail": {
         "title": "Mail appeal letters",
         "detail": "We print and mail the appeal for a fee. Also needs the appeals flag and mailing set up (Lob and Stripe).",

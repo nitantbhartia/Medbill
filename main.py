@@ -23,6 +23,7 @@ from mobile_bill_routes import router as mobile_bill_router
 from mobile_assistance_routes import router as mobile_assistance_router
 from mobile_hold_routes import router as mobile_hold_router
 from mobile_mail_routes import router as mobile_mail_router
+from mobile_appeal_routes import callback_router as fax_callback_router
 from mobile_appeal_routes import router as mobile_appeal_router
 from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
 from mobile_purchase_routes import router as mobile_purchase_router
@@ -98,6 +99,7 @@ app.include_router(mobile_hold_router)
 app.include_router(mobile_purchase_router)
 app.include_router(mobile_mail_router)
 app.include_router(mobile_appeal_router)
+app.include_router(fax_callback_router)
 app.include_router(mobile_account_router)
 app.include_router(advocacy_router)
 app.include_router(appeal_router)
@@ -172,8 +174,18 @@ async def security_headers(request: Request, call_next):
 
     response = await call_next(request)
     response.headers.setdefault("X-Content-Type-Options", "nosniff")
-    if not request.url.path.startswith("/embed/"):
+    path = request.url.path
+    if path == "/calculator/embed":  # framed by our own guides
+        response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
+        frames = "'self'"
+    elif path.startswith("/embed/"):
+        frames = "*"
+    else:
         response.headers.setdefault("X-Frame-Options", "DENY")
+        frames = "'none'"
+    # Pages use inline scripts and Google's tag, so scripts aren't restricted yet; these parts close plugin, <base> and
+    # framing tricks without breaking anything.
+    response.headers.setdefault("Content-Security-Policy", f"base-uri 'self'; object-src 'none'; frame-ancestors {frames}")
     response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
     response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
     if not config.DEBUG:
@@ -588,6 +600,8 @@ def _check_production_config() -> None:
 
 def _finish_startup() -> None:
     db.init_db()
+    import mobile_accounts
+    mobile_accounts.seal_stored_tokens()
     payer_rates.seed_aliases()
     import policy_refresh
     policy_refresh.start_first_read_if_needed()

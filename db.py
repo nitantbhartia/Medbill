@@ -61,6 +61,8 @@ def _run_migrations(db):
             if col not in existing_cols:
                 db.execute(f"ALTER TABLE {table_name} ADD COLUMN {col} {col_type}")
 
+    ensure_columns("device_appeals", {"source": "TEXT", "billing_hold_asked_on": "DATE"})
+    ensure_columns("mail_orders", {"channel": "TEXT NOT NULL DEFAULT 'mail'", "fax_id": "TEXT"})
     existing = {row[1] for row in db.execute("PRAGMA table_info(bills)").fetchall()}
     if "zip_code" not in existing:
         db.execute("ALTER TABLE bills ADD COLUMN zip_code TEXT")
@@ -2439,6 +2441,22 @@ CREATE TABLE IF NOT EXISTS appeal_files (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 CREATE INDEX IF NOT EXISTS idx_appeal_files_appeal ON appeal_files(appeal_id);
+
+-- Family helpers: another phone that can see and work on one appeal. The owner's phone keeps names and full IDs.
+CREATE TABLE IF NOT EXISTS appeal_helpers (
+    appeal_id INTEGER NOT NULL REFERENCES device_appeals(id) ON DELETE CASCADE,
+    device_id TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (appeal_id, device_id)
+);
+CREATE INDEX IF NOT EXISTS idx_appeal_helpers_device ON appeal_helpers(device_id);
+
+-- One-time codes the owner gives a helper. Only a hash is kept.
+CREATE TABLE IF NOT EXISTS appeal_invites (
+    code_hash TEXT PRIMARY KEY,
+    appeal_id INTEGER NOT NULL REFERENCES device_appeals(id) ON DELETE CASCADE,
+    expires_at TIMESTAMP NOT NULL
+);
 
 CREATE TABLE IF NOT EXISTS appeal_events (
     id INTEGER PRIMARY KEY AUTOINCREMENT,

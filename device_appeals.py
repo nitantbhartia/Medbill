@@ -9,12 +9,16 @@ from datetime import date, datetime, timedelta, timezone
 
 import appeal_rules as rules
 import config
+import insurer_policies
 import insurer_stats
 from db import get_db
 
 log = logging.getLogger(__name__)
 
-ROLES = ("denial", "doctor_letter", "records", "plan_page", "other")
+ROLES = ("denial", "doctor_letter", "records", "plan_page", "coverage_policy", "other")
+MAX_HELPERS = 3
+INVITE_DAYS = 7
+INVITE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"  # no 0/O or 1/I/L to misread
 DECISIONS = {
     "paid": "They're paying it",
     "partial": "They're paying part of it",
@@ -24,7 +28,8 @@ DECISIONS = {
 CHANNELS = {"mail": "By certified mail", "fax": "By fax", "portal": "On their website", "mail_self": "By mail", "email": "By email",
             "phone": "By phone"}
 MAIL_STATUS = {"awaiting_payment": "Waiting for payment", "paid": "Paid. Sending it to the printer", "submitting": "Sending it to the printer",
-               "printing": "Printing", "in_transit": "On its way by USPS Certified Mail", "delivered": "Delivered"}
+               "printing": "Printing", "in_transit": "On its way by USPS Certified Mail", "delivered": "Delivered",
+               "faxing": "Sending the fax"}
 EDITABLE = {
     "insurer_name": 120, "insurer_state": 2, "plan_type": None, "timing": None, "provider_name": 120, "service_description": 160,
     "service_date": None, "letter_date": None, "amount_denied": None, "printed_deadline": None, "appeal_address": 200,
@@ -49,7 +54,7 @@ def _date(value) -> date | None:
         return None
 
 
-def create(device_id: str, found: dict) -> int:
+def create(device_id: str, found: dict, source: str = "scan") -> int:
     """A new case from what the reader found. Names and full IDs are not stored."""
     timing = "pre_service" if found.get("is_prior_authorization") and not found.get("service_date") else "post_service"
     category, confidence, basis = rules.classify(found.get("denial_codes") or [], found.get("denial_reason_text") or "",
@@ -74,20 +79,87 @@ def create(device_id: str, found: dict) -> int:
              found.get("appeal_address"), found.get("appeal_fax"), found.get("appeal_phone"), last4(found.get("member_id")),
              last4(found.get("claim_number"))))
         appeal_id = cursor.lastrowid
-    add_event(appeal_id, "scanned")
+        db.execute("UPDATE device_appeals SET source = ? WHERE id = ?", (source, appeal_id))
+    add_event(appeal_id, "scanned" if source == "scan" else source)
     return appeal_id
 
 
 def get(device_id: str, appeal_id: int) -> dict | None:
+    """The case if this device owns it or helps with it. `is_owner` says which."""
     with get_db() as db:
-        row = db.execute("SELECT * FROM device_appeals WHERE id = ? AND device_id = ?", (appeal_id, device_id)).fetchone()
+        row = db.execute("SELECT a.*, a.device_id = ? AS is_owner FROM device_appeals a WHERE a.id = ? AND (a.device_id = ? OR EXISTS "
+                         "(SELECT 1 FROM appeal_helpers h WHERE h.appeal_id = a.id AND h.device_id = ?))",
+                         (device_id, appeal_id, device_id, device_id)).fetchone()
     return dict(row) if row else None
 
 
 def for_device(device_id: str) -> list[dict]:
+    """Cases this device owns, then ones it helps with."""
     with get_db() as db:
-        rows = db.execute("SELECT * FROM device_appeals WHERE device_id = ? ORDER BY id DESC", (device_id,)).fetchall()
+        rows = db.execute("SELECT a.*, a.device_id = ? AS is_owner FROM device_appeals a WHERE a.device_id = ? OR a.id IN "
+                          "(SELECT appeal_id FROM appeal_helpers WHERE device_id = ?) ORDER BY a.id DESC",
+                          (device_id, device_id, device_id)).fetchall()
     return [dict(row) for row in rows]
+
+
+def owned_by(device_id: str) -> list[dict]:
+    with get_db() as db:
+        return [dict(row) for row in db.execute("SELECT * FROM device_appeals WHERE device_id = ? ORDER BY id DESC", (device_id,))]
+
+
+def _code_hash(code: str) -> str:
+    import hashlib
+    return hashlib.sha256(("appeal-invite:" + code.upper().replace("-", "").strip()).encode()).hexdigest()
+
+
+def invite(appeal_id: int) -> tuple[str, str]:
+    """A new one-time code for a helper, and when it expires. Earlier unused codes for this case stop working."""
+    import secrets
+    if len(helpers(appeal_id)) >= MAX_HELPERS:
+        raise ValueError(f"An appeal can have up to {MAX_HELPERS} helpers.")
+    code = "".join(secrets.choice(INVITE_ALPHABET) for _ in range(8))
+    expires = (datetime.utcnow() + timedelta(days=INVITE_DAYS)).strftime("%Y-%m-%d %H:%M:%S")
+    with get_db() as db:
+        db.execute("DELETE FROM appeal_invites WHERE appeal_id = ? OR expires_at <= CURRENT_TIMESTAMP", (appeal_id,))
+        db.execute("INSERT INTO appeal_invites (code_hash, appeal_id, expires_at) VALUES (?, ?, ?)", (_code_hash(code), appeal_id, expires))
+    return f"{code[:4]}-{code[4:]}", expires
+
+
+def join(device_id: str, code: str) -> int | None:
+    """Use a code: this device becomes a helper. The appeal id, or None for a wrong or expired code."""
+    with get_db() as db:
+        db.execute("BEGIN IMMEDIATE")
+        row = db.execute("SELECT appeal_id FROM appeal_invites WHERE code_hash = ? AND expires_at > CURRENT_TIMESTAMP",
+                         (_code_hash(code),)).fetchone()
+        if not row:
+            return None
+        appeal_id = row["appeal_id"]
+        owner = db.execute("SELECT device_id FROM device_appeals WHERE id = ?", (appeal_id,)).fetchone()
+        count = db.execute("SELECT COUNT(*) FROM appeal_helpers WHERE appeal_id = ?", (appeal_id,)).fetchone()[0]
+        if not owner or (owner["device_id"] != device_id and count >= MAX_HELPERS):
+            return None
+        db.execute("DELETE FROM appeal_invites WHERE code_hash = ?", (_code_hash(code),))  # one use
+        if owner["device_id"] != device_id:
+            db.execute("INSERT OR IGNORE INTO appeal_helpers (appeal_id, device_id) VALUES (?, ?)", (appeal_id, device_id))
+    add_event(appeal_id, "helper_joined")
+    return appeal_id
+
+
+def helpers(appeal_id: int) -> list[dict]:
+    with get_db() as db:
+        return [dict(row) for row in db.execute("SELECT device_id, created_at FROM appeal_helpers WHERE appeal_id = ? ORDER BY created_at",
+                                                (appeal_id,))]
+
+
+def remove_helper(appeal_id: int, device_id: str) -> None:
+    with get_db() as db:
+        db.execute("DELETE FROM appeal_helpers WHERE appeal_id = ? AND device_id = ?", (appeal_id, device_id))
+
+
+def remove_all_helpers(appeal_id: int) -> None:
+    with get_db() as db:
+        db.execute("DELETE FROM appeal_helpers WHERE appeal_id = ?", (appeal_id,))
+        db.execute("DELETE FROM appeal_invites WHERE appeal_id = ?", (appeal_id,))
 
 
 def update(appeal_id: int, fields: dict) -> None:
@@ -203,12 +275,17 @@ def delete(appeal_id: int) -> None:
                    "device_id = NULL, disputed = NULL WHERE appeal_id = ?", (appeal_id,))
         db.execute("DELETE FROM appeal_files WHERE appeal_id = ?", (appeal_id,))
         db.execute("DELETE FROM appeal_events WHERE appeal_id = ?", (appeal_id,))
+        db.execute("DELETE FROM appeal_helpers WHERE appeal_id = ?", (appeal_id,))
+        db.execute("DELETE FROM appeal_invites WHERE appeal_id = ?", (appeal_id,))
         db.execute("DELETE FROM device_appeals WHERE id = ?", (appeal_id,))
 
 
 def delete_for_device(device_id: str) -> None:
-    for case in for_device(device_id):
+    """Everything this device owns, and its place as a helper on other people's appeals."""
+    for case in owned_by(device_id):
         delete(case["id"])
+    with get_db() as db:
+        db.execute("DELETE FROM appeal_helpers WHERE device_id = ?", (device_id,))
 
 
 def mail_orders_for(appeal_id: int) -> list[dict]:
@@ -250,7 +327,9 @@ def _steps(case: dict, appeal_by: date | None, mail: dict | None) -> tuple[list[
         steps.append({"key": "provider", "title": "Ask the provider to fix the claim", "detail": "They send a corrected claim",
                       "on": _iso(called), "state": "done" if called else "now"})
     if mail and mail.get("status") not in ("refunded", "refund_pending") and not sent:
-        steps.append({"key": "mailing", "title": "Your appeal is being mailed", "detail": MAIL_STATUS.get(mail["status"], ""), "on": None, "state": "now"})
+        faxed = mail.get("channel") == "fax"
+        steps.append({"key": "mailing", "title": "Your appeal is being faxed" if faxed else "Your appeal is being mailed",
+                      "detail": MAIL_STATUS.get(mail["status"], ""), "on": None, "state": "now"})
     elif sent:
         steps.append({"key": "sent", "title": "Appeal sent", "detail": CHANNELS.get(case.get("sent_channel"), "Sent"), "on": _iso(sent), "state": "done"})
     elif result != "not_a_denial":
@@ -348,6 +427,11 @@ def view(case: dict) -> dict:
         "insurer_stats": stats,
         "state_help": insurer_stats.state_help(case.get("insurer_state")),
         "is_final_decision": bool(case.get("is_final_decision")),
+        "is_owner": bool(case.get("is_owner", True)),
+        "helpers": len(helpers(case["id"])),
+        "source": case.get("source") or "scan",
+        "coverage_policy": insurer_policies.page_for(case.get("insurer_name"), case.get("plan_type"), case.get("insurer_state")),
+        "billing_hold_asked_on": case.get("billing_hold_asked_on"),
     }
 
 
@@ -361,7 +445,7 @@ def summary(case: dict) -> dict:
         "amount_denied": case.get("amount_denied"), "result": rules.result_for(case["category"], case["timing"]),
         "decision": case.get("decision"), "deadline": _iso(appeal_by), "days_left": _days_left(appeal_by),
         "step_title": step["title"], "step_detail": step["detail"], "step_state": step["state"], "timing": case["timing"],
-        "created_at": case["created_at"],
+        "created_at": case["created_at"], "is_owner": bool(case.get("is_owner", True)), "source": case.get("source") or "scan",
     }
 
 

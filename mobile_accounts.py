@@ -65,6 +65,41 @@ def exchange_code_for_refresh_token(authorization_code: str) -> str | None:
     return (result or {}).get("refresh_token")
 
 
+SEALED = "enc1:"
+
+
+def _fernet():
+    import base64
+    import hashlib
+    from cryptography.fernet import Fernet
+    return Fernet(base64.urlsafe_b64encode(hashlib.sha256(f"apple-token:{config.SECRET_KEY}".encode()).digest()))
+
+
+def seal(token: str | None) -> str | None:
+    """Apple refresh tokens are kept encrypted, so a copy of the database alone can't use them."""
+    return SEALED + _fernet().encrypt(token.encode()).decode() if token else token
+
+
+def unseal(stored: str | None) -> str | None:
+    if not stored or not stored.startswith(SEALED):
+        return stored  # saved before tokens were sealed
+    try:
+        return _fernet().decrypt(stored[len(SEALED):].encode()).decode()
+    except Exception:  # the secret key changed: the token can't be used, and Apple expires it on its own
+        log.error("An Apple refresh token couldn't be decrypted")
+        return None
+
+
+def seal_stored_tokens() -> int:
+    """Once, at startup: encrypt tokens saved before this change."""
+    with get_db() as db:
+        rows = db.execute("SELECT id, apple_refresh_token FROM mobile_accounts WHERE apple_refresh_token IS NOT NULL "
+                          "AND apple_refresh_token NOT LIKE ?", (SEALED + "%",)).fetchall()
+        for row in rows:
+            db.execute("UPDATE mobile_accounts SET apple_refresh_token = ? WHERE id = ?", (seal(row["apple_refresh_token"]), row["id"]))
+    return len(rows)
+
+
 def revoke_refresh_token(refresh_token: str | None) -> None:
     secret = _client_secret()
     if not refresh_token or not secret:
@@ -103,7 +138,7 @@ def sign_in(device_id: str, identity_token: str, authorization_code: str) -> dic
     refresh_token = exchange_code_for_refresh_token(authorization_code)
     with get_db() as db:
         if refresh_token:
-            db.execute("UPDATE mobile_accounts SET apple_refresh_token = ? WHERE id = ?", (refresh_token, account_id))
+            db.execute("UPDATE mobile_accounts SET apple_refresh_token = ? WHERE id = ?", (seal(refresh_token), account_id))
         if email:
             db.execute("UPDATE mobile_accounts SET email = ?, email_is_relay = ? WHERE id = ?", (email, is_relay, account_id))
     share_bills_across_account(account_id)
@@ -162,4 +197,4 @@ def delete_account(account: dict, delete_bill) -> None:
         forget_device(device_id)
     with get_db() as db:
         db.execute("DELETE FROM mobile_accounts WHERE id = ?", (account["id"],))
-    revoke_refresh_token(account.get("apple_refresh_token"))
+    revoke_refresh_token(unseal(account.get("apple_refresh_token")))

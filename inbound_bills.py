@@ -16,6 +16,9 @@ from db import get_db
 
 log = logging.getLogger(__name__)
 TOKEN_IN_ADDRESS = re.compile(r"bills\+([a-z0-9]{8,32})@", re.IGNORECASE)
+# Words on insurer letters and statements, not hospital bills. Only a hint: the reader decides what the pages are.
+INSURER_WORDS = re.compile(r"\b(denied|denial|not covered|adverse (?:benefit )?determination|explanation of benefits|\beob\b|"
+                           r"claim (?:was )?(?:denied|rejected)|appeal rights|prior authori[sz]ation)\b", re.IGNORECASE)
 
 
 def address_for(device_id: str) -> str:
@@ -76,7 +79,36 @@ def process(email_id: str, to_addresses: list[str]) -> str:
     images = [(data, mime) for data, mime in images if len(data) <= max_bytes]
     if not images:
         return "no_attachment"
+    if _looks_like_denial(email) and _make_appeal(device["device_id"], images):
+        return "appeal_created"
     bill_id, _, _ = scan_pipeline.run_scan(images, device["zip_code"] or "", None, None, input_kind="email")
     grant_bill_access(device["device_id"], bill_id)
     mobile_accounts.share_bill_with_account(device["device_id"], bill_id)
     return "created"
+
+
+def _looks_like_denial(email: dict) -> bool:
+    return bool(INSURER_WORDS.search(f"{email.get('subject') or ''}\n{(email.get('body') or '')[:4000]}"))
+
+
+def _make_appeal(device_id: str, images: list[tuple[bytes, str]]) -> bool:
+    """An insurer's denial or statement starts an appeal, when appeals are open for this device. False means read it as a bill."""
+    import appeal_reader
+    import device_appeals
+    import feature_flags
+    import mobile_appeal_routes
+    import scanner
+    if not feature_flags.is_on("appeals", device_id):
+        return False
+    try:
+        found = appeal_reader.read(images, "denial_letter")
+    except appeal_reader.NotInsurance:
+        return False
+    except (ValueError, scanner.ScannerNotConfigured):
+        log.warning("Inbound denial couldn't be read; trying it as a bill")
+        return False
+    if found.get("document_kind") == "eob" and not found.get("denial_codes") and not found.get("amount_denied"):
+        return False  # a statement with nothing denied is better read as a bill
+    appeal_id = device_appeals.create(device_id, found, source="email")
+    mobile_appeal_routes._keep(appeal_id, "denial", images)
+    return True
