@@ -64,7 +64,9 @@ def _run_migrations(db):
     ensure_columns("device_appeals", {"source": "TEXT", "billing_hold_asked_on": "DATE",
                                       # Web appeals: the plan bought, the payment, and an email the person gave for reminders.
                                       "web_plan": "TEXT", "web_session_id": "TEXT", "web_payment_intent": "TEXT",
-                                      "web_email": "TEXT", "web_email_token": "TEXT", "web_emails_sent": "TEXT"})
+                                      "web_email": "TEXT", "web_email_token": "TEXT", "web_emails_sent": "TEXT",
+                                      # "es" when started from the Spanish page: its English pages link the Spanish guide to them.
+                                      "lang": "TEXT"})
     ensure_columns("mail_orders", {"channel": "TEXT NOT NULL DEFAULT 'mail'", "fax_id": "TEXT",
                                    # Paid as part of a web appeal's all-in plan: a failure refunds only this part.
                                    "prepaid": "INTEGER NOT NULL DEFAULT 0"})

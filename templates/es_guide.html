@@ -52,11 +52,21 @@
     </article>
 
     <aside class="bk-article-side">
+        {% if guide.topic == "appeals" %}
+        {% if appeals_open() %}
+        <div class="bk-side-card">
+            <h2>&iquest;Su seguro le neg&oacute; un reclamo?</h2>
+            <p>Suba la carta de negaci&oacute;n. Le decimos por qu&eacute; dijeron que no y su fecha l&iacute;mite para apelar. Es gratis. La carta de apelaci&oacute;n se escribe en ingl&eacute;s.</p>
+            <a href="/es/apelaciones/" class="bk-btn bk-btn-block">Revisar mi negaci&oacute;n gratis</a>
+        </div>
+        {% endif %}
+        {% else %}
         <div class="bk-side-card">
             <h2>&iquest;Tiene una factura como esta?</h2>
             <p>Suba su factura y vea cada cargo junto a lo que paga Medicare. Es gratis y no necesita cuenta. La revisi&oacute;n est&aacute; en ingl&eacute;s.</p>
             <a href="/es/escanear/" class="bk-btn bk-btn-block">Revisar mi factura gratis</a>
         </div>
+        {% endif %}
     </aside>
 </div>
 {% endblock %}

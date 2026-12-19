@@ -5,6 +5,7 @@
 {% block content %}
 <div class="bk-wrap bk-narrow" style="padding-top: 40px; padding-bottom: 80px; max-width: 760px">
     <p class="bk-crumbs"><a href="/appeals/">Appeals</a></p>
+    {% if case.lang == "es" and config.ES_PAGES_ENABLED %}<p class="bk-box" lang="es" style="margin: 0 0 16px; font-size: 15px"><strong>En español:</strong> esta página y la carta de apelación están en inglés, porque las aseguradoras procesan las apelaciones en inglés. Puede pedirle a su plan ayuda gratis en español. <a href="/es/apelaciones/su-caso/">Lea qué significa cada parte de esta página</a>.</p>{% endif %}
     {% if message %}<div role="status" class="bk-box" style="border-left: 4px solid var(--ink); margin-bottom: 16px">{{ message }}</div>{% endif %}
     {% if error %}<div role="alert" class="bk-box" style="border: 2px solid var(--ink); margin-bottom: 16px">{{ error }}</div>{% endif %}
 

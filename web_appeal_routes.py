@@ -5,13 +5,14 @@ from __future__ import annotations
 
 import logging
 
-from fastapi import APIRouter, BackgroundTasks, File, HTTPException, Request, UploadFile
+from fastapi import APIRouter, BackgroundTasks, File, Form, HTTPException, Request, UploadFile
 from fastapi.responses import HTMLResponse, RedirectResponse, Response
 from fastapi.templating import Jinja2Templates
 
 import appeal_reader
 import config
 import device_appeals
+import es_appeals
 import feature_flags
 import insurer_stats
 import mail_letter
@@ -25,6 +26,7 @@ import scanner
 import web_appeals
 from api import _check_rate_limit, _request_client_key
 from compliance import log_audit
+from es_pages import hreflang_links_for_english
 
 log = logging.getLogger(__name__)
 router = APIRouter()
@@ -84,13 +86,15 @@ def _sending(owner: str) -> dict:
 
 
 def _landing(request: Request, error: str = "", status_code: int = 200) -> HTMLResponse:
+    if getattr(request.state, "lang", "") == "es" and config.ES_PAGES_ENABLED:
+        return es_appeals.landing_after_error(request, status_code)
     owner = _owner(request)
     mine = [device_appeals.summary(case) for case in device_appeals.for_device(owner)] if owner else []
     return templates.TemplateResponse("web_appeals_landing.html", {
         "request": request, "error": error, "facts": _facts(), "mine": mine,
         "open": feature_flags.is_on("appeals", owner or ""), "code": request.query_params.get("code", "")[:12],
         "letter_price": config.WEB_APPEAL_LETTER_CENTS / 100, "all_in_price": config.WEB_APPEAL_ALL_IN_CENTS / 100,
-        "canonical_url": f"{_base()}/appeals/",
+        "canonical_url": f"{_base()}/appeals/", "hreflang_links": hreflang_links_for_english("/appeals/"),
         "og_title": "Appeal an Insurance Denial | BillKarma",
         "og_description": "Upload your denial letter. See why they said no, your deadline, and get an appeal letter written for you.",
         "meta_description": "Upload your insurance denial letter. BillKarma finds the reason, your deadline and what to send, then writes your appeal letter.",
@@ -114,8 +118,9 @@ async def start_page(request: Request):
 
 
 @router.post("/appeals/start")
-async def start(request: Request, pages: list[UploadFile] = File(default=[])):
+async def start(request: Request, pages: list[UploadFile] = File(default=[]), lang: str = Form(default="")):
     """Read the denial the person uploaded and open their case. Nothing is charged here."""
+    request.state.lang = lang  # from /es/apelaciones/: errors go back to the Spanish page
     key = request.cookies.get(config.WEB_APPEAL_COOKIE)
     owner = web_appeals.owner_for(key)
     if not owner:
@@ -144,6 +149,8 @@ async def start(request: Request, pages: list[UploadFile] = File(default=[])):
     except ValueError:
         return _landing(request, "We couldn't read that. Try clearer photos in good light, or the PDF.", 400)
     appeal_id = device_appeals.create(owner, found, source="web")
+    if lang == "es":
+        es_appeals.remember_spanish(appeal_id)
     try:
         app_routes._keep(appeal_id, "denial", images)
     except HTTPException:
