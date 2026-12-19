@@ -143,6 +143,7 @@ def forget_device(device_id: str) -> None:
     """Remove everything kept about a device itself: events, calls, phone numbers, purchases and its registration."""
     with get_db() as db:
         db.execute("DELETE FROM hold_call_events WHERE call_id IN (SELECT id FROM hold_calls WHERE device_id = ?)", (device_id,))
+        db.execute("DELETE FROM bill_access_sessions WHERE session_id = ?", (device_id,))
         for table in ("mobile_events", "hold_calls", "phone_verifications", "inbound_mail_log", "hold_call_credits",
                       "mobile_entitlements", "mobile_devices"):
             db.execute(f"DELETE FROM {table} WHERE device_id = ?", (device_id,))
@@ -156,6 +157,8 @@ def delete_account(account: dict, delete_bill) -> None:
                 "SELECT bill_id FROM bill_access_sessions WHERE session_id = ?", (device_id,)).fetchall()]
         for bill_id in bill_ids:
             delete_bill(bill_id)
+        import device_appeals  # appeals, their pages and the letter text of their mail orders
+        device_appeals.delete_for_device(device_id)
         forget_device(device_id)
     with get_db() as db:
         db.execute("DELETE FROM mobile_accounts WHERE id = ?", (account["id"],))

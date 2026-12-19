@@ -25,7 +25,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     {# Pages about one person's bill send nothing to Google. #}
-    {% set personal_page = request is defined and request.url.path.split("/")[1] in ("confirm", "results", "report", "my-report", "my-bills", "dispute") %}
+    {% set personal_page = request is defined and request.url.path.split("/")[1] in ("confirm", "results", "report", "my-report", "my-bills", "dispute", "appeal", "advocacy", "household", "ops") %}
+    {% if personal_page %}<meta name="referrer" content="no-referrer">{% endif %}
     {% if config.GA_MEASUREMENT_ID and not personal_page %}
     <link rel="preconnect" href="https://www.googletagmanager.com">
     <script async src="https://www.googletagmanager.com/gtag/js?id={{ config.GA_MEASUREMENT_ID }}"></script>

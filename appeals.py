@@ -241,4 +241,4 @@ def _send(to: str, subject: str, html: str) -> None:
     try:
         email_service.send_email(to, subject, html)
     except RuntimeError as exc:
-        log.error("Concierge email to %s failed (%s): %s", to, subject, exc)
+        log.error("Concierge email failed: %s", exc)

@@ -1025,6 +1025,7 @@ def _run_migrations(db):
         "last_send_error TEXT",
         "last_send_attempt_at TIMESTAMP",
         "refunded_at TIMESTAMP",
+        "owner_token_hash TEXT",
     ]:
         try:
             db.execute(f"ALTER TABLE debt_letters ADD COLUMN {col_def}")
@@ -2130,6 +2131,20 @@ CREATE TABLE IF NOT EXISTS report_unlocks (
     paid_at TIMESTAMP
 );
 CREATE INDEX IF NOT EXISTS idx_report_unlocks_bill ON report_unlocks(bill_id, status);
+
+-- Browser sign-ins to /ops. The cookie holds a random value; only its hash is kept, so a sign-in can be ended.
+CREATE TABLE IF NOT EXISTS ops_sessions (
+    token_hash TEXT PRIMARY KEY,
+    expires_at TIMESTAMP NOT NULL
+);
+
+-- Features switched on and off from /ops/flags without a redeploy (feature_flags.py).
+CREATE TABLE IF NOT EXISTS feature_flags (
+    name TEXT PRIMARY KEY,
+    mode TEXT NOT NULL CHECK (mode IN ('off', 'testers', 'on')),
+    testers_json TEXT,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
 
 -- App purchases whose bill was deleted: spent, with nothing left that says on what.
 CREATE TABLE IF NOT EXISTS spent_purchases (

@@ -35,7 +35,7 @@ def fake_scanner(monkeypatch):
 
 
 def scan(client, ip="203.0.113.7", file=PNG):
-    return client.post("/api/scan", files={"images": file}, data={"zip_code": "33021"}, headers={"cf-connecting-ip": ip})
+    return client.post("/api/scan", files={"images": file}, data={"zip_code": "33021"}, headers={"cf-connecting-ip": ip, "x-forwarded-for": f"{ip}, 172.70.1.2"})  # through a Cloudflare edge
 
 
 def test_a_visitor_gets_three_free_scans_a_day_then_a_clear_message(fake_scanner):

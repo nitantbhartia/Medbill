@@ -40,6 +40,18 @@ def count_lookup(device_id: str, address: str) -> None:
         _tell_the_team("address lookups", "MAIL_LOOKUPS_TOTAL", config.MAIL_LOOKUPS_TOTAL)
 
 
+def count_sms_code() -> None:
+    """Twilio charges for each verification code. Devices and addresses are free to fake, so all of them share a ceiling."""
+    with get_db() as db:
+        db.execute("BEGIN IMMEDIATE")
+        total = _count(db, "sms-total")
+        if total >= config.SMS_CODES_TOTAL_PER_DAY:
+            raise HTTPException(503, "We can't send codes right now. Please try again later.")
+        db.execute("INSERT INTO scan_attempts (key) VALUES ('sms-total')")
+    if total + 1 == config.SMS_CODES_TOTAL_PER_DAY:
+        _tell_the_team("SMS codes", "SMS_CODES_TOTAL_PER_DAY", config.SMS_CODES_TOTAL_PER_DAY)
+
+
 def _count(db, key: str) -> int:
     return db.execute("SELECT COUNT(*) FROM scan_attempts WHERE key = ? AND created_at >= datetime('now', '-1 day')", (key,)).fetchone()[0]
 

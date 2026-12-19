@@ -570,6 +570,11 @@ def _build_home_sample_facilities(limit: int = 6) -> list[dict]:
 
 @app.on_event("startup")
 def startup():
+    _check_production_config()
+    _finish_startup()
+
+
+def _check_production_config() -> None:
     if config.ENV == "production":
         if config.DEBUG:
             raise RuntimeError("DEBUG must be false in production")
@@ -577,7 +582,11 @@ def startup():
             raise RuntimeError("SECRET_KEY must be configured in production")
         if not config.ADMIN_API_TOKEN:
             raise RuntimeError("ADMIN_API_TOKEN must be configured in production")
+        if config.ALLOW_TEST_PURCHASES:
+            raise RuntimeError("ALLOW_TEST_PURCHASES must not be set in production")
 
+
+def _finish_startup() -> None:
     db.init_db()
     payer_rates.seed_aliases()
     import policy_refresh
@@ -860,6 +869,14 @@ async def calculator_page(request: Request):
     )
 
 
+def _safe_link(url: str) -> str:
+    """A link from the query string: a path on this site or an https address, never javascript: or another scheme."""
+    url = (url or "").strip()
+    if url.startswith("/") and not url.startswith("//") and "\\" not in url:
+        return url
+    return url if url.lower().startswith("https://") and " " not in url else ""
+
+
 @app.get("/calculator/embed", response_class=HTMLResponse)
 async def calculator_embed(
     request: Request,
@@ -884,7 +901,7 @@ async def calculator_embed(
             "subtitle": subtitle,
             "btn_text": btn_text or ("Check Markup" if mode == "markup" else "Look Up"),
             "cta_text": cta_text,
-            "cta_url": cta_url,
+            "cta_url": _safe_link(cta_url),
             "base_url": "",
         },
     )

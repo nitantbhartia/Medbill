@@ -382,6 +382,7 @@ function esc(s) {
 var selectedLetterType = 'debt_validation';
 var letterText = '';
 var debtLetterId = null;
+var letterToken = null;
 var letterTypes = {};
 var certifiedMailGuide = {};
 var currentStep = 1;
@@ -613,7 +614,7 @@ async function generateLetter() {
         var data = json.data;
 
         letterText = data.letter_text;
-        debtLetterId = data.debt_letter_id || null;
+        debtLetterId = data.debt_letter_id || null; letterToken = data.letter_token || null;
         document.getElementById('letter-preview').innerHTML = formatLetterHTML(letterText);
         document.getElementById('letter-type-confirm').textContent =
             'Review your ' + data.letter_type_name + ' below, then choose how to send it.';
@@ -771,7 +772,7 @@ async function sendCertifiedMail() {
         var res = await fetch('/api/collection-notice/checkout', {
             method: 'POST',
             headers: {'Content-Type': 'application/json'},
-            body: JSON.stringify({debt_letter_id: debtLetterId, email: email})
+            body: JSON.stringify({debt_letter_id: debtLetterId, letter_token: letterToken, email: email})
         });
         var json = await res.json();
         if (!res.ok) {

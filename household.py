@@ -44,7 +44,7 @@ def record_checkout(user_id: int, plan: str, session_id: str) -> None:
 def activate_from_session(session: dict) -> bool:
     """Activate the member a completed subscription checkout belongs to. Returns False if none matches."""
     user_id = int((session.get("metadata") or {}).get("user_id") or 0)
-    if not user_id or session.get("mode") != "subscription":
+    if not user_id or session.get("mode") != "subscription" or session.get("payment_status") not in ("paid", "no_payment_required"):
         return False
     with get_db() as db:
         updated = db.execute(

@@ -14,6 +14,7 @@ import hold_call_ai
 import hold_calls
 import mobile_auth
 import mobile_purchases
+import spend_limits
 import twilio_client
 from db import get_db
 from mobile_routes import ok
@@ -35,6 +36,7 @@ async def start_phone_verification(payload: dict, device_id: str = Depends(mobil
     if not _check_rate_limit(f"m-sms:{device_id}", config.SMS_CODES_PER_DEVICE_PER_HOUR) or \
             not _check_rate_limit(f"m-sms-number:{hold_calls.phone_hash(number)}", config.SMS_CODES_PER_NUMBER_PER_HOUR):
         raise HTTPException(429, "Too many codes requested. Try again later.")
+    spend_limits.count_sms_code()
     try:
         twilio_client.start_verification(number)
     except twilio_client.TwilioError as exc:

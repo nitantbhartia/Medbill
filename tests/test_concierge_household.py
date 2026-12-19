@@ -36,7 +36,7 @@ def _register(client, email="sam@example.com"):
 
 def _activate(user_id, monkeypatch=None):
     household.record_checkout(user_id, "yearly", "cs_sub_1")
-    household.activate_from_session({"mode": "subscription", "customer": "cus_1", "subscription": "sub_1", "metadata": {"user_id": str(user_id)}})
+    household.activate_from_session({"mode": "subscription", "payment_status": "paid", "customer": "cus_1", "subscription": "sub_1", "metadata": {"user_id": str(user_id)}})
 
 
 def _upload(client, **fields):
@@ -71,7 +71,7 @@ def test_webhook_activates_then_cancels(client, monkeypatch):
     monkeypatch.setattr(config, "STRIPE_WEBHOOK_SECRET", "")
     monkeypatch.setattr(config, "DEBUG", True)
     completed = {"type": "checkout.session.completed", "data": {"object": {
-        "id": "cs_sub_1", "mode": "subscription", "customer": "cus_9", "subscription": "sub_9",
+        "id": "cs_sub_1", "mode": "subscription", "payment_status": "paid", "customer": "cus_9", "subscription": "sub_9",
         "metadata": {"payment_purpose": "household", "user_id": str(user_id)},
     }}}
     client.post("/api/stripe/webhook", content=json.dumps(completed))

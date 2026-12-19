@@ -16,6 +16,7 @@ os.environ["SLIM_LAUNCH"] = "0"
 import config  # noqa: E402 — must come after env override
 config.DB_PATH = ":memory:"
 
+import config
 import db as _db  # noqa: E402
 
 
@@ -36,6 +37,9 @@ def fresh_db():
     before *every* test so tests are fully isolated."""
     _db._connection = None  # force a new connection
     _db.init_db()
+    import feature_flags
+    feature_flags._cache.clear()
+    config.ALLOW_TEST_PURCHASES = True  # 'test_' purchases and unsigned Stripe events, as in local development  # switches set in one test don't leak into the next
     from seed_data import seed_if_empty
     seed_if_empty()
     yield

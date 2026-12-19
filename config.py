@@ -151,6 +151,9 @@ MAX_NOTE_LEN = 2000
 
 # Admin API access for destructive/ops endpoints
 ADMIN_API_TOKEN = os.getenv("ADMIN_API_TOKEN", "")
+# Local development only: accept "test_" App Store purchases without RevenueCat and unsigned Stripe events.
+# Never set in production (the server refuses to start with it), so a missing ENV can't open free unlocks.
+ALLOW_TEST_PURCHASES = os.getenv("ALLOW_TEST_PURCHASES", "") == "1"
 
 # IndexNow — instant URL submission to Bing, Yandex, etc.
 # Generate once: python3 -c "import uuid; print(uuid.uuid4().hex)"
@@ -546,6 +549,7 @@ OCR_MAX_IMAGE_PIXELS = 60_000_000  # refuse decompression bombs
 # Abuse limits for hold calls and SMS codes (each code costs money, and a victim's number must not be pumped)
 SMS_CODES_PER_DEVICE_PER_HOUR = 5
 SMS_CODES_PER_NUMBER_PER_HOUR = 3
+SMS_CODES_TOTAL_PER_DAY = int(os.getenv("SMS_CODES_TOTAL_PER_DAY", "300"))  # every device together: Twilio charges per code
 SMS_CHECKS_PER_DEVICE_PER_HOUR = 10
 HOLD_CALL_REQUESTS_PER_DEVICE_PER_HOUR = 10
 
@@ -668,6 +672,7 @@ APPEAL_MAX_FILES = 24  # per appeal
 APPEAL_FILE_UPLOADS_PER_HOUR = 20  # per device
 APPEAL_PAGE_MAX_SIDE = 2200  # pixels; enough to print a letter page sharply
 APPEAL_PAGE_MAX_PIXELS = 60_000_000  # anything bigger isn't a phone photo of a page
+UNPAID_RECORD_DAYS = 30  # an unpaid concierge case or an unmailed debt letter is deleted after this
 APPEAL_KEEP_FILES_DAYS = 400  # long enough for an external review after a final no
 # A mailed appeal can carry its evidence. Lob moves letters over 6 sheets to a flat envelope and charges per extra sheet.
 APPEAL_MAIL_MAX_PAGES = 16

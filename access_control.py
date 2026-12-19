@@ -42,7 +42,16 @@ def get_session_id(request: Request) -> str | None:
         return None
     if not _SESSION_RE.fullmatch(sid):
         return None
+    if _is_device_id(sid):
+        # The app's device ids share this format and hold the device's bill access. They are not secret (RevenueCat sees
+        # them), so a cookie can never stand in for one: the app proves itself with its device token instead.
+        return None
     return sid
+
+
+def _is_device_id(sid: str) -> bool:
+    with get_db() as db:
+        return db.execute("SELECT 1 FROM mobile_devices WHERE device_id = ? LIMIT 1", (sid,)).fetchone() is not None
 
 
 def get_or_create_session_id(request: Request) -> tuple[str, bool]:
