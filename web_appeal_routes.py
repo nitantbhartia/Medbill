@@ -19,6 +19,7 @@ import mail_orders
 import mobile_appeal_routes as app_routes
 import mobile_mail_routes as mail_routes
 import payment
+import referrals
 import scan_limits
 import scan_pipeline
 import scanner
@@ -143,7 +144,8 @@ async def start(request: Request, pages: list[UploadFile] = File(default=[])):
                                  "If it's a bill from a hospital or doctor, check it at billkarma.app/scan.", 422)
     except ValueError:
         return _landing(request, "We couldn't read that. Try clearer photos in good light, or the PDF.", 400)
-    appeal_id = device_appeals.create(owner, found, source="web")
+    partner = referrals.valid_partner_ref(request.cookies.get(config.REFERRAL_COOKIE_NAME))
+    appeal_id = device_appeals.create(owner, found, source="web", referral_code=partner)
     try:
         app_routes._keep(appeal_id, "denial", images)
     except HTTPException:

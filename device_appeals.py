@@ -54,8 +54,8 @@ def _date(value) -> date | None:
         return None
 
 
-def create(device_id: str, found: dict, source: str = "scan") -> int:
-    """A new case from what the reader found. Names and full IDs are not stored."""
+def create(device_id: str, found: dict, source: str = "scan", referral_code: str | None = None) -> int:
+    """A new case from what the reader found. Names and full IDs are not stored; `referral_code` is a partner's code."""
     timing = "pre_service" if found.get("is_prior_authorization") and not found.get("service_date") else "post_service"
     category, confidence, basis = rules.classify(found.get("denial_codes") or [], found.get("denial_reason_text") or "",
                                                  found.get("plan_paid"), found.get("amount_denied"))
@@ -79,7 +79,7 @@ def create(device_id: str, found: dict, source: str = "scan") -> int:
              found.get("appeal_address"), found.get("appeal_fax"), found.get("appeal_phone"), last4(found.get("member_id")),
              last4(found.get("claim_number"))))
         appeal_id = cursor.lastrowid
-        db.execute("UPDATE device_appeals SET source = ? WHERE id = ?", (source, appeal_id))
+        db.execute("UPDATE device_appeals SET source = ?, referral_code = ? WHERE id = ?", (source, referral_code, appeal_id))
     add_event(appeal_id, "scanned" if source == "scan" else source)
     return appeal_id
 

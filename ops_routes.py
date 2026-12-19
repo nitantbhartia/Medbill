@@ -170,6 +170,7 @@ async def ops_partners(request: Request):
         {
             "request": request,
             "counts": referrals.partner_scan_counts(),
+            "appeal_counts": referrals.partner_appeal_counts(),
             "sources": traffic.source_report(config.PARTNER_REPORT_DAYS),
             "days": config.PARTNER_REPORT_DAYS,
             "meta_robots": "noindex, nofollow",
