@@ -82,7 +82,8 @@ def _run_migrations(db):
                                         "rule_ids": "TEXT", "facility_id": "TEXT",
                                         "rejected_rule_ids": "TEXT", "reason_category": "TEXT"})
     ensure_columns("mobile_entitlements", {"reward_plus_until": "TIMESTAMP"})
-    ensure_columns("mail_orders", {"chargeback_at": "TIMESTAMP"})
+    ensure_columns("mail_orders", {"chargeback_at": "TIMESTAMP", "appeal_id": "INTEGER", "attachments_json": "TEXT", "pages": "INTEGER"})
+    db.execute("CREATE INDEX IF NOT EXISTS idx_mail_orders_appeal ON mail_orders(appeal_id)")
     ensure_columns("line_items", {"needs_confirm": "INTEGER DEFAULT 0", "issue_kind": "TEXT", "issue_field": "TEXT", "modifiers": "TEXT",
                                   "code_source": "TEXT", "issue_choices": "TEXT", "patient_share_estimated": "INTEGER DEFAULT 0"})
     ensure_columns("bills", {
@@ -2361,4 +2362,76 @@ CREATE TABLE IF NOT EXISTS dispute_events (
     detail_json TEXT
 );
 CREATE INDEX IF NOT EXISTS idx_dispute_events_bill ON dispute_events(bill_id);
+
+-- Insurance denial appeals from the app's Appeals tab. No patient name, and only the last four characters of the
+-- member ID and claim number: the phone keeps the full values and sends them only to write the letter.
+CREATE TABLE IF NOT EXISTS device_appeals (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    device_id TEXT NOT NULL,
+    document_kind TEXT,
+    insurer_name TEXT,
+    insurer_state TEXT,
+    plan_name TEXT,
+    plan_type TEXT NOT NULL DEFAULT 'unknown',
+    plan_type_hint TEXT,
+    timing TEXT NOT NULL DEFAULT 'post_service',
+    provider_name TEXT,
+    service_description TEXT,
+    service_codes_json TEXT,
+    service_date DATE,
+    letter_date DATE,
+    amount_billed REAL,
+    amount_denied REAL,
+    plan_paid REAL,
+    patient_owes REAL,
+    is_prior_authorization INTEGER NOT NULL DEFAULT 0,
+    is_final_decision INTEGER NOT NULL DEFAULT 0,
+    denial_codes_json TEXT,
+    denial_reason_text TEXT,
+    category TEXT NOT NULL DEFAULT 'other',
+    category_confidence REAL,
+    category_basis TEXT,
+    category_chosen_by_person INTEGER NOT NULL DEFAULT 0,
+    printed_deadline DATE,
+    appeal_address TEXT,
+    appeal_fax TEXT,
+    appeal_phone TEXT,
+    member_id_last4 TEXT,
+    claim_number_last4 TEXT,
+    own_words TEXT,
+    unlock_key TEXT UNIQUE,
+    unlocked_at TIMESTAMP,
+    doctor_asked_on DATE,
+    provider_called_on DATE,
+    sent_on DATE,
+    denial_pages_removed_on DATE,
+    sent_channel TEXT,
+    decision TEXT,
+    decision_on DATE,
+    amount_paid REAL,
+    next_level_on DATE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_device_appeals_device ON device_appeals(device_id);
+
+CREATE TABLE IF NOT EXISTS appeal_files (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    appeal_id INTEGER NOT NULL REFERENCES device_appeals(id) ON DELETE CASCADE,
+    role TEXT NOT NULL,
+    path TEXT NOT NULL,
+    mime_type TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_appeal_files_appeal ON appeal_files(appeal_id);
+
+CREATE TABLE IF NOT EXISTS appeal_events (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    appeal_id INTEGER NOT NULL REFERENCES device_appeals(id) ON DELETE CASCADE,
+    kind TEXT NOT NULL,
+    occurred_on DATE NOT NULL,
+    detail_json TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_appeal_events_appeal ON appeal_events(appeal_id);
 """

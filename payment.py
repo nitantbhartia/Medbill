@@ -152,7 +152,7 @@ def create_report_checkout(bill_id: int, email: str) -> dict:
     )
 
 
-def create_mail_checkout(order_id: str) -> dict:
+def create_mail_checkout(order_id: str, amount_cents: int | None = None) -> dict:
     """Stripe Checkout for one mailed letter. Stripe learns our order id and the price, nothing about the bill.
     Cards only (this includes Apple Pay), so a finished checkout is always a finished payment."""
     back = f"{config.APP_URL.rstrip('/')}/mail/return"
@@ -161,7 +161,7 @@ def create_mail_checkout(order_id: str) -> dict:
         "payment_method_types[0]": "card",
         "wallet_options[link][display]": "never",  # Link adds bank transfers and Klarna to a cards-only page
         "line_items[0][price_data][currency]": "usd",
-        "line_items[0][price_data][unit_amount]": str(config.MAIL_LETTER_PRICE_CENTS),
+        "line_items[0][price_data][unit_amount]": str(amount_cents or config.MAIL_LETTER_PRICE_CENTS),
         "line_items[0][price_data][product_data][name]": "Certified letter",
         "line_items[0][quantity]": "1",
         "metadata[payment_purpose]": config.MAIL_PAYMENT_PURPOSE,

@@ -7,7 +7,7 @@ import re
 import unicodedata
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 BLANK = re.compile(r"\[[^\[\]\n]{1,60}\]")
 ENCLOSURES = re.compile(r"\n*^Enclosures:.*$", re.MULTILINE)
@@ -71,11 +71,11 @@ def _wrap(line: str, font: ImageFont.FreeTypeFont, width: int) -> list[str]:
     return [*rows, current]
 
 
-def _layout(text: str) -> tuple[list[list[str]], ImageFont.FreeTypeFont]:
+def _layout(text: str, first_top: int = FIRST_TOP) -> tuple[list[list[str]], ImageFont.FreeTypeFont]:
     """The printed lines of each page."""
     font = ImageFont.truetype(str(FONT), FONT_SIZE)
     width = PAGE[0] - 2 * MARGIN
-    first, per_page = ((PAGE[1] - MARGIN - top) // LINE_HEIGHT for top in (FIRST_TOP, MARGIN))
+    first, per_page = ((PAGE[1] - MARGIN - top) // LINE_HEIGHT for top in (first_top, MARGIN))
     rows = [row for line in text.splitlines() for row in ([line] if RULE.fullmatch(line.strip()) else _wrap(line.replace("\t", "    "), font, width))]
     return [rows[:first], *(rows[start:start + per_page] for start in range(first, len(rows), per_page))], font
 
@@ -84,14 +84,48 @@ def page_count(text: str) -> int:
     return len(_layout(text)[0])
 
 
-def make_pdf(text: str) -> bytes:
-    pages, font = _layout(text)
+ATTACHMENT_DPI = 200  # photos of documents: sharp enough to read, small enough to send
+
+
+def attachment_page(path: str) -> Image.Image:
+    """One photographed page, gray, fitted inside the margins of a letter-size page."""
+    with Image.open(path) as photo:
+        photo = ImageOps.exif_transpose(photo).convert("L")
+        width, height = int(8.5 * ATTACHMENT_DPI), 11 * ATTACHMENT_DPI
+        margin = ATTACHMENT_DPI // 2
+        photo.thumbnail((width - 2 * margin, height - 2 * margin))
+        page = Image.new("L", (width, height), 255)
+        page.paste(photo, ((width - photo.width) // 2, (height - photo.height) // 2))
+        return page
+
+
+def make_pdf(text: str, attachments: list[str] | None = None, top_margin_for_address: bool = True) -> bytes:
+    """The letter, then any attached pages (an appeal's records), as one PDF.
+    Without top_margin_for_address the first page starts at the normal margin, for a letter the person sends themselves."""
+    letter = _letter_pdf(text, FIRST_TOP if top_margin_for_address else MARGIN)
+    if not attachments:
+        return letter
+    from pypdf import PdfReader, PdfWriter
+    pages = [attachment_page(path) for path in attachments]
+    extra = io.BytesIO()
+    pages[0].save(extra, "PDF", resolution=ATTACHMENT_DPI, save_all=True, append_images=pages[1:])
+    writer = PdfWriter()
+    for part in (letter, extra.getvalue()):
+        for page in PdfReader(io.BytesIO(part)).pages:
+            writer.add_page(page)
+    output = io.BytesIO()
+    writer.write(output)
+    return output.getvalue()
+
+
+def _letter_pdf(text: str, first_top: int = FIRST_TOP) -> bytes:
+    pages, font = _layout(text, first_top)
     images = []
     for page, rows in enumerate(pages):
         image = Image.new("1", PAGE, 1)
         draw = ImageDraw.Draw(image)
         for number, row in enumerate(rows):
-            top = (MARGIN if page else FIRST_TOP) + number * LINE_HEIGHT
+            top = (MARGIN if page else first_top) + number * LINE_HEIGHT
             if RULE.fullmatch(row.strip()):
                 middle = top + LINE_HEIGHT // 2
                 draw.line((MARGIN, middle, PAGE[0] - MARGIN, middle), fill=0, width=DPI // 120)

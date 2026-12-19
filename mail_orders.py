@@ -12,6 +12,7 @@ import secrets
 from datetime import datetime, timedelta, timezone
 
 import config
+import device_appeals
 import lob_client
 import mail_letter
 import payment
@@ -80,19 +81,27 @@ def mailed_today(device_id: str) -> int:
                           (device_id, hours_ago(24))).fetchone()[0]
 
 
-def create(device_id: str, bill_id: int, kind: str, text: str, sender: dict, recipient: dict, disputed: float | None) -> dict:
-    """Save the approved letter and open Stripe Checkout. Returns {"order_id", "checkout_url"}."""
+def create(device_id: str, bill_id: int | None, kind: str, text: str, sender: dict, recipient: dict, disputed: float | None,
+           appeal_id: int | None = None, attachments: list[int] | None = None, pages: int | None = None,
+           amount_cents: int | None = None) -> dict:
+    """Save the approved letter and open Stripe Checkout. Returns {"order_id", "checkout_url"}.
+    An appeal's order has no bill: it names the appeal, the files mailed with the letter and their page count."""
     public_id = secrets.token_urlsafe(config.MAIL_ORDER_ID_BYTES)
+    amount = amount_cents or config.MAIL_LETTER_PRICE_CENTS
     with get_db() as db:
         # A second try replaces an unpaid first one. If the old page is paid anyway, record_payment refunds it.
-        db.execute("UPDATE mail_orders SET status = 'expired' WHERE bill_id = ? AND status = 'awaiting_payment'", (bill_id,))
+        if appeal_id:
+            db.execute("UPDATE mail_orders SET status = 'expired' WHERE appeal_id = ? AND status = 'awaiting_payment'", (appeal_id,))
+        else:
+            db.execute("UPDATE mail_orders SET status = 'expired' WHERE bill_id = ? AND status = 'awaiting_payment'", (bill_id,))
         db.execute(
-            "INSERT INTO mail_orders (public_id, bill_id, device_id, kind, status, letter_text, sender_json, recipient_json, "
-            "consent_version, approved_at, amount_cents, disputed) VALUES (?, ?, ?, ?, 'awaiting_payment', ?, ?, ?, ?, ?, ?, ?)",
-            (public_id, bill_id, device_id, kind, text, json.dumps(sender), json.dumps(recipient),
-             config.MAIL_CONSENT_VERSION, stamp(), config.MAIL_LETTER_PRICE_CENTS, disputed))
+            "INSERT INTO mail_orders (public_id, bill_id, appeal_id, device_id, kind, status, letter_text, sender_json, recipient_json, "
+            "consent_version, approved_at, amount_cents, disputed, attachments_json, pages) "
+            "VALUES (?, ?, ?, ?, ?, 'awaiting_payment', ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (public_id, bill_id, appeal_id, device_id, kind, text, json.dumps(sender), json.dumps(recipient),
+             config.MAIL_CONSENT_VERSION, stamp(), amount, disputed, json.dumps(attachments) if attachments else None, pages))
     try:
-        session = payment.create_mail_checkout(public_id)
+        session = payment.create_mail_checkout(public_id, amount)
     except (RuntimeError, OSError) as exc:
         move(get_order(public_id), ("awaiting_payment",), "expired", last_error_code="checkout_failed")
         raise payment.CheckoutFailed from exc
@@ -139,11 +148,13 @@ def submit(order_id: int) -> None:
             if reason := _why_not_mail(order):
                 return _give_up(order, reason)
             try:
-                pdf = mail_letter.make_pdf(order["letter_text"])
+                pdf = mail_letter.make_pdf(order["letter_text"], _attachment_paths(order))
             except Exception:  # any rendering problem means we can't mail it, so the person gets their money back
                 log.exception("Mail order %s could not be turned into a PDF", order["public_id"])
                 return _give_up(order, "pdf_failed")
-            letter = lob_client.create_letter(pdf, json.loads(order["sender_json"]), json.loads(order["recipient_json"]), order["public_id"])
+            described = {"description": "Insurance appeal"} if order.get("appeal_id") else {}
+            letter = lob_client.create_letter(pdf, json.loads(order["sender_json"]), json.loads(order["recipient_json"]), order["public_id"],
+                                              **described)
     except lob_client.LobRejected as exc:
         return _give_up(order, str(exc))
     except lob_client.LobUnavailable as exc:
@@ -156,6 +167,19 @@ def submit(order_id: int) -> None:
             finish_cancel(order)
         except lob_client.LobUnavailable:
             pass  # tried again every few minutes
+
+
+def _attachment_paths(order: dict) -> list[str]:
+    """The appeal's files that go with the letter, in the order the person saw them. A file deleted since is a reason not to mail."""
+    wanted = json.loads(order.get("attachments_json") or "[]")
+    if not wanted:
+        return []
+    with get_db() as db:
+        rows = {row["id"]: row["path"] for row in db.execute(
+            f"SELECT id, path FROM appeal_files WHERE appeal_id = ? AND id IN ({','.join('?' * len(wanted))})", (order["appeal_id"], *wanted))}
+    if len(rows) != len(wanted):
+        raise FileNotFoundError("an attachment was deleted")
+    return [rows[file_id] for file_id in wanted]
 
 
 def _why_not_mail(order: dict) -> str | None:
@@ -179,6 +203,11 @@ def _mailed(order: dict, letter: dict) -> None:
     if order["bill_id"]:
         with get_db() as db:
             db.execute("UPDATE bills SET sent_at = ?, sent_channel = 'mail' WHERE id = ?", (stamp(), order["bill_id"]))
+    if order.get("appeal_id"):
+        with get_db() as db:
+            us_day = (datetime.now(timezone.utc) - timedelta(hours=config.US_DAY_OFFSET_HOURS)).date().isoformat()
+            db.execute("UPDATE device_appeals SET sent_on = ?, sent_channel = 'mail' WHERE id = ? AND sent_on IS NULL", (us_day, order["appeal_id"]))
+        device_appeals.remove_denial_pages(order["appeal_id"])  # Lob has its own copy of every page now
 
 
 def _give_up(order: dict, code: str) -> None:
@@ -202,6 +231,9 @@ def refund(order_id: int) -> None:
         add_event(order["bill_id"], "refunded", "stripe", order["id"], external_id=f"{order['public_id']}:refunded")
         if order["lob_id"]:  # an order that never reached the printer says nothing about the letters that did
             _restore_sent_date(order["bill_id"])
+        if order.get("appeal_id") and order["lob_id"]:  # only the order that went to the printer marked the appeal sent
+            with get_db() as db:
+                db.execute("UPDATE device_appeals SET sent_on = NULL, sent_channel = NULL WHERE id = ? AND sent_channel = 'mail'", (order["appeal_id"],))
 
 
 def _restore_sent_date(bill_id: int | None) -> None:

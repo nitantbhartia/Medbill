@@ -170,6 +170,8 @@ def delete_device(device_id: str = Depends(mobile_auth.device_from_request)):
         ).fetchall()]
     for bill_id in bill_ids:
         delete_bill_data(bill_id)
+    import device_appeals  # here, not at the top: it imports this module's neighbours
+    device_appeals.delete_for_device(device_id)
     mobile_accounts.forget_device(device_id)
     log_audit(action="mobile_delete_device", resource_type="device", resource_id=device_id)
     return ok({"deleted": True})

@@ -35,6 +35,11 @@ def _record_step(order: dict, step: str, occurred_at: str) -> None:
     if mail_orders.move(order, REACHED_FROM[step], step):
         mail_orders.add_event(order["bill_id"], step, "lob", order["id"],
                               external_id=f"{order['public_id']}:{step}", occurred_at=occurred_at)
+        if step == "returned" and order.get("appeal_id"):
+            # The insurer never got it, so the decision clock never started and the person can send it again.
+            with get_db() as db:
+                db.execute("UPDATE device_appeals SET sent_on = NULL, sent_channel = NULL WHERE id = ? AND sent_channel = 'mail' "
+                           "AND decision IS NULL", (order["appeal_id"],))
 
 
 def handle_webhook(event: dict) -> None:
