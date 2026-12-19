@@ -13,6 +13,7 @@ from starlette.datastructures import UploadFile as StarletteUpload
 
 import appeal_reader
 import config
+import appeal_rules as rules
 import device_appeals
 import es_appeals
 import feature_flags
@@ -204,6 +205,8 @@ def _case_page(request: Request, owner: str, case: dict, message: str = "", erro
         "plan": case.get("web_plan"), "has_email": bool(case.get("web_email")),
         "letter_price": config.WEB_APPEAL_LETTER_CENTS / 100, "all_in_price": config.WEB_APPEAL_ALL_IN_CENTS / 100,
         "sending": _sending(owner), "prepaid": web_appeals.prepaid_order(case),
+        "today": device_appeals._today().isoformat(),
+        "reasons": [(key, title) for key, (title, _, _) in rules.CATEGORIES.items() if key != "other"],
         "meta_robots": "noindex, nofollow",
     }, status_code=status_code, headers=PRIVATE)
 
@@ -423,6 +426,20 @@ async def record(request: Request, appeal_id: int):
     if payload.get("kind") == "sent":
         device_appeals.remove_denial_pages(appeal_id)  # they have their PDF; our copies of the denial go
     return RedirectResponse(f"/appeals/case/{appeal_id}?done=sent", status_code=303)
+
+
+@router.post("/appeals/case/{appeal_id}/reason")
+async def reason(request: Request, appeal_id: int):
+    """When we couldn't tell the reason from the letter, the person picks it, the same step as the app's."""
+    owner, case = _case(request, appeal_id)
+    if case.get("sent_on"):
+        return _case_page(request, owner, case, error="Your appeal has already gone out.", status_code=409)
+    try:
+        edits = device_appeals.clean_edits({"category": str((await request.form()).get("category") or "")})
+    except ValueError as exc:
+        return _case_page(request, owner, case, error=str(exc), status_code=400)
+    device_appeals.update(appeal_id, edits)
+    return RedirectResponse(f"/appeals/case/{appeal_id}", status_code=303)
 
 
 @router.post("/appeals/case/{appeal_id}/timing")

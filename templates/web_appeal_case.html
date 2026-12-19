@@ -32,6 +32,20 @@
         {% endif %}
     </section>
 
+    {% if a.needs_reason_pick and not a.sent_on and a.result != "not_a_denial" %}
+    <form method="post" action="/appeals/case/{{ a.id }}/reason" class="bk-box" style="margin-top: 20px">
+        <label class="bk-label" for="category">We couldn't tell the exact reason from your letter. Which one fits best?</label>
+        <p class="bk-muted" style="margin: 4px 0 10px; font-size: 14px">Look for the sentence that starts "denied because" or a code like CO-50. Your letter is written around the reason you pick.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+            <select class="bk-input" id="category" name="category" style="flex: 1 1 280px">
+                {% for key, title in reasons %}<option value="{{ key }}"{% if key == a.category %} selected{% endif %}>{{ title }}</option>{% endfor %}
+                <option value="other"{% if a.category == "other" %} selected{% endif %}>Something else, or I'm not sure</option>
+            </select>
+            <button class="bk-btn-outline" type="submit" onclick="bkTrack('web_appeal_reason_picked')">Save</button>
+        </div>
+    </form>
+    {% endif %}
+
     {% if a.timing == "pre_service" and a.result == "appeal" and not a.sent_on %}
     <form method="post" action="/appeals/case/{{ a.id }}/timing" class="bk-box" style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
         <input type="hidden" name="timing" value="urgent">
@@ -72,10 +86,12 @@
                 <input type="hidden" name="plan" value="letter">
                 <h3 class="bk-h3">Your appeal letter</h3>
                 <p style="font-size: 30px; font-weight: 800; margin: 4px 0">${{ '%.2f'|format(letter_price) }}</p>
+                <p class="bk-muted" style="margin: 0 0 8px; font-size: 14px">One payment. You send it.</p>
                 <ul class="bk-muted" style="padding-left: 18px">
-                    <li>Written around “{{ a.category_title }}” and your plan's rules</li>
-                    <li>Asks for the rule they used, which they must send</li>
-                    <li>One PDF with your pages, to fax, upload or mail</li>
+                    <li>An appeal letter answering “{{ a.category_title }}”, in your name</li>
+                    <li>It asks for the rule and records they used, which they must send you free</li>
+                    <li>One PDF with your denial and other pages attached, ready to fax, upload or mail</li>
+                    <li>You can edit every word before you send it</li>
                 </ul>
                 <button class="bk-btn-outline" type="submit" style="width: 100%">Get my letter</button>
             </form>
@@ -85,8 +101,9 @@
                 <p class="bk-eyebrow" style="margin: 0">Most helpful</p>
                 <h3 class="bk-h3">Done for you</h3>
                 <p style="font-size: 30px; font-weight: 800; margin: 4px 0">${{ '%.0f'|format(all_in_price) }}</p>
+                <p class="bk-muted" style="margin: 0 0 8px; font-size: 14px">One payment. We send it for you.</p>
                 <ul class="bk-muted" style="padding-left: 18px">
-                    <li>The letter, plus we send it {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %}, with proof</li>
+                    <li>Everything in the letter, plus we send it {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %}, with proof</li>
                     <li>A note asking {{ a.provider_name or "the provider" }} to hold the bill while you appeal</li>
                     <li>The next-level request if they say no again</li>
                     <li>Email reminders before every deadline</li>
@@ -131,6 +148,8 @@
             <input type="hidden" name="kind" value="sent">
             <div><label class="bk-label" for="channel">Sent it yourself?</label>
                 <select class="bk-input" id="channel" name="channel"><option value="fax">Fax</option><option value="portal">Their website</option><option value="mail_self">Mail</option><option value="email">Email</option></select></div>
+            <div><label class="bk-label" for="sent_on">On</label>
+                <input class="bk-input" id="sent_on" name="on" type="date" value="{{ today }}" max="{{ today }}"></div>
             <button class="bk-btn-outline" type="submit">I sent it</button>
         </form>
         {% elif a.sent_on and not a.decision %}
@@ -138,6 +157,8 @@
             <input type="hidden" name="kind" value="decision">
             <div><label class="bk-label" for="decision">Did they answer?</label>
                 <select class="bk-input" id="decision" name="decision"><option value="paid">They're paying it</option><option value="partial">They're paying part</option><option value="no">They said no again</option><option value="more_info">They asked for more information</option></select></div>
+            <div><label class="bk-label" for="decision_on">Date of their letter</label>
+                <input class="bk-input" id="decision_on" name="on" type="date" value="{{ today }}" max="{{ today }}"></div>
             <button class="bk-btn-outline" type="submit">Save</button>
         </form>
         {% endif %}

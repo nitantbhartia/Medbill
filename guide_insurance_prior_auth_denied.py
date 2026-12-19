@@ -3,7 +3,7 @@ from guides import register, _embed
 
 register("insurance-prior-authorization-denied", {
     "title": "Prior Authorization Denied: How to Appeal and Get Your Procedure Covered",
-    "meta_description": "What to do when insurance denies prior authorization—peer-to-peer review, the internal and IRO appeals ladder, No Surprises Act timelines, and how to escalate to your state insurance commissioner.",
+    "meta_description": "What to do when insurance denies prior authorization—peer-to-peer review, the internal and IRO appeals ladder, federal decision deadlines, and how to escalate to your state insurance commissioner.",
     "published": "2026-04-10",
     "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
@@ -19,7 +19,7 @@ register("insurance-prior-authorization-denied", {
         },
         {
             "q": "How long does an insurance company have to decide a prior auth request?",
-            "a": "Under federal rules and the No Surprises Act, standard prior auth decisions must be made within 7 calendar days, urgent decisions within 72 hours, and concurrent care decisions (for ongoing treatment) within 24 hours. Many states have stricter timelines. If your insurer misses these deadlines, the delay itself is a violation you can report to your state insurance commissioner.",
+            "a": "It depends on your plan. Job-based and most individual plans must decide a standard request within 15 days and an urgent one within 72 hours (29 CFR 2560.503-1). Since January 2026, Medicare Advantage, Medicaid and CHIP plans, and HealthCare.gov plans must decide standard requests within 7 calendar days and urgent ones within 72 hours (the CMS prior authorization rule, CMS-0057-F). Many states set shorter limits. If your plan misses a deadline, report it to your state insurance department, or to the Department of Labor for a self-funded job-based plan.",
         },
         {
             "q": "What is an Independent Review Organization (IRO) and when can I use it?",
@@ -31,7 +31,7 @@ register("insurance-prior-authorization-denied", {
         },
     ],
     "body": """<article>
-<div class="answer-box"><strong>Quick Answer:</strong> When prior authorization is denied, your fastest path to reversal is a peer-to-peer review between your doctor and the insurer's medical director—request this within 48 hours of the denial. If that fails, file a formal internal appeal with clinical evidence addressing the specific denial criteria. If still denied, escalate to IRO external review. Under the No Surprises Act, standard prior auth decisions must come within 7 days—if your insurer is slow, file a complaint with your state insurance commissioner.</div>
+<div class="answer-box"><strong>Quick Answer:</strong> When prior authorization is denied, your fastest path to reversal is a peer-to-peer review between your doctor and the insurer's medical director—request this within 48 hours of the denial. If that fails, file a formal internal appeal with clinical evidence addressing the specific denial criteria. If still denied, escalate to IRO external review. Federal rules set deadlines for these decisions (see below); if your insurer is slow, file a complaint with your state insurance department.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -40,7 +40,7 @@ register("insurance-prior-authorization-denied", {
         <li><a href="#first-steps">First Steps After a Denial</a></li>
         <li><a href="#peer-to-peer">Peer-to-Peer Review: Your Fastest Option</a></li>
         <li><a href="#appeals-ladder">The Appeals Ladder: Internal → IRO → State Commissioner</a></li>
-        <li><a href="#timelines-nsa">Federal Timelines Under the No Surprises Act</a></li>
+        <li><a href="#timelines-nsa">Federal Decision Deadlines</a></li>
         <li><a href="#formulary-step">Formulary and Step Therapy Denials</a></li>
         <li><a href="#sample-appeal">Building a Strong Appeal Letter</a></li>
         <li><a href="#contacts">Key Contacts and Deadlines</a></li>
@@ -117,14 +117,14 @@ register("insurance-prior-authorization-denied", {
 <p>If peer-to-peer review doesn't resolve the denial, escalate through the formal appeals process:</p>
 
 <h3>Step 1: Internal Appeal</h3>
-<p>File a written appeal within the deadline on your denial letter (typically <strong>180 days</strong> for commercial plans under ACA rules; <strong>60 days</strong> for Medicare Advantage plans). Your appeal package should include:</p>
+<p>File a written appeal within the deadline on your denial letter (typically <strong>180 days</strong> for commercial plans under ACA rules; <strong>65 days</strong> from the notice for Medicare Advantage plans). Your appeal package should include:</p>
 <ul>
     <li>Physician letter of medical necessity addressing the insurer's specific denial criteria</li>
     <li>Relevant medical records (lab results, imaging, prior treatment history)</li>
     <li>Published clinical guidelines from specialty societies supporting the treatment</li>
     <li>Any state override laws that apply (step therapy, experimental treatment)</li>
 </ul>
-<p>The insurer must respond within <strong>7 days</strong> for pre-service prior auth appeals under No Surprises Act rules (30 days under older ACA rules for some plan types). Urgent prior auth appeals require a decision within <strong>72 hours</strong>.</p>
+<p>For care you haven't had yet, job-based and individual plans must decide a standard appeal within <strong>30 days</strong> and an urgent one within <strong>72 hours</strong>. Medicare Advantage plans have 30 days for a standard appeal about care and 72 hours for a fast one.</p>
 
 <h3>Step 2: IRO External Review</h3>
 <p>If the insurer upholds its denial at the internal level, request review by an Independent Review Organization. You typically have <strong>4 months</strong> from the final internal denial to file. The IRO is accredited and neutral—its decision is binding on the insurer under state and federal law.</p>
@@ -136,25 +136,25 @@ register("insurance-prior-authorization-denied", {
 
 """ + _embed("dispute", title="Check Your Prior Auth Denial", subtitle="BillKarma helps you identify the strongest grounds for your appeal.") + """
 
-<h2 id="timelines-nsa">Federal Timelines Under the No Surprises Act</h2>
+<h2 id="timelines-nsa">Federal Decision Deadlines</h2>
 
-<p>The No Surprises Act (NSA) and implementing CMS rules impose strict prior authorization response timelines. Violation of these timelines is grounds for a complaint to your state insurance commissioner or CMS:</p>
+<p>The No Surprises Act doesn't set prior authorization deadlines. These come from the claims rules for job-based and individual plans (29 CFR 2560.503-1, applied to individual plans by 45 CFR 147.136) and, since January 1, 2026, from the CMS Interoperability and Prior Authorization rule (CMS-0057-F) for Medicare Advantage, Medicaid and CHIP, and HealthCare.gov plans. Many states set shorter limits for plans they regulate.</p>
 
 <table>
     <thead>
-        <tr><th>Request Type</th><th>Required Response Time</th><th>Applies To</th></tr>
+        <tr><th>Request type</th><th>Decision deadline</th><th>Applies to</th></tr>
     </thead>
     <tbody>
-        <tr><td>Standard prior auth (new request)</td><td>7 calendar days</td><td>Most commercial plans under ACA</td></tr>
-        <tr><td>Urgent (expedited) prior auth</td><td>72 hours</td><td>All plan types</td></tr>
-        <tr><td>Concurrent care (ongoing treatment)</td><td>24 hours</td><td>Decisions that would interrupt ongoing care</td></tr>
-        <tr><td>Prior auth appeal (pre-service, standard)</td><td>30 days</td><td>Commercial plans</td></tr>
-        <tr><td>Prior auth appeal (urgent)</td><td>72 hours</td><td>Commercial plans</td></tr>
-        <tr><td>Medicare Advantage prior auth</td><td>3 business days (standard) / 24 hours (urgent)</td><td>All MA plans</td></tr>
+        <tr><td>Standard prior authorization</td><td>15 days (one 15-day extension allowed)</td><td>Job-based and individual plans</td></tr>
+        <tr><td>Standard prior authorization</td><td>7 calendar days</td><td>Medicare Advantage, Medicaid and CHIP, HealthCare.gov plans (from 2026)</td></tr>
+        <tr><td>Urgent prior authorization</td><td>72 hours</td><td>All of the above</td></tr>
+        <tr><td>Request to extend ongoing urgent care</td><td>24 hours, if asked at least 24 hours before the care ends</td><td>Job-based and individual plans</td></tr>
+        <tr><td>Appeal of a prior authorization denial (standard)</td><td>30 days</td><td>Job-based and individual plans; Medicare Advantage</td></tr>
+        <tr><td>Appeal of a prior authorization denial (urgent)</td><td>72 hours</td><td>Job-based and individual plans; Medicare Advantage</td></tr>
     </tbody>
 </table>
 
-<p>Beginning in 2026, CMS rules also require health plans to provide specific clinical reasons for every prior auth denial—generic "not medically necessary" responses without citing specific criteria are no longer permitted for many plan types.</p>
+<p>Under the CMS rule, the plans it covers must also give a specific reason when they deny a prior authorization request. If yours didn't, ask for it in writing.</p>
 
 <h2 id="formulary-step">Formulary and Step Therapy Denials</h2>
 
@@ -188,14 +188,14 @@ register("insurance-prior-authorization-denied", {
     <li><strong>Internal appeal deadline:</strong> 180 days from denial (commercial) / 65 days from the date on the denial notice (Medicare Advantage)</li>
     <li><strong>IRO external review deadline:</strong> 4 months from final internal denial</li>
     <li><strong>Insurer's utilization management line:</strong> Printed on your insurance card or denial letter</li>
-    <li><strong>No Surprises Help Desk:</strong> 1-800-985-3059 (for federal NSA violations)</li>
     <li><strong>EBSA (ERISA employer plans):</strong> 1-866-444-3272 / askebsa.dol.gov</li>
     <li><strong>State insurance commissioner:</strong> Search "[your state] insurance commissioner complaint" for the online form</li>
     <li><strong>CMS (Medicare Advantage):</strong> 1-800-MEDICARE (1-800-633-4227)</li>
 </ul>
 
 <ul class="sources-list">
-    <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS &mdash; No Surprises Act (Prior Auth Rules)</a></li>
+    <li><a href="https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f" target="_blank" rel="noopener">CMS &mdash; Interoperability and Prior Authorization Final Rule (CMS-0057-F)</a></li>
+    <li><a href="https://www.ecfr.gov/current/title-29/section-2560.503-1" target="_blank" rel="noopener">29 CFR 2560.503-1 &mdash; Claims procedure</a></li>
     <li><a href="https://www.healthcare.gov/appeal-insurance-company-decision/external-review/" target="_blank" rel="noopener">HealthCare.gov: External Review</a></li>
     <li><a href="https://www.dol.gov/agencies/ebsa/laws-and-regulations/laws/erisa" target="_blank" rel="noopener">Department of Labor &mdash; ERISA Appeals Rights</a></li>
     <li><a href="https://www.kff.org/private-insurance/issue-brief/claims-denials-and-appeals-in-aca-marketplace-plans/" target="_blank" rel="noopener">KFF &mdash; Claims Denials and Appeals in ACA Plans</a></li>
