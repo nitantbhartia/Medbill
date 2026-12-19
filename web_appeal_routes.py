@@ -1,0 +1,391 @@
+"""Appeals on the website, at /appeals/. Same engine as the app's Appeals tab: the reader, the rules, the letter,
+mailing and faxing. The pages call the app's route functions with this browser's owner id, so both behave the same."""
+
+from __future__ import annotations
+
+import logging
+
+from fastapi import APIRouter, BackgroundTasks, File, HTTPException, Request, UploadFile
+from fastapi.responses import HTMLResponse, RedirectResponse, Response
+from fastapi.templating import Jinja2Templates
+
+import appeal_reader
+import config
+import device_appeals
+import feature_flags
+import insurer_stats
+import mail_letter
+import mail_orders
+import mobile_appeal_routes as app_routes
+import mobile_mail_routes as mail_routes
+import payment
+import scan_limits
+import scan_pipeline
+import scanner
+import web_appeals
+from api import _check_rate_limit, _request_client_key
+from compliance import log_audit
+
+log = logging.getLogger(__name__)
+router = APIRouter()
+templates = Jinja2Templates(directory="templates")
+templates.env.globals["config"] = config
+templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
+
+
+def _pretty_date(value) -> str:
+    from datetime import date
+    try:
+        day = date.fromisoformat(str(value)[:10])
+    except ValueError:
+        return str(value or "")
+    return f"{day:%b} {day.day}, {day.year}"
+
+
+templates.env.filters["day"] = _pretty_date
+
+ALLOWED = app_routes.READ_TYPES
+
+
+def _base() -> str:
+    return config.APP_URL.rstrip("/")
+
+
+def _owner(request: Request) -> str | None:
+    return web_appeals.owner_for(request.cookies.get(config.WEB_APPEAL_COOKIE))
+
+
+def _case(request: Request, appeal_id: int) -> tuple[str, dict]:
+    owner = _owner(request)
+    case = device_appeals.get(owner, appeal_id) if owner else None
+    if not case:
+        raise HTTPException(404, "Appeal not found")
+    return owner, case
+
+
+def _data(result: dict) -> dict:
+    return result["data"]
+
+
+def _facts() -> list[dict]:
+    overall = insurer_stats.national()
+    return [
+        {"number": f"{round(overall['denial_rate'] * 100)}%" if overall else "19%",
+         "text": "of in-network claims were denied by HealthCare.gov insurers" + (f" in {overall['year']}" if overall else " in 2023"),
+         "source": insurer_stats.SOURCE if overall else "KFF analysis of CMS data"},
+        {"number": "Under 1%", "text": "of denied claims were appealed", "source": "KFF analysis of CMS data"},
+        {"number": "180 days", "text": "is how long most job-based and marketplace plans give you to appeal",
+         "source": "29 CFR 2560.503-1 and 45 CFR 147.136"},
+    ]
+
+
+def _sending(owner: str) -> dict:
+    return {"mail": app_routes._mail_on(owner), "fax": app_routes._fax_on(owner)}
+
+
+def _landing(request: Request, error: str = "", status_code: int = 200) -> HTMLResponse:
+    owner = _owner(request)
+    mine = [device_appeals.summary(case) for case in device_appeals.for_device(owner)] if owner else []
+    return templates.TemplateResponse("web_appeals_landing.html", {
+        "request": request, "error": error, "facts": _facts(), "mine": mine,
+        "open": feature_flags.is_on("appeals", owner or ""), "code": request.query_params.get("code", "")[:12],
+        "letter_price": config.WEB_APPEAL_LETTER_CENTS / 100, "all_in_price": config.WEB_APPEAL_ALL_IN_CENTS / 100,
+        "canonical_url": f"{_base()}/appeals/",
+        "og_title": "Appeal an Insurance Denial | BillKarma",
+        "og_description": "Upload your denial letter. See why they said no, your deadline, and get an appeal letter written for you.",
+        "meta_description": "Upload your insurance denial letter. BillKarma finds the reason, your deadline and what to send, then writes your appeal letter.",
+        "meta_robots": "index, follow",
+    }, status_code=status_code)
+
+
+@router.get("/appeals", include_in_schema=False)
+async def appeals_no_slash():
+    return RedirectResponse("/appeals/", status_code=301)
+
+
+@router.get("/appeals/", response_class=HTMLResponse)
+async def landing(request: Request):
+    return _landing(request)
+
+
+@router.get("/appeals/start", response_class=HTMLResponse)
+async def start_page(request: Request):
+    return _landing(request)
+
+
+@router.post("/appeals/start")
+async def start(request: Request, pages: list[UploadFile] = File(default=[])):
+    """Read the denial the person uploaded and open their case. Nothing is charged here."""
+    key = request.cookies.get(config.WEB_APPEAL_COOKIE)
+    owner = web_appeals.owner_for(key)
+    if not owner:
+        key = web_appeals.new_browser_key()
+        owner = web_appeals.owner_for(key)
+    if not feature_flags.is_on("appeals", owner):
+        return _landing(request, "Appeals aren't open yet. Check back soon.", 503)
+    pages = [page for page in pages if page.filename]
+    if not pages or len(pages) > config.WEB_APPEAL_MAX_FILES:
+        return _landing(request, f"Choose between 1 and {config.WEB_APPEAL_MAX_FILES} photos or a PDF of your letter.", 400)
+    ip = _request_client_key(request)
+    if not _check_rate_limit(f"web-appeal-scan:{ip}"):
+        return _landing(request, "Too many tries. Try again in an hour.", 429)
+    try:
+        images = await app_routes._pages(pages, ALLOWED)
+        scan_limits.check_and_count(f"appeal:{owner}", f"appeal-ip:{ip}", config.APPEAL_SCANS_PER_DAY, config.WEB_APPEAL_SCANS_PER_IP_PER_DAY)
+    except HTTPException as exc:
+        return _landing(request, str(exc.detail), exc.status_code)
+    try:
+        found = await scan_pipeline.in_background(appeal_reader.read, images, "")
+    except scanner.ScannerNotConfigured:
+        return _landing(request, "Reading letters is unavailable right now. Please try again later.", 503)
+    except appeal_reader.NotInsurance:
+        return _landing(request, "This doesn't look like an insurance denial. Try the letter or statement from your insurer. "
+                                 "If it's a bill from a hospital or doctor, check it at billkarma.app/scan.", 422)
+    except ValueError:
+        return _landing(request, "We couldn't read that. Try clearer photos in good light, or the PDF.", 400)
+    appeal_id = device_appeals.create(owner, found, source="web")
+    try:
+        app_routes._keep(appeal_id, "denial", images)
+    except HTTPException:
+        pass  # a PDF or an odd photo still made a case; the person has their own copy to attach
+    scan_limits.count_success(f"appeal:{owner}")
+    log_audit(action="web_appeal_scanned", resource_type="device_appeal", resource_id=str(appeal_id))
+    response = RedirectResponse(f"/appeals/case/{appeal_id}", status_code=303)
+    _set_cookie(response, config.WEB_APPEAL_COOKIE, key, config.WEB_APPEAL_COOKIE_DAYS * 86400)
+    _set_cookie(response, config.WEB_APPEAL_PRIVATE_COOKIE, web_appeals.seal_private(appeal_id, found), 86400)
+    return response
+
+
+def _set_cookie(response: Response, name: str, value: str, max_age: int) -> None:
+    response.set_cookie(name, value, max_age=max_age, httponly=True, secure=not config.DEBUG, samesite="lax", path="/appeals")
+
+
+def _case_page(request: Request, owner: str, case: dict, message: str = "", error: str = "", status_code: int = 200) -> HTMLResponse:
+    view = device_appeals.view(case)
+    return templates.TemplateResponse("web_appeal_case.html", {
+        "request": request, "a": view, "case": case, "message": message, "error": error,
+        "plan": case.get("web_plan"), "has_email": bool(case.get("web_email")),
+        "letter_price": config.WEB_APPEAL_LETTER_CENTS / 100, "all_in_price": config.WEB_APPEAL_ALL_IN_CENTS / 100,
+        "sending": _sending(owner), "prepaid": web_appeals.prepaid_order(case),
+        "meta_robots": "noindex, nofollow",
+    }, status_code=status_code)
+
+
+@router.get("/appeals/case/{appeal_id}", response_class=HTMLResponse)
+async def case_page(request: Request, appeal_id: int):
+    owner, case = _case(request, appeal_id)
+    messages = {"email": "Saved. We'll email you before your deadline.", "sent": "Saved.",
+                "mailed": "Your letter is on its way to the printer. We'll update this page when USPS has it.",
+                "faxed": "Your fax is being sent. This page updates when their fax machine confirms it."}
+    return _case_page(request, owner, case, messages.get(request.query_params.get("done", ""), ""))
+
+
+@router.post("/appeals/case/{appeal_id}/email")
+async def save_email(request: Request, appeal_id: int):
+    owner, case = _case(request, appeal_id)
+    email = str((await request.form()).get("email") or "")
+    if not web_appeals.save_email(appeal_id, email):
+        return _case_page(request, owner, case, error="Enter an email address like name@example.com.", status_code=400)
+    log_audit(action="web_appeal_email_saved", resource_type="device_appeal", resource_id=str(appeal_id))
+    return RedirectResponse(f"/appeals/case/{appeal_id}?done=email", status_code=303)
+
+
+@router.post("/appeals/case/{appeal_id}/checkout")
+async def checkout(request: Request, appeal_id: int):
+    owner, case = _case(request, appeal_id)
+    plan = str((await request.form()).get("plan") or "")
+    if plan not in web_appeals.PLANS:
+        raise HTTPException(400, "Choose a plan")
+    if case.get("unlocked_at"):
+        return RedirectResponse(f"/appeals/case/{appeal_id}/letter", status_code=303)
+    if plan == "all_in" and not any(_sending(owner).values()):
+        return _case_page(request, owner, case, error="Sending for you isn't available right now. The letter is.", status_code=409)
+    if not config.STRIPE_SECRET_KEY:
+        return _case_page(request, owner, case, error="Payments aren't available right now. Please try again later.", status_code=503)
+    if not _check_rate_limit(f"web-appeal-checkout:{_request_client_key(request)}", 20):
+        return _case_page(request, owner, case, error="Too many tries. Try again later.", status_code=429)
+    try:
+        session = web_appeals.checkout(case, plan, success_url=f"{_base()}/appeals/case/{appeal_id}/paid?session_id={{CHECKOUT_SESSION_ID}}",
+                                       cancel_url=f"{_base()}/appeals/case/{appeal_id}", email=case.get("web_email") or "")
+    except (RuntimeError, OSError):
+        return _case_page(request, owner, case, error="We couldn't open the payment page. You haven't been charged.", status_code=502)
+    log_audit(action="web_appeal_checkout", resource_type="device_appeal", resource_id=str(appeal_id), metadata={"plan": plan})
+    return RedirectResponse(session["url"], status_code=303)
+
+
+@router.get("/appeals/case/{appeal_id}/paid")
+async def paid(request: Request, appeal_id: int, session_id: str = ""):
+    """Stripe sends the buyer here. The webhook unlocks the case too; both are safe to repeat."""
+    _, case = _case(request, appeal_id)
+    if session_id and not case.get("unlocked_at"):
+        try:
+            session = payment.get_session(session_id)
+            if int((session.get("metadata") or {}).get("appeal_id") or 0) == appeal_id:
+                web_appeals.record_payment(session)
+        except (RuntimeError, OSError):
+            log.error("Couldn't confirm a web appeal checkout")
+    return RedirectResponse(f"/appeals/case/{appeal_id}/letter", status_code=303)
+
+
+# ── The letter ──
+
+def _letter_page(request: Request, owner: str, case: dict, form: dict, letter_text: str = "", error: str = "",
+                 status_code: int = 200) -> HTMLResponse:
+    view = device_appeals.view(case)
+    recipient = app_routes._split_appeal_address(case.get("appeal_address")) or {}
+    return templates.TemplateResponse("web_appeal_letter.html", {
+        "request": request, "a": view, "case": case, "form": form, "letter_text": letter_text, "error": error,
+        "blanks": mail_letter.blanks_left(letter_text) if letter_text else [], "recipient": {**recipient, **form.get("recipient", {})},
+        "sending": _sending(owner) if web_appeals.includes_sending(case) else {"mail": False, "fax": False},
+        "prepaid": web_appeals.prepaid_order(case), "meta_robots": "noindex, nofollow",
+    }, status_code=status_code)
+
+
+def _form(raw) -> dict:
+    form = {key: " ".join(str(raw.get(key) or "").split())[:80] for key in ("name", "member_id", "claim_number", "fax")}
+    form["attachments"] = [int(value) for value in raw.getlist("attachments") if str(value).isdigit()] if hasattr(raw, "getlist") else []
+    for who in ("sender", "recipient"):
+        form[who] = {field: " ".join(str(raw.get(f"{who}_{field}") or "").split()) for field in mail_routes.ADDRESS_FIELDS}
+    return form
+
+
+@router.get("/appeals/case/{appeal_id}/letter", response_class=HTMLResponse)
+async def letter_page(request: Request, appeal_id: int):
+    owner, case = _case(request, appeal_id)
+    if not case.get("unlocked_at"):
+        return RedirectResponse(f"/appeals/case/{appeal_id}#choose", status_code=303)
+    private = web_appeals.open_private(request.cookies.get(config.WEB_APPEAL_PRIVATE_COOKIE), appeal_id)
+    form = {"name": private.get("patient_name", ""), "member_id": private.get("member_id", ""),
+            "claim_number": private.get("claim_number", ""), "attachments": [item["id"] for item in device_appeals.files(appeal_id)],
+            "sender": {"name": private.get("patient_name", "")}, "recipient": {}, "fax": case.get("appeal_fax") or ""}
+    return _letter_page(request, owner, case, form)
+
+
+@router.post("/appeals/case/{appeal_id}/letter", response_class=HTMLResponse)
+async def write_letter(request: Request, appeal_id: int):
+    owner, case = _case(request, appeal_id)
+    if not case.get("unlocked_at"):
+        return RedirectResponse(f"/appeals/case/{appeal_id}#choose", status_code=303)
+    form = _form(await request.form())
+    try:
+        data = _data(app_routes.letter(appeal_id, {**form, "sender": None, "recipient": None}, device_id=owner))
+    except HTTPException as exc:
+        return _letter_page(request, owner, case, form, error=str(exc.detail), status_code=exc.status_code)
+    return _letter_page(request, owner, case, form, data["letter_text"])
+
+
+@router.post("/appeals/case/{appeal_id}/pdf")
+async def letter_pdf(request: Request, appeal_id: int):
+    owner, _ = _case(request, appeal_id)
+    raw = await request.form()
+    form = _form(raw)
+    try:
+        response = app_routes.pdf(appeal_id, {"letter_text": str(raw.get("letter_text") or ""), "attachments": form["attachments"]},
+                                  device_id=owner)
+    except HTTPException as exc:
+        raise HTTPException(exc.status_code, exc.detail) from exc
+    log_audit(action="web_appeal_pdf", resource_type="device_appeal", resource_id=str(appeal_id))
+    return response
+
+
+@router.post("/appeals/case/{appeal_id}/send")
+async def send(request: Request, appeal_id: int, background: BackgroundTasks):
+    """The all-in plan's mailing or fax: same checks as a paid order in the app, then out it goes."""
+    owner, case = _case(request, appeal_id)
+    raw = await request.form()
+    form = _form(raw)
+    text = str(raw.get("letter_text") or "").strip()
+    channel = raw.get("channel")
+    sending = _sending(owner)
+
+    def fail(message: str, status_code: int = 400) -> HTMLResponse:
+        return _letter_page(request, owner, case, form, text, error=message, status_code=status_code)
+
+    if not web_appeals.includes_sending(case):
+        return fail("Sending is part of the done-for-you plan.", 402)
+    if channel not in ("mail", "fax") or not sending.get(channel):
+        return fail("That way of sending isn't available right now. Download the PDF instead.", 503)
+    if raw.get("consent") != "yes":
+        return fail("Tick the box to confirm the letter and the address are right.")
+    if case.get("sent_on"):
+        return fail("This appeal is already marked as sent.", 409)
+    if any(order["status"] in mail_orders.IN_PROGRESS for order in device_appeals.mail_orders_for(appeal_id)):
+        return fail("This appeal is already on its way.", 409)
+    if not _check_rate_limit(f"web-appeal-send:{owner}", config.MAIL_CHECKS_PER_HOUR):
+        return fail("Too many tries. Try again later.", 429)
+    try:
+        if channel == "fax":
+            final, to, chosen, pages = app_routes._fax_paper(case, {"letter_text": text, "fax": form["fax"], "attachments": form["attachments"]})
+            if pages > config.FAX_MAX_PAGES:
+                return fail(f"We can fax up to {config.FAX_MAX_PAGES} pages. Attach fewer pages.")
+            sender, recipient = {}, {"fax": to}
+        else:
+            final, sender, recipient, chosen, pages = app_routes._paper(case, {"letter_text": text, "sender": form["sender"],
+                                                                               "recipient": form["recipient"], "attachments": form["attachments"]})
+            if pages > config.APPEAL_MAIL_MAX_PAGES:
+                return fail(f"We can mail up to {config.APPEAL_MAIL_MAX_PAGES} pages. Attach fewer pages.")
+            if characters := mail_routes._unprintable(final, sender, recipient):
+                return fail(f"We can't print these characters: {' '.join(characters[:10])}. Use English letters instead.")
+            for address, who in ((sender, "your"), (recipient, "your insurer's")):
+                if mail_routes._check_with_lob(address, owner, request)["result"] == "undeliverable":
+                    return fail(f"USPS can't deliver to {who} address. Check it and try again.")
+        if mail_letter.blanks_left(final):
+            return fail("Fill in the blanks in your letter first.")
+        order_id = web_appeals.send_included(case, final, sender, recipient, [item["id"] for item in chosen], pages, channel)
+    except HTTPException as exc:
+        return fail(str(exc.detail), exc.status_code)
+    except FileExistsError:
+        return fail("Your included sending was already used.", 409)
+    background.add_task(mail_orders.submit, order_id)
+    log_audit(action=f"web_appeal_{channel}_sent", resource_type="device_appeal", resource_id=str(appeal_id), metadata={"pages": pages})
+    return RedirectResponse(f"/appeals/case/{appeal_id}?done={'faxed' if channel == 'fax' else 'mailed'}", status_code=303)
+
+
+# ── After the letter ──
+
+@router.get("/appeals/case/{appeal_id}/text/{kind}")
+async def extra_text(request: Request, appeal_id: int, kind: str):
+    """The hold-my-bill note and the next-level request come with the done-for-you plan; the urgent-call script is free."""
+    owner, case = _case(request, appeal_id)
+    if kind not in ("billing_hold", "next_level", "urgent_call"):
+        raise HTTPException(404, "Not found")
+    if kind != "urgent_call" and not web_appeals.includes_sending(case):
+        return RedirectResponse(f"/appeals/case/{appeal_id}#choose", status_code=303)
+    private = web_appeals.open_private(request.cookies.get(config.WEB_APPEAL_PRIVATE_COOKIE), appeal_id)
+    try:
+        text = _data(app_routes.text_for(appeal_id, kind, {"name": private.get("patient_name", ""),
+                                                           "claim_number": private.get("claim_number", ""),
+                                                           "member_id": private.get("member_id", "")}, device_id=owner))["text"]
+    except HTTPException as exc:
+        text = str(exc.detail)
+    return Response(text, media_type="text/plain; charset=utf-8", headers={"Cache-Control": "no-store"})
+
+
+@router.post("/appeals/case/{appeal_id}/event")
+async def record(request: Request, appeal_id: int):
+    """"I sent it" and "They answered", the same steps as the app."""
+    owner, case = _case(request, appeal_id)
+    raw = await request.form()
+    payload = {key: raw.get(key) for key in ("kind", "channel", "decision", "on") if raw.get(key)}
+    try:
+        app_routes.add_event(appeal_id, payload, device_id=owner)
+    except HTTPException as exc:
+        return _case_page(request, owner, case, error=str(exc.detail), status_code=exc.status_code)
+    if payload.get("kind") == "sent":
+        device_appeals.remove_denial_pages(appeal_id)  # they have their PDF; our copies of the denial go
+    return RedirectResponse(f"/appeals/case/{appeal_id}?done=sent", status_code=303)
+
+
+@router.post("/appeals/case/{appeal_id}/delete")
+async def delete(request: Request, appeal_id: int):
+    owner, _ = _case(request, appeal_id)
+    app_routes.delete(appeal_id, device_id=owner)
+    return RedirectResponse("/appeals/", status_code=303)
+
+
+@router.get("/appeals/unsubscribe/{token}", response_class=HTMLResponse)
+async def unsubscribe(request: Request, token: str):
+    web_appeals.unsubscribe(token)
+    return HTMLResponse("<!doctype html><meta name=viewport content='width=device-width'><title>Unsubscribed</title>"
+                        "<p style='font-family:system-ui;max-width:520px;margin:64px auto;font-size:18px'>"
+                        "You won't get more appeal emails from BillKarma.</p>")

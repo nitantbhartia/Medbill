@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Sales | BillKarma ops{% endblock %}
+{% block content %}
+<div class="bk-wrap" style="padding: 40px 0 80px; max-width: 760px">
+    <h1 class="bk-h2">Sales since {{ s.start }}</h1>
+    <p style="font-size: 32px; font-weight: 800">${{ '{:,.0f}'.format(s.total_cents / 100) }} <span class="bk-muted" style="font-size: 18px; font-weight: 400">of ${{ '{:,.0f}'.format(s.goal_cents / 100) }}</span></p>
+    <div style="height: 10px; background: var(--rule, #eee); border-radius: 5px"><div style="height: 10px; border-radius: 5px; background: var(--ink); width: {{ [100, (s.total_cents * 100 / s.goal_cents)]|min }}%"></div></div>
+    <form method="get" style="margin: 16px 0"><label class="bk-label" for="start">From</label> <input class="bk-input" id="start" type="date" name="start" value="{{ s.start }}" style="width: auto"> <button class="bk-btn-outline" type="submit">Show</button></form>
+    <table class="bk-table" style="width: 100%"><thead><tr><th style="text-align: left">Product</th><th>Sold</th><th style="text-align: right">Amount</th></tr></thead><tbody>
+    {% for r in s.rows %}<tr><td>{{ r.product }}</td><td style="text-align: center">{{ r.count }}</td><td style="text-align: right">${{ '{:,.2f}'.format(r.cents / 100) }}</td></tr>{% endfor %}
+    </tbody></table>
+    <h2 class="bk-h3" style="margin-top: 32px">Web appeals funnel</h2>
+    <p>{{ s.web_appeal_funnel.started }} checked · {{ s.web_appeal_funnel.emails }} gave an email · {{ s.web_appeal_funnel.bought }} bought ({{ s.web_appeal_funnel.letter }} letter, {{ s.web_appeal_funnel.all_in }} done for you)</p>
+    <p class="bk-muted" style="font-size: 13px">Refunded payments are left out. App Store amounts are list prices before Apple's share.</p>
+</div>
+{% endblock %}

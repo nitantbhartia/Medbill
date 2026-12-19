@@ -355,6 +355,10 @@ MOBILE_EVENT_NAMES = {
     "timeline_viewed", "follow_up_started", "reply_recorded",
     "mail_option_viewed", "mail_started", "mail_address_checked", "mail_recipient_confirmed", "mail_review_viewed",
     "mail_checkout_opened", "mail_paid", "mail_canceled",
+    # Appeals tab
+    "appeals_intro_viewed", "appeal_scanned", "appeal_entered", "appeal_checked", "appeal_pages_added", "appeal_pdf_shared",
+    "appeal_sent", "appeal_decision", "appeal_deleted", "appeal_fax_paid", "appeal_helper_invited", "appeal_helper_joined",
+    "referral_shared",
 }
 MOBILE_BILL_TYPES = {"er", "hospital_stay", "surgery", "lab_imaging", "doctor", "other"}
 MOBILE_AMOUNT_BANDS = {"under_500", "500_2k", "2k_10k", "over_10k", "unsure"}
@@ -687,3 +691,17 @@ APPEAL_KEEP_FILES_DAYS = 400  # long enough for an external review after a final
 APPEAL_MAIL_MAX_PAGES = 16
 APPEAL_MAIL_LARGE_FROM_PAGES = 7
 APPEAL_MAIL_LARGE_PRICE_CENTS = int(os.getenv("APPEAL_MAIL_LARGE_PRICE_CENTS", "1999"))
+
+
+# ── Web appeals (/appeals/) ──
+# The letter alone, or everything done for you: the letter, mailed certified or faxed, the hold-my-bill
+# note, the next-level letter if they say no again, and email reminders.
+WEB_APPEAL_LETTER_CENTS = int(os.getenv("WEB_APPEAL_LETTER_CENTS", "1999"))
+WEB_APPEAL_ALL_IN_CENTS = int(os.getenv("WEB_APPEAL_ALL_IN_CENTS", "4900"))
+WEB_APPEAL_COOKIE = "bk_appeals"
+WEB_APPEAL_COOKIE_DAYS = 400
+WEB_APPEAL_PRIVATE_COOKIE = "bk_appeal_private"  # the name and IDs read from the letter, encrypted, for one day
+WEB_APPEAL_SCANS_PER_IP_PER_DAY = int(os.getenv("WEB_APPEAL_SCANS_PER_IP_PER_DAY", "6"))
+WEB_APPEAL_MAX_FILES = 10
+WEB_APPEAL_NUDGE_AFTER_DAYS = 2  # one email to someone who saw their result and gave an email but didn't buy
+WEB_APPEAL_REMIND_DAYS_BEFORE = (14, 3)

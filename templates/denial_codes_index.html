@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+{% import "_macros.html" as seo with context %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Denial codes", "/denial-codes/")]) }}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":{{ og_title | tojson }},"url":"{{ canonical_url }}","description":{{ meta_description | tojson }},"isPartOf":{"@type":"WebSite","name":"BillKarma","url":"{{ request.url.scheme }}://{{ request.url.netloc }}/"}}
+</script>
+{% endblock %}
+
+{% block content %}
+<section class="bk-hero">
+    <div class="bk-wrap">
+        <h1>Insurance denial codes</h1>
+        <p class="bk-lede">The code next to a denied line on your statement says why the plan didn&rsquo;t pay and who it says owes the amount. Find yours below, or <a href="/tools/denial-code-lookup/">type it into the lookup</a>.</p>
+    </div>
+</section>
+
+<div class="bk-wrap" style="padding-top: 8px; padding-bottom: 88px">
+    <section style="margin-top: 40px">
+        <h2 class="bk-h3">How to read a code like CO-50</h2>
+        <p>The letters are the group: <strong>CO</strong> puts the amount on the provider, <strong>PR</strong> on you, <strong>OA</strong> is another adjustment, and <strong>PI</strong> is a cut the plan made. The number is the reason. More in our guide to <a href="/guides/eob-denial-codes-explained/">EOB denial codes</a>.</p>
+    </section>
+    {% for key, items in groups.items() if items %}
+    <section style="margin-top: 48px">
+        <h2 class="bk-h3">{{ results[key][0] }}</h2>
+        <p>{{ results[key][1] }}</p>
+        <ul class="bk-rows" style="margin-top: 14px; border-top: 2px solid var(--ink)">
+            {% for item in items %}
+            <li><a class="bk-row-link" href="/denial-codes/{{ item.slug }}/"><span class="bk-row-title">{{ item.code }}: {{ item.name }}</span><span class="bk-row-sub">{{ item.meaning }}</span></a></li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endfor %}
+
+    {% set appeal_url = "/appeals/start" %}
+    {% include "_appeal_cta.html" %}
+
+    <p style="margin-top: 32px">See also: <a href="/insurance-denials/">claim denial rates by insurer</a> &middot; <a href="/tools/appeal-deadline-calculator/">appeal deadline calculator</a>. Code meanings are our plain-English summaries of the <a href="https://x12.org/codes/claim-adjustment-reason-codes" rel="noopener">X12 Claim Adjustment Reason Codes</a>.</p>
+</div>
+{% endblock %}

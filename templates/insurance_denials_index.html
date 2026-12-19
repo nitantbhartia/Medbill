@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+{% import "_macros.html" as seo with context %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Insurance denials", "/insurance-denials/")]) }}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":{{ og_title | tojson }},"url":"{{ canonical_url }}","description":{{ meta_description | tojson }},"isPartOf":{"@type":"WebSite","name":"BillKarma","url":"{{ request.url.scheme }}://{{ request.url.netloc }}/"}}
+</script>
+{% endblock %}
+
+{% block content %}
+<section class="bk-hero">
+    <div class="bk-wrap">
+        <h1>Claim denial rates by insurer</h1>
+        <p class="bk-lede">How often each insurer selling plans on HealthCare.gov denied in-network claims{% if national %} in {{ national.year }}{% endif %}, as reported to CMS.{% if national %} Across all {{ national.insurers }} insurer filings, {{ "%.1f"|format(national.denial_rate * 100) }}% of in-network claims were denied, and about {{ "%.0f"|format(national.appeal_rate * 1000) }} in every 1,000 denied claims were appealed.{% endif %}</p>
+    </div>
+</section>
+
+<div class="bk-wrap" style="padding-top: 8px; padding-bottom: 88px">
+    <div class="bk-table-box">
+        <table class="bk-table">
+            <thead><tr><th>Insurer</th><th>States</th><th>In-network claims</th><th>Denied</th></tr></thead>
+            <tbody>
+                {% for item in pages %}
+                <tr>
+                    <td><a href="/insurance-denials/{{ item.slug }}/">{{ item.insurer }}</a></td>
+                    <td>{{ item.states | map(attribute="state") | join(", ") }}</td>
+                    <td class="bk-num">{{ "{:,}".format(item.claims) }}</td>
+                    <td class="bk-num">{{ "%.1f"|format(item.denial_rate * 100) }}%</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <p style="margin-top: 12px; font-size: 14px; color: var(--muted)">Source: <a href="{{ source_url }}" rel="noopener">{{ source }}</a>{% if national %}, claims year {{ national.year }}{% endif %}. HealthCare.gov plans only, not job-based, Medicare or Medicaid plans. Insurers with fewer than 1,000 in-network claims, or whose numbers CMS suppressed, are left out. A denial rate describes the past and says nothing about any one claim.</p>
+
+    {% set appeal_url = "/appeals/start" %}
+    {% include "_appeal_cta.html" %}
+
+    <p style="margin-top: 32px">Have a code on your statement? <a href="/denial-codes/">See what your denial code means</a>.</p>
+</div>
+{% endblock %}
