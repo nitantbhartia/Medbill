@@ -372,7 +372,7 @@ MOBILE_EVENT_NAMES = {
     "payment_plan_letter_made",
     "timeline_viewed", "follow_up_started", "reply_recorded",
     "mail_option_viewed", "mail_started", "mail_address_checked", "mail_recipient_confirmed", "mail_review_viewed",
-    "mail_checkout_opened", "mail_paid", "mail_canceled",
+    "mail_checkout_opened", "mail_paid", "mail_canceled", "mail_included_used",
     # Appeals tab
     "appeals_intro_viewed", "appeal_scanned", "appeal_entered", "appeal_from_bill", "appeal_checked", "appeal_pages_added", "appeal_pdf_shared",
     "appeal_sent", "appeal_decision", "appeal_deleted", "appeal_fax_paid", "appeal_helper_invited", "appeal_helper_joined",
@@ -394,6 +394,8 @@ REVENUECAT_SECRET_API_KEY = os.getenv("REVENUECAT_SECRET_API_KEY", "")
 REVENUECAT_WEBHOOK_AUTH = os.getenv("REVENUECAT_WEBHOOK_AUTH", "")
 REVENUECAT_REPORT_PRODUCT_ID = os.getenv("REVENUECAT_REPORT_PRODUCT_ID", "bk_report_unlock")
 REVENUECAT_REPORT_OFFER_PRODUCT_ID = os.getenv("REVENUECAT_REPORT_OFFER_PRODUCT_ID", "bk_report_unlock_offer")
+# The letter and one certified mailing of it, bought together in the app. One purchase mails one letter.
+REVENUECAT_MAILED_PRODUCT_ID = os.getenv("REVENUECAT_MAILED_PRODUCT_ID", "bk_letter_mailed")
 REVENUECAT_PLUS_ENTITLEMENT = os.getenv("REVENUECAT_PLUS_ENTITLEMENT", "plus")
 IOS_APP_ID = os.getenv("IOS_APP_ID", "")
 APP_STORE_ID = os.getenv("APP_STORE_ID", "")

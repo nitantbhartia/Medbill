@@ -2383,6 +2383,19 @@ CREATE INDEX IF NOT EXISTS idx_mail_orders_bill ON mail_orders(bill_id);
 CREATE INDEX IF NOT EXISTS idx_mail_orders_device ON mail_orders(device_id);
 CREATE INDEX IF NOT EXISTS idx_mail_orders_status ON mail_orders(status);
 
+-- One certified mailing bought in the app with the letter. order_id is set while an order uses it and cleared if that
+-- order is refunded, so the person can mail again; refunded_at is set when Apple gives the purchase back unused.
+CREATE TABLE IF NOT EXISTS mail_credits (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    device_id TEXT NOT NULL,
+    bill_id INTEGER,
+    purchase_key TEXT NOT NULL UNIQUE,
+    order_id INTEGER UNIQUE,
+    refunded_at TIMESTAMP,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_mail_credits_bill ON mail_credits(bill_id);
+
 CREATE TABLE IF NOT EXISTS dispute_events (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     bill_id INTEGER NOT NULL REFERENCES bills(id),

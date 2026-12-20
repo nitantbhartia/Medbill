@@ -24,6 +24,8 @@ log = logging.getLogger(__name__)
 
 TEST_TRANSACTION_PREFIX = "test_"
 REPORT_PRODUCTS = (config.REVENUECAT_REPORT_PRODUCT_ID, config.REVENUECAT_REPORT_OFFER_PRODUCT_ID)
+MAILED_PRODUCTS = (config.REVENUECAT_MAILED_PRODUCT_ID,)
+TEST_MAILED_PREFIX = "test_mailed_"
 ACTIVATING_EVENTS = {"INITIAL_PURCHASE", "RENEWAL", "PRODUCT_CHANGE", "UNCANCELLATION"}
 REVENUECAT_TIMEOUT_SECONDS = 15
 V2_MAX_PAGES = 10
@@ -108,14 +110,22 @@ def _in_mock_mode() -> bool:
     return config.ALLOW_TEST_PURCHASES and config.ENV != "production" and not config.REVENUECAT_SECRET_API_KEY
 
 
-def _transaction_is_genuine(device_id: str, transaction_id: str, products: tuple = REPORT_PRODUCTS) -> bool:
+def _transaction_product(device_id: str, transaction_id: str, products: tuple) -> str | None:
+    """Which of these products the device bought in this transaction, or None if it didn't."""
     if _in_mock_mode():
-        return transaction_id.startswith(TEST_TRANSACTION_PREFIX)
+        if not transaction_id.startswith(TEST_TRANSACTION_PREFIX):
+            return None
+        wanted = MAILED_PRODUCTS[0] if transaction_id.startswith(TEST_MAILED_PREFIX) else REPORT_PRODUCTS[0]
+        return wanted if wanted in products else None
     purchases = _fetch_subscriber(device_id).get("non_subscriptions", {})
     for product_id in products:
         if any(p.get("store_transaction_id") == transaction_id for p in purchases.get(product_id, [])):
-            return True
-    return False
+            return product_id
+    return None
+
+
+def _transaction_is_genuine(device_id: str, transaction_id: str, products: tuple = REPORT_PRODUCTS) -> bool:
+    return _transaction_product(device_id, transaction_id, products) is not None
 
 
 def _insert_unlock(bill_id: int, key: str) -> bool:
@@ -140,11 +150,23 @@ def unlock_with_purchase(device_id: str, bill_id: int, transaction_id: str) -> N
         spent = spent or db.execute("SELECT 1 FROM device_appeals WHERE unlock_key = ?", (key,)).fetchone()
     if existing is not None or spent:
         raise HTTPException(409, "This purchase was already used for another bill")
-    if not _transaction_is_genuine(device_id, transaction_id):
+    product = _transaction_product(device_id, transaction_id, REPORT_PRODUCTS + MAILED_PRODUCTS)
+    if not product:
         raise HTTPException(402, "We couldn't verify that purchase")
     if not _claim(key):
         raise HTTPException(409, "This purchase was already used for another bill")
     _insert_unlock(bill_id, key)
+    if product in MAILED_PRODUCTS:
+        with get_db() as db:
+            db.execute("INSERT OR IGNORE INTO mail_credits (device_id, bill_id, purchase_key) VALUES (?, ?, ?)", (device_id, bill_id, key))
+
+
+def mail_credit(device_id: str, bill_id: int) -> int | None:
+    """The unused certified mailing this device bought with this bill's letter, if any."""
+    with get_db() as db:
+        row = db.execute("SELECT id FROM mail_credits WHERE device_id = ? AND bill_id = ? AND order_id IS NULL AND refunded_at IS NULL "
+                         "ORDER BY id LIMIT 1", (device_id, bill_id)).fetchone()
+    return row["id"] if row else None
 
 
 def _claim(key: str) -> bool:
@@ -265,7 +287,7 @@ def handle_webhook_event(event: dict) -> None:
         _set_plus(device_id, True, expires)
     elif kind == "EXPIRATION" and has_plus:
         _set_plus(device_id, False, expires)
-    elif kind == "CANCELLATION" and event.get("product_id") in REPORT_PRODUCTS:
+    elif kind == "CANCELLATION" and event.get("product_id") in REPORT_PRODUCTS + MAILED_PRODUCTS:
         _mark_refunded(event.get("transaction_id") or event.get("original_transaction_id"))
     else:
         log.info("Ignoring RevenueCat event %s", kind)
@@ -279,3 +301,6 @@ def _mark_refunded(transaction_id: str | None) -> None:
             "UPDATE report_unlocks SET status = 'refunded' WHERE stripe_session_id = ?", (f"iap:{transaction_id}",)
         )
         db.execute("UPDATE device_appeals SET unlocked_at = NULL WHERE unlock_key = ?", (f"iap:{transaction_id}",))
+        # A mailing not used yet goes with the purchase. One already printed can't be taken back.
+        db.execute("UPDATE mail_credits SET refunded_at = CURRENT_TIMESTAMP WHERE purchase_key = ? AND order_id IS NULL",
+                   (f"iap:{transaction_id}",))
