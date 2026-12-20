@@ -99,6 +99,7 @@ DELETE_BILL_ROWS = (
     "DELETE FROM hold_call_events WHERE call_id IN (SELECT id FROM hold_calls WHERE bill_id = ?)",
     "DELETE FROM hold_calls WHERE bill_id = ?",
     "DELETE FROM assistance_decisions WHERE bill_id = ?",
+    "DELETE FROM settlement_results WHERE bill_id = ?",
     # A billing office's phone confirmation is about the office, so it stays without the bill; the rest goes with it.
     "DELETE FROM billing_address_reports WHERE bill_id = ? AND source != 'call'",
     "UPDATE billing_address_reports SET bill_id = NULL WHERE bill_id = ?",
