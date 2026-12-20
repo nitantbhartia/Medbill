@@ -119,7 +119,7 @@ def _has_charges(bill_id: int) -> bool:
 def _has_lower_posted_price(bill_id: int) -> bool:
     """The hospital's own price file lists a lower cash price for something on this bill, so there's a request to mail."""
     found = own_price.compare(bill_id)
-    return bool(found and found["over"])
+    return bool(found and found.get("over"))  # no "over" when no hospital matched
 
 
 def _require_a_mailable_bill(device_id: str) -> None:
