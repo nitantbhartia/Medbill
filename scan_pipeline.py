@@ -34,6 +34,18 @@ async def in_background(work, *args):
     return await anyio.to_thread.run_sync(partial(work, *args), limiter=_slots)
 
 
+NO_CHARGES = ("That photo doesn't show any charges. Take a photo of the bill itself: the page with the amounts, "
+              "ideally the itemized list of charges.")
+
+
+def require_charges(extracted: dict) -> None:
+    """A read with no charge lines and no totals is not a bill (a logo, a letter, a blank page). Saying "nothing looks
+    wrong" about it would be false, so it's refused before anything is saved."""
+    totals = (extracted.get("total_charged"), extracted.get("total_patient_owes"))
+    if not (extracted.get("line_items") or []) and not any(t not in (None, 0, 0.0, "") for t in totals):
+        raise ValueError(NO_CHARGES)
+
+
 def extract_pages(images: list[tuple[bytes, str]], text_layer: str | None = None) -> dict:
     """OCR one page, or several pages merged into one bill. Raises scanner errors as-is.
     A PDF's text layer, when there is one, is passed along: its numbers are exact and win over the image."""
@@ -55,6 +67,7 @@ def run_scan(
     """OCR the pages, analyze, save. Returns (bill_id, extracted, analysis)."""
     text_layer = text_layer_check.clean(text_layer) or None
     extracted = extract_pages(images, text_layer) if text_layer else extract_pages(images)
+    require_charges(extracted)
     eob_data = None
     try:
         extracted = scrub_extracted_data(extracted)
