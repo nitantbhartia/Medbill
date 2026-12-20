@@ -11,7 +11,9 @@ from datetime import date
 from fastapi import APIRouter, Depends, HTTPException
 
 import assistance_application
+import assistance_outcomes
 import assistance_policies
+import billing_directory
 import config
 import debt_fighter
 import itemized_request
@@ -89,7 +91,22 @@ async def assistance_check(bill_id: int, payload: dict, device_id: str = Depends
     state_rule = CALIFORNIA_RULE if in_california and percent <= CALIFORNIA_LIMIT else None
     note = f"{OTHER_STATES_NOTE} {RURAL_CA_NOTE}" if in_california else OTHER_STATES_NOTE
     return ok({"fpl_percentage": percent, "eligibility": result["eligibility"], "message": result["message"],
-               "state_rule": state_rule, "note": note, "documents_needed": result["documents_needed"]})
+               "state_rule": state_rule, "note": note, "documents_needed": result["documents_needed"],
+               "hospital_record": assistance_outcomes.hospital_record(billing_directory.facility_for_bill(bill_id)),
+               "decision": assistance_outcomes.for_bill(bill_id)})
+
+
+@router.post("/bills/{bill_id}/assistance-decision")
+async def assistance_decision(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """What the hospital decided on the person's application. It feeds the hospital's record for the next person."""
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    decision = str(payload.get("decision") or "")
+    if decision not in assistance_outcomes.DECISIONS:
+        raise HTTPException(400, "decision must be approved_full, approved_partial, denied or more_info")
+    percent = payload.get("fpl_percentage")
+    assistance_outcomes.record(bill_id, decision, percent if isinstance(percent, int) else None)
+    log_audit(action="mobile_assistance_decision", resource_type="bill", resource_id=str(bill_id), metadata={"decision": decision})
+    return ok({"decision": decision})
 
 
 @router.post("/bills/{bill_id}/assistance-letter")
