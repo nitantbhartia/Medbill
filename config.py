@@ -374,7 +374,7 @@ MOBILE_EVENT_NAMES = {
     "mail_option_viewed", "mail_started", "mail_address_checked", "mail_recipient_confirmed", "mail_review_viewed",
     "mail_checkout_opened", "mail_paid", "mail_canceled", "mail_included_used",
     # Appeals tab
-    "appeals_intro_viewed", "appeal_scanned", "appeal_entered", "appeal_from_bill", "appeal_checked", "appeal_pages_added", "appeal_pdf_shared",
+    "appeals_intro_viewed", "appeals_sample_opened", "appeal_scanned", "appeal_entered", "appeal_from_bill", "appeal_checked", "appeal_pages_added", "appeal_pdf_shared",
     "appeal_sent", "appeal_decision", "appeal_deleted", "appeal_fax_paid", "appeal_helper_invited", "appeal_helper_joined",
     "referral_shared",
 }
