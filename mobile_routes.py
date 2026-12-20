@@ -91,6 +91,28 @@ async def record_event(payload: dict, device_id: str = Depends(mobile_auth.devic
     return ok({"ok": True})
 
 
+# What people call a hospital, against what it's filed under.
+SEARCH_PHRASES = {"mass general": "massachusetts general", "mgh": "massachusetts general", "ucsd": "uc san diego",
+                  "jackson memorial": "jackson health", "hopkins": "johns hopkins", "cedars sinai": "cedars-sinai",
+                  "sloan kettering": "memorial sloan", "msk": "memorial sloan", "upenn": "university of pennsylvania",
+                  "penn medicine": "university of pennsylvania", "nyp": "newyork-presbyterian", "ny presbyterian": "newyork-presbyterian"}
+# A word typed one way can be filed another: "St" or "Saint", "Med" or "Medical".
+SEARCH_WORDS = {"st": ("st", "saint"), "saint": ("saint", "st"), "mt": ("mt", "mount"), "mount": ("mount", "mt"),
+                "univ": ("univ", "university"), "university": ("university", "univ"), "med": ("med", "medical"),
+                "medical": ("medical", "med"), "ctr": ("ctr", "center"), "center": ("center", "ctr"),
+                "hosp": ("hosp", "hospital"), "hospital": ("hospital", "hosp"), "childrens": ("children",),
+                "children's": ("children",), "gen": ("gen", "general"), "general": ("general", "gen")}
+
+
+def _search_terms(query: str) -> list[tuple[str, ...]]:
+    """Each word the name must contain, as the spellings any one of which counts."""
+    text = " ".join(query.lower().replace("\u2019", "'").split())
+    for phrase, filed in SEARCH_PHRASES.items():
+        if text == phrase or text.startswith(phrase + " "):
+            text = filed + text[len(phrase):]
+    return [SEARCH_WORDS.get(word, (word,)) for word in text.split()][:6]
+
+
 @router.get("/hospitals/search")
 async def search_hospitals(q: str = "", device_id: str = Depends(mobile_auth.device_from_request)):
     query = q.strip()
@@ -99,12 +121,17 @@ async def search_hospitals(q: str = "", device_id: str = Depends(mobile_auth.dev
     if not _check_rate_limit(f"m-search:{device_id}", config.MOBILE_SEARCHES_PER_HOUR):
         raise HTTPException(429, "Too many searches. Try again in a bit.")
     token = f"%{query}%"
+    terms = _search_terms(query)
+    # Each word has to start a word in the name, so "st" finds "St Mary" but not "West".
+    starts = ("{}%", "% {}%", "%-{}%", "%({}%")
+    every_word = " AND ".join("(" + " OR ".join("name LIKE ?" for _ in spellings for _ in starts) + ")" for spellings in terms) or "0"
+    word_args = [start.format(spelling) for spellings in terms for spelling in spellings for start in starts]
     with get_db() as db:
         rows = db.execute(
             "SELECT facility_id, name, city, state FROM listed_hospitals "
-            "WHERE name LIKE ? OR city LIKE ? "
-            "ORDER BY CASE WHEN lower(name) LIKE lower(?) THEN 0 ELSE 1 END, name LIMIT ?",
-            (token, token, f"{query}%", config.MOBILE_HOSPITAL_SEARCH_LIMIT),
+            f"WHERE name LIKE ? OR city LIKE ? OR ({every_word}) "
+            "ORDER BY CASE WHEN lower(name) LIKE lower(?) THEN 0 WHEN name LIKE ? THEN 1 ELSE 2 END, name LIMIT ?",
+            (token, token, *word_args, f"{query}%", token, config.MOBILE_HOSPITAL_SEARCH_LIMIT),
         ).fetchall()
     hospitals = [
         {
