@@ -468,7 +468,21 @@ MAIL_PAYMENT_PURPOSE = "mail_letter"
 MAIL_CONSENT_VERSION = "2026-12"
 MAIL_KINDS = {"dispute", "follow_up", "own_price", "assistance", "itemized"}
 # Letters that aren't a dispute: they stay off the dispute timeline, so a follow-up never cites them as the first letter.
-NON_DISPUTE_MAIL_KINDS = {"assistance", "itemized"}  # own_price: asking to be billed at the hospital's posted cash prices; assistance: a charity care application; itemized: a request for the itemized bill
+NON_DISPUTE_MAIL_KINDS = {"assistance", "itemized"}
+# Letters with no bill, whose details live only on the phone: answering a debt collector, and disputing a medical
+# collection with a credit bureau.
+NO_BILL_MAIL_KINDS = {"collector", "credit_bureau"}
+# Where each nationwide credit bureau takes disputes by mail, and its free online dispute page. Kept here so a changed
+# P.O. Box is fixed without an app update. Checked against each bureau's own dispute page, December 2026.
+CREDIT_BUREAUS = [
+    {"id": "equifax", "label": "Equifax", "name": "Equifax Information Services LLC", "line1": "P.O. Box 740256",
+     "city": "Atlanta", "state": "GA", "zip": "30374-0256",
+     "online_url": "https://www.equifax.com/personal/credit-report-services/credit-dispute/"},
+    {"id": "experian", "label": "Experian", "name": "Experian", "line1": "P.O. Box 4500",
+     "city": "Allen", "state": "TX", "zip": "75013", "online_url": "https://www.experian.com/help/dispute-credit/"},
+    {"id": "transunion", "label": "TransUnion", "name": "TransUnion Consumer Solutions", "line1": "P.O. Box 2000",
+     "city": "Chester", "state": "PA", "zip": "19016-2000", "online_url": "https://www.transunion.com/credit-disputes/dispute-your-credit"},
+]  # own_price: asking to be billed at the hospital's posted cash prices; assistance: a charity care application; itemized: a request for the itemized bill
 MAIL_MAX_PAGES = 6  # Lob charges more above this
 MAIL_MAX_TEXT_LEN = 30_000
 MAIL_MAX_TEXT_LINES = 400

@@ -317,6 +317,19 @@ def _collector_letter(payload: dict) -> tuple[str, dict, dict]:
     return mail_letter.prepare_text(text, sender, recipient), sender, recipient
 
 
+def _is_bureau(recipient: dict) -> bool:
+    """The letter goes to one of the bureaus' own dispute addresses, so this route can't mail anything else as a bureau dispute."""
+    def norm(value) -> str:
+        return "".join(ch for ch in str(value or "").upper() if ch.isalnum())
+    return any(norm(recipient.get("line1")) == norm(b["line1"]) and norm(recipient.get("zip"))[:5] == norm(b["zip"])[:5]
+               for b in config.CREDIT_BUREAUS)
+
+
+@router.get("/api/m/credit-bureaus")
+def credit_bureaus(device_id: str = Depends(mobile_auth.device_from_request)):
+    return ok({"bureaus": config.CREDIT_BUREAUS})
+
+
 @router.get("/api/m/collector/mail-options")
 def collector_mail_options(device_id: str = Depends(mobile_auth.device_from_request)):
     return ok({"enabled": mail_orders.is_enabled(), "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
@@ -337,8 +350,9 @@ def collector_mail_preview(payload: dict, device_id: str = Depends(mobile_auth.d
 def create_collector_order(payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     """The person approved this exact text and both addresses. Payment comes first; nothing reaches Lob before it."""
     _require_enabled()
-    if payload.get("kind") != "collector":
-        raise HTTPException(400, "kind must be collector")
+    kind = payload.get("kind")
+    if kind not in config.NO_BILL_MAIL_KINDS:
+        raise HTTPException(400, "kind must be collector or credit_bureau")
     if payload.get("consent_version") != config.MAIL_CONSENT_VERSION:
         raise HTTPException(400, "Update the app to mail a letter.")
     if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
@@ -350,26 +364,28 @@ def create_collector_order(payload: dict, device_id: str = Depends(mobile_auth.d
         raise HTTPException(409, "The letter changed. Review it again before you pay.")
     if mail_letter.blanks_left(text):
         raise HTTPException(400, "Fill in the blanks in your letter first.")
+    if kind == "credit_bureau" and not _is_bureau(recipient):
+        raise HTTPException(400, "A credit report dispute goes to a credit bureau's dispute address.")
     if characters := _unprintable(text, sender, recipient):
         raise HTTPException(400, f"We can't print these characters: {' '.join(characters[:10])}. Use English letters instead.")
     if mail_letter.page_count(text) > config.MAIL_MAX_PAGES:
         raise HTTPException(400, f"Letters can be at most {config.MAIL_MAX_PAGES} pages.")
     with get_db() as db:  # a second try replaces an unpaid first one
-        db.execute("UPDATE mail_orders SET status = 'expired' WHERE device_id = ? AND kind = 'collector' AND status = 'awaiting_payment'",
-                   (device_id,))
+        db.execute("UPDATE mail_orders SET status = 'expired' WHERE device_id = ? AND kind = ? AND status = 'awaiting_payment'",
+                   (device_id, kind))
     disputed = payload.get("disputed")
     disputed = float(disputed) if isinstance(disputed, (int, float)) and not isinstance(disputed, bool) else None
     try:
-        created = mail_orders.create(device_id, None, "collector", text, sender, recipient, disputed)
+        created = mail_orders.create(device_id, None, kind, text, sender, recipient, disputed)
     except mail_orders.payment.CheckoutFailed as exc:
         raise HTTPException(502, "We couldn't open the payment page. You haven't been charged.") from exc
-    log_audit(action="mail_order_created", resource_type="mail_order", resource_id=created["order_id"], metadata={"kind": "collector"})
+    log_audit(action="mail_order_created", resource_type="mail_order", resource_id=created["order_id"], metadata={"kind": kind})
     return ok(created)
 
 
 def _own_order(order_id: str, device_id: str) -> dict:
     order = mail_orders.get_order(order_id)
-    if order and (order.get("appeal_id") or order["kind"] == "collector") and order["device_id"] == device_id:
+    if order and (order.get("appeal_id") or order["kind"] in config.NO_BILL_MAIL_KINDS) and order["device_id"] == device_id:
         return order
     if not order or not order["bill_id"]:
         raise HTTPException(404, "Letter not found")
