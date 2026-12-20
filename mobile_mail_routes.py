@@ -277,9 +277,73 @@ def create_order(request: Request, bill_id: int, payload: dict, background: Back
     return ok(created)
 
 
+# ── Answering a debt collector: the letter isn't tied to a bill, and its details stay on the phone ──────────────
+# Nothing is checked with Lob before payment, since that costs us money and anyone can open the app. The letter goes
+# to Lob only once Stripe has the payment, and a letter Lob can't deliver is refunded.
+
+def _collector_letter(payload: dict) -> tuple[str, dict, dict]:
+    sender, recipient = _address(payload.get("sender"), "Your"), _address(payload.get("recipient"), "The collector's")
+    text = payload.get("letter_text")
+    if not isinstance(text, str) or not text.strip():
+        raise HTTPException(400, "letter_text is missing")
+    if len(text) > config.MAIL_MAX_TEXT_LEN:
+        raise HTTPException(400, "This letter is too long to mail.")
+    return mail_letter.prepare_text(text, sender, recipient), sender, recipient
+
+
+@router.get("/api/m/collector/mail-options")
+def collector_mail_options(device_id: str = Depends(mobile_auth.device_from_request)):
+    return ok({"enabled": mail_orders.is_enabled(), "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
+               "included": False, "recipient": None, "recipient_text": None, "recipient_source": None, "po_box": False, "phone": None})
+
+
+@router.post("/api/m/collector/mail-preview")
+def collector_mail_preview(payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    _require_enabled()
+    if not _check_rate_limit(f"m-collector-preview:{device_id}", config.MAIL_CHECKS_PER_HOUR):
+        raise HTTPException(429, "Too many tries. Try again later.")
+    text, sender, recipient = _collector_letter(payload)
+    return ok({"letter_text": text, "pages": mail_letter.page_count(text), "max_pages": config.MAIL_MAX_PAGES,
+               "blanks": mail_letter.blanks_left(text), "unprintable": _unprintable(text, sender, recipient)})
+
+
+@router.post("/api/m/collector/mail-orders")
+def create_collector_order(payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """The person approved this exact text and both addresses. Payment comes first; nothing reaches Lob before it."""
+    _require_enabled()
+    if payload.get("kind") != "collector":
+        raise HTTPException(400, "kind must be collector")
+    if payload.get("consent_version") != config.MAIL_CONSENT_VERSION:
+        raise HTTPException(400, "Update the app to mail a letter.")
+    if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
+        raise HTTPException(429, f"You can mail {config.MAIL_LETTERS_PER_DAY} letters a day.")
+    if not _check_rate_limit(f"m-mail-order:{device_id}", config.MAIL_CHECKS_PER_HOUR):
+        raise HTTPException(429, "Too many tries. Try again later.")
+    text, sender, recipient = _collector_letter(payload)
+    if text != payload["letter_text"].strip():
+        raise HTTPException(409, "The letter changed. Review it again before you pay.")
+    if mail_letter.blanks_left(text):
+        raise HTTPException(400, "Fill in the blanks in your letter first.")
+    if characters := _unprintable(text, sender, recipient):
+        raise HTTPException(400, f"We can't print these characters: {' '.join(characters[:10])}. Use English letters instead.")
+    if mail_letter.page_count(text) > config.MAIL_MAX_PAGES:
+        raise HTTPException(400, f"Letters can be at most {config.MAIL_MAX_PAGES} pages.")
+    with get_db() as db:  # a second try replaces an unpaid first one
+        db.execute("UPDATE mail_orders SET status = 'expired' WHERE device_id = ? AND kind = 'collector' AND status = 'awaiting_payment'",
+                   (device_id,))
+    disputed = payload.get("disputed")
+    disputed = float(disputed) if isinstance(disputed, (int, float)) and not isinstance(disputed, bool) else None
+    try:
+        created = mail_orders.create(device_id, None, "collector", text, sender, recipient, disputed)
+    except mail_orders.payment.CheckoutFailed as exc:
+        raise HTTPException(502, "We couldn't open the payment page. You haven't been charged.") from exc
+    log_audit(action="mail_order_created", resource_type="mail_order", resource_id=created["order_id"], metadata={"kind": "collector"})
+    return ok(created)
+
+
 def _own_order(order_id: str, device_id: str) -> dict:
     order = mail_orders.get_order(order_id)
-    if order and order.get("appeal_id") and order["device_id"] == device_id:
+    if order and (order.get("appeal_id") or order["kind"] == "collector") and order["device_id"] == device_id:
         return order
     if not order or not order["bill_id"]:
         raise HTTPException(404, "Letter not found")

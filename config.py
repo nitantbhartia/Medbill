@@ -360,7 +360,7 @@ MOBILE_EVENT_NAMES = {
     "waiting_scan_deleted", "waiting_scan_try_now", "waiting_scan_notify",
     "price_check_opened", "price_check_searched", "price_procedure_viewed", "price_hospital_viewed", "price_script_copied", "price_call_tapped", "price_from_bill_tapped",
     "collector_opened", "collector_letter_made", "collector_letter_shared", "collector_letter_copied", "collector_marked_sent",
-    "collector_reminders_on", "collector_cfpb_tapped", "collector_scan_bill_tapped",
+    "collector_reminders_on", "collector_cfpb_tapped", "collector_scan_bill_tapped", "collector_mail_tapped",
     "own_price_shown", "own_price_opened", "own_price_unlock_tapped", "own_price_letter_shared", "own_price_script_copied", "own_price_source_opened", "own_price_mail_tapped",
     "teaser_viewed", "clean_result_viewed",
     "paywall_viewed", "paywall_plan_selected", "paywall_closed", "exit_offer_viewed",

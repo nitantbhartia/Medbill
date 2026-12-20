@@ -176,6 +176,8 @@ def share_bill_with_account(device_id: str, bill_id: int) -> None:
 
 def forget_device(device_id: str) -> None:
     """Remove everything kept about a device itself: events, calls, phone numbers, purchases and its registration."""
+    import mail_orders
+    mail_orders.forget_device_letters(device_id)
     with get_db() as db:
         db.execute("DELETE FROM hold_call_events WHERE call_id IN (SELECT id FROM hold_calls WHERE device_id = ?)", (device_id,))
         db.execute("DELETE FROM bill_access_sessions WHERE session_id = ?", (device_id,))
