@@ -39,9 +39,13 @@ ONE_LINE_ADDRESS = re.compile(r"(?P<street>.+?),\s*(?P<city>[^,]+),\s*(?P<state>
 _checked: dict[tuple, tuple[dict, float]] = {}  # in memory only
 
 
-def _open_bill(device_id: str, bill_id: int) -> dict:
+NO_UNLOCK_KINDS = {"assistance"}  # anyone can apply for financial assistance; the mailing itself is paid first
+
+
+def _open_bill(device_id: str, bill_id: int, kind: str | None = None) -> dict:
     mobile_auth.require_device_bill_access(device_id, bill_id)
-    mobile_purchases.ensure_unlocked(device_id, bill_id)
+    if kind not in NO_UNLOCK_KINDS:
+        mobile_purchases.ensure_unlocked(device_id, bill_id)
     with get_db() as db:
         return dict(db.execute("SELECT * FROM bills WHERE id = ?", (bill_id,)).fetchone())
 
@@ -138,11 +142,14 @@ def _has_lower_posted_price(bill_id: int) -> bool:
     return bool(found and found.get("over"))  # no "over" when no hospital matched
 
 
-def _require_a_mailable_bill(device_id: str) -> None:
+def _require_a_mailable_bill(device_id: str, kind: str | None = None) -> None:
     """Address checks cost us money, so they are only for someone who could mail a letter. A bill with nothing to dispute is
-    unlocked for free, so it doesn't count."""
+    unlocked for free, so it doesn't count, except for a financial assistance application, which needs only a bill. Those
+    checks come out of the smaller budget for people who haven't paid."""
     with get_db() as db:
         bills = [row["bill_id"] for row in db.execute("SELECT bill_id FROM bill_access_sessions WHERE session_id = ? ORDER BY bill_id DESC", (device_id,))]
+    if kind in NO_UNLOCK_KINDS and bills:
+        return
     if any(report.is_unlocked(bill_id) and (_has_charges(bill_id) or _has_lower_posted_price(bill_id)) for bill_id in bills):
         return
     with get_db() as db:
@@ -182,8 +189,8 @@ def make_follow_up(bill_id: int, payload: dict, device_id: str = Depends(mobile_
 
 
 @router.get("/api/m/bills/{bill_id}/mail-options")
-def mail_options(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
-    bill = _open_bill(device_id, bill_id)
+def mail_options(bill_id: int, kind: str | None = None, device_id: str = Depends(mobile_auth.device_from_request)):
+    bill = _open_bill(device_id, bill_id, kind)
     if not mail_orders.is_enabled():
         return ok({"enabled": False, "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
                    "included": False, "recipient": None, "recipient_text": None, "recipient_source": None, "po_box": False, "phone": None})
@@ -193,7 +200,7 @@ def mail_options(bill_id: int, device_id: str = Depends(mobile_auth.device_from_
         text = None  # the last letter to this address was returned, so the person types the right one
     source = None if not text else "bill" if bill.get("billing_address") else "directory"
     return ok({"enabled": True, "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
-               "included": mobile_purchases.mail_credit(device_id, bill_id) is not None, "recipient": _split_address(text), "recipient_text": text, "recipient_source": source,
+               "included": kind not in NO_UNLOCK_KINDS and mobile_purchases.mail_credit(device_id, bill_id) is not None, "recipient": _split_address(text), "recipient_text": text, "recipient_source": source,
                "po_box": bool(PO_BOX.search(text or "")), "phone": contact["phone"]})
 
 
@@ -203,7 +210,7 @@ def check_address(request: Request, payload: dict, device_id: str = Depends(mobi
     _require_enabled()
     if payload.get("agreed_to_share") is not True:
         raise HTTPException(400, "The person must agree before an address is shared with Lob")
-    _require_a_mailable_bill(device_id)
+    _require_a_mailable_bill(device_id, payload.get("kind"))
     if not _check_rate_limit(f"m-mail-check:{device_id}", config.MAIL_CHECKS_PER_HOUR):
         raise HTTPException(429, "Too many address checks. Try again later.")
     return ok(_check_with_lob(_address(payload.get("address"), "The"), device_id, request))
@@ -222,7 +229,7 @@ def _letter_for_paper(payload: dict) -> tuple[str, dict, dict]:
 @router.post("/api/m/bills/{bill_id}/mail-preview")
 def mail_preview(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     """The letter exactly as it will be printed, with anything still to fill in."""
-    _open_bill(device_id, bill_id)
+    _open_bill(device_id, bill_id, payload.get("kind"))
     _require_enabled()
     text, sender, recipient = _letter_for_paper(payload)
     return ok({"letter_text": text, "pages": mail_letter.page_count(text), "max_pages": config.MAIL_MAX_PAGES,
@@ -243,6 +250,9 @@ def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
     if payload["kind"] == "own_price":
         if not _has_lower_posted_price(bill_id):
             raise HTTPException(409, "The hospital's price file doesn't list a lower price for this bill.")
+    elif payload["kind"] in NO_UNLOCK_KINDS:
+        if payload.get("pay_with") == "included":
+            raise HTTPException(402, "Mailing included with a letter is for that letter. Pay for mailing to send this one.")
     elif not _has_charges(bill_id):
         raise HTTPException(409, "This bill has no charges to dispute.")
     if dispute_timeline.is_being_mailed(bill_id):
@@ -255,7 +265,7 @@ def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
 def create_order(request: Request, bill_id: int, payload: dict, background: BackgroundTasks,
                  device_id: str = Depends(mobile_auth.device_from_request)):
     """The person approved this exact text and recipient. Everything the app checked is checked again here."""
-    _open_bill(device_id, bill_id)
+    _open_bill(device_id, bill_id, payload.get("kind"))
     _require_enabled()
     _refuse_unmailable(bill_id, device_id, payload)
     if not _check_rate_limit(f"m-mail-order:{device_id}", config.MAIL_CHECKS_PER_HOUR):

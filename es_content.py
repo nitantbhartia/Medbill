@@ -64,6 +64,7 @@ REASON_LABELS_ES = {
     "quantity_flag": "La cantidad parece incorrecta",
     "benchmark_outlier": "Por encima del cargo típico en su región",
     "eob_mismatch": "No coincide con el estado de cuenta de su seguro (EOB)",
+    "bill_above_eob": "Más de lo que su seguro dice que usted debe",
     "insurer_rate": "Por encima de la tarifa contratada de su seguro",
     "quantity_question": "Cantidad que vale la pena preguntar",
     "price_info": "Precio de lista alto, ya con el descuento de su seguro",

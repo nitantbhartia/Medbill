@@ -137,6 +137,34 @@ def read_check(results: dict) -> str | None:
     return f"The charges we read add up to ${lines:,.0f}, but the bill total reads ${total:,.0f}. Retake the photo if that looks wrong."
 
 
+SURPRISE_BILL_TITLES = {
+    "emergency": "Emergency care is protected",
+    "air_ambulance": "Air ambulances are protected",
+    "ancillary": "Care at an in-network hospital may be protected",
+}
+
+
+def surprise_bill(results: dict) -> dict | None:
+    """No Surprises Act help, free on locked bills too: what the law says and where to complain is public."""
+    found = next((f for f in results["findings"] if f.get("finding_type") == "no_surprises_act"), None)
+    if not found:
+        return None
+    facts = (found.get("parsed_details") or {}).get("facts") or {}
+    kinds = [kind for kind in facts.get("kinds") or ["emergency"] if kind in SURPRISE_BILL_TITLES]
+    return {
+        "kinds": kinds,
+        "title": SURPRISE_BILL_TITLES[kinds[0]] if len(kinds) == 1 else "Surprise-bill protections may apply",
+        "message": found.get("message"),
+        "steps": [
+            "Ask your insurer to confirm the claim was processed at your in-network share.",
+            "Send the provider a letter asking for the same. Your report's letter cites the No Surprises Act.",
+            "Still billed for more? File a free complaint with the No Surprises Help Desk.",
+        ],
+        "help_desk_phone": config.NSA_HELP_DESK_PHONE,
+        "help_desk_url": config.NSA_COMPLAINT_URL,
+    }
+
+
 def denial(bill: dict, device_id: str) -> dict | None:
     """An appealable denial on the bill or its insurance statement, so the app can offer to start an appeal from it."""
     code = bill.get("eob_denial_code")
@@ -198,6 +226,7 @@ def build_bill_view(bill_id: int, device_id: str) -> dict:
         "denial": denial(bill, device_id),
         "marks": marks(results),
         "notices": report_recheck.notices_for(bill_id),
+        "surprise_bill": surprise_bill(results),
         "line_item_count": len(results["line_items"]),
         "has_line_item_codes": any(item.get("cpt_code") for item in results["line_items"]),
     }

@@ -203,7 +203,8 @@ def submit(order_id: int) -> None:
                 log.exception("Mail order %s could not be turned into a PDF", order["public_id"])
                 return _give_up(order, "pdf_failed")
             described = ({"description": "Insurance appeal"} if order.get("appeal_id")
-                         else {"description": "Debt dispute"} if order["kind"] == "collector" else {})
+                         else {"description": "Debt dispute"} if order["kind"] == "collector"
+                         else {"description": "Financial assistance application"} if order["kind"] == "assistance" else {})
             letter = lob_client.create_letter(pdf, json.loads(order["sender_json"]), json.loads(order["recipient_json"]), order["public_id"],
                                               **described)
     except lob_client.LobRejected as exc:

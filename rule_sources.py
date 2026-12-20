@@ -61,7 +61,7 @@ RULES = {
     },
     "RULE_NO_SURPRISES_ACT_HEURISTIC": {
         "kind": "official",
-        "explanation": "Out-of-network emergency care is generally billed at in-network cost sharing under federal law.",
+        "explanation": "Under federal law, out-of-network emergency care, air ambulances, and some care at in-network hospitals are billed at your in-network share.",
         "needs": (),
         "fallback": "",
         "source_name": "CMS: Your medical bill rights",
@@ -74,6 +74,13 @@ RULES = {
         "needs": ("times",),
         "fallback": "The same code, date and amount appear more than once on this bill.",
         "source_name": "Your bill",
+    },
+    "RULE_BILL_ABOVE_EOB": {
+        "kind": "bill",
+        "explanation": "Your insurer's statement says you owe less than this bill asks for.",
+        "needs": (),
+        "fallback": "",
+        "source_name": "Your insurance statement",
     },
     "RULE_EOB_RECONCILIATION": {
         "kind": "bill",

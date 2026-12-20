@@ -69,6 +69,8 @@ def build_dispute_letter(
     if not rows:
         return None
     paragraphs, dates = [], []
+    # The whole-bill comparison is made once; per-line statement mismatches then don't repeat its numbers.
+    whole_bill_cited = any(row["finding_type"] == "bill_above_eob" for row in rows)
     for row in rows:
         detail = json.loads(row["details"] or "{}")
         li = detail.get("line_item") or {}
@@ -81,10 +83,11 @@ def build_dispute_letter(
         if line_date not in dates:
             dates.append(line_date)
         worth_asking = row["severity"] in ("low", "informational") or finding_type in ("quantity_question", "upcoding")
-        if worth_asking and finding_type not in ("eob_mismatch", "upcoding"):
+        if worth_asking and finding_type not in ("eob_mismatch", "upcoding", "bill_above_eob", "no_surprises_act"):
             paragraphs.append(_request_paragraph(finding_type, cpt, desc, billed, line_date))
         else:
-            paragraphs.append(_finding_paragraph(finding_type, cpt, desc, billed, medicare, line_date, detail, bill))
+            cited = {} if whole_bill_cited and finding_type == "eob_mismatch" else bill
+            paragraphs.append(_finding_paragraph(finding_type, cpt, desc, billed, medicare, line_date, detail, cited))
 
     body = "\n\n".join(f"  {i+1}. {p}" for i, p in enumerate(paragraphs))
     sources = _source_footnotes(rows)
@@ -212,13 +215,11 @@ def _finding_paragraph(
             f"records that show why this level was assigned."
         )
 
+    if finding_type == "bill_above_eob":
+        return _above_eob_paragraph(detail.get("facts") or {}, bill or {})
+
     if finding_type == "no_surprises_act":
-        return (
-            "EMERGENCY CARE FROM AN OUT-OF-NETWORK PROVIDER\n\n"
-            "     My bill shows emergency care from an out-of-network provider. The No Surprises Act limits what an insured "
-            "patient owes for emergency care to the in-network share. Please confirm how this claim was handled, and correct "
-            "my balance if it is more than my in-network share."
-        )
+        return _surprise_bill_paragraph(detail.get("facts") or {})
 
     # Default: pricing markup
     units = int(detail.get("units") or 1)
@@ -245,6 +246,48 @@ def _request_paragraph(finding_type: str, cpt: str, desc: str, billed: float, se
         return head + ("This service appears more than once on the same day. Please explain, or provide documentation that it was "
                        "repeated (a repeat test is normally shown with modifier 91). If it was billed in error, please remove the extra charge.")
     return head + "Please explain, or provide documentation for, this charge, and confirm that the code and quantity are correct."
+
+
+NSA_HEADINGS = {"emergency": "EMERGENCY CARE FROM AN OUT-OF-NETWORK PROVIDER",
+                "air_ambulance": "OUT-OF-NETWORK AIR AMBULANCE",
+                "ancillary": "OUT-OF-NETWORK CARE AT AN IN-NETWORK FACILITY"}
+NSA_RULES = {"emergency": "45 CFR 149.110 and 149.410", "air_ambulance": "45 CFR 149.130 and 149.440",
+             "ancillary": "45 CFR 149.120 and 149.420"}
+
+
+def _surprise_bill_paragraph(facts: dict) -> str:
+    kinds = [kind for kind in facts.get("kinds") or ["emergency"] if kind in NSA_HEADINGS]
+    services = " and ".join(facts.get("services") or [])
+    what = {"emergency": "emergency care from an out-of-network provider",
+            "air_ambulance": "an out-of-network air ambulance",
+            "ancillary": f"out-of-network {services or 'services'} that I received at an in-network facility"}
+    described = " and ".join(what[kind] for kind in kinds)
+    rules = "; ".join(NSA_RULES[kind] for kind in kinds)
+    return (
+        f"{' / '.join(NSA_HEADINGS[kind] for kind in kinds)}\n\n"
+        f"     My bill shows {described}. Under the No Surprises Act ({rules}), I owe no more than my in-network "
+        f"cost sharing for this care, and I cannot be billed for the rest. Please confirm how this claim was handled, "
+        f"and correct my balance to my in-network share. If this is not resolved, I will file a complaint with the "
+        f"No Surprises Help Desk (1-800-985-3059)."
+    )
+
+
+def _above_eob_paragraph(facts: dict, bill: dict) -> str:
+    owed = facts.get("eob_owed", bill.get("eob_patient_owes"))
+    billed_owes = facts.get("bill_owed", bill.get("total_patient_owes"))
+    head = "BALANCE IS MORE THAN MY INSURER SAYS I OWE\n\n     "
+    if owed is None or billed_owes is None:
+        return head + ("My insurer's Explanation of Benefits (EOB) shows that I owe less than this bill asks for. Please correct "
+                       "my balance to match my insurer's determination.")
+    eob_date = facts.get("eob_date") or bill.get("eob_date")
+    dated = f" dated {eob_date}" if eob_date else ""
+    return head + (
+        f"My insurer's Explanation of Benefits (EOB){dated} shows my responsibility for this care as ${owed:,.2f}. This bill "
+        f"asks me to pay ${billed_owes:,.2f}, which is ${billed_owes - owed:,.2f} more. If you are in my plan's network, you "
+        f"agreed to accept the plan's allowed amount, and I should not be billed above my share. Please correct my balance "
+        f"to match the EOB, or send me an itemized explanation of the difference, including any amount you believe my "
+        f"insurer still owes."
+    )
 
 
 def _eob_paragraph(cpt: str, desc: str, billed_fmt: str, service_date: str, bill: dict) -> str:
@@ -420,8 +463,11 @@ def _phone_finding_block(
     billed_fmt = f"${billed:,.2f}" if billed else "[charge amount]"
     medicare_fmt = f"${medicare:,.2f}" if medicare else None
     if finding_type == "no_surprises_act":
-        return ('"My bill shows emergency care from an out-of-network provider. Under the No Surprises Act I should owe only my '
-                'in-network share. How was this claim handled, and can you correct my balance if it is more than that?"')
+        return ('"My bill shows out-of-network care that the No Surprises Act covers, so I should owe only my in-network '
+                'share. How was this claim handled, and can you correct my balance if it is more than that?"')
+    if finding_type == "bill_above_eob":
+        return ('"My insurance statement says I owe less than this bill asks for. Can you correct my balance to match the '
+                'statement, or tell me why it\'s different? Is a payment from my insurer still being posted?"')
 
     opening = (
         f'"On {service_date}, I was billed {billed_fmt} for CPT code {cpt} '

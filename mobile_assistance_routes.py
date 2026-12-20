@@ -10,6 +10,7 @@ from datetime import date
 
 from fastapi import APIRouter, Depends, HTTPException
 
+import assistance_application
 import assistance_policies
 import config
 import debt_fighter
@@ -128,6 +129,21 @@ Sincerely,
 {name}"""
     log_audit(action="mobile_assistance_letter", resource_type="bill", resource_id=str(bill_id))
     return ok({"letter": letter, "bill_id": bill_id})
+
+
+@router.post("/bills/{bill_id}/assistance-application")
+async def assistance_application_letter(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """The application as a letter ready to mail, the hospital's own form and policy if we have them, and the deadline."""
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    percent, size = _household(payload)
+    state = _fpl_state(bill_id)
+    percent = _percent_for_state(percent, size, state)
+    documents = debt_fighter.charity_care_for_percent(percent, size, state)["documents_needed"]
+    built = assistance_application.build(bill_id, percent, size, state, documents)
+    if not built:
+        raise HTTPException(404, "Bill not found")
+    log_audit(action="mobile_assistance_application", resource_type="bill", resource_id=str(bill_id))
+    return ok({**built, "bill_id": bill_id, "fpl_percentage": percent})
 
 
 @router.get("/wins")
