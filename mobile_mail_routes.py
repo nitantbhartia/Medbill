@@ -39,7 +39,7 @@ ONE_LINE_ADDRESS = re.compile(r"(?P<street>.+?),\s*(?P<city>[^,]+),\s*(?P<state>
 _checked: dict[tuple, tuple[dict, float]] = {}  # in memory only
 
 
-NO_UNLOCK_KINDS = {"assistance"}  # anyone can apply for financial assistance; the mailing itself is paid first
+NO_UNLOCK_KINDS = {"assistance", "itemized"}  # anyone can apply for financial assistance or ask for the itemized bill; the mailing itself is paid first
 
 
 def _open_bill(device_id: str, bill_id: int, kind: str | None = None) -> dict:

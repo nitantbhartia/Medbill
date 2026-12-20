@@ -204,7 +204,8 @@ def submit(order_id: int) -> None:
                 return _give_up(order, "pdf_failed")
             described = ({"description": "Insurance appeal"} if order.get("appeal_id")
                          else {"description": "Debt dispute"} if order["kind"] == "collector"
-                         else {"description": "Financial assistance application"} if order["kind"] == "assistance" else {})
+                         else {"description": "Financial assistance application"} if order["kind"] == "assistance"
+                         else {"description": "Itemized bill request"} if order["kind"] == "itemized" else {})
             letter = lob_client.create_letter(pdf, json.loads(order["sender_json"]), json.loads(order["recipient_json"]), order["public_id"],
                                               **described)
     except lob_client.LobRejected as exc:
@@ -265,7 +266,7 @@ def _mailed(order: dict, letter: dict) -> None:
     move(order, ("submitting",), "printing", lob_id=letter["id"], tracking_number=letter.get("tracking_number"),
          expected_delivery=letter.get("expected_delivery_date"), cancel_until=stamp(cancel_until), last_error_code=None)
     add_event(order["bill_id"], "printing", "lob", order["id"], external_id=f"{order['public_id']}:printing")
-    if order["bill_id"]:
+    if order["bill_id"] and order["kind"] not in config.NON_DISPUTE_MAIL_KINDS:
         with get_db() as db:
             db.execute("UPDATE bills SET sent_at = ?, sent_channel = 'mail' WHERE id = ?", (stamp(), order["bill_id"]))
     if order.get("appeal_id"):

@@ -466,7 +466,9 @@ FAX_MAX_RETRIES = 3  # Sinch redials a busy or failed line this many times befor
 FAX_WATCH_MINUTES = 10  # a fax with no answer after this long is looked up every hour
 MAIL_PAYMENT_PURPOSE = "mail_letter"
 MAIL_CONSENT_VERSION = "2026-12"
-MAIL_KINDS = {"dispute", "follow_up", "own_price", "assistance"}  # own_price: asking to be billed at the hospital's posted cash prices; assistance: a charity care application
+MAIL_KINDS = {"dispute", "follow_up", "own_price", "assistance", "itemized"}
+# Letters that aren't a dispute: they stay off the dispute timeline, so a follow-up never cites them as the first letter.
+NON_DISPUTE_MAIL_KINDS = {"assistance", "itemized"}  # own_price: asking to be billed at the hospital's posted cash prices; assistance: a charity care application; itemized: a request for the itemized bill
 MAIL_MAX_PAGES = 6  # Lob charges more above this
 MAIL_MAX_TEXT_LEN = 30_000
 MAIL_MAX_TEXT_LINES = 400
