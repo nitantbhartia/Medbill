@@ -25,6 +25,7 @@ from mobile_hold_routes import router as mobile_hold_router
 from mobile_mail_routes import router as mobile_mail_router
 from mobile_appeal_routes import callback_router as fax_callback_router
 from mobile_appeal_routes import router as mobile_appeal_router
+from mobile_price_routes import router as mobile_price_router
 from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
 from mobile_purchase_routes import router as mobile_purchase_router
 from mobile_account_routes import router as mobile_account_router
@@ -105,6 +106,7 @@ app.include_router(mobile_hold_router)
 app.include_router(mobile_purchase_router)
 app.include_router(mobile_mail_router)
 app.include_router(mobile_appeal_router)
+app.include_router(mobile_price_router)
 app.include_router(fax_callback_router)
 app.include_router(mobile_account_router)
 app.include_router(advocacy_router)
