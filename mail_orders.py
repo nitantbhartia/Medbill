@@ -195,14 +195,15 @@ def submit(order_id: int) -> None:
         # and it forgets idempotency keys after a day.
         letter = lob_client.find_letter(order["public_id"]) if order["attempts"] else None
         if not letter:
-            if reason := _why_not_mail(order):
+            if reason := _why_not_mail(order) or _undeliverable_collector_letter(order):
                 return _give_up(order, reason)
             try:
                 pdf = mail_letter.make_pdf(order["letter_text"], _attachment_paths(order))
             except Exception:  # any rendering problem means we can't mail it, so the person gets their money back
                 log.exception("Mail order %s could not be turned into a PDF", order["public_id"])
                 return _give_up(order, "pdf_failed")
-            described = {"description": "Insurance appeal"} if order.get("appeal_id") else {}
+            described = ({"description": "Insurance appeal"} if order.get("appeal_id")
+                         else {"description": "Debt dispute"} if order["kind"] == "collector" else {})
             letter = lob_client.create_letter(pdf, json.loads(order["sender_json"]), json.loads(order["recipient_json"]), order["public_id"],
                                               **described)
     except lob_client.LobRejected as exc:
@@ -217,6 +218,19 @@ def submit(order_id: int) -> None:
             finish_cancel(order)
         except lob_client.LobUnavailable:
             pass  # tried again every few minutes
+
+
+def _undeliverable_collector_letter(order: dict) -> str | None:
+    """A collector letter's addresses aren't checked before payment (checking costs us money), so they're checked now.
+    An address USPS can't deliver to means a refund instead of a letter that comes back."""
+    if order["kind"] != "collector":
+        return None
+    if not order["sender_json"] or not order["recipient_json"]:
+        return "forgotten"  # the person deleted their data before it went out
+    for field in ("sender_json", "recipient_json"):
+        if lob_client.verify_address(json.loads(order[field]))["deliverability"] == "undeliverable":  # LobUnavailable: tried again later
+            return "undeliverable_address"
+    return None
 
 
 def _attachment_paths(order: dict) -> list[str]:
@@ -390,6 +404,24 @@ def record_chargeback_closed(dispute: dict) -> None:
         db.execute("UPDATE mail_orders SET chargeback_at = NULL WHERE id = ?", (order["id"],))
     if move(order, ("refunded",), "refund_pending"):
         refund(order["id"])
+
+
+def forget_device_letters(device_id: str) -> None:
+    """The person deleted their data: stop their collector letters if we still can and wipe the text and addresses.
+    The payment record stays."""
+    with get_db() as db:
+        orders = [dict(row) for row in db.execute("SELECT * FROM mail_orders WHERE device_id = ? AND kind = 'collector'", (device_id,)).fetchall()]
+    for order in orders:
+        move(order, ("awaiting_payment",), "expired")
+        if order["status"] in IN_PROGRESS:
+            move(order, ("submitting",), "submitting", cancel_requested_at=stamp())  # stopped as soon as Lob answers
+            try:
+                cancel(order)
+            except lob_client.LobUnavailable:
+                pass  # already with the printer: it goes out, but we keep nothing
+    with get_db() as db:
+        db.execute("UPDATE mail_orders SET device_id = NULL, letter_text = NULL, sender_json = NULL, recipient_json = NULL, disputed = NULL "
+                   "WHERE device_id = ? AND kind = 'collector'", (device_id,))
 
 
 def forget_bill(bill_id: int) -> bool:

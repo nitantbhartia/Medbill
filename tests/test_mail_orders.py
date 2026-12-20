@@ -29,7 +29,7 @@ class FakeLob:
         self.created, self.canceled, self.fail, self.deliverability, self.scans = {}, [], None, "deliverable", []
         self.sent_addresses = []
 
-    def create_letter(self, pdf, sender, recipient, order_id):
+    def create_letter(self, pdf, sender, recipient, order_id, description=None):
         assert pdf.startswith(b"%PDF")
         self.sent_addresses.append((sender, recipient))
         if self.fail:
