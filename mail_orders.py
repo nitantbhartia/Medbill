@@ -204,6 +204,7 @@ def submit(order_id: int) -> None:
                 return _give_up(order, "pdf_failed")
             described = ({"description": "Insurance appeal"} if order.get("appeal_id")
                          else {"description": "Debt dispute"} if order["kind"] == "collector"
+                         else {"description": "Credit report dispute"} if order["kind"] == "credit_bureau"
                          else {"description": "Financial assistance application"} if order["kind"] == "assistance"
                          else {"description": "Itemized bill request"} if order["kind"] == "itemized" else {})
             letter = lob_client.create_letter(pdf, json.loads(order["sender_json"]), json.loads(order["recipient_json"]), order["public_id"],
@@ -225,7 +226,7 @@ def submit(order_id: int) -> None:
 def _undeliverable_collector_letter(order: dict) -> str | None:
     """A collector letter's addresses aren't checked before payment (checking costs us money), so they're checked now.
     An address USPS can't deliver to means a refund instead of a letter that comes back."""
-    if order["kind"] != "collector":
+    if order["kind"] not in config.NO_BILL_MAIL_KINDS:
         return None
     if not order["sender_json"] or not order["recipient_json"]:
         return "forgotten"  # the person deleted their data before it went out
@@ -412,7 +413,7 @@ def forget_device_letters(device_id: str) -> None:
     """The person deleted their data: stop their collector letters if we still can and wipe the text and addresses.
     The payment record stays."""
     with get_db() as db:
-        orders = [dict(row) for row in db.execute("SELECT * FROM mail_orders WHERE device_id = ? AND kind = 'collector'", (device_id,)).fetchall()]
+        orders = [dict(row) for row in db.execute("SELECT * FROM mail_orders WHERE device_id = ? AND kind IN ('collector', 'credit_bureau')", (device_id,)).fetchall()]
     for order in orders:
         move(order, ("awaiting_payment",), "expired")
         if order["status"] in IN_PROGRESS:
@@ -423,7 +424,7 @@ def forget_device_letters(device_id: str) -> None:
                 pass  # already with the printer: it goes out, but we keep nothing
     with get_db() as db:
         db.execute("UPDATE mail_orders SET device_id = NULL, letter_text = NULL, sender_json = NULL, recipient_json = NULL, disputed = NULL "
-                   "WHERE device_id = ? AND kind = 'collector'", (device_id,))
+                   "WHERE device_id = ? AND kind IN ('collector', 'credit_bureau')", (device_id,))
 
 
 def forget_bill(bill_id: int) -> bool:
