@@ -100,4 +100,15 @@ def to_e164(number: str) -> str | None:
         digits = digits[1:]
     if len(digits) != 10 or digits[0] in "01" or digits[3] in "01":
         return None
+    if digits[:3] in NOT_US_OR_CANADA or digits[3:6] in PREMIUM_EXCHANGES:
+        return None
     return "+1" + digits
+
+
+# Area codes in the +1 system that are other countries (mostly the Caribbean), plus premium and non-geographic codes.
+# Calls there can cost far more than a US fax, and a fax that fails is refunded.
+NOT_US_OR_CANADA = frozenset({
+    "242", "246", "264", "268", "284", "345", "441", "473", "649", "658", "664", "721", "758", "767", "784", "809", "829",
+    "849", "868", "869", "876", "500", "521", "522", "533", "544", "566", "577", "588", "600", "700", "900",
+})
+PREMIUM_EXCHANGES = frozenset({"976"})

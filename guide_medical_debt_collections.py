@@ -49,16 +49,16 @@ register("medical-debt-collections-rights", {
   <li>Proof they are licensed to collect in your state</li>
   <li>The date the debt was incurred and a calculation of any fees added</li>
 </ul>
-<p>If they cannot validate, they must stop collecting and cannot report the debt to credit bureaus.</p>
+<p>If you dispute in writing within 30 days of the validation notice, the collector must stop collecting until it mails you verification (15 U.S.C. 1692g(b)). If it reports the debt to a credit bureau, it must note that you dispute it.</p>
 
 {_embed(mode="cost", title="Look Up What Your Procedure Should Cost", subtitle="See Medicare benchmark rates before you negotiate")}
 
-<h2>The 2023 Credit Bureau Changes</h2>
-<p>Equifax, Experian, and TransUnion made sweeping changes to medical debt reporting in 2023:</p>
+<h2>The 2022&ndash;2023 Credit Bureau Changes</h2>
+<p>Equifax, Experian, and TransUnion changed how they report medical debt in two steps:</p>
 <ul>
-  <li><strong>Paid collections removed immediately.</strong> Pay or settle a medical collection and it disappears from your credit report—no waiting seven years.</li>
-  <li><strong>Under $500 no longer reported.</strong> Unpaid medical collections below $500 are not included on reports from any of the three major bureaus.</li>
-  <li><strong>12-month grace period.</strong> Medical debts cannot appear on your report until at least 12 months after entering collections, giving you a full year to resolve insurance disputes or billing errors.</li>
+  <li><strong>Paid collections removed (since July 2022).</strong> Once a medical collection is paid or settled, the bureaus remove it; you don&rsquo;t wait seven years. Check your reports afterwards, because removal isn&rsquo;t always instant.</li>
+  <li><strong>Under $500 no longer reported (since April 2023).</strong> Unpaid medical collections below $500 are not included on reports from any of the three major bureaus.</li>
+  <li><strong>12-month grace period (since July 2022).</strong> Medical debts cannot appear on your report until at least 12 months after entering collections, giving you a full year to resolve insurance disputes or billing errors.</li>
 </ul>
 <p>If you have old paid medical collections still showing, dispute them directly with each bureau—they must be removed under current rules.</p>
 

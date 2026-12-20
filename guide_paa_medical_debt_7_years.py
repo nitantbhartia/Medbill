@@ -9,7 +9,7 @@ GUIDE = {
     "faqs": [
         {"q": "Does medical debt go away after 7 years?", "a": "Medical debt falls off your credit report after 7 years under the Fair Credit Reporting Act (FCRA) — but the debt itself is not legally forgiven. The hospital or collections agency can still attempt to collect, though depending on your state's statute of limitations, they may lose the right to sue you to collect it."},
         {"q": "What is the statute of limitations on medical debt?", "a": "The statute of limitations on medical debt varies by state, typically 3–6 years from the date of last payment or last activity. After this period expires, creditors cannot sue you in court to collect. However, they can still contact you and report the debt to credit bureaus (until the 7-year FCRA limit)."},
-        {"q": "Does medical debt still affect my credit score?", "a": "Medical debt under $500 was removed from all three major credit bureaus (Equifax, Experian, TransUnion) as of 2023 and no longer appears on credit reports. Debt over $500 can still be reported, but only after a 12-month grace period. Paid medical collections are also removed immediately."},
+        {"q": "Does medical debt still affect my credit score?", "a": "Since April 2023, the three major credit bureaus (Equifax, Experian, TransUnion) don't report medical collections under $500. Larger ones can still be reported, but only after a 12-month grace period, and since July 2022 paid medical collections are removed."},
         {"q": "Can I be sued for old medical debt?", "a": "If the statute of limitations in your state has expired, creditors legally cannot sue you in court to collect. But be careful: making a payment on old debt — even $1 — can restart the statute of limitations clock in many states, giving creditors a fresh window to sue. If you're dealing with old debt, consult a consumer law attorney before making any payment."},
     ],
     "body": """<p class="lead">Medical debt is NOT automatically forgiven after 7 years. The 7-year rule is about your <em>credit report</em>, not the debt itself. After 7 years, the collection account falls off your credit file — but the underlying debt still exists and, depending on your state, may still be collectible.</p>
@@ -19,7 +19,7 @@ GUIDE = {
 <p>Effective 2023, the three major credit bureaus changed their policies:</p>
 <ul>
   <li>Medical collections under $500 are no longer reported at all</li>
-  <li>Paid medical collections are removed immediately from credit reports</li>
+  <li>Paid medical collections are removed from credit reports (since July 2022)</li>
   <li>Unpaid medical collections over $500 can still be reported — but only after a 12-month waiting period</li>
 </ul>
 

@@ -308,8 +308,8 @@ TOOLS: list[dict[str, Any]] = [
             "depends": {
                 "headline": "The time limit depends on your debt.",
                 "body": "Ask the collector what you signed and when the clock started. Avoid paying until you know.",
-                "primary_label": "Send a Debt Validation Letter",
-                "primary_url": "/collection-notice",
+                "primary_label": "Get a Debt Validation Letter",
+                "primary_url": "/guides/debt-validation-letter-medical-debt/",
             },
             "expired": {
                 "headline": "The time limit to sue may have passed.",

@@ -37,7 +37,7 @@
         <div>
             <h2 class="bk-h2">What it costs</h2>
             <p><strong>Nothing for partners.</strong> No contract, no fee, no data sharing.</p>
-            <p>The check is free for the person. If they want BillKarma to write the appeal letter, it is ${{ '%.2f'|format(letter_price) }}; for ${{ '%.0f'|format(all_in_price) }} we also send it by certified mail or fax. They decide on BillKarma&rsquo;s site, never inside your page.</p>
+            <p>The check is free for the person. If they want BillKarma to write the appeal letter, it is ${{ '%.2f'|format(letter_price) }}; for ${{ ('%.2f'|format(all_in_price)).replace('.00', '') }} we also send it by certified mail or fax. They decide on BillKarma&rsquo;s site, never inside your page.</p>
         </div>
         <div>
             <h2 class="bk-h2">Privacy</h2>

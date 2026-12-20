@@ -105,7 +105,7 @@ register("debt-validation-letter-medical-debt", {
     <tbody>
         <tr><td>Day 0</td><td>You receive the validation notice</td><td>Note the date you received it and the dispute end date printed on it</td></tr>
         <tr><td>Day 1-5</td><td>Review the notice, compare to your original bill</td><td>Gather your hospital bill, EOB, and any payment records</td></tr>
-        <tr><td>Day 5-10</td><td>Prepare your validation letter</td><td>Use our <a href="/collection-notice">letter generator</a> or the template below</td></tr>
+        <tr><td>Day 5-10</td><td>Prepare your validation letter</td><td>Use the BillKarma iPhone app or the template below</td></tr>
         <tr><td>Day 10-15</td><td>Send via certified mail</td><td>Keep the tracking number and return receipt</td></tr>
         <tr><td>Day 30</td><td>The 30-day period ends. Use the end date printed on the notice</td><td>Make sure the collector has your letter by this date</td></tr>
     </tbody>
@@ -174,7 +174,7 @@ register("debt-validation-letter-medical-debt", {
     </div>
 </div>
 
-<p>Want a complete, ready-to-mail letter? Our <a href="/collection-notice">debt validation letter generator</a> creates a legally formatted letter with your specific details, ready to print or mail via certified USPS.</p>
+<p>Want a complete, ready-to-mail letter? The BillKarma iPhone app writes a validation letter with your details, free, ready to print and mail yourself.</p>
 
 <div class="key-takeaway">
     <strong>Don't know the CPT codes on your bill?</strong> Use our <a href="/calculator">free calculator</a> to look up any medical billing code &mdash; see what Medicare pays and compare it to what you were charged, so you know exactly what to dispute.
@@ -192,7 +192,7 @@ register("debt-validation-letter-medical-debt", {
     <li><strong>Save the returned green card</strong> when it arrives — this proves delivery date</li>
 </ol>
 
-<p>Alternatively, our <a href="/collection-notice">letter generator</a> handles printing and certified mailing through USPS for $19, including tracking notifications sent to your email.</p>
+<p>Or the BillKarma iPhone app can print and send it by Certified Mail for $14.99, with tracking.</p>
 
 <h2 id="after-sending">7. What happens after you send it</h2>
 
@@ -257,7 +257,7 @@ register("debt-validation-letter-medical-debt", {
 
     <div class="faq-item">
         <h3>Should I send a debt validation letter by certified mail?</h3>
-        <p>Always. Certified mail with return receipt requested creates legal proof that the collector received your letter and the exact date of delivery. Without this proof, the collector can claim they never received it. The cost is approximately $7-8 at the post office. Keep the tracking receipt and the returned green card as evidence. Our <a href="/collection-notice">letter generator</a> handles certified mailing automatically.</p>
+        <p>Always. Certified mail with return receipt requested creates legal proof that the collector received your letter and the exact date of delivery. Without this proof, the collector can claim they never received it. The cost is approximately $7-8 at the post office. Keep the tracking receipt and the returned green card as evidence. The BillKarma iPhone app can also send it by Certified Mail for $14.99.</p>
     </div>
 </div>
 

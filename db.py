@@ -2168,6 +2168,13 @@ CREATE TABLE IF NOT EXISTS spent_purchases (
     purchase_key TEXT PRIMARY KEY
 );
 
+-- Bills whose verified saving has already earned free Plus (once per bill).
+CREATE TABLE IF NOT EXISTS verify_rewards (
+    bill_id INTEGER PRIMARY KEY,
+    statement_hash TEXT UNIQUE,
+    granted_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
 -- Private links that open one paid report on any device. Only a hash of the link is kept.
 CREATE TABLE IF NOT EXISTS report_links (
     token_hash TEXT PRIMARY KEY,

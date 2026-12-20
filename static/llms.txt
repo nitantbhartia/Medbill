@@ -3,8 +3,9 @@
 
 ## About BillKarma
 
-BillKarma is a free medical bill checker and flat-fee dispute service for US
-patients. It checks hospital and physician bills against federal Medicare
+BillKarma is a free medical bill checker for US patients. The full report, with a
+dispute letter and phone script, is $19.99; Certified Mail is an optional $14.99
+in the iPhone app. Patients send the letter themselves or have it mailed. It checks hospital and physician bills against federal Medicare
 pricing benchmarks. Not affiliated with Credit Karma or any credit-score or
 personal-finance app.
 

@@ -4,18 +4,18 @@ from guides import register, _embed
 
 register("billkarma-vs-goodbill-medical-bills", {
     "title": "BillKarma vs Goodbill: Hospital Bill Services Compared",
-    "meta_description": "Goodbill takes 20% of savings (max $1,000), nothing upfront. BillKarma charges $29-$149 flat, refunded if not reduced in 45 days. Which fits your bill.",
+    "meta_description": "Goodbill takes 20% of savings (max $1,000), nothing upfront. BillKarma checks your bill free and writes the dispute for $19.99. Which fits your bill.",
     "published": "2026-11-11",
     "author": "BillKarma Team",
     "category": "Negotiating Bills",
     "faqs": [
         {
             "q": "What is the main difference between BillKarma and Goodbill?",
-            "a": "Goodbill negotiates your hospital bill and charges 20% of the savings, capped at $1,000, only if a settlement is reached. BillKarma checks every charge against Medicare rates and sends a written dispute for a flat $29 to $149, refunded if the bill isn't reduced within 45 days.",
+            "a": "Goodbill negotiates your hospital bill and charges 20% of the savings, capped at $1,000, only if a settlement is reached. BillKarma checks every charge against Medicare rates and writes the dispute letter and phone script for $19.99. You send it, or have it sent by Certified Mail for $14.99 in the iPhone app.",
         },
         {
             "q": "Does Goodbill charge anything upfront?",
-            "a": "No. Goodbill's help center says it charges a fee only if an offer is negotiated with the hospital, and a patient can decline the offer at no cost. BillKarma charges its flat fee when it sends the dispute and refunds it if the bill isn't reduced within 45 days.",
+            "a": "No. Goodbill's help center says it charges a fee only if an offer is negotiated with the hospital, and a patient can decline the offer at no cost. BillKarma's check is free and shows what it found before you pay. The $19.99 report is paid up front and isn't tied to the outcome.",
         },
         {
             "q": "What bills does Goodbill not handle?",
@@ -31,7 +31,7 @@ register("billkarma-vs-goodbill-medical-bills", {
         },
     ],
     "body": f"""
-<p class="lead"><strong>Short answer:</strong> <a href="https://www.goodbill.com" target="_blank" rel="noopener">Goodbill</a> suits you if you want a company to negotiate a hospital bill and you don't want to pay anything unless it gets an offer. BillKarma suits you if you want every charge checked and a written dispute sent for a flat fee you can see in advance.</p>
+<p class="lead"><strong>Short answer:</strong> <a href="https://www.goodbill.com" target="_blank" rel="noopener">Goodbill</a> suits you if you want a company to negotiate a hospital bill and you don't want to pay anything unless it gets an offer. BillKarma suits you if you want every charge checked free and a written dispute for a price you see in advance ($19.99).</p>
 
 <p>We make BillKarma, so read this with that in mind. Every fact about Goodbill below comes from Goodbill's own help center, checked in November 2026, and we say plainly where Goodbill is the better choice.</p>
 
@@ -55,13 +55,13 @@ register("billkarma-vs-goodbill-medical-bills", {
         <tr><th></th><th>Goodbill</th><th>BillKarma</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>How it works</strong></td><td>Analyzes the hospital bill for coding errors and pricing gaps, then negotiates with the hospital</td><td>Checks every line against Medicare rates, writes a dispute letter, sends it by certified mail, follows up</td></tr>
+        <tr><td><strong>How it works</strong></td><td>Analyzes the hospital bill for coding errors and pricing gaps, then negotiates with the hospital</td><td>Checks every line against Medicare rates, writes a dispute letter and phone script; you send it, or the iPhone app mails it by Certified Mail and reminds you to follow up</td></tr>
         <tr><td><strong>Bills it takes</strong></td><td>Hospital bills only; not bills in collections or already paid</td><td>Hospital and facility bills of any size</td></tr>
-        <tr><td><strong>Fee</strong></td><td>20% of savings, capped at $1,000</td><td>Flat: $29 (under $1k), $49 ($1k&ndash;$5k), $99 ($5k&ndash;$20k), $149 (over $20k)</td></tr>
+        <tr><td><strong>Fee</strong></td><td>20% of savings, capped at $1,000</td><td>Free bill check; $19.99 for the full report, dispute letter and phone script; optional Certified Mail for $14.99 in the iPhone app</td></tr>
         <tr><td><strong>Paid when</strong></td><td>Only if an offer is negotiated with the hospital</td><td>When the dispute is sent</td></tr>
-        <tr><td><strong>If nothing is saved</strong></td><td>No fee</td><td>Fee refunded if not reduced within 45 days</td></tr>
+        <tr><td><strong>If nothing is saved</strong></td><td>No fee</td><td>The check is free; the $19.99 report is not refunded based on the outcome</td></tr>
         <tr><td><strong>What you provide</strong></td><td>Authorization for your hospital records, plus insurance and medical record details</td><td>A photo or PDF of the itemized bill</td></tr>
-        <tr><td><strong>Follow-up</strong></td><td>Negotiation by Goodbill</td><td>Automatic follow-ups on days 7, 14, 30, 45</td></tr>
+        <tr><td><strong>Follow-up</strong></td><td>Negotiation by Goodbill</td><td>You follow up; the app reminds you when to check for a reply</td></tr>
     </tbody>
 </table>
 
@@ -92,8 +92,8 @@ register("billkarma-vs-goodbill-medical-bills", {
 <h2 id="goodbill-better">3. When Goodbill is the better choice</h2>
 
 <ul>
-    <li><strong>You want to risk nothing.</strong> Goodbill charges only if it reaches an offer, and you can decline the offer without paying. BillKarma's fee is paid up front and refunded after 45 days if the bill isn't reduced.</li>
-    <li><strong>You want a company to do the negotiating.</strong> Goodbill negotiates with the hospital for you. BillKarma sends written disputes and follow-ups; it doesn't negotiate by phone.</li>
+    <li><strong>You want to risk nothing.</strong> Goodbill charges only if it reaches an offer, and you can decline the offer without paying. BillKarma's check is free, but the $19.99 report is paid up front whatever the hospital decides.</li>
+    <li><strong>You want a company to do the negotiating.</strong> Goodbill negotiates with the hospital for you. BillKarma writes the dispute and a phone script; you make the call. It doesn't negotiate for you.</li>
     <li><strong>The overcharge isn't a clear error.</strong> If the case rests on pricing and negotiation, not a duplicate or wrong quantity, a negotiator is the closer fit.</li>
 </ul>
 
@@ -119,11 +119,11 @@ register("billkarma-vs-goodbill-medical-bills", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the main difference between BillKarma and Goodbill?</h3>
-        <p>Goodbill negotiates your hospital bill and charges 20% of the savings, capped at $1,000, only if a settlement is reached. BillKarma checks every charge against Medicare rates and sends a written dispute for a flat $29 to $149, refunded if the bill isn't reduced within 45 days.</p>
+        <p>Goodbill negotiates your hospital bill and charges 20% of the savings, capped at $1,000, only if a settlement is reached. BillKarma checks every charge against Medicare rates and writes the dispute letter and phone script for $19.99. You send it, or have it sent by Certified Mail for $14.99 in the iPhone app.</p>
     </div>
     <div class="faq-item">
         <h3>Does Goodbill charge anything upfront?</h3>
-        <p>No. Goodbill's help center says it charges a fee only if an offer is negotiated with the hospital, and a patient can decline the offer at no cost. BillKarma charges its flat fee when it sends the dispute and refunds it if the bill isn't reduced within 45 days.</p>
+        <p>No. Goodbill's help center says it charges a fee only if an offer is negotiated with the hospital, and a patient can decline the offer at no cost. BillKarma's check is free and shows what it found before you pay. The $19.99 report is paid up front and isn't tied to the outcome.</p>
     </div>
     <div class="faq-item">
         <h3>What bills does Goodbill not handle?</h3>

@@ -7,6 +7,7 @@ from fastapi.templating import Jinja2Templates
 from fastapi.responses import HTMLResponse, RedirectResponse, Response, JSONResponse
 from fastapi.middleware.gzip import GZipMiddleware
 
+import body_limit
 import config
 import secrets
 import payer_rates
@@ -97,6 +98,12 @@ class _CachedStaticFiles(StaticFiles):
 _docs = {} if config.ENV != "production" else {"docs_url": None, "redoc_url": None, "openapi_url": None}
 app = FastAPI(title=config.APP_NAME, **_docs)
 app.add_middleware(GZipMiddleware, minimum_size=1000)
+app.add_middleware(body_limit.BodySizeLimit, max_bytes=config.SCAN_MAX_REQUEST_MB * 1024 * 1024)
+
+
+@app.exception_handler(body_limit.BodyTooLarge)
+async def _body_too_large(request: Request, exc: Exception):
+    return JSONResponse({"status": "error", "detail": "That upload is too large. Send fewer or smaller pages."}, status_code=413)
 app.include_router(api_router)
 app.include_router(web_bill_router)
 app.include_router(mobile_router)
@@ -3649,6 +3656,7 @@ async def privacy_page(request: Request):
         "og_title": "Privacy: what BillKarma collects and keeps",
         "meta_description": "What BillKarma reads from an uploaded hospital bill, what it saves, who else handles it, and how to have it deleted.",
         "session_days": access_control._SESSION_MAX_AGE_SECONDS // 86400,
+        "appeal_keep_days": config.APPEAL_KEEP_FILES_DAYS,
     })
 
 

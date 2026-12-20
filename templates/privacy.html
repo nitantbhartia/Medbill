@@ -38,7 +38,7 @@
         <div><dt>Google Gemini</dt><dd>Reads the uploaded bill.</dd></div>
         <div><dt>Stripe</dt><dd>Takes payments.</dd></div>
         <div><dt>Resend</dt><dd>Delivers email, including the letter to the hospital.</dd></div>
-        <div><dt>Phaxio and Lob</dt><dd>Deliver a fax or certified letter, when one is sent.</dd></div>
+        <div><dt>Sinch and Lob</dt><dd>Deliver a fax or certified letter, when one is sent.</dd></div>
         <div><dt>Google Analytics</dt><dd>Counts page visits. It does not receive your bill.</dd></div>
     </dl>
 
@@ -53,6 +53,9 @@
     <p style="margin: 14px 0 0; color: var(--ink-2)">If you ask us to mail a letter from the app, we collect your name and mailing address, the hospital&rsquo;s address and the letter you approved. With your permission we send the addresses to Lob to check them, and after you pay we send the letter and both addresses to Lob, which prints it and mails it by USPS Certified Mail. Stripe takes the payment on its own page, where it collects your card details and email address. We send it the price and an order number, not your letter. We never see your card number. We erase the letter and addresses from our order records {{ config.MAIL_KEEP_TEXT_DAYS }} days after the letter is delivered, returned or refunded (or after its last update, if USPS never confirms delivery), or as soon as you delete the bill. We keep the payment record. Lob and Stripe keep their own records under their own policies.</p>
     <p style="margin: 14px 0 0; color: var(--ink-2)">If you use &ldquo;Wait on hold for me&rdquo;, we collect your phone number so we can text you a code and ring you when a person answers. Our phone provider, Twilio, handles the call and the text. We keep a one-way hash of your number to remember that you verified it, and we replace the numbers on a call with hashes when the call ends. We do not record the call or write down what is said, and after a person answers we stop listening altogether. The app also records which screens you use, tied to the random device ID, to fix problems and measure what works; it is never used to track you across other apps.</p>
     <p style="margin: 14px 0 0; color: var(--ink-2)">In the app, <strong>Settings &rarr; Delete my data</strong> removes every bill and report from our servers, and <strong>Delete my account and data</strong> also removes your account and revokes Sign in with Apple. Purchases stay with your Apple ID.</p>
+
+    <h2 class="bk-h2" style="margin-top: 64px">When you check an insurance denial</h2>
+    <p style="margin: 14px 0 0; color: var(--ink-2)">To check a denial and write an appeal, we read the denial letter pages you upload (with Google Gemini) and keep what you tell us: your name, plan type, member ID if you give it, and the facts of the denial. We keep the pages until your appeal is sent, by us or by you (when you download, share or print the finished letter), and then delete our copies. The case itself, without the pages, stays so we can remind you of deadlines. An appeal that is never sent is deleted, pages and all, after {{ appeal_keep_days }} days without activity, or at once when you delete it or use Delete my data.</p>
 
     <h2 class="bk-h2" style="margin-top: 64px">How long we keep it, and deletion</h2>
     <p style="margin: 14px 0 0; color: var(--ink-2)">We do not yet delete saved bills on a schedule. To have your bill and details deleted, email <a href="mailto:support@billkarma.app">support@billkarma.app</a> from the address you used, or tell us the hospital and bill date.</p>

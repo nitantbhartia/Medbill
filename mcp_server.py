@@ -132,17 +132,20 @@ def write_itemized_bill_request(**fields) -> dict:
     }
 
 
-def get_dispute_price(bill_total: float) -> dict:
-    fee = payment.calculate_fee(bill_total) / 100
+def get_dispute_price(bill_total: float | None = None) -> dict:
+    """What BillKarma charges. The price doesn't depend on the bill's size; bill_total is accepted for older callers."""
     return {
-        "flat_fee": fee,
-        "includes": [
-            "A dispute letter for the charges the free check flags",
-            "Sent to the hospital's billing office",
-            f"Follow-ups on days {', '.join(str(d) for d in config.DISPUTE_FOLLOWUP_DAYS)}",
-            f"Full refund if the bill isn't reduced within {config.DISPUTE_MAX_DAYS} days",
+        "bill_check": 0,
+        "report_price": config.REPORT_PRICE_CENTS / 100,
+        "report_includes": [
+            "Every flagged charge, with the Medicare rate it was compared with",
+            "A dispute letter written for the bill, to send yourself",
+            "A phone script for the billing office",
         ],
-        "does_not_include": ["Phone negotiation", "Insurance denial appeals", "Legal advice"],
+        "certified_mail_price": config.MAIL_LETTER_PRICE_CENTS / 100,
+        "certified_mail_note": "Optional, in the BillKarma iPhone app: we print the letter and send it by USPS Certified Mail with tracking.",
+        "refund_note": "The report is not refunded based on what the hospital decides. A mailing is refunded if it can't be sent.",
+        "does_not_include": ["Phone negotiation", "Follow-ups on your behalf", "Legal advice"],
         "start_with_free_check": _link("/scan"),
     }
 
@@ -205,11 +208,11 @@ TOOLS = {
     },
     "get_dispute_price": {
         "handler": get_dispute_price,
-        "description": "BillKarma's flat fee to dispute a hospital bill of a given size, and what it includes.",
+        "description": "What BillKarma charges: the free bill check, the report with dispute letter and phone script, and optional Certified Mail.",
         "inputSchema": {
             "type": "object",
-            "properties": {"bill_total": {"type": "number", "description": "What the patient owes, in dollars"}},
-            "required": ["bill_total"],
+            "properties": {"bill_total": {"type": "number", "description": "Optional. What the patient owes, in dollars; the price is the same for any bill"}},
+            "required": [],
         },
     },
 }

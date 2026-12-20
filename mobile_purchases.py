@@ -301,6 +301,7 @@ def _mark_refunded(transaction_id: str | None) -> None:
             "UPDATE report_unlocks SET status = 'refunded' WHERE stripe_session_id = ?", (f"iap:{transaction_id}",)
         )
         db.execute("UPDATE device_appeals SET unlocked_at = NULL WHERE unlock_key = ?", (f"iap:{transaction_id}",))
-        # A mailing not used yet goes with the purchase. One already printed can't be taken back.
-        db.execute("UPDATE mail_credits SET refunded_at = CURRENT_TIMESTAMP WHERE purchase_key = ? AND order_id IS NULL",
+        # Every credit from the purchase goes, including one on a letter that may still be cancelled: cancelling must not
+        # hand back a mailing that was refunded.
+        db.execute("UPDATE mail_credits SET refunded_at = CURRENT_TIMESTAMP WHERE purchase_key = ?",
                    (f"iap:{transaction_id}",))

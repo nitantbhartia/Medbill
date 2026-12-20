@@ -435,6 +435,9 @@ def pdf(appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.devi
     if not isinstance(text, str) or not text.strip() or len(text) > config.MAIL_MAX_TEXT_LEN:
         raise HTTPException(400, "letter_text is missing")
     chosen = _chosen_files(appeal_id, payload.get("attachments") or [])
+    # Each page is drawn in memory, so a letter of thousands of short lines could exhaust the server.
+    if text.count("\n") > config.MAIL_MAX_TEXT_LINES or mail_letter.page_count(text) + len(chosen) > config.FAX_MAX_PAGES:
+        raise HTTPException(400, f"That's too long. Keep the letter and pages under {config.FAX_MAX_PAGES} pages.")
     try:
         data = mail_letter.make_pdf(text.strip(), [item["path"] for item in chosen], top_margin_for_address=False)
     except FileNotFoundError as exc:

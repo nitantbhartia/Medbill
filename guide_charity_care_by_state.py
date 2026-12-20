@@ -213,7 +213,7 @@ register("hospital-charity-care-by-state", {
 <ol>
     <li><strong>Search the hospital website.</strong> Look for links labeled &ldquo;Financial Assistance,&rdquo; &ldquo;Charity Care,&rdquo; &ldquo;Patient Financial Services,&rdquo; or &ldquo;Billing &amp; Insurance.&rdquo; Most large systems have a dedicated page.</li>
     <li><strong>Look for the plain-language summary.</strong> 501(r) requires a plain-language summary in addition to the full policy. This version is shorter and easier to understand.</li>
-    <li><strong>Call and ask directly.</strong> Ask the billing department for &ldquo;the financial assistance policy and the application form.&rdquo; They are legally required to provide it. If they resist, ask for the financial counseling department.</li>
+    <li><strong>Call and ask directly.</strong> Ask the billing department for &ldquo;the financial assistance policy and the application form.&rdquo; Nonprofit hospitals must give it to you free on request. If they resist, ask for the financial counseling department.</li>
     <li><strong>Check the IRS Form 990.</strong> Nonprofit hospitals file Form 990 annually. Schedule H shows the charity care policy and how much the hospital spent on community benefit. You can find these on <a href="https://apps.irs.gov/app/eos/" target="_blank" rel="noopener">IRS Tax Exempt Organization Search</a> or ProPublica&rsquo;s Nonprofit Explorer.</li>
 </ol>
 

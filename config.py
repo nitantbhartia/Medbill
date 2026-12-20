@@ -251,7 +251,7 @@ ASSET_VERSION = (os.getenv("RAILWAY_GIT_COMMIT_SHA") or os.getenv("ASSET_VERSION
 HOMEPAGE_PRICES = {"99284": "ER visit, level 4", "73721": "Knee or hip MRI", "74177": "CT of the abdomen",
                    "45378": "Colonoscopy", "85025": "Blood count", "77067": "Mammogram"}
 HOMEPAGE_EXAMPLE_BILL = (
-    {"code": "99285", "desc": "Emergency visit, level 5", "amount": 4500.00, "flag": "Level 5 is for life-threatening problems. This visit ended with a splint."},
+    {"code": "99285", "desc": "Emergency visit, level 5", "amount": 4500.00, "flag": "Level 5 is for the most complex emergency visits. This one ended with a splint, so ask whether a lower level fits."},
     {"code": "73610", "desc": "X-ray, ankle, 3 views", "amount": 610.00, "flag": ""},
     {"code": "80053", "desc": "Comprehensive metabolic panel", "amount": 198.00, "flag": ""},
     {"code": "80048", "desc": "Basic metabolic panel", "amount": 142.00, "flag": "Already included in the comprehensive panel."},
@@ -479,6 +479,12 @@ MAIL_CHECKS_PER_HOUR = 30
 MAIL_LOOKUPS_PER_DEVICE = int(os.getenv("MAIL_LOOKUPS_PER_DEVICE", "30"))  # five letters take about 20
 MAIL_LOOKUPS_PER_IP = int(os.getenv("MAIL_LOOKUPS_PER_IP", "40"))  # carriers share addresses
 MAIL_LOOKUPS_TOTAL = int(os.getenv("MAIL_LOOKUPS_TOTAL", "200"))  # the most one bad day can cost
+# Of those, the most that people who haven't paid for anything can use, so free accounts can't use up the day and
+# block paying customers' letters.
+MAIL_STATUS_CHECKS_PER_ORDER = 60  # Stripe lookups per order in the rate-limit window; the app asks a few times after paying
+MAIL_STATUS_CHECKS_PER_DEVICE = 150
+MOBILE_EVENTS_PER_DEVICE = 600  # analytics events per device in the rate-limit window; more are dropped quietly
+MAIL_LOOKUPS_UNPAID_TOTAL = int(os.getenv("MAIL_LOOKUPS_UNPAID_TOTAL", "100"))
 MAIL_CHECK_REUSE_SECONDS = 3600
 MAIL_CANCEL_MARGIN_MINUTES = 15  # stop offering it this long before Lob's own deadline
 MAIL_CANCEL_MINUTES = 225  # when Lob doesn't say: it allows 4 hours by default
@@ -527,6 +533,9 @@ INSURER_RATE_TOLERANCE = 1.10
 # Verified outcomes (B14.4)
 OUTCOME_MIN_SAMPLE = 10
 VERIFY_REWARD_PLUS_DAYS = 90
+# The reward is for a bill someone paid to unlock, at least this many days before the lower statement: a dispute takes time,
+# and a free bill with an edited copy of itself mustn't earn paid Plus.
+VERIFY_REWARD_MIN_DAYS = int(os.getenv("VERIFY_REWARD_MIN_DAYS", "7"))
 VERIFY_NAME_MATCH_MIN_SHARED_WORDS = 2
 
 # B16: stricter findings. Each rule change is behind its own flag, off until scripts/finding_diff.py has been read by hand.

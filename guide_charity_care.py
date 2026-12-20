@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("hospital-financial-assistance-charity-care", {
     "title": "Hospital Charity Care: Do You Qualify? (2026 Guide)",
-    "meta_description": "Most nonprofit hospitals must offer free or reduced-cost care by law. Check income limits, get the application steps, and see what your hospital offers.",
+    "meta_description": "Nonprofit hospitals must have a financial assistance policy by law. Check income limits, get the application steps, and see what your hospital offers.",
     "published": "2026-02-20",
     "reviewed_on": "2026-12-17",
     "author": "BillKarma Team",
@@ -12,7 +12,7 @@ register("hospital-financial-assistance-charity-care", {
     "faqs": [
         {
             "q": "Can I apply for financial assistance after I already received my hospital bill?",
-            "a": "Yes. Most hospitals accept financial assistance applications for up to 240 days after the first post-discharge billing statement. Some hospitals extend this window even further. You can apply even if you have already made partial payments or set up a payment plan. The key is to apply before the bill goes to collections.",
+            "a": "Yes. Most hospitals accept financial assistance applications for up to 240 days after the first post-discharge billing statement. Some hospitals extend this window even further. You can apply even if you have already made partial payments or set up a payment plan. You can still apply if the account has gone to collections.",
         },
         {
             "q": "Does charity care or financial assistance affect my credit score?",
@@ -274,9 +274,9 @@ register("hospital-financial-assistance-charity-care", {
 
 <p>Financial assistance is not just for the uninsured. If your insurance left you with a large deductible, coinsurance, or copay, you can apply for assistance on the <strong>patient responsibility portion</strong>. This is especially valuable for patients with high-deductible health plans who face $3,000&ndash;$8,000 in out-of-pocket costs.</p>
 
-<h3>Some hospitals must limit charges to Medicare rates</h3>
+<h3>Nonprofit hospitals must limit what qualifying patients pay</h3>
 
-<p>Under the Affordable Care Act (ACA) and IRS Section 501(r), nonprofit hospitals cannot charge patients who qualify for financial assistance more than the <strong>amounts generally billed (AGB)</strong> to insured patients. In practice, this often means qualifying patients are charged at or near Medicare rates&mdash;which can be 50&ndash;80% less than the chargemaster price. This applies even if you only qualify for a partial discount.</p>
+<p>Under the Affordable Care Act (ACA) and IRS Section 501(r), nonprofit hospitals cannot charge patients who qualify for financial assistance more than the <strong>amounts generally billed (AGB)</strong> to insured patients. That limit applies to emergency and other medically necessary care, and it covers patients who qualify for a partial discount too. Each hospital works out its AGB from what Medicare and private insurers pay it (or from Medicare alone), so it's usually well below the list price, though not necessarily the Medicare rate (<a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-5" target="_blank" rel="noopener">26 CFR 1.501(r)-5</a>).</p>
 
 <h3>Hospitals that fail to comply can lose tax-exempt status</h3>
 
@@ -302,7 +302,7 @@ register("hospital-financial-assistance-charity-care", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Can I apply for financial assistance after I already received my hospital bill?</h3>
-        <p>Yes. Most hospitals accept financial assistance applications for up to 240 days after the first billing statement. You can apply even if you have already made partial payments. The key is to apply before the bill goes to collections. Contact the billing department and request the application&mdash;they are required to provide it.</p>
+        <p>Yes. Most hospitals accept financial assistance applications for up to 240 days after the first billing statement. You can apply even if you have already made partial payments. You can still apply if the account has gone to collections. Contact the billing department and request the application&mdash;they are required to provide it.</p>
     </div>
 
     <div class="faq-item">

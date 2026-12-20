@@ -4,14 +4,14 @@ from guides import register, _embed
 
 register("billkarma-vs-resolve-medical-bills", {
     "title": "BillKarma vs Resolve Medical Bills: Which Fits Your Bill?",
-    "meta_description": "Resolve assigns a human advocate for bills of $5,000+ and takes 10–25% of savings. BillKarma sends a written dispute for a flat $29–$149. When each is the better choice.",
+    "meta_description": "Resolve assigns a human advocate for bills of $5,000+ and takes 10–25% of savings. BillKarma checks the bill free and writes the dispute for $19.99. When each is the better choice.",
     "published": "2026-11-11",
     "author": "BillKarma Team",
     "category": "Negotiating Bills",
     "faqs": [
         {
             "q": "What is the main difference between BillKarma and Resolve?",
-            "a": "Resolve assigns a human advocate who negotiates by phone and charges a share of the savings. BillKarma checks the bill against Medicare rates and sends a written dispute to the hospital for a flat fee, with automatic follow-ups.",
+            "a": "Resolve assigns a human advocate who negotiates by phone and charges a share of the savings. BillKarma checks the bill against Medicare rates and writes a dispute letter and phone script for $19.99. You send it, or the iPhone app mails it by Certified Mail for $14.99.",
         },
         {
             "q": "Does Resolve take small medical bills?",
@@ -19,7 +19,7 @@ register("billkarma-vs-resolve-medical-bills", {
         },
         {
             "q": "Which is cheaper, BillKarma or Resolve?",
-            "a": "BillKarma, on almost every bill. Its flat fee is $29 to $149. Resolve charges 25% of savings on bills of $5,000 to $15,000 and 10% above that, with minimum fees of up to $1,000 or $2,500. Resolve does more for that price, including phone negotiation and insurance appeals.",
+            "a": "BillKarma, on almost every bill. The check is free and the full report with the dispute letter is $19.99. Resolve charges 25% of savings on bills of $5,000 to $15,000 and 10% above that, with minimum fees of up to $1,000 or $2,500. Resolve does more for that price, including phone negotiation and insurance appeals.",
         },
         {
             "q": "Can Resolve help with insurance denials?",
@@ -27,7 +27,7 @@ register("billkarma-vs-resolve-medical-bills", {
         },
         {
             "q": "What happens if neither lowers my bill?",
-            "a": "Resolve refunds its deposit in full if it finds no savings. BillKarma refunds its flat fee in full if the bill isn't reduced within 45 days.",
+            "a": "Resolve refunds its deposit in full if it finds no savings. BillKarma's check is free and shows what it found before you pay; the $19.99 report isn't tied to the outcome.",
         },
     ],
     "body": f"""
@@ -55,16 +55,16 @@ register("billkarma-vs-resolve-medical-bills", {
         <tr><th></th><th>Resolve</th><th>BillKarma</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>How it works</strong></td><td>A dedicated advocate reviews the bill, calls the hospital and insurer, and negotiates</td><td>Checks every line against Medicare rates, writes a dispute letter, sends it to billing and follows up automatically</td></tr>
+        <tr><td><strong>How it works</strong></td><td>A dedicated advocate reviews the bill, calls the hospital and insurer, and negotiates</td><td>Checks every line against Medicare rates, writes a dispute letter and phone script; you send it or have it mailed, and follow up yourself</td></tr>
         <tr><td><strong>Bills it takes</strong></td><td>Debts of $5,000 or more; insured, uninsured or in collections</td><td>Hospital and facility bills of any size</td></tr>
-        <tr><td><strong>Fee</strong></td><td>25% of savings ($5k&ndash;$15k bills), 10% (over $15k)</td><td>Flat: $29 (under $1k), $49 ($1k&ndash;$5k), $99 ($5k&ndash;$20k), $149 (over $20k)</td></tr>
-        <tr><td><strong>Minimum fee</strong></td><td>Lower of $1,000 or half the savings; $2,500 on bills over $15k</td><td>None beyond the flat fee</td></tr>
-        <tr><td><strong>Upfront</strong></td><td>$249 or $499 deposit, applied to the fee</td><td>The flat fee</td></tr>
-        <tr><td><strong>If nothing is saved</strong></td><td>Deposit refunded</td><td>Fee refunded if not reduced within 45 days</td></tr>
+        <tr><td><strong>Fee</strong></td><td>25% of savings ($5k&ndash;$15k bills), 10% (over $15k)</td><td>Free bill check; $19.99 for the full report, dispute letter and phone script; optional Certified Mail for $14.99 in the iPhone app</td></tr>
+        <tr><td><strong>Minimum fee</strong></td><td>Lower of $1,000 or half the savings; $2,500 on bills over $15k</td><td>None; $19.99 for the report</td></tr>
+        <tr><td><strong>Upfront</strong></td><td>$249 or $499 deposit, applied to the fee</td><td>$19.99 if you unlock the report</td></tr>
+        <tr><td><strong>If nothing is saved</strong></td><td>Deposit refunded</td><td>The check is free; the $19.99 report is not refunded based on the outcome</td></tr>
         <tr><td><strong>Phone negotiation</strong></td><td>Yes</td><td>No, written only</td></tr>
         <tr><td><strong>Insurance appeals</strong></td><td>Yes, when appropriate</td><td>No</td></tr>
-        <tr><td><strong>Charity care applications</strong></td><td>Yes</td><td>Free eligibility check; certified mailing $9</td></tr>
-        <tr><td><strong>Typical timeline</strong></td><td>About 4 months on average</td><td>Letter sent right away; follow-ups on days 7, 14, 30, 45</td></tr>
+        <tr><td><strong>Charity care applications</strong></td><td>Yes</td><td>Shows the hospital's financial assistance policy; you apply yourself</td></tr>
+        <tr><td><strong>Typical timeline</strong></td><td>About 4 months on average</td><td>Letter ready in minutes; how fast the hospital answers is up to the hospital</td></tr>
     </tbody>
 </table>
 
@@ -108,10 +108,10 @@ register("billkarma-vs-resolve-medical-bills", {
 <h2 id="billkarma-better">4. When BillKarma is the better choice</h2>
 
 <ul>
-    <li><strong>Bills under $5,000.</strong> Resolve doesn't list them; BillKarma's fee is $29 or $49.</li>
+    <li><strong>Bills under $5,000.</strong> Resolve doesn't list them; BillKarma's check is free and the report is $19.99.</li>
     <li><strong>Clear errors.</strong> Duplicate lines, wrong quantities or services you didn't receive. A written dispute fixes these without a negotiator.</li>
     <li><strong>You want a paper trail.</strong> Every request is in writing and dated.</li>
-    <li><strong>You want to keep the savings.</strong> A flat fee means a $3,000 reduction costs you $99, not $1,000.</li>
+    <li><strong>You want to keep the savings.</strong> With BillKarma, a $3,000 reduction costs you the $19.99 report, not a share of the savings.</li>
 </ul>
 
 <h2 id="neither">5. When you need neither</h2>
@@ -123,7 +123,7 @@ register("billkarma-vs-resolve-medical-bills", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the main difference between BillKarma and Resolve?</h3>
-        <p>Resolve assigns a human advocate who negotiates by phone and charges a share of the savings. BillKarma checks the bill against Medicare rates and sends a written dispute for a flat fee, with automatic follow-ups.</p>
+        <p>Resolve assigns a human advocate who negotiates by phone and charges a share of the savings. BillKarma checks the bill against Medicare rates and writes a dispute letter and phone script for $19.99. You send it, or the iPhone app mails it by Certified Mail for $14.99.</p>
     </div>
     <div class="faq-item">
         <h3>Does Resolve take small medical bills?</h3>
@@ -131,7 +131,7 @@ register("billkarma-vs-resolve-medical-bills", {
     </div>
     <div class="faq-item">
         <h3>Which is cheaper, BillKarma or Resolve?</h3>
-        <p>BillKarma, on almost every bill: $29 to $149 flat. Resolve charges 25% of savings on bills of $5,000 to $15,000 and 10% above that, with minimum fees. Resolve does more for that price, including phone negotiation and insurance appeals.</p>
+        <p>BillKarma, on almost every bill: the check is free and the report is $19.99. Resolve charges 25% of savings on bills of $5,000 to $15,000 and 10% above that, with minimum fees. Resolve does more for that price, including phone negotiation and insurance appeals.</p>
     </div>
     <div class="faq-item">
         <h3>Can Resolve help with insurance denials?</h3>
@@ -139,7 +139,7 @@ register("billkarma-vs-resolve-medical-bills", {
     </div>
     <div class="faq-item">
         <h3>What happens if neither lowers my bill?</h3>
-        <p>Resolve refunds its deposit in full if it finds no savings. BillKarma refunds its flat fee in full if the bill isn't reduced within 45 days.</p>
+        <p>Resolve refunds its deposit in full if it finds no savings. BillKarma's check is free and shows what it found before you pay; the $19.99 report isn't tied to the outcome.</p>
     </div>
 </div>
 

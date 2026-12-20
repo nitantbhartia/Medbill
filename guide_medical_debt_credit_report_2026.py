@@ -12,11 +12,11 @@ register("medical-debt-credit-report-2026", {
     "faqs": [
         {
             "q": "Is medical debt still reported on credit reports in 2026?",
-            "a": "It depends on the amount and status. As of February 2026, the three major credit bureaus (Equifax, Experian, TransUnion) voluntarily exclude paid medical collections, unpaid medical debt under $500, and any medical debt less than 12 months old. Unpaid medical debt over $500 that is more than 12 months old can still appear on your report. The CFPB\u2019s rule to ban all medical debt from credit reports was struck down by a federal court in July 2025, so larger unpaid debts remain reportable at the federal level. However, several states have enacted stronger protections that may shield you further.",
+            "a": "It depends on the amount and status. As of December 2026, the three major credit bureaus (Equifax, Experian, TransUnion) voluntarily exclude paid medical collections, unpaid medical debt under $500, and any medical debt less than 12 months old. Unpaid medical debt over $500 that is more than 12 months old can still appear on your report. The CFPB\u2019s rule to ban all medical debt from credit reports was struck down by a federal court in July 2025, so larger unpaid debts remain reportable at the federal level. However, several states have enacted stronger protections that may shield you further.",
         },
         {
             "q": "What happened to the CFPB rule banning medical debt from credit reports?",
-            "a": "The CFPB finalized a rule in January 2025 that would have removed $49 billion in medical debt from credit reports for 15 million Americans. In July 2025, a federal court struck it down in AHA v. CFPB, ruling the agency exceeded its authority. The Trump administration\u2019s CFPB did not appeal the decision and instead attempted to use the ruling to preempt state-level protections. As of February 2026, the rule is not in effect, and future revival depends on political and legal developments.",
+            "a": "The CFPB finalized a rule in January 2025 that would have removed $49 billion in medical debt from credit reports for 15 million Americans. In July 2025, a federal court struck it down in Cornerstone Credit Union League v. CFPB, ruling the agency exceeded its authority. The Trump administration\u2019s CFPB did not appeal the decision and instead attempted to use the ruling to preempt state-level protections. As of December 2026, the rule is not in effect, and future revival depends on political and legal developments.",
         },
         {
             "q": "Does my state protect me from medical debt on my credit report?",
@@ -57,7 +57,7 @@ register("medical-debt-credit-report-2026", {
 
 <p>The credit reporting landscape for medical debt is a patchwork of voluntary bureau policies, a failed federal rule, and state laws. Here&rsquo;s what the three major bureaus &mdash; Equifax, Experian, and TransUnion &mdash; actually do right now.</p>
 
-<p>In March 2023, the bureaus announced voluntary changes that removed a significant portion of medical debt from credit reports. These changes remain in effect as of February 2026 and are the baseline protections available to every American, regardless of state:</p>
+<p>In March 2022, the bureaus announced voluntary changes (in effect July 2022 and April 2023) that removed a significant portion of medical debt from credit reports. These changes remain in effect as of December 2026 and are the baseline protections available to every American, regardless of state:</p>
 
 <table>
     <thead>
@@ -108,9 +108,9 @@ register("medical-debt-credit-report-2026", {
     <li>Closed the gap left by voluntary bureau rules (unpaid debt over $500 after 12 months)</li>
 </ul>
 
-<p><strong>What happened:</strong> In July 2025, a federal court struck down the rule in <em>AHA v. CFPB</em>. The American Hospital Association and credit reporting industry argued the CFPB overstepped its statutory authority under the Fair Credit Reporting Act. The court agreed, ruling that the FCRA gives furnishers the right to report accurate information and the CFPB could not categorically prohibit an entire class of data.</p>
+<p><strong>What happened:</strong> In July 2025, a federal court struck down the rule in <em>Cornerstone Credit Union League v. CFPB</em> (E.D. Tex.). Credit union and credit reporting industry groups argued the CFPB overstepped its statutory authority under the Fair Credit Reporting Act. The court agreed, ruling that the FCRA gives furnishers the right to report accurate information and the CFPB could not categorically prohibit an entire class of data.</p>
 
-<p><strong>The aftermath:</strong> The Trump administration&rsquo;s CFPB declined to appeal the ruling. More controversially, the administration argued the court decision should preempt state laws that restrict medical debt credit reporting &mdash; an argument several state attorneys general have formally rejected. As of February 2026, this preemption question remains unresolved in the courts.</p>
+<p><strong>The aftermath:</strong> The Trump administration&rsquo;s CFPB declined to appeal the ruling. More controversially, the administration argued the court decision should preempt state laws that restrict medical debt credit reporting &mdash; an argument several state attorneys general have formally rejected. As of December 2026, this preemption question remains unresolved in the courts.</p>
 
 <table>
     <thead>
@@ -128,7 +128,7 @@ register("medical-debt-credit-report-2026", {
         </tr>
         <tr>
             <td>July 2025</td>
-            <td>Federal court strikes down rule in <em>AHA v. CFPB</em></td>
+            <td>Federal court strikes down rule in <em>Cornerstone Credit Union League v. CFPB</em> (E.D. Tex.)</td>
             <td>Final &mdash; no appeal</td>
         </tr>
         <tr>
@@ -286,7 +286,7 @@ register("medical-debt-credit-report-2026", {
     </tbody>
 </table>
 
-<p><strong>The mortgage problem:</strong> If you&rsquo;re applying for a mortgage, this matters enormously. Many mortgage lenders still use FICO 8 or older models, which treat medical collections nearly as harshly as other types of debt. Fannie Mae and Freddie Mac mandated a transition to FICO 10T starting in 2025, which is more forgiving of medical debt &mdash; but adoption is uneven, and many lenders still pull FICO 8 scores during underwriting.</p>
+<p><strong>The mortgage problem:</strong> If you&rsquo;re applying for a mortgage, this matters enormously. Many mortgage lenders still use FICO 8 or older models, which treat medical collections nearly as harshly as other types of debt. Mortgage rules are changing: since September 2026, lenders selling loans to Fannie Mae and Freddie Mac may use VantageScore 4.0, which ignores medical collections, while FICO 10T is still awaiting approval (<a href="https://www.fhfa.gov/policy/credit-scores" target="_blank" rel="noopener">FHFA</a>). Many lenders still pull older FICO scores, so ask which one yours uses.</p>
 
 
 
@@ -299,7 +299,7 @@ register("medical-debt-credit-report-2026", {
 
 <p>Before you can fix the problem, you need to know exactly what&rsquo;s on your report. Here&rsquo;s the step-by-step process:</p>
 
-<p><strong>Step 1: Pull all three reports.</strong> Go to <a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com</a> &mdash; the only federally authorized source for free credit reports. You&rsquo;re entitled to one free report per bureau per week (this was extended through 2026). Pull all three because medical debt may appear on one bureau&rsquo;s report but not another.</p>
+<p><strong>Step 1: Pull all three reports.</strong> Go to <a href="https://www.annualcreditreport.com" target="_blank" rel="noopener">AnnualCreditReport.com</a> &mdash; the only federally authorized source for free credit reports. You can get a free report from each bureau every week (<a href="https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-copy-of-my-credit-reports-en-5/" target="_blank" rel="noopener">CFPB</a>). Pull all three because medical debt may appear on one bureau&rsquo;s report but not another.</p>
 
 <p><strong>Step 2: Search for medical collections.</strong> Look in the &ldquo;Collections&rdquo; or &ldquo;Adverse Accounts&rdquo; section of each report. Medical collections typically show the original provider name or &ldquo;medical&rdquo; in the creditor field. Note the creditor name, account number, balance, date of first delinquency, and reporting date for every entry.</p>
 
@@ -402,7 +402,7 @@ register("medical-debt-credit-report-2026", {
 
     <div class="faq-item">
         <h3>What happened to the CFPB rule banning medical debt from credit reports?</h3>
-        <p>The CFPB finalized the rule in January 2025, but a federal court struck it down in July 2025 in <em>AHA v. CFPB</em>. The court ruled the CFPB exceeded its authority. The Trump administration&rsquo;s CFPB did not appeal and instead argued the decision should preempt state-level protections &mdash; an argument state attorneys general have rejected. As of February 2026, the rule is not in effect.</p>
+        <p>The CFPB finalized the rule in January 2025, but a federal court struck it down in July 2025 in <em>Cornerstone Credit Union League v. CFPB</em> (E.D. Tex.). The court ruled the CFPB exceeded its authority. The Trump administration&rsquo;s CFPB did not appeal and instead argued the decision should preempt state-level protections &mdash; an argument state attorneys general have rejected. As of December 2026, the rule is not in effect.</p>
     </div>
 
     <div class="faq-item">

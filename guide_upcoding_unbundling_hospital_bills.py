@@ -131,7 +131,7 @@ register("upcoding-unbundling-hospital-bills", {
 </ol>
 
 <div class="key-takeaway">
-    <strong>Want it sent for you?</strong> BillKarma checks every line, writes the dispute and mails it for a flat $29&ndash;$149, with a refund if the bill isn't reduced in 45 days. <a href="/scan">Start with the free check.</a>
+    <strong>Want it sent for you?</strong> BillKarma checks every line free, then writes the dispute for $19.99. In the iPhone app it can also mail it by Certified Mail for $14.99. <a href="/scan">Start with the free check.</a>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>

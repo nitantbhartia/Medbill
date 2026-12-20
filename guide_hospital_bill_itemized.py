@@ -1,9 +1,9 @@
-"""Guide: How to Get an Itemized Hospital Bill (And Why You Must)."""
+"""Guide: How to Get an Itemized Hospital Bill (And Why You Should)."""
 
 from guides import register, _embed
 
 register("how-to-get-itemized-hospital-bill", {
-    "title": "How to Get an Itemized Hospital Bill (And Why You Must)",
+    "title": "How to Get an Itemized Hospital Bill (And Why You Should)",
     "meta_description": "You have a legal right to an itemized hospital bill. Learn how to request one, what errors to look for, and how to compare charges to Medicare rates.",
     "published": "2026-04-06",
     "reviewed_on": "2026-12-15",
@@ -26,7 +26,7 @@ register("how-to-get-itemized-hospital-bill", {
     "body": f"""<article>
 
 <div class="answer-box" style="border-left: 4px solid #22c55e; padding: 1rem 1.25rem; background: #f0fdf4; margin-bottom: 1.5rem;">
-    <strong>The short answer:</strong> Call the hospital billing department and say: &ldquo;I am requesting a complete itemized statement of all charges for my stay, including CPT codes and revenue codes for every line item.&rdquo; They are legally required to provide it. In a <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey</a>, 74% of people who contacted a billing office about a mistake said it was corrected.
+    <strong>The short answer:</strong> Call the hospital billing department and say: &ldquo;I am requesting a complete itemized statement of all charges for my stay, including CPT codes and revenue codes for every line item.&rdquo; You have a federal right to copies of your billing records (45 CFR 164.524), and several states, including Texas and Florida, require hospitals to give an itemized bill on request. In a <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey</a>, 74% of people who contacted a billing office about a mistake said it was corrected.
 </div>
 
 <p class="lead">Your hospital probably didn&rsquo;t give you an itemized bill. They sent you a summary: a single page showing a total charge of $18,400 or $52,000 or whatever the number is. That summary is nearly useless for catching errors. The itemized bill&mdash;the one showing every single charge, line by line, with procedure codes&mdash;is the document you need. Here is how to get it and what to do with it.</p>
@@ -127,7 +127,7 @@ register("how-to-get-itemized-hospital-bill", {
     <li><strong>Document every error in writing.</strong> Create a simple spreadsheet: line item, charge, CPT code, your concern, supporting evidence (medical records, Medicare rate).</li>
     <li><strong>Request a billing review.</strong> Call the billing department and ask for a formal billing review of specific line items. Be specific: &ldquo;Line 47 on my itemized bill shows a charge of $380 for CPT 99285 on March 12. My medical records show this was a level 3 visit, which should be coded 99283 at $142. I am requesting a correction.&rdquo;</li>
     <li><strong>Follow up in writing.</strong> After your call, send an email or certified letter summarizing what you discussed and what corrections you requested. Create a paper trail.</li>
-    <li><strong>Escalate if necessary.</strong> If the billing department won&rsquo;t correct clear errors, ask to speak with the hospital&rsquo;s patient financial advocate, the revenue cycle director, or the compliance department. Mention that you are prepared to file a complaint with CMS and your state insurance commissioner.</li>
+    <li><strong>Escalate if necessary.</strong> If the billing department won&rsquo;t correct clear errors, ask to speak with the hospital&rsquo;s patient financial advocate, the revenue cycle director, or the compliance department. Mention that you are prepared to complain to your state health department or attorney general.</li>
     <li><strong>Dispute with your insurer.</strong> If the error affected how your insurer processed the claim, file an appeal with your insurer as well. Provide them the corrected billing information.</li>
 </ol>
 
