@@ -111,6 +111,32 @@ def create(device_id: str, bill_id: int | None, kind: str, text: str, sender: di
     return {"order_id": public_id, "checkout_url": session["url"]}
 
 
+def create_with_credit(device_id: str, bill_id: int, kind: str, text: str, sender: dict, recipient: dict, disputed: float | None,
+                       credit_id: int) -> dict | None:
+    """The letter's mailing was bought in the app with the letter, so the order is paid already and goes straight out.
+    None when the credit was used by another request first. If it can't be mailed, refund() gives the credit back."""
+    public_id = secrets.token_urlsafe(config.MAIL_ORDER_ID_BYTES)
+    with get_db() as db:
+        row_id = db.execute(
+            "INSERT INTO mail_orders (public_id, bill_id, device_id, kind, status, letter_text, sender_json, recipient_json, "
+            "consent_version, approved_at, amount_cents, disputed, paid_at) VALUES (?, ?, ?, ?, 'paid', ?, ?, ?, ?, ?, 0, ?, ?)",
+            (public_id, bill_id, device_id, kind, text, json.dumps(sender), json.dumps(recipient), config.MAIL_CONSENT_VERSION,
+             stamp(), disputed, stamp())).lastrowid
+        claimed = db.execute("UPDATE mail_credits SET order_id = ? WHERE id = ? AND order_id IS NULL AND refunded_at IS NULL",
+                             (row_id, credit_id)).rowcount == 1
+        if not claimed:
+            db.execute("DELETE FROM mail_orders WHERE id = ?", (row_id,))
+            return None
+    add_event(bill_id, "approved", "app", row_id, {"amount": disputed}, external_id=f"{public_id}:approved")
+    return {"order_id": public_id, "checkout_url": None, "row_id": row_id}
+
+
+def _give_credit_back(order_id: int) -> bool:
+    """True when the order was paid with a mailing bought in the app, which is now free to use again."""
+    with get_db() as db:
+        return db.execute("UPDATE mail_credits SET order_id = NULL WHERE order_id = ?", (order_id,)).rowcount == 1
+
+
 def create_prepaid(device_id: str, appeal_id: int, text: str, sender: dict, recipient: dict, disputed: float | None,
                    attachments: list[int] | None, pages: int, amount_cents: int, channel: str, session_id: str,
                    payment_intent: str | None) -> int:
@@ -246,7 +272,9 @@ def refund(order_id: int) -> None:
     if order["status"] != "refund_pending":
         return
     try:
-        if not order["chargeback_at"]:  # the bank has already taken that money back, and Stripe won't refund it twice
+        if _give_credit_back(order["id"]) or not order["stripe_session_id"]:
+            pass  # nothing was charged by us: the person can mail it again (unless they deleted their data since)
+        elif not order["chargeback_at"]:  # the bank has already taken that money back, and Stripe won't refund it twice
             if order.get("prepaid"):  # part of a bigger payment: give back only this part
                 payment.issue_refund_for_checkout_session(order["stripe_session_id"], amount_cents=order["amount_cents"])
             else:

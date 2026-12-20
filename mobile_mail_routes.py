@@ -163,14 +163,14 @@ def mail_options(bill_id: int, device_id: str = Depends(mobile_auth.device_from_
     bill = _open_bill(device_id, bill_id)
     if not mail_orders.is_enabled():
         return ok({"enabled": False, "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
-                   "recipient": None, "recipient_text": None, "recipient_source": None, "po_box": False, "phone": None})
+                   "included": False, "recipient": None, "recipient_text": None, "recipient_source": None, "po_box": False, "phone": None})
     contact = bill_contact.contact_for(bill)
     text = contact["address"]
     if text and _came_back_from(bill_id, _split_address(text)):
         text = None  # the last letter to this address was returned, so the person types the right one
     source = None if not text else "bill" if bill.get("billing_address") else "directory"
     return ok({"enabled": True, "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
-               "recipient": _split_address(text), "recipient_text": text, "recipient_source": source,
+               "included": mobile_purchases.mail_credit(device_id, bill_id) is not None, "recipient": _split_address(text), "recipient_text": text, "recipient_source": source,
                "po_box": bool(PO_BOX.search(text or "")), "phone": contact["phone"]})
 
 
@@ -226,7 +226,8 @@ def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
 
 
 @router.post("/api/m/bills/{bill_id}/mail-orders")
-def create_order(request: Request, bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+def create_order(request: Request, bill_id: int, payload: dict, background: BackgroundTasks,
+                 device_id: str = Depends(mobile_auth.device_from_request)):
     """The person approved this exact text and recipient. Everything the app checked is checked again here."""
     _open_bill(device_id, bill_id)
     _require_enabled()
@@ -249,6 +250,15 @@ def create_order(request: Request, bill_id: int, payload: dict, device_id: str =
             raise HTTPException(400, f"USPS can't deliver to {who} address. Check it and try again.")
     disputed = payload.get("disputed")
     disputed = float(disputed) if isinstance(disputed, (int, float)) and not isinstance(disputed, bool) else None
+    if payload.get("pay_with") == "included":
+        credit = mobile_purchases.mail_credit(device_id, bill_id)
+        created = credit and mail_orders.create_with_credit(device_id, bill_id, payload["kind"], text, sender, recipient, disputed, credit)
+        if not created:
+            raise HTTPException(402, "Mailing isn't included with this letter. Pay for mailing to send it.")
+        background.add_task(mail_orders.submit, created.pop("row_id"))
+        log_audit(action="mail_order_created", resource_type="mail_order", resource_id=created["order_id"], bill_id=bill_id,
+                  metadata={"paid_with": "included"})
+        return ok(created)
     try:
         created = mail_orders.create(device_id, bill_id, payload["kind"], text, sender, recipient, disputed)
     except mail_orders.payment.CheckoutFailed as exc:
