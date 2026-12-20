@@ -356,7 +356,8 @@ MOBILE_SEARCHES_PER_HOUR = 300  # the app searches at every pause in typing, so 
 MOBILE_EVENT_NAMES = {
     "onboarding_step_viewed", "onboarding_completed", "onboarding_skipped",
     "hospital_insight_shown",
-    "scan_started", "scan_succeeded", "scan_failed",
+    "scan_started", "scan_succeeded", "scan_failed", "scan_saved_for_later", "waiting_scan_read", "waiting_scan_failed",
+    "waiting_scan_deleted", "waiting_scan_try_now", "waiting_scan_notify",
     "teaser_viewed", "clean_result_viewed",
     "paywall_viewed", "paywall_plan_selected", "paywall_closed", "exit_offer_viewed",
     "purchase_completed",
