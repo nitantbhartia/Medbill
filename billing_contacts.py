@@ -23,14 +23,33 @@ BILLING_PATHS = (
     "/financial-assistance",
 )
 NAV_LINK_RE = re.compile(r"bill|pay|financial assistance", re.I)
-FINANCIAL_LINK_RE = re.compile(r"financial assistance|charity care", re.I)
+FINANCIAL_LINK_RE = re.compile(r"financial assistance|charity care|financial (aid|help)\b|financial services ?/ ?assistance", re.I)
 PAYMENT_LINK_RE = re.compile(
-    r"pay (your|my|a) bill( online)?|pay online|online bill pay|bill pay|make a payment|pay now", re.I
+    r"pay (your |my |a )?(hospital )?bill( online)?|pay online|online bill pay(ment)?|bill pay|make a payment|pay now|"
+    r"pay as (a )?guest|guest pay(ment)?|online pay(ment)? portal|pay with \w+.{0,40}",
+    re.I,
 )
 BILLING_KEYWORD_RE = re.compile(
-    r"billing|patient financial services|business office|pay your bill|account questions", re.I
+    r"billing|patient financial services|business office|pay(ing)? your bill|account questions|patient accounts?|"
+    r"questions about (your|a|my) bill|(on|about) your bills?|financial questions",
+    re.I,
 )
-CALL_CUE_RE = re.compile(r"\b(call|phone|telephone|dial|tel)\b", re.I)
+CALL_CUE_RE = re.compile(r"\b(call|phone|telephone|dial|tel|contact)\b", re.I)
+# A number labelled only for paying, payment plans, card payments or faxes isn't the line for billing questions.
+PAYMENT_ONLY_RE = re.compile(r"(pay(ments?)? by phone|phone payments?|payment plans?|pay by card|card payments?|fax|automated)\W*$", re.I)
+# Two numbers for the same office: "270-745-1100 or 1-800-786-1581", "Local 208-367-2130 Toll-Free 1-866-626-7272".
+ALTERNATE_RE = re.compile(r"^\W*(or|toll[- ]?free|local|\(?toll[- ]?free\)?)\W*(toll[- ]?free|local)?\W*(1[-.\s]?)?$", re.I)
+PLACEHOLDER_HREFS = frozenset({"", "#", "undefined", "null", "none"})
+LABEL_COLON_RE = re.compile(r"^[A-Za-z ]{0,25}:\s*$")  # "Patient account questions: (405) 779-2267"
+FAX_AFTER_RE = re.compile(r"^\W{0,3}fax\b", re.I)  # "(270) 745-1417 Fax"
+QUESTION_PROMPT_RE = re.compile(r"\b(questions\?|call us|for questions|here to help)", re.I)
+# A number whose own label names another line: "Contact Us Hospital 775-751-7500", "Main line:", "Emergency".
+OTHER_LINE_RE = re.compile(
+    r"\b(hospital|main( line| number)?|emergency|operator|switchboard|directory|appointments?|scheduling|careers|"
+    r"tty|nurse line|general information)\W{0,3}$",
+    re.I,
+)
+DOCUMENT_RE = re.compile(r"\.(pdf|docx?)(\?|$)", re.I)
 MAIL_CUE_RE = re.compile(r"\b(mail|mailed|mailing|send|remit|payable)\b", re.I)
 SENTENCE_BREAK_RE = re.compile(r"[.!?]\s+[A-Z]")
 PHONE_RE = re.compile(r"(?<!\d)(?:\+?1[-.\s]?)?\(?([2-9]\d{2})\)?[-.\s]?([2-9]\d{2})[-.\s]?(\d{4})(?!\d)")
@@ -126,26 +145,48 @@ def _nearest_keyword_before(start: int, keywords: list[tuple[int, int]]) -> tupl
 
 
 def _is_billing_phone(text: str, start: int, keywords: list[tuple[int, int]]) -> bool:
+    if OTHER_LINE_RE.search(text[max(0, start - 30):start]):
+        return False
     nearest = _nearest_keyword_before(start, keywords)
     if nearest is None:
         return False
     keyword_start, keyword_end = nearest
     if start - keyword_end > config.BILLING_CONTACT_KEYWORD_WINDOW_CHARS:
         return False
-    if SENTENCE_BREAK_RE.search(text[keyword_end:start]):
-        return False
+    between = text[keyword_end:start]
+    if SENTENCE_BREAK_RE.search(between):
+        # A billing heading followed by "Questions? Call us." is one thought; any other new sentence isn't.
+        last = list(SENTENCE_BREAK_RE.finditer(between))[-1]
+        if not (len(between) <= config.BILLING_CONTACT_PROMPT_CHARS and QUESTION_PROMPT_RE.search(between)):
+            return False
+        if CALL_CUE_RE.search(between[last.start():]) is None:
+            return False
+    if LABEL_COLON_RE.match(between):
+        return True
     cue_zone = text[max(0, keyword_start - config.BILLING_CONTACT_CALL_CUE_CHARS):start]
     return CALL_CUE_RE.search(cue_zone) is not None
 
 
 def find_billing_phone(page: Page) -> str | None:
-    keywords = _keyword_spans(page.text)
-    numbers = {
-        "".join(match.groups())
-        for match in PHONE_RE.finditer(page.text)
-        if _is_billing_phone(page.text, match.start(), keywords)
-    }
-    return _format_phone(numbers.pop()) if len(numbers) == 1 else None
+    """The one billing number on the page. Lines only for payments or faxes drop out when another remains, and a
+    number given with its own toll-free or local twin counts once. Anything else ambiguous returns None."""
+    text = page.text
+    keywords = _keyword_spans(text)
+    found = [m for m in PHONE_RE.finditer(text) if _is_billing_phone(text, m.start(), keywords)]
+    found = [m for m in found if not FAX_AFTER_RE.match(text[m.end():m.end() + 8])]
+    general = [m for m in found if not PAYMENT_ONLY_RE.search(text[max(0, m.start() - 40):m.start()])]
+    found = general or found
+    numbers: list[str] = []
+    twins: set[str] = set()  # the other number of a "local or toll-free" pair: the same office
+    previous = None
+    for match in found:
+        number = "".join(match.groups())
+        if previous is not None and ALTERNATE_RE.match(text[previous.end():match.start()]):
+            twins.add(number)
+        elif number not in numbers and number not in twins:
+            numbers.append(number)
+        previous = match
+    return _format_phone(numbers[0]) if len(numbers) == 1 else None
 
 
 def _is_mailing_address(text: str, match: re.Match, keywords: list[tuple[int, int]]) -> bool:
@@ -170,16 +211,22 @@ def find_billing_address(page: Page) -> str | None:
 
 
 def find_link(page: Page, pattern: re.Pattern, page_url: str, whole_text: bool = False) -> str | None:
-    """First link to a different page whose wording matches. A link back to this page says nothing useful."""
+    """First link to a different page whose wording matches, a web page before a PDF or Word file.
+    A link back to this page says nothing useful."""
+    documents = []
     for href, anchor_text in page.links:
-        text = anchor_text.strip()
+        if href.lower() in PLACEHOLDER_HREFS or href.lower().startswith(("javascript:", "mailto:", "tel:")):
+            continue  # a script fills these in; there's no real page behind them
+        text = " ".join(anchor_text.split())  # link text often spans lines in the page source
         matched = pattern.fullmatch(text) if whole_text else pattern.search(text)
         if not matched:
             continue
         absolute = urljoin(page_url, href).split("#")[0]
         if urlparse(absolute).scheme in ("http", "https") and absolute != page_url.split("#")[0]:
-            return absolute
-    return None
+            if not DOCUMENT_RE.search(absolute):
+                return absolute
+            documents.append(absolute)
+    return documents[0] if documents else None
 
 
 def extract_contact(page: Page, page_url: str) -> BillingContact:

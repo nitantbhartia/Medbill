@@ -309,6 +309,7 @@ BILLING_CONTACT_KEYWORD_WINDOW_CHARS = 200
 BILLING_CONTACT_NAME_MIN_TOKEN_CHARS = 4
 BILLING_CONTACT_CALL_CUE_CHARS = 40
 BILLING_CONTACT_MAIL_CUE_CHARS = 80
+BILLING_CONTACT_PROMPT_CHARS = 160  # "Billing ... Questions? Call us. 866..." still counts as one billing line
 
 # Spanish section (/es/). Machine-drafted: leave off until a native speaker has reviewed it.
 ES_PAGES_ENABLED = os.getenv("ES_PAGES_ENABLED", "false").lower() == "true"
