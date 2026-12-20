@@ -89,9 +89,22 @@ def record_from_bill(bill_id: int) -> bool:
     return record(facility_for_bill(bill_id), address, "bill", f"bill:{bill_id}", bill_id) if address else False
 
 
+COMPANY_WORDS = {"LLC", "INC", "CO", "CORP", "CORPORATION", "COMPANY", "THE", "LTD", "LP", "PLLC", "PC"}
+
+
+def collector_key(name: str) -> str | None:
+    """A debt collector's name, however it's written: "Acme Recovery, LLC" and "ACME RECOVERY" match."""
+    words = [w for w in re.sub(r"[^A-Z0-9 ]", " ", (name or "").upper()).split() if w not in COMPANY_WORDS]
+    return f"collector:{' '.join(words)}" if len(" ".join(words)) >= 3 else None
+
+
 @_never_fails
 def record_mail_result(order: dict, step: str) -> bool:
-    """A hospital letter USPS delivered, or one that came back. Insurer and no-bill letters aren't hospital addresses."""
+    """A letter USPS delivered, or one that came back: hospital letters by hospital, collector letters by collector name.
+    Insurer appeals and credit bureau letters aren't learned (the bureaus' addresses are fixed)."""
+    if step in ("delivered", "returned") and order.get("kind") == "collector" and order.get("recipient_json"):
+        recipient = json.loads(order["recipient_json"])
+        return record(collector_key(recipient.get("name")), recipient, step, f"order:{order['id']}")
     if step not in ("delivered", "returned") or not order.get("bill_id") or order.get("appeal_id") \
             or order.get("kind") not in config.MAIL_KINDS or not order.get("recipient_json"):
         return False
@@ -139,6 +152,12 @@ def best_address(facility_id: str | None, today: datetime | None = None) -> dict
     return best[1] if best else None
 
 
+def collector_address(name: str) -> dict | None:
+    """Where our letters to this collector were delivered. Only delivery counts here: nobody scans a collector's bill."""
+    found = best_address(collector_key(name))
+    return found if found and found["source"] == "delivered" else None
+
+
 def has_recent_call_confirmation(facility_id: str | None) -> bool:
     found = best_address(facility_id)
     return bool(found and found["source"] == "call")
@@ -161,7 +180,8 @@ def backfill() -> dict:
         first_time = not db.execute("SELECT 1 FROM billing_address_reports WHERE source = 'bill' LIMIT 1").fetchone()
         bill_ids = [r["id"] for r in db.execute("SELECT id FROM bills WHERE billing_address IS NOT NULL").fetchall()] if first_time else []
         orders = [dict(r) for r in db.execute(
-            "SELECT * FROM mail_orders WHERE status IN ('delivered', 'returned') AND bill_id IS NOT NULL AND recipient_json IS NOT NULL "
+            "SELECT * FROM mail_orders WHERE status IN ('delivered', 'returned') AND (bill_id IS NOT NULL OR kind = 'collector') "
+            "AND recipient_json IS NOT NULL "
             "AND NOT EXISTS (SELECT 1 FROM billing_address_reports WHERE evidence = 'order:' || mail_orders.id)").fetchall()]
     for bill_id in bill_ids:
         learned["bills"] += bool(record_from_bill(bill_id))

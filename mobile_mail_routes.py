@@ -11,6 +11,7 @@ from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import RedirectResponse
 
 import bill_contact
+import billing_directory
 import config
 import dispute_timeline
 import follow_up_letter
@@ -331,6 +332,15 @@ def _is_bureau(recipient: dict) -> bool:
 @router.get("/api/m/credit-bureaus")
 def credit_bureaus(device_id: str = Depends(mobile_auth.device_from_request)):
     return ok({"bureaus": config.CREDIT_BUREAUS})
+
+
+@router.get("/api/m/collector/known-address")
+def collector_known_address(name: str = "", device_id: str = Depends(mobile_auth.device_from_request)):
+    """Only the collector's name is sent, when the person taps to look it up. Nothing about them is kept."""
+    if not _check_rate_limit(f"m-collector-lookup:{device_id}", config.COLLECTOR_LOOKUPS_PER_HOUR):
+        raise HTTPException(429, "Too many lookups. Try again later.")
+    found = billing_directory.collector_address(name[:120])
+    return ok({"address": found["address"], "label": found["label"]} if found else {"address": None, "label": None})
 
 
 @router.get("/api/m/collector/mail-options")

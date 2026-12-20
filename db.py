@@ -1474,6 +1474,14 @@ CREATE TABLE IF NOT EXISTS hospital_menu_paths (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
+-- Typical days from a delivered dispute letter to the hospital's reply, refreshed daily (reply_times.py).
+CREATE TABLE IF NOT EXISTS hospital_reply_times (
+    facility_id TEXT PRIMARY KEY,
+    median_days INTEGER NOT NULL,
+    disputes INTEGER NOT NULL,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
 -- What we've learned about where each hospital's billing office takes disputes (billing_directory.py).
 CREATE TABLE IF NOT EXISTS billing_address_reports (
     id INTEGER PRIMARY KEY AUTOINCREMENT,

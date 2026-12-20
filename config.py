@@ -471,6 +471,9 @@ MAIL_KINDS = {"dispute", "follow_up", "own_price", "assistance", "itemized"}
 NON_DISPUTE_MAIL_KINDS = {"assistance", "itemized"}
 # How many scanned bills must print the same billing address before we suggest it for a hospital whose bill didn't print one.
 DIRECTORY_MIN_BILLS = 2
+# A reply after this many days is a different conversation, not an answer to the letter.
+REPLY_TIME_MAX_DAYS = 180
+COLLECTOR_LOOKUPS_PER_HOUR = 30
 # Letters with no bill, whose details live only on the phone: answering a debt collector, and disputing a medical
 # collection with a credit bureau.
 NO_BILL_MAIL_KINDS = {"collector", "credit_bureau"}

@@ -43,6 +43,8 @@ def run_daily_jobs() -> None:
     try:
         import billing_directory
         log.info("Daily jobs: billing directory learned %s", billing_directory.backfill())
+        import reply_times
+        log.info("Daily jobs: reply times for %d hospitals", reply_times.refresh())
     except Exception:
         log.exception("Daily jobs: billing directory failed")
     try:
