@@ -361,7 +361,7 @@ MOBILE_EVENT_NAMES = {
     "price_check_opened", "price_check_searched", "price_procedure_viewed", "price_hospital_viewed", "price_script_copied", "price_call_tapped", "price_from_bill_tapped",
     "collector_opened", "collector_letter_made", "collector_letter_shared", "collector_letter_copied", "collector_marked_sent",
     "collector_reminders_on", "collector_cfpb_tapped", "collector_scan_bill_tapped",
-    "own_price_shown", "own_price_opened", "own_price_unlock_tapped", "own_price_letter_shared", "own_price_script_copied", "own_price_source_opened",
+    "own_price_shown", "own_price_opened", "own_price_unlock_tapped", "own_price_letter_shared", "own_price_script_copied", "own_price_source_opened", "own_price_mail_tapped",
     "teaser_viewed", "clean_result_viewed",
     "paywall_viewed", "paywall_plan_selected", "paywall_closed", "exit_offer_viewed",
     "purchase_completed",
@@ -465,7 +465,7 @@ FAX_MAX_RETRIES = 3  # Sinch redials a busy or failed line this many times befor
 FAX_WATCH_MINUTES = 10  # a fax with no answer after this long is looked up every hour
 MAIL_PAYMENT_PURPOSE = "mail_letter"
 MAIL_CONSENT_VERSION = "2026-12"
-MAIL_KINDS = {"dispute", "follow_up"}
+MAIL_KINDS = {"dispute", "follow_up", "own_price"}  # own_price: asking to be billed at the hospital's posted cash prices
 MAIL_MAX_PAGES = 6  # Lob charges more above this
 MAIL_MAX_TEXT_LEN = 30_000
 MAIL_MAX_TEXT_LINES = 400
