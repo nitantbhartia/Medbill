@@ -358,6 +358,7 @@ MOBILE_EVENT_NAMES = {
     "hospital_insight_shown",
     "scan_started", "scan_succeeded", "scan_failed", "scan_saved_for_later", "waiting_scan_read", "waiting_scan_failed",
     "waiting_scan_deleted", "waiting_scan_try_now", "waiting_scan_notify",
+    "price_check_opened", "price_check_searched", "price_procedure_viewed", "price_hospital_viewed", "price_script_copied", "price_call_tapped", "price_from_bill_tapped",
     "teaser_viewed", "clean_result_viewed",
     "paywall_viewed", "paywall_plan_selected", "paywall_closed", "exit_offer_viewed",
     "purchase_completed",
