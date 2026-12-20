@@ -466,9 +466,11 @@ FAX_MAX_RETRIES = 3  # Sinch redials a busy or failed line this many times befor
 FAX_WATCH_MINUTES = 10  # a fax with no answer after this long is looked up every hour
 MAIL_PAYMENT_PURPOSE = "mail_letter"
 MAIL_CONSENT_VERSION = "2026-12"
-MAIL_KINDS = {"dispute", "follow_up", "own_price", "assistance", "itemized"}
+MAIL_KINDS = {"dispute", "follow_up", "own_price", "assistance", "itemized", "settlement"}
 # Letters that aren't a dispute: they stay off the dispute timeline, so a follow-up never cites them as the first letter.
-NON_DISPUTE_MAIL_KINDS = {"assistance", "itemized"}
+NON_DISPUTE_MAIL_KINDS = {"assistance", "itemized", "settlement"}
+# A settlement result above this is a typo, not a medical bill.
+SETTLEMENT_MAX_BALANCE = 2_000_000
 # How many scanned bills must print the same billing address before we suggest it for a hospital whose bill didn't print one.
 DIRECTORY_MIN_BILLS = 2
 # A reply after this many days is a different conversation, not an answer to the letter.

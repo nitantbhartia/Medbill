@@ -14,10 +14,12 @@ import assistance_application
 import assistance_outcomes
 import assistance_policies
 import billing_directory
+import settlement
 import config
 import debt_fighter
 import itemized_request
 import mobile_auth
+from api import _check_rate_limit
 from compliance import log_audit
 from db import get_db
 from hospital_seo import _display_name
@@ -174,6 +176,73 @@ async def itemized_request_letter(bill_id: int, device_id: str = Depends(mobile_
         raise HTTPException(404, "Bill not found")
     log_audit(action="mobile_itemized_request", resource_type="bill", resource_id=str(bill_id))
     return ok({**built, "bill_id": bill_id})
+
+
+def _amount(value, label: str) -> float:
+    if not isinstance(value, (int, float)) or isinstance(value, bool) or not 0 < value <= config.SETTLEMENT_MAX_BALANCE:
+        raise HTTPException(400, f"{label} must be a dollar amount")
+    return round(float(value), 2)
+
+
+@router.post("/bills/{bill_id}/settlement-letter")
+async def settlement_letter(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """An offer to pay part of the balance in one payment, ready to mail. Free, like the itemized-bill request."""
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    offer = _amount(payload.get("offer"), "offer")
+    balance = settlement.balance_for(bill_id)
+    if balance and offer >= balance:
+        raise HTTPException(400, "Offer less than the balance the hospital billed.")
+    built = settlement.letter_for_bill(bill_id, offer)
+    if not built:
+        raise HTTPException(404, "Bill not found")
+    log_audit(action="mobile_settlement_letter", resource_type="bill", resource_id=str(bill_id))
+    return ok({**built, "bill_id": bill_id, "result": settlement.for_bill(bill_id)})
+
+
+@router.get("/bills/{bill_id}/settlement")
+async def settlement_info(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    return ok({"balance": settlement.balance_for(bill_id), "result": settlement.for_bill(bill_id),
+               "hospital_record": settlement.hospital_record(billing_directory.facility_for_bill(bill_id))})
+
+
+@router.post("/bills/{bill_id}/settlement-result")
+async def settlement_result(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """Whether the hospital took the offer. It feeds the hospital's record for the next person."""
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    try:
+        settlement.record_for_bill(bill_id, str(payload.get("outcome") or ""), payload.get("balance"), payload.get("settled"))
+    except ValueError as exc:
+        raise HTTPException(400, f"Check the {exc}.") from exc
+    log_audit(action="mobile_settlement_result", resource_type="bill", resource_id=str(bill_id), metadata={"outcome": payload.get("outcome")})
+    return ok({"result": settlement.for_bill(bill_id)})
+
+
+@router.get("/collector/settlement-record")
+async def collector_settlement_record(name: str = "", device_id: str = Depends(mobile_auth.device_from_request)):
+    """Only the collector's name is sent, and only when the person asks."""
+    if len(name.strip()) < 3:
+        raise HTTPException(400, "name is too short")
+    if not _check_rate_limit(f"m-collector-lookup:{device_id}", config.COLLECTOR_LOOKUPS_PER_HOUR):
+        raise HTTPException(429, "Too many lookups. Try again later.")
+    return ok({"record": settlement.collector_record(name[:120])})
+
+
+@router.post("/collector/settlement-result")
+async def collector_settlement_result(payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """Whether a collector took the offer: just the name, the outcome and two amounts. Nothing else about the debt."""
+    name = str(payload.get("name") or "")[:120]
+    if len(name.strip()) < 3:
+        raise HTTPException(400, "name is too short")
+    if not _check_rate_limit(f"m-collector-settlement:{device_id}", config.COLLECTOR_LOOKUPS_PER_HOUR):
+        raise HTTPException(429, "Too many tries. Try again later.")
+    try:
+        settlement.record(billing_directory.collector_key(name), str(payload.get("outcome") or ""), payload.get("balance"), payload.get("settled"),
+                          reporter=device_id)
+    except ValueError as exc:
+        raise HTTPException(400, f"Check the {exc}.") from exc
+    log_audit(action="mobile_collector_settlement_result", resource_type="device", resource_id="", metadata={"outcome": payload.get("outcome")})
+    return ok({"saved": True})
 
 
 @router.get("/wins")

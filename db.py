@@ -1474,6 +1474,21 @@ CREATE TABLE IF NOT EXISTS hospital_menu_paths (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
+-- Whether a hospital or debt collector took a person's lump-sum settlement offer, and for how much (settlement.py).
+-- subject_key is a hospital's facility_id or "collector:NAME"; no amounts are shown per person.
+CREATE TABLE IF NOT EXISTS settlement_results (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    subject_key TEXT NOT NULL,
+    bill_id INTEGER,
+    reporter TEXT,
+    outcome TEXT NOT NULL,
+    balance REAL NOT NULL,
+    settled REAL,
+    recorded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_settlement_results_subject ON settlement_results(subject_key);
+CREATE INDEX IF NOT EXISTS idx_settlement_results_bill ON settlement_results(bill_id);
+
 -- What the hospital decided on a financial assistance application, as the person told us (assistance_outcomes.py).
 CREATE TABLE IF NOT EXISTS assistance_decisions (
     bill_id INTEGER PRIMARY KEY,

@@ -206,7 +206,8 @@ def submit(order_id: int) -> None:
                          else {"description": "Debt dispute"} if order["kind"] == "collector"
                          else {"description": "Credit report dispute"} if order["kind"] == "credit_bureau"
                          else {"description": "Financial assistance application"} if order["kind"] == "assistance"
-                         else {"description": "Itemized bill request"} if order["kind"] == "itemized" else {})
+                         else {"description": "Itemized bill request"} if order["kind"] == "itemized"
+                         else {"description": "Settlement offer"} if order["kind"] == "settlement" else {})
             letter = lob_client.create_letter(pdf, json.loads(order["sender_json"]), json.loads(order["recipient_json"]), order["public_id"],
                                               **described)
     except lob_client.LobRejected as exc:
