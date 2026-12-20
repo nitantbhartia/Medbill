@@ -77,7 +77,7 @@ register("how-to-appeal-insurance-denial", {
 </table>
 
 <div class="key-takeaway">
-    <strong>Bottom line:</strong> If your denied claim is worth more than $200, appeal it. The process is free, success rates are high, and the worst outcome is the same &ldquo;no&rdquo; you already have. You have nothing to lose.
+    <strong>Bottom line:</strong> If your denied claim is worth more than $200, appeal it. The process is free, and the worst outcome is the same &ldquo;no&rdquo; you already have. You have nothing to lose.
 </div>
 
 <p>Before you appeal, check what Medicare pays for the denied service. This gives you a baseline for what the service is worth and strengthens your argument:</p>
@@ -141,12 +141,12 @@ register("how-to-appeal-insurance-denial", {
 
 <table>
     <thead>
-        <tr><th>Level</th><th>Who Reviews</th><th>Timeline</th><th>Success Rate</th><th>How to File</th></tr>
+        <tr><th>Level</th><th>Who Reviews</th><th>Timeline</th><th>How to File</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>Level 1:</strong> Internal appeal</td><td>Your insurance company (a different reviewer than whoever denied it)</td><td>30 days for non-urgent; 72 hours for urgent</td><td>40&ndash;50%</td><td>Letter or form to insurer&rsquo;s appeals department</td></tr>
-        <tr><td><strong>Level 2:</strong> Second internal appeal</td><td>Your insurance company (senior reviewer or medical director)</td><td>30 days for non-urgent; 72 hours for urgent</td><td>25&ndash;35%</td><td>Letter to insurer (some plans skip this level)</td></tr>
-        <tr><td><strong>Level 3:</strong> External review</td><td>Independent third-party reviewer (not employed by your insurer)</td><td>45 days standard; 72 hours for urgent</td><td>~40%</td><td>Request through insurer or state insurance dept.</td></tr>
+        <tr><td><strong>Level 1:</strong> Internal appeal</td><td>Your insurance company (a different reviewer than whoever denied it)</td><td>30 days for non-urgent; 72 hours for urgent</td><td>Letter or form to insurer&rsquo;s appeals department</td></tr>
+        <tr><td><strong>Level 2:</strong> Second internal appeal</td><td>Your insurance company (senior reviewer or medical director)</td><td>30 days for non-urgent; 72 hours for urgent</td><td>Letter to insurer (some plans skip this level)</td></tr>
+        <tr><td><strong>Level 3:</strong> External review</td><td>Independent third-party reviewer (not employed by your insurer)</td><td>45 days standard; 72 hours for urgent</td><td>Request through insurer or state insurance dept.</td></tr>
     </tbody>
 </table>
 

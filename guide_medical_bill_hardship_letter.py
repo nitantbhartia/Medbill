@@ -60,12 +60,12 @@ register("medical-bill-hardship-letter", {
 
 <table>
     <thead>
-        <tr><th>Hospital Type</th><th>Required to Offer Financial Assistance?</th><th>Hardship Letter Success Rate</th><th>Typical Reduction</th></tr>
+        <tr><th>Hospital Type</th><th>Required to Offer Financial Assistance?</th></tr>
     </thead>
     <tbody>
-        <tr><td>Nonprofit (501(c)(3))</td><td>Yes &mdash; IRS Section 501(r) mandate</td><td>60&ndash;85%</td><td>50&ndash;100% of bill</td></tr>
-        <tr><td>Government / Public</td><td>Yes &mdash; state and federal funding requirements</td><td>55&ndash;80%</td><td>50&ndash;100% of bill</td></tr>
-        <tr><td>For-profit</td><td>No &mdash; discretionary only</td><td>20&ndash;40%</td><td>25&ndash;50% of bill</td></tr>
+        <tr><td>Nonprofit (501(c)(3))</td><td>Yes &mdash; IRS Section 501(r) mandate</td></tr>
+        <tr><td>Government / Public</td><td>Yes &mdash; state and federal funding requirements</td></tr>
+        <tr><td>For-profit</td><td>No &mdash; discretionary only</td></tr>
     </tbody>
 </table>
 

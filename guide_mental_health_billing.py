@@ -16,7 +16,7 @@ register("mental-health-billing-and-parity-rights", {
         },
         {
             "q": "My insurance denied my therapy claim. Can I appeal?",
-            "a": "Yes, and you should. Denial rates for mental health claims are higher than for medical/surgical claims, but appeal success rates are also high. Request the denial reason in writing, document the medical necessity of your treatment, and file an internal appeal. If that fails, request an external review—the external reviewer's decision is binding on the insurer.",
+            "a": "Yes, and you should. Mental health claims are often denied, so it's worth appealing with your provider's notes. Request the denial reason in writing, document the medical necessity of your treatment, and file an internal appeal. If that fails, request an external review—the external reviewer's decision is binding on the insurer.",
         },
         {
             "q": "What does 'out-of-network' mean for mental health billing?",

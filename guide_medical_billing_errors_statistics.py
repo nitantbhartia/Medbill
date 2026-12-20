@@ -285,7 +285,7 @@ register("medical-billing-errors-statistics-2026", {
 
     <div class="faq-item">
         <h3>Do I need a professional billing advocate?</h3>
-        <p>Not for most errors. Duplicates, wrong information, and math errors can usually be resolved with a phone call. For complex disputes involving upcoding or unbundling, tools like <a href="/scan">BillKarma</a> flag the specific errors and provide the Medicare rate benchmarks you need to make your case. Professional advocates typically charge 25&ndash;35% of savings and are worth considering for bills over $10,000 with multiple complex issues.</p>
+        <p>Not for most errors. Duplicates, wrong information, and math errors can usually be resolved with a phone call. For complex disputes involving upcoding or unbundling, tools like <a href="/scan">BillKarma</a> flag the specific errors and provide the Medicare rate benchmarks you need to make your case. Professional advocates typically charge a share of the savings (10&ndash;25% at the services we compared) and are worth considering for bills over $10,000 with multiple complex issues.</p>
     </div>
 
     <div class="faq-item">

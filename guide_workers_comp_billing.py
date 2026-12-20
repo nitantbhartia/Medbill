@@ -226,7 +226,6 @@ register("workers-compensation-medical-billing", {
       <th>Denial Reason</th>
       <th>How Common</th>
       <th>What To Do</th>
-      <th>Success Rate on Appeal</th>
     </tr>
   </thead>
   <tbody>
@@ -234,31 +233,26 @@ register("workers-compensation-medical-billing", {
       <td>Treatment not pre-authorized</td>
       <td>Very common</td>
       <td>Submit the treating physician&rsquo;s medical necessity letter to the insurer; request retroactive authorization for emergency or urgent care</td>
-      <td>60&ndash;75% when supported by physician documentation</td>
     </tr>
     <tr>
       <td>Injury not work-related (disputed causation)</td>
       <td>Common</td>
       <td>File a formal appeal with your state workers comp board; obtain an opinion letter from your treating physician establishing work activity as the major contributing cause</td>
-      <td>50&ndash;65% at formal hearing with medical documentation</td>
     </tr>
     <tr>
       <td>IME (Independent Medical Examination) disagrees with treating physician</td>
       <td>Moderately common</td>
       <td>Submit your treating physician&rsquo;s rebuttal records; request a second IME or hearing; workers comp judges weigh both opinions on the quality of reasoning</td>
-      <td>45&ndash;60% when treating physician actively rebuts IME findings</td>
     </tr>
     <tr>
       <td>Missed filing deadline</td>
       <td>Less common</td>
       <td>Document why the deadline was missed (late-onset symptoms, delayed diagnosis); many states allow exceptions for occupational disease or conditions discovered after the reporting window</td>
-      <td>30&ndash;50% with documented medical justification</td>
     </tr>
     <tr>
       <td>Provider not in authorized network</td>
       <td>Common in network-required states</td>
       <td>Confirm whether treatment was emergency (network requirements rarely apply to emergency care); request insurer authorization retroactively; if referral was from an authorized provider, argue reliance on that referral</td>
-      <td>55&ndash;70% for emergency care; 30&ndash;45% for non-emergency out-of-network</td>
     </tr>
   </tbody>
 </table>

@@ -12,7 +12,7 @@ register("settle-medical-debt-collections", {
     "faqs": [
         {
             "q": "How much should I offer to settle medical debt in collections?",
-            "a": "Start by offering 20-30% of the balance as a lump-sum payment. Most medical debt settlements land between 25-50%. The collector paid 4-7 cents per dollar for your debt, so any payment above that is profit for them. For older debts (3+ years) or debts near the statute of limitations, you can often settle for 15-25%. Always start low — you can negotiate up, but you can't negotiate down from your first offer.",
+            "a": "Start by offering 20-30% of the balance as a lump-sum payment. There's no standard settlement rate. The collector paid 4-7 cents per dollar for your debt, so any payment above that is profit for them. For older debts (3+ years) or debts near the statute of limitations, you can often settle for 15-25%. Always start low — you can negotiate up, but you can't negotiate down from your first offer.",
         },
         {
             "q": "Can I settle medical debt for less than what I owe?",
@@ -199,7 +199,7 @@ register("settle-medical-debt-collections", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much should I offer to settle medical debt in collections?</h3>
-        <p>Start at 20-30% of the balance for a lump sum. Most settlements close at 25-50% depending on the debt's age and the collector's documentation. Collectors paid 4-7 cents per dollar for your debt — any significant payment is profitable for them. Use our <a href="/calculator">calculator</a> to check Medicare rates as a reference point for fair pricing.</p>
+        <p>Start at 20-30% of the balance for a lump sum. What a collector accepts depends on the debt's age and the collector's records; there's no standard rate. Collectors paid 4-7 cents per dollar for your debt — any significant payment is profitable for them. Use our <a href="/calculator">calculator</a> to check Medicare rates as a reference point for fair pricing.</p>
     </div>
 
     <div class="faq-item">
