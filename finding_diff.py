@@ -57,7 +57,7 @@ def _keyed(findings: list[dict]) -> dict:
 
 def diff_bill(entry: dict) -> tuple[list[dict], float, float]:
     bill = entry["bill"]
-    extracted = {key: bill.get(key) for key in ("provider_name", "provider_address", "bill_date", "total_charged", "total_patient_owes", "insurer_name")}
+    extracted = {key: bill.get(key) for key in ("provider_name", "provider_address", "bill_date", "total_charged", "total_patient_owes", "insurer_name", "eob_patient_owes", "eob_date")}
     extracted["line_items"] = entry["line_items"]
     after = analyzer.analyze_bill(extracted, bill.get("zip_code") or "")["findings"]
     before_keyed, after_keyed = _keyed(entry["stored"]), _keyed(after)

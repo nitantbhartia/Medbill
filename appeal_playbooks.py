@@ -26,6 +26,11 @@ PLAYBOOKS = {
         "Ask for coding audit and corrected CPT if warranted.",
         "Request claim reprocessing after correction.",
     ],
+    "bill_above_eob": [
+        "Send the EOB and ask for the balance to be corrected to the patient responsibility it shows.",
+        "Ask whether an insurance payment or adjustment is still being posted.",
+        "Request a corrected statement before payment.",
+    ],
     "eob_mismatch": [
         "Request line-level EOB reconciliation worksheet.",
         "Ask for explanation of payment/adjustment mismatch.",

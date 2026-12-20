@@ -7,7 +7,8 @@ import config
 from db import get_db
 
 
-def _eob_owed(eob_data: dict) -> float | None:
+def eob_owed(eob_data: dict) -> float | None:
+    """What the statement says the patient owes: its total, or the sum of the line shares."""
     if eob_data.get("total_patient_owes") is not None:
         return float(eob_data["total_patient_owes"])
     shares = [float(item["patient_responsibility"]) for item in eob_data.get("line_items") or []
@@ -17,7 +18,7 @@ def _eob_owed(eob_data: dict) -> float | None:
 
 def record(bill_id: int, eob_data: dict, bill_owed: float | None) -> None:
     """Store the result on the bill. No status when the bill has no owed amount to compare."""
-    owed = _eob_owed(eob_data)
+    owed = eob_owed(eob_data)
     if owed is None:
         status = "unreadable"
     elif bill_owed is None:

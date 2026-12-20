@@ -99,7 +99,8 @@ def rebuild_extracted(bill_id: int) -> tuple[dict, dict]:
     if not bill or not items:
         raise CannotRebuild("no stored line items")
     extracted = {key: bill[key] for key in ("provider_name", "provider_address", "bill_date",
-                                            "total_charged", "total_patient_owes", "insurer_name")}
+                                            "total_charged", "total_patient_owes", "insurer_name",
+                                            "eob_patient_owes", "eob_date")}
     # A patient share we worked out ourselves is worked out again, never taken for the insurer's figure.
     extracted["line_items"] = [{**dict(item), **({"patient_responsibility": None} if item["patient_share_estimated"] else {})} for item in items]
     return dict(bill), extracted

@@ -12,7 +12,7 @@ _SEVERITY_RANK = {"high": 3, "medium": 2, "low": 1, "informational": 0}
 
 # Within one charge, the clearest errors lead: a duplicate beats a price comparison
 _TYPE_ORDER = ["duplicate_charge", "unbundling", "quantity_flag", "insurer_rate", "upcoding", "price_markup",
-               "eob_mismatch", "no_surprises_act", "benchmark_outlier"]
+               "bill_above_eob", "eob_mismatch", "no_surprises_act", "benchmark_outlier"]
 
 from analyzer import RULE_ID_BY_TYPE
 from es_content import REASON_LABELS_ES
@@ -20,7 +20,7 @@ from rule_sources import basis_for, reply_for
 
 # Objectively wrong on the bill itself. Everything else compares a price with a benchmark, which a
 # hospital can reasonably decline to act on, so it is reported separately and never as "errors".
-ERROR_TYPES = {"duplicate_charge", "unbundling", "quantity_flag", "eob_mismatch"}
+ERROR_TYPES = {"duplicate_charge", "unbundling", "quantity_flag", "eob_mismatch", "bill_above_eob"}
 
 # Findings that are questions or information, not errors: $0 in every total and never "strong". An ER level needs the
 # medical record to prove, so it is never strong either.
@@ -37,6 +37,7 @@ REASON_LABELS = {
     "quantity_flag": "Quantity looks wrong",
     "benchmark_outlier": "Above the typical charge in your region",
     "eob_mismatch": "Doesn't match your insurer's statement",
+    "bill_above_eob": "More than your insurer says you owe",
     "no_surprises_act": "May be protected by the No Surprises Act",
 }
 

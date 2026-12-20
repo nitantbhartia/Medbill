@@ -92,7 +92,7 @@ def compute_bill_score(bill_id: int) -> dict | None:
         deductions.append(f"-{unbundle_penalty} for {unbundle_count} unbundling issue(s)")
 
     # 5. EOB mismatch penalty
-    eob_count = finding_types.count("eob_mismatch")
+    eob_count = finding_types.count("eob_mismatch") + finding_types.count("bill_above_eob")
     if eob_count:
         eob_penalty = min(eob_count * 5, WEIGHT_EOB_MATCH)
         score -= eob_penalty

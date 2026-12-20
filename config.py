@@ -466,7 +466,7 @@ FAX_MAX_RETRIES = 3  # Sinch redials a busy or failed line this many times befor
 FAX_WATCH_MINUTES = 10  # a fax with no answer after this long is looked up every hour
 MAIL_PAYMENT_PURPOSE = "mail_letter"
 MAIL_CONSENT_VERSION = "2026-12"
-MAIL_KINDS = {"dispute", "follow_up", "own_price"}  # own_price: asking to be billed at the hospital's posted cash prices
+MAIL_KINDS = {"dispute", "follow_up", "own_price", "assistance"}  # own_price: asking to be billed at the hospital's posted cash prices; assistance: a charity care application
 MAIL_MAX_PAGES = 6  # Lob charges more above this
 MAIL_MAX_TEXT_LEN = 30_000
 MAIL_MAX_TEXT_LINES = 400
@@ -558,6 +558,8 @@ SIDE_MODIFIERS = {"RT", "LT"}
 COMPONENT_MODIFIERS = {"26", "TC"}
 DISTINCT_SERVICE_MODIFIERS = {"59", "XE", "XS", "XP", "XU"}
 COMMONLY_REPEATED_CODES = {"36415"}  # plus every lab code (80047-89398)
+NSA_HELP_DESK_PHONE = "1-800-985-3059"  # CMS No Surprises Help Desk
+NSA_COMPLAINT_URL = "https://www.cms.gov/nosurprises/consumers/complaints-about-medical-billing"
 OUT_OF_NETWORK_WORDS = ("out of network", "out-of-network", "non-par", "nonpar", "non participating")
 # Paywall: Plus is pre-selected for someone who says they can't afford it and owes more than this (B15.3).
 PLUS_DEFAULT_MIN_OWED = 2000

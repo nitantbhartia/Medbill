@@ -25,6 +25,7 @@ from outcome_stats import get_hospital_outcomes
 from validators.er_level import check_er_level_v2
 from validators.quantity import check_quantities_v2
 from validators.insurer_rate import check_insurer_rate, check_peer_rate
+from validators.balance_billing import check_bill_above_eob
 from data_freshness import get_data_freshness_warnings, get_data_freshness
 
 log = logging.getLogger(__name__)
@@ -36,6 +37,11 @@ def merge_eob_into_extracted(extracted: dict, eob_data: dict) -> dict:
     Matches by CPT first, then by line index fallback.
     """
     merged = dict(extracted or {})
+    # What the statement says the patient owes, compared with the bill by check_bill_above_eob. A statement with only a
+    # total still counts.
+    import insurance_check  # imported here: analyzer is imported by nearly everything
+    merged["eob_patient_owes"] = insurance_check.eob_owed(eob_data or {})
+    merged["eob_date"] = (eob_data or {}).get("bill_date")
     bill_items = list(merged.get("line_items") or [])
     eob_items = list((eob_data or {}).get("line_items") or [])
     if not bill_items or not eob_items:
@@ -65,9 +71,11 @@ def merge_eob_into_extracted(extracted: dict, eob_data: dict) -> dict:
         candidate = matched.get(idx)
         if candidate is None:
             continue
-        for fld in ("insurance_paid", "insurance_adjustment", "patient_responsibility"):
+        for fld in ("insurance_paid", "insurance_adjustment", "patient_responsibility", "allowed_amount"):
             if item.get(fld) is None and candidate.get(fld) is not None:
                 item[fld] = candidate[fld]
+        if candidate.get("adjustment_codes") and not item.get("adjustment_codes"):
+            item["adjustment_codes"] = list(candidate["adjustment_codes"])
         if item.get("date_of_service") is None and candidate.get("date_of_service"):
             item["date_of_service"] = candidate["date_of_service"]
 
@@ -93,6 +101,7 @@ CONFIDENCE_RULES = {
     "no_surprises_act": "low",  # needs more context to confirm
     "benchmark_outlier": "medium",  # statistical comparison, informational
     "eob_mismatch": "high",  # arithmetic consistency check
+    "bill_above_eob": "high",  # the insurer's own figure
 }
 
 RULE_ID_BY_TYPE = {
@@ -104,6 +113,7 @@ RULE_ID_BY_TYPE = {
     "no_surprises_act": "RULE_NO_SURPRISES_ACT_HEURISTIC",
     "benchmark_outlier": "RULE_REGIONAL_BENCHMARK_OUTLIER",
     "eob_mismatch": "RULE_EOB_RECONCILIATION",
+    "bill_above_eob": "RULE_BILL_ABOVE_EOB",
     "insurer_rate": "RULE_INSURER_CONTRACTED_RATE",
     "quantity_question": "RULE_HIGH_QUANTITY_CHECK",
     "price_info": "RULE_MARKUP_VS_MEDICARE",
@@ -264,6 +274,7 @@ def _ensure_evidence_panel(finding: dict, freshness: dict) -> None:
             "quantity_flag": "line_item_quantity_check",
             "no_surprises_act": "nsa_rule_heuristic",
             "eob_mismatch": "insurance_reconciliation",
+            "bill_above_eob": "insurance_statement",
         }.get(finding.get("type"), "internal_rule")
 
     data_date = (
@@ -703,6 +714,14 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
         _apply_patient_impact_savings(eob_finding, extracted_data.get("total_patient_owes"))
         findings.append(eob_finding)
         total_potential_savings += eob_finding.get("potential_savings", 0)
+
+    # CHECK 9: the bill asks for more than the insurance statement says the patient owes
+    above_eob = check_bill_above_eob(extracted_data)
+    if above_eob:
+        _apply_evidence_policy(above_eob, freshness)
+        _apply_patient_impact_savings(above_eob, extracted_data.get("total_patient_owes"))
+        findings.append(above_eob)
+        total_potential_savings += above_eob.get("potential_savings", 0)
 
     # B16.7: rules that hospitals mostly reject are shown only as worth asking, and rules still in shadow mode are set aside
     outcome_hospital = matched_hospital
