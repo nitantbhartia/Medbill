@@ -1474,6 +1474,24 @@ CREATE TABLE IF NOT EXISTS hospital_menu_paths (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
+-- What the hospital decided on a financial assistance application, as the person told us (assistance_outcomes.py).
+CREATE TABLE IF NOT EXISTS assistance_decisions (
+    bill_id INTEGER PRIMARY KEY,
+    facility_id TEXT,
+    decision TEXT NOT NULL,
+    fpl_percentage INTEGER,
+    recorded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_assistance_decisions_facility ON assistance_decisions(facility_id);
+
+-- Typical days from a delivered dispute letter to the hospital's reply, refreshed daily (reply_times.py).
+CREATE TABLE IF NOT EXISTS hospital_reply_times (
+    facility_id TEXT PRIMARY KEY,
+    median_days INTEGER NOT NULL,
+    disputes INTEGER NOT NULL,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
 -- What we've learned about where each hospital's billing office takes disputes (billing_directory.py).
 CREATE TABLE IF NOT EXISTS billing_address_reports (
     id INTEGER PRIMARY KEY AUTOINCREMENT,

@@ -75,7 +75,8 @@ def test_a_delivered_hospital_letter_is_learned_but_an_insurer_letter_isnt(monke
     order = {"id": 5, "bill_id": 7, "kind": "dispute", "appeal_id": None, "recipient_json": json.dumps({"name": "Billing", **PO_BOX})}
     assert billing_directory.record_mail_result(order, "delivered")
     assert not billing_directory.record_mail_result({**order, "id": 6, "appeal_id": 3}, "delivered")
-    assert not billing_directory.record_mail_result({**order, "id": 7, "kind": "collector"}, "delivered")
+    billing_directory.record_mail_result({**order, "id": 7, "kind": "collector", "recipient_json": json.dumps({"name": "Acme", **STREET})}, "delivered")
+    assert billing_directory.best_address("F1")["address"]["line1"] == "P.O. Box 4410"  # a collector's letter isn't the hospital's
 
 
 def test_mail_options_suggests_the_learned_address_when_the_bill_prints_none(monkeypatch):
@@ -210,3 +211,22 @@ def test_the_daily_backfill_learns_from_older_bills_and_delivered_letters(monkey
     assert billing_directory.backfill()["bills"] >= 2
     assert billing_directory.best_address("F1")["address"]["line1"] == "P.O. Box 4410"
     assert billing_directory.backfill()["bills"] == 0  # the full pass over old bills runs once
+
+
+def test_collector_addresses_are_learned_from_delivered_letters_by_name():
+    acme = {"name": "Acme Recovery, LLC", **PO_BOX}
+    order = {"id": 31, "bill_id": None, "kind": "collector", "appeal_id": None, "recipient_json": json.dumps(acme)}
+    assert billing_directory.record_mail_result(order, "delivered")
+    assert billing_directory.collector_address("ACME RECOVERY")["address"]["line1"] == "P.O. Box 4410"
+    assert billing_directory.collector_address("Acme Collections") is None
+    billing_directory.record_mail_result({**order, "id": 32}, "returned")
+    assert billing_directory.collector_address("Acme Recovery") is None
+
+
+def test_the_collector_lookup_route_sends_back_only_the_address(sent):
+    billing_directory.record_mail_result({"id": 33, "bill_id": None, "kind": "collector", "appeal_id": None,
+                                          "recipient_json": json.dumps({"name": "Acme Recovery", **PO_BOX})}, "delivered")
+    _, _, headers = paid_bill_for_new_device()
+    found = client.get("/api/m/collector/known-address", params={"name": "acme recovery llc"}, headers=headers).json()["data"]
+    assert found["address"]["zip"] == "33021" and "delivered" in found["label"]
+    assert client.get("/api/m/collector/known-address", params={"name": "acme"}).status_code == 401

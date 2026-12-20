@@ -206,9 +206,11 @@ def build(bill_id: int) -> dict:
         savings = {"original": outcome["original_patient_owes"], "now": outcome["final_patient_owes"],
                    "saved": outcome["actual_savings"], "verified": bool(outcome["verified"])}
     disputed = next((e.get("amount") for e in reversed(found["letters"]) if e.get("amount")), None)
+    import reply_times
     return {"state": found["state"], "steps": _steps(found), "next_action": found["next_action"],
             "reply_due": found["due"].isoformat(), "reply_due_basis": found["basis"],
-            "disputed": disputed, "savings": savings, "mail": _mail_info(found)}
+            "disputed": disputed, "savings": savings, "mail": _mail_info(found),
+            "typical_reply": reply_times.for_bill(bill_id)}
 
 
 def _mail_info(found: dict) -> dict | None:
