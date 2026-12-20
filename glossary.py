@@ -79,10 +79,10 @@ TERMS: list[dict] = [
     # --- Debt & Collections ---
     {"term": "FDCPA", "slug": "fdcpa", "category": "Debt & Collections",
      "definition": "Fair Debt Collection Practices Act. A federal law that limits what debt collectors can do. They cannot harass you, lie about the amount, or threaten actions they cannot legally take. If you dispute a debt in writing within 30 days of receiving the validation notice, the collector must pause until it sends verification.",
-     "cta_url": "/collection-notice", "cta_label": "Generate FDCPA letter"},
+     "cta_url": "/guides/debt-validation-letter-medical-debt/", "cta_label": "Get a validation letter template"},
     {"term": "Debt Validation", "slug": "debt-validation", "category": "Debt & Collections",
      "definition": "Your legal right to demand proof that a debt collector owns your debt and the amount is correct. Under the FDCPA, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date. If you dispute in time, the collector must stop collecting until it sends verification.",
-     "cta_url": "/collection-notice", "cta_label": "Send validation letter"},
+     "cta_url": "/guides/debt-validation-letter-medical-debt/", "cta_label": "Get a validation letter template"},
     {"term": "Statute of Limitations", "slug": "statute-of-limitations", "category": "Debt & Collections",
      "definition": "The time period during which a creditor can sue you to collect a debt. For medical debt it ranges from 2 to 10 years by state, and can depend on whether you signed a contract. After it expires, collectors can still contact you but generally cannot file a lawsuit.",
      "cta_url": "/statute-of-limitations", "cta_label": "Check your state&rsquo;s SOL"},

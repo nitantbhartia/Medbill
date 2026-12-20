@@ -103,7 +103,7 @@ register("surprise-ambulance-bill", {
   <li>Send a debt validation letter requesting an itemized statement and proof of the original charge.</li>
   <li>Contact the original ambulance provider to ask about hardship programs — many providers will still work with you even after sending to collections.</li>
   <li>Negotiate with the collection agency. Ambulance debt is treated like any other medical debt: collectors purchase it at a discount and have room to negotiate.</li>
-  <li>Under 2023 credit bureau rules, paid medical collections are removed immediately and unpaid collections under $500 are no longer reported.</li>
+  <li>Under the credit bureaus' own rules, paid medical collections are removed (since July 2022) and unpaid collections under $500 aren't reported (since April 2023).</li>
 </ul>
 
 <h2>What to Do Right Now</h2>

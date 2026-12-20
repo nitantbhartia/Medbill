@@ -86,10 +86,14 @@ def test_letter_tool_reports_what_is_missing_then_writes_letter():
     assert "45 CFR 164.524" in full["structuredContent"]["letter"]
 
 
-def test_dispute_price_matches_fee_tiers():
+def test_dispute_price_is_the_current_price():
+    import config
     data = call("get_dispute_price", {"bill_total": 2400})["structuredContent"]
-    assert data["flat_fee"] == 49
-    assert "Phone negotiation" in data["does_not_include"]
+    assert data["bill_check"] == 0
+    assert data["report_price"] == config.REPORT_PRICE_CENTS / 100
+    assert data["certified_mail_price"] == config.MAIL_LETTER_PRICE_CENTS / 100
+    assert "flat_fee" not in data and "Phone negotiation" in data["does_not_include"]
+    assert call("get_dispute_price", {})["structuredContent"]["report_price"] == config.REPORT_PRICE_CENTS / 100
 
 
 def test_bad_json_and_unknown_method_and_get():

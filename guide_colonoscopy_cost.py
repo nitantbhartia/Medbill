@@ -3,7 +3,7 @@
 from guides import register, _embed
 
 register("colonoscopy-cost", {
-    "title": "Colonoscopy Cost in 2026: Free Under ACA, When It&rsquo;s Not",
+    "title": "Colonoscopy Cost in 2026: When It's Free Under the ACA and When It's Not",
     "meta_description": "Preventive colonoscopies are free under the ACA&mdash;until a polyp is removed. Learn the polyp trap, CPT codes, and how to fight unexpected bills.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-15",

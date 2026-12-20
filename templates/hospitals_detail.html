@@ -73,10 +73,15 @@
 
             <section aria-labelledby="financial-assistance" class="bk-panel">
                 <h2 id="financial-assistance" class="bk-h2">2. See if you qualify for <span class="bk-mark">free or discounted care</span></h2>
-                {% if is_nonprofit %}
-                <p class="bk-lede" style="margin-top: 10px">As a nonprofit hospital, {{ h.name }} must have a written financial assistance policy under IRS rule 501(r). You can usually apply up to 240 days after your first bill, even if it went to collections.</p>
+                {% set is_public = "overnment" in (own_display or "") %}
+                {% if h.state in ("PR", "pr") %}
+                <p class="bk-lede" style="margin-top: 10px">Ask billing for the hospital's financial assistance policy (<em>pol&iacute;tica de asistencia financiera</em>). Hospitals in Puerto Rico are usually tax-exempt under Puerto Rico law, so the federal 501(r) rules may not apply. <a href="/es/">Gu&iacute;as en espa&ntilde;ol</a>.</p>
+                {% elif is_nonprofit %}
+                <p class="bk-lede" style="margin-top: 10px">CMS lists {{ h.name }} as nonprofit. Nonprofit hospitals that are tax-exempt under federal law must have a written financial assistance policy (IRS rule 501(r)), and you can usually apply up to 240 days after your first bill, even if it went to collections. Ask billing for the policy.</p>
+                {% elif is_public %}
+                <p class="bk-lede" style="margin-top: 10px">This is a public (government) hospital. Most public hospitals have a financial assistance or sliding-fee program. Ask billing for the policy, and check your income below.</p>
                 {% else %}
-                <p class="bk-lede" style="margin-top: 10px">Hospitals that aren't nonprofit don't have to offer financial assistance, but many do. Ask billing for their policy, and check your income below.</p>
+                <p class="bk-lede" style="margin-top: 10px">For-profit hospitals don't have to offer financial assistance, but many do. Ask billing for their policy, and check your income below.</p>
                 {% endif %}
                 {% if data.financials and data.financials.fa_income_threshold %}
                 <p style="margin: 12px 0 0; font-size: 16px"><strong>This hospital's income limit:</strong> {{ data.financials.fa_income_threshold }}</p>
@@ -319,7 +324,7 @@
             <div style="margin-top: 36px; border-top: 1px solid var(--rule); padding-top: 20px">
                 <h2 style="margin: 0; font-size: 18px; font-weight: 800">In collections already?</h2>
                 <p style="margin: 8px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink-2)">You can still apply for assistance. You can also ask the collector to validate the debt.</p>
-                <a href="/collection-notice" style="display: inline-block; margin-top: 8px; font-size: 15px; font-weight: 600; padding: 10px 0">Validation letter</a>
+                <a href="/guides/debt-validation-letter-medical-debt/" style="display: inline-block; margin-top: 8px; font-size: 15px; font-weight: 600; padding: 10px 0">Validation letter</a>
             </div>
 
             {% if not config.SLIM_LAUNCH %}

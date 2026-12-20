@@ -66,6 +66,7 @@ def verify_with_statement(bill_id: int, device_id: str, images: list[tuple[bytes
     saved = round(original - new_owed, 2)
     digest = hashlib.sha256(images[0][0]).hexdigest()
     with get_db() as db:
+        earns_reward = _earns_reward(db, bill_id, digest)
         updated = db.execute(
             "UPDATE dispute_outcomes SET verified = 1, final_patient_owes = ?, actual_savings = ?, evidence_upload_id = ?, "
             "facility_id = COALESCE(facility_id, ?), rule_ids = ? WHERE id = (SELECT MAX(id) FROM dispute_outcomes WHERE bill_id = ?)",
@@ -77,5 +78,20 @@ def verify_with_statement(bill_id: int, device_id: str, images: list[tuple[bytes
                 "VALUES (?, ?, 1, 'reduced', ?, ?, ?, 0, 1, ?, ?, ?)",
                 (bill_id, bill.get("provider_name"), original, new_owed, saved, digest, facility_for(bill),
                  json.dumps(bill_rule_ids(bill_id))))
-    mobile_purchases.grant_reward_plus(device_id, config.VERIFY_REWARD_PLUS_DAYS)
-    return {"verified": True, "actual_savings": saved, "reward_days": config.VERIFY_REWARD_PLUS_DAYS}
+    days = config.VERIFY_REWARD_PLUS_DAYS if earns_reward else 0
+    if days:
+        mobile_purchases.grant_reward_plus(device_id, days)
+    return {"verified": True, "actual_savings": saved, "reward_days": days}
+
+
+def _earns_reward(db, bill_id: int, digest: str) -> bool:
+    """Free Plus once per bill, only for a bill paid for with money (not with Plus) a while before, and never for a
+    statement image already used. Claims the reward atomically, so two uploads can't both earn it."""
+    paid = db.execute(
+        "SELECT 1 FROM report_unlocks WHERE bill_id = ? AND status = 'paid' AND stripe_session_id NOT LIKE 'plus:%' "
+        "AND paid_at <= datetime('now', ?)", (bill_id, f"-{config.VERIFY_REWARD_MIN_DAYS} days")).fetchone()
+    if not paid:
+        return False
+    if db.execute("SELECT 1 FROM dispute_outcomes WHERE evidence_upload_id = ?", (digest,)).fetchone():
+        return False
+    return db.execute("INSERT OR IGNORE INTO verify_rewards (bill_id, statement_hash) VALUES (?, ?)", (bill_id, digest)).rowcount == 1

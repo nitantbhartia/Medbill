@@ -329,8 +329,10 @@ async def letter_pdf(request: Request, appeal_id: int):
     raw = await request.form()
     form = _form(raw)
     try:
-        response = app_routes.pdf(appeal_id, {"letter_text": str(raw.get("letter_text") or ""), "attachments": form["attachments"]},
-                                  device_id=owner)
+        # Drawing the PDF is slow; run it off the event loop so other requests keep moving.
+        response = await run_in_threadpool(app_routes.pdf, appeal_id,
+                                           {"letter_text": str(raw.get("letter_text") or ""), "attachments": form["attachments"]},
+                                           device_id=owner)
     except HTTPException as exc:
         raise HTTPException(exc.status_code, exc.detail) from exc
     log_audit(action="web_appeal_pdf", resource_type="device_appeal", resource_id=str(appeal_id))

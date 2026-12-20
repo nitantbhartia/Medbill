@@ -3,7 +3,7 @@
 from guides import register, _embed
 
 register("common-hospital-billing-errors", {
-    "title": "The 7 Most Common Hospital Billing Errors — And How to Catch",
+    "title": "The 7 Most Common Hospital Billing Errors, and How to Catch Them",
     "meta_description": "Learn the 7 most common error types—upcoding, duplicates, unbundling, and more—and how to catch and.",
     "published": "2026-02-20",
     "reviewed_on": "2026-12-15",

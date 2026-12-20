@@ -12,15 +12,15 @@ register("medical-bill-negotiation-service-cost", {
     "faqs": [
         {
             "q": "How much do medical bill negotiation services charge?",
-            "a": "Most charge a share of what they save you, usually 10% to 25%. Goodbill charges 20% capped at $1,000, CareRoute 18% to 25% capped at $1,000, and Resolve 25% on bills of $5,000 to $15,000 with a minimum fee of up to $1,000. BillKarma charges a flat $29 to $149 based on bill size.",
+            "a": "Most charge a share of what they save you, usually 10% to 25%. Goodbill charges 20% capped at $1,000, CareRoute 18% to 25% capped at $1,000, and Resolve 25% on bills of $5,000 to $15,000 with a minimum fee of up to $1,000. BillKarma checks the bill free and charges $19.99 for the dispute letter and report.",
         },
         {
             "q": "Is a medical bill negotiator worth it for a small bill?",
-            "a": "Often not. Resolve only takes bills of $5,000 or more. On a $2,400 bill reduced by $900, Goodbill's 20% fee would be $180, while a flat-fee written dispute is $49. Doing it yourself costs nothing but your time.",
+            "a": "Often not. Resolve only takes bills of $5,000 or more. On a $2,400 bill reduced by $900, Goodbill's 20% fee would be $180, while BillKarma's written dispute is $19.99. Doing it yourself costs nothing but your time.",
         },
         {
             "q": "Do I have to pay if they don't lower my bill?",
-            "a": "Not with the major services. Goodbill, CareRoute and Resolve charge only when they find savings, and Resolve refunds its deposit. BillKarma refunds its flat fee in full if the bill isn't reduced within 45 days.",
+            "a": "Not with the major services. Goodbill, CareRoute and Resolve charge only when they find savings, and Resolve refunds its deposit. BillKarma's check is free and shows what it found before you pay; its $19.99 report isn't tied to the outcome.",
         },
         {
             "q": "What's the difference between a flat fee and a contingency fee?",
@@ -32,7 +32,7 @@ register("medical-bill-negotiation-service-cost", {
         },
         {
             "q": "How long does medical bill negotiation take?",
-            "a": "Resolve says the average case takes about 4 months. CareRoute quotes 4 to 8 weeks. BillKarma sends the dispute right away and follows up on days 7, 14, 30 and 45.",
+            "a": "Resolve says the average case takes about 4 months. CareRoute quotes 4 to 8 weeks. BillKarma's letter is ready in minutes; how fast the hospital answers is up to the hospital.",
         },
     ],
     "body": f"""
@@ -81,7 +81,7 @@ register("medical-bill-negotiation-service-cost", {
         <tr><td><a href="https://resolvemedicalbills.com/faqs/how-much-does-it-cost-to-work-with-resolve" target="_blank" rel="noopener">Resolve</a></td><td>25% of savings ($5k&ndash;$15k bills); 10% (over $15k)</td><td>Minimum fee: the lower of $1,000 or half the savings ($2,500 on bills over $15k)</td><td>$249 or $499 deposit, refunded if no savings</td><td>Personal advocate; bills of $5,000 or more</td></tr>
         <tr><td><a href="https://help.goodbill.com/en/articles/254209" target="_blank" rel="noopener">Goodbill</a></td><td>20% of savings</td><td>Capped at $1,000</td><td>None</td><td>Software plus experts, hospital bills</td></tr>
         <tr><td><a href="https://www.careroute.ai/bill-defense" target="_blank" rel="noopener">CareRoute</a></td><td>18%&ndash;25% of savings</td><td>Capped at $1,000</td><td>None</td><td>Handles provider and insurer side</td></tr>
-        <tr><td><a href="/">BillKarma</a></td><td>Flat: $29, $49, $99 or $149 by bill size</td><td>Refunded in full if not reduced in 45 days</td><td>The flat fee</td><td>Written dispute sent to billing, automatic follow-ups</td></tr>
+        <tr><td><a href="/">BillKarma</a></td><td>Free check; $19.99 report; $14.99 Certified Mail (optional)</td><td>Check is free; report not refunded based on outcome</td><td>$19.99</td><td>Dispute letter and phone script; you send it or we mail it</td></tr>
         <tr><td><a href="https://triagecancer.org/dollar-for-charity-care" target="_blank" rel="noopener">Dollar For</a></td><td>Free</td><td>&mdash;</td><td>None</td><td>Nonprofit; applies for charity care for you</td></tr>
     </tbody>
 </table>
@@ -97,21 +97,21 @@ register("medical-bill-negotiation-service-cost", {
 <div class="case-study">
     <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example 1: $2,400 ER bill, reduced by $900</h3>
-    <p>Goodbill: 20% of $900 = <strong>$180</strong>. CareRoute: 18%&ndash;25% = <strong>$162&ndash;$225</strong>. Resolve: takes bills of $5,000 or more only, so <strong>not an option</strong>. BillKarma: flat fee for a $1,000&ndash;$5,000 bill = <strong>$49</strong>.</p>
-    <p>You keep $851 with BillKarma and $720 with Goodbill. <strong>On small bills, many advocate services won't take the case, and fees take a bigger share of the savings.</strong></p>
+    <p>Goodbill: 20% of $900 = <strong>$180</strong>. CareRoute: 18%&ndash;25% = <strong>$162&ndash;$225</strong>. Resolve: takes bills of $5,000 or more only, so <strong>not an option</strong>. BillKarma: <strong>$19.99</strong> for the report (plus $14.99 if you want it mailed).</p>
+    <p>You keep about $880 with BillKarma (about $865 with mailing) and $720 with Goodbill, if a written dispute gets the same reduction. <strong>On small bills, many advocate services won't take the case, and fees take a bigger share of the savings.</strong></p>
 </div>
 
 <div class="case-study">
     <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example 2: $12,000 surgery bill, reduced by $4,000</h3>
-    <p>Goodbill: 20% = <strong>$800</strong>. CareRoute: <strong>$720&ndash;$1,000</strong>. Resolve: 25% = <strong>$1,000</strong>. BillKarma: flat fee for a $5,000&ndash;$20,000 bill = <strong>$99</strong>.</p>
-    <p>The gap is $700&ndash;$900. A human negotiator is worth that only if they would get a bigger reduction than a written dispute would.</p>
+    <p>Goodbill: 20% = <strong>$800</strong>. CareRoute: <strong>$720&ndash;$1,000</strong>. Resolve: 25% = <strong>$1,000</strong>. BillKarma: <strong>$19.99</strong>, or $34.98 with Certified Mail.</p>
+    <p>The gap is roughly $700&ndash;$980. A human negotiator is worth that only if they would get a bigger reduction than a written dispute would.</p>
 </div>
 
 <div class="case-study">
     <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example 3: $40,000 inpatient bill, reduced by $15,000</h3>
-    <p>Goodbill and CareRoute hit their caps = <strong>$1,000</strong>. Resolve: 10% is $1,500, but with savings under $25,000 its minimum fee is the lower of $2,500 or half the savings = <strong>$2,500</strong>. BillKarma = <strong>$149</strong>.</p>
+    <p>Goodbill and CareRoute hit their caps = <strong>$1,000</strong>. Resolve: 10% is $1,500, but with savings under $25,000 its minimum fee is the lower of $2,500 or half the savings = <strong>$2,500</strong>. BillKarma = <strong>$19.99</strong>, or $34.98 with Certified Mail.</p>
     <p>On a bill this size, a capped contingency service is a reasonable choice if you want someone on the phone. An extra few thousand dollars of reduction would cover the fee.</p>
 </div>
 
@@ -191,15 +191,15 @@ register("medical-bill-negotiation-service-cost", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much do medical bill negotiation services charge?</h3>
-        <p>Most charge 10% to 25% of what they save you. Goodbill charges 20% capped at $1,000, CareRoute 18% to 25% capped at $1,000, and Resolve 25% on bills of $5,000 to $15,000 with a minimum fee of up to $1,000. BillKarma charges a flat $29 to $149 based on bill size.</p>
+        <p>Most charge 10% to 25% of what they save you. Goodbill charges 20% capped at $1,000, CareRoute 18% to 25% capped at $1,000, and Resolve 25% on bills of $5,000 to $15,000 with a minimum fee of up to $1,000. BillKarma checks the bill free and charges $19.99 for the dispute letter and report.</p>
     </div>
     <div class="faq-item">
         <h3>Is a medical bill negotiator worth it for a small bill?</h3>
-        <p>Often not. Resolve only takes bills of $5,000 or more. On a $2,400 bill reduced by $900, Goodbill's 20% fee would be $180, while a flat-fee written dispute is $49. Doing it yourself costs nothing but your time.</p>
+        <p>Often not. Resolve only takes bills of $5,000 or more. On a $2,400 bill reduced by $900, Goodbill's 20% fee would be $180, while BillKarma's written dispute is $19.99. Doing it yourself costs nothing but your time.</p>
     </div>
     <div class="faq-item">
         <h3>Do I have to pay if they don't lower my bill?</h3>
-        <p>Not with the major services. Goodbill, CareRoute and Resolve charge only when they find savings, and Resolve refunds its deposit. BillKarma refunds its flat fee in full if the bill isn't reduced within 45 days.</p>
+        <p>Not with the major services. Goodbill, CareRoute and Resolve charge only when they find savings, and Resolve refunds its deposit. BillKarma's check is free and shows what it found before you pay; its $19.99 report isn't tied to the outcome.</p>
     </div>
     <div class="faq-item">
         <h3>What's the difference between a flat fee and a contingency fee?</h3>
@@ -211,7 +211,7 @@ register("medical-bill-negotiation-service-cost", {
     </div>
     <div class="faq-item">
         <h3>How long does medical bill negotiation take?</h3>
-        <p>Resolve says the average case takes about 4 months, and CareRoute quotes 4 to 8 weeks. BillKarma sends the dispute right away and follows up on days 7, 14, 30 and 45.</p>
+        <p>Resolve says the average case takes about 4 months, and CareRoute quotes 4 to 8 weeks. BillKarma's letter is ready in minutes; how fast the hospital answers is up to the hospital.</p>
     </div>
 </div>
 

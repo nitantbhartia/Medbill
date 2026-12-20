@@ -71,13 +71,14 @@ register("hospital-payment-plans", {
 
 <h2 id="your-rights">2. Your rights to a payment plan</h2>
 
-<p><strong>Nonprofit hospitals</strong> (approximately 60% of US hospitals) must comply with IRS Section 501(r), which requires them to:</p>
+<p><strong>Nonprofit hospitals</strong> (the majority of US community hospitals) must follow IRS Section 501(r) (<a href="https://www.law.cornell.edu/cfr/text/26/1.501(r)-6" target="_blank" rel="noopener">26 CFR 1.501(r)-4 to -6</a>), which requires them to:</p>
 
 <ul>
-    <li>Offer financial assistance programs to qualifying patients</li>
-    <li>Not engage in "extraordinary collection actions" (ECAs) — including sending bills to collections, filing lawsuits, or reporting to credit bureaus — without first notifying patients about available financial assistance</li>
-    <li>Charge interest no higher than the applicable federal rate (AFR) on accounts that qualify for financial assistance</li>
+    <li>Have a written financial assistance policy and tell patients about it</li>
+    <li>Not take "extraordinary collection actions" (ECAs) &mdash; reporting you to credit bureaus, selling your debt, suing you, or placing a lien &mdash; until they have made reasonable efforts to find out whether you qualify for assistance, generally at least 120 days after the first bill</li>
+    <li>Accept financial assistance applications for at least 240 days after the first bill</li>
 </ul>
+<p>501(r) does not require a hospital to offer a payment plan, and no federal rule caps the interest on one. Ask for the terms in writing.</p>
 
 <p><strong>For-profit hospitals</strong> are not legally required to offer payment plans, but virtually all do. Collecting some money monthly is better for them than writing off the debt or selling it for pennies.</p>
 
@@ -201,7 +202,7 @@ register("hospital-payment-plans", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Do hospitals have to offer payment plans?</h3>
-        <p>Nonprofit hospitals must comply with IRS Section 501(r), which requires reasonable payment terms and financial assistance. For-profit hospitals aren't legally required to offer plans, but virtually all do because it's better than sending the bill to collections. If a hospital refuses, ask for financial assistance or escalate to the patient advocate.</p>
+        <p>No federal law requires a hospital to offer a payment plan. Nonprofit hospitals must have a financial assistance policy under IRS Section 501(r), and most hospitals offer plans.  If a hospital refuses, ask for financial assistance or escalate to the patient advocate.</p>
     </div>
 
     <div class="faq-item">

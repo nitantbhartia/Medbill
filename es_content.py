@@ -12,7 +12,7 @@ HOME = {
 <ol>
     <li><strong>Revisamos su factura (gratis).</strong> Cada línea con un código de facturación se compara con la tarifa de Medicare para ese código. Marcamos cargos duplicados, pruebas cobradas dos veces y niveles de visita altos.</li>
     <li><strong>Le ayudamos a pedir información al hospital primero.</strong> Puede pedir su factura detallada (itemized bill) y preguntar por la asistencia financiera (financial assistance, también llamada charity care) del hospital.</li>
-    <li><strong>Si usted lo decide, enviamos una disputa por escrito</strong> a la oficina de facturación del hospital y le damos seguimiento. Esto tiene una tarifa fija, y el precio se muestra antes de pagar.</li>
+    <li><strong>Si usted lo decide, le damos una carta de disputa y un guion para llamar</strong> a la oficina de facturación del hospital, por $19.99. Usted envía la carta, o en la app de iPhone la enviamos por correo certificado por $14.99.</li>
 </ol>
 
 <h2>Lo que no hacemos</h2>
@@ -40,7 +40,7 @@ SCAN = {
 <ol>
     <li><strong>Suba su factura detallada.</strong> Puede ser una foto o un PDF. Si solo tiene un resumen, pida la versión detallada primero: lea <a href="/es/guias/como-obtener-factura-detallada-hospital/">cómo obtener su factura detallada (itemized bill)</a>. Nuestra herramienta para escribir esa solicitud (<a href="/itemized-bill" lang="en">/itemized-bill</a>) también está en inglés.</li>
     <li><strong>Vea qué parece incorrecto.</strong> Cada línea con un código de facturación se compara con la tarifa de Medicare para ese código. Marcamos cargos duplicados, pruebas que se traslapan y niveles de visita altos.</li>
-    <li><strong>Decida qué hacer.</strong> Con los resultados puede hablar con la oficina de facturación del hospital. Si quiere, también puede pedirnos que enviemos una disputa por escrito. Eso es opcional y tiene una tarifa fija que se muestra antes de pagar.</li>
+    <li><strong>Decida qué hacer.</strong> Con los resultados puede hablar con la oficina de facturación del hospital. Si quiere, por $19.99 le damos la carta de disputa y el guion para llamar. Usted la envía, o en la app de iPhone la enviamos por correo certificado por $14.99.</li>
 </ol>
 
 <h2>Qué significan los resultados</h2>

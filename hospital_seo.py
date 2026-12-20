@@ -2094,10 +2094,10 @@ def generate_deterministic_tips(hospital: dict, financials: dict, comparison: di
         context_bits.append(f"{relation} the national average ({national_avg:.1f}x)")
     context_txt = ""
     if context_bits:
-        context_txt = " In currently loaded benchmark samples, this is " + " and ".join(context_bits) + "."
+        context_txt = " Among the hospitals we have prices for, this is " + " and ".join(context_bits) + "."
 
     para1 = (
-        f"{hospital.get('name', 'This hospital')} currently shows a billing grade of {grade} "
+        f"{_display_name(hospital.get('name')) or 'This hospital'} currently shows a billing grade of {grade} "
         f"with an average markup around {markup_txt} versus Medicare reference rates.{context_txt} "
         "Use that benchmark when asking billing to review line items and justify large gaps."
     )
@@ -2106,7 +2106,8 @@ def generate_deterministic_tips(hospital: dict, financials: dict, comparison: di
         para2 = (
             f"This hospital appears to be nonprofit. Ask for the formal financial assistance application, "
             f"income thresholds, and deadline rules before making payment commitments. "
-            f"Reported charity-care level is {charity_txt}."
+            + (f"Reported charity-care spending is {charity_txt}." if charity_txt and charity_txt != "not reported"
+               else "We don't have this hospital's charity care spending.")
         )
     else:
         if cash_txt and float(cash_discount) > 0:

@@ -146,7 +146,7 @@ register("stop-medical-debt-collector-calls", {
     <li><strong>Use certified mail with return receipt.</strong> This creates legal proof of delivery.</li>
 </ol>
 
-<p>Want to send both a validation and cease-and-desist letter? Our <a href="/collection-notice">letter generator</a> creates both documents and handles certified mailing through USPS.</p>
+<p>Want to send both a validation and cease-and-desist letter? The BillKarma iPhone app writes the validation letter and can mail it by Certified Mail; the cease-and-desist letter above you can copy and send yourself.</p>
 
 <div class="key-takeaway">
     <strong>Know what your charges should actually cost.</strong> Use our <a href="/calculator">free calculator</a> to look up Medicare rates for every CPT code on your bill &mdash; understanding the fair price gives you leverage in any negotiation that follows.
@@ -235,7 +235,7 @@ register("stop-medical-debt-collector-calls", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How do I stop a debt collector from calling me about medical bills?</h3>
-        <p>Send a written cease-and-desist letter via certified mail. Under the FDCPA, once the collector receives it, they can only contact you by mail and only to confirm they are stopping contact or to notify you of legal action. Keep a copy of the letter and the certified mail receipt. Our <a href="/collection-notice">letter generator</a> can create and mail this letter for you.</p>
+        <p>Send a written cease-and-desist letter via certified mail. Under the FDCPA, once the collector receives it, they can only contact you by mail and only to confirm they are stopping contact or to notify you of legal action. Keep a copy of the letter and the certified mail receipt.</p>
     </div>
 
     <div class="faq-item">

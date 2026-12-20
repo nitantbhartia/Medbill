@@ -198,7 +198,7 @@ Example: &ldquo;Line item: CPT 99284 (Emergency Department Visit, Level 4) bille
     <li><strong>State Insurance Commissioner:</strong> File a complaint at your state&rsquo;s Department of Insurance. Most states have online complaint portals. Insurance commissioners can compel insurers to correct coverage decisions, and many coordinate with hospital systems.</li>
     <li><strong>Consumer Financial Protection Bureau (CFPB):</strong> File at consumerfinance.gov/complaint. The CFPB tracks medical billing complaints and forwards them to the hospital and insurer.</li>
     <li><strong>State Attorney General:</strong> If you believe the billing constitutes fraud, file with your state AG&rsquo;s consumer protection division.</li>
-    <li><strong>BillKarma dispute service:</strong> <a href="/dispute/activate">Let us handle it</a> — we send formal disputes, follow up for 45 days, and have a track record of resolving cases that patients couldn&rsquo;t resolve alone. Flat fee, full refund if unresolved.</li>
+    <li><strong>BillKarma:</strong> <a href="/scan">check your bill free</a>. If we find problems, the dispute letter written for your bill is $19.99, and the iPhone app can mail it by Certified Mail for $14.99.</li>
 </ol>
 
 <div class="key-takeaway"><strong>See what's on your bill first.</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we flag every charge that exceeds the Medicare rate and show exact savings before you write the letter.</div>

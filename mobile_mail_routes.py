@@ -88,10 +88,26 @@ def _check_with_lob(address: dict, device_id: str, request: Request) -> dict:
     key = tuple(address[field].lower() for field in ("line1", "line2", "city", "state", "zip"))
     found = _checked.get(key, (None, now))[0]
     if not found:
-        spend_limits.count_lookup(device_id, _request_client_key(request))
+        spend_limits.count_lookup(device_id, _request_client_key(request), paid=_has_paid(device_id))
         found = _ask_lob(address)
         _checked[key] = (found, now)
     return {"result": found["result"], "normalized": {**found["normalized"], "name": address["name"]}}
+
+
+def _has_paid(device_id: str) -> bool:
+    """This phone has paid real money for something: a report, an appeal or a letter. Plus from RevenueCat counts too;
+    free Plus earned in the app doesn't."""
+    with get_db() as db:
+        if db.execute(
+            "SELECT 1 FROM report_unlocks u JOIN bill_access_sessions s ON s.bill_id = u.bill_id WHERE s.session_id = ? "
+            "AND u.status = 'paid' AND u.stripe_session_id NOT LIKE 'plus:%' LIMIT 1", (device_id,)).fetchone():
+            return True
+        if db.execute("SELECT 1 FROM device_appeals WHERE device_id = ? AND unlock_key LIKE 'iap:%' LIMIT 1", (device_id,)).fetchone():
+            return True
+        if db.execute("SELECT 1 FROM mail_orders WHERE device_id = ? AND paid_at IS NOT NULL LIMIT 1", (device_id,)).fetchone():
+            return True
+        row = db.execute("SELECT plus_active FROM mobile_entitlements WHERE device_id = ?", (device_id,)).fetchone()
+    return bool(row and row["plus_active"])
 
 
 def _ask_lob(address: dict) -> dict:
@@ -354,7 +370,12 @@ def _own_order(order_id: str, device_id: str) -> dict:
 @router.get("/api/m/mail-orders/{order_id}")
 def order_status(order_id: str, background: BackgroundTasks, device_id: str = Depends(mobile_auth.device_from_request)):
     """The app asks here after payment. Stripe is checked directly, in case its webhook is late."""
-    ready = mail_tracking.check_payment(_own_order(order_id, device_id))
+    order = _own_order(order_id, device_id)
+    # Each check is a call to Stripe; capped so a loop of requests can't use up the account's Stripe rate limit.
+    ready = None
+    if _check_rate_limit(f"m-order-stripe:{order_id}", config.MAIL_STATUS_CHECKS_PER_ORDER) and \
+            _check_rate_limit(f"m-order-stripe-device:{device_id}", config.MAIL_STATUS_CHECKS_PER_DEVICE):
+        ready = mail_tracking.check_payment(order)
     if ready:
         background.add_task(mail_orders.submit, ready)
     return ok(dispute_timeline.public_order(_own_order(order_id, device_id)))

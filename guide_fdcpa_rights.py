@@ -177,7 +177,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 
 <h3>Step 2: Send a debt validation letter within 30 days</h3>
 
-<p>Under FDCPA § 1692g, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The collector must give you that notice in its first communication or within 5 days after it, and the notice shows the end date. A timely dispute pauses collection and forces the collector to prove the debt is yours, the amount is correct, and they have authority to collect. Use our <a href="/collection-notice">debt validation letter generator</a> to create and send a legally correct letter via certified mail.</p>
+<p>Under FDCPA § 1692g, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The collector must give you that notice in its first communication or within 5 days after it, and the notice shows the end date. A timely dispute pauses collection and forces the collector to prove the debt is yours, the amount is correct, and they have authority to collect. Use the <a href="/guides/debt-validation-letter-medical-debt/">validation letter template</a>, or the BillKarma iPhone app, which writes one for free and can mail it by Certified Mail.</p>
 
 <h3>Step 3: Send a cease-and-desist letter if calls are harassing</h3>
 
@@ -225,7 +225,7 @@ register("fdcpa-rights-medical-debt-collectors", {
 <h2 id="protect-yourself">6. How to protect yourself from the start</h2>
 
 <ol>
-    <li><strong>Send a validation letter within 30 days of receiving the validation notice.</strong> This is the single most important step. Check the end date on the notice. A timely written dispute pauses collection activity and forces the collector to prove their case. Use our <a href="/collection-notice">letter generator</a> to send one via certified mail.</li>
+    <li><strong>Send a validation letter within 30 days of receiving the validation notice.</strong> This is the single most important step. Check the end date on the notice. A timely written dispute pauses collection activity and forces the collector to prove their case. Use the <a href="/guides/debt-validation-letter-medical-debt/">template</a> or the BillKarma iPhone app, and send it by certified mail.</li>
     <li><strong>Never acknowledge the debt verbally.</strong> Don't say "I know I owe this" or "I can't pay right now." Acknowledgment can be used against you and may reset the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> in some states.</li>
     <li><strong>Request all communication in writing.</strong> This creates a paper trail and reduces opportunities for verbal harassment or misrepresentation.</li>
     <li><strong>Check the original bill for errors.</strong> Errors in the original bill mean errors in the collection amount.</li>

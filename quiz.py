@@ -66,9 +66,9 @@ def get_recommendation(answers: dict) -> dict:
             "title": "Send a debt validation letter",
             "description": "Force the collector to prove they own the debt and the amount is correct. If you dispute in writing in time, they must stop collecting until they send verification.",
             "impact": "high",
-            "url": "/collection-notice",
-            "button": "Generate FDCPA Letter",
-            "price": "$19 via certified mail",
+            "url": "/guides/debt-validation-letter-medical-debt/",
+            "button": "Get the letter template",
+            "price": "Free template; the iPhone app can mail it for $14.99",
         })
         actions.append({
             "title": "Check statute of limitations",

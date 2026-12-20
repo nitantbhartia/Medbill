@@ -1,48 +1,35 @@
+RAND = '<a href="https://www.rand.org/pubs/periodicals/health-quarterly/issues/v12/n2/05.html" target="_blank" rel="noopener">RAND</a>'
+
 GUIDE = {
     "slug": "average-hospital-markup-over-medicare",
-    "title": "What Is the Average Hospital Markup Over Medicare Rates?",
-    "meta_description": "The average US hospital charges 4–5x the Medicare rate. Private equity-owned hospitals average 7–12x. Learn what markup means for your bill and when to dispute.",
+    "title": "How Much More Than Medicare Do Hospitals Charge?",
+    "meta_description": "Private insurers paid hospitals about 254% of Medicare rates in 2022, and list prices run higher still. What a markup means for your bill and how to check yours.",
     "category": "Billing Basics",
     "published": "2026-04-15",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-20",
     "author": "BillKarma Team",
     "faqs": [
-        {"q": "What is the average hospital markup over Medicare?", "a": "The national average hospital chargemaster price is approximately 4.4x the Medicare rate, according to CMS data analysis. This varies significantly by procedure, hospital type, and state. Surgical procedures typically have higher markups (5–10x) than diagnostic tests (2–4x)."},
-        {"q": "Which procedures have the highest markups?", "a": "Spinal surgeries, joint replacements, and cardiac procedures tend to have the highest markups — often 8–15x Medicare. Lab tests and basic imaging tend to have lower markups of 2–5x Medicare."},
-        {"q": "What markup is considered reasonable?", "a": "Most patient advocates use 3x Medicare as a reasonable ceiling for negotiation. Charges above 3x are worth disputing. Charges above 5x are high priority for dispute. 10x or above may indicate a billing error."},
-        {"q": "Do nonprofit hospitals charge less than for-profit?", "a": "Not necessarily. Tax-exempt status does not guarantee fair pricing."},
+        {"q": "How much more than Medicare do hospitals get paid?", "a": "RAND's national study found that private insurers paid hospitals about 254% of what Medicare would have paid for the same services in 2022. A hospital's list price (its chargemaster price) is usually higher than what any insurer pays."},
+        {"q": "What markup is worth questioning?", "a": "There's no legal limit on a hospital's list price. As a rule of thumb, a charge more than about 3 times what Medicare pays is worth asking about, because it's above what private insurers paid on average. Check each line against the Medicare rate for its billing code."},
+        {"q": "Does a high markup mean the bill is wrong?", "a": "No. A high price can be legal. It's a reason to ask questions, check the billing codes, ask for a self-pay or prompt-pay discount, and apply for financial assistance if you qualify."},
+        {"q": "Do nonprofit hospitals charge less than for-profit?", "a": "Not necessarily. Tax-exempt status does not set prices. Nonprofit hospitals must, however, limit what patients who qualify for financial assistance pay for emergency and medically necessary care to the amounts they generally bill insured patients."},
     ],
-    "body": """<p class="lead">The average US hospital charges approximately 4–5x the Medicare rate on their chargemaster list price. Private equity-owned hospitals average 7–12x. Urban academic medical centers average 5–8x. Rural hospitals average 3–5x.</p>
+    "body": f"""<p class="lead">There's no single "average markup". What you can measure is how a hospital's price for a billing code compares with what Medicare pays for the same code. For scale, {RAND} found that private insurers paid hospitals about 254% of Medicare rates in 2022, and list prices are usually higher than that.</p>
 
 <h2>What "markup" means</h2>
-<p>The markup ratio is calculated as: <strong>Hospital charge ÷ Medicare rate</strong>. A 4x markup means a procedure that Medicare pays $1,000 for is listed on the hospital's chargemaster at $4,000.</p>
-<p>The chargemaster price is not necessarily what you pay — insured patients pay their plan's negotiated rate, which is typically lower. But uninsured patients are often billed the full chargemaster rate unless they negotiate or apply for financial assistance.</p>
+<p>The markup ratio is <strong>the hospital's charge &divide; the Medicare rate</strong> for the same billing code. A 4x markup means a service Medicare pays $1,000 for is billed at $4,000.</p>
+<p>The list price isn't always what you pay. Insured patients usually pay their plan's negotiated rate. Uninsured and self-pay patients are more likely to be billed list prices, which is why checking matters most for them.</p>
 
-<h2>Average markups by procedure type</h2>
-<table>
-  <tr><th>Procedure category</th><th>Typical markup</th></tr>
-  <tr><td>Spinal surgery</td><td>8–15x Medicare</td></tr>
-  <tr><td>Joint replacement (knee, hip)</td><td>6–12x Medicare</td></tr>
-  <tr><td>Cardiac procedures</td><td>5–10x Medicare</td></tr>
-  <tr><td>ER visits</td><td>4–8x Medicare</td></tr>
-  <tr><td>General surgery (appendix, hernia)</td><td>5–9x Medicare</td></tr>
-  <tr><td>CT/MRI imaging</td><td>3–6x Medicare</td></tr>
-  <tr><td>Lab tests</td><td>2–5x Medicare</td></tr>
-  <tr><td>Mammogram/preventive screening</td><td>2–4x Medicare</td></tr>
-</table>
+<h2>Why it varies</h2>
+<p>Prices vary by hospital, by service and by region. Market power, the hospital's payer mix and its own pricing policy all play a part. That's why the same code can cost very different amounts at two hospitals in the same city. BillKarma's hospital pages compare each hospital's posted prices with Medicare and with other hospitals.</p>
 
-<h2>Why markups vary so much</h2>
-<p>Hospital location (urban vs. rural, high cost-of-living states), ownership type (private equity vs. nonprofit), market concentration (local monopoly vs. competitive market), and payer mix all affect list prices. Hospitals with more uninsured patients may actually charge less because they have fewer insured patients cross-subsidizing care.</p>
-
-<h2>Using markup to negotiate</h2>
-<p>The Medicare rate is your anchor. Most hospitals will settle at 1.5–3x Medicare for uninsured or self-pay patients when presented with a formal dispute letter citing the CMS benchmark. The key is making the ask in writing with specific CPT codes and rates.</p>
+<h2>How to use it</h2>
 <ol>
-  <li>Get the itemized bill and identify each CPT code.</li>
-  <li>Look up the Medicare rate for each code on BillKarma.</li>
-  <li>Calculate the markup ratio for each line item.</li>
-  <li>Dispute any charge over 3x Medicare in writing.</li>
-  <li>Request the hospital's financial assistance policy if you're unable to pay.</li>
+  <li>Ask for an itemized bill with the billing (CPT or HCPCS) code for each line.</li>
+  <li>Look up the Medicare rate for each code. BillKarma's <a href="/scan">free bill check</a> does this for every line.</li>
+  <li>Ask the billing office about charges that are many times the Medicare rate, and check for duplicates or codes that don't match the care you got.</li>
+  <li>Ask for a self-pay or prompt-pay discount, and for the hospital's financial assistance policy if paying is hard.</li>
 </ol>
 
-<div class="key-takeaway"><strong>Bottom line:</strong> A 4–5x markup is average. Anything over 3x Medicare is worth disputing. Use BillKarma to look up the Medicare rate for every CPT code on your bill.</div>""",
+<div class="key-takeaway"><strong>Bottom line:</strong> Medicare's rate is a public yardstick, not a legal price limit. A charge far above it, and above what insurers typically pay (about 2.5x Medicare in RAND's study), is worth questioning in writing.</div>""",
 }

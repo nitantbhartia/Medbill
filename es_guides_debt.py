@@ -267,7 +267,7 @@ CREDIT_REPORT = {
 <nav class="toc">
     <h2>En esta guía</h2>
     <ol>
-        <li><a href="#reglas">Las reglas actuales (febrero de 2026)</a></li>
+        <li><a href="#reglas">Las reglas actuales (diciembre de 2026)</a></li>
         <li><a href="#regla-cfpb">La regla del CFPB que casi lo cambia todo</a></li>
         <li><a href="#estados">Protecciones por estado</a></li>
         <li><a href="#puntaje">Cómo afecta la deuda médica su puntaje</a></li>
@@ -277,9 +277,9 @@ CREDIT_REPORT = {
     </ol>
 </nav>
 
-<h2 id="reglas">1. Las reglas actuales (febrero de 2026)</h2>
+<h2 id="reglas">1. Las reglas actuales (diciembre de 2026)</h2>
 <p>Las reglas sobre la deuda médica en los informes de crédito son una mezcla de políticas voluntarias de las agencias, una regla federal que fue anulada y leyes estatales. Esto es lo que hacen hoy las tres agencias principales: Equifax, Experian y TransUnion.</p>
-<p>En marzo de 2023 las agencias anunciaron cambios voluntarios que quitaron de los informes una parte importante de la deuda médica. Siguen vigentes a febrero de 2026 y son la protección básica para todas las personas, sin importar el estado donde vivan:</p>
+<p>En marzo de 2022 las agencias anunciaron cambios voluntarios que quitaron de los informes una parte importante de la deuda médica. Siguen vigentes a diciembre de 2026 y son la protección básica para todas las personas, sin importar el estado donde vivan:</p>
 <table>
     <thead><tr><th>Tipo de deuda médica</th><th>¿Se reporta?</th><th>Por qué</th></tr></thead>
     <tbody>
@@ -302,7 +302,7 @@ CREDIT_REPORT = {
     <li>Exigir que se eliminara toda la deuda médica ya reportada, sin importar la cantidad ni si estaba pagada</li>
     <li>Cerrar la brecha que dejan las reglas voluntarias (deuda sin pagar de más de $500 después de 12 meses)</li>
 </ul>
-<p><strong>Qué pasó:</strong> en julio de 2025, un tribunal federal anuló la regla en el caso <em>AHA v. CFPB</em>. La Asociación Americana de Hospitales (American Hospital Association) y la industria de informes de crédito dijeron que el CFPB se había pasado de su autoridad bajo la Ley de Informes Justos de Crédito (FCRA). El tribunal estuvo de acuerdo. El CFPB no apeló y argumentó que la decisión debía anular las protecciones estatales, un argumento que varios fiscales generales estatales han rechazado. A febrero de 2026, esa pregunta sigue sin resolverse en los tribunales y la regla no está en vigor.</p>
+<p><strong>Qué pasó:</strong> en julio de 2025, un tribunal federal anuló la regla en el caso <em>Cornerstone Credit Union League v. CFPB</em> (E.D. Tex.). Grupos de cooperativas de crédito y de la industria de informes de crédito dijeron que el CFPB se había pasado de su autoridad bajo la Ley de Informes Justos de Crédito (FCRA). El tribunal estuvo de acuerdo. El CFPB no apeló y argumentó que la decisión debía anular las protecciones estatales, un argumento que varios fiscales generales estatales han rechazado. A febrero de 2026, esa pregunta sigue sin resolverse en los tribunales y la regla no está en vigor.</p>
 
 <h2 id="estados">3. Protecciones por estado</h2>
 <p>Con la regla federal anulada, los estados se movieron rápido en 2025 y 2026. Al menos 10 estados tienen leyes que limitan el reporte de deuda médica más allá de la base voluntaria de las agencias:</p>
@@ -327,7 +327,7 @@ CREDIT_REPORT = {
         <tr><td>VantageScore 4.0</td><td>Se ignoran por completo</td><td>Menos peso que otras cuentas en cobros</td></tr>
     </tbody>
 </table>
-<p><strong>El problema de las hipotecas:</strong> muchos prestamistas hipotecarios todavía usan FICO 8 u otros modelos más antiguos, que tratan las cuentas médicas casi igual que otras deudas. Fannie Mae y Freddie Mac ordenaron pasar a FICO 10T desde 2025, que es más indulgente con la deuda médica, pero la adopción es despareja.</p>
+<p><strong>El problema de las hipotecas:</strong> muchos prestamistas hipotecarios todavía usan FICO 8 u otros modelos más antiguos, que tratan las cuentas médicas casi igual que otras deudas. Desde septiembre de 2026, los prestamistas que venden préstamos a Fannie Mae y Freddie Mac pueden usar VantageScore 4.0, que no toma en cuenta las cuentas médicas en cobranza; FICO 10T todavía espera aprobación. Pregunte qué puntaje usa su prestamista.</p>
 <p><strong>Los 22 puntos:</strong> el CFPB encontró que la deuda médica baja el puntaje un promedio de 22 puntos. Para alguien en el límite entre dos niveles de crédito (por ejemplo, 738 y 760), esos puntos pueden significar una tasa de interés hipotecaria 0.5% más alta, lo que podría costar de $20,000 a $40,000 en un préstamo de 30 años.</p>
 <div class="key-takeaway">
     <strong>Lo más importante:</strong> pregunte a su prestamista qué versión de FICO usa <em>antes</em> de solicitar el préstamo.
@@ -379,7 +379,7 @@ CREDIT_REPORT = {
 """,
     "faqs": [
         ("¿Todavía se reporta la deuda médica en los informes de crédito en 2026?", "Depende de la cantidad y del estado de la deuda. Las tres agencias principales de crédito excluyen voluntariamente las cuentas médicas en cobros pagadas, la deuda médica sin pagar menor de $500 y cualquier deuda médica de menos de 12 meses. La deuda sin pagar de más de $500 y de más de 12 meses todavía puede aparecer en su informe, a menos que su estado haya aprobado una ley que lo prohíba. La prohibición federal del CFPB fue anulada en julio de 2025, así que no hay una prohibición federal general."),
-        ("¿Qué pasó con la regla del CFPB que prohibía la deuda médica en los informes de crédito?", "El CFPB aprobó la regla en enero de 2025, pero un tribunal federal la anuló en julio de 2025 en el caso AHA v. CFPB. El tribunal decidió que el CFPB se pasó de su autoridad. El CFPB no apeló y argumentó que la decisión debía anular las protecciones estatales, un argumento que los fiscales generales de varios estados han rechazado. A febrero de 2026, la regla no está en vigor."),
+        ("¿Qué pasó con la regla del CFPB que prohibía la deuda médica en los informes de crédito?", "El CFPB aprobó la regla en enero de 2025, pero un tribunal federal la anuló en julio de 2025 en el caso Cornerstone Credit Union League v. CFPB. El tribunal decidió que el CFPB se pasó de su autoridad. El CFPB no apeló y argumentó que la decisión debía anular las protecciones estatales, un argumento que los fiscales generales de varios estados han rechazado. A febrero de 2026, la regla no está en vigor."),
         ("¿Mi estado me protege de la deuda médica en mi informe de crédito?", "Es posible. Al menos 10 estados tienen leyes que limitan el reporte de deuda médica más allá de las reglas federales: California, Washington, Minnesota, Illinois y Oregón prohíben reportar deuda médica de cualquier cantidad; Colorado también, salvo en informes para préstamos muy grandes; Nueva York y Connecticut se lo prohíben a los proveedores de salud; Maryland se lo prohíbe a los hospitales; y Nevada exige un aviso de 60 días antes de cualquier medida de cobro."),
         ("¿Cuánto baja mi puntaje de crédito la deuda médica?", "Una investigación del CFPB encontró una baja promedio de 22 puntos. El efecto real depende de su perfil de crédito y del modelo de puntaje que se use. Con FICO 9 y VantageScore 4.0, las cuentas médicas pagadas se ignoran. Con FICO 8 (todavía común en hipotecas), las cuentas médicas pesan casi igual que otras cuentas en cobros. Esos 22 puntos pueden hacer la diferencia entre niveles de tasa hipotecaria, con un costo de $20,000 a $40,000 en un préstamo de 30 años."),
         ("¿Cómo quito la deuda médica de mi informe de crédito?", "Primero verifique si la deuda se elimina automáticamente (pagada, menor de $500 o de menos de 12 meses). Si ya debería haber desaparecido, presente una disputa ante cada agencia que muestre el dato. Para deudas válidas de más de $500, puede intentar una negociación de pay-for-delete o simplemente pagar la deuda (las cuentas médicas pagadas se eliminan según la política de las agencias). Si su estado prohíbe el reporte de deuda médica, cite la ley específica en su disputa."),

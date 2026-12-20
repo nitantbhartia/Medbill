@@ -24,13 +24,18 @@ _lock = threading.Lock()
 _recent: dict[str, deque] = {}
 
 
-def count_lookup(device_id: str, address: str) -> None:
-    """Count one Lob address lookup, or refuse it before Lob is called."""
+def count_lookup(device_id: str, address: str, paid: bool = True) -> None:
+    """Count one Lob address lookup, or refuse it before Lob is called. Someone who hasn't paid for anything shares a
+    smaller ceiling, so part of the day's lookups is always left for paying customers."""
     limits = {f"lob-device:{device_id}": config.MAIL_LOOKUPS_PER_DEVICE, f"lob-ip:{address}": config.MAIL_LOOKUPS_PER_IP}
+    if not paid:
+        limits["lob-unpaid-total"] = config.MAIL_LOOKUPS_UNPAID_TOTAL
     with get_db() as db:
         db.execute("BEGIN IMMEDIATE")  # requests at the same moment must not slip past a limit together
         for key, limit in limits.items():
             if _count(db, key) >= limit:
+                if key == "lob-unpaid-total":
+                    raise HTTPException(503, "We can't check addresses right now. Please try again later.")
                 raise HTTPException(429, "Too many address checks today. Please try again tomorrow.")
         total = _count(db, TOTAL_KEY)
         if total >= config.MAIL_LOOKUPS_TOTAL:

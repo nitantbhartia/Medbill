@@ -100,7 +100,7 @@
                 <input type="hidden" name="plan" value="all_in">
                 <p class="bk-eyebrow bk-m0">Most helpful</p>
                 <h3 class="bk-h3">Done for you</h3>
-                <p style="font-size: 30px; font-weight: 800; margin: 4px 0">${{ '%.0f'|format(all_in_price) }}</p>
+                <p style="font-size: 30px; font-weight: 800; margin: 4px 0">${{ ('%.2f'|format(all_in_price)).replace('.00', '') }}</p>
                 <p class="bk-muted" style="margin: 0 0 8px; font-size: 14px">One payment. We send it for you.</p>
                 <ul class="bk-muted" style="padding-left: 18px">
                     <li>Everything in the letter, plus we send it {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %}, with proof</li>
@@ -168,7 +168,7 @@
     <form method="post" action="/appeals/case/{{ a.id }}/checkout" class="bk-box bk-mt-16" onsubmit="bkTrack('begin_checkout', {item_id: 'web_appeal_all_in'})">
         <input type="hidden" name="plan" value="all_in">
         <h2 class="bk-h3">Want us to send it for you?</h2>
-        <p class="bk-muted">Done for you is ${{ '%.0f'|format(all_in_price) }}: we send it {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %}, with the note asking the provider to hold the bill, the next-level request and reminders. Your ${{ '%.2f'|format(letter_price) }} letter payment is refunded once it goes through.</p>
+        <p class="bk-muted">Done for you is ${{ ('%.2f'|format(all_in_price)).replace('.00', '') }}: we send it {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %}, with the note asking the provider to hold the bill, the next-level request and reminders. Your ${{ '%.2f'|format(letter_price) }} letter payment is refunded once it goes through.</p>
         <button class="bk-btn-outline" type="submit">Switch to done for you</button>
     </form>
     {% endif %}

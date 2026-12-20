@@ -478,9 +478,16 @@ def verify_call(headers, bill_id):
     return client.post(f"/api/m/bills/{bill_id}/outcome/verify", files=[("pages", ("new.jpg", b"new-statement", "image/jpeg"))], headers=headers)
 
 
+def paid_long_ago(bill_id, key=None, days=10):
+    with get_db() as db:
+        db.execute("INSERT INTO report_unlocks (bill_id, stripe_session_id, amount_cents, status, paid_at) "
+                   "VALUES (?, ?, 1999, 'paid', datetime('now', ?))", (bill_id, key or f"iap:old-{bill_id}", f"-{days} days"))
+
+
 def test_a_lower_balance_from_the_same_hospital_verifies_and_earns_plus(monkeypatch):
     device_id, headers = new_device()
     bill_id = scan(headers)["bill_id"]
+    paid_long_ago(bill_id)
     client.post(f"/api/m/bills/{bill_id}/outcome", json={"outcome": "reduced", "final_patient_owes": 3000}, headers=headers)
     monkeypatch.setattr(scan_pipeline, "extract_pages", statement(1500.0))
     result = verify_call(headers, bill_id).json()["data"]
@@ -498,6 +505,43 @@ def test_unverified_reports_do_not_count_in_wins_and_bad_statements_do_not_verif
         monkeypatch.setattr(scan_pipeline, "extract_pages", statement(owes, provider))
         assert verify_call(headers, bill_id).json()["data"] == {"verified": False, "reason": reason}
     assert not mobile_purchases.plus_is_active(device_id)
+
+
+def test_free_plus_needs_a_bill_paid_for_a_while_ago_and_comes_once(monkeypatch):
+    real_extract = scan_pipeline.extract_pages
+
+    def scan(headers):
+        monkeypatch.setattr(scan_pipeline, "extract_pages", real_extract)
+        result = globals()["scan"](headers)
+        monkeypatch.setattr(scan_pipeline, "extract_pages", statement(1500.0))
+        return result
+
+    def verify_call(headers, bill_id, image=None):
+        image = image or f"statement-{bill_id}".encode()
+        return client.post(f"/api/m/bills/{bill_id}/outcome/verify", files=[("pages", ("new.jpg", image, "image/jpeg"))], headers=headers)
+    # Never paid for: the saving is verified, but no free Plus.
+    device_id, headers = new_device()
+    bill_id = scan(headers)["bill_id"]
+    assert verify_call(headers, bill_id).json()["data"] == {"verified": True, "actual_savings": 2715.0, "reward_days": 0}
+    assert not mobile_purchases.plus_is_active(device_id)
+    # Paid yesterday, or "paid" with Plus: still nothing.
+    for key, days in ((None, 1), ("plus:someone", 30)):
+        device_id, headers = new_device()
+        bill_id = scan(headers)["bill_id"]
+        paid_long_ago(bill_id, key and f"{key}:{bill_id}", days)
+        assert verify_call(headers, bill_id).json()["data"]["reward_days"] == 0
+    # Paid a while ago: rewarded once; a second statement, or the same image on another bill, earns nothing more.
+    device_id, headers = new_device()
+    bill_id = scan(headers)["bill_id"]
+    paid_long_ago(bill_id)
+    assert verify_call(headers, bill_id).json()["data"]["reward_days"] == 90
+    assert verify_call(headers, bill_id, b"a second statement").json()["data"]["reward_days"] == 0
+    used_image = f"statement-{bill_id}".encode()
+    other_device, other_headers = new_device()
+    other_bill = scan(other_headers)["bill_id"]
+    paid_long_ago(other_bill)
+    assert verify_call(other_headers, other_bill, used_image).json()["data"]["reward_days"] == 0
+    assert not mobile_purchases.plus_is_active(other_device)
 
 
 def test_hospital_outcomes_need_ten_verified_cases_per_rule():

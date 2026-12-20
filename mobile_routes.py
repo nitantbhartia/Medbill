@@ -82,7 +82,8 @@ async def save_profile(payload: dict, device_id: str = Depends(mobile_auth.devic
 async def record_event(payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     name = payload.get("name")
     props = json.dumps(payload.get("props") or {})
-    if name in config.MOBILE_EVENT_NAMES and len(props) <= config.MOBILE_EVENT_PROPS_MAX_BYTES:
+    if name in config.MOBILE_EVENT_NAMES and len(props) <= config.MOBILE_EVENT_PROPS_MAX_BYTES \
+            and _check_rate_limit(f"m-events:{device_id}", config.MOBILE_EVENTS_PER_DEVICE):
         with get_db() as db:
             db.execute(
                 "INSERT INTO mobile_events (device_id, name, props_json) VALUES (?, ?, ?)", (device_id, name, props)
