@@ -168,6 +168,26 @@ def _normalized_name_key(value: str) -> str:
     return re.sub(r"\s+", " ", txt).strip()
 
 
+# Names on file are often in capitals. str.title() turns them into "Children'S" and "Uc San Diego", so these are fixed.
+NAME_ACRONYMS = {"Uc": "UC", "Ucla": "UCLA", "Ucsf": "UCSF", "Ucsd": "UCSD", "Uci": "UCI", "Usc": "USC", "Nyu": "NYU",
+                 "Va": "VA", "Upmc": "UPMC", "Ssm": "SSM", "Hca": "HCA", "Osf": "OSF", "Uab": "UAB", "Ohsu": "OHSU",
+                 "Musc": "MUSC", "Unc": "UNC", "Lsu": "LSU", "Uw": "UW", "Uva": "UVA", "Utmb": "UTMB", "Ucf": "UCF",
+                 "Chi": "CHI", "Hshs": "HSHS", "Adventhealth": "AdventHealth", "Ii": "II", "Iii": "III"}
+SMALL_WORDS = {"Of", "And", "At", "The", "For", "In", "On"}
+
+
+def _tidy_words(txt: str, titled: bool) -> str:
+    txt = re.sub(r"(\w)'S\b", r"\1's", txt)  # Children'S
+    words = txt.split(" ")
+    out = []
+    for i, word in enumerate(words):
+        word = NAME_ACRONYMS.get(word, word)
+        if i and word in SMALL_WORDS and words[i - 1] not in ("-", "--"):
+            word = word.lower()
+        out.append(word)
+    return " ".join(out)
+
+
 def _display_name(name: str | None, facility_id: str | None = None) -> str:
     fid = normalize_facility_id(facility_id)
     if fid and fid in HOSPITAL_NAME_OVERRIDES_BY_ID:
@@ -176,7 +196,8 @@ def _display_name(name: str | None, facility_id: str | None = None) -> str:
     if not txt:
         return ""
     txt = re.sub(r"\s+", " ", txt).strip().strip(",")
-    txt = txt.title() if txt.isupper() else txt
+    titled = txt.isupper()
+    txt = _tidy_words(txt.title() if titled else txt, titled)
     txt = re.sub(r"(?i)\s*(?:,\s*)?(llc|inc|inc\.|corp|corporation|co|company)\s*$", "", txt).strip()
     txt = HOSPITAL_NAME_OVERRIDES_BY_NAME.get(_normalized_name_key(txt), txt)
     return txt
