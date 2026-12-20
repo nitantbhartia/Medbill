@@ -10,6 +10,7 @@ import anyio.to_thread
 
 import analyzer
 import bill_contact
+import billing_directory
 import config
 import eob_observations
 import extraction_selfcheck
@@ -82,6 +83,7 @@ def run_scan(
         with get_db() as db:
             db.execute("UPDATE bills SET input_kind = ? WHERE id = ?", (input_kind, bill_id))
         bill_contact.store_from_extraction(bill_id, extracted)
+        billing_directory.record_from_bill(bill_id)
         insurance_check.record_denial(bill_id, extracted, eob_data)
         if eob_data:
             insurance_check.record(bill_id, eob_data, extracted.get("total_patient_owes"))

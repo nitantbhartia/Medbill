@@ -469,6 +469,8 @@ MAIL_CONSENT_VERSION = "2026-12"
 MAIL_KINDS = {"dispute", "follow_up", "own_price", "assistance", "itemized"}
 # Letters that aren't a dispute: they stay off the dispute timeline, so a follow-up never cites them as the first letter.
 NON_DISPUTE_MAIL_KINDS = {"assistance", "itemized"}
+# How many scanned bills must print the same billing address before we suggest it for a hospital whose bill didn't print one.
+DIRECTORY_MIN_BILLS = 2
 # Letters with no bill, whose details live only on the phone: answering a debt collector, and disputing a medical
 # collection with a credit bureau.
 NO_BILL_MAIL_KINDS = {"collector", "credit_bureau"}
@@ -604,6 +606,15 @@ TWILIO_VERIFY_SERVICE_SID = os.getenv("TWILIO_VERIFY_SERVICE_SID", "")
 HOLD_DISCLOSURE = ("Hi, thank you for picking up. This is an automated assistant holding for a patient. "
                    "I'm connecting them now; it'll take a few seconds.")
 HOLD_USER_MISSED_MESSAGE = "Sorry, the patient isn't available right now. They'll call back. Thank you."
+# Address calls: the hold call, but when a person answers we ask one question ourselves, the mailing address for written
+# billing disputes, and read it back. The answer goes into billing_directory for everyone. Off until the wording is reviewed.
+ADDRESS_CALLS_ENABLED = os.getenv("ADDRESS_CALLS_ENABLED", "false").lower() == "true"
+ADDRESS_CALL_ASK = ("Hi, thanks for picking up. This is an automated assistant calling for a patient of yours, and this call is "
+                    "transcribed. I have one quick question: what's the mailing address for written billing disputes?")
+ADDRESS_CALL_ASK_AGAIN = "Sorry, I didn't catch all of that. Could you say the full mailing address, including the ZIP code?"
+ADDRESS_CALL_THANKS = "That's everything. Thank you so much for your help. Goodbye."
+ADDRESS_CALL_HANDOFF = "Thank you. I'll connect the patient now; it'll take a few seconds."
+ADDRESS_CALL_MAX_ASKS = 2
 
 OCR_MAX_IMAGE_PIXELS = 60_000_000  # refuse decompression bombs
 

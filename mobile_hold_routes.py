@@ -9,6 +9,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import Response
 
 from api import _check_rate_limit
+import billing_directory
 import config
 import hold_call_ai
 import hold_calls
@@ -69,9 +70,11 @@ async def hold_call_info(bill_id: int, device_id: str = Depends(mobile_auth.devi
     from datetime import datetime, timezone
     opening = hold_calls.next_opening(datetime.now(timezone.utc), hold_calls.hospital_timezone(bill_id))
     allowance = hold_calls.entitlement(device_id, bill_id)
+    facility = billing_directory.facility_for_bill(bill_id)
     return ok({"enabled": config.HOLD_CALLS_ENABLED, "allowance": allowance,
                "open_now": opening <= datetime.now(timezone.utc), "next_opening": opening.isoformat(),
-               "price_product_id": config.HOLD_CALL_PRODUCT_ID})
+               "price_product_id": config.HOLD_CALL_PRODUCT_ID,
+               "typical_hold": hold_calls.typical_hold(facility) if facility else None})
 
 
 @router.post("/api/m/bills/{bill_id}/hold-call")
@@ -82,6 +85,19 @@ async def request_hold_call(bill_id: int, payload: dict, device_id: str = Depend
     try:
         return ok(hold_calls.request_call(device_id, bill_id, str(payload.get("hospital_number") or ""),
                                           str(payload.get("user_number") or "")))
+    except hold_calls.HoldCallError as exc:
+        raise HTTPException(exc.status, exc.message) from exc
+
+
+@router.post("/api/m/bills/{bill_id}/address-call")
+async def request_address_call(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """We call the billing office and ask for its dispute mailing address. The patient's number is for a handoff only."""
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    if not _check_rate_limit(f"m-hold:{device_id}", config.HOLD_CALL_REQUESTS_PER_DEVICE_PER_HOUR):
+        raise HTTPException(429, "Too many call requests. Try again later.")
+    try:
+        return ok(hold_calls.request_call(device_id, bill_id, str(payload.get("hospital_number") or ""),
+                                          str(payload.get("user_number") or ""), purpose="address"))
     except hold_calls.HoldCallError as exc:
         raise HTTPException(exc.status, exc.message) from exc
 
@@ -97,7 +113,8 @@ async def hold_call_status(call_id: int, device_id: str = Depends(mobile_auth.de
                           "FROM hold_calls WHERE id = ? AND started_at IS NOT NULL", (call_id,)).fetchone()
     return ok({"status": call["status"], "hold_seconds": hold["s"] if hold else None, "end_reason": call["end_reason"],
                "human_at": call["human_at"], "scheduled_for": call["scheduled_for"],
-               "included_call_used": call["status"] == "connected"})
+               "included_call_used": call["status"] == "connected", "purpose": call["purpose"],
+               "found_address": json.loads(call["found_address"]) if call["status"] == "found" and call["found_address"] else None})
 
 
 @router.post("/api/m/hold-calls/{call_id}/cancel")
@@ -152,6 +169,18 @@ async def hospital_status(call_id: int, request: Request):
     if params.get("CallStatus") in ("completed", "failed", "busy", "no-answer", "canceled"):
         hold_calls.call_ended(call_id, params["CallStatus"])
     return Response(status_code=204)
+
+
+@router.post("/api/hold/answer/{call_id}")
+async def address_answer(call_id: int, request: Request):
+    params = await _verified_params(request)
+    return Response(hold_calls.handle_answer(call_id, params.get("SpeechResult") or "", hold_call_ai.extract_address), media_type=XML)
+
+
+@router.post("/api/hold/confirm/{call_id}")
+async def address_confirm(call_id: int, request: Request):
+    params = await _verified_params(request)
+    return Response(hold_calls.handle_confirm(call_id, params.get("SpeechResult") or "", hold_call_ai.is_yes), media_type=XML)
 
 
 @router.post("/api/hold/user-twiml/{call_id}")

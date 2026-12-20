@@ -1,15 +1,23 @@
 """B17.1: BillKarma calls a billing office, gets through the phone menu, waits on hold and rings the patient when a person
-picks up. It never speaks for the patient, and nothing is transcribed or kept after a person answers."""
+picks up. It never speaks for the patient, and nothing is transcribed or kept after a person answers.
+
+An address call (purpose "address") is the same call with one difference: when a person answers, the assistant says it is
+automated and that the call is transcribed, asks one question (the mailing address for written billing disputes), reads
+the answer back and hangs up once it's confirmed. The address goes into billing_directory, so the next patient of that
+hospital gets it without a call. Anything else the office needs (verifying the patient, say) is handed to the patient,
+who is rung into the call. Only the confirmed address is kept, never the transcript."""
 
 from __future__ import annotations
 
 import hashlib
+import json
 import logging
 import re
 from datetime import datetime, timedelta, timezone
 from xml.sax.saxutils import escape
 from zoneinfo import ZoneInfo
 
+import billing_directory
 import config
 import mobile_purchases
 import report
@@ -19,7 +27,7 @@ from db import get_db
 
 log = logging.getLogger(__name__)
 
-ACTIVE_STATUSES = ("queued", "dialing", "menu", "holding", "human", "connecting", "connected")
+ACTIVE_STATUSES = ("queued", "dialing", "menu", "holding", "human", "asking", "confirming", "connecting", "connected")
 STATE_TIMEZONES = {"CA": "America/Los_Angeles", "WA": "America/Los_Angeles", "OR": "America/Los_Angeles", "NV": "America/Los_Angeles",
                    "AZ": "America/Phoenix", "UT": "America/Denver", "CO": "America/Denver", "NM": "America/Denver", "ID": "America/Boise",
                    "MT": "America/Denver", "WY": "America/Denver", "TX": "America/Chicago", "IL": "America/Chicago",
@@ -28,6 +36,10 @@ STATE_TIMEZONES = {"CA": "America/Los_Angeles", "WA": "America/Los_Angeles", "OR
                    "MI": "America/Detroit", "WI": "America/Chicago", "MN": "America/Chicago", "MO": "America/Chicago",
                    "TN": "America/Chicago", "AL": "America/Chicago", "LA": "America/Chicago", "AK": "America/Anchorage", "HI": "Pacific/Honolulu"}
 DEFAULT_TIMEZONE = "America/Los_Angeles"
+
+
+def _marks() -> str:
+    return ", ".join("?" for _ in ACTIVE_STATUSES)
 
 
 class HoldCallError(Exception):
@@ -115,21 +127,53 @@ def todays_estimated_spend_cents() -> int:
                           "AND status != 'failed'", (config.HOLD_CALL_COST_ESTIMATE_CENTS,)).fetchone()[0]
 
 
-def request_call(device_id: str, bill_id: int, hospital_number: str, user_number: str, now: datetime | None = None) -> dict:
+def address_call_refusal(device_id: str, bill_id: int) -> tuple[int, str] | None:
+    """Why an address call can't be placed for this bill, or None when it can. It needs a paid report or Plus (the call
+    costs us money), and it isn't placed when the office already confirmed its address or this bill already found it."""
+    if not (config.ADDRESS_CALLS_ENABLED and config.HOLD_CALLS_ENABLED and twilio_client.configured()):
+        return 503, "Asking by phone isn't available yet."
+    if not report.is_paid(bill_id) and not mobile_purchases.plus_is_active(device_id):
+        return 402, "We can call for the address once your report is unlocked."
+    if billing_directory.has_recent_call_confirmation(billing_directory.facility_for_bill(bill_id)):
+        return 409, "The billing office already confirmed its address with us. It's filled in for you."
+    with get_db() as db:
+        if db.execute("SELECT 1 FROM hold_calls WHERE bill_id = ? AND purpose = 'address' AND status = 'found'", (bill_id,)).fetchone():
+            return 409, "We already found this address for you."
+    return None
+
+
+def address_call_offer(device_id: str, bill_id: int) -> dict | None:
+    """For the mail flow: whether to offer "We'll call and ask". None when the feature is off."""
+    if not (config.ADDRESS_CALLS_ENABLED and config.HOLD_CALLS_ENABLED and twilio_client.configured()):
+        return None
+    refusal = address_call_refusal(device_id, bill_id)
+    now = datetime.now(timezone.utc)
+    opening = next_opening(now, hospital_timezone(bill_id))
+    return {"available": refusal is None, "reason": refusal[1] if refusal else None,
+            "open_now": opening <= now, "next_opening": opening.isoformat()}
+
+
+def request_call(device_id: str, bill_id: int, hospital_number: str, user_number: str, now: datetime | None = None,
+                 purpose: str = "hold") -> dict:
     """Check everything, then queue the call (dialing now if the office is open). Raises HoldCallError with the reason."""
     now = now or datetime.now(timezone.utc)
+    if purpose not in ("hold", "address"):
+        raise HoldCallError(400, "Unknown call")
     if not config.HOLD_CALLS_ENABLED or not twilio_client.configured():
         raise HoldCallError(503, "Waiting on hold isn't available yet.")
+    if purpose == "address" and (refusal := address_call_refusal(device_id, bill_id)):
+        raise HoldCallError(*refusal)
     hospital, user = to_e164(hospital_number), to_e164(user_number)
     if not hospital or not user:
         raise HoldCallError(400, "Enter 10-digit US phone numbers.")
     if not phone_is_verified(device_id, user):
         raise HoldCallError(403, "Verify your phone number first.")
-    allowance = entitlement(device_id, bill_id)
+    # An address call spends no allowance unless it ends up connecting the patient, which then counts as their hold call.
+    allowance = "address" if purpose == "address" else entitlement(device_id, bill_id)
     if not allowance:
         raise HoldCallError(402, "A hold call comes with your unlocked report. Unlock it or buy a call.")
     with get_db() as db:
-        if db.execute("SELECT 1 FROM hold_calls WHERE device_id = ? AND status IN (?, ?, ?, ?, ?, ?, ?)",
+        if db.execute(f"SELECT 1 FROM hold_calls WHERE device_id = ? AND status IN ({_marks()})",
                       (device_id, *ACTIVE_STATUSES)).fetchone():
             raise HoldCallError(409, "You already have a call in progress.")
     if todays_estimated_spend_cents() + config.HOLD_CALL_COST_ESTIMATE_CENTS > config.HOLD_CALL_DAILY_BUDGET_CENTS:
@@ -138,15 +182,16 @@ def request_call(device_id: str, bill_id: int, hospital_number: str, user_number
     with get_db() as db:
         bill = db.execute("SELECT provider_name, zip_code FROM bills WHERE id = ?", (bill_id,)).fetchone()
         match = find_hospital_match(bill["provider_name"] or "", bill["zip_code"]) if bill else None
-        call_id = db.execute("INSERT INTO hold_calls (bill_id, device_id, hospital_number, user_number, status, scheduled_for, facility_id) "
-                             "VALUES (?, ?, ?, ?, 'queued', ?, ?)",
+        call_id = db.execute("INSERT INTO hold_calls (bill_id, device_id, hospital_number, user_number, status, scheduled_for, facility_id, "
+                             "purpose, allowance) VALUES (?, ?, ?, ?, 'queued', ?, ?, ?, ?)",
                              (bill_id, device_id, hospital, user, opening.strftime("%Y-%m-%d %H:%M:%S"),
-                              match["facility_id"] if match else None)).lastrowid
+                              match["facility_id"] if match else None, purpose, allowance)).lastrowid
     if allowance == "purchased":
         _spend_credit(device_id)
     if opening <= now:
         dial(call_id)
-    return {"call_id": call_id, "status": "dialing" if opening <= now else "queued", "starts_at": opening.isoformat(), "allowance": allowance}
+    return {"call_id": call_id, "status": "dialing" if opening <= now else "queued", "starts_at": opening.isoformat(), "allowance": allowance,
+            "purpose": purpose}
 
 
 def _spend_credit(device_id: str) -> None:
@@ -195,7 +240,8 @@ def handle_utterance(call_id: int, text: str, classify_menu, classify_person) ->
         call = db.execute("SELECT * FROM hold_calls WHERE id = ?", (call_id,)).fetchone()
     if not call or call["status"] not in ("dialing", "menu", "holding"):
         return  # after a person answers, nothing is read or stored
-    digit = classify_menu(text)
+    digit = _known_digit(call) if _sounds_like_menu(text) else None
+    digit = digit or classify_menu(text)
     if digit and digit != "WAIT" and re.fullmatch(r"[0-9*#]", digit) and call["status"] in ("dialing", "menu"):
         path = ((call["menu_path"] + ",") if call["menu_path"] else "") + digit
         with get_db() as db:
@@ -209,24 +255,125 @@ def handle_utterance(call_id: int, text: str, classify_menu, classify_person) ->
         connect_user(call_id)
 
 
+def _sounds_like_menu(text: str) -> bool:
+    return "press" in text.lower()
+
+
+def _known_digit(call) -> str | None:
+    """The digit that reached a person at this hospital last time, for this step of the menu. Saves a guess and a model call."""
+    if not call["facility_id"]:
+        return None
+    with get_db() as db:
+        row = db.execute("SELECT menu_path FROM hospital_menu_paths WHERE facility_id = ?", (call["facility_id"],)).fetchone()
+    if not row:
+        return None
+    learned = row["menu_path"].split(",")
+    step = len(call["menu_path"].split(",")) if call["menu_path"] else 0
+    return learned[step] if step < len(learned) else None
+
+
 def connect_user(call_id: int) -> None:
-    """A person answered: say the fixed disclosure, stop listening for good, and ring the patient into a conference."""
+    """A person answered: say the fixed disclosure, stop listening for good, and ring the patient into a conference.
+    For an address call, ask the one question instead."""
     log_status(call_id, "human")
     with get_db() as db:
         db.execute("UPDATE hold_calls SET human_at = CURRENT_TIMESTAMP, hold_seconds = CAST((julianday('now') - julianday(started_at)) * 86400 AS INTEGER) "
                    "WHERE id = ?", (call_id,))
         call = dict(db.execute("SELECT * FROM hold_calls WHERE id = ?", (call_id,)).fetchone())
-    room = f"bk-hold-{call_id}"
-    twilio_client.update_call(call["hospital_call_sid"], f'<Response><Stop><Transcription/></Stop><Say>{escape(config.HOLD_DISCLOSURE)}</Say>'
-                                                       f'<Dial><Conference endConferenceOnExit="true">{room}</Conference></Dial></Response>')
+    if call["purpose"] == "address":
+        log_status(call_id, "asking")
+        twilio_client.update_call(call["hospital_call_sid"], "<Response><Stop><Transcription/></Stop>"
+                                                           + _gather(call_id, "answer", config.ADDRESS_CALL_ASK)[len("<Response>"):])
+        return
+    _ring_patient(call, config.HOLD_DISCLOSURE)
+
+
+def _conference(call_id: int, say: str) -> str:
+    return f'<Response><Say>{escape(say)}</Say><Dial><Conference endConferenceOnExit="true">bk-hold-{call_id}</Conference></Dial></Response>'
+
+
+def _ring_patient(call: dict, say: str) -> str:
+    """Put the office into the conference (saying `say` first) and ring the patient in. Returns that TwiML too, for webhooks
+    that answer with it rather than redirecting the live call."""
+    call_id = call["id"]
+    twiml = _conference(call_id, say)
+    if call["status"] not in ("asking", "confirming"):
+        twilio_client.update_call(call["hospital_call_sid"], twiml.replace("<Response>", "<Response><Stop><Transcription/></Stop>", 1))
     log_status(call_id, "connecting")
     try:
         sid = twilio_client.create_call(call["user_number"], webhook_url(call_id, "user-twiml"), webhook_url(call_id, "user-status"),
                                         timeout_seconds=config.HOLD_CALL_USER_RING_SECONDS, events="answered completed")
     except twilio_client.TwilioError:
-        return user_missed(call_id)
+        user_missed(call_id)
+        return f"<Response><Say>{escape(config.HOLD_USER_MISSED_MESSAGE)}</Say><Hangup/></Response>"
     with get_db() as db:
         db.execute("UPDATE hold_calls SET user_call_sid = ? WHERE id = ?", (sid, call_id))
+    return twiml
+
+
+# ── Address calls: one question, read back, then thanks or the patient ─────────
+
+def _gather(call_id: int, step: str, say: str) -> str:
+    """Say something, then listen for one spoken answer. Twilio posts what it heard (or nothing) to our step webhook."""
+    action = escape(webhook_url(call_id, step))
+    return (f'<Response><Gather input="speech" action="{action}" method="POST" speechTimeout="auto" timeout="8" '
+            f'actionOnEmptyResult="true" language="en-US"><Say>{escape(say)}</Say></Gather></Response>')
+
+
+def _spoken(address: dict) -> str:
+    unit = f", {address['line2']}" if address.get("line2") else ""
+    zip_digits = " ".join(address["zip"][:5])
+    return f"{address['line1']}{unit}, {address['city']}, {address['state']}, {zip_digits}"
+
+
+def _address_call(call_id: int, status: str):
+    with get_db() as db:
+        row = db.execute("SELECT * FROM hold_calls WHERE id = ? AND purpose = 'address'", (call_id,)).fetchone()
+    return dict(row) if row and row["status"] == status else None
+
+
+def _ask_again_or_hand_off(call: dict) -> str:
+    asks = call["asks"] + 1
+    with get_db() as db:
+        db.execute("UPDATE hold_calls SET asks = ?, found_address = NULL WHERE id = ?", (asks, call["id"]))
+    if asks < config.ADDRESS_CALL_MAX_ASKS:
+        log_status(call["id"], "asking", "asked again")
+        return _gather(call["id"], "answer", config.ADDRESS_CALL_ASK_AGAIN)
+    return _ring_patient(call, config.ADDRESS_CALL_HANDOFF)
+
+
+def handle_answer(call_id: int, speech: str, extract_address) -> str:
+    """What the office said to our question. extract_address(text) returns address fields, "PATIENT" when they need the
+    patient (to verify them, say), or None. The text itself is never stored."""
+    call = _address_call(call_id, "asking")
+    if not call:
+        return "<Response/>"
+    found = extract_address(speech) if speech.strip() else None
+    if found == "PATIENT":
+        return _ring_patient(call, config.ADDRESS_CALL_HANDOFF)
+    address = billing_directory._clean(found) if isinstance(found, dict) else None
+    if not address:
+        return _ask_again_or_hand_off(call)
+    with get_db() as db:
+        db.execute("UPDATE hold_calls SET found_address = ? WHERE id = ?", (json.dumps(address), call_id))
+    log_status(call_id, "confirming")
+    return _gather(call_id, "confirm", f"Thank you. Let me read that back: {_spoken(address)}. Is that right?")
+
+
+def handle_confirm(call_id: int, speech: str, is_yes) -> str:
+    """Their answer to the read-back. Yes: thank them, hang up and keep the address. Otherwise ask once more, then hand off."""
+    call = _address_call(call_id, "confirming")
+    if not call:
+        return "<Response/>"
+    if is_yes(speech) is not True:
+        with get_db() as db:
+            db.execute("UPDATE hold_calls SET status = 'asking' WHERE id = ?", (call_id,))
+        call["status"] = "asking"
+        return _ask_again_or_hand_off(call)
+    address = json.loads(call["found_address"])
+    billing_directory.record(call["facility_id"], address, "call", f"call:{call_id}", call["bill_id"])
+    finish(call_id, "found", "address_found")
+    return f"<Response><Say>{escape(config.ADDRESS_CALL_THANKS)}</Say><Hangup/></Response>"
 
 
 def user_twiml(call_id: int) -> str:
@@ -256,7 +403,7 @@ def finish(call_id: int, status: str, reason: str) -> None:
         db.execute("UPDATE hold_calls SET ended_at = CURRENT_TIMESTAMP, end_reason = ?, cost_cents = ? WHERE id = ?",
                    (reason, config.HOLD_CALL_COST_ESTIMATE_CENTS, call_id))
     log_status(call_id, status, reason)
-    if status in ("missed", "failed"):
+    if status in ("missed", "failed") and call.get("allowance") == "purchased":
         refund_credit(call["device_id"])
     _save_learning(call)
     with get_db() as db:
@@ -269,7 +416,7 @@ def _save_learning(call: dict) -> None:
     if not call["menu_path"] or not call.get("facility_id"):
         return
     with get_db() as db:
-        if db.execute("SELECT status FROM hold_calls WHERE id = ?", (call["id"],)).fetchone()["status"] in ("connected", "missed"):
+        if db.execute("SELECT status FROM hold_calls WHERE id = ?", (call["id"],)).fetchone()["status"] in ("connected", "missed", "found"):
             db.execute("INSERT OR REPLACE INTO hospital_menu_paths (facility_id, menu_path) VALUES (?, ?)", (call["facility_id"], call["menu_path"]))
 
 
@@ -277,9 +424,9 @@ def call_ended(call_id: int, call_status: str) -> None:
     """Twilio says the hospital's line ended. Before a person answered, that is a failure (or the hold limit)."""
     with get_db() as db:
         row = db.execute("SELECT status FROM hold_calls WHERE id = ?", (call_id,)).fetchone()
-    if not row or row["status"] in ("connected", "missed", "failed", "ended"):
+    if not row or row["status"] in ("connected", "missed", "failed", "ended", "found"):
         return
-    if row["status"] in ("dialing", "menu", "holding"):
+    if row["status"] in ("dialing", "menu", "holding", "asking", "confirming"):
         finish(call_id, "failed", "hold_timeout" if call_status == "completed" else call_status)
     else:
         finish(call_id, "ended", "hospital_hung_up")
@@ -315,7 +462,7 @@ def reap_stale_calls() -> int:
     limit = f"-{config.HOLD_CALL_MAX_MINUTES + 10} minutes"
     with get_db() as db:
         stale = [row["id"] for row in db.execute(
-            "SELECT id FROM hold_calls WHERE status IN (?, ?, ?, ?, ?, ?, ?) AND created_at < datetime('now', ?)",
+            f"SELECT id FROM hold_calls WHERE status IN ({_marks()}) AND created_at < datetime('now', ?)",
             (*ACTIVE_STATUSES, limit)).fetchall()]
     for call_id in stale:
         finish(call_id, "failed", "stale")
