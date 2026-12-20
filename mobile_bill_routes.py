@@ -15,6 +15,8 @@ import inbound_bills
 import outcome_verification
 import mobile_accounts
 import mobile_auth
+import own_price
+import report
 import mobile_purchases
 import mobile_view
 import scan_limits
@@ -126,6 +128,16 @@ async def list_bills(device_id: str = Depends(mobile_auth.device_from_request)):
 async def get_bill(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
     mobile_auth.require_device_bill_access(device_id, bill_id)
     return ok(mobile_view.build_bill_view(bill_id, device_id))
+
+
+@router.get("/bills/{bill_id}/own-prices")
+async def own_prices(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    """Each charge against the cash price the same hospital posts. Locked bills get the totals and the biggest gap."""
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    found = own_price.view(bill_id, unlocked=report.is_unlocked(bill_id))
+    if found is None:
+        raise HTTPException(404, "Bill not found")
+    return ok(found)
 
 
 @router.post("/bills/{bill_id}/letter")
