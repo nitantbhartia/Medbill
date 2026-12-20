@@ -172,3 +172,36 @@ def due_reminders(today: date) -> list[dict]:
 def mark_reminded(request_id: int) -> None:
     with get_db() as db:
         db.execute("UPDATE itemized_requests SET reminded_at = CURRENT_TIMESTAMP WHERE id = ?", (request_id,))
+
+
+def for_bill(bill_id: int, today: date | None = None) -> dict | None:
+    """The request letter for a scanned bill, ready for the mail flow: the hospital, account and dates come from the
+    scan, and the person's name and address stay as blanks the mail flow fills in."""
+    with get_db() as db:
+        bill = db.execute("SELECT provider_name, account_number, bill_date FROM bills WHERE id = ?", (bill_id,)).fetchone()
+        if not bill:
+            return None
+        dates = db.execute("SELECT MIN(date_of_service) AS first, MAX(date_of_service) AS last FROM line_items "
+                           "WHERE bill_id = ? AND date_of_service IS NOT NULL AND date_of_service != ''", (bill_id,)).fetchone()
+    from dispute_workflow import _readable_date
+    first, last = (dates["first"], dates["last"]) if dates else (None, None)
+    if first and last and first != last:
+        service = f"{_readable_date(first) or first} to {_readable_date(last) or last}"
+    elif first:
+        service = _readable_date(first) or first
+    else:
+        service = ""
+    provider = (bill["provider_name"] or "").strip()
+    built = build_request_letter({
+        "your_name": "[Your Name]",
+        "your_address": "[Your Address]",
+        "hospital_name": provider or "Patient Financial Services",
+        "hospital_address": "[Hospital Address]",
+        "account_number": bill["account_number"] or "",
+        "service_dates": service,
+    }, today)
+    statement = _readable_date(bill["bill_date"]) if bill["bill_date"] else None
+    if not bill["account_number"] and not service and statement:
+        # Billing needs something to find the account by; the statement date is what the scan has.
+        built["letter"] = built["letter"].replace("Patient: [Your Name]", f"Patient: [Your Name]\nStatement date: {statement}", 1)
+    return {**built, "provider": provider or None, "has_account": bool(bill["account_number"]), "service_dates": service or None}

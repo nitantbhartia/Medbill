@@ -1,4 +1,4 @@
-"""iOS app API: financial assistance check + letter (free, works on locked bills) and the user's wins.
+"""iOS app API: financial assistance check + letter and the itemized-bill request (free, work on locked bills), and the user's wins.
 
 Household income is financial data, so it never reaches the server: the phone computes the poverty-level
 percentage from /assistance/guidelines and sends only that percentage and the household size."""
@@ -14,6 +14,7 @@ import assistance_application
 import assistance_policies
 import config
 import debt_fighter
+import itemized_request
 import mobile_auth
 from compliance import log_audit
 from db import get_db
@@ -144,6 +145,18 @@ async def assistance_application_letter(bill_id: int, payload: dict, device_id: 
         raise HTTPException(404, "Bill not found")
     log_audit(action="mobile_assistance_application", resource_type="bill", resource_id=str(bill_id))
     return ok({**built, "bill_id": bill_id, "fpl_percentage": percent})
+
+
+@router.post("/bills/{bill_id}/itemized-request")
+async def itemized_request_letter(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    """A request for the itemized bill, filled in from the scan and ready to mail. Free, and works on locked bills:
+    without the itemized bill there is nothing to check."""
+    mobile_auth.require_device_bill_access(device_id, bill_id)
+    built = itemized_request.for_bill(bill_id)
+    if not built:
+        raise HTTPException(404, "Bill not found")
+    log_audit(action="mobile_itemized_request", resource_type="bill", resource_id=str(bill_id))
+    return ok({**built, "bill_id": bill_id})
 
 
 @router.get("/wins")

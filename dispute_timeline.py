@@ -67,8 +67,11 @@ def _load(bill_id: int) -> tuple[dict, list[dict], dict[int, dict]]:
         if not bill:
             raise HTTPException(404, "Bill not found")
         events = [dict(r) for r in db.execute("SELECT * FROM dispute_events WHERE bill_id = ? ORDER BY id", (bill_id,)).fetchall()]
-        orders = {r["id"]: dict(r) for r in db.execute("SELECT * FROM mail_orders WHERE bill_id = ?", (bill_id,)).fetchall()}
+        orders = {r["id"]: dict(r) for r in db.execute("SELECT * FROM mail_orders WHERE bill_id = ?", (bill_id,)).fetchall()
+                  if r["kind"] not in config.NON_DISPUTE_MAIL_KINDS}
         outcome = db.execute("SELECT * FROM dispute_outcomes WHERE bill_id = ? ORDER BY id DESC LIMIT 1", (bill_id,)).fetchone()
+    # An itemized-bill request or assistance application isn't part of the dispute.
+    events = [e for e in events if e.get("mail_order_id") is None or e["mail_order_id"] in orders]
     for event in events:
         event.update(json.loads(event.pop("detail_json") or "{}"))
     if bill["sent_at"] and not any(e["kind"] in ("sent", "approved") for e in events):
