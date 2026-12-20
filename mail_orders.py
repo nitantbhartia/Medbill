@@ -225,6 +225,8 @@ def _undeliverable_collector_letter(order: dict) -> str | None:
     An address USPS can't deliver to means a refund instead of a letter that comes back."""
     if order["kind"] != "collector":
         return None
+    if not order["sender_json"] or not order["recipient_json"]:
+        return "forgotten"  # the person deleted their data before it went out
     for field in ("sender_json", "recipient_json"):
         if lob_client.verify_address(json.loads(order[field]))["deliverability"] == "undeliverable":  # LobUnavailable: tried again later
             return "undeliverable_address"
@@ -412,6 +414,7 @@ def forget_device_letters(device_id: str) -> None:
     for order in orders:
         move(order, ("awaiting_payment",), "expired")
         if order["status"] in IN_PROGRESS:
+            move(order, ("submitting",), "submitting", cancel_requested_at=stamp())  # stopped as soon as Lob answers
             try:
                 cancel(order)
             except lob_client.LobUnavailable:

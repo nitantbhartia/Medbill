@@ -89,3 +89,17 @@ def test_deleting_my_data_wipes_the_letter(lob, stripe):  # noqa: F811
     mobile_accounts.forget_device(device_id)
     kept = mail_orders.get_order(order_id)
     assert kept["status"] == "expired" and kept["letter_text"] is None and kept["recipient_json"] is None and kept["device_id"] is None
+
+
+def test_deleting_my_data_stops_a_paid_letter_and_gives_the_money_back(lob, stripe, monkeypatch):  # noqa: F811
+    device_id, headers = new_device()
+    order_id = order(headers).json()["data"]["order_id"]
+    real_submit = mail_orders.submit
+    monkeypatch.setattr(mail_orders, "submit", lambda row_id: None)  # paid, not yet with Lob
+    pay(stripe, order_id)
+    assert mail_orders.get_order(order_id)["status"] == "paid"
+    monkeypatch.setattr(mail_orders, "submit", real_submit)
+    mobile_accounts.forget_device(device_id)
+    kept = mail_orders.get_order(order_id)
+    assert kept["status"] in ("refund_pending", "refunded") and kept["letter_text"] is None
+    assert stripe.refunds and lob.created == {}
