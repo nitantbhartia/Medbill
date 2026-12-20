@@ -71,7 +71,7 @@ register("how-to-appeal-insurance-denial-and-win", {
         <tr><td>5</td><td>Timely filing limit exceeded</td><td>Provider-side issue; demand provider refile or absorb the cost</td></tr>
         <tr><td>6</td><td>Pre-existing condition exclusion</td><td>Cite ACA protections &mdash; most exclusions are illegal since 2014</td></tr>
         <tr><td>7</td><td>Duplicate claim submitted</td><td>Administrative correction; call the billing department</td></tr>
-        <tr><td>8</td><td>Experimental or investigational treatment</td><td>Peer-reviewed evidence + external review (high success rate)</td></tr>
+        <tr><td>8</td><td>Experimental or investigational treatment</td><td>Peer-reviewed evidence, then external review</td></tr>
         <tr><td>9</td><td>Missing or incomplete information</td><td>Resubmit with complete documentation</td></tr>
         <tr><td>10</td><td>Maximum benefit or visit limit exceeded</td><td>Appeal citing medical necessity for continued treatment</td></tr>
     </tbody>
@@ -270,7 +270,7 @@ register("how-to-appeal-insurance-denial-and-win", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>Coding errors are the easiest wins.</strong> <a href="/scan">Upload your denied bill to BillKarma</a> to check whether a CPT or ICD-10 coding error caused the denial. A corrected code resubmission has the highest success rate of any appeal type and often resolves within days.
+    <strong>Coding errors are the easiest wins.</strong> <a href="/scan">Upload your denied bill to BillKarma</a> to check whether a CPT or ICD-10 coding error caused the denial. If it did, ask the provider to resubmit the claim with the corrected code, which is often faster than a formal appeal.
 </div>
 
 <div class="guide-cta-inline">

@@ -295,7 +295,7 @@ formulary exclusion.</p>
 
 <h2 id="how-to-appeal">6. How to appeal a GLP-1 denial &mdash; step by step</h2>
 
-<p>Appeals for GLP-1 denials have a meaningful success rate when the right documentation is submitted.
+<p>An appeal is strongest when it includes the documentation the plan's coverage criteria ask for.
 The process moves in three stages: internal appeal, external independent review, and (if needed)
 state insurance commissioner complaint.</p>
 

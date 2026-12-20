@@ -80,7 +80,7 @@ register("medical-debt-collections-rights", {
 </ol>
 
 <h2>Negotiating a Settlement</h2>
-<p>Collection agencies routinely settle for 25–50 cents on the dollar, sometimes less for older debts. To negotiate effectively:</p>
+<p>Collectors often accept less than the full balance, especially on older debts. There's no standard rate, so make an offer you can afford and get any agreement in writing before you pay. To negotiate effectively:</p>
 <ul>
   <li>Know the maximum lump sum you can actually pay. A single payment closes the file for them; installment plans do not.</li>
   <li>Start your offer at 20–30% of the balance and expect a counter.</li>

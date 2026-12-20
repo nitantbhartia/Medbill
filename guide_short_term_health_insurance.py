@@ -78,7 +78,6 @@ register("short-term-health-insurance", {
         <tr><td>Mental health &amp; substance use coverage</td><td>Usually excluded</td><td>Required</td><td>Required (same as employer plan)</td></tr>
         <tr><td>Maternity coverage</td><td>Usually excluded</td><td>Required</td><td>Required</td></tr>
         <tr><td>Preventive care (no cost sharing)</td><td>Not required</td><td>Required</td><td>Required</td></tr>
-        <tr><td>Claim denial rate (avg.)</td><td>25&ndash;35%</td><td>7&ndash;9%</td><td>7&ndash;9%</td></tr>
     </tbody>
 </table>
 

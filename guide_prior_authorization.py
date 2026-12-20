@@ -179,7 +179,7 @@ register("prior-authorization", {
 </ul>
 
 <h3>Step 4: Request a peer-to-peer review</h3>
-<p>Your doctor can request a peer-to-peer review &mdash; a direct conversation between your physician and the insurer&rsquo;s medical director who issued the denial. This is often the fastest way to get a denial reversed. During the call, your doctor makes the clinical case directly to the reviewer. Peer-to-peer success rates are higher than written appeals for complex cases.</p>
+<p>Your doctor can request a peer-to-peer review &mdash; a direct conversation between your physician and the insurer&rsquo;s medical director who issued the denial. This is often the fastest way to get a denial reversed. During the call, your doctor makes the clinical case directly to the reviewer. For a complex case, a direct conversation can clear up questions a written appeal can't.</p>
 
 <h3>Step 5: External appeal</h3>
 <p>If the internal appeal is denied and the amount in dispute is significant, you have the right to an external independent review. An independent organization (not your insurer) reviews the denial. Under federal law, plans must cover the service if the external reviewer approves it.</p>

@@ -24,7 +24,7 @@ register("weight-loss-surgery-billing", {
         },
         {
             "q": "Can I appeal a bariatric surgery denial?",
-            "a": "Yes, and appeal success rates for bariatric surgery are relatively high when comorbidities are well-documented. Common denial reasons include incomplete supervised diet documentation, BMI not meeting threshold at the time of submission, or missing psychological evaluation. A strong appeal includes updated BMI measurements, a letter of medical necessity from your surgeon, documentation of all comorbidities, and proof of completed supervised diet visits.",
+            "a": "Yes. An appeal is strongest when your related health conditions and prior weight-loss attempts are well documented. Common denial reasons include incomplete supervised diet documentation, BMI not meeting threshold at the time of submission, or missing psychological evaluation. A strong appeal includes updated BMI measurements, a letter of medical necessity from your surgeon, documentation of all comorbidities, and proof of completed supervised diet visits.",
         },
         {
             "q": "Does Medicare cover bariatric surgery?",
@@ -131,7 +131,7 @@ register("weight-loss-surgery-billing", {
 
 <p>Turnaround time for prior authorization is typically 15&ndash;30 business days. Denials are common&mdash;roughly 25&ndash;30% of initial bariatric surgery authorizations are denied, most frequently for incomplete supervised diet documentation or BMI that dropped below the threshold during the diet period.</p>
 
-<p>Check your hospital&rsquo;s track record with bariatric billing in our <a href="/hospitals/">hospital directory</a>&mdash;some facilities have significantly better authorization success rates than others because their coordinators are experienced with the paperwork requirements.</p>
+<p>Check your hospital&rsquo;s track record with bariatric billing in our <a href="/hospitals/">hospital directory</a>&mdash;some facilities have coordinators who handle these authorizations often and know the paperwork.</p>
 
 <h2 id="billing-breakdown">4. What is actually on your bariatric surgery bill</h2>
 

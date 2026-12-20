@@ -231,7 +231,7 @@ register("how-to-fight-an-ambulance-bill", {
 
     <div class="faq-item">
         <h3>Can I negotiate an ambulance bill?</h3>
-        <p>Yes, and success rates are high. Ambulance companies regularly accept 50–70% of billed amounts as payment in full for uninsured or underinsured patients. Always ask for the "uninsured rate" or "self-pay rate" first, then negotiate from there. Get any settlement in writing before paying.</p>
+        <p>Yes. Many ambulance companies have a self-pay or uninsured rate, and some accept less than the billed amount. Always ask for the "uninsured rate" or "self-pay rate" first, then negotiate from there. Get any settlement in writing before paying.</p>
     </div>
 
     <div class="faq-item">

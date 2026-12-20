@@ -16,7 +16,7 @@ register("medical-billing-advocate", {
         },
         {
             "q": "How much does a medical billing advocate cost?",
-            "a": "Most advocates charge in one of three ways: contingency fee (25&ndash;35% of the amount they save you), hourly rate ($100&ndash;$350/hour), or flat fee ($300&ndash;$1,500 depending on complexity). Contingency-based advocates cost you nothing upfront and only get paid if they save you money. Hourly and flat-fee arrangements make sense for specific tasks like a single appeal or bill review.",
+            "a": "Most advocates charge in one of three ways: contingency fee (a share of the amount they save you (10&ndash;25% at the services we compared)), hourly rate ($100&ndash;$350/hour), or flat fee ($300&ndash;$1,500 depending on complexity). Contingency-based advocates cost you nothing upfront and only get paid if they save you money. Hourly and flat-fee arrangements make sense for specific tasks like a single appeal or bill review.",
         },
         {
             "q": "What is a Board Certified Patient Advocate (BCPA)?",
@@ -32,7 +32,7 @@ register("medical-billing-advocate", {
         },
     ],
     "body": f"""
-<p class="lead">Professional medical billing advocates reduce bills by an average of <strong>23&ndash;47%</strong> for the patients they work with. That is a compelling number&mdash;but it comes with a catch: advocates typically charge 25&ndash;35% of what they save you, and their services are not free. Whether hiring one makes financial sense depends on the size of your bill, the complexity of your situation, and what free alternatives are available. Here is how to evaluate the decision honestly.</p>
+<p class="lead">Professional medical billing advocates reduce bills by an average of <strong>23&ndash;47%</strong> for the patients they work with. That is a compelling number&mdash;but it comes with a catch: advocates typically charge a share of what they save you (10&ndash;25% at the services we compared), and their services are not free. Whether hiring one makes financial sense depends on the size of your bill, the complexity of your situation, and what free alternatives are available. Here is how to evaluate the decision honestly.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
     <strong>The honest answer:</strong> For most patients with bills under $5,000 or single billing errors, free tools and a few phone calls will get the job done. For bills over $5,000, complex hospitalization billing, or denied high-value claims, a certified independent advocate can pay for themselves many times over. The key word is <em>independent</em>&mdash;hospital-employed &ldquo;advocates&rdquo; work for the hospital, not for you.
@@ -94,7 +94,7 @@ register("medical-billing-advocate", {
 
 <p>There are three common fee structures:</p>
 
-<p><strong>Contingency (percentage of savings):</strong> The advocate takes 25&ndash;35% of the amount they save you. You pay nothing if they save nothing. This is the most common structure for bill reduction work. Example: Your $20,000 hospital bill is reduced to $12,000 ($8,000 saved). At 30%, the advocate earns $2,400. You keep $5,600 in savings.</p>
+<p><strong>Contingency (percentage of savings):</strong> The advocate takes a share of the amount they save you (10&ndash;25% at the services we compared). You pay nothing if they save nothing. This is the most common structure for bill reduction work. Example: Your $20,000 hospital bill is reduced to $12,000 ($8,000 saved). At 30%, the advocate earns $2,400. You keep $5,600 in savings.</p>
 
 <p><strong>Hourly rate ($100&ndash;$350/hour):</strong> Common for complex cases, insurance appeals, or situations where &ldquo;savings&rdquo; is hard to quantify (e.g., getting a claim approved for future care). Suitable when you need specific expertise for a defined task. Ask for a time estimate before engaging.</p>
 
@@ -219,7 +219,7 @@ register("medical-billing-advocate", {
 
     <div class="faq-item">
         <h3>How much does a medical billing advocate cost?</h3>
-        <p>Contingency (most common): 25&ndash;35% of savings. Hourly: $100&ndash;$350/hour. Flat fee: $300&ndash;$1,500. On contingency, you pay nothing if they save nothing. Always get the fee structure in writing before engaging.</p>
+        <p>Contingency (most common): a share of savings, 10&ndash;25% at the services we compared. Hourly: $100&ndash;$350/hour. Flat fee: $300&ndash;$1,500. On contingency, you pay nothing if they save nothing. Always get the fee structure in writing before engaging.</p>
     </div>
 
     <div class="faq-item">

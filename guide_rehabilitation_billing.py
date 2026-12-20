@@ -28,7 +28,7 @@ register("rehabilitation-billing", {
         },
         {
             "q": "Can I appeal a denied inpatient rehab claim?",
-            "a": "Yes. Inpatient rehab denials are among the most commonly appealed Medicare decisions and have a reasonable success rate on appeal. File a Level 1 redetermination within 120 days of the denial notice. Include documentation from the treating physician showing that you meet the 3-hour therapy requirement, need at least two therapy disciplines, and require the intensity of an IRF setting. If denied again, escalate to reconsideration by a Qualified Independent Contractor and then to an Administrative Law Judge hearing."
+            "a": "Yes. Inpatient rehab denials are among the most commonly appealed Medicare decisions, and appeals are worth filing. File a Level 1 redetermination within 120 days of the denial notice. Include documentation from the treating physician showing that you meet the 3-hour therapy requirement, need at least two therapy disciplines, and require the intensity of an IRF setting. If denied again, escalate to reconsideration by a Qualified Independent Contractor and then to an Administrative Law Judge hearing."
         },
         {
             "q": "Does Medicare Advantage cover inpatient rehab the same as Original Medicare?",
@@ -295,8 +295,8 @@ register("rehabilitation-billing", {
 
 <p>
     The appeal process for an inpatient rehab denial follows Medicare's five-level appeals structure. Each
-    level requires increasingly detailed documentation, but success rates improve at the higher levels
-    where independent reviewers examine the full medical record.
+    level requires more detailed documentation, and from the third level on, an
+    independent reviewer or judge looks at the full medical record.
 </p>
 
 <p>
