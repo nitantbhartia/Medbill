@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import logging
+import billing_directory
 import config
 import email_service
 import lob_client
@@ -33,6 +34,7 @@ def _utc(iso: str | None) -> str:
 
 def _record_step(order: dict, step: str, occurred_at: str) -> None:
     if mail_orders.move(order, REACHED_FROM[step], step):
+        billing_directory.record_mail_result(order, step)
         mail_orders.add_event(order["bill_id"], step, "lob", order["id"],
                               external_id=f"{order['public_id']}:{step}", occurred_at=occurred_at)
         if step == "returned" and order.get("appeal_id"):

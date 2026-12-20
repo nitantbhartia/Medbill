@@ -41,6 +41,11 @@ def run_daily_jobs() -> None:
     except Exception:
         log.exception("Daily jobs: mailed letters failed")
     try:
+        import billing_directory
+        log.info("Daily jobs: billing directory learned %s", billing_directory.backfill())
+    except Exception:
+        log.exception("Daily jobs: billing directory failed")
+    try:
         log.info("Daily jobs: %d old records purged", compliance.purge_old_data())
     except Exception:
         log.exception("Daily jobs: retention purge failed")

@@ -71,6 +71,10 @@ def _run_migrations(db):
                                       "web_link": "TEXT"})
     # The partner code (config.PARTNER_REF_PATTERN) that sent a web appeal, for /ops/partners. Nothing else about the referral.
     ensure_columns("device_appeals", {"referral_code": "TEXT", "from_bill_id": "INTEGER"})
+    # "hold" waits and connects the patient; "address" asks the billing office for its dispute address first.
+    ensure_columns("hold_calls", {"purpose": "TEXT NOT NULL DEFAULT 'hold'", "found_address": "TEXT", "asks": "INTEGER NOT NULL DEFAULT 0",
+                                  # Which allowance the call used, so only a purchased one is given back when it fails.
+                                  "allowance": "TEXT"})
     ensure_columns("mail_orders", {"channel": "TEXT NOT NULL DEFAULT 'mail'", "fax_id": "TEXT",
                                    # Paid as part of a web appeal's all-in plan: a failure refunds only this part.
                                    "prepaid": "INTEGER NOT NULL DEFAULT 0"})
@@ -1469,6 +1473,20 @@ CREATE TABLE IF NOT EXISTS hospital_menu_paths (
     menu_path TEXT NOT NULL,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
+
+-- What we've learned about where each hospital's billing office takes disputes (billing_directory.py).
+CREATE TABLE IF NOT EXISTS billing_address_reports (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    facility_id TEXT NOT NULL,
+    address_key TEXT NOT NULL,
+    address_json TEXT NOT NULL,
+    source TEXT NOT NULL,
+    evidence TEXT NOT NULL,
+    bill_id INTEGER,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE (facility_id, address_key, source, evidence)
+);
+CREATE INDEX IF NOT EXISTS idx_billing_address_reports_facility ON billing_address_reports(facility_id);
 
 CREATE TABLE IF NOT EXISTS phone_verifications (
     device_id TEXT NOT NULL,

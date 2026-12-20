@@ -42,6 +42,11 @@ def contact_for(bill: dict) -> dict:
     if contact["phone"] and contact["address"]:
         return contact
     match = find_hospital_match(bill.get("provider_name") or "", bill.get("zip_code"))
+    if match and not contact["address"]:
+        import billing_directory
+        learned = billing_directory.best_address(match["facility_id"])
+        if learned:
+            contact.update(address=billing_directory.one_line(learned["address"]), source="verified", note=learned["label"])
     if not match:
         contact["source"] = "bill" if (contact["phone"] or contact["address"]) else None
         return contact
@@ -51,6 +56,8 @@ def contact_for(bill: dict) -> dict:
     if row:
         from_directory = (not contact["phone"] and row["phone"]) or (not contact["address"] and row["address"])
         contact["phone"] = contact["phone"] or row["phone"]
+        if contact["source"] == "verified":
+            return contact
         if not contact["address"] and row["address"]:
             contact["address"] = ", ".join(part for part in (row["address"], row["city"], f"{row['state']} {row['zip'] or ''}".strip()) if part)
         if from_directory:

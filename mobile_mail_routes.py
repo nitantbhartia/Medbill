@@ -14,6 +14,7 @@ import bill_contact
 import config
 import dispute_timeline
 import follow_up_letter
+import hold_calls
 import lob_client
 import mail_letter
 import mail_orders
@@ -198,10 +199,12 @@ def mail_options(bill_id: int, kind: str | None = None, device_id: str = Depends
     text = contact["address"]
     if text and _came_back_from(bill_id, _split_address(text)):
         text = None  # the last letter to this address was returned, so the person types the right one
-    source = None if not text else "bill" if bill.get("billing_address") else "directory"
+    source = None if not text else "bill" if bill.get("billing_address") else "verified" if contact["source"] == "verified" else "directory"
     return ok({"enabled": True, "price_cents": config.MAIL_LETTER_PRICE_CENTS, "consent_version": config.MAIL_CONSENT_VERSION,
                "included": kind not in NO_UNLOCK_KINDS and mobile_purchases.mail_credit(device_id, bill_id) is not None, "recipient": _split_address(text), "recipient_text": text, "recipient_source": source,
-               "po_box": bool(PO_BOX.search(text or "")), "phone": contact["phone"]})
+               "recipient_note": contact.get("note") if source == "verified" else None,
+               "po_box": bool(PO_BOX.search(text or "")), "phone": contact["phone"],
+               "address_call": hold_calls.address_call_offer(device_id, bill_id) if source != "bill" else None})
 
 
 @router.post("/api/m/mail/check-address")
