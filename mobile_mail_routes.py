@@ -20,6 +20,7 @@ import mail_orders
 import mail_tracking
 import mobile_auth
 import mobile_purchases
+import own_price
 import report
 import spend_limits
 from api import _check_rate_limit, _request_client_key
@@ -115,12 +116,18 @@ def _has_charges(bill_id: int) -> bool:
         return bool(db.execute("SELECT 1 FROM findings WHERE bill_id = ? AND finding_type != 'price_info' LIMIT 1", (bill_id,)).fetchone())
 
 
+def _has_lower_posted_price(bill_id: int) -> bool:
+    """The hospital's own price file lists a lower cash price for something on this bill, so there's a request to mail."""
+    found = own_price.compare(bill_id)
+    return bool(found and found.get("over"))  # no "over" when no hospital matched
+
+
 def _require_a_mailable_bill(device_id: str) -> None:
     """Address checks cost us money, so they are only for someone who could mail a letter. A bill with nothing to dispute is
     unlocked for free, so it doesn't count."""
     with get_db() as db:
         bills = [row["bill_id"] for row in db.execute("SELECT bill_id FROM bill_access_sessions WHERE session_id = ? ORDER BY bill_id DESC", (device_id,))]
-    if any(_has_charges(bill_id) and report.is_unlocked(bill_id) for bill_id in bills):
+    if any(report.is_unlocked(bill_id) and (_has_charges(bill_id) or _has_lower_posted_price(bill_id)) for bill_id in bills):
         return
     with get_db() as db:
         if db.execute("SELECT 1 FROM device_appeals WHERE device_id = ? AND unlocked_at IS NOT NULL LIMIT 1", (device_id,)).fetchone():
@@ -217,7 +224,10 @@ def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
         raise HTTPException(400, "Update the app to mail a letter.")
     if payload["kind"] == "follow_up" and not follow_up_letter.first_letter(bill_id):
         raise HTTPException(409, "Send your first letter before a follow-up.")
-    if not _has_charges(bill_id):
+    if payload["kind"] == "own_price":
+        if not _has_lower_posted_price(bill_id):
+            raise HTTPException(409, "The hospital's price file doesn't list a lower price for this bill.")
+    elif not _has_charges(bill_id):
         raise HTTPException(409, "This bill has no charges to dispute.")
     if dispute_timeline.is_being_mailed(bill_id):
         raise HTTPException(409, "A letter for this bill is already being mailed.")
