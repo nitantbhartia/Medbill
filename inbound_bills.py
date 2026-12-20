@@ -81,7 +81,10 @@ def process(email_id: str, to_addresses: list[str]) -> str:
         return "no_attachment"
     if _looks_like_denial(email) and _make_appeal(device["device_id"], images):
         return "appeal_created"
-    bill_id, _, _ = scan_pipeline.run_scan(images, device["zip_code"] or "", None, None, input_kind="email")
+    try:
+        bill_id, _, _ = scan_pipeline.run_scan(images, device["zip_code"] or "", None, None, input_kind="email")
+    except ValueError:  # nothing in the attachment reads as a bill; a retry would read the same
+        return "not_a_bill"
     grant_bill_access(device["device_id"], bill_id)
     mobile_accounts.share_bill_with_account(device["device_id"], bill_id)
     return "created"

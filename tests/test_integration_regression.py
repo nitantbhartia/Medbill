@@ -198,7 +198,7 @@ class TestScanEndpointIntegration:
         monkeypatch.setattr(
             api_module.scanner,
             "process_bill_with_verification",
-            lambda *_args, **_kwargs: {"provider_name": "Any", "line_items": []},
+            lambda *_args, **_kwargs: {"provider_name": "Any", "line_items": [{"description": "ER visit", "charge": 900}]},
         )
         monkeypatch.setattr(scan_pipeline, "scrub_extracted_data", lambda extracted: extracted)
         monkeypatch.setattr(
