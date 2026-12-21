@@ -30,7 +30,7 @@ from hospital_seo import (
 log = logging.getLogger(__name__)
 
 PRICES_SOURCE = "published_hospital_prices_2026_12i"  # i: 13 more hospitals: Bellevue, Harlem, NYU Langone, University of Utah, Erlanger
-DETAILS_SOURCE = "hospital_details_2026_12c"
+DETAILS_SOURCE = "hospital_details_2026_12d"
 ZIP_SOURCE = "zip_locations_census_2024"
 
 
