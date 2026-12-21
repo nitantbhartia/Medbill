@@ -127,10 +127,11 @@
 
     function formatMarkdown(text) {
         /* Minimal markdown: bold, links, lists, code, paragraphs */
-        var html = text
+        /* Escape first: the reply is model output and must never become markup of its own. */
+        var html = esc(text)
             .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
             .replace(/`(.*?)`/g, '<code>$1</code>')
-            .replace(/\[(.*?)\]\((\/[^\)]+)\)/g, '<a href="$2">$1</a>');
+            .replace(/\[(.*?)\]\((\/[^\)\s"']+)\)/g, '<a href="$2">$1</a>');
 
         /* Split into paragraphs */
         var lines = html.split('\n');

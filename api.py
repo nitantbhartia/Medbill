@@ -64,6 +64,7 @@ _rate_buckets: dict[str, list[float]] = collections.defaultdict(list)
 _tools_rate_buckets: dict[str, list[float]] = collections.defaultdict(list)
 _debt_rate_buckets: dict[str, list[float]] = collections.defaultdict(list)
 _email_report_rate_buckets: dict[str, list[float]] = collections.defaultdict(list)
+_reanalyze_rate_buckets: dict[str, list[float]] = collections.defaultdict(list)
 
 
 def _check_rate_limit(ip: str, limit: int | None = None) -> bool:
@@ -478,6 +479,10 @@ async def scan_bill(
 async def analyze_confirmed(request: Request, bill_id: int, payload: dict):
     """Re-analyze a bill after the user checks its lines."""
     require_bill_access(request, bill_id)
+    # Each re-check takes a scan slot shared with everyone's scans: a person fixing lines needs a handful, not hundreds.
+    if not (_check_named_rate_limit(_reanalyze_rate_buckets, f"bill:{bill_id}", 20, 3600)
+            and _check_named_rate_limit(_reanalyze_rate_buckets, f"ip:{_request_client_key(request)}", 60, 3600)):
+        raise HTTPException(429, "Too many re-checks. Please wait a while and try again.")
     try:
         await scan_pipeline.in_background(line_confirmation.apply_web_edits, bill_id, payload.get("line_items"),
                                           str(payload.get("zip_code") or "").strip())
@@ -1315,6 +1320,8 @@ async def confirm_items(
         items = json.loads(confirmed_items)
     except json.JSONDecodeError as e:
         raise HTTPException(400, f"Invalid JSON in confirmed_items: {e}")
+    if not isinstance(items, list) or len(items) > line_confirmation.MAX_WEB_LINES or not all(isinstance(i, dict) for i in items):
+        raise HTTPException(400, f"confirmed_items must be a list of at most {line_confirmation.MAX_WEB_LINES} lines")
 
     with get_db() as db:
         # Delete old line items and re-insert confirmed ones

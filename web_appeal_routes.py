@@ -3,7 +3,9 @@ mailing and faxing. The pages call the app's route functions with this browser's
 
 from __future__ import annotations
 
+import collections
 import logging
+import time
 
 from fastapi import APIRouter, BackgroundTasks, HTTPException, Request
 from fastapi.responses import HTMLResponse, RedirectResponse, Response
@@ -222,9 +224,27 @@ async def case_page(request: Request, appeal_id: int):
     return _case_page(request, owner, case, messages.get(request.query_params.get("done", ""), ""))
 
 
+_email_saves: dict[int, list[float]] = collections.defaultdict(list)
+EMAIL_SAVES_PER_DAY = 5
+
+
+def _email_save_allowed(appeal_id: int) -> bool:
+    """Each save of a paid appeal emails its link: a few a day covers typos, not a stream of mail to any address."""
+    now = time.monotonic()
+    recent = [t for t in _email_saves[appeal_id] if now - t < 86400]
+    _email_saves[appeal_id] = recent
+    if len(recent) >= EMAIL_SAVES_PER_DAY:
+        return False
+    recent.append(now)
+    return True
+
+
 @router.post("/appeals/case/{appeal_id}/email")
 async def save_email(request: Request, appeal_id: int):
     owner, case = _case(request, appeal_id)
+    if not _email_save_allowed(appeal_id):
+        return _case_page(request, owner, case, error="You've changed the email a few times today. Please try again tomorrow.",
+                          status_code=429)
     email = str((await request.form()).get("email") or "")
     if not web_appeals.save_email(appeal_id, email):
         return _case_page(request, owner, case, error="Enter an email address like name@example.com.", status_code=400)
