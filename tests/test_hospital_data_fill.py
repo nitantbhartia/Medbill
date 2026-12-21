@@ -101,3 +101,25 @@ def test_the_phone_batch_runs_soon_after_start(monkeypatch):
     except SystemExit:
         pass
     assert calls == [1]  # the first tick, not after an hour, and only once
+
+
+def test_a_deactivated_npi_is_looked_up_under_its_matched_npi(monkeypatch):
+    _hospital("1447353941", zip_code="")
+    with get_db() as conn:  # already asked this month under its own (deactivated) NPI
+        conn.execute("UPDATE hospitals SET phone_checked_at = CURRENT_TIMESTAMP WHERE facility_id = '1447353941'")
+    monkeypatch.setattr(npi_phones, "matched_npis", lambda: {"1447353941": "1184967523"})
+    asked = []
+    registry = {"1184967523": {"phone": "(205) 838-5286", "zip": "35121", "state": "FL"}}
+    npi_phones.backfill(limit=50, lookup=lambda n: asked.append(n) or registry.get(n, {}), pause=0)
+    assert asked[0] == "1184967523"
+    with get_db() as conn:
+        row = conn.execute("SELECT phone, zip FROM hospitals WHERE facility_id = '1447353941'").fetchone()
+    assert tuple(row) == ("(205) 838-5286", "35121")
+
+
+def test_the_published_matches_are_well_formed():
+    import re
+    npi_phones.matched_npis.cache_clear()
+    matches = npi_phones.matched_npis()
+    assert len(matches) >= 13
+    assert all(re.fullmatch(r"\d{10}", k) and re.fullmatch(r"\d{10}", v) and k != v for k, v in matches.items())
