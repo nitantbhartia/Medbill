@@ -1,0 +1,8 @@
+facility_id,name,address,zip,phone,closed_on,source_url,note
+1528093960,,,,,2022-11-01,https://wellstar.org/for-patients/amc-update,Wellstar closed the hospital on November 1 2022.
+1750387031,,,,,2023-05-08,https://en.wikipedia.org/wiki/St._Luke%27s_Hospital_(Maumee%2C_Ohio),McLaren closed the hospital on May 8 2023; Mercy Health bought the campus.
+1871574822,,,,(765) 348-0300,,https://secure.in.gov/health/reports/hosdir/ctyfachartford_city.htm,Main number in the Indiana Department of Health hospital directory.
+1699726406-b,Medical City Frisco,,,(214) 618-0500,,https://medicalcityhealthcare.com/locations/medical-city-frisco-hospital/about-us/contact-us,Main number on the hospital's contact page. The price file cut the name short.
+1114991593,,1490 Highway 72 E,35811,(256) 535-2300,,https://www.encompasshealth.com/locations/huntsville-rehab/contact-us,The hospital's contact page gives this number and its current address.
+1407401938,,,,(813) 971-6000,,https://www.adventhealth.com/locations/hospitals/tampa/services/childrens-care,AdventHealth for Children's inpatient care in Tampa is at AdventHealth Tampa; this is AdventHealth Tampa's main number.
+1457319527,,2215 Park Ave,55404,(612) 863-4000,,https://account.allinahealth.org/locations/1666,Allina says services here are now provided by Abbott Northwestern Hospital; this is Abbott Northwestern's main number.

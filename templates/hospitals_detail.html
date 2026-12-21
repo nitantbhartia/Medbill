@@ -46,8 +46,17 @@
 
             <section aria-labelledby="call-billing">
                 <h2 id="call-billing" class="bk-h2">1. Call billing</h2>
+                {% if correction and correction.closed_on %}
+                <div class="bk-box" role="note" style="margin-top: 16px; max-width: 560px">
+                    <div style="font-weight: 600">This hospital closed on {{ correction.closed_on.strftime("%B %-d, %Y") }}.</div>
+                    <p style="margin: 8px 0 0; font-size: 15px">A bill from it can still be owed. Call the number on the bill, or the collection agency's if it has been sent there. <a href="/guides/hospital-closed-who-do-i-pay/">Who to pay when a hospital closes</a>.</p>
+                    <div style="margin-top: 8px; font-size: 13px" class="bk-muted">Source: <a href="{{ correction.source_url }}" target="_blank" rel="nofollow noopener">{{ correction.source_url.split('/')[2] }}</a></div>
+                </div>
+                {% else %}
                 <p class="bk-lede">Have your account number ready. Ask for an itemized bill and ask whether you can apply for financial assistance.</p>
-                {% if data.billing.billing_phone %}
+                {% endif %}
+                {% if correction and correction.closed_on %}{# a closed hospital's old lines are not shown #}
+                {% elif data.billing.billing_phone %}
                 <div class="bk-box" style="margin-top: 20px; max-width: 420px">
                     <div style="font-size: 14px; font-weight: 600" class="bk-muted">Billing office</div>
                     <div class="bk-mono" style="margin-top: 6px; font-size: 24px; font-weight: 500">{{ data.billing.billing_phone }}</div>
@@ -58,13 +67,17 @@
                     <div style="margin-top: 10px; font-size: 13px" class="bk-muted">Source: <a href="{{ data.billing.source_url }}" target="_blank" rel="nofollow noopener">hospital website</a></div>
                 </div>
                 {% endif %}
-                {% if h.phone %}
+                {% if correction and correction.closed_on %}
+                {% elif h.phone %}
                 <div class="bk-box" style="margin-top: {{ '16px' if data.billing.billing_phone else '20px' }}; max-width: 420px">
                     <div style="font-size: 14px; font-weight: 600" class="bk-muted">Main hospital line</div>
                     <div class="bk-mono" style="margin-top: 6px; font-size: {{ '18px' if data.billing.billing_phone else '24px' }}; font-weight: 500">{{ h.phone }}</div>
                     <div style="margin-top: 6px; font-size: 14px" class="bk-muted">Ask for patient billing or patient financial services.</div>
                     <a href="tel:+1{{ tel }}" class="bk-btn" style="margin-top: 16px">Call {{ h.phone }}</a>
                 </div>
+                {% if correction and correction.phone and correction.phone == h.phone %}
+                <div style="margin-top: 8px; font-size: 13px" class="bk-muted">{{ correction.note }} Source: <a href="{{ correction.source_url }}" target="_blank" rel="nofollow noopener">{{ correction.source_url.split('/')[2] }}</a></div>
+                {% endif %}
                 {% elif not data.billing.billing_phone %}
                 <p class="bk-muted" style="margin: 16px 0 0; font-size: 15px">We don't have a phone number for this hospital yet. The billing office number is printed on your bill.</p>
                 {% endif %}

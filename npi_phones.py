@@ -82,15 +82,19 @@ def backfill(limit: int | None = None, lookup=_lookup, pause: float = 0.25) -> d
     limit = limit or config.NPI_PHONE_BATCH
     matches = matched_npis()
     matched_ids = ",".join("?" * len(matches)) or "NULL"
+    import hospital_corrections
+    closed = sorted(hospital_corrections.closed_ids())  # a closed hospital's registry number is a dead line
+    closed_ids = ",".join("?" * len(closed)) or "NULL"
     with get_db() as db:
         # A matched listing is asked again whenever it still has no phone, without the month's wait: the match is new.
         rows = db.execute(
             f"SELECT facility_id, state, zip, {VALID_ZIP} AS zip_ok FROM hospitals WHERE (phone IS NULL OR phone = '' OR NOT {VALID_ZIP}) "
             "AND length(facility_id) = 10 "
             "AND facility_id NOT GLOB '*[^0-9]*' "
+            f"AND facility_id NOT IN ({closed_ids}) "
             f"AND (phone_checked_at IS NULL OR phone_checked_at < datetime('now', '-30 days') OR facility_id IN ({matched_ids})) "
             f"ORDER BY facility_id IN ({matched_ids}) DESC, phone_checked_at IS NOT NULL, facility_id LIMIT ?",
-            (*matches, *matches, limit)).fetchall()
+            (*closed, *matches, *matches, limit)).fetchall()
     found = checked = 0
     for row in rows:
         try:

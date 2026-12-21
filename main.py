@@ -2011,6 +2011,7 @@ async def hospital_profile_page(request: Request, state_slug: str, city_slug: st
     if canonical_slug and canonical_slug != hospital_slug:
         return RedirectResponse(url=f"/hospitals/{state_slug}/{city_slug}/{canonical_slug}/", status_code=301)
 
+    import hospital_corrections
     import price_list
     from published_data import same_hospital_path
     same_as = same_hospital_path(state_slug, city_slug, canonical_slug or hospital_slug)
@@ -2042,6 +2043,7 @@ async def hospital_profile_page(request: Request, state_slug: str, city_slug: st
             "enable_hospital_claim": config.ENABLE_HOSPITAL_CLAIM,
             "claim_hospital_url": config.CLAIM_HOSPITAL_URL,
             "embed_snippet": build_embed_snippet(profile["hospital"]),
+            "correction": hospital_corrections.for_facility(profile["hospital"]["facility_id"]),
         },
     )
 
