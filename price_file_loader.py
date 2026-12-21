@@ -46,6 +46,10 @@ _load_running = threading.Lock()
 
 
 def download_price_file(url: str, path: str) -> None:
+    # The address comes from a hospital's own cms-hpt.txt: only a web address is fetched, never file:// or another
+    # scheme urllib would otherwise open on this server.
+    if not str(url or "").lower().startswith(("https://", "http://")):
+        raise ValueError(f"not a web address: {str(url)[:80]!r}")
     request = Request(url, headers={"User-Agent": config.PRICE_FILE_USER_AGENT})
     with urlopen(request, timeout=config.PRICE_FILE_TIMEOUT_SECONDS) as response, open(path, "wb") as out:
         while chunk := response.read(1024 * 1024):
@@ -157,6 +161,8 @@ def parse_cms_hpt(text: str) -> dict[str, str]:
 
 def listed_price_file(site: str, location_name: str) -> str | None:
     """The price file a hospital website's cms-hpt.txt lists for one location, or None if it is not listed."""
+    if not str(site or "").lower().startswith(("https://", "http://")):
+        return None
     request = Request(site.rstrip("/") + "/cms-hpt.txt", headers={"User-Agent": config.PRICE_FILE_USER_AGENT})
     with urlopen(request, timeout=config.PRICE_FILE_TIMEOUT_SECONDS) as response:
         text = response.read(config.CMS_HPT_MAX_BYTES).decode("utf-8-sig", errors="replace")
