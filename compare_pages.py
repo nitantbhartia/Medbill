@@ -127,7 +127,8 @@ def get_hospital_for_compare(facility_id: str) -> dict | None:
     d["grade_color"] = _GRADE_COLORS.get(d.get("billing_grade") or "", "#9ca3af")
     d["grade_badge"] = _GRADE_BADGE.get(d.get("billing_grade") or "", "bg-gray-100 text-gray-600")
     d["facility_type"] = d.get("facility_type") or "hospital"
-    d["has_transparency"] = bool(d.get("parse_status") in ("parsed", "partial"))
+    # Prices we compared came from the hospital's own published file, so having them proves it publishes one.
+    d["has_transparency"] = bool(d.get("parse_status") in ("parsed", "partial") or (d.get("procedures_compared") or 0) > 0)
     charity = d.get("charity_care_pct_revenue") or d.get("charity_care_pct")
     d["charity_pct"] = round(float(charity), 1) if charity is not None else None
     d["has_financial_assistance"] = bool(
