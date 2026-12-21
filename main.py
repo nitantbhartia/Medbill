@@ -3,7 +3,7 @@ import re
 
 from fastapi import BackgroundTasks, FastAPI, Form, Query, Request
 from fastapi.staticfiles import StaticFiles
-from fastapi.templating import Jinja2Templates
+from web_templates import Templates
 from fastapi.responses import HTMLResponse, RedirectResponse, Response, JSONResponse
 from fastapi.middleware.gzip import GZipMiddleware
 
@@ -215,7 +215,7 @@ async def security_headers(request: Request, call_next):
     # even before rendering — pick it up from the meta_robots context value if set
     return response
 
-templates = Jinja2Templates(directory="templates")
+templates = Templates(directory="templates")
 templates.env.globals["config"] = config
 templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 

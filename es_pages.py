@@ -1,10 +1,11 @@
 """Spanish-language section: /es/ home, /es/escanear/, the translated guides, and /es/apelaciones/ (in es_appeals.py)."""
 
+import re
 import json
 
 from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import HTMLResponse, Response
-from fastapi.templating import Jinja2Templates
+from web_templates import Templates
 
 import config
 import feature_flags
@@ -31,7 +32,7 @@ def _require_appeals_enabled() -> None:
 
 
 router = APIRouter(dependencies=[Depends(_require_enabled)])
-templates = Jinja2Templates(directory="templates")
+templates = Templates(directory="templates")
 templates.env.globals["config"] = config
 templates.env.globals["appeals_open"] = lambda: es_appeals_on()  # on Spanish pages, "appeals open" means the Spanish ones
 
@@ -41,6 +42,13 @@ APPEAL_GUIDES = [DENIAL_GUIDES[0], DENIAL_GUIDES[1], APPEAL_STEP_GUIDES[0], APPE
                  APPEAL_STEP_GUIDES[2], APPEAL_STEP_GUIDES[3], DENIAL_GUIDES[2], DENIAL_GUIDES[3]]
 GUIDES_BY_SLUG = {g["slug"]: g for g in GUIDES + APPEAL_GUIDES}
 APPEAL_GUIDE_SLUGS = {g["slug"] for g in APPEAL_GUIDES}
+templates.env.globals["es_appeal_guides_open"] = lambda: config.ES_APPEALS_ENABLED
+_HIDDEN_GUIDE_LINK = re.compile(r'<a href="/es/guias/(?:' + "|".join(map(re.escape, sorted(APPEAL_GUIDE_SLUGS))) + r')/">(.*?)</a>', re.S)
+
+
+def without_hidden_links(html: str) -> str:
+    """While the Spanish appeal guides are off, a link to one would be a 404: keep its words, drop the link."""
+    return html if config.ES_APPEALS_ENABLED else _HIDDEN_GUIDE_LINK.sub(r"\1", html)
 
 # English path -> Spanish path. The English paths match each English page's canonical URL.
 APPEALS_EN_PATH = "/appeals/"
@@ -142,6 +150,8 @@ async def es_guide(request: Request, slug: str):
     published = english["published"]
     modified = english.get("reviewed_on") or published
     en_path = f"/guides/{guide['en_slug']}/"
+    guide = {**guide, "body": without_hidden_links(guide["body"]), "answer": without_hidden_links(guide.get("answer", "")),
+             "faqs": [(q, without_hidden_links(a)) for q, a in guide.get("faqs", [])]}
     context = spanish_context(request, en_path, guide=guide, published=published)
     context["article_json"], context["faq_json"] = _structured_data(guide, published, modified, context["canonical_url"])
     context["og_title"] = guide["title"]

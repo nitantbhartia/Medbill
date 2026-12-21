@@ -5,7 +5,7 @@ from urllib.parse import quote
 
 from fastapi import APIRouter, File, HTTPException, Request, UploadFile
 from fastapi.responses import HTMLResponse, RedirectResponse
-from fastapi.templating import Jinja2Templates
+from web_templates import Templates
 
 import auth
 import config
@@ -17,7 +17,7 @@ from private_uploads import save_private_upload, validate_upload
 
 log = logging.getLogger(__name__)
 router = APIRouter()
-templates = Jinja2Templates(directory="templates")
+templates = Templates(directory="templates")
 templates.env.globals["config"] = config
 templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 

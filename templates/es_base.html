@@ -41,8 +41,10 @@
             <h2>Su seguro</h2>
             <ul>
                 {% if appeals_open is defined and appeals_open() %}<li><a href="/es/apelaciones/">Apelar una negaci&oacute;n</a></li>{% endif %}
+                {% if es_appeal_guides_open is not defined or es_appeal_guides_open() %}
                 <li><a href="/es/guias/apelacion-interna-vs-revision-externa/">Apelaci&oacute;n interna y revisi&oacute;n externa</a></li>
                 <li><a href="/es/guias/apelacion-urgente-seguro-medico/">Apelaci&oacute;n urgente</a></li>
+                {% endif %}
             </ul>
         </div>
         <div>
