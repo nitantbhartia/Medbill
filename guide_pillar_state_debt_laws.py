@@ -7,7 +7,7 @@ _SLUG = "medical-debt-laws-by-state"
 _STATE_DATA = [
     ("Arizona", "medical-debt-laws-arizona", '<a href="https://www.azleg.gov/ars/12/00543.htm" target="_blank" rel="noopener">6 years (3 open account)</a>', '<a href="https://www.azleg.gov/ars/33/01131.htm" target="_blank" rel="noopener">10%</a>',
      '<a href="https://www.azleg.gov/ars/44/01201.htm" target="_blank" rel="noopener">A.R.S. 44-1201</a>: medical debt interest capped at 3%'),
-    ("California", "medical-debt-laws-california", '<a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">4 years (2 with no written contract)</a>', '<a href="https://california.public.law/codes/code_of_civil_procedure_section_706.050" target="_blank" rel="noopener">20%</a>',
+    ("California", "medical-debt-laws-california", '<a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">4 years</a>', '<a href="https://california.public.law/codes/code_of_civil_procedure_section_706.050" target="_blank" rel="noopener">20%</a>',
      '<a href="https://california.public.law/codes/civil_code_section_1785.27" target="_blank" rel="noopener">Civil Code 1785.27</a>: medical debt cannot be reported to credit bureaus'),
     ("Colorado", "medical-debt-laws-colorado", '<a href="https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-13.pdf" target="_blank" rel="noopener">6 years (3 if amount not fixed)</a>', '<a href="https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-13.pdf" target="_blank" rel="noopener">20%</a>',
      '<a href="https://colorado.public.law/statutes/crs_25.5-3-501" target="_blank" rel="noopener">C.R.S. 25.5-3-501</a>: discounted hospital care up to 250% FPL'),
@@ -51,7 +51,7 @@ _STATE_DATA = [
      '<a href="https://texas.public.law/statutes/tex._prop._code_section_42.001" target="_blank" rel="noopener">Prop. Code 42.001</a>: current wages exempt'),
     ("Virginia", "medical-debt-laws-virginia", '<a href="https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/" target="_blank" rel="noopener">3 years</a>', '<a href="https://law.lis.virginia.gov/vacode/title34/chapter4/section34-29/" target="_blank" rel="noopener">25%</a>',
      '<a href="https://law.lis.virginia.gov/vacode/title59.1/section59.1-612/" target="_blank" rel="noopener">Va. Code 59.1-612</a>: 3% interest cap and no foreclosure over medical debt'),
-    ("Washington", "medical-debt-laws-washington", '<a href="https://app.leg.wa.gov/rcw/default.aspx?cite=4.16.040" target="_blank" rel="noopener">6 years (3 for some unwritten debts)</a>', '<a href="https://app.leg.wa.gov/rcw/default.aspx?cite=6.27.150" target="_blank" rel="noopener">20%</a>',
+    ("Washington", "medical-debt-laws-washington", '<a href="https://app.leg.wa.gov/rcw/default.aspx?cite=4.16.040" target="_blank" rel="noopener">6 years</a>', '<a href="https://app.leg.wa.gov/rcw/default.aspx?cite=6.27.150" target="_blank" rel="noopener">20%</a>',
      '<a href="https://app.leg.wa.gov/rcw/default.aspx?cite=70.170.060" target="_blank" rel="noopener">RCW 70.170.060</a>: free hospital care up to 200% or 300% FPL'),
     ("Wisconsin", "medical-debt-laws-wisconsin", '<a href="https://docs.legis.wisconsin.gov/statutes/statutes/893/iv/43" target="_blank" rel="noopener">6 years</a>', '<a href="https://docs.legis.wisconsin.gov/statutes/statutes/812/ii/34" target="_blank" rel="noopener">20%, or none below poverty line</a>',
      '<a href="https://docs.legis.wisconsin.gov/statutes/statutes/812/ii/34" target="_blank" rel="noopener">Wis. Stat. 812.34</a>: low-income households keep all their pay'),
@@ -93,7 +93,7 @@ Medical debt laws — including how long a collector can sue you and whether the
 <h2>Key Medical Debt Terms Explained</h2>
 
 <h3>Statute of Limitations (SOL)</h3>
-<p>The statute of limitations is the time window in which a creditor can file a lawsuit to collect a debt. After it expires, the debt is "time-barred" — the collector cannot win a court judgment against you. In the 25 states below, the limit runs from 2 years (California, with no written contract) to 10 years (written contracts in Illinois and Missouri). When the clock starts depends on the state: treatment, the due date, or your last payment.</p>
+<p>The statute of limitations is the time window in which a creditor can file a lawsuit to collect a debt. After it expires, the debt is "time-barred" — the collector cannot win a court judgment against you. In the 25 states below, the limit runs from 3 years to 10 years (written contracts in Illinois and Missouri). When the clock starts depends on the state: treatment, the due date, or your last payment.</p>
 
 <h3>Wage Garnishment</h3>
 <p>If a collector wins a court judgment, they may be able to garnish your wages — take a percentage of your paycheck directly from your employer. Federal law caps garnishment at 25% of disposable income or 30× the federal minimum wage, whichever is less. (<a href="https://www.law.cornell.edu/uscode/text/15/1673" target="_blank" rel="noopener">15 U.S.C. 1673</a>) Several states set stricter limits, and a few protect wages from medical debt entirely.</p>

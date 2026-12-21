@@ -183,7 +183,7 @@ register("how-long-to-pay-medical-bill", {
         <tr><th>State</th><th>Written contract SOL</th><th>Notes</th></tr>
     </thead>
     <tbody>
-        <tr><td><a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California</a></td><td>4 years</td><td>2 years without a written contract, or 4 for a running &ldquo;book account.&rdquo;</td></tr>
+        <tr><td><a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California</a></td><td>4 years</td><td>4 years for a signed contract or a bill kept as a &ldquo;book account,&rdquo; which covers most medical bills.</td></tr>
         <tr><td><a href="https://statutes.capitol.texas.gov/?tab=1&amp;code=CP&amp;chapter=CP.16&amp;artSec=16.004" target="_blank" rel="noopener">Texas</a></td><td>4 years</td><td>Same without a contract. <a href="https://texas.public.law/statutes/tex._prop._code_section_42.001" target="_blank" rel="noopener">Wages can&rsquo;t be garnished</a> for medical debt.</td></tr>
         <tr><td><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0000-0099/0095/Sections/0095.11.html" target="_blank" rel="noopener">Florida</a></td><td>3 years for hospital bills</td><td>Counted from when the bill goes to an outside collector. Other bills: 4 years, or 5 with a written contract.</td></tr>
         <tr><td><a href="https://www.nysenate.gov/legislation/laws/CVP/213-D" target="_blank" rel="noopener">New York</a></td><td>3 years</td><td>Medical bills: 3 years from treatment, with or without a contract.</td></tr>
