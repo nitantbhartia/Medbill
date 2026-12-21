@@ -1159,6 +1159,8 @@ def _run_migrations(db):
     db.execute("CREATE INDEX IF NOT EXISTS idx_org_members_org ON org_members(org_id)")
     db.execute("CREATE INDEX IF NOT EXISTS idx_org_members_user ON org_members(user_id)")
     db.execute("CREATE INDEX IF NOT EXISTS idx_org_members_invite ON org_members(invite_email)")
+    # An invite is accepted with the secret link handed to the admin, not by signing up with the invited address.
+    ensure_columns("org_members", {"invite_token_hash": "TEXT"})
 
     db.execute(
         """

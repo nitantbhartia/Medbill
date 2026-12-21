@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join your team — BillKarma Advocacy</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; background: #F4F5F7; }</style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+    <div class="w-full max-w-sm bg-white rounded-xl border border-gray-200 p-6 text-center">
+        <div class="flex items-center justify-center gap-2 mb-4">
+            <div class="w-6 h-6 bg-green-700 rounded-full"></div>
+            <span class="font-bold text-lg tracking-tight">BillKarma</span>
+        </div>
+        <h1 class="text-xl font-bold mb-2">Join your team</h1>
+        <p id="join-msg" class="text-sm text-gray-600">Checking your invite…</p>
+        <a id="join-signin" href="/advocacy/login" class="hidden mt-4 inline-block px-4 py-2 bg-gray-900 text-white text-sm font-medium rounded-full">Sign in or create an account</a>
+    </div>
+<script>
+(async function () {
+    // The secret is in the #fragment, so it never reaches server logs. Keep it while the person signs in.
+    const fromLink = location.hash.slice(1);
+    if (fromLink) { sessionStorage.setItem('bk_invite', fromLink); history.replaceState(null, '', location.pathname); }
+    const token = sessionStorage.getItem('bk_invite');
+    const msg = document.getElementById('join-msg');
+    if (!token) { msg.textContent = 'This invite link is incomplete. Ask your team admin to send it again.'; return; }
+    const resp = await fetch('/api/advocacy/invites/accept', {
+        method: 'POST', credentials: 'same-origin',
+        headers: {'Content-Type': 'application/json'}, body: JSON.stringify({token})
+    });
+    if (resp.status === 401) {
+        msg.textContent = 'Sign in, or create an account with the email address the invite was sent to.';
+        document.getElementById('join-signin').classList.remove('hidden');
+        return;
+    }
+    const data = await resp.json().catch(() => ({}));
+    if (resp.ok) { sessionStorage.removeItem('bk_invite'); msg.textContent = 'You’ve joined the team.'; location.href = '/advocacy/cases'; return; }
+    if (resp.status === 404) sessionStorage.removeItem('bk_invite');
+    msg.textContent = data.detail || 'This invite could not be used.';
+})();
+</script>
+</body>
+</html>

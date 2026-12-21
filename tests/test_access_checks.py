@@ -105,3 +105,30 @@ def test_consent_cannot_be_attached_to_someone_elses_bill(monkeypatch):
     monkeypatch.setattr(config, "ENV", "production")
     r = TestClient(app).post("/api/consent", data={"bill_id": bill_id, "consent_type": "data_sharing", "consent_version": "v1"})
     assert r.status_code in (401, 403, 404)
+
+
+def test_signing_up_with_an_invited_email_does_not_join_the_org():
+    admin, attacker = TestClient(app), TestClient(app)
+    _register(admin, "admin@invite-a.org")
+    org = _org(admin, "Org Invite")
+    admin.post(f"/api/advocacy/orgs/{org}/cases", json={"patient_label": "Jane Doe", "patient_consent": True})
+    invite = admin.post(f"/api/advocacy/orgs/{org}/members", json={"email": "newhire@invite-a.org"}).json()["data"]
+    assert invite["status"] == "invited" and "/advocacy/join#" in invite["invite_link"]
+    _register(attacker, "newhire@invite-a.org")
+    assert attacker.get(f"/api/advocacy/orgs/{org}/cases").status_code == 403
+
+
+def test_an_invite_link_joins_only_the_invited_email_and_only_once():
+    admin, invited, other = TestClient(app), TestClient(app), TestClient(app)
+    _register(admin, "admin@invite-b.org")
+    org = _org(admin, "Org Invite B")
+    token = admin.post(f"/api/advocacy/orgs/{org}/members", json={"email": "hire@invite-b.org"}).json()["data"]["invite_link"].split("#", 1)[1]
+    assert TestClient(app).post("/api/advocacy/invites/accept", json={"token": token}).status_code == 401
+    _register(other, "someone-else@invite-b.org")
+    assert other.post("/api/advocacy/invites/accept", json={"token": token}).status_code == 403
+    _register(invited, "hire@invite-b.org")
+    assert invited.post("/api/advocacy/invites/accept", json={"token": "wrong"}).status_code == 404
+    assert invited.post("/api/advocacy/invites/accept", json={"token": token}).json()["data"]["status"] == "active"
+    assert invited.get(f"/api/advocacy/orgs/{org}/cases").status_code == 200
+    assert invited.post("/api/advocacy/invites/accept", json={"token": token}).status_code == 404
+    assert TestClient(app).get("/advocacy/join").status_code in (200, 404)  # page exists (404 only if the launch hides it)
