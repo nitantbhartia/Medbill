@@ -123,7 +123,7 @@ def phone_is_verified(device_id: str, number: str) -> bool:
 
 def todays_estimated_spend_cents() -> int:
     with get_db() as db:
-        return db.execute("SELECT COALESCE(SUM(MAX(cost_cents, ?)), 0) FROM hold_calls WHERE date(created_at) = date('now') "
+        return db.execute("SELECT COALESCE(SUM(MAX(cost_cents, ?)), 0) FROM hold_calls WHERE date(COALESCE(started_at, created_at)) = date('now') "
                           "AND status != 'failed'", (config.HOLD_CALL_COST_ESTIMATE_CENTS,)).fetchone()[0]
 
 
@@ -243,6 +243,34 @@ def dial(call_id: int) -> None:
     with get_db() as db:
         db.execute("UPDATE hold_calls SET hospital_call_sid = ?, started_at = CURRENT_TIMESTAMP WHERE id = ?", (sid, call_id))
     log_status(call_id, "dialing")
+
+
+def dial_due(now: datetime | None = None) -> int:
+    """Place the calls that were asked for while the billing office was closed. Runs every minute."""
+    if not config.HOLD_CALLS_ENABLED or not twilio_client.configured():
+        return 0
+    now = now or datetime.now(timezone.utc)
+    stamp = now.strftime("%Y-%m-%d %H:%M:%S")
+    with get_db() as db:
+        # A call for an open office is dialed by its own request, so anything a minute old and still queued is ours.
+        due = [dict(row) for row in db.execute(
+            "SELECT id, bill_id FROM hold_calls WHERE status = 'queued' AND hospital_call_sid IS NULL AND ended_at IS NULL "
+            "AND scheduled_for <= ? AND created_at <= datetime(?, '-1 minute') ORDER BY scheduled_for", (stamp, stamp)).fetchall()]
+    placed = 0
+    for call in due:
+        if todays_estimated_spend_cents() + config.HOLD_CALL_COST_ESTIMATE_CENTS > config.HOLD_CALL_DAILY_BUDGET_CENTS:
+            break
+        opening = next_opening(now, hospital_timezone(call["bill_id"]))
+        with get_db() as db:
+            if opening > now:  # we were down when the office opened: wait for the next opening
+                db.execute("UPDATE hold_calls SET scheduled_for = ? WHERE id = ? AND status = 'queued'",
+                           (opening.strftime("%Y-%m-%d %H:%M:%S"), call["id"]))
+                continue
+            claimed = db.execute("UPDATE hold_calls SET status = 'dialing' WHERE id = ? AND status = 'queued'", (call["id"],)).rowcount
+        if claimed:
+            dial(call["id"])
+            placed += 1
+    return placed
 
 
 def listen_twiml(call_id: int) -> str:
@@ -499,7 +527,8 @@ def reap_stale_calls() -> int:
     limit = f"-{config.HOLD_CALL_MAX_MINUTES + 10} minutes"
     with get_db() as db:
         stale = [row["id"] for row in db.execute(
-            f"SELECT id FROM hold_calls WHERE status IN ({_marks()}) AND ended_at IS NULL AND created_at < datetime('now', ?)",
+            f"SELECT id FROM hold_calls WHERE status IN ({_marks()}) AND ended_at IS NULL "
+            "AND COALESCE(started_at, scheduled_for, created_at) < datetime('now', ?)",  # one queued for Monday isn't stale on Sunday
             (*ACTIVE_STATUSES, limit)).fetchall()]
     for call_id in stale:
         finish(call_id, "failed", "stale")

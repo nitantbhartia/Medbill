@@ -243,7 +243,8 @@ def build_bill_view(bill_id: int, device_id: str) -> dict:
 def list_bill_summaries(device_id: str) -> list[dict]:
     with get_db() as db:
         rows = db.execute(
-            "SELECT b.id, b.provider_name, b.bill_date, b.total_patient_owes, b.created_at, b.sent_at "
+            "SELECT b.id, b.provider_name, b.bill_date, b.total_patient_owes, b.created_at, b.sent_at, "
+            "(SELECT COUNT(*) FROM line_items l WHERE l.bill_id = b.id) AS line_item_count "
             "FROM bills b JOIN bill_access_sessions bas ON bas.bill_id = b.id "
             "WHERE bas.session_id = ? ORDER BY b.created_at DESC, b.id DESC LIMIT 100",
             (device_id,),
@@ -257,6 +258,7 @@ def list_bill_summaries(device_id: str) -> list[dict]:
             "bill_date": row["bill_date"],
             "total_patient_owes": row["total_patient_owes"],
             "charge_count": info["charge_count"],
+            "line_item_count": row["line_item_count"],  # 0: only a total was read, so nothing was checked
             "total_savings": info["total_savings"],
             "headline_kind": info["headline_kind"],
             "locked": not report.is_unlocked(row["id"]),
