@@ -8,7 +8,7 @@ import logging
 from fastapi import APIRouter, BackgroundTasks, HTTPException, Request
 from fastapi.responses import HTMLResponse, RedirectResponse, Response
 from fastapi.concurrency import run_in_threadpool
-from fastapi.templating import Jinja2Templates
+from web_templates import Templates
 from starlette.datastructures import UploadFile as StarletteUpload
 
 import appeal_reader
@@ -34,7 +34,7 @@ from es_pages import hreflang_links_for_english
 
 log = logging.getLogger(__name__)
 router = APIRouter()
-templates = Jinja2Templates(directory="templates")
+templates = Templates(directory="templates")
 templates.env.globals["config"] = config
 templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 

@@ -81,5 +81,10 @@ def test_procedure_pages_label_estimates_and_drop_markup_multiples():
 
 def test_procedure_cost_guides_are_not_shadowed():
     from main import app as main_app
-    paths = [r.path for r in main_app.routes]
-    assert paths.index("/procedures/{slug}-cost/") < paths.index("/procedures/{slug}/")
+    from starlette.routing import Match
+    # The first route that fully matches a cost-guide address must be the cost guide, not the procedure hub.
+    scope = {"type": "http", "method": "GET", "path": "/procedures/knee-replacement-cost/", "root_path": "",
+             "query_string": b"", "headers": []}
+    first = next(r for r in main_app.router.routes if r.matches(scope)[0] == Match.FULL)
+    endpoint = getattr(first, "endpoint", None) or first.matches(scope)[1].get("endpoint")
+    assert endpoint.__name__ == "procedure_content_page"
