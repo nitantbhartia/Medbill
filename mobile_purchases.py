@@ -176,9 +176,13 @@ def _claim(key: str) -> bool:
 
 
 def unlock_appeal(device_id: str, appeal_id: int, transaction_id: str | None) -> None:
-    """Unlock one appeal letter with Plus or with one verified report purchase. A purchase unlocks one bill or one appeal, never both."""
+    """Unlock one appeal letter with Plus or with one verified report purchase. A purchase unlocks one bill or one appeal, never both.
+    `device_id` is the phone that paid: the owner's, or a family helper's. The route has already checked it may open the appeal."""
     with get_db() as db:
-        case = db.execute("SELECT unlocked_at, unlock_key FROM device_appeals WHERE id = ? AND device_id = ?", (appeal_id, device_id)).fetchone()
+        case = db.execute(
+            "SELECT unlocked_at, unlock_key FROM device_appeals WHERE id = ? AND (device_id = ? OR EXISTS "
+            "(SELECT 1 FROM appeal_helpers h WHERE h.appeal_id = device_appeals.id AND h.device_id = ?))",
+            (appeal_id, device_id, device_id)).fetchone()
     if not case:
         raise HTTPException(404, "Appeal not found")
     if case["unlocked_at"]:

@@ -52,7 +52,9 @@ def build(bill_id: int, percent: int, size: int, state: str | None, documents: l
     match = find_hospital_match(bill["provider_name"] or "", bill["zip_code"])
     nonprofit = bool(match and match.get("is_nonprofit"))
     links = _links(match["facility_id"] if match else None)
-    owed = bill["total_patient_owes"] or bill["total_charged"] or 0
+    # The balance is what the bill says is owed. The charges before insurance are not a balance.
+    owed = bill["total_patient_owes"] if bill["total_patient_owes"] is not None else bill["total_charged"]
+    balance = f"Balance: ${owed:,.2f}" if owed else "Balance: [the amount on your latest statement]"
     people = f"{size} {'person' if size == 1 else 'people'}"
     account = f"Account number: {bill['account_number']}\n" if bill["account_number"] else ""
     services = f" for care on {_readable_date(bill['bill_date']) or bill['bill_date']}" if bill["bill_date"] else ""
@@ -70,7 +72,7 @@ Financial Assistance Office
 [Hospital Address]
 
 Re: Application for financial assistance
-{account}Balance: ${owed:,.2f}{services}
+{account}{balance}{services}
 
 Dear Financial Assistance Office:
 

@@ -335,14 +335,18 @@ def _steps(case: dict, appeal_by: date | None, mail: dict | None) -> tuple[list[
         called = _date(case.get("provider_called_on"))
         steps.append({"key": "provider", "title": "Ask the provider to fix the claim", "detail": "They send a corrected claim",
                       "on": _iso(called), "state": "done" if called else "now"})
-    if mail and mail.get("status") not in ("refunded", "refund_pending") and not sent:
+    came_back = bool(mail and mail.get("status") == "returned" and not sent)
+    if mail and mail.get("status") not in ("refunded", "refund_pending", "returned") and not sent:
         faxed = mail.get("channel") == "fax"
         steps.append({"key": "mailing", "title": "Your appeal is being faxed" if faxed else "Your appeal is being mailed",
                       "detail": MAIL_STATUS.get(mail["status"], ""), "on": None, "state": "now"})
     elif sent:
         steps.append({"key": "sent", "title": "Appeal sent", "detail": CHANNELS.get(case.get("sent_channel"), "Sent"), "on": _iso(sent), "state": "done"})
     elif result != "not_a_denial":
-        steps.append({"key": "send", "title": "Send your appeal", "detail": f"By {appeal_by.strftime('%b %-d, %Y')}" if appeal_by else "",
+        by = f"By {appeal_by.strftime('%b %-d, %Y')}" if appeal_by else ""
+        # A letter the post office sent back was never received, and the deadline is still running.
+        steps.append({"key": "send", "title": "Send your appeal again" if came_back else "Send your appeal",
+                      "detail": " ".join(filter(None, ["The post office returned it. Check the address, or fax it.", by])) if came_back else by,
                       "on": None, "state": "later" if result == "provider_fix" and not case.get("provider_called_on") else "now"})
     if sent and not decided:
         late = due and due < _today()

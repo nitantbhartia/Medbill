@@ -86,7 +86,7 @@ def record(key: str | None, outcome: str, balance, settled=None, bill_id: int | 
     with get_db() as db:
         if bill_id is not None:
             db.execute("DELETE FROM settlement_results WHERE bill_id = ?", (bill_id,))
-        if reporter:
+        elif reporter:  # each bill keeps its own result, even two at the same hospital
             db.execute("DELETE FROM settlement_results WHERE subject_key = ? AND reporter = ?", (key, reporter))
         db.execute("INSERT INTO settlement_results (subject_key, bill_id, reporter, outcome, balance, settled, trusted) "
                    "VALUES (?, ?, ?, ?, ?, ?, ?)", (key, bill_id, reporter, outcome, balance, settled, int(contributors.has_paid(reporter))))

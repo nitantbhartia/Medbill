@@ -65,6 +65,9 @@ def compare(bill_id: int) -> dict | None:
         return base
     base["hospital"] = {"facility_id": match["facility_id"], "name": match.get("name"), "city": match.get("city"),
                         "state": match.get("state"), "phone": match.get("phone")}
+    # Nothing left to pay means nothing to save, whatever the lines were charged at.
+    if bill.get("total_patient_owes") is not None and float(bill["total_patient_owes"]) <= 0:
+        return base
     lines = []
     for item in results["line_items"]:
         code = _code(item.get("cpt_code"))

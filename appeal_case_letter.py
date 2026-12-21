@@ -89,8 +89,8 @@ def _reason(case: dict, attached: set[str], doctor: str | None) -> list[str]:
             records_part and "Proof of my coverage is attached.",
         ],
         "other_coverage": [
-            "You denied this claim because you believe another plan should pay first. I have updated my other-coverage "
-            "information with you. Please reprocess the claim.",
+            "You denied this claim because you believe another plan should pay first. Please tell me what other-coverage "
+            "information you need from me, update your records, and reprocess the claim.",
         ],
     }.get(category, [
         "I believe this claim was denied in error. Please review it again in full, and tell me the specific reason for the "
@@ -99,8 +99,8 @@ def _reason(case: dict, attached: set[str], doctor: str | None) -> list[str]:
     ])
     if category in ("provider_paperwork", "duplicate", "timely_filing", "bundled"):
         paragraphs = [
-            "This denial appears to come from how the claim was submitted, not from the care itself. I have asked my provider to "
-            "send a corrected claim. Please reprocess it when it arrives, and treat this letter as a timely appeal so my rights "
+            "This denial appears to come from how the claim was submitted, not from the care itself. Please reprocess the claim "
+            "when my provider sends a corrected one, and treat this letter as a timely appeal so my rights "
             "are kept in the meantime.",
         ]
     if policy_part and category not in ("provider_paperwork", "duplicate", "timely_filing", "bundled"):
@@ -165,7 +165,7 @@ def build(case: dict, *, name: str, member_id: str, claim_number: str, attachmen
     if (own := (case.get("own_words") or "").strip()):
         paragraphs.append("In my own words: " + own)
     if urgent:
-        paragraphs.append("My doctor has told me that waiting the standard time for a decision could seriously jeopardize my "
+        paragraphs.append("I need this care soon, and waiting the standard time for a decision could seriously jeopardize my "
                           "health. I ask for an expedited decision within 72 hours.")
     paragraphs.append("Please send me, free of charge, the specific plan provision and any clinical criteria or guideline used to "
                       "make this decision, the name and credentials of the reviewer, and a copy of my claim file.")
@@ -267,7 +267,7 @@ def billing_hold(case: dict, *, name: str, claim_number: str = "", today: date |
         f"{case.get('provider_name') or '[Provider]'}\nAttn: Patient Billing",
         "RE: Request to hold my account during an insurance appeal\n" + _refs(case, "", claim_number),
         "To the Billing Office:",
-        f"{insurer} denied the claim for {service}{f' on {when}' if when else ''}, and I have appealed. "
+        f"{insurer} denied the claim for {service}{f' on {when}' if when else ''}, and I am appealing. "
         f"{f'The amount in question is {amount}. ' if amount else ''}"
         "Please place this part of my account on hold while the appeal is decided: please don't send it to collections or report "
         "it to a credit bureau, and please don't add late fees.",
