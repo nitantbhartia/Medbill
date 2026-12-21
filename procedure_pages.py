@@ -157,6 +157,10 @@ def _provider_profile_url(row: dict) -> str:
 def _friendly_name(cpt_code: str, raw_description: str) -> str:
     if cpt_code in _FRIENDLY_NAMES:
         return _FRIENDLY_NAMES[cpt_code]
+    import procedure_names  # plain English for the codes people search, before the billing shorthand
+    plain = procedure_names.NAMES.get(cpt_code)
+    if plain:
+        return plain[:1].upper() + plain[1:]
     desc = (raw_description or "").strip()
     if not desc:
         return f"CPT {cpt_code}"
