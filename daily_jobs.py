@@ -90,8 +90,20 @@ def _mail_loop() -> None:
             if time.monotonic() - last_hourly >= config.MAIL_JOB_SECONDS:
                 last_hourly = time.monotonic()
                 mail_tracking.run_hourly()
+                _hospital_phones()
         except Exception:
             log.exception("Mail job failed")
+
+
+def _hospital_phones() -> None:
+    """A batch of missing hospital phones each hour from the public NPI registry, until every hospital has been asked."""
+    try:
+        import npi_phones
+        result = npi_phones.backfill()
+        if result["checked"]:
+            log.info("Hospital phones from the NPI registry: %s", result)
+    except Exception:
+        log.exception("Hospital phones failed")
 
 
 def start_daily_jobs() -> None:

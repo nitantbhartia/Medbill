@@ -286,7 +286,7 @@
                 <dt>Cash discount</dt>
                 <dd>
                     {%- if h.cash_discount_avg_pct is none -%}Not reported
-                    {%- elif h.cash_discount_avg_pct < 0.5 -%}None
+                    {%- elif h.cash_discount_avg_pct < 0.5 -%}No discount
                     {%- else -%}{{ "%.0f%%"|format(h.cash_discount_avg_pct) }}{%- endif -%}
                 </dd>
                 {% set cc = h.charity_care_pct if h.charity_care_pct is not none else (data.financials.charity_care_pct_revenue if data.financials else none) %}
