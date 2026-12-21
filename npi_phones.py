@@ -5,8 +5,11 @@ the registry. A hospital the registry has no number for isn't asked again for a 
 
 from __future__ import annotations
 
+import csv
+import functools
 import json
 import logging
+import os
 import re
 import time
 import urllib.parse
@@ -61,19 +64,37 @@ def _lookup(npi: str) -> dict:
     return {"phone": location_phone(results[0]), "zip": location_zip(results[0]), "state": (_location(results[0]).get("state") or "").upper()}
 
 
+MATCHES_FILE = os.path.join(config.PUBLISHED_DATA_DIR, "hospital_npi_matches.csv")
+
+
+@functools.lru_cache(maxsize=1)
+def matched_npis() -> dict[str, str]:
+    """Listings whose own NPI the registry no longer has (deactivated), each matched by hand to the hospital's current
+    registry record at the same street address. The file says what each match was made on."""
+    try:
+        with open(MATCHES_FILE, newline="", encoding="utf-8") as f:
+            return {row["facility_id"]: row["npi"] for row in csv.DictReader(f) if row.get("facility_id") and row.get("npi")}
+    except FileNotFoundError:
+        return {}
+
+
 def backfill(limit: int | None = None, lookup=_lookup, pause: float = 0.25) -> dict:
     limit = limit or config.NPI_PHONE_BATCH
+    matches = matched_npis()
+    matched_ids = ",".join("?" * len(matches)) or "NULL"
     with get_db() as db:
+        # A matched listing is asked again whenever it still has no phone, without the month's wait: the match is new.
         rows = db.execute(
             f"SELECT facility_id, state, zip, {VALID_ZIP} AS zip_ok FROM hospitals WHERE (phone IS NULL OR phone = '' OR NOT {VALID_ZIP}) "
             "AND length(facility_id) = 10 "
             "AND facility_id NOT GLOB '*[^0-9]*' "
-            "AND (phone_checked_at IS NULL OR phone_checked_at < datetime('now', '-30 days')) "
-            "ORDER BY phone_checked_at IS NOT NULL, facility_id LIMIT ?", (limit,)).fetchall()
+            f"AND (phone_checked_at IS NULL OR phone_checked_at < datetime('now', '-30 days') OR facility_id IN ({matched_ids})) "
+            f"ORDER BY facility_id IN ({matched_ids}) DESC, phone_checked_at IS NOT NULL, facility_id LIMIT ?",
+            (*matches, *matches, limit)).fetchall()
     found = checked = 0
     for row in rows:
         try:
-            found_here = lookup(row["facility_id"]) or {}
+            found_here = lookup(matches.get(row["facility_id"], row["facility_id"])) or {}
         except Exception:
             log.warning("NPI registry lookup failed for %s", row["facility_id"], exc_info=True)
             break  # the registry is down or refusing: stop, and try again tomorrow

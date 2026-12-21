@@ -375,6 +375,19 @@ class TestLetterGeneration:
         )
         assert resp.status_code == 200
 
+    def test_export_letter_pdf(self):
+        org_id, case_id = self._setup_with_bill()
+        letter = client.post(f"/api/advocacy/orgs/{org_id}/cases/{case_id}/letters", json={
+            "letter_type": "hospital_dispute", "fields": {},
+        }).json()["data"]
+        resp = client.get(f"/api/advocacy/orgs/{org_id}/cases/{case_id}/letters/{letter['id']}/pdf")
+        assert resp.status_code == 200
+        assert resp.headers["content-type"] == "application/pdf"
+        assert resp.content.startswith(b"%PDF")
+        from pypdf import PdfReader
+        import io
+        assert len(PdfReader(io.BytesIO(resp.content)).pages) >= 1
+
     def test_mark_letter_reviewed(self):
         org_id, case_id = self._setup_with_bill()
         letter = client.post(f"/api/advocacy/orgs/{org_id}/cases/{case_id}/letters", json={
