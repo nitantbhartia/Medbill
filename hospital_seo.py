@@ -310,12 +310,16 @@ def repair_hospital_states() -> int:
     return fixed
 
 
-def normalize_zip(value) -> str | None:
-    """A ZIP as it's written: "34655.0" (read as a number) and "7030" (leading zero lost) become "34655" and "07030"."""
+# States and territories whose ZIPs start with 0, so a 4-digit ZIP there lost its leading zero (elsewhere it lost a digit).
+ZERO_ZIP_STATES = {"CT", "MA", "ME", "NH", "NJ", "RI", "VT", "PR", "VI"}
+
+
+def normalize_zip(value, state: str | None = None) -> str | None:
+    """A ZIP as it's written: "34655.0" (read as a number) becomes "34655", and "7030" in New Jersey becomes "07030"."""
     txt = re.sub(r"\.0+$", "", str(value or "").strip())
     digits = re.sub(r"[^0-9]", "", txt)
     if len(digits) in (3, 4) and digits == txt:
-        return digits.zfill(5)
+        return digits.zfill(5) if (state or "").upper() in ZERO_ZIP_STATES else txt
     if len(digits) == 5:
         return digits
     if len(digits) == 9:
@@ -327,7 +331,7 @@ def upsert_hospital_row(row: dict) -> None:
     facility_id = normalize_facility_id(row.get("facility_id"))
     if not facility_id:
         return
-    row = {**row, "zip": normalize_zip(row.get("zip"))}
+    row = {**row, "zip": normalize_zip(row.get("zip"), row.get("state"))}
 
     state = normalize_state_code(row.get("state"), row.get("zip"))
     if not state:
