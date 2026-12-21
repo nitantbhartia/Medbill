@@ -2479,6 +2479,10 @@ def _build_hospital_schema(hospital_d: dict, state_code: str) -> dict:
             "addressCountry": "US",
         },
     }
+    import hospital_corrections
+    correction = hospital_corrections.for_facility(str(hospital_d.get("facility_id") or ""))
+    if correction and correction["closed_on"]:
+        schema["description"] = f"Closed on {correction['closed_on'].isoformat()}."
     if hospital_d.get("phone"):
         schema["telephone"] = hospital_d["phone"]
     # Geo coordinates when available

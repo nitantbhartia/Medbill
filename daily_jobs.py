@@ -102,7 +102,11 @@ def _mail_loop() -> None:
 def _hospital_phones() -> None:
     """A batch of missing hospital phones each hour from the public NPI registry, until every hospital has been asked."""
     try:
+        import hospital_corrections
         import npi_phones
+        corrected = hospital_corrections.apply()
+        if corrected:
+            log.info("Hospital corrections applied: %s", corrected)
         result = npi_phones.backfill()
         if result["checked"]:
             log.info("Hospital phones from the NPI registry: %s", result)
