@@ -1,7 +1,9 @@
 """Load a CMS medically unlikely edits (MUE) file. Download the practitioner, outpatient hospital or equipment file from
 https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medically-unlikely-edits
 
-  python scripts/load_mue.py --csv mue_practitioner.csv --setting practitioner --version "2026 Q1" --date 2026-01-01"""
+  python scripts/load_mue.py --csv mue_practitioner.csv --setting practitioner --version "2026 Q4" --date 2026-10-01
+
+Production loads the current quarter by itself (hospital_bootstrap.ensure_current_mue_limits)."""
 
 import argparse
 import os

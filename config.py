@@ -435,7 +435,7 @@ MAX_FPL_PERCENT = 5000
 # Years of the CMS files the analyzer actually loads (cms_loader.RAW_CMS_URLS_2026). Update with the data.
 MEDICARE_PFS_YEAR = 2026
 MEDICARE_OPPS_YEAR = 2026
-NCCI_EDITS_VERSION = "2026 Q1, v32.0"
+NCCI_EDITS_VERSION = "2026 Q4, v32.3"
 
 # EOB check: the bill matches the insurer's statement when it asks for no more than this much extra.
 EOB_MATCH_TOLERANCE_DOLLARS = 5.0
