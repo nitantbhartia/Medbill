@@ -89,9 +89,9 @@ register("when-medical-debt-expires-statute-of-limitations", {
         <tr><td><a href="https://www.akleg.gov/basis/statutes.asp?media=print&amp;secStart=09.10.053&amp;secEnd=09.10.053" target="_blank" rel="noopener">Alaska</a></td><td>3 years</td><td>3 years</td></tr>
         <tr><td><a href="https://www.azleg.gov/ars/12/00543.htm" target="_blank" rel="noopener">Arizona</a></td><td>3 years</td><td>6 years</td></tr>
         <tr><td><a href="https://www.lexisnexis.com/hottopics/arcode/" target="_blank" rel="noopener">Arkansas</a></td><td>2 years</td><td>2 years</td></tr>
-        <tr><td><a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California</a></td><td>2 years (4 for a running &ldquo;book account&rdquo;)</td><td>4 years</td></tr>
+        <tr><td><a href="https://california.public.law/codes/code_of_civil_procedure_section_337" target="_blank" rel="noopener">California</a></td><td>4 years (medical bills are kept as a &ldquo;book account&rdquo;)</td><td>4 years</td></tr>
         <tr><td><a href="https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-13.pdf" target="_blank" rel="noopener">Colorado</a></td><td>3 years (6 for a fixed amount owed)</td><td>3 years (6 for a fixed amount owed)</td></tr>
-        <tr><td><a href="https://www.cga.ct.gov/current/pub/chap_926.htm" target="_blank" rel="noopener">Connecticut</a></td><td>6 years (3 for a spoken agreement)</td><td>6 years</td></tr>
+        <tr><td><a href="https://www.cga.ct.gov/current/pub/chap_926.htm" target="_blank" rel="noopener">Connecticut</a></td><td>6 years</td><td>6 years</td></tr>
         <tr><td><a href="https://delcode.delaware.gov/title10/c081/index.html" target="_blank" rel="noopener">Delaware</a></td><td>3 years</td><td>3 years</td></tr>
         <tr><td><a href="http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0000-0099/0095/Sections/0095.11.html" target="_blank" rel="noopener">Florida</a></td><td>4 years (3 for hospital debt*)</td><td>5 years (3 for hospital debt*)</td></tr>
         <tr><td><a href="https://www.lexisnexis.com/hottopics/gacode/" target="_blank" rel="noopener">Georgia</a></td><td>4 years</td><td>6 years</td></tr>
@@ -131,7 +131,7 @@ register("when-medical-debt-expires-statute-of-limitations", {
         <tr><td><a href="https://le.utah.gov/xcode/Title78B/Chapter2/C78B-2-S307_2023050320230503.html" target="_blank" rel="noopener">Utah</a></td><td>4 years</td><td>6 years</td></tr>
         <tr><td><a href="https://legislature.vermont.gov/statutes/section/12/023/00511" target="_blank" rel="noopener">Vermont</a></td><td>6 years</td><td>6 years</td></tr>
         <tr><td><a href="https://law.lis.virginia.gov/vacode/title8.01/chapter4/section8.01-246/" target="_blank" rel="noopener">Virginia</a></td><td>3 years</td><td>3 years</td></tr>
-        <tr><td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=4.16.040" target="_blank" rel="noopener">Washington</a></td><td>3 years (6 for an account receivable)</td><td>6 years</td></tr>
+        <tr><td><a href="https://app.leg.wa.gov/rcw/default.aspx?cite=4.16.040" target="_blank" rel="noopener">Washington</a></td><td>6 years (medical bills are an account receivable)</td><td>6 years</td></tr>
         <tr><td><a href="https://code.wvlegislature.gov/55-2-6/" target="_blank" rel="noopener">West Virginia</a></td><td>5 years</td><td>10 years</td></tr>
         <tr><td><a href="https://docs.legis.wisconsin.gov/statutes/statutes/893/iv/43" target="_blank" rel="noopener">Wisconsin</a></td><td>6 years</td><td>6 years</td></tr>
         <tr><td><a href="https://wyoleg.gov/statutes/compress/title01.pdf" target="_blank" rel="noopener">Wyoming</a></td><td>8 years</td><td>10 years</td></tr>
