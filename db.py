@@ -96,7 +96,14 @@ def _run_migrations(db):
     ensure_columns("hospitals", {"lat": "REAL", "lon": "REAL", "mrf_reliability": "TEXT", "phone_checked_at": "TIMESTAMP"})
     # ZIPs stored as numbers ("34655.0") or without their leading zero ("7030") read wrong and match nothing.
     db.execute("UPDATE hospitals SET zip = substr(zip, 1, instr(zip, '.') - 1) WHERE zip GLOB '[0-9][0-9][0-9]*.0*'")
-    db.execute("UPDATE hospitals SET zip = substr('00' || zip, -5) WHERE zip GLOB '[0-9][0-9][0-9]' OR zip GLOB '[0-9][0-9][0-9][0-9]'")
+    zero_states = "('CT', 'MA', 'ME', 'NH', 'NJ', 'RI', 'VT', 'PR', 'VI')"
+    # A leading zero only belongs to the Northeast and the islands; elsewhere a 4-digit ZIP lost a digit, and the
+    # NPI registry pass (npi_phones) puts the right one back.
+    db.execute(f"UPDATE hospitals SET zip = substr(zip, 2) WHERE zip GLOB '0[0-9][0-9][0-9][0-9]' AND UPPER(state) NOT IN {zero_states} "
+               "AND UPPER(state) != 'NY'")
+    db.execute(f"UPDATE hospitals SET zip = substr('00' || zip, -5) WHERE (zip GLOB '[0-9][0-9][0-9]' OR zip GLOB '[0-9][0-9][0-9][0-9]') "
+               f"AND UPPER(state) IN {zero_states}")
+    db.execute("UPDATE hospitals SET zip = substr(zip, 1, 5) || '-' || substr(zip, 6) WHERE zip GLOB '[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]'")
     ensure_columns("mobile_devices", {"account_id": "INTEGER", "data_improvement": "INTEGER DEFAULT 0", "inbound_token": "TEXT"})
     db.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_mobile_devices_inbound ON mobile_devices(inbound_token)")
     db.execute("CREATE INDEX IF NOT EXISTS idx_mobile_devices_account ON mobile_devices(account_id)")

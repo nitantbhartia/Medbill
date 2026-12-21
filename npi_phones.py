@@ -28,6 +28,19 @@ def format_phone(raw: str | None) -> str | None:
     return f"({digits[:3]}) {digits[3:6]}-{digits[6:]}"
 
 
+VALID_ZIP = ("(COALESCE(zip, '') GLOB '[0-9][0-9][0-9][0-9][0-9]' "
+             "OR COALESCE(zip, '') GLOB '[0-9][0-9][0-9][0-9][0-9]-[0-9][0-9][0-9][0-9]')")
+
+
+def _location(result: dict) -> dict:
+    return next((a for a in result.get("addresses") or [] if a.get("address_purpose") == "LOCATION"), None) or {}
+
+
+def location_zip(result: dict) -> str | None:
+    digits = "".join(c for c in _location(result).get("postal_code") or "" if c.isdigit())
+    return digits[:5] if len(digits) >= 5 else None
+
+
 def location_phone(result: dict) -> str | None:
     """The practice location's phone; the mailing address's only when there is no location phone."""
     by_purpose = {a.get("address_purpose"): a for a in result.get("addresses") or []}
@@ -38,34 +51,43 @@ def location_phone(result: dict) -> str | None:
     return None
 
 
-def _lookup(npi: str) -> str | None:
+def _lookup(npi: str) -> dict:
     url = REGISTRY + "?" + urllib.parse.urlencode({"version": "2.1", "number": npi})
     request = urllib.request.Request(url, headers={"User-Agent": config.PRICE_FILE_USER_AGENT})
     with urllib.request.urlopen(request, timeout=20) as response:
         results = json.loads(response.read().decode("utf-8")).get("results") or []
-    return location_phone(results[0]) if results else None
+    if not results:
+        return {}
+    return {"phone": location_phone(results[0]), "zip": location_zip(results[0]), "state": (_location(results[0]).get("state") or "").upper()}
 
 
 def backfill(limit: int | None = None, lookup=_lookup, pause: float = 0.25) -> dict:
     limit = limit or config.NPI_PHONE_BATCH
     with get_db() as db:
         rows = db.execute(
-            "SELECT facility_id FROM hospitals WHERE (phone IS NULL OR phone = '') AND length(facility_id) = 10 "
+            f"SELECT facility_id, state, zip, {VALID_ZIP} AS zip_ok FROM hospitals WHERE (phone IS NULL OR phone = '' OR NOT {VALID_ZIP}) "
+            "AND length(facility_id) = 10 "
             "AND facility_id NOT GLOB '*[^0-9]*' "
             "AND (phone_checked_at IS NULL OR phone_checked_at < datetime('now', '-30 days')) "
             "ORDER BY phone_checked_at IS NOT NULL, facility_id LIMIT ?", (limit,)).fetchall()
     found = checked = 0
     for row in rows:
         try:
-            phone = lookup(row["facility_id"])
+            found_here = lookup(row["facility_id"]) or {}
         except Exception:
             log.warning("NPI registry lookup failed for %s", row["facility_id"], exc_info=True)
             break  # the registry is down or refusing: stop, and try again tomorrow
         checked += 1
+        phone = found_here.get("phone")
         found += bool(phone)
+        # The registry's ZIP replaces ours when ours isn't a ZIP at all ("6701", blank), or when the registry puts the
+        # hospital in the same state at a different ZIP (a typo like 85250 for 82520). A different state means the
+        # listing itself is doubtful, so nothing is changed.
+        registry_zip, same_state = found_here.get("zip"), found_here.get("state") == (row["state"] or "").upper()
+        new_zip = registry_zip if registry_zip and (not row["zip_ok"] or (same_state and (row["zip"] or "")[:5] != registry_zip)) else None
         with get_db() as db:
-            db.execute("UPDATE hospitals SET phone = COALESCE(?, phone), phone_checked_at = CURRENT_TIMESTAMP WHERE facility_id = ?",
-                       (phone, row["facility_id"]))
+            db.execute("UPDATE hospitals SET phone = COALESCE(?, phone), zip = COALESCE(?, zip), phone_checked_at = CURRENT_TIMESTAMP "
+                       "WHERE facility_id = ?", (phone, new_zip, row["facility_id"]))
         if pause:
             time.sleep(pause)
     return {"checked": checked, "found": found}
