@@ -316,3 +316,9 @@ def test_normalize_facility_id_strips_float():
     assert normalize_facility_id("010001") == "010001"
     assert normalize_facility_id(None) is None
     assert normalize_facility_id("") is None
+
+
+def test_a_hospital_whose_prices_we_compared_shows_its_price_file_as_published():
+    _seed()
+    from compare_pages import get_hospital_for_compare
+    assert get_hospital_for_compare(_FID_A)["has_transparency"] is True  # 15 procedures compared, no parse row
