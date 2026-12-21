@@ -259,7 +259,12 @@ def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
             raise HTTPException(402, "Mailing included with a letter is for that letter. Pay for mailing to send this one.")
     elif not _has_charges(bill_id):
         raise HTTPException(409, "This bill has no charges to dispute.")
-    if dispute_timeline.is_being_mailed(bill_id):
+    if payload["kind"] in config.NON_DISPUTE_MAIL_KINDS:
+        with get_db() as db:
+            if db.execute(f"SELECT 1 FROM mail_orders WHERE bill_id = ? AND kind = ? AND status IN ({', '.join('?' * len(mail_orders.IN_PROGRESS))})",
+                          (bill_id, payload["kind"], *mail_orders.IN_PROGRESS)).fetchone():
+                raise HTTPException(409, "This letter is already on its way.")
+    elif dispute_timeline.is_being_mailed(bill_id):
         raise HTTPException(409, "A letter for this bill is already being mailed.")
     if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
         raise HTTPException(429, f"You can mail {config.MAIL_LETTERS_PER_DAY} letters a day.")

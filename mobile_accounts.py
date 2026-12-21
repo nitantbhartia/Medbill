@@ -182,6 +182,10 @@ def forget_device(device_id: str) -> None:
         db.execute("DELETE FROM hold_call_events WHERE call_id IN (SELECT id FROM hold_calls WHERE device_id = ?)", (device_id,))
         db.execute("DELETE FROM bill_access_sessions WHERE session_id = ?", (device_id,))
         db.execute("DELETE FROM settlement_results WHERE reporter = ?", (device_id,))
+        db.execute("DELETE FROM assistance_decisions WHERE device_id = ?", (device_id,))
+    import billing_directory
+    billing_directory.forget_reporter(device_id)
+    with get_db() as db:
         for table in ("mobile_events", "hold_calls", "phone_verifications", "inbound_mail_log", "hold_call_credits", "mail_credits",
                       "mobile_entitlements", "mobile_devices"):
             db.execute(f"DELETE FROM {table} WHERE device_id = ?", (device_id,))

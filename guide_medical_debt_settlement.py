@@ -20,11 +20,11 @@ register("settle-medical-debt-collections", {
         },
         {
             "q": "Will settling medical debt hurt my credit score?",
-            "a": "Since 2023, paid medical collections are automatically removed from credit reports. This means settling a medical debt will result in the tradeline being removed, which helps your credit. Settling is better for your credit than leaving the debt unpaid. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025.",
+            "a": "Since July 2022, paid medical collections are automatically removed from credit reports. This means settling a medical debt will result in the tradeline being removed, which helps your credit. Settling is better for your credit than leaving the debt unpaid. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025.",
         },
         {
             "q": "Should I settle medical debt or pay in full?",
-            "a": "In most cases, settling for less is the better choice. Since 2023, both paid-in-full and settled medical debts are removed from credit reports — there is no credit benefit to paying the full amount. The only reason to pay in full is if the collector refuses to settle (uncommon) or if you have a moral preference. From a purely financial perspective, settling saves you money with the same credit outcome.",
+            "a": "In most cases, settling for less is the better choice. Since July 2022, both paid-in-full and settled medical debts are removed from credit reports — there is no credit benefit to paying the full amount. The only reason to pay in full is if the collector refuses to settle (uncommon) or if you have a moral preference. From a purely financial perspective, settling saves you money with the same credit outcome.",
         },
         {
             "q": "Do I have to pay taxes on settled medical debt?",
@@ -209,12 +209,12 @@ register("settle-medical-debt-collections", {
 
     <div class="faq-item">
         <h3>Will settling medical debt hurt my credit score?</h3>
-        <p>Settling helps your credit. Since 2023, paid and settled medical collections are automatically removed from credit reports. There is no credit difference between paying in full and settling for less. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025.</p>
+        <p>Settling helps your credit. Since July 2022, paid and settled medical collections are automatically removed from credit reports. There is no credit difference between paying in full and settling for less. A January 2025 CFPB rule would have kept most medical debt off credit reports, but a federal court struck it down on July 11, 2025.</p>
     </div>
 
     <div class="faq-item">
         <h3>Should I settle medical debt or pay in full?</h3>
-        <p>Settling is almost always the better financial choice. Since 2023, both paid-in-full and settled medical debts are removed from credit reports — same credit outcome. Settling saves you money with no credit penalty. The only reason to pay in full is personal preference.</p>
+        <p>Settling is almost always the better financial choice. Since July 2022, both paid-in-full and settled medical debts are removed from credit reports — same credit outcome. Settling saves you money with no credit penalty. The only reason to pay in full is personal preference.</p>
     </div>
 
     <div class="faq-item">

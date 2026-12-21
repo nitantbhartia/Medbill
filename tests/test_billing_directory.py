@@ -26,6 +26,7 @@ def one_hospital(monkeypatch):
     for module in (bill_contact, billing_directory, hold_calls):
         monkeypatch.setattr(module, "find_hospital_match", match)
     monkeypatch.setattr(config, "ADDRESS_CALLS_ENABLED", True)
+    monkeypatch.setattr(hold_calls, "known_billing_number", lambda bill_id: HOSPITAL)  # the number on the bill or in the directory
     monkeypatch.setattr(hold_call_ai, "_ask", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("offline")))  # the rules alone
     with get_db() as db:
         db.execute("DELETE FROM billing_address_reports")
@@ -39,7 +40,37 @@ def test_one_bill_isnt_enough_but_two_are():
     assert billing_directory.best_address("F1") is None
     billing_directory.record("F1", {**PO_BOX, "line1": "PO BOX 4410"}, "bill", "bill:2", 2)  # same box, written differently
     found = billing_directory.best_address("F1")
-    assert found["source"] == "bill" and "2 bills" in found["label"]
+    assert found["source"] == "bill" and "2 BillKarma users" in found["label"]
+
+
+def test_one_persons_bills_count_once():
+    billing_directory.record("F1", PO_BOX, "bill", "bill:1", 1, "phone-a")
+    billing_directory.record("F1", PO_BOX, "bill", "bill:2", 2, "phone-a")
+    assert billing_directory.best_address("F1") is None  # two statements, one person
+    billing_directory.record("F1", PO_BOX, "bill", "bill:3", 3, "phone-b")
+    assert billing_directory.best_address("F1")["source"] == "bill"
+
+
+def test_a_typed_address_needs_letters_from_two_people_unless_bills_print_it():
+    billing_directory.record("F1", PO_BOX, "delivered", "order:1", 1, "phone-a")
+    billing_directory.record("F1", PO_BOX, "delivered", "order:2", 2, "phone-a")
+    assert billing_directory.best_address("F1") is None  # one person's letters, to an address they typed
+    billing_directory.record("F1", PO_BOX, "delivered", "order:3", 3, "phone-b")
+    assert billing_directory.best_address("F1")["source"] == "delivered"
+    with get_db() as db:
+        db.execute("DELETE FROM billing_address_reports")
+    billing_directory.record("F1", STREET, "bill", "bill:4", 4, "phone-c")
+    billing_directory.record("F1", STREET, "delivered", "order:5", 5, "phone-a")
+    assert billing_directory.best_address("F1")["source"] == "delivered"  # the bill printed it too
+
+
+def test_delete_my_data_takes_what_a_phone_taught_but_keeps_the_office_answer():
+    billing_directory.record("F1", PO_BOX, "delivered", "order:1", 1, "phone-a")
+    billing_directory.record("F1", STREET, "call", "call:1", 1, "phone-a")
+    billing_directory.forget_reporter("phone-a")
+    with get_db() as db:
+        rows = db.execute("SELECT source, reporter FROM billing_address_reports").fetchall()
+    assert [(r["source"], r["reporter"]) for r in rows] == [("call", None)]
 
 
 def test_the_same_bill_counts_once():
@@ -52,6 +83,7 @@ def test_a_delivered_letter_beats_bills_and_a_returned_one_rules_the_address_out
     for n in (1, 2, 3):
         billing_directory.record("F1", STREET, "bill", f"bill:{n}", n)
     billing_directory.record("F1", PO_BOX, "delivered", "order:9", 4)
+    billing_directory.record("F1", PO_BOX, "delivered", "order:11", 6)
     assert billing_directory.best_address("F1")["address"]["line1"] == "P.O. Box 4410"
     billing_directory.record("F1", PO_BOX, "returned", "order:10", 5)
     assert billing_directory.best_address("F1")["address"]["line1"] == "3501 Johnson Street"
@@ -74,6 +106,7 @@ def test_a_delivered_hospital_letter_is_learned_but_an_insurer_letter_isnt(monke
     monkeypatch.setattr(billing_directory, "facility_for_bill", lambda bill_id: "F1")
     order = {"id": 5, "bill_id": 7, "kind": "dispute", "appeal_id": None, "recipient_json": json.dumps({"name": "Billing", **PO_BOX})}
     assert billing_directory.record_mail_result(order, "delivered")
+    assert billing_directory.record_mail_result({**order, "id": 8, "bill_id": 9}, "delivered")  # a second person's letter
     assert not billing_directory.record_mail_result({**order, "id": 6, "appeal_id": 3}, "delivered")
     billing_directory.record_mail_result({**order, "id": 7, "kind": "collector", "recipient_json": json.dumps({"name": "Acme", **STREET})}, "delivered")
     assert billing_directory.best_address("F1")["address"]["line1"] == "P.O. Box 4410"  # a collector's letter isn't the hospital's
@@ -84,7 +117,8 @@ def test_mail_options_suggests_the_learned_address_when_the_bill_prints_none(mon
     device_id, bill_id, headers = paid_bill_for_new_device()
     with get_db() as db:
         db.execute("UPDATE bills SET billing_address = NULL WHERE id = ?", (bill_id,))
-    billing_directory.record("F1", PO_BOX, "delivered", "order:1", None)
+    billing_directory.record("F1", PO_BOX, "delivered", "order:1", None, "phone-a")
+    billing_directory.record("F1", PO_BOX, "delivered", "order:2", None, "phone-b")
     config_enabled = client.get(f"/api/m/bills/{bill_id}/mail-options", headers=headers).json()["data"]
     assert config_enabled["recipient_source"] == "verified"
     assert config_enabled["recipient"]["line1"] == "P.O. Box 4410" and "delivered" in config_enabled["recipient_note"]
@@ -217,6 +251,8 @@ def test_collector_addresses_are_learned_from_delivered_letters_by_name():
     acme = {"name": "Acme Recovery, LLC", **PO_BOX}
     order = {"id": 31, "bill_id": None, "kind": "collector", "appeal_id": None, "recipient_json": json.dumps(acme)}
     assert billing_directory.record_mail_result(order, "delivered")
+    assert billing_directory.collector_address("ACME RECOVERY") is None  # one letter to an address someone typed
+    assert billing_directory.record_mail_result({**order, "id": 34}, "delivered")
     assert billing_directory.collector_address("ACME RECOVERY")["address"]["line1"] == "P.O. Box 4410"
     assert billing_directory.collector_address("Acme Collections") is None
     billing_directory.record_mail_result({**order, "id": 32}, "returned")
@@ -224,8 +260,9 @@ def test_collector_addresses_are_learned_from_delivered_letters_by_name():
 
 
 def test_the_collector_lookup_route_sends_back_only_the_address(sent):
-    billing_directory.record_mail_result({"id": 33, "bill_id": None, "kind": "collector", "appeal_id": None,
-                                          "recipient_json": json.dumps({"name": "Acme Recovery", **PO_BOX})}, "delivered")
+    for order_id in (33, 35):
+        billing_directory.record_mail_result({"id": order_id, "bill_id": None, "kind": "collector", "appeal_id": None,
+                                              "recipient_json": json.dumps({"name": "Acme Recovery", **PO_BOX})}, "delivered")
     _, _, headers = paid_bill_for_new_device()
     found = client.get("/api/m/collector/known-address", params={"name": "acme recovery llc"}, headers=headers).json()["data"]
     assert found["address"]["zip"] == "33021" and "delivered" in found["label"]

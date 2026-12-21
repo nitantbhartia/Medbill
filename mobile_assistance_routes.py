@@ -35,7 +35,7 @@ CALIFORNIA_RULE = (
 CALIFORNIA_LIMIT = 400
 NO_ZIP = "00000"  # what a scan stores when the patient gave no ZIP code
 OTHER_STATES_NOTE = "Each hospital sets its own limits."
-RURAL_CA_NOTE = "Starting July 1, 2027, rural California hospitals may set lower income limits."
+RURAL_CA_NOTE = "Rural California hospitals may set lower income limits."
 
 if date.today().year > config.FPL_YEAR:
     log.warning("Federal poverty guidelines in config.py are for %s. Update FPL_* from HHS ASPE.", config.FPL_YEAR)
@@ -106,7 +106,7 @@ async def assistance_decision(bill_id: int, payload: dict, device_id: str = Depe
     if decision not in assistance_outcomes.DECISIONS:
         raise HTTPException(400, "decision must be approved_full, approved_partial, denied or more_info")
     percent = payload.get("fpl_percentage")
-    assistance_outcomes.record(bill_id, decision, percent if isinstance(percent, int) else None)
+    assistance_outcomes.record(bill_id, decision, percent if isinstance(percent, int) else None, device_id)
     log_audit(action="mobile_assistance_decision", resource_type="bill", resource_id=str(bill_id), metadata={"decision": decision})
     return ok({"decision": decision})
 
@@ -211,7 +211,7 @@ async def settlement_result(bill_id: int, payload: dict, device_id: str = Depend
     """Whether the hospital took the offer. It feeds the hospital's record for the next person."""
     mobile_auth.require_device_bill_access(device_id, bill_id)
     try:
-        settlement.record_for_bill(bill_id, str(payload.get("outcome") or ""), payload.get("balance"), payload.get("settled"))
+        settlement.record_for_bill(bill_id, str(payload.get("outcome") or ""), payload.get("balance"), payload.get("settled"), device_id)
     except ValueError as exc:
         raise HTTPException(400, f"Check the {exc}.") from exc
     log_audit(action="mobile_settlement_result", resource_type="bill", resource_id=str(bill_id), metadata={"outcome": payload.get("outcome")})

@@ -29,7 +29,7 @@
     <div style="margin-top: 28px; padding-bottom: 32px; border-bottom: 2px solid var(--ink)">
         <h1 style="margin: 0; font-size: clamp(34px, 5vw, 54px); line-height: 1.06; letter-spacing: -0.03em; font-weight: 800">{{ h.name }} <span style="font-weight: 500; color: var(--muted)">billing</span></h1>
         <p style="margin: 14px 0 0; font-size: 17px; color: var(--ink-2)">
-            {% if h.address %}{{ h.address | title }}, {% endif %}{{ h.city }}, {{ h.state }}{% if h.zip %} {{ h.zip }}{% endif %}
+            {% if h.address %}{{ h.address | street }}, {% endif %}{{ h.city }}, {{ h.state }}{% if h.zip %} {{ h.zip }}{% endif %}
         </p>
         <ul class="bk-tags">
             {% if own_display and own_display not in ("Unknown", "") %}<li class="{{ 'bk-tag-strong' if is_nonprofit else '' }}">{{ own_display }}</li>{% endif %}

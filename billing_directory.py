@@ -56,15 +56,23 @@ def facility_for_bill(bill_id: int) -> str | None:
     return match["facility_id"] if match else None
 
 
-def record(facility_id: str | None, address: dict | None, source: str, evidence: str, bill_id: int | None = None) -> bool:
-    """One piece of evidence. `evidence` names where it came from ("bill:12", "order:7", "call:3"), so it counts once."""
+def record(facility_id: str | None, address: dict | None, source: str, evidence: str, bill_id: int | None = None,
+           reporter: str | None = None) -> bool:
+    """One piece of evidence. `evidence` names where it came from ("bill:12", "order:7", "call:3"), so it counts once;
+    `reporter` is the phone it came from, so one person's bills or letters count once however many there are."""
     clean = _clean(address)
     if not facility_id or not clean or source not in SOURCES:
         return False
     with get_db() as db:
-        db.execute("INSERT OR IGNORE INTO billing_address_reports (facility_id, address_key, address_json, source, evidence, bill_id) "
-                   "VALUES (?, ?, ?, ?, ?, ?)", (facility_id, address_key(clean), json.dumps(clean), source, evidence, bill_id))
+        db.execute("INSERT OR IGNORE INTO billing_address_reports (facility_id, address_key, address_json, source, evidence, bill_id, reporter) "
+                   "VALUES (?, ?, ?, ?, ?, ?, ?)", (facility_id, address_key(clean), json.dumps(clean), source, evidence, bill_id, reporter))
     return True
+
+
+def _bill_owner(bill_id: int) -> str | None:
+    with get_db() as db:
+        row = db.execute("SELECT session_id FROM bill_access_sessions WHERE bill_id = ? ORDER BY rowid LIMIT 1", (bill_id,)).fetchone()
+    return row["session_id"] if row else None
 
 
 def _never_fails(learn):
@@ -86,7 +94,7 @@ def record_from_bill(bill_id: int) -> bool:
     with get_db() as db:
         row = db.execute("SELECT billing_address FROM bills WHERE id = ?", (bill_id,)).fetchone()
     address = _split_address(row["billing_address"]) if row else None
-    return record(facility_for_bill(bill_id), address, "bill", f"bill:{bill_id}", bill_id) if address else False
+    return record(facility_for_bill(bill_id), address, "bill", f"bill:{bill_id}", bill_id, _bill_owner(bill_id)) if address else False
 
 
 COMPANY_WORDS = {"LLC", "INC", "CO", "CORP", "CORPORATION", "COMPANY", "THE", "LTD", "LP", "PLLC", "PC"}
@@ -104,11 +112,12 @@ def record_mail_result(order: dict, step: str) -> bool:
     Insurer appeals and credit bureau letters aren't learned (the bureaus' addresses are fixed)."""
     if step in ("delivered", "returned") and order.get("kind") == "collector" and order.get("recipient_json"):
         recipient = json.loads(order["recipient_json"])
-        return record(collector_key(recipient.get("name")), recipient, step, f"order:{order['id']}")
+        return record(collector_key(recipient.get("name")), recipient, step, f"order:{order['id']}", reporter=order.get("device_id"))
     if step not in ("delivered", "returned") or not order.get("bill_id") or order.get("appeal_id") \
             or order.get("kind") not in config.MAIL_KINDS or not order.get("recipient_json"):
         return False
-    return record(facility_for_bill(order["bill_id"]), json.loads(order["recipient_json"]), step, f"order:{order['id']}", order["bill_id"])
+    return record(facility_for_bill(order["bill_id"]), json.loads(order["recipient_json"]), step, f"order:{order['id']}", order["bill_id"],
+                  order.get("device_id"))
 
 
 def best_address(facility_id: str | None, today: datetime | None = None) -> dict | None:
@@ -119,11 +128,11 @@ def best_address(facility_id: str | None, today: datetime | None = None) -> dict
         return None
     today = today or datetime.now(timezone.utc)
     with get_db() as db:
-        rows = [dict(r) for r in db.execute("SELECT address_key, address_json, source, created_at FROM billing_address_reports "
-                                             "WHERE facility_id = ? ORDER BY created_at", (facility_id,)).fetchall()]
+        rows = [dict(r) for r in db.execute("SELECT address_key, address_json, source, created_at, COALESCE(reporter, evidence) AS who "
+                                             "FROM billing_address_reports WHERE facility_id = ? ORDER BY created_at", (facility_id,)).fetchall()]
     places: dict[str, dict] = {}
     for row in rows:
-        place = places.setdefault(row["address_key"], {"address": json.loads(row["address_json"]), "bill": 0, "delivered": 0, "call": None,
+        place = places.setdefault(row["address_key"], {"address": json.loads(row["address_json"]), "bill": set(), "delivered": set(), "call": None,
                                                        "returned_at": "", "last_good": ""})
         if row["source"] == "returned":
             place["returned_at"] = max(place["returned_at"], row["created_at"])
@@ -132,7 +141,7 @@ def best_address(facility_id: str | None, today: datetime | None = None) -> dict
         if row["source"] == "call":
             place["call"] = max(place["call"] or "", row["created_at"])
         else:
-            place[row["source"]] += 1
+            place[row["source"]].add(row["who"])  # people, not bills or letters: one phone can't vouch for an address alone
     year_ago = (today - timedelta(days=365)).strftime("%Y-%m-%d %H:%M:%S")
     best = None
     for place in places.values():
@@ -140,16 +149,24 @@ def best_address(facility_id: str | None, today: datetime | None = None) -> dict
             continue
         if place["call"] and place["call"] >= year_ago:
             rank, label = (3, place["call"]), f"Confirmed by the billing office on the phone on {_day(place['call'])}"
-        elif place["delivered"]:
-            rank = (2, place["delivered"])
-            label = "Our letters to this address were delivered" if place["delivered"] > 1 else "A letter we mailed here was delivered"
-        elif place["bill"] >= config.DIRECTORY_MIN_BILLS:
-            rank, label = (1, place["bill"]), f"Printed on {place['bill']} bills scanned with BillKarma"
+        elif len(place["delivered"]) >= config.DIRECTORY_MIN_DELIVERIES or (place["delivered"] and place["bill"]):
+            # A typed address needs letters from different people; one delivery is enough where bills print the address too.
+            rank = (2, len(place["delivered"]))
+            label = "Our letters to this address were delivered" if len(place["delivered"]) > 1 else "A letter we mailed here was delivered"
+        elif len(place["bill"]) >= config.DIRECTORY_MIN_BILLS:
+            rank, label = (1, len(place["bill"])), f"Printed on bills from {len(place['bill'])} BillKarma users"
         else:
             continue
         if best is None or rank > best[0]:
             best = (rank, {"address": place["address"], "label": label, "source": ("call", "delivered", "bill")[3 - rank[0]]})
     return best[1] if best else None
+
+
+def forget_reporter(device_id: str) -> None:
+    """Delete-my-data: what this phone's bills and letters taught goes. A billing office's own phone answer stays, unlinked."""
+    with get_db() as db:
+        db.execute("DELETE FROM billing_address_reports WHERE reporter = ? AND source != 'call'", (device_id,))
+        db.execute("UPDATE billing_address_reports SET reporter = NULL WHERE reporter = ?", (device_id,))
 
 
 def collector_address(name: str) -> dict | None:
@@ -183,6 +200,11 @@ def backfill() -> dict:
             "SELECT * FROM mail_orders WHERE status IN ('delivered', 'returned') AND (bill_id IS NOT NULL OR kind = 'collector') "
             "AND recipient_json IS NOT NULL "
             "AND NOT EXISTS (SELECT 1 FROM billing_address_reports WHERE evidence = 'order:' || mail_orders.id)").fetchall()]
+    with get_db() as db:  # evidence saved before reporters were kept: whose bill, letter or call it was
+        db.execute("UPDATE billing_address_reports SET reporter = (SELECT session_id FROM bill_access_sessions s "
+                   "WHERE s.bill_id = billing_address_reports.bill_id ORDER BY s.rowid LIMIT 1) WHERE reporter IS NULL AND source = 'bill'")
+        db.execute("UPDATE billing_address_reports SET reporter = (SELECT device_id FROM mail_orders o "
+                   "WHERE 'order:' || o.id = billing_address_reports.evidence) WHERE reporter IS NULL AND evidence LIKE 'order:%'")
     for bill_id in bill_ids:
         learned["bills"] += bool(record_from_bill(bill_id))
     for order in orders:

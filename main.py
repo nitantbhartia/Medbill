@@ -47,6 +47,7 @@ from analyzer import compute_case_summary, get_bill_results, get_stats
 from compliance import log_audit
 from hospital_procedure_pages import get_hospital_procedure_page, get_hospital_procedure_sitemap_paths, has_set_aside_price
 from hospital_seo import (
+    display_street,
     GRADE_THRESHOLDS,
     find_hospitals,
     get_cities_for_state,
@@ -228,6 +229,7 @@ def _clean_fid(value):
 
 
 templates.env.filters["clean_fid"] = _clean_fid
+templates.env.filters["street"] = display_street
 
 HOME_PROCEDURE_CARD_SPECS = [
     {"cpt_code": "70551", "name": "MRI of Brain (w/o contrast)", "category": "Imaging", "secondary_type": "imaging_center"},

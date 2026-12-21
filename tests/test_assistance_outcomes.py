@@ -4,12 +4,14 @@ import assistance_outcomes
 import billing_directory
 import compliance
 import config
+import contributors
 from db import get_db
 from tests.test_hold_calls import client, paid_bill_for_new_device, setup  # noqa: F401
 
 
 def test_a_decision_is_recorded_and_the_hospital_record_appears_with_enough(monkeypatch):
     monkeypatch.setattr(billing_directory, "facility_for_bill", lambda bill_id: "FA1")
+    monkeypatch.setattr(contributors, "has_paid", lambda device_id: True)
     with get_db() as db:
         db.execute("DELETE FROM assistance_decisions")
     _, bill_id, headers = paid_bill_for_new_device()
