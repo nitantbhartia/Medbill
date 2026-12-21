@@ -154,6 +154,9 @@ def run_hourly() -> None:
         mail_orders.submit(order["id"])
     for order in _orders("status = 'faxing' AND updated_at < ?", (mail_orders.hours_ago(config.FAX_WATCH_MINUTES / 60),)):
         mail_orders.check_fax(order)  # in case Sinch's callback never arrived
+    # A fax the service never confirmed taking blocks another try, so after a few hours it counts as failed.
+    for order in _orders("status = 'submitting' AND channel = 'fax' AND fax_id IS NULL AND updated_at < ?", (mail_orders.hours_ago(config.FAX_GIVE_UP_HOURS),)):
+        mail_orders.move(order, ("submitting",), "refund_pending", last_error_code="fax_not_confirmed")
     for order in _orders("status = 'refund_pending'"):
         mail_orders.refund(order["id"])
     # A letter that fails does so before it is printed, so the new ones are read every hour. Reading is free.

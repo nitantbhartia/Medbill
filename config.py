@@ -463,6 +463,7 @@ FAX_FROM_NUMBER = os.getenv("FAX_FROM_NUMBER", "")  # Sinch uses the account's f
 FAX_PRICE_CENTS = int(os.getenv("FAX_PRICE_CENTS", "599"))
 FAX_MAX_PAGES = int(os.getenv("FAX_MAX_PAGES", "40"))
 FAX_MAX_RETRIES = 3  # Sinch redials a busy or failed line this many times before giving up
+FAX_GIVE_UP_HOURS = 6  # a fax with no answer from the service at all: refund it so the person can send it another way
 FAX_WATCH_MINUTES = 10  # a fax with no answer after this long is looked up every hour
 MAIL_PAYMENT_PURPOSE = "mail_letter"
 MAIL_CONSENT_VERSION = "2026-12"

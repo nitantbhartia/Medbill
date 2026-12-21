@@ -1,15 +1,18 @@
 """Regressions from the feature audit: a helper's purchase, returned letters, savings on a settled bill, duplicate hospitals,
 balances and claims in letters, and refunds for calls that never connected."""
 
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
 import pytest
 
 import appeal_case_letter
 import assistance_application
+import config
 import debt_fighter
 import device_appeals
 import hold_calls
+import mail_orders
+import mail_tracking
 import mobile_purchases
 import own_price
 import price_shopper
@@ -113,3 +116,85 @@ def test_a_bought_call_comes_back_unless_it_connected(monkeypatch, status, back)
 
 def test_eastern_states_use_eastern_office_hours():
     assert hold_calls.STATE_TIMEZONES["VA"] == hold_calls.STATE_TIMEZONES["MD"] == "America/New_York"
+
+
+@pytest.mark.parametrize("mail, words", [
+    ({"status": "refunded", "channel": "fax", "amount_cents": 499}, ["Your fax didn't go through", "Your payment was refunded", "number"]),
+    ({"status": "refund_pending", "channel": "mail", "amount_cents": 1499}, ["wasn't mailed", "is being refunded", "address"]),
+    ({"status": "refunded", "channel": "mail", "amount_cents": 0}, ["Your included mailing is back"]),
+])
+def test_a_failed_delivery_is_explained_where_the_person_sends_it_again(mail, words):
+    steps, _ = device_appeals._steps(_case(), date(2027, 3, 1), mail)
+    send = next(step for step in steps if step["key"] == "send")
+    assert send["title"] == "Send your appeal again" and "Mar 1, 2027" in send["detail"]
+    assert all(word in send["detail"] for word in words)
+    assert device_appeals.delivery_problem(mail, True) is None  # sent another way since: nothing to fix
+    assert device_appeals.delivery_problem({"status": "in_transit"}, False) is None
+
+
+def test_a_fax_the_service_never_confirmed_is_refunded(monkeypatch):
+    refunded = []
+    monkeypatch.setattr(mail_orders, "refund", refunded.append)
+    with get_db() as db:
+        old, new = (db.execute("INSERT INTO mail_orders (public_id, kind, status, channel, amount_cents, consent_version, approved_at, updated_at) VALUES (?, 'appeal', 'submitting', 'fax', 499, 'v1', '2026-12-01', ?)",
+                               (name, mail_orders.hours_ago(hours))).lastrowid for name, hours in (("fax-old", 7), ("fax-new", 1)))
+    mail_tracking.run_hourly()
+    with get_db() as db:
+        status = dict(db.execute("SELECT id, status FROM mail_orders WHERE id IN (?, ?)", (old, new)).fetchall())
+    assert old in refunded and new not in refunded
+    assert status == {old: "refund_pending", new: "submitting"}
+
+
+@pytest.fixture
+def calls_on(monkeypatch):
+    dialed = []
+    monkeypatch.setattr(config, "HOLD_CALLS_ENABLED", True)
+    monkeypatch.setattr(hold_calls.twilio_client, "configured", lambda: True)
+    monkeypatch.setattr(hold_calls, "dial", dialed.append)
+    monkeypatch.setattr(hold_calls, "hospital_timezone", lambda bill_id: "America/New_York")
+    return dialed
+
+
+def _queued(scheduled: datetime, created: datetime) -> int:
+    with get_db() as db:
+        return db.execute("INSERT INTO hold_calls (bill_id, device_id, hospital_number, user_number, status, scheduled_for, created_at) "
+                          "VALUES (1, 'd1', '+16195550142', '+16195550100', 'queued', ?, ?)",
+                          (f"{scheduled:%Y-%m-%d %H:%M:%S}", f"{created:%Y-%m-%d %H:%M:%S}")).lastrowid
+
+
+def test_a_call_queued_overnight_is_placed_once_when_the_office_opens(calls_on):
+    opens = datetime(2027, 1, 11, 13, 0, tzinfo=timezone.utc)  # Monday, 8 a.m. in New York
+    call = _queued(opens, opens - timedelta(hours=10))
+    assert hold_calls.dial_due(opens - timedelta(minutes=5)) == 0
+    assert hold_calls.dial_due(opens + timedelta(seconds=30)) == 1 and calls_on == [call]
+    assert hold_calls.dial_due(opens + timedelta(minutes=2)) == 0
+
+
+def test_a_call_we_missed_waits_for_the_next_opening(calls_on):
+    opens = datetime(2027, 1, 11, 13, 0, tzinfo=timezone.utc)
+    call = _queued(opens, opens - timedelta(hours=10))
+    assert hold_calls.dial_due(datetime(2027, 1, 12, 1, 0, tzinfo=timezone.utc)) == 0 and calls_on == []
+    with get_db() as db:
+        row = db.execute("SELECT status, scheduled_for FROM hold_calls WHERE id = ?", (call,)).fetchone()
+    assert (row["status"], row["scheduled_for"]) == ("queued", "2027-01-12 13:00:00")
+
+
+def test_a_call_waiting_for_monday_is_not_cleaned_up_as_stale(calls_on):
+    now = datetime.now(timezone.utc)
+    waiting, stuck = _queued(now + timedelta(days=1), now - timedelta(days=1)), _queued(now - timedelta(days=1), now - timedelta(days=2))
+    hold_calls.reap_stale_calls()
+    with get_db() as db:
+        status = dict(db.execute("SELECT id, status FROM hold_calls WHERE id IN (?, ?)", (waiting, stuck)).fetchall())
+    assert status == {waiting: "queued", stuck: "failed"}
+
+
+def test_the_bill_list_says_when_a_bill_had_no_charges_to_check():
+    import access_control
+    import mobile_view
+    with get_db() as db:
+        only_total, with_line = (db.execute("INSERT INTO bills (provider_name, total_charged) VALUES (?, 800)", (name,)).lastrowid for name in ("Total", "Lines"))
+        db.execute("INSERT INTO line_items (bill_id, cpt_code, charged_amount) VALUES (?, '99213', 95)", (with_line,))
+    for bill_id in (only_total, with_line):
+        access_control.grant_bill_access("list-phone", bill_id)
+    counts = {row["bill_id"]: row["line_item_count"] for row in mobile_view.list_bill_summaries("list-phone")}
+    assert counts == {only_total: 0, with_line: 1}

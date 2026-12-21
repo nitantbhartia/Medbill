@@ -114,6 +114,18 @@ def _hospital_phones() -> None:
         log.exception("Hospital phones failed")
 
 
+def _hold_call_loop() -> None:
+    """Calls asked for after hours are placed within a minute of the billing office opening."""
+    while True:
+        time.sleep(60)
+        try:
+            hold_calls.dial_due()
+        except Exception:
+            log.exception("Placing queued hold calls failed")
+
+
 def start_daily_jobs() -> None:
     threading.Thread(target=_loop, daemon=True, name="daily-jobs").start()
     threading.Thread(target=_mail_loop, daemon=True, name="mail-jobs").start()
+    if config.HOLD_CALLS_ENABLED:
+        threading.Thread(target=_hold_call_loop, daemon=True, name="hold-calls").start()
