@@ -24,7 +24,7 @@ register("medical-debt-wage-garnishment", {
         },
         {
             "q": "What states don&rsquo;t allow wage garnishment for medical debt?",
-            "a": "Texas, Pennsylvania and South Carolina protect wages from garnishment for ordinary debts, including most medical bills. North Carolina courts generally do not order it either, with an exception for some public ambulance bills. Maine bars it for medical debt. Delaware bars it for hospitals and their collectors, and New York bars it on judgments won by hospitals and health professionals. New Jersey bars it for medical debt if your income is below 600% of the federal poverty level. Other states, such as California, Florida, Illinois and Washington, protect more than federal law does.",
+            "a": "Texas, Pennsylvania and South Carolina protect wages from garnishment for ordinary debts, including most medical bills. North Carolina courts generally do not order it either, with an exception for some public ambulance bills. Maine bars it for medical debt. Delaware bars it for hospitals, their clinics and freestanding ERs, and their collectors, and New York bars it on judgments won by hospitals and health professionals. New Jersey bars it for medical debt if your income is below 600% of the federal poverty level. Other states, such as California, Florida, Illinois and Washington, protect more than federal law does.",
         },
         {
             "q": "How long does it take for a hospital to garnish my wages?",
@@ -331,7 +331,7 @@ register("medical-debt-wage-garnishment", {
 
     <div class="faq-item">
         <h3>What states don&rsquo;t allow wage garnishment for medical debt?</h3>
-        <p>Texas, Pennsylvania and South Carolina protect wages from garnishment for ordinary debts, including most medical bills. North Carolina courts generally do not order it either, with an exception for some public ambulance bills. Maine bars it for medical debt. Delaware bars it for hospitals and their collectors, and New York bars it on judgments won by hospitals and health professionals. New Jersey bars it for medical debt if your income is below 600% of the federal poverty level. Other states, such as California, Florida, Illinois and Washington, protect more than federal law does.</p>
+        <p>Texas, Pennsylvania and South Carolina protect wages from garnishment for ordinary debts, including most medical bills. North Carolina courts generally do not order it either, with an exception for some public ambulance bills. Maine bars it for medical debt. Delaware bars it for hospitals, their clinics and freestanding ERs, and their collectors, and New York bars it on judgments won by hospitals and health professionals. New Jersey bars it for medical debt if your income is below 600% of the federal poverty level. Other states, such as California, Florida, Illinois and Washington, protect more than federal law does.</p>
     </div>
 
     <div class="faq-item">
