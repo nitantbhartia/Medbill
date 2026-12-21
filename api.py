@@ -165,6 +165,12 @@ def _debt_letter_price(letter_type: str) -> int:
     return config.CHARITY_CARE_APP_PRICE_CENTS if letter_type == CHARITY_LETTER else config.FDCPA_LETTER_PRICE_CENTS
 
 
+def _letter_token_matches(row, token: str) -> bool:
+    """True when the token is the one handed to the browser that generated this letter. Ids are sequential, so the id
+    alone proves nothing."""
+    return bool(row["owner_token_hash"] and token and secrets.compare_digest(row["owner_token_hash"], _token_hash(token)))
+
+
 def _owned_debt_letter(db, debt_letter_id, token: str, charity: bool):
     """The letter, if the browser that generated it sent its token and this is the right checkout for its type."""
     row = db.execute("SELECT id, status, letter_type, owner_token_hash FROM debt_letters WHERE id = ?", (debt_letter_id,)).fetchone()
@@ -242,6 +248,19 @@ def _attempt_debt_letter_send(db, debt_letter_id: int, session_id: str | None) -
 
     effective_session_id = session_id or (row["stripe_payment_id"] or "")
     attempts = int(row["send_attempts"] or 0) + 1
+
+    # Claim the letter in its own committed write before calling Lob: a second request (the webhook and the retry job
+    # at once, or a repeated click) finds it claimed and stops. A claim older than 15 minutes is a crashed send and
+    # may be taken again.
+    claimed = db.execute(
+        "UPDATE debt_letters SET status = 'sending', last_send_attempt_at = CURRENT_TIMESTAMP WHERE id = ? "
+        "AND COALESCE(status, '') NOT IN ('sent', 'delivered', 'refunded') "
+        "AND (COALESCE(status, '') != 'sending' OR last_send_attempt_at < datetime('now', '-15 minutes'))",
+        (debt_letter_id,),
+    ).rowcount
+    db.commit()  # the claim must be visible to other requests before Lob is called
+    if not claimed:
+        return {"state": "in_progress"}
 
     try:
         if not config.LOB_API_KEY:
@@ -1243,6 +1262,8 @@ async def capture_consent(
     consent_type: str = Form(...),
     consent_version: str = Form(...),
 ):
+    if bill_id is not None:
+        require_bill_access(request, bill_id)  # no consent records on someone else's bill
     consent_id = record_consent(
         user_id=user_id,
         bill_id=bill_id,
@@ -1765,7 +1786,8 @@ async def run_pending_debt_sends(request: Request):
             """
             SELECT id, stripe_payment_id
             FROM debt_letters
-            WHERE status = 'pending_send' AND (refunded_at IS NULL OR refunded_at = '')
+            WHERE (status = 'pending_send' OR (status = 'sending' AND last_send_attempt_at < datetime('now', '-15 minutes')))
+              AND (refunded_at IS NULL OR refunded_at = '')
             ORDER BY id ASC
             """
         ).fetchall()
@@ -1938,10 +1960,10 @@ async def send_fdcpa_letter(request: Request):
 
     with get_db() as db:
         row = db.execute(
-            "SELECT id, stripe_payment_id FROM debt_letters WHERE id = ?",
+            "SELECT id, stripe_payment_id, owner_token_hash FROM debt_letters WHERE id = ?",
             (debt_letter_id,),
         ).fetchone()
-    if not row:
+    if not row or not _letter_token_matches(row, str(body.get("letter_token") or "")):
         raise HTTPException(404, "Letter not found")
 
     stripe_session_id = (row["stripe_payment_id"] or "").strip()
@@ -2183,14 +2205,14 @@ async def get_debt_letter_status_by_session(session_id: str):
 
 
 @router.get("/collection-notice/status/{debt_letter_id}")
-async def get_debt_letter_status(debt_letter_id: int):
-    """Return delivery status for a sent debt letter."""
+async def get_debt_letter_status(debt_letter_id: int, letter_token: str = ""):
+    """Return delivery status for a sent debt letter, to the browser that generated it (its letter token)."""
     with get_db() as db:
         row = db.execute(
-            "SELECT id, status, lob_id, tracking_number, sent_at, letter_type FROM debt_letters WHERE id = ?",
+            "SELECT id, status, lob_id, tracking_number, sent_at, letter_type, owner_token_hash FROM debt_letters WHERE id = ?",
             (debt_letter_id,),
         ).fetchone()
-    if not row:
+    if not row or not _letter_token_matches(row, letter_token):
         raise HTTPException(404, "Letter not found")
 
     tracking_url = ""

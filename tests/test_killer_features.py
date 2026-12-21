@@ -55,7 +55,7 @@ def test_compute_score_structure():
     assert score["bill_id"] == 9999
     assert score["finding_count"] == 3
     assert score["potential_savings"] > 0
-    assert len(score["share_token"]) == 12
+    assert len(score["share_token"]) >= 20  # random, not derived from the bill id
     assert score["deductions"]
 
 

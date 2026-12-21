@@ -1,6 +1,6 @@
 """Bill Health Score — a 0-100 score that makes billing findings concrete and shareable."""
 
-import hashlib
+import secrets
 import json
 
 from db import get_db
@@ -109,8 +109,7 @@ def compute_bill_score(bill_id: int) -> dict | None:
     # Savings as percentage of bill
     savings_pct = round(total_savings / total_charged * 100, 1) if total_charged > 0 else 0
 
-    # Generate a shareable token (deterministic from bill_id)
-    share_token = hashlib.sha256(f"billkarma-score-{bill_id}".encode()).hexdigest()[:12]
+    share_token = _share_token(bill_id)
 
     return {
         "bill_id": bill_id,
@@ -128,14 +127,24 @@ def compute_bill_score(bill_id: int) -> dict | None:
     }
 
 
+def _share_token(bill_id: int) -> str:
+    """The bill's share token: random, stored, made once. It used to be a hash of the bill id with no secret, so anyone
+    could work out the link to every bill's score."""
+    with get_db() as db:
+        db.execute("CREATE TABLE IF NOT EXISTS bill_score_shares (bill_id INTEGER PRIMARY KEY, token TEXT NOT NULL UNIQUE)")
+        row = db.execute("SELECT token FROM bill_score_shares WHERE bill_id = ?", (bill_id,)).fetchone()
+        if row:
+            return row["token"]
+        token = secrets.token_urlsafe(16)
+        db.execute("INSERT OR IGNORE INTO bill_score_shares (bill_id, token) VALUES (?, ?)", (bill_id, token))
+        return db.execute("SELECT token FROM bill_score_shares WHERE bill_id = ?", (bill_id,)).fetchone()["token"]
+
+
 def get_score_by_token(share_token: str) -> dict | None:
     """Look up a bill score by share token (for public share pages)."""
+    if not share_token or len(share_token) > 64:
+        return None
     with get_db() as db:
-        rows = db.execute("SELECT id FROM bills ORDER BY id").fetchall()
-
-    for row in rows:
-        bill_id = row["id"]
-        expected = hashlib.sha256(f"billkarma-score-{bill_id}".encode()).hexdigest()[:12]
-        if expected == share_token:
-            return compute_bill_score(bill_id)
-    return None
+        db.execute("CREATE TABLE IF NOT EXISTS bill_score_shares (bill_id INTEGER PRIMARY KEY, token TEXT NOT NULL UNIQUE)")
+        row = db.execute("SELECT bill_id FROM bill_score_shares WHERE token = ?", (share_token,)).fetchone()
+    return compute_bill_score(row["bill_id"]) if row else None
