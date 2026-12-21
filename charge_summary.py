@@ -52,6 +52,24 @@ def _charge_key(finding: dict) -> tuple:
     return (item.get("cpt_code"), item.get("description"), item.get("date_of_service"), item.get("charged_amount"))
 
 
+def _counted_twice(findings: list[dict]) -> dict[tuple, float]:
+    """Findings saved before December 21, 2026 could flag the same repeated line as billed twice and again as over the daily
+    limit, on a combined line of its own. How much of each such limit finding the duplicate already covers, by charge."""
+    repeats: dict[tuple, float] = {}
+    for finding in findings:
+        if finding.get("finding_type") == "duplicate_charge" and finding.get("severity") in ("high", "medium"):
+            item = _line_item(finding)
+            spot = (item.get("cpt_code"), item.get("date_of_service"))
+            repeats[spot] = repeats.get(spot, 0.0) + float(finding.get("potential_savings") or 0)
+    covered = {}
+    for finding in findings:
+        if finding.get("finding_type") == "quantity_flag" and not (finding.get("parsed_details") or {}).get("repeats_removed"):
+            item = _line_item(finding)
+            if amount := repeats.get((item.get("cpt_code"), item.get("date_of_service"))):
+                covered[_charge_key(finding)] = amount
+    return covered
+
+
 def group_findings_by_charge(findings: list[dict], amount_owed: float | None = None) -> dict:
     """Charges with their reasons, strongest first, plus a total that counts each charge once."""
     charges: dict[tuple, dict] = {}
@@ -120,10 +138,13 @@ def group_findings_by_charge(findings: list[dict], amount_owed: float | None = N
     # two are alternatives, not a sum.
     # A line the user skipped confirming is shown as "not checked" and left out of every total.
     counted = [row for row in rows if not row["not_checked"] and not row["note_only"]]
-    line_total = sum(row["savings"] for row in counted if row["charged"])
+    covered = _counted_twice(findings)
+    totals = {id(row): {key: max(row[key] - covered.get((row["code"], row["description"], row["date"], row["charged"]), 0.0), 0.0)
+                        for key in ("savings", "error_savings")} for row in counted}
+    line_total = sum(totals[id(row)]["savings"] for row in counted if row["charged"])
     bill_total = sum(row["savings"] for row in counted if not row["charged"])
     total = max(line_total, bill_total)
-    errors = sum(row["error_savings"] for row in counted if row["charged"])
+    errors = sum(totals[id(row)]["error_savings"] for row in counted if row["charged"])
     pricing = sum(row["markup_savings"] for row in counted if row["charged"])
     if amount_owed:
         total = min(total, amount_owed)
