@@ -2,6 +2,7 @@
 
 import config
 from db import get_db
+from validators.duplicates import find_duplicates
 
 MUE_URL = "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medically-unlikely-edits"
 
@@ -31,10 +32,16 @@ def check_quantities_v2(line_items: list[dict]) -> list[dict]:
         limit = mue_limit(code)
         if limit and total > limit[0]:
             unit_price = charged / total if total else 0
+            # A repeated line that is already reported as billed twice is the same money: only units still over the
+            # limit without it are flagged here, so one overcharge is never counted under both rules.
+            repeats = [found for found in (find_duplicates(item, line_items) for item in items) if found and found["potential_savings"]]
+            excess = total - limit[0] - sum(int(found["line_item"]["quantity"]) for found in repeats)
+            if excess <= 0:
+                continue
             findings.append({
                 "type": "quantity_flag", "severity": "medium", "line_item": first, "rule_id": "RULE_QUANTITY_OVER_MUE",
-                "mue_limit": limit[0], "source_version": limit[1], "billed_quantity": total,
-                "potential_savings": round(min((total - limit[0]) * unit_price, charged), 2),
+                "mue_limit": limit[0], "source_version": limit[1], "billed_quantity": total, "repeats_removed": True,
+                "potential_savings": round(min(excess * unit_price, charged), 2),
                 "message": f"Medicare's limit for code {code} is {limit[0]} per day; you were billed {total}.",
             })
         elif not limit and total > config.HIGH_QUANTITY_FLAG:

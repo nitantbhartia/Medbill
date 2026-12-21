@@ -43,7 +43,8 @@ def recheck_bill(bill_id: int) -> dict | None:
     analysis = analyzer.analyze_bill(extracted, bill["zip_code"] or "")
     old, new = _strong(_stored_findings(bill_id)), _strong(analysis["findings"])
     added = [new[key] for key in new if key not in old]
-    withdrawn = [old[key] for key in old if key not in new]
+    # Over the daily limit and billed twice can be the same repeated line. While the duplicate stands, nothing was withdrawn.
+    withdrawn = [old[key] for key in old if key not in new and not (key[0] == "quantity_flag" and ("duplicate_charge", key[1]) in new)]
     if not added and not withdrawn:
         return None
     return {"bill_id": bill_id, "provider": bill["provider_name"] or "your", "added": added, "withdrawn": withdrawn,

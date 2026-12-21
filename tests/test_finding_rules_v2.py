@@ -55,6 +55,41 @@ def test_lines_with_the_same_code_and_date_are_summed(v2, mue):
     assert of(run(line("96374", 1, 100.0), line("96374", 2, 200.0)), "quantity_flag")
 
 
+def _headline(*lines):
+    from charge_summary import group_findings_by_charge
+    found = [{**f, "id": i, "finding_type": f["type"], "parsed_details": f} for i, f in enumerate(run(*lines, total_patient_owes=5000.0))]
+    return group_findings_by_charge(found)["error_savings"]
+
+
+def test_one_overcharge_is_not_counted_as_both_a_duplicate_and_over_the_limit(v2, mue):
+    """From a real scan: two identical IV pushes of $214 with a limit of 1 a day were reported as $428 of errors."""
+    with get_db() as db:
+        db.execute("UPDATE mue_limits SET max_units = 1 WHERE code = '96374'")
+    twice = [line("96374", 1, 214.0), line("96374", 1, 214.0)]
+    found = run(*twice)
+    assert len(of(found, "duplicate_charge")) == 1 and not of(found, "quantity_flag")
+    assert _headline(*twice) == 214.0
+    thrice = [line("96374", 1, 214.0) for _ in range(3)]  # two too many: one as the duplicate, one over the limit
+    assert _headline(*thrice) == 428.0
+
+
+def test_older_saved_findings_count_the_same_money_once(v2, mue):
+    from charge_summary import group_findings_by_charge
+    one = {"cpt_code": "96374", "description": "IV push", "date_of_service": "2026-09-14", "charged_amount": 214.0}
+    saved = [{"id": 1, "finding_type": "duplicate_charge", "severity": "high", "potential_savings": 214.0, "parsed_details": {"line_item": one}},
+             {"id": 2, "finding_type": "quantity_flag", "severity": "medium", "potential_savings": 214.0,
+              "parsed_details": {"line_item": {**one, "charged_amount": 428.0}}}]
+    found = group_findings_by_charge(saved)
+    assert found["error_savings"] == found["total_savings"] == 214.0 and len(found["charges"]) == 2  # no charge disappears
+    saved[1]["parsed_details"]["repeats_removed"] = True  # made after the fix: this is a further unit
+    assert group_findings_by_charge(saved)["error_savings"] == 428.0
+
+
+def test_repeats_that_only_need_confirming_leave_the_limit_finding_alone(v2, mue):
+    different = [line("96374", 2, 200.0), line("96374", 1, 90.0)]  # not identical, so not a duplicate
+    assert of(run(*different), "quantity_flag")[0]["potential_savings"] > 0
+
+
 def test_a_high_quantity_with_no_published_limit_is_a_zero_dollar_note(v2, mue):
     note = of(run(line("99999", 6, 600.0)), "quantity_question")[0]
     assert note["severity"] == "low" and note["potential_savings"] == 0
