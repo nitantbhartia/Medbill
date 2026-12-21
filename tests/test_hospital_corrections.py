@@ -74,3 +74,11 @@ def test_the_registry_never_refills_a_closed_hospitals_phone(monkeypatch):
     asked = []
     npi_phones.backfill(limit=500, lookup=lambda n: asked.append(n) or {"phone": "(404) 265-4000"}, pause=0)
     assert "1528093960" not in asked
+
+
+def test_corrected_name_survives_a_reload_of_the_price_data():
+    """A reload upserts the price file's name over the corrected one; the page and lookups still show the correction."""
+    from hospital_seo import _display_name
+    fid = next(f for f, row in hospital_corrections.corrections().items() if row.get("name"))
+    assert _display_name("Medical City Fris", fid) == hospital_corrections.corrections()[fid]["name"]
+    assert _display_name("Some Other Hospital", "0000000000") == "Some Other Hospital"

@@ -192,6 +192,13 @@ def _display_name(name: str | None, facility_id: str | None = None) -> str:
     fid = normalize_facility_id(facility_id)
     if fid and fid in HOSPITAL_NAME_OVERRIDES_BY_ID:
         return HOSPITAL_NAME_OVERRIDES_BY_ID[fid]
+    if fid:
+        # A sourced name correction wins at display time too: a later reload of the price data writes the file's
+        # name back into the table, and the name on the page must not follow it.
+        import hospital_corrections
+        corrected = (hospital_corrections.corrections().get(fid) or {}).get("name")
+        if corrected:
+            return corrected
     txt = (name or "").strip()
     if not txt:
         return ""
