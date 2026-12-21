@@ -85,10 +85,15 @@ def _web_value(field: str, value):
     return max(1, int(value)) if field == "quantity" else float(value)
 
 
+MAX_WEB_LINES = 400  # far above any real bill; stops one request re-checking tens of thousands of lines
+
+
 def _web_lines(edited) -> list[dict]:
     """The lines from the confirm page, by stored column. A field the page didn't send isn't there."""
     if not isinstance(edited, list) or not all(isinstance(item, dict) for item in edited):
         raise InvalidConfirmation("line_items must be a list")
+    if len(edited) > MAX_WEB_LINES:
+        raise InvalidConfirmation(f"A bill can have at most {MAX_WEB_LINES} lines.")
     lines = []
     for item in edited:
         line = {column: _web_value(column, item[key]) for column, key in WEB_FIELDS if key in item}
