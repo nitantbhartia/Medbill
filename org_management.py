@@ -1,6 +1,10 @@
 """Organization and team management for Advocacy Workspace."""
 
+import hashlib
 import logging
+import secrets
+
+import config
 
 from fastapi import HTTPException, Request
 
@@ -134,12 +138,43 @@ def invite_member(request: Request, org_id: int, email: str, role: str = "advoca
             )
             return {"status": "active", "email": email, "role": role}
 
-        # User doesn't exist yet — create invite
+        # User doesn't exist yet: an invite they accept with a secret link the admin passes on.
+        token = secrets.token_urlsafe(24)
         db.execute(
-            "INSERT INTO org_members (org_id, invite_email, role, status) VALUES (?, ?, ?, 'invited')",
-            (org_id, email, role),
+            "INSERT INTO org_members (org_id, invite_email, role, status, invite_token_hash) VALUES (?, ?, ?, 'invited', ?)",
+            (org_id, email, role, _invite_hash(token)),
         )
-        return {"status": "invited", "email": email, "role": role}
+        return {"status": "invited", "email": email, "role": role,
+                "invite_link": f"{config.APP_URL.rstrip('/')}/advocacy/join#{token}"}
+
+
+def _invite_hash(token: str) -> str:
+    return hashlib.sha256(token.encode()).hexdigest()
+
+
+def accept_invite(request: Request, token: str) -> dict:
+    """Join the org whose invite this secret link is, as the signed-in user, if they signed up with the invited email."""
+    user = require_auth(request)
+    token = (token or "").strip()
+    if not token or len(token) > 100:
+        raise HTTPException(404, "Invite not found")
+    with get_db() as db:
+        row = db.execute(
+            "SELECT id, org_id, invite_email FROM org_members WHERE invite_token_hash = ? AND status = 'invited'",
+            (_invite_hash(token),),
+        ).fetchone()
+        if not row:
+            raise HTTPException(404, "Invite not found or already used")
+        if (row["invite_email"] or "").lower() != (user.get("email") or "").lower():
+            raise HTTPException(403, "This invite is for a different email. Sign in with the invited address.")
+        if db.execute("SELECT 1 FROM org_members WHERE org_id = ? AND user_id = ?", (row["org_id"], user["id"])).fetchone():
+            db.execute("DELETE FROM org_members WHERE id = ?", (row["id"],))
+            return {"org_id": row["org_id"], "status": "already_member"}
+        db.execute(
+            "UPDATE org_members SET user_id = ?, status = 'active', invite_token_hash = NULL WHERE id = ?",
+            (user["id"], row["id"]),
+        )
+    return {"org_id": row["org_id"], "status": "active"}
 
 
 def remove_member(request: Request, org_id: int, member_id: int) -> None:

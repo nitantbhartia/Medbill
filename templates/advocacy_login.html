@@ -95,7 +95,7 @@
             });
             const data = await resp.json();
             if (resp.ok) {
-                window.location.href = '/advocacy/cases';
+                window.location.href = sessionStorage.getItem('bk_invite') ? '/advocacy/join' : '/advocacy/cases';
             } else {
                 showError(data.detail || 'Login failed');
             }
@@ -120,7 +120,7 @@
             });
             const data = await resp.json();
             if (resp.ok) {
-                window.location.href = '/advocacy/setup';
+                window.location.href = sessionStorage.getItem('bk_invite') ? '/advocacy/join' : '/advocacy/setup';
             } else {
                 showError(data.detail || 'Registration failed');
             }
@@ -133,7 +133,7 @@
     // Check if already logged in
     fetch('/api/advocacy/auth/me', {credentials: 'same-origin'})
         .then(r => r.json())
-        .then(d => { if (d.data && d.data.user) window.location.href = '/advocacy/cases'; })
+        .then(d => { if (d.data && d.data.user) window.location.href = sessionStorage.getItem('bk_invite') ? '/advocacy/join' : '/advocacy/cases'; })
         .catch(() => {});
     </script>
 </body>

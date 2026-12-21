@@ -121,6 +121,13 @@ async def invite_member(request: Request, org_id: int):
     return JSONResponse({"status": "ok", "data": result})
 
 
+@router.post("/invites/accept")
+async def accept_invite(request: Request):
+    payload = await request.json()
+    result = org_management.accept_invite(request, str(payload.get("token") or ""))
+    return JSONResponse({"status": "ok", "data": result})
+
+
 @router.delete("/orgs/{org_id}/members/{member_id}")
 async def remove_member(request: Request, org_id: int, member_id: int):
     org_management.remove_member(request, org_id, member_id)

@@ -70,14 +70,18 @@ async function handleInvite(e) {
     e.preventDefault();
     const msg = document.getElementById('invite-msg');
     try {
-        await apiFetch(`/orgs/${currentOrg.id}/members`, {
+        const res = await apiFetch(`/orgs/${currentOrg.id}/members`, {
             method: 'POST',
             body: JSON.stringify({
                 email: document.getElementById('invite-email').value,
                 role: document.getElementById('invite-role').value,
             }),
         });
-        msg.textContent = 'Invited successfully.';
+        const link = res && res.data && res.data.invite_link;
+        msg.textContent = link
+            ? 'Invited. Send them this link; it works once, for that email address: ' + link
+            : 'Added to the team.';
+        msg.style.wordBreak = 'break-all';
         msg.className = 'text-sm mt-2 text-green-600';
         msg.classList.remove('hidden');
         document.getElementById('invite-email').value = '';

@@ -760,6 +760,11 @@ async def advocacy_case_detail_page(request: Request, case_id: int):
     return templates.TemplateResponse("advocacy_case_detail.html", {"request": request, "case_id": case_id})
 
 
+@app.get("/advocacy/join", response_class=HTMLResponse)
+async def advocacy_join_page(request: Request):
+    return templates.TemplateResponse("advocacy_join.html", {"request": request})
+
+
 @app.get("/advocacy/team", response_class=HTMLResponse)
 async def advocacy_team_page(request: Request):
     return templates.TemplateResponse("advocacy_team.html", {"request": request})

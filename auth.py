@@ -58,12 +58,8 @@ def register_user(email: str, password: str, name: str) -> dict:
             (email, name, pw_hash),
         )
         user_id = cursor.lastrowid
-
-        # Auto-join any pending org invites for this email
-        db.execute(
-            "UPDATE org_members SET user_id = ?, status = 'active' WHERE invite_email = ? AND status = 'invited'",
-            (user_id, email),
-        )
+        # Pending org invites are not joined here: nothing proves the person owns this address. They join with the
+        # invite's secret link (org_management.accept_invite).
 
     return {"id": user_id, "email": email, "name": name}
 
