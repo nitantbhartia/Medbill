@@ -1,12 +1,20 @@
 """Settlement offers: the letter, the results people report, and each hospital's and collector's record."""
 
+import pytest
+
 import billing_directory
 import compliance
 import config
+import contributors
 import mobile_accounts
 import settlement
 from db import get_db
 from tests.test_hold_calls import client, paid_bill_for_new_device, setup  # noqa: F401
+
+
+@pytest.fixture
+def everyone_paid(monkeypatch):
+    monkeypatch.setattr(contributors, "has_paid", lambda device_id: True)
 
 
 def _balance(bill_id, owed):
@@ -37,7 +45,7 @@ def test_a_settlement_letter_mails_without_unlocking_the_report():
     assert "settlement" in mobile_mail_routes.NO_UNLOCK_KINDS
 
 
-def test_results_build_the_hospital_record_and_go_with_the_bill(monkeypatch):
+def test_results_build_the_hospital_record_and_go_with_the_bill(monkeypatch, everyone_paid):
     monkeypatch.setattr(billing_directory, "facility_for_bill", lambda bill_id: "FS1")
     with get_db() as db:
         db.execute("DELETE FROM settlement_results WHERE subject_key = 'FS1'")
@@ -53,7 +61,10 @@ def test_results_build_the_hospital_record_and_go_with_the_bill(monkeypatch):
     assert settlement.hospital_record("FS1") is None  # nine results
     settlement.record("FS1", "refused", 1000, bill_id=90100)
     record = client.get(f"/api/m/bills/{bill_id}/settlement", headers=headers).json()["data"]["hospital_record"]
-    assert record == {"offers": config.OUTCOME_MIN_SAMPLE, "accepted": config.OUTCOME_MIN_SAMPLE - 1, "median_percent": 60}
+    # Ten offers, but only nine accepted: the share settled waits for ten accepted ones.
+    assert record == {"offers": config.OUTCOME_MIN_SAMPLE, "accepted": config.OUTCOME_MIN_SAMPLE - 1, "median_percent": None}
+    settlement.record("FS1", "accepted", 1000, 600, bill_id=90101)
+    assert settlement.hospital_record("FS1")["median_percent"] == 60
     with get_db() as db:
         for statement in compliance.DELETE_BILL_ROWS:
             if "settlement_results" in statement:
@@ -61,7 +72,7 @@ def test_results_build_the_hospital_record_and_go_with_the_bill(monkeypatch):
     assert settlement.for_bill(bill_id) is None
 
 
-def test_collector_results_count_once_per_phone_and_leave_with_it():
+def test_collector_results_count_once_per_phone_and_leave_with_it(everyone_paid):
     with get_db() as db:
         db.execute("DELETE FROM settlement_results WHERE subject_key = 'collector:ZENITH RECOVERY'")
     device, _, headers = paid_bill_for_new_device()
@@ -78,3 +89,18 @@ def test_collector_results_count_once_per_phone_and_leave_with_it():
     mobile_accounts.forget_device(device)
     with get_db() as db:
         assert db.execute("SELECT COUNT(*) FROM settlement_results WHERE reporter = ?", (device,)).fetchone()[0] == 0
+
+
+def test_results_from_phones_that_never_paid_dont_count():
+    with get_db() as db:
+        db.execute("DELETE FROM settlement_results WHERE subject_key = 'collector:FREEBIE'")
+    for n in range(config.OUTCOME_MIN_SAMPLE + 2):  # a script registering free phones
+        settlement.record("collector:FREEBIE", "accepted", 1000, 900, reporter=f"free-{n}")
+    assert settlement.collector_record("Freebie") is None
+
+
+def test_a_zero_balance_isnt_replaced_by_the_total_charged():
+    _, bill_id, _ = paid_bill_for_new_device()
+    with get_db() as db:
+        db.execute("UPDATE bills SET total_patient_owes = 0, total_charged = 900 WHERE id = ?", (bill_id,))
+    assert settlement.balance_for(bill_id) is None

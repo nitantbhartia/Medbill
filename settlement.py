@@ -10,6 +10,7 @@ from statistics import median
 
 import billing_directory
 import config
+import contributors
 from db import get_db
 
 OUTCOMES = ("accepted", "countered", "refused")
@@ -24,7 +25,7 @@ def balance_for(bill_id: int) -> float | None:
         row = db.execute("SELECT total_patient_owes, total_charged FROM bills WHERE id = ?", (bill_id,)).fetchone()
     if not row:
         return None
-    owed = row["total_patient_owes"] or row["total_charged"]
+    owed = row["total_patient_owes"] if row["total_patient_owes"] is not None else row["total_charged"]
     return round(float(owed), 2) if owed else None
 
 
@@ -87,12 +88,12 @@ def record(key: str | None, outcome: str, balance, settled=None, bill_id: int | 
             db.execute("DELETE FROM settlement_results WHERE bill_id = ?", (bill_id,))
         if reporter:
             db.execute("DELETE FROM settlement_results WHERE subject_key = ? AND reporter = ?", (key, reporter))
-        db.execute("INSERT INTO settlement_results (subject_key, bill_id, reporter, outcome, balance, settled) VALUES (?, ?, ?, ?, ?, ?)",
-                   (key, bill_id, reporter, outcome, balance, settled))
+        db.execute("INSERT INTO settlement_results (subject_key, bill_id, reporter, outcome, balance, settled, trusted) "
+                   "VALUES (?, ?, ?, ?, ?, ?, ?)", (key, bill_id, reporter, outcome, balance, settled, int(contributors.has_paid(reporter))))
 
 
-def record_for_bill(bill_id: int, outcome: str, balance, settled=None) -> None:
-    record(billing_directory.facility_for_bill(bill_id) or f"bill:{bill_id}", outcome, balance, settled, bill_id)
+def record_for_bill(bill_id: int, outcome: str, balance, settled=None, reporter: str | None = None) -> None:
+    record(billing_directory.facility_for_bill(bill_id) or f"bill:{bill_id}", outcome, balance, settled, bill_id, reporter)
 
 
 def for_bill(bill_id: int) -> dict | None:
@@ -106,11 +107,13 @@ def _record(key: str | None) -> dict | None:
     if not key or key.startswith("bill:"):
         return None
     with get_db() as db:
-        rows = db.execute("SELECT outcome, balance, settled FROM settlement_results WHERE subject_key = ?", (key,)).fetchall()
+        rows = db.execute("SELECT outcome, balance, settled FROM settlement_results WHERE subject_key = ? AND trusted = 1", (key,)).fetchall()
     if len(rows) < config.OUTCOME_MIN_SAMPLE:
         return None
     shares = [r["settled"] / r["balance"] for r in rows if r["outcome"] == "accepted" and r["settled"]]
-    return {"offers": len(rows), "accepted": len(shares), "median_percent": round(median(shares) * 100) if shares else None}
+    # The share settled is shown only when enough accepted offers back it up, so it never describes one person's deal.
+    typical = round(median(shares) * 100) if len(shares) >= config.OUTCOME_MIN_SAMPLE else None
+    return {"offers": len(rows), "accepted": len(shares), "median_percent": typical}
 
 
 def hospital_record(facility_id: str | None) -> dict | None:

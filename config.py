@@ -473,6 +473,10 @@ NON_DISPUTE_MAIL_KINDS = {"assistance", "itemized", "settlement"}
 SETTLEMENT_MAX_BALANCE = 2_000_000
 # How many scanned bills must print the same billing address before we suggest it for a hospital whose bill didn't print one.
 DIRECTORY_MIN_BILLS = 2
+# Different people (phones) whose delivered letters must agree before a typed address is suggested to everyone.
+DIRECTORY_MIN_DELIVERIES = 2
+ADDRESS_CALLS_PER_BILL = 3
+ADDRESS_CALLS_PER_DEVICE_PER_DAY = 3
 # A reply after this many days is a different conversation, not an answer to the letter.
 REPLY_TIME_MAX_DAYS = 180
 COLLECTOR_LOOKUPS_PER_HOUR = 30
@@ -619,6 +623,7 @@ ADDRESS_CALL_ASK = ("Hi, thanks for picking up. This is an automated assistant c
 ADDRESS_CALL_ASK_AGAIN = "Sorry, I didn't catch all of that. Could you say the full mailing address, including the ZIP code?"
 ADDRESS_CALL_THANKS = "That's everything. Thank you so much for your help. Goodbye."
 ADDRESS_CALL_HANDOFF = "Thank you. I'll connect the patient now; it'll take a few seconds."
+ADDRESS_CALL_NO_HANDOFF = ("Thank you. The patient will call you directly about this account. Goodbye.")
 ADDRESS_CALL_MAX_ASKS = 2
 
 OCR_MAX_IMAGE_PIXELS = 60_000_000  # refuse decompression bombs

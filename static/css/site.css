@@ -884,3 +884,7 @@ main :is(.tracking-wide, .tracking-wider, .tracking-widest) { letter-spacing: 0 
     .bk-header, .bk-footer { display: none; }
     body { background: #fff !important; }
 }
+
+/* On a phone a boxed table scrolls sideways, so its first column (a service or hospital name) keeps room to read
+   instead of wrapping one word per line beside the numbers. */
+@media (max-width: 760px) { .bk-table :is(td, th):first-child { min-width: 11em; } }

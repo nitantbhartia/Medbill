@@ -72,6 +72,9 @@ def _run_migrations(db):
     # The partner code (config.PARTNER_REF_PATTERN) that sent a web appeal, for /ops/partners. Nothing else about the referral.
     ensure_columns("device_appeals", {"referral_code": "TEXT", "from_bill_id": "INTEGER"})
     # "hold" waits and connects the patient; "address" asks the billing office for its dispute address first.
+    ensure_columns("billing_address_reports", {"reporter": "TEXT"})
+    ensure_columns("settlement_results", {"trusted": "INTEGER NOT NULL DEFAULT 0"})
+    ensure_columns("assistance_decisions", {"device_id": "TEXT", "trusted": "INTEGER NOT NULL DEFAULT 0"})
     ensure_columns("hold_calls", {"purpose": "TEXT NOT NULL DEFAULT 'hold'", "found_address": "TEXT", "asks": "INTEGER NOT NULL DEFAULT 0",
                                   # Which allowance the call used, so only a purchased one is given back when it fails.
                                   "allowance": "TEXT"})

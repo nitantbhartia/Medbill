@@ -28,9 +28,15 @@ def address_lines(address: dict) -> str:
 def prepare_text(text: str, sender: dict, recipient: dict) -> str:
     """The letter as it will be printed. Nothing is enclosed, so that line goes too."""
     sender_address = address_lines(sender)
-    prepared = (text.replace("[Your Name]", sender["name"])
-                .replace("[Your Address]", sender_address)
-                .replace("[Hospital Address]", address_lines(recipient))
+    recipient_address = address_lines(recipient)
+    prepared = text
+    # Older letter templates write some blanks in other capitals; they mean the same thing.
+    for blank, value in (("[Your Name]", sender["name"]), ("[Your name]", sender["name"]), ("[YOUR NAME]", sender["name"]),
+                         ("[Your Address]", sender_address), ("[YOUR ADDRESS]", sender_address),
+                         ("[Hospital Address]", recipient_address), ("[APPEALS ADDRESS]", recipient_address),
+                         ("[Insurance company]", recipient["name"])):
+        prepared = prepared.replace(blank, value)
+    prepared = (prepared
                 .replace("\n[Your Email / Phone]", "")
                 .replace("[Your Email / Mailing Address]", "my address above")
                 .replace("\n[Your Signature]", ""))

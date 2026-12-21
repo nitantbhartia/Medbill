@@ -136,10 +136,27 @@ def address_call_refusal(device_id: str, bill_id: int) -> tuple[int, str] | None
         return 402, "We can call for the address once your report is unlocked."
     if billing_directory.has_recent_call_confirmation(billing_directory.facility_for_bill(bill_id)):
         return 409, "The billing office already confirmed its address with us. It's filled in for you."
+    if not known_billing_number(bill_id):
+        return 409, "We don't have a billing number for this hospital to call."
     with get_db() as db:
         if db.execute("SELECT 1 FROM hold_calls WHERE bill_id = ? AND purpose = 'address' AND status = 'found'", (bill_id,)).fetchone():
             return 409, "We already found this address for you."
+        if db.execute("SELECT COUNT(*) FROM hold_calls WHERE bill_id = ? AND purpose = 'address'", (bill_id,)).fetchone()[0] \
+                >= config.ADDRESS_CALLS_PER_BILL:
+            return 429, "We've already called about this bill. Call the billing office yourself, or enter the address from your bill."
+        if db.execute("SELECT COUNT(*) FROM hold_calls WHERE device_id = ? AND purpose = 'address' AND created_at >= datetime('now', '-1 day')",
+                      (device_id,)).fetchone()[0] >= config.ADDRESS_CALLS_PER_DEVICE_PER_DAY:
+            return 429, "You've asked for several calls today. Try again tomorrow."
     return None
+
+
+def known_billing_number(bill_id: int) -> str | None:
+    """The only number an address call dials: the billing number printed on the bill, or the hospital's number in our
+    directory. Never a number the app sends, so nobody can point our assistant (or the address it learns) elsewhere."""
+    import bill_contact
+    with get_db() as db:
+        bill = db.execute("SELECT * FROM bills WHERE id = ?", (bill_id,)).fetchone()
+    return to_e164(bill_contact.contact_for(dict(bill)).get("phone") or "") if bill else None
 
 
 def address_call_offer(device_id: str, bill_id: int) -> dict | None:
@@ -163,17 +180,19 @@ def request_call(device_id: str, bill_id: int, hospital_number: str, user_number
         raise HoldCallError(503, "Waiting on hold isn't available yet.")
     if purpose == "address" and (refusal := address_call_refusal(device_id, bill_id)):
         raise HoldCallError(*refusal)
-    hospital, user = to_e164(hospital_number), to_e164(user_number)
+    hospital = known_billing_number(bill_id) if purpose == "address" else to_e164(hospital_number)
+    user = to_e164(user_number)
     if not hospital or not user:
         raise HoldCallError(400, "Enter 10-digit US phone numbers.")
     if not phone_is_verified(device_id, user):
         raise HoldCallError(403, "Verify your phone number first.")
-    # An address call spends no allowance unless it ends up connecting the patient, which then counts as their hold call.
+    # An address call spends no allowance unless it ends up connecting the patient, which then counts as their hold call
+    # (checked again at the hand-off: with no allowance left, the patient isn't rung in).
     allowance = "address" if purpose == "address" else entitlement(device_id, bill_id)
     if not allowance:
         raise HoldCallError(402, "A hold call comes with your unlocked report. Unlock it or buy a call.")
     with get_db() as db:
-        if db.execute(f"SELECT 1 FROM hold_calls WHERE device_id = ? AND status IN ({_marks()})",
+        if db.execute(f"SELECT 1 FROM hold_calls WHERE device_id = ? AND status IN ({_marks()}) AND ended_at IS NULL",
                       (device_id, *ACTIVE_STATUSES)).fetchone():
             raise HoldCallError(409, "You already have a call in progress.")
     if todays_estimated_spend_cents() + config.HOLD_CALL_COST_ESTIMATE_CENTS > config.HOLD_CALL_DAILY_BUDGET_CENTS:
@@ -296,6 +315,17 @@ def _ring_patient(call: dict, say: str) -> str:
     """Put the office into the conference (saying `say` first) and ring the patient in. Returns that TwiML too, for webhooks
     that answer with it rather than redirecting the live call."""
     call_id = call["id"]
+    if call.get("purpose") == "address" and call.get("allowance") == "address":
+        # Ringing the patient in makes this their hold call, so it needs an allowance now.
+        allowance = entitlement(call["device_id"], call["bill_id"])
+        if not allowance:
+            finish(call_id, "failed", "needs_patient")
+            return f"<Response><Say>{escape(config.ADDRESS_CALL_NO_HANDOFF)}</Say><Hangup/></Response>"
+        if allowance == "purchased":
+            _spend_credit(call["device_id"])
+        with get_db() as db:
+            db.execute("UPDATE hold_calls SET allowance = ? WHERE id = ?", (allowance, call_id))
+        call = {**call, "allowance": allowance}
     twiml = _conference(call_id, say)
     if call["status"] not in ("asking", "confirming"):
         twilio_client.update_call(call["hospital_call_sid"], twiml.replace("<Response>", "<Response><Stop><Transcription/></Stop>", 1))
@@ -371,7 +401,7 @@ def handle_confirm(call_id: int, speech: str, is_yes) -> str:
         call["status"] = "asking"
         return _ask_again_or_hand_off(call)
     address = json.loads(call["found_address"])
-    billing_directory.record(call["facility_id"], address, "call", f"call:{call_id}", call["bill_id"])
+    billing_directory.record(call["facility_id"], address, "call", f"call:{call_id}", call["bill_id"], call["device_id"])
     finish(call_id, "found", "address_found")
     return f"<Response><Say>{escape(config.ADDRESS_CALL_THANKS)}</Say><Hangup/></Response>"
 
@@ -424,7 +454,14 @@ def call_ended(call_id: int, call_status: str) -> None:
     """Twilio says the hospital's line ended. Before a person answered, that is a failure (or the hold limit)."""
     with get_db() as db:
         row = db.execute("SELECT status FROM hold_calls WHERE id = ?", (call_id,)).fetchone()
-    if not row or row["status"] in ("connected", "missed", "failed", "ended", "found"):
+    if row and row["status"] == "connected":
+        # The call happened: it keeps counting as the allowance it used, and the daily reaper must not fail it.
+        with get_db() as db:
+            ended = db.execute("SELECT ended_at FROM hold_calls WHERE id = ?", (call_id,)).fetchone()["ended_at"]
+        if not ended:
+            finish(call_id, "connected", "completed")
+        return
+    if not row or row["status"] in ("missed", "failed", "ended", "found"):
         return
     if row["status"] in ("dialing", "menu", "holding", "asking", "confirming"):
         finish(call_id, "failed", "hold_timeout" if call_status == "completed" else call_status)
@@ -435,7 +472,7 @@ def call_ended(call_id: int, call_status: str) -> None:
 def cancel(call_id: int, device_id: str) -> bool:
     with get_db() as db:
         call = db.execute("SELECT * FROM hold_calls WHERE id = ? AND device_id = ?", (call_id, device_id)).fetchone()
-    if not call or call["status"] not in ("queued", "dialing", "menu", "holding"):
+    if not call or call["status"] not in ("queued", "dialing", "menu", "holding", "asking", "confirming"):
         return False
     if call["hospital_call_sid"]:
         try:
@@ -462,7 +499,7 @@ def reap_stale_calls() -> int:
     limit = f"-{config.HOLD_CALL_MAX_MINUTES + 10} minutes"
     with get_db() as db:
         stale = [row["id"] for row in db.execute(
-            f"SELECT id FROM hold_calls WHERE status IN ({_marks()}) AND created_at < datetime('now', ?)",
+            f"SELECT id FROM hold_calls WHERE status IN ({_marks()}) AND ended_at IS NULL AND created_at < datetime('now', ?)",
             (*ACTIVE_STATUSES, limit)).fetchall()]
     for call_id in stale:
         finish(call_id, "failed", "stale")

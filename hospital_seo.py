@@ -211,6 +211,24 @@ def _display_city(city: str | None) -> str:
     return txt.title() if txt.isupper() else txt
 
 
+STREET_CAPS = {"Nw": "NW", "Ne": "NE", "Sw": "SW", "Se": "SE", "Us": "US", "Po": "PO", "Fm": "FM", "Sr": "SR", "Cr": "CR"}
+
+
+def display_street(address: str | None) -> str:
+    """A street address on file in capitals, the way it's written on an envelope: "1611 NW 12th Ave", "PO Box 9", "McHenry St"."""
+    txt = re.sub(r"\s+", " ", (address or "").strip())
+    if not txt or not txt.isupper():
+        return txt
+    words = []
+    for word in txt.title().split(" "):
+        bare = word.rstrip(".,")
+        word = STREET_CAPS.get(bare, bare) + word[len(bare):]
+        word = re.sub(r"^(\d+)(St|Nd|Rd|Th)\b", lambda m: m.group(1) + m.group(2).lower(), word)
+        word = re.sub(r"^Mc([a-z])", lambda m: "Mc" + m.group(1).upper(), word)
+        words.append(word)
+    return " ".join(words)
+
+
 def state_display_name(state: str | None) -> str:
     txt = (state or "").strip()
     if not txt:
@@ -218,6 +236,8 @@ def state_display_name(state: str | None) -> str:
     code = txt.upper()
     if code in US_STATE_NAMES:
         return US_STATE_NAMES[code]
+    if code in TERRITORY_NAMES:
+        return TERRITORY_NAMES[code]
     return txt.title() if txt.isupper() else txt
 
 
@@ -1500,7 +1520,7 @@ def find_hospitals(query: str, limit: int = 20) -> list[dict]:
     with get_db() as db:
         rows = db.execute(
             """
-            SELECT h.name, h.city, h.state, h.slug, h.state_slug, h.city_slug,
+            SELECT h.facility_id, h.name, h.city, h.state, h.slug, h.state_slug, h.city_slug,
                    m.billing_grade
             FROM listed_hospitals h
             LEFT JOIN billing_metrics m ON m.facility_id = h.facility_id

@@ -302,7 +302,7 @@ def refund(order_id: int) -> None:
         return
     if move(order, ("refund_pending",), "refunded"):
         add_event(order["bill_id"], "refunded", "stripe", order["id"], external_id=f"{order['public_id']}:refunded")
-        if order["lob_id"]:  # an order that never reached the printer says nothing about the letters that did
+        if order["lob_id"] and order["kind"] not in config.NON_DISPUTE_MAIL_KINDS:  # an order that never reached the printer says nothing about the letters that did
             _restore_sent_date(order["bill_id"])
         if order.get("appeal_id") and order["lob_id"]:  # only the order that went to the printer marked the appeal sent
             with get_db() as db:
