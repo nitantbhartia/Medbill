@@ -20,6 +20,7 @@ from db import get_db  # noqa: E402
 from main import app  # noqa: E402
 
 client = TestClient(app)
+LETTER_TOKEN = "owner-letter-token"
 
 
 @pytest.fixture(autouse=True)
@@ -35,8 +36,8 @@ def _insert_letter(stripe_payment_id: str | None = None) -> int:
             """
             INSERT INTO debt_letters (
                 letter_type, user_name, collector_name, account_number, amount,
-                letter_text, stripe_payment_id
-            ) VALUES (?, ?, ?, ?, ?, ?, ?)
+                letter_text, stripe_payment_id, owner_token_hash
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
             """,
             (
                 "debt_validation",
@@ -46,6 +47,7 @@ def _insert_letter(stripe_payment_id: str | None = None) -> int:
                 "100.00",
                 "Sample letter text",
                 stripe_payment_id,
+                api_module._token_hash(LETTER_TOKEN),
             ),
         )
         return int(cur.lastrowid)
@@ -55,7 +57,7 @@ def test_send_letter_requires_prior_payment():
     letter_id = _insert_letter(None)
     resp = client.post(
         "/api/collection-notice/send",
-        json={"debt_letter_id": letter_id, "letter_text": "Sample"},
+        json={"debt_letter_id": letter_id, "letter_token": LETTER_TOKEN, "letter_text": "Sample"},
         headers={"cf-connecting-ip": "198.51.100.10"},
     )
     assert resp.status_code == 402
@@ -71,7 +73,7 @@ def test_send_letter_rejects_unpaid_stripe_session(monkeypatch):
     )
     resp = client.post(
         "/api/collection-notice/send",
-        json={"debt_letter_id": letter_id, "letter_text": "Sample"},
+        json={"debt_letter_id": letter_id, "letter_token": LETTER_TOKEN, "letter_text": "Sample"},
         headers={"cf-connecting-ip": "198.51.100.11"},
     )
     assert resp.status_code == 402
@@ -86,7 +88,7 @@ def test_send_letter_rejects_mismatched_paid_session(monkeypatch):
     )
     resp = client.post(
         "/api/collection-notice/send",
-        json={"debt_letter_id": letter_id, "letter_text": "Sample"},
+        json={"debt_letter_id": letter_id, "letter_token": LETTER_TOKEN, "letter_text": "Sample"},
         headers={"cf-connecting-ip": "198.51.100.12"},
     )
     assert resp.status_code == 403
@@ -101,7 +103,7 @@ def test_send_letter_rejects_paid_session_with_missing_metadata(monkeypatch):
     )
     resp = client.post(
         "/api/collection-notice/send",
-        json={"debt_letter_id": letter_id, "letter_text": "Sample"},
+        json={"debt_letter_id": letter_id, "letter_token": LETTER_TOKEN, "letter_text": "Sample"},
         headers={"cf-connecting-ip": "198.51.100.125"},
     )
     assert resp.status_code == 403
@@ -118,7 +120,7 @@ def test_send_letter_allows_paid_matching_session(monkeypatch):
     )
     resp = client.post(
         "/api/collection-notice/send",
-        json={"debt_letter_id": letter_id, "letter_text": "Sample"},
+        json={"debt_letter_id": letter_id, "letter_token": LETTER_TOKEN, "letter_text": "Sample"},
         headers={"cf-connecting-ip": "198.51.100.13"},
     )
     assert resp.status_code == 200
@@ -144,7 +146,7 @@ def test_send_letter_auto_refunds_after_terminal_send_failure(monkeypatch):
     monkeypatch.setattr(api_module.payment_module, "issue_refund_for_checkout_session", _refund)
     resp = client.post(
         "/api/collection-notice/send",
-        json={"debt_letter_id": letter_id, "letter_text": "Sample"},
+        json={"debt_letter_id": letter_id, "letter_token": LETTER_TOKEN, "letter_text": "Sample"},
         headers={"cf-connecting-ip": "198.51.100.14"},
     )
     assert resp.status_code == 200

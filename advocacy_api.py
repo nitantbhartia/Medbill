@@ -272,6 +272,7 @@ async def set_override(request: Request, org_id: int, case_id: int):
 @router.get("/orgs/{org_id}/cases/{case_id}/overrides")
 async def get_overrides(request: Request, org_id: int, case_id: int):
     org_management.require_org_member(request, org_id)
+    advocacy.get_case(case_id, org_id)  # 404 unless the case belongs to this org
     overrides = advocacy.get_overrides(case_id)
     return JSONResponse({"status": "ok", "data": overrides})
 
