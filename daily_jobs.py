@@ -83,6 +83,7 @@ def _mail_loop() -> None:
     """People are told within a day that their letter is mailed or refunded, so those retries run every hour.
     A cancellation only has a few hours, so it is retried every few minutes."""
     last_hourly = time.monotonic()
+    phones_pending = True  # once soon after each start too, so frequent deploys don't keep putting it off
     while True:
         time.sleep(config.MAIL_CANCEL_RETRY_SECONDS)
         try:
@@ -90,9 +91,12 @@ def _mail_loop() -> None:
             if time.monotonic() - last_hourly >= config.MAIL_JOB_SECONDS:
                 last_hourly = time.monotonic()
                 mail_tracking.run_hourly()
-                _hospital_phones()
+                phones_pending = True
         except Exception:
             log.exception("Mail job failed")
+        if phones_pending:
+            phones_pending = False
+            _hospital_phones()
 
 
 def _hospital_phones() -> None:

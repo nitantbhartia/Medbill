@@ -83,3 +83,21 @@ def test_a_well_formed_zip_in_the_wrong_place_is_corrected_only_when_the_registr
             "SELECT facility_id, zip, phone FROM hospitals WHERE facility_id IN ('1942396585', '1902123581')").fetchall()}
     assert rows["1942396585"] == ("82520", "(307) 332-4420")
     assert rows["1902123581"][0] == "57212"
+
+
+def test_the_phone_batch_runs_soon_after_start(monkeypatch):
+    import daily_jobs
+    calls = []
+    ticks = iter(range(3))
+
+    def fake_sleep(_):
+        if next(ticks, None) is None:
+            raise SystemExit
+    monkeypatch.setattr(daily_jobs.time, "sleep", fake_sleep)
+    monkeypatch.setattr(daily_jobs.mail_tracking, "retry_cancellations", lambda: None)
+    monkeypatch.setattr(daily_jobs, "_hospital_phones", lambda: calls.append(1))
+    try:
+        daily_jobs._mail_loop()
+    except SystemExit:
+        pass
+    assert calls == [1]  # the first tick, not after an hour, and only once
