@@ -310,10 +310,24 @@ def repair_hospital_states() -> int:
     return fixed
 
 
+def normalize_zip(value) -> str | None:
+    """A ZIP as it's written: "34655.0" (read as a number) and "7030" (leading zero lost) become "34655" and "07030"."""
+    txt = re.sub(r"\.0+$", "", str(value or "").strip())
+    digits = re.sub(r"[^0-9]", "", txt)
+    if len(digits) in (3, 4) and digits == txt:
+        return digits.zfill(5)
+    if len(digits) == 5:
+        return digits
+    if len(digits) == 9:
+        return f"{digits[:5]}-{digits[5:]}"
+    return txt or None
+
+
 def upsert_hospital_row(row: dict) -> None:
     facility_id = normalize_facility_id(row.get("facility_id"))
     if not facility_id:
         return
+    row = {**row, "zip": normalize_zip(row.get("zip"))}
 
     state = normalize_state_code(row.get("state"), row.get("zip"))
     if not state:
@@ -356,7 +370,7 @@ def upsert_hospital_row(row: dict) -> None:
                 state=excluded.state,
                 zip=excluded.zip,
                 county=excluded.county,
-                phone=excluded.phone,
+                phone=COALESCE(NULLIF(excluded.phone, ''), hospitals.phone),
                 hospital_type=excluded.hospital_type,
                 ownership=excluded.ownership,
                 is_nonprofit=excluded.is_nonprofit,
@@ -415,7 +429,7 @@ def upsert_hospital_row(row: dict) -> None:
                 city_slug=excluded.city_slug,
                 zip=excluded.zip,
                 county=excluded.county,
-                phone=excluded.phone,
+                phone=COALESCE(NULLIF(excluded.phone, ''), facilities.phone),
                 facility_type='hospital',
                 ownership_type=COALESCE(excluded.ownership_type, facilities.ownership_type),
                 accepts_medicare=COALESCE(facilities.accepts_medicare, 1),
@@ -462,7 +476,7 @@ def upsert_hospital_row(row: dict) -> None:
                 state_slug=excluded.state_slug,
                 zip=excluded.zip,
                 county=excluded.county,
-                phone=excluded.phone,
+                phone=COALESCE(NULLIF(excluded.phone, ''), hospital_directory.phone),
                 hospital_type=excluded.hospital_type,
                 ownership=excluded.ownership,
                 emergency_services=excluded.emergency_services,
@@ -2454,13 +2468,12 @@ def _build_hospital_schema(hospital_d: dict, state_code: str) -> dict:
         "name": hospital_d.get("name", ""),
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": hospital_d.get("address") or "",
+            "streetAddress": display_street(hospital_d.get("address")),
             "addressLocality": hospital_d.get("city") or "",
             "addressRegion": state_code or "",
             "postalCode": hospital_d.get("zip") or "",
             "addressCountry": "US",
         },
-        "isAcceptingNewPatients": True,
     }
     if hospital_d.get("phone"):
         schema["telephone"] = hospital_d["phone"]
@@ -2469,9 +2482,9 @@ def _build_hospital_schema(hospital_d: dict, state_code: str) -> dict:
     lon = hospital_d.get("lon")
     if lat and lon:
         schema["geo"] = {"@type": "GeoCoordinates", "latitude": lat, "longitude": lon}
-    # CMS Hospital Compare sameAs link (facility_id is the CMS provider number)
-    facility_id = hospital_d.get("facility_id")
-    if facility_id:
+    # Care Compare link, only for a CMS certification number (6 characters); NPI-listed hospitals have none.
+    facility_id = str(hospital_d.get("facility_id") or "")
+    if len(facility_id) == 6:
         schema["sameAs"] = [
             f"https://www.medicare.gov/care-compare/details/hospital/{facility_id}",
         ]

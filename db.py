@@ -93,7 +93,10 @@ def _run_migrations(db):
             "evidence_json": "TEXT",
         },
     )
-    ensure_columns("hospitals", {"lat": "REAL", "lon": "REAL", "mrf_reliability": "TEXT"})
+    ensure_columns("hospitals", {"lat": "REAL", "lon": "REAL", "mrf_reliability": "TEXT", "phone_checked_at": "TIMESTAMP"})
+    # ZIPs stored as numbers ("34655.0") or without their leading zero ("7030") read wrong and match nothing.
+    db.execute("UPDATE hospitals SET zip = substr(zip, 1, instr(zip, '.') - 1) WHERE zip GLOB '[0-9][0-9][0-9]*.0*'")
+    db.execute("UPDATE hospitals SET zip = substr('00' || zip, -5) WHERE zip GLOB '[0-9][0-9][0-9]' OR zip GLOB '[0-9][0-9][0-9][0-9]'")
     ensure_columns("mobile_devices", {"account_id": "INTEGER", "data_improvement": "INTEGER DEFAULT 0", "inbound_token": "TEXT"})
     db.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_mobile_devices_inbound ON mobile_devices(inbound_token)")
     db.execute("CREATE INDEX IF NOT EXISTS idx_mobile_devices_account ON mobile_devices(account_id)")
