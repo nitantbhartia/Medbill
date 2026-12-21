@@ -28,13 +28,13 @@ from db import get_db
 log = logging.getLogger(__name__)
 
 ACTIVE_STATUSES = ("queued", "dialing", "menu", "holding", "human", "asking", "confirming", "connecting", "connected")
-STATE_TIMEZONES = {"CA": "America/Los_Angeles", "WA": "America/Los_Angeles", "OR": "America/Los_Angeles", "NV": "America/Los_Angeles",
-                   "AZ": "America/Phoenix", "UT": "America/Denver", "CO": "America/Denver", "NM": "America/Denver", "ID": "America/Boise",
-                   "MT": "America/Denver", "WY": "America/Denver", "TX": "America/Chicago", "IL": "America/Chicago",
-                   "NY": "America/New_York", "FL": "America/New_York", "PA": "America/New_York", "OH": "America/New_York",
-                   "GA": "America/New_York", "NC": "America/New_York", "MA": "America/New_York", "NJ": "America/New_York",
-                   "MI": "America/Detroit", "WI": "America/Chicago", "MN": "America/Chicago", "MO": "America/Chicago",
-                   "TN": "America/Chicago", "AL": "America/Chicago", "LA": "America/Chicago", "AK": "America/Anchorage", "HI": "Pacific/Honolulu"}
+STATE_TIMEZONES = {
+    **dict.fromkeys(("CA", "WA", "OR", "NV"), "America/Los_Angeles"), "AZ": "America/Phoenix", "ID": "America/Boise",
+    **dict.fromkeys(("UT", "CO", "NM", "MT", "WY"), "America/Denver"),
+    **dict.fromkeys(("TX", "IL", "WI", "MN", "MO", "TN", "AL", "LA", "AR", "IA", "KS", "MS", "NE", "ND", "SD", "OK"), "America/Chicago"),
+    **dict.fromkeys(("NY", "FL", "PA", "OH", "GA", "NC", "MA", "NJ", "VA", "MD", "DC", "DE", "CT", "RI", "NH", "VT", "ME", "WV", "SC", "KY"),
+                    "America/New_York"),
+    "MI": "America/Detroit", "IN": "America/Indiana/Indianapolis", "AK": "America/Anchorage", "HI": "Pacific/Honolulu", "PR": "America/Puerto_Rico"}
 DEFAULT_TIMEZONE = "America/Los_Angeles"
 
 
@@ -433,7 +433,7 @@ def finish(call_id: int, status: str, reason: str) -> None:
         db.execute("UPDATE hold_calls SET ended_at = CURRENT_TIMESTAMP, end_reason = ?, cost_cents = ? WHERE id = ?",
                    (reason, config.HOLD_CALL_COST_ESTIMATE_CENTS, call_id))
     log_status(call_id, status, reason)
-    if status in ("missed", "failed") and call.get("allowance") == "purchased":
+    if status not in ("connected", "found") and call.get("allowance") == "purchased":
         refund_credit(call["device_id"])
     _save_learning(call)
     with get_db() as db:

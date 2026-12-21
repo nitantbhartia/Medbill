@@ -92,8 +92,10 @@ def shop_for_procedure(
                 COALESCE(fbm.billing_grade, bm.billing_grade) AS billing_grade,
                 COALESCE(fbm.avg_markup, bm.avg_markup_vs_medicare) AS avg_markup
             FROM facilities f
-            LEFT JOIN hospital_prices hp ON hp.facility_id = f.facility_id AND hp.cpt_code = ?
-            LEFT JOIN procedure_prices pp ON pp.facility_id = f.facility_id AND pp.cpt_code = ?
+            LEFT JOIN hospital_prices hp ON hp.id = (SELECT id FROM hospital_prices WHERE facility_id = f.facility_id AND cpt_code = ?
+                                                     ORDER BY data_year DESC, id DESC LIMIT 1)
+            LEFT JOIN procedure_prices pp ON pp.id = (SELECT id FROM procedure_prices WHERE facility_id = f.facility_id AND cpt_code = ?
+                                                      ORDER BY data_year DESC, id DESC LIMIT 1)
             LEFT JOIN facility_billing_metrics fbm ON fbm.facility_id = f.facility_id
             LEFT JOIN billing_metrics bm ON bm.facility_id = f.facility_id
             WHERE (hp.gross_charge IS NOT NULL OR pp.gross_charge IS NOT NULL)

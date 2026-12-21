@@ -484,14 +484,14 @@ def charity_care_for_percent(fpl_pct: int, household_size: int, state: str | Non
     if fpl_pct <= 200:
         eligibility = "likely_full"
         message = (
-            f"At {fpl_pct}% of the Federal Poverty Level, you likely qualify for "
-            "full forgiveness of your hospital bill at most nonprofit hospitals."
+            f"At {fpl_pct}% of the Federal Poverty Level, you may qualify for "
+            "free care. Nonprofit hospitals must have an assistance policy, and many cover people at this level."
         )
     elif fpl_pct <= 300:
         eligibility = "likely_partial"
         message = (
-            f"At {fpl_pct}% of the Federal Poverty Level, you likely qualify for "
-            "a significant discount (50-75%) at most nonprofit hospitals."
+            f"At {fpl_pct}% of the Federal Poverty Level, you may qualify for "
+            "a discount. Nonprofit hospitals must have an assistance policy, and each sets its own limits."
         )
     elif fpl_pct <= 400:
         eligibility = "possible_partial"

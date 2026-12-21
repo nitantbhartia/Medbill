@@ -59,7 +59,7 @@ def surprise_bill_kinds(items: list[dict]) -> tuple[list[str], list[dict]]:
         kinds.append("emergency")
         lines += [item for item in items if (item.get("cpt_code") or "").strip().startswith(EMERGENCY_CODES)]
     air = [item for item in items if (item.get("cpt_code") or "").strip().upper() in AIR_AMBULANCE_CODES]
-    if air and (off_network or emergency):
+    if air and off_network:
         kinds.append("air_ambulance")
         lines += air
     ancillary = [item for item in items if _ancillary(item) and _line_out_of_network(item)]
