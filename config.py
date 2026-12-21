@@ -477,7 +477,7 @@ DIRECTORY_MIN_BILLS = 2
 DIRECTORY_MIN_DELIVERIES = 2
 ADDRESS_CALLS_PER_BILL = 3
 # Hospitals listed by NPI whose phone the hourly job looks up in the CMS NPI Registry.
-NPI_PHONE_BATCH = 150
+NPI_PHONE_BATCH = 800  # about 4 minutes at the registry pause; the gaps fill in a few hours, not a day
 ADDRESS_CALLS_PER_DEVICE_PER_DAY = 3
 # A reply after this many days is a different conversation, not an answer to the letter.
 REPLY_TIME_MAX_DAYS = 180
