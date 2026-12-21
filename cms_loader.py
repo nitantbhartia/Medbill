@@ -11,27 +11,23 @@ import zipfile
 from data_refresh import refresh_medicare_rates, refresh_opps_rates, refresh_ncci_edits
 
 
+# The NCCI practitioner edit pairs CMS publishes each quarter (January, April, July, October). Update both with
+# config.NCCI_EDITS_VERSION; production loads a new release once (hospital_bootstrap.ensure_current_ncci_edits).
+NCCI_QUARTER = "2026q4"
+NCCI_RELEASE = "v323r0"
+
 RAW_CMS_URLS_2026 = {
     "rvu26a.zip": "https://www.cms.gov/files/zip/rvu26a-updated-12-29-2025.zip",
     "opps_addendum_b_jan2026.zip": "https://www.cms.gov/files/zip/january-2026-opps-addendum-b.zip",
     # Blood tests and other lab work are paid on the Clinical Laboratory Fee Schedule, not the physician fee schedule.
     "clfs_2026q1.zip": "https://www.cms.gov/files/zip/26clabq1.zip",
-    "ncci_2026q1_pra_f1.zip": (
-        "https://www.cms.gov/files/zip/"
-        "medicare-ncci-2026q1-practitioner-ptp-edits-ccipra-v320r0-f1.zip"
-    ),
-    "ncci_2026q1_pra_f2.zip": (
-        "https://www.cms.gov/files/zip/"
-        "medicare-ncci-2026q1-practitioner-ptp-edits-ccipra-v320r0-f2.zip"
-    ),
-    "ncci_2026q1_pra_f3.zip": (
-        "https://www.cms.gov/files/zip/"
-        "medicare-ncci-2026q1-practitioner-ptp-edits-ccipra-v320r0-f3.zip"
-    ),
-    "ncci_2026q1_pra_f4.zip": (
-        "https://www.cms.gov/files/zip/"
-        "medicare-ncci-2026q1-practitioner-ptp-edits-ccipra-v320r0-f4.zip"
-    ),
+    **{
+        f"ncci_{NCCI_QUARTER}_pra_f{part}.zip": (
+            "https://www.cms.gov/files/zip/"
+            f"medicare-ncci-{NCCI_QUARTER}-practitioner-ptp-edits-ccipra-{NCCI_RELEASE}-f{part}.zip"
+        )
+        for part in range(1, 5)
+    },
 }
 
 
@@ -67,6 +63,46 @@ def download_cms_2026(raw_dir: str = "data/cms/raw") -> dict[str, str]:
             urlretrieve(url, dest)
         downloaded[filename] = str(dest)
     return downloaded
+
+
+NCCI_CSV_NAME = f"ncci_ptp_{NCCI_QUARTER}_practitioner.csv"
+
+
+def _extract_ncci(raw_path: Path) -> list[str]:
+    """The four practitioner edit-pair text files of the current release (the spreadsheets in the same ZIPs are skipped)."""
+    paths = []
+    for part in range(1, 5):
+        output_dir = raw_path / f"ncci_{NCCI_QUARTER}_f{part}"
+        output_dir.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(raw_path / f"ncci_{NCCI_QUARTER}_pra_f{part}.zip") as zf:
+            for member in zf.namelist():
+                name = Path(member).name
+                if name.lower() == f"ccipra-{NCCI_RELEASE}-f{part}.txt":
+                    target = output_dir / name
+                    with zf.open(member) as src, target.open("wb") as dst:
+                        dst.write(src.read())
+                    paths.append(str(target))
+    if len(paths) < 4:
+        raise FileNotFoundError(f"Could not find all 4 NCCI practitioner PTP TXT files for {NCCI_QUARTER}")
+    return sorted(paths)
+
+
+def refresh_ncci_release(raw_dir: str = "data/cms/raw", processed_dir: str = "data/cms/processed") -> int:
+    """Download, transform and load the current NCCI release on its own. Returns the number of edit pairs loaded."""
+    raw_path, processed_path = Path(raw_dir), Path(processed_dir)
+    raw_path.mkdir(parents=True, exist_ok=True)
+    for filename, url in RAW_CMS_URLS_2026.items():
+        if filename.startswith(f"ncci_{NCCI_QUARTER}_") and not (raw_path / filename).exists():
+            urlretrieve(url, raw_path / filename)
+    out = processed_path / NCCI_CSV_NAME
+    txt_paths = _extract_ncci(raw_path)
+    if build_ncci_ptp_csv(txt_paths, str(out)) == 0:
+        raise ValueError(f"The NCCI {NCCI_QUARTER} files held no edit pairs")
+    loaded = refresh_ncci_edits(str(out))
+    # About 340 MB of downloads and working files: nothing reads them again once the pairs are in the database.
+    for path in [*txt_paths, str(out), *(str(raw_path / f"ncci_{NCCI_QUARTER}_pra_f{part}.zip") for part in range(1, 5))]:
+        Path(path).unlink(missing_ok=True)
+    return loaded
 
 
 def _extract_zip(zip_path: Path, output_dir: Path) -> list[Path]:
@@ -277,10 +313,7 @@ def transform_cms_2026(
     # Extract ZIP sources to stable subdirs.
     extracted_rvu = _extract_zip(raw_path / "rvu26a.zip", raw_path / "rvu26a")
     _extract_zip(raw_path / "opps_addendum_b_jan2026.zip", raw_path / "opps_jan2026")
-    _extract_zip(raw_path / "ncci_2026q1_pra_f1.zip", raw_path / "ncci_pra_f1")
-    _extract_zip(raw_path / "ncci_2026q1_pra_f2.zip", raw_path / "ncci_pra_f2")
-    _extract_zip(raw_path / "ncci_2026q1_pra_f3.zip", raw_path / "ncci_pra_f3")
-    _extract_zip(raw_path / "ncci_2026q1_pra_f4.zip", raw_path / "ncci_pra_f4")
+    ncci_txt_paths = _extract_ncci(raw_path)
 
     pprrvu_candidates = [p for p in extracted_rvu if p.name.endswith("_Jan_nonQPP.csv")]
     if not pprrvu_candidates:
@@ -296,15 +329,10 @@ def transform_cms_2026(
     clfs_zip = raw_path / "clfs_2026q1.zip"
     clfs_csvs = [p for p in _extract_zip(clfs_zip, raw_path / "clfs_2026q1") if p.suffix.lower() == ".csv"] if clfs_zip.exists() else []
 
-    ncci_txt_paths = sorted(
-        str(p) for p in raw_path.glob("ncci_pra_f*/ccipra-v320r0-f*.[Tt][Xx][Tt]")
-    )
-    if len(ncci_txt_paths) < 4:
-        raise FileNotFoundError("Could not find all 4 NCCI practitioner PTP TXT files")
 
     medicare_out = processed_path / "medicare_pfs_2026.csv"
     opps_out = processed_path / "opps_rates_2026.csv"
-    ncci_out = processed_path / "ncci_ptp_2026q1_practitioner.csv"
+    ncci_out = processed_path / NCCI_CSV_NAME
 
     counts = {
         "medicare_rates": build_medicare_rates_csv_from_rvu(pprrvu_path, str(medicare_out), 2026),
@@ -320,7 +348,7 @@ def load_transformed_cms_2026(processed_dir: str = "data/cms/processed") -> dict
     processed_path = Path(processed_dir)
     medicare_csv = processed_path / "medicare_pfs_2026.csv"
     opps_csv = processed_path / "opps_rates_2026.csv"
-    ncci_csv = processed_path / "ncci_ptp_2026q1_practitioner.csv"
+    ncci_csv = processed_path / NCCI_CSV_NAME
 
     if not (medicare_csv.exists() and opps_csv.exists() and ncci_csv.exists()):
         raise FileNotFoundError("Expected transformed CSVs were not found in data/cms/processed")
@@ -332,16 +360,53 @@ def load_transformed_cms_2026(processed_dir: str = "data/cms/processed") -> dict
     }
 
 
+# Medically unlikely edits (most units of a code per patient per day), published quarterly with the NCCI edits.
+MUE_QUARTER = "2026-q4"
+MUE_VERSION = "2026 Q4"
+MUE_EFFECTIVE_DATE = "2026-10-01"
+MUE_TABLES = {
+    "practitioner": f"https://www.cms.gov/files/zip/medicare-ncci-{MUE_QUARTER}-practitioner-services-mue-table.zip",
+    "outpatient": f"https://www.cms.gov/files/zip/medicare-ncci-{MUE_QUARTER}-facility-outpatient-hospital-services-mue-table.zip",
+}
+
+
+def refresh_mue_release(raw_dir: str = "data/cms/raw") -> dict[str, int]:
+    """Download and load the current practitioner and outpatient hospital MUE tables. Returns limits loaded per setting."""
+    raw_path = Path(raw_dir)
+    raw_path.mkdir(parents=True, exist_ok=True)
+    loaded = {}
+    for setting, url in MUE_TABLES.items():
+        zip_path = raw_path / f"mue_{MUE_QUARTER}_{setting}.zip"
+        urlretrieve(url, zip_path)
+        with zipfile.ZipFile(zip_path) as zf:
+            member = next(m for m in zf.namelist() if m.lower().endswith(".csv"))
+            csv_path = raw_path / f"mue_{MUE_QUARTER}_{setting}.csv"
+            csv_path.write_bytes(zf.read(member))
+        try:
+            loaded[setting] = load_mue_limits(str(csv_path), setting, MUE_VERSION, MUE_EFFECTIVE_DATE)
+        finally:
+            csv_path.unlink(missing_ok=True)
+            zip_path.unlink(missing_ok=True)
+        if loaded[setting] < 1000:
+            raise ValueError(f"The {setting} MUE table held only {loaded[setting]} limits")
+    return loaded
+
+
 def load_mue_limits(csv_path: str, setting: str, version: str, effective_date: str) -> int:
     """Load a CMS medically unlikely edits file (practitioner, outpatient hospital or equipment) into mue_limits.
     The CSV has a header row with 'HCPCS/CPT Code' and a column whose name contains 'MUE Values'; lines above it are ignored."""
     from db import get_db
 
-    with open(csv_path, newline="", encoding="utf-8-sig") as handle:
+    # CMS's copyright notice above the table isn't UTF-8, and its header cell breaks the line ("HCPCS/\nCPT Code").
+    with open(csv_path, newline="", encoding="utf-8-sig", errors="replace") as handle:
         rows = list(csv.reader(handle))
-    header_index = next(i for i, row in enumerate(rows) if row and "HCPCS/CPT Code" in row[0])
+
+    def squash(text: str) -> str:
+        return "".join(text.split()).upper()
+
+    header_index = next(i for i, row in enumerate(rows) if row and squash(row[0]) == "HCPCS/CPTCODE")
     header = rows[header_index]
-    value_column = next(i for i, name in enumerate(header) if "MUE Values" in name)
+    value_column = next(i for i, name in enumerate(header) if "MUEVALUES" in squash(name))
     loaded = 0
     with get_db() as db:
         for row in rows[header_index + 1:]:

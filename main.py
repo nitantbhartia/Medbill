@@ -643,9 +643,13 @@ def _finish_startup() -> None:
     from seed_data import seed_if_empty
     seed_if_empty()
     import threading
-    from hospital_bootstrap import ensure_full_medicare_rates
+    from hospital_bootstrap import ensure_current_mue_limits, ensure_current_ncci_edits, ensure_full_medicare_rates
     if config.ENV == "production":
-        threading.Thread(target=ensure_full_medicare_rates, daemon=True).start()
+        def _cms_rates():
+            ensure_full_medicare_rates()
+            ensure_current_ncci_edits()
+            ensure_current_mue_limits()
+        threading.Thread(target=_cms_rates, daemon=True).start()
     # One-time regrade against Medicare's hospital rate; in the background so startup stays fast
     from hospital_bootstrap import apply_opps_benchmark_once
     def _regrade():

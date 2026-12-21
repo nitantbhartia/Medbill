@@ -7,9 +7,12 @@ MUE_URL = "https://www.cms.gov/medicare/coding-billing/national-correct-coding-i
 
 
 def mue_limit(code: str) -> tuple[int, str] | None:
-    """The highest daily limit CMS publishes for a code in any setting (the most generous, so flags stay conservative)."""
+    """The highest daily limit CMS publishes for a code in any setting (the most generous, so flags stay conservative),
+    from the newest quarter that lists the code: an older quarter's limit no longer applies."""
     with get_db() as db:
-        row = db.execute("SELECT max_units, version FROM mue_limits WHERE code = ? ORDER BY max_units DESC LIMIT 1", (code,)).fetchone()
+        row = db.execute(
+            "SELECT max_units, version FROM mue_limits WHERE code = ? "
+            "ORDER BY COALESCE(effective_date, '') DESC, max_units DESC LIMIT 1", (code,)).fetchone()
     return (row["max_units"], row["version"]) if row else None
 
 

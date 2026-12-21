@@ -11,6 +11,7 @@ Schedule:
   Hospital chargemasters    — check monthly
 """
 
+import itertools
 import logging
 import os
 from datetime import date
@@ -73,30 +74,31 @@ def refresh_ncci_edits(csv_path: str) -> int:
     """
     import csv
 
-    count = 0
-    rows = []
-    with open(csv_path, newline="", encoding="utf-8-sig") as f:
-        reader = csv.DictReader(f)
+    def edit_pairs(reader):
         for row in reader:
             try:
-                rows.append((
+                yield (
                     row["COLUMN_1"].strip(),
                     row["COLUMN_2"].strip(),
                     row.get("EFFECTIVE_DATE", "").strip() or None,
                     row.get("DELETION_DATE", "").strip() or None,
                     row.get("MODIFIER_INDICATOR", "").strip() or "0",
-                ))
-                count += 1
-            except (ValueError, KeyError) as e:
+                )
+            except (ValueError, KeyError, AttributeError) as e:
                 log.warning("Skipping bad NCCI row: %s — %s", row, e)
 
-    with get_db() as db:
-        db.executemany(
-            "INSERT OR REPLACE INTO ncci_edits "
-            "(column_1_code, column_2_code, effective_date, deletion_date, modifier_indicator) "
-            "VALUES (?, ?, ?, ?, ?)",
-            rows,
-        )
+    # Streamed in batches inside one transaction: a quarterly release is about 2.6 million pairs, too many to hold at once.
+    count = 0
+    with open(csv_path, newline="", encoding="utf-8-sig") as f, get_db() as db:
+        pairs = edit_pairs(csv.DictReader(f))
+        while batch := list(itertools.islice(pairs, 50_000)):
+            db.executemany(
+                "INSERT OR REPLACE INTO ncci_edits "
+                "(column_1_code, column_2_code, effective_date, deletion_date, modifier_indicator) "
+                "VALUES (?, ?, ?, ?, ?)",
+                batch,
+            )
+            count += len(batch)
 
     log.info("Loaded %d NCCI edits from %s", count, csv_path)
     return count

@@ -230,6 +230,50 @@ def ensure_full_medicare_rates() -> bool:
         return False
 
 
+def ensure_current_ncci_edits() -> bool:
+    """Load the current quarter's NCCI edit pairs once (cms_loader.NCCI_QUARTER). Without them, unbundling flags use
+    old pairs and are marked low-confidence as stale. Recorded in data_refresh_log. Returns True if it loaded."""
+    from cms_loader import NCCI_QUARTER, refresh_ncci_release
+    from hospital_seo import log_refresh
+
+    source = f"ncci_{NCCI_QUARTER}"
+    with get_db() as db:
+        done = db.execute(
+            "SELECT 1 FROM data_refresh_log WHERE source = ? AND status = 'success' LIMIT 1", (source,)
+        ).fetchone()
+    if done:
+        return False
+    try:
+        loaded = refresh_ncci_release()
+    except Exception as exc:
+        log.exception("Loading the NCCI %s edits failed; it will retry on the next deploy", NCCI_QUARTER)
+        log_refresh(source, 0, "error", str(exc)[:200])
+        return False
+    log_refresh(source, loaded, "success", config.NCCI_EDITS_VERSION)
+    log.warning("Loaded %s NCCI %s edit pairs", loaded, NCCI_QUARTER)
+    return True
+
+
+def ensure_current_mue_limits() -> bool:
+    """Load the current quarter's MUE tables once (cms_loader.MUE_QUARTER); quantity checks use them. Returns True if it loaded."""
+    from cms_loader import MUE_QUARTER, MUE_VERSION, refresh_mue_release
+    from hospital_seo import log_refresh
+
+    source = f"mue_{MUE_QUARTER}"
+    with get_db() as db:
+        if db.execute("SELECT 1 FROM data_refresh_log WHERE source = ? AND status = 'success' LIMIT 1", (source,)).fetchone():
+            return False
+    try:
+        loaded = refresh_mue_release()
+    except Exception as exc:
+        log.exception("Loading the MUE %s tables failed; it will retry on the next deploy", MUE_QUARTER)
+        log_refresh(source, 0, "error", str(exc)[:200])
+        return False
+    log_refresh(source, sum(loaded.values()), "success", MUE_VERSION)
+    log.warning("Loaded MUE %s limits: %s", MUE_QUARTER, loaded)
+    return True
+
+
 OPPS_BENCHMARK_SOURCE = "opps_benchmark_v4"  # v4: surgeons' fees no longer count as hospital prices
 
 
