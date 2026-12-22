@@ -39,10 +39,10 @@ def check_and_count(visitor_key: str, address_key: str, visitor_limit: int, addr
     with get_db() as db:
         db.execute("DELETE FROM scan_attempts WHERE created_at < datetime('now', '-2 days')")
         if _count(db, visitor_key) >= visitor_limit:
-            raise HTTPException(429, f"You've used your {visitor_limit} free bill checks for today. Please come back tomorrow, "
+            raise HTTPException(429, f"You've checked {visitor_limit} documents in the last 24 hours, which is the limit. Try again tomorrow, "
                                      "or email support@billkarma.app if you need more.")
         if _count(db, address_key) >= address_limit:
-            raise HTTPException(429, "Too many bill checks from this network today. Please try again tomorrow.")
+            raise HTTPException(429, "Too many checks from this network in the last 24 hours. Please try again tomorrow.")
         if _count(db, TOTAL_KEY) >= _total_limit(paid):
             log.error("Site-wide scan ceiling reached (%s in 24h); %sscans are refused until it clears", _total_limit(paid), "" if paid else "free ")
             raise HTTPException(503, "We're checking a lot of bills right now. Please try again in a few hours.")
@@ -58,7 +58,7 @@ def count_extra_read(address_key: str | None = None, address_limit: int = 0, pai
     """A follow-up read (an added insurance statement, a new statement to verify) counts against the address and the site."""
     with get_db() as db:
         if address_key and _count(db, address_key) >= address_limit:
-            raise HTTPException(429, "Too many bill checks from this network today. Please try again tomorrow.")
+            raise HTTPException(429, "Too many checks from this network in the last 24 hours. Please try again tomorrow.")
         if _count(db, TOTAL_KEY) >= _total_limit(paid):
             raise HTTPException(503, "We're checking a lot of bills right now. Please try again in a few hours.")
         db.executemany("INSERT INTO scan_attempts (key) VALUES (?)", [(key,) for key in (address_key, TOTAL_KEY) if key])

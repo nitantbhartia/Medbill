@@ -126,7 +126,7 @@ def build_request_letter(payload: dict, today: date | None = None) -> dict:
         "- the NDC number for any drug",
         "",
         "Please also include every payment and adjustment applied to the account, and a copy of the claim "
-        "(UB-04) sent to any insurer.",
+        "(UB-04 or CMS-1500) sent to any insurer.",
         "",
         on_behalf + f"These are billing records about {'the patient' if on_behalf else 'me'}. "
         "I am requesting them under the HIPAA right of access "
@@ -198,7 +198,7 @@ def for_bill(bill_id: int, today: date | None = None) -> dict | None:
     built = build_request_letter({
         "your_name": "[Your Name]",
         "your_address": "[Your Address]",
-        "hospital_name": provider or "Patient Financial Services",
+        "hospital_name": provider,
         "hospital_address": "[Hospital Address]",
         "account_number": bill["account_number"] or "",
         "service_dates": service,

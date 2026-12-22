@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from datetime import date, datetime
+from typing import NamedTuple
 
 from analyzer import get_bill_results
 from charge_summary import group_findings_by_charge
@@ -27,7 +28,31 @@ def _readable_date(value) -> str | None:
 
 def _proper(description: str) -> str:
     """Title-case a description word by word, leaving words that are already in capitals (CBC stays CBC, not Cbc)."""
-    return " ".join(word if word.isupper() else word.title() for word in description.split(" "))
+    return " ".join(word if word.isupper() or not word.islower() else word[:1].upper() + word[1:] for word in description.split(" "))
+
+
+class _When(NamedTuple):
+    """When a charge happened. A bill's own date is the day it was printed, so without a date on the line itself the letter
+    names the statement and never calls that date the day of care."""
+    label: str  # "Date of Service: September 14, 2026 | "
+    phrase: str  # " on September 14, 2026"
+
+
+def _when(line_date: str | None, statement_date: str | None) -> _When:
+    if line_date:
+        return _When(f"Date of Service: {line_date} | ", f" on {line_date}")
+    if statement_date:
+        return _When(f"Statement date: {statement_date} | ", f" on the statement dated {statement_date}")
+    return _When("", "")
+
+
+def _named(cpt: str, desc: str) -> str:
+    """'code 71046 (Chest X-ray)', or only the description when the line has no code. HCPCS codes like J1885 aren't CPT codes."""
+    return f"code {cpt} ({_proper(desc)})" if cpt and cpt != "N/A" else _proper(desc)
+
+
+def _listed(items: list[str]) -> str:
+    return items[0] if len(items) == 1 else f"{', '.join(items[:-1])} and {items[-1]}"
 
 
 def build_dispute_letter(
@@ -62,9 +87,9 @@ def build_dispute_letter(
 
     bill = dict(bill)
     provider = bill.get("provider_name") or "[Hospital/Provider Name]"
-    service_date = _readable_date(bill.get("bill_date")) or "[Date of Service]"
+    statement_date = _readable_date(bill.get("bill_date"))
     import dispute_timeline
-    today = dispute_timeline.today().strftime("%B %d, %Y")
+    today = _readable_date(dispute_timeline.today().isoformat())
 
     rows = [row for row in rows if row["finding_type"] != "price_info"]  # information, never in a letter
     if not rows:
@@ -80,20 +105,23 @@ def build_dispute_letter(
         billed = float(li.get("charged_amount") or 0.0)
         medicare = float(detail.get("medicare_rate") or 0.0)
         finding_type = row["finding_type"] or "pricing"
-        line_date = _readable_date(li.get("date_of_service")) or service_date
-        if line_date not in dates:
+        line_date = _readable_date(li.get("date_of_service"))
+        if line_date and line_date not in dates:
             dates.append(line_date)
+        when = _when(line_date, statement_date)
         worth_asking = row["severity"] in ("low", "informational") or finding_type in ("quantity_question", "upcoding")
         if worth_asking and finding_type not in ("eob_mismatch", "upcoding", "bill_above_eob", "no_surprises_act"):
-            paragraphs.append(_request_paragraph(finding_type, cpt, desc, billed, line_date))
+            paragraphs.append(_request_paragraph(finding_type, cpt, desc, billed, when))
         else:
             cited = {} if whole_bill_cited and finding_type == "eob_mismatch" else bill
-            paragraphs.append(_finding_paragraph(finding_type, cpt, desc, billed, medicare, line_date, detail, cited))
+            paragraphs.append(_finding_paragraph(finding_type, cpt, desc, billed, medicare, when, detail, cited))
 
     body = "\n\n".join(f"  {i+1}. {p}" for i, p in enumerate(paragraphs))
     sources = _source_footnotes(rows)
-    known = [day for day in dates if not day.startswith("[")] or dates
-    services = known[0] if len(known) == 1 else f"{', '.join(known[:-1])} and {known[-1]}"
+    services = _listed(dates) if dates else statement_date or "[Date of Service]"
+    statement_only = not dates and statement_date
+    dated_line = f"Statement date: {services}" if statement_only else f"Date{'s' if len(dates) > 1 else ''} of Service: {services}"
+    received = f"services billed on the statement dated {services}" if statement_only else f"services received on {services}"
 
     letter = (
         f"{today}\n\n"
@@ -104,10 +132,10 @@ def build_dispute_letter(
         f"{provider}\n"
         f"[Hospital Address]\n\n"
         f"Re: Formal Billing Dispute — Account: {account_number}\n"
-        f"    Date{'s' if len(known) > 1 else ''} of Service: {services}\n\n"
+        f"    {dated_line}\n\n"
         f"Dear {provider} Billing Department,\n\n"
-        f"I am writing to formally dispute the following charges on my account "
-        f"({account_number}) for services received on {services}. "
+        f"I dispute the following charges on my account "
+        f"({account_number}) for {received}. "
         f"I have reviewed my bill and checked its charges against published Medicare rates and "
         f"billing rules. "
         f"I am requesting a formal billing review and written response within 30 days.\n\n"
@@ -131,13 +159,12 @@ def build_dispute_letter(
         f"{requestor_name}\n"
         f"[Your Signature]\n\n"
         f"{sources}"
-        f"Enclosures: Itemized bill, EOB (if applicable)"
-    )
+    ).rstrip()
 
     return {
         "letter": letter,
         "provider": provider,
-        "service_date": service_date,
+        "service_date": services,
         "account_number": account_number,
         **_disputed_totals(bill_id, [row["id"] for row in rows]),
     }
@@ -173,7 +200,7 @@ def _finding_paragraph(
     desc: str,
     billed: float,
     medicare: float,
-    service_date: str,
+    when: _When,
     detail: dict,
     bill: dict | None = None,
 ) -> str:
@@ -183,25 +210,25 @@ def _finding_paragraph(
     markup = round(billed / medicare, 1) if medicare and billed else None
 
     if finding_type == "eob_mismatch":
-        return _eob_paragraph(cpt, desc, billed_fmt, service_date, bill or {})
+        return _eob_paragraph(cpt, desc, billed_fmt, when, bill or {})
 
     if finding_type in ("duplicate", "duplicate_charge"):
         count = len(detail["duplicate_of"]) + 1 if detail.get("duplicate_of") else int(detail.get("duplicate_count") or 2)
         return (
-            f"DUPLICATE BILLING — CPT {cpt} ({_proper(desc)})\n"
-            f"     Date of Service: {service_date} | Charge: {billed_fmt}\n\n"
-            f"     I was charged {count} times for {desc.lower()} (CPT {cpt}) on {service_date}. Please send the "
-            f"documentation that supports more than one billing on that date. Please remove the duplicate if there "
+            f"DUPLICATE BILLING — {_named(cpt, desc)}\n"
+            f"     {when.label}Charge: {billed_fmt}\n\n"
+            f"     I was charged {count} times for {desc}{f' (code {cpt})' if cpt != 'N/A' else ''}{when.phrase}. Please send the "
+            f"documentation that supports more than one billing on that {'date' if when.label.startswith('Date') else 'statement'}. Please remove the duplicate if there "
             f"is none, keeping only the charges your records support."
         )
 
     if finding_type in ("unbundling", "ncci"):
         bundled = detail.get("bundled_code") or ""
-        bundled_note = f" when CPT {bundled} applies" if bundled else ""
+        bundled_note = f" when code {bundled} applies" if bundled else ""
         return (
-            f"POSSIBLE UNBUNDLING — CPT {cpt} ({_proper(desc)})\n"
-            f"     Date of Service: {service_date} | Charge: {billed_fmt}\n\n"
-            f"     CMS National Correct Coding Initiative (NCCI) edits indicate that CPT {cpt} "
+            f"POSSIBLE UNBUNDLING — {_named(cpt, desc)}\n"
+            f"     {when.label}Charge: {billed_fmt}\n\n"
+            f"     CMS National Correct Coding Initiative (NCCI) edits indicate that code {cpt} "
             f"is not normally billed separately{bundled_note}. These codes are bundled under Medicare "
             f"billing rules and usually do not appear as separate line items. I am requesting "
             f"correction or removal of this charge in accordance with NCCI guidelines."
@@ -210,9 +237,9 @@ def _finding_paragraph(
     if finding_type == "upcoding":
         level = detail.get("billed_level") or {"99284": 4, "99285": 5}.get(cpt, "")
         return (
-            f"ER VISIT LEVEL — CPT {cpt} ({_proper(desc)})\n"
-            f"     Date of Service: {service_date} | Charge: {billed_fmt}\n\n"
-            f"     Please send the documentation that supports a level {level} visit. I am asking for the "
+            f"ER VISIT LEVEL — {_named(cpt, desc)}\n"
+            f"     {when.label}Charge: {billed_fmt}\n\n"
+            f"     Please send the documentation that supports {f'a level {level} visit' if level else 'the visit level billed'}. I am asking for the "
             f"records that show why this level was assigned."
         )
 
@@ -226,23 +253,23 @@ def _finding_paragraph(
     units = int(detail.get("units") or 1)
     medicare_line = (
         f"The current Medicare rate for {f'{units} units of ' if units > 1 else ''}this procedure is {medicare_fmt}"
-        f"{f', representing a {markup}x markup' if markup else ''}. "
+        f"{f', which makes this charge {markup} times the Medicare rate' if markup else ''}. "
         if medicare_fmt
         else ""
     )
     return (
-        f"CHARGE ABOVE MEDICARE BENCHMARK — CPT {cpt} ({_proper(desc)})\n"
-        f"     Date of Service: {service_date} | Charge: {billed_fmt}\n\n"
+        f"CHARGE ABOVE MEDICARE BENCHMARK — {_named(cpt, desc)}\n"
+        f"     {when.label}Charge: {billed_fmt}\n\n"
         f"     {medicare_line}"
         f"I am requesting a review and adjustment of this charge to a rate consistent "
         f"with recognized Medicare reimbursement benchmarks."
     )
 
 
-def _request_paragraph(finding_type: str, cpt: str, desc: str, billed: float, service_date: str) -> str:
+def _request_paragraph(finding_type: str, cpt: str, desc: str, billed: float, when: _When) -> str:
     """A finding that is worth asking about is phrased as a request for an explanation, never as an accusation."""
     billed_fmt = f"${billed:,.2f}" if billed else "[charge]"
-    head = f"REQUEST FOR EXPLANATION \u2014 CPT {cpt} ({_proper(desc)})\n     Date of Service: {service_date} | Charge: {billed_fmt}\n\n     "
+    head = f"REQUEST FOR EXPLANATION \u2014 {_named(cpt, desc)}\n     {when.label}Charge: {billed_fmt}\n\n     "
     if finding_type in ("duplicate", "duplicate_charge"):
         return head + ("This service appears more than once on the same day. Please explain, or provide documentation that it was "
                        "repeated (a repeat test is normally shown with modifier 91). If it was billed in error, please remove the extra charge.")
@@ -281,7 +308,7 @@ def _above_eob_paragraph(facts: dict, bill: dict) -> str:
         return head + ("My insurer's Explanation of Benefits (EOB) shows that I owe less than this bill asks for. Please correct "
                        "my balance to match my insurer's determination.")
     eob_date = facts.get("eob_date") or bill.get("eob_date")
-    dated = f" dated {eob_date}" if eob_date else ""
+    dated = f" dated {_readable_date(eob_date)}" if eob_date else ""
     return head + (
         f"My insurer's Explanation of Benefits (EOB){dated} shows my responsibility for this care as ${owed:,.2f}. This bill "
         f"asks me to pay ${billed_owes:,.2f}, which is ${billed_owes - owed:,.2f} more. If you are in my plan's network, you "
@@ -291,13 +318,13 @@ def _above_eob_paragraph(facts: dict, bill: dict) -> str:
     )
 
 
-def _eob_paragraph(cpt: str, desc: str, billed_fmt: str, service_date: str, bill: dict) -> str:
+def _eob_paragraph(cpt: str, desc: str, billed_fmt: str, when: _When, bill: dict) -> str:
     owed, billed_owes = bill.get("eob_patient_owes"), bill.get("total_patient_owes")
-    head = f"BALANCE DOES NOT MATCH MY INSURANCE STATEMENT \u2014 CPT {cpt} ({_proper(desc)})\n     Date of Service: {service_date} | Charge: {billed_fmt}\n\n     "
+    head = f"BALANCE DOES NOT MATCH MY INSURANCE STATEMENT \u2014 {_named(cpt, desc)}\n     {when.label}Charge: {billed_fmt}\n\n     "
     if owed is None or billed_owes is None:
         return head + ("My Explanation of Benefits (EOB) does not agree with the amount on this bill. I am requesting "
                        "that the balance be corrected to match my insurer's determination.")
-    dated = f" dated {bill['eob_date']}" if bill.get("eob_date") else ""
+    dated = f" dated {_readable_date(bill['eob_date'])}" if bill.get("eob_date") else ""
     return head + (f"My insurer's Explanation of Benefits (EOB){dated} shows that I owe ${owed:,.2f}. This bill asks me to "
                    f"pay ${billed_owes:,.2f}. I am requesting that the balance be corrected to match my insurer's "
                    f"determination, and that the difference of ${billed_owes - owed:,.2f} be removed from my account.")
@@ -326,9 +353,10 @@ def build_appeal_letter(
 
     bill = dict(bill)
     provider = bill.get("provider_name") or "[Hospital/Provider Name]"
-    service_date = _readable_date(bill.get("bill_date")) or "[Date of Service]"
+    statement_date = _readable_date(bill.get("bill_date"))
+    service_date = statement_date or "[Date of Service]"
     import dispute_timeline
-    today = dispute_timeline.today().strftime("%B %d, %Y")
+    today = _readable_date(dispute_timeline.today().isoformat())
 
     issues = []
     total_disputed = 0.0
@@ -340,7 +368,7 @@ def build_appeal_letter(
         billed = float(li.get("charged_amount") or 0.0)
         savings = float(row["potential_savings"] or 0.0)
         total_disputed += savings
-        issues.append(f"CPT {cpt} ({_proper(desc)}) — billed ${billed:,.2f}, potential overcharge ${savings:,.2f}")
+        issues.append(f"{_named(cpt, desc)} — billed ${billed:,.2f}, potential overcharge ${savings:,.2f}")
 
     issues_text = "\n".join(f"  {i+1}. {issue}" for i, issue in enumerate(issues))
 
@@ -355,20 +383,19 @@ def build_appeal_letter(
         f"Re: Appeal of Claim Denial\n"
         f"    Policy Number: {policy_number}\n"
         f"    Provider: {provider}\n"
-        f"    Date of Service: {service_date}\n\n"
+        f"    {'Statement date' if statement_date else 'Date of Service'}: {service_date}\n\n"
         f"Dear Appeals Department,\n\n"
         f"I am writing to formally appeal the denial of my claim for services received "
-        f"at {provider} on {service_date}. After reviewing my Explanation of Benefits and "
+        f"at {provider}{f', billed on the statement dated {statement_date}' if statement_date else f' on {service_date}'}. After reviewing my Explanation of Benefits and "
         f"the itemized bill, I believe the following charges were improperly processed or denied:\n\n"
         f"{issues_text}\n\n"
         f"I am requesting that you:\n"
-        f"  1. Re-review this claim with the supporting documentation enclosed.\n"
+        f"  1. Review this claim again in full.\n"
         f"  2. Provide a detailed written explanation if the denial is upheld.\n"
         f"  3. Process any eligible charges for reimbursement.\n\n"
         f"Under my policy and applicable state insurance regulations, I have the right to "
         f"appeal claim denials. If this internal appeal is denied, I reserve the right to "
         f"request an external review by an independent reviewer.\n\n"
-        f"Enclosed: Itemized bill, Explanation of Benefits, and supporting documentation.\n\n"
         f"Please respond within 30 days as required.\n\n"
         f"Sincerely,\n\n"
         f"{requestor_name}\n"
@@ -398,13 +425,13 @@ def build_phone_script(bill_id: int) -> str | None:
 
     bill = dict(bill)
     provider = bill.get("provider_name") or "the provider"
-    service_date = _readable_date(bill.get("bill_date")) or "your date of service"
+    statement_date = _readable_date(bill.get("bill_date"))
 
     # Errors on the bill come first, so the call opens with the strongest points; price questions follow.
     errors_first = {"duplicate", "duplicate_charge", "unbundling", "ncci", "eob_mismatch"}
     rows = sorted(rows, key=lambda row: (row["finding_type"] not in errors_first))
 
-    finding_scripts = []
+    finding_scripts, dates = [], []
     for row in rows:
         detail = json.loads(row["details"] or "{}")
         li = detail.get("line_item") or {}
@@ -415,8 +442,10 @@ def build_phone_script(bill_id: int) -> str | None:
         finding_type = row["finding_type"] or "pricing"
         if finding_type == "price_info":
             continue
-        block = _phone_finding_block(finding_type, cpt, desc, billed, medicare,
-                                     _readable_date(li.get("date_of_service")) or service_date)
+        line_date = _readable_date(li.get("date_of_service"))
+        if line_date and line_date not in dates:
+            dates.append(line_date)
+        block = _phone_finding_block(finding_type, cpt, desc, billed, medicare, _when(line_date, statement_date))
         reply = reply_for(detail.get("innocent_reason"))
         if reply:
             block += f'\n\nThey may say: {reply["may_say"]}\nWhat to say back: "{reply["say_back"]}"'
@@ -425,19 +454,27 @@ def build_phone_script(bill_id: int) -> str | None:
     findings_text = "\n\n".join(finding_scripts)
 
     withdrawn = report_recheck.withdrawn_items_for_sent_letter(bill_id)
-    withdrawn_line = (f"WITHDRAW THESE ITEMS\n{'─' * 50}\nWe no longer think this charge was an error, and your letter named it: "
-                      f"{', '.join(withdrawn)}. Tell them you withdraw that item.\n\n") if withdrawn else ""
+    were, named, those = (("this charge was an error", "it", "that item") if len(withdrawn) == 1
+                          else ("these charges were errors", "them", "those items"))
+    withdrawn_line = (f"WITHDRAW THESE ITEMS\n{'─' * 50}\nWe no longer think {were}, and your letter named {named}: "
+                      f"{', '.join(withdrawn)}. Tell them you withdraw {those}.\n\n") if withdrawn else ""
+    if dates:
+        have, about = f"the date{'s' if len(dates) > 1 else ''} of service ({_listed(dates)})", f"for services on {_listed(dates)}"
+    elif statement_date:
+        have, about = f"your bill (dated {statement_date})", f"dated {statement_date}"
+    else:
+        have, about = "your date of service", "for services on [your date of service]"
 
     return (
         withdrawn_line +
         f"BEFORE YOU CALL\n"
         f"{'─' * 50}\n"
-        f"Have ready: your account number, the date of service ({service_date}), and this script.\n"
+        f"Have ready: your account number, {have}, and this script.\n"
         f"Ask to speak with: a billing specialist, not general customer service.\n\n"
         f"OPENING\n"
         f"{'─' * 50}\n"
         f'"Hi, my name is [your name] and I\'m calling about a bill from {provider} '
-        f'for services on {service_date}. My account number is [your account number]. '
+        f'{about}. My account number is [your account number]. '
         f"I've reviewed my itemized bill and I'd like to request a formal billing review "
         f'for some specific charges."\n\n'
         f"FOR EACH DISPUTED CHARGE\n"
@@ -460,7 +497,7 @@ def build_phone_script(bill_id: int) -> str | None:
 
 
 def _phone_finding_block(
-    finding_type: str, cpt: str, desc: str, billed: float, medicare: float, service_date: str
+    finding_type: str, cpt: str, desc: str, billed: float, medicare: float, when: _When
 ) -> str:
     billed_fmt = f"${billed:,.2f}" if billed else "[charge amount]"
     medicare_fmt = f"${medicare:,.2f}" if medicare else None
@@ -472,24 +509,21 @@ def _phone_finding_block(
                 'statement, or tell me why it\'s different? Is a payment from my insurer still being posted?"')
 
     opening = (
-        f'"On {service_date}, I was billed {billed_fmt} for CPT code {cpt} '
-        f"({_proper(desc)}). "
+        f'"{when.phrase[1:2].upper() + when.phrase[2:] + ", " if when.phrase else ""}I was billed {billed_fmt} for {_named(cpt, desc)}. '
     )
 
     if finding_type in ("duplicate", "duplicate_charge"):
         detail = (
-            f"This code appears more than once on the same date — I'd like to understand "
-            f"the clinical justification for billing it multiple times. Can you review that?"
+            "This is on my bill more than once for the same day. Can you tell me why, or take the extra one off?"
         )
     elif finding_type in ("unbundling", "ncci"):
         detail = (
-            f"CMS coding guidelines indicate this code shouldn't be billed separately under "
-            f"NCCI rules. Can you have your coding team check this?"
+            "Medicare's coding rules, called NCCI edits, usually count this code as part of another one on my bill. "
+            "Can your coding team check it?"
         )
     elif finding_type == "upcoding":
         detail = (
-            f"Can you pull the clinical notes from that visit? I'd like to understand "
-            f"what documentation supports the complexity level assigned to this code."
+            "Can you check my chart and tell me why this visit was billed at this level?"
         )
     else:
         medicare_note = f"The Medicare rate for this procedure is {medicare_fmt}. " if medicare_fmt else ""

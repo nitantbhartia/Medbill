@@ -115,9 +115,8 @@ def followup_body(patient_name: str, account_number: str, followup_number: int, 
         f"We have not received a written response to our dispute letter sent on behalf of "
         f"our client. We respectfully request a written acknowledgment and resolution "
         f"within 7 business days.\n\n"
-        f"Under CMS billing guidelines and applicable state law, patients have the right "
-        f"to receive a written response to billing disputes. If we do not receive a response, "
-        f"we will proceed with filing a complaint with the appropriate regulatory authorities.\n\n"
+        f"Please send a written answer to the dispute. If we don't receive one, the patient may "
+        f"file a complaint with the state and federal offices that oversee hospital billing.\n\n"
         f"Please respond in writing to disputes@billkarma.app, referencing case #{case_id}.\n\n"
         f"BillKarma Patient Advocacy\ndisputes@billkarma.app"
     )

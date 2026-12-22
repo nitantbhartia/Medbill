@@ -217,7 +217,7 @@ def clean_edits(payload: dict) -> dict:
             if value in (None, ""):
                 value = None
             elif not _date(value):
-                raise ValueError("Use a date like 2026-11-20.")
+                raise ValueError("Choose a date.")
             elif key != "printed_deadline" and _date(value) > _today():
                 raise ValueError("That date is in the future.")
         elif key == "amount_denied":
@@ -308,8 +308,19 @@ def delete(appeal_id: int) -> None:
 
 
 def delete_for_device(device_id: str) -> None:
-    """Everything this device owns, and its place as a helper on other people's appeals."""
+    """Everything this device owns, and its place as a helper on other people's appeals. Letters not printed yet are stopped and
+    refunded, as when one appeal is deleted."""
+    import lob_client
+    import mail_orders
     for case in owned_by(device_id):
+        for order in mail_orders_for(case["id"]):
+            mail_orders.move(order, ("awaiting_payment",), "expired")
+            if order["status"] in mail_orders.IN_PROGRESS:
+                mail_orders.move(order, ("submitting",), "submitting", cancel_requested_at=mail_orders.stamp())
+                try:
+                    mail_orders.cancel(order)
+                except lob_client.LobUnavailable:
+                    pass  # already with the printer: it goes out, but we keep nothing
         delete(case["id"])
     with get_db() as db:
         db.execute("DELETE FROM appeal_helpers WHERE device_id = ?", (device_id,))
@@ -347,7 +358,7 @@ def delivery_problem(mail: dict | None, sent: bool) -> str | None:
     if not mail or sent:
         return None
     if mail.get("status") == "returned":
-        return "The post office returned your letter. Check the address, or fax it."
+        return "The post office returned your letter. Check the address and send it again, or fax it yourself."
     if mail.get("status") in ("refund_pending", "refunded"):
         what = "Your fax didn't go through" if mail.get("channel") == "fax" else "Your letter wasn't mailed"
         back = "Your included mailing is back." if mail.get("amount_cents") == 0 else "Your payment is being refunded." if mail.get("status") == "refund_pending" else "Your payment was refunded."
@@ -358,8 +369,7 @@ def delivery_problem(mail: dict | None, sent: bool) -> str | None:
 def _send_title(case: dict) -> str:
     if not case.get("is_final_decision"):
         return "Send your appeal"
-    return {"medicaid": "Ask for a fair hearing", "medicare": "Ask for a reconsideration",
-            "medicare_advantage": "Confirm your case was sent on"}.get(case.get("plan_type"), "Ask for an independent review")
+    return "Confirm your case was sent on" if case.get("plan_type") == "medicare_advantage" else "Ask for an independent review"
 
 
 def _steps(case: dict, appeal_by: date | None, mail: dict | None) -> tuple[list[dict], dict]:

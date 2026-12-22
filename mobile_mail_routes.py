@@ -54,6 +54,9 @@ def _open_bill(device_id: str, bill_id: int, kind: str | None = None) -> dict:
         return dict(db.execute("SELECT * FROM bills WHERE id = ?", (bill_id,)).fetchone())
 
 
+FIELD_NAMES = {"name": "name", "line1": "street address", "line2": "apartment or suite", "city": "city", "state": "state", "zip": "ZIP code"}
+
+
 def _address(payload, who: str) -> dict:
     """Structured fields only, so a suite is never lost."""
     if not isinstance(payload, dict):
@@ -61,9 +64,9 @@ def _address(payload, who: str) -> dict:
     address = {field: " ".join(str(payload.get(field) or "").split()) for field in ADDRESS_FIELDS}
     for field, limit in ADDRESS_FIELDS.items():
         if len(address[field]) > limit:
-            raise HTTPException(400, f"{who} {field} can be at most {limit} characters")
+            raise HTTPException(400, f"{who} {FIELD_NAMES[field]} can be at most {limit} characters.")
         if not address[field] and field != "line2":
-            raise HTTPException(400, f"{who} {field} is missing")
+            raise HTTPException(400, f"{who} {FIELD_NAMES[field]} is missing.")
     address["state"] = address["state"].upper()
     if not re.fullmatch(r"[A-Z]{2}", address["state"]) or not re.fullmatch(r"\d{5}(-\d{4})?", address["zip"]):
         raise HTTPException(400, f"{who} address needs a two-letter state and a ZIP code")
@@ -215,7 +218,7 @@ def check_address(request: Request, payload: dict, device_id: str = Depends(mobi
     """Nothing is stored. The address goes to Lob, so the person must have agreed first."""
     _require_enabled()
     if payload.get("agreed_to_share") is not True:
-        raise HTTPException(400, "The person must agree before an address is shared with Lob")
+        raise HTTPException(400, "Tap Agree and continue first.")
     _require_a_mailable_bill(device_id, payload.get("kind"))
     if not _check_rate_limit(f"m-mail-check:{device_id}", config.MAIL_CHECKS_PER_HOUR):
         raise HTTPException(429, "Too many address checks. Try again later.")
@@ -269,7 +272,7 @@ def _refuse_unmailable(bill_id: int, device_id: str, payload: dict) -> None:
     elif dispute_timeline.is_being_mailed(bill_id):
         raise HTTPException(409, "A letter for this bill is already being mailed.")
     if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
-        raise HTTPException(429, f"You can mail {config.MAIL_LETTERS_PER_DAY} letters a day.")
+        raise HTTPException(429, f"You can mail up to {config.MAIL_LETTERS_PER_DAY} letters a day. Try again tomorrow.")
 
 
 @router.post("/api/m/bills/{bill_id}/mail-orders")
@@ -376,7 +379,7 @@ def create_collector_order(payload: dict, device_id: str = Depends(mobile_auth.d
     if payload.get("consent_version") != config.MAIL_CONSENT_VERSION:
         raise HTTPException(400, "Update the app to mail a letter.")
     if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
-        raise HTTPException(429, f"You can mail {config.MAIL_LETTERS_PER_DAY} letters a day.")
+        raise HTTPException(429, f"You can mail up to {config.MAIL_LETTERS_PER_DAY} letters a day. Try again tomorrow.")
     if not _check_rate_limit(f"m-mail-order:{device_id}", config.MAIL_CHECKS_PER_HOUR):
         raise HTTPException(429, "Too many tries. Try again later.")
     text, sender, recipient = _collector_letter(payload)

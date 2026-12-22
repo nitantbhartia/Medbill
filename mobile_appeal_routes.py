@@ -382,7 +382,7 @@ def add_event(appeal_id: int, payload: dict, device_id: str = Depends(mobile_aut
     try:
         on = date.fromisoformat(str(payload.get("on") or device_appeals._today().isoformat())[:10])
     except ValueError as exc:
-        raise HTTPException(400, "Use a date like 2026-12-09.") from exc
+        raise HTTPException(400, "Choose a date.") from exc
     if on > device_appeals._today() + timedelta(days=1):  # a day of slack for time zones east of the US day
         raise HTTPException(400, "That date is in the future.")
     try:
@@ -598,7 +598,7 @@ def create_order(request: Request, appeal_id: int, payload: dict, device_id: str
     if any(order["status"] in mail_orders.IN_PROGRESS for order in device_appeals.mail_orders_for(appeal_id)):
         raise HTTPException(409, "This appeal is already being mailed.")
     if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
-        raise HTTPException(429, f"You can mail {config.MAIL_LETTERS_PER_DAY} letters a day.")
+        raise HTTPException(429, f"You can mail up to {config.MAIL_LETTERS_PER_DAY} letters a day. Try again tomorrow.")
     if not _check_rate_limit(f"m-mail-order:{device_id}", config.MAIL_CHECKS_PER_HOUR):
         raise HTTPException(429, "Too many tries. Try again later.")
     text, sender, recipient, chosen, pages = _paper(case, payload)
@@ -694,7 +694,7 @@ def create_fax_order(appeal_id: int, payload: dict, device_id: str = Depends(mob
     if any(order["status"] in mail_orders.IN_PROGRESS for order in device_appeals.mail_orders_for(appeal_id)):
         raise HTTPException(409, "This appeal is already on its way.")
     if mail_orders.mailed_today(device_id) >= config.MAIL_LETTERS_PER_DAY:
-        raise HTTPException(429, f"You can send {config.MAIL_LETTERS_PER_DAY} letters a day.")
+        raise HTTPException(429, f"You can send up to {config.MAIL_LETTERS_PER_DAY} letters a day. Try again tomorrow.")
     if not _check_rate_limit(f"m-fax-order:{device_id}", config.MAIL_CHECKS_PER_HOUR):
         raise HTTPException(429, "Too many tries. Try again later.")
     text, to, chosen, pages = _fax_paper(case, payload)
