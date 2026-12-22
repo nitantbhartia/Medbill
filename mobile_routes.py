@@ -16,6 +16,7 @@ from api import _check_rate_limit, _request_client_key
 from compliance import delete_bill_data, log_audit, record_consent
 from db import get_db
 from hospital_seo import _display_city, _display_name, state_display_name
+from procedure_pages import _haversine_miles, get_zip_latlon
 
 router = APIRouter(prefix="/api/m")
 
@@ -111,6 +112,34 @@ def _search_terms(query: str) -> list[tuple[str, ...]]:
         if text == phrase or text.startswith(phrase + " "):
             text = filed + text[len(phrase):]
     return [SEARCH_WORDS.get(word, (word,)) for word in text.split()][:6]
+
+
+@router.get("/hospitals/near")
+async def hospitals_near(zip: str = "", device_id: str = Depends(mobile_auth.device_from_request)):
+    """The hospitals closest to a ZIP code, nearest first, so most people can tap theirs instead of typing it."""
+    if not ZIP_PATTERN.fullmatch(zip):
+        raise HTTPException(400, "zip must be a 5-digit US ZIP code")
+    if not _check_rate_limit(f"m-search:{device_id}", config.MOBILE_SEARCHES_PER_HOUR):
+        raise HTTPException(429, "Too many searches. Try again in a bit.")
+    here = get_zip_latlon(zip)
+    if not here:
+        return ok({"hospitals": []})
+    reach = config.PRICE_LIST_RADIUS_MILES / 69 + 0.1  # degrees of latitude, a little generous; the miles below decide
+    with get_db() as db:
+        rows = db.execute(
+            "SELECT facility_id, name, city, state, lat, lon FROM listed_hospitals "
+            "WHERE lat BETWEEN ? AND ? AND lon IS NOT NULL", (here[0] - reach, here[0] + reach)).fetchall()
+    near = sorted(((_haversine_miles(*here, row["lat"], row["lon"]), row) for row in rows), key=lambda pair: (pair[0], pair[1]["name"]))
+    return ok({"hospitals": [
+        {
+            "facility_id": row["facility_id"],
+            "name": _display_name(row["name"], row["facility_id"]),
+            "city": _display_city(row["city"]),
+            "state": state_display_name(row["state"]),
+            "miles": round(miles, 1),
+        }
+        for miles, row in near if miles <= config.PRICE_LIST_RADIUS_MILES
+    ][:config.MOBILE_NEARBY_HOSPITALS]})
 
 
 @router.get("/hospitals/search")
