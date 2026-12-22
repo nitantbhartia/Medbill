@@ -442,9 +442,9 @@ def unlock(appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.d
     if not _check_rate_limit(f"m-unlock:{device_id}", config.UNLOCK_TRIES_PER_HOUR):
         raise HTTPException(429, "Too many tries. Try again in an hour. You won't be charged twice.")
     transaction = payload.get("transaction_id")
-    mobile_purchases.unlock_appeal(device_id, appeal_id, str(transaction) if transaction else None)
+    used = mobile_purchases.unlock_appeal(device_id, appeal_id, str(transaction) if transaction else None)
     log_audit(action="appeal_unlocked", resource_type="device_appeal", resource_id=str(appeal_id))
-    return ok(device_appeals.view(_case(device_id, appeal_id)))
+    return ok({**device_appeals.view(_case(device_id, appeal_id)), "purchase_unused": not used})
 
 
 def _chosen_files(appeal_id: int, ids) -> list[dict]:

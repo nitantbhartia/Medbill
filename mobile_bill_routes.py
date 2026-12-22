@@ -21,6 +21,7 @@ import own_price
 import report
 import mobile_purchases
 import mobile_view
+import scan_claims
 import scan_limits
 import scan_pipeline
 import scanner
@@ -41,7 +42,7 @@ async def _read_pages(pages: list[UploadFile]) -> list[tuple[bytes, str]]:
     for page in pages:
         mime = page.content_type or ""
         if mime not in ALLOWED_MIME_TYPES:
-            raise HTTPException(400, "That file isn't a photo or a PDF. Send photos of the pages, or a PDF.")
+            raise HTTPException(400, "That file isn't a photo or a PDF. Send photos of the pages, or a PDF.", headers=_code("file_type"))
         data = await page.read()
         if len(data) > max_bytes:
             raise HTTPException(400, f"One of those pages is larger than {config.MAX_UPLOAD_SIZE_MB} MB. Take a new photo of it, or send fewer pages.")
@@ -71,11 +72,62 @@ def _read_error(what: str, exc: Exception) -> str:
     return text if text.startswith(USER_FACING_PREFIXES) else f"We couldn't read that {what}. Try clearer photos."
 
 
+def _code(name: str) -> dict:
+    """What kind of refusal this is, next to the sentence for the person: the app offers a different way on for each."""
+    return {"X-Error-Code": name}
+
+
+def _read_error_code(detail: str) -> str:
+    return "no_charges" if detail == scan_pipeline.NO_CHARGES else "file_type" if detail.startswith("That file") else "unreadable"
+
+
 def _remember_bill_type(device_id: str, extracted: dict) -> None:
     """Bill type is no longer asked: it comes from the codes, and never overwrites an answer the user gave."""
     with get_db() as db:
         db.execute("UPDATE mobile_devices SET bill_type = ? WHERE device_id = ? AND bill_type IS NULL",
                    (infer_bill_type(extracted.get("line_items") or []), device_id))
+
+
+def _read_and_keep(device_id: str, scan_id: str, images, zip_code: str, eob_images, text_layer: str) -> tuple[int, dict, dict]:
+    """Read the bill and hand it to this device. All in one worker thread, so a phone that hangs up while we read still finds
+    its bill, counted once."""
+    bill_id, extracted, analysis = scan_pipeline.run_scan(
+        images, zip_code, None, None, eob_images or None, eob_observations.consented(device_id), text_layer, _input_kind(images, text_layer))
+    grant_bill_access(device_id, bill_id)
+    if scan_id:
+        scan_claims.finish(device_id, scan_id, bill_id)
+    _remember_bill_type(device_id, extracted)
+    mobile_accounts.share_bill_with_account(device_id, bill_id)
+    scan_limits.count_success(f"device:{device_id}")
+    log_audit(
+        action="mobile_scan", resource_type="bill", resource_id=str(bill_id), bill_id=bill_id,
+        metadata={"findings": analysis.get("total_findings", 0), "pages": len(images)},
+    )
+    return bill_id, extracted, analysis
+
+
+async def _scan_once(request: Request, device_id: str, scan_id: str, pages, eob_pages, zip_code: str, text_layer: str) -> dict:
+    if not _check_rate_limit(f"m-scan:{device_id}"):
+        raise HTTPException(429, "That's a lot of scans in an hour. Wait a bit, then try again.")
+    images = await _read_pages(pages)
+    eob_images = await _read_pages(eob_pages)
+    scan_limits.check_and_count(f"device:{device_id}", f"device-ip:{_request_client_key(request)}",
+                                config.SCAN_DAILY_LIMIT_PER_DEVICE, config.SCAN_DAILY_LIMIT_PER_DEVICE_IP, paid=contributors.has_paid(device_id))
+    try:
+        bill_id, extracted, _ = await scan_pipeline.in_background(_read_and_keep, device_id, scan_id, images, zip_code, eob_images, text_layer)
+    except scanner.ScannerNotConfigured as exc:
+        raise HTTPException(503, "Bill reading is unavailable right now. Please try again later.") from exc
+    except ValueError as exc:
+        detail = _read_error("bill", exc)
+        code = _read_error_code(detail)
+        if scan_id:
+            scan_claims.fail(device_id, scan_id, 400, detail, code)
+        raise HTTPException(400, detail, headers=_code(code)) from exc
+    except scan_pipeline.AnalysisFailed as exc:
+        raise HTTPException(500, "We read your bill but couldn't check it. Try again in a minute.") from exc
+    view = mobile_view.build_bill_view(bill_id, device_id)
+    view["extraction_quality"] = (extracted.get("_extraction_meta") or {}).get("quality_score")
+    return view
 
 
 @router.post("/scan")
@@ -85,40 +137,25 @@ async def scan(
     zip_code: str = Form(...),
     eob_pages: list[UploadFile] = File(default=[]),
     text_layer: str = Form(default=""),
+    scan_id: str = Form(default=""),
     device_id: str = Depends(mobile_auth.device_from_request),
 ):
     if not pages or len(pages) > config.MOBILE_SCAN_MAX_PAGES:
         raise HTTPException(400, f"Send between 1 and {config.MOBILE_SCAN_MAX_PAGES} pages.")
     if not re.fullmatch(r"\d{5}", zip_code.strip()):
         raise HTTPException(400, "zip_code must be a 5-digit US ZIP code")
-    if not _check_rate_limit(f"m-scan:{device_id}"):
-        raise HTTPException(429, "That's a lot of scans in an hour. Wait a bit, then try again.")
     if len(eob_pages) > config.MOBILE_SCAN_MAX_PAGES:
         raise HTTPException(400, f"Send at most {config.MOBILE_SCAN_MAX_PAGES} insurance statement pages.")
-    images = await _read_pages(pages)
-    eob_images = await _read_pages(eob_pages)
-    scan_limits.check_and_count(f"device:{device_id}", f"device-ip:{_request_client_key(request)}",
-                                config.SCAN_DAILY_LIMIT_PER_DEVICE, config.SCAN_DAILY_LIMIT_PER_DEVICE_IP, paid=contributors.has_paid(device_id))
+    scan_id = scan_claims.valid(scan_id)
+    if not scan_id:  # app versions before scan ids
+        return ok(await _scan_once(request, device_id, "", pages, eob_pages, zip_code.strip(), text_layer))
+    already = await scan_claims.claim(device_id, scan_id)
+    if already is not None:
+        return ok(mobile_view.build_bill_view(already, device_id))
     try:
-        bill_id, extracted, analysis = await scan_pipeline.in_background(scan_pipeline.run_scan, images, zip_code.strip(), None, None, eob_images or None, eob_observations.consented(device_id),
-                                                           text_layer, _input_kind(images, text_layer))
-    except scanner.ScannerNotConfigured as exc:
-        raise HTTPException(503, "Bill reading is unavailable right now. Please try again later.") from exc
-    except ValueError as exc:
-        raise HTTPException(400, _read_error("bill", exc)) from exc
-    except scan_pipeline.AnalysisFailed as exc:
-        raise HTTPException(500, "We read your bill but couldn't check it. Try again in a minute.") from exc
-    grant_bill_access(device_id, bill_id)
-    _remember_bill_type(device_id, extracted)
-    mobile_accounts.share_bill_with_account(device_id, bill_id)
-    scan_limits.count_success(f"device:{device_id}")
-    log_audit(
-        action="mobile_scan", resource_type="bill", resource_id=str(bill_id), bill_id=bill_id,
-        metadata={"findings": analysis.get("total_findings", 0), "pages": len(images)},
-    )
-    view = mobile_view.build_bill_view(bill_id, device_id)
-    view["extraction_quality"] = (extracted.get("_extraction_meta") or {}).get("quality_score")
-    return ok(view)
+        return ok(await _scan_once(request, device_id, scan_id, pages, eob_pages, zip_code.strip(), text_layer))
+    finally:
+        scan_claims.release(device_id, scan_id)  # only if nothing came of it, so the same scan can be tried again
 
 
 @router.get("/bills")
