@@ -37,15 +37,15 @@ register("cancer-treatment-billing", {
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
-        <li><a href="#who-bills">Who bills you during cancer treatment</a></li>
-        <li><a href="#treatment-billing">How billing works across treatment types</a></li>
-        <li><a href="#medicare-coverage">Medicare cancer billing advantages</a></li>
-        <li><a href="#oral-parity">Oral chemotherapy parity laws</a></li>
-        <li><a href="#prior-auth">Prior authorization through treatment</a></li>
-        <li><a href="#financial-assistance">Financial assistance for cancer patients</a></li>
-        <li><a href="#appeals">Appealing denied cancer treatments</a></li>
-        <li><a href="#faq">Frequently asked questions</a></li>
-        <li><a href="#sources">Sources</a></li>
+        <li><a href="#types-of-billing">Types of cancer treatment billing</a></li>
+        <li><a href="#cost-breakdown">The cost breakdown</a></li>
+        <li><a href="#common-codes">Common cancer CPT and J-codes</a></li>
+        <li><a href="#copay-accumulators">Copay accumulator programs</a></li>
+        <li><a href="#financial-assistance">Financial assistance resources</a></li>
+        <li><a href="#bill-example">Reading a chemotherapy bill</a></li>
+        <li><a href="#340b-pricing">340B drug pricing</a></li>
+        <li><a href="#clinical-trials">Clinical trials and cost savings</a></li>
+        <li><a href="#faqs">Frequently asked questions</a></li>
     </ol>
 </nav>
 

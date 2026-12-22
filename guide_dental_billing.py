@@ -44,7 +44,6 @@ register("understanding-dental-billing", {
         <li><a href="#fight-overcharges">How to fight dental overcharges</a></li>
         <li><a href="#save-money">5 ways to save on dental care</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
-        <li><a href="#sources">Sources</a></li>
     </ol>
 </nav>
 

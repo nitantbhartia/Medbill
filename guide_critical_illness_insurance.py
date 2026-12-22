@@ -45,7 +45,6 @@ register("critical-illness-insurance", {
         <li><a href="#compare">Comparing to hospital indemnity and accident insurance</a></li>
         <li><a href="#how-to-buy">How to buy and what to look for</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
-        <li><a href="#sources">Sources</a></li>
     </ol>
 </nav>
 

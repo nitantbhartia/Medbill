@@ -50,7 +50,6 @@ register("medical-billing-advocate", {
         <li><a href="#red-flags">Red flags to avoid</a></li>
         <li><a href="#diy-vs-advocate">DIY vs. hiring vs. BillKarma</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
-        <li><a href="#sources">Sources</a></li>
     </ol>
 </nav>
 

@@ -45,7 +45,6 @@ register("rhinoplasty-covered-by-insurance", {
         <li><a href="#prior-auth">Prior authorization and the appeal process</a></li>
         <li><a href="#billing-errors">Common billing errors to watch for</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
-        <li><a href="#sources">Sources</a></li>
     </ol>
 </nav>
 

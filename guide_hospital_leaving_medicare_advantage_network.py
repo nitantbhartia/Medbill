@@ -4,9 +4,9 @@ from guides import register
 
 register("hospital-leaving-medicare-advantage-network", {
     "title": "Hospital Leaving Your Medicare Advantage Plan? 2027 Steps",
-    "meta_description": "If your hospital is leaving your Medicare Advantage network, you can switch plans by Dec. 7, ask about a special enrollment period, and still get ER care.",
+    "meta_description": "If your hospital is leaving your Medicare Advantage network, you can switch once from January 1 to March 31, ask about a special enrollment period, and still get ER care.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-21",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -16,7 +16,7 @@ register("hospital-leaving-medicare-advantage-network", {
         },
         {
             "q": "Can I switch Medicare Advantage plans because my hospital left the network?",
-            "a": "Yes, during Open Enrollment (October 15 to December 7), with new coverage on January 1. MA members can also make one change from January 1 to March 31. A special enrollment period applies only if CMS decides the network change is significant; your plan will tell you if so."
+            "a": "Yes. Medicare Advantage members can make one change from January 1 to March 31. Open Enrollment runs October 15 to December 7 each year, with new coverage on January 1. A special enrollment period applies only if CMS decides the network change is significant; your plan will tell you if so."
         },
         {
             "q": "Will my Medicare Advantage plan cover an emergency at an out-of-network hospital?",
@@ -36,7 +36,7 @@ register("hospital-leaving-medicare-advantage-network", {
         },
     ],
     "body": f"""
-<p class="lead">In October 2026, trade press reported that dozens of health systems are ending contracts with at least one Medicare Advantage insurer, some starting January 1, 2027. If your hospital is on that list, you can still switch plans until December 7, your plan has to warn you in writing before the hospital leaves, and emergency care stays covered at in-network cost sharing at any hospital.</p>
+<p class="lead">In October 2026, trade press reported that dozens of health systems are ending contracts with at least one Medicare Advantage insurer, some starting January 1, 2027. If your hospital is on that list, you can switch to another plan, or back to Original Medicare, once between January 1 and March 31. Your plan has to warn you in writing before the hospital leaves, and emergency care stays covered at in-network cost sharing at any hospital.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -47,7 +47,7 @@ register("hospital-leaving-medicare-advantage-network", {
         <li><a href="#emergency">Emergency care is still covered</a></li>
         <li><a href="#hmo-ppo">HMO vs. PPO: what out of network costs you</a></li>
         <li><a href="#options">Your options: switching plans and special enrollment</a></li>
-        <li><a href="#before-dec-7">What to do before December 7</a></li>
+        <li><a href="#before-dec-7">What to do now</a></li>
         <li><a href="#already-billed">If you already got an out-of-network bill</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
@@ -68,7 +68,7 @@ register("hospital-leaving-medicare-advantage-network", {
     <li><strong>Before January 1:</strong> nothing changes. Care before the contract ends is billed in network.</li>
     <li><strong>After the hospital leaves:</strong> planned care there may cost much more (PPO) or may not be covered at all (HMO).</li>
     <li><strong>Emergencies:</strong> stay covered at your in-network cost sharing, at any hospital.</li>
-    <li><strong>Deadline:</strong> Open Enrollment ends December 7, 2026.</li>
+    <li><strong>Your next chance to switch:</strong> Open Enrollment closed December 7, 2026. Medicare Advantage members can make one change from January 1 to March 31, 2027.</li>
 </ul>
 
 <h2 id="notice">3. What your plan must tell you, and when</h2>
@@ -175,14 +175,14 @@ register("hospital-leaving-medicare-advantage-network", {
 
 <p><strong>If you switch to a new MA plan mid-treatment:</strong> 42 CFR 422.112(b)(8) requires the new plan to give at least a 90-day transition for an active course of treatment, even if an out-of-network provider gives the care. Ask the new plan how it applies to you.</p>
 
-<h2 id="before-dec-7">7. What to do before December 7</h2>
+<h2 id="before-dec-7">7. What to do now</h2>
 
 <ol>
     <li><strong>Confirm the news.</strong> Call your plan and the hospital. Ask: &ldquo;Will you be in network for my plan on January 1, 2027?&rdquo; Write down the date, name and answer.</li>
     <li><strong>List what matters most.</strong> Your hospital, doctors, specialists, dialysis center and drugs.</li>
     <li><strong>Compare plans on Medicare Plan Finder</strong> at Medicare.gov/plan-compare. Enter your drugs and pharmacies for more accurate costs.</li>
     <li><strong>Check each provider in each plan.</strong> Use the plan&rsquo;s provider directory, then call the provider&rsquo;s office to confirm. Our guide on <a href="/guides/how-to-check-doctor-in-network/">how to check if a doctor is in network</a> walks through it.</li>
-    <li><strong>Enroll by December 7.</strong> Keep the confirmation.</li>
+    <li><strong>Switch between January 1 and March 31</strong> if you need to. Coverage starts the first of the month after the plan gets your request. Keep the confirmation.</li>
     <li><strong>Schedule planned care wisely.</strong> If your hospital is in network until December 31, ask your doctor whether a planned procedure or test can safely happen before then.</li>
 </ol>
 
@@ -217,11 +217,7 @@ register("hospital-leaving-medicare-advantage-network", {
     <tbody>
         <tr>
             <td>Got a letter that your hospital leaves January 1, 2027</td>
-            <td>Compare plans and switch by December 7, 2026</td>
-        </tr>
-        <tr>
-            <td>Missed December 7 and already in an MA plan</td>
-            <td>One change from January 1 to March 31</td>
+            <td>Compare plans now; make one change from January 1 to March 31</td>
         </tr>
         <tr>
             <td>Plan or Medicare says you qualify for a special enrollment period</td>
@@ -255,7 +251,7 @@ register("hospital-leaving-medicare-advantage-network", {
     </div>
     <div class="faq-item">
         <h3>Can I switch Medicare Advantage plans because my hospital left the network?</h3>
-        <p>Yes, during Open Enrollment (October 15 to December 7), with new coverage on January 1. MA members can also make one change from January 1 to March 31. A special enrollment period applies only if CMS decides the network change is significant; your plan will tell you if so.</p>
+        <p>Yes. Medicare Advantage members can make one change from January 1 to March 31. Open Enrollment runs October 15 to December 7 each year, with new coverage on January 1. A special enrollment period applies only if CMS decides the network change is significant; your plan will tell you if so.</p>
     </div>
     <div class="faq-item">
         <h3>Will my Medicare Advantage plan cover an emergency at an out-of-network hospital?</h3>

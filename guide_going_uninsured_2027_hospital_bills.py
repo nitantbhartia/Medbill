@@ -6,7 +6,7 @@ register("going-uninsured-2027-hospital-bills", {
     "title": "Going Uninsured in 2027? What to Know About Hospital Bills",
     "meta_description": "Thinking of going uninsured in 2027? Check premium help first, then know your hospital rights: ER screening, cost estimates, charity care and Medicaid.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-21",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -20,7 +20,7 @@ register("going-uninsured-2027-hospital-bills", {
         },
         {
             "q": "What is the deadline to get coverage starting January 1, 2027?",
-            "a": "On HealthCare.gov, pick a plan by December 15, 2026; open enrollment ends January 15, 2027. State marketplaces can differ: Covered California requires a plan by December 31 for January 1 coverage. After open enrollment, you generally need a qualifying life event.",
+            "a": "HealthCare.gov lists December 15, 2026 as the last day to pick a plan that starts January 1, and January 15, 2027 as the end of open enrollment, for a February 1 start. Both dates were reported to be moving later, so check the site. State marketplaces can differ: Covered California requires a plan by December 31 for January 1 coverage. After open enrollment, you generally need a qualifying life event.",
         },
         {
             "q": "Can I get a cost estimate before scheduled care if I'm uninsured?",
@@ -74,8 +74,8 @@ register("going-uninsured-2027-hospital-bills", {
 <p><strong>Deadlines on HealthCare.gov.</strong></p>
 <ul>
     <li>November 1, 2026: open enrollment began.</li>
-    <li>December 15, 2026: last day to pick a plan for coverage starting January 1, 2027.</li>
-    <li>January 15, 2027: open enrollment ends. After that, you generally need a qualifying life event (such as losing other coverage) for a Special Enrollment Period.</li>
+    <li>December 15, 2026: the listed last day to pick a plan that starts January 1, 2027. That day Reuters, citing the Wall Street Journal, <a href="https://kelo.com/2026/12/15/trump-administration-will-extend-affordable-care-act-enrollment-period-wsj-reports/" target="_blank" rel="noopener">reported</a> that the government will move it to December 22, so check HealthCare.gov now.</li>
+    <li>January 15, 2027: open enrollment ends, for coverage that starts February 1. The same report says this will move to the end of January. After that, you generally need a qualifying life event (such as losing other coverage) for a Special Enrollment Period.</li>
 </ul>
 
 <p><strong>State marketplaces can differ.</strong> For example, Covered California runs open enrollment through January 31, 2027, but you must pick a plan by December 31 for coverage starting January 1.</p>
@@ -234,7 +234,7 @@ register("going-uninsured-2027-hospital-bills", {
     </div>
     <div class="faq-item">
         <h3>What is the deadline to get coverage starting January 1, 2027?</h3>
-        <p>On HealthCare.gov, pick a plan by December 15, 2026; open enrollment ends January 15, 2027. State marketplaces can differ: Covered California requires a plan by December 31 for January 1 coverage. After open enrollment, you generally need a qualifying life event.</p>
+        <p>HealthCare.gov lists December 15, 2026 as the last day to pick a plan that starts January 1, and January 15, 2027 as the end of open enrollment, for a February 1 start. Both dates were reported to be moving later, so check the site. State marketplaces can differ: Covered California requires a plan by December 31 for January 1 coverage. After open enrollment, you generally need a qualifying life event.</p>
     </div>
     <div class="faq-item">
         <h3>Can I get a cost estimate before scheduled care if I&rsquo;m uninsured?</h3>
