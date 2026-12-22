@@ -257,6 +257,14 @@ main .bk-crumbs a:hover, main .bk-crumbs a:not([class]):hover { color: var(--ink
 .bk-home-hero h1 .bk-hl { position: relative; z-index: -1; }
 .bk-drop-hint { color: var(--muted); font-size: 15px; }
 .bk-found { margin: 0; padding: 32px; background: var(--paper); border: 1px solid var(--rule-strong); border-radius: var(--r-card); box-shadow: var(--shadow-paper); }
+.bk-found-hero { position: relative; margin-top: 60px; }
+.bk-buddy { position: absolute; right: 28px; bottom: calc(100% - 5px); width: 104px; height: auto; pointer-events: none; }
+.bk-buddy-body { transform-origin: 100px 176px; animation: bk-buddy-breathe 3.4s ease-in-out infinite; }
+.bk-buddy-arm { transform-origin: 148px 128px; animation: bk-buddy-wave 7s ease-in-out .8s infinite; }
+.bk-buddy-eyes { transform-origin: 100px 93px; animation: bk-buddy-blink 4.3s linear infinite; }
+@keyframes bk-buddy-breathe { 50% { transform: scale(1.012, .982) rotate(1.2deg); } }
+@keyframes bk-buddy-wave { 0%, 22%, 100% { transform: none; } 4%, 12% { transform: rotate(-16deg); } 8%, 16% { transform: rotate(14deg); } }
+@keyframes bk-buddy-blink { 0%, 95%, 100% { transform: none; } 97.5% { transform: scaleY(.1); } }
 .bk-found figcaption { font-size: 14px; color: var(--muted); }
 .bk-found-total { margin: 20px 0 24px; font-size: clamp(24px, 2.6vw, 32px); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
 .bk-found-total .bk-hl { display: table; margin: 0 0 8px; font-size: 1.7em; line-height: 1.15; padding: 0 12px; }
@@ -332,6 +340,8 @@ main .bk-crumbs a:hover, main .bk-crumbs a:not([class]):hover { color: var(--ink
 
 @media (max-width: 900px) {
     .bk-home-hero { gap: 40px; padding-top: 36px; padding-bottom: 56px; }
+    .bk-found-hero { margin-top: 44px; }
+    .bk-buddy { width: 88px; right: 20px; }
     .bk-home-section { padding-top: 64px; }
     .bk-findings, .bk-price { grid-template-columns: 1fr; }
     .bk-price { gap: 28px; }

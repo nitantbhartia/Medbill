@@ -1,0 +1,32 @@
+{# The character from the iPhone app (Design/BuddyDrawing.swift), waving. Decoration only: screen readers skip it. #}
+<svg class="bk-buddy" width="104" height="110" viewBox="30 40 170 180" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <defs><clipPath id="buddy-page"><path d="M46 176V72q0-20 20-20h68q20 0 20 20v104l-9 11-9-11-9 11-9-11-9 11-9-11-9 11-9-11-9 11-9-11-9 11z"/></clipPath></defs>
+    {% for x in (79, 121) %}
+    <path d="M{{ x }} 178V208" stroke="#0E1726" stroke-width="11"/><path d="M{{ x }} 178V208" stroke="#147A52" stroke-width="5"/>
+    {% endfor %}
+    {% for d in ("M79 210H68", "M121 210H132") %}
+    <path d="{{ d }}" stroke="#0E1726" stroke-width="16"/><path d="{{ d }}" stroke="#FF7A5C" stroke-width="9.5"/>
+    {% endfor %}
+    <g class="bk-buddy-body">
+        <path d="M52 128Q29 148 39 168" stroke="#0E1726" stroke-width="11"/><path d="M52 128Q29 148 39 168" stroke="#147A52" stroke-width="5"/>
+        <circle cx="39" cy="168" r="7.5" fill="#26A671" stroke="#0E1726" stroke-width="3.5"/>
+        <g class="bk-buddy-arm">
+            <path d="M148 128Q172 122 176 94" stroke="#0E1726" stroke-width="11"/><path d="M148 128Q172 122 176 94" stroke="#147A52" stroke-width="5"/>
+            <circle cx="176" cy="94" r="7.5" fill="#26A671" stroke="#0E1726" stroke-width="3.5"/>
+        </g>
+        <g clip-path="url(#buddy-page)">
+            <path d="M40 40h120v160H40z" fill="#BEF0D4"/><path d="M147 40v160" stroke="#96DEB8" stroke-width="15" stroke-linecap="butt"/>
+        </g>
+        <path d="M66.5 149.5H133.5" stroke="#FFE14D" stroke-width="13"/>
+        <path d="M68.5 149.5H103.5M121.5 149.5H131.5" stroke="#0E1726" stroke-width="5"/>
+        <path d="M68.5 165.5H115.5" stroke="#0E1726" stroke-opacity=".18" stroke-width="5"/>
+        <path d="M46 176V72q0-20 20-20h68q20 0 20 20v104l-9 11-9-11-9 11-9-11-9 11-9-11-9 11-9-11-9 11-9-11-9 11z" stroke="#0E1726" stroke-width="5"/>
+        <g class="bk-buddy-eyes">
+            <ellipse cx="79" cy="93" rx="7.5" ry="10.5" fill="#0E1726"/><circle cx="81" cy="88.5" r="2.7" fill="#fff"/>
+            <ellipse cx="121" cy="93" rx="7.5" ry="10.5" fill="#0E1726"/><circle cx="123" cy="88.5" r="2.7" fill="#fff"/>
+        </g>
+        <ellipse cx="60" cy="113" rx="7" ry="4" fill="#FF9E8C" fill-opacity=".75"/><ellipse cx="140" cy="113" rx="7" ry="4" fill="#FF9E8C" fill-opacity=".75"/>
+        <path d="M88 112Q100 114 112 112C111 124 89 124 88 112Z" fill="#0E1726" stroke="#0E1726" stroke-width="3"/>
+        <path d="M95 118.5Q100 115.5 105 118.5Q100 121.5 95 118.5Z" fill="#ED6154"/>
+    </g>
+</svg>

@@ -69,3 +69,8 @@ def test_results_page_explains_in_spanish_that_the_letter_is_english(monkeypatch
     assert "En español:" in html
     monkeypatch.setattr(config, "ES_PAGES_ENABLED", False)
     assert "la carta de disputa está escrita en inglés" not in client.get(f"/results/{bill_id}").text
+
+
+def test_landing_character_is_decoration_only():
+    text = _home()
+    assert text.count('class="bk-buddy"') == 1 and '<svg class="bk-buddy" width="104" height="110" viewBox="30 40 170 180" aria-hidden="true"' in text
