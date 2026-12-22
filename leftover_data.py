@@ -13,7 +13,6 @@ DEVICE_TABLES = {
     "hold_calls": "Hold calls",
     "hold_call_credits": "Hold call credits",
     "inbound_mail_log": "Forwarded email log",
-    "inbound_notes": "Notes about emailed bills",
 }
 
 
