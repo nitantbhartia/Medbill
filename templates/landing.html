@@ -25,7 +25,8 @@
         {% endif %}
     </div>
 
-    <figure class="bk-found" aria-label="Example result">
+    <figure class="bk-found bk-found-hero" aria-label="Example result">
+        {% include "_buddy.html" %}
         <figcaption>Example of a full report: ER visit for a sprained ankle, billed at ${{ "{:,.0f}".format(example.total) }}</figcaption>
         <p class="bk-found-total"><span class="bk-hl">${{ "{:,.0f}".format(example.flagged_total) }}</span> worth questioning</p>
         <ul>
