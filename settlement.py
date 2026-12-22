@@ -78,7 +78,8 @@ def _valid(outcome: str, balance, settled) -> tuple[float, float | None]:
     return float(balance), None
 
 
-def record(key: str | None, outcome: str, balance, settled=None, bill_id: int | None = None, reporter: str | None = None) -> None:
+def record(key: str | None, outcome: str, balance, settled=None, bill_id: int | None = None, reporter: str | None = None,
+           mail_order_id: int | None = None) -> None:
     """One result per bill, and one per person for each collector: telling us again replaces it, so one phone can't fill
     a record. Collector results are keyed by the collector's name."""
     balance, settled = _valid(outcome, balance, settled)
@@ -89,8 +90,8 @@ def record(key: str | None, outcome: str, balance, settled=None, bill_id: int | 
             db.execute("DELETE FROM settlement_results WHERE bill_id = ?", (bill_id,))
         elif reporter:  # each bill keeps its own result, even two at the same hospital
             db.execute("DELETE FROM settlement_results WHERE subject_key = ? AND reporter = ?", (key, reporter))
-        db.execute("INSERT INTO settlement_results (subject_key, bill_id, reporter, outcome, balance, settled, trusted) "
-                   "VALUES (?, ?, ?, ?, ?, ?, ?)", (key, bill_id, reporter, outcome, balance, settled, int(contributors.has_paid(reporter))))
+        db.execute("INSERT INTO settlement_results (subject_key, bill_id, reporter, outcome, balance, settled, trusted, mail_order_id) "
+                   "VALUES (?, ?, ?, ?, ?, ?, ?, ?)", (key, bill_id, reporter, outcome, balance, settled, int(contributors.has_paid(reporter)), mail_order_id))
 
 
 def record_for_bill(bill_id: int, outcome: str, balance, settled=None, reporter: str | None = None) -> None:
@@ -105,7 +106,7 @@ def for_bill(bill_id: int) -> dict | None:
 
 def _record(key: str | None) -> dict | None:
     """{"offers": 14, "accepted": 9, "median_percent": 55}: the middle settled share of the balance, among accepted offers."""
-    if not key or key.startswith("bill:"):
+    if not key or key.startswith(("bill:", "order:")):
         return None
     with get_db() as db:
         rows = db.execute("SELECT outcome, balance, settled FROM settlement_results WHERE subject_key = ? AND trusted = 1", (key,)).fetchall()

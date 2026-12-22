@@ -116,6 +116,12 @@ def _run_migrations(db):
     ensure_columns("mobile_entitlements", {"reward_plus_until": "TIMESTAMP"})
     ensure_columns("mail_orders", {"chargeback_at": "TIMESTAMP", "appeal_id": "INTEGER", "attachments_json": "TEXT", "pages": "INTEGER"})
     db.execute("CREATE INDEX IF NOT EXISTS idx_mail_orders_appeal ON mail_orders(appeal_id)")
+    # Following a letter (mail_letters.py): when each step happened, what the other side said, and the date on their letter.
+    # `topic` is "settlement" for an offer to a debt collector; `replaces` is the public_id of the letter this one is sent instead of.
+    ensure_columns("mail_orders", {"printing_at": "TIMESTAMP", "in_transit_at": "TIMESTAMP", "delivered_at": "TIMESTAMP", "returned_at": "TIMESTAMP",
+                                   "topic": "TEXT", "replaces": "TEXT", "answer": "TEXT", "answered_on": "DATE", "answer_due_on": "DATE"})
+    db.execute("CREATE INDEX IF NOT EXISTS idx_mail_orders_replaces ON mail_orders(replaces)")
+    ensure_columns("settlement_results", {"mail_order_id": "INTEGER"})
     ensure_columns("line_items", {"needs_confirm": "INTEGER DEFAULT 0", "issue_kind": "TEXT", "issue_field": "TEXT", "modifiers": "TEXT",
                                   "code_source": "TEXT", "issue_choices": "TEXT", "patient_share_estimated": "INTEGER DEFAULT 0",
                                   "page": "INTEGER", "box": "TEXT"})
