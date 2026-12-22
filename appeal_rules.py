@@ -38,11 +38,11 @@ MEDICAID_DECISION_DAYS = 30
 NEXT_LEVEL_DAYS = {"employer": 120, "individual": 120, "medicare_advantage": 0, "medicare": 180, "medicaid": 90, "unknown": 120}
 
 NEXT_LEVEL = {
-    "employer": ("Independent external review", "An independent doctor, not your insurer, decides. It's free, or $25 at most in some states, and the plan must follow the result."),
-    "individual": ("Independent external review", "An independent doctor, not your insurer, decides. It's free, or $25 at most in some states, and the plan must follow the result."),
-    "medicare_advantage": ("Independent Review Entity", "If your plan still says no, it must send your case to Medicare's independent reviewer itself. Watch for their letter."),
-    "medicare": ("Reconsideration", "A Qualified Independent Contractor reviews it. Use the form named in your redetermination letter."),
-    "medicaid": ("State fair hearing", "A hearing officer from your state decides. Your plan's letter says how to ask."),
+    "employer": ("Independent review", "An independent doctor, not your insurer, decides. Your letter may call it external review. It's free, or $25 at most in some states, and the plan must follow the result."),
+    "individual": ("Independent review", "An independent doctor, not your insurer, decides. Your letter may call it external review. It's free, or $25 at most in some states, and the plan must follow the result."),
+    "medicare_advantage": ("Independent review", "If your plan still says no, it must send your case to Medicare's independent reviewer itself. Watch for their letter. It may say Independent Review Entity."),
+    "medicare": ("Independent review", "Your letter may call it a reconsideration. A Qualified Independent Contractor reviews it. Use the form named in your redetermination letter."),
+    "medicaid": ("Independent review", "Your letter may call it a State fair hearing. A hearing officer from your state decides. Your plan's letter says how to ask."),
     "unknown": ("Independent review", "Your plan's final letter must say what the next level is and how to ask for it."),
 }
 
@@ -71,7 +71,7 @@ CATEGORIES = {
     "timely_filing": ("The provider sent the claim too late", "provider",
                       "The provider missed the plan's deadline for sending the claim. Under most network contracts, that's the provider's loss, not yours."),
     "bundled": ("They said this is part of another charge", "provider",
-                "Your plan paid this as part of another service on the same claim. An in-network provider usually can't bill you separately for it."),
+                "Your plan says this is already covered by its payment for another service on the same claim. An in-network provider usually can't bill you separately for it."),
     "other_coverage": ("They think another plan should pay first", "you",
                        "Your plan thinks you have other insurance that pays first. Call your plan to update your other-coverage details, then ask the provider to resend the claim."),
     "patient_share": ("This isn't a denial", "nobody",
@@ -190,12 +190,14 @@ def final_decision_deadline(plan_type: str, letter_date: date | None, printed: d
         return printed, "The date printed on your letter."
     if not ours:
         return None, "Your letter's date is missing, so check the deadline it states."
-    what = {"medicaid": "ask for a State fair hearing. Some states allow longer, so check your letter",
-            "medicare": "ask for a reconsideration, under Medicare's rules"}.get(plan_type, "ask for an independent external review, under federal rules")
+    what = {"medicaid": "ask for an independent review, called a State fair hearing. Some states allow longer, so check your letter",
+            "medicare": "ask for an independent review, called a reconsideration, under Medicare's rules"}.get(plan_type, "ask for an independent review, called external review, under federal rules")
     return ours, f"{NEXT_LEVEL_DAYS.get(plan_type, NEXT_LEVEL_DAYS['unknown'])} days from this final decision to {what}."
 
 
 def decision_days(timing: str, plan_type: str | None = None) -> int:
+    if plan_type == "medicare":
+        return DECISION_DAYS["post_service"]  # 60 days however urgent: 42 CFR 405.950(a)
     days = DECISION_DAYS.get(timing, DECISION_DAYS["post_service"])
     return min(days, MEDICAID_DECISION_DAYS) if plan_type == "medicaid" else days
 

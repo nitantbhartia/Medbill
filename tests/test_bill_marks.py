@@ -38,3 +38,23 @@ def test_bad_boxes_are_dropped():
     for bad in (None, [1, 2, 3], [30, 20, 10, 40], [0, 0, 0, 1200], ["a", 1, 2, 3], "box"):
         assert analyzer._line_box(bad) is None
     assert analyzer._page_number("2") == 2 and analyzer._page_number(0) is None and analyzer._page_number("x") is None
+
+
+def test_the_free_charge_comes_with_its_own_place_on_the_page(monkeypatch):
+    monkeypatch.setattr(scan_pipeline.scanner, "process_bill_with_verification", lambda *a: bill_with_boxes())
+    _, headers = new_device()
+    view = scan(headers)
+    free = view["free_charge"]
+    line = next(n for n, item in enumerate(SAMPLE_BILL["line_items"]) if item["cpt_code"] == free["code"] and item["charged_amount"] == free["charged"])
+    assert free["mark"] == {"page": 1, "box": [100 + line * 40, 50, 130 + line * 40, 950]}
+    assert free["mark"] in view["marks"]
+
+
+def test_unlocked_marks_name_the_charge_they_belong_to(monkeypatch):
+    monkeypatch.setattr(scan_pipeline.scanner, "process_bill_with_verification", lambda *a: bill_with_boxes())
+    _, headers = new_device()
+    bill_id = scan(headers)["bill_id"]
+    monkeypatch.setattr("report.is_unlocked", lambda _: True)
+    view = client.get(f"/api/m/bills/{bill_id}", headers=headers).json()["data"]
+    charges = [set(charge["finding_ids"]) for charge in view["report"]["charges"]]
+    assert view["marks"] and all(set(mark["finding_ids"]) in charges for mark in view["marks"])

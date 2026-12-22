@@ -206,6 +206,7 @@ def test_a_forwarded_denial_becomes_an_appeal(inbox):
     assert inbound_bills.process("e1", inbox["to"]) == "appeal_created"
     appeals = client.get("/api/m/appeals", headers=inbox["headers"]).json()["data"]["appeals"]
     assert len(appeals) == 1 and appeals[0]["source"] == "email" and inbox["bills"] == []
+    assert [(n["reason"], n["appeal_id"]) for n in inbound_bills.notes_for(inbox["device"])] == [("in_appeals", appeals[0]["id"])]  # it isn't in My bills, so the app says where it is
 
 
 def test_a_forwarded_bill_is_still_a_bill(inbox):

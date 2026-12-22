@@ -187,7 +187,7 @@ class TestOcrInputValidation:
             _prepare_media_for_ocr(b"not-an-image", "image/png")
             assert False, "Expected ValueError"
         except ValueError as exc:
-            assert "Could not decode uploaded image" in str(exc)
+            assert "didn't open" in str(exc)
 
     def test_extract_with_ensemble_surfaces_variant_errors(self, monkeypatch):
         def _variants(_bytes, _mime):

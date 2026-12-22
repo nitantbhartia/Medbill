@@ -51,7 +51,7 @@
 {% elif a.stage in ("paid", "partial_closed") %}
     <p class="bk-mt-12"><strong>{% if a.stage == "paid" %}They're paying it.{% else %}They're paying part of it.{% endif %}</strong> Watch for the new bill, usually in 30 to 60 days, and <a href="/scan">check it</a> before you pay.</p>
 {% elif o and o.status %}
-    <h3 class="bk-h3 bk-mt-20">{{ {"requested": "Outside review: requested", "accepted": "Outside review: they took your case", "refused": "Outside review: turned down", "won": "The reviewer agreed with you", "partly": "The reviewer agreed with part of it", "lost": "The reviewer agreed with your plan"}[o.status] }}</h3>
+    <h3 class="bk-h3 bk-mt-20">{{ {"requested": "Independent review: requested", "accepted": "Independent review: they took your case", "refused": "Independent review: turned down", "won": "The reviewer agreed with you", "partly": "The reviewer agreed with part of it", "lost": "The reviewer agreed with your plan"}[o.status] }}</h3>
     <p>{{ o.meaning }}</p>
     {% if o.status in ("requested", "accepted") %}<p class="bk-muted">{{ o.who }} {{ o.time }} {{ o.binding }}</p>{% if o.due %}<p class="bk-m0"><strong>Usually by {{ o.due|day }}.</strong></p>{% endif %}{% endif %}
     {% if o.can_ask_again %}<p class="bk-muted">{% if a.next_level.deadline %}You can ask again until {{ a.next_level.deadline|day }}.{% endif %}</p>{% endif %}

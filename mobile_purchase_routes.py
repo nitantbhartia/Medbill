@@ -23,11 +23,13 @@ def unlock_bill(bill_id: int, payload: dict, device_id: str = Depends(mobile_aut
     if not _check_rate_limit(f"m-unlock:{device_id}", config.UNLOCK_TRIES_PER_HOUR):
         raise HTTPException(429, "Too many tries. Try again in an hour. You won't be charged twice.")
     transaction_id = str(payload.get("transaction_id") or "").strip()
+    used = True
     if transaction_id:
-        mobile_purchases.unlock_with_purchase(device_id, bill_id, transaction_id)
+        used = mobile_purchases.unlock_with_purchase(device_id, bill_id, transaction_id)
     elif not mobile_purchases.unlock_with_plus(device_id, bill_id, force_refresh=True):
         raise HTTPException(402, "BillKarma Plus is not active on this device")
-    return ok(mobile_view.build_bill_view(bill_id, device_id))
+    # purchase_unused: this bill was already open, so the app keeps the purchase for the next one instead of losing it.
+    return ok({**mobile_view.build_bill_view(bill_id, device_id), "purchase_unused": not used})
 
 
 @router.post("/revenuecat/webhook")

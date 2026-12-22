@@ -33,9 +33,8 @@ def check_eob_reconciliation(extracted_data: dict) -> list[dict]:
                 "line_item": item,
                 "potential_savings": max(0.0, diff),
                 "message": (
-                    f"EOB reconciliation mismatch for '{item.get('description', 'service')}'. "
-                    f"Billed ${charged:,.2f}, but insurance-paid + adjustment + patient-share "
-                    f"totals ${total:,.2f} (difference ${diff:,.2f})."
+                    f"Your insurance statement and this bill don't add up for '{item.get('description', 'service')}'. "
+                    f"The bill charges ${charged:,.2f}, but the statement accounts for ${total:,.2f}."
                 ),
                 "evidence": {
                     "source": "insurance_reconciliation",

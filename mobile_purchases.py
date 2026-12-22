@@ -145,29 +145,50 @@ def _insert_unlock(bill_id: int, key: str) -> bool:
         return cursor.rowcount == 1
 
 
-def unlock_with_purchase(device_id: str, bill_id: int, transaction_id: str) -> None:
-    """Unlock one bill with a verified consumable purchase. 409 if the purchase already unlocked another bill."""
+def _used_by_an_appeal(key: str) -> int | None:
+    with get_db() as db:
+        row = db.execute("SELECT id FROM device_appeals WHERE unlock_key = ?", (key,)).fetchone()
+    return row["id"] if row else None
+
+
+def _is_spent(key: str) -> bool:
+    with get_db() as db:
+        return db.execute("SELECT 1 FROM spent_purchases WHERE purchase_key = ?", (key,)).fetchone() is not None
+
+
+def unlock_with_purchase(device_id: str, bill_id: int, transaction_id: str) -> bool:
+    """Unlock one bill with a verified consumable purchase. 409 if the purchase already unlocked something else.
+
+    True when this purchase is the one that paid for the bill. False when the bill was already open and the purchase was
+    left unspent, so a second payment for the same bill is still good for another one."""
     key = f"iap:{transaction_id}"
     existing = report.bill_for_session(key)
     if existing == bill_id:
-        return
-    with get_db() as db:
-        spent = db.execute("SELECT 1 FROM spent_purchases WHERE purchase_key = ?", (key,)).fetchone()
-        spent = spent or db.execute("SELECT 1 FROM device_appeals WHERE unlock_key = ?", (key,)).fetchone()
-    if existing is not None or spent:
+        return True
+    if existing is not None or _is_spent(key) or _used_by_an_appeal(key):
         raise HTTPException(409, "This purchase was already used for another bill")
     product, sandbox = _transaction(device_id, transaction_id, REPORT_PRODUCTS + MAILED_PRODUCTS)
     if not product:
         raise HTTPException(402, "We couldn't verify that purchase")
+    if product in REPORT_PRODUCTS and report.is_paid(bill_id):
+        log.warning("A purchase came in for bill %s, which is already unlocked. It was left unspent.", bill_id)
+        return False
     # Together or not at all: a crash in between must not leave a purchase spent with nothing unlocked.
     with get_db() as db:
-        if db.execute("INSERT OR IGNORE INTO spent_purchases (purchase_key) VALUES (?)", (key,)).rowcount != 1:
-            raise HTTPException(409, "This purchase was already used for another bill")
-        db.execute("INSERT OR IGNORE INTO report_unlocks (bill_id, stripe_session_id, amount_cents, status, paid_at) "
-                   "VALUES (?, ?, ?, ?, CURRENT_TIMESTAMP)", (bill_id, key, config.REPORT_PRICE_CENTS, report.PAID))
-        if product in MAILED_PRODUCTS:
-            db.execute("INSERT OR IGNORE INTO mail_credits (device_id, bill_id, purchase_key, sandbox) VALUES (?, ?, ?, ?)",
-                       (device_id, bill_id, key, int(sandbox)))
+        if db.execute("INSERT OR IGNORE INTO spent_purchases (purchase_key) VALUES (?)", (key,)).rowcount == 1:
+            if product in REPORT_PRODUCTS and db.execute("SELECT 1 FROM report_unlocks WHERE bill_id = ? AND status = ?", (bill_id, report.PAID)).fetchone():
+                db.execute("DELETE FROM spent_purchases WHERE purchase_key = ?", (key,))  # another payment got here first
+                return False
+            db.execute("INSERT OR IGNORE INTO report_unlocks (bill_id, stripe_session_id, amount_cents, status, paid_at) "
+                       "VALUES (?, ?, ?, ?, CURRENT_TIMESTAMP)", (bill_id, key, config.REPORT_PRICE_CENTS, report.PAID))
+            if product in MAILED_PRODUCTS:
+                db.execute("INSERT OR IGNORE INTO mail_credits (device_id, bill_id, purchase_key, sandbox) VALUES (?, ?, ?, ?)",
+                           (device_id, bill_id, key, int(sandbox)))
+            return True
+    # The app sent the same purchase twice at once: the other request has just unlocked this bill with it.
+    if report.bill_for_session(key) == bill_id:
+        return True
+    raise HTTPException(409, "This purchase was already used for another bill")
 
 
 def mail_credit(device_id: str, bill_id: int) -> int | None:
@@ -186,34 +207,39 @@ def _claim(key: str) -> bool:
         return db.execute("INSERT OR IGNORE INTO spent_purchases (purchase_key) VALUES (?)", (key,)).rowcount == 1
 
 
-def unlock_appeal(device_id: str, appeal_id: int, transaction_id: str | None) -> None:
+def unlock_appeal(device_id: str, appeal_id: int, transaction_id: str | None) -> bool:
     """Unlock one appeal letter with Plus or with one verified report purchase. A purchase unlocks one bill or one appeal, never both.
+    False when the appeal was already open and this purchase was left unspent, so it is still good for something else.
     `device_id` is the phone that paid: the owner's, or a family helper's. The route has already checked it may open the appeal."""
     import device_appeals
     case = device_appeals.get(device_id, appeal_id)
     if not case:
         raise HTTPException(404, "Appeal not found")
     if case["unlocked_at"]:
-        return
+        if not transaction_id or case["unlock_key"] == f"iap:{transaction_id}" or _is_spent(f"iap:{transaction_id}"):
+            return True
+        return not _transaction_is_genuine(device_id, transaction_id)
     if not transaction_id:
         if not plus_is_active(device_id, force_refresh=True):
             raise HTTPException(402, "Unlock this appeal to see your letter")
         key = f"plus:{device_id}:appeal:{appeal_id}"
     else:
         key = f"iap:{transaction_id}"
-        with get_db() as db:
-            used = (db.execute("SELECT 1 FROM spent_purchases WHERE purchase_key = ?", (key,)).fetchone()
-                    or db.execute("SELECT 1 FROM device_appeals WHERE unlock_key = ? AND id != ?", (key, appeal_id)).fetchone())
-        if used or report.bill_for_session(key) is not None:
+        if _is_spent(key) or report.bill_for_session(key) is not None:
             raise HTTPException(409, "This purchase was already used")
         if not _transaction_is_genuine(device_id, transaction_id):
             raise HTTPException(402, "We couldn't verify that purchase")
     # Kept after the appeal is deleted, so the same purchase can't unlock another one. Claimed and unlocked together.
     with get_db() as db:
-        if db.execute("INSERT OR IGNORE INTO spent_purchases (purchase_key) VALUES (?)", (key,)).rowcount != 1:
-            raise HTTPException(409, "This purchase was already used")
-        db.execute("UPDATE device_appeals SET unlock_key = ?, unlocked_at = CURRENT_TIMESTAMP WHERE id = ? AND unlocked_at IS NULL",
-                   (key, appeal_id))
+        if db.execute("INSERT OR IGNORE INTO spent_purchases (purchase_key) VALUES (?)", (key,)).rowcount == 1:
+            if db.execute("UPDATE device_appeals SET unlock_key = ?, unlocked_at = CURRENT_TIMESTAMP WHERE id = ? AND unlocked_at IS NULL",
+                          (key, appeal_id)).rowcount == 1:
+                return True
+            db.execute("DELETE FROM spent_purchases WHERE purchase_key = ?", (key,))  # another payment got here first
+            return False
+    if _used_by_an_appeal(key) == appeal_id:  # the same purchase sent twice at once
+        return True
+    raise HTTPException(409, "This purchase was already used")
 
 
 def _set_plus(device_id: str, active: bool, expires_at: str | None) -> None:

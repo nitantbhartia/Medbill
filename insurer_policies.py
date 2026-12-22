@@ -85,6 +85,8 @@ def page_for(insurer_name: str | None, plan_type: str | None = None, state: str 
     state = (state or "").upper()
     for key, (title, url) in POLICY_PAGES.items():
         if (" " in key and f" {key} " in f" {name} ") or key in words:
+            if key == "wellcare" and state != "IA":  # the only state page of this kind they publish
+                return {**_found(title, url), "tip": f"This is Wellcare's page for Iowa. Look for your own state's page there. {TIP}"}
             return _found(title, url)
     if "kaiser" in words and state in KAISER:
         return _found("Kaiser Permanente", KAISER[state])

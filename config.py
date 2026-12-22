@@ -7,7 +7,7 @@ APP_URL = os.getenv("APP_URL", "https://billkarma.app")
 # so Google recrawls them. 2026-11-11: relaunch, redesign and hospital regrade.
 SITE_UPDATED = "2026-11-11"
 # The same, for hospital and price pages. Bump it with each release of data/published.
-HOSPITAL_DATA_UPDATED = "2026-12-21"
+HOSPITAL_DATA_UPDATED = "2026-12-22"
 SECRET_KEY = os.getenv("SECRET_KEY", "change-me-in-production")
 DEBUG = os.getenv("DEBUG", "false").lower() == "true"
 ENV = os.getenv("ENV", "development").lower()
@@ -699,8 +699,24 @@ DESCRIPTION_ABBREVIATIONS = {
 }
 HCAI_CHARGEMASTER_PAGE = "https://hcai.ca.gov/data-and-reports/cost-transparency/hospital-chargemasters/"
 HCAI_NAME_MATCH_MIN = 0.8
+HOSPITAL_FIXES_SECONDS = 600
+# Public data behind prices, grades, financial help and denial rates: {name: (url, year)}. The bill checks list their own.
+OTHER_PUBLIC_SOURCES = {
+    "CMS hospital outpatient rates (OPPS)": ("https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient", 2026),
+    "CMS Clinical Laboratory Fee Schedule": ("https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs", 2026),
+    "HHS poverty guidelines": ("https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines", 2026),
+    "CMS HealthCare.gov plan data on denied claims": ("https://www.cms.gov/marketplace/resources/data/public-use-files", None),
+    "CMS hospital directory": ("https://data.cms.gov/provider-data/dataset/xubh-q36u", None),
+    "Census ZIP code areas": ("https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html", None),
+}
 HOSPITAL_MATCH_MIN = 0.6  # a bill's provider name against hospitals in the same state
 HOSPITAL_MATCH_MIN_NO_STATE = 0.85  # anywhere in the country
+HOSPITAL_MATCH_FAR_MILES = 60  # beyond this from the patient's ZIP, only a nearly exact name counts
+HOSPITAL_MATCH_FAR_MIN = 0.93
+SCAN_JOIN_SECONDS = 90  # a repeated scan waits this long for the first one's answer; the app gives up at 120
+SCAN_JOIN_POLL_SECONDS = 1
+SCAN_ABANDONED_MINUTES = 15  # a read another server process started and never finished
+SCAN_ID_KEEP_DAYS = 30  # the app keeps an unread bill for a week
 SCANS_AT_ONCE = 6  # bill reads running side by side; the rest wait their turn
 AI_READ_TIMEOUT_SECONDS = 120
 
@@ -713,6 +729,7 @@ EOB_OBSERVATION_CONFIDENCE_TEXT = 1.0
 
 # B14.8: digital documents first
 INBOUND_MAX_PER_DAY = 20
+INBOUND_NOTE_DAYS = 14  # how long the app says what became of an emailed bill
 INBOUND_DOMAIN = "billkarma.app"
 MAX_TEXT_LAYER_CHARS = 60000
 TEXT_LAYER_FIX_MAX_DIGIT_DIFFS = 2

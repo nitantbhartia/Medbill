@@ -1608,6 +1608,16 @@ CREATE TABLE IF NOT EXISTS inbound_mail_log (
 );
 CREATE INDEX IF NOT EXISTS idx_inbound_mail_device ON inbound_mail_log(device_id, created_at);
 
+-- What became of an emailed bill that didn't end up in My bills, so the app can say so. Never the email's words or sender.
+CREATE TABLE IF NOT EXISTS inbound_notes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    device_id TEXT NOT NULL,
+    reason TEXT NOT NULL,
+    appeal_id INTEGER,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_inbound_notes_device ON inbound_notes(device_id, created_at);
+
 -- Received emails already turned into a bill, so a repeated webhook doesn't read the same bill twice.
 CREATE TABLE IF NOT EXISTS inbound_emails_seen (
     email_id TEXT PRIMARY KEY,
@@ -2271,6 +2281,19 @@ CREATE TABLE IF NOT EXISTS scan_attempts (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 CREATE INDEX IF NOT EXISTS idx_scan_attempts_key ON scan_attempts(key, created_at);
+
+-- The app's own id for each scan, so one sent again gets the bill it already became (scan_claims.py)
+CREATE TABLE IF NOT EXISTS mobile_scans (
+    device_id TEXT NOT NULL,
+    scan_id TEXT NOT NULL,
+    process TEXT NOT NULL,
+    bill_id INTEGER,
+    error_status INTEGER,
+    error_detail TEXT,
+    error_code TEXT,
+    started_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (device_id, scan_id)
+);
 
 CREATE TABLE IF NOT EXISTS traffic_landings (
     day TEXT NOT NULL,

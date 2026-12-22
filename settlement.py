@@ -23,10 +23,10 @@ def _money(value: float) -> str:
 
 def balance_for(bill_id: int) -> float | None:
     with get_db() as db:
-        row = db.execute("SELECT total_patient_owes, total_charged FROM bills WHERE id = ?", (bill_id,)).fetchone()
+        row = db.execute("SELECT total_patient_owes FROM bills WHERE id = ?", (bill_id,)).fetchone()
     if not row:
         return None
-    owed = row["total_patient_owes"] if row["total_patient_owes"] is not None else row["total_charged"]
+    owed = row["total_patient_owes"]  # the charges before insurance are not a balance
     return round(float(owed), 2) if owed else None
 
 
@@ -38,13 +38,13 @@ def letter_for_bill(bill_id: int, offer: float, today: date | None = None) -> di
         return None
     from dispute_workflow import _readable_date
     balance = balance_for(bill_id)
-    provider = (bill["provider_name"] or "").strip() or "Patient Financial Services"
+    provider = (bill["provider_name"] or "").strip() or None
     about = [f"Account number: {bill['account_number']}" if bill["account_number"] else None,
              f"Statement date: {_readable_date(bill['bill_date']) or bill['bill_date']}" if bill["bill_date"] else None,
              f"Balance shown: {_money(balance)}" if balance else None]
     today = today or dispute_timeline.today()
     letter = "\n".join([
-        "[Your Name]", "[Your Address]", "", f"{today:%B %d, %Y}", "", provider, "Patient Financial Services", "[Hospital Address]", "",
+        "[Your Name]", "[Your Address]", "", f"{today:%B %-d, %Y}", "", *([provider] if provider else []), "Patient Financial Services", "[Hospital Address]", "",
         "Re: Offer to settle my account in one payment",
         "Patient: [Your Name]",
         *[line for line in about if line],
@@ -62,18 +62,18 @@ def letter_for_bill(bill_id: int, offer: float, today: date | None = None) -> di
         "",
         "Sincerely,", "", "[Your Name]",
     ])
-    return {"letter": letter, "provider": provider if provider != "Patient Financial Services" else None, "balance": balance,
+    return {"letter": letter, "provider": provider, "balance": balance,
             "offer": round(offer, 2), "hospital_record": hospital_record(billing_directory.facility_for_bill(bill_id))}
 
 
 def _valid(outcome: str, balance, settled) -> tuple[float, float | None]:
     if outcome not in OUTCOMES:
-        raise ValueError("outcome")
+        raise ValueError("answer")
     if not isinstance(balance, (int, float)) or isinstance(balance, bool) or not 0 < balance <= config.SETTLEMENT_MAX_BALANCE:
         raise ValueError("balance")
     if outcome == "accepted":
         if not isinstance(settled, (int, float)) or isinstance(settled, bool) or not 0 < settled <= balance:
-            raise ValueError("settled")
+            raise ValueError("amount you agreed to pay")
         return float(balance), float(settled)
     return float(balance), None
 

@@ -15,6 +15,7 @@ import config
 import eob_observations
 import extraction_selfcheck
 import insurance_check
+import scan_dates
 import scanner
 import validators.text_layer as text_layer_check
 from db import get_db
@@ -74,7 +75,8 @@ def run_scan(
         extracted = scrub_extracted_data(extracted)
         if text_layer:
             text_layer_check.reconcile(extracted, text_layer)
-        extracted = extraction_selfcheck.check_lines(extracted, images)
+        scan_dates.normalise(extracted)
+        extracted = extraction_selfcheck.check_lines(extracted, images, text_layer)
         if eob_images:
             eob_data = scrub_extracted_data(extract_pages(eob_images))
             extracted = analyzer.merge_eob_into_extracted(extracted, eob_data)

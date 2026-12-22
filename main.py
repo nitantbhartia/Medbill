@@ -678,10 +678,12 @@ def _finish_startup() -> None:
             apply_opps_benchmark_once()
         except Exception:
             logging.exception("OPPS re-benchmark failed; it will retry on the next deploy")
+        import hospital_corrections
         import price_list
         import published_data  # after the regrade, so the two never recompute grades at the same time
-        for load in (published_data.load_zip_locations_once, published_data.load_hospital_details_once,
-                     published_data.load_hospital_prices_once, price_list.load_price_lists_once):
+        # The corrections run before the prices, so a second page or a closed hospital doesn't count in what's typical, and again after.
+        for load in (published_data.load_zip_locations_once, published_data.load_hospital_details_once, hospital_corrections.apply,
+                     published_data.load_hospital_prices_once, price_list.load_price_lists_once, hospital_corrections.apply):
             try:
                 load()
             except Exception:
@@ -930,8 +932,8 @@ async def calculator_page(request: Request):
             "request": request,
             "canonical_url": canonical_url,
             "og_title": "Medicare Rate Calculator — What Should Your Procedure Cost? | BillKarma",
-            "og_description": "Look up the 2026 Medicare fair price for any CPT code. Compare your bill against the federal benchmark to spot overcharges.",
-            "meta_description": "Look up the 2026 Medicare fair price for any CPT code. Compare your bill against the federal benchmark to spot overcharges.",
+            "og_description": f"Look up the {config.MEDICARE_PFS_YEAR} Medicare fair price for any CPT code. Compare your bill against the federal benchmark to spot overcharges.",
+            "meta_description": f"Look up the {config.MEDICARE_PFS_YEAR} Medicare fair price for any CPT code. Compare your bill against the federal benchmark to spot overcharges.",
         },
     )
 
@@ -3249,6 +3251,7 @@ async def sources_page(request: Request):
         if rule["kind"] == "official":
             year = rule["source_year"]()
             sources[rule["source_name"]] = (rule["source_url"], year)
+    sources.update(config.OTHER_PUBLIC_SOURCES)
     return templates.TemplateResponse("sources.html", {
         "request": request, "canonical_url": f"{config.APP_URL.rstrip('/')}/sources/",
         "og_title": "Where BillKarma's numbers come from",
@@ -3265,7 +3268,7 @@ async def privacy_page(request: Request):
         "og_title": "Privacy: what BillKarma collects and keeps",
         "meta_description": "What BillKarma reads from an uploaded hospital bill, what it saves, who else handles it, and how to have it deleted.",
         "session_days": access_control._SESSION_MAX_AGE_SECONDS // 86400,
-        "appeal_keep_days": config.APPEAL_KEEP_FILES_DAYS,
+        "appeal_keep_days": config.APPEAL_KEEP_FILES_DAYS, "denial_page_days": config.APPEAL_KEEP_DENIAL_PAGES_DAYS,
     })
 
 

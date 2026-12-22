@@ -1,4 +1,5 @@
 import config
+import scan_dates
 from validators.modifiers import commonly_repeated, explains_repeat, modifiers_of
 
 
@@ -39,14 +40,15 @@ def find_duplicates(item: dict, all_items: list[dict]) -> dict | None:
             return None  # already reported from the earlier item
 
     description = item.get("description") or item.get("cpt_code") or "this service"
-    date_str = item.get("date_of_service") or "the same date"
+    date_str = scan_dates.say(item.get("date_of_service")) or "the same date"
+    times = "twice" if len(matches) == 1 else f"{len(matches) + 1} times"
 
     # A commonly repeated test with no modifiers on any line may be a legitimate repeat: worth asking, not strong.
     if config.DUPLICATE_MODIFIERS and commonly_repeated(item["cpt_code"]) and not any(modifiers_of(x) for x in [item, *matches]):
         return {
             "type": "duplicate_charge", "severity": "low", "line_item": item, "duplicate_of": matches,
             "potential_savings": 0,
-            "message": (f"'{description}' is billed {len(matches) + 1} times on {date_str}. If this test was repeated, "
+            "message": (f"{description} is billed {times} on {date_str}. If this test was repeated, "
                         "the bill should show modifier 91. Ask them to confirm."),
         }
 
@@ -57,8 +59,7 @@ def find_duplicates(item: dict, all_items: list[dict]) -> dict | None:
         "duplicate_of": matches,
         "potential_savings": item["charged_amount"],
         "message": (
-            f"'{description}' appears to be billed {len(matches) + 1} times "
-            f"on {date_str}. "
-            f"This could save you ${item['charged_amount']:,.2f}."
+            f"{description} looks like it was billed {times} on {date_str}. "
+            f"Taking one off would lower the charges by ${item['charged_amount']:,.2f}."
         ),
     }

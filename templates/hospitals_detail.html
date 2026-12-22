@@ -49,7 +49,7 @@
                 <h2 id="call-billing" class="bk-h2">1. Call billing</h2>
                 {% if correction and correction.closed_on %}
                 <div class="bk-box" role="note" style="margin-top: 16px; max-width: 560px">
-                    <div style="font-weight: 600">This hospital closed on {{ correction.closed_on.strftime("%B %-d, %Y") }}.</div>
+                    <div style="font-weight: 600">{% if correction.closed_note %}{{ correction.closed_note }} Inpatient care stopped on {{ correction.closed_on.strftime("%B %-d, %Y") }}.{% else %}This hospital closed on {{ correction.closed_on.strftime("%B %-d, %Y") }}.{% endif %}</div>
                     <p style="margin: 8px 0 0; font-size: 15px">A bill from it can still be owed. Call the number on the bill, or the collection agency's if it has been sent there. <a href="/guides/hospital-closed-who-do-i-pay/">Who to pay when a hospital closes</a>.</p>
                     <div style="margin-top: 8px; font-size: 13px" class="bk-muted">Source: <a href="{{ correction.source_url }}" target="_blank" rel="nofollow noopener">{{ correction.source_url.split('/')[2] }}</a></div>
                 </div>
@@ -183,9 +183,9 @@
                             <tr data-charge="{{ row.gross_charge or '' }}">
                                 <td class="bk-mono"><a href="/hospitals/{{ h.state_slug }}/{{ h.city_slug }}/{{ h.slug }}/{{ row.cpt_code }}/">{{ row.cpt_code }}</a></td>
                                 <td>{{ row.description }}</td>
-                                <td class="bk-num">{{ "$%.2f"|format(row.gross_charge) if row.gross_charge is not none else "N/A" }}</td>
-                                {% if data.show_cash_column %}<td class="bk-num">{{ "$%.2f"|format(row.cash_price) if row.cash_price is not none else "N/A" }}</td>{% endif %}
-                                <td class="bk-num">{{ "$%.2f"|format(row.medicare_rate) if row.medicare_rate is not none else "N/A" }}</td>
+                                <td class="bk-num">{{ "${:,.2f}".format(row.gross_charge) if row.gross_charge is not none else "N/A" }}</td>
+                                {% if data.show_cash_column %}<td class="bk-num">{{ "${:,.2f}".format(row.cash_price) if row.cash_price is not none else "N/A" }}</td>{% endif %}
+                                <td class="bk-num">{{ "${:,.2f}".format(row.medicare_rate) if row.medicare_rate is not none else "N/A" }}</td>
                                 <td class="bk-num">{% if row.markup_vs_medicare is not none %}{% if row.markup_vs_medicare >= 5 %}<span class="bk-mark" style="font-weight: 600">{{ "%.1f×"|format(row.markup_vs_medicare) }}</span>{% else %}{{ "%.1f×"|format(row.markup_vs_medicare) }}{% endif %}{% else %}N/A{% endif %}</td>
                                 <td class="bk-oop-td hidden bk-num">—</td>
                             </tr>
@@ -196,7 +196,7 @@
                 <p class="bk-muted" style="margin: 12px 0 0; font-size: 14px">Highlighted: charged at 5× or more what Medicare pays for the same code.</p>
                 {% else %}
                 {% include '_no_prices.html' %}
-                {% if not no_prices.exempt and data.transparency and data.transparency.file_url %}
+                {% if not no_prices.exempt and data.transparency and data.transparency.file_url and 'dolthub.com' not in data.transparency.file_url %}
                 <p style="margin: 16px 0 0; font-size: 14px; word-break: break-all">Its posted file: <a href="{{ data.transparency.file_url }}" target="_blank" rel="noopener">{{ data.transparency.file_url }}</a></p>
                 {% endif %}
                 {% endif %}

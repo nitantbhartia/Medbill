@@ -52,9 +52,9 @@ RULES = {
     },
     "RULE_NCCI_UNBUNDLING": {
         "kind": "official",
-        "explanation": "Medicare's coding edits pay {code} and {other} as one service. Billing both separately is usually not allowed.",
+        "explanation": "Medicare's coding rules count {code} and {other} as one service. Billing both separately is usually not allowed.",
         "needs": ("code", "other"),
-        "fallback": "Medicare's coding edits pay these codes as one service. Billing both separately is usually not allowed.",
+        "fallback": "Medicare's coding rules count these codes as one service. Billing both separately is usually not allowed.",
         "source_name": "CMS NCCI edits",
         "source_url": CMS_NCCI_URL,
         "source_year": lambda: config.NCCI_EDITS_VERSION,

@@ -150,18 +150,23 @@ def build_medicare_rates_csv_from_rvu(
         header_found = False
         for row in reader:
             if not header_found:
-                if len(row) > 25 and row[0] == "HCPCS" and "FACTOR" in row:
+                # By name: 2027 moved the conversion factor. The first FACTOR and TOTALs are the ones for all doctors;
+                # 2027 adds a second set for those in alternative payment models.
+                if row and row[0] == "HCPCS" and "FACTOR" in row and row.count("TOTAL") >= 2:
                     header_found = True
+                    factor_at = row.index("FACTOR")
+                    non_facility_at = row.index("TOTAL")
+                    facility_at = row.index("TOTAL", non_facility_at + 1)
                 continue
 
-            if len(row) < 26:
+            if len(row) <= factor_at:
                 continue
             hcpcs = row[0].strip()
             modifier = row[1].strip()
             description = row[2].strip()
-            total_non_fac_rvu = _parse_float(row[11]) or 0.0
-            total_fac_rvu = _parse_float(row[12]) or 0.0
-            conversion_factor = _parse_float(row[25])
+            total_non_fac_rvu = _parse_float(row[non_facility_at]) or 0.0
+            total_fac_rvu = _parse_float(row[facility_at]) or 0.0
+            conversion_factor = _parse_float(row[factor_at])
 
             if not hcpcs or modifier or conversion_factor is None:
                 continue
@@ -315,9 +320,10 @@ def transform_cms_2026(
     _extract_zip(raw_path / "opps_addendum_b_jan2026.zip", raw_path / "opps_jan2026")
     ncci_txt_paths = _extract_ncci(raw_path)
 
-    pprrvu_candidates = [p for p in extracted_rvu if p.name.endswith("_Jan_nonQPP.csv")]
+    # 2026 shipped two files, for doctors in and out of alternative payment models; 2027 puts both in one.
+    pprrvu_candidates = [p for p in extracted_rvu if p.name.startswith("PPRRVU") and p.suffix == ".csv" and not p.name.endswith("_QPP.csv")]
     if not pprrvu_candidates:
-        raise FileNotFoundError("Could not find PPRRVU *_Jan_nonQPP.csv in RVU ZIP")
+        raise FileNotFoundError("Could not find the PPRRVU CSV in the RVU ZIP")
     pprrvu_path = str(pprrvu_candidates[0])
 
     opps_csv_path = raw_path / "opps_jan2026" / "508 Version 2026 January Web Addendum B" / (

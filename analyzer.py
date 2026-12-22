@@ -946,6 +946,31 @@ def save_bill_and_findings(
 _HOSPITAL_GENERIC = frozenset({"the", "of", "and", "at", "a", "an", "inc", "llc", "ltd"})
 
 
+# Words nearly every hospital has. Two names that share only these aren't the same place.
+_HOSPITAL_KIND = frozenset({"medical", "center", "centre", "hospital", "hospitals", "health", "healthcare", "system", "clinic", "regional",
+                            "community", "campus", "ctr", "med", "hosp", "general", "memorial", "university", "saint", "st"})
+
+
+def _own_words(norm_name: str, city: str | None = None) -> set[str]:
+    place = set(_norm_hospital_name(city or "").split())
+    words = {w for w in norm_name.split() if w not in _HOSPITAL_GENERIC and w not in _HOSPITAL_KIND}
+    return (words - place) or words
+
+
+def _same_own_words(bill_name: str, listed_name: str, city: str | None) -> bool:
+    """"Harbor View Medical Center" is not "LAC/Harbor-UCLA Medical Center", however alike the letters are: every word that
+    makes one of the two names its own has to be in the other, allowing for a misread letter."""
+    ours, theirs = _own_words(bill_name, city), _own_words(listed_name, city)
+    if not ours or not theirs:
+        return bill_name == listed_name  # nothing but words like "Community Hospital"
+
+    def found(word: str, name: str) -> bool:
+        joined = name.replace(" ", "")
+        return word in joined or any(SequenceMatcher(None, word, other).ratio() >= 0.8 for other in name.split())
+
+    return all(found(w, listed_name) for w in ours) or all(found(w, bill_name) for w in theirs)
+
+
 def _norm_hospital_name(name: str) -> str:
     txt = re.sub(r"[^a-z0-9\s]", " ", name.lower())
     return re.sub(r"\s+", " ", txt).strip()
@@ -968,7 +993,7 @@ def find_hospital_match(provider_name: str, zip_code: str | None) -> dict | None
                h.is_pe_owned, h.pe_firm, h.slug, h.state_slug, h.city_slug,
                h.cms_star_rating, h.bed_count,
                m.avg_markup_vs_medicare, m.billing_grade, m.national_percentile,
-               f.charity_care_pct, f.has_financial_assistance, f.fa_application_url, h.mrf_reliability
+               f.charity_care_pct, f.has_financial_assistance, f.fa_application_url, h.mrf_reliability, h.lat, h.lon
         FROM hospitals h
         LEFT JOIN billing_metrics m ON m.facility_id = h.facility_id
         LEFT JOIN hospital_financials f ON f.facility_id = h.facility_id
@@ -990,11 +1015,19 @@ def find_hospital_match(provider_name: str, zip_code: str | None) -> dict | None
         return None
 
     norm_q = _norm_hospital_name(provider_name)
-    best, best_score = None, 0.0
+    from procedure_pages import _haversine_miles, get_zip_latlon  # imports this module
+    here = get_zip_latlon(zip_code or "")
+    best, best_score, best_rank = None, 0.0, None
     for c in candidates:
         score = SequenceMatcher(None, norm_q, _norm_hospital_name(c["name"])).ratio()
-        if score > best_score:
-            best_score, best = score, c
+        lat, lon = c.pop("lat"), c.pop("lon")
+        miles = _haversine_miles(*here, lat, lon) if here and lat is not None and lon is not None else None
+        # Systems give many hospitals nearly the same name. One across the state has to be named almost exactly.
+        if miles is not None and miles > config.HOSPITAL_MATCH_FAR_MILES and score < config.HOSPITAL_MATCH_FAR_MIN:
+            continue
+        rank = (round(score, 2), -(miles if miles is not None else 1e6))
+        if (best_rank is None or rank > best_rank) and _same_own_words(norm_q, _norm_hospital_name(c["name"]), c.get("city")):
+            best_score, best, best_rank = score, c, rank
 
     if best_score < needed:
         return None

@@ -64,7 +64,7 @@ def national_for(year: int) -> dict | None:
     if not claims:
         return None
     return {"year": year, "denial_rate": round(denied / claims, 4), "appeal_rate": round(appealed / denied, 4) if denied else None,
-            "overturn_rate": round(overturned / appealed, 4) if appealed else None, "insurers": len(rows),
+            "overturn_rate": round(overturned / appealed, 4) if appealed else None, "insurers": sum(1 for row in rows if _number(row.get("in_network_claims"))),
             "claims": int(claims), "denied": int(denied), "appeals_filed": int(appealed), "appeals_overturned": int(overturned)}
 
 

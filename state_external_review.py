@@ -23,7 +23,7 @@ CMS_STATUS_URL = "https://www.cms.gov/cciio/resources/files/external_appeals"
 HEALTHCARE_GOV_URL = "https://www.healthcare.gov/appeal-insurance-company-decision/external-review/"
 FEDERAL_RULE_URL = "https://www.ecfr.gov/current/title-45/section-147.136"
 FEDERAL_REVIEW_PHONE = "888-866-6205"  # HHS-administered external review, per HealthCare.gov
-LABOR_DEPARTMENT_PHONE = "866-444-3272"  # EBSA, for job-based plans
+LABOR_DEPARTMENT_PHONE = "1-866-444-3272"  # EBSA, for job-based plans
 LABOR_DEPARTMENT_URL = "https://www.dol.gov/agencies/ebsa"
 
 # The federal minimums, shown when a state's own figure isn't confirmed. Source: HealthCare.gov and 45 CFR 147.136.

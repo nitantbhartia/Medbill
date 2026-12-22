@@ -15,7 +15,7 @@
 <section class="bk-hero">
     <div class="bk-wrap">
         <h1>Claim denial rates by insurer</h1>
-        <p class="bk-lede">How often each insurer selling plans on HealthCare.gov denied in-network claims{% if national %} in {{ national.year }}{% endif %}, as reported to CMS.{% if national %} Across all {{ national.insurers }} insurer filings, {{ "%.1f"|format(national.denial_rate * 100) }}% of in-network claims were denied, and about {{ "%.0f"|format(national.appeal_rate * 1000) }} in every 1,000 denied claims were appealed.{% endif %}</p>
+        <p class="bk-lede">How often each insurer selling plans on HealthCare.gov denied in-network claims{% if national %} in {{ national.year }}{% endif %}, as reported to CMS.{% if national %} Across the {{ national.insurers }} insurer filings with data, {{ "%.1f"|format(national.denial_rate * 100) }}% of in-network claims were denied, and about {{ "%.0f"|format(national.appeal_rate * 1000) }} in every 1,000 denied claims were appealed.{% endif %}</p>
     </div>
 </section>
 

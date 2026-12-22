@@ -76,7 +76,7 @@ register("hawaii-medical-billing", {
     <li><strong>Appeals</strong>: If your plan denies a claim, <a href="https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0432E/HRS_0432E-.htm" target="_blank" rel="noopener">HRS Chapter 432E</a>, the Patients&rsquo; Bill of Rights and Responsibilities Act, lets you appeal and then ask for an outside review.</li>
 </ul>
 
-<p>For surprise bills, call the No Surprises Help Desk at 1-800-985-3059. For help with a state-regulated health plan, contact the Hawaii Insurance Division at cca.hawaii.gov/ins or 1-808-586-2790.</p>
+<p>For surprise bills, call the No Surprises Help Desk at 1-800-985-3059. For help with a state-regulated health plan, contact the Hawaii Insurance Division at cca.hawaii.gov/ins or 1-844-808-3222.</p>
 
 <h2 id="charity-care">3. Charity care: who qualifies and how to apply</h2>
 

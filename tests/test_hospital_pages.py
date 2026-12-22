@@ -346,7 +346,7 @@ class TestHospitalSeoPages:
         profile = get_hospital_profile("fl", "hollywood", "memorial-regional-hospital-hollywood")
         assert profile is not None
         by_code = {row["cpt_code"]: row for row in profile["prices"]}
-        assert by_code["99284"]["description"] == "Emergency visit, moderate-high severity"
+        assert by_code["99284"]["description"] == "ER visit, level 4"
         assert profile["show_cash_column"] is True
 
     def test_nearby_hospitals_excludes_empty_metrics_and_normalizes_name(self):

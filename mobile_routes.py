@@ -8,6 +8,8 @@ import re
 from fastapi import APIRouter, Depends, HTTPException, Request
 
 import config
+import hospital_corrections
+import inbound_bills
 import mail_orders
 import mobile_accounts
 import mobile_auth
@@ -55,7 +57,7 @@ def _validated_profile(payload: dict) -> dict:
     zip_code = payload.get("zip_code")
     if zip_code is not None:
         if not ZIP_PATTERN.fullmatch(str(zip_code)):
-            raise HTTPException(400, "zip_code must be a 5-digit US ZIP code")
+            raise HTTPException(400, "Enter a 5-digit US ZIP code.")
         fields["zip_code"] = str(zip_code)
     situations = payload.get("situations")
     if situations is not None:
@@ -77,6 +79,18 @@ async def save_profile(payload: dict, device_id: str = Depends(mobile_auth.devic
         with get_db() as db:
             db.execute(f"UPDATE mobile_devices SET {assignments} WHERE device_id = ?", (*fields.values(), device_id))
     return ok({"saved": True})
+
+
+@router.get("/inbound-notes")
+async def inbound_notes(device_id: str = Depends(mobile_auth.device_from_request)):
+    """Emails to the private address that didn't become a bill, and why."""
+    return ok({"notes": inbound_bills.notes_for(device_id)})
+
+
+@router.delete("/inbound-notes/{note_id}")
+async def dismiss_inbound_note(note_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    inbound_bills.dismiss_note(device_id, note_id)
+    return ok({"ok": True})
 
 
 @router.post("/events")
@@ -118,7 +132,7 @@ def _search_terms(query: str) -> list[tuple[str, ...]]:
 async def hospitals_near(zip: str = "", device_id: str = Depends(mobile_auth.device_from_request)):
     """The hospitals closest to a ZIP code, nearest first, so most people can tap theirs instead of typing it."""
     if not ZIP_PATTERN.fullmatch(zip):
-        raise HTTPException(400, "zip must be a 5-digit US ZIP code")
+        raise HTTPException(400, "Enter a 5-digit US ZIP code.")
     if not _check_rate_limit(f"m-search:{device_id}", config.MOBILE_SEARCHES_PER_HOUR):
         raise HTTPException(429, "Too many searches. Try again in a bit.")
     here = get_zip_latlon(zip)
@@ -129,6 +143,7 @@ async def hospitals_near(zip: str = "", device_id: str = Depends(mobile_auth.dev
         rows = db.execute(
             "SELECT facility_id, name, city, state, lat, lon FROM listed_hospitals "
             "WHERE lat BETWEEN ? AND ? AND lon IS NOT NULL", (here[0] - reach, here[0] + reach)).fetchall()
+    closed = hospital_corrections.closed_ids()  # an old bill from one can still be found by name
     near = sorted(((_haversine_miles(*here, row["lat"], row["lon"]), row) for row in rows), key=lambda pair: (pair[0], pair[1]["name"]))
     return ok({"hospitals": [
         {
@@ -138,7 +153,7 @@ async def hospitals_near(zip: str = "", device_id: str = Depends(mobile_auth.dev
             "state": state_display_name(row["state"]),
             "miles": round(miles, 1),
         }
-        for miles, row in near if miles <= config.PRICE_LIST_RADIUS_MILES
+        for miles, row in near if miles <= config.PRICE_LIST_RADIUS_MILES and row["facility_id"] not in closed
     ][:config.MOBILE_NEARBY_HOSPITALS]})
 
 

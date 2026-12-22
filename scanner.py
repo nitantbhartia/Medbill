@@ -308,7 +308,7 @@ def _prepare_media_for_ocr(image_bytes: bytes, mime_type: str | None) -> tuple[b
         return image_bytes, normalized_mime
 
     if not normalized_mime.startswith("image/"):
-        raise ValueError(f"Unsupported OCR media type '{normalized_mime}'. Upload image files only.")
+        raise ValueError("That file isn't a photo or a PDF. Send photos of the pages, or a PDF.")
 
     if Image is not None:
         try:
@@ -321,7 +321,7 @@ def _prepare_media_for_ocr(image_bytes: bytes, mime_type: str | None) -> tuple[b
             raise
         except Exception as exc:
             raise ValueError(
-                f"Could not decode uploaded image ({normalized_mime}). Try a JPG or PNG screenshot."
+                "That photo didn't open. Take it again, or choose another one."
             ) from exc
 
     return image_bytes, normalized_mime

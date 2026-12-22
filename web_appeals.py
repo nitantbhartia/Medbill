@@ -355,10 +355,11 @@ def send_due_emails(today: date | None = None) -> int:
             ok = _email(case, subject, [line, f"The date is {day:%B} {day.day}, {day.year}. If your letter gives another date, follow your letter."],
                         "Open my appeal")
         else:
-            days = int(kind.split("_")[1])
-            ok = _email(case, f"{days} days left to appeal",
-                        [f"Your insurance appeal deadline is in {days} days or less.",
-                         "Send your appeal before then, or ask your insurer in writing for more time."], "Open my appeal")
+            left = (device_appeals.deadline(case)[0] - (today or date.today())).days
+            when = "today" if left == 0 else "tomorrow" if left == 1 else f"in {left} days"
+            ok = _email(case, "Today is the last day to appeal" if left == 0 else f"{left} {'day' if left == 1 else 'days'} left to appeal",
+                        [f"Your insurance appeal deadline is {when}.",
+                         "Send your appeal before then. If you can't finish it, send what you have and say more is coming."], "Open my appeal")
         if ok:
             _mark_sent(case["id"], _sent(case) + [kind])
             count += 1

@@ -24,6 +24,7 @@ import mobile_auth
 from api import _check_rate_limit
 from compliance import log_audit
 from db import get_db
+from dispute_workflow import _readable_date
 from hospital_seo import _display_name
 from mobile_routes import ok
 
@@ -32,7 +33,7 @@ log = logging.getLogger(__name__)
 
 CALIFORNIA_RULE = (
     "Under California law, if you are uninsured or your medical costs are high and your income is at or below "
-    "400% of the federal poverty level, you are eligible to apply for the hospital's charity care or discount payment policy."
+    "400% of the federal poverty level, you're eligible for help under the hospital's charity care or discount payment policy. Apply to get it."
 )
 CALIFORNIA_LIMIT = 400
 NO_ZIP = "00000"  # what a scan stores when the patient gave no ZIP code
@@ -123,12 +124,12 @@ async def assistance_letter(bill_id: int, payload: dict, device_id: str = Depend
     address = str(payload.get("address") or "[Your Address]")[: config.MAX_ADDRESS_LEN]
     account = str(payload.get("account_number") or "[Account Number]")[: config.MAX_ACCOUNT_NUMBER_LEN]
     with get_db() as db:
-        bill = db.execute("SELECT provider_name, total_patient_owes, total_charged, bill_date FROM bills WHERE id = ?",
+        bill = db.execute("SELECT provider_name, total_patient_owes, bill_date FROM bills WHERE id = ?",
                           (bill_id,)).fetchone()
     if not bill:
         raise HTTPException(404, "Bill not found")
-    owed = bill["total_patient_owes"] or bill["total_charged"] or 0
-    people = f"{size} person{'s' if size > 1 else ''}"
+    balance = f"the balance of ${bill['total_patient_owes']:,.2f}" if bill["total_patient_owes"] else "the balance"
+    household = "I am a household of one, and my income is" if size == 1 else f"My household has {size} people, and our income is"
     letter = f"""{name}
 {address}
 
@@ -141,9 +142,9 @@ Re: Financial Assistance Application, Account #{account}
 
 Dear Financial Assistance Department:
 
-I am requesting consideration under your hospital's Financial Assistance Program for the balance of ${owed:,.2f} on the account above{f" for services on {bill['bill_date']}" if bill["bill_date"] else ""}.
+I am requesting consideration under your hospital's Financial Assistance Program for {balance} on the account above{f", on the statement dated {_readable_date(bill['bill_date'])}" if bill["bill_date"] else ""}.
 
-My household has {people}, and our income is approximately {percent}% of the {debt_fighter.fpl_name(state)}. I can provide proof of income on request.
+{household} approximately {percent}% of the {debt_fighter.fpl_name(state)}. I can provide proof of income on request.
 
 Please send me your Financial Assistance Application and a list of the documents you require. I ask that collection activity on this account be paused while my application is under review.
 

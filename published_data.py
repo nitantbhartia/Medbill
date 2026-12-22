@@ -29,7 +29,7 @@ from hospital_seo import (
 
 log = logging.getLogger(__name__)
 
-PRICES_SOURCE = "published_hospital_prices_2026_12j"  # j: 62 hospitals that had no prices: Mass General, Brigham and Women's, St Joseph's Tampa
+PRICES_SOURCE = "published_hospital_prices_2026_12k"  # k: 119 hospitals that had no prices: Denver Health, Carolinas Medical Center, UH Cleveland
 DETAILS_SOURCE = "hospital_details_2026_12e"
 ZIP_SOURCE = "zip_locations_census_2024"
 
@@ -95,7 +95,9 @@ def same_hospital_path(state_slug: str, city_slug: str, slug: str) -> str | None
     with get_db() as db:
         row = db.execute("SELECT d.same_as FROM hospital_duplicates d JOIN hospitals h ON h.facility_id = d.facility_id "
                          "WHERE h.state_slug = ? AND h.city_slug = ? AND h.slug = ?", (state_slug, city_slug, slug)).fetchone()
-    return f"/hospitals/{row['same_as']}/" if row else None
+    if not row:
+        return None
+    return f"/hospitals/{row['same_as']}/" if row["same_as"] else f"/hospitals/{state_slug}/"  # not a hospital after all: its state's list
 
 
 def _drop_replaced_prices(facility_id: str, source_urls: set[str]) -> None:

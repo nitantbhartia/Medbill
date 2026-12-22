@@ -16,7 +16,8 @@
             {% if a.amount_denied %}<p style="font-size: 28px; font-weight: 800; margin: 0">${{ '{:,.0f}'.format(a.amount_denied) }}</p>{% endif %}
         </div>
         <h1 class="bk-h2 bk-mt-20">
-            {% if a.result == "urgent" %}Ask for a fast decision. They have 72 hours.
+            {% if a.result == "urgent" and a.plan_type == "medicare" %}Appeal soon. Medicare has up to 60 days to decide.
+            {% elif a.result == "urgent" %}Ask for a fast decision. They have 72 hours.
             {% elif a.result == "provider_fix" %}This one's for {{ a.provider_name or "the provider" }} to fix
             {% elif a.result == "not_a_denial" %}Your plan paid its part
             {% else %}{{ a.category_title }}{% endif %}</h1>
@@ -24,7 +25,7 @@
         {% if a.result != "not_a_denial" and not a.decision %}
         <hr style="border: 0; border-top: 1px dashed var(--rule, #ccc); margin: 20px 0">
         {% if a.sent_on and a.is_final_decision %}
-        {% if a.outside_review.due %}<p class="bk-m0"><strong class="bk-figure">{{ a.outside_review.due|day }}</strong> is about when the outside decision is due.</p>{% endif %}
+        {% if a.outside_review.due %}<p class="bk-m0"><strong class="bk-figure">{{ a.outside_review.due|day }}</strong> is about when the independent review decision is due.</p>{% endif %}
         {% elif a.sent_on and a.decision_due %}
         <p class="bk-m0"><strong class="bk-figure">{{ a.decision_due|day }}</strong> is when their decision is due.</p>
         {% elif a.deadline.date %}
@@ -59,8 +60,8 @@
     {% if a.result == "urgent" %}
     <section class="bk-box" style="margin-top: 20px; border: 2px solid var(--ink)">
         <p class="bk-eyebrow">Do this today</p>
-        <h2 class="bk-h3">Call your plan and ask for an expedited appeal</h2>
-        <p class="bk-muted">Say your doctor believes waiting could seriously harm your health. Ask your doctor to call too.{% if a.recipient.phone %} Their number: <strong>{{ a.recipient.phone }}</strong>.{% endif %}</p>
+        <h2 class="bk-h3">{% if a.plan_type == "medicare" %}Call Medicare and ask for the fastest way to appeal{% else %}Call your plan and ask for a fast (&ldquo;expedited&rdquo;) appeal{% endif %}</h2>
+        <p class="bk-muted">Say you believe waiting could seriously harm your health. Ask your doctor to call too.{% if a.recipient.phone %} Their number: <strong>{{ a.recipient.phone }}</strong>.{% endif %}</p>
         <p><a href="/appeals/case/{{ a.id }}/text/urgent_call" target="_blank" rel="noopener">What to say on the call</a></p>
         {% if not a.sent_on %}
         <form class="bk-m0" method="post" action="/appeals/case/{{ a.id }}/timing">

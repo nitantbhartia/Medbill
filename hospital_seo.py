@@ -12,6 +12,7 @@ from collections import defaultdict
 
 from config import APP_URL, ENABLE_FREE_MAPS, GRADED_LETTERS, RANKING_MIN_PROCEDURES, SEO_META_MAX_CHARS, SEO_TITLE_MAX_CHARS
 import price_screen
+from procedure_names import NAMES
 from db import get_db
 
 log = logging.getLogger(__name__)
@@ -229,7 +230,7 @@ def _display_name(name: str | None, facility_id: str | None = None) -> str:
     txt = re.sub(r"\s+", " ", txt).strip().strip(",")
     titled = txt.isupper()
     txt = _tidy_words(txt.title() if titled else txt, titled)
-    txt = re.sub(r"(?i)\s*(?:,\s*)?(llc|llp|lp|inc|inc\.|corp|corporation|co|company)\s*$", "", txt).strip()
+    txt = re.sub(r"(?i)(?:\s+|\s*,\s*)(llc|llp|lp|inc\.?|corp|corporation|co|company)\s*$", "", txt).strip()
     txt = HOSPITAL_NAME_OVERRIDES_BY_NAME.get(_normalized_name_key(txt), txt)
     return txt
 
@@ -1169,7 +1170,7 @@ def get_hospital_profile(state_slug: str, city_slug: str, hospital_slug: str) ->
     for row in prices_d:
         row["markup_band"] = _build_markup_band(row.get("markup_vs_medicare"))
         code = row.get("cpt_code")
-        row["description"] = FRIENDLY_CPT_DESCRIPTIONS.get(code) or row.get("description") or f"CPT {code}"
+        row["description"] = FRIENDLY_CPT_DESCRIPTIONS.get(code) or NAMES.get(code) or row.get("description") or f"CPT {code}"
         gross = row.get("gross_charge")
         cash = row.get("cash_price")
         has_cash_discount = bool(
@@ -2022,13 +2023,13 @@ def _generate_ungraded_intro(hospital: dict) -> str:
     is_nonprofit = bool(hospital.get("is_nonprofit"))
     compliance = hospital.get("compliance_status") or "Unverified"
 
-    ownership_txt = ownership_type if ownership_type and ownership_type not in ("Unknown", "") else "general"
+    ownership_txt = ownership_type if ownership_type and ownership_type not in ("Unknown", "") else ""
     pe_txt = ""
     if is_pe and pe_firm:
         pe_txt = f", owned by {pe_firm}" + (f" since {pe_year}" if pe_year else "")
     beds_txt = f" with {beds:,} certified beds" if beds else ""
 
-    intro = f"{name} {location} is a {ownership_txt} hospital{pe_txt}{beds_txt}."
+    intro = f"{name} {location} is a {ownership_txt + " " if ownership_txt else ""}hospital{pe_txt}{beds_txt}."
 
     if stars:
         intro += f" CMS rates it {stars} out of 5 stars for overall quality."
@@ -2111,19 +2112,15 @@ def generate_intro_paragraph(
     if grade in ("D", "F"):
         parts.append(
             "Patients with scheduled procedures at this hospital should review costs and compare nearby alternatives "
-            "before confirming — charges at D and F grade hospitals are significantly above the national average."
+            "before confirming. Its list prices are several times what Medicare pays for the same care."
         )
     elif grade == "C":
         parts.append(
-            "This hospital prices above the national average. "
-            "Review procedure-level costs before scheduling non-emergency care."
+            "Its list prices are lower than at most hospitals we grade, but still a few times what Medicare pays. "
+            "Compare prices before you schedule care that can wait."
         )
     elif grade in ("A", "B"):
-        if state:
-            parts.append(
-                f"This hospital prices its services closer to Medicare benchmarks than most facilities in {state}, "
-                "making it one of the more cost-transparent options in the area."
-            )
+        parts.append("Its list prices are closer to what Medicare pays than most hospitals we grade.")
 
     return " ".join(parts)
 

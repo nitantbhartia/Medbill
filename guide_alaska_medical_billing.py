@@ -156,7 +156,7 @@ register("alaska-medical-billing", {
     </thead>
     <tbody>
         <tr><td>Surprise billing (federal NSA)</td><td>CMS / HHS</td><td>cms.gov/nosurprises &mdash; 1-800-985-3059</td></tr>
-        <tr><td>Insurance claim denial</td><td>Alaska Division of Insurance</td><td>commerce.alaska.gov/insurance &mdash; 1-907-465-2515</td></tr>
+        <tr><td>Insurance claim denial</td><td>Alaska Division of Insurance</td><td>commerce.alaska.gov/insurance &mdash; 1-907-269-7900</td></tr>
         <tr><td>Hospital billing fraud</td><td>HHS Office of Inspector General</td><td>oig.hhs.gov/fraud/report-fraud</td></tr>
         <tr><td>Medicaid billing errors</td><td>Alaska Department of Health</td><td>health.alaska.gov</td></tr>
         <tr><td>Debt collection harassment</td><td>Alaska Attorney General / CFPB</td><td>law.alaska.gov &mdash; consumerfinance.gov/complaint</td></tr>

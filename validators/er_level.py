@@ -35,5 +35,5 @@ def check_er_level_v2(item: dict, all_items: list[dict]) -> dict | None:
     level = ER_LEVELS[code]
     return {
         "type": "upcoding", "severity": "low", "line_item": item, "potential_savings": 0, "billed_level": level,
-        "message": f"The bill shows a level {level} ER visit. Please send the documentation that supports a level {level} visit.",
+        "message": f"The bill shows a level {level} ER visit. Level {level} is for serious cases. Ask the hospital which records support it.",
     }

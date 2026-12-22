@@ -77,6 +77,10 @@ def _load(bill_id: int) -> tuple[dict, list[dict], dict[int, dict]]:
     if bill["sent_at"] and not any(e["kind"] in ("sent", "approved") for e in events):
         # Sent before the timeline existed.
         events.insert(0, {"kind": "sent", "occurred_at": bill["sent_at"], "channel": bill["sent_channel"] or "mail", "mail_order_id": None})
+    answered = next((i for i, e in enumerate(events) if e["kind"] == "reply"), None)
+    if answered is not None and not any(e["kind"] == "sent" or _is_letter(e, orders) for e in events[:answered]):
+        # They told us what the office said before telling us they asked. With no letter on record, it was a call.
+        events.insert(answered, {"kind": "sent", "occurred_at": events[answered]["occurred_at"], "channel": "call", "mail_order_id": None})
     return {**dict(bill), "outcome": dict(outcome) if outcome else None}, events, orders
 
 
