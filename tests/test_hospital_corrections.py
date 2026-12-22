@@ -68,6 +68,16 @@ def test_a_closed_hospital_page_says_so_and_lists_no_old_number(monkeypatch):
     assert "/guides/hospital-closed-who-do-i-pay/" in page.text
 
 
+def test_an_older_address_row_does_not_hide_that_the_hospital_closed(monkeypatch):
+    page = {"facility_id": "1306921911", "action": "closed", "closed_on": "2022-12-31", "address": "", "source_url": "https://www.wfyi.org/health"}
+    monkeypatch.setattr(hospital_corrections, "_resolve_pages", lambda: {"1306921911": page})
+    monkeypatch.setitem(hospital_corrections._page_rows, "at", 0.0)
+    row = hospital_corrections.for_facility("1306921911")  # its other row, in hospital_corrections.csv, only has an address
+    assert row["closed_on"].year == 2022 and row["address"] == "5454 Hohman Ave" and "wfyi" in row["source_url"]
+    assert "1306921911" in hospital_corrections.closed_ids()
+    hospital_corrections._page_rows.update(at=0.0, rows={})
+
+
 def test_the_registry_never_refills_a_closed_hospitals_phone(monkeypatch):
     import npi_phones
     _row("1528093960")

@@ -118,7 +118,7 @@ def test_deadlines_follow_the_plan_and_an_earlier_printed_date_wins():
     assert rules.appeal_deadline("medicare_advantage", letter, None)[0] == date(2027, 2, 6)
     assert rules.appeal_deadline("medicare", letter, None)[0] == letter + timedelta(days=120)
     assert rules.appeal_deadline("unknown", letter, None)[0] == letter + timedelta(days=60)
-    assert rules.appeal_deadline("individual", letter, date(2027, 1, 10)) == (date(2027, 1, 10), "The date printed on your letter.")
+    assert rules.appeal_deadline("individual", letter, date(2027, 1, 10)) == (date(2027, 1, 10), "The deadline your letter gives.")
     assert rules.appeal_deadline("individual", letter, date(2028, 1, 1))[0] == date(2027, 6, 1)
     assert rules.appeal_deadline("individual", None, None)[0] is None
 

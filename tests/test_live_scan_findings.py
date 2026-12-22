@@ -1,13 +1,16 @@
 """Found by scanning made-up bills on the live site, December 21, 2026."""
 
 import copy
+from types import SimpleNamespace
 
 import pytest
 
 import analyzer
 import extraction_selfcheck
 import scan_dates
+import scanner
 from db import get_db
+from validators import pricing
 from validators.duplicates import find_duplicates
 
 IMAGE = [(b"page", "image/jpeg")]
@@ -63,6 +66,29 @@ def test_a_code_that_reads_differently_the_second_time_is_still_asked(monkeypatc
     monkeypatch.setattr(extraction_selfcheck.scanner, "reread_line", lambda data, kind, item: {"cpt_code": "J2259"})
     bill = extraction_selfcheck.check_lines({"line_items": [line("J2250")]}, IMAGE)
     assert bill["line_items"][0]["needs_confirm"]
+
+
+@pytest.mark.parametrize("reply, code", [
+    ('{"cpt_code": "J2250", "description": "Midazolam injection", "charged_amount": 86.0}', "J2250"),
+    ('{"line_items": [{"cpt_code": "J2250", "charged_amount": 86.0}]}', "J2250"),
+    ('{"cpt_code": null, "charged_amount": null}', None),
+    ('{"line_items": [{"cpt_code": "J2250"}, {"cpt_code": "J3010"}]}', None),
+])
+def test_the_second_look_at_a_line_is_used(monkeypatch, reply, code):
+    """The real parser adds an empty line_items list to every reply, and the second look used to be thrown away for having one."""
+    monkeypatch.setattr(scanner, "_get_client", lambda: None)
+    monkeypatch.setattr(scanner, "_prepare_media_for_ocr", lambda data, kind: (data, kind))
+    monkeypatch.setattr(scanner, "_enlarge", lambda data, kind: (data, kind))
+    monkeypatch.setattr(scanner, "generate", lambda *a, **k: SimpleNamespace(text=reply))
+    found = scanner.reread_line(b"page", "image/jpeg", line("J2250"))
+    assert (found and found["cpt_code"]) == code
+
+
+def test_an_estimated_share_is_not_said_as_a_fact(monkeypatch):
+    monkeypatch.setattr(pricing, "medicare_total", lambda *a: {"doctor": 106.55, "hospital": 106.81})
+    item = {"cpt_code": "70450", "description": "CT head without contrast", "quantity": 1, "charged_amount": 3850.0, "patient_responsibility": 619.84}
+    assert "You owe $619.84 for CT head" in pricing.check_pricing(dict(item), "0000000")["message"]
+    assert pricing.check_pricing({**item, "_patient_resp_prorated": True}, "0000000")["message"].startswith("About $620 of what you owe is for CT head")
 
 
 def test_dates_are_stored_one_way_and_said_in_words():

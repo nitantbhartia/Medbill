@@ -167,7 +167,7 @@ def appeal_deadline(plan_type: str, letter_date: date | None, printed: date | No
     ours = letter_date + timedelta(days=days) if letter_date else None
     # Not knowing the plan type, we only have a guess to set against what the letter itself says.
     if printed and (not ours or printed <= ours or plan_type not in FILING_DAYS or plan_type == "unknown"):
-        return printed, "The date printed on your letter."
+        return printed, "The deadline your letter gives."
     if not ours:
         return None, "Your letter's date is missing, so check the deadline it states."
     why = {
@@ -187,7 +187,7 @@ def final_decision_deadline(plan_type: str, letter_date: date | None, printed: d
         return printed, "Your plan must send your case to Medicare's independent reviewer itself. Watch for their letter."
     ours = next_level_deadline(plan_type, letter_date)
     if printed and (not ours or printed <= ours or plan_type == "unknown"):
-        return printed, "The date printed on your letter."
+        return printed, "The deadline your letter gives."
     if not ours:
         return None, "Your letter's date is missing, so check the deadline it states."
     what = {"medicaid": "ask for an independent review, called a State fair hearing. Some states allow longer, so check your letter",

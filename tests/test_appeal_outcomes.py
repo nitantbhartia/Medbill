@@ -80,7 +80,7 @@ def test_a_partial_yes_says_the_rest_can_be_contested_and_by_when(device, plan, 
 def test_the_date_on_their_letter_beats_ours_even_when_it_is_later(device):
     appeal_id = started(device[1])
     data = say(device[1], appeal_id, on=ago(5), act_by=ahead(150), **PARTIAL)
-    assert data["next_level"]["deadline"] == ahead(150) and data["next_deadline_why"] == "The date printed on your letter."
+    assert data["next_level"]["deadline"] == ahead(150) and data["next_deadline_why"] == "The deadline your letter gives."
     row = next(item for item in client.get("/api/m/appeals", headers=device[1]).json()["data"]["appeals"] if item["id"] == appeal_id)
     assert row["step_due"] == ahead(150) and row["stage"] == "partial"  # the widget and the list follow it
 

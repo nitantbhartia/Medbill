@@ -638,4 +638,8 @@ def reread_line(image_bytes: bytes, mime_type: str, line: dict) -> dict | None:
     except (ValueError, RuntimeError) as exc:
         log.warning("Line re-read failed: %s", exc)
         return None
-    return data if isinstance(data, dict) and "line_items" not in data else None
+    # The parser gives every reply a line_items list: empty around the one line we asked for, or holding it.
+    items = data.pop("line_items", [])
+    if items:
+        return items[0] if len(items) == 1 and isinstance(items[0], dict) else None
+    return data if any(data.get(field) is not None for field in ("cpt_code", "charged_amount")) else None

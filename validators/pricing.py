@@ -188,8 +188,11 @@ def check_pricing(
     )
 
     if patient_resp is not None:
+        # Most bills give one amount owed. Split over the lines it's our estimate, so it isn't said as a fact.
+        share = (f"About ${patient_resp:,.0f} of what you owe is for {description}, " if item.get("_patient_resp_prorated")
+                 else f"You owe ${patient_resp:,.2f} for {description}, ")
         message = (
-            f"You owe ${patient_resp:,.2f} for {description}, "
+            f"{share}"
             f"but the total charge of ${item['charged_amount']:,.2f} is "
             f"{markup:.1f}× what Medicare pays: {paid_for}. "
             f"A high price can raise your share."
