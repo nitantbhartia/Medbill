@@ -932,8 +932,8 @@ async def calculator_page(request: Request):
             "request": request,
             "canonical_url": canonical_url,
             "og_title": "Medicare Rate Calculator — What Should Your Procedure Cost? | BillKarma",
-            "og_description": "Look up the 2026 Medicare fair price for any CPT code. Compare your bill against the federal benchmark to spot overcharges.",
-            "meta_description": "Look up the 2026 Medicare fair price for any CPT code. Compare your bill against the federal benchmark to spot overcharges.",
+            "og_description": f"Look up the {config.MEDICARE_PFS_YEAR} Medicare fair price for any CPT code. Compare your bill against the federal benchmark to spot overcharges.",
+            "meta_description": f"Look up the {config.MEDICARE_PFS_YEAR} Medicare fair price for any CPT code. Compare your bill against the federal benchmark to spot overcharges.",
         },
     )
 
