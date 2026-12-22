@@ -7,7 +7,7 @@ APP_URL = os.getenv("APP_URL", "https://billkarma.app")
 # so Google recrawls them. 2026-11-11: relaunch, redesign and hospital regrade.
 SITE_UPDATED = "2026-11-11"
 # The same, for hospital and price pages. Bump it with each release of data/published.
-HOSPITAL_DATA_UPDATED = "2026-12-17"
+HOSPITAL_DATA_UPDATED = "2026-12-21"
 SECRET_KEY = os.getenv("SECRET_KEY", "change-me-in-production")
 DEBUG = os.getenv("DEBUG", "false").lower() == "true"
 ENV = os.getenv("ENV", "development").lower()
