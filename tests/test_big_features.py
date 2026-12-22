@@ -46,7 +46,7 @@ def test_the_letter_cites_the_statement_once(monkeypatch):
     _, _, bill_id = scan_with_statement(monkeypatch, eob)
     letter = dispute_workflow.build_dispute_letter(bill_id)["letter"]
     assert "BALANCE IS MORE THAN MY INSURER SAYS I OWE" in letter
-    assert "dated 2026-10-03 shows my responsibility for this care as $640.00" in letter
+    assert "dated October 3, 2026 shows my responsibility for this care as $640.00" in letter
     assert letter.count("$3,575.00") == 1
 
 

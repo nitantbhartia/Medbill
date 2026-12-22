@@ -9,7 +9,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
-BLANK = re.compile(r"\[[^\[\]\n]{1,60}\]")
+BLANK = re.compile(r"\[[^\[\]\n]{1,120}\]")
 ENCLOSURES = re.compile(r"\n*^Enclosures:.*$", re.MULTILINE)
 RULE = re.compile("─{10,}")
 FONT = Path(__file__).parent / "static" / "fonts" / "Inter-Variable.ttf"
@@ -34,7 +34,10 @@ def prepare_text(text: str, sender: dict, recipient: dict) -> str:
     for blank, value in (("[Your Name]", sender["name"]), ("[Your name]", sender["name"]), ("[YOUR NAME]", sender["name"]),
                          ("[Your Address]", sender_address), ("[YOUR ADDRESS]", sender_address),
                          ("[Hospital Address]", recipient_address), ("[APPEALS ADDRESS]", recipient_address),
-                         ("[Insurance company]", recipient["name"])):
+                         ("[Insurance company]", recipient["name"]),
+                         # A final no goes to the office the person's letter names, and that is where they are mailing it.
+                         ("[Office named in your redetermination notice]", f"{recipient['name']}\n{recipient_address}"),
+                         ("[Your state Medicaid agency's fair hearing office]", f"{recipient['name']}\n{recipient_address}")):
         prepared = prepared.replace(blank, value)
     prepared = (prepared
                 .replace("\n[Your Email / Phone]", "")

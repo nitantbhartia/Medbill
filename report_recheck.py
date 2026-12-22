@@ -47,7 +47,7 @@ def recheck_bill(bill_id: int) -> dict | None:
     withdrawn = [old[key] for key in old if key not in new and not (key[0] == "quantity_flag" and ("duplicate_charge", key[1]) in new)]
     if not added and not withdrawn:
         return None
-    return {"bill_id": bill_id, "provider": bill["provider_name"] or "your", "added": added, "withdrawn": withdrawn,
+    return {"bill_id": bill_id, "provider": bill["provider_name"] or "hospital", "added": added, "withdrawn": withdrawn,
             "letter_sent": bool(bill["sent_at"]), "extracted": extracted, "analysis": analysis}
 
 
@@ -67,10 +67,11 @@ def _messages(change: dict) -> list[tuple[str, str, list[str]]]:
     if change["added"]:
         notices.append(("new_finding", f"We found something new on your {provider} bill: {', '.join(change['added'])}. Your report is updated.", change["added"]))
     if change["withdrawn"]:
-        text = (f"We corrected your {provider} report: {', '.join(change['withdrawn'])} that we flagged is likely correct, "
-                f"because our check was refined. You can request a refund through Apple: {config.APPLE_REFUND_URL}")
+        names, one = change["withdrawn"], len(change["withdrawn"]) == 1
+        listed = names[0] if one else f"{', '.join(names[:-1])} and {names[-1]}"
+        text = f"We made a mistake on your {provider} report. {listed} {'is' if one else 'are'} probably right after all. You can ask Apple for a refund."
         if change["letter_sent"]:
-            text += " You already sent your letter, so call the billing office and withdraw that item."
+            text += " You already sent your letter, so call the billing office and withdraw " + ("that item." if one else "those items.")
         notices.append(("withdrawn", text, change["withdrawn"]))
     return notices
 

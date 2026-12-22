@@ -43,16 +43,16 @@ REVIEW_STATUSES = ("accepted", "refused", "won", "partly", "lost")
 REFUSALS = {
     "incomplete": "Something was missing",
     "not_finished": "They say I have to finish the plan's own appeals first",
-    "not_eligible": "They say this kind of decision can't go to outside review",
+    "not_eligible": "They say this kind of decision can't go to independent review",
     "late": "They say I asked too late",
     "unsure": "I'm not sure",
 }
 OUTCOME = {"won": "The reviewer agreed with you", "partly": "The reviewer agreed with part of it", "lost": "The reviewer agreed with your plan"}
 
-EBSA_PHONE = "866-444-3272"  # on the Department of Labor page named above
+EBSA_PHONE = "1-866-444-3272"  # on the Department of Labor page named above
 EBSA_URL = "https://www.dol.gov/agencies/ebsa"
 MEDICARE_URL = "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals"
-MEDICARE_PHONE = "800-633-4227"  # 1-800-MEDICARE
+MEDICARE_PHONE = "1-800-633-4227"  # 1-800-MEDICARE
 LEGAL_AID_URL = "https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help"
 FEDERAL_REVIEW_URL = "https://www.healthcare.gov/appeal-insurance-company-decision/external-review/"
 
@@ -94,8 +94,8 @@ def partial_meaning(plan_type: str | None) -> str:
         "employer": "Yes, you can still contest the rest. When a job-based plan pays less than all of a claim, federal rules treat what it didn't pay as a denial.",
         "individual": "Yes, you can still contest the rest. Federal rules treat the part your plan didn't pay as a denial.",
         "medicare_advantage": "Yes, the rest is still open. When a Medicare plan says no to any part, it must send that part to Medicare's independent reviewer itself.",
-        "medicare": "Yes. If you're not satisfied with any part of the decision, you can ask for the next level, called a reconsideration.",
-        "medicaid": "Yes, you can still contest the rest. When a Medicaid plan doesn't fully decide for you, you can ask your state for a fair hearing.",
+        "medicare": "Yes. If you're not satisfied with any part of the decision, you can ask for an independent review, called a reconsideration.",
+        "medicaid": "Yes, you can still contest the rest. When a Medicaid plan doesn't fully decide for you, you can ask your state for an independent review, called a State fair hearing.",
     }.get(plan_type or "", "Usually, yes. Most plans have to treat the part they didn't approve as a denial. Your letter must say how to contest it.")
 
 
@@ -214,7 +214,7 @@ def review_facts(kind: str) -> dict:
             "binding": "Medicare follows the decision unless someone appeals it.",
         },
         "medicaid": {
-            "who": "A hearing officer from your state. Some states also offer an outside medical review.",
+            "who": "A hearing officer from your state. Some states also offer an independent medical review.",
             "how": "Your plan's letter says how to ask. If your care is being cut, ask right away if it can continue until the hearing.",
             "accepted": "You'll get a hearing date. You can bring papers and people, and see your file first.",
             "time": "Ordinarily within 90 days, not counting the days you took to ask for the hearing.",
@@ -237,7 +237,7 @@ MAY_NOT_QUALIFY = ("coverage_ended", "other_coverage", "not_covered", "timely_fi
 def eligibility_note(kind: str, category: str) -> str | None:
     if kind in ("medicare_advantage", "medicare", "medicaid") or category not in MAY_NOT_QUALIFY:
         return None
-    return ("Outside review usually covers medical decisions, surprise bills and cancelled coverage. A decision about your plan's rules "
+    return ("Independent review usually covers medical decisions, surprise bills and canceled coverage. A decision about your plan's rules "
             "or enrollment may not qualify. You can still ask: if they turn it down, they must say why.")
 
 

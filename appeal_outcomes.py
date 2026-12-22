@@ -20,8 +20,8 @@ REVIEW_FIELDS = ("review_accepted_on", "review_refused_on", "review_refused_reas
 INFO_FIELDS = ("info_items_json", "info_due", "info_sent_on")
 PART_FIELDS = ("approved_part", "remaining_part", "amount_remaining", "remaining_closed_on", "another_appeal", "next_level_printed")
 UNDO_LABELS = {
-    "sent": "I sent it", "decision": "Their answer", "second_appeal": "I sent a second appeal", "next_level": "Outside review requested",
-    "review": "Outside review news", "info_sent": "I sent what they asked for", "remaining_closed": "I'm not contesting the rest",
+    "sent": "I sent it", "decision": "Their answer", "second_appeal": "I sent a second appeal", "next_level": "Independent review requested",
+    "review": "Independent review news", "info_sent": "I sent what they asked for", "remaining_closed": "I'm not contesting the rest",
 }
 STAGES = ("preparing", "waiting", "info_needed", "info_sent", "partial", "partial_closed", "denied_again", "paid",
           "review_requested", "review_accepted", "review_refused", "review_won", "review_partly", "review_lost")
@@ -164,7 +164,7 @@ def review_due(case: dict) -> date | None:
 def next_level_title(case: dict) -> tuple[str, str]:
     title, detail = rules.NEXT_LEVEL.get(case.get("plan_type"), rules.NEXT_LEVEL["unknown"])
     if route(case) == "internal":
-        return "A second appeal to your plan", "Someone who wasn't part of the first decision looks at it. You can still ask for outside review after this."
+        return "A second appeal to your plan", "Someone who wasn't part of the first decision looks at it. You can still ask for an independent review after this."
     if case.get("decision") == "partial":
         detail = detail.replace("If your plan still says no, it", "Your plan")
     return title, detail
@@ -208,18 +208,17 @@ def steps(case: dict) -> list[dict]:
                 f"Ask by {_pretty(by)}" if by else "Check your letter for the date", _iso(by), "late" if late else "now")
     elif now.startswith("review_"):
         news = review(case)
-        add("next_level", "Your plan sent your case on" if way == "automatic" else {"medicaid": "Hearing requested", "medicare": "Reconsideration requested"}.get(
-            case.get("plan_type"), "Outside review requested"), "", news["asked_on"])
+        add("next_level", "Your plan sent your case on" if way == "automatic" else "Independent review requested", "", news["asked_on"])
         if news["accepted_on"] and news["status"] != "refused":
             add("review", "The reviewer took your case", "", news["accepted_on"])
         if news["status"] in ("requested", "accepted"):
             due = review_due(case)
             late = bool(due and due < today)
-            add("review", "Outside decision is late" if late else "Outside decision",
+            add("review", "Independent review is late" if late else "Independent review decision",
                 f"Usually by {_pretty(due)}" if due else "They'll write to you", _iso(due), "late" if late else "now")
         elif news["status"] == "refused":
             open_until = by if by and by >= today else None
-            add("review", "Turned down for outside review", f"You can fix it and ask again by {_pretty(open_until)}" if open_until else "See who can help",
+            add("review", "Turned down for independent review", f"You can fix it and ask again by {_pretty(open_until)}" if open_until else "See who can help",
                 _iso(open_until), "now")
         else:
             amount = f"{_money(news['amount'])}" if news["amount"] else ""
@@ -292,7 +291,7 @@ def view(case: dict) -> dict:
             "meaning": {"requested": facts["how"] if way == "automatic" else "You asked. Next they check that your case qualifies, then a reviewer decides.",
                         "accepted": facts["accepted"], "refused": outcome_rules.refusal_meaning(plan, case.get("review_refused_reason")),
                         "won": outcome_rules.won_next(plan, case["timing"]), "partly": outcome_rules.won_next(plan, case["timing"], partly=True),
-                        "lost": "This is a real setback, but you may still have choices. None of them is certain."}.get(status),
+                        "lost": "You may still have choices. None of them is certain."}.get(status),
             "options": outcome_rules.options_after_no(plan, _date(found["on"]), state_help, _date(case.get("review_act_by"))) if status in ("lost", "partly")
             else outcome_rules.refusal_help(plan, state_help) if status == "refused" else [],
             "act_by": _iso(act), "can_ask_again": status == "refused" and way != "automatic" and not (by and by < today),
@@ -356,7 +355,7 @@ def _act_date(payload: dict, key: str, after: date | None) -> date | None:
         return None
     day = _date(value)
     if not day:
-        raise Wrong("Use a date like 2026-12-09.")
+        raise Wrong("Choose a date.")
     if after and day < after:
         raise Wrong("The date to act by is before the date of their letter. Check both.")
     if day > _today() + timedelta(days=2 * 366):
@@ -497,7 +496,7 @@ def review_news(case: dict, payload: dict, on: date) -> dict:
         raise Wrong("Choose what happened.")
     found = review(case)
     if not found:
-        raise NotNow("Mark the outside review as requested first.")
+        raise NotNow("Mark the independent review as requested first.")
     _not_before(on, found["asked_on"], "That's before you asked for the review. Check the date.")
     if status == "accepted":
         return {"review_accepted_on": on.isoformat(), **{key: None for key in REVIEW_FIELDS if key != "review_accepted_on"}}

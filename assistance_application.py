@@ -41,10 +41,21 @@ def _links(facility_id: str | None) -> dict:
     return found
 
 
+def _care_dates(first: str | None, last: str | None, statement: str | None) -> str:
+    """The days of care come from the charges. The bill's own date is only the day the statement was printed."""
+    if first and last and first != last:
+        return f" for care from {_readable_date(first)} to {_readable_date(last)}"
+    if first:
+        return f" for care on {_readable_date(first)}"
+    return f" on the statement dated {_readable_date(statement)}" if statement else ""
+
+
 def build(bill_id: int, percent: int, size: int, state: str | None, documents: list[str]) -> dict | None:
     with get_db() as db:
         bill = db.execute("SELECT provider_name, zip_code, account_number, total_patient_owes, total_charged, bill_date "
                           "FROM bills WHERE id = ?", (bill_id,)).fetchone()
+        care = db.execute("SELECT MIN(date_of_service) AS first, MAX(date_of_service) AS last FROM line_items "
+                          "WHERE bill_id = ? AND date_of_service IS NOT NULL AND date_of_service != ''", (bill_id,)).fetchone()
     if not bill:
         return None
     provider = bill["provider_name"] or "Patient Financial Services"
@@ -52,11 +63,12 @@ def build(bill_id: int, percent: int, size: int, state: str | None, documents: l
     nonprofit = bool(match and match.get("is_nonprofit"))
     links = _links(match["facility_id"] if match else None)
     # The balance is what the bill says is owed. The charges before insurance are not a balance.
-    owed = bill["total_patient_owes"] if bill["total_patient_owes"] is not None else bill["total_charged"]
+    owed = bill["total_patient_owes"]
     balance = f"Balance: ${owed:,.2f}" if owed else "Balance: [the amount on your latest statement]"
-    people = f"{size} {'person' if size == 1 else 'people'}"
+    household = "I am a household of one, and my income is about" if size == 1 else f"My household has {size} people, and our income is about"
     account = f"Account number: {bill['account_number']}\n" if bill["account_number"] else ""
-    services = f" for care on {_readable_date(bill['bill_date']) or bill['bill_date']}" if bill["bill_date"] else ""
+    services = _care_dates(care["first"], care["last"], bill["bill_date"])
+    office = f"Financial Assistance Office\n{bill['provider_name']}" if bill["provider_name"] else "Financial Assistance Office"
     collections = ("2. Pause all collection activity on this account, including any report to a credit bureau, while my "
                    "application is reviewed." + (" I understand that federal rules for nonprofit hospitals require this."
                                                  if nonprofit else ""))
@@ -65,8 +77,7 @@ def build(bill_id: int, percent: int, size: int, state: str | None, documents: l
 
 {dispute_timeline.today():%B %-d, %Y}
 
-Financial Assistance Office
-{provider}
+{office}
 [Hospital Address]
 
 Re: Application for financial assistance
@@ -76,7 +87,7 @@ Dear Financial Assistance Office:
 
 Please accept this letter as my application for financial assistance (charity care) for the balance above.
 
-My household has {people}, and our income is about {percent}% of the {debt_fighter.fpl_name(state)}. I believe I may qualify under your financial assistance policy.
+{household} {percent}% of the {debt_fighter.fpl_name(state)}. I believe I may qualify under your financial assistance policy.
 
 Please:
 

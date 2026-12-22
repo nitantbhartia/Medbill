@@ -106,7 +106,7 @@ class TestBuildDisputeLetter:
         result = build_dispute_letter(bill_id=bill_id)
         assert result is not None
         assert "DUPLICATE BILLING" in result["letter"]
-        assert "I was charged 2 times for chest x-ray" in result["letter"]
+        assert "I was charged 2 times for Chest X-Ray (code 71046) on the statement dated" in result["letter"]
         assert "Please remove the duplicate" in result["letter"]
 
     def test_ncci_finding_produces_correct_paragraph(self):
@@ -243,7 +243,7 @@ class TestBuildPhoneScript:
         }
         _insert_finding(bill_id, "upcoding", "99285", details)
         script = build_phone_script(bill_id=bill_id)
-        assert "clinical notes" in script
+        assert "why this visit was billed at this level" in script
 
 
 # ---------------------------------------------------------------------------
@@ -507,6 +507,6 @@ def test_phone_script_words_a_duplicate_charge_as_a_duplicate_and_puts_it_first(
     _insert_finding(bill_id, "price_markup", "80053", price, savings=183.0)
     _insert_finding(bill_id, "duplicate_charge", "85025", twice, savings=148.0)
     script = build_phone_script(bill_id)
-    assert "appears more than once" in script
+    assert "more than once for the same day" in script
     assert script.index("85025") < script.index("80053")
     assert "(Blood Count (CBC))" in script

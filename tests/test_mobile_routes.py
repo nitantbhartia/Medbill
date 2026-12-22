@@ -435,10 +435,10 @@ def test_adding_a_statement_to_a_bill_with_no_stored_lines_asks_for_a_rescan(mon
 
 
 def test_letter_names_the_statement_amounts():
-    from dispute_workflow import _eob_paragraph
-    text = _eob_paragraph("99285", "ER visit", "$4,500.00", "2026-01-10",
+    from dispute_workflow import _eob_paragraph, _when
+    text = _eob_paragraph("99285", "ER visit", "$4,500.00", _when("January 10, 2026", None),
                           {"eob_patient_owes": 640.0, "total_patient_owes": 1840.0, "eob_date": "2026-10-03"})
-    assert "$640.00" in text and "$1,840.00" in text and "$1,200.00" in text and "2026-10-03" in text
+    assert "$640.00" in text and "$1,840.00" in text and "$1,200.00" in text and "October 3, 2026" in text
 
 
 # ── Sending the letter ─────────────────────────────────────────────────────────

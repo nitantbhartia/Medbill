@@ -192,7 +192,7 @@ def check_pricing(
             f"You owe ${patient_resp:,.2f} for {description}, "
             f"but the total charge of ${item['charged_amount']:,.2f} is "
             f"{markup:.1f}x what Medicare pays: {paid_for}. "
-            f"The overcharge may be inflating your share."
+            f"A high price can raise your share."
         )
     else:
         message = (

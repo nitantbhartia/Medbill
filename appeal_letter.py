@@ -32,7 +32,7 @@ DENIAL_REASONS = {
 _REASON_ARGUMENTS = {
     "medical_necessity": (
         "The plan denied this service as not medically necessary. My treating provider ordered it to treat "
-        "my condition, and a letter of medical necessity from my provider is enclosed. Please send me the "
+        "my condition, and I am asking my provider for a letter of medical necessity. Please send me the "
         "clinical criteria or guideline used to make this decision and the name and credentials of the "
         "reviewer. I also ask that this appeal be reviewed by a physician in the same or a similar specialty "
         "as my treating provider, and that my provider be offered a peer-to-peer review."
@@ -52,8 +52,8 @@ _REASON_ARGUMENTS = {
     "experimental": (
         "The plan denied this service as experimental or investigational. This treatment is an accepted "
         "standard of care for my condition. Please send me the specific plan provision and the evidence "
-        "the plan relied on, and reconsider the denial in light of the enclosed medical records and "
-        "provider statement."
+        "the plan relied on, and reconsider the denial in light of my medical "
+        "records."
     ),
     "not_covered": (
         "The plan denied this service as not covered. Please identify the specific plan provision relied on "
@@ -66,7 +66,7 @@ _REASON_ARGUMENTS = {
         "this letter as a timely appeal so my rights are preserved in the meantime."
     ),
     "other": (
-        "I believe this claim was denied in error. Please review the enclosed records and reprocess the "
+        "I believe this claim was denied in error. Please review it again in full and reprocess the "
         "claim, and send me the specific reason for the denial and the plan provision relied on."
     ),
 }
@@ -122,7 +122,7 @@ def build_appeal_letter(case: dict, today: date | None = None) -> str:
     ]
     if urgent:
         paragraphs.append(
-            "My provider has indicated that waiting the standard time for a decision could seriously "
+            "I believe waiting the standard time for a decision could seriously "
             "jeopardize my health. I request an expedited decision within 72 hours."
         )
     if case.get("plan_type") in _RIGHTS:

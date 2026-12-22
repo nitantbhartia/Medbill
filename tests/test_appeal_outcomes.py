@@ -263,7 +263,7 @@ def test_a_request_turned_down_is_explained_and_can_be_made_again(device):
     outside = data["outside_review"]
     assert data["stage"] == "review_refused" and "48 hours" in outside["meaning"] and outside["can_ask_again"]
     assert data["next_level"]["deadline"] == ahead(100) and data["steps"][-1]["on"] == ahead(100)
-    assert [option["key"] for option in outside["options"]] == ["labor"] and outside["options"][0]["phone"] == "866-444-3272"
+    assert [option["key"] for option in outside["options"]] == ["labor"] and outside["options"][0]["phone"] == "1-866-444-3272"
     data = say(device[1], appeal_id, kind="next_level", on=ago(2))
     assert data["stage"] == "review_requested" and data["outside_review"]["refused_on"] is None
 
@@ -328,7 +328,7 @@ def test_a_scanned_final_no_goes_straight_to_outside_review(device, appeals_on):
     appeals_on["value"] = denial(is_final_decision=True)
     appeal_id = scan_denial(device[1])["id"]
     data = say(device[1], appeal_id, kind="sent", channel="fax", on=ago(3))
-    assert data["stage"] == "review_requested" and data["steps"][-1]["title"] == "Outside decision"
+    assert data["stage"] == "review_requested" and data["steps"][-1]["title"] == "Independent review decision"
     assert event(device[1], appeal_id, kind="review", status="accepted", on=ago(2)).status_code == 200
     # An app from before this records the reviewer's answer as the decision: it reads the same.
     data = say(device[1], appeal_id, kind="decision", decision="paid", on=ago(1), amount_paid=2840)
@@ -488,7 +488,7 @@ def test_the_website_shows_and_records_the_same_stages(web):
     shown = record(kind="decision", decision="partial", on=ago(10), details="<b>The reading fee</b>")
     assert "still contest the rest" in shown and "&lt;b&gt;The reading fee" in shown and "<b>The reading" not in shown
     assert "The reading fee" in page.get(f"{url}/text/next_level").text
-    assert "Outside review: requested" in record(kind="next_level", on=ago(8))
+    assert "Independent review: requested" in record(kind="next_level", on=ago(8))
     shown = record(kind="review", status="lost", on=ago(1))
     assert "The reviewer agreed with your plan" in shown and "Talk to a lawyer" in shown
     event_id = outcomes.last_undoable(appeal_id)["event_id"]

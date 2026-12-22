@@ -3265,7 +3265,7 @@ async def privacy_page(request: Request):
         "og_title": "Privacy: what BillKarma collects and keeps",
         "meta_description": "What BillKarma reads from an uploaded hospital bill, what it saves, who else handles it, and how to have it deleted.",
         "session_days": access_control._SESSION_MAX_AGE_SECONDS // 86400,
-        "appeal_keep_days": config.APPEAL_KEEP_FILES_DAYS,
+        "appeal_keep_days": config.APPEAL_KEEP_FILES_DAYS, "denial_page_days": config.APPEAL_KEEP_DENIAL_PAGES_DAYS,
     })
 
 
