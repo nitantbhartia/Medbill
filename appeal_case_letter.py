@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from datetime import date
 
+import appeal_outcomes
 import device_appeals
 
 ROLE_LABELS = {
@@ -15,6 +16,7 @@ ROLE_LABELS = {
     "records": "Medical records",
     "plan_page": "Page from my plan's benefits description",
     "coverage_policy": "Your published coverage policy for this service",
+    "requested": "Documents you asked for",
     "other": "Other supporting documents",
 }
 
@@ -241,20 +243,24 @@ def _refs(case: dict, member_id: str = "", claim_number: str = "") -> str:
 
 
 def next_level_request(case: dict, *, name: str, member_id: str = "", claim_number: str = "", today: date | None = None,
-                       enclosed: bool = True) -> str:
-    """After the plan says no again: ask for the independent review, or the hearing, the person's plan type allows."""
+                       enclosed: bool = True, recipient: str = "", attachments: list[dict] | None = None) -> str:
+    """After the plan says no again, or pays only part: ask for the independent review, or the hearing, the person's plan type
+    allows. After a partial yes it asks about the unpaid part only. `recipient` is the office named in the person's letter."""
     today = today or device_appeals._today()
     service = _in_sentence(case.get("service_description")) or "the care listed above"
     decided = _when(case.get("decision_on"))
     insurer = case.get("insurer_name") or "[Insurance company]"
     plan = case.get("plan_type")
+    if appeal_outcomes.scope(case):
+        return _remaining_request(case, name=name, member_id=member_id, claim_number=claim_number, today=today, recipient=recipient,
+                                  attachments=attachments)
     if plan == "medicaid":
-        heading, to = "Request for a State fair hearing", "[Your state Medicaid agency's fair hearing office]"
+        heading, to = "Request for a State fair hearing", recipient or "[Your state Medicaid agency's fair hearing office]"
         ask = (f"I ask for a State fair hearing about {insurer}'s decision{f' dated {decided}' if decided else ''} upholding its "
                f"denial of {service}. I completed my plan's internal appeal. Please schedule a hearing and send me the documents "
                "the plan relied on.")
     elif plan == "medicare":
-        heading, to = "Request for reconsideration", "[The Qualified Independent Contractor named in your redetermination notice]"
+        heading, to = "Request for reconsideration", recipient or "[The Qualified Independent Contractor named in your redetermination notice]"
         ask = (f"I ask for a reconsideration of the redetermination{f' dated {decided}' if decided else ''} that upheld the denial "
                f"of {service}. I am including form CMS-20033 or the information it asks for, and a copy of the redetermination notice.")
     elif plan == "medicare_advantage":
@@ -263,7 +269,7 @@ def next_level_request(case: dict, *, name: str, member_id: str = "", claim_numb
                "require you to send my case to the Independent Review Entity automatically. Please confirm in writing that you "
                "have done so, and the date you sent it.")
     else:
-        heading, to = "Request for external review", insurer + "\nAttn: Appeals"
+        heading, to = "Request for external review", recipient or insurer + "\nAttn: Appeals"
         ask = (f"I ask for an independent external review of your final decision{f' dated {decided}' if decided else ''} upholding "
                f"the denial of {service}. I have completed your internal appeal. Please send my case, with all the documents and "
                "information you relied on, to an independent review organization, and tell me which one and when.")
@@ -271,7 +277,128 @@ def next_level_request(case: dict, *, name: str, member_id: str = "", claim_numb
                   "To whom it may concern:", ask,
                   "I still believe this care was medically necessary and covered for the reasons in my appeal, which is enclosed with "
                   "any new information I have." if plan != "medicare_advantage" and enclosed else "",
+                  _soon(case, plan), _attached(attachments),
                   "Sincerely,\n\n" + _who(case, name)]
+    return "\n\n".join(p for p in paragraphs if p)
+
+
+def _soon(case: dict, plan: str | None) -> str:
+    if case.get("timing") != "urgent":
+        return ""
+    what = {"medicaid": "a fast (expedited) hearing", "medicare_advantage": "the case to be sent as an expedited one"}.get(plan, "an expedited review")
+    return f"I need this care soon, and I believe waiting the standard time could seriously jeopardize my health. I ask for {what}."
+
+
+def _attached(attachments: list[dict] | None) -> str:
+    if not attachments:
+        return ""
+    return "Attached:\n" + "\n".join(f"- {ROLE_LABELS.get(item['role'], ROLE_LABELS['other'])} ({item['pages']} page{'s' if item['pages'] != 1 else ''})"
+                                     for item in attachments)
+
+
+def _parts(case: dict) -> tuple[list[str], str]:
+    """What they approved and what is left, in the person's words. The second value names the open part mid-sentence."""
+    part = appeal_outcomes.scope(case) or {}
+    approved = part.get("approved") or (f"{_money(part['paid'])} of the claim" if part.get("paid") else None)
+    left = part.get("remaining")
+    amount = _money(part.get("amount"))
+    lines = [f"Approved: {approved}" if approved else None,
+             f"Not approved or not paid: {left or 'the rest of this claim'}" + (f" ({amount})" if amount else "")]
+    return [line for line in lines if line], left or "the rest of this claim"
+
+
+def _remaining_request(case: dict, *, name: str, member_id: str, claim_number: str, today: date, recipient: str,
+                       attachments: list[dict] | None) -> str:
+    """Outside review of the unpaid part only. The part they approved is named so nobody reopens it."""
+    lines, _ = _parts(case)
+    part = appeal_outcomes.scope(case)
+    insurer = case.get("insurer_name") or "[Insurance company]"
+    plan = case.get("plan_type")
+    partial_on, latest = _when(part.get("on")), _when(case.get("decision_on"))
+    decision = f"your decision{f' dated {partial_on}' if partial_on else ''}, which approved only part of my appeal"
+    theirs = decision.replace("your decision", f"{insurer}'s decision", 1)
+    if case.get("decision") == "no" and latest:  # the second appeal, about what was left, was turned down too
+        decision = f"your decision dated {latest}, which again did not approve the rest of my claim"
+        theirs = decision.replace("your decision", f"{insurer}'s decision", 1)
+    if plan == "medicaid":
+        heading, to = "Request for a State fair hearing about the part not approved", recipient or "[Your state Medicaid agency's fair hearing office]"
+        ask = f"I ask for a State fair hearing about {theirs}. Please schedule a hearing and send me the documents the plan relied on."
+    elif plan == "medicare":
+        heading, to = "Request for reconsideration of the part not approved", recipient or "[The Qualified Independent Contractor named in your redetermination notice]"
+        ask = (f"I ask for a reconsideration of the redetermination{f' dated {latest}' if latest else ''}, which approved only part of my claim. "
+               "I am including form CMS-20033 or the information it asks for, and a copy of the redetermination notice.")
+    elif plan == "medicare_advantage":
+        heading, to = "Confirming the part not approved goes to the Independent Review Entity", insurer + "\nAttn: Appeals"
+        ask = (f"I am writing about {decision}. Medicare rules require you to send the part you did not approve to the Independent Review "
+               "Entity automatically. Please confirm in writing that you have done so, and the date you sent it.")
+    else:
+        heading, to = "Request for external review of the part not approved", recipient or insurer + "\nAttn: Appeals"
+        ask = (f"I ask for an independent external review of {decision}. Please send my case, with all the documents and information you "
+               "relied on, to an independent review organization, and tell me which one and when.")
+    only = ("This letter is only about the part that was not approved. I am not asking anyone to change the part that was."
+            if plan != "medicare_advantage" else "This letter is only about the part you did not approve.")
+    paragraphs = [today.strftime("%B %-d, %Y"), to, "RE: " + heading + "\n" + _refs(case, member_id, claim_number), "To whom it may concern:",
+                  ask, "\n".join(lines), only,
+                  "I believe this part should be covered too, for the reasons in my appeal." if plan != "medicare_advantage" else "",
+                  _soon(case, plan), _attached(attachments), "Sincerely,\n\n" + _who(case, name)]
+    return "\n\n".join(p for p in paragraphs if p)
+
+
+def second_appeal(case: dict, *, name: str, member_id: str = "", claim_number: str = "", today: date | None = None,
+                  attachments: list[dict] | None = None) -> str:
+    """Another appeal to the same plan, for plans that take two. After a partial yes, about the unpaid part only."""
+    today = today or device_appeals._today()
+    decided = _when(case.get("decision_on"))
+    service = _in_sentence(case.get("service_description")) or "the care listed above"
+    partial = case.get("decision") == "partial"
+    if partial:
+        lines, left = _parts(case)
+        body = [f"I am writing to appeal the part of your decision{f' dated {decided}' if decided else ''} that you did not approve. "
+                "Please treat this letter as my second-level appeal.", "\n".join(lines),
+                "This appeal is only about the part that was not approved. I am not asking you to change the part that was.",
+                f"I believe this part should be covered too, for the reasons in my first appeal. Please tell me the specific reason you did not "
+                f"approve {left}, and the plan provision and any clinical criteria you relied on."]
+    else:
+        body = [f"I am writing to appeal your decision{f' dated {decided}' if decided else ''} upholding the denial of {service}. "
+                "Please treat this letter as my second-level appeal.",
+                "I still believe this care should be covered, for the reasons in my first appeal. Please tell me the specific reason for your "
+                "decision, and the plan provision and any clinical criteria you relied on."]
+    if case.get("timing") == "urgent":
+        body.append("I need this care soon, and I believe waiting the standard time could seriously jeopardize my health. I ask for an expedited decision within 72 hours.")
+    paragraphs = [today.strftime("%B %-d, %Y"), f"{case.get('insurer_name') or '[Insurance company]'}\nAttn: Appeals",
+                  "RE: Second-level appeal" + (" of the part not approved" if partial else "") + "\n" + _refs(case, member_id, claim_number),
+                  "To the Appeals Department:", *body,
+                  "Please have someone who was not part of the earlier decisions review this, and send me, free of charge, copies of the documents "
+                  "relevant to my claim." + (f" {RIGHTS['employer'].split(',')[0]}, I am entitled to a full and fair review." if case.get("plan_type") == "employer" else ""),
+                  _attached(attachments), "Sincerely,\n\n" + _who(case, name)]
+    return "\n\n".join(p for p in paragraphs if p)
+
+
+def info_reply(case: dict, *, name: str, member_id: str = "", claim_number: str = "", today: date | None = None,
+               attachments: list[dict] | None = None) -> str:
+    """A short cover letter for what the plan asked for: what is here, and what isn't, exactly as the person ticked it."""
+    today = today or device_appeals._today()
+    items = appeal_outcomes.info_items(case)
+    asked_on, due = _when(case.get("decision_on")), _when(case.get("info_due"))
+
+    def named(item: dict) -> str:
+        known = appeal_outcomes.outcome_rules.INFO_ITEMS.get(item["key"])
+        return known[1] if known else item["label"]
+    here, missing = [named(item) for item in items if item.get("done")], [named(item) for item in items if not item.get("done")]
+    paragraphs = [
+        today.strftime("%B %-d, %Y"), f"{case.get('insurer_name') or '[Insurance company]'}\nAttn: Appeals",
+        "RE: The information you asked for, for my appeal\n" + _refs(case, member_id, claim_number),
+        "To the Appeals Department:",
+        f"This is my answer to your request{f' dated {asked_on}' if asked_on else ''} for more information about my appeal."
+        + (f" You asked for it by {due}." if due else ""),
+        "With this letter you will find:\n" + "\n".join(f"- {line}" for line in here) if here else "",
+        ("Not included with this letter:\n" + "\n".join(f"- {line}" for line in missing)
+         + "\n\nPlease tell me in writing if you can't decide without " + ("it" if len(missing) == 1 else "these") + ", and by when you need "
+         + ("it." if len(missing) == 1 else "them.")) if missing else "",
+        _attached(attachments),
+        "Please add this to my appeal, confirm in writing that you received it, and decide my appeal on everything I have sent.",
+        "Sincerely,\n\n" + _who(case, name),
+    ]
     return "\n\n".join(p for p in paragraphs if p)
 
 

@@ -18,7 +18,8 @@ def record(bill_id: int, decision: str, fpl_percentage: int | None, device_id: s
     percent = fpl_percentage if isinstance(fpl_percentage, int) and 0 <= fpl_percentage <= 2000 else None
     with get_db() as db:
         db.execute("INSERT OR REPLACE INTO assistance_decisions (bill_id, facility_id, decision, fpl_percentage, device_id, trusted) "
-                   "VALUES (?, ?, ?, ?, ?, ?)", (bill_id, billing_directory.facility_for_bill(bill_id), decision, percent, device_id,
+                   "VALUES (?, ?, ?, COALESCE(?, (SELECT fpl_percentage FROM assistance_decisions WHERE bill_id = ?)), ?, ?)",
+                   (bill_id, billing_directory.facility_for_bill(bill_id), decision, percent, bill_id, device_id,
                                                 int(contributors.has_paid(device_id))))
 
 

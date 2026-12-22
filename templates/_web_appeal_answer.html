@@ -1,0 +1,78 @@
+{# What happened after the insurer answered: the same stages as the app (appeal_outcomes.py), with short forms. #}
+{% set form_style = "display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin-top: 12px" %}
+{% set o = a.outside_review %}
+{% macro dated(label, id, name="on", required=True, max=today) %}<div><label class="bk-label" for="{{ id }}">{{ label }}</label>
+    <input class="bk-input" id="{{ id }}" name="{{ name }}" type="date"{% if max %} max="{{ max }}"{% endif %}{% if required %} required{% endif %}></div>{% endmacro %}
+{% macro due(day, why="") %}{% if day %}<p class="bk-m0 bk-mt-12"><strong>By {{ day|day }}.</strong> <span class="bk-muted">{{ why }}</span></p>{% elif why %}<p class="bk-muted bk-mt-12">{{ why }}</p>{% endif %}{% endmacro %}
+<div id="answer">
+{% if a.stage in ("waiting", "info_needed", "info_sent") and not a.is_final_decision %}
+    {% if a.stage == "info_needed" %}
+    <h3 class="bk-h3 bk-mt-20">Send what they asked for</h3>
+    {{ due(a.info_request.due, "The date from their letter." if a.info_request.due else "Their letter should give a date. If it doesn't, call and ask for one.") }}
+    {% if a.info_request["items"] %}<ul class="bk-muted">{% for item in a.info_request["items"] %}<li>{% if item.done %}✓ {% endif %}{{ item.label }}</li>{% endfor %}</ul>{% endif %}
+    {% if a.info_request.clock_note %}<p class="bk-muted bk-text-sm">{{ a.info_request.clock_note }}</p>{% endif %}
+    <p><a href="/appeals/case/{{ a.id }}/text/info_reply" target="_blank" rel="noopener">A cover letter to send with it</a></p>
+    <form method="post" action="/appeals/case/{{ a.id }}/event" style="{{ form_style }}">
+        <input type="hidden" name="kind" value="info_sent">{{ dated("Sent it on", "info_sent_on") }}
+        <button class="bk-btn-outline" type="submit">I sent it</button>
+    </form>
+    {% elif a.stage == "info_sent" %}
+    <p class="bk-mt-12">You sent what they asked for on {{ a.info_request.sent_on|day }}.{% if a.decision_due %} Their decision is due by {{ a.decision_due|day }}.{% endif %}</p>
+    {% endif %}
+    <form method="post" action="/appeals/case/{{ a.id }}/event" style="{{ form_style }}">
+        <input type="hidden" name="kind" value="decision">
+        <div><label class="bk-label" for="decision">Did they answer?</label>
+            <select class="bk-input" id="decision" name="decision"><option value="paid">They're paying it</option><option value="partial">They're paying part</option><option value="no">They said no again</option><option value="more_info">They asked for more information</option></select></div>
+        {{ dated("Date of their letter", "decision_on") }}
+        <div style="flex: 1 1 100%"><label class="bk-label" for="left">If they're paying part, what's still unpaid? If they asked for more, what for?</label>
+            <input class="bk-input" id="left" name="details" maxlength="160" style="width: 100%"></div>
+        {{ dated("Date their letter gives you to act by, if any", "act_by", "act_by", False, "") }}
+        <button class="bk-btn-outline" type="submit">Save</button>
+    </form>
+{% elif a.stage in ("partial", "denied_again") %}
+    <h3 class="bk-h3 bk-mt-20">{% if a.stage == "partial" %}They're paying part of it{% else %}They said no again{% endif %}</h3>
+    {% if a.stage == "partial" %}
+    <p>{{ a.partial.can_contest }}</p>
+    <p class="bk-muted">{% if a.partial.amount_paid %}They're paying ${{ '{:,.0f}'.format(a.partial.amount_paid) }}. {% endif %}{% if a.partial.remaining %}Still unpaid: {{ a.partial.remaining }}. {% endif %}{{ a.partial.share_note }}</p>
+    {% endif %}
+    <p class="bk-muted bk-mt-12"><strong>{{ a.next_level.title }}.</strong> {{ a.next_level.detail }}</p>
+    {{ due(a.next_level.deadline, a.next_deadline_why) }}
+    {% if a.asks_another_appeal %}<p class="bk-muted bk-text-sm">Some job-based plans take a second appeal first. If your letter offers one, {% if plan == "all_in" %}<a href="/appeals/case/{{ a.id }}/text/second_appeal" target="_blank" rel="noopener">use this letter</a>{% else %}do that{% endif %} and follow the date they give you.</p>{% endif %}
+    {% if o and o.eligibility %}<p class="bk-muted bk-text-sm">{{ o.eligibility }}</p>{% endif %}
+    {% if plan == "all_in" %}<p><a href="/appeals/case/{{ a.id }}/text/next_level" target="_blank" rel="noopener">{% if a.stage == "partial" %}Your request about the unpaid part{% else %}Your request for the next level{% endif %}</a></p>{% endif %}
+    <form method="post" action="/appeals/case/{{ a.id }}/event" style="{{ form_style }}">
+        <input type="hidden" name="kind" value="next_level">{{ dated("They say it was sent on" if a.route == "automatic" else "Asked for it on", "next_on") }}
+        <button class="bk-btn-outline" type="submit">{% if a.route == "automatic" %}My plan sent it{% else %}I asked for it{% endif %}</button>
+    </form>
+    {% if a.stage == "partial" %}
+    <form method="post" action="/appeals/case/{{ a.id }}/event" class="bk-mt-12"><input type="hidden" name="kind" value="remaining_closed">
+        <button type="submit" style="background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font-size: 13px">I'm not contesting the rest</button></form>
+    {% endif %}
+{% elif a.stage in ("paid", "partial_closed") %}
+    <p class="bk-mt-12"><strong>{% if a.stage == "paid" %}They're paying it.{% else %}They're paying part of it.{% endif %}</strong> Watch for the new bill, usually in 30 to 60 days, and <a href="/scan">check it</a> before you pay.</p>
+{% elif o and o.status %}
+    <h3 class="bk-h3 bk-mt-20">{{ {"requested": "Outside review: requested", "accepted": "Outside review: they took your case", "refused": "Outside review: turned down", "won": "The reviewer agreed with you", "partly": "The reviewer agreed with part of it", "lost": "The reviewer agreed with your plan"}[o.status] }}</h3>
+    <p>{{ o.meaning }}</p>
+    {% if o.status in ("requested", "accepted") %}<p class="bk-muted">{{ o.who }} {{ o.time }} {{ o.binding }}</p>{% if o.due %}<p class="bk-m0"><strong>Usually by {{ o.due|day }}.</strong></p>{% endif %}{% endif %}
+    {% if o.can_ask_again %}<p class="bk-muted">{% if a.next_level.deadline %}You can ask again until {{ a.next_level.deadline|day }}.{% endif %}</p>{% endif %}
+    {% for option in o.options %}<p class="bk-m0 bk-mt-12"><strong>{{ option.title }}</strong>{% if option.by %} by {{ option.by|day }}{% endif %}<br><span class="bk-muted">{{ option.detail }}</span>{% if option.phone %} {{ option.phone }}{% endif %}{% if option.url %} <a href="{{ option.url }}" target="_blank" rel="noopener noreferrer">Website</a>{% endif %}</p>{% endfor %}
+    {% if o.status in ("requested", "accepted", "refused") %}
+    <form method="post" action="/appeals/case/{{ a.id }}/event" style="{{ form_style }}">
+        <input type="hidden" name="kind" value="review">
+        <div><label class="bk-label" for="review_status">Any news?</label>
+            <select class="bk-input" id="review_status" name="status">{% if o.status == "requested" %}<option value="accepted">They took my case</option>{% endif %}<option value="refused">They turned it down without deciding</option><option value="won">They agreed with me</option><option value="partly">They agreed with part</option><option value="lost">They agreed with my plan</option></select></div>
+        {{ dated("Date of their letter", "review_on") }}
+        <button class="bk-btn-outline" type="submit">Save</button>
+    </form>
+    {% endif %}
+    {% if o.can_ask_again %}
+    <form method="post" action="/appeals/case/{{ a.id }}/event" style="{{ form_style }}">
+        <input type="hidden" name="kind" value="next_level">{{ dated("Asked again on", "again_on") }}<button class="bk-btn-outline" type="submit">I asked again</button>
+    </form>
+    {% endif %}
+{% endif %}
+{% if a.undo %}
+    <form method="post" action="/appeals/case/{{ a.id }}/undo" class="bk-mt-12"><input type="hidden" name="event_id" value="{{ a.undo.event_id }}">
+        <button type="submit" style="background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font-size: 13px">Made a mistake? Undo “{{ a.undo.label }}”</button></form>
+{% endif %}
+</div>

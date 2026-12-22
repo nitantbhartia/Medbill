@@ -7,6 +7,8 @@ import logging
 import os
 from datetime import date, datetime, timedelta, timezone
 
+import appeal_outcome_rules as outcome_rules
+import appeal_outcomes as outcomes
 import appeal_rules as rules
 import config
 import insurer_policies
@@ -15,7 +17,7 @@ from db import get_db
 
 log = logging.getLogger(__name__)
 
-ROLES = ("denial", "doctor_letter", "records", "plan_page", "coverage_policy", "other")
+ROLES = ("denial", "doctor_letter", "records", "plan_page", "coverage_policy", "requested", "other")
 MAX_HELPERS = 3
 INVITE_DAYS = 7
 INVITE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"  # no 0/O or 1/I/L to misread
@@ -34,6 +36,7 @@ EDITABLE = {
     "insurer_name": 120, "insurer_state": 2, "plan_type": None, "timing": None, "provider_name": 120, "service_description": 160,
     "service_date": None, "letter_date": None, "amount_denied": None, "printed_deadline": None, "appeal_address": 200,
     "appeal_fax": 30, "appeal_phone": 30, "category": None, "own_words": 1200, "member_id_last4": 4, "claim_number_last4": 4,
+    "plan_funding": None,
 }
 
 
@@ -202,6 +205,8 @@ def clean_edits(payload: dict) -> dict:
         if key == "plan_type":
             if value not in rules.PLAN_TYPES:
                 raise ValueError("Choose where your insurance comes from.")
+        elif key == "plan_funding":  # None when they don't know who pays the claims
+            value = value if value in outcome_rules.FUNDING else None
         elif key == "timing":
             if value not in rules.TIMINGS:
                 raise ValueError("Tell us whether you already had this care.")
@@ -360,45 +365,44 @@ def _send_title(case: dict) -> str:
 def _steps(case: dict, appeal_by: date | None, mail: dict | None) -> tuple[list[dict], dict]:
     """The timeline, and the one next step."""
     sent = _date(case.get("sent_on"))
-    due = rules.decision_due(case["timing"], sent, case.get("plan_type"))
-    decided = _date(case.get("decision_on"))
+    due = outcomes.decision_due(case)
     result = rules.result_for(case["category"], case["timing"])
     steps = [{"key": "denied", "title": "Denial received", "detail": f"Letter dated {_date(case['letter_date']).strftime('%b %-d')}"
               if case.get("letter_date") else "", "on": case.get("letter_date"), "state": "done"}]
+    if case.get("is_final_decision") and outcomes.review(case):  # already the plan's final no: what was sent is the request for outside review
+        steps += outcomes.steps(case)
+        return steps, next((step for step in steps if step["state"] in ("now", "late")), steps[-1])
     if result == "provider_fix":
         called = _date(case.get("provider_called_on"))
         steps.append({"key": "provider", "title": "Ask the provider to fix the claim", "detail": "They send a corrected claim",
-                      "on": _iso(called), "state": "done" if called else "now"})
+                      "on": _iso(called), "state": "done" if called or outcomes.stage(case) not in ("preparing", "waiting") else "now"})
+    for number, earlier in enumerate(outcomes.rounds(case), 1):
+        steps.append({"key": "sent", "title": "First appeal sent" if number == 1 else "Appeal sent", "detail": CHANNELS.get(earlier.get("sent_channel"), "Sent"),
+                      "on": earlier.get("sent_on"), "state": "done"})
+        steps.append({"key": "answered", "title": DECISIONS.get(earlier.get("decision"), "They decided"),
+                      "detail": f"Paid ${earlier['amount_paid']:,.0f}" if earlier.get("amount_paid") else "", "on": earlier.get("decision_on"), "state": "done"})
     problem = delivery_problem(mail, bool(sent))
     if mail and mail.get("status") not in ("refunded", "refund_pending", "returned") and not sent:
         faxed = mail.get("channel") == "fax"
         steps.append({"key": "mailing", "title": "Your appeal is being faxed" if faxed else "Your appeal is being mailed",
                       "detail": MAIL_STATUS.get(mail["status"], ""), "on": None, "state": "now"})
     elif sent:
-        steps.append({"key": "sent", "title": "Appeal sent", "detail": CHANNELS.get(case.get("sent_channel"), "Sent"), "on": _iso(sent), "state": "done"})
+        steps.append({"key": "sent", "title": "Second appeal sent" if outcomes.level(case) > 1 else "Appeal sent",
+                      "detail": CHANNELS.get(case.get("sent_channel"), "Sent"), "on": _iso(sent), "state": "done"})
     elif result != "not_a_denial":
         by = f"By {appeal_by.strftime('%b %-d, %Y')}" if appeal_by else ""
         # A letter that came back, or a fax that failed, was never received, and the deadline is still running.
         steps.append({"key": "send", "title": "Send your appeal again" if problem else _send_title(case),
                       "detail": " ".join(filter(None, [problem, by])),
                       "on": None, "state": "later" if result == "provider_fix" and not case.get("provider_called_on") else "now"})
-    if sent and not decided:
+    if sent and not case.get("decision"):
         late = due and due < _today()
         steps.append({"key": "decision", "title": "Their decision is late" if late else "Decision due",
                       "detail": f"By {due.strftime('%b %-d, %Y')}" if due else "", "on": _iso(due), "state": "late" if late else "now"})
-    elif decided:
-        steps.append({"key": "decision", "title": DECISIONS.get(case["decision"], "They decided"),
-                      "detail": f"Paid ${case['amount_paid']:,.0f}" if case.get("amount_paid") else "", "on": _iso(decided), "state": "done"})
+    elif case.get("decision"):
+        steps += outcomes.steps(case)
     elif result != "not_a_denial":
         steps.append({"key": "decision", "title": "They decide", "detail": "", "on": None, "state": "later"})
-    if case.get("decision") == "no":
-        title, detail = rules.NEXT_LEVEL.get(case["plan_type"], rules.NEXT_LEVEL["unknown"])
-        by = rules.next_level_deadline(case["plan_type"], decided)
-        asked = _date(case.get("next_level_on"))
-        steps.append({"key": "next_level", "title": title, "detail": f"Ask by {by.strftime('%b %-d, %Y')}" if by and not asked else
-                      ("Asked" if asked else detail), "on": _iso(asked or by), "state": "done" if asked else "now"})
-    elif case.get("decision") in ("paid", "partial"):
-        steps.append({"key": "new_bill", "title": "Watch for the new bill", "detail": "Usually 30 to 60 days", "on": None, "state": "now"})
     current = next((step for step in steps if step["state"] in ("now", "late")), steps[-1])
     return steps, current
 
@@ -413,8 +417,8 @@ def view(case: dict) -> dict:
     have = {item["role"] for item in attached}
     mail = _mail_state(case)
     steps, current = _steps(case, appeal_by, mail)
-    next_title, next_detail = rules.NEXT_LEVEL.get(case["plan_type"], rules.NEXT_LEVEL["unknown"])
-    decided = _date(case.get("decision_on"))
+    next_title, next_detail = outcomes.next_level_title(case)
+    next_by, _ = outcomes.next_deadline(case)
     stats = insurer_stats.for_insurer(case.get("insurer_name"), case.get("insurer_state"))
     return {
         "id": case["id"],
@@ -464,15 +468,15 @@ def view(case: dict) -> dict:
         "decision": case.get("decision"),
         "decision_on": case.get("decision_on"),
         "amount_paid": case.get("amount_paid"),
-        "decision_days": rules.decision_days(case["timing"], case.get("plan_type")),
-        "decision_due": _iso(rules.decision_due(case["timing"], _date(case.get("sent_on")), case.get("plan_type"))),
+        "decision_days": outcomes.decision_days(case),
+        "decision_due": _iso(outcomes.decision_due(case)),
         "next_level": {"title": next_title, "detail": next_detail,
-                       "deadline": _iso(rules.next_level_deadline(case["plan_type"], decided)) if case.get("decision") == "no" else None,
+                       "deadline": _iso(next_by) if case.get("decision") in ("no", "partial") else None,
                        "asked_on": case.get("next_level_on")},
         "mail_order": mail,
         "delivery_problem": delivery_problem(mail, bool(case.get("sent_on"))),
         "steps": steps,
-        "current_step": current["key"],
+        "current_step": outcomes.current_step(current["key"]),
         "insurer_stats": stats,
         "state_help": insurer_stats.state_help(case.get("insurer_state")),
         "is_final_decision": bool(case.get("is_final_decision")),
@@ -481,6 +485,7 @@ def view(case: dict) -> dict:
         "source": case.get("source") or "scan",
         "coverage_policy": insurer_policies.page_for(case.get("insurer_name"), case.get("plan_type"), case.get("insurer_state")),
         "billing_hold_asked_on": case.get("billing_hold_asked_on"),
+        **outcomes.view(case),
     }
 
 
@@ -495,18 +500,18 @@ def summary(case: dict) -> dict:
         "decision": case.get("decision"), "deadline": _iso(appeal_by), "days_left": _days_left(appeal_by),
         "step_title": step["title"], "step_detail": step["detail"], "step_state": step["state"], "timing": case["timing"],
         "created_at": case["created_at"], "is_owner": bool(case.get("is_owner", True)), "source": case.get("source") or "scan",
-        "step_due": step_due(step, appeal_by),
+        "step_due": step_due(step, appeal_by), "stage": outcomes.stage(case),
     }
 
 
 def step_due(step: dict, appeal_by) -> str | None:
     """The date the current step is due, for reminders and the Home Screen widget: the appeal deadline while it still
-    has to be sent, then when the decision is due, then the next level's deadline. None when nothing is waiting."""
+    has to be sent, then when the decision or what they asked for is due, then the next level's deadline. None when nothing is waiting."""
     if step["state"] not in ("now", "late"):
         return None
     if step["key"] == "send":
         return _iso(appeal_by)
-    if step["key"] in ("decision", "next_level"):
+    if step["key"] in ("decision", "next_level", "info", "review", "options"):
         return step.get("on")
     return None
 

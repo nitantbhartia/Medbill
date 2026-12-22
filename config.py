@@ -540,6 +540,12 @@ MAIL_CHECKOUT_HOURS = 25  # Stripe's checkout page lasts 24
 MAIL_NO_SCAN_DAYS = 14
 MAIL_KEEP_TEXT_DAYS = 90
 MAIL_JOB_SECONDS = 3600
+# Following letters to collectors, credit bureaus and hospitals (mail_letters.py, letter_answers.py; the legal sources are there).
+BUREAU_INVESTIGATION_DAYS = 30
+BUREAU_LONGEST_INVESTIGATION_DAYS = 45
+BUREAU_NOTICE_BUSINESS_DAYS = 5
+SETTLEMENT_PAY_BUSINESS_DAYS = 10  # what our offer letters promise once the written agreement arrives
+LETTERS_LISTED = 200
 LOB_WEBHOOK_SECRET = os.getenv("LOB_WEBHOOK_SECRET", "")
 LOB_TIMEOUT_SECONDS = 30
 WEBHOOK_TOLERANCE_SECONDS = 300

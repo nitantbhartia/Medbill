@@ -13,6 +13,7 @@ from fastapi.responses import Response
 from PIL import Image, ImageOps
 
 import appeal_case_letter
+import appeal_outcomes as outcomes
 import appeal_reader
 import appeal_rules as rules
 import config
@@ -40,8 +41,10 @@ router = APIRouter(prefix="/api/m/appeals")
 callback_router = APIRouter()  # called by the fax service, not the app
 PAGE_TYPES = {"image/jpeg", "image/png"}  # kept pages must print, so the app sends photos and turns PDFs into pages
 READ_TYPES = PAGE_TYPES | {"application/pdf", "image/heic", "image/webp"}
-EVENTS = {"doctor_asked", "provider_called", "sent", "decision", "next_level", "billing_hold_asked"}
-TEXTS = {"next_level", "billing_hold", "urgent_call", "representative"}
+EVENTS = {"doctor_asked", "provider_called", "sent", "decision", "next_level", "billing_hold_asked", "second_appeal", "remaining_closed",
+          "info_details", "info_item", "info_sent", "review"}
+TEXTS = {"next_level", "billing_hold", "urgent_call", "representative", "second_appeal", "info_reply"}
+ANSWERS = {"next_level", "second_appeal", "info_reply"}  # letters that answer the insurer's reply, which can carry pages
 
 
 def _require_enabled(device_id: str) -> None:
@@ -278,12 +281,8 @@ def text_for(appeal_id: int, kind: str, payload: dict, device_id: str = Depends(
         raise HTTPException(404, "Not found")
     case = _case(device_id, appeal_id)
     name, member_id, claim = _short(payload, "name", 80), _short(payload, "member_id", 40), _short(payload, "claim_number", 40)
-    if kind == "next_level":
-        if case.get("decision") != "no" and not case.get("is_final_decision"):
-            raise HTTPException(409, "This is for after they say no again.")
-        if case.get("decision") != "no":
-            case = {**case, "decision_on": case.get("letter_date")}  # the scanned letter is the final no
-        text = appeal_case_letter.next_level_request(case, name=name, member_id=member_id, claim_number=claim)
+    if kind in ANSWERS:
+        text, _ = _answer(case, kind, payload)
     elif kind == "billing_hold":
         text = appeal_case_letter.billing_hold(case, name=name, claim_number=claim)
     elif kind == "urgent_call":
@@ -292,6 +291,47 @@ def text_for(appeal_id: int, kind: str, payload: dict, device_id: str = Depends(
         text = appeal_case_letter.representative(case, name=name, helper_name=_short(payload, "helper_name", 80),
                                                  relationship=_short(payload, "relationship", 40), member_id=member_id)
     return ok({"text": text})
+
+
+def _answer(case: dict, kind: str, payload: dict) -> tuple[str, list[dict]]:
+    """A letter that answers the insurer's reply, and the pages going with it."""
+    if kind == "info_reply":
+        if case.get("decision") != "more_info":
+            raise HTTPException(409, "This is for when they ask for more information.")
+    elif case.get("decision") not in ("no", "partial") and not case.get("is_final_decision"):
+        raise HTTPException(409, "This is for after they say no again.")
+    chosen = _chosen_files(case["id"], payload.get("attachments") or [])
+    details = {"name": _short(payload, "name", 80), "member_id": _short(payload, "member_id", 40), "claim_number": _short(payload, "claim_number", 60),
+               "attachments": _attachment_list(chosen)}
+    if kind == "info_reply":
+        return appeal_case_letter.info_reply(case, **details), chosen
+    if kind == "second_appeal":
+        return appeal_case_letter.second_appeal(case, **details), chosen
+    if case.get("decision") not in ("no", "partial"):
+        case = {**case, "decision_on": case.get("letter_date")}  # the scanned letter is the final no
+    return appeal_case_letter.next_level_request(case, recipient=_short(payload, "recipient", 120), **details), chosen
+
+
+@router.post("/{appeal_id}/texts/{kind}/pdf")
+def text_pdf(appeal_id: int, kind: str, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """The same letter with the person's pages behind it, as one PDF to fax, upload or print. Only our own wording is printed here."""
+    if kind not in ANSWERS:
+        raise HTTPException(404, "Not found")
+    case = _case(device_id, appeal_id)
+    if not _check_rate_limit(f"m-appeal-answer-pdf:{device_id}", 30):
+        raise HTTPException(429, "Too many tries. Try again in an hour.")
+    text, chosen = _answer(case, kind, payload)
+    if not _short(payload, "name", 80):
+        raise HTTPException(400, "Enter your name as it appears on your insurance card.")
+    if mail_letter.blanks_left(text):
+        raise HTTPException(400, "Add the office named in their letter first." if kind == "next_level" else "Add your insurance company's name first.")
+    if mail_letter.page_count(text) + len(chosen) > config.FAX_MAX_PAGES:
+        raise HTTPException(400, f"That's too long. Keep the letter and pages under {config.FAX_MAX_PAGES} pages.")
+    try:
+        data = mail_letter.make_pdf(text, [item["path"] for item in chosen], top_margin_for_address=False)
+    except FileNotFoundError as exc:
+        raise HTTPException(409, "A page you chose was removed. Choose again.") from exc
+    return Response(data, media_type="application/pdf", headers={"Content-Disposition": 'attachment; filename="appeal-reply.pdf"'})
 
 
 @router.post("/{appeal_id}/invite")
@@ -345,34 +385,54 @@ def add_event(appeal_id: int, payload: dict, device_id: str = Depends(mobile_aut
         raise HTTPException(400, "Use a date like 2026-12-09.") from exc
     if on > device_appeals._today() + timedelta(days=1):  # a day of slack for time zones east of the US day
         raise HTTPException(400, "That date is in the future.")
-    fields: dict = {}
+    try:
+        fields = _event_fields(case, kind, payload, on)
+    except outcomes.NotNow as exc:
+        raise HTTPException(409, str(exc)) from exc
+    except outcomes.Wrong as exc:
+        raise HTTPException(400, str(exc)) from exc
+    if fields and not outcomes.record(case, kind, on, fields):
+        raise HTTPException(409, "Someone just changed this appeal. Pull down to refresh, then try again.")
+    log_audit(action=f"appeal_{kind}", resource_type="device_appeal", resource_id=str(appeal_id))
+    return ok(device_appeals.view(_case(device_id, appeal_id)))
+
+
+def _event_fields(case: dict, kind: str, payload: dict, on: date) -> dict:
     if kind == "doctor_asked":
-        fields = {"doctor_asked_on": on.isoformat()}
-    elif kind == "provider_called":
-        fields = {"provider_called_on": on.isoformat()}
-    elif kind == "sent":
+        return {"doctor_asked_on": on.isoformat()}
+    if kind == "provider_called":
+        return {"provider_called_on": on.isoformat()}
+    if kind == "billing_hold_asked":
+        return {"billing_hold_asked_on": on.isoformat()}
+    if kind == "sent":
         channel = payload.get("channel")
         if channel not in device_appeals.CHANNELS or channel == "mail":
-            raise HTTPException(400, "Choose how you sent it.")
-        fields = {"sent_on": on.isoformat(), "sent_channel": channel}
-    elif kind == "decision":
-        decision = payload.get("decision")
-        if decision not in device_appeals.DECISIONS:
-            raise HTTPException(400, "Choose what they decided.")
-        if not case.get("sent_on"):
-            raise HTTPException(409, "Mark your appeal as sent first.")
-        paid = payload.get("amount_paid")
-        paid = round(float(paid), 2) if isinstance(paid, (int, float)) and not isinstance(paid, bool) and paid >= 0 else None
-        fields = {"decision": decision, "decision_on": on.isoformat(), "amount_paid": paid if decision in ("paid", "partial") else None}
-    elif kind == "billing_hold_asked":
-        fields = {"billing_hold_asked_on": on.isoformat()}
-    elif kind == "next_level":
-        if case.get("decision") != "no" and not case.get("is_final_decision"):
-            raise HTTPException(409, "This is for after they say no again.")
-        fields = {"next_level_on": on.isoformat()}
-    device_appeals.update(appeal_id, fields)
-    device_appeals.add_event(appeal_id, kind, on, **{key: value for key, value in fields.items() if key not in ("sent_on", "decision_on")})
-    log_audit(action=f"appeal_{kind}", resource_type="device_appeal", resource_id=str(appeal_id))
+            raise outcomes.Wrong("Choose how you sent it.")
+        return {"sent_on": on.isoformat(), "sent_channel": channel}
+    if kind == "decision":
+        return outcomes.decision(case, payload, on)
+    if kind == "next_level":
+        return outcomes.next_level(case, on)
+    if kind == "second_appeal":
+        return outcomes.second_appeal(case, payload, on)
+    if kind == "remaining_closed":
+        return outcomes.remaining_closed(case, on)
+    if kind == "info_details":
+        return outcomes.info_details(case, payload)
+    if kind == "info_item":
+        return outcomes.info_item(case, payload)
+    if kind == "info_sent":
+        return outcomes.info_sent(case, on)
+    return outcomes.review_news(case, payload, on)
+
+
+@router.post("/{appeal_id}/undo")
+def undo_event(appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """Take back the latest entry about what the insurer or the reviewer said. The appeal goes back to where it was before it."""
+    _case(device_id, appeal_id)
+    if not outcomes.undo(appeal_id, payload.get("event_id")):
+        raise HTTPException(409, "This appeal has changed since. Pull down to refresh, then try again.")
+    log_audit(action="appeal_undo", resource_type="device_appeal", resource_id=str(appeal_id))
     return ok(device_appeals.view(_case(device_id, appeal_id)))
 
 

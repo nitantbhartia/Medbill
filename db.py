@@ -71,6 +71,14 @@ def _run_migrations(db):
                                       "web_link": "TEXT"})
     # The partner code (config.PARTNER_REF_PATTERN) that sent a web appeal, for /ops/partners. Nothing else about the referral.
     ensure_columns("device_appeals", {"referral_code": "TEXT", "from_bill_id": "INTEGER"})
+    # After the insurer answers: a partial yes, a request for information, a second appeal, and outside review (appeal_outcomes.py).
+    ensure_columns("device_appeals", {
+        "plan_funding": "TEXT", "rounds_json": "TEXT", "another_appeal": "TEXT", "next_level_printed": "DATE",
+        "approved_part": "TEXT", "remaining_part": "TEXT", "amount_remaining": "REAL", "remaining_closed_on": "DATE",
+        "info_items_json": "TEXT", "info_due": "DATE", "info_sent_on": "DATE",
+        "review_accepted_on": "DATE", "review_refused_on": "DATE", "review_refused_reason": "TEXT", "review_decision": "TEXT",
+        "review_decided_on": "DATE", "review_amount": "REAL", "review_act_by": "DATE"})
+    ensure_columns("appeal_events", {"before_json": "TEXT"})  # what the entry replaced, so it can be undone
     # "hold" waits and connects the patient; "address" asks the billing office for its dispute address first.
     ensure_columns("billing_address_reports", {"reporter": "TEXT"})
     ensure_columns("settlement_results", {"trusted": "INTEGER NOT NULL DEFAULT 0"})
@@ -116,6 +124,12 @@ def _run_migrations(db):
     ensure_columns("mobile_entitlements", {"reward_plus_until": "TIMESTAMP"})
     ensure_columns("mail_orders", {"chargeback_at": "TIMESTAMP", "appeal_id": "INTEGER", "attachments_json": "TEXT", "pages": "INTEGER"})
     db.execute("CREATE INDEX IF NOT EXISTS idx_mail_orders_appeal ON mail_orders(appeal_id)")
+    # Following a letter (mail_letters.py): when each step happened, what the other side said, and the date on their letter.
+    # `topic` is "settlement" for an offer to a debt collector; `replaces` is the public_id of the letter this one is sent instead of.
+    ensure_columns("mail_orders", {"printing_at": "TIMESTAMP", "in_transit_at": "TIMESTAMP", "delivered_at": "TIMESTAMP", "returned_at": "TIMESTAMP",
+                                   "topic": "TEXT", "replaces": "TEXT", "answer": "TEXT", "answered_on": "DATE", "answer_due_on": "DATE"})
+    db.execute("CREATE INDEX IF NOT EXISTS idx_mail_orders_replaces ON mail_orders(replaces)")
+    ensure_columns("settlement_results", {"mail_order_id": "INTEGER"})
     ensure_columns("line_items", {"needs_confirm": "INTEGER DEFAULT 0", "issue_kind": "TEXT", "issue_field": "TEXT", "modifiers": "TEXT",
                                   "code_source": "TEXT", "issue_choices": "TEXT", "patient_share_estimated": "INTEGER DEFAULT 0",
                                   "page": "INTEGER", "box": "TEXT"})

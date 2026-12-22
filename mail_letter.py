@@ -45,6 +45,16 @@ def prepare_text(text: str, sender: dict, recipient: dict) -> str:
     return "".join(c for c in unicodedata.normalize("NFC", prepared) if unicodedata.category(c) != "Cf").strip()
 
 
+DATE_LINE = re.compile(r"^(January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}$", re.MULTILINE)
+
+
+def with_blanks(text: str, sender: dict, recipient: dict, today: str) -> str:
+    """A letter that was printed, ready to send again: both addresses are blanks once more and it carries today's date."""
+    for address, blank in ((sender, "[Your Address]"), (recipient, "[Hospital Address]")):
+        text = text.replace(unicodedata.normalize("NFC", address_lines(address)), blank)
+    return DATE_LINE.sub(today, text, count=1)
+
+
 def blanks_left(text: str) -> list[str]:
     return list(dict.fromkeys(BLANK.findall(text)))
 

@@ -33,7 +33,7 @@ def _utc(iso: str | None) -> str:
 
 
 def _record_step(order: dict, step: str, occurred_at: str) -> None:
-    if mail_orders.move(order, REACHED_FROM[step], step):
+    if mail_orders.move(order, REACHED_FROM[step], step, **{f"{step}_at": occurred_at}):
         billing_directory.record_mail_result(order, step)
         mail_orders.add_event(order["bill_id"], step, "lob", order["id"],
                               external_id=f"{order['public_id']}:{step}", occurred_at=occurred_at)
