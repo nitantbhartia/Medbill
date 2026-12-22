@@ -703,6 +703,10 @@ HOSPITAL_MATCH_MIN = 0.6  # a bill's provider name against hospitals in the same
 HOSPITAL_MATCH_MIN_NO_STATE = 0.85  # anywhere in the country
 HOSPITAL_MATCH_FAR_MILES = 60  # beyond this from the patient's ZIP, only a nearly exact name counts
 HOSPITAL_MATCH_FAR_MIN = 0.93
+SCAN_JOIN_SECONDS = 90  # a repeated scan waits this long for the first one's answer; the app gives up at 120
+SCAN_JOIN_POLL_SECONDS = 1
+SCAN_ABANDONED_MINUTES = 15  # a read another server process started and never finished
+SCAN_ID_KEEP_DAYS = 30  # the app keeps an unread bill for a week
 SCANS_AT_ONCE = 6  # bill reads running side by side; the rest wait their turn
 AI_READ_TIMEOUT_SECONDS = 120
 

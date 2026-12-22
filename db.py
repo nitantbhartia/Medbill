@@ -2272,6 +2272,19 @@ CREATE TABLE IF NOT EXISTS scan_attempts (
 );
 CREATE INDEX IF NOT EXISTS idx_scan_attempts_key ON scan_attempts(key, created_at);
 
+-- The app's own id for each scan, so one sent again gets the bill it already became (scan_claims.py)
+CREATE TABLE IF NOT EXISTS mobile_scans (
+    device_id TEXT NOT NULL,
+    scan_id TEXT NOT NULL,
+    process TEXT NOT NULL,
+    bill_id INTEGER,
+    error_status INTEGER,
+    error_detail TEXT,
+    error_code TEXT,
+    started_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (device_id, scan_id)
+);
+
 CREATE TABLE IF NOT EXISTS traffic_landings (
     day TEXT NOT NULL,
     source TEXT NOT NULL,
