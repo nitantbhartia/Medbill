@@ -168,6 +168,11 @@ def send_included(case: dict, text: str, sender: dict, recipient: dict, attachme
     existing = prepaid_order(case)
     if existing and existing["status"] not in ("refunded", "expired", "failed"):
         raise FileExistsError("already sent")
+    with get_db() as db:
+        refunds = db.execute("SELECT COUNT(*) FROM mail_orders WHERE appeal_id = ? AND prepaid = 1 AND status IN ('refund_pending', 'refunded')",
+                             (case["id"],)).fetchone()[0]
+    if refunds >= config.WEB_INCLUDED_SENDS_MAX_REFUNDS:  # each failure gives money back, so the free retries have to end
+        raise FileExistsError("refunded")
     value = config.FAX_PRICE_CENTS if channel == "fax" else (
         config.APPEAL_MAIL_LARGE_PRICE_CENTS if pages >= config.APPEAL_MAIL_LARGE_FROM_PAGES else config.MAIL_LETTER_PRICE_CENTS)
     return mail_orders.create_prepaid(case["device_id"], case["id"], text, sender, recipient, case.get("amount_denied"),

@@ -8,6 +8,7 @@ import bill_contact
 import billing_directory
 import compliance
 import config
+import contributors
 import hold_call_ai
 import hold_calls
 import mail_orders
@@ -25,6 +26,8 @@ def one_hospital(monkeypatch):
     match = lambda *a, **k: {"facility_id": "F1", "name": "Memorial Regional Hospital"}  # noqa: E731
     for module in (bill_contact, billing_directory, hold_calls):
         monkeypatch.setattr(module, "find_hospital_match", match)
+    monkeypatch.setattr(contributors, "has_paid", lambda who: True)  # who may vouch has its own tests below
+    monkeypatch.setattr(config, "DIRECTORY_MIN_BILLS", 2)
     monkeypatch.setattr(config, "ADDRESS_CALLS_ENABLED", True)
     monkeypatch.setattr(hold_calls, "known_billing_number", lambda bill_id: HOSPITAL)  # the number on the bill or in the directory
     monkeypatch.setattr(hold_call_ai, "_ask", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("offline")))  # the rules alone
@@ -267,3 +270,25 @@ def test_the_collector_lookup_route_sends_back_only_the_address(sent):
     found = client.get("/api/m/collector/known-address", params={"name": "acme recovery llc"}, headers=headers).json()["data"]
     assert found["address"]["zip"] == "33021" and "delivered" in found["label"]
     assert client.get("/api/m/collector/known-address", params={"name": "acme"}).status_code == 401
+
+
+# ── Nobody can send other patients' letters to a mailbox of their own ──────────
+
+def test_free_scans_never_suggest_an_address(monkeypatch):
+    monkeypatch.setattr(contributors, "has_paid", lambda who: False)
+    for n in range(20):
+        billing_directory.record("F1", PO_BOX, "bill", f"bill:{n}", n, f"phone-{n}")
+    billing_directory.record("F1", PO_BOX, "bill", "bill:99", 99)  # a bill whose owner isn't known yet
+    assert billing_directory.best_address("F1") is None
+
+
+def test_one_paying_person_cannot_vouch_alone():
+    billing_directory.record("F1", PO_BOX, "bill", "bill:1", 1, "phone-a")
+    billing_directory.record("F1", PO_BOX, "delivered", "order:1", 1, "phone-a")
+    assert billing_directory.best_address("F1") is None
+
+
+def test_the_shipped_setting_asks_for_three_paying_people():
+    import importlib
+    assert importlib.import_module("config").DIRECTORY_MIN_BILLS == 2  # patched here
+    assert "DIRECTORY_MIN_BILLS = 3" in open(config.__file__).read()

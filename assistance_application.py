@@ -6,10 +6,9 @@ pause extraordinary collection actions while an application is pending (26 CFR 1
 
 from __future__ import annotations
 
-from datetime import date
-
 import assistance_policies
 import debt_fighter
+import dispute_timeline
 from analyzer import find_hospital_match
 from db import get_db
 from dispute_workflow import _readable_date
@@ -58,14 +57,13 @@ def build(bill_id: int, percent: int, size: int, state: str | None, documents: l
     people = f"{size} {'person' if size == 1 else 'people'}"
     account = f"Account number: {bill['account_number']}\n" if bill["account_number"] else ""
     services = f" for care on {_readable_date(bill['bill_date']) or bill['bill_date']}" if bill["bill_date"] else ""
-    enclosed = "\n".join(f"  - {doc}" for doc in documents)
     collections = ("2. Pause all collection activity on this account, including any report to a credit bureau, while my "
                    "application is reviewed." + (" I understand that federal rules for nonprofit hospitals require this."
                                                  if nonprofit else ""))
     letter = f"""[Your Name]
 [Your Address]
 
-{date.today():%B %d, %Y}
+{dispute_timeline.today():%B %-d, %Y}
 
 Financial Assistance Office
 {provider}
@@ -87,8 +85,7 @@ Please:
 3. If I qualify, reduce the balance, and refund anything I have paid above the amount I owe under the policy.
 4. Send me your decision in writing.
 
-I can send proof of income and household size. These are the documents I can provide:
-{enclosed}
+I can send proof of income and household size. Please tell me which documents you need.
 
 Thank you for your help.
 

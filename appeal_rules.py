@@ -33,7 +33,9 @@ DECISION_DAYS = {"pre_service": 30, "post_service": 60, "urgent": 3}
 # Medicaid managed care decides a standard appeal within 30 days (42 CFR 438.408(b)(2)).
 MEDICAID_DECISION_DAYS = 30
 # Days after the plan's final no to ask for the next, independent level.
-NEXT_LEVEL_DAYS = {"employer": 120, "individual": 120, "medicare_advantage": 0, "medicare": 180, "medicaid": 120, "unknown": 120}
+# External review is four months from getting the final no (45 CFR 147.136); 120 days from its date is on the safe side.
+# Medicaid: a state may allow as few as 90 days to ask for a hearing (42 CFR 438.408(f)(2)).
+NEXT_LEVEL_DAYS = {"employer": 120, "individual": 120, "medicare_advantage": 0, "medicare": 180, "medicaid": 90, "unknown": 120}
 
 NEXT_LEVEL = {
     "employer": ("Independent external review", "An independent doctor, not your insurer, decides. It's free to you, and the plan must follow the result."),
@@ -163,7 +165,8 @@ def appeal_deadline(plan_type: str, letter_date: date | None, printed: date | No
     """Last day to appeal, and why that day."""
     days = FILING_DAYS.get(plan_type, FILING_DAYS["unknown"])
     ours = letter_date + timedelta(days=days) if letter_date else None
-    if printed and (not ours or printed <= ours):
+    # Not knowing the plan type, we only have a guess to set against what the letter itself says.
+    if printed and (not ours or printed <= ours or plan_type not in FILING_DAYS or plan_type == "unknown"):
         return printed, "The date printed on your letter."
     if not ours:
         return None, "Your letter's date is missing, so check the deadline it states."
@@ -178,14 +181,30 @@ def appeal_deadline(plan_type: str, letter_date: date | None, printed: date | No
     return ours, why
 
 
+def final_decision_deadline(plan_type: str, letter_date: date | None, printed: date | None) -> tuple[date | None, str]:
+    """The letter is already the plan's final no: the next step is the independent review, not another appeal to the plan."""
+    if plan_type == "medicare_advantage":
+        return printed, "Your plan must send your case to Medicare's independent reviewer itself. Watch for their letter."
+    ours = next_level_deadline(plan_type, letter_date)
+    if printed and (not ours or printed <= ours or plan_type == "unknown"):
+        return printed, "The date printed on your letter."
+    if not ours:
+        return None, "Your letter's date is missing, so check the deadline it states."
+    what = {"medicaid": "ask for a State fair hearing. Some states allow longer, so check your letter",
+            "medicare": "ask for a reconsideration, under Medicare's rules"}.get(plan_type, "ask for an independent external review, under federal rules")
+    return ours, f"{NEXT_LEVEL_DAYS.get(plan_type, NEXT_LEVEL_DAYS['unknown'])} days from this final decision to {what}."
+
+
+def decision_days(timing: str, plan_type: str | None = None) -> int:
+    days = DECISION_DAYS.get(timing, DECISION_DAYS["post_service"])
+    return min(days, MEDICAID_DECISION_DAYS) if plan_type == "medicaid" else days
+
+
 def decision_due(timing: str, sent_on: date | None, plan_type: str | None = None) -> date | None:
     """When the plan must decide, counted from when it got the appeal."""
     if not sent_on:
         return None
-    days = DECISION_DAYS.get(timing, DECISION_DAYS["post_service"])
-    if plan_type == "medicaid":
-        days = min(days, MEDICAID_DECISION_DAYS)
-    return sent_on + timedelta(days=days)
+    return sent_on + timedelta(days=decision_days(timing, plan_type))
 
 
 def next_level_deadline(plan_type: str, final_no_on: date | None) -> date | None:

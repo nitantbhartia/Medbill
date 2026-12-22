@@ -8,6 +8,7 @@ import re
 from datetime import date, timedelta
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import Response
 from PIL import Image, ImageOps
 
@@ -15,6 +16,7 @@ import appeal_case_letter
 import appeal_reader
 import appeal_rules as rules
 import config
+import contributors
 import device_appeals
 import fax_client
 import feature_flags
@@ -66,6 +68,7 @@ async def _pages(pages: list[UploadFile], allowed: set[str]) -> list[tuple[bytes
             raise HTTPException(400, "Send photos of the pages (JPG or PNG)." if allowed == PAGE_TYPES else "Upload photos or a PDF.")
         if error := private_uploads.validate_upload(mime, data):
             raise HTTPException(400, error)
+        await run_in_threadpool(scanner.check_upload, data, mime)
         read.append((data, mime))
     return read
 
@@ -122,7 +125,7 @@ async def scan(request: Request, pages: list[UploadFile] = File(...), kind: str 
         raise HTTPException(429, "Too many scans. Try again in an hour.")
     images = await _pages(pages, READ_TYPES)
     scan_limits.check_and_count(f"appeal:{device_id}", f"appeal-ip:{_request_client_key(request)}",
-                                config.APPEAL_SCANS_PER_DAY, config.APPEAL_SCANS_PER_DAY * 3)
+                                config.APPEAL_SCANS_PER_DAY, config.APPEAL_SCANS_PER_DAY * 3, paid=contributors.has_paid(device_id))
     try:
         found = await scan_pipeline.in_background(appeal_reader.read, images, kind)
     except scanner.ScannerNotConfigured as exc:
@@ -184,7 +187,7 @@ def from_bill(bill_id: int, device_id: str = Depends(mobile_auth.device_from_req
         "service_codes": [bill["eob_denial_cpt"]] if bill.get("eob_denial_cpt") else [item["cpt_code"] for item in items if item.get("cpt_code")],
         "service_date": bill.get("eob_denial_date") or (dates[0] if dates else None),
         "amount_denied": bill.get("eob_denial_amount"),
-        "letter_date": bill.get("eob_date") or bill.get("bill_date"),
+        "letter_date": bill.get("eob_date"),  # never the hospital's bill date: it is not when the insurer decided
         "amount_billed": bill.get("total_charged"),
         "denial_codes": [bill["eob_denial_code"]],
     })
@@ -229,7 +232,7 @@ async def add_files(appeal_id: int, pages: list[UploadFile] = File(...), role: s
     images = await _pages(pages, PAGE_TYPES)
     if len(device_appeals.files(appeal_id)) + len(images) > config.APPEAL_MAX_FILES:
         raise HTTPException(400, f"An appeal can hold {config.APPEAL_MAX_FILES} pages. Remove some first.")
-    _keep(appeal_id, role, images)
+    await run_in_threadpool(_keep, appeal_id, role, images)  # decoding big photos takes seconds
     return ok(device_appeals.view(_case(device_id, appeal_id)))
 
 
@@ -276,8 +279,10 @@ def text_for(appeal_id: int, kind: str, payload: dict, device_id: str = Depends(
     case = _case(device_id, appeal_id)
     name, member_id, claim = _short(payload, "name", 80), _short(payload, "member_id", 40), _short(payload, "claim_number", 40)
     if kind == "next_level":
-        if case.get("decision") != "no":
+        if case.get("decision") != "no" and not case.get("is_final_decision"):
             raise HTTPException(409, "This is for after they say no again.")
+        if case.get("decision") != "no":
+            case = {**case, "decision_on": case.get("letter_date")}  # the scanned letter is the final no
         text = appeal_case_letter.next_level_request(case, name=name, member_id=member_id, claim_number=claim)
     elif kind == "billing_hold":
         text = appeal_case_letter.billing_hold(case, name=name, claim_number=claim)
@@ -362,7 +367,7 @@ def add_event(appeal_id: int, payload: dict, device_id: str = Depends(mobile_aut
     elif kind == "billing_hold_asked":
         fields = {"billing_hold_asked_on": on.isoformat()}
     elif kind == "next_level":
-        if case.get("decision") != "no":
+        if case.get("decision") != "no" and not case.get("is_final_decision"):
             raise HTTPException(409, "This is for after they say no again.")
         fields = {"next_level_on": on.isoformat()}
     device_appeals.update(appeal_id, fields)
@@ -374,6 +379,8 @@ def add_event(appeal_id: int, payload: dict, device_id: str = Depends(mobile_aut
 @router.post("/{appeal_id}/unlock")
 def unlock(appeal_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
     _case(device_id, appeal_id)
+    if not _check_rate_limit(f"m-unlock:{device_id}", config.UNLOCK_TRIES_PER_HOUR):
+        raise HTTPException(429, "Too many tries. Try again in an hour. You won't be charged twice.")
     transaction = payload.get("transaction_id")
     mobile_purchases.unlock_appeal(device_id, appeal_id, str(transaction) if transaction else None)
     log_audit(action="appeal_unlocked", resource_type="device_appeal", resource_id=str(appeal_id))

@@ -10,14 +10,18 @@ import config
 import mobile_auth
 import mobile_purchases
 import mobile_view
+from api import _check_rate_limit
 from mobile_routes import ok
 
 router = APIRouter(prefix="/api/m")
 
 
 @router.post("/bills/{bill_id}/unlock")
-async def unlock_bill(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+def unlock_bill(bill_id: int, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    # Not async: it waits on RevenueCat, and waiting on the event loop would stop every other visitor.
     mobile_auth.require_device_bill_access(device_id, bill_id)
+    if not _check_rate_limit(f"m-unlock:{device_id}", config.UNLOCK_TRIES_PER_HOUR):
+        raise HTTPException(429, "Too many tries. Try again in an hour. You won't be charged twice.")
     transaction_id = str(payload.get("transaction_id") or "").strip()
     if transaction_id:
         mobile_purchases.unlock_with_purchase(device_id, bill_id, transaction_id)

@@ -5,9 +5,11 @@ from __future__ import annotations
 import re
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
+from fastapi.concurrency import run_in_threadpool
 
 import bill_contact
 import config
+import contributors
 import dispute_timeline
 import line_confirmation
 import eob_observations
@@ -43,6 +45,7 @@ async def _read_pages(pages: list[UploadFile]) -> list[tuple[bytes, str]]:
         data = await page.read()
         if len(data) > max_bytes:
             raise HTTPException(400, f"A page is larger than {config.MAX_UPLOAD_SIZE_MB} MB.")
+        await run_in_threadpool(scanner.check_upload, data, mime)
         images.append((data, mime))
     return images
 
@@ -95,7 +98,7 @@ async def scan(
     images = await _read_pages(pages)
     eob_images = await _read_pages(eob_pages)
     scan_limits.check_and_count(f"device:{device_id}", f"device-ip:{_request_client_key(request)}",
-                                config.SCAN_DAILY_LIMIT_PER_DEVICE, config.SCAN_DAILY_LIMIT_PER_DEVICE_IP)
+                                config.SCAN_DAILY_LIMIT_PER_DEVICE, config.SCAN_DAILY_LIMIT_PER_DEVICE_IP, paid=contributors.has_paid(device_id))
     try:
         bill_id, extracted, analysis = await scan_pipeline.in_background(scan_pipeline.run_scan, images, zip_code.strip(), None, None, eob_images or None, eob_observations.consented(device_id),
                                                            text_layer, _input_kind(images, text_layer))
@@ -200,7 +203,8 @@ async def report_outcome(bill_id: int, payload: dict, device_id: str = Depends(m
 
 
 @router.post("/bills/{bill_id}/outcome/verify")
-async def verify_outcome(bill_id: int, pages: list[UploadFile] = File(...),
+async def verify_outcome(request: Request, bill_id: int, pages: list[UploadFile] = File(...),
+                         paid: float = Form(0, ge=0, le=10_000_000),
                          device_id: str = Depends(mobile_auth.device_from_request)):
     """The new statement from the hospital. If its balance is lower, the saving is verified and earns free Plus."""
     mobile_auth.require_device_bill_access(device_id, bill_id)
@@ -209,9 +213,9 @@ async def verify_outcome(bill_id: int, pages: list[UploadFile] = File(...),
     if not _check_rate_limit(f"m-scan:{device_id}"):
         raise HTTPException(429, f"Too many scans. Max {config.RATE_LIMIT_REQUESTS} per hour.")
     images = await _read_pages(pages)
-    scan_limits.count_extra_read()
+    scan_limits.count_extra_read(f"extra-ip:{_request_client_key(request)}", config.EXTRA_READS_PER_IP_PER_DAY, contributors.has_paid(device_id))
     try:
-        result = await scan_pipeline.in_background(outcome_verification.verify_with_statement, bill_id, device_id, images)
+        result = await scan_pipeline.in_background(outcome_verification.verify_with_statement, bill_id, device_id, images, paid)
     except scanner.ScannerNotConfigured as exc:
         raise HTTPException(503, "Bill reading is unavailable right now. Please try again later.") from exc
     except ValueError as exc:
@@ -224,7 +228,7 @@ async def verify_outcome(bill_id: int, pages: list[UploadFile] = File(...),
 
 
 @router.post("/bills/{bill_id}/eob")
-async def add_eob(bill_id: int, eob_pages: list[UploadFile] = File(...),
+async def add_eob(request: Request, bill_id: int, eob_pages: list[UploadFile] = File(...),
                   device_id: str = Depends(mobile_auth.device_from_request)):
     """Add an insurance statement to a bill already scanned."""
     mobile_auth.require_device_bill_access(device_id, bill_id)
@@ -233,7 +237,7 @@ async def add_eob(bill_id: int, eob_pages: list[UploadFile] = File(...),
     if not _check_rate_limit(f"m-scan:{device_id}"):
         raise HTTPException(429, f"Too many scans. Max {config.RATE_LIMIT_REQUESTS} per hour.")
     images = await _read_pages(eob_pages)
-    scan_limits.count_extra_read()
+    scan_limits.count_extra_read(f"extra-ip:{_request_client_key(request)}", config.EXTRA_READS_PER_IP_PER_DAY, contributors.has_paid(device_id))
     try:
         await scan_pipeline.in_background(scan_pipeline.add_eob, bill_id, images, eob_observations.consented(device_id))
     except scan_pipeline.CannotRebuild as exc:

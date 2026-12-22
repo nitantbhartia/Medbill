@@ -9,6 +9,7 @@ from fastapi.middleware.gzip import GZipMiddleware
 
 import body_limit
 import head_requests
+import log_privacy
 import config
 import secrets
 import payer_rates
@@ -101,6 +102,7 @@ _docs = {} if config.ENV != "production" else {"docs_url": None, "redoc_url": No
 app = FastAPI(title=config.APP_NAME, **_docs)
 app.add_middleware(GZipMiddleware, minimum_size=1000)
 app.add_middleware(head_requests.HeadRequests)
+log_privacy.install()
 app.add_middleware(body_limit.BodySizeLimit, max_bytes=config.SCAN_MAX_REQUEST_MB * 1024 * 1024)
 
 

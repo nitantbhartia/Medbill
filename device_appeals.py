@@ -85,29 +85,42 @@ def create(device_id: str, found: dict, source: str = "scan", referral_code: str
     return appeal_id
 
 
+def same_person(device_id: str) -> list[str]:
+    """This phone and the others signed in to the same Apple account: an appeal started on one opens on all of them."""
+    with get_db() as db:
+        rows = db.execute("SELECT d.device_id FROM mobile_devices d JOIN mobile_devices me ON me.account_id = d.account_id "
+                          "WHERE me.device_id = ? AND me.account_id IS NOT NULL", (device_id,)).fetchall()
+    return list({device_id, *(row["device_id"] for row in rows)})
+
+
 def get(device_id: str, appeal_id: int) -> dict | None:
     """The case if this device owns it or helps with it. `is_owner` says which."""
+    mine = same_person(device_id)
+    marks = ",".join("?" * len(mine))
     with get_db() as db:
-        row = db.execute("SELECT a.*, a.device_id = ? AS is_owner FROM device_appeals a WHERE a.id = ? AND (a.device_id = ? OR EXISTS "
-                         "(SELECT 1 FROM appeal_helpers h WHERE h.appeal_id = a.id AND h.device_id = ?))",
-                         (device_id, appeal_id, device_id, device_id)).fetchone()
+        row = db.execute(f"SELECT a.*, a.device_id IN ({marks}) AS is_owner FROM device_appeals a WHERE a.id = ? AND (a.device_id IN ({marks}) "
+                         f"OR EXISTS (SELECT 1 FROM appeal_helpers h WHERE h.appeal_id = a.id AND h.device_id IN ({marks})))",
+                         (*mine, appeal_id, *mine, *mine)).fetchone()
     return dict(row) if row else None
 
 
 def from_bill(device_id: str, bill_id: int) -> int | None:
     """The appeal this device already started from this bill, so a second tap opens it instead of making another."""
+    mine = same_person(device_id)
     with get_db() as db:
-        row = db.execute("SELECT id FROM device_appeals WHERE device_id = ? AND from_bill_id = ? ORDER BY id LIMIT 1",
-                         (device_id, bill_id)).fetchone()
+        row = db.execute(f"SELECT id FROM device_appeals WHERE device_id IN ({','.join('?' * len(mine))}) AND from_bill_id = ? ORDER BY id LIMIT 1",
+                         (*mine, bill_id)).fetchone()
     return row["id"] if row else None
 
 
 def for_device(device_id: str) -> list[dict]:
     """Cases this device owns, then ones it helps with."""
+    mine = same_person(device_id)
+    marks = ",".join("?" * len(mine))
     with get_db() as db:
-        rows = db.execute("SELECT a.*, a.device_id = ? AS is_owner FROM device_appeals a WHERE a.device_id = ? OR a.id IN "
-                          "(SELECT appeal_id FROM appeal_helpers WHERE device_id = ?) ORDER BY a.id DESC",
-                          (device_id, device_id, device_id)).fetchall()
+        rows = db.execute(f"SELECT a.*, a.device_id IN ({marks}) AS is_owner FROM device_appeals a WHERE a.device_id IN ({marks}) OR a.id IN "
+                          f"(SELECT appeal_id FROM appeal_helpers WHERE device_id IN ({marks})) ORDER BY a.id DESC",
+                          (*mine, *mine, *mine)).fetchall()
     return [dict(row) for row in rows]
 
 
@@ -314,7 +327,8 @@ def _iso(day: date | None) -> str | None:
 
 
 def deadline(case: dict) -> tuple[date | None, str]:
-    return rules.appeal_deadline(case["plan_type"], _date(case.get("letter_date")), _date(case.get("printed_deadline")))
+    rule = rules.final_decision_deadline if case.get("is_final_decision") else rules.appeal_deadline
+    return rule(case["plan_type"], _date(case.get("letter_date")), _date(case.get("printed_deadline")))
 
 
 def _mail_state(case: dict) -> dict | None:
@@ -334,6 +348,13 @@ def delivery_problem(mail: dict | None, sent: bool) -> str | None:
         back = "Your included mailing is back." if mail.get("amount_cents") == 0 else "Your payment is being refunded." if mail.get("status") == "refund_pending" else "Your payment was refunded."
         return f"{what}. {back} Check the {'number' if mail.get('channel') == 'fax' else 'address'} and send it again."
     return None
+
+
+def _send_title(case: dict) -> str:
+    if not case.get("is_final_decision"):
+        return "Send your appeal"
+    return {"medicaid": "Ask for a fair hearing", "medicare": "Ask for a reconsideration",
+            "medicare_advantage": "Confirm your case was sent on"}.get(case.get("plan_type"), "Ask for an independent review")
 
 
 def _steps(case: dict, appeal_by: date | None, mail: dict | None) -> tuple[list[dict], dict]:
@@ -358,7 +379,7 @@ def _steps(case: dict, appeal_by: date | None, mail: dict | None) -> tuple[list[
     elif result != "not_a_denial":
         by = f"By {appeal_by.strftime('%b %-d, %Y')}" if appeal_by else ""
         # A letter that came back, or a fax that failed, was never received, and the deadline is still running.
-        steps.append({"key": "send", "title": "Send your appeal again" if problem else "Send your appeal",
+        steps.append({"key": "send", "title": "Send your appeal again" if problem else _send_title(case),
                       "detail": " ".join(filter(None, [problem, by])),
                       "on": None, "state": "later" if result == "provider_fix" and not case.get("provider_called_on") else "now"})
     if sent and not decided:
@@ -443,6 +464,7 @@ def view(case: dict) -> dict:
         "decision": case.get("decision"),
         "decision_on": case.get("decision_on"),
         "amount_paid": case.get("amount_paid"),
+        "decision_days": rules.decision_days(case["timing"], case.get("plan_type")),
         "decision_due": _iso(rules.decision_due(case["timing"], _date(case.get("sent_on")), case.get("plan_type"))),
         "next_level": {"title": next_title, "detail": next_detail,
                        "deadline": _iso(rules.next_level_deadline(case["plan_type"], decided)) if case.get("decision") == "no" else None,
@@ -487,6 +509,17 @@ def step_due(step: dict, appeal_by) -> str | None:
     if step["key"] in ("decision", "next_level"):
         return step.get("on")
     return None
+
+
+def remove_old_denial_pages() -> int:
+    """Daily: the denial photos of appeals sent a while ago. For letters whose tracking never told us they left."""
+    with get_db() as db:
+        sent = [row["id"] for row in db.execute(
+            "SELECT a.id FROM device_appeals a WHERE a.sent_on < date('now', ?) AND EXISTS "
+            "(SELECT 1 FROM appeal_files f WHERE f.appeal_id = a.id AND f.role = 'denial')", (f"-{config.APPEAL_KEEP_DENIAL_PAGES_DAYS} days",))]
+    for appeal_id in sent:
+        remove_denial_pages(appeal_id)
+    return len(sent)
 
 
 def purge_old(days: int) -> int:

@@ -63,6 +63,7 @@ def test_an_unreadable_photo_can_be_retried_but_still_counts_for_the_address(fak
 
 def test_the_site_wide_ceiling_stops_scans_for_everyone(fake_scanner, monkeypatch):
     monkeypatch.setattr(config, "SCAN_DAILY_LIMIT_TOTAL", 2)
+    monkeypatch.setattr(config, "SCAN_FREE_SHARE", 1)
     assert [scan(TestClient(app, base_url="https://testserver"), ip=f"203.0.113.{n}").status_code for n in range(3)] == [200, 200, 503]
     assert len(fake_scanner) == 2
 

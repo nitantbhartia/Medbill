@@ -4,6 +4,7 @@ import logging
 from urllib.parse import quote
 
 from fastapi import APIRouter, File, HTTPException, Request, UploadFile
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import HTMLResponse, RedirectResponse
 from web_templates import Templates
 
@@ -64,12 +65,19 @@ async def account_page(request: Request, mode: str = "register"):
     return _render_account(request, "login" if mode == "login" else "register")
 
 
+def _limit_tries(request: Request) -> None:
+    from api import _check_rate_limit, _request_client_key
+    if not _check_rate_limit(f"account:{_request_client_key(request)}", config.ACCOUNT_TRIES_PER_HOUR):
+        raise HTTPException(429, "Too many tries. Please wait an hour and try again.")
+
+
 @router.post("/account/register")
 async def account_register(request: Request):
     form = await request.form()
     email = str(form.get("email") or "")
     try:
-        user = auth.register_user(email, str(form.get("password") or ""), str(form.get("name") or ""))
+        _limit_tries(request)
+        user = await run_in_threadpool(auth.register_user, email, str(form.get("password") or ""), str(form.get("name") or ""))
     except HTTPException as exc:
         return _render_account(request, "register", exc.detail, email, status_code=exc.status_code)
     return _login_response(user["id"], "/household")
@@ -80,7 +88,8 @@ async def account_login(request: Request):
     form = await request.form()
     email = str(form.get("email") or "")
     try:
-        user = auth.login_user(email, str(form.get("password") or ""))
+        _limit_tries(request)
+        user = await run_in_threadpool(auth.login_user, email, str(form.get("password") or ""))
     except HTTPException as exc:
         return _render_account(request, "login", exc.detail, email, status_code=exc.status_code)
     return _login_response(user["id"], "/household")

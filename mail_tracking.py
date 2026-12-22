@@ -37,6 +37,9 @@ def _record_step(order: dict, step: str, occurred_at: str) -> None:
         billing_directory.record_mail_result(order, step)
         mail_orders.add_event(order["bill_id"], step, "lob", order["id"],
                               external_id=f"{order['public_id']}:{step}", occurred_at=occurred_at)
+        if step in ("in_transit", "delivered") and order.get("appeal_id"):
+            import device_appeals  # printed and gone, so it can't be canceled any more: the app promises the photos go now
+            device_appeals.remove_denial_pages(order["appeal_id"])
         if step == "returned" and order.get("appeal_id"):
             # The insurer never got it, so the decision clock never started and the person can send it again.
             with get_db() as db:
@@ -84,7 +87,7 @@ def _read_from_lob(orders: list[dict]) -> None:
 
 def catch_up() -> None:
     """Daily: every open letter."""
-    _read_from_lob(_orders("status IN ('printing', 'in_transit') AND paid_at > ?", (mail_orders.hours_ago(config.MAIL_KEEP_TEXT_DAYS * 24),)))
+    _read_from_lob(_orders("status IN ('printing', 'in_transit') AND sandbox = 0 AND paid_at > ?", (mail_orders.hours_ago(config.MAIL_KEEP_TEXT_DAYS * 24),)))
     for order in orders_needing_attention():
         log.warning("Mail order %s needs attention: %s", order["public_id"], order["status"])
 
@@ -97,8 +100,8 @@ def _orders(where: str, params: tuple = ()) -> list[dict]:
 
 def orders_needing_attention() -> list[dict]:
     """Returned letters, letters with no delivery scan for two weeks, refunds that keep failing, and paid letters the printer hasn't taken."""
-    return _orders("status = 'returned' OR (status IN ('printing', 'in_transit') AND paid_at < ?) OR (status = 'refund_pending' AND updated_at < ?) "
-                   "OR (status IN ('paid', 'submitting') AND paid_at < ?) OR (status = 'faxing' AND paid_at < ?)",
+    return _orders("sandbox = 0 AND (status = 'returned' OR (status IN ('printing', 'in_transit') AND paid_at < ?) OR (status = 'refund_pending' AND updated_at < ?) "
+                   "OR (status IN ('paid', 'submitting') AND paid_at < ?) OR (status = 'faxing' AND paid_at < ?))",
                    (mail_orders.hours_ago(config.MAIL_NO_SCAN_DAYS * 24), mail_orders.hours_ago(config.MAIL_GIVE_UP_HOURS),
                     mail_orders.hours_ago(config.MAIL_ALERT_HOURS), mail_orders.hours_ago(24)))
 

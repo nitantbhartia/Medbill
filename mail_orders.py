@@ -23,6 +23,7 @@ log = logging.getLogger(__name__)
 IN_PROGRESS = ("paid", "submitting", "printing", "in_transit", "faxing")
 FINISHED = ("delivered", "returned", "refunded", "expired")
 MONEY_BACK = ("refund_pending", "refunded")
+SANDBOX_LETTER = "sandbox_"
 
 
 def stamp(moment: datetime | None = None) -> str:
@@ -127,6 +128,7 @@ def create_with_credit(device_id: str, bill_id: int, kind: str, text: str, sende
         if not claimed:
             db.execute("DELETE FROM mail_orders WHERE id = ?", (row_id,))
             return None
+        db.execute("UPDATE mail_orders SET sandbox = (SELECT sandbox FROM mail_credits WHERE id = ?) WHERE id = ?", (credit_id, row_id))
     add_event(bill_id, "approved", "app", row_id, {"amount": disputed}, external_id=f"{public_id}:approved")
     return {"order_id": public_id, "checkout_url": None, "row_id": row_id}
 
@@ -190,6 +192,8 @@ def submit(order_id: int) -> None:
         return submit_fax(order)
     if not move(order, ("paid",), "submitting", attempts=order["attempts"] + 1):
         return
+    if order.get("sandbox"):  # an App Store test purchase: show every step, mail nothing, spend nothing
+        return _mailed(order, {"id": f"{SANDBOX_LETTER}{order['public_id']}"})
     try:
         # After a timeout, look before mailing again or giving money back: Lob may have made the letter,
         # and it forgets idempotency keys after a day.
@@ -275,7 +279,6 @@ def _mailed(order: dict, letter: dict) -> None:
         with get_db() as db:
             us_day = (datetime.now(timezone.utc) - timedelta(hours=config.US_DAY_OFFSET_HOURS)).date().isoformat()
             db.execute("UPDATE device_appeals SET sent_on = ?, sent_channel = 'mail' WHERE id = ? AND sent_on IS NULL", (us_day, order["appeal_id"]))
-        device_appeals.remove_denial_pages(order["appeal_id"])  # Lob has its own copy of every page now
 
 
 def _give_up(order: dict, code: str) -> None:
@@ -354,6 +357,8 @@ def finish_cancel(order: dict) -> bool:
 
 def _stop_at_lob(lob_id: str) -> None:
     """Returns once the letter is stopped. An earlier try may have worked even though its answer never arrived."""
+    if lob_id.startswith(SANDBOX_LETTER):
+        return
     try:
         lob_client.cancel_letter(lob_id)
     except (lob_client.LobRejected, lob_client.LobUnavailable):

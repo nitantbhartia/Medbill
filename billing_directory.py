@@ -123,7 +123,7 @@ def record_mail_result(order: dict, step: str) -> bool:
 def best_address(facility_id: str | None, today: datetime | None = None) -> dict | None:
     """The address with the strongest evidence, or None when nothing is strong enough to suggest.
     A phone confirmation within a year beats a delivery, which beats the same address printed on bills from
-    DIRECTORY_MIN_BILLS different people. A letter that came back after the last good sign rules that address out."""
+    DIRECTORY_MIN_BILLS different paying customers. A letter that came back after the last good sign rules that address out."""
     if not facility_id:
         return None
     today = today or datetime.now(timezone.utc)
@@ -131,6 +131,10 @@ def best_address(facility_id: str | None, today: datetime | None = None) -> dict
         rows = [dict(r) for r in db.execute("SELECT address_key, address_json, source, created_at, COALESCE(reporter, evidence) AS who "
                                              "FROM billing_address_reports WHERE facility_id = ? ORDER BY created_at", (facility_id,)).fetchall()]
     places: dict[str, dict] = {}
+    # A scan is free and anyone can print an address on a page, so only paying customers' bills and letters count. Otherwise
+    # one person could send other patients' letters to a mailbox of their own.
+    from contributors import has_paid
+    paid: dict[str, bool] = {}
     for row in rows:
         place = places.setdefault(row["address_key"], {"address": json.loads(row["address_json"]), "bill": set(), "delivered": set(), "call": None,
                                                        "returned_at": "", "last_good": ""})
@@ -140,7 +144,7 @@ def best_address(facility_id: str | None, today: datetime | None = None) -> dict
         place["last_good"] = max(place["last_good"], row["created_at"])
         if row["source"] == "call":
             place["call"] = max(place["call"] or "", row["created_at"])
-        else:
+        elif paid.setdefault(row["who"], has_paid(row["who"])):
             place[row["source"]].add(row["who"])  # people, not bills or letters: one phone can't vouch for an address alone
     year_ago = (today - timedelta(days=365)).strftime("%Y-%m-%d %H:%M:%S")
     best = None
@@ -149,8 +153,8 @@ def best_address(facility_id: str | None, today: datetime | None = None) -> dict
             continue
         if place["call"] and place["call"] >= year_ago:
             rank, label = (3, place["call"]), f"Confirmed by the billing office on the phone on {_day(place['call'])}"
-        elif len(place["delivered"]) >= config.DIRECTORY_MIN_DELIVERIES or (place["delivered"] and place["bill"]):
-            # A typed address needs letters from different people; one delivery is enough where bills print the address too.
+        elif len(place["delivered"]) >= config.DIRECTORY_MIN_DELIVERIES or (place["delivered"] and place["bill"] - place["delivered"]):
+            # Letters from different people, or one delivery and somebody else's bill that prints the same address.
             rank = (2, len(place["delivered"]))
             label = "Our letters to this address were delivered" if len(place["delivered"]) > 1 else "A letter we mailed here was delivered"
         elif len(place["bill"]) >= config.DIRECTORY_MIN_BILLS:
