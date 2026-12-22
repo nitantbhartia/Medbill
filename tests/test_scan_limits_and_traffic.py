@@ -42,7 +42,7 @@ def test_a_visitor_gets_three_free_scans_a_day_then_a_clear_message(fake_scanner
     client = TestClient(app, base_url="https://testserver")
     assert [scan(client).status_code for _ in range(3)] == [200, 200, 200]
     blocked = scan(client)
-    assert blocked.status_code == 429 and "3 free bill checks" in blocked.json()["detail"]
+    assert blocked.status_code == 429 and "3 documents in the last 24 hours" in blocked.json()["detail"]
     assert len(fake_scanner) == 3
 
 
