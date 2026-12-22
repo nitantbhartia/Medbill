@@ -1,4 +1,9 @@
 {% extends "base.html" %}
+{% set faqs = [
+    {"q": "Is the bill check really free?", "a": "Yes. Uploading your bill and seeing how many charges look wrong, and the most you could save, is free with no account. If we flag charges, you can unlock the full report, with every flagged charge, a dispute letter and a phone script, for $" ~ report_price ~ "."},
+    {"q": "What do you check for?", "a": "Each line against what Medicare pays for the same code, the same charge billed twice, tests that should have been billed together, and visit levels that look higher than the care."},
+    {"q": "What do I need?", "a": "An itemized bill, as a photo or PDF, and the zip code where you had the care. A summary bill has no codes to check, so ask the hospital for the itemized one first."},
+] %}
 
 {% block title %}Scan Your Bill - BillKarma{% endblock %}
 
@@ -18,17 +23,7 @@
   "creator": {"@type": "Organization", "name": "BillKarma", "url": "https://billkarma.app"}
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "Is BillKarma's bill scanner really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Uploading your bill and seeing how many charges look wrong, and the most you could save, is free with no account. If we flag charges, you can unlock the full report, with every flagged charge, a dispute letter and a phone script, for ${{ report_price }}."}},
-    {"@type": "Question", "name": "What does the bill scanner check for?", "acceptedAnswer": {"@type": "Answer", "text": "BillKarma checks every line item against the CMS Medicare fee schedule, flags charges that exceed the Medicare rate by more than 3x, detects duplicate charges, identifies unbundled codes that should be combined, and checks for upcoded procedures."}},
-    {"@type": "Question", "name": "How long does the bill scan take?", "acceptedAnswer": {"@type": "Answer", "text": "Under 60 seconds for most bills. Upload a photo or PDF, enter your zip code, and BillKarma returns a full line-by-line analysis with flagged charges and estimated savings instantly."}}
-  ]
-}
-</script>
+{% include "_faq_schema.html" %}
 <style>
     .scan-form-card { background: var(--paper); border: 1px solid var(--rule); border-radius: var(--r-card); padding: 32px; }
     @media (max-width: 640px) { .scan-sidebar { display: none; } }
@@ -280,6 +275,14 @@
         </div>
 
     </div>
+</section>
+
+<section class="bk-wrap" style="max-width: 816px; padding-bottom: 72px">
+    <h2 class="bk-h2">Questions</h2>
+    <dl class="bk-qa" style="margin-top: 16px">
+        {% for faq in faqs %}<div><dt>{{ faq.q }}</dt><dd>{{ faq.a }}</dd></div>
+        {% endfor %}
+    </dl>
 </section>
 {% endblock %}
 

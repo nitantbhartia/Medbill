@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block title %}{% if data.procedure %}{{ data.procedure.name }} Cost Near {{ data.zip_center.city }}, {{ data.zip_center.state }}{% else %}Pre-Care Price Shopper{% endif %} | BillKarma{% endblock %}
 {% block head %}
+<meta name="description" content="{{ og_description }}">
 <style>
     .ps-hero { background:#0E1726; border-radius:0 0 40px 40px; padding:56px 24px 52px; text-align:center; }
     .ps-hero h1 { color:#fff; font-size:2.4rem; font-weight:800; letter-spacing:-0.03em; margin-bottom:8px; }

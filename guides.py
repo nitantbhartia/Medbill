@@ -6,6 +6,7 @@ body (HTML string). Calculators are embedded inline via iframes.
 
 from __future__ import annotations
 
+import html
 import re
 
 GUIDES = {}
@@ -126,22 +127,29 @@ def register(slug: str, guide: dict):
         raise ValueError(f"Guide slug registered twice: {slug}")
     reviewed_on = guide.get("reviewed_on") or _DEFAULT_REVIEWED
     body = rewrite_redirected_links(guide.get("body", ""))
-    GUIDES[slug] = {**guide, "body": body, "slug": slug, "reviewed_on": reviewed_on}
+    # These are shown as plain text, which would print an entity such as &rsquo; as typed
+    text = {key: html.unescape(guide[key]) for key in ("title", "meta_description", "category") if guide.get(key)}
+    GUIDES[slug] = {**guide, **text, "body": body, "slug": slug, "reviewed_on": reviewed_on}
 
 
 _GUIDE_HREF = re.compile(r'(href="(?:https://billkarma\.app)?/guides/)([a-z0-9-]+)(/?")')
 
 
-def rewrite_redirected_links(html: str) -> str:
+def rewrite_redirected_links(body: str) -> str:
     """Point links at redirected guides straight to the final URL (no internal 301 hops)."""
     def _swap(m: re.Match) -> str:
         final = resolve_redirect(m.group(2))
         return f"{m.group(1)}{final}/\"" if final else m.group(0)
-    return _GUIDE_HREF.sub(_swap, html)
+    return _GUIDE_HREF.sub(_swap, body)
 
 
 def get_guide(slug: str) -> dict | None:
     return GUIDES.get(slug)
+
+
+def live_guides() -> list[dict]:
+    """Every guide with a page of its own, so not the ones that redirect to a newer guide."""
+    return [g for slug, g in GUIDES.items() if slug not in GUIDE_REDIRECTS]
 
 
 def list_guides() -> list[dict]:
@@ -191,7 +199,7 @@ def _category_slug(name: str) -> str:
 def get_all_categories() -> list[dict]:
     """Return categories sorted by guide count descending."""
     counts: dict[str, int] = {}
-    for g in GUIDES.values():
+    for g in live_guides():
         cat = g.get("category", "")
         if cat:
             counts[cat] = counts.get(cat, 0) + 1
@@ -204,7 +212,7 @@ def get_all_categories() -> list[dict]:
 def get_guides_by_category(category_slug: str) -> list[dict]:
     """Return all guides matching a category slug, sorted newest first."""
     return sorted(
-        [g for g in GUIDES.values() if _category_slug(g.get("category", "")) == category_slug],
+        [g for g in live_guides() if _category_slug(g.get("category", "")) == category_slug],
         key=lambda g: g.get("published", ""),
         reverse=True,
     )

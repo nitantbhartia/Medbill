@@ -1,79 +1,51 @@
 {% extends "base.html" %}
+{% from "_money.html" import money, spread %}
 {% block title %}{{ og_title }}{% endblock %}
 
 {% block head %}
+{% import "_macros.html" as seo with context %}
 <meta name="description" content="{{ meta_description }}">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ request.url.scheme }}://{{ request.url.netloc }}/"},
-    {"@type": "ListItem", "position": 2, "name": "Procedure Costs", "item": "{{ request.url.scheme }}://{{ request.url.netloc }}/procedures/"},
-    {"@type": "ListItem", "position": 3, "name": "{{ procedure.name }}", "item": "{{ request.url.scheme }}://{{ request.url.netloc }}/procedures/{{ procedure.slug }}/"},
-    {"@type": "ListItem", "position": 4, "name": "{{ state.name }}", "item": "{{ canonical_url }}"}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "How much does {{ procedure.name | lower }} cost in {{ state.name }}?",
-     "acceptedAnswer": {"@type": "Answer", "text": "BillKarma estimates a typical hospital charge of about ${{ "{:,}".format(state_avg) }} for {{ procedure.name | lower }} (CPT {{ procedure.cpt_code }}) in {{ state.name }}: a U.S. typical list price adjusted by a state cost index. Your hospital's charge can be higher or lower."}},
-    {"@type": "Question", "name": "What does Medicare pay for {{ procedure.name | lower }}?",
-     "acceptedAnswer": {"@type": "Answer", "text": "Medicare pays the surgeon about ${{ "{:,}".format(medicare_rate) }} for CPT {{ procedure.cpt_code }} under its physician fee schedule. It pays the hospital separately for the facility."}}
-  ]
-}
-</script>
+{{ seo.breadcrumbs([("Home", "/"), ("Hospital prices", "/prices/")] + ([(procedure.name, "/prices/" ~ procedure.cpt_code ~ "/")] if procedure.has_price_page else []) + [(state.name, "/costs/" ~ procedure.slug ~ "/" ~ state.state_slug ~ "/")]) }}
 {% endblock %}
 
 {% block content %}
 <section class="bk-hero">
     <div class="bk-wrap">
-        <p class="bk-crumbs"><a href="/procedures/">Procedure costs</a> / <a href="/procedures/{{ procedure.slug }}/">{{ procedure.name }}</a> / {{ state.name }}</p>
+        <p class="bk-crumbs"><a href="/prices/">Hospital prices</a> / {% if procedure.has_price_page %}<a href="/prices/{{ procedure.cpt_code }}/">{{ procedure.name }}</a> / {% endif %}{{ state.name }}</p>
         <h1>{{ procedure.name }} cost in {{ state.name }}</h1>
-        <p class="bk-lede">Estimated hospital charge in {{ state.name }}{% if national_avg and state_avg %}, {% if state_avg > national_avg %}${{ "{:,}".format(state_avg - national_avg) }} above{% elif state_avg < national_avg %}${{ "{:,}".format(national_avg - state_avg) }} below{% else %}the same as{% endif %} the U.S. estimate{% endif %}.</p>
+        {% if typical %}
+        <p class="bk-lede">A typical {{ state.name }} hospital lists it at {{ money(typical.typical) }}, before insurance or discounts. The middle half of hospitals fall between {{ money(typical.low) }} and {{ money(typical.high) }}.</p>
+        {% else %}
+        <p class="bk-lede">Not enough {{ state.name }} hospitals publish a price for code {{ procedure.cpt_code }} to say what is typical. Ask the hospital for a good faith estimate.</p>
+        {% endif %}
+        {% if typical or us %}
         <div class="bk-proc-figures">
-            {% if state_avg %}<div><strong>${{ "{:,}".format(state_avg) }}</strong><span>Estimated charge in {{ state.name }}</span></div>{% endif %}
-            {% if national_avg %}<div><strong>${{ "{:,}".format(national_avg) }}</strong><span>Estimated U.S. charge</span></div>{% endif %}
-            {% if medicare_rate %}<div><strong>${{ "{:,}".format(medicare_rate) }}</strong><span>Medicare surgeon fee</span></div>{% endif %}
+            {% if typical %}<div><strong>{{ money(typical.typical) }}</strong><span>Typical list price, {{ typical.hospitals }} hospitals in {{ state.name }}</span></div>{% endif %}
+            {% if typical and typical.cash %}<div><strong>{{ money(typical.cash) }}</strong><span>Typical cash price in {{ state.name }}</span></div>{% endif %}
+            {% if us %}<div><strong>{{ money(us.typical) }}</strong><span>Typical list price in the US</span></div>{% endif %}
         </div>
+        {% endif %}
     </div>
 </section>
 
 <div class="bk-wrap" style="padding-top: 48px; padding-bottom: 88px">
     <div class="bk-category-layout">
         <div>
-            {% if city_costs %}
             <h2 class="bk-h3">Cities in {{ state.name }}</h2>
             <ul class="bk-chips">
-                {% for c in city_costs | sort(attribute='name') %}
+                {% for c in state.cities | sort(attribute='name') %}
                 <li><a href="/costs/{{ procedure.slug }}/{{ c.slug }}/">{{ c.name }}</a></li>
                 {% endfor %}
             </ul>
-            {% endif %}
             <h2 class="bk-h3" style="margin-top: 40px">Other procedures in {{ state.name }}</h2>
             <ul class="bk-chips">
                 {% for p in nearby_procedures %}
                 <li><a href="/costs/{{ p.slug }}/{{ state.state_slug }}/">{{ p.name }}</a></li>
                 {% endfor %}
             </ul>
-            {% include "_estimate_note.html" %}
+            <p style="margin: 40px 0 0"><a href="/hospitals/{{ state.abbr | lower }}/">All {{ state.name }} hospitals</a>: billing phone numbers, financial assistance and prices.</p>
         </div>
-        <aside>
-            <div class="bk-side-card">
-                <h2>Billed for {{ procedure.name | lower }}?</h2>
-                <p>Upload your itemized bill to see each line next to what Medicare pays for the same code. Free.</p>
-                <a href="/scan" class="bk-btn bk-btn-block">Check my bill free</a>
-            </div>
-            <div class="bk-side-card" style="margin-top: 14px">
-                <h2>{{ state.name }} hospitals</h2>
-                <p>Billing phone numbers, financial assistance and how each hospital&rsquo;s prices compare with Medicare.</p>
-                <a href="/hospitals/" class="bk-btn-outline bk-btn-block">Find a hospital</a>
-            </div>
-        </aside>
+        {% include "_procedure_bill_card.html" %}
     </div>
 </div>
 {% endblock %}

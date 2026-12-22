@@ -262,7 +262,7 @@ def test_procedure_detail_imaging():
 def test_procedure_detail_not_found():
     _seed()
     resp = client.get("/procedures/99999/")
-    assert resp.status_code == 200
+    assert resp.status_code == 404
     assert "not found" in resp.text.lower()
 
 

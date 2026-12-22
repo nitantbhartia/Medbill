@@ -1,16 +1,15 @@
 {% extends "base.html" %}
+{% set faqs = [
+    {"q": "How long do I have to appeal?", "a": "Most job-based and marketplace plans give you 180 days from the denial. Original Medicare gives you 120 days, and Medicare Advantage 65 days. Medicaid depends on your state. The date on your letter wins if it's different."},
+    {"q": "What if it's not something to appeal?", "a": "Some denials are billing mistakes for the provider to fix, like a wrong code or missing paperwork. We'll say so, and tell you what to ask them. You don't pay for a letter you don't need."},
+    {"q": "Is this legal advice?", "a": "No. We give general information and write a letter you send in your own name. We're not lawyers and don't represent you."},
+] %}
 
 {% block title %}Appeal an Insurance Denial: Free Check, Letter Written for You | BillKarma{% endblock %}
 
 {% block head %}
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
- {"@type": "Question", "name": "What does BillKarma check for free?", "acceptedAnswer": {"@type": "Answer", "text": "Upload your denial letter or insurance statement. We read the reason they gave, the denial codes and the dates, and show you what the denial means, your deadline to appeal and what makes a strong appeal. That part is free."}},
- {"@type": "Question", "name": "What do I get if I pay?", "acceptedAnswer": {"@type": "Answer", "text": "For ${{ '%.2f'|format(letter_price) }} you get an appeal letter written around the reason they gave and your plan's rules, ready to download as a PDF with your pages.{% if sending.mail or sending.fax %} For ${{ ('%.2f'|format(all_in_price)).replace('.00', '') }} we also send it for you {% if sending.mail and sending.fax %}by USPS Certified Mail or fax{% elif sending.mail %}by USPS Certified Mail{% else %}by fax{% endif %}, and you get a note asking the provider to hold the bill, the next-level request if they say no again, and email reminders.{% endif %}"}},
- {"@type": "Question", "name": "How long do I have to appeal?", "acceptedAnswer": {"@type": "Answer", "text": "Most job-based and marketplace plans give you 180 days from the denial. Original Medicare gives you 120 days, and Medicare Advantage 65 days. Medicaid deadlines depend on your state. Your letter's own date wins if it says something different."}},
- {"@type": "Question", "name": "Is this legal advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. BillKarma gives general information and writes a letter you send in your own name. We are not lawyers and don't represent you."}}
-]}
-</script>
+<meta name="description" content="Upload your insurance denial and see free why they said no, your deadline to appeal and what makes a strong appeal. Appeal letter ${{ '%.2f'|format(letter_price) }}.">
+{% include "_faq_schema.html" %}
 {% endblock %}
 
 {% block content %}
@@ -88,12 +87,8 @@
     <section class="bk-ap-section bk-ap-faq">
         <h2 class="bk-h2">Questions</h2>
         <dl class="bk-qa">
-            <div><dt>How long do I have?</dt>
-            <dd>Most job-based and marketplace plans give you 180 days from the denial. Original Medicare gives you 120 days, and Medicare Advantage 65 days. Medicaid depends on your state. The date on your letter wins if it's different.</dd></div>
-            <div><dt>What if it's not something to appeal?</dt>
-            <dd>Some denials are billing mistakes for the provider to fix, like a wrong code or missing paperwork. We'll say so, and tell you what to ask them. You don't pay for a letter you don't need.</dd></div>
-            <div><dt>Is this legal advice?</dt>
-            <dd>No. We give general information and write a letter you send in your own name. We're not lawyers and don't represent you.</dd></div>
+            {% for faq in faqs %}<div><dt>{{ faq.q }}</dt><dd>{{ faq.a }}</dd></div>
+            {% endfor %}
         </dl>
         <p class="bk-ap-actions"><a class="bk-btn" href="#start">Check my denial</a> <a class="bk-link" href="/denial-codes/">Look up a denial code</a></p>
     </section>

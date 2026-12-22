@@ -90,4 +90,6 @@ def test_rare_code_is_noindex_and_title_uses_plain_name(monkeypatch):
     html = client.get(f"{HOSPITAL_PATH}/99285/").text
     assert 'content="noindex, follow"' in html
     monkeypatch.setattr(config, "HOSPITAL_PROCEDURE_MIN_HOSPITALS", 1)
+    assert 'content="noindex, follow"' in client.get(f"{HOSPITAL_PATH}/99285/").text  # while they are out of the sitemap
+    monkeypatch.setattr(config, "HOSPITAL_PROCEDURE_SITEMAP_MAX", 40000)
     assert 'content="noindex' not in client.get(f"{HOSPITAL_PATH}/99285/").text

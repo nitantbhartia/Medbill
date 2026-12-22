@@ -71,10 +71,10 @@ def test_press_stats_come_from_the_database():
     assert "#1 cause" not in html
 
 
-def test_procedure_pages_label_estimates_and_drop_markup_multiples():
-    for path in ("/procedures/", "/procedures/knee-replacement/", "/costs/knee-replacement/florida/", "/costs/knee-replacement/new-york/"):
+def test_procedure_pages_show_no_estimates_and_no_markup_multiples():
+    for path in ("/procedures/", "/costs/knee-replacement/florida/", "/costs/knee-replacement/new-york/"):
         html = client.get(path).text
-        assert "Medicare surgeon fee" in html, path
+        assert "stimated" not in html and "surgeon" not in html and "$30,500" not in html, path
         assert "15.9x" not in html and "4–18x" not in html, path
     assert "Hospitals must accept lower amounts" not in client.get("/costs/knee-replacement/new-york/").text
 

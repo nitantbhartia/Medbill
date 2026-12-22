@@ -99,7 +99,7 @@ def get_hospital_procedure_page(state_slug: str, city_slug: str, hospital_slug: 
         ],
         "fair_multiple": f"{config.MEDICARE_MARKUP_THRESHOLD:g}",
         "faq": faq,
-        "meta_robots": "index, follow" if hospitals_pricing_code >= config.HOSPITAL_PROCEDURE_MIN_HOSPITALS else "noindex, follow",
+        "meta_robots": "index, follow" if config.HOSPITAL_PROCEDURE_SITEMAP_MAX and hospitals_pricing_code >= config.HOSPITAL_PROCEDURE_MIN_HOSPITALS else "noindex, follow",
         "faq_schema_json": _json_ld({
             "@context": "https://schema.org",
             "@type": "FAQPage",

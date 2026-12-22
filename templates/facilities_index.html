@@ -2,6 +2,10 @@
 
 {% block title %}{{ title }} | BillKarma{% endblock %}
 
+{% block head %}
+<meta name="description" content="{% if base_path == "/surgery-centers/" %}Compare surgery centers with hospital outpatient departments near you, by price and grade.{% else %}Compare MRI, CT, X-ray and ultrasound prices at imaging centers and hospitals.{% endif %}">
+{% endblock %}
+
 {% block content %}
 <section class="max-w-5xl mx-auto px-5 py-10">
     <h1 class="text-3xl font-bold text-gray-900 mb-2">{{ title }}</h1>
@@ -13,9 +17,9 @@
     </div>
     {% endif %}
     <div class="mb-5 flex flex-wrap gap-2 text-sm">
-        <a class="underline text-accent-700" href="/procedures/45378/">Colonoscopy</a>
-        <a class="underline text-accent-700" href="/procedures/27447/">Knee Replacement</a>
-        <a class="underline text-accent-700" href="/procedures/27130/">Hip Replacement</a>
+        <a class="underline text-accent-700" href="/prices/45378/">Colonoscopy</a>
+        <a class="underline text-accent-700" href="/prices/27447/">Knee Replacement</a>
+        <a class="underline text-accent-700" href="/prices/27130/">Hip Replacement</a>
     </div>
     {% else %}
     <p class="text-gray-600 mb-3">Compare MRI, CT, X-ray, and ultrasound pricing across independent imaging centers and hospital departments.</p>
@@ -27,11 +31,14 @@
     </div>
     {% endif %}
     <div class="mb-5 flex flex-wrap gap-2 text-sm">
-        <a class="underline text-accent-700" href="/procedures/mri-cost/">MRI</a>
-        <a class="underline text-accent-700" href="/procedures/ct-scan-cost/">CT Scan</a>
-        <a class="underline text-accent-700" href="/procedures/x-ray-cost/">X-Ray</a>
-        <a class="underline text-accent-700" href="/procedures/ultrasound-cost/">Ultrasound</a>
+        <a class="underline text-accent-700" href="/prices/70551/">Brain MRI</a>
+        <a class="underline text-accent-700" href="/prices/74177/">CT of the abdomen</a>
+        <a class="underline text-accent-700" href="/prices/71046/">Chest X-ray</a>
+        <a class="underline text-accent-700" href="/prices/76700/">Abdominal ultrasound</a>
     </div>
+    {% endif %}
+    {% if not states %}
+    <p class="text-gray-700">We don&rsquo;t have {{ label | lower }} to list yet. The links above show what hospitals charge, and <a href="/hospitals/">every hospital&rsquo;s billing office</a> can give you a price in writing.</p>
     {% endif %}
     <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
         {% for row in states %}

@@ -1,4 +1,12 @@
 {% extends "base.html" %}
+{% set faqs = [
+    {"q": "What is the statute of limitations on medical debt in " ~ state.name ~ "?",
+     "a": state.limit_text ~ " After it runs out, you can raise it as a defense if you are sued. Collectors may still contact you. " ~ state.payment_text},
+    {"q": "Does " ~ state.name ~ " have balance billing protections?",
+     "a": state.balance_billing or (state.name ~ " relies primarily on the federal No Surprises Act for balance billing protections. Under federal law, you are protected from surprise out-of-network bills for emergency services and at in-network facilities.")},
+    {"q": "Can I get charity care at hospitals in " ~ state.name ~ "?",
+     "a": state.charity_care or ("Nonprofit hospitals in " ~ state.name ~ " must have a financial assistance policy under federal IRS 501(r) rules. Contact the hospital's billing department to request an application.")},
+] %}
 {% block title %}{{ state.name }} Medical Billing Rights &amp; Protections | BillKarma{% endblock %}
 {% block head %}
 <meta name="description" content="Medical billing rights in {{ state.name }}: {{ state.sol_label }}-year time limit on debt lawsuits, balance billing protections, charity care rules, and debt collection laws.">
@@ -9,38 +17,7 @@
     .rs-hero p { color:rgba(255,255,255,0.8); font-weight:500; }
     @media(max-width:640px){ .rs-hero{padding:40px 18px 36px;border-radius:0 0 24px 24px;} .rs-hero h1{font-size:1.7rem;} }
 </style>
-<script type="application/ld+json">
-{
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-        {
-            "@type": "Question",
-            "name": "What is the statute of limitations on medical debt in {{ state.name }}?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "{{ state.limit_text }} After it runs out, you can raise it as a defense if you are sued. Collectors may still contact you."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Does {{ state.name }} have balance billing protections?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "{% if state.balance_billing %}{{ state.balance_billing }}{% else %}{{ state.name }} relies primarily on federal No Surprises Act protections for balance billing.{% endif %}"
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Can I get charity care in {{ state.name }}?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "{% if state.charity_care %}{{ state.charity_care }}{% else %}Federal IRS 501(r) rules require all nonprofit hospitals in {{ state.name }} to offer financial assistance. Contact the hospital's billing department to request an application.{% endif %}"
-            }
-        }
-    ]
-}
-</script>
+{% include "_faq_schema.html" %}
 {% endblock %}
 
 {% block content %}
@@ -126,7 +103,7 @@
             Each hospital sets its own income limits.
         </p>
         {% endif %}
-        <a href="/charity-care" class="inline-block mt-3 text-sm font-semibold text-accent-500 hover:underline">Check your eligibility</a>
+        <a href="{{ free_page('/charity-care') }}" class="inline-block mt-3 text-sm font-semibold text-accent-500 hover:underline">Check your eligibility</a>
     </div>
 
     <!-- Collection Protections -->
@@ -171,7 +148,7 @@
         <div class="flex justify-center gap-3 flex-wrap">
             <a href="/scan" class="inline-block px-6 py-3 bg-accent-500 text-white font-bold rounded-full hover:bg-accent-600 transition">Scan My Bill &mdash; Free</a>
             <a href="/estimate" class="inline-block px-6 py-3 border border-gray-300 bg-white text-gray-900 font-bold rounded-full hover:bg-gray-50 transition">Estimate Savings</a>
-            <a href="/fight-debt" class="inline-block px-6 py-3 border border-gray-300 bg-white text-gray-900 font-bold rounded-full hover:bg-gray-50 transition">Fight My Debt</a>
+            <a href="/guides/category/medical-debt/" class="inline-block px-6 py-3 border border-gray-300 bg-white text-gray-900 font-bold rounded-full hover:bg-gray-50 transition">Fight My Debt</a>
         </div>
     </div>
 
@@ -179,28 +156,12 @@
     <div class="space-y-4 mb-8">
         <h2 class="font-bold text-gray-900">Frequently asked questions</h2>
 
+        {% for faq in faqs %}
         <details class="bg-white border border-gray-200 rounded-xl p-5 group">
-            <summary class="font-semibold text-gray-900 cursor-pointer">What is the statute of limitations on medical debt in {{ state.name }}?</summary>
-            <p class="text-sm text-gray-600 mt-3">
-                {{ state.limit_text }}
-                After it runs out, you can raise it as a defense if you are sued. Collectors may still contact you.
-                {{ state.payment_text }}
-            </p>
+            <summary class="font-semibold text-gray-900 cursor-pointer">{{ faq.q }}</summary>
+            <p class="text-sm text-gray-600 mt-3">{{ faq.a }}</p>
         </details>
-
-        <details class="bg-white border border-gray-200 rounded-xl p-5 group">
-            <summary class="font-semibold text-gray-900 cursor-pointer">Does {{ state.name }} have balance billing protections?</summary>
-            <p class="text-sm text-gray-600 mt-3">
-                {% if state.balance_billing %}{{ state.balance_billing }}{% else %}{{ state.name }} relies primarily on the federal No Surprises Act for balance billing protections. Under federal law, you are protected from surprise out-of-network bills for emergency services and at in-network facilities.{% endif %}
-            </p>
-        </details>
-
-        <details class="bg-white border border-gray-200 rounded-xl p-5 group">
-            <summary class="font-semibold text-gray-900 cursor-pointer">Can I get charity care at hospitals in {{ state.name }}?</summary>
-            <p class="text-sm text-gray-600 mt-3">
-                {% if state.charity_care %}{{ state.charity_care }}{% else %}All nonprofit hospitals in {{ state.name }} are required to offer financial assistance under federal IRS 501(r) rules. Contact the hospital&rsquo;s billing department or financial counselor to request an application. You can apply retroactively, even after a bill goes to collections.{% endif %}
-            </p>
-        </details>
+        {% endfor %}
     </div>
 
     <p class="text-sm text-gray-700 mb-6 text-center">Health plan denied a claim? See <a href="/external-review/{{ state.slug }}/" class="font-semibold text-accent-500 hover:underline">external review in {{ state.name }}</a>.</p>

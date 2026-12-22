@@ -140,11 +140,12 @@ def for_procedure(cpt_code: str) -> dict | None:
         states = [dict(r) for r in db.execute(
             "SELECT t.*, (SELECT h.state_slug FROM hospitals h WHERE h.state = t.scope LIMIT 1) AS state_slug FROM price_typical t "
             "WHERE t.cpt_code = ? AND t.scope != 'US' ORDER BY t.typical", (cpt_code,))]
+        with_page = {r["cpt_code"] for r in db.execute("SELECT cpt_code FROM price_typical WHERE scope = 'US'")}
         insurers = db.execute("SELECT insurer_low AS low, insurer_high AS high FROM price_list WHERE cpt_code = ? AND insurer_low IS NOT NULL",
                               (cpt_code,)).fetchall()
         hospitals = [dict(r) for r in db.execute(
             "SELECT h.name, h.facility_id, h.city, h.state, h.state_slug, h.city_slug, h.slug, p.gross, p.gross_high, p.cash, p.insurer_low, p.insurer_high "
-            "FROM price_list p JOIN hospitals h ON h.facility_id = p.facility_id WHERE p.cpt_code = ? ORDER BY p.gross LIMIT ?",
+            "FROM price_list p JOIN listed_hospitals h ON h.facility_id = p.facility_id WHERE p.cpt_code = ? ORDER BY p.gross LIMIT ?",
             (cpt_code, config.PRICE_LIST_LOWEST_SHOWN))]
     for row in hospitals:
         row["name"], row["city"] = _display_name(row["name"], row["facility_id"]), _display_city(row["city"])
@@ -159,7 +160,7 @@ def for_procedure(cpt_code: str) -> dict | None:
         "insurer_high": statistics.median(r["high"] for r in insurers) if len(insurers) >= MIN_HOSPITALS else None,
         "states": states,
         "lowest": hospitals,
-        "related": [{"code": c, "name": NAMES[c]} for c in NAMES if GROUP_OF[c] == GROUP_OF[cpt_code] and c != cpt_code][:12],
+        "related": [{"code": c, "name": NAMES[c]} for c in NAMES if GROUP_OF[c] == GROUP_OF[cpt_code] and c != cpt_code and c in with_page][:12],
     }
 
 
@@ -184,7 +185,7 @@ def without_prices(hospital: dict) -> dict:
                 break
         near = db.execute(
             "SELECT h.name, h.facility_id, h.city, h.state_slug, h.city_slug, h.slug, h.lat, h.lon, COUNT(p.cpt_code) AS services "
-            "FROM hospitals h JOIN price_list p ON p.facility_id = h.facility_id "
+            "FROM listed_hospitals h JOIN price_list p ON p.facility_id = h.facility_id "
             "WHERE h.lat BETWEEN ? AND ? AND h.lon IS NOT NULL GROUP BY h.facility_id", (lat - 1, lat + 1)).fetchall() if lat is not None and lon is not None else []
     for row in near:
         miles = _haversine_miles(lat, lon, row["lat"], row["lon"])
@@ -205,7 +206,7 @@ def near_zip(cpt_code: str, zip_code: str) -> list[dict] | None:
         rows = db.execute(
             "SELECT h.name, h.facility_id, h.city, h.state, h.state_slug, h.city_slug, h.slug, h.lat, h.lon, "
             "p.gross, p.gross_high, p.cash, p.insurer_low, p.insurer_high "
-            "FROM price_list p JOIN hospitals h ON h.facility_id = p.facility_id "
+            "FROM price_list p JOIN listed_hospitals h ON h.facility_id = p.facility_id "
             "WHERE p.cpt_code = ? AND h.lat BETWEEN ? AND ?", (cpt_code, here[0] - 1.5, here[0] + 1.5)).fetchall()
     near = []
     for row in rows:

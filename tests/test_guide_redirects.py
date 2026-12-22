@@ -42,5 +42,6 @@ def test_duplicate_slug_registration_is_rejected():
 
 
 def test_data_guides_are_not_shadowed_by_the_guide_slug_route():
-    assert client.get("/guides/most-expensive-states-healthcare-2026/").status_code == 200
-    assert client.get("/guides/cheapest-cities-knee-replacement-2026/").status_code == 200
+    # No prices are loaded here, so each says so itself; the guide route would say "Guide not found"
+    assert "Not enough hospital prices to compare states yet" in client.get("/guides/most-expensive-states-healthcare-2026/").text
+    assert "Not enough hospital prices to compare cities yet" in client.get("/guides/cheapest-cities-knee-replacement-2026/").text

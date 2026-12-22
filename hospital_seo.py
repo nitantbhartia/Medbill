@@ -770,6 +770,14 @@ def get_cities_for_state(state_slug: str) -> list[dict]:
     return output
 
 
+# What people pick, and the words CMS uses for it
+OWNERSHIP_FILTERS = {
+    "nonprofit": ("Nonprofit", "non-profit"),
+    "for-profit": ("For-profit", "proprietary"),
+    "government": ("Government", "government"),
+}
+
+
 def get_state_hospitals(
     state_slug: str,
     *,
@@ -786,7 +794,7 @@ def get_state_hospitals(
     params: list = [state_slug]
     if ownership:
         where.append("lower(COALESCE(h.ownership, '')) LIKE ?")
-        params.append(f"%{ownership.lower()}%")
+        params.append(f"%{OWNERSHIP_FILTERS.get(ownership, ('', ownership.lower()))[1]}%")
 
     order_by = {
         "name": "h.name ASC",
@@ -851,7 +859,7 @@ def get_city_hospitals(
         ).fetchone()["c"]
         rows = db.execute(
             f"""
-            SELECT h.facility_id, h.name, h.city, h.state, h.ownership, h.cms_star_rating,
+            SELECT h.facility_id, h.name, h.city, h.state, h.phone, h.ownership, h.cms_star_rating,
                    h.slug, h.state_slug, h.city_slug,
                    m.billing_grade, m.avg_markup_vs_medicare
             FROM listed_hospitals h
@@ -1420,13 +1428,13 @@ def _build_hospital_map_data(hospital: dict, nearby: list[dict]) -> dict:
     if fallback_neighbors:
         nearby_text = ", ".join(fallback_neighbors)
     else:
-        nearby_text = "No nearby hospitals with comparable billing data."
+        nearby_text = ""
 
     address_parts = [hospital.get("address"), hospital.get("city"), hospital.get("state"), hospital.get("zip")]
     address_text = ", ".join([str(x) for x in address_parts if x])
     fallback_text = (
         f"Map shows {hospital.get('name')} at {address_text}. "
-        f"Nearby hospitals within 50 miles include {nearby_text}."
+        + (f"Nearby hospitals within 50 miles include {nearby_text}." if nearby_text else "We have no comparable billing data for hospitals within 50 miles.")
     )
     return {
         "available": available,
@@ -1709,7 +1717,7 @@ def recompute_billing_metrics(only_facility_ids: set[str] | None = None) -> int:
             ).fetchall()
         }
         upserted = 0
-        min_points = 5
+        min_points = config.RANKING_MIN_PROCEDURES
 
         for f in facilities:
             tf = transparency.get(f["facility_id"])
@@ -2323,17 +2331,37 @@ def _markup_text(hospital_d: dict) -> str | None:
     return None
 
 
+# Shorter forms for a name that doesn't fit a search title; the end of a long name is usually what tells two hospitals apart
+_SHORT_WORDS = (("Rehabilitation", "Rehab"), ("Medical Center", "Med Center"), ("Behavioral Health", "Behavioral"), ("Healthcare", "Health"), (" - ", " "), ("Hospital", "Hosp"))
+
+
+def _shorten_name(name: str, limit: int) -> str:
+    for long, short in _SHORT_WORDS:
+        if len(name) <= limit:
+            return name
+        name = name.replace(long, short)
+    if len(name) <= limit:
+        return name
+    words = name.split()
+    while len(words) > 3 and len(" ".join(words)) + 2 > limit:
+        del words[len(words) // 2]  # keep the start and the end
+        name = " ".join([*words[:len(words) // 2], "…", *words[len(words) // 2:]])
+    return name if len(name) <= limit else _truncate_name(name, limit)
+
+
 def _build_page_title(hospital_d: dict) -> str:
-    """Lead with what searchers want (billing), then our unique number (the markup)."""
-    name = hospital_d.get("name", "")
+    """Lead with what searchers want (billing), then our unique number (the markup). The city tells same-named hospitals apart."""
+    name, city = hospital_d.get("name", ""), hospital_d.get("city") or ""
+    if city and city.lower() not in name.lower():
+        name = f"{name}, {city}"
     markup = _markup_text(hospital_d)
     options = [f"{name} Billing Phone: Prices {markup}", f"{name} Billing: Prices {markup}"] if markup else []
-    options += [f"{name} Billing: Phone & Financial Help", f"{name} Billing Phone & Prices"]
+    options += [f"{name} Billing: Phone & Financial Help", f"{name} Billing Phone & Prices", f"{name} Billing Phone", f"{name} Billing"]
     for title in options:
         if len(title) <= _TITLE_MAX:
             return title
-    suffix = " Billing Phone & Prices"
-    return _truncate_name(name, _TITLE_MAX - len(suffix)) + suffix
+    suffix = " Billing"
+    return _shorten_name(name, _TITLE_MAX - len(suffix)) + suffix
 
 
 def _build_meta_description(hospital_d: dict, prices_d: list[dict]) -> str:
@@ -2351,6 +2379,9 @@ def _build_meta_description(hospital_d: dict, prices_d: list[dict]) -> str:
         parts.append(f"List prices average {markup}.")
     parts.append("Free itemized-bill letter, financial assistance check and bill review.")
     desc = " ".join(parts)
+    named = f"{hospital_d.get('name')}, {hospital_d['city']}. {desc}" if hospital_d.get("name") and hospital_d.get("city") else desc
+    if len(named) <= _META_MAX:
+        return named
     if len(desc) <= _META_MAX:
         return desc
     cut = desc[: _META_MAX - 3]
@@ -2364,98 +2395,6 @@ def national_median_markup() -> float | None:
             "SELECT avg_markup_vs_medicare FROM billing_metrics WHERE avg_markup_vs_medicare IS NOT NULL ORDER BY 1"
         ).fetchall()]
     return round(values[len(values) // 2], 1) if values else None
-
-
-def _build_faq_schema(hospital_d: dict, prices_d: list[dict], financials_d: dict) -> dict:
-    name = hospital_d.get("name", "This hospital")
-    grade = hospital_d.get("billing_grade")
-    markup = hospital_d.get("avg_markup_vs_medicare")
-    is_graded = grade in GRADED_LETTERS and isinstance(markup, (int, float))
-    procedures = hospital_d.get("procedures_compared") or len(prices_d)
-    markup_txt = f"{markup:.1f}x" if isinstance(markup, (int, float)) else "unknown"
-    ownership_label = hospital_d.get("nonprofit_status_label", "Unknown")
-
-    # Q1: billing grade
-    q1_answer = (
-        f"BillKarma gives {name} a billing grade of {grade}. "
-        f"Its list prices average {markup_txt} what Medicare pays hospitals for the same services, "
-        f"across {procedures} procedures in its CMS-required price transparency file."
-    )
-    median = national_median_markup()
-    if median and isinstance(markup, (int, float)):
-        relation = "above" if markup > median else "below" if markup < median else "at"
-        q1_answer += f" That's {relation} the median of {median}x across the hospitals we grade."
-
-    # Q2: procedure price — first priority CPT found in hospital data
-    prices_by_cpt = {p["cpt_code"]: p for p in prices_d if p.get("cpt_code")}
-    q2_proc = next((prices_by_cpt[c] for c in FAQ_PRIORITY_CPTS if c in prices_by_cpt), None)
-    if q2_proc:
-        cpt = q2_proc["cpt_code"]
-        proc_name = q2_proc.get("description") or f"CPT {cpt}"
-        charge = q2_proc.get("gross_charge")
-        medicare = q2_proc.get("medicare_rate")
-        proc_markup = q2_proc.get("markup_vs_medicare")
-        charge_txt = f"${charge:,.2f}" if charge else "not reported"
-        medicare_txt = f"${medicare:,.2f}" if medicare else "not available"
-        markup_proc_txt = f"{proc_markup:.1f}x" if isinstance(proc_markup, (int, float)) else "unknown"
-        national_avg = _get_national_avg_charge(cpt)
-        nat_txt = f" The national average charge for this procedure is approximately ${national_avg:,.0f}." if national_avg else ""
-        q2_question = f"How much does {proc_name} cost at {name}?"
-        q2_answer = (
-            f"{name} lists {proc_name} (CPT {cpt}) at {charge_txt}. "
-            f"The Medicare rate for this procedure is {medicare_txt}, "
-            f"making this a {markup_proc_txt} markup.{nat_txt}"
-        )
-    elif is_graded:
-        q2_question = f"How much do common procedures cost at {name}?"
-        q2_answer = (
-            f"{name} has an average markup of {markup_txt} Medicare rates. "
-            "See the procedure price table on this page for specific CPT codes and charges."
-        )
-    else:
-        q2_question = None
-
-    # Q3: financial assistance
-    if "nonprofit" in ownership_label.lower():
-        q3_answer = (
-            f"{name} is a nonprofit hospital and is required under IRS Section 501(r) to maintain "
-            "a written financial assistance policy. Contact their billing department to request the "
-            "Financial Assistance Policy (FAP) application. Eligibility typically covers patients up "
-            "to 200–400% of the Federal Poverty Level, though thresholds vary by hospital."
-        )
-    elif "for-profit" in ownership_label.lower() or "proprietary" in ownership_label.lower():
-        q3_answer = (
-            f"{name} is a for-profit hospital with no federal charity care requirement. However, "
-            "most for-profit hospitals offer self-pay discounts. Ask their billing department "
-            "specifically for the 'self-pay discount rate' or 'cash settlement rate' — many "
-            "for-profit hospitals offer 40–60% off gross charges for cash-paying patients."
-        )
-    elif "government" in ownership_label.lower():
-        q3_answer = (
-            f"{name} is a government-owned hospital and typically offers sliding-scale financial "
-            "assistance programs with broader income eligibility than private hospitals. "
-            "Contact their billing department for income-based assistance options."
-        )
-    else:
-        q3_answer = (
-            f"Contact {name}'s billing department to ask about financial assistance programs. "
-            "Request their written financial assistance policy and ask about income eligibility thresholds."
-        )
-
-    questions = []
-    if is_graded:
-        questions.append((f"What is {name}'s billing grade?", q1_answer))
-    if q2_question:
-        questions.append((q2_question, q2_answer))
-    questions.append((f"Does {name} offer financial assistance?", q3_answer))
-    return {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {"@type": "Question", "name": question, "acceptedAnswer": {"@type": "Answer", "text": answer}}
-            for question, answer in questions
-        ],
-    }
 
 
 def _build_breadcrumb_schema(hospital_d: dict, state_slug: str, city_slug: str) -> dict:
@@ -2524,14 +2463,12 @@ def generate_seo_elements(
 
     page_title = _build_page_title(hospital_d)
     meta_description = _build_meta_description(hospital_d, prices_d)
-    faq_schema = _build_faq_schema(hospital_d, prices_d, financials_d)
     breadcrumb_schema = _build_breadcrumb_schema(hospital_d, state_slug, city_slug)
     hospital_schema = _build_hospital_schema(hospital_d, state_code)
 
     return {
         "page_title": page_title,
         "meta_description": meta_description,
-        "faq_schema_json": json.dumps(faq_schema, ensure_ascii=False),
         "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
         "hospital_schema_json": json.dumps(hospital_schema, ensure_ascii=False),
     }

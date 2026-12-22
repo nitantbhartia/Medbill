@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 
-{% block title %}{{ state_name }} Hospital Billing Report Cards | BillKarma{% endblock %}
+{% block title %}{{ og_title }}{% endblock %}
 
 {% block head %}
 {% import "_macros.html" as seo with context %}
-<meta name="description" content="Compare billing grades and markup ratios for hospitals in {{ state_name }}. Filter by ownership and city.">
+<meta name="description" content="{{ og_description }}">
 {{ seo.breadcrumbs([("Home", "/"), ("Hospitals", "/hospitals/"), (state_name, "/hospitals/" ~ state_slug ~ "/")]) }}
 {% endblock %}
 
@@ -13,7 +13,7 @@
     <div class="bk-wrap">
         <p class="bk-crumbs"><a href="/hospitals/">Hospitals</a> / {{ state_name }}</p>
         <h1>{{ state_name }} Hospital Billing Report Cards</h1>
-        <p class="bk-lede">{{ total }} hospitals indexed in this state.</p>
+        <p class="bk-lede">{{ total }} hospital{{ "" if total == 1 else "s" }}{% if ownership %} matching your filter{% endif %}, with billing phone numbers, financial assistance and prices.</p>
         {% if has_ranking %}<p class="bk-hero-link"><a class="bk-link" href="/hospitals/{{ state_slug }}/most-expensive/">See the most expensive hospitals in {{ state_name }}</a></p>{% endif %}
     </div>
 </section>
@@ -28,15 +28,30 @@
             <option value="name" {% if sort == 'name' %}selected{% endif %}>Sort by Name</option>
         </select>
         <label class="bk-sr-only" for="ownership">Ownership</label>
-        <input id="ownership" name="ownership" value="{{ ownership }}" placeholder="Ownership, e.g. nonprofit" class="bk-input"/>
+        <select id="ownership" name="ownership" class="bk-input">
+            <option value="">Any ownership</option>
+            {% for value, label in ownership_choices %}<option value="{{ value }}" {% if ownership == value %}selected{% endif %}>{{ label }}</option>{% endfor %}
+        </select>
         <button class="bk-btn">Apply</button>
     </form>
 
+    {% if cities %}
     <ul class="bk-chips">
         {% for city in cities[:20] %}
         <li><a href="/hospitals/{{ state_slug }}/{{ city.city_slug }}/">{{ city.city }} <span class="bk-muted">{{ city.hospitals }}</span></a></li>
         {% endfor %}
     </ul>
+    {% if cities | length > 20 %}
+    <details class="bk-more-cities">
+        <summary>{{ cities | length - 20 }} more cities</summary>
+        <ul class="bk-chips">
+            {% for city in cities[20:] %}
+            <li><a href="/hospitals/{{ state_slug }}/{{ city.city_slug }}/">{{ city.city }} <span class="bk-muted">{{ city.hospitals }}</span></a></li>
+            {% endfor %}
+        </ul>
+    </details>
+    {% endif %}
+    {% endif %}
 
     <div class="bk-table-box">
         <table class="bk-table">
@@ -53,42 +68,20 @@
                 {% for row in hospitals %}
                 <tr>
                     <td class="bk-wide"><a href="/hospitals/{{ row.state_slug }}/{{ row.city_slug }}/{{ row.slug }}/">{{ row.name }}</a></td>
-                    <td>{{ row.city or "N/A" }}</td>
-                    <td>{% if row.billing_grade %}<span class="bk-grade-chip">{{ row.billing_grade }}</span>{% else %}N/A{% endif %}</td>
-                    <td class="bk-num">{{ "%.1fx"|format(row.avg_markup_vs_medicare) if row.avg_markup_vs_medicare is not none else "N/A" }}</td>
-                    <td class="bk-num">{{ row.cms_star_rating if row.cms_star_rating is not none else "N/A" }}</td>
+                    <td>{{ row.city or "—" }}</td>
+                    <td>{% if row.billing_grade %}<span class="bk-grade-chip">{{ row.billing_grade }}</span>{% else %}—{% endif %}</td>
+                    <td class="bk-num">{{ "%.1fx"|format(row.avg_markup_vs_medicare) if row.avg_markup_vs_medicare is not none else "—" }}</td>
+                    <td class="bk-num">{{ row.cms_star_rating if row.cms_star_rating is not none else "—" }}</td>
                 </tr>
                 {% endfor %}
                 {% if not hospitals %}
-                <tr><td colspan="5" class="bk-muted">No hospitals loaded for this filter.</td></tr>
+                <tr><td colspan="5" class="bk-muted">No hospitals here match that filter. <a href="/hospitals/{{ state_slug }}/">Show all of them</a>.</td></tr>
                 {% endif %}
             </tbody>
         </table>
     </div>
 
-    {% if total > per_page %}
-    {% set _default_sort = sort == "grade" %}
-    {% set _default_ownership = not ownership %}
-    {% set _prev_page = page - 1 %}
-    {% set _next_page = page + 1 %}
-    {% set _prev_params = [] %}
-    {% if not _default_sort %}{% set _ = _prev_params.append("sort=" ~ sort) %}{% endif %}
-    {% if not _default_ownership %}{% set _ = _prev_params.append("ownership=" ~ ownership) %}{% endif %}
-    {% if _prev_page > 1 %}{% set _ = _prev_params.append("page=" ~ _prev_page) %}{% endif %}
-    {% set _next_params = [] %}
-    {% if not _default_sort %}{% set _ = _next_params.append("sort=" ~ sort) %}{% endif %}
-    {% if not _default_ownership %}{% set _ = _next_params.append("ownership=" ~ ownership) %}{% endif %}
-    {% set _ = _next_params.append("page=" ~ _next_page) %}
-    {% set _prev_qs = ("?" ~ _prev_params | join("&")) if _prev_params else "" %}
-    {% set _next_qs = "?" ~ _next_params | join("&") %}
-    <div class="bk-pager">
-        {% if page > 1 %}
-        <a class="bk-btn-outline bk-btn-sm" href="{{ _prev_qs or './' }}" rel="prev">Previous</a>
-        {% endif %}
-        {% if page * per_page < total %}
-        <a class="bk-btn-outline bk-btn-sm" href="{{ _next_qs }}" rel="next">Next</a>
-        {% endif %}
-    </div>
-    {% endif %}
+    {% set filters = {"sort": sort if sort != "grade" else "", "ownership": ownership} %}
+    {% include "_pager.html" %}
 </section>
 {% endblock %}

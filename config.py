@@ -212,7 +212,7 @@ SEO_META_MAX_CHARS = 155
 GOOGLE_SITE_VERIFICATION = os.getenv("GOOGLE_SITE_VERIFICATION", "")
 
 # State "most expensive hospitals" ranking pages
-RANKING_MIN_PROCEDURES = 5   # a hospital needs this many priced procedures to be ranked
+RANKING_MIN_PROCEDURES = 5   # a hospital needs this many comparable procedures to be graded and ranked
 RANKING_MIN_HOSPITALS = 5    # a state needs this many ranked hospitals to get a page
 RANKING_TOP_COUNT = 25       # hospitals shown in the most-expensive list
 RANKING_BOTTOM_COUNT = 10    # hospitals shown in the least-expensive list
@@ -328,9 +328,11 @@ PARTNER_REF_PATTERN = r"[a-z0-9-]{2,40}"
 DENIAL_WIDGET_HEIGHT = {"regular": 360, "compact": 250}
 PARTNER_CONTACT_EMAIL = os.getenv("PARTNER_CONTACT_EMAIL", "support@billkarma.app")
 
+GUIDE_CATEGORY_MIN_INDEXED = 3  # a topic page with fewer guides is a repeat of the guides themselves
+
 # Hospital x procedure pages
 # 0 keeps these pages out of the sitemap: 40,000 near-alike pages on a young site kept Google from reading the good ones.
-# They stay open and linked from each hospital. Raise it once Google reads the rest.
+# They stay open and linked from each hospital, marked noindex. Raise it once Google reads the rest.
 HOSPITAL_PROCEDURE_SITEMAP_MAX = 0
 HOSPITAL_PROCEDURE_ALTERNATIVES = 5
 HOSPITAL_PROCEDURE_MIN_HOSPITALS = 30  # codes priced by fewer hospitals are noindex and left out of the sitemap
@@ -600,7 +602,7 @@ PLUS_DEFAULT_MIN_OWED = 2000
 FREE_CHECKS_LIMIT = 3
 VERIFIED_STATS_MIN_TOTAL = 10000
 VERIFIED_STATS_MIN_BILLS = 50
-GRADE_MIN_PROCEDURES = 20
+GRADE_MIN_PROCEDURES = 20  # the app waits for this many before it shows a grade; the website grades from RANKING_MIN_PROCEDURES
 
 # B17: "we wait on hold for you". Off until the 20-call test in the guide passes.
 HOLD_CALLS_ENABLED = os.getenv("HOLD_CALLS_ENABLED", "false").lower() == "true"
@@ -740,9 +742,13 @@ PRICE_FILE_USER_AGENT = "BillKarma data loader (billkarma.app)"
 LOCATION_MISMATCH_LOG_LIMIT = 40
 PUBLISHED_DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "published")
 PRICE_LIST_LOWEST_SHOWN = 10
+# The lines people see most on a hospital bill, in the order a visit bills them (/chargemaster/)
+COMMON_BILL_LINES = ("99284", "36415", "80053", "85025", "81001", "71046", "93005", "96360", "96374", "12001")
 PRICE_LIST_NEAR_SHOWN = 15
 PRICE_LIST_RADIUS_MILES = 60
 PRICE_LIST_NEARBY_HOSPITALS = 5
+CITY_PRICE_RADIUS_MILES = 25  # hospitals this close to a city's middle count as near it
+STATE_PRICE_MIN_SERVICES = 50  # a state is ranked when enough of its hospitals price this many services
 # 45 CFR 180.30(b): these are deemed to comply with the price-posting rule without posting anything. CMS ownership labels.
 PRICE_POSTING_EXEMPT_OWNERS = {"Veterans Health Administration", "Department of Defense", "Government - Federal", "Tribal"}
 PUBLISHED_PRICES_YEAR = 2026  # the year the prices in data/published were read
