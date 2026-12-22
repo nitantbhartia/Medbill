@@ -9,8 +9,20 @@
     <table class="bk-table" style="width: 100%"><thead><tr><th style="text-align: left">Product</th><th>Sold</th><th style="text-align: right">Amount</th></tr></thead><tbody>
     {% for r in s.rows %}<tr><td>{{ r.product }}</td><td style="text-align: center">{{ r.count }}</td><td style="text-align: right">${{ '{:,.2f}'.format(r.cents / 100) }}</td></tr>{% endfor %}
     </tbody></table>
+    <h2 class="bk-h3" style="margin-top: 32px">The app: first open to finished scan</h2>
+    {% if s.app.opened %}
+    <p style="font-size: 24px; font-weight: 800; margin-bottom: 0">{{ s.app.scan_rate }}% finished a scan</p>
+    <p class="bk-muted" style="margin-top: 4px">{{ s.app.scanned }} of {{ s.app.opened }} people who first opened it since {{ s.start }}. {% if s.app.scanned %}{{ s.app.paid_rate }}% of those paid ({{ s.app.paid }}).{% endif %}</p>
+    <table class="bk-table" style="width: 100%"><thead><tr><th style="text-align: left">Step</th><th>People</th><th style="text-align: right">Kept from the step before</th></tr></thead><tbody>
+    {% for step in s.app.steps %}<tr><td>{{ step.label }}</td><td style="text-align: center">{{ step.people }}</td><td style="text-align: right">{% if step.of_previous is not none %}{{ step.of_previous }}%{% endif %}</td></tr>{% endfor %}
+    </tbody></table>
+    {% for title, reasons in (("Why people left before sending a bill", s.app.stops), ("Why reading failed", s.app.failures), ("Why a purchase stopped", s.app.purchase_stops)) if reasons %}
+    <p style="margin: 16px 0 0"><strong>{{ title }}:</strong> {% for r in reasons %}{{ r.reason }} ({{ r.people }}){% if not loop.last %}, {% endif %}{% endfor %}</p>
+    {% endfor %}
+    {% if s.app.opened < 50 %}<p class="bk-muted" style="font-size: 13px">With fewer than 50 people, one person moves these numbers a lot.</p>{% endif %}
+    {% else %}<p>Nobody has opened the app for the first time since {{ s.start }}.</p>{% endif %}
     <h2 class="bk-h3" style="margin-top: 32px">Web appeals funnel</h2>
     <p>{{ s.web_appeal_funnel.started }} checked · {{ s.web_appeal_funnel.emails }} gave an email · {{ s.web_appeal_funnel.bought }} bought ({{ s.web_appeal_funnel.letter }} letter, {{ s.web_appeal_funnel.all_in }} done for you)</p>
-    <p class="bk-muted" style="font-size: 13px">Refunded payments are left out. App Store amounts are list prices before Apple's share.</p>
+    <p class="bk-muted" style="font-size: 13px">Refunded payments are left out. App Store amounts are list prices before Apple's share. App counts include TestFlight testers.</p>
 </div>
 {% endblock %}
