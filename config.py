@@ -369,6 +369,7 @@ MOBILE_SEARCHES_PER_HOUR = 300  # the app searches at every pause in typing, so 
 MOBILE_EVENT_NAMES = {
     "onboarding_step_viewed", "onboarding_completed", "onboarding_skipped",
     "hospital_insight_shown",
+    "scan_source_opened", "scan_source_left", "purchase_started", "purchase_stopped",  # app_funnel.py
     "scan_started", "scan_succeeded", "scan_failed", "scan_saved_for_later", "waiting_scan_read", "waiting_scan_failed",
     "waiting_scan_deleted", "waiting_scan_try_now", "waiting_scan_notify",
     "price_check_opened", "price_check_searched", "price_procedure_viewed", "price_hospital_viewed", "price_script_copied", "price_call_tapped", "price_from_bill_tapped",
@@ -390,6 +391,15 @@ MOBILE_EVENT_NAMES = {
     "appeals_intro_viewed", "appeals_sample_opened", "appeal_scanned", "appeal_entered", "appeal_from_bill", "appeal_checked", "appeal_pages_added", "appeal_pdf_shared",
     "appeal_sent", "appeal_decision", "appeal_deleted", "appeal_fax_paid", "appeal_helper_invited", "appeal_helper_joined",
     "referral_shared",
+    # Sent by the app but dropped until December 2026, because they were missing here.
+    "address_call_cancelled", "address_call_found", "address_call_opened", "address_call_started", "address_call_used", "appeal_answer_letter",
+    "appeal_letter_teaser", "appeal_letter_viewed", "appeal_review_news", "appeal_step", "appeal_undo", "assistance_decision_recorded",
+    "assistance_form_opened", "assistance_mail_tapped", "assistance_policy_opened", "buddy_note_opened", "collector_address_lookup",
+    "collector_known_address_used", "collector_settlement_letter_made", "collector_settlement_lookup", "collector_settlement_mail_tapped",
+    "collector_settlement_result_recorded", "credit_item_checked", "credit_mail_tapped", "credit_marked_sent", "credit_online_dispute_opened",
+    "itemized_mail_tapped", "itemized_request_viewed", "itemized_shared", "letter_answer_recorded", "letter_next_step_link", "letter_send_again",
+    "letter_viewed", "purchase_approved_later", "settlement_letter_made", "settlement_mail_tapped", "settlement_result_recorded", "settlement_shared",
+    "surprise_bill_call_tapped", "surprise_bill_complaint_opened", "surprise_bill_shown",
 }
 MOBILE_BILL_TYPES = {"er", "hospital_stay", "surgery", "lab_imaging", "doctor", "other"}
 MOBILE_AMOUNT_BANDS = {"under_500", "500_2k", "2k_10k", "over_10k", "unsure"}

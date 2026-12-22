@@ -3,6 +3,7 @@ App Store amounts are list prices before Apple's cut."""
 
 from datetime import date
 
+import app_funnel
 import config
 import web_appeals
 from db import get_db
@@ -34,4 +35,5 @@ def since(start: date) -> dict:
     ]
     total = sum(row["cents"] for row in rows)
     return {"rows": rows, "total_cents": total, "goal_cents": GOAL_CENTS, "start": day,
-            "web_appeal_funnel": web_appeals.funnel((date.today() - start).days or 1)}
+            "web_appeal_funnel": web_appeals.funnel((date.today() - start).days or 1),
+            "app": app_funnel.since(start)}
