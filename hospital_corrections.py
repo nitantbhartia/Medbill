@@ -49,7 +49,10 @@ def corrections() -> dict[str, dict]:
     """Every correction by facility ID. Looked up for each name on a page, so the pages are matched at most every ten minutes."""
     if time.monotonic() - _page_rows["at"] > config.HOSPITAL_FIXES_SECONDS or not _page_rows["at"]:
         _page_rows.update(at=time.monotonic(), rows=_resolve_pages())
-    return {**_page_rows["rows"], **_by_facility()} if _page_rows["rows"] else _by_facility()
+    merged = dict(_page_rows["rows"])
+    for facility_id, row in _by_facility().items():  # a hospital can have a row in each file: the page review is newer, but its blanks don't count
+        merged[facility_id] = {**row, **{k: v for k, v in merged.get(facility_id, {}).items() if v}}
+    return merged
 
 
 def for_facility(facility_id: str | None) -> dict | None:
@@ -125,11 +128,12 @@ def apply() -> int:
     phone is cleared, so no page, search snippet or lookup offers a dead line."""
     changed = _apply_pages()
     with get_db() as db:
-        for facility_id in closed_ids():
+        closed = closed_ids()
+        for facility_id in closed:
             changed += db.execute("UPDATE hospitals SET phone = NULL WHERE facility_id = ? AND COALESCE(phone, '') != ''",
                                   (facility_id,)).rowcount
         for facility_id, row in _by_facility().items():
-            if row.get("closed_on"):
+            if facility_id in closed:
                 continue
             cur = db.execute(
                 "UPDATE hospitals SET name = COALESCE(NULLIF(?, ''), name), address = COALESCE(NULLIF(?, ''), address), "
