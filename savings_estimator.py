@@ -34,7 +34,7 @@ def estimate_savings(
         "estimated_savings_low": round(estimated_savings * 0.4, 2),
         "estimated_savings_high": round(estimated_savings * 0.85, 2),
         "charity_care": charity_eligible,
-        "actions": actions,
+        "actions": [free_action(action) for action in actions],
         "insurance_status": insurance_status,
     }
 
@@ -170,7 +170,7 @@ def _build_actions(
         actions.append({
             "priority": 2,
             "title": "Request the uninsured/cash-pay rate",
-            "description": "Hospitals are required to offer self-pay discounts. These are often 40-60% below list price.",
+            "description": "Many hospitals list a lower price for people paying cash. Ask for it in writing before you pay.",
             "impact": "high",
             "url": "/guides/hospital-cash-pay-self-pay-discount",
             "button": "Learn More",

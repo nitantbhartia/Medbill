@@ -69,7 +69,7 @@
             Lines add up to <strong>${{ "{:,.2f}".format(extracted_sum) }}</strong>
             {% if bill_total %}
                 · Bill total: <strong>${{ "{:,.2f}".format(bill_total) }}</strong>
-                · Difference: <strong>${{ "{:,.2f}".format(recon_delta) }}</strong>
+                · Difference: <strong>{{ "−" if recon_delta < 0 }}${{ "{:,.2f}".format(recon_delta | abs) }}</strong>
             {% endif %}
         </p>
         <p class="text-xs text-gray-500 mt-1">Compared using {{ recon_basis_label }}.</p>

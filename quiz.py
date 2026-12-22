@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from slim_launch import free_action
+
 
 QUESTIONS = [
     {
@@ -81,7 +83,7 @@ def get_recommendation(answers: dict) -> dict:
         if amount in ("2000_10000", "over_10000"):
             actions.append({
                 "title": "Negotiate a settlement",
-                "description": "Collectors often accept 20\u201350 cents on the dollar, especially for older debts.",
+                "description": "Some collectors accept less than the full balance, especially on older debts. Get any deal in writing first.",
                 "impact": "high",
                 "url": "/settle-debt",
                 "button": "Generate Settlement Offer",
@@ -101,7 +103,7 @@ def get_recommendation(answers: dict) -> dict:
         headline = "You may qualify for bill forgiveness or major discounts."
         actions.append({
             "title": "Check charity care eligibility",
-            "description": "Most nonprofit hospitals must forgive bills for lower-income patients. You can apply even after collections.",
+            "description": "Nonprofit hospitals must have a financial assistance policy for lower-income patients. You can apply even after collections.",
             "impact": "high",
             "url": "/charity-care",
             "button": "Check Eligibility \u2014 Free",
@@ -110,7 +112,7 @@ def get_recommendation(answers: dict) -> dict:
         if insurance == "uninsured":
             actions.append({
                 "title": "Request the self-pay / cash rate",
-                "description": "Hospitals must offer uninsured patients a discount. These are often 40\u201360% below the billed amount.",
+                "description": "Many hospitals list a lower price for people paying cash. Ask for it in writing before you pay.",
                 "impact": "high",
                 "url": "/guides/hospital-cash-pay-self-pay-discount",
                 "button": "Learn How",
@@ -118,7 +120,7 @@ def get_recommendation(answers: dict) -> dict:
             })
         actions.append({
             "title": "Scan your bill for overcharges",
-            "description": "Reduce the amount before negotiating. Billing errors are found in 80% of hospital bills.",
+            "description": "A mistake on the bill lowers what you owe before you negotiate anything.",
             "impact": "high",
             "url": "/scan",
             "button": "Scan Bill \u2014 Free",
@@ -196,7 +198,7 @@ def get_recommendation(answers: dict) -> dict:
         if insurance == "uninsured":
             actions.append({
                 "title": "Check charity care eligibility",
-                "description": "Nonprofit hospitals must offer financial assistance. You may qualify for 50\u2013100% off.",
+                "description": "Nonprofit hospitals must have a financial assistance policy. Check whether your income is likely to qualify.",
                 "impact": "high",
                 "url": "/charity-care",
                 "button": "Check Eligibility \u2014 Free",
@@ -214,7 +216,7 @@ def get_recommendation(answers: dict) -> dict:
     return {
         "headline": headline,
         "urgency": urgency,
-        "actions": actions,
+        "actions": [free_action(action) for action in actions],
         "situation": situation,
         "amount": amount,
         "insurance": insurance,

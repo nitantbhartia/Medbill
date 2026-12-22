@@ -300,20 +300,31 @@ def _run_dispute_letter_generator(payload: dict[str, Any]) -> tuple[str, str, di
         "insurance_denial": "insurance processing and responsibility require re-review",
     }.get(dtype, "charges require formal billing review")
 
+    asks = (
+        f"I am requesting a formal review of my account because {focus}.\n"
+        "Please provide a corrected itemized statement, written explanation of all disputed charges, and pause collection activity while this review is pending.\n\n"
+        f"Additional context: {notes or 'Please review all charges and insurance application details.'}\n\n"
+    )
+    if dtype == "financial_assistance":
+        asks = (
+            "I cannot afford this bill and am asking to apply for financial assistance.\n"
+            "Please send me your financial assistance policy, its plain-language summary and the application form, and tell me which documents you need. "
+            "Please pause collection activity while my application is being decided, and send me the decision in writing.\n\n"
+            + (f"About my situation: {notes}\n\n" if notes else "")
+        )
+
     letter = (
         f"{date.today().isoformat()}\n\n"
         f"{patient}\n[Address]\n[Email/Phone]\n\n"
         f"Billing Department\n{hospital}\n\n"
         f"Re: Account {account}\n\n"
         f"Dear Billing Department,\n\n"
-        f"I am requesting a formal review of my account because {focus}.\n"
-        f"Please provide a corrected itemized statement, written explanation of all disputed charges, and pause collection activity while this review is pending.\n\n"
-        f"Additional context: {notes or 'Please review all charges and insurance application details.'}\n\n"
+        f"{asks}"
         f"Please respond in writing within 30 days.\n\n"
         f"Sincerely,\n{patient}\n"
     )
 
-    return ("generated", "Your dispute letter draft is ready.", {"letter": letter, "dispute_type": dtype})
+    return ("generated", "Your letter draft is ready.", {"letter": letter, "dispute_type": dtype})
 
 
 def _run_surprise_bill_checker(payload: dict[str, Any]) -> tuple[str, str, dict[str, Any]]:

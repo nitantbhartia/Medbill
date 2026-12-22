@@ -22,7 +22,6 @@
         <p style="font-size:0.75rem;font-weight:600;color:rgba(255,255,255,0.6);margin-bottom:14px;">Free tool</p>
         <h1>How much could<br>you save?</h1>
         <p>Enter your bill amount and hospital name. We&rsquo;ll estimate your potential savings using Medicare benchmarks and hospital billing data.</p>
-        <div class="est-stat"><strong>$1,200</strong> average savings found per bill</div>
     </div>
 </section>
 
@@ -68,19 +67,16 @@
 
     <div id="est-result" class="hidden mt-8"></div>
 
-    <!-- Trust signals -->
-    <div class="mt-12 grid grid-cols-3 gap-6 text-center">
+    <div class="mt-12 grid sm:grid-cols-2 gap-6 text-center">
+        {% if median_markup %}
         <div>
-            <p class="text-2xl font-bold text-gray-900">3.4&times;</p>
-            <p class="text-xs text-gray-500 mt-1">Average hospital markup over Medicare</p>
+            <p class="text-2xl font-bold text-gray-900">{{ median_markup }}&times;</p>
+            <p class="text-sm text-gray-600 mt-1">what Medicare pays is the middle hospital&rsquo;s average list price. <a href="/how-we-grade/">How we work it out</a></p>
         </div>
+        {% endif %}
         <div>
-            <p class="text-2xl font-bold text-gray-900">80%</p>
-            <p class="text-xs text-gray-500 mt-1">of bills contain at least one error</p>
-        </div>
-        <div>
-            <p class="text-2xl font-bold text-gray-900">$1,200+</p>
-            <p class="text-xs text-gray-500 mt-1">average savings found per bill</p>
+            <p class="text-2xl font-bold text-gray-900">74%</p>
+            <p class="text-sm text-gray-600 mt-1">of people who contacted a billing office about a mistake said it was corrected. <a href="https://schaeffer.usc.edu/research/challenging-medical-bills-cost-study/" target="_blank" rel="noopener">2023 national survey, USC</a></p>
         </div>
     </div>
 
