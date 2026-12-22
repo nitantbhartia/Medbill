@@ -33,11 +33,17 @@ def facility_for(bill: dict) -> str | None:
     return match["facility_id"] if match else None
 
 
+def asked_to_pay(bill: dict) -> float | None:
+    """The balance on the bill, or its total when it shows only that, as bills for people without insurance often do."""
+    owed = bill.get("total_patient_owes")
+    return owed if owed is not None else bill.get("total_charged")
+
+
 def record_reported(bill_id: int, bill: dict, outcome: str, final_owed: float, reason_category: str | None = None) -> float:
     """A self-reported outcome. Unverified until the user sends the new statement.
     A rejection keeps the rules that were flagged and the reason the hospital gave."""
     rejected = json.dumps(bill_rule_ids(bill_id)) if outcome in config.REJECTED_OUTCOMES else None
-    original = bill.get("total_patient_owes") or 0
+    original = asked_to_pay(bill) or 0
     saved = max(0, original - final_owed)
     with get_db() as db:
         db.execute(
@@ -49,21 +55,24 @@ def record_reported(bill_id: int, bill: dict, outcome: str, final_owed: float, r
     return saved
 
 
-def verify_with_statement(bill_id: int, device_id: str, images: list[tuple[bytes, str]]) -> dict:
+def verify_with_statement(bill_id: int, device_id: str, images: list[tuple[bytes, str]], paid: float = 0) -> dict:
     """Read the new statement. It verifies the outcome when its patient balance is lower than the original
-    and it is from the same hospital. Verifying earns free Plus."""
+    and it is from the same hospital. `paid` is what the person paid in the meantime: that is not a saving. Verifying earns
+    free Plus."""
     with get_db() as db:
         bill = dict(db.execute("SELECT * FROM bills WHERE id = ?", (bill_id,)).fetchone())
     statement = scan_pipeline.extract_pages(images)
     new_owed = statement.get("total_patient_owes")
-    original = bill.get("total_patient_owes")
+    original = asked_to_pay(bill)
     if new_owed is None or original is None:
         return {"verified": False, "reason": "unreadable"}
     if not _same_hospital(bill.get("provider_name"), statement.get("provider_name")):
         return {"verified": False, "reason": "different_hospital"}
     if new_owed >= original:
         return {"verified": False, "reason": "not_lower"}
-    saved = round(original - new_owed, 2)
+    saved = round(original - new_owed - max(paid, 0), 2)
+    if saved <= 0:
+        return {"verified": False, "reason": "paid_not_lowered"}
     digest = hashlib.sha256(images[0][0]).hexdigest()
     with get_db() as db:
         earns_reward = _earns_reward(db, bill_id, digest)

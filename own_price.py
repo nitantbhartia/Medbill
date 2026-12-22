@@ -69,6 +69,10 @@ def compare(bill_id: int) -> dict | None:
     if bill.get("total_patient_owes") is not None and float(bill["total_patient_owes"]) <= 0:
         return base
     lines = []
+    owed_total = _money(bill.get("total_patient_owes"))
+    charged_total = _money(bill.get("total_charged"))
+    # Someone who owes less than the charges isn't asked to pay any line in full, and the bill doesn't say how much of each.
+    full_charge = not owed_total or not charged_total or owed_total >= charged_total * 0.99
     for item in results["line_items"]:
         code = _code(item.get("cpt_code"))
         units = int(item.get("quantity") or 1)
@@ -76,7 +80,10 @@ def compare(bill_id: int) -> dict | None:
             continue
         charged = _money(item.get("charged_amount"))
         # The patient's share when the bill shows one, even $0: a line insurance covered isn't theirs to pay.
-        has_share = item.get("patient_responsibility") is not None
+        # A share we worked out ourselves is not on the bill, so it can't be quoted back to the hospital.
+        has_share = item.get("patient_responsibility") is not None and not item.get("patient_share_estimated")
+        if not has_share and not full_charge:
+            continue
         owed = _money(item.get("patient_responsibility"))
         asked = owed if has_share else charged
         if not asked:
@@ -105,7 +112,7 @@ def compare(bill_id: int) -> dict | None:
         "lines": lines, "matched": len(lines), "over": len(over),
         "asked_total": round(sum(line["asked"] for line in over), 2),
         "cash_total": round(sum(line["cash_price"] for line in over), 2),
-        "savings": round(sum(line["gap"] for line in over), 2),
+        "savings": round(min(sum(line["gap"] for line in over), owed_total or float("inf")), 2),  # never more than they owe
         "data_year": max((line["data_year"] for line in lines if line["data_year"]), default=None),
         "source_url": sources[0]["source_url"] if sources else None,
         "source_updated_on": sources[0]["source_updated_on"] if sources else None,

@@ -63,7 +63,8 @@ def build_dispute_letter(
     bill = dict(bill)
     provider = bill.get("provider_name") or "[Hospital/Provider Name]"
     service_date = _readable_date(bill.get("bill_date")) or "[Date of Service]"
-    today = date.today().strftime("%B %d, %Y")
+    import dispute_timeline
+    today = dispute_timeline.today().strftime("%B %d, %Y")
 
     rows = [row for row in rows if row["finding_type"] != "price_info"]  # information, never in a letter
     if not rows:
@@ -326,7 +327,8 @@ def build_appeal_letter(
     bill = dict(bill)
     provider = bill.get("provider_name") or "[Hospital/Provider Name]"
     service_date = _readable_date(bill.get("bill_date")) or "[Date of Service]"
-    today = date.today().strftime("%B %d, %Y")
+    import dispute_timeline
+    today = dispute_timeline.today().strftime("%B %d, %Y")
 
     issues = []
     total_disputed = 0.0

@@ -165,3 +165,15 @@ SAMPLE_BILL_EMERGENCY_HIGH_OOP = {
         },
     ],
 }
+
+
+@pytest.fixture(autouse=True)
+def _made_up_photos_pass(request, monkeypatch):
+    """Most tests send a few made-up bytes as a photo and fake the reader. Tests marked real_uploads keep the real check."""
+    if "real_uploads" not in request.keywords:
+        import scanner
+        monkeypatch.setattr(scanner, "check_upload", lambda data, mime: None)
+
+
+def pytest_configure(config):
+    config.addinivalue_line("markers", "real_uploads: use the real check on uploaded files")

@@ -11,6 +11,7 @@ from statistics import median
 import billing_directory
 import config
 import contributors
+import dispute_timeline
 from db import get_db
 
 OUTCOMES = ("accepted", "countered", "refused")
@@ -41,7 +42,7 @@ def letter_for_bill(bill_id: int, offer: float, today: date | None = None) -> di
     about = [f"Account number: {bill['account_number']}" if bill["account_number"] else None,
              f"Statement date: {_readable_date(bill['bill_date']) or bill['bill_date']}" if bill["bill_date"] else None,
              f"Balance shown: {_money(balance)}" if balance else None]
-    today = today or date.today()
+    today = today or dispute_timeline.today()
     letter = "\n".join([
         "[Your Name]", "[Your Address]", "", f"{today:%B %d, %Y}", "", provider, "Patient Financial Services", "[Hospital Address]", "",
         "Re: Offer to settle my account in one payment",

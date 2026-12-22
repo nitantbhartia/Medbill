@@ -129,8 +129,12 @@ def delete_bill_data(bill_id: int) -> bool:
     with get_db() as db:
         if not db.execute("SELECT id FROM bills WHERE id = ?", (bill_id,)).fetchone():
             return False
+        owner = db.execute("SELECT user_id FROM bills WHERE id = ?", (bill_id,)).fetchone()
         for statement in DELETE_BILL_ROWS:
             db.execute(statement, (bill_id,))
+        if owner and owner["user_id"]:  # the email address goes with the last bill, unless it is a login
+            db.execute("UPDATE users SET email = NULL, zip_code = NULL, state = NULL WHERE id = ? AND password_hash IS NULL "
+                       "AND NOT EXISTS (SELECT 1 FROM bills WHERE user_id = users.id)", (owner["user_id"],))
     return True
 
 
@@ -189,5 +193,7 @@ def _purge_other_records(cutoff: str) -> int:
     with get_db() as db:
         removed += db.execute("DELETE FROM debt_letters WHERE created_at < ? OR (status = 'generated' AND created_at < ?)",
                               (cutoff, unpaid_cutoff)).rowcount
+        for table in ("itemized_requests", "tool_leads"):  # an email address left for one reminder or one download
+            removed += db.execute(f"DELETE FROM {table} WHERE created_at < ?", (cutoff,)).rowcount
         db.execute("DELETE FROM ops_sessions WHERE expires_at <= CURRENT_TIMESTAMP")
     return removed

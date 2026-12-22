@@ -347,6 +347,13 @@ SCAN_DAILY_LIMIT_PER_IP = int(os.getenv("SCAN_DAILY_LIMIT_PER_IP", "20"))  # web
 SCAN_DAILY_LIMIT_PER_DEVICE = int(os.getenv("SCAN_DAILY_LIMIT_PER_DEVICE", "6"))  # app: successful scans per phone
 SCAN_DAILY_LIMIT_PER_DEVICE_IP = int(os.getenv("SCAN_DAILY_LIMIT_PER_DEVICE_IP", "20"))  # app: attempts per address; carriers share them
 SCAN_DAILY_LIMIT_TOTAL = int(os.getenv("SCAN_DAILY_LIMIT_TOTAL", "400"))  # every scan, web and app
+SCAN_FREE_SHARE = 0.8  # the last fifth of the day's scans is kept for people who have paid
+UNLOCK_TRIES_PER_HOUR = 30
+APPEAL_KEEP_DENIAL_PAGES_DAYS = 14  # after the appeal is sent, when no tracking told us the letter left the printer
+WEB_INCLUDED_SENDS_MAX_REFUNDS = 2
+ACCOUNT_TRIES_PER_HOUR = 20
+EXTRA_READS_PER_IP_PER_DAY = 30  # added insurance statements and new statements to verify
+SCAN_MAX_PDF_PAGES = 40  # one PDF counts as one page above, and every page inside it costs reading time
 SCAN_MAX_PAGES = 10  # bill pages, and separately insurance pages, in one scan
 SCAN_MAX_REQUEST_MB = 60  # the whole upload; refused before it is read into memory
 
@@ -477,7 +484,7 @@ NON_DISPUTE_MAIL_KINDS = {"assistance", "itemized", "settlement"}
 # A settlement result above this is a typo, not a medical bill.
 SETTLEMENT_MAX_BALANCE = 2_000_000
 # How many scanned bills must print the same billing address before we suggest it for a hospital whose bill didn't print one.
-DIRECTORY_MIN_BILLS = 2
+DIRECTORY_MIN_BILLS = 3
 # Different people (phones) whose delivered letters must agree before a typed address is suggested to everyone.
 DIRECTORY_MIN_DELIVERIES = 2
 ADDRESS_CALLS_PER_BILL = 3

@@ -7,6 +7,7 @@ import re
 from datetime import date, timedelta
 
 import config
+import dispute_timeline
 from db import get_db
 from hospital_seo import _display_city, _display_name
 
@@ -73,7 +74,7 @@ def validate_letter_request(payload: dict) -> list[str]:
 
 def build_request_letter(payload: dict, today: date | None = None) -> dict:
     """Plain-text request letter plus the date the hospital's 30 days run out."""
-    today = today or date.today()
+    today = today or dispute_timeline.today()
     your_name = _clean(payload, "your_name")
     patient = _clean(payload, "patient_name")
     account = _clean(payload, "account_number")
@@ -150,8 +151,10 @@ def save_reminder(email: str, hospital_name: str, sent_on: date | None = None) -
     hospital_name = (hospital_name or "").strip()[:_FIELD_MAX_CHARS]
     if not hospital_name:
         raise ValueError("Choose the hospital first.")
-    remind_on = (sent_on or date.today()) + timedelta(days=config.ITEMIZED_RESPONSE_DAYS)
+    remind_on = (sent_on or dispute_timeline.today()) + timedelta(days=config.ITEMIZED_RESPONSE_DAYS)
     with get_db() as db:
+        # One waiting reminder per address, so nobody can fill someone else's inbox.
+        db.execute("DELETE FROM itemized_requests WHERE email = ? COLLATE NOCASE AND reminded_at IS NULL", (email,))
         db.execute(
             "INSERT INTO itemized_requests (email, hospital_name, remind_on) VALUES (?, ?, ?)",
             (email, hospital_name, remind_on.isoformat()),

@@ -102,7 +102,8 @@ def _fetch_subscriber_v2(device_id: str) -> dict:
         if item.get("status") != "owned":
             continue
         product = _v2_name("products", item["product_id"], "store_identifier")
-        purchases.setdefault(product, []).append({"store_transaction_id": item.get("store_purchase_identifier")})
+        purchases.setdefault(product, []).append({"store_transaction_id": item.get("store_purchase_identifier"),
+                                                    "is_sandbox": item.get("environment") == "sandbox"})
     return {"entitlements": entitlements, "non_subscriptions": purchases}
 
 
@@ -110,18 +111,23 @@ def _in_mock_mode() -> bool:
     return config.ALLOW_TEST_PURCHASES and config.ENV != "production" and not config.REVENUECAT_SECRET_API_KEY
 
 
-def _transaction_product(device_id: str, transaction_id: str, products: tuple) -> str | None:
-    """Which of these products the device bought in this transaction, or None if it didn't."""
+def _transaction(device_id: str, transaction_id: str, products: tuple) -> tuple[str | None, bool]:
+    """(which of these products the device bought in this transaction, whether it was a test purchase nobody paid for)."""
     if _in_mock_mode():
         if not transaction_id.startswith(TEST_TRANSACTION_PREFIX):
-            return None
+            return None, False
         wanted = MAILED_PRODUCTS[0] if transaction_id.startswith(TEST_MAILED_PREFIX) else REPORT_PRODUCTS[0]
-        return wanted if wanted in products else None
+        return (wanted if wanted in products else None), False
     purchases = _fetch_subscriber(device_id).get("non_subscriptions", {})
     for product_id in products:
-        if any(p.get("store_transaction_id") == transaction_id for p in purchases.get(product_id, [])):
-            return product_id
-    return None
+        for purchase in purchases.get(product_id, []):
+            if purchase.get("store_transaction_id") == transaction_id:
+                return product_id, bool(purchase.get("is_sandbox"))
+    return None, False
+
+
+def _transaction_product(device_id: str, transaction_id: str, products: tuple) -> str | None:
+    return _transaction(device_id, transaction_id, products)[0]
 
 
 def _transaction_is_genuine(device_id: str, transaction_id: str, products: tuple = REPORT_PRODUCTS) -> bool:
@@ -150,22 +156,27 @@ def unlock_with_purchase(device_id: str, bill_id: int, transaction_id: str) -> N
         spent = spent or db.execute("SELECT 1 FROM device_appeals WHERE unlock_key = ?", (key,)).fetchone()
     if existing is not None or spent:
         raise HTTPException(409, "This purchase was already used for another bill")
-    product = _transaction_product(device_id, transaction_id, REPORT_PRODUCTS + MAILED_PRODUCTS)
+    product, sandbox = _transaction(device_id, transaction_id, REPORT_PRODUCTS + MAILED_PRODUCTS)
     if not product:
         raise HTTPException(402, "We couldn't verify that purchase")
-    if not _claim(key):
-        raise HTTPException(409, "This purchase was already used for another bill")
-    _insert_unlock(bill_id, key)
-    if product in MAILED_PRODUCTS:
-        with get_db() as db:
-            db.execute("INSERT OR IGNORE INTO mail_credits (device_id, bill_id, purchase_key) VALUES (?, ?, ?)", (device_id, bill_id, key))
+    # Together or not at all: a crash in between must not leave a purchase spent with nothing unlocked.
+    with get_db() as db:
+        if db.execute("INSERT OR IGNORE INTO spent_purchases (purchase_key) VALUES (?)", (key,)).rowcount != 1:
+            raise HTTPException(409, "This purchase was already used for another bill")
+        db.execute("INSERT OR IGNORE INTO report_unlocks (bill_id, stripe_session_id, amount_cents, status, paid_at) "
+                   "VALUES (?, ?, ?, ?, CURRENT_TIMESTAMP)", (bill_id, key, config.REPORT_PRICE_CENTS, report.PAID))
+        if product in MAILED_PRODUCTS:
+            db.execute("INSERT OR IGNORE INTO mail_credits (device_id, bill_id, purchase_key, sandbox) VALUES (?, ?, ?, ?)",
+                       (device_id, bill_id, key, int(sandbox)))
 
 
 def mail_credit(device_id: str, bill_id: int) -> int | None:
-    """The unused certified mailing this device bought with this bill's letter, if any."""
+    """The unused certified mailing this person bought with this bill's letter, if any, on this phone or another of theirs."""
+    import device_appeals
+    mine = device_appeals.same_person(device_id)
     with get_db() as db:
-        row = db.execute("SELECT id FROM mail_credits WHERE device_id = ? AND bill_id = ? AND order_id IS NULL AND refunded_at IS NULL "
-                         "ORDER BY id LIMIT 1", (device_id, bill_id)).fetchone()
+        row = db.execute(f"SELECT id FROM mail_credits WHERE device_id IN ({','.join('?' * len(mine))}) AND bill_id = ? AND order_id IS NULL AND refunded_at IS NULL "
+                         "ORDER BY id LIMIT 1", (*mine, bill_id)).fetchone()
     return row["id"] if row else None
 
 
@@ -178,11 +189,8 @@ def _claim(key: str) -> bool:
 def unlock_appeal(device_id: str, appeal_id: int, transaction_id: str | None) -> None:
     """Unlock one appeal letter with Plus or with one verified report purchase. A purchase unlocks one bill or one appeal, never both.
     `device_id` is the phone that paid: the owner's, or a family helper's. The route has already checked it may open the appeal."""
-    with get_db() as db:
-        case = db.execute(
-            "SELECT unlocked_at, unlock_key FROM device_appeals WHERE id = ? AND (device_id = ? OR EXISTS "
-            "(SELECT 1 FROM appeal_helpers h WHERE h.appeal_id = device_appeals.id AND h.device_id = ?))",
-            (appeal_id, device_id, device_id)).fetchone()
+    import device_appeals
+    case = device_appeals.get(device_id, appeal_id)
     if not case:
         raise HTTPException(404, "Appeal not found")
     if case["unlocked_at"]:
@@ -200,10 +208,10 @@ def unlock_appeal(device_id: str, appeal_id: int, transaction_id: str | None) ->
             raise HTTPException(409, "This purchase was already used")
         if not _transaction_is_genuine(device_id, transaction_id):
             raise HTTPException(402, "We couldn't verify that purchase")
-    # Kept after the appeal is deleted, so the same purchase can't unlock another one.
-    if not _claim(key):
-        raise HTTPException(409, "This purchase was already used")
+    # Kept after the appeal is deleted, so the same purchase can't unlock another one. Claimed and unlocked together.
     with get_db() as db:
+        if db.execute("INSERT OR IGNORE INTO spent_purchases (purchase_key) VALUES (?)", (key,)).rowcount != 1:
+            raise HTTPException(409, "This purchase was already used")
         db.execute("UPDATE device_appeals SET unlock_key = ?, unlocked_at = CURRENT_TIMESTAMP WHERE id = ? AND unlocked_at IS NULL",
                    (key, appeal_id))
 

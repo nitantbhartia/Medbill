@@ -28,7 +28,12 @@ def _count(db, key: str) -> int:
     return row["n"]
 
 
-def check_and_count(visitor_key: str, address_key: str, visitor_limit: int, address_limit: int) -> None:
+def _total_limit(paid: bool) -> int:
+    """Free visitors can use most of the day's reads. The rest is kept for people who have paid."""
+    return config.SCAN_DAILY_LIMIT_TOTAL if paid else max(1, int(config.SCAN_DAILY_LIMIT_TOTAL * config.SCAN_FREE_SHARE))
+
+
+def check_and_count(visitor_key: str, address_key: str, visitor_limit: int, address_limit: int, paid: bool = False) -> None:
     """Raise 429 when this visitor or address has used its scans, 503 when the site-wide ceiling is reached.
     Otherwise count one attempt against the address and the site."""
     with get_db() as db:
@@ -38,8 +43,8 @@ def check_and_count(visitor_key: str, address_key: str, visitor_limit: int, addr
                                      "or email support@billkarma.app if you need more.")
         if _count(db, address_key) >= address_limit:
             raise HTTPException(429, "Too many bill checks from this network today. Please try again tomorrow.")
-        if _count(db, TOTAL_KEY) >= config.SCAN_DAILY_LIMIT_TOTAL:
-            log.error("Site-wide scan ceiling reached (%s in 24h); scans are refused until it clears", config.SCAN_DAILY_LIMIT_TOTAL)
+        if _count(db, TOTAL_KEY) >= _total_limit(paid):
+            log.error("Site-wide scan ceiling reached (%s in 24h); %sscans are refused until it clears", _total_limit(paid), "" if paid else "free ")
             raise HTTPException(503, "We're checking a lot of bills right now. Please try again in a few hours.")
         db.executemany("INSERT INTO scan_attempts (key) VALUES (?)", [(address_key,), (TOTAL_KEY,)])
 
@@ -49,9 +54,11 @@ def count_success(visitor_key: str) -> None:
         db.execute("INSERT INTO scan_attempts (key) VALUES (?)", (visitor_key,))
 
 
-def count_extra_read() -> None:
-    """A follow-up read (an added insurance statement, a new statement to verify) counts against the site only."""
+def count_extra_read(address_key: str | None = None, address_limit: int = 0, paid: bool = False) -> None:
+    """A follow-up read (an added insurance statement, a new statement to verify) counts against the address and the site."""
     with get_db() as db:
-        if _count(db, TOTAL_KEY) >= config.SCAN_DAILY_LIMIT_TOTAL:
+        if address_key and _count(db, address_key) >= address_limit:
+            raise HTTPException(429, "Too many bill checks from this network today. Please try again tomorrow.")
+        if _count(db, TOTAL_KEY) >= _total_limit(paid):
             raise HTTPException(503, "We're checking a lot of bills right now. Please try again in a few hours.")
-        db.execute("INSERT INTO scan_attempts (key) VALUES (?)", (TOTAL_KEY,))
+        db.executemany("INSERT INTO scan_attempts (key) VALUES (?)", [(key,) for key in (address_key, TOTAL_KEY) if key])

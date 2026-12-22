@@ -17,6 +17,7 @@ import billing_directory
 import settlement
 import config
 import debt_fighter
+import dispute_timeline
 import itemized_request
 import mobile_auth
 from api import _check_rate_limit
@@ -93,7 +94,7 @@ async def assistance_check(bill_id: int, payload: dict, device_id: str = Depends
     state_rule = CALIFORNIA_RULE if in_california and percent <= CALIFORNIA_LIMIT else None
     note = f"{OTHER_STATES_NOTE} {RURAL_CA_NOTE}" if in_california else OTHER_STATES_NOTE
     return ok({"fpl_percentage": percent, "eligibility": result["eligibility"], "message": result["message"],
-               "state_rule": state_rule, "note": note, "documents_needed": result["documents_needed"],
+               "state_rule": state_rule, "note": note, "documents_needed": debt_fighter.documents_to_gather(),
                "hospital_record": assistance_outcomes.hospital_record(billing_directory.facility_for_bill(bill_id)),
                "decision": assistance_outcomes.for_bill(bill_id)})
 
@@ -130,7 +131,7 @@ async def assistance_letter(bill_id: int, payload: dict, device_id: str = Depend
     letter = f"""{name}
 {address}
 
-{date.today():%B %d, %Y}
+{dispute_timeline.today():%B %-d, %Y}
 
 {bill["provider_name"] or "[Hospital]"}
 Financial Assistance / Patient Financial Services
@@ -158,8 +159,7 @@ async def assistance_application_letter(bill_id: int, payload: dict, device_id: 
     percent, size = _household(payload)
     state = _fpl_state(bill_id)
     percent = _percent_for_state(percent, size, state)
-    documents = debt_fighter.charity_care_for_percent(percent, size, state)["documents_needed"]
-    built = assistance_application.build(bill_id, percent, size, state, documents)
+    built = assistance_application.build(bill_id, percent, size, state, debt_fighter.documents_to_gather())
     if not built:
         raise HTTPException(404, "Bill not found")
     log_audit(action="mobile_assistance_application", resource_type="bill", resource_id=str(bill_id))
