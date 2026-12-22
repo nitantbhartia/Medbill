@@ -12,6 +12,7 @@ from datetime import date, timedelta
 
 import appeal_outcome_rules as outcome_rules
 import appeal_rules as rules
+import config
 from db import get_db
 
 # What each event may change. Undo puts these back.
@@ -147,7 +148,9 @@ def decision_due(case: dict) -> date | None:
     if not sent:
         return None
     extra = outcome_rules.extra_days(case.get("plan_type"), case["timing"]) if case.get("decision") == "more_info" else 0
-    return sent + timedelta(days=decision_days(case) + extra)
+    # The time runs from the day the plan gets the appeal, so a mailed one is not late until the post has had its days too.
+    posted = config.MAIL_TRANSIT_DAYS if case.get("sent_channel") == "mail" else 0
+    return sent + timedelta(days=decision_days(case) + extra + posted)
 
 
 def review_due(case: dict) -> date | None:
