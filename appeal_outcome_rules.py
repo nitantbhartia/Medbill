@@ -106,7 +106,7 @@ def next_deadline(plan_type: str, level_route: str, decided: date | None, printe
                   state: str | None = None, funding: str | None = None) -> tuple[date | None, str]:
     """The last day for the next step, and why. The date printed on the letter always wins."""
     if printed:
-        return printed, "The date printed on your letter."
+        return printed, "The deadline your letter gives."
     if level_route == "automatic":
         return None, "You don't have to ask. Your plan must send your case to Medicare's independent reviewer. Watch for the letter that says it did."
     if level_route == "internal":
