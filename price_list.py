@@ -163,6 +163,37 @@ def for_procedure(cpt_code: str) -> dict | None:
     }
 
 
+def without_prices(hospital: dict) -> dict:
+    """For a hospital we have no prices from: why, what its state's hospitals typically charge, and the nearest ones with a price list."""
+    from hospital_seo import _display_city, _display_name, state_display_name
+    from procedure_pages import _haversine_miles
+    exempt = (hospital.get("ownership") or "") in config.PRICE_POSTING_EXEMPT_OWNERS
+    psychiatric = "psychiatric" in (hospital.get("hospital_type") or "").lower()
+    found = {"exempt": exempt, "psychiatric": psychiatric, "scope": None, "typical": [], "near": []}
+    if exempt or psychiatric:
+        return found  # other hospitals' scan and ER prices say nothing about a VA copay or a psychiatric stay
+    lat, lon = hospital.get("lat"), hospital.get("lon")
+    with get_db() as db:
+        state = (hospital.get("state_slug") or "").upper()  # "state" is the full name here
+        for scope, name in ((state, state_display_name(state)), ("US", "US")):
+            prices = {r["cpt_code"]: r for r in db.execute("SELECT * FROM price_typical WHERE scope = ?", (scope,))}
+            rows = [{"code": c, "name": label, **{k: prices[c][k] for k in ("low", "typical", "high", "cash")}}
+                    for c, label in config.HOMEPAGE_PRICES.items() if c in prices]
+            if len(rows) * 2 > len(config.HOMEPAGE_PRICES):  # most of them, or the country's prices say more
+                found["scope"], found["typical"] = name, rows
+                break
+        near = db.execute(
+            "SELECT h.name, h.facility_id, h.city, h.state_slug, h.city_slug, h.slug, h.lat, h.lon, COUNT(p.cpt_code) AS services "
+            "FROM hospitals h JOIN price_list p ON p.facility_id = h.facility_id "
+            "WHERE h.lat BETWEEN ? AND ? AND h.lon IS NOT NULL GROUP BY h.facility_id", (lat - 1, lat + 1)).fetchall() if lat is not None and lon is not None else []
+    for row in near:
+        miles = _haversine_miles(lat, lon, row["lat"], row["lon"])
+        if miles <= config.PRICE_LIST_RADIUS_MILES:
+            found["near"].append({**dict(row), "miles": round(miles, 1), "name": _display_name(row["name"], row["facility_id"]), "city": _display_city(row["city"])})
+    found["near"] = sorted(found["near"], key=lambda r: r["miles"])[:config.PRICE_LIST_NEARBY_HOSPITALS]
+    return found
+
+
 def near_zip(cpt_code: str, zip_code: str) -> list[dict] | None:
     """Hospitals within reach of a ZIP code, cheapest first. None when we don't know the ZIP."""
     from hospital_seo import _display_city, _display_name
