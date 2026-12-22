@@ -41,10 +41,10 @@ async def _read_pages(pages: list[UploadFile]) -> list[tuple[bytes, str]]:
     for page in pages:
         mime = page.content_type or ""
         if mime not in ALLOWED_MIME_TYPES:
-            raise HTTPException(400, f"Unsupported file type '{mime}'. Upload photos or a PDF.")
+            raise HTTPException(400, "That file isn't a photo or a PDF. Send photos of the pages, or a PDF.")
         data = await page.read()
         if len(data) > max_bytes:
-            raise HTTPException(400, f"A page is larger than {config.MAX_UPLOAD_SIZE_MB} MB.")
+            raise HTTPException(400, f"One of those pages is larger than {config.MAX_UPLOAD_SIZE_MB} MB. Take a new photo of it, or send fewer pages.")
         await run_in_threadpool(scanner.check_upload, data, mime)
         images.append((data, mime))
     return images
@@ -62,13 +62,13 @@ async def inbound_address(device_id: str = Depends(mobile_auth.device_from_reque
     return ok({"address": inbound_bills.address_for(device_id)})
 
 
-USER_FACING_PREFIXES = ("That file", "That photo", "Unsupported", "Could not decode", "The scan could not be read")
+USER_FACING_PREFIXES = ("That file", "That photo", "The scan could not be read")
 
 
 def _read_error(what: str, exc: Exception) -> str:
     """Show the reason only when we wrote it for the user; anything else stays in the logs."""
     text = str(exc)
-    return f"We couldn't read that {what}: {text}" if text.startswith(USER_FACING_PREFIXES) else f"We couldn't read that {what}. Try clearer photos."
+    return text if text.startswith(USER_FACING_PREFIXES) else f"We couldn't read that {what}. Try clearer photos."
 
 
 def _remember_bill_type(device_id: str, extracted: dict) -> None:
@@ -92,7 +92,7 @@ async def scan(
     if not re.fullmatch(r"\d{5}", zip_code.strip()):
         raise HTTPException(400, "zip_code must be a 5-digit US ZIP code")
     if not _check_rate_limit(f"m-scan:{device_id}"):
-        raise HTTPException(429, f"Too many scans. Max {config.RATE_LIMIT_REQUESTS} per hour.")
+        raise HTTPException(429, "That's a lot of scans in an hour. Wait a bit, then try again.")
     if len(eob_pages) > config.MOBILE_SCAN_MAX_PAGES:
         raise HTTPException(400, f"Send at most {config.MOBILE_SCAN_MAX_PAGES} insurance statement pages.")
     images = await _read_pages(pages)
@@ -107,7 +107,7 @@ async def scan(
     except ValueError as exc:
         raise HTTPException(400, _read_error("bill", exc)) from exc
     except scan_pipeline.AnalysisFailed as exc:
-        raise HTTPException(500, "We couldn't analyze that bill.") from exc
+        raise HTTPException(500, "We read your bill but couldn't check it. Try again in a minute.") from exc
     grant_bill_access(device_id, bill_id)
     _remember_bill_type(device_id, extracted)
     mobile_accounts.share_bill_with_account(device_id, bill_id)
@@ -211,7 +211,7 @@ async def verify_outcome(request: Request, bill_id: int, pages: list[UploadFile]
     if not pages or len(pages) > config.MOBILE_SCAN_MAX_PAGES:
         raise HTTPException(400, f"Send between 1 and {config.MOBILE_SCAN_MAX_PAGES} pages.")
     if not _check_rate_limit(f"m-scan:{device_id}"):
-        raise HTTPException(429, f"Too many scans. Max {config.RATE_LIMIT_REQUESTS} per hour.")
+        raise HTTPException(429, "That's a lot of scans in an hour. Wait a bit, then try again.")
     images = await _read_pages(pages)
     scan_limits.count_extra_read(f"extra-ip:{_request_client_key(request)}", config.EXTRA_READS_PER_IP_PER_DAY, contributors.has_paid(device_id))
     try:
@@ -235,7 +235,7 @@ async def add_eob(request: Request, bill_id: int, eob_pages: list[UploadFile] = 
     if not eob_pages or len(eob_pages) > config.MOBILE_SCAN_MAX_PAGES:
         raise HTTPException(400, f"Send between 1 and {config.MOBILE_SCAN_MAX_PAGES} pages.")
     if not _check_rate_limit(f"m-scan:{device_id}"):
-        raise HTTPException(429, f"Too many scans. Max {config.RATE_LIMIT_REQUESTS} per hour.")
+        raise HTTPException(429, "That's a lot of scans in an hour. Wait a bit, then try again.")
     images = await _read_pages(eob_pages)
     scan_limits.count_extra_read(f"extra-ip:{_request_client_key(request)}", config.EXTRA_READS_PER_IP_PER_DAY, contributors.has_paid(device_id))
     try:
