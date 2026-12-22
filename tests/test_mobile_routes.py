@@ -258,6 +258,25 @@ def test_hospital_search_returns_facility_id():
     assert client.get("/api/m/hospitals/search?q=s", headers=headers).json()["data"]["hospitals"] == []
 
 
+def test_hospitals_near_a_zip_come_nearest_first_and_stop_at_the_radius():
+    seed_hospital("050100", "SCRIPPS MERCY HOSPITAL", 12)
+    seed_hospital("050101", "NEXT DOOR HOSPITAL", 12)
+    seed_hospital("050102", "FAR AWAY HOSPITAL", 12)
+    seed_hospital("050103", "NO LOCATION HOSPITAL", 12)
+    with get_db() as db:
+        db.execute("INSERT OR REPLACE INTO zip_latlon (zip, lat, lon, state, city) VALUES ('92103', 32.75, -117.17, 'CA', 'San Diego')")
+        for facility_id, lat, lon in (("050100", 32.80, -117.17), ("050101", 32.751, -117.171), ("050102", 40.7, -74.0), ("050103", None, None)):
+            db.execute("UPDATE hospitals SET lat = ?, lon = ? WHERE facility_id = ?", (lat, lon, facility_id))
+    _, headers = new_device()
+    near = client.get("/api/m/hospitals/near?zip=92103", headers=headers).json()["data"]["hospitals"]
+    ids = [h["facility_id"] for h in near]
+    assert ids.index("050101") < ids.index("050100") and not {"050102", "050103"} & set(ids)
+    assert len(near) <= config.MOBILE_NEARBY_HOSPITALS and near == sorted(near, key=lambda h: h["miles"])
+    assert client.get("/api/m/hospitals/near?zip=00000", headers=headers).json()["data"]["hospitals"] == []
+    assert client.get("/api/m/hospitals/near?zip=9210", headers=headers).status_code == 400
+    assert client.get("/api/m/hospitals/near?zip=92103").status_code == 401
+
+
 def test_hospital_insight_needs_enough_procedures():
     seed_hospital("050100", "SCRIPPS MERCY HOSPITAL", 12)
     seed_hospital("050200", "SMALL DATA HOSPITAL", config.RANKING_MIN_PROCEDURES - 1)
