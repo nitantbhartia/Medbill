@@ -13,11 +13,13 @@ from fastapi.responses import RedirectResponse
 import bill_contact
 import billing_directory
 import config
+import device_appeals
 import dispute_timeline
 import follow_up_letter
 import hold_calls
 import lob_client
 import mail_letter
+import mail_letters
 import mail_orders
 import mail_tracking
 import mobile_auth
@@ -388,13 +390,17 @@ def create_collector_order(payload: dict, device_id: str = Depends(mobile_auth.d
         raise HTTPException(400, f"We can't print these characters: {' '.join(characters[:10])}. Use English letters instead.")
     if mail_letter.page_count(text) > config.MAIL_MAX_PAGES:
         raise HTTPException(400, f"Letters can be at most {config.MAIL_MAX_PAGES} pages.")
+    replaces = payload.get("replaces")
+    if replaces and _own_order(str(replaces), device_id)["kind"] != kind:
+        raise HTTPException(400, "That letter is of another kind.")
     with get_db() as db:  # a second try replaces an unpaid first one
         db.execute("UPDATE mail_orders SET status = 'expired' WHERE device_id = ? AND kind = ? AND status = 'awaiting_payment'",
                    (device_id, kind))
     disputed = payload.get("disputed")
     disputed = float(disputed) if isinstance(disputed, (int, float)) and not isinstance(disputed, bool) else None
     try:
-        created = mail_orders.create(device_id, None, kind, text, sender, recipient, disputed)
+        created = mail_orders.create(device_id, None, kind, text, sender, recipient, disputed, topic=mail_letters.topic_for(payload),
+                                     replaces=str(replaces) if replaces else None)
     except mail_orders.payment.CheckoutFailed as exc:
         raise HTTPException(502, "We couldn't open the payment page. You haven't been charged.") from exc
     log_audit(action="mail_order_created", resource_type="mail_order", resource_id=created["order_id"], metadata={"kind": kind})
@@ -402,8 +408,9 @@ def create_collector_order(payload: dict, device_id: str = Depends(mobile_auth.d
 
 
 def _own_order(order_id: str, device_id: str) -> dict:
+    """Letters with no bill belong to the phone that ordered them, and to the others signed in to the same account, as bills do."""
     order = mail_orders.get_order(order_id)
-    if order and (order.get("appeal_id") or order["kind"] in config.NO_BILL_MAIL_KINDS) and order["device_id"] == device_id:
+    if order and (order.get("appeal_id") or order["kind"] in config.NO_BILL_MAIL_KINDS) and order["device_id"] in device_appeals.same_person(device_id):
         return order
     if not order or not order["bill_id"]:
         raise HTTPException(404, "Letter not found")
@@ -422,7 +429,7 @@ def order_status(order_id: str, background: BackgroundTasks, device_id: str = De
         ready = mail_tracking.check_payment(order)
     if ready:
         background.add_task(mail_orders.submit, ready)
-    return ok(dispute_timeline.public_order(_own_order(order_id, device_id)))
+    return ok(mail_letters.view(_own_order(order_id, device_id)))
 
 
 @router.post("/api/m/mail-orders/{order_id}/cancel")
@@ -435,7 +442,27 @@ def cancel_order(order_id: str, device_id: str = Depends(mobile_auth.device_from
     if not stopped:
         raise HTTPException(409, "This letter is already being mailed and can't be stopped.")
     log_audit(action="mail_order_canceled", resource_type="mail_order", resource_id=order_id, bill_id=order["bill_id"])
-    return ok(dispute_timeline.public_order(_own_order(order_id, device_id)))
+    return ok(mail_letters.view(_own_order(order_id, device_id)))
+
+
+@router.get("/api/m/letters")
+def letters(device_id: str = Depends(mobile_auth.device_from_request)):
+    """Every letter we mailed for this person, newest first."""
+    return ok({"letters": mail_letters.for_device(device_id)})
+
+
+@router.get("/api/m/mail-orders/{order_id}/letter")
+def letter_to_send_again(order_id: str, device_id: str = Depends(mobile_auth.device_from_request)):
+    return ok(mail_letters.text_to_send_again(_own_order(order_id, device_id)))
+
+
+@router.post("/api/m/mail-orders/{order_id}/answer")
+def record_answer(order_id: str, payload: dict, device_id: str = Depends(mobile_auth.device_from_request)):
+    """What the collector, credit bureau or hospital said to this letter. The next step and its date come back with it."""
+    order = _own_order(order_id, device_id)
+    mail_letters.record_answer(order, payload, device_id)
+    log_audit(action="mail_letter_answer", resource_type="mail_order", resource_id=order_id, bill_id=order["bill_id"], metadata={"answer": payload["answer"]})
+    return ok(mail_letters.view(_own_order(order_id, device_id)))
 
 
 @router.post("/api/lob/webhook")

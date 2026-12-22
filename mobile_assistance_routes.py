@@ -19,6 +19,7 @@ import config
 import debt_fighter
 import dispute_timeline
 import itemized_request
+import mail_letters
 import mobile_auth
 from api import _check_rate_limit
 from compliance import log_audit
@@ -237,8 +238,9 @@ async def collector_settlement_result(payload: dict, device_id: str = Depends(mo
     if not _check_rate_limit(f"m-collector-settlement:{device_id}", config.COLLECTOR_LOOKUPS_PER_HOUR):
         raise HTTPException(429, "Too many tries. Try again later.")
     try:
-        settlement.record(billing_directory.collector_key(name), str(payload.get("outcome") or ""), payload.get("balance"), payload.get("settled"),
-                          reporter=device_id)
+        key = billing_directory.collector_key(name)
+        settlement.record(key, str(payload.get("outcome") or ""), payload.get("balance"), payload.get("settled"),
+                          reporter=device_id, mail_order_id=mail_letters.offer_to(device_id, key))  # the letter's own page shows it too
     except ValueError as exc:
         raise HTTPException(400, f"Check the {exc}.") from exc
     log_audit(action="mobile_collector_settlement_result", resource_type="device", resource_id="", metadata={"outcome": payload.get("outcome")})

@@ -85,7 +85,7 @@ def mailed_today(device_id: str) -> int:
 
 def create(device_id: str, bill_id: int | None, kind: str, text: str, sender: dict, recipient: dict, disputed: float | None,
            appeal_id: int | None = None, attachments: list[int] | None = None, pages: int | None = None,
-           amount_cents: int | None = None, channel: str = "mail") -> dict:
+           amount_cents: int | None = None, channel: str = "mail", topic: str | None = None, replaces: str | None = None) -> dict:
     """Save the approved letter and open Stripe Checkout. Returns {"order_id", "checkout_url"}.
     An appeal's order has no bill: it names the appeal, the files mailed with the letter and their page count."""
     public_id = secrets.token_urlsafe(config.MAIL_ORDER_ID_BYTES)
@@ -98,10 +98,11 @@ def create(device_id: str, bill_id: int | None, kind: str, text: str, sender: di
             db.execute("UPDATE mail_orders SET status = 'expired' WHERE bill_id = ? AND status = 'awaiting_payment'", (bill_id,))
         db.execute(
             "INSERT INTO mail_orders (public_id, bill_id, appeal_id, device_id, kind, status, letter_text, sender_json, recipient_json, "
-            "consent_version, approved_at, amount_cents, disputed, attachments_json, pages, channel) "
-            "VALUES (?, ?, ?, ?, ?, 'awaiting_payment', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            "consent_version, approved_at, amount_cents, disputed, attachments_json, pages, channel, topic, replaces) "
+            "VALUES (?, ?, ?, ?, ?, 'awaiting_payment', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             (public_id, bill_id, appeal_id, device_id, kind, text, json.dumps(sender), json.dumps(recipient),
-             config.MAIL_CONSENT_VERSION, stamp(), amount, disputed, json.dumps(attachments) if attachments else None, pages, channel))
+             config.MAIL_CONSENT_VERSION, stamp(), amount, disputed, json.dumps(attachments) if attachments else None, pages, channel,
+             topic, replaces))
     try:
         session = payment.create_mail_checkout(public_id, amount, "Fax to your insurer" if channel == "fax" else "Certified letter")
     except (RuntimeError, OSError) as exc:
@@ -270,7 +271,8 @@ def _mailed(order: dict, letter: dict) -> None:
     cancel_until = (prints_at - timedelta(minutes=config.MAIL_CANCEL_MARGIN_MINUTES) if prints_at
                     else datetime.now(timezone.utc) + timedelta(minutes=config.MAIL_CANCEL_MINUTES))
     move(order, ("submitting",), "printing", lob_id=letter["id"], tracking_number=letter.get("tracking_number"),
-         expected_delivery=letter.get("expected_delivery_date"), cancel_until=stamp(cancel_until), last_error_code=None)
+         expected_delivery=letter.get("expected_delivery_date"), cancel_until=stamp(cancel_until), last_error_code=None,
+         printing_at=stamp())
     add_event(order["bill_id"], "printing", "lob", order["id"], external_id=f"{order['public_id']}:printing")
     if order["bill_id"] and order["kind"] not in config.NON_DISPUTE_MAIL_KINDS:
         with get_db() as db:
@@ -429,7 +431,9 @@ def forget_device_letters(device_id: str) -> None:
             except lob_client.LobUnavailable:
                 pass  # already with the printer: it goes out, but we keep nothing
     with get_db() as db:
-        db.execute("UPDATE mail_orders SET device_id = NULL, letter_text = NULL, sender_json = NULL, recipient_json = NULL, disputed = NULL "
+        db.executemany("DELETE FROM settlement_results WHERE mail_order_id = ?", [(order["id"],) for order in orders])
+        db.execute("UPDATE mail_orders SET device_id = NULL, letter_text = NULL, sender_json = NULL, recipient_json = NULL, disputed = NULL, "
+                   "topic = NULL, replaces = NULL, answer = NULL, answered_on = NULL, answer_due_on = NULL "
                    "WHERE device_id = ? AND kind IN ('collector', 'credit_bureau')", (device_id,))
 
 
@@ -451,7 +455,8 @@ def forget_bill(bill_id: int) -> bool:
     with get_db() as db:
         db.execute("DELETE FROM dispute_events WHERE bill_id = ?", (bill_id,))
         db.execute("UPDATE mail_orders SET bill_id = NULL, device_id = NULL, letter_text = NULL, sender_json = NULL, "
-                   "recipient_json = NULL, disputed = NULL WHERE bill_id = ?", (bill_id,))
+                   "recipient_json = NULL, disputed = NULL, topic = NULL, replaces = NULL, answer = NULL, answered_on = NULL, "
+                   "answer_due_on = NULL WHERE bill_id = ?", (bill_id,))
     return still_going
 
 
