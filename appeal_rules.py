@@ -38,8 +38,8 @@ MEDICAID_DECISION_DAYS = 30
 NEXT_LEVEL_DAYS = {"employer": 120, "individual": 120, "medicare_advantage": 0, "medicare": 180, "medicaid": 90, "unknown": 120}
 
 NEXT_LEVEL = {
-    "employer": ("Independent external review", "An independent doctor, not your insurer, decides. It's free to you, and the plan must follow the result."),
-    "individual": ("Independent external review", "An independent doctor, not your insurer, decides. It's free to you, and the plan must follow the result."),
+    "employer": ("Independent external review", "An independent doctor, not your insurer, decides. It's free, or $25 at most in some states, and the plan must follow the result."),
+    "individual": ("Independent external review", "An independent doctor, not your insurer, decides. It's free, or $25 at most in some states, and the plan must follow the result."),
     "medicare_advantage": ("Independent Review Entity", "If your plan still says no, it must send your case to Medicare's independent reviewer itself. Watch for their letter."),
     "medicare": ("Reconsideration", "A Qualified Independent Contractor reviews it. Use the form named in your redetermination letter."),
     "medicaid": ("State fair hearing", "A hearing officer from your state decides. Your plan's letter says how to ask."),
