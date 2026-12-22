@@ -109,7 +109,7 @@ def test_a_level_5_with_ct_iv_and_labs_makes_no_finding(v2):
 def test_a_level_5_alone_is_a_low_note_and_never_60_percent_of_the_charge(v2):
     finding = of(run(line("99285", amount=3000.0)), "upcoding")[0]
     assert finding["severity"] == "low" and finding["potential_savings"] == 0
-    assert "Please send the documentation that supports a level 5 visit" in finding["message"]
+    assert "Ask the hospital which records support it" in finding["message"]
 
 
 def test_a_level_4_alone_is_a_zero_dollar_note_and_a_level_3_is_fine(v2):
