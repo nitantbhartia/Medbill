@@ -97,7 +97,7 @@ async def prices(cpt_code: str, zip: str = "", device_id: str = Depends(mobile_a
     if cpt_code not in BY_CODE:
         raise HTTPException(404, "We don't price that yet.")
     if not re.fullmatch(r"\d{5}", zip.strip()):
-        raise HTTPException(400, "zip must be a 5-digit US ZIP code")
+        raise HTTPException(400, "Enter a 5-digit US ZIP code.")
     if not _check_tools_rate_limit(f"m-prices:{device_id}"):
         raise HTTPException(429, "Too many price checks in a short time. Try again in a few minutes.")
     return ok(cash_prices(cpt_code, zip.strip()))

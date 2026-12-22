@@ -143,7 +143,7 @@ async def scan(
     if not pages or len(pages) > config.MOBILE_SCAN_MAX_PAGES:
         raise HTTPException(400, f"Send between 1 and {config.MOBILE_SCAN_MAX_PAGES} pages.")
     if not re.fullmatch(r"\d{5}", zip_code.strip()):
-        raise HTTPException(400, "zip_code must be a 5-digit US ZIP code")
+        raise HTTPException(400, "Enter a 5-digit US ZIP code.")
     if len(eob_pages) > config.MOBILE_SCAN_MAX_PAGES:
         raise HTTPException(400, f"Send at most {config.MOBILE_SCAN_MAX_PAGES} insurance statement pages.")
     scan_id = scan_claims.valid(scan_id)

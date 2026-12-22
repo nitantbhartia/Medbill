@@ -366,7 +366,7 @@ class TestPricingConsistencyRegression:
         page = client.get("/hospitals/il/springfield/consistency-hospital-a-springfield/")
         assert page.status_code == 200
         assert "70551" in page.text
-        assert "$2000.00" in page.text
+        assert "$2,000.00" in page.text
 
 
 def test_scan_says_reading_is_unavailable_when_the_reader_has_no_key(monkeypatch):

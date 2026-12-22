@@ -98,10 +98,13 @@ il/chicago/louis-a-weiss-memorial-hospital-chicago,closed,,,,,,,2025-08-08,,http
 il/chicago/presence-resurrection-medical-center-dialysis-chicago,same,il/chicago/amita-health-resurrection-medical-center-chicago,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
 il/crystal-lake/mercyhealth-hospital-physician-clinic-crystal-la-crystal-lake,fix,,Mercyhealth Hospital and Physician Clinic-Crystal Lake,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 il/oak-park/west-suburban-medical-center-oak-park,hide,,,,,,,,,https://www.wbez.org/health-medicine/2026/09/18/west-suburban-weiss-sold-insight-health-systems,Closed; the exact day isn't published
+il/olympia-fields/franciscan-health-olympia-fields-olympia-fields,fix,,,20201 South Crawford Avenue,,(708) 747-4000,,,,https://directory.franciscanhealth.org/,
 in/bedford/ascension-st-vincent-dunn-bedford,closed,,,,,,,2022-12-16,Hospital care ended. Behavioral health care is still offered there.,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system,
 in/bloomington/cmh-regional-health-system-wilmington,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1548275134,Listed at another business's address
+in/carmel/franciscan-health-carmel-carmel,fix,,,12188-B North Meridian Street,,(317) 705-4500,,,,https://www.franciscanhealth.org/locations,
 in/fishers/iu-health-saxony-hospital-fishers,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1477846145,Listed at another business's address
 in/ft-wayne/the-orthopaedic-hospital-of-lutheran-health-networ-ft-wayne,fix,,The Orthopaedic Hospital of Lutheran Health Network,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
+in/hammond/franciscan-health-hammond-hammond,closed,,,5454 Hohman Avenue,,,,2022-12-31,,https://www.wfyi.org/health/2022-12-20/franciscan-health-winding-down-operations-at-hammond-emergency-room,
 in/hartford-city/iu-health-blackford-hospital-hartford-city,closed,,,,,,,2023-10-01,It is no longer a hospital. Primary care and outpatient care are still offered there.,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/provider-of-services-file-quality-improvement-and-evaluation-system,
 in/hobart/saint-mary-s-regional-health-system-russellville,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1558463745,Address of another hospital
 in/north-vernon/ascension-medical-group-st-vincent-north-vernon,same,in/north-vernon/ascension-st-vincent-jennings-north-vernon,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
@@ -159,7 +162,12 @@ mi/sturgis/sturgis-hospital-sturgis,closed,,,,,,,2026-06-19,,https://sturgishosp
 mi/tawas-city/ascension-st-joseph-hospital-tawas-city,same,mi/tawas-city/tawas-st-joseph-hospital-tawas-city,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
 mi/troy/beaumont-ashn-llc-troy,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1811461734,Listed at another business's address
 mn/duluth/essentia-health-duluth-miller-dwan-building-duluth,same,mn/duluth/essentia-health-duluth-duluth,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
+mn/faribault/district-one-hospital-faribault,fix,,Faribault Medical Center,200 State Avenue,55021,(507) 334-6451,,,,https://www.allinahealth.org/locations,
+mn/fridley/mercy-hospital-unity-campus-fridley,fix,,,550 Osborne Road,55432,(763) 236-5000,,,,https://www.allinahealth.org/locations,
+mn/hastings/regina-hospital-hastings,fix,,"United Hospital, Hastings Regina Campus",1175 Nininger Road,55033,(651) 404-1000,,,,https://www.allinahealth.org/locations,
+mn/minneapolis/phillips-eye-institute-a-campus-of-abbott-northwestern-hospital-minneapolis,fix,,,2215 Park Avenue,55404,(612) 775-8861,,,,https://www.allinahealth.org/,
 mn/plymouth/abbott-northwestern-westhealth-plymouth,fix,,,,,-,,,,https://npiregistry.cms.hhs.gov/,
+mn/shakopee/st-francis-regional-medical-center-urgent-care-shakopee,hide,,,,,,,,,https://www.allinahealth.org/,"An urgent care clinic, not a hospital"
 mo/fort-leonard-wood/general-leonard-wood-ach-ft-leonard-wood-fort-leonard-wood,fix,,General Leonard Wood ACH (Fort Leonard Wood),,,,,,,,
 mo/lees-summit/lee-s-summit-medical-center-lee-s-summit,fix,,,2100 SE Blue Parkway,64063,(816) 282-5000,,,,https://www.hcamidwest.com/locations/lees-summit-medical-center,
 ms/charleston/tallahatchie-general-hospital-cah-charleston,fix,,Tallahatchie General Hospital-CAH,,,,,,,,
@@ -256,6 +264,7 @@ sd/winner/winner-regional-healthcare-center-cah-winner,fix,,Winner Regional Heal
 tn/gallatin/highpoint-health-sumner-with-ascension-saint-thoma-gallatin,fix,,Highpoint Health - Sumner With Ascension Saint Thomas,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 tn/hartsville/highpoint-health-trousdale-with-ascension-saint-hartsville,fix,,Highpoint Health - Trousdale With Ascension Saint Thomas,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 tn/lawrenceburg/southern-tennessee-regional-health-system-lawrence-lawrenceburg,fix,,Southern Tennessee Regional Health System Lawrenceburg,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
+tn/memphis/st-jude-children-s-research-hospital-memphis,fix,,,262 Danny Thomas Place,,,,,,https://www.stjude.org/,
 tn/nashville/saint-thomas-surgery-center-midtown-nashville,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1649287269,Listed at another business's address
 tx/arlington/baylor-scott-and-white-orthopedic-and-spine-hospi-arlington,fix,,Baylor Scott & White Orthopedic and Spine Hospital,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 tx/brenham/baylor-scott-white-hospital-brenham-brenham,fix,,,,,,Critical Access Hospitals,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,

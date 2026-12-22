@@ -101,3 +101,12 @@ def test_an_out_of_date_code_says_so():
     import price_list
     from procedure_names import NAMES
     assert price_list.RETIRED_CODES <= set(NAMES)
+
+
+def test_a_hospital_with_a_mail_only_zip_gets_a_place_on_the_map(rows):
+    with get_db() as db:
+        db.execute("UPDATE hospitals SET lat = NULL, lon = NULL WHERE facility_id = 'ZZZZZ4'")
+        db.execute("UPDATE hospitals SET lat = 41.5, lon = -81.7 WHERE facility_id = 'ZZZZZ0'")
+    hc.apply()
+    with get_db() as db:
+        assert db.execute("SELECT lat IS NOT NULL FROM hospitals WHERE facility_id = 'ZZZZZ4'").fetchone()[0]

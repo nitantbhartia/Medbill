@@ -18,6 +18,8 @@ FILE = os.path.join(config.PUBLISHED_DATA_DIR, "hospital_corrections.csv")
 # listing against CMS and the NPI registry. `action`: fix, closed, same (another page is this hospital) or hide (not a hospital).
 PAGE_FILE = os.path.join(config.PUBLISHED_DATA_DIR, "hospital_page_fixes.csv")
 ADDED_FILE = os.path.join(config.PUBLISHED_DATA_DIR, "hospitals_added.csv")
+# Exact points from the Census geocoder for hospitals whose own ZIP code is only for mail, so the ZIP map has no place for it.
+POINTS_FILE = os.path.join(config.PUBLISHED_DATA_DIR, "hospital_map_points.csv")
 DUMMY_PHONE_ENDING = "0000000"
 _page_rows: dict = {"at": 0.0, "rows": {}}
 
@@ -66,6 +68,18 @@ def _place(db, facility_id: str, zip_code: str) -> None:
     db.execute("UPDATE hospitals SET lat = z.lat, lon = z.lon FROM zip_latlon z WHERE z.zip = ? AND hospitals.facility_id = ?", (zip_code, facility_id))
 
 
+def _place_unmapped(db) -> int:
+    """A hospital without a point never shows as "near you". Use its exact one, or the middle of its city's other hospitals."""
+    points = {row["page"]: row for row in _rows(POINTS_FILE)}
+    placed = 0
+    for row in db.execute("SELECT facility_id, city, state, state_slug || '/' || city_slug || '/' || slug AS page FROM hospitals WHERE lat IS NULL").fetchall():
+        point = points.get(row["page"]) or db.execute(
+            "SELECT AVG(lat) AS lat, AVG(lon) AS lon FROM hospitals WHERE LOWER(city) = LOWER(?) AND state = ? AND lat IS NOT NULL", (row["city"], row["state"])).fetchone()
+        if point["lat"] is not None:
+            placed += db.execute("UPDATE hospitals SET lat = ?, lon = ? WHERE facility_id = ?", (float(point["lat"]), float(point["lon"]), row["facility_id"])).rowcount
+    return placed
+
+
 def _add_missing() -> int:
     """Hospitals in Medicare's current directory that the price data never had, the big cancer centers among them."""
     from hospital_seo import upsert_hospital_row
@@ -99,6 +113,7 @@ def _apply_pages() -> int:
                                           (*new.values(), facility_id, *new.values())).rowcount
                 if row["zip"]:
                     _place(db, facility_id, row["zip"])
+        changed += _place_unmapped(db)
         changed += db.execute("UPDATE hospitals SET phone = NULL WHERE REPLACE(REPLACE(REPLACE(phone, '-', ''), ' ', ''), ')', '') LIKE ?",
                               (f"%{DUMMY_PHONE_ENDING}",)).rowcount
     return changed

@@ -57,7 +57,7 @@ def _validated_profile(payload: dict) -> dict:
     zip_code = payload.get("zip_code")
     if zip_code is not None:
         if not ZIP_PATTERN.fullmatch(str(zip_code)):
-            raise HTTPException(400, "zip_code must be a 5-digit US ZIP code")
+            raise HTTPException(400, "Enter a 5-digit US ZIP code.")
         fields["zip_code"] = str(zip_code)
     situations = payload.get("situations")
     if situations is not None:
@@ -132,7 +132,7 @@ def _search_terms(query: str) -> list[tuple[str, ...]]:
 async def hospitals_near(zip: str = "", device_id: str = Depends(mobile_auth.device_from_request)):
     """The hospitals closest to a ZIP code, nearest first, so most people can tap theirs instead of typing it."""
     if not ZIP_PATTERN.fullmatch(zip):
-        raise HTTPException(400, "zip must be a 5-digit US ZIP code")
+        raise HTTPException(400, "Enter a 5-digit US ZIP code.")
     if not _check_rate_limit(f"m-search:{device_id}", config.MOBILE_SEARCHES_PER_HOUR):
         raise HTTPException(429, "Too many searches. Try again in a bit.")
     here = get_zip_latlon(zip)
