@@ -168,24 +168,48 @@ def _normalized_name_key(value: str) -> str:
     return re.sub(r"\s+", " ", txt).strip()
 
 
-# Names on file are often in capitals. str.title() turns them into "Children'S" and "Uc San Diego", so these are fixed.
-NAME_ACRONYMS = {"Uc": "UC", "Ucla": "UCLA", "Ucsf": "UCSF", "Ucsd": "UCSD", "Uci": "UCI", "Usc": "USC", "Nyu": "NYU",
-                 "Va": "VA", "Upmc": "UPMC", "Ssm": "SSM", "Hca": "HCA", "Osf": "OSF", "Uab": "UAB", "Ohsu": "OHSU",
-                 "Musc": "MUSC", "Unc": "UNC", "Lsu": "LSU", "Uw": "UW", "Uva": "UVA", "Utmb": "UTMB", "Ucf": "UCF",
-                 "Chi": "CHI", "Hshs": "HSHS", "Adventhealth": "AdventHealth", "Ii": "II", "Iii": "III"}
+# Names on file are often in capitals and clipped to fit a form. str.title() turns them into "Children'S", "Uc San Diego"
+# and "Sharp Coronado Hospital And Hlthcr Ctr", so these are put back the way the hospital writes them.
+NAME_ACRONYMS = {**{word.title(): word for word in (
+    "UC UCLA UCSF UCSD UCI USC NYU VA UPMC SSM HCA OSF UAB OHSU MUSC UNC LSU UW UVA UTMB UCF CHI HSHS II III IV "
+    "ARH UT UF UH UM UP UMD UCH UNM UPHS AHMC AHN AHS LAC LIJ JFK AFB ER ECU MU NY NJ NC NH NM MN IL AR IU ACH AMC KS DC BHC").split()},
+    "Adventhealth": "AdventHealth", "Honorhealth": "HonorHealth", "Healthone": "HealthONE", "Dba": "dba"}
+# No vowel means it can't be a word, so it is initials, apart from these.
+NOT_INITIALS = {"St", "Mt", "Dr", "Jr", "Sr", "Ft", "Mrs", "Mr", "Ms", "Ctr", "Hlth", "Hlthcr", "Srvs", "Hsp", "Mdl", "Cntr", "Lv", "Th", "Tx", "Llc", "Llp", "Lp"}
+NAME_WORDS = {"Ctr": "Center", "Cntr": "Center", "Cen": "Center", "Ctrs": "Centers", "Hosp": "Hospital", "Hsp": "Hospital", "Hlth": "Health",
+              "Hlthcr": "Healthcare", "Mdl": "Medical", "Mem": "Memorial", "Reg": "Regional",
+              "Univ": "University", "Srvs": "Services", "Childrens": "Children's"}
 SMALL_WORDS = {"Of", "And", "At", "The", "For", "In", "On"}
 
 
+def _tidy_word(word: str, titled: bool) -> str:
+    if word in NAME_WORDS:
+        return NAME_WORDS[word]
+    if word in NAME_ACRONYMS:
+        return NAME_ACRONYMS[word]
+    if titled and 2 <= len(word) <= 5 and word not in NOT_INITIALS and not re.search(r"[aeiouy'\u2019]", word.lower()):
+        return word.upper()
+    if titled and re.match(r"Mc[a-z]{3}", word):
+        return "Mc" + word[2].upper() + word[3:]
+    return word
+
+
 def _tidy_words(txt: str, titled: bool) -> str:
-    txt = re.sub(r"(\w)'S\b", r"\1's", txt)  # Children'S
+    txt = re.sub(r"(\w)(['\u2019])S\b", r"\1\2s", txt)  # Children'S
+    txt = re.sub(r"\b(\d+)(St|Nd|Rd|Th)\b", lambda m: m.group(1) + m.group(2).lower(), txt)  # 88Th
+    txt = re.sub(r"\bMc (?=[A-Z][a-z]{2})", "Mc", txt)  # Mc Donough
+    txt = re.sub(r"\bMed(?= (Ctrs?|Cen|Center|Centers|Group|Campus)\b)", "Medical", txt)  # not "Addictive Med", which is medicine
+    txt = re.sub(r"\bUniv\.", "Univ", txt)
+    txt = re.sub(r"(?<![A-Za-z0-9])[A-Za-z][A-Za-z'\u2019]*", lambda m: _tidy_word(m.group(0), titled), txt)
     words = txt.split(" ")
     out = []
     for i, word in enumerate(words):
-        word = NAME_ACRONYMS.get(word, word)
         if i and word in SMALL_WORDS and words[i - 1] not in ("-", "--"):
             word = word.lower()
         out.append(word)
-    return " ".join(out)
+    txt = " ".join(out)
+    txt = re.sub(r"^.*\bdba\s+(?=\S+ \S)", "", txt)  # "Owner LLC, dba Swedish Medical Center" is known by the second name
+    return re.sub(r"\s*,\s*the$", "", txt, flags=re.I)  # "Moses H. Cone Memorial Hospital, The"
 
 
 def _display_name(name: str | None, facility_id: str | None = None) -> str:
@@ -205,7 +229,7 @@ def _display_name(name: str | None, facility_id: str | None = None) -> str:
     txt = re.sub(r"\s+", " ", txt).strip().strip(",")
     titled = txt.isupper()
     txt = _tidy_words(txt.title() if titled else txt, titled)
-    txt = re.sub(r"(?i)\s*(?:,\s*)?(llc|inc|inc\.|corp|corporation|co|company)\s*$", "", txt).strip()
+    txt = re.sub(r"(?i)\s*(?:,\s*)?(llc|llp|lp|inc|inc\.|corp|corporation|co|company)\s*$", "", txt).strip()
     txt = HOSPITAL_NAME_OVERRIDES_BY_NAME.get(_normalized_name_key(txt), txt)
     return txt
 
