@@ -1608,6 +1608,16 @@ CREATE TABLE IF NOT EXISTS inbound_mail_log (
 );
 CREATE INDEX IF NOT EXISTS idx_inbound_mail_device ON inbound_mail_log(device_id, created_at);
 
+-- What became of an emailed bill that didn't end up in My bills, so the app can say so. Never the email's words or sender.
+CREATE TABLE IF NOT EXISTS inbound_notes (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    device_id TEXT NOT NULL,
+    reason TEXT NOT NULL,
+    appeal_id INTEGER,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS idx_inbound_notes_device ON inbound_notes(device_id, created_at);
+
 -- Received emails already turned into a bill, so a repeated webhook doesn't read the same bill twice.
 CREATE TABLE IF NOT EXISTS inbound_emails_seen (
     email_id TEXT PRIMARY KEY,

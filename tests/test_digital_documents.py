@@ -134,3 +134,98 @@ def test_mobile_scan_accepts_a_text_layer_and_settings_shows_the_address(monkeyp
         assert db.execute("SELECT input_kind FROM bills ORDER BY id DESC LIMIT 1").fetchone()["input_kind"] == "pdf_text"
     address = client.get("/api/m/inbound-address", headers=headers).json()["data"]["address"]
     assert address.startswith("bills+") and client.get("/api/m/inbound-address", headers=headers).json()["data"]["address"] == address
+
+
+# ---------------------------------------------------------------- an emailed bill never vanishes without a word
+
+def _mail(monkeypatch, attachments, body=b"%PDF-bill"):
+    monkeypatch.setattr(reply_reader, "fetch_inbound_email", lambda email_id: {"sender": "x@y.z", "subject": "secret subject", "body": "", "attachments": attachments})
+    monkeypatch.setattr(reply_reader, "fetch_attachment", lambda email_id, attachment_id: body)
+
+
+def _reasons(device_id="dev1"):
+    return [note["reason"] for note in inbound_bills.notes_for(device_id)]
+
+
+def test_each_email_that_makes_no_bill_says_why(monkeypatch):
+    _stub_mail(monkeypatch)
+    address = _device()
+    _mail(monkeypatch, [])
+    assert inbound_bills.process("n1", [address]) == "no_attachment"
+    _mail(monkeypatch, [{"id": "a", "content_type": "text/html", "filename": "portal.html"}])
+    assert inbound_bills.process("n2", [address]) == "no_attachment"
+    _mail(monkeypatch, [{"id": "a", "content_type": "application/pdf"}], b"x" * (config.MAX_UPLOAD_SIZE_MB * 1024 * 1024 + 1))
+    assert inbound_bills.process("n3", [address]) == "no_attachment"
+    _mail(monkeypatch, [{"id": "a", "content_type": "application/pdf"}])
+
+    def not_a_bill(*_a, **_k):
+        raise ValueError("no charges")
+    monkeypatch.setattr(scan_pipeline, "run_scan", not_a_bill)
+    assert inbound_bills.process("n4", [address]) == "not_a_bill"
+    assert _reasons() == ["unreadable", "too_big", "wrong_file", "no_attachment"]
+    assert "secret" not in str(inbound_bills.notes_for("dev1"))
+
+
+def test_a_reader_that_breaks_and_a_full_day_are_told_too_but_only_once_a_day(monkeypatch):
+    import pytest
+    _stub_mail(monkeypatch)
+    address = _device()
+
+    def broken(*_a, **_k):
+        raise RuntimeError("reader down")
+    monkeypatch.setattr(scan_pipeline, "run_scan", broken)
+    with pytest.raises(RuntimeError):
+        inbound_bills.process("b1", [address])
+    assert inbound_bills.process("b1", [address]) == "duplicate"
+    monkeypatch.setattr(config, "INBOUND_MAX_PER_DAY", 1)
+    for number in range(5):
+        assert inbound_bills.process(f"b2-{number}", [address]) == "rate_limited"
+    assert _reasons() == ["daily_limit", "failed"]
+
+
+def test_a_bill_that_worked_leaves_no_note_and_a_pdf_sent_as_a_plain_file_is_read(monkeypatch):
+    _stub_mail(monkeypatch)
+    address = _device()
+    _mail(monkeypatch, [{"id": "a", "content_type": "application/octet-stream", "filename": "Statement.PDF"}])
+    assert inbound_bills.process("ok1", [address]) == "created"
+    assert _reasons() == []
+
+
+def test_notes_belong_to_one_phone_and_can_be_closed():
+    from fastapi.testclient import TestClient
+    from main import app
+    import mobile_auth
+    client = TestClient(app)
+    mine, other = mobile_auth.register_device("1.0"), mobile_auth.register_device("1.0")
+    inbound_bills._note(mine["device_id"], "no_attachment")
+    inbound_bills._note(mine["device_id"], "in_appeals", 7)
+    me, them = ({"Authorization": f"Bearer {d['token']}"} for d in (mine, other))
+    notes = client.get("/api/m/inbound-notes", headers=me).json()["data"]["notes"]
+    assert [(n["reason"], n["appeal_id"]) for n in notes] == [("in_appeals", 7), ("no_attachment", None)] and notes[0]["received_on"]
+    assert client.get("/api/m/inbound-notes", headers=them).json()["data"]["notes"] == []
+    client.delete(f"/api/m/inbound-notes/{notes[0]['id']}", headers=them)
+    assert len(client.get("/api/m/inbound-notes", headers=me).json()["data"]["notes"]) == 2
+    client.delete(f"/api/m/inbound-notes/{notes[0]['id']}", headers=me)
+    assert _reasons(mine["device_id"]) == ["no_attachment"]
+    assert client.delete("/api/m/device", headers=me).status_code == 200
+    assert _reasons(mine["device_id"]) == []
+
+
+def test_a_changed_zip_is_the_one_emailed_bills_are_compared_with(monkeypatch):
+    from fastapi.testclient import TestClient
+    from main import app
+    import mobile_auth
+    client = TestClient(app)
+    device = mobile_auth.register_device("1.0")
+    headers = {"Authorization": f"Bearer {device['token']}"}
+    client.post("/api/m/profile", json={"zip_code": "33021", "insurance_status": "insured"}, headers=headers)
+    client.patch("/api/m/profile", json={"zip_code": "92103"}, headers=headers)
+    _stub_mail(monkeypatch)
+    seen = []
+    monkeypatch.setattr(scan_pipeline, "run_scan", lambda images, zip_code, *a, **k: seen.append(zip_code) or (999, None, None))
+    monkeypatch.setattr(inbound_bills, "grant_bill_access", lambda *a: None)
+    monkeypatch.setattr(inbound_bills.mobile_accounts, "share_bill_with_account", lambda *a: None)
+    inbound_bills.process("z1", [inbound_bills.address_for(device["device_id"])])
+    assert seen == ["92103"]
+    with get_db() as db:
+        assert db.execute("SELECT insurance_status FROM mobile_devices WHERE device_id = ?", (device["device_id"],)).fetchone()[0] == "insured"

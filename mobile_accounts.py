@@ -186,7 +186,7 @@ def forget_device(device_id: str) -> None:
     import billing_directory
     billing_directory.forget_reporter(device_id)
     with get_db() as db:
-        for table in ("mobile_events", "hold_calls", "phone_verifications", "inbound_mail_log", "hold_call_credits", "mail_credits",
+        for table in ("mobile_events", "hold_calls", "phone_verifications", "inbound_mail_log", "inbound_notes", "hold_call_credits", "mail_credits",
                       "mobile_entitlements", "mobile_devices"):
             db.execute(f"DELETE FROM {table} WHERE device_id = ?", (device_id,))
 

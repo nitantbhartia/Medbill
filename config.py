@@ -715,6 +715,7 @@ EOB_OBSERVATION_CONFIDENCE_TEXT = 1.0
 
 # B14.8: digital documents first
 INBOUND_MAX_PER_DAY = 20
+INBOUND_NOTE_DAYS = 14  # how long the app says what became of an emailed bill
 INBOUND_DOMAIN = "billkarma.app"
 MAX_TEXT_LAYER_CHARS = 60000
 TEXT_LAYER_FIX_MAX_DIGIT_DIFFS = 2

@@ -8,6 +8,7 @@ import re
 from fastapi import APIRouter, Depends, HTTPException, Request
 
 import config
+import inbound_bills
 import mail_orders
 import mobile_accounts
 import mobile_auth
@@ -77,6 +78,18 @@ async def save_profile(payload: dict, device_id: str = Depends(mobile_auth.devic
         with get_db() as db:
             db.execute(f"UPDATE mobile_devices SET {assignments} WHERE device_id = ?", (*fields.values(), device_id))
     return ok({"saved": True})
+
+
+@router.get("/inbound-notes")
+async def inbound_notes(device_id: str = Depends(mobile_auth.device_from_request)):
+    """Emails to the private address that didn't become a bill, and why."""
+    return ok({"notes": inbound_bills.notes_for(device_id)})
+
+
+@router.delete("/inbound-notes/{note_id}")
+async def dismiss_inbound_note(note_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
+    inbound_bills.dismiss_note(device_id, note_id)
+    return ok({"ok": True})
 
 
 @router.post("/events")
