@@ -329,7 +329,9 @@ DENIAL_WIDGET_HEIGHT = {"regular": 360, "compact": 250}
 PARTNER_CONTACT_EMAIL = os.getenv("PARTNER_CONTACT_EMAIL", "support@billkarma.app")
 
 # Hospital x procedure pages
-HOSPITAL_PROCEDURE_SITEMAP_MAX = 40000  # sitemap files allow 50,000 URLs
+# 0 keeps these pages out of the sitemap: 40,000 near-alike pages on a young site kept Google from reading the good ones.
+# They stay open and linked from each hospital. Raise it once Google reads the rest.
+HOSPITAL_PROCEDURE_SITEMAP_MAX = 0
 HOSPITAL_PROCEDURE_ALTERNATIVES = 5
 HOSPITAL_PROCEDURE_MIN_HOSPITALS = 30  # codes priced by fewer hospitals are noindex and left out of the sitemap
 

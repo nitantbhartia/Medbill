@@ -74,3 +74,11 @@ def test_results_page_explains_in_spanish_that_the_letter_is_english(monkeypatch
 def test_landing_character_is_decoration_only():
     text = _home()
     assert text.count('class="bk-buddy"') == 1 and '<svg class="bk-buddy" width="104" height="110" viewBox="30 40 170 180" aria-hidden="true"' in text
+
+
+def test_landing_links_to_help_that_exists():
+    section = client.get("/").text.split('id="help"')[1].split("</section>")[0]
+    links = re.findall(r'href="([^"]+)"', section)
+    assert len(links) == 9
+    for link in links:
+        assert client.get(link, follow_redirects=False).status_code == 200, link
