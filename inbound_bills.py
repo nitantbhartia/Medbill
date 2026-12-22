@@ -7,6 +7,7 @@ import secrets
 from fastapi import HTTPException
 
 import config
+import contributors
 import mobile_accounts
 import reply_reader
 import scan_limits
@@ -63,7 +64,7 @@ def process(email_id: str, to_addresses: list[str]) -> str:
         log.warning("Dropped inbound email %s: device is over %d bills a day", email_id, config.INBOUND_MAX_PER_DAY)
         return "rate_limited"
     try:
-        scan_limits.count_extra_read()
+        scan_limits.count_extra_read(paid=contributors.has_paid(device["device_id"]))
     except HTTPException:
         log.warning("Dropped inbound email %s: the site-wide scan ceiling is reached", email_id)
         return "rate_limited"

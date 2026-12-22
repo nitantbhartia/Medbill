@@ -173,8 +173,8 @@ def appeal_deadline(plan_type: str, letter_date: date | None, printed: date | No
     why = {
         "employer": f"{days} days from your letter, under federal rules for job-based plans.",
         "individual": f"{days} days from your letter, under federal rules for marketplace and individual plans.",
-        "medicare_advantage": f"{days} days from your letter, under Medicare's rules.",
-        "medicare": f"{days} days from your Medicare Summary Notice.",
+        "medicare_advantage": f"{days} days from your letter, under Medicare's rules. Your plan must have it by then, so fax it or mail it a week early.",
+        "medicare": f"{days} days from your Medicare Summary Notice. Medicare must have it by then, so mail it a week early.",
         "medicaid": f"{days} days from your letter, under federal Medicaid rules. Your state may allow longer.",
         "unknown": f"{days} days from your letter, the shortest common deadline, because we don't know your plan type.",
     }[plan_type if plan_type in FILING_DAYS else "unknown"]

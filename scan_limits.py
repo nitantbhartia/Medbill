@@ -30,7 +30,7 @@ def _count(db, key: str) -> int:
 
 def _total_limit(paid: bool) -> int:
     """Free visitors can use most of the day's reads. The rest is kept for people who have paid."""
-    return config.SCAN_DAILY_LIMIT_TOTAL if paid else int(config.SCAN_DAILY_LIMIT_TOTAL * config.SCAN_FREE_SHARE)
+    return config.SCAN_DAILY_LIMIT_TOTAL if paid else max(1, int(config.SCAN_DAILY_LIMIT_TOTAL * config.SCAN_FREE_SHARE))
 
 
 def check_and_count(visitor_key: str, address_key: str, visitor_limit: int, address_limit: int, paid: bool = False) -> None:
