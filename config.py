@@ -701,6 +701,8 @@ HCAI_CHARGEMASTER_PAGE = "https://hcai.ca.gov/data-and-reports/cost-transparency
 HCAI_NAME_MATCH_MIN = 0.8
 HOSPITAL_MATCH_MIN = 0.6  # a bill's provider name against hospitals in the same state
 HOSPITAL_MATCH_MIN_NO_STATE = 0.85  # anywhere in the country
+HOSPITAL_MATCH_FAR_MILES = 60  # beyond this from the patient's ZIP, only a nearly exact name counts
+HOSPITAL_MATCH_FAR_MIN = 0.93
 SCANS_AT_ONCE = 6  # bill reads running side by side; the rest wait their turn
 AI_READ_TIMEOUT_SECONDS = 120
 
