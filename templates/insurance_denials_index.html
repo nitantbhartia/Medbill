@@ -23,13 +23,13 @@
     {% set top_rate = pages | map(attribute="denial_rate") | max if pages else 1 %}
     <div class="bk-table-box">
         <table class="bk-table bk-denials-table">
-            <thead><tr><th scope="col">Insurer</th><th scope="col">States</th><th scope="col" class="bk-num">In-network claims</th><th scope="col" class="bk-num">Denied</th></tr></thead>
+            <thead><tr><th scope="col">Insurer</th><th scope="col" class="bk-phone-hide">States</th><th scope="col" class="bk-num bk-phone-hide">In-network claims</th><th scope="col" class="bk-num">Denied</th></tr></thead>
             <tbody>
                 {% for item in pages %}
                 <tr>
                     <td class="bk-wide"><a href="/insurance-denials/{{ item.slug }}/">{{ item.insurer }}</a></td>
-                    <td class="bk-denials-states">{{ item.states | map(attribute="state") | unique | join(", ") }}</td>
-                    <td class="bk-num">{{ "{:,}".format(item.claims) }}</td>
+                    <td class="bk-denials-states bk-phone-hide">{{ item.states | map(attribute="state") | unique | join(", ") }}</td>
+                    <td class="bk-num bk-phone-hide">{{ "{:,}".format(item.claims) }}</td>
                     <td class="bk-num"><span class="bk-rate-cell"><span class="bk-rate-track" aria-hidden="true"><span style="width: {{ (item.denial_rate / top_rate * 100) | round(1) }}%"></span></span><span class="bk-rate">{{ "%.1f"|format(item.denial_rate * 100) }}%</span></span></td>
                 </tr>
                 {% endfor %}

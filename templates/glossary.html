@@ -64,9 +64,9 @@
             {% for t in terms %}
             <div class="gl-term bg-white border border-gray-200 rounded-xl p-5 hover:border-accent-200 transition" id="{{ t.slug }}" data-search="{{ t.term | lower }} {{ t.definition | striptags | lower }}">
                 <h3 class="font-bold text-gray-900 text-base mb-2">{{ t.term }}</h3>
-                <p class="text-sm text-gray-700 leading-relaxed">{{ t.definition }}</p>
+                <p class="text-sm text-gray-700 leading-relaxed">{{ t.definition | safe }}</p>
                 {% if t.cta_url %}
-                <a href="{{ t.cta_url }}" class="inline-block mt-3 text-sm font-semibold text-accent-500 hover:underline">{{ t.cta_label }}</a>
+                <a href="{{ free_page(t.cta_url) }}" class="inline-block mt-3 text-sm font-semibold text-accent-500 hover:underline">{{ t.cta_label | safe }}</a>
                 {% endif %}
             </div>
             {% endfor %}

@@ -1,5 +1,7 @@
 {% extends "base.html" %}
+{% block title %}{{ og_title }}{% endblock %}
 {% block head %}
+<meta name="description" content="{{ meta_description }}">
 <style>
 .map-hero {
   background: linear-gradient(135deg, #0F172A 0%, #1E3A5F 60%, #0D4F3C 100%);
@@ -103,14 +105,14 @@
 .method { color: #3B4658; font-size: .92rem; line-height: 1.6; max-width: 720px; margin-bottom: 24px; }
 .method h3 { font-size: 1rem; font-weight: 800; color: #0E1726; margin: 20px 0 6px; }
 .method li { margin: 4px 0; }
-.sc-name { font-size: .86rem; font-weight: 700; color: #0E1726; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sc-name { font-size: .86rem; font-weight: 700; color: #0E1726; overflow-wrap: break-word; }
 .sc-score { font-size: .76rem; color: #5B6676; }
 
 .cta-box {
   background: linear-gradient(135deg, #0E1726, #2B3648); color: #fff;
   border-radius: 16px; padding: 28px 32px; margin: 32px 0; text-align: center;
 }
-.cta-box h3 { margin: 0 0 8px; font-size: 1.3rem; }
+.cta-box :is(h2, h3) { margin: 0 0 8px; font-size: 1.3rem; color: #fff; }
 .cta-box p { margin: 0 0 16px; opacity: .9; font-size: .95rem; }
 .cta-btn { background: #fff; color: #0E1726; font-weight: 700; padding: 12px 28px; border-radius: 10px; text-decoration: none; display: inline-block; }
 .map-loading { text-align: center; padding: 80px 0; color: #9CA3AF; }
@@ -121,7 +123,10 @@
   .map-hero h1 { font-size: 1.5rem; }
   .hero-stats { gap: 20px; }
   .hero-stat .val { font-size: 1.5rem; }
-  .score-grid { grid-template-columns: repeat(2, 1fr); }
+  .score-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .score-card { padding: 12px 10px; gap: 8px; }
+  .sc-grade { width: 30px; height: 30px; }
+  .sc-name { font-size: .8rem; }
 }
 </style>
 {% endblock %}
@@ -193,7 +198,7 @@
   <div class="cta-box">
     <h3>Know your rights. Fight your bill.</h3>
     <p>BillKarma analyzes your hospital bill, identifies overcharges, and helps you dispute or negotiate — for free.</p>
-    <a href="/fight-debt" class="cta-btn">Check My Bill Now</a>
+    <a href="/scan" class="cta-btn">Check My Bill Now</a>
   </div>
 
   <div class="section-title">How we grade states</div>

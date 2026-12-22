@@ -20,16 +20,16 @@
     <div class="bk-table-box">
         <table class="bk-table">
             <thead>
-                <tr><th>#</th><th>Hospital</th><th>City</th><th>Prices vs Medicare</th><th>Grade</th></tr>
+                <tr><th scope="col" class="bk-rank">#</th><th scope="col">Hospital</th><th scope="col" class="bk-num">Prices vs Medicare</th><th scope="col">Grade</th><th scope="col">City</th></tr>
             </thead>
             <tbody>
                 {% for h in r.most_expensive %}
                 <tr>
-                    <td class="bk-mono">{{ h.rank }}</td>
+                    <td class="bk-mono bk-rank">{{ h.rank }}</td>
                     <td><a href="/hospitals/{{ h.state_slug }}/{{ h.city_slug }}/{{ h.slug }}/">{{ h.name }}</a></td>
-                    <td>{{ h.city }}</td>
-                    <td class="bk-mono">{{ "%.1f"|format(h.markup) }}x</td>
+                    <td class="bk-num">{{ "%.1f"|format(h.markup) }}x</td>
                     <td class="bk-mono">{{ h.grade or "&ndash;"|safe }}</td>
+                    <td>{{ h.city }}</td>
                 </tr>
                 {% endfor %}
             </tbody>
@@ -41,16 +41,16 @@
     <div class="bk-table-box">
         <table class="bk-table">
             <thead>
-                <tr><th>#</th><th>Hospital</th><th>City</th><th>Prices vs Medicare</th><th>Grade</th></tr>
+                <tr><th scope="col" class="bk-rank">#</th><th scope="col">Hospital</th><th scope="col" class="bk-num">Prices vs Medicare</th><th scope="col">Grade</th><th scope="col">City</th></tr>
             </thead>
             <tbody>
                 {% for h in r.least_expensive %}
                 <tr>
-                    <td class="bk-mono">{{ h.rank }}</td>
+                    <td class="bk-mono bk-rank">{{ h.rank }}</td>
                     <td><a href="/hospitals/{{ h.state_slug }}/{{ h.city_slug }}/{{ h.slug }}/">{{ h.name }}</a></td>
-                    <td>{{ h.city }}</td>
-                    <td class="bk-mono">{{ "%.1f"|format(h.markup) }}x</td>
+                    <td class="bk-num">{{ "%.1f"|format(h.markup) }}x</td>
                     <td class="bk-mono">{{ h.grade or "&ndash;"|safe }}</td>
+                    <td>{{ h.city }}</td>
                 </tr>
                 {% endfor %}
             </tbody>

@@ -50,7 +50,7 @@
     {% if data.alternatives %}
     <section style="margin-top: 48px">
         <h2 class="bk-h2">Lower charges in {{ h.state }}</h2>
-        <ul>
+        <ul style="margin: 12px 0 0; display: grid; gap: 10px">
             {% for a in data.alternatives %}
             <li><a href="/hospitals/{{ a.state_slug }}/{{ a.city_slug }}/{{ a.slug }}/{{ p.cpt_code }}/">{{ a.name }}</a>, {{ a.city }}: ${{ "{:,.0f}".format(a.gross_charge) }}</li>
             {% endfor %}
@@ -60,10 +60,11 @@
 
     <section style="margin-top: 48px">
         <h2 class="bk-h2">Common questions</h2>
+        <dl class="bk-qa" style="margin-top: 16px">
         {% for question, answer in data.faq %}
-        <h3>{{ question }}</h3>
-        <p>{{ answer }}</p>
+            <div><dt>{{ question }}</dt><dd>{{ answer }}</dd></div>
         {% endfor %}
+        </dl>
     </section>
 </div>
 {% endblock %}

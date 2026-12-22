@@ -31,7 +31,7 @@
                         <td class="bk-num">{{ spread(row.gross, row.gross_high) }}</td>
                         <td class="bk-num">{{ money(row.cash) }}</td>
                         {% if price_list.has_insurers %}<td class="bk-num">{{ spread(row.insurer_low, row.insurer_high) }}</td>{% endif %}
-                        <td>{% if row.compare %}{% if row.compare.kind == "above" %}<span class="bk-mark">{{ row.compare.text }}</span>{% else %}{{ row.compare.text }}{% endif %}{% else %}—{% endif %}</td>
+                        <td style="white-space: nowrap">{% if row.compare %}{% if row.compare.kind == "above" %}<span class="bk-mark">{{ row.compare.text }}</span>{% else %}{{ row.compare.text }}{% endif %}{% else %}—{% endif %}</td>
                     </tr>
                     {% endfor %}
                 </tbody>
