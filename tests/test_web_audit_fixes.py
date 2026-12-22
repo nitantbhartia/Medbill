@@ -13,6 +13,7 @@ import guides
 import hospital_seo
 import price_list
 import quiz
+import savings_estimator
 import seo_markup
 import slim_launch
 import tools_engine
@@ -204,6 +205,15 @@ def test_the_quiz_sells_nothing_that_is_hidden(slim):
     assert plan["actions"] and not [a for a in plan["actions"] if slim_launch.hidden_kind(a["url"].split("?")[0]) or a["price"] == "$9"]
     hidden = {"url": "/settle-debt", "button": "Generate Settlement Offer", "price": "$9"}
     assert slim_launch.free_action(hidden)["price"] == "Free" and slim_launch.free_action(hidden)["url"].startswith("/tools/")
+
+
+def test_the_savings_estimate_works_and_suggests_only_open_pages(slim):
+    hospital("451070", "Austin", "TX", (30.27, -97.74), name="Kindly Hospital", ownership="Voluntary non-profit - Private")
+    estimate = savings_estimator.estimate_savings(4500, "Kindly Hospital", insurance_status="uninsured", income=20000, household_size=3)
+    assert estimate["charity_care"]["eligible"]
+    urls = [action["url"] for action in estimate["actions"]]
+    assert "/tools/hospital-financial-assistance-calculator/" in urls
+    assert not [url for url in urls if slim_launch.hidden_kind(url.split("?")[0])]
 
 
 # ── Guides ──

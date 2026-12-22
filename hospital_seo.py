@@ -10,7 +10,7 @@ import sqlite3
 import time
 from collections import defaultdict
 
-from config import APP_URL, ENABLE_FREE_MAPS, GRADED_LETTERS, SEO_META_MAX_CHARS, SEO_TITLE_MAX_CHARS
+from config import APP_URL, ENABLE_FREE_MAPS, GRADED_LETTERS, RANKING_MIN_PROCEDURES, SEO_META_MAX_CHARS, SEO_TITLE_MAX_CHARS
 import price_screen
 from db import get_db
 
@@ -1717,7 +1717,7 @@ def recompute_billing_metrics(only_facility_ids: set[str] | None = None) -> int:
             ).fetchall()
         }
         upserted = 0
-        min_points = config.RANKING_MIN_PROCEDURES
+        min_points = RANKING_MIN_PROCEDURES
 
         for f in facilities:
             tf = transparency.get(f["facility_id"])

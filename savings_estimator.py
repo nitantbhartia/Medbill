@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from db import get_db
 from debt_fighter import get_fpl
+from slim_launch import free_action
 
 
 def estimate_savings(
