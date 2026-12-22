@@ -121,7 +121,7 @@ def group_findings_by_charge(findings: list[dict], amount_owed: float | None = N
             "say_back": (reply_for(details.get("innocent_reason")) or {}).get("say_back"),
         })
 
-    rows = sorted(charges.values(), key=lambda c: (-_SEVERITY_RANK[c["severity"]], -c["savings"]))
+    rows = sorted(charges.values(), key=lambda c: (c["not_checked"], -_SEVERITY_RANK[c["severity"]], -c["savings"]))
     for row in rows:
         row["reasons"].sort(key=lambda r: (
             -_SEVERITY_RANK.get(r["severity"], 0),

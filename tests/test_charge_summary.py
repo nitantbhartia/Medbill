@@ -1,5 +1,5 @@
 from analyzer import analyze_bill, get_bill_results, save_bill_and_findings
-from charge_summary import group_findings_by_charge
+from charge_summary import _line_item, group_findings_by_charge
 from tests.conftest import SAMPLE_BILL, SAMPLE_BILL_WITH_DUPLICATES
 
 
@@ -54,3 +54,15 @@ def test_flagged_charges_carry_a_spanish_reason():
 
     assert set(REASON_LABELS_ES) == set(REASON_LABELS)
     assert all(label.strip() for label in REASON_LABELS_ES.values())
+
+
+def test_a_line_nobody_confirmed_comes_last_and_is_not_shown_as_firm_evidence():
+    from mobile_view import free_charge, locked_kinds
+    results = _results(SAMPLE_BILL_WITH_DUPLICATES)
+    first = group_findings_by_charge(results["findings"], None)["charges"][0]
+    for finding in results["findings"]:
+        if finding["id"] in first["finding_ids"]:
+            _line_item(finding)["needs_confirm"] = 1
+    summary = group_findings_by_charge(results["findings"], None)
+    assert summary["charges"][-1]["not_checked"] and summary["charges"][-1]["code"] == first["code"]
+    assert locked_kinds(results, free_charge(results))[-1] == "check"

@@ -53,7 +53,8 @@ def locked_kinds(results: dict, free: dict | None) -> list[str]:
         if (charge["code"], charge["description"]) == free_key:
             continue
         basis = charge["reasons"][0]["basis"] if charge["reasons"] else None
-        kinds.append(basis["kind"] if basis else "check")
+        # A line we couldn't read clearly isn't evidence yet, and the report doesn't call it strong either.
+        kinds.append(basis["kind"] if basis and not charge["not_checked"] else "check")
     return kinds
 
 

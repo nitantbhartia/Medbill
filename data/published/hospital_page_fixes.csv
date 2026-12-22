@@ -1,5 +1,5 @@
 page,action,same_as,name,address,zip,phone,hospital_type,closed_on,closed_note,source_url,note
-ak/fort-wainwright/bassett-ach-ft-wainwright-fort-wainwright,fix,,Bassett ACH (Fort Wainwright),,,,,,,,
+ak/fort-wainwright/bassett-ach-ft-wainwright-fort-wainwright,fix,,Bassett Army Community Hospital (Fort Wainwright),,,,,,,,
 ak/soldotna/central-peninsula-general-hospital-soldotna,fix,,,,,(907) 714-4404,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
 al/frisco-city/medical-city-frisco-dallas,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1982024402,Listed at another business's address
 al/haleyville/lakeland-community-hospital-haleyville,fix,,,,,,Critical Access Hospitals,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
@@ -11,7 +11,8 @@ ar/hot-springs/levi-hospital-hot-springs,closed,,,,,,,2025-08-01,,https://talkbu
 ar/stuttgart/baptist-health-medical-center-stuttgart-stuttgart,fix,,,,,,Critical Access Hospitals,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
 ca/berkeley/alta-bates-summit-medical-center-alta-bates-camp-berkeley,fix,,Alta Bates Summit Medical Center-Alta Bates Campus,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 ca/berkeley/alta-bates-summit-medical-center-summit-campus-oakland-1922140771,same,ca/oakland/alta-bates-summit-medical-center-oakland,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1922140771,Listed at another business's address
-ca/fort-irwin/weed-ach-ft-irwin-fort-irwin,fix,,Weed ACH (Fort Irwin),,,,,,,,
+ca/camp-pendleton/nh-camp-pendleton-camp-pendleton,fix,,Naval Hospital Camp Pendleton,,,,,,,,
+ca/fort-irwin/weed-ach-ft-irwin-fort-irwin,fix,,Weed Army Community Hospital (Fort Irwin),,,,,,,,
 ca/irvine/irvine-medical-center-irvine,fix,,Kaiser Permanente Irvine Medical Center,6640 Alton Parkway,92618,(833) 574-2273,,,,https://healthy.kaiserpermanente.org/southern-california/facilities/orange-county-irvine-medical-center-100619,
 ca/la-mesa/alvarado-parkway-institute-behavioral-health-syste-la-mesa,fix,,Alvarado Parkway Institute Behavioral Health System,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 ca/madera/madera-community-hospital-madera,fix,,,,,(559) 675-5555,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
@@ -20,17 +21,19 @@ ca/modesto/stanislaus-surgical-hospital-modesto,closed,,,,,,,2024-09-15,,https:/
 ca/oakland/oakland-medical-center-oakland,fix,,Kaiser Permanente Oakland Medical Center,280 W MacArthur Boulevard,94611,(510) 752-1000,,,,https://healthy.kaiserpermanente.org/northern-california/facilities/oakland-medical-center-100344,
 ca/oakland/richmond-medical-center-richmond,same,ca/oakland/oakland-medical-center-oakland,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1427123132,Listed at another business's address
 ca/roseville/rose-medical-center-denver,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1326383704,Listed at another business's address
+ca/san-diego/nmc-san-diego-san-diego,fix,,Naval Medical Center San Diego,,,,,,,,
 ca/san-francisco/california-pacific-medical-center-mission-bernal-san-francisco,fix,,California Pacific Medical Center-Mission Bernal Campus,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 ca/san-francisco/kaiser-foundation-hospital-san-francisco-san-francisco,fix,,Kaiser Foundation Hospital - San Francisco,,,,,,,,
 ca/san-francisco/kentfield-san-francisco-san-francisco,fix,,Kentfield San Francisco,,,,,,,,
 ca/santa-rosa/santa-rosa-medical-center-santa-rosa,same,ca/santa-rosa/kaiser-foundation-hospital-santa-rosa-santa-rosa,,,,(707) 571-4000,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
 ca/south-san-francisco/kaiser-foundation-hospital-south-san-francisco-south-san-francisco,fix,,Kaiser Foundation Hospital - South San Francisco,,,,,,,,
 ca/sylmar/mountain-view-hospital-cottonwood-heights,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1184619827,Listed at another business's address
+ca/twentynine-palms/nh-twentynine-palms-twentynine-palms,fix,,Naval Hospital Twentynine Palms,,,,,,,,
 ca/vallejo/vallejo-medical-center-vallejo,same,ca/vallejo/kaiser-foundation-hospital-and-rehab-center-vallejo,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
 ca/valley-springs/st-mark-s-hospital-salt-lake-city,same,ut/salt-lake-city/st-mark-s-hospital-salt-lake-city-460047,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1285936807,Listed at another business's address
 ca/willows/glenn-medical-center-willows,hide,,,,,,,,,https://www.shepscenter.unc.edu/programs-projects/rural/rural-hospital-closures/,Closed; the exact day isn't published
 co/denver/healthone-denver,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1023051034,Listed at another business's address
-co/fort-carson/evans-ach-ft-carson-fort-carson,fix,,Evans ACH (Fort Carson),,,,,,,,
+co/fort-carson/evans-ach-ft-carson-fort-carson,fix,,Evans Army Community Hospital (Fort Carson),,,,,,,,
 co/golden/hca-virginia-golden,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1629614904,Listed at another business's address
 ct/hartford/st-francis-hospital-medical-center-hartford,fix,,,,,(860) 714-5000,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
 dc/washington/howard-university-hospital-corp-washington,fix,,,,,(202) 865-6100,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
@@ -43,6 +46,7 @@ fl/apopka/adventist-health-system-sunbelt-inc-apopka,hide,,,,,,,,,https://npireg
 fl/celebration/adventhealth-celebration-celebration,fix,,,400 Celebration Place,34747,(407) 303-4000,,,,https://www.adventhealth.com/locations/hospitals/celebration,
 fl/daytona-beach/adventhealth-daytona-beach-tampa,same,fl/daytona-beach/adventhealth-daytona-beach-daytona-beach,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1043604226,Listed at another business's address
 fl/deltona/halifax-health-uf-health-medical-center-of-delton-deltona,fix,,Halifax Health UF Health Medical Center of Deltona,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
+fl/jacksonville/nh-jacksonville-jacksonville,fix,,Naval Hospital Jacksonville,,,,,,,,
 fl/kissimmee/adventhealth-kissimmee-tampa,fix,,,2450 North Orange Blossom Trail,34744,(407) 846-4343,,,,https://www.adventhealth.com/locations/hospitals/kissimmee,
 fl/lake-placid/adventhealth-lake-placid-tampa,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1326344516,Listed at another business's address
 fl/land-o-lakes/adventhealth-connerton-tampa,fix,,,9441 Health Center Drive,34637,(813) 903-3700,,,,https://www.adventhealth.com/locations/hospitals/connerton,
@@ -75,9 +79,12 @@ ga/augusta/wellstar-mcg-health-affiliated-with-med-col-augusta,fix,,"Wellstar MC
 ga/calhoun/adventist-health-system-georgia-inc-calhoun,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1316255359,Listed at another business's address
 ga/chatsworth/murray-medical-center-inc-chatsworth,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1285803700,Listed at another business's address
 ga/columbus/st-francis-hospital-columbus,same,ga/columbus/st-francis-hospital-emory-healthcare-columbus,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
+ga/fort-benning/martin-ach-ft-benning-fort-benning,fix,,Martin Army Community Hospital (Fort Benning),,,,,,,,
+ga/fort-gordon/dwight-eisenhower-amc-ft-gordon-fort-gordon,fix,,Dwight Eisenhower Army Medical Center (Fort Gordon),,,,,,,,
+ga/fort-stewart/winn-ach-ft-stewart-fort-stewart,fix,,Winn Army Community Hospital (Fort Stewart),,,,,,,,
 ga/macon/coliseum-health-system-macon,same,ga/macon/coliseum-medical-centers-llc-dba-macon,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
 ga/ringgold/commonspirit-memorial-hospital-north-georgia-ringgold,fix,,CommonSpirit-Memorial Hospital-North Georgia,,,,,,,,
-hi/honolulu/tripler-amc-ft-shafter-honolulu,fix,,Tripler AMC (Fort Shafter),,,,,,,,
+hi/honolulu/tripler-amc-ft-shafter-honolulu,fix,,Tripler Army Medical Center (Fort Shafter),,,,,,,,
 ia/centerville/mercyone-centerville-medical-center-centerville,fix,,MercyOne Centerville Medical Center,,,,,,,,
 ia/clinton/mercyone-clinton-medical-center-clinton,fix,,MercyOne Clinton Medical Center,,,,,,,,
 ia/des-moines/chi-health-mercy-des-moines,same,nd/valley-city/chi-mercy-health-valley-city,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1649392325,Listed at another business's address
@@ -110,13 +117,15 @@ in/hobart/saint-mary-s-regional-health-system-russellville,hide,,,,,,,,,https://
 in/north-vernon/ascension-medical-group-st-vincent-north-vernon,same,in/north-vernon/ascension-st-vincent-jennings-north-vernon,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
 in/plymouth/saint-joseph-regional-medical-center-plymouth-plymouth,fix,,Saint Joseph Regional Medical Center- Plymouth Campus,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 ks/derby/rock-regional-hospital-llc-derby,closed,,,,,,,2026-01-06,,https://about.ascension.org/news/2026/06/via-christi-finalizes-acquisition-of-former-rock-regional-hospital-facility-property-in-derby-kansas,
-ks/fort-riley/irwin-ach-ft-riley-fort-riley,fix,,Irwin ACH (Fort Riley),,,,,,,,
+ks/fort-riley/irwin-ach-ft-riley-fort-riley,fix,,Irwin Army Community Hospital (Fort Riley),,,,,,,,
 ks/lenexa/adventhealth-lenexa-tampa,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1770731853,Listed at another business's address
 ks/olathe/university-of-kansas-health-system-olathe-hospital-olathe,fix,,,,,(913) 445-4200,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
 ks/onaga/community-hospital-onaga-onaga,fix,,,,,,Critical Access Hospitals,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
 ks/shawnee/adventhealth-shawnee-mission-tampa,same,ks/shawnee-mission/adventhealth-shawnee-mission-shawnee-mission,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1942317854,Second page for the same hospital
+ky/fort-campbell/blanchfield-ach-ft-campbell-fort-campbell,fix,,Blanchfield Army Community Hospital (Fort Campbell),,,,,,,,
 ky/london/adventhealth-manchester-tampa,same,ky/manchester/adventhealthmanchester-manchester,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1477184968,Second page for the same hospital
 ky/manchester/manchester-memorial-hospital-manchester,same,ky/manchester/adventhealthmanchester-manchester,,,,,,,,https://www.adventhealth.com/locations/hospitals/manchester,Second page for the same hospital
+la/fort-johnson/bayne-jones-ach-ft-johnson-fort-johnson,fix,,Bayne-Jones Army Community Hospital (Fort Johnson),,,,,,,,
 la/shreveport/ochsner-lsu-health-shreveport-st-mary-medical-cent-shreveport,fix,,Ochsner LSU Health Shreveport - St. Mary Medical Center,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 ma/ayer/nashoba-valley-medical-center-ayer,closed,,,,,,,2024-08-31,,https://www.mass.gov/resources-for-patients-and-employees-of-carney-hospital-and-nashoba-valley-medical-center,
 ma/boston/brigham-womens-hospital-inc-boston,same,ma/boston/brigham-and-women-s-hospital-boston,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
@@ -168,7 +177,7 @@ mn/hastings/regina-hospital-hastings,fix,,"United Hospital, Hastings Regina Camp
 mn/minneapolis/phillips-eye-institute-a-campus-of-abbott-northwestern-hospital-minneapolis,fix,,,2215 Park Avenue,55404,(612) 775-8861,,,,https://www.allinahealth.org/,
 mn/plymouth/abbott-northwestern-westhealth-plymouth,fix,,,,,-,,,,https://npiregistry.cms.hhs.gov/,
 mn/shakopee/st-francis-regional-medical-center-urgent-care-shakopee,hide,,,,,,,,,https://www.allinahealth.org/,"An urgent care clinic, not a hospital"
-mo/fort-leonard-wood/general-leonard-wood-ach-ft-leonard-wood-fort-leonard-wood,fix,,General Leonard Wood ACH (Fort Leonard Wood),,,,,,,,
+mo/fort-leonard-wood/general-leonard-wood-ach-ft-leonard-wood-fort-leonard-wood,fix,,General Leonard Wood Army Community Hospital (Fort Leonard Wood),,,,,,,,
 mo/lees-summit/lee-s-summit-medical-center-lee-s-summit,fix,,,2100 SE Blue Parkway,64063,(816) 282-5000,,,,https://www.hcamidwest.com/locations/lees-summit-medical-center,
 ms/charleston/tallahatchie-general-hospital-cah-charleston,fix,,Tallahatchie General Hospital-CAH,,,,,,,,
 ms/collins/covington-county-hospital-cah-collins,fix,,Covington County Hospital CAH,,,,,,,,
@@ -183,9 +192,10 @@ mt/harlem/p-h-s-indian-hospital-ft-belknap-at-harlem-cah-harlem,fix,,P H S India
 mt/malta/phillips-county-hospital-cah-malta,fix,,Phillips County Hospital - CAH,,,,,,,,
 mt/plentywood/sheridan-memorial-hosptial-plentywood,fix,,Sheridan Memorial Hospital,,,,,,,,
 mt/terry/prairie-community-cah-terry,fix,,Prairie Community CAH,,,,,,,,
+nc/camp-lejeune/nmc-camp-lejeune-camp-lejeune,fix,,Naval Medical Center Camp Lejeune,,,,,,,,
 nc/charlotte/carolinas-medical-center-charlotte,same,nc/charlotte/carolinas-medical-center-behav-health-charlotte,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
 nc/danbury/lifebrite-community-hospital-of-stokes-danbury,fix,,LifeBrite Community Hospital of Stokes,,,,,,,,
-nc/fort-bragg/womack-amc-ft-bragg-fort-bragg,fix,,Womack AMC (Fort Bragg),,,,,,,,
+nc/fort-bragg/womack-amc-ft-bragg-fort-bragg,fix,,Womack Army Medical Center (Fort Bragg),,,,,,,,
 nc/greensboro/moses-cone-hospital-greensboro,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1942447321,Listed at another business's address
 nc/greenville/walter-b-jones-center-lakeside-psychiatric-hospita-greenville,fix,,Walter B Jones Center Lakeside Psychiatric Hospital,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 nc/reidsville/cone-health-penn-nursing-center-reidsville,hide,,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Listed at another business's address
@@ -208,6 +218,7 @@ ny/elmira/elmira-psych-center-elmira,fix,,Elmira Psychiatric Center,,,,,,,,
 ny/kingston/healthalliance-hospital-marys-avenue-campus-kingston,fix,,HealthAlliance Hospital Marys Avenue Campus,,,,,,,,
 ny/malone/the-university-of-vermont-health-network-alice-hy-malone,fix,,The University of Vermont Health Network-Alice Hyde Medical Center,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 ny/orangeburg/rockland-psych-ctr-orangeburg,fix,,Rockland Psychiatric Center,,,,,,,,
+ny/west-point/keller-ach-west-point-west-point,fix,,Keller Army Community Hospital (West Point),,,,,,,,
 oh/athens/ohiohealth-o-bleness-hospital-athens,fix,,OhioHealth O'Bleness Hospital,,,,,,,,
 oh/avon/cleveland-clinic-florida-weston-weston,same,oh/avon/cleveland-clinic-avon-hospital-avon,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1346607017,Listed at another business's address
 oh/cleveland/cleveland-clinic-children-s-hospital-for-rehab-cleveland,fix,,Cleveland Clinic Children's Hospital for Rehabilitation,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
@@ -235,6 +246,7 @@ pa/york/wellspan-york-hospital-york,fix,,WellSpan York Hospital,,,,,,,,
 pr/humacao/hospital-menonita-humacao-inc-humacao,fix,,,,,(787) 850-0505,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
 pr/san-juan/hospital-san-francisco-san-juan,fix,,Hospital San Francisco,,,,,,,,
 pr/yauco/hospital-pavia-yauco-yauco,fix,,Hospital Pavia Yauco,,,,,,,,
+sc/beaufort/nh-beaufort-beaufort,fix,,Naval Hospital Beaufort,,,,,,,,
 sc/columbia/g-werber-bryan-psych-hosp-columbia,fix,,G Werber Bryan Psychiatric Hospital,,,,,,,,
 sc/columbia/providence-health-northeast-columbia,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1215932405,Listed at another business's address
 sc/edgefield/edgefield-county-healthcare-an-affiliate-of-self-r-edgefield,fix,,Edgefield County Healthcare An Affiliate of Self Regional Healthcare,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
@@ -279,7 +291,7 @@ tx/el-paso/las-palmas-del-sol-bariatric-clinic-el-paso,hide,,,,,,,,,https://npir
 tx/el-paso/las-palmas-medical-center-a-campus-of-lpds-healthc-el-paso,fix,,Las Palmas Medical Center A Campus of Lpds Healthcare,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 tx/el-paso/william-beaumont-amg-ft-bliss-el-paso,fix,,William Beaumont AMG (Fort Bliss),,,,,,,,
 tx/forney/baylor-scott-white-emergency-center-forney-forney,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1881164937,Listed at another business's address
-tx/fort-cavazos/darnall-amc-ft-cavazos-fort-cavazos,fix,,Darnall AMC (Fort Cavazos),,,,,,,,
+tx/fort-cavazos/darnall-amc-ft-cavazos-fort-cavazos,fix,,Darnall Army Medical Center (Fort Cavazos),,,,,,,,
 tx/fort-sam-houston/brooke-army-medical-center-ft-sam-houston-fort-sam-houston,fix,,Brooke Army Medical Center (Fort Sam Houston),,,,,,,,
 tx/fort-worth/baylor-scott-and-white-all-saints-medical-center-fort-worth,fix,,Baylor Scott & White All Saints Medical Center - Fort Worth,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
 tx/fort-worth/medical-city-mental-health-and-wellness-center-fort-worth,fix,,Medical City Mental Health & Wellness Center | Alliance,,,,,,,https://data.cms.gov/provider-characteristics/hospitals-and-other-facilities/hospital-enrollments,
@@ -305,9 +317,10 @@ ut/cottonwood-heights/mountainstar-health-cottonwood-heights,hide,,,,,,,,,https:
 ut/nephi/central-valley-medical-center-cah-nephi,fix,,Central Valley Medical Center - CAH,,,,,,,,
 ut/panguitch/garfield-memorial-clinic-panguitch,same,ut/panguitch/intermountain-health-garfield-memorial-hospital-panguitch,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
 ut/salt-lake-city/medical-city-children-s-hospital-dallas,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1154508653,Listed at another business's address
+va/portsmouth/nmc-portsmouth-portsmouth,fix,,Naval Medical Center Portsmouth,,,,,,,,
 va/richmond/chippenham-hospital-richmond,fix,,,7101 Jahnke Road,23225,(804) 483-0000,,,,https://www.hcavirginia.com/locations/chippenham-hospital,
 va/springfield/hca-virginia-richmond,hide,,,,,,,,,https://npiregistry.cms.hhs.gov/provider-view/1003139775,Listed at another business's address
-wa/joint-base-lewis-mcchord/madigan-amc-ft-lewis-joint-base-lewis-mcchord,fix,,Madigan AMC (Fort Lewis),,,,,,,,
+wa/joint-base-lewis-mcchord/madigan-amc-ft-lewis-joint-base-lewis-mcchord,fix,,Madigan Army Medical Center (Fort Lewis),,,,,,,,
 wa/lacey/south-sound-behavioral-hospital-lacey,fix,,,,,,,,,https://npiregistry.cms.hhs.gov/,
 wa/ritzville/east-adams-rural-hospital-ritzville,fix,,,,,,Rural Emergency Hospital,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,
 wa/spokane/prov-sacred-hrt-med-ctr-childs-hosp-spokane,same,wa/spokane/providence-sacred-heart-medical-center-spokane,,,,,,,,https://data.cms.gov/provider-data/dataset/xubh-q36u,Second page for the same hospital
