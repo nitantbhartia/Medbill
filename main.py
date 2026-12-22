@@ -2032,12 +2032,14 @@ async def hospital_profile_page(request: Request, state_slug: str, city_slug: st
     canonical_url = f"{config.APP_URL.rstrip('/')}/hospitals/{state_slug}/{city_slug}/{canonical_slug or hospital_slug}/"
 
     seo = profile["seo"]
+    full_list = price_list.for_hospital(profile["hospital"]["facility_id"])
     return templates.TemplateResponse(
         "hospitals_detail.html",
         {
             "request": request,
             "data": profile,
-            "price_list": price_list.for_hospital(profile["hospital"]["facility_id"]),
+            "price_list": full_list,
+            "no_prices": None if full_list or profile["prices"] else price_list.without_prices(profile["hospital"]),
             "canonical_url": canonical_url,
             "og_title": seo["page_title"],
             "og_description": seo["meta_description"],

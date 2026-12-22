@@ -1,0 +1,48 @@
+{# A hospital we have no prices from: why, and what to use instead. Expects no_prices and h. #}
+{% from "_money.html" import money, spread %}
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: var(--ink-2)">
+    {% if no_prices.exempt %}
+    Hospitals run by the VA, the military, or an Indian Health program don't have to post their prices, so there is no price file to show here.
+    <a href="https://www.ecfr.gov/current/title-45/section-180.30" target="_blank" rel="noopener">The federal rule</a>.
+    Got a bill from it? Ask how the amount was worked out and whether you qualify for a waiver.
+    {% if "Veterans" in (h.ownership or "") %}<a href="/guides/veterans-medical-bill-rights/">Your rights with VA bills</a>{% endif %}
+    {% elif h.compliance_status == "Non-compliant" %}
+    This hospital has not posted a complete machine-readable price file as required by federal law.
+    <a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency/hospitals" target="_blank" rel="noopener">Report it to CMS</a>
+    {% else %}
+    We don't have prices from this hospital. Federal law requires it to post them, so ask billing where its price list is, or ask for the cash price in writing.
+    {% endif %}
+</p>
+{% if no_prices.psychiatric %}
+<p style="margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: var(--ink-2)">Psychiatric hospitals usually charge by the day. Ask for the daily rate, what it covers, and whether the doctors bill separately.</p>
+{% endif %}
+{% if no_prices.typical %}
+<h3 style="margin: 28px 0 0; font-size: 20px; font-weight: 700">What {{ no_prices.scope }} hospitals typically charge</h3>
+<p class="bk-muted" style="margin: 6px 0 0; font-size: 14px">These are other hospitals' prices, not {{ h.name }}'s. Use them to judge whether your bill looks high.</p>
+<div class="bk-table-box">
+    <table class="bk-table">
+        <thead><tr><th scope="col">Service</th><th scope="col" class="bk-num">Typical list price</th><th scope="col" class="bk-num">Middle half</th><th scope="col" class="bk-num">Typical cash price</th></tr></thead>
+        <tbody>
+            {% for row in no_prices.typical %}
+            <tr>
+                <td><a href="/prices/{{ row.code }}/">{{ row.name }}</a></td>
+                <td class="bk-num">{{ money(row.typical) }}</td>
+                <td class="bk-num">{{ spread(row.low, row.high) }}</td>
+                <td class="bk-num">{{ money(row.cash) }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endif %}
+{% if no_prices.near %}
+<h3 style="margin: 28px 0 0; font-size: 20px; font-weight: 700">Nearest hospitals with a price list</h3>
+<ul class="bk-rows">
+    {% for row in no_prices.near %}
+    <li style="padding: 14px 0">
+        <a href="/hospitals/{{ row.state_slug }}/{{ row.city_slug }}/{{ row.slug }}/#full-price-list" style="font-weight: 600">{{ row.name }}</a>
+        <span class="bk-muted" style="font-size: 14px">{{ row.city }} · {{ row.miles }} mi · {{ row.services }} services</span>
+    </li>
+    {% endfor %}
+</ul>
+{% endif %}

@@ -156,3 +156,55 @@ def test_shipped_files_are_whole():
     assert count > 400_000
     for r in read("hospital_details.csv.gz"):
         assert r["same_as"] != r["hospital"] and (not r["lat"] or (13 < float(r["lat"]) < 72 and -180 < float(r["lon"]) < 180)), r
+
+
+def _page(facility_id: str) -> str:
+    return client.get(f"/hospitals/{page_of(facility_id)}/").text
+
+
+@pytest.fixture
+def bare(lists):
+    """A hospital with no prices at all, one mile or so from the six that have a list."""
+    hospital("100070", c70551=5000)
+    with get_db() as db:
+        for table in ("hospital_prices", "hospital_procedure_prices", "procedure_prices", "billing_metrics"):
+            db.execute(f"DELETE FROM {table} WHERE facility_id IN ('100070', '100061')")
+        db.execute("UPDATE hospitals SET lat = 27.95, lon = -82.46 WHERE facility_id IN ('100061', '100062')")
+        db.execute("UPDATE hospitals SET lat = 27.96, lon = -82.46, ownership = 'Proprietary', hospital_type = 'Acute Care Hospitals' WHERE facility_id = '100070'")
+    yield "100070"
+    with get_db() as db:
+        db.execute("UPDATE hospitals SET ownership = NULL, hospital_type = NULL WHERE facility_id = '100070'")
+
+
+def test_a_hospital_with_a_price_list_never_says_it_has_none(bare):
+    text = _page("100061")
+    assert 'id="full-price-list"' in text and "Services on its price list" in text
+    for claim in ("No price data", "We don't have prices from this hospital", "haven't been able to process"):
+        assert claim not in text
+
+
+def test_a_hospital_without_prices_shows_what_others_charge_and_says_so(bare, monkeypatch):
+    monkeypatch.setattr(config, "HOMEPAGE_PRICES", {"99284": "ER visit, level 4"})
+    text = _page(bare)
+    assert "We don't have prices from this hospital" in text and "These are other hospitals' prices" in text
+    assert "What Florida hospitals typically charge" in text and "$350" in text and "Nearest hospitals with a price list" in text
+    assert f'/hospitals/{page_of("100061")}/#full-price-list' in text
+    assert "No price data" not in text
+
+
+@pytest.mark.parametrize("owner", sorted(config.PRICE_POSTING_EXEMPT_OWNERS))
+def test_a_federal_hospital_is_not_accused_of_hiding_its_prices(bare, owner):
+    with get_db() as db:
+        db.execute("UPDATE hospitals SET ownership = ? WHERE facility_id = ?", (owner, bare))
+    text = _page(bare)
+    assert "don't have to post their prices" in text and "Not required to post one" in text
+    assert "Federal law requires it to post them" not in text and "Report it to CMS" not in text
+    assert "typically charge" not in text  # a VA copay has nothing to do with another hospital's list price
+
+
+def test_a_psychiatric_hospital_is_not_shown_scan_prices(bare, monkeypatch):
+    monkeypatch.setattr(config, "HOMEPAGE_PRICES", {"99284": "ER visit, level 4"})
+    with get_db() as db:
+        db.execute("UPDATE hospitals SET hospital_type = 'Psychiatric' WHERE facility_id = ?", (bare,))
+    text = _page(bare)
+    assert "Ask for the daily rate" in text and "typically charge" not in text and "Nearest hospitals with a price list" not in text

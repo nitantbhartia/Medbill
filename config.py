@@ -740,6 +740,9 @@ PUBLISHED_DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "d
 PRICE_LIST_LOWEST_SHOWN = 10
 PRICE_LIST_NEAR_SHOWN = 15
 PRICE_LIST_RADIUS_MILES = 60
+PRICE_LIST_NEARBY_HOSPITALS = 5
+# 45 CFR 180.30(b): these are deemed to comply with the price-posting rule without posting anything. CMS ownership labels.
+PRICE_POSTING_EXEMPT_OWNERS = {"Veterans Health Administration", "Department of Defense", "Government - Federal", "Tribal"}
 PUBLISHED_PRICES_YEAR = 2026  # the year the prices in data/published were read
 CMS_HPT_MAX_BYTES = 1_000_000  # cms-hpt.txt is a few kilobytes; anything larger is not that file
 PRICE_LOAD_MAX_TARGETS = 25  # hospitals per POST /ops/load-hospital-prices
