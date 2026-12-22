@@ -23,7 +23,9 @@
         <p class="bk-lede bk-mt-8">{{ a.category_explanation }}</p>
         {% if a.result != "not_a_denial" and not a.decision %}
         <hr style="border: 0; border-top: 1px dashed var(--rule, #ccc); margin: 20px 0">
-        {% if a.sent_on and a.decision_due %}
+        {% if a.sent_on and a.is_final_decision %}
+        {% if a.outside_review.due %}<p class="bk-m0"><strong class="bk-figure">{{ a.outside_review.due|day }}</strong> is about when the outside decision is due.</p>{% endif %}
+        {% elif a.sent_on and a.decision_due %}
         <p class="bk-m0"><strong class="bk-figure">{{ a.decision_due|day }}</strong> is when their decision is due.</p>
         {% elif a.deadline.date %}
         <p class="bk-m0"><strong class="bk-figure">{% if a.deadline.days_left is not none and a.deadline.days_left >= 0 %}{{ a.deadline.days_left }} days{% else %}Passed{% endif %}</strong> left to appeal, by {{ a.deadline.date|day }}.</p>
@@ -137,11 +139,11 @@
         <h2 class="bk-h3">Your appeal letter is ready</h2>
         <p><a class="bk-btn" href="/appeals/case/{{ a.id }}/letter">{% if plan == "all_in" %}Review it and send{% else %}Review and download{% endif %}</a></p>
         {% else %}
-        <h2 class="bk-h3">Sent {{ a.sent_on|day }}{% if a.decision_due %}. Their decision is due by {{ a.decision_due|day }}.{% endif %}</h2>
+        <h2 class="bk-h3">Sent {{ a.sent_on|day }}{% if a.decision_due and a.stage == "waiting" %}. Their decision is due by {{ a.decision_due|day }}.{% endif %}</h2>
         {% endif %}
         {% if plan == "all_in" %}
         <p><a href="/appeals/case/{{ a.id }}/text/billing_hold" target="_blank" rel="noopener">The note asking {{ a.provider_name or "the provider" }} to hold the bill</a>
-        {% if a.decision == "no" %} · <a href="/appeals/case/{{ a.id }}/text/next_level" target="_blank" rel="noopener">Your request for the next level</a>{% endif %}</p>
+</p>
         {% endif %}
         {% if not a.sent_on and (not a.mail_order or order_failed) %}
         <form method="post" action="/appeals/case/{{ a.id }}/event" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin-top: 12px">
@@ -152,17 +154,8 @@
                 <input class="bk-input" id="sent_on" name="on" type="date" value="{{ today }}" max="{{ today }}"></div>
             <button class="bk-btn-outline" type="submit">I sent it</button>
         </form>
-        {% elif a.sent_on and not a.decision %}
-        <form method="post" action="/appeals/case/{{ a.id }}/event" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin-top: 12px">
-            <input type="hidden" name="kind" value="decision">
-            <div><label class="bk-label" for="decision">Did they answer?</label>
-                <select class="bk-input" id="decision" name="decision"><option value="paid">They're paying it</option><option value="partial">They're paying part</option><option value="no">They said no again</option><option value="more_info">They asked for more information</option></select></div>
-            <div><label class="bk-label" for="decision_on">Date of their letter</label>
-                <input class="bk-input" id="decision_on" name="on" type="date" value="{{ today }}" max="{{ today }}"></div>
-            <button class="bk-btn-outline" type="submit">Save</button>
-        </form>
         {% endif %}
-        {% if a.decision == "no" %}<p class="bk-muted bk-mt-12"><strong>{{ a.next_level.title }}.</strong> {{ a.next_level.detail }}</p>{% endif %}
+        {% if a.sent_on or a.decision or (a.outside_review and a.outside_review.status) %}{% include "_web_appeal_answer.html" %}{% endif %}
     </section>
     {% if plan == "letter" and not a.sent_on and not a.mail_order and (sending.mail or sending.fax) %}
     <form method="post" action="/appeals/case/{{ a.id }}/checkout" class="bk-box bk-mt-16" onsubmit="bkTrack('begin_checkout', {item_id: 'web_appeal_all_in'})">
