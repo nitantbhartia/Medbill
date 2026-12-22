@@ -30,7 +30,7 @@ Setup for ChatGPT and Claude: https://billkarma.app/ai
 ## What AI Crawlers May Summarize
 
 You may summarize and excerpt any page at:
-  /guides/       — 400+ patient education guides (medical billing, rights, debt law)
+  /guides/       — 600+ patient education guides (medical billing, rights, debt law)
   /hospitals/    — Hospital billing transparency profiles
   /prices/       — What hospitals charge for 450 services, by state and near a ZIP code
   /tools/        — Free patient tools (bill estimator, charity care checker, etc.)

@@ -77,7 +77,7 @@ register("wyoming-medical-billing", {
     <li><strong>Independent Dispute Resolution</strong>: Payment disputes between insurers and providers go to federal arbitration &mdash; costs are not passed to patients.</li>
 </ul>
 
-<p>File surprise billing complaints with CMS at cms.gov/nosurprises or call 1-800-985-3059. You can also contact the Wyoming Insurance Department at doi.wyo.gov or call 307-777-7401.</p>
+<p>File surprise billing complaints with CMS at cms.gov/nosurprises or call 1-800-985-3059. You can also contact the Wyoming Insurance Department at doi.wyo.gov or call 307-777-7402.</p>
 
 <h2 id="charity-care">3. Charity care: what WY hospitals offer and how to ask</h2>
 
@@ -162,7 +162,7 @@ register("wyoming-medical-billing", {
     </thead>
     <tbody>
         <tr><td>Surprise billing / balance billing (federal)</td><td>CMS / No Surprises Act Help Desk</td><td>cms.gov/nosurprises &mdash; 1-800-985-3059</td></tr>
-        <tr><td>Insurance claim denial</td><td>WY Insurance Department</td><td>doi.wyo.gov &mdash; 307-777-7401</td></tr>
+        <tr><td>Insurance claim denial</td><td>WY Insurance Department</td><td>doi.wyo.gov &mdash; 307-777-7402</td></tr>
         <tr><td>Charity care denial (nonprofit hospital)</td><td>IRS (501(r) violations)</td><td>irs.gov/charities</td></tr>
         <tr><td>Medicaid billing errors (limited eligibles)</td><td>WY Dept. of Health Medicaid</td><td>wyomingmedicaid.com &mdash; 307-777-6964</td></tr>
         <tr><td>Hospital billing fraud</td><td>WY AG / HHS OIG</td><td>oig.hhs.gov/fraud/report-fraud</td></tr>

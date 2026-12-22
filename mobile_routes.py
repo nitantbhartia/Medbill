@@ -8,6 +8,7 @@ import re
 from fastapi import APIRouter, Depends, HTTPException, Request
 
 import config
+import hospital_corrections
 import mail_orders
 import mobile_accounts
 import mobile_auth
@@ -129,6 +130,7 @@ async def hospitals_near(zip: str = "", device_id: str = Depends(mobile_auth.dev
         rows = db.execute(
             "SELECT facility_id, name, city, state, lat, lon FROM listed_hospitals "
             "WHERE lat BETWEEN ? AND ? AND lon IS NOT NULL", (here[0] - reach, here[0] + reach)).fetchall()
+    closed = hospital_corrections.closed_ids()  # an old bill from one can still be found by name
     near = sorted(((_haversine_miles(*here, row["lat"], row["lon"]), row) for row in rows), key=lambda pair: (pair[0], pair[1]["name"]))
     return ok({"hospitals": [
         {
@@ -138,7 +140,7 @@ async def hospitals_near(zip: str = "", device_id: str = Depends(mobile_auth.dev
             "state": state_display_name(row["state"]),
             "miles": round(miles, 1),
         }
-        for miles, row in near if miles <= config.PRICE_LIST_RADIUS_MILES
+        for miles, row in near if miles <= config.PRICE_LIST_RADIUS_MILES and row["facility_id"] not in closed
     ][:config.MOBILE_NEARBY_HOSPITALS]})
 
 

@@ -11,7 +11,7 @@ from __future__ import annotations
 import logging
 import statistics
 from collections import defaultdict
-from datetime import date
+from datetime import date, timedelta
 
 import config
 from db import get_db
@@ -19,8 +19,11 @@ from procedure_names import GROUP_OF, GROUPS, NAMES
 
 log = logging.getLogger(__name__)
 
-SOURCE = "hospital_price_lists_2026_12j"
+SOURCE = "hospital_price_lists_2026_12k"
 MIN_HOSPITALS = 5  # a typical price needs at least this many hospitals
+STALE_DAYS = 366  # hospitals must update their price file at least once a year
+# On no 2026 Medicare list (doctors, hospitals or labs), though hospitals still post prices for them
+RETIRED_CODES = frozenset({"77385", "77386", "55700", "37226", "49585", "35476", "00740", "00810"})
 
 
 def _typical(prices: list[tuple[float, float | None]]) -> tuple:
@@ -28,7 +31,10 @@ def _typical(prices: list[tuple[float, float | None]]) -> tuple:
     gross = sorted(p[0] for p in prices)
     low, middle, high = statistics.quantiles(gross, n=4, method="inclusive")
     cash = [p[1] for p in prices if p[1]]
-    return len(gross), round(low, 2), round(middle, 2), round(high, 2), round(statistics.median(cash), 2) if len(cash) >= MIN_HOSPITALS else None
+    typical_cash = round(statistics.median(cash), 2) if len(cash) >= MIN_HOSPITALS else None
+    if typical_cash and typical_cash > middle:
+        typical_cash = None  # different hospitals post each, so a "cash price" above the list price says nothing about either
+    return len(gross), round(low, 2), round(middle, 2), round(high, 2), typical_cash
 
 
 def load_price_lists_once() -> int | None:
@@ -50,7 +56,7 @@ def load_price_lists_once() -> int | None:
             for r in _rows("price_lists.csv.gz") if r["hospital"] in ids and r["cpt_code"] in NAMES))
         for code in NAMES:
             by_scope = defaultdict(list)
-            for r in db.execute("SELECT h.state, p.gross, p.cash FROM price_list p JOIN hospitals h ON h.facility_id = p.facility_id WHERE p.cpt_code = ?", (code,)):
+            for r in db.execute("SELECT h.state, p.gross, p.cash FROM price_list p JOIN listed_hospitals h ON h.facility_id = p.facility_id WHERE p.cpt_code = ?", (code,)):
                 by_scope["US"].append((r["gross"], r["cash"]))
                 by_scope[r["state"]].append((r["gross"], r["cash"]))
             db.executemany("INSERT INTO price_typical VALUES (?, ?, ?, ?, ?, ?, ?)",
@@ -96,6 +102,7 @@ def for_hospital(facility_id: str) -> dict | None:
         "source_url": file["source_url"],
         "updated_on": file["updated_on"],
         "starts_later": file["updated_on"] > date.today().isoformat(),
+        "stale": file["updated_on"] < (date.today() - timedelta(days=STALE_DAYS)).isoformat(),
     }
 
 
@@ -155,6 +162,8 @@ def for_procedure(cpt_code: str) -> dict | None:
         "code": cpt_code,
         "name": NAMES[cpt_code],
         "group": GROUP_OF[cpt_code],
+        "retired": cpt_code in RETIRED_CODES,
+        "hourly": cpt_code == "G0378",
         "us": dict(us),
         "insurer_low": statistics.median(r["low"] for r in insurers) if len(insurers) >= MIN_HOSPITALS else None,
         "insurer_high": statistics.median(r["high"] for r in insurers) if len(insurers) >= MIN_HOSPITALS else None,

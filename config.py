@@ -7,7 +7,7 @@ APP_URL = os.getenv("APP_URL", "https://billkarma.app")
 # so Google recrawls them. 2026-11-11: relaunch, redesign and hospital regrade.
 SITE_UPDATED = "2026-11-11"
 # The same, for hospital and price pages. Bump it with each release of data/published.
-HOSPITAL_DATA_UPDATED = "2026-12-21"
+HOSPITAL_DATA_UPDATED = "2026-12-22"
 SECRET_KEY = os.getenv("SECRET_KEY", "change-me-in-production")
 DEBUG = os.getenv("DEBUG", "false").lower() == "true"
 ENV = os.getenv("ENV", "development").lower()
@@ -699,6 +699,16 @@ DESCRIPTION_ABBREVIATIONS = {
 }
 HCAI_CHARGEMASTER_PAGE = "https://hcai.ca.gov/data-and-reports/cost-transparency/hospital-chargemasters/"
 HCAI_NAME_MATCH_MIN = 0.8
+HOSPITAL_FIXES_SECONDS = 600
+# Public data behind prices, grades, financial help and denial rates: {name: (url, year)}. The bill checks list their own.
+OTHER_PUBLIC_SOURCES = {
+    "CMS hospital outpatient rates (OPPS)": ("https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient", 2026),
+    "CMS Clinical Laboratory Fee Schedule": ("https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs", 2026),
+    "HHS poverty guidelines": ("https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines", 2026),
+    "CMS HealthCare.gov plan data on denied claims": ("https://www.cms.gov/marketplace/resources/data/public-use-files", None),
+    "CMS hospital directory": ("https://data.cms.gov/provider-data/dataset/xubh-q36u", None),
+    "Census ZIP code areas": ("https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html", None),
+}
 HOSPITAL_MATCH_MIN = 0.6  # a bill's provider name against hospitals in the same state
 HOSPITAL_MATCH_MIN_NO_STATE = 0.85  # anywhere in the country
 HOSPITAL_MATCH_FAR_MILES = 60  # beyond this from the patient's ZIP, only a nearly exact name counts

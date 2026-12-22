@@ -678,10 +678,12 @@ def _finish_startup() -> None:
             apply_opps_benchmark_once()
         except Exception:
             logging.exception("OPPS re-benchmark failed; it will retry on the next deploy")
+        import hospital_corrections
         import price_list
         import published_data  # after the regrade, so the two never recompute grades at the same time
-        for load in (published_data.load_zip_locations_once, published_data.load_hospital_details_once,
-                     published_data.load_hospital_prices_once, price_list.load_price_lists_once):
+        # The corrections run before the prices, so a second page or a closed hospital doesn't count in what's typical, and again after.
+        for load in (published_data.load_zip_locations_once, published_data.load_hospital_details_once, hospital_corrections.apply,
+                     published_data.load_hospital_prices_once, price_list.load_price_lists_once, hospital_corrections.apply):
             try:
                 load()
             except Exception:
@@ -3249,6 +3251,7 @@ async def sources_page(request: Request):
         if rule["kind"] == "official":
             year = rule["source_year"]()
             sources[rule["source_name"]] = (rule["source_url"], year)
+    sources.update(config.OTHER_PUBLIC_SOURCES)
     return templates.TemplateResponse("sources.html", {
         "request": request, "canonical_url": f"{config.APP_URL.rstrip('/')}/sources/",
         "og_title": "Where BillKarma's numbers come from",

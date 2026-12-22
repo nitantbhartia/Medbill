@@ -13,6 +13,7 @@
     </div>
 </section>
 <div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px; display: flex; flex-direction: column; gap: 48px">
+    {% if p.retired %}<div class="bk-box" role="note" style="max-width: 640px"><strong>Code {{ p.code }} is out of date.</strong> It isn't on Medicare's 2026 lists, though hospitals still post prices for it. If it's on a bill for care in 2026, ask the hospital which current code applies.</div>{% endif %}
     <section aria-labelledby="near">
         <h2 id="near" class="bk-h2">Hospitals near you</h2>
         <form method="get" action="/prices/{{ p.code }}/#near" style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; align-items: end">
@@ -46,6 +47,7 @@
         <p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6">Code {{ p.code }} covers the hospital's part. Ask for the total with the doctor's fee, lab work and any contrast or sedation.
         {% if p.insurer_low %}Insurance plans have typically agreed to pay between {{ money(p.insurer_low) }} and {{ money(p.insurer_high) }} for this at a hospital.{% endif %}
         If you are paying cash, ask for the cash price in writing: a hospital must give you a good-faith estimate, and you can dispute a bill that runs $400 or more over it.</p>
+        {% if p.hourly %}<p style="margin: 14px 0 0; font-size: 16px; line-height: 1.6">Hospitals may bill this by the hour or in longer blocks. Ask which.</p>{% endif %}
         <p style="margin: 14px 0 0; font-size: 16px"><a href="/good-faith-estimate/check">Check an estimate you were given</a></p>
     </section>
     <section aria-labelledby="related">

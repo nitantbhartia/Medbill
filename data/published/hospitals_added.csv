@@ -1,0 +1,23 @@
+facility_id,name,address,city,state,zip,phone,hospital_type,ownership,source_url
+041336,MAGNOLIA REGIONAL MEDICAL CENTER,101 HOSPITAL DRIVE,MAGNOLIA,AR,71753,(870) 235-3000,Critical Access Hospitals,Voluntary non-profit - Private,https://data.cms.gov/provider-data/dataset/xubh-q36u
+050146,City of Hope Helford Clinical Research Hospital,1500 E DUARTE ROAD,DUARTE,CA,91010,(626) 359-8111,Dedicated Cancer Care,Voluntary non-profit - Other,https://data.cms.gov/provider-data/dataset/xubh-q36u
+050660,USC Norris Cancer Hospital,1441 EASTLAKE AVE,LOS ANGELES,CA,90089,(323) 865-3000,Dedicated Cancer Care,Voluntary non-profit - Other,https://data.cms.gov/provider-data/dataset/xubh-q36u
+090012,CEDAR HILL REGIONAL MEDICAL CENTER,1200 PECAN ST SE,WASHINGTON,DC,20032,(771) 444-6200,Acute Care Hospitals,Proprietary,https://data.cms.gov/provider-data/dataset/xubh-q36u
+100079,"Sylvester Comprehensive Cancer Center, University of Miami",1475 NW 12TH AVE,MIAMI,FL,33136,(305) 243-1000,Dedicated Cancer Care,Voluntary non-profit - Other,https://data.cms.gov/provider-data/dataset/xubh-q36u
+100271,Moffitt Cancer Center,12902 MAGNOLIA DR,TAMPA,FL,33612,(813) 979-3054,Dedicated Cancer Care,Voluntary non-profit - Private,https://data.cms.gov/provider-data/dataset/xubh-q36u
+134019,STATE HOSPITAL NORTH,300 HOSPITAL DRIVE,OROFINO,ID,83544,(208) 476-4511,Psychiatric,Government - State,https://data.cms.gov/provider-data/dataset/xubh-q36u
+174025,Anew Health,6815 HILLTOP ROAD,SHAWNEE,KS,66266,(913) 363-9700,Psychiatric,Proprietary,https://data.cms.gov/provider-data/dataset/xubh-q36u
+220162,Dana-Farber Cancer Institute,450 BROOKLINE AVENUE,BOSTON,MA,02115,(617) 632-3000,Dedicated Cancer Care,Voluntary non-profit - Private,https://data.cms.gov/provider-data/dataset/xubh-q36u
+234052,SOUTHRIDGE BEHAVIORAL HOSPITAL,6291 VENTURE HILLS BLVD SW,BYRON CENTER,MI,49315,(616) 362-0300,Psychiatric,Proprietary,https://data.cms.gov/provider-data/dataset/xubh-q36u
+314021,HAMPTON BEHAVIORAL HEALTH CENTER,650 RANCOCAS ROAD,WESTAMPTON,NJ,08060,(609) 267-7000,Psychiatric,Proprietary,https://data.cms.gov/provider-data/dataset/xubh-q36u
+330154,Memorial Sloan Kettering Cancer Center,1275 YORK AVENUE,NEW YORK,NY,10021,(212) 639-2000,Dedicated Cancer Care,Voluntary non-profit - Private,https://data.cms.gov/provider-data/dataset/xubh-q36u
+330354,Roswell Park Comprehensive Cancer Center,ELM AND CARLTON STREETS,BUFFALO,NY,14203,(716) 845-2300,Dedicated Cancer Care,Government - Hospital District or Authority,https://data.cms.gov/provider-data/dataset/xubh-q36u
+344037,ECU Health Behavioral Health Hospital,2820 MACGREGOR DOWNS ROAD,GREENVILLE,NC,27834,(252) 606-4774,Psychiatric,Proprietary,https://data.cms.gov/provider-data/dataset/xubh-q36u
+360242,"James Cancer Hospital, Ohio State University",460 WEST TENTH AVENUE,COLUMBUS,OH,43210,(614) 293-3121,Dedicated Cancer Care,Government - State,https://data.cms.gov/provider-data/dataset/xubh-q36u
+390196,Fox Chase Cancer Center,333 COTTMAN AVENUE,PHILADELPHIA,PA,19111,(215) 728-2660,Dedicated Cancer Care,Voluntary non-profit - Private,https://data.cms.gov/provider-data/dataset/xubh-q36u
+390431,"ChristianaCare Hospital, West Grove Campus",1015 WEST BALTIMORE PIKE,WEST GROVE,PA,19390,(484) 899-9930,Acute Care Hospitals,Proprietary,https://data.cms.gov/provider-data/dataset/xubh-q36u
+450076,University of Texas MD Anderson Cancer Center,1515 HOLCOMBE BLVD,HOUSTON,TX,77030,(713) 792-2121,Dedicated Cancer Care,Government - State,https://data.cms.gov/provider-data/dataset/xubh-q36u
+490149,RIVERSIDE SMITHFIELD HOSPITAL,19339 BENN'S GRANT BLVD,SMITHFIELD,VA,23430,(757) 674-8000,Acute Care Hospitals,Voluntary non-profit - Private,https://data.cms.gov/provider-data/dataset/xubh-q36u
+491310,Stuart Community Hospital,18688 JEB STUART HWY,STUART,VA,24171,(336) 944-6420,Critical Access Hospitals,Proprietary,https://data.cms.gov/provider-data/dataset/xubh-q36u
+500138,Fred Hutchinson Cancer Center,825 EASTLAKE AVENUE EAST,SEATTLE,WA,98109,(206) 667-5000,Dedicated Cancer Care,Voluntary non-profit - Other,https://data.cms.gov/provider-data/dataset/xubh-q36u
+524045,SHOREWOOD BEHAVIORAL HEALTH,5401 QUARRY PARK RD,MADISON,WI,53718,(608) 690-7111,Psychiatric,Voluntary non-profit - Private,https://data.cms.gov/provider-data/dataset/xubh-q36u

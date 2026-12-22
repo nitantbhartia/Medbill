@@ -42,6 +42,7 @@
     <p class="bk-muted" style="margin: 14px 0 0; font-size: 14px; line-height: 1.55">
         Copied from <a href="{{ price_list.source_url }}" target="_blank" rel="noopener nofollow">the hospital's own price file</a>,
         {% if price_list.starts_later %}which takes effect on{% else %}dated{% endif %} {{ price_list.updated_on }}.
+        {% if price_list.stale %}<strong>That file is more than a year old, so prices may have changed.</strong> Hospitals must update it every year.{% endif %}
         A price range means departments charge differently. Doctors often bill separately. Services the file lists at several very different prices are left out.
     </p>
 </section>

@@ -39,7 +39,8 @@ def test_apply_fills_a_missing_phone_and_fixes_the_name_but_keeps_a_known_phone(
         "9990000001": {"name": "Test Hospital Frisco", "address": "", "zip": "", "phone": "(214) 618-0500", "closed_on": ""},
         "9990000002": {"name": "", "address": "", "zip": "", "phone": "(214) 618-0500", "closed_on": ""},
     }
-    monkeypatch.setattr(hospital_corrections, "corrections", lambda: fixes)
+    monkeypatch.setattr(hospital_corrections, "_by_facility", lambda: fixes)
+    monkeypatch.setattr(hospital_corrections, "_apply_pages", lambda: 0)
     assert hospital_corrections.apply() == 1  # the second already had a phone, and no name fix
     with get_db() as conn:
         rows = {r["facility_id"]: (r["name"], r["phone"]) for r in conn.execute(
