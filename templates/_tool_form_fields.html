@@ -1,16 +1,17 @@
+{% set filled = filled or {} %}
 {% for field in tool.form_fields %}
 <div class="tool-field">
     <label for="field-{{ field.name }}">{{ field.label }}</label>
     {% if field.type == 'textarea' %}
-    <textarea id="field-{{ field.name }}" name="{{ field.name }}" rows="{{ field.rows or 5 }}" placeholder="{{ field.placeholder or '' }}"></textarea>
+    <textarea id="field-{{ field.name }}" name="{{ field.name }}" rows="{{ field.rows or 5 }}" placeholder="{{ field.placeholder or '' }}">{{ filled[field.name] }}</textarea>
     {% elif field.type == 'select' %}
     <select id="field-{{ field.name }}" name="{{ field.name }}">
         {% for opt in field.options %}
-        <option value="{{ opt }}">{{ field.option_labels[opt] if field.option_labels else opt.replace('_', ' ')|title }}</option>
+        <option value="{{ opt }}"{% if filled[field.name] == opt %} selected{% endif %}>{{ field.option_labels[opt] if field.option_labels else opt.replace('_', ' ')|title }}</option>
         {% endfor %}
     </select>
     {% else %}
-    <input id="field-{{ field.name }}" name="{{ field.name }}" type="{{ field.type or 'text' }}" placeholder="{{ field.placeholder or '' }}"/>
+    <input id="field-{{ field.name }}" name="{{ field.name }}" type="{{ field.type or 'text' }}" placeholder="{{ field.placeholder or '' }}" value="{{ filled[field.name] }}"/>
     {% endif %}
 </div>
 {% endfor %}

@@ -3,16 +3,16 @@
 from guides import register
 
 register("medicare-open-enrollment-december-7-deadline", {
-    "title": "Medicare Open Enrollment Ends Dec. 7: What to Check",
-    "meta_description": "Medicare Open Enrollment ends December 7. What you can change, what starts January 1, and the hospital-bill questions to ask before you pick a 2027 plan.",
+    "title": "Missed Medicare's Dec. 7 Deadline? What You Can Still Do",
+    "meta_description": "Medicare Open Enrollment for 2027 closed December 7. Who can still switch from January 1 to March 31, and the hospital-bill questions to ask before you do.",
     "published": "2026-12-04",
-    "reviewed_on": "2026-12-04",
+    "reviewed_on": "2026-12-21",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
         {
             "q": "When does Medicare Open Enrollment end?",
-            "a": "December 7. Medicare says Open Enrollment runs from October 15 to December 7 each year, and your new coverage begins January 1 as long as the plan gets your request by December 7.",
+            "a": "It closed December 7, 2026 for 2027 coverage. Medicare says Open Enrollment runs from October 15 to December 7 each year, and your new coverage begins January 1 as long as the plan gets your request by December 7.",
         },
         {
             "q": "What can I change during Medicare Open Enrollment?",
@@ -28,12 +28,12 @@ register("medicare-open-enrollment-december-7-deadline", {
         },
     ],
     "body": f"""
-<p class="lead">Medicare Open Enrollment ends <strong>December 7</strong>. Until then you can join, switch or drop a Medicare Advantage Plan or drug plan, and Medicare says the change starts <strong>January 1</strong> as long as the plan gets your request by December 7. The choice you make now decides how a 2027 hospital stay is billed, so check three things before you pick: whether your hospital and doctors are in the plan, what the plan charges for a hospital stay, and whether it needs approval first.</p>
+<p class="lead">Medicare Open Enrollment for 2027 closed <strong>December 7, 2026</strong>, and changes made by then start <strong>January 1</strong>. If you are in a Medicare Advantage Plan on January 1, you can still switch once, <strong>January 1 to March 31</strong>. The plan you are in decides how a 2027 hospital stay is billed, so check three things before you switch: whether your hospital and doctors are in the plan, what the plan charges for a hospital stay, and whether it needs approval first.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
-        <li><a href="#what-you-can-change">What you can change by December 7</a></li>
+        <li><a href="#what-you-can-change">What Open Enrollment lets you change</a></li>
         <li><a href="#hospital-bill">How the choice changes a hospital bill</a></li>
         <li><a href="#checklist">Five things to check before you pick</a></li>
         <li><a href="#after-dec-7">If you miss the deadline</a></li>
@@ -42,7 +42,7 @@ register("medicare-open-enrollment-december-7-deadline", {
     </ol>
 </nav>
 
-<h2 id="what-you-can-change">1. What you can change by December 7</h2>
+<h2 id="what-you-can-change">1. What Open Enrollment lets you change</h2>
 
 <p>Medicare&rsquo;s enrollment guide lists what Open Enrollment (October 15 to December 7) allows:</p>
 

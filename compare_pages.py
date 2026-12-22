@@ -256,34 +256,6 @@ def build_comparison_seo(h_a: dict, h_b: dict, common: list[dict], distance_mile
         "url": compare_url,
         "dateModified": date.today().isoformat(),
     }
-    faq_schema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": f"Which hospital has the better billing grade: {name_a} or {name_b}?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": (
-                        f"{name_a} is graded {h_a.get('billing_grade') or 'N/A'} and "
-                        f"{name_b} is graded {h_b.get('billing_grade') or 'N/A'}."
-                    ),
-                },
-            },
-            {
-                "@type": "Question",
-                "name": f"Does this comparison include procedure prices?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": (
-                        f"Yes. BillKarma compares shared procedure prices from machine-readable hospital files"
-                        f" and benchmarks them against Medicare where data is available."
-                    ),
-                },
-            },
-        ],
-    }
     return {
         "page_title": title,
         "meta_description": desc,
@@ -291,7 +263,6 @@ def build_comparison_seo(h_a: dict, h_b: dict, common: list[dict], distance_mile
         "top_procedure": top_proc,
         "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
         "webpage_schema_json": json.dumps(web_page_schema, ensure_ascii=False),
-        "faq_schema_json": json.dumps(faq_schema, ensure_ascii=False),
     }
 
 

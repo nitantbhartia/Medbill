@@ -45,7 +45,6 @@ register("allergy-testing-cost", {
         <li><a href="#billing-errors">Allergen unbundling and other billing errors</a></li>
         <li><a href="#step-by-step">How to get allergy testing covered</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
-        <li><a href="#sources">Sources</a></li>
     </ol>
 </nav>
 

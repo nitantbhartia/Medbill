@@ -4,9 +4,9 @@ from guides import register
 
 register("medicare-2027-costs-what-changes", {
     "title": "Medicare 2027 Costs: Deductibles, Drug Cap, New Prices",
-    "meta_description": "Medicare 2027 costs: Part B is $209.40 a month, the Part A deductible is $1,776, and the Part D drug cap rises to $2,400. What to check by Dec. 7.",
+    "meta_description": "Medicare 2027 costs: Part B is $209.40 a month, the Part A deductible is $1,776, and the Part D drug cap rises to $2,400. What to do if your plan no longer fits.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-21",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -32,11 +32,11 @@ register("medicare-2027-costs-what-changes", {
         },
         {
             "q": "When is Medicare open enrollment for 2027 coverage?",
-            "a": "Open enrollment runs from October 15 to December 7, 2026. Your plan must get your request by December 7, and changes generally start January 1, 2027. If you are in a Medicare Advantage plan, you get one more chance to switch from January 1 to March 31.",
+            "a": "Open enrollment runs from October 15 to December 7 each year, so the window for 2027 closed on December 7, 2026. If you are in a Medicare Advantage plan, you get one more chance to switch from January 1 to March 31.",
         },
     ],
     "body": f"""
-<p class="lead">In November 2026, CMS announced what Medicare Parts A and B will cost in 2027, adding to April&rsquo;s news that the Part D drug cap rises to $2,400 and lower negotiated prices for 15 drugs, including Ozempic and Wegovy, start January 1, 2027. In short: your Part B premium goes to $209.40 a month, a hospital stay starts with a $1,776 deductible, and you have until December 7, 2026 to pick the plan that fits those costs best.</p>
+<p class="lead">In November 2026, CMS announced what Medicare Parts A and B will cost in 2027, adding to April&rsquo;s news that the Part D drug cap rises to $2,400 and lower negotiated prices for 15 drugs, including Ozempic and Wegovy, start January 1, 2027. In short: your Part B premium goes to $209.40 a month, a hospital stay starts with a $1,776 deductible, and open enrollment for 2027 plans closed December 7, 2026. If you are in a Medicare Advantage plan, you can still switch once between January 1 and March 31.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -47,7 +47,7 @@ register("medicare-2027-costs-what-changes", {
         <li><a href="#part-d">Part D in 2027: the $700 deductible and $2,400 cap</a></li>
         <li><a href="#negotiated-drugs">The 15 negotiated drugs and what &ldquo;Maximum Fair Price&rdquo; means</a></li>
         <li><a href="#payment-plan">Spreading drug costs: the Medicare Prescription Payment Plan</a></li>
-        <li><a href="#before-dec-7">What to check before December 7</a></li>
+        <li><a href="#before-dec-7">If your plan no longer fits</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
         <li><a href="#sources">Sources</a></li>
     </ol>
@@ -165,9 +165,9 @@ register("medicare-2027-costs-what-changes", {
 
 <p>You still pay your monthly premium as usual. To sign up, contact your plan.</p>
 
-<h2 id="before-dec-7">7. What to check before December 7</h2>
+<h2 id="before-dec-7">7. If your plan no longer fits</h2>
 
-<p>During open enrollment (October 15 to December 7, 2026), you can switch between Original Medicare and Medicare Advantage, change Medicare Advantage plans, or join, drop or switch a drug plan. Your plan must get your request by December 7, and coverage generally starts January 1, 2027.</p>
+<p>Open enrollment for 2027 closed December 7, 2026. If you are in a Medicare Advantage plan on January 1, you can switch to another one, or go back to Original Medicare and join a drug plan, once between January 1 and March 31, 2027. The next open enrollment runs October 15 to December 7, 2027. Whenever you compare plans:</p>
 
 <ol>
     <li><strong>Make a list of every drug you take,</strong> with the dose and how often. Medicare.gov advises adding all the drugs you take regularly so cost estimates are accurate.</li>
@@ -207,7 +207,7 @@ register("medicare-2027-costs-what-changes", {
     </div>
     <div class="faq-item">
         <h3>When is Medicare open enrollment for 2027 coverage?</h3>
-        <p>Open enrollment runs from October 15 to December 7, 2026. Your plan must get your request by December 7, and changes generally start January 1, 2027. If you are in a Medicare Advantage plan, you get one more chance to switch from January 1 to March 31.</p>
+        <p>Open enrollment runs from October 15 to December 7 each year, so the window for 2027 closed on December 7, 2026. If you are in a Medicare Advantage plan, you get one more chance to switch from January 1 to March 31.</p>
     </div>
 </div>
 

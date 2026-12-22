@@ -32,7 +32,7 @@ Setup for ChatGPT and Claude: https://billkarma.app/ai
 You may summarize and excerpt any page at:
   /guides/       — 400+ patient education guides (medical billing, rights, debt law)
   /hospitals/    — Hospital billing transparency profiles
-  /procedures/   — Procedure cost comparisons
+  /prices/       — What hospitals charge for 450 services, by state and near a ZIP code
   /tools/        — Free patient tools (bill estimator, charity care checker, etc.)
   /about/        — Organization information
 

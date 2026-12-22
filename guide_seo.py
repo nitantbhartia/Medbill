@@ -9,6 +9,7 @@ trimmed at a sentence or word boundary.
 from __future__ import annotations
 
 import html
+import re
 
 import config
 
@@ -146,7 +147,8 @@ def _trim(text: str, limit: int) -> str:
     if len(text) <= limit:
         return text
     cut = text[:limit]
-    sentence_end = cut.rfind(". ")
+    ends = [m.start() for m in re.finditer(r"(?<!\bvs)(?<!\bU\.S)(?<!\bSt)(?<!\bDr)(?<!\be\.g)(?<!\bi\.e)\. ", cut)]
+    sentence_end = ends[-1] if ends else -1
     if sentence_end >= limit // 2:
         return cut[: sentence_end + 1]
     return cut[: cut[: limit - 3].rfind(" ")] + "..."

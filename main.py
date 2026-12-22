@@ -49,6 +49,7 @@ from analyzer import compute_case_summary, get_bill_results, get_stats
 from compliance import log_audit
 from hospital_procedure_pages import get_hospital_procedure_page, get_hospital_procedure_sitemap_paths, has_set_aside_price
 from hospital_seo import (
+    OWNERSHIP_FILTERS,
     display_street,
     GRADE_THRESHOLDS,
     find_hospitals,
@@ -59,6 +60,7 @@ from hospital_seo import (
     get_sample_hospitals,
     get_state_hospitals,
     get_state_index_stats,
+    national_median_markup,
     resolve_hospital_slug,
     slugify,
     state_display_name,
@@ -70,15 +72,19 @@ from procedure_pages import (
     get_hospitals_near_zip_for_cpt,
     get_providers_near_zip_for_cpt,
     get_procedure_profile,
-    get_top_cpt_codes,
 )
 from procedure_content import get_content_page_data
+import cost_places
+import seo_markup
+from cost_places import PROCEDURES
 from hospital_rankings import get_ranked_state_slugs, get_state_ranking, ranking_description, ranking_title
 from tools_catalog import list_tools, get_tool
 import access_control
 from access_control import get_or_create_session_id, grant_bill_access, require_bill_access, require_case_access, set_session_cookie
 from referrals import valid_referral
 import traffic
+
+NOT_INDEXED = "noindex, follow"  # open to visitors, but a repeat of a better page or too thin to be a search result
 
 logging.basicConfig(
     level=logging.DEBUG if config.DEBUG else logging.INFO,
@@ -104,6 +110,16 @@ app.add_middleware(GZipMiddleware, minimum_size=1000)
 app.add_middleware(head_requests.HeadRequests)
 log_privacy.install()
 app.add_middleware(body_limit.BodySizeLimit, max_bytes=config.SCAN_MAX_REQUEST_MB * 1024 * 1024)
+
+
+@app.exception_handler(404)
+async def page_not_found(request: Request, exc: Exception):
+    """A person who follows a dead link gets a page with somewhere to go; programs keep getting JSON."""
+    detail = getattr(exc, "detail", "Not Found")
+    if request.url.path.startswith("/api/") or "text/html" not in request.headers.get("accept", ""):
+        return JSONResponse({"detail": detail}, status_code=404)
+    message = "Page not found" if detail == "Not Found" else detail
+    return templates.TemplateResponse("error.html", {"request": request, "message": message}, status_code=404)
 
 
 @app.exception_handler(body_limit.BodyTooLarge)
@@ -137,13 +153,13 @@ app.mount("/static", _CachedStaticFiles(directory="static"), name="static")
 
 @app.middleware("http")
 async def slim_launch_guard(request: Request, call_next):
-    """While only the Bill Check Report is for sale, other products redirect to the free scan."""
+    """While only the Bill Check Report is for sale, other products redirect to the nearest free page."""
     if config.SLIM_LAUNCH:
         kind = slim_launch.hidden_kind(request.url.path)
         if kind == "api":
             return JSONResponse({"status": "error", "data": {"message": "Not available"}}, status_code=404)
         if kind == "page":
-            return RedirectResponse("/scan", status_code=302)
+            return RedirectResponse(slim_launch.free_page(request.url.path), status_code=302)
     return await call_next(request)
 
 
@@ -221,6 +237,7 @@ async def security_headers(request: Request, call_next):
 
 templates = Templates(directory="templates")
 templates.env.globals["config"] = config
+templates.env.globals["free_page"] = slim_launch.free_page
 templates.env.globals["appeals_open"] = lambda: feature_flags.is_on("appeals")
 
 
@@ -957,125 +974,50 @@ async def calculator_embed(
     )
 
 
-def _extract_howto_schema(guide: dict) -> str | None:
-    """Build HowTo JSON-LD for any guide with a numbered step sequence (3+ steps)."""
-    import re, json, html as html_mod
-    title = guide.get("title", "")
-    body = guide.get("body", "")
-
-    # Find the largest <ol> block — prefer sections with "step" or "how" context
-    ol_blocks = re.findall(r'<ol[^>]*>(.*?)</ol>', body, re.DOTALL)
-    if not ol_blocks:
-        return None
-    # Pick the block with the most <li> items
-    best_block = max(ol_blocks, key=lambda b: len(re.findall(r'<li', b)))
-    items = re.findall(r'<li[^>]*>(.*?)</li>', best_block, re.DOTALL)
-    if len(items) < 3:
-        return None
-
-    steps = []
-    for i, item in enumerate(items[:12], 1):
-        # Try to get name from <strong> tag first, fall back to plain text
-        strong = re.search(r'<strong[^>]*>(.*?)</strong>', item, re.DOTALL)
-        name_raw = strong.group(1) if strong else item
-        name = html_mod.unescape(re.sub(r'<[^>]+>', '', name_raw).strip())[:80]
-        text = html_mod.unescape(re.sub(r'<[^>]+>', '', item).strip())[:250]
-        if not text or len(text) < 10:
-            continue
-        steps.append({
-            "@type": "HowToStep",
-            "position": i,
-            "name": name or text[:60],
-            "text": text,
-        })
-    if len(steps) < 3:
-        return None
-
-    schema = {
-        "@context": "https://schema.org",
-        "@type": "HowTo",
-        "name": title,
-        "description": guide.get("meta_description", ""),
-        "step": steps,
-    }
-    return json.dumps(schema)
-
-
 # Data guides must be registered before /guides/{slug}/, which would otherwise match them first.
 @app.get("/guides/cheapest-cities-{proc_slug}-2026/", response_class=HTMLResponse)
 async def cheapest_cities_guide(request: Request, proc_slug: str):
-    """Data-driven guide: cheapest and most expensive cities for a given procedure."""
-    proc = _PROCEDURE_SLUGS.get(proc_slug)
-    if not proc:
-        return templates.TemplateResponse("error.html", {"request": request, "message": "Procedure not found"}, status_code=404)
-    ref = _CPT_STATIC_RATES.get(proc["cpt"], {})
-    city_costs = _procedure_city_costs(proc["cpt"])  # already sorted cheapest→most expensive
-    cheapest = city_costs[:10]
-    most_expensive = list(reversed(city_costs[-10:]))
-    savings = most_expensive[0]["avg_charge"] - cheapest[0]["avg_charge"] if city_costs else 0
-    canonical_url = f"{config.APP_URL.rstrip('/')}/guides/cheapest-cities-{proc_slug}-2026/"
-    title = f"Cheapest Cities for {proc['name']} in 2026"
-    meta_description = (
-        f"The cheapest city for {proc['name']} averages ${cheapest[0]['avg_charge']:,} vs ${most_expensive[0]['avg_charge']:,} "
-        f"in the most expensive — a ${savings:,} difference. See all 50 cities ranked by cost."
-    ) if city_costs else f"Compare {proc['name']} costs across 50 US cities."
+    """Big cities by what the hospitals near them list for one procedure."""
+    proc = PROCEDURES.get(proc_slug)
+    cities = cost_places.cities_ranked(proc["cpt"]) if proc else []
+    if len(cities) < 2:
+        return templates.TemplateResponse("error.html", {"request": request, "message": "Not enough hospital prices to compare cities yet"}, status_code=404)
+    first, last = cities[0], cities[-1]
     return templates.TemplateResponse("cheapest_cities_guide.html", {
         "request": request,
         "procedure": {"slug": proc_slug, "name": proc["name"], "cpt_code": proc["cpt"]},
-        "ref": ref,
-        "cheapest": cheapest,
-        "most_expensive": most_expensive,
-        "all_cities": city_costs,
-        "savings": savings,
-        "canonical_url": canonical_url,
-        "og_title": f"{title} | BillKarma",
-        "meta_description": meta_description,
-        "other_procedures": [{"slug": k, "name": v["name"]} for k, v in _PROCEDURE_SLUGS.items() if k != proc_slug],
+        "cities": cities,
+        "us": cost_places.typical_in("US", proc["cpt"]),
+        "radius": config.CITY_PRICE_RADIUS_MILES,
+        "other_procedures": [{"slug": k, "name": v["name"]} for k, v in PROCEDURES.items() if k != proc_slug],
+        "canonical_url": f"{config.APP_URL.rstrip('/')}/guides/cheapest-cities-{proc_slug}-2026/",
+        "og_title": f"Cheapest Cities for {proc['name']} in 2026 | BillKarma",
+        "meta_description": (
+            f"Hospitals near {first['name']} typically list {proc['name']} at ${first['typical']:,.0f}, near {last['name']} at ${last['typical']:,.0f}. "
+            f"{len(cities)} cities compared from hospitals' own price files."
+        ),
+        "meta_robots": NOT_INDEXED,
     })
 
 
 @app.get("/guides/most-expensive-states-healthcare-2026/", response_class=HTMLResponse)
 async def state_cost_comparison_guide(request: Request):
-    """Data journalism: all US states ranked by healthcare cost index."""
-    # Build state rankings using average multiplier across all tracked procedures
-    # Use knee replacement (27447) as representative anchor — largest ticket item
-    anchor_cpt = "27447"
-    anchor_ref = _CPT_STATIC_RATES.get(anchor_cpt, {})
-    anchor_nat = anchor_ref.get("avg_charge", 30500)
-    states = []
-    for abbr, mult in sorted(_STATE_COST_MULTIPLIER.items(), key=lambda x: -x[1]):
-        # Find state name from _STATE_DATA
-        state_name = next(
-            (v["name"] for v in _STATE_DATA.values() if v["abbr"] == abbr),
-            abbr
-        )
-        state_slug = next(
-            (k for k, v in _STATE_DATA.items() if v["abbr"] == abbr),
-            abbr.lower()
-        )
-        states.append({
-            "abbr": abbr,
-            "name": state_name,
-            "slug": state_slug,
-            "multiplier": mult,
-            "knee_avg": round(anchor_nat * mult),
-            "vs_national_pct": round((mult - 1.0) * 100),
-        })
-    national_avg = anchor_nat
-    canonical_url = f"{config.APP_URL.rstrip('/')}/guides/most-expensive-states-healthcare-2026/"
-    meta_description = (
-        f"DC, NY, CA, and MA have the highest hospital costs — up to 28% above the national average. "
-        f"MS and WV are the cheapest, 13% below average. Full state-by-state ranking for 2026."
-    )
+    """States by how their hospitals' list prices compare with the country's."""
+    states = cost_places.states_ranked()
+    if len(states) < 2:
+        return templates.TemplateResponse("error.html", {"request": request, "message": "Not enough hospital prices to compare states yet"}, status_code=404)
+    first, last = states[0], states[-1]
     return templates.TemplateResponse("state_cost_comparison.html", {
         "request": request,
         "states": states,
-        "national_avg": national_avg,
-        "anchor_procedure": "Knee Replacement",
-        "canonical_url": canonical_url,
-        "og_title": "Most Expensive States for Healthcare in 2026 | BillKarma",
-        "meta_description": meta_description,
-        "procedures": [{"slug": k, "name": v["name"]} for k, v in _PROCEDURE_SLUGS.items()],
+        "procedures": [{"code": v["cpt"], "name": v["name"]} for v in PROCEDURES.values() if cost_places.has_price_page(v["cpt"])],
+        "canonical_url": f"{config.APP_URL.rstrip('/')}/guides/most-expensive-states-healthcare-2026/",
+        "og_title": "Most Expensive States for Hospital Care in 2026 | BillKarma",
+        "meta_description": (
+            f"{first['name']} hospitals' list prices typically run {first['ratio']:.1f} times the US figure; {last['name']}'s run {last['ratio']:.1f} times. "
+            f"{len(states)} states ranked from hospitals' own price files."
+        ),
+        "meta_robots": NOT_INDEXED,
     })
 
 
@@ -1104,7 +1046,7 @@ async def guide_page(request: Request, slug: str):
     reading_time = max(1, round(word_count / 250))
     # A guide about an insurance denial sends readers to Appeals, not the bill checker
     denial_guide = 'href="/appeals/' in guide["body"] and feature_flags.is_on("appeals")
-    linked_body = inject_internal_links(guide["body"], slug)
+    linked_body = inject_internal_links(slim_launch.free_links(guide["body"]), slug)
     if not denial_guide:
         linked_body = inject_scan_cta(linked_body)
     return templates.TemplateResponse(
@@ -1123,7 +1065,8 @@ async def guide_page(request: Request, slug: str):
             "related_guides": get_related_guides(slug),
             "reading_time": reading_time,
             "denial_guide": denial_guide,
-            "howto_schema": _extract_howto_schema({**guide, "slug": slug}),
+            "howto_schema": seo_markup.howto(guide),
+            "faqs": seo_markup.visible_faqs(guide),
         },
     )
 
@@ -1131,7 +1074,7 @@ async def guide_page(request: Request, slug: str):
 @app.get("/guides/", response_class=HTMLResponse)
 async def guides_index(request: Request):
     """Start-here guides, then every guide grouped by category."""
-    from guides import GUIDES, get_all_categories, get_guides_by_category
+    from guides import GUIDES, get_all_categories, get_guides_by_category, live_guides
     canonical_url = f"{config.APP_URL.rstrip('/')}/guides/"
     featured = [{**GUIDES[slug], "label": label} for slug, label in config.FEATURED_GUIDE_SLUGS if slug in GUIDES]
     groups = [
@@ -1144,7 +1087,7 @@ async def guides_index(request: Request):
             "request": request,
             "featured": featured,
             "groups": groups,
-            "guide_count": len(GUIDES),
+            "guide_count": len(live_guides()),
             "canonical_url": canonical_url,
             "og_title": "Medical Billing Guides | BillKarma",
             "og_description": "Free guides on how to read, dispute, and reduce medical bills.",
@@ -1245,176 +1188,6 @@ _CATEGORY_META = {
     },
 }
 
-_CITY_DATA = {
-    "new-york": {"name": "New York", "state": "NY", "zip": "10001", "state_slug": "new-york"},
-    "los-angeles": {"name": "Los Angeles", "state": "CA", "zip": "90001", "state_slug": "california"},
-    "chicago": {"name": "Chicago", "state": "IL", "zip": "60601", "state_slug": "illinois"},
-    "houston": {"name": "Houston", "state": "TX", "zip": "77001", "state_slug": "texas"},
-    "phoenix": {"name": "Phoenix", "state": "AZ", "zip": "85001", "state_slug": "arizona"},
-    "philadelphia": {"name": "Philadelphia", "state": "PA", "zip": "19101", "state_slug": "pennsylvania"},
-    "san-antonio": {"name": "San Antonio", "state": "TX", "zip": "78201", "state_slug": "texas"},
-    "san-diego": {"name": "San Diego", "state": "CA", "zip": "92101", "state_slug": "california"},
-    "dallas": {"name": "Dallas", "state": "TX", "zip": "75201", "state_slug": "texas"},
-    "san-jose": {"name": "San Jose", "state": "CA", "zip": "95101", "state_slug": "california"},
-    "austin": {"name": "Austin", "state": "TX", "zip": "78701", "state_slug": "texas"},
-    "jacksonville": {"name": "Jacksonville", "state": "FL", "zip": "32099", "state_slug": "florida"},
-    "fort-worth": {"name": "Fort Worth", "state": "TX", "zip": "76101", "state_slug": "texas"},
-    "columbus": {"name": "Columbus", "state": "OH", "zip": "43085", "state_slug": "ohio"},
-    "charlotte": {"name": "Charlotte", "state": "NC", "zip": "28201", "state_slug": "north-carolina"},
-    "indianapolis": {"name": "Indianapolis", "state": "IN", "zip": "46201", "state_slug": "indiana"},
-    "san-francisco": {"name": "San Francisco", "state": "CA", "zip": "94102", "state_slug": "california"},
-    "seattle": {"name": "Seattle", "state": "WA", "zip": "98101", "state_slug": "washington"},
-    "denver": {"name": "Denver", "state": "CO", "zip": "80201", "state_slug": "colorado"},
-    "nashville": {"name": "Nashville", "state": "TN", "zip": "37201", "state_slug": "tennessee"},
-    "oklahoma-city": {"name": "Oklahoma City", "state": "OK", "zip": "73101", "state_slug": "oklahoma"},
-    "el-paso": {"name": "El Paso", "state": "TX", "zip": "79901", "state_slug": "texas"},
-    "washington-dc": {"name": "Washington", "state": "DC", "zip": "20001", "state_slug": "district-of-columbia"},
-    "las-vegas": {"name": "Las Vegas", "state": "NV", "zip": "89101", "state_slug": "nevada"},
-    "louisville": {"name": "Louisville", "state": "KY", "zip": "40201", "state_slug": "kentucky"},
-    "memphis": {"name": "Memphis", "state": "TN", "zip": "38101", "state_slug": "tennessee"},
-    "portland": {"name": "Portland", "state": "OR", "zip": "97201", "state_slug": "oregon"},
-    "baltimore": {"name": "Baltimore", "state": "MD", "zip": "21201", "state_slug": "maryland"},
-    "milwaukee": {"name": "Milwaukee", "state": "WI", "zip": "53201", "state_slug": "wisconsin"},
-    "albuquerque": {"name": "Albuquerque", "state": "NM", "zip": "87101", "state_slug": "new-mexico"},
-    "tucson": {"name": "Tucson", "state": "AZ", "zip": "85701", "state_slug": "arizona"},
-    "fresno": {"name": "Fresno", "state": "CA", "zip": "93701", "state_slug": "california"},
-    "mesa": {"name": "Mesa", "state": "AZ", "zip": "85201", "state_slug": "arizona"},
-    "sacramento": {"name": "Sacramento", "state": "CA", "zip": "95814", "state_slug": "california"},
-    "atlanta": {"name": "Atlanta", "state": "GA", "zip": "30301", "state_slug": "georgia"},
-    "kansas-city": {"name": "Kansas City", "state": "MO", "zip": "64101", "state_slug": "missouri"},
-    "omaha": {"name": "Omaha", "state": "NE", "zip": "68101", "state_slug": "nebraska"},
-    "raleigh": {"name": "Raleigh", "state": "NC", "zip": "27601", "state_slug": "north-carolina"},
-    "miami": {"name": "Miami", "state": "FL", "zip": "33101", "state_slug": "florida"},
-    "minneapolis": {"name": "Minneapolis", "state": "MN", "zip": "55401", "state_slug": "minnesota"},
-    "cleveland": {"name": "Cleveland", "state": "OH", "zip": "44101", "state_slug": "ohio"},
-    "wichita": {"name": "Wichita", "state": "KS", "zip": "67201", "state_slug": "kansas"},
-    "tampa": {"name": "Tampa", "state": "FL", "zip": "33601", "state_slug": "florida"},
-    "new-orleans": {"name": "New Orleans", "state": "LA", "zip": "70112", "state_slug": "louisiana"},
-    "pittsburgh": {"name": "Pittsburgh", "state": "PA", "zip": "15201", "state_slug": "pennsylvania"},
-    "cincinnati": {"name": "Cincinnati", "state": "OH", "zip": "45201", "state_slug": "ohio"},
-    "st-louis": {"name": "St. Louis", "state": "MO", "zip": "63101", "state_slug": "missouri"},
-    "richmond": {"name": "Richmond", "state": "VA", "zip": "23218", "state_slug": "virginia"},
-    "orlando": {"name": "Orlando", "state": "FL", "zip": "32801", "state_slug": "florida"},
-    "boston": {"name": "Boston", "state": "MA", "zip": "02101", "state_slug": "massachusetts"},
-}
-
-_PROCEDURE_SLUGS = {
-    "knee-replacement": {"cpt": "27447", "name": "Knee Replacement"},
-    "hip-replacement": {"cpt": "27130", "name": "Hip Replacement"},
-    "colonoscopy": {"cpt": "45378", "name": "Colonoscopy"},
-    "appendectomy": {"cpt": "44970", "name": "Appendectomy"},
-    "mri-brain": {"cpt": "70551", "name": "MRI of the Brain"},
-    "ct-abdomen": {"cpt": "74177", "name": "CT Scan Abdomen/Pelvis"},
-    "mammogram": {"cpt": "77067", "name": "Mammogram (Screening)"},
-    "cataract-surgery": {"cpt": "66984", "name": "Cataract Surgery"},
-    "gallbladder-removal": {"cpt": "47562", "name": "Gallbladder Removal"},
-    "spinal-fusion": {"cpt": "22612", "name": "Spinal Fusion"},
-    "hernia-repair": {"cpt": "49505", "name": "Hernia Repair"},
-    "tonsillectomy": {"cpt": "42821", "name": "Tonsillectomy"},
-    "echocardiogram": {"cpt": "93306", "name": "Echocardiogram"},
-    "sleep-study": {"cpt": "95810", "name": "Sleep Study"},
-    "basic-metabolic-panel": {"cpt": "80048", "name": "Basic Metabolic Panel"},
-    "er-visit": {"cpt": "99284", "name": "ER Visit (Level 4)"},
-}
-
-# CMS Medicare facility rates (2026) + national average hospital charges.
-# Source: CMS Physician Fee Schedule and OPPS data (public).
-# avg_charge = national chargemaster average across reporting hospitals (approx 4-6x Medicare).
-_CPT_STATIC_RATES: dict[str, dict] = {
-    "27447": {"medicare_rate": 1916, "avg_charge": 30500, "description": "Total Knee Replacement"},
-    "27130": {"medicare_rate": 1975, "avg_charge": 32000, "description": "Total Hip Replacement"},
-    "45378": {"medicare_rate": 341,  "avg_charge": 3100,  "description": "Colonoscopy (diagnostic)"},
-    "44970": {"medicare_rate": 629,  "avg_charge": 22500, "description": "Laparoscopic Appendectomy"},
-    "70551": {"medicare_rate": 278,  "avg_charge": 2400,  "description": "MRI Brain without contrast"},
-    "74177": {"medicare_rate": 294,  "avg_charge": 5200,  "description": "CT Abdomen/Pelvis with contrast"},
-    "77067": {"medicare_rate": 133,  "avg_charge": 620,   "description": "Bilateral Screening Mammogram"},
-    "66984": {"medicare_rate": 661,  "avg_charge": 4200,  "description": "Cataract Surgery with IOL"},
-    "47562": {"medicare_rate": 576,  "avg_charge": 16000, "description": "Laparoscopic Cholecystectomy"},
-    "22612": {"medicare_rate": 2418, "avg_charge": 62000, "description": "Lumbar Spinal Fusion"},
-    "49505": {"medicare_rate": 408,  "avg_charge": 11500, "description": "Open Inguinal Hernia Repair"},
-    "42821": {"medicare_rate": 286,  "avg_charge": 8200,  "description": "Tonsillectomy/Adenoidectomy"},
-    "93306": {"medicare_rate": 264,  "avg_charge": 2100,  "description": "Echocardiogram with Doppler"},
-    "95810": {"medicare_rate": 376,  "avg_charge": 3800,  "description": "Polysomnography (Sleep Study)"},
-    "80048": {"medicare_rate": 12,   "avg_charge": 225,   "description": "Basic Metabolic Panel (BMP)"},
-    "99284": {"medicare_rate": 181,  "avg_charge": 2800,  "description": "Emergency Dept Visit Level 4"},
-}
-
-# State-level cost multipliers derived from CMS Geographic Adjustment Factors.
-# Applied to national average charge to estimate local costs.
-_STATE_COST_MULTIPLIER: dict[str, float] = {
-    "CA": 1.22, "NY": 1.25, "MA": 1.20, "CT": 1.18, "NJ": 1.20, "HI": 1.25, "WA": 1.15,
-    "IL": 1.10, "PA": 1.08, "MD": 1.12, "VA": 1.08, "CO": 1.10, "MN": 1.05, "OR": 1.08,
-    "TX": 1.00, "FL": 1.00, "OH": 0.98, "MI": 0.98, "GA": 0.97, "NC": 0.96, "WI": 0.97,
-    "AZ": 1.00, "NV": 1.02, "DC": 1.28, "AK": 1.22,
-    "AL": 0.90, "AR": 0.88, "ID": 0.90, "IN": 0.93, "IA": 0.91, "KS": 0.91,
-    "KY": 0.91, "LA": 0.92, "ME": 0.93, "MS": 0.87, "MO": 0.93, "MT": 0.90,
-    "NE": 0.92, "NH": 0.96, "NM": 0.92, "ND": 0.91, "OK": 0.89, "SC": 0.92,
-    "SD": 0.90, "TN": 0.92, "UT": 0.95, "VT": 0.96, "WV": 0.89, "WY": 0.91,
-}
-
-
-def _get_static_procedure_profile(cpt_code: str, state_abbr: str) -> dict:
-    """Return Medicare rate + adjusted average charge when DB has no data."""
-    ref = _CPT_STATIC_RATES.get(cpt_code)
-    if not ref:
-        return {}
-    multiplier = _STATE_COST_MULTIPLIER.get(state_abbr.upper(), 1.0)
-    avg_charge = round(ref["avg_charge"] * multiplier)
-    medicare_rate = ref["medicare_rate"]
-    return {
-        "avg_charge": avg_charge,
-        "medicare_rate": medicare_rate,
-        "markup_ratio": round(avg_charge / medicare_rate, 1) if medicare_rate else None,
-        "hospital_count": None,
-        "description": ref["description"],
-        "data_source": "cms_static",
-    }
-
-
-# ── State data derived from _CITY_DATA ──────────────────────────────────────
-
-def _build_state_data() -> dict:
-    states: dict = {}
-    name_fixes = {"district-of-columbia": "District of Columbia", "new-mexico": "New Mexico",
-                  "new-york": "New York", "north-carolina": "North Carolina"}
-    for city_slug, city in _CITY_DATA.items():
-        s = city["state_slug"]
-        if s not in states:
-            states[s] = {
-                "name": name_fixes.get(s, s.replace("-", " ").title()),
-                "abbr": city["state"],
-                "state_slug": s,
-                "cities": [],
-            }
-        states[s]["cities"].append({"slug": city_slug, **city})
-    return states
-
-
-_STATE_DATA = _build_state_data()
-
-
-def _procedure_city_costs(cpt_code: str) -> list[dict]:
-    """Return per-city cost estimates for a procedure, sorted cheapest first."""
-    ref = _CPT_STATIC_RATES.get(cpt_code)
-    if not ref:
-        return []
-    rows = []
-    for city_slug, city in _CITY_DATA.items():
-        m = _STATE_COST_MULTIPLIER.get(city["state"], 1.0)
-        charge = round(ref["avg_charge"] * m)
-        rows.append({
-            "slug": city_slug,
-            "name": city["name"],
-            "state": city["state"],
-            "state_slug": city["state_slug"],
-            "avg_charge": charge,
-            "medicare_rate": ref["medicare_rate"],
-            "markup_ratio": round(charge / ref["medicare_rate"], 1),
-        })
-    rows.sort(key=lambda r: r["avg_charge"])
-    return rows
-
-
 @app.get("/guides/category/{slug}/", response_class=HTMLResponse)
 async def guides_category(request: Request, slug: str):
     """List guides in a specific category."""
@@ -1464,11 +1237,12 @@ async def price_procedure_page(request: Request, cpt_code: str, zip: str = ""):
     if not procedure:
         return templates.TemplateResponse("error.html", {"request": request, "message": "We don't have prices for that code yet"}, status_code=404)
     zip = zip.strip()[:5]
+    title = f"{procedure['name']} Cost at Hospitals ({procedure['code']})"
     return templates.TemplateResponse("price_procedure.html", {
         "request": request, "p": procedure, "zip": zip, "near": price_list.near_zip(procedure["code"], zip) if zip else None,
         "radius": config.PRICE_LIST_RADIUS_MILES,
         "canonical_url": f"{config.APP_URL.rstrip('/')}/prices/{procedure['code']}/",
-        "og_title": f"{procedure['name']} Cost at Hospitals ({procedure['code']}) | BillKarma",
+        "og_title": title + (" | BillKarma" if len(title) + len(" | BillKarma") <= config.SEO_TITLE_MAX_CHARS else ""),
         "meta_description": f"{procedure['name']}: ${procedure['us']['typical']:,.0f} is the typical US hospital list price. See cash prices, what insurers pay, and hospitals near you.",
         "meta_robots": "index, follow",
     })
@@ -1476,26 +1250,16 @@ async def price_procedure_page(request: Request, cpt_code: str, zip: str = ""):
 
 @app.get("/procedures/", response_class=HTMLResponse)
 async def procedures_index(request: Request):
-    """Index of all procedure cost hub pages."""
-    canonical_url = f"{config.APP_URL.rstrip('/')}/procedures/"
-    procs = [
-        {
-            "slug": slug,
-            "name": info["name"],
-            "cpt": info["cpt"],
-            "medicare_rate": _CPT_STATIC_RATES.get(info["cpt"], {}).get("medicare_rate"),
-            "avg_charge": _CPT_STATIC_RATES.get(info["cpt"], {}).get("avg_charge"),
-        }
-        for slug, info in _PROCEDURE_SLUGS.items()
-    ]
-    procs.sort(key=lambda p: p["name"])
+    """The price directory answers this now. The plain list shows only while no price lists are loaded."""
+    if any(cost_places.has_price_page(info["cpt"]) for info in PROCEDURES.values()):
+        return RedirectResponse(url="/prices/", status_code=301)
     return templates.TemplateResponse("procedures_index.html", {
         "request": request,
-        "procedures": procs,
-        "canonical_url": canonical_url,
-        "og_title": "Hospital Procedure Cost Guide | BillKarma",
-        "meta_description": "Estimated hospital charges for 16 common procedures by state and city, next to what Medicare pays the surgeon. Check your own bill free.",
-        "meta_robots": "index, follow",
+        "procedures": sorted(({"slug": slug, **info} for slug, info in PROCEDURES.items()), key=lambda p: p["name"]),
+        "canonical_url": f"{config.APP_URL.rstrip('/')}/procedures/",
+        "og_title": "Hospital Procedure Costs | BillKarma",
+        "meta_description": "Common hospital procedures and their billing codes. Check your own bill free.",
+        "meta_robots": NOT_INDEXED,
     })
 
 
@@ -1513,145 +1277,76 @@ async def procedure_content_page(request: Request, slug: str):
             "meta_description": data["seo"]["meta_description"],
             "og_title": data["content_heading"] + " | BillKarma",
             "og_description": data["seo"]["meta_description"],
-            "meta_robots": "index, follow",
+            "meta_robots": NOT_INDEXED,
         },
     )
 
 
 @app.get("/procedures/{slug}/", response_class=HTMLResponse)
-async def procedure_hub(request: Request, slug: str):
-    """National procedure cost hub — aggregates all city + state data."""
-    if slug.isdigit():
-        profile = get_procedure_profile(slug)
-        if not profile:
-            return templates.TemplateResponse("error.html", {"request": request, "message": "Procedure not found"})
-        canonical_url = f"{config.APP_URL.rstrip('/')}/procedures/{slug}/"
-        seo = profile["seo"]
-        return templates.TemplateResponse(
-            "procedures_detail.html",
-            {
-                "request": request,
-                "data": profile,
-                "canonical_url": canonical_url,
-                "og_title": seo["page_title"],
-                "og_description": seo["meta_description"],
-                "meta_description": seo["meta_description"],
-                "meta_robots": "index, follow",
-            },
-        )
-    proc = _PROCEDURE_SLUGS.get(slug)
-    if not proc:
+async def procedure_page(request: Request, slug: str):
+    """What one procedure costs, by billing code or by name. The price page answers it when we have one."""
+    code = PROCEDURES[slug]["cpt"] if slug in PROCEDURES else slug.upper()
+    if cost_places.has_price_page(code):
+        zip_code = request.query_params.get("zip", "")  # older pages' "near you" forms send one
+        near = f"?zip={zip_code}#near" if re.fullmatch(r"\d{5}", zip_code) else ""
+        return RedirectResponse(url=f"/prices/{code}/{near}", status_code=301)
+    if slug in PROCEDURES:  # one address per procedure
+        return RedirectResponse(url=f"/procedures/{code}/", status_code=302)
+    profile = get_procedure_profile(code)
+    if not profile:
         return templates.TemplateResponse("error.html", {"request": request, "message": "Procedure not found"}, status_code=404)
-    ref = _CPT_STATIC_RATES.get(proc["cpt"], {})
-    city_costs = _procedure_city_costs(proc["cpt"])
-    # State-level summary: average the city costs within each state
-    state_map: dict = {}
-    for c in city_costs:
-        s = c["state_slug"]
-        state_map.setdefault(s, {"charges": [], "state": c["state"]})
-        state_map[s]["charges"].append(c["avg_charge"])
-    state_costs = sorted(
-        [
-            {
-                "state_slug": s,
-                "state_name": _STATE_DATA[s]["name"] if s in _STATE_DATA else s.replace("-", " ").title(),
-                "state": v["state"],
-                "avg_charge": round(sum(v["charges"]) / len(v["charges"])),
-                "medicare_rate": ref.get("medicare_rate"),
-            }
-            for s, v in state_map.items()
-        ],
-        key=lambda x: x["avg_charge"],
+    seo = profile["seo"]
+    return templates.TemplateResponse(
+        "procedures_detail.html",
+        {
+            "request": request,
+            "data": profile,
+            "canonical_url": f"{config.APP_URL.rstrip('/')}/procedures/{code}/",
+            "og_title": seo["page_title"],
+            "og_description": seo["meta_description"],
+            "meta_description": seo["meta_description"],
+            "meta_robots": NOT_INDEXED,
+        },
     )
-    national_avg = ref.get("avg_charge", 0)
-    medicare_rate = ref.get("medicare_rate", 0)
-    canonical_url = f"{config.APP_URL.rstrip('/')}/procedures/{slug}/"
-    meta_description = (
-        f"{proc['name']} cost: estimated U.S. hospital charge ${national_avg:,}, by state and city. "
-        f"Medicare pays the surgeon ${medicare_rate:,}. Check your own bill free."
-    )
-    related_procedures = [{"slug": k, "name": v["name"]} for k, v in _PROCEDURE_SLUGS.items() if k != slug]
-    return templates.TemplateResponse("procedure_hub.html", {
-        "request": request,
-        "procedure": {"slug": slug, "name": proc["name"], "cpt_code": proc["cpt"]},
-        "ref": ref,
-        "city_costs": city_costs,
-        "state_costs": state_costs,
-        "related_procedures": related_procedures,
-        "canonical_url": canonical_url,
-        "og_title": f"{proc['name']} Cost by State and City (Estimates) | BillKarma",
-        "meta_description": meta_description,
-    })
 
 
 @app.get("/costs/{proc_slug}/{location_slug}/", response_class=HTMLResponse)
 async def procedure_location_page(request: Request, proc_slug: str, location_slug: str):
-    """Procedure cost page — handles both city slugs and state slugs."""
-    proc = _PROCEDURE_SLUGS.get(proc_slug)
-    if not proc:
+    """What hospitals near a city, or in a state, list for one procedure. City first: "new-york" is the city."""
+    proc = PROCEDURES.get(proc_slug)
+    city, state = cost_places.CITIES.get(location_slug), cost_places.STATES.get(location_slug)
+    if not proc or not (city or state):
         return templates.TemplateResponse("error.html", {"request": request, "message": "Page not found"}, status_code=404)
-
-    # City takes priority (handles new-york → NYC)
-    city = _CITY_DATA.get(location_slug)
-    if city:
-        canonical_url = f"{config.APP_URL.rstrip('/')}/costs/{proc_slug}/{location_slug}/"
-        profile = get_procedure_profile(proc["cpt"]) or _get_static_procedure_profile(proc["cpt"], city["state"])
-        hospitals = get_hospitals_near_zip_for_cpt(proc["cpt"], city["zip"], limit=10)
-        nearby_procedures = [{"name": v["name"], "slug": k, "cpt": v["cpt"]} for k, v in _PROCEDURE_SLUGS.items() if k != proc_slug][:8]
-        nearby_cities = [{"name": v["name"], "state": v["state"], "slug": k} for k, v in _CITY_DATA.items() if k != location_slug][:10]
-        avg_charge = profile.get("avg_charge") if profile else None
-        medicare_rate = profile.get("medicare_rate") if profile else None
-        avg_str = f"${avg_charge:,.0f}" if avg_charge else "varies"
-        meta_description = (
-            f"{proc['name']} cost in {city['name']}, {city['state']}: {avg_str} "
-            f"{'estimated' if (profile or {}).get('data_source') == 'cms_static' else 'average list price'}. "
-            f"Medicare pays the surgeon ${medicare_rate:,.0f}. Check your own bill free."
-            if medicare_rate else
-            f"{proc['name']} cost in {city['name']}, {city['state']}. Compare hospital prices with BillKarma."
-        )
-        return templates.TemplateResponse("procedure_city.html", {
-            "request": request,
-            "procedure": {"name": proc["name"], "cpt_code": proc["cpt"], "slug": proc_slug},
-            "city": city, "profile": profile or {}, "hospitals": hospitals,
-            "canonical_url": canonical_url,
-            "og_title": f"{proc['name']} Cost in {city['name']}, {city['state']} | BillKarma",
-            "meta_description": meta_description, "meta_robots": "index, follow",
-            "nearby_procedures": nearby_procedures, "nearby_cities": nearby_cities,
-        })
-
-    # State page
-    state = _STATE_DATA.get(location_slug)
-    if not state:
-        return templates.TemplateResponse("error.html", {"request": request, "message": "Page not found"}, status_code=404)
-    ref = _CPT_STATIC_RATES.get(proc["cpt"], {})
-    multiplier = _STATE_COST_MULTIPLIER.get(state["abbr"], 1.0)
-    state_avg = round(ref.get("avg_charge", 0) * multiplier)
-    medicare_rate = ref.get("medicare_rate", 0)
-    city_costs = [
-        {
-            "slug": c["slug"], "name": c["name"], "state": c["state"],
-            "avg_charge": round(ref.get("avg_charge", 0) * multiplier),
-            "medicare_rate": medicare_rate,
-            "markup_ratio": round((ref.get("avg_charge", 0) * multiplier) / medicare_rate, 1) if medicare_rate else None,
-        }
-        for c in state["cities"]
-    ]
-    canonical_url = f"{config.APP_URL.rstrip('/')}/costs/{proc_slug}/{location_slug}/"
-    meta_description = (
-        f"{proc['name']} cost in {state['name']}: estimated hospital charge ${state_avg:,}. "
-        f"Medicare pays the surgeon ${medicare_rate:,}. See cities and check your own bill free."
-    )
-    return templates.TemplateResponse("procedure_state.html", {
+    name = proc["name"]
+    context = {
         "request": request,
-        "procedure": {"slug": proc_slug, "name": proc["name"], "cpt_code": proc["cpt"]},
-        "state": state, "state_avg": state_avg, "medicare_rate": medicare_rate,
-        "markup_ratio": round(state_avg / medicare_rate, 1) if medicare_rate else None,
-        "city_costs": city_costs,
-        "national_avg": ref.get("avg_charge", 0),
-        "canonical_url": canonical_url,
-        "og_title": f"{proc['name']} Cost in {state['name']} | BillKarma",
-        "meta_description": meta_description, "meta_robots": "index, follow",
-        "nearby_procedures": [{"name": v["name"], "slug": k} for k, v in _PROCEDURE_SLUGS.items() if k != proc_slug][:8],
+        "procedure": {"slug": proc_slug, "name": name, "cpt_code": proc["cpt"], "has_price_page": cost_places.has_price_page(proc["cpt"])},
+        "us": cost_places.typical_in("US", proc["cpt"]),
+        "nearby_procedures": [{"slug": k, "name": v["name"]} for k, v in PROCEDURES.items() if k != proc_slug][:8],
+        "canonical_url": f"{config.APP_URL.rstrip('/')}/costs/{proc_slug}/{location_slug}/",
+        "meta_robots": NOT_INDEXED,
+    }
+    if city:
+        near = cost_places.near_city(proc["cpt"], location_slug)
+        found = (f"Hospitals near {city['name']} typically list it at ${near['typical']:,.0f}. " if near["typical"] else "")
+        return templates.TemplateResponse("procedure_city.html", {
+            **context,
+            "city": {**city, "slug": location_slug},
+            "near": near,
+            "state_typical": cost_places.typical_in(city["state"], proc["cpt"]),
+            "radius": config.CITY_PRICE_RADIUS_MILES,
+            "nearby_cities": [{"name": v["name"], "state": v["state"], "slug": k} for k, v in cost_places.CITIES.items() if k != location_slug][:10],
+            "og_title": f"{name} Cost in {city['name']}, {city['state']} | BillKarma",
+            "meta_description": f"{name} cost in {city['name']}, {city['state']}. {found}Compare hospitals' own list prices and check your bill free.",
+        })
+    typical = cost_places.typical_in(state["abbr"], proc["cpt"])
+    found = f"Hospitals there typically list it at ${typical['typical']:,.0f}. " if typical else ""
+    return templates.TemplateResponse("procedure_state.html", {
+        **context,
+        "state": state,
+        "typical": typical,
+        "og_title": f"{name} Cost in {state['name']} | BillKarma",
+        "meta_description": f"{name} cost in {state['name']}. {found}See cities and check your own bill free.",
     })
 
 
@@ -1701,13 +1396,17 @@ async def tools_index(request: Request):
 
 @app.get("/chargemaster/", response_class=HTMLResponse)
 async def chargemaster_page(request: Request):
-    """Hospital chargemaster database — what hospitals charge vs actual cost."""
+    """What a chargemaster is, with what hospitals list for the commonest lines on a bill."""
+    import price_list
     canonical_url = f"{config.APP_URL.rstrip('/')}/chargemaster/"
+    found = {row["cpt_code"]: row for group in price_list.directory() for row in group["rows"]}
     return templates.TemplateResponse("chargemaster.html", {
         "request": request,
         "canonical_url": canonical_url,
-        "og_title": "Hospital Chargemaster Database: What Your Hospital Charges for Tylenol | BillKarma",
-        "meta_description": "Search 6,800+ hospitals to see what they charge for common items like Tylenol, saline bags, and gauze — vs. what they actually cost. The markups will shock you.",
+        "prices": [found[code] for code in config.COMMON_BILL_LINES if code in found],
+        "hospitals": price_list.hospital_count(),
+        "og_title": "Hospital Chargemaster Prices: What Hospitals List | BillKarma",
+        "meta_description": "What a hospital chargemaster is, what hospitals list for blood tests, IVs, X-rays and ER visits, and what to do when your bill uses those prices.",
         "meta_robots": "index, follow",
     })
 
@@ -1812,6 +1511,7 @@ async def tool_detail(request: Request, slug: str):
         {
             "request": request,
             "tool": tool,
+            "filled": {field["name"]: request.query_params.get(field["name"], "")[:200] for field in tool["form_fields"]},
             "canonical_url": canonical_url,
             "og_title": f"{tool['title']} | BillKarma",
             "og_description": tool.get("description"),
@@ -1832,7 +1532,7 @@ async def state_protections_map(request: Request):
     return templates.TemplateResponse("state_map.html", {
         "request": request,
         "canonical_url": canonical_url,
-        "og_title": "Interactive Medical Billing Protections Map by State | BillKarma",
+        "og_title": "Medical Billing Protections by State: Map | BillKarma",
         "meta_description": "See what your state does on medical billing: charity care, surprise billing laws, Medicaid expansion, wage garnishment and time limits on debt lawsuits.",
         "meta_robots": "index, follow",
         "state_data_json": json.dumps(states),
@@ -1904,14 +1604,18 @@ async def hospital_state_page(
     ownership: str = "",
     page: int = 1,
 ):
-    if page == 1 and (str(request.query_params) != ""):
+    filtered = sort != "grade" or bool(ownership)
+    if request.query_params and not filtered and page <= 1:
         return RedirectResponse(url=f"/hospitals/{state_slug}/", status_code=301)
     hospitals, total = get_state_hospitals(state_slug, sort=sort, ownership=ownership, page=page)
     state_name = hospitals[0]["state"] if hospitals else state_display_name(state_slug)
     cities = get_cities_for_state(state_slug)
-    canonical_url = f"{config.APP_URL.rstrip('/')}/hospitals/{state_slug}/"
-    has_params = page > 1 or sort != "grade" or ownership
-    robots = "noindex, follow" if has_params else "index, follow"
+    # Every page of the plain list can be indexed: for many hospitals it is the only link to them.
+    canonical_url = f"{config.APP_URL.rstrip('/')}/hospitals/{state_slug}/" + (f"?page={page}" if page > 1 and not filtered else "")
+    if not hospitals and not ownership:
+        return templates.TemplateResponse("error.html", {"request": request, "message": "We don't have hospitals listed there"}, status_code=404)
+    robots = NOT_INDEXED if filtered else "index, follow"
+    page_label = f", Page {page}" if page > 1 else ""
     resp = templates.TemplateResponse(
         "hospitals_state.html",
         {
@@ -1923,17 +1627,18 @@ async def hospital_state_page(
             "has_ranking": state_slug in get_ranked_state_slugs(),
             "sort": sort,
             "ownership": ownership,
+            "ownership_choices": [(value, label) for value, (label, _) in OWNERSHIP_FILTERS.items()],
             "page": page,
             "per_page": 50,
             "total": total,
             "canonical_url": canonical_url,
-            "og_title": f"{state_name} Hospital Billing Report Cards | BillKarma",
-            "og_description": f"Compare billing grades and markup ratios for hospitals in {state_name}.",
+            "og_title": f"{state_name} Hospital Billing Report Cards{page_label} | BillKarma",
+            "og_description": f"Billing phone numbers, price grades and markups for {total} hospitals in {state_name}{page_label.lower()}.",
             "meta_robots": robots,
         },
     )
-    if has_params:
-        resp.headers["X-Robots-Tag"] = "noindex, follow"
+    if filtered:
+        resp.headers["X-Robots-Tag"] = NOT_INDEXED
     return resp
 
 
@@ -1972,13 +1677,16 @@ async def hospital_city_page(
 ):
     from hospital_seo import get_city_hospitals
 
-    if page == 1 and (str(request.query_params) != ""):
+    filtered = sort != "grade"
+    if request.query_params and not filtered and page <= 1:
         return RedirectResponse(url=f"/hospitals/{state_slug}/{city_slug}/", status_code=301)
     hospitals, total = get_city_hospitals(state_slug, city_slug, sort=sort, page=page)
+    if not hospitals:
+        return templates.TemplateResponse("error.html", {"request": request, "message": "We don't have hospitals listed there"}, status_code=404)
     city_name = hospitals[0]["city"] if hospitals else city_slug.replace("-", " ").title()
     state_name = hospitals[0]["state"] if hospitals else state_display_name(state_slug)
     canonical_url = f"{config.APP_URL.rstrip('/')}/hospitals/{state_slug}/{city_slug}/"
-    has_params = page > 1 or sort != "grade"
+    named = f", including {hospitals[0]['name']}" if total > 1 and len(hospitals[0]["name"]) <= 50 else ""
     return templates.TemplateResponse(
         "hospitals_city.html",
         {
@@ -1994,8 +1702,9 @@ async def hospital_city_page(
             "total": total,
             "canonical_url": canonical_url,
             "og_title": f"{city_name}, {state_name} Hospital Billing Comparison | BillKarma",
-            "og_description": f"Compare billing grades and markup ratios across hospitals in {city_name}, {state_name}.",
-            "meta_robots": "noindex, follow" if has_params else "index, follow",
+            "og_description": f"Billing phone numbers, price grades and markups for {total} hospital{'' if total == 1 else 's'} in {city_name}, {state_name}{named}.",
+            # A city with one hospital only repeats that hospital's own page
+            "meta_robots": "index, follow" if total > 1 and not filtered and page == 1 else NOT_INDEXED,
         },
     )
 
@@ -2095,6 +1804,7 @@ async def surgery_centers_index(request: Request):
             "base_path": "/surgery-centers/",
             "stats": stats,
             "canonical_url": canonical_url,
+            **({} if states else {"meta_robots": NOT_INDEXED}),
         },
     )
 
@@ -2102,6 +1812,8 @@ async def surgery_centers_index(request: Request):
 @app.get("/surgery-centers/{state_slug}/", response_class=HTMLResponse)
 async def surgery_centers_state(request: Request, state_slug: str):
     facilities = get_facilities_in_scope("asc", state_slug=state_slug)
+    if not facilities:
+        return templates.TemplateResponse("error.html", {"request": request, "message": "We don't have any listed there"}, status_code=404)
     canonical_url = f"{config.APP_URL.rstrip('/')}/surgery-centers/{state_slug}/"
     return templates.TemplateResponse(
         "facilities_state.html",
@@ -2119,6 +1831,8 @@ async def surgery_centers_state(request: Request, state_slug: str):
 @app.get("/surgery-centers/{state_slug}/{city_slug}/", response_class=HTMLResponse)
 async def surgery_centers_city(request: Request, state_slug: str, city_slug: str):
     facilities = get_facilities_in_scope("asc", state_slug=state_slug, city_slug=city_slug)
+    if not facilities:
+        return templates.TemplateResponse("error.html", {"request": request, "message": "We don't have any listed there"}, status_code=404)
     canonical_url = f"{config.APP_URL.rstrip('/')}/surgery-centers/{state_slug}/{city_slug}/"
     return templates.TemplateResponse(
         "facilities_city.html",
@@ -2170,6 +1884,7 @@ async def imaging_index(request: Request):
             "base_path": "/imaging/",
             "stats": stats,
             "canonical_url": canonical_url,
+            **({} if states else {"meta_robots": NOT_INDEXED}),
         },
     )
 
@@ -2177,6 +1892,8 @@ async def imaging_index(request: Request):
 @app.get("/imaging/{state_slug}/", response_class=HTMLResponse)
 async def imaging_state(request: Request, state_slug: str):
     facilities = get_facilities_in_scope("imaging_center", state_slug=state_slug)
+    if not facilities:
+        return templates.TemplateResponse("error.html", {"request": request, "message": "We don't have any listed there"}, status_code=404)
     canonical_url = f"{config.APP_URL.rstrip('/')}/imaging/{state_slug}/"
     return templates.TemplateResponse(
         "facilities_state.html",
@@ -2194,6 +1911,8 @@ async def imaging_state(request: Request, state_slug: str):
 @app.get("/imaging/{state_slug}/{city_slug}/", response_class=HTMLResponse)
 async def imaging_city(request: Request, state_slug: str, city_slug: str):
     facilities = get_facilities_in_scope("imaging_center", state_slug=state_slug, city_slug=city_slug)
+    if not facilities:
+        return templates.TemplateResponse("error.html", {"request": request, "message": "We don't have any listed there"}, status_code=404)
     canonical_url = f"{config.APP_URL.rstrip('/')}/imaging/{state_slug}/{city_slug}/"
     return templates.TemplateResponse(
         "facilities_city.html",
@@ -2225,27 +1944,6 @@ async def imaging_detail(request: Request, state_slug: str, city_slug: str, slug
             "meta_description": data["seo"]["meta_description"],
             "og_title": data["seo"]["page_title"],
             "og_description": data["seo"]["meta_description"],
-            "meta_robots": "index, follow",
-        },
-    )
-
-
-@app.get("/procedures/{cpt_code}/", response_class=HTMLResponse)
-async def procedure_detail_page(request: Request, cpt_code: str):
-    profile = get_procedure_profile(cpt_code)
-    if not profile:
-        return templates.TemplateResponse("error.html", {"request": request, "message": "Procedure not found"}, status_code=404)
-    canonical_url = f"{config.APP_URL.rstrip('/')}/procedures/{cpt_code}/"
-    seo = profile["seo"]
-    return templates.TemplateResponse(
-        "procedures_detail.html",
-        {
-            "request": request,
-            "data": profile,
-            "canonical_url": canonical_url,
-            "og_title": seo["page_title"],
-            "og_description": seo["meta_description"],
-            "meta_description": seo["meta_description"],
             "meta_robots": "index, follow",
         },
     )
@@ -2494,7 +2192,7 @@ async def compare_detail(request: Request, fid_a: str, fid_b: str):
             "og_title": seo["page_title"],
             "og_description": seo["meta_description"],
             "meta_description": seo["meta_description"],
-            "meta_robots": "index, follow",
+            "meta_robots": NOT_INDEXED,
         },
     )
 
@@ -2508,16 +2206,12 @@ async def sitemap_index():
         f"{base}/sitemap-tools.xml",
         f"{base}/sitemap-rights.xml",
         f"{base}/sitemap-procedures.xml",
-        f"{base}/sitemap-cpt-pages.xml",
-        f"{base}/sitemap-costs.xml",
-        f"{base}/sitemap-legacy-cost-pages.xml",
         f"{base}/sitemap-hospitals.xml",
-        f"{base}/sitemap-facilities.xml",
-        f"{base}/sitemap-compare.xml",
-        f"{base}/sitemap-data-guides.xml",
         f"{base}/sitemap-denials.xml",
         f"{base}/sitemap-external-review.xml",
     ]
+    if get_facility_sitemap_paths():
+        sitemap_urls.append(f"{base}/sitemap-facilities.xml")
     if config.HOSPITAL_PROCEDURE_SITEMAP_MAX:
         sitemap_urls.append(f"{base}/sitemap-hospital-procedures.xml")
     if config.ES_PAGES_ENABLED:
@@ -2539,13 +2233,16 @@ async def core_sitemap():
     base = config.APP_URL.rstrip("/")
     core_urls = [
         (f"{base}/", "1.0"),
+        (f"{base}/scan", "1.0"),
+        (f"{base}/how-we-grade/", "0.7"),
+        (f"{base}/sources/", "0.6"),
+        (f"{base}/map/", "0.7"),
         (f"{base}/guides/", "0.8"),
         (f"{base}/itemized-bill", "0.9"),
         (f"{base}/good-faith-estimate/check", "0.9"),
         (f"{base}/ai", "0.7"),
         (f"{base}/tools/", "0.8"),
         (f"{base}/fight-debt", "0.9"),
-        (f"{base}/shop", "0.8"),
         (f"{base}/estimate", "0.9"),
         (f"{base}/rights/", "0.8"),
         (f"{base}/quiz", "0.9"),
@@ -2554,8 +2251,6 @@ async def core_sitemap():
         (f"{base}/press/", "0.7"),
         (f"{base}/partners/", "0.7"),
         (f"{base}/chargemaster/", "0.9"),
-        (f"{base}/procedures/", "0.9"),
-        (f"{base}/guides/most-expensive-states-healthcare-2026/", "0.8"),
         (f"{base}/data/", "0.7"),
     ]
     if feature_flags.is_on("appeals"):
@@ -2586,7 +2281,7 @@ async def guides_sitemap():
     from guides import get_all_categories as _get_all_cats
     category_entries = "".join(
         f"<url><loc>{base}/guides/category/{c['slug']}/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.7</priority></url>"
-        for c in _get_all_cats()
+        for c in _get_all_cats() if c["count"] >= config.GUIDE_CATEGORY_MIN_INDEXED
     )
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>'
@@ -2627,37 +2322,6 @@ async def rights_sitemap():
     return Response(content=xml, media_type="application/xml")
 
 
-@app.get("/sitemap-legacy-cost-pages.xml")
-async def legacy_cost_pages_sitemap():
-    base = config.APP_URL.rstrip("/")
-    from cost_pages import get_all_cost_slugs
-    cost_entries = "".join(
-        f"<url><loc>{base}/cost/{slug}/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.8</priority></url>"
-        for slug in get_all_cost_slugs()
-    )
-    xml = (
-        '<?xml version="1.0" encoding="UTF-8"?>'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        f"{cost_entries}</urlset>"
-    )
-    return Response(content=xml, media_type="application/xml")
-
-
-@app.get("/sitemap-cpt-pages.xml")
-async def cpt_pages_sitemap():
-    base = config.APP_URL.rstrip("/")
-    procedure_entries = "".join(
-        f"<url><loc>{base}/procedures/{p['cpt_code']}/</loc><lastmod>{config.HOSPITAL_DATA_UPDATED}</lastmod><priority>0.6</priority></url>"
-        for p in get_top_cpt_codes()
-    )
-    xml = (
-        '<?xml version="1.0" encoding="UTF-8"?>'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        f"{procedure_entries}</urlset>"
-    )
-    return Response(content=xml, media_type="application/xml")
-
-
 @app.get("/sitemap-hospitals.xml")
 async def hospital_sitemap_v2():
     base = config.APP_URL.rstrip("/")
@@ -2689,23 +2353,6 @@ async def hospital_procedure_sitemap():
     return Response(content=xml, media_type="application/xml")
 
 
-@app.get("/sitemap-compare.xml")
-async def compare_sitemap():
-    base = config.APP_URL.rstrip("/")
-    from compare_seo import get_comparison_sitemap_paths
-
-    comparison_entries = "".join(
-        f"<url><loc>{base}{path}</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.6</priority></url>"
-        for path in get_comparison_sitemap_paths()
-    )
-    xml = (
-        '<?xml version="1.0" encoding="UTF-8"?>'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        f"{comparison_entries}</urlset>"
-    )
-    return Response(content=xml, media_type="application/xml")
-
-
 @app.get("/hospitals/sitemap.xml")
 async def hospital_sitemap_legacy():
     return RedirectResponse(url="/sitemap-hospitals.xml", status_code=301)
@@ -2727,61 +2374,13 @@ async def facilities_sitemap():
     return Response(content=xml, media_type="application/xml")
 
 
-@app.get("/sitemap-costs.xml")
-async def costs_sitemap():
-    """Sitemap for procedure × city AND procedure × state cost pages."""
-    base = config.APP_URL.rstrip("/")
-    city_entries = "".join(
-        f"<url><loc>{base}/costs/{proc_slug}/{city_slug}/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.7</priority></url>"
-        for proc_slug in _PROCEDURE_SLUGS
-        for city_slug in _CITY_DATA
-    )
-    state_entries = "".join(
-        f"<url><loc>{base}/costs/{proc_slug}/{state_slug}/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.7</priority></url>"
-        for proc_slug in _PROCEDURE_SLUGS
-        for state_slug in _STATE_DATA
-        if state_slug not in _CITY_DATA  # exclude new-york (served as city)
-    )
-    xml = (
-        '<?xml version="1.0" encoding="UTF-8"?>'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        f"{city_entries}{state_entries}</urlset>"
-    )
-    return Response(content=xml, media_type="application/xml")
-
-
 @app.get("/sitemap-procedures.xml")
 async def procedures_sitemap():
-    """Sitemap for procedure hub pages."""
+    """Sitemap for the price pages, one per procedure."""
     base = config.APP_URL.rstrip("/")
     import price_list
     entries = "".join(
         f"<url><loc>{base}{path}</loc><lastmod>{config.HOSPITAL_DATA_UPDATED}</lastmod><priority>0.7</priority></url>" for path in price_list.sitemap_paths()
-    ) + (
-        f'<url><loc>{base}/procedures/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.9</priority></url>'
-        + "".join(
-            f"<url><loc>{base}/procedures/{slug}/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.8</priority></url>"
-            for slug in _PROCEDURE_SLUGS
-        )
-    )
-    xml = (
-        '<?xml version="1.0" encoding="UTF-8"?>'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        f"{entries}</urlset>"
-    )
-    return Response(content=xml, media_type="application/xml")
-
-
-@app.get("/sitemap-data-guides.xml")
-async def data_guides_sitemap():
-    """Sitemap for data-driven guide pages (cheapest cities + state comparison)."""
-    base = config.APP_URL.rstrip("/")
-    entries = (
-        f'<url><loc>{base}/guides/most-expensive-states-healthcare-2026/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.8</priority></url>'
-        + "".join(
-            f"<url><loc>{base}/guides/cheapest-cities-{slug}-2026/</loc><lastmod>{config.SITE_UPDATED}</lastmod><priority>0.8</priority></url>"
-            for slug in _PROCEDURE_SLUGS
-        )
     )
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>'
@@ -2842,17 +2441,16 @@ async def newsletter_subscribe(request: Request):
 
 @app.post("/admin/ping-indexnow")
 async def admin_ping_indexnow(request: Request):
-    """Ping IndexNow with all procedure + cost pages. Requires ADMIN_API_TOKEN."""
+    """Ping IndexNow with every price page. Requires ADMIN_API_TOKEN."""
+    import price_list
     token = request.headers.get("X-Admin-Token", "")
     expected = config.ADMIN_API_TOKEN or ""
     if not expected or not secrets.compare_digest(token, expected):  # no token configured means the endpoint stays closed
         return JSONResponse({"status": "error", "message": "Unauthorized"}, status_code=401)
     base = config.APP_URL.rstrip("/")
     urls = (
-        [f"{base}/procedures/", f"{base}/guides/"]
-        + [f"{base}/procedures/{s}/" for s in _PROCEDURE_SLUGS]
-        + [f"{base}/costs/{p}/{c}/" for p in _PROCEDURE_SLUGS for c in _CITY_DATA]
-        + [f"{base}/costs/{p}/{s}/" for p in _PROCEDURE_SLUGS for s in _STATE_DATA if s not in _CITY_DATA]
+        [f"{base}/guides/"]
+        + [f"{base}{path}" for path in price_list.sitemap_paths()]
     )
     ok = await _ping_indexnow(urls)
     return JSONResponse({"status": "ok" if ok else "error", "urls_submitted": len(urls)})
@@ -2943,21 +2541,7 @@ async def robots_txt():
         "Disallow: /my-report/\n"
         "Disallow: /ops/\n\n"
         f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-core.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-guides.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-tools.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-rights.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-procedures.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-cpt-pages.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-costs.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-legacy-cost-pages.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-hospitals.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-facilities.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-compare.xml\n"
-        f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-data-guides.xml\n"
-    )
-    if config.ES_PAGES_ENABLED:
-        body += f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap-es.xml\n"
+    )  # the index names every other sitemap
     return Response(content=body, media_type="text/plain")
 
 
@@ -3324,7 +2908,7 @@ async def price_shopper_page(
             "canonical_url": canonical_url,
             "og_title": f"Find Best Price for {proc_name} | BillKarma" if cpt else "Pre-Care Price Shopper | BillKarma",
             "og_description": f"Compare prices for {proc_name} near {zip_city}, {zip_state}. Find the cheapest provider." if cpt else "Compare procedure prices across hospitals, surgery centers, and imaging centers before scheduling.",
-            "meta_robots": "index, follow",
+            "meta_robots": NOT_INDEXED,  # /prices/ is the page for this
         },
     )
 
@@ -3341,7 +2925,9 @@ async def estimate_page(request: Request):
         {
             "request": request,
             "canonical_url": canonical_url,
+            "median_markup": national_median_markup(),
             "og_title": "How Much Could I Save on My Medical Bill? | BillKarma",
+            "meta_description": "Enter your bill amount and hospital for a free estimate of what you could save, based on Medicare rates and the hospital's own prices.",
             "og_description": "Enter your bill amount and hospital name for a free savings estimate based on Medicare benchmarks and hospital billing data.",
             "meta_robots": "index, follow",
         },
@@ -3568,8 +3154,11 @@ async def embed_estimate(request: Request):
 @app.get("/cost/{slug}/", response_class=HTMLResponse)
 async def cost_page(request: Request, slug: str):
     """Consumer-friendly procedure cost landing page."""
-    from cost_pages import get_cost_page_data
+    from cost_pages import ONE_PROCEDURE_PAGES, get_cost_page_data
 
+    code = ONE_PROCEDURE_PAGES.get(slug)
+    if code and cost_places.has_price_page(code):
+        return RedirectResponse(url=f"/prices/{code}/", status_code=301)
     data = get_cost_page_data(slug)
     if not data:
         return templates.TemplateResponse("error.html", {"request": request, "message": "Cost page not found"}, status_code=404)
@@ -3583,7 +3172,7 @@ async def cost_page(request: Request, slug: str):
             "og_title": data["seo"]["page_title"],
             "og_description": data["seo"]["meta_description"],
             "meta_description": data["seo"]["meta_description"],
-            "meta_robots": "index, follow",
+            "meta_robots": NOT_INDEXED,
         },
     )
 
@@ -3625,7 +3214,7 @@ async def compare_seo_page(request: Request, slug_a: str, slug_b: str):
             "og_title": seo["page_title"],
             "og_description": seo["meta_description"],
             "meta_description": seo["meta_description"],
-            "meta_robots": "index, follow",
+            "meta_robots": NOT_INDEXED,
         },
     )
 
@@ -3647,7 +3236,7 @@ async def how_we_grade_page(request: Request):
         "request": request, "canonical_url": f"{config.APP_URL.rstrip('/')}/how-we-grade/",
         "og_title": "How BillKarma grades hospital prices",
         "meta_description": "The data, the formula and the date behind each hospital's BillKarma billing grade.",
-        "thresholds": GRADE_THRESHOLDS, "min_procedures": config.GRADE_MIN_PROCEDURES,
+        "thresholds": GRADE_THRESHOLDS, "min_procedures": config.RANKING_MIN_PROCEDURES,
         "data_year": config.MEDICARE_PFS_YEAR,
     })
 

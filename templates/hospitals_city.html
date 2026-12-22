@@ -1,99 +1,54 @@
 {% extends "base.html" %}
 
-{% block title %}{{ city_name }}, {{ state_name }} Hospital Billing Comparison | BillKarma{% endblock %}
+{% block title %}{{ og_title }}{% endblock %}
 
 {% block head %}
 {% import "_macros.html" as seo with context %}
-<meta name="description" content="Compare hospital billing grades and markup ratios in {{ city_name }}, {{ state_name }}.">
+<meta name="description" content="{{ og_description }}">
 {{ seo.breadcrumbs([("Home", "/"), ("Hospitals", "/hospitals/"), (state_name, "/hospitals/" ~ state_slug ~ "/"), (city_name, "/hospitals/" ~ state_slug ~ "/" ~ city_slug ~ "/")]) }}
-<style>
-    .city-hero {
-        background-color: var(--bk-green);
-        border-radius: 0 0 40px 40px;
-        padding: 48px 24px 40px;
-        margin-bottom: 32px;
-    }
-    .city-hero-inner { max-width: 72rem; margin: 0 auto; padding: 0 1.25rem; }
-    .city-hero .breadcrumb { font-size: 0.75rem; color: rgba(255,255,255,0.7); margin-bottom: 8px; }
-    .city-hero .breadcrumb a { color: rgba(255,255,255,0.8); text-decoration: underline; }
-    .city-hero .breadcrumb a:hover { color: #fff; }
-    .city-hero h1 { font-size: 2rem; font-weight: 800; color: #fff; letter-spacing: -0.025em; margin-bottom: 6px; }
-    .city-hero p { font-size: 0.95rem; color: rgba(255,255,255,0.8); }
-    @media (max-width: 640px) {
-        .city-hero { padding: 32px 16px 28px; border-radius: 0 0 24px 24px; }
-        .city-hero h1 { font-size: 1.5rem; }
-    }
-</style>
 {% endblock %}
 
 {% block content %}
-<div class="city-hero">
-    <div class="city-hero-inner">
-        <div class="breadcrumb">
-            <a href="/hospitals/">Hospitals</a> &rsaquo;
-            <a href="/hospitals/{{ state_slug }}/">{{ state_name }}</a> &rsaquo;
-            {{ city_name }}
-        </div>
-        <h1>{{ city_name }}, {{ state_name }} Hospital Billing Comparison</h1>
-        <p>{{ total }} hospitals indexed in this city area.</p>
+<section class="bk-hero">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="/hospitals/">Hospitals</a> / <a href="/hospitals/{{ state_slug }}/">{{ state_name }}</a> / {{ city_name }}</p>
+        <h1>{{ "Hospital" if total == 1 else "Hospitals" }} in {{ city_name }}, {{ state_name }}</h1>
+        <p class="bk-lede">{{ total }} hospital{{ "" if total == 1 else "s" }}, with billing phone numbers and how list prices compare with Medicare.</p>
     </div>
-</div>
+</section>
 
-<section class="max-w-6xl mx-auto px-5 pb-10">
-    <form method="get" class="mb-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-        <select name="sort" class="border border-gray-300 rounded px-3 py-2 text-sm">
-            <option value="grade" {% if sort == 'grade' %}selected{% endif %}>Sort by Grade</option>
-            <option value="markup" {% if sort == 'markup' %}selected{% endif %}>Sort by Markup</option>
-            <option value="stars" {% if sort == 'stars' %}selected{% endif %}>Sort by Stars</option>
-            <option value="name" {% if sort == 'name' %}selected{% endif %}>Sort by Name</option>
+<section class="bk-wrap bk-listing">
+    {% if total > 1 %}
+    <form method="get" class="bk-filters bk-filters-one">
+        <label class="bk-sr-only" for="sort">Sort</label>
+        <select id="sort" name="sort" class="bk-input">
+            {% for value, label in (("grade", "Sort by Grade"), ("markup", "Sort by Markup"), ("stars", "Sort by Stars"), ("name", "Sort by Name")) %}
+            <option value="{{ value }}" {% if sort == value %}selected{% endif %}>{{ label }}</option>
+            {% endfor %}
         </select>
-        <button class="bg-accent-700 text-white text-sm font-medium rounded px-4 py-2">Apply</button>
+        <button class="bk-btn">Apply</button>
     </form>
+    {% endif %}
 
-    <div class="rounded-lg border border-gray-200 overflow-hidden">
-        <table class="min-w-full text-sm">
-            <thead>
-                <tr class="text-left text-gray-500 bg-gray-50 border-b border-gray-200">
-                    <th class="px-4 py-3">Hospital</th>
-                    <th class="px-4 py-3">Grade</th>
-                    <th class="px-4 py-3">Markup</th>
-                    <th class="px-4 py-3">CMS Stars</th>
-                </tr>
-            </thead>
+    <div class="bk-table-box">
+        <table class="bk-table">
+            <thead><tr><th scope="col">Hospital</th><th scope="col">Phone</th><th scope="col">Grade</th><th scope="col" class="bk-num">Markup</th><th scope="col" class="bk-num">CMS Stars</th></tr></thead>
             <tbody>
                 {% for row in hospitals %}
-                <tr class="border-b border-gray-100">
-                    <td class="px-4 py-3"><a href="/hospitals/{{ row.state_slug }}/{{ row.city_slug }}/{{ row.slug }}/" class="text-accent-700 hover:text-accent-800 font-medium">{{ row.name }}</a></td>
-                    <td class="px-4 py-3">{{ row.billing_grade or "N/A" }}</td>
-                    <td class="px-4 py-3">{{ "%.1fx"|format(row.avg_markup_vs_medicare) if row.avg_markup_vs_medicare is not none else "N/A" }}</td>
-                    <td class="px-4 py-3">{{ row.cms_star_rating if row.cms_star_rating is not none else "N/A" }}</td>
+                <tr>
+                    <td class="bk-wide"><a href="/hospitals/{{ row.state_slug }}/{{ row.city_slug }}/{{ row.slug }}/">{{ row.name }}</a></td>
+                    <td>{% if row.phone %}<a href="tel:+1{{ row.phone | replace('(', '') | replace(')', '') | replace(' ', '') | replace('-', '') }}" style="white-space: nowrap">{{ row.phone }}</a>{% else %}—{% endif %}</td>
+                    <td>{% if row.billing_grade %}<span class="bk-grade-chip">{{ row.billing_grade }}</span>{% else %}—{% endif %}</td>
+                    <td class="bk-num">{{ "%.1fx"|format(row.avg_markup_vs_medicare) if row.avg_markup_vs_medicare is not none else "—" }}</td>
+                    <td class="bk-num">{{ row.cms_star_rating if row.cms_star_rating is not none else "—" }}</td>
                 </tr>
                 {% endfor %}
-                {% if not hospitals %}
-                <tr><td colspan="4" class="px-4 py-4 text-gray-500">No hospitals loaded for this city.</td></tr>
-                {% endif %}
             </tbody>
         </table>
     </div>
+    <p class="bk-muted" style="margin: 14px 0 0; font-size: 14px">Markup is how many times Medicare&rsquo;s rate the hospital&rsquo;s list prices average. A dash means we don&rsquo;t have it. <a href="/how-we-grade/">How grades work</a>.</p>
 
-    {% if total > per_page %}
-    {% set _default_sort = sort == "grade" %}
-    {% set _prev_page = page - 1 %}
-    {% set _next_page = page + 1 %}
-    {% set _prev_params = [] %}
-    {% if not _default_sort %}{% set _ = _prev_params.append("sort=" ~ sort) %}{% endif %}
-    {% if _prev_page > 1 %}{% set _ = _prev_params.append("page=" ~ _prev_page) %}{% endif %}
-    {% set _next_params = [] %}
-    {% if not _default_sort %}{% set _ = _next_params.append("sort=" ~ sort) %}{% endif %}
-    {% set _ = _next_params.append("page=" ~ _next_page) %}
-    <div class="mt-4 flex gap-2 text-sm">
-        {% if page > 1 %}
-        <a class="underline" href="{{ ('?' ~ _prev_params | join('&')) if _prev_params else './' }}" rel="prev">Previous</a>
-        {% endif %}
-        {% if page * per_page < total %}
-        <a class="underline" href="?{{ _next_params | join('&') }}" rel="next">Next</a>
-        {% endif %}
-    </div>
-    {% endif %}
+    {% set filters = {"sort": sort if sort != "grade" else ""} %}
+    {% include "_pager.html" %}
 </section>
 {% endblock %}

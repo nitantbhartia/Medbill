@@ -289,12 +289,24 @@ def test_success_survives_a_stripe_outage(flagged_bill, monkeypatch):
 
 @pytest.mark.parametrize("path", [
     "/autopilot/strategy/1", "/autopilot/dashboard/1", "/dispute/activate/1", "/dispute/dashboard",
-    "/household", "/appeal", "/advisor/1", "/advocacy/login", "/fight-debt", "/collection-notice",
-    "/charity-care", "/charity-care/apply", "/settle-debt", "/score/1",
+    "/household", "/appeal", "/advisor/1", "/advocacy/login", "/fight-debt", "/score/1",
 ])
 def test_other_product_pages_send_the_visitor_to_the_free_scan(path):
     response = client.get(path)
     assert response.status_code == 302 and response.headers["location"] == "/scan"
+
+
+@pytest.mark.parametrize("path,free", [
+    ("/charity-care", "/tools/hospital-financial-assistance-calculator/"),
+    ("/charity-care/hospital", "/tools/hospital-financial-assistance-calculator/"),
+    ("/charity-care/apply", "/tools/medical-bill-dispute-letter-generator/?dispute_type=financial_assistance"),
+    ("/collection-notice", "/tools/debt-validation-letter-generator/"),
+    ("/settle-debt", "/tools/medical-bill-negotiation-script-generator/"),
+])
+def test_hidden_pages_with_a_free_equivalent_send_the_visitor_there(path, free):
+    response = client.get(path)
+    assert response.status_code == 302 and response.headers["location"] == free
+    assert client.get(free).status_code == 200
 
 
 @pytest.mark.parametrize("path", [

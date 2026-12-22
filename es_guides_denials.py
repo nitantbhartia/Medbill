@@ -70,7 +70,7 @@ NOT_NECESSARY = {
     <li><strong>Pida al proveedor que ponga la factura en espera (billing hold)</strong> mientras la apelación sigue abierta. Si puede, consiga esa respuesta por escrito.</li>
 </ol>
 
-<p>Para el proceso general de apelación, vea <a href="/guides/how-to-appeal-insurance-denial/" lang="en" hreflang="en">cómo apelar la negación de un reclamo de seguro médico</a> (en inglés) y nuestra <a href="/guides/health-insurance-denial-appeal-guide/" lang="en" hreflang="en">guía más completa para apelar negaciones del seguro</a> (en inglés).</p>
+<p>Para el proceso general de apelación, vea <a href="/guides/how-to-appeal-insurance-denial/" lang="en" hreflang="en">cómo apelar la negación de un reclamo de seguro médico</a> (en inglés) y nuestra <a href="/guides/how-to-appeal-insurance-denial/" lang="en" hreflang="en">guía más completa para apelar negaciones del seguro</a> (en inglés).</p>
 
 <div class="key-takeaway">
     <strong>Lo que hace BillKarma:</strong> suba su carta de negación o su EOB y la revisión gratuita de BillKarma lee el motivo de necesidad médica y los códigos. Le muestra qué significa la negación, su fecha límite para apelar y qué debe reunir. Si quiere, también puede escribir una carta de apelación que usted envía a su nombre. BillKarma no es un bufete de abogados y no actúa como su representante legal. <a href="/es/apelaciones/">Revise su negación gratis</a>.
@@ -217,7 +217,7 @@ PRIOR_AUTH = {
     </tbody>
 </table>
 
-<div class="key-takeaway">Una primera negación no es la decisión final: usted puede apelar. Si le negaron la autorización previa y su médico cree que el servicio es médicamente necesario, apele. Vea nuestra <a href="/guides/how-to-appeal-an-insurance-denial/" lang="en" hreflang="en">guía para apelar una negación del seguro</a> (en inglés) con los pasos.</div>
+<div class="key-takeaway">Una primera negación no es la decisión final: usted puede apelar. Si le negaron la autorización previa y su médico cree que el servicio es médicamente necesario, apele. Vea nuestra <a href="/guides/how-to-appeal-insurance-denial/" lang="en" hreflang="en">guía para apelar una negación del seguro</a> (en inglés) con los pasos.</div>
 
 <p><strong>Cómo confirmar antes de hacer la cita:</strong> llame al número de servicios para miembros (member services) que aparece en su tarjeta del seguro y pregunte en inglés: <em lang="en">“Does procedure code [CPT code] require prior authorization under my plan?”</em> Quiere decir: “¿El código de procedimiento [código CPT] necesita autorización previa en mi plan?”. El consultorio de su médico también debe revisarlo, pero si usted lo confirma evita sorpresas. Si no tiene el código a la mano, búsquelo en nuestra <a href="/calculator" lang="en" hreflang="en">calculadora</a> (en inglés).</p>
 

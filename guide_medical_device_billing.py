@@ -51,7 +51,6 @@ register("medical-device-billing", {
         <li><a href="#how-to-dispute">How to dispute inflated device charges</a></li>
         <li><a href="#reduce-costs">How to reduce device costs before surgery</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
-        <li><a href="#sources">Sources</a></li>
     </ol>
 </nav>
 

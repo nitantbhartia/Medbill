@@ -12,7 +12,7 @@ register("year-end-medical-bill-checklist", {
     "faqs": [
         {
             "q": "What medical bill deadlines fall at the end of the year?",
-            "a": "Medicare Open Enrollment ends December 7. HealthCare.gov's deadline for coverage starting January 1 is December 15. Many health FSAs end their plan year December 31. And for Medicaid, applications made on or after January 1, 2027 reach back fewer months.",
+            "a": "Two have passed: Medicare Open Enrollment closed December 7, and HealthCare.gov listed December 15 as the last day for coverage starting January 1. Its enrollment stays open until January 15. Many health FSAs end their plan year December 31. And for Medicaid, applications made on or after January 1, 2027 reach back fewer months.",
         },
         {
             "q": "Should I pay a hospital bill before December 31?",
@@ -49,8 +49,8 @@ register("year-end-medical-bill-checklist", {
         <tr><th>Date</th><th>What happens</th></tr>
     </thead>
     <tbody>
-        <tr><td>December 7, 2026</td><td>Medicare Open Enrollment ends</td></tr>
-        <tr><td>December 15, 2026</td><td>HealthCare.gov deadline for coverage that starts January 1</td></tr>
+        <tr><td>December 7, 2026</td><td>Medicare Open Enrollment closed</td></tr>
+        <tr><td>December 15, 2026</td><td>HealthCare.gov&rsquo;s listed deadline for coverage that starts January 1</td></tr>
         <tr><td>December 31, 2026</td><td>Benefit year ends for individual plans. Many FSA plan years end. Last day for a Medicaid application to use the three-month look-back.</td></tr>
         <tr><td>January 1, 2027</td><td>Deductibles and out-of-pocket limits start over. Medicare Advantage switch window opens. Medicare Part B General Enrollment Period opens.</td></tr>
         <tr><td>January 15, 2027</td><td>HealthCare.gov Open Enrollment ends (coverage starts February 1)</td></tr>
@@ -119,7 +119,7 @@ register("year-end-medical-bill-checklist", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What medical bill deadlines fall at the end of the year?</h3>
-        <p>Medicare Open Enrollment ends December 7. HealthCare.gov&rsquo;s deadline for coverage starting January 1 is December 15. Many health FSAs end their plan year December 31. And for Medicaid, applications made on or after January 1, 2027 reach back fewer months.</p>
+        <p>Two have passed: Medicare Open Enrollment closed December 7, and HealthCare.gov listed December 15 as the last day for coverage starting January 1. Its enrollment stays open until January 15. Many health FSAs end their plan year December 31. And for Medicaid, applications made on or after January 1, 2027 reach back fewer months.</p>
     </div>
     <div class="faq-item">
         <h3>Should I pay a hospital bill before December 31?</h3>

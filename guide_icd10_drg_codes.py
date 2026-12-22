@@ -55,7 +55,6 @@ register("icd10-drg-codes", {
         <li><a href="#verify-coding">How to verify your coding</a></li>
         <li><a href="#bill-example">Reading a DRG-based hospital bill</a></li>
         <li><a href="#faq">Frequently asked questions</a></li>
-        <li><a href="#sources">Sources</a></li>
     </ol>
 </nav>
 

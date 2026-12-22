@@ -77,10 +77,10 @@
     <div class="bk-table-box">
         <table class="bk-table" data-sortable>
             <thead><tr>
-                <th aria-sort="ascending" data-asc class="bk-num"><button type="button">Rank</button></th>
+                <th aria-sort="ascending" data-asc class="bk-num bk-rank"><button type="button">Rank</button></th>
                 <th data-asc><button type="button">Insurer</button></th>
-                <th data-asc><button type="button">States</button></th>
-                <th class="bk-num"><button type="button">In-network claims</button></th>
+                <th data-asc class="bk-phone-hide"><button type="button">States</button></th>
+                <th class="bk-num bk-phone-hide"><button type="button">In-network claims</button></th>
                 <th class="bk-num"><button type="button">Denial rate</button></th>
                 <th class="bk-num"><button type="button">{{ f.prior_year }}</button></th>
                 <th class="bk-num"><button type="button">Change (pts)</button></th>
@@ -90,10 +90,10 @@
             <tbody>
                 {% for item in insurers %}
                 <tr>
-                    <td class="bk-num" data-sort="{{ item.rank or 9999 }}">{{ item.rank or "&ndash;" | safe }}</td>
+                    <td class="bk-num bk-rank" data-sort="{{ item.rank or 9999 }}">{{ item.rank or "&ndash;" | safe }}</td>
                     <td class="bk-wide" data-sort="{{ item.name }}">{% if item.page_url %}<a href="{{ item.page_url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</td>
-                    <td class="bk-denials-states" data-sort="{{ item.states | length }}">{{ item.states | join(", ") }}</td>
-                    <td class="bk-num" data-sort="{{ item.claims }}">{{ "{:,}".format(item.claims) }}</td>
+                    <td class="bk-denials-states bk-phone-hide" data-sort="{{ item.states | length }}">{{ item.states | join(", ") }}</td>
+                    <td class="bk-num bk-phone-hide" data-sort="{{ item.claims }}">{{ "{:,}".format(item.claims) }}</td>
                     {{ rate_cell(item, top) }}
                     {{ change_cells(item) }}
                     {{ appeal_cells(item) }}
@@ -110,10 +110,10 @@
     <div class="bk-table-box">
         <table class="bk-table" data-sortable>
             <thead><tr>
-                <th aria-sort="ascending" data-asc class="bk-num"><button type="button">Rank</button></th>
+                <th aria-sort="ascending" data-asc class="bk-num bk-rank"><button type="button">Rank</button></th>
                 <th data-asc><button type="button">State</button></th>
-                <th class="bk-num"><button type="button">Insurers</button></th>
-                <th class="bk-num"><button type="button">In-network claims</button></th>
+                <th class="bk-num bk-phone-hide"><button type="button">Insurers</button></th>
+                <th class="bk-num bk-phone-hide"><button type="button">In-network claims</button></th>
                 <th class="bk-num"><button type="button">Denial rate</button></th>
                 <th class="bk-num"><button type="button">{{ f.prior_year }}</button></th>
                 <th class="bk-num"><button type="button">Change (pts)</button></th>
@@ -123,10 +123,10 @@
             <tbody>
                 {% for item in states %}
                 <tr>
-                    <td class="bk-num" data-sort="{{ item.rank or 9999 }}">{{ item.rank or "&ndash;" | safe }}</td>
+                    <td class="bk-num bk-rank" data-sort="{{ item.rank or 9999 }}">{{ item.rank or "&ndash;" | safe }}</td>
                     <td data-sort="{{ item.name }}">{{ item.name }}</td>
-                    <td class="bk-num" data-sort="{{ item.insurers }}">{{ item.insurers }}</td>
-                    <td class="bk-num" data-sort="{{ item.claims }}">{{ "{:,}".format(item.claims) }}</td>
+                    <td class="bk-num bk-phone-hide" data-sort="{{ item.insurers }}">{{ item.insurers }}</td>
+                    <td class="bk-num bk-phone-hide" data-sort="{{ item.claims }}">{{ "{:,}".format(item.claims) }}</td>
                     {{ rate_cell(item, top_state) }}
                     {{ change_cells(item) }}
                     {{ appeal_cells(item) }}

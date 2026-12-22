@@ -2,43 +2,25 @@
 {% block title %}{{ og_title }}{% endblock %}
 
 {% block head %}
+{% import "_macros.html" as seo with context %}
 <meta name="description" content="{{ meta_description }}">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "{{ request.url.scheme }}://{{ request.url.netloc }}/"},
-    {"@type": "ListItem", "position": 2, "name": "Procedure Costs", "item": "{{ canonical_url }}"}
-  ]
-}
-</script>
+{{ seo.breadcrumbs([("Home", "/"), ("Procedures", "/procedures/")]) }}
 {% endblock %}
 
 {% block content %}
 <section class="bk-hero">
     <div class="bk-wrap">
         <h1>What common procedures cost</h1>
-        <p class="bk-lede">Estimated hospital charges for {{ procedures | length }} common procedures, by state and city, next to what Medicare pays the surgeon.</p>
+        <p class="bk-lede">Hospital prices are being refreshed. Until they are back, ask the hospital for a good faith estimate using the billing code below.</p>
     </div>
 </section>
 
 <div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
     <div class="bk-table-box" style="margin-top: 0">
-        <table class="bk-table bk-proc-table">
-            <thead><tr><th>Procedure</th><th>Code</th><th class="bk-num">Estimated charge</th><th class="bk-num">Medicare surgeon fee</th></tr></thead>
-            <tbody>
-                {% for p in procedures %}
-                <tr>
-                    <td><a href="/procedures/{{ p.slug }}/"><strong>{{ p.name }}</strong></a></td>
-                    <td class="bk-mono">{{ p.cpt }}</td>
-                    <td class="bk-num">{% if p.avg_charge %}${{ "{:,}".format(p.avg_charge) }}{% endif %}</td>
-                    <td class="bk-num">{% if p.medicare_rate %}${{ "{:,}".format(p.medicare_rate) }}{% endif %}</td>
-                </tr>
-                {% endfor %}
-            </tbody>
+        <table class="bk-table">
+            <thead><tr><th scope="col">Procedure</th><th scope="col">Code</th></tr></thead>
+            <tbody>{% for p in procedures %}<tr><td><strong>{{ p.name }}</strong></td><td class="bk-mono">{{ p.cpt }}</td></tr>{% endfor %}</tbody>
         </table>
     </div>
-    {% include "_estimate_note.html" %}
 </div>
 {% endblock %}

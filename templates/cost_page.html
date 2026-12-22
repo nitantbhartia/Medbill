@@ -136,7 +136,7 @@
             {% for tip in data.tips %}
             <li class="flex gap-3 text-sm text-gray-700">
                 <span class="text-green-600 font-bold shrink-0 mt-0.5">&check;</span>
-                <span>{{ tip }}</span>
+                <span>{{ tip | safe }}</span>
             </li>
             {% endfor %}
         </ul>
@@ -184,7 +184,7 @@
     </div>
 
     <p class="text-xs text-gray-400 mt-10 text-center">
-        Prices are based on hospital price transparency data and Medicare fee schedules. Actual costs vary by location, insurance, and provider. Not medical or financial advice. Last updated March 2026.
+        Prices are based on hospital price transparency data and Medicare fee schedules. Actual costs vary by location, insurance, and provider. Not medical or financial advice. 
     </p>
 </div>
 {% endblock %}

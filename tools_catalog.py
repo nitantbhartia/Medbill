@@ -50,7 +50,7 @@ TOOLS: list[dict[str, Any]] = [
         "category": "Check your bill",
         "description": "Estimate charity care eligibility using income, household size, and hospital status.",
         "keywords": ["hospital charity care eligibility", "501r financial assistance", "hospital bill forgiveness"],
-        "inline_nudge": "Did you know? Over 50% of Americans may qualify for some hospital financial assistance and never apply.",
+        "inline_nudge": "Nonprofit hospitals must have a written financial assistance policy. You can usually apply even after the bill arrives.",
         "form_fields": [
             {"name": "hospital_name", "label": "Hospital name", "type": "text", "placeholder": "e.g. Memorial Regional Hospital"},
             {"name": "income", "label": "Annual household income", "type": "number", "placeholder": "e.g. 52000"},
@@ -65,14 +65,14 @@ TOOLS: list[dict[str, Any]] = [
         "ctas": {
             "likely_eligible": {
                 "headline": "Good news - you likely qualify for financial assistance.",
-                "body": "You could receive 50-100% off your bill. Ask the hospital for its financial assistance application, and check the bill for errors before you pay.",
+                "body": "Ask the hospital for its financial assistance application, and check the bill for errors before you pay.",
                 "primary_label": "Check My Bill for Errors",
                 "primary_url": "/scan",
                 "footnote": "Free to check. You send the dispute yourself.",
             },
             "may_not_qualify": {
                 "headline": "You may not qualify for financial assistance based on standard thresholds.",
-                "body": "That does not mean you should pay full price. Hospitals often overcharge versus Medicare rates.",
+                "body": "That does not mean you should pay full price. List prices are often several times what Medicare pays.",
                 "primary_label": "Upload My Bill - See What You Actually Owe",
                 "primary_url": "/scan",
                 "footnote": "Free to check. You send the dispute yourself.",
@@ -90,14 +90,16 @@ TOOLS: list[dict[str, Any]] = [
         "slug": "medical-bill-dispute-letter-generator",
         "title": "Medical Bill Dispute Letter Generator",
         "category": "Check your bill",
-        "description": "Generate a professional dispute letter for billing errors, hardship, or denial issues.",
+        "description": "Generate a letter to hospital billing: dispute an error or overcharge, or ask for financial assistance.",
         "keywords": ["medical bill dispute letter template", "hospital bill negotiation letter"],
-        "inline_nudge": "Writing the dispute letter is step 1. Follow-ups are where most people stall.",
+        "inline_nudge": "The letter is step 1. Put a follow-up date in your calendar when you send it.",
         "form_fields": [
             {"name": "patient_name", "label": "Your name", "type": "text"},
             {"name": "hospital_name", "label": "Hospital name", "type": "text"},
             {"name": "account_number", "label": "Account number", "type": "text"},
-            {"name": "dispute_type", "label": "Dispute type", "type": "select", "options": ["overcharge", "billing_error", "financial_hardship", "insurance_denial"]},
+            {"name": "dispute_type", "label": "Dispute type", "type": "select", "options": ["overcharge", "billing_error", "financial_hardship", "financial_assistance", "insurance_denial"],
+             "option_labels": {"overcharge": "Overcharge", "billing_error": "Billing error", "financial_hardship": "Financial hardship",
+                               "financial_assistance": "Apply for financial assistance", "insurance_denial": "Insurance denial"}},
             {"name": "notes", "label": "Context", "type": "textarea", "rows": 5},
         ],
         "lead_magnet": {

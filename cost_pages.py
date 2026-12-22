@@ -10,6 +10,9 @@ from db import get_db
 from procedure_pages import get_procedure_profile
 
 
+# Pages about exactly one billing code. The code's price page answers the same question, so they send visitors there.
+ONE_PROCEDURE_PAGES = {"mri-brain": "70551", "colonoscopy": "45378", "knee-replacement": "27447", "hip-replacement": "27130", "mammogram": "77067"}
+
 # Maps consumer-friendly slugs to CPT codes and display data
 COST_PAGE_SPECS = {
     "mri": {

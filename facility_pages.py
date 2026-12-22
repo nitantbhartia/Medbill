@@ -421,71 +421,6 @@ def _build_facility_seo(facility: dict[str, Any], nearest_cmp: dict[str, Any] | 
     return {"page_title": title[:65], "meta_description": meta[:170]}
 
 
-def _build_facility_faq_schema(facility: dict[str, Any], prices: list[dict], nearest_cmp: dict[str, Any] | None) -> dict:
-    name = facility.get("name", "This facility")
-    ftype = facility.get("facility_type")
-    phone = facility.get("phone") or "the center directly"
-    if ftype == "asc":
-        nearest_name = nearest_cmp["hospital"]["name"] if nearest_cmp else "the nearest hospital"
-        if nearest_cmp:
-            pct = nearest_cmp.get("pct_less_than_hospital", 0.0)
-            direction = "less" if pct >= 0 else "more"
-            compare_text = f"For procedures available at both facilities, {name} charges an average of {abs(pct):.1f}% {direction} than {nearest_name}."
-        else:
-            compare_text = f"Direct overlap data with nearby hospitals is limited for {name}."
-        top5 = prices[:5]
-        top_text = "; ".join(
-            f"{p.get('description') or p.get('cpt_code')} (${p.get('this_charge', 0):,.0f})"
-            for p in top5
-        ) or "Procedure-level pricing is available on this page."
-        accepts = "Yes" if facility.get("accepts_medicare") else "Not confirmed in current CMS records."
-        qas = [
-            ("Is {name} cheaper than going to a hospital?".format(name=name), compare_text),
-            ("What procedures does {name} perform?".format(name=name), top_text),
-            ("Does {name} accept Medicare?".format(name=name), accepts),
-        ]
-    else:
-        mri = next((p for p in prices if p.get("cpt_code") in ("70553", "72148")), prices[0] if prices else None)
-        if mri:
-            code = mri.get("cpt_code")
-            charge = mri.get("this_charge")
-            bench = mri.get("benchmark_rate")
-            ratio = mri.get("markup_ratio")
-            mri_text = (
-                f"{name} charges ${charge:,.0f} for {mri.get('description') or 'this MRI'} (CPT {code}). "
-                f"The Medicare rate is ${bench:,.0f}, for a {ratio:.1f}x markup."
-            )
-        else:
-            mri_text = f"MRI pricing data for {name} is currently limited."
-        if nearest_cmp:
-            pct = nearest_cmp.get("pct_less_than_hospital", 0.0)
-            cmp_text = f"Compared with nearby hospital imaging charges, {name} is about {abs(pct):.1f}% {'less' if pct >= 0 else 'more'} expensive for overlapping scans."
-        else:
-            cmp_text = f"Nearby hospital comparison data for {name} is currently limited."
-        referral = (
-            f"Most imaging centers require a physician referral for insurance coverage. "
-            f"For self-pay patients, many imaging centers accept direct scheduling. Contact {name} at {phone} to confirm."
-        )
-        qas = [
-            ("How much does an MRI cost at {name}?".format(name=name), mri_text),
-            ("Is {name} cheaper than hospital imaging?".format(name=name), cmp_text),
-            ("Do I need a referral for {name}?".format(name=name), referral),
-        ]
-
-    return {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": q,
-                "acceptedAnswer": {"@type": "Answer", "text": a},
-            }
-            for q, a in qas
-        ],
-    }
-
-
 def _build_facility_breadcrumb_schema(facility: dict[str, Any]) -> dict:
     base = APP_URL.rstrip("/")
     ftype = facility.get("facility_type")
@@ -583,7 +518,6 @@ def get_facility_profile(facility_type: str, state_slug: str, city_slug: str, sl
     else:
         data["cash_callouts"] = []
 
-    faq_schema = _build_facility_faq_schema(data, prices_d, nearest_cmp)
     breadcrumb_schema = _build_facility_breadcrumb_schema(data)
     seo = _build_facility_seo(data, nearest_cmp)
 
@@ -595,7 +529,6 @@ def get_facility_profile(facility_type: str, state_slug: str, city_slug: str, sl
             "imaging_groups": imaging_groups,
             "seo": {
                 **seo,
-                "faq_schema_json": json.dumps(faq_schema, ensure_ascii=False),
                 "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
             },
         }
@@ -625,7 +558,7 @@ def get_facility_sitemap_paths() -> list[str]:
             "SELECT state_slug, city_slug, slug FROM facilities WHERE facility_type = 'imaging_center' AND state_slug IS NOT NULL AND city_slug IS NOT NULL AND slug IS NOT NULL ORDER BY state_slug, city_slug, slug"
         ).fetchall()
 
-    paths = ["/surgery-centers/", "/imaging/"]
+    paths = [path for path, states in (("/surgery-centers/", asc_states), ("/imaging/", img_states)) if states]
     paths.extend([f"/surgery-centers/{r['state_slug']}/" for r in asc_states])
     paths.extend([f"/surgery-centers/{r['state_slug']}/{r['city_slug']}/" for r in asc_cities])
     paths.extend([f"/surgery-centers/{r['state_slug']}/{r['city_slug']}/{r['slug']}/" for r in asc_facilities])

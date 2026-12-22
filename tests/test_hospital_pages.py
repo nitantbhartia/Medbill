@@ -409,7 +409,7 @@ class TestHospitalSeoPages:
         assert "Adventist Health System Sunbelt" in state_resp.text
         assert "Wauchula" in state_resp.text
 
-    def test_hospital_page_has_og_and_faq_schema(self):
+    def test_hospital_page_has_og_and_no_markup_for_questions_it_does_not_show(self):
         _seed_hospital()
         resp = client.get("/hospitals/fl/hollywood/memorial-regional-hospital-hollywood/")
         assert resp.status_code == 200
@@ -417,7 +417,7 @@ class TestHospitalSeoPages:
         assert 'property="og:description"' in resp.text
         assert 'property="og:image"' in resp.text
         assert '<meta name="robots" content="index, follow">' in resp.text
-        assert '"@type": "FAQPage"' in resp.text
+        assert "FAQPage" not in resp.text
 
     def test_grade_gauge_shows_with_metrics(self):
         _seed_hospital()
