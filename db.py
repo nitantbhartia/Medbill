@@ -78,6 +78,8 @@ def _run_migrations(db):
     ensure_columns("hold_calls", {"purpose": "TEXT NOT NULL DEFAULT 'hold'", "found_address": "TEXT", "asks": "INTEGER NOT NULL DEFAULT 0",
                                   # Which allowance the call used, so only a purchased one is given back when it fails.
                                   "allowance": "TEXT"})
+    ensure_columns("mail_orders", {"sandbox": "INTEGER NOT NULL DEFAULT 0"})
+    ensure_columns("mail_credits", {"sandbox": "INTEGER NOT NULL DEFAULT 0"})
     ensure_columns("mail_orders", {"channel": "TEXT NOT NULL DEFAULT 'mail'", "fax_id": "TEXT",
                                    # Paid as part of a web appeal's all-in plan: a failure refunds only this part.
                                    "prepaid": "INTEGER NOT NULL DEFAULT 0"})

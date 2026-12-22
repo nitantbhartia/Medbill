@@ -8,6 +8,8 @@ from fastapi.responses import HTMLResponse, RedirectResponse, Response, JSONResp
 from fastapi.middleware.gzip import GZipMiddleware
 
 import body_limit
+import head_requests
+import log_privacy
 import config
 import secrets
 import payer_rates
@@ -99,6 +101,8 @@ class _CachedStaticFiles(StaticFiles):
 _docs = {} if config.ENV != "production" else {"docs_url": None, "redoc_url": None, "openapi_url": None}
 app = FastAPI(title=config.APP_NAME, **_docs)
 app.add_middleware(GZipMiddleware, minimum_size=1000)
+app.add_middleware(head_requests.HeadRequests)
+log_privacy.install()
 app.add_middleware(body_limit.BodySizeLimit, max_bytes=config.SCAN_MAX_REQUEST_MB * 1024 * 1024)
 
 
@@ -2508,13 +2512,14 @@ async def sitemap_index():
         f"{base}/sitemap-costs.xml",
         f"{base}/sitemap-legacy-cost-pages.xml",
         f"{base}/sitemap-hospitals.xml",
-        f"{base}/sitemap-hospital-procedures.xml",
         f"{base}/sitemap-facilities.xml",
         f"{base}/sitemap-compare.xml",
         f"{base}/sitemap-data-guides.xml",
         f"{base}/sitemap-denials.xml",
         f"{base}/sitemap-external-review.xml",
     ]
+    if config.HOSPITAL_PROCEDURE_SITEMAP_MAX:
+        sitemap_urls.append(f"{base}/sitemap-hospital-procedures.xml")
     if config.ES_PAGES_ENABLED:
         sitemap_urls.append(f"{base}/sitemap-es.xml")
     entries = "".join(

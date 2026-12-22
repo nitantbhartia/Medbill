@@ -182,6 +182,11 @@ def _owned_debt_letter(db, debt_letter_id, token: str, charity: bool):
     return row
 
 
+def _network(address: ipaddress.IPv4Address | ipaddress.IPv6Address) -> str:
+    """One home or phone on IPv6 owns a whole /64, so limits count that; counting single addresses would limit nobody."""
+    return str(ipaddress.ip_network((address, 64), strict=False)) if address.version == 6 else str(address)
+
+
 def _request_client_key(request: Request) -> str:
     """The address a request really came from, for rate limits.
 
@@ -196,8 +201,8 @@ def _request_client_key(request: Request) -> str:
     if any(peer in net for net in _CLOUDFLARE):
         visitor = _ip(request.headers.get("cf-connecting-ip") or "")
         if visitor is not None:
-            return str(visitor)
-    return str(peer)
+            return _network(visitor)
+    return _network(peer)
 
 
 def _record_debt_send_failure(db, debt_letter_id: int, session_id: str, attempts: int, error_text: str) -> None:
@@ -374,6 +379,7 @@ async def scan_bill(
         data = await upload.read()
         if len(data) > max_bytes:
             raise HTTPException(400, f"File '{upload.filename}' exceeds {config.MAX_UPLOAD_SIZE_MB} MB limit.")
+        scanner.check_upload(data, mime)  # before it counts against anyone: junk must not use up the day's scans
         # Rewind for later reading
         await upload.seek(0)
 

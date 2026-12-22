@@ -275,6 +275,23 @@ def _normalize_mime_type(mime_type: str | None) -> str:
     return raw or "image/jpeg"
 
 
+def check_upload(data: bytes, mime_type: str | None) -> None:
+    """Refuse a file that can't be read, or a PDF with more pages than a scan may have, before any AI time is spent on it."""
+    try:
+        data, mime = _prepare_media_for_ocr(data, mime_type)
+    except ValueError as exc:
+        raise HTTPException(400, str(exc)) from exc
+    if mime != "application/pdf":
+        return
+    from pypdf import PdfReader
+    try:
+        pages = len(PdfReader(BytesIO(data)).pages)
+    except Exception:  # a PDF pypdf can't count (locked or odd) is left to the reader, which says so itself
+        return
+    if pages > config.SCAN_MAX_PDF_PAGES:
+        raise HTTPException(400, f"That PDF has {pages} pages, and we can read up to {config.SCAN_MAX_PDF_PAGES}. Send only the pages that list charges.")
+
+
 def _prepare_media_for_ocr(image_bytes: bytes, mime_type: str | None) -> tuple[bytes, str]:
     """
     Normalize uploads before OCR.

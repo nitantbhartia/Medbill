@@ -57,7 +57,13 @@ def test_procedure_page_404_for_unknown_code_and_hospital():
     assert client.get("/hospitals/fl/hollywood/no-such-hospital/99285/").status_code == 404
 
 
+def test_sitemap_leaves_these_pages_out_until_they_are_switched_on():
+    assert config.HOSPITAL_PROCEDURE_SITEMAP_MAX == 0
+    assert "sitemap-hospital-procedures.xml" not in client.get("/sitemap.xml").text
+
+
 def test_sitemap_lists_only_widely_priced_codes(monkeypatch):
+    monkeypatch.setattr(config, "HOSPITAL_PROCEDURE_SITEMAP_MAX", 40000)
     _seed_price()
     _run("UPDATE hospital_prices SET source_url = 'https://example.org/charges.csv'")
     assert get_hospital_procedure_sitemap_paths() == []
@@ -68,6 +74,7 @@ def test_sitemap_lists_only_widely_priced_codes(monkeypatch):
 
 
 def test_sitemap_leaves_out_untraced_prices_and_duplicate_hospitals(monkeypatch):
+    monkeypatch.setattr(config, "HOSPITAL_PROCEDURE_SITEMAP_MAX", 40000)
     _seed_price()
     monkeypatch.setattr(config, "HOSPITAL_PROCEDURE_MIN_HOSPITALS", 1)
     _run("UPDATE hospital_prices SET source_url = NULL")

@@ -520,6 +520,17 @@ def charity_care_for_percent(fpl_pct: int, household_size: int, state: str | Non
     }
 
 
+def documents_to_gather() -> list[str]:
+    """The checklist above as short lines, for the app."""
+    return [
+        "Proof of income: your latest tax return, pay stubs or benefit letters",
+        "Proof of household size: a tax return that lists your dependents",
+        "The hospital bill, with the account number and dates of care",
+        "Your insurance statement (EOB), if you have insurance",
+        "Recent bank statements, if the hospital asks for them",
+    ]
+
+
 def search_hospitals_for_charity(db, query: str, state: str = "") -> list:
     """Search hospitals by name, return charity care info.
 

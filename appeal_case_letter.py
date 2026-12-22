@@ -55,20 +55,20 @@ def _reason(case: dict, attached: set[str], doctor: str | None) -> list[str]:
                    if "coverage_policy" in attached else None)
     paragraphs = {
         "necessity": [
-            f"You decided {service} was not medically necessary. I disagree. My doctor ordered it to diagnose or treat my condition.",
+            f"You decided {service} was not medically necessary. I disagree. I believe I needed it to diagnose or treat my condition.",
             doctor_part, records_part,
             "Please have this appeal reviewed by a doctor in the same or a similar specialty as my treating doctor, who was not involved "
             "in the first decision, and offer my doctor a peer-to-peer discussion if you need more information.",
         ],
         "experimental": [
-            f"You decided {service} was experimental or investigational. It is an accepted treatment for my condition.",
+            f"You decided {service} was experimental or investigational. I believe it is an accepted treatment for my condition.",
             doctor_part, records_part,
             "Please send me the evidence you relied on, and have a doctor in the same or a similar specialty review this appeal.",
         ],
         "prior_auth": [
             f"You denied {service} because approval was not obtained first. Please check whether my provider asked for approval, "
             "whether approval was required for this service under my plan, and whether the care was urgent or emergency care.",
-            "If approval was required, I ask you to approve it now, because the care was medically necessary.",
+            "If approval was required, I ask you to approve it now, because I believe the care was medically necessary.",
             doctor_part, records_part,
         ],
         "not_covered": [
@@ -77,14 +77,14 @@ def _reason(case: dict, attached: set[str], doctor: str | None) -> list[str]:
             doctor_part, records_part,
         ],
         "out_of_network": [
-            f"You processed {service} as out of network. I ask you to apply in-network cost sharing, because the care was "
+            f"You processed {service} as out of network. Please apply in-network cost sharing if the care was "
             "emergency care, was given at an in-network facility by a provider I did not choose, or was not available in network "
             "within a reasonable time or distance.",
             "Where the federal No Surprises Act applies, I may not be charged more than in-network cost sharing.",
             records_part,
         ],
         "coverage_ended": [
-            "You decided I was not covered on the date of service. I was covered then, and I ask you to correct your records and "
+            "You decided I was not covered on the date of service. I believe I was covered then, and I ask you to correct your records and "
             "process the claim.",
             records_part and "Proof of my coverage is attached.",
         ],
@@ -132,6 +132,9 @@ def build(case: dict, *, name: str, member_id: str, claim_number: str, attachmen
           sender_address: str | None = None, recipient_address: str | None = None, today: date | None = None) -> str:
     """The letter text. attachments: [{"role": ..., "pages": n}] actually going with it."""
     today = today or device_appeals._today()
+    if case.get("is_final_decision"):
+        return _final_letter(case, name=name, member_id=member_id, claim_number=claim_number, attachments=attachments,
+                             sender_address=sender_address, today=today)
     urgent = case.get("timing") == "urgent"
     attached = {item["role"] for item in attachments}
     heading = OPENING.get(case.get("plan_type"), "Request for internal appeal")
@@ -165,7 +168,7 @@ def build(case: dict, *, name: str, member_id: str, claim_number: str, attachmen
     if (own := (case.get("own_words") or "").strip()):
         paragraphs.append("In my own words: " + own)
     if urgent:
-        paragraphs.append("I need this care soon, and waiting the standard time for a decision could seriously jeopardize my "
+        paragraphs.append("I need this care soon, and I believe waiting the standard time for a decision could seriously jeopardize my "
                           "health. I ask for an expedited decision within 72 hours.")
     paragraphs.append("Please send me, free of charge, the specific plan provision and any clinical criteria or guideline used to "
                       "make this decision, the name and credentials of the reviewer, and a copy of my claim file.")
@@ -182,6 +185,22 @@ def build(case: dict, *, name: str, member_id: str, claim_number: str, attachmen
         signature.append(sender_address)
     paragraphs.append("\n".join(signature))
     return "\n\n".join(paragraphs)
+
+
+def _final_letter(case: dict, *, name: str, member_id: str, claim_number: str, attachments: list[dict],
+                  sender_address: str | None, today: date) -> str:
+    """The document is the plan's final no, so the letter asks for the next, independent level instead of another internal appeal."""
+    text = next_level_request({**case, "decision_on": case.get("letter_date")}, name=name, member_id=member_id,
+                              claim_number=claim_number, today=today, enclosed=False)
+    body, _, signature = text.rpartition("Sincerely,")
+    parts = [body.rstrip(), *_reason(case, {item["role"] for item in attachments}, None)] if case.get("plan_type") != "medicare_advantage" else [body.rstrip()]
+    if (own := (case.get("own_words") or "").strip()):
+        parts.append("In my own words: " + own)
+    if attachments:
+        parts.append("Attached:\n" + "\n".join(
+            f"- {ROLE_LABELS.get(item['role'], ROLE_LABELS['other'])} ({item['pages']} page{'s' if item['pages'] != 1 else ''})" for item in attachments))
+    parts.append("Sincerely," + signature + (f"\n{sender_address}" if sender_address else ""))
+    return "\n\n".join(parts)
 
 
 def doctor_request(case: dict, name: str, deadline: date | None) -> str:
@@ -221,7 +240,8 @@ def _refs(case: dict, member_id: str = "", claim_number: str = "") -> str:
     return "\n".join(line for line in lines if line)
 
 
-def next_level_request(case: dict, *, name: str, member_id: str = "", claim_number: str = "", today: date | None = None) -> str:
+def next_level_request(case: dict, *, name: str, member_id: str = "", claim_number: str = "", today: date | None = None,
+                       enclosed: bool = True) -> str:
     """After the plan says no again: ask for the independent review, or the hearing, the person's plan type allows."""
     today = today or device_appeals._today()
     service = _in_sentence(case.get("service_description")) or "the care listed above"
@@ -250,7 +270,7 @@ def next_level_request(case: dict, *, name: str, member_id: str = "", claim_numb
     paragraphs = [today.strftime("%B %-d, %Y"), to, "RE: " + heading + "\n" + _refs(case, member_id, claim_number),
                   "To whom it may concern:", ask,
                   "I still believe this care was medically necessary and covered for the reasons in my appeal, which is enclosed with "
-                  "any new information I have." if plan != "medicare_advantage" else "",
+                  "any new information I have." if plan != "medicare_advantage" and enclosed else "",
                   "Sincerely,\n\n" + _who(case, name)]
     return "\n\n".join(p for p in paragraphs if p)
 
@@ -285,7 +305,7 @@ def urgent_call_script(case: dict) -> str:
     claim = f" The reference ends {case['claim_number_last4']}." if case.get("claim_number_last4") else ""
     return "\n".join([
         f"\u201cHi, I'm calling about a denial of {service}.{claim}",
-        "I want to file an expedited appeal. My doctor believes waiting the standard time could seriously jeopardize my health.",
+        "I want to file an expedited appeal. I believe waiting the standard time could seriously jeopardize my health.",
         "Can you start the expedited appeal now, on this call?",
         "Please also offer my doctor a peer-to-peer review with your medical reviewer.",
         "What is the reference number for this request, and when will I hear back?\u201d",

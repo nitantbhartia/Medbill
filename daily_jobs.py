@@ -37,6 +37,8 @@ def run_daily_jobs() -> None:
         log.exception("Daily jobs: stale hold calls failed")
     try:
         mail_tracking.catch_up()
+        import device_appeals
+        device_appeals.remove_old_denial_pages()
         mail_tracking.forget_old_letters()
     except Exception:
         log.exception("Daily jobs: mailed letters failed")

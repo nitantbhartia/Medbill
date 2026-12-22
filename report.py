@@ -112,7 +112,7 @@ def mark_paid(session_id: str) -> int | None:
         row = db.execute(
             "SELECT id, bill_id, status FROM report_unlocks WHERE stripe_session_id = ?", (session_id,)
         ).fetchone()
-        if not row or row["status"] == PAID:
+        if not row or row["status"] in (PAID, "refunded"):  # opening the old success link must not undo a refund
             return None
         changed = db.execute(
             "UPDATE report_unlocks SET status = ?, paid_at = CURRENT_TIMESTAMP WHERE id = ? AND status != ?", (PAID, row["id"], PAID)

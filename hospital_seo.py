@@ -2253,15 +2253,19 @@ def generate_and_save_hospital_content(limit: int | None = None, only_facility_i
 
 
 def get_hospital_sitemap_paths() -> list[str]:
+    """Pages worth a search visit: hospitals whose prices we have, and cities with a choice of hospitals. The rest stay linked."""
     with get_db() as db:
         states = db.execute(
             "SELECT DISTINCT state_slug FROM listed_hospitals WHERE state_slug IS NOT NULL ORDER BY state_slug"
         ).fetchall()
         cities = db.execute(
-            "SELECT DISTINCT state_slug, city_slug FROM listed_hospitals WHERE state_slug IS NOT NULL AND city_slug IS NOT NULL ORDER BY state_slug, city_slug"
+            "SELECT state_slug, city_slug FROM listed_hospitals WHERE state_slug IS NOT NULL AND city_slug IS NOT NULL "
+            "GROUP BY state_slug, city_slug HAVING COUNT(*) > 1 ORDER BY state_slug, city_slug"
         ).fetchall()
         hospitals = db.execute(
-            "SELECT state_slug, city_slug, slug FROM listed_hospitals WHERE state_slug IS NOT NULL AND city_slug IS NOT NULL AND slug IS NOT NULL ORDER BY state_slug, city_slug, slug"
+            "SELECT state_slug, city_slug, slug FROM listed_hospitals WHERE state_slug IS NOT NULL AND city_slug IS NOT NULL AND slug IS NOT NULL "
+            "AND (facility_id IN (SELECT facility_id FROM price_list_files) OR facility_id IN (SELECT facility_id FROM hospital_prices)) "
+            "ORDER BY state_slug, city_slug, slug"
         ).fetchall()
 
     paths = ["/hospitals/"]

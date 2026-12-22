@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import config
 from db import get_db
 
 
@@ -31,9 +32,14 @@ def get_provider_intelligence(provider_name: str) -> dict:
             (provider_name,),
         ).fetchone()
 
+    # With only a few bills, these numbers would describe those patients, not the hospital.
+    if overview["bills_scanned"] < config.OUTCOME_MIN_SAMPLE:
+        return {"provider_name": provider_name, "overview": None, "issue_mix": [], "outcomes": None}
+    if outcomes["outcomes"] < config.OUTCOME_MIN_SAMPLE:
+        outcomes = None
     return {
         "provider_name": provider_name,
         "overview": dict(overview),
         "issue_mix": [dict(r) for r in issue_mix],
-        "outcomes": dict(outcomes),
+        "outcomes": dict(outcomes) if outcomes else None,
     }

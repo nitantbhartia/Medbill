@@ -292,6 +292,16 @@ class TestHospitalSeoPages:
         assert "/hospitals/fl/" in resp.text
         assert "/hospitals/fl/hollywood/memorial-regional-hospital-hollywood/" in resp.text
 
+    def test_sitemap_leaves_out_hospitals_without_prices_and_one_hospital_cities(self):
+        _seed_hospital()
+        with get_db() as db:
+            db.execute("DELETE FROM hospital_prices WHERE facility_id = '010001'")
+        sitemap = client.get("/sitemap-hospitals.xml").text
+        assert "/hospitals/fl/" in sitemap
+        assert "/hospitals/fl/hollywood/memorial-regional-hospital-hollywood/" not in sitemap
+        assert "/hospitals/fl/hollywood/</loc>" not in sitemap
+        assert client.get("/hospitals/fl/hollywood/memorial-regional-hospital-hollywood/").status_code == 200  # still open
+
     def test_sitemap_and_robots_entrypoints(self):
         _seed_hospital()
         sitemap = client.get("/sitemap.xml", follow_redirects=True)

@@ -574,13 +574,16 @@ def test_sharing_the_pdf_deletes_the_denial_photos_but_not_other_pages(device):
     assert client.post(f"/api/m/appeals/{appeal['id']}/shared", headers=device[1]).status_code == 200  # sharing again is fine
 
 
-def test_mailing_deletes_the_denial_photos_once_lob_has_the_letter(mailing):
+def test_mailing_deletes_the_denial_photos_once_the_letter_is_on_its_way(mailing):
     first_page = mailing["appeal"]["files"][0]["id"]
     path = device_appeals.files(mailing["appeal"]["id"])[0]["path"]
     order_id = place_order(mailing, [first_page]).json()["data"]["order_id"]
     assert os.path.exists(path)  # still needed until it's paid for and printed
     pay(mailing["stripe"], order_id)
     assert len(PdfReader(io.BytesIO(mailing["lob"].pdfs[order_id])).pages) == mail_orders.get_order(order_id)["pages"]
+    assert os.path.exists(path)  # it can still be canceled, and then the pages have to go with the next letter
+    import mail_tracking
+    mail_tracking._record_step(mail_orders.get_order(order_id), "in_transit", mail_orders.stamp())
     assert not os.path.exists(path) and device_appeals.files(mailing["appeal"]["id"]) == []
 
 
