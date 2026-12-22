@@ -31,6 +31,10 @@ def _proper(description: str) -> str:
     return " ".join(word if word.isupper() or not word.islower() else word[:1].upper() + word[1:] for word in description.split(" "))
 
 
+PRICE_HEADING = "CHARGE ABOVE MEDICARE BENCHMARK"
+DIVIDER = "─" * 30  # fits one line on a phone
+
+
 class _When(NamedTuple):
     """When a charge happened. A bill's own date is the day it was printed, so without a date on the line itself the letter
     names the statement and never calls that date the day of care."""
@@ -116,6 +120,8 @@ def build_dispute_letter(
             cited = {} if whole_bill_cited and finding_type == "eob_mismatch" else bill
             paragraphs.append(_finding_paragraph(finding_type, cpt, desc, billed, medicare, when, detail, cited))
 
+    # Errors come before price comparisons, and two copies of one line don't repeat the same paragraph.
+    paragraphs = list(dict.fromkeys(sorted(paragraphs, key=lambda p: p.startswith(PRICE_HEADING))))
     body = "\n\n".join(f"  {i+1}. {p}" for i, p in enumerate(paragraphs))
     sources = _source_footnotes(rows)
     services = _listed(dates) if dates else statement_date or "[Date of Service]"
@@ -140,9 +146,9 @@ def build_dispute_letter(
         f"billing rules. "
         f"I am requesting a formal billing review and written response within 30 days.\n\n"
         f"DISPUTED CHARGES\n"
-        f"{'─' * 60}\n\n"
+        f"{DIVIDER}\n\n"
         f"{body}\n\n"
-        f"{'─' * 60}\n\n"
+        f"{DIVIDER}\n\n"
         f"REQUESTED ACTION\n\n"
         f"Please provide:\n"
         f"  1. Written acknowledgment that this dispute has been received and is under review.\n"
@@ -258,7 +264,7 @@ def _finding_paragraph(
         else ""
     )
     return (
-        f"CHARGE ABOVE MEDICARE BENCHMARK — {_named(cpt, desc)}\n"
+        f"{PRICE_HEADING} — {_named(cpt, desc)}\n"
         f"     {when.label}Charge: {billed_fmt}\n\n"
         f"     {medicare_line}"
         f"I am requesting a review and adjustment of this charge to a rate consistent "
