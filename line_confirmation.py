@@ -25,17 +25,17 @@ class InvalidConfirmation(ValueError):
 def _clean(field: str, value):
     if field in NUMBER_FIELDS | {"quantity"}:
         if isinstance(value, bool) or not isinstance(value, (int, float)) or value < 0:
-            raise InvalidConfirmation(f"{field} must be a number that is not negative")
+            raise InvalidConfirmation("enter a number, like 2." if field == "quantity" else "enter an amount, like 1,350 or 640.50.")
         return int(value) if field == "quantity" else float(value)
     pattern = CODE if field == "cpt_code" else DATE
     if not isinstance(value, str) or not pattern.fullmatch(value.strip().upper() if field == "cpt_code" else value.strip()):
-        raise InvalidConfirmation(f"{field} is not in the expected format")
+        raise InvalidConfirmation("a code is 5 letters or numbers, like 99285." if field == "cpt_code" else "enter the date as year-month-day, like 2026-10-28.")
     return value.strip().upper() if field == "cpt_code" else value.strip()
 
 
 def _validated(confirmations: list[dict]) -> list[tuple[int, str, object]]:
     if not isinstance(confirmations, list) or not confirmations:
-        raise InvalidConfirmation("Send at least one line to confirm")
+        raise InvalidConfirmation("Check at least one line first.")
     checked = []
     for entry in confirmations:
         index, field = entry.get("line_index"), entry.get("field")
@@ -43,7 +43,10 @@ def _validated(confirmations: list[dict]) -> list[tuple[int, str, object]]:
             raise InvalidConfirmation("line_index must be a whole number")
         if field not in EDITABLE_FIELDS:
             raise InvalidConfirmation(f"{field} can't be edited")
-        checked.append((index, field, _clean(field, entry.get("value"))))
+        try:
+            checked.append((index, field, _clean(field, entry.get("value"))))
+        except InvalidConfirmation as exc:
+            raise InvalidConfirmation(f"Line {index + 1}: {exc}") from exc  # people count lines from 1
     return checked
 
 
@@ -54,7 +57,7 @@ def apply_confirmations(bill_id: int, confirmations: list[dict]) -> None:
         rows = db.execute("SELECT * FROM line_items WHERE bill_id = ? ORDER BY id", (bill_id,)).fetchall()
         for index, field, value in checked:
             if index >= len(rows) or not rows[index]["needs_confirm"]:
-                raise InvalidConfirmation(f"Line {index} isn't waiting for confirmation")
+                raise InvalidConfirmation(f"Line {index + 1} was already checked. Go back and open the bill again.")
         for index, field, value in checked:
             row = rows[index]
             from_list = row["issue_kind"] == "code_lookup" and any(c["code"] == value for c in json.loads(row["issue_choices"] or "{}").get("choices", []))

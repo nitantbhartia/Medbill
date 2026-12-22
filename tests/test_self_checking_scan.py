@@ -105,3 +105,16 @@ def test_confirm_rejects_lines_that_are_not_waiting_and_bad_values(monkeypatch):
     assert client.post(url, json={"lines": [{"line_index": 0, "field": "charged_amount", "value": 1.0}]}, headers=headers).status_code == 400
     assert client.post(url, json={"lines": [{"line_index": 1, "field": "charged_amount", "value": -5}]}, headers=headers).status_code == 400
     assert client.post(url, json={"lines": [{"line_index": 1, "field": "description", "value": "x"}]}, headers=headers).status_code == 400
+
+
+def test_a_bad_answer_names_its_line_in_plain_words(monkeypatch):
+    view, headers = scan_with(monkeypatch, bill_with_bad_line())
+    url = f"/api/m/bills/{view['bill_id']}/confirm"
+
+    def refused(field, value):
+        return client.post(url, json={"lines": [{"line_index": 1, "field": field, "value": value}]}, headers=headers).json()["detail"]
+
+    assert refused("cpt_code", "9928") == "Line 2: a code is 5 letters or numbers, like 99285."
+    assert refused("charged_amount", -5) == "Line 2: enter an amount, like 1,350 or 640.50."
+    assert refused("quantity", "two") == "Line 2: enter a number, like 2."
+    assert "2026-10-28" in refused("date_of_service", "10/28/26")
