@@ -216,7 +216,7 @@ def _case_page(request: Request, owner: str, case: dict, message: str = "", erro
 @router.get("/appeals/case/{appeal_id}", response_class=HTMLResponse)
 async def case_page(request: Request, appeal_id: int):
     owner, case = _case(request, appeal_id)
-    messages = {"email": "Saved. We'll email you before your deadline.", "sent": "Saved.",
+    messages = {"email": "Saved. We'll email you before your deadline.", "sent": "Saved.", "undone": "Taken back.",
                 "linked": "Saved. We emailed you a link that opens this appeal on any device.",
                 "opened": "Your appeal is open in this browser now.",
                 "mailed": "Your letter is on its way to the printer. We'll update this page when USPS has it.",
@@ -419,11 +419,12 @@ async def send(request: Request, appeal_id: int, background: BackgroundTasks):
 
 @router.get("/appeals/case/{appeal_id}/text/{kind}")
 async def extra_text(request: Request, appeal_id: int, kind: str):
-    """The hold-my-bill note and the next-level request come with the done-for-you plan; the urgent-call script is free."""
+    """The hold-my-bill note and the next-level request come with the done-for-you plan; the urgent-call script and the
+    cover letter for what the insurer asked for are free."""
     owner, case = _case(request, appeal_id)
-    if kind not in ("billing_hold", "next_level", "urgent_call"):
+    if kind not in ("billing_hold", "next_level", "urgent_call", "second_appeal", "info_reply"):
         raise HTTPException(404, "Not found")
-    if kind != "urgent_call" and not web_appeals.includes_sending(case):
+    if kind not in ("urgent_call", "info_reply") and not web_appeals.includes_sending(case):
         return RedirectResponse(f"/appeals/case/{appeal_id}#choose", status_code=303)
     private = web_appeals.open_private(request.cookies.get(config.WEB_APPEAL_PRIVATE_COOKIE), appeal_id)
     try:
@@ -440,7 +441,14 @@ async def record(request: Request, appeal_id: int):
     """"I sent it" and "They answered", the same steps as the app."""
     owner, case = _case(request, appeal_id)
     raw = await request.form()
-    payload = {key: raw.get(key) for key in ("kind", "channel", "decision", "on") if raw.get(key)}
+    payload = {key: raw.get(key) for key in ("kind", "channel", "decision", "on", "status", "act_by") if raw.get(key)}
+    if payload.get("kind") != "sent" and payload.get("kind") != "remaining_closed" and not payload.get("on"):
+        return _case_page(request, owner, case, error="Add the date from the letter.", status_code=400)  # never guessed
+    details = str(raw.get("details") or "").strip()
+    if payload.get("decision") == "partial" and details:
+        payload["remaining_part"] = details
+    if payload.get("decision") == "more_info":  # the page asks for one line and one date, whichever answer it was
+        payload.update(info_other=[details] if details else [], info_due=payload.pop("act_by", None))
     try:
         app_routes.add_event(appeal_id, payload, device_id=owner)
     except HTTPException as exc:
@@ -448,6 +456,17 @@ async def record(request: Request, appeal_id: int):
     if payload.get("kind") == "sent":
         device_appeals.remove_denial_pages(appeal_id)  # they have their PDF; our copies of the denial go
     return RedirectResponse(f"/appeals/case/{appeal_id}?done=sent", status_code=303)
+
+
+@router.post("/appeals/case/{appeal_id}/undo")
+async def undo(request: Request, appeal_id: int):
+    owner, case = _case(request, appeal_id)
+    event_id = str((await request.form()).get("event_id") or "")
+    try:
+        app_routes.undo_event(appeal_id, {"event_id": int(event_id) if event_id.isdigit() else None}, device_id=owner)
+    except HTTPException:
+        return _case_page(request, owner, case, error="This appeal has changed since. Check it below.", status_code=409)
+    return RedirectResponse(f"/appeals/case/{appeal_id}?done=undone", status_code=303)
 
 
 @router.post("/appeals/case/{appeal_id}/reason")

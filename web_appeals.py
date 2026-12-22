@@ -15,6 +15,7 @@ import secrets
 from datetime import date, timedelta
 from html import escape
 
+import appeal_outcomes
 import config
 import device_appeals
 import email_service
@@ -294,11 +295,14 @@ def due_emails(today: date | None = None) -> list[tuple[dict, str]]:
     today = today or date.today()
     with get_db() as db:
         rows = [dict(row) for row in db.execute(
-            "SELECT * FROM device_appeals WHERE device_id LIKE 'web\\_%' ESCAPE '\\' AND web_email IS NOT NULL AND sent_on IS NULL "
-            "AND decision IS NULL")]
+            "SELECT * FROM device_appeals WHERE device_id LIKE 'web\\_%' ESCAPE '\\' AND web_email IS NOT NULL")]
     due = []
     for case in rows:
         sent = _sent(case)
+        if case.get("sent_on") or case.get("decision"):
+            if kind := _answer_reminder(case, sent, today):
+                due.append((case, kind))
+            continue
         by, _ = device_appeals.deadline(case)
         if by:
             left = (by - today).days
@@ -314,6 +318,29 @@ def due_emails(today: date | None = None) -> list[tuple[dict, str]]:
     return due
 
 
+ANSWER_EMAILS = {
+    "info": ("Your insurer is waiting for something", "Your insurer asked for more information for your appeal, and the date to send it is close."),
+    "next": ("Your next appeal step is due soon", "The date for the next step in your appeal is close."),
+}
+
+
+def _answer_reminder(case: dict, sent: list[str], today: date) -> str | None:
+    """After the insurer answered: before the date to send what they asked for, or to contest what they refused. The date is
+    part of the key, so a corrected date is reminded about again and an answered one never is."""
+    stage = appeal_outcomes.stage(case)
+    if stage == "info_needed":
+        what, by = "info", appeal_outcomes._date(case.get("info_due"))
+    elif stage in ("partial", "denied_again"):
+        what, by = "next", appeal_outcomes.next_deadline(case)[0]
+    else:
+        return None
+    left = (by - today).days if by else -1
+    days = next((days for days in sorted(config.WEB_APPEAL_REMIND_DAYS_BEFORE) if 0 <= left <= days), None)
+    if days is None or any(key.startswith(f"{what}:{by.isoformat()}:") and int(key.rsplit(":", 1)[1]) <= days for key in sent):
+        return None
+    return f"{what}:{by.isoformat()}:{days}"
+
+
 def send_due_emails(today: date | None = None) -> int:
     count = 0
     for case, kind in due_emails(today):
@@ -321,6 +348,12 @@ def send_due_emails(today: date | None = None) -> int:
             ok = _email(case, "Your appeal is ready to finish",
                         ["You checked an insurance denial with BillKarma. Your deadline and the reason they gave are saved.",
                          "Most denials are never appealed. Finishing yours takes about ten minutes."], "Finish my appeal")
+        elif ":" in kind:
+            what, by, _ = kind.split(":")
+            subject, line = ANSWER_EMAILS[what]
+            day = date.fromisoformat(by)
+            ok = _email(case, subject, [line, f"The date is {day:%B} {day.day}, {day.year}. If your letter gives another date, follow your letter."],
+                        "Open my appeal")
         else:
             days = int(kind.split("_")[1])
             ok = _email(case, f"{days} days left to appeal",

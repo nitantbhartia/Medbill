@@ -212,7 +212,7 @@ def deadlines(case: dict) -> dict:
     if case.get("sent_at"):
         sent = datetime.fromisoformat(str(case["sent_at"])).date()
         result["decision_due"] = sent + timedelta(days=config.APPEAL_DECISION_DAYS[case["service_timing"]])
-    if case.get("outcome") == "upheld" and case.get("decided_at"):
+    if case.get("outcome") in ("upheld", "partial") and case.get("decided_at"):
         result["external_review_by"] = date.fromisoformat(str(case["decided_at"])) + timedelta(days=config.APPEAL_EXTERNAL_REVIEW_DAYS)
     return result
 
