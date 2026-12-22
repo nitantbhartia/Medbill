@@ -175,11 +175,15 @@ def denial(bill: dict, device_id: str) -> dict | None:
             "insurer_name": bill.get("insurer_name")}
 
 
-def marks(results: dict) -> list[dict]:
+def marks(results: dict, unlocked: bool = False) -> list[dict]:
     """Where each flagged charge is printed on the person's own pages, for highlighting their photo: page number and
-    [ymin, xmin, ymax, xmax] from 0 to 1000. Only positions, never why a line was flagged, so it is safe on a locked bill."""
+    [ymin, xmin, ymax, xmax] from 0 to 1000. Only positions, never why a line was flagged, so it is safe on a locked bill.
+    Unlocked, each also carries its charge's finding ids, so the app can number the photo like the report."""
     lines = {(item.get("cpt_code"), item.get("description"), item.get("date_of_service"), item.get("charged_amount")): item
              for item in results["line_items"]}
+    ids: dict[tuple, list[int]] = {}
+    for finding in results["findings"]:
+        ids.setdefault(_charge_key(finding), []).append(finding["id"])
     found, seen = [], set()
     for finding in results["findings"]:
         key = _charge_key(finding)
@@ -191,8 +195,17 @@ def marks(results: dict) -> list[dict]:
             box = json.loads(item["box"])
         except (TypeError, ValueError):
             continue
-        found.append({"page": item.get("page") or 1, "box": box})
+        found.append({"page": item.get("page") or 1, "box": box, **({"finding_ids": ids[key]} if unlocked else {})})
     return found
+
+
+def free_mark(results: dict, free: dict | None) -> dict | None:
+    """Where the free charge is printed, so a locked result can show it on the person's own photo."""
+    if not free or "date" not in free:
+        return None  # with a single flagged charge, the only mark is the free one
+    same = [f for f in results["findings"] if _charge_key(f) == (free["code"], free["description"], free["date"], free["charged"])]
+    found = marks({**results, "findings": same})
+    return found[0] if found else None
 
 
 def build_bill_view(bill_id: int, device_id: str) -> dict:
@@ -224,14 +237,17 @@ def build_bill_view(bill_id: int, device_id: str) -> dict:
         "confirm_lines": confirm_lines(results),
         "insurance_check": insurance_check.view(bill),
         "denial": denial(bill, device_id),
-        "marks": marks(results),
+        "marks": marks(results, unlocked),
         "notices": report_recheck.notices_for(bill_id),
         "surprise_bill": surprise_bill(results),
+        "timeline": dispute_timeline.summary(bill_id),
         "line_item_count": len(results["line_items"]),
         "has_line_item_codes": any(item.get("cpt_code") for item in results["line_items"]),
     }
     if not unlocked and over_free_limit(device_id, bill):
         view["free_charge"], view["free_limit_reached"] = None, True
+    if view["free_charge"]:
+        view["free_charge"]["mark"] = free_mark(results, view["free_charge"])
     if not unlocked and view["teaser"]:
         view["teaser"]["locked_kinds"] = locked_kinds(results, view["free_charge"])
     if unlocked:

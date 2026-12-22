@@ -150,3 +150,30 @@ def test_follow_up_after_a_no_does_not_claim_silence(bill):
     letter = client.post(f"/api/m/bills/{bill[0]}/follow-up-letter", json={}, headers=bill[1]).json()["data"]
     assert "I received your reply on" in letter["letter"] and "no record of a response" not in letter["letter"]
     assert letter["total_disputed"] == 0 and letter["finding_count"] == 0
+
+
+def test_an_answer_with_no_letter_on_record_starts_a_timeline_with_the_call(bill):
+    """Someone who called, and whose bill went down, can still confirm the saving."""
+    said = (dispute_timeline.today() - timedelta(days=3)).isoformat()
+    outcome = {"outcome": "reduced", "final_patient_owes": 3595, "received_on": said}
+    assert client.post(f"/api/m/bills/{bill[0]}/outcome", json=outcome, headers=bill[1]).status_code == 200
+    data = timeline(bill)
+    assert (data["state"], data["next_action"]) == ("lowered", "confirm")
+    assert steps(data) == [("called", "done"), ("reply", "done"), ("confirm", "now"), ("resolved", "todo")]
+    assert data["steps"][0]["on"] == said and data["savings"]["saved"] == 620
+    assert client.get("/api/m/bills", headers=bill[1]).json()["data"]["bills"][0]["timeline"]["state"] == "lowered"
+    assert client.get(f"/api/m/bills/{bill[0]}", headers=bill[1]).json()["data"]["timeline"]["state"] == "lowered"
+    send(bill, "email")
+    assert timeline(bill)["state"] == "waiting"  # a letter after the call starts its own wait
+    assert steps(timeline(bill)).count(("called", "done")) == 1
+
+
+def test_an_answer_to_a_letter_adds_no_call(bill):
+    send(bill)
+    client.post(f"/api/m/bills/{bill[0]}/outcome", json={"outcome": "no_change", "final_patient_owes": 4215}, headers=bill[1])
+    assert "called" not in [step["kind"] for step in timeline(bill)["steps"]]
+
+
+def test_still_waiting_records_no_call(bill):
+    client.post(f"/api/m/bills/{bill[0]}/outcome", json={"outcome": "pending", "final_patient_owes": 4215}, headers=bill[1])
+    assert timeline(bill)["state"] == "none"  # we don't know the day they called
