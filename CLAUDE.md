@@ -1,5 +1,13 @@
 # CLAUDE.md
 
+## BillKarma: read first
+
+- What we build and for whom: `docs/PRODUCT.md`. How it looks: `docs/DESIGN.md`. What we protect: `docs/SECURITY.md`. When a general rule below disagrees with these, these win.
+- This repository is public, and merging to `claude/create-billscan-prd-SrI5c` publishes the live site.
+- A change is done when the `verify` skill's steps for its level of risk pass. Say what you did not check.
+- After the full tests pass, merge without asking and tell the owner after. Never mail, fax, call, buy, post, or change prices or Railway settings without a yes for that action.
+- Changes to payments, letters, mail, sign-in or uploads also get `/code-review medium` before merging.
+
 ## Core Philosophy
 
 Write the simplest code that works. Every line must earn its place. If you can solve it in 10 lines, don't write 50. If a standard library does it, don't build a custom solution. Complexity is a bug.
