@@ -4,6 +4,7 @@ import hashlib
 import hmac
 import json
 import time
+from datetime import datetime, timezone
 
 import pytest
 
@@ -142,6 +143,33 @@ def lob_event(order_id, name, when="2026-12-18T18:00:00.000Z", signed=True, sent
     stamp = str(int(sent_at or time.time()))
     signature = hmac.new(b"lob-secret", f"{stamp}.".encode() + body, hashlib.sha256).hexdigest() if signed else "nope"
     return client.post("/api/lob/webhook", content=body, headers={"Lob-Signature": signature, "Lob-Signature-Timestamp": stamp})
+
+
+def _lob_notice(stamp, secret=b"lob-secret"):
+    signature = hmac.new(secret, f"{stamp}.".encode() + b"{}", hashlib.sha256).hexdigest()
+    return lob_client.webhook_is_authentic(b"{}", signature, stamp)
+
+
+@pytest.mark.parametrize("written", [
+    lambda t: str(int(t)), lambda t: str(int(t * 1000)),
+    lambda t: datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
+    lambda t: datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"),
+])
+def test_lobs_signing_time_is_read_however_it_is_written(monkeypatch, written):
+    monkeypatch.setattr(config, "LOB_WEBHOOK_SECRET", "lob-secret")
+    assert _lob_notice(written(time.time()))
+    assert not _lob_notice(written(time.time() - 3600))  # an old notice sent again
+    assert not _lob_notice(written(time.time()), secret=b"wrong")
+
+
+@pytest.mark.parametrize("stamp, secret, reason", [
+    ("soon", b"lob-secret", "unreadable timestamp"), ("", b"lob-secret", "unreadable timestamp"),
+    ("1700000000", b"lob-secret", "seconds ago"), (None, b"wrong", "doesn't match"),
+])
+def test_a_refused_lob_notice_says_why_without_the_secret(monkeypatch, caplog, stamp, secret, reason):
+    monkeypatch.setattr(config, "LOB_WEBHOOK_SECRET", "lob-secret")
+    assert not _lob_notice(str(int(time.time())) if stamp is None else stamp, secret)
+    assert reason in caplog.text and "lob-secret" not in caplog.text
 
 
 # ── The letter on paper ────────────────────────────────────────────────────────

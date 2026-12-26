@@ -556,7 +556,7 @@ BUREAU_LONGEST_INVESTIGATION_DAYS = 45
 BUREAU_NOTICE_BUSINESS_DAYS = 5
 SETTLEMENT_PAY_BUSINESS_DAYS = 10  # what our offer letters promise once the written agreement arrives
 LETTERS_LISTED = 200
-LOB_WEBHOOK_SECRET = os.getenv("LOB_WEBHOOK_SECRET", "")
+LOB_WEBHOOK_SECRET = os.getenv("LOB_WEBHOOK_SECRET", "").strip()  # pasted by hand, so a stray space or line break is dropped
 LOB_TIMEOUT_SECONDS = 30
 WEBHOOK_TOLERANCE_SECONDS = 300
 
