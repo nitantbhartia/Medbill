@@ -2,6 +2,7 @@
 {% block title %}Sales | BillKarma ops{% endblock %}
 {% block content %}
 <div class="bk-wrap" style="padding: 40px 0 80px; max-width: 760px">
+    {% if not payments_live %}<p role="alert" style="border: 2px solid var(--ink); padding: 14px 18px; margin: 0 0 20px"><strong>The website can&rsquo;t take real payments.</strong> Stripe is in test mode or has no key. Set the live key in Railway.</p>{% endif %}
     <h1 class="bk-h2">Sales since {{ s.start }}</h1>
     <p style="font-size: 32px; font-weight: 800">${{ '{:,.0f}'.format(s.total_cents / 100) }} <span class="bk-muted" style="font-size: 18px; font-weight: 400">of ${{ '{:,.0f}'.format(s.goal_cents / 100) }}</span></p>
     <div style="height: 10px; background: var(--rule, #eee); border-radius: 5px"><div style="height: 10px; border-radius: 5px; background: var(--ink); width: {{ [100, (s.total_cents * 100 / s.goal_cents)]|min }}%"></div></div>

@@ -73,6 +73,34 @@ def apply_confirmations(bill_id: int, confirmations: list[dict]) -> None:
     analyzer.replace_findings_and_insurance_fields(bill_id, extracted, analysis)
 
 
+SUM_TOLERANCE = 0.02  # lines this close to the printed total were read right; the confirm page uses the same 2%
+
+
+def needs_review(bill_id: int) -> bool:
+    """True when the browser should stop at the confirm page: the ZIP code is missing or the lines need a look."""
+    with get_db() as db:
+        bill = db.execute("SELECT zip_code FROM bills WHERE id = ?", (bill_id,)).fetchone()
+    return not bill or (bill["zip_code"] or "00000") == "00000" or lines_need_review(bill_id)
+
+
+def lines_need_review(bill_id: int) -> bool:
+    """True when a person should check the lines: something was unclear, missing or doesn't add up."""
+    with get_db() as db:
+        bill = db.execute("SELECT total_charged, total_patient_owes FROM bills WHERE id = ?", (bill_id,)).fetchone()
+        rows = db.execute("SELECT cpt_code, charged_amount, patient_responsibility, extraction_confidence, needs_confirm "
+                          "FROM line_items WHERE bill_id = ?", (bill_id,)).fetchall()
+    if not bill or not rows or not any(row["cpt_code"] for row in rows):
+        return True
+    if any(row["needs_confirm"] or row["extraction_confidence"] != "high" or row["charged_amount"] is None for row in rows):
+        return True
+    shares = [row["patient_responsibility"] for row in rows if row["patient_responsibility"] is not None]
+    if bill["total_patient_owes"] is not None and shares:
+        total, lines = bill["total_patient_owes"], sum(shares)
+    else:
+        total, lines = bill["total_charged"], sum(row["charged_amount"] for row in rows)
+    return not total or abs(lines - total) / total > SUM_TOLERANCE
+
+
 WEB_FIELDS = (("cpt_code", "cpt_code"), ("description", "description"), ("charged_amount", "billed_amount"),
               ("quantity", "quantity"), ("patient_responsibility", "patient_responsibility"))
 

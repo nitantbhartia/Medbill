@@ -157,7 +157,7 @@
                     return body;
                 });
             })
-            .then(function (body) { bkTrack('scan_completed', { from: 'home' }); window.location.href = '/confirm/' + body.data.bill_id; })
+            .then(function (body) { bkTrack('scan_completed', { from: 'home' }); window.location.href = (body.data.needs_review ? '/confirm/' : '/results/') + body.data.bill_id; })
             .catch(function (err) {
                 console.error('Bill upload from homepage failed', err);
                 drop.classList.remove('busy');

@@ -86,6 +86,8 @@
     <form id="confirm-form">
         <input type="hidden" name="bill_id" value="{{ data.bill.id }}"/>
 
+        <details{% if data.lines_need_review %} open{% endif %}>
+        <summary class="text-sm font-semibold text-gray-800" style="cursor: pointer; padding: 10px 0">Check or fix the {{ data.line_items | length }} lines</summary>
         <div class="space-y-3" id="line-items-container">
             {% for item in data.line_items %}
             <div class="line-item-card border border-gray-200 rounded-md p-4 hover:border-gray-300 transition-colors"
@@ -168,6 +170,7 @@
                 class="mt-3 w-full py-2.5 border border-dashed border-gray-300 rounded-md text-xs font-medium text-gray-400 hover:border-accent-400 hover:text-accent-700 transition-colors">
             + Add item
         </button>
+        </details>
 
         <div class="mt-8 flex flex-col-reverse sm:flex-row items-center justify-between gap-4 pt-6 border-t border-gray-100">
             {% if data.bill.zip_code and data.bill.zip_code != '00000' %}
