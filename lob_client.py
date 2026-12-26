@@ -14,6 +14,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 
 import config
 
@@ -106,11 +107,29 @@ def cancel_letter(lob_id: str) -> None:
         raise LobRejected("not_deleted")
 
 
+def _sent_at(timestamp: str) -> float | None:
+    """When Lob signed a notice. Its guide doesn't say how the time is written, so seconds, milliseconds and ISO dates are all read."""
+    if timestamp.isdecimal():
+        return int(timestamp) / 1000 if len(timestamp) > 11 else int(timestamp)
+    try:
+        sent = datetime.fromisoformat(timestamp)
+    except ValueError:
+        return None
+    return (sent if sent.tzinfo else sent.replace(tzinfo=timezone.utc)).timestamp()
+
+
 def webhook_is_authentic(payload: bytes, signature: str, timestamp: str) -> bool:
-    if not timestamp.isdigit():
+    """A refusal logs which check failed, so a wrong secret can be told from an odd or old timestamp. Never the secret or signature."""
+    sent_at = _sent_at(timestamp)
+    if sent_at is None:
+        log.warning("Lob webhook refused: unreadable timestamp %r", timestamp[:40])
         return False
-    sent_at = int(timestamp) / 1000 if len(timestamp) > 11 else int(timestamp)  # Lob has sent both units
-    if abs(time.time() - sent_at) > config.WEBHOOK_TOLERANCE_SECONDS:
+    age = time.time() - sent_at
+    if abs(age) > config.WEBHOOK_TOLERANCE_SECONDS:
+        log.warning("Lob webhook refused: sent %.0f seconds ago", age)
         return False
     expected = hmac.new(config.LOB_WEBHOOK_SECRET.encode(), f"{timestamp}.".encode() + payload, hashlib.sha256).hexdigest()
-    return hmac.compare_digest(expected, signature)
+    if not hmac.compare_digest(expected.encode(), signature.encode()):
+        log.warning("Lob webhook refused: the signature doesn't match LOB_WEBHOOK_SECRET")
+        return False
+    return True
