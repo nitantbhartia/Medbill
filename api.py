@@ -466,6 +466,7 @@ async def scan_bill(
         "status": "ok",
         "data": {
             "bill_id": bill_id,
+            "needs_review": line_confirmation.needs_review(bill_id),
             "extracted": extracted,
             "analysis": analysis if report_module.is_unlocked(bill_id) else {"locked": True, **report_module.teaser(bill_id)},
             "extraction_quality": {

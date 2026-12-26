@@ -19,6 +19,11 @@ log = logging.getLogger(__name__)
 STRIPE_API = "https://api.stripe.com/v1"
 
 
+def takes_real_money() -> bool:
+    """False with no key or a test key: checkout then looks normal but every real card is refused."""
+    return config.STRIPE_SECRET_KEY.startswith(("sk_live_", "rk_live_"))
+
+
 class CheckoutFailed(RuntimeError):
     """Stripe did not open a checkout page."""
 

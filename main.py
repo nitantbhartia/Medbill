@@ -16,6 +16,7 @@ import payer_rates
 import db
 import dispute_service
 import esign as esign_module
+import line_confirmation
 import payment as payment_module
 import report as report_module
 import report_links
@@ -640,6 +641,8 @@ def _check_production_config() -> None:
             raise RuntimeError("ADMIN_API_TOKEN must be configured in production")
         if config.ALLOW_TEST_PURCHASES:
             raise RuntimeError("ALLOW_TEST_PURCHASES must not be set in production")
+        if not payment_module.takes_real_money():
+            logging.error("Stripe is in test mode or has no key: nobody can pay on the website. Set a live STRIPE_SECRET_KEY and its STRIPE_WEBHOOK_SECRET.")
 
 
 def _finish_startup() -> None:
@@ -820,6 +823,7 @@ async def confirm_page(request: Request, bill_id: int):
     results = get_bill_results(bill_id)
     if not results:
         return templates.TemplateResponse("error.html", {"request": request, "message": "Bill not found"}, status_code=404)
+    results["lines_need_review"] = line_confirmation.lines_need_review(bill_id)
     log_audit(action="view_confirm", resource_type="bill", resource_id=str(bill_id), bill_id=bill_id)
     return templates.TemplateResponse("confirm.html", {"request": request, "data": results, "meta_robots": "noindex, nofollow"})
 

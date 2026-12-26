@@ -19,6 +19,7 @@ import feature_flags
 import hospital_locations
 import household
 import leftover_data
+import payment
 import price_file_loader
 import referrals
 import traffic
@@ -225,7 +226,7 @@ async def ops_sales(request: Request, start: str = ""):
         day = date.fromisoformat(start) if start else date(date.today().year, date.today().month, 1)
     except ValueError:
         day = date(date.today().year, date.today().month, 1)
-    return templates.TemplateResponse("ops_sales.html", {"request": request, "s": sales.since(day), "meta_robots": "noindex, nofollow"})
+    return templates.TemplateResponse("ops_sales.html", {"request": request, "s": sales.since(day), "payments_live": payment.takes_real_money(), "meta_robots": "noindex, nofollow"})
 
 
 @router.get("/ops/leftover-data", response_class=HTMLResponse)

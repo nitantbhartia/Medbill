@@ -9,6 +9,7 @@ import time
 import pytest
 from fastapi.testclient import TestClient
 
+import charge_summary
 import config
 import payment
 import report
@@ -347,6 +348,16 @@ def test_homepage_scan_and_results_all_state_the_same_offer(flagged_bill):
     assert "Free" in home and "$19.99" in home
     assert "Free to check, no account" in scan and "$19.99 only if you want the full report" in scan
     assert "$19.99" in results and "dispute letter" in results.lower() and "phone script" in results.lower()
+
+
+@pytest.mark.parametrize("kind,shown", [("errors", True), ("pricing", False)])
+def test_the_survey_figure_shows_only_where_we_found_a_billing_error(flagged_bill, monkeypatch, kind, shown):
+    """The survey asked about mistakes, so it says nothing about a price that is only high."""
+    group = charge_summary.group_findings_by_charge
+    monkeypatch.setattr(charge_summary, "group_findings_by_charge", lambda *args: {**group(*args), "headline_kind": kind})
+    page = client.get(f"/results/{flagged_bill}").text
+    assert "Unlock my report" in page
+    assert ("got it corrected" in page) is shown
 
 
 def test_scan_faq_structured_data_matches_the_real_offer():
