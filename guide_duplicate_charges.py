@@ -36,7 +36,7 @@ register("duplicate-charges-hospital-bills", {
         },
     ],
     "body": f"""
-<p class="lead">Duplicate charges are one of the most common and easiest-to-fix billing errors on hospital bills. Unlike complex coding disputes, duplicates are objective: the same charge appears twice, and the hospital can&rsquo;t argue otherwise. Here&rsquo;s how to find them and get your money back.</p>
+<p class="lead">A duplicate charge is the same service billed twice for the same date. It is one of the easier billing errors to spot, because you can see it on an itemized bill. Some repeats are legitimate, so the first step is to ask. Here&rsquo;s how to find duplicates and how to question them.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -44,7 +44,7 @@ register("duplicate-charges-hospital-bills", {
         <li><a href="#how-common">How common are duplicate charges?</a></li>
         <li><a href="#eight-types">The 8 types of duplicate charges</a></li>
         <li><a href="#how-to-spot">How to spot duplicates on your itemized bill</a></li>
-        <li><a href="#bill-example">Real duplicate charges spotted</a></li>
+        <li><a href="#bill-example">Sample bill with duplicate charges marked</a></li>
         <li><a href="#how-to-dispute">How to dispute duplicate charges</a></li>
         <li><a href="#legitimate-duplicates">When &ldquo;duplicates&rdquo; are legitimate</a></li>
         <li><a href="#insurance-impact">Duplicate charges and insurance</a></li>
@@ -56,7 +56,7 @@ register("duplicate-charges-hospital-bills", {
 
 <h2 id="how-common">1. How common are duplicate charges?</h2>
 
-<p>Duplicate charges are not a rare glitch &mdash; they are a structural feature of hospital billing systems. They can happen when two departments log the same item, or when a cancelled order is billed anyway.</p>
+<p>Duplicate charges can happen when two departments log the same item, or when a cancelled order is billed anyway.</p>
 
 <p>Why do duplicates happen so often? Hospital billing is not a single system &mdash; it&rsquo;s a patchwork of department-level charge capture that feeds into a central billing engine. Each point of handoff creates an opportunity for duplication:</p>
 
@@ -67,7 +67,7 @@ register("duplicate-charges-hospital-bills", {
     <li><strong>Split billing workflows:</strong> Large hospitals use separate billing queues for facility charges, professional fees, pharmacy, and supplies. Lack of cross-referencing between queues allows the same item to appear on multiple charge lists.</li>
 </ul>
 
-<p>The bottom line: if you have a hospital bill &mdash; especially from a multi-day stay &mdash; there is roughly a 1-in-3 chance it contains at least one duplicate charge. The average duplicate overcharge ranges from <strong>$200 to $1,500</strong> depending on the service involved.</p>
+<p>No one has a reliable national count of how often this happens or how much it costs. It is still worth checking any itemized bill, especially from a multi-day stay, where several departments log charges separately.</p>
 
 <h2 id="eight-types">2. The 8 types of duplicate charges</h2>
 
@@ -165,9 +165,9 @@ register("duplicate-charges-hospital-bills", {
     </tbody>
 </table>
 
-<h2 id="bill-example">4. Real duplicate charges spotted</h2>
+<h2 id="bill-example">4. Sample bill with duplicate charges marked</h2>
 
-<p>Here is a sample itemized bill excerpt from a 3-day hospital stay following a laparoscopic appendectomy. We&rsquo;ve flagged every duplicate charge. The patient&rsquo;s total bill was $24,860 &mdash; of which <strong>$3,740 were duplicate charges</strong>.</p>
+<p>Here is a sample itemized bill excerpt from a 3-day hospital stay following a laparoscopic appendectomy. We&rsquo;ve flagged every duplicate charge. The patient&rsquo;s total bill was $27,645 &mdash; of which <strong>$3,740 were duplicate charges</strong>.</p>
 
 <div class="bill-example">
     <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
@@ -246,7 +246,7 @@ register("duplicate-charges-hospital-bills", {
     </div>
     <div class="line-total">
         <span>TOTAL CHARGED</span>
-        <span>$28,600.00</span>
+        <span>$27,645.00</span>
     </div>
     <div class="line-total">
         <span>Duplicate charges identified</span>
@@ -254,11 +254,11 @@ register("duplicate-charges-hospital-bills", {
     </div>
     <div class="line-total">
         <span>Corrected total</span>
-        <span>$24,860.00</span>
+        <span>$23,905.00</span>
     </div>
 </div>
 
-<p>This single bill contained <strong>five duplicate charges</strong> spanning four of the eight duplicate types: same-CPT/same-date (lab panel), cross-department (IV kit), system re-entry (Zofran), consecutive-date (PT eval), and cancelled-procedure carryover (CT scan). The $3,740 in duplicates represented <strong>13% of the total bill</strong>.</p>
+<p>This single bill contained <strong>five duplicate charges</strong> spanning four of the eight duplicate types: same-CPT/same-date (lab panel), cross-department (IV kit), system re-entry (Zofran), consecutive-date (PT eval), and cancelled-procedure carryover (CT scan). The $3,740 in duplicates represented <strong>about 14% of the total bill</strong>.</p>
 
 <div class="key-takeaway">
     <strong>Think your bill has duplicates?</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; we automatically flag duplicate charges, calculate the overcharge, and give you the exact line items to reference when you call the billing department.
