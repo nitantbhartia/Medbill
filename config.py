@@ -621,9 +621,14 @@ VERIFY_NAME_MATCH_MIN_SHARED_WORDS = 2
 # The quantity rule's diff was read on December 26, 2026: the old rule called every unit after the first "extra", $9,555 on a
 # correct 40-unit infusion. The new one flags only units over Medicare's daily limit, so it is on unless turned off.
 QUANTITY_RULE_V2 = os.getenv("QUANTITY_RULE_V2", "true").lower() == "true"
-ER_LEVEL_RULE_V2 = os.getenv("ER_LEVEL_RULE_V2", "false").lower() == "true"
+# Read by hand on December 27, 2026: the old rule questioned every level 4 and 5 visit, even beside a CT scan that supports it.
+ER_LEVEL_RULE_V2 = os.getenv("ER_LEVEL_RULE_V2", "true").lower() == "true"
 DUPLICATE_MODIFIERS = os.getenv("DUPLICATE_MODIFIERS", "false").lower() == "true"
-INSURED_PRICE_INFO_ONLY = os.getenv("INSURED_PRICE_INFO_ONLY", "false").lower() == "true"
+# Read by hand on December 27, 2026: without it, a person with insurance was told their normal share was "above Medicare
+# pricing", though the insurer had already cut the price it compared.
+INSURED_PRICE_INFO_ONLY = os.getenv("INSURED_PRICE_INFO_ONLY", "true").lower() == "true"
+# Owing this much of the charges or more means an insurer took nothing off
+INSURER_DISCOUNT_MAX_SHARE = 0.98
 
 # ER level: services that support a level 4 or 5 visit (CPT code ranges, inclusive)
 ER_ADVANCED_IMAGING_RANGES = ((70450, 70498), (71250, 71275), (72125, 72133), (73200, 73206), (74150, 74178),
@@ -704,7 +709,7 @@ AMBULANCE_CODES = MILEAGE_CODES | {f"A04{n}" for n in range(26, 35)}
 LLM_REVIEW_ENABLED = os.environ.get("LLM_REVIEW_ENABLED", "false").lower() == "true"
 
 # B16.8: bump with any rule change so old reports can be rechecked
-RULES_VERSION = "2026-12-26"
+RULES_VERSION = "2026-12-27"
 RECHECK_DAYS = 90
 APPLE_REFUND_URL = "https://reportaproblem.apple.com"
 

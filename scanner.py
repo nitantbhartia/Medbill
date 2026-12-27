@@ -69,6 +69,7 @@ EXTRACTION_PROMPT = """You are a medical bill parser. Extract EVERY line item fr
 
 Return a JSON object with this exact structure:
 {
+  "document_type": "bill",
   "provider_name": "Hospital or doctor name",
   "provider_address": "Full address",
   "patient_name": "Patient name (will be redacted)",
@@ -81,6 +82,7 @@ Return a JSON object with this exact structure:
   "billing_address": "Address to send payments or billing questions to, only if printed on the bill",
   "total_charged": 1234.56,
   "total_patient_owes": 567.89,
+  "insurance_total": 456.78,
   "line_items": [
     {
       "date_of_service": "YYYY-MM-DD",
@@ -102,6 +104,7 @@ Return a JSON object with this exact structure:
 }
 
 CRITICAL RULES:
+- document_type: "insurance_statement" when every page is from the insurer (an Explanation of Benefits, "this is not a bill"), "collection_letter" when it is from a debt collection agency, otherwise "bill". On either of those, provider_name is still the hospital or doctor.
 - The "line_items" field MUST be an array containing ALL line items from the bill.
 - Extract EVERY service line, even if there are 20+. Do not summarize or skip any.
 - If a field is not visible or unclear, use null.
@@ -112,6 +115,7 @@ CRITICAL RULES:
 - box: where the whole printed line sits on its page, as [ymin, xmin, ymax, xmax] scaled 0 to 1000 across that page's image; null if unsure.
 - insurer_name, billing_phone, billing_email and billing_address: copy only what is printed. Never guess or look anything up.
 - For total_patient_owes, look for labels including: "Outstanding balance", "Amount due", "Remaining responsibility", "Patient responsibility", "You owe", "Balance due".
+- insurance_total: insurance payments and insurance (contractual) adjustments printed for the whole bill, added up as a positive number; null if none are printed. Never count a patient payment, or a self-pay, uninsured or financial aid discount.
 - CPT codes may be labeled "Procedure Code", "Service Code", "HCPCS", or just a 5-digit code.
 - Some bills show only descriptions without codes — still extract those items.
 - EOBs (Explanation of Benefits) have a different layout than hospital bills — handle both.
@@ -163,8 +167,13 @@ def clean_modifiers(value) -> list[str]:
             for m in [m.strip()]]
 
 
+DOCUMENT_TYPES = ("bill", "insurance_statement", "collection_letter")
+
+
 def _add_confidence_flags(extracted: dict) -> dict:
     """Normalize numeric fields and flag items that need user confirmation."""
+    if extracted.get("document_type") not in DOCUMENT_TYPES:
+        extracted["document_type"] = "bill"
     for idx, item in enumerate(extracted.get("line_items", [])):
         # Normalize numeric fields that Gemini may return as strings
         for field in ("charged_amount", "insurance_paid", "insurance_adjustment",
@@ -204,6 +213,7 @@ def _add_confidence_flags(extracted: dict) -> dict:
     # Normalize bill-level totals
     extracted["total_charged"] = _coerce_numeric(extracted.get("total_charged"))
     extracted["total_patient_owes"] = _coerce_numeric(extracted.get("total_patient_owes"))
+    extracted["insurer_discounted"] = bool(abs(_coerce_numeric(extracted.pop("insurance_total", None)) or 0))
 
     # Backfill missing patient-owes using line-level insurance breakdowns.
     if not extracted.get("total_patient_owes"):

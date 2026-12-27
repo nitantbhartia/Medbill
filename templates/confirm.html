@@ -10,16 +10,39 @@
 <section class="bk-hero" style="padding: 40px 0 32px">
     <div class="bk-wrap" style="max-width: 728px">
         <p class="bk-crumbs"><a href="/scan">Upload</a> / Confirm / Results</p>
+        {% set kind = data.bill.document_type if data.bill else none %}
+        {% set coded_items = data.line_items | selectattr('cpt_code') | list %}
+        {% if kind == "insurance_statement" %}
+        <h1 style="font-size: clamp(28px, 4vw, 40px)">This is your insurance statement, not a bill</h1>
+        {% elif kind == "collection_letter" %}
+        <h1 style="font-size: clamp(28px, 4vw, 40px)">This looks like a debt collector&rsquo;s letter</h1>
+        {% elif data.bill and not coded_items %}
+        <h1 style="font-size: clamp(28px, 4vw, 40px)">This looks like a summary bill</h1>
+        {% else %}
         <h1 style="font-size: clamp(28px, 4vw, 40px)">Check what we read from your bill</h1>
         <p class="bk-lede">We found {{ data.line_items | length }} line items. Fix anything that&rsquo;s wrong, then see what looks wrong.</p>
+        {% endif %}
     </div>
 </section>
 
 <section class="max-w-2xl mx-auto px-5 py-8 sm:py-10">
     {% set coded_items = data.line_items | selectattr('cpt_code') | list %}
-    {% if data.bill and not coded_items %}
+    {% set kind = data.bill.document_type if data.bill else none %}
+    {% set checkable = coded_items and kind not in ("insurance_statement", "collection_letter") %}
+    {% if kind == "insurance_statement" %}
     <div class="bk-note bk-summary-bill">
-        <h2 class="bk-h3">This looks like a summary bill</h2>
+        <p>{% if data.bill.total_patient_owes is not none %}It says your share is <strong>${{ "{:,.2f}".format(data.bill.total_patient_owes) }}</strong>. {% endif %}The hospital sends its own bill. If it&rsquo;s in your plan&rsquo;s network, that bill generally shouldn&rsquo;t ask for more.</p>
+        <p>Add this statement too, under &ldquo;Have insurance?&rdquo;, and we&rsquo;ll compare them.</p>
+        <a class="bk-btn" href="/scan">Check the hospital&rsquo;s bill</a>
+    </div>
+    {% elif kind == "collection_letter" %}
+    <div class="bk-note bk-summary-bill">
+        <p>Before you pay, ask the collector to prove the debt. If you write within 30 days of getting its notice, it has to stop collecting until it answers.</p>
+        <a class="bk-btn" href="/tools/debt-validation-letter-generator/">Write the letter, free</a>
+        <p style="margin: 14px 0 0"><a href="/statute-of-limitations">Check if the debt is too old to sue over</a></p>
+    </div>
+    {% elif data.bill and not coded_items %}
+    <div class="bk-note bk-summary-bill">
         <p>We couldn&rsquo;t find billing codes on it, and the check needs them to compare each charge with Medicare. Ask the hospital for the itemized version. Federal law gives you a right to copies of your billing records, and we&rsquo;ll write the request.</p>
         <a class="bk-btn" href="/itemized-bill?provider={{ (data.bill.provider_name or '') | urlencode }}">Request the itemized bill</a>
     </div>
@@ -57,7 +80,7 @@
         {% endif %}
     </div>
 
-    <div class="mb-6 rounded-md border px-4 py-3
+    {% if checkable %}<div class="mb-6 rounded-md border px-4 py-3
         {% if bill_total and recon_pct > 2 %}
             border-amber-300 bg-amber-50
         {% else %}
@@ -82,13 +105,13 @@
                 The lines match the bill total.
             {% endif %}
         </p>
-    </div>
+    </div>{% endif %}
     {% endif %}
 
     <form id="confirm-form">
         <input type="hidden" name="bill_id" value="{{ data.bill.id }}"/>
 
-        <details{% if data.lines_need_review %} open{% endif %}>
+        <details{% if data.lines_need_review and checkable %} open{% endif %}>
         <summary class="text-sm font-semibold text-gray-800" style="cursor: pointer; padding: 10px 0">Check or fix the {{ data.line_items | length }} lines</summary>
         <div class="space-y-3" id="line-items-container">
             {% for item in data.line_items %}
@@ -172,7 +195,7 @@
                 class="mt-3 w-full py-2.5 border border-dashed border-gray-300 rounded-md text-xs font-medium text-gray-400 hover:border-accent-400 hover:text-accent-700 transition-colors">
             + Add item
         </button>
-        </details>
+        {% if checkable or not data.bill %}</details>{% endif %}
 
         <div class="mt-8 flex flex-col-reverse sm:flex-row items-center justify-between gap-4 pt-6 border-t border-gray-100">
             {% if data.bill.zip_code and data.bill.zip_code != '00000' %}
@@ -192,7 +215,11 @@
                 </svg>
             </button>
         </div>
+        {% if data.bill and not checkable %}</details>{% endif %}
     </form>
+    {% if data.bill and not checkable %}
+    <p style="margin: 20px 0 0"><a class="bk-btn-outline" href="/results/{{ data.bill.id }}">See other ways to lower it</a></p>
+    {% endif %}
 </section>
 {% endblock %}
 

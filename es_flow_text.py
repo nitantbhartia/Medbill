@@ -157,13 +157,32 @@ PASTE = SPANISH_LAYOUT | {
     r"'We couldn\u2019t reach BillKarma. Check your connection and try again.'": "'No pudimos conectarnos con BillKarma. Revise su conexión e intente de nuevo.'",
 }
 
-CONFIRM = SPANISH_LAYOUT | {
+# What a statement or a collector's letter is, said the same way on the confirm and results pages
+OTHER_DOCUMENTS = {
+    "This is your insurance statement, not a bill</h1>": "Este es el estado de cuenta de su seguro, no una factura</h1>",
+    "This looks like a debt collector&rsquo;s letter</h1>": "Esta parece una carta de una agencia de cobranza</h1>",
+    "It says your share is <strong>": "Dice que a usted le toca pagar <strong>",
+    "The hospital sends its own bill. If it&rsquo;s in your plan&rsquo;s network, that bill generally shouldn&rsquo;t ask for more.":
+        "El hospital envía su propia factura. Si el hospital está en la red de su plan, por lo general esa factura no debería pedirle más.",
+    "Add this statement too, under &ldquo;Have insurance?&rdquo;, and we&rsquo;ll compare them.":
+        "Agregue también este estado de cuenta, donde dice &ldquo;¿Tiene seguro?&rdquo;, y los compararemos.",
+    "Before you pay, ask the collector to prove the debt. If you write within 30 days of getting its notice, it has to stop collecting until it answers.":
+        "Antes de pagar, pida a la agencia que demuestre la deuda. Si le escribe dentro de los 30 días de recibir su aviso, tiene que dejar de cobrarle hasta que responda.",
+    ">Write the letter, free</a>": ">Escribir la carta gratis (en inglés)</a>",
+    '<a href="/statute-of-limitations">Check if the debt is too old to sue over</a>':
+        '<a href="/statute-of-limitations" hreflang="en">Vea si la deuda es demasiado vieja para una demanda</a> (en inglés)',
+}
+
+CONFIRM = SPANISH_LAYOUT | OTHER_DOCUMENTS | {
     "{% block title %}Confirm Items - BillKarma{% endblock %}": "{% block title %}Confirme los cargos - BillKarma{% endblock %}",
     '<a href="/scan">Upload</a> / Confirm / Results': '<a href="/es/escanear/">Subir</a> / Confirmar / Resultados',
     "Check what we read from your bill</h1>": "Revise lo que leímos de su factura</h1>",
     "We found {{ data.line_items | length }} line items. Fix anything that&rsquo;s wrong, then see what looks wrong.":
         "Encontramos {{ data.line_items | length }} {{ 'línea' if data.line_items | length == 1 else 'líneas' }}. Corrija lo que hayamos leído mal y después vea qué parece incorrecto en la factura.",
-    "This looks like a summary bill</h2>": "Esta parece una factura resumida</h2>",
+    "This looks like a summary bill</h1>": "Esta parece una factura resumida</h1>",
+    '<a class="bk-btn" href="/scan">Check the hospital&rsquo;s bill</a>': '<a class="bk-btn" href="/es/escanear/">Revisar la factura del hospital</a>',
+    '<a class="bk-btn-outline" href="/results/{{ data.bill.id }}">See other ways to lower it</a>':
+        '<a class="bk-btn-outline" href="/results/{{ data.bill.id }}?lang=es">Ver otras formas de bajarla</a>',
     "We couldn&rsquo;t find billing codes on it, and the check needs them to compare each charge with Medicare. Ask the hospital for the itemized version. Federal law gives you a right to copies of your billing records, and we&rsquo;ll write the request.":
         "No encontramos códigos de facturación, y los necesitamos para comparar cada cargo con Medicare. Pida al hospital la factura detallada (itemized bill). La ley federal le da derecho a recibir copias de sus registros de facturación.",
     """<a class="bk-btn" href="/itemized-bill?provider={{ (data.bill.provider_name or '') | urlencode }}">Request the itemized bill</a>""":
@@ -216,7 +235,7 @@ CONFIRM = SPANISH_LAYOUT | {
         "alert(err instanceof TypeError ? 'No pudimos conectarnos con BillKarma. Revise su conexión e intente de nuevo.' : err.message || 'Algo falló.')",
 }
 
-RESULTS = SPANISH_LAYOUT | {
+RESULTS = SPANISH_LAYOUT | OTHER_DOCUMENTS | {
     "{% if unlocked %}Your Bill Check Report{% else %}Your bill check results{% endif %} - BillKarma":
         "{% if unlocked %}Informe de su factura{% else %}Resultados de su factura{% endif %} - BillKarma",
     '<a href="/scan">Upload</a> / <a href="/confirm/{{ data.bill.id }}">Confirm</a> / Results':
@@ -224,7 +243,11 @@ RESULTS = SPANISH_LAYOUT | {
     """{% if cs.strong_count %}{{ cs.strong_count }} charge{{ 's' if cs.strong_count != 1 }} on this bill look{{ 's' if cs.strong_count == 1 }} wrong{% else %}{{ issue_count }} charge{{ 's' if issue_count != 1 }} worth questioning{% endif %}""":
         """{% if cs.strong_count == 1 %}1 cargo de esta factura parece incorrecto{% elif cs.strong_count %}{{ cs.strong_count }} cargos de esta factura parecen incorrectos{% else %}{{ issue_count }} cargo{{ 's' if issue_count != 1 }} que vale la pena preguntar{% endif %}""",
     "<h1>We couldn&rsquo;t check the prices on this bill</h1>": "<h1>No pudimos revisar los precios de esta factura</h1>",
-    "<h1>Your bill looks clean</h1>": "<h1>No encontramos nada raro en su factura</h1>",
+    "No billing mistakes found. One more check to do{% else %}Your bill looks clean{% endif %}</h1>":
+        "No encontramos errores. Falta una revisión{% else %}No encontramos nada raro en su factura{% endif %}</h1>",
+    '<a href="/scan" class="bk-btn bk-btn-block">Check the hospital&rsquo;s bill</a>': '<a href="/es/escanear/" class="bk-btn bk-btn-block">Revisar la factura del hospital</a>',
+    "Nothing is billed twice or split up wrongly.{% if cs.info_only %} The hospital&rsquo;s prices are high, but your insurer already cut them.{% endif %} There is nothing to unlock and nothing to pay us.":
+        "No hay cargos repetidos ni separados por error.{% if cs.info_only %} Los precios del hospital son altos, pero su seguro ya los rebajó.{% endif %} No hay nada que desbloquear ni que pagarnos.",
     "<span>Billed {{ data.bill.bill_date }}</span>": "<span>Fecha de la factura: {{ data.bill.bill_date | fecha }}</span>",
     "<span>You owe ${{": "<span>Saldo que le cobran: ${{",
     '<a href="/confirm/{{ data.bill.id }}">Something read wrong? Fix it</a>': '<a href="/confirm/{{ data.bill.id }}?lang=es">¿Leímos algo mal? Corríjalo</a>',

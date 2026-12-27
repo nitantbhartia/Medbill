@@ -79,8 +79,8 @@ SUM_TOLERANCE = 0.02  # lines this close to the printed total were read right; t
 def needs_review(bill_id: int) -> bool:
     """True when the browser should stop at the confirm page: the ZIP code is missing or the lines need a look."""
     with get_db() as db:
-        bill = db.execute("SELECT zip_code FROM bills WHERE id = ?", (bill_id,)).fetchone()
-    return not bill or (bill["zip_code"] or "00000") == "00000" or lines_need_review(bill_id)
+        bill = db.execute("SELECT zip_code, document_type FROM bills WHERE id = ?", (bill_id,)).fetchone()
+    return not bill or bill["document_type"] in ("insurance_statement", "collection_letter") or (bill["zip_code"] or "00000") == "00000" or lines_need_review(bill_id)
 
 
 def lines_need_review(bill_id: int) -> bool:

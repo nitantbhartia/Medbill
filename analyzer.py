@@ -129,11 +129,23 @@ RULE_ID_BY_TYPE = {
 
 
 def _insured_in_network(item: dict, extracted_data: dict) -> bool:
-    """The line shows an insurance adjustment and nothing says the care was out of network."""
-    if item.get("insurance_adjustment") is None:
+    """An insurer has already cut this line's price, and nothing says the care was out of network."""
+    if item.get("insurance_adjustment") is None and not insurer_discounted(extracted_data):
         return False
     text = " ".join(str(value or "") for value in (item.get("description"), extracted_data.get("provider_name"))).lower()
     return not any(word in text for word in config.OUT_OF_NETWORK_WORDS)
+
+
+def insurer_discounted(extracted_data: dict) -> bool:
+    """The bill as a whole shows an insurer took its share: there is a sign of insurance and less is owed than was charged.
+    Most bills print the insurer's payment and discount once for the whole bill, not on each line. When everything charged
+    is still owed, the insurer hasn't cut anything, so the list price is what the person faces."""
+    owed = extracted_data.get("total_patient_owes")
+    charged = extracted_data.get("total_charged") or sum(float(i.get("charged_amount") or 0) for i in extracted_data.get("line_items") or [])
+    if owed is None or not charged or float(owed) >= float(charged) * config.INSURER_DISCOUNT_MAX_SHARE:
+        return False
+    return bool(extracted_data.get("insurer_name") or extracted_data.get("insurer_discounted")
+                or extracted_data.get("eob_patient_owes") is not None or extracted_data.get("document_type") == "insurance_statement")
 
 
 def _as_price_info(finding: dict) -> dict:
@@ -329,6 +341,7 @@ def _sum_patient_responsibility(items: list[dict]) -> float | None:
 
 
 PAYMENT_ROW = re.compile(r"insurance payment|payor|payer|contractual|adjustment|write[- ]?off|patient payment|copay paid", re.I)
+INSURER_ROW = re.compile(r"insurance|payor|payer|contractual", re.I)
 
 
 BILLING_CODE = re.compile(r"[0-9]{4}[0-9A-Z]|[A-Z][0-9]{4}")
@@ -354,6 +367,9 @@ def _drop_payment_rows(extracted_data: dict) -> None:
     ]
     if len(kept) != len(items) and kept:
         extracted_data["line_items"] = kept
+        # Remembered, because the rows themselves aren't saved and the bill is checked again after a correction.
+        if any(INSURER_ROW.search(str(item.get("description") or "")) for item in items if item not in kept):
+            extracted_data["insurer_discounted"] = True
 
 
 def _infer_total_patient_owes(extracted_data: dict) -> str | None:
@@ -712,8 +728,8 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
             _apply_patient_impact_savings(findings[-1], extracted_data.get("total_patient_owes"))
             total_potential_savings += findings[-1]["potential_savings"]
 
-        # CHECK 6: Regional benchmark comparison
-        benchmark_finding = check_benchmark(
+        # CHECK 6: Regional benchmark comparison, which compares list prices, so it says nothing about a discounted line
+        benchmark_finding = None if config.INSURED_PRICE_INFO_ONLY and _insured_in_network(item, extracted_data) else check_benchmark(
             item,
             zip_code,
             extracted_data.get("provider_address"),
@@ -924,8 +940,9 @@ def save_bill_and_findings(
             ),
         )
         bill_id = cursor.lastrowid
-        db.execute("UPDATE bills SET rules_version = ?, dataset_versions = ? WHERE id = ?",
-                   (config.RULES_VERSION, json.dumps(dataset_versions()), bill_id))
+        db.execute("UPDATE bills SET rules_version = ?, dataset_versions = ?, document_type = ?, insurer_discounted = ? WHERE id = ?",
+                   (config.RULES_VERSION, json.dumps(dataset_versions()), extracted.get("document_type"),
+                    1 if insurer_discounted(extracted) else 0, bill_id))
 
         for item in extracted.get("line_items", []):
             medicare_rate = get_medicare_rate(item["cpt_code"], analysis.get("medicare_locality") or NATIONAL, item.get("date_of_service")) if item.get("cpt_code") else None

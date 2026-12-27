@@ -10,9 +10,30 @@
     <button type="button" data-sent="email" data-about="cash_price" data-amount="{{ amount }}" class="bk-btn-outline bk-btn-sm">I emailed it</button>
 </div>
 {% endmacro %}
+{% macro statement_card() %}
+        <div class="bk-card bk-m0 bk-mt-24 bk-mb-24" id="insurance">
+            {% if insurance and insurance.status == "mismatch" %}
+            <h2 class="bk-h3 bk-m0 bk-mb-8">This bill asks for more than your insurer says you owe</h2>
+            <p class="bk-m0">Your insurance statement{% if insurance.eob_date %} dated {{ insurance.eob_date }}{% endif %} says you owe <strong>${{ "{:,.2f}".format(insurance.eob_owed) }}</strong>. This bill asks for <strong>${{ "{:,.2f}".format(insurance.bill_owed) }}</strong>, which is <strong>${{ "{:,.2f}".format(insurance.difference) }} more</strong>. If the hospital is in your insurer&rsquo;s network, it generally can&rsquo;t bill you more than the statement says.</p>
+            {% elif insurance and insurance.status == "match" %}
+            <p class="bk-m0"><strong>Matches your insurance statement.</strong> This bill asks for what your insurer says you owe.</p>
+            {% else %}
+            <h2 class="bk-h3 bk-m0 bk-mb-8">Have insurance? Check the bill against your statement</h2>
+            <p class="bk-muted bk-m0 bk-mb-12">{% if insurance %}We couldn&rsquo;t find what you owe on that statement. Try a clearer photo of the page that shows it.{% else %}Your insurer sends an &ldquo;Explanation of Benefits&rdquo; that says what you owe. Find it in your insurer&rsquo;s app or website under Claims. It&rsquo;s free to add.{% endif %}</p>
+            <label for="statement-files" class="bk-label">Photos or PDF of your insurance statement</label>
+            <input id="statement-files" type="file" accept="image/*,.pdf" multiple style="display: block; margin: 6px 0 12px; max-width: 100%">
+            <button type="button" id="statement-btn" class="bk-btn-outline bk-btn-sm">Check my statement</button>
+            <p id="statement-error" class="hidden bk-m0 bk-mt-12 bk-error-text" role="alert"></p>
+            {% endif %}
+        </div>
+{% endmacro %}
 {% block content %}
 {% set cs = charge_summary %}
-{% set issue_count = cs.charges | length %}
+{% set kind = data.bill.document_type %}
+{# A statement or a collector's letter isn't the bill, so only a clear mistake on it is worth showing. #}
+{% set issue_count = 0 if cs.info_only or (kind in ("insurance_statement", "collection_letter") and not cs.strong_count) else cs.charges | length %}
+{% set insured = data.bill.insurer_discounted or cs.info_only or kind == "insurance_statement" %}
+{% set statement_first = insured and not issue_count and not ask and kind != "insurance_statement" %}
 {% set total_savings = cs.total_savings %}
 {% set has_codes = data.line_items | selectattr("cpt_code") | list | length > 0 %}
 {% set patient_balance = data.bill.total_patient_owes if data.bill and data.bill.total_patient_owes else 0 %}
@@ -25,10 +46,14 @@
         <h1>Ask to pay ${{ "{:,.0f}".format(ask.number) }}, not ${{ "{:,.0f}".format(ask.now) }}</h1>
         {% elif issue_count %}
         <h1>{% if cs.strong_count %}{{ cs.strong_count }} charge{{ 's' if cs.strong_count != 1 }} on this bill look{{ 's' if cs.strong_count == 1 }} wrong{% else %}{{ issue_count }} charge{{ 's' if issue_count != 1 }} worth questioning{% endif %}</h1>
+        {% elif kind == "insurance_statement" %}
+        <h1>This is your insurance statement, not a bill</h1>
+        {% elif kind == "collection_letter" %}
+        <h1>This looks like a debt collector&rsquo;s letter</h1>
         {% elif not has_codes %}
         <h1>We couldn&rsquo;t check the prices on this bill</h1>
         {% else %}
-        <h1>Your bill looks clean</h1>
+        <h1>{% if statement_first and has_codes and not insurance %}No billing mistakes found. One more check to do{% else %}Your bill looks clean{% endif %}</h1>
         {% endif %}
         <p class="bk-results-meta">
             {% if data.bill.provider_name %}<span>{{ data.bill.provider_name }}</span>{% endif %}
@@ -74,7 +99,7 @@
         {% if not ask %}
         <div class="bk-result-summary">
             <div class="bk-result-figures">
-                <div>{% if cs.headline_kind == "errors" %}<span class="bk-result-num save">${{ "{:,.0f}".format(cs.headline_amount) }}</span><span>in billing errors we found</span>{% else %}<span class="bk-result-num save">${{ "{:,.0f}".format(total_savings) }}</span><span>above typical Medicare pricing (hospitals rarely cut to that)</span>{% endif %}</div>
+                {% if cs.headline_amount %}<div>{% if cs.headline_kind == "errors" %}<span class="bk-result-num save">${{ "{:,.0f}".format(cs.headline_amount) }}</span><span>in billing errors we found</span>{% else %}<span class="bk-result-num save">${{ "{:,.0f}".format(total_savings) }}</span><span>above typical Medicare pricing (hospitals rarely cut to that)</span>{% endif %}</div>{% endif %}
                 <div><span class="bk-result-num">{{ issue_count }}</span><span>charge{{ 's' if issue_count != 1 }} flagged</span></div>
             </div>
             {% if not unlocked %}
@@ -82,7 +107,7 @@
                 <a href="#unlock" class="bk-btn bk-btn-block">{% if free_charge and issue_count > 1 %}See the other {{ issue_count - 1 }}, for ${{ report_price }}{% else %}See which charges, for ${{ report_price }}{% endif %}</a>
             </div>
             {% endif %}
-            <p class="bk-muted bk-m0 bk-mt-16 bk-text-sm">Each charge is counted once, at its largest estimate{% if patient_balance %}, and the total never exceeds what you owe{% endif %}. The hospital decides what it will change.</p>
+            {% if cs.headline_amount %}<p class="bk-muted bk-m0 bk-mt-16 bk-text-sm">Each charge is counted once, at its largest estimate{% if patient_balance %}, and the total never exceeds what you owe{% endif %}. The hospital decides what it will change.</p>{% endif %}
         </div>
         {% endif %}
 
@@ -163,13 +188,25 @@
         {% endif %}
         {% elif not ask %}
         <div class="bk-result-summary">
-            {% if not has_codes %}
+            {% if kind == "insurance_statement" %}
+            <p class="bk-m0 bk-mb-16 bk-text-lg">{% if patient_balance %}It says your share is <strong>${{ "{:,.2f}".format(patient_balance) }}</strong>. {% endif %}The hospital sends its own bill. If it&rsquo;s in your plan&rsquo;s network, that bill generally shouldn&rsquo;t ask for more.</p>
+            <a href="/scan" class="bk-btn bk-btn-block">Check the hospital&rsquo;s bill</a>
+            <p class="bk-muted bk-m0 bk-mt-12 bk-text-sm">Add this statement too, under &ldquo;Have insurance?&rdquo;, and we&rsquo;ll compare them.</p>
+            {% elif kind == "collection_letter" %}
+            <p class="bk-m0 bk-mb-16 bk-text-lg">Before you pay, ask the collector to prove the debt. If you write within 30 days of getting its notice, it has to stop collecting until it answers.</p>
+            <a href="/tools/debt-validation-letter-generator/" class="bk-btn bk-btn-block">Write the letter, free</a>
+            <p class="bk-m0 bk-mt-12"><a href="/statute-of-limitations">Check if the debt is too old to sue over</a></p>
+            {% elif statement_first and has_codes %}
+            <p class="bk-m0 bk-text-lg">Nothing is billed twice or split up wrongly.{% if cs.info_only %} The hospital&rsquo;s prices are high, but your insurer already cut them.{% endif %} There is nothing to unlock and nothing to pay us.</p>
+            {% elif not has_codes %}
             <p class="bk-m0 bk-text-lg">It doesn&rsquo;t list billing codes, and we need those to compare a charge with what Medicare pays. <a href="/itemized-bill">Ask the hospital for an itemized bill</a>, then check that one. It&rsquo;s free, and they have to give it to you when you ask.</p>
             {% else %}
             <p class="bk-m0 bk-text-lg">We didn&rsquo;t find duplicates or charges far above Medicare rates, so there is nothing to unlock and nothing to pay. If the total still seems wrong, <a href="/itemized-bill">ask the hospital for an itemized bill</a> or <a href="/guides/hospital-payment-plans/">ask about a payment plan</a>.</p>
             {% endif %}
         </div>
         {% endif %}
+
+        {% if statement_first %}{{ statement_card() }}{% endif %}
 
         {% if free_care %}
         <div class="bk-card bk-m0 bk-mt-24 bk-mb-24" id="free-care">
@@ -222,21 +259,7 @@
         </div>
         {% endif %}
 
-        <div class="bk-card bk-m0 bk-mt-24 bk-mb-24" id="insurance">
-            {% if insurance and insurance.status == "mismatch" %}
-            <h2 class="bk-h3 bk-m0 bk-mb-8">This bill asks for more than your insurer says you owe</h2>
-            <p class="bk-m0">Your insurance statement{% if insurance.eob_date %} dated {{ insurance.eob_date }}{% endif %} says you owe <strong>${{ "{:,.2f}".format(insurance.eob_owed) }}</strong>. This bill asks for <strong>${{ "{:,.2f}".format(insurance.bill_owed) }}</strong>, which is <strong>${{ "{:,.2f}".format(insurance.difference) }} more</strong>. If the hospital is in your insurer&rsquo;s network, it generally can&rsquo;t bill you more than the statement says.</p>
-            {% elif insurance and insurance.status == "match" %}
-            <p class="bk-m0"><strong>Matches your insurance statement.</strong> This bill asks for what your insurer says you owe.</p>
-            {% else %}
-            <h2 class="bk-h3 bk-m0 bk-mb-8">Have insurance? Check the bill against your statement</h2>
-            <p class="bk-muted bk-m0 bk-mb-12">{% if insurance %}We couldn&rsquo;t find what you owe on that statement. Try a clearer photo of the page that shows it.{% else %}Your insurer sends an &ldquo;Explanation of Benefits&rdquo; that says what you owe. Find it in your insurer&rsquo;s app or website under Claims. It&rsquo;s free to add.{% endif %}</p>
-            <label for="statement-files" class="bk-label">Photos or PDF of your insurance statement</label>
-            <input id="statement-files" type="file" accept="image/*,.pdf" multiple style="display: block; margin: 6px 0 12px; max-width: 100%">
-            <button type="button" id="statement-btn" class="bk-btn-outline bk-btn-sm">Check my statement</button>
-            <p id="statement-error" class="hidden bk-m0 bk-mt-12 bk-error-text" role="alert"></p>
-            {% endif %}
-        </div>
+        {% if not statement_first and kind != "insurance_statement" %}{{ statement_card() }}{% endif %}
 
         {% set h = data.hospital_match %}
         {% if h %}
