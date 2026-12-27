@@ -168,7 +168,7 @@
             <p class="bk-m0 bk-mb-12">In its tax filing for {{ free_care.tax_year }}, this hospital reported income limits for help with bills. With {{ config.FPL_YEAR }} poverty levels, they come to this much a year:</p>
             <div class="bk-table-box bk-m0 bk-mb-12"><table class="bk-table">
                 <thead><tr><th scope="col">People in your home</th>{% if free_care.free_percent %}<th scope="col" class="bk-num">Free care</th>{% endif %}{% if free_care.discount_percent %}<th scope="col" class="bk-num">Discounted care</th>{% endif %}</tr></thead>
-                <tbody>{% for row in free_care.rows %}<tr><td>{{ row.size }}</td>{% if row.free %}<td class="bk-num">${{ "{:,}".format(row.free) }}</td>{% endif %}{% if row.discount %}<td class="bk-num">${{ "{:,}".format(row.discount) }}</td>{% endif %}</tr>{% endfor %}</tbody>
+                <tbody>{% for row in free_care.rows %}<tr><td>{{ row.size }} {{ 'person' if row.size == 1 else 'people' }}</td>{% if row.free %}<td class="bk-num">${{ "{:,}".format(row.free) }}</td>{% endif %}{% if row.discount %}<td class="bk-num">${{ "{:,}".format(row.discount) }}</td>{% endif %}</tr>{% endfor %}</tbody>
             </table></div>
             <p class="bk-m0"><a href="{{ free_care.page_url }}">See how to apply</a>, before you pay if you can.</p>
             <p class="bk-muted bk-m0 bk-mt-12 bk-text-sm">The hospital decides, and it may look at more than income. Limits change, so ask for its current policy. <a href="{{ free_care.source_url }}" target="_blank" rel="noopener nofollow">See its tax filings</a>.</p>

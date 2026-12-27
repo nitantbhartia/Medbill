@@ -479,6 +479,7 @@ FREE_CARE = {
     ">You may qualify for free or lower-cost care</h2>": ">Es posible que califique para atención gratis o más barata</h2>",
     "In its tax filing for {{ free_care.tax_year }}, this hospital reported income limits for help with bills. With {{ config.FPL_YEAR }} poverty levels, they come to this much a year:":
         "En su declaración de impuestos de {{ free_care.tax_year }}, este hospital informó límites de ingresos para dar ayuda con las facturas. Con los niveles de pobreza de {{ config.FPL_YEAR }}, equivalen a esto por año:",
+    "{{ 'person' if row.size == 1 else 'people' }}": "{{ 'persona' if row.size == 1 else 'personas' }}",
     ">People in your home</th>": ">Personas en su hogar</th>",
     ">Free care</th>": ">Atención gratis</th>",
     ">Discounted care</th>": ">Atención con descuento</th>",
