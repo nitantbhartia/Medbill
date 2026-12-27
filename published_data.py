@@ -32,7 +32,7 @@ from hospital_seo import (
 
 log = logging.getLogger(__name__)
 
-PRICES_SOURCE = "published_hospital_prices_2026_12n"  # n: insurer rates for 241 more hospitals, and 23 hospitals back in grading
+PRICES_SOURCE = "published_hospital_prices_2026_12o"  # o: 21 more hospitals
 DETAILS_SOURCE = "hospital_details_2026_12e"
 SAVED_AS = {"updated_on": "source_updated_on"}  # the file's column names that differ from the table's
 ASSISTANCE_SOURCE = "irs_schedule_h_2026_12a"
