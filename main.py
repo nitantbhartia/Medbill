@@ -35,7 +35,10 @@ from mobile_appeal_routes import callback_router as fax_callback_router
 from mobile_appeal_routes import router as mobile_appeal_router
 from mobile_price_routes import router as mobile_price_router
 import cash_price_report
+import free_care
 from cash_price_routes import router as cash_price_router
+from free_care_routes import router as free_care_router
+from example_report import router as example_report_router
 from paste_routes import router as paste_router
 from share_image import router as share_image_router
 from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
@@ -149,8 +152,10 @@ async def _body_too_large(request: Request, exc: Exception):
 app.include_router(api_router)
 app.include_router(web_bill_router)
 app.include_router(paste_router)
+app.include_router(example_report_router)
 app.include_router(share_image_router)
 app.include_router(cash_price_router)
+app.include_router(free_care_router)
 app.include_router(price_file_tracker_router)
 app.include_router(mobile_router)
 app.include_router(mobile_bill_router)
@@ -719,11 +724,14 @@ def _finish_startup() -> None:
         except Exception:
             logging.exception("OPPS re-benchmark failed; it will retry on the next deploy")
         import hospital_corrections
+        import hospital_facts
         import price_list
         import published_data  # after the regrade, so the two never recompute grades at the same time
         # The corrections run before the prices, so a second page or a closed hospital doesn't count in what's typical, and again after.
         for load in (published_data.load_zip_locations_once, published_data.load_hospital_details_once, hospital_corrections.apply,
-                     published_data.load_hospital_prices_once, price_list.load_price_lists_once, hospital_corrections.apply):
+                     published_data.load_assistance_filings_once, hospital_facts.load_hospital_facts_once,
+                     price_list.load_price_lists_once,  # quick, so it doesn't wait for the slow one
+                     published_data.load_hospital_prices_once, hospital_corrections.apply):
             try:
                 load()
             except Exception:
@@ -1812,6 +1820,7 @@ async def hospital_profile_page(request: Request, state_slug: str, city_slug: st
             "request": request,
             "data": profile,
             "price_list": full_list,
+            "free_care": free_care.check(profile["hospital"]["facility_id"], profile["hospital"]["state"], profile["hospital"]["ownership"], profile["hospital"]["is_nonprofit"]),
             "no_prices": None if full_list or profile["prices"] else price_list.without_prices(profile["hospital"]),
             "canonical_url": canonical_url,
             "og_title": seo["page_title"],
@@ -2299,7 +2308,9 @@ async def core_sitemap():
         (f"{base}/map/", "0.7"),
         (f"{base}/guides/", "0.8"),
         (f"{base}/paste-bill", "0.9"),
+        (f"{base}/example-report", "0.7"),
         (f"{base}/itemized-bill", "0.9"),
+        (f"{base}/free-care/", "0.9"),
         (f"{base}/good-faith-estimate/check", "0.9"),
         (f"{base}/ai", "0.7"),
         (f"{base}/tools/", "0.8"),

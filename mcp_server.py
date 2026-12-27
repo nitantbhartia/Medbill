@@ -10,6 +10,7 @@ import json
 from urllib.parse import quote
 
 import config
+import free_care
 import pasted_bill
 import price_list
 from itemized_request import build_request_letter, find_billing_contacts, validate_letter_request
@@ -24,6 +25,7 @@ INSTRUCTIONS = (
     "Use check_hospital_bill when someone has two or more charges from a bill: send every line with its code, amount and date. "
     "Use check_hospital_charge when someone asks whether a single hospital charge is too high, "
     "find_hospital_billing_office for a hospital's billing phone and address, "
+    "get_hospital_free_care_limits when someone can't afford a hospital bill, "
     "write_itemized_bill_request when they only have a summary bill, and get_dispute_price when they "
     "ask what it costs to have BillKarma dispute a bill. Medicare rates are a benchmark, not what a "
     "hospital is required to charge. Not legal advice."
@@ -108,10 +110,12 @@ def _prefilled_link(charges: list[dict]) -> str:
     return f"{_link('/paste-bill')}#{'~'.join(rows)}"
 
 
-def check_hospital_bill(charges: list, zip_code: str = "", amount_owed: float | None = None, insurer: str = "") -> dict:
+def check_hospital_bill(charges: list, zip_code: str = "", amount_owed: float | None = None, insurer: str = "", facility_id: str = "") -> dict:
     if not isinstance(charges, list) or not all(isinstance(c, dict) for c in charges):
         raise ValueError("charges must be a list of lines")
-    found = pasted_bill.check(charges, zip_code, amount_owed, insurer)
+    with get_db() as db:
+        row = db.execute("SELECT facility_id, name, city, state, phone FROM hospitals WHERE facility_id = ?", (str(facility_id or ""),)).fetchone()
+    found = pasted_bill.check(charges, zip_code, amount_owed, insurer, dict(row) if row else None)
     summary, free = found["summary"], found["free"]
     flagged = 0 if summary["info_only"] else len(summary["charges"])
     result = {
@@ -122,6 +126,11 @@ def check_hospital_bill(charges: list, zip_code: str = "", amount_owed: float | 
         "amount_is": "possible billing errors" if summary["headline_kind"] == "errors" else f"the part above {config.MEDICARE_MARKUP_THRESHOLD:g} times what Medicare pays",
         "not_a_promise": "These are charges worth asking the hospital about. The hospital may have a good reason, and may not lower the bill.",
     }
+    if ask := found["ask"]:
+        result["number_to_ask_for"] = {
+            "ask_to_pay": ask["number"], "instead_of": ask["now"], "taken_off_for_repeated_charges": ask["repeat_off"],
+            "taken_off_to_match_the_hospitals_own_cash_prices": ask["cash_off"], "hospital": ask["hospital"]["name"], "price_file": ask["source_url"],
+            "keep_in_mind": "The hospital decides. Cash prices are for people who pay without insurance, and paying that way may not count toward a deductible."}
     if free and flagged:
         result["strongest_example"] = {key: value for key, value in {
             "billing_code": free["code"], "description": free["description"], "charged": free.get("charged"),
@@ -214,6 +223,29 @@ def get_hospital_prices(facility_id: str, billing_code: str = "") -> dict:
     }
 
 
+def get_hospital_free_care_limits(facility_id: str, household_size: int = 1) -> dict:
+    """What the hospital told the IRS. It takes no income: the person compares their own."""
+    with get_db() as db:
+        row = db.execute("SELECT name, state, state_slug, city_slug, slug, phone FROM hospitals WHERE facility_id = ?", (facility_id,)).fetchone()
+    if not row:
+        return {"found": False, "message": "No hospital with that facility_id. Use find_hospital_billing_office first."}
+    page = _link(f"{free_care.PATH}{row['state_slug']}/{row['city_slug']}/{row['slug']}/")
+    filing = free_care.filing(facility_id)
+    if not filing:
+        return {"found": False, "how_to_apply": page, "main_phone": row["phone"],
+                "message": "No IRS filing matched. That doesn't mean there is no help: ask the hospital for its financial assistance policy."}
+    size = min(max(household_size, 1), config.FREE_CARE_HOUSEHOLD_SIZES)
+    limits = free_care.yearly_limits(filing, row["state"])[size - 1]
+    return {
+        "found": True, "hospital": row["name"], "tax_year": filing["tax_year"], "household_size": size, "guideline_year": config.FPL_YEAR,
+        "free_care_up_to_percent_of_poverty_level": filing["free"], "free_care_income_limit": limits["free"],
+        "discounted_care_up_to_percent_of_poverty_level": filing["discount"], "discounted_care_income_limit": limits["discount"],
+        "also_looks_at": filing["looks_at"], "policy": filing["policy_url"], "application": filing["application_url"],
+        "main_phone": row["phone"], "how_to_apply": page, "source": filing["filing_url"],
+        "note": "Reported to the IRS for that tax year and may have changed. The hospital decides. Insured people may also get help. Ask for the current policy.",
+    }
+
+
 def write_itemized_bill_request(**fields) -> dict:
     problems = validate_letter_request(fields)
     if problems:
@@ -274,6 +306,7 @@ TOOLS = {
                 "zip_code": {"type": "string", "description": "ZIP code where care was given, for local doctor rates. For an ambulance, where the patient was picked up"},
                 "amount_owed": {"type": "number", "description": "What the patient still owes, if the bill says"},
                 "insurer": {"type": "string", "description": "Health insurer's name, if the person was insured"},
+                "facility_id": {"type": "string", "description": "The hospital's id from find_hospital_billing_office. With it, the answer includes one number to ask to pay, from the hospital's own posted cash prices"},
             },
             "required": ["charges"],
         },
@@ -313,6 +346,19 @@ TOOLS = {
             "properties": {
                 "facility_id": {"type": "string", "description": "facility_id returned by find_hospital_billing_office"},
                 "billing_code": {"type": "string", "description": "Optional CPT code, e.g. 74176; leave out for the highest-markup procedures"},
+            },
+            "required": ["facility_id"],
+        },
+    },
+    "get_hospital_free_care_limits": {
+        "handler": get_hospital_free_care_limits,
+        "description": ("The income limits a nonprofit hospital reported to the IRS for free and discounted care, and how to apply. Get facility_id from "
+                        "find_hospital_billing_office. Never send income: compare it with the limits yourself, and never say the person qualifies."),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "facility_id": {"type": "string", "description": "facility_id returned by find_hospital_billing_office"},
+                "household_size": {"type": "integer", "description": "People in the household, for limits in dollars"},
             },
             "required": ["facility_id"],
         },

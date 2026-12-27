@@ -8,10 +8,12 @@ from datetime import date, timedelta
 from fastapi import APIRouter, File, HTTPException, Request, UploadFile
 from fastapi.responses import Response
 
+import ask_number
 import bill_contact
 import config
 import dispute_timeline
 import follow_up_letter
+import free_care
 import insurance_check
 import outcome_verification
 import own_price
@@ -22,6 +24,7 @@ import scanner
 from access_control import require_bill_access
 from api import _check_rate_limit, _request_client_key
 from compliance import log_audit
+from debt_fighter import get_fpl
 from mobile_bill_routes import _bill_row, _read_error, _read_pages
 from mobile_routes import delete_bill_everywhere, ok
 
@@ -69,6 +72,16 @@ def timeline_for_page(bill_id: int) -> dict | None:
             "letters": sum(1 for s in found["steps"] if s["kind"] in ("sent", "approved"))}
 
 
+def free_care_card(bill: dict) -> dict | None:
+    """This hospital's reported income limits for free or discounted care, in dollars a year. Money, not errors: it's never behind the report."""
+    match = own_price.find_hospital_match(bill.get("provider_name") or "", bill.get("zip_code"))
+    limits = free_care.reported_limits(match["facility_id"]) if match else None
+    if not limits:
+        return None
+    dollars = lambda size, percent: get_fpl(size, match.get("state")) * percent // 100 if percent else None
+    return {**limits, "rows": [{"size": size, "free": dollars(size, limits["free_percent"]), "discount": dollars(size, limits["discount_percent"])} for size in (1, 2, 4)]}
+
+
 def page_context(bill_id: int, unlocked: bool) -> dict:
     bill = _bill_row(bill_id)
     prices = own_price.view(bill_id, unlocked)
@@ -77,10 +90,15 @@ def page_context(bill_id: int, unlocked: bool) -> dict:
     if prices and prices["source_updated_on"]:
         dated = date.fromisoformat(prices["source_updated_on"][:10])
         prices["source_updated_on"] = f"{dated:%B} {dated.day}, {dated.year}"
+    ask = ask_number.view(bill_id, unlocked)
+    if ask and prices:
+        ask["source_updated_on"] = prices["source_updated_on"]
     return {"dispute": timeline_for_page(bill_id) if unlocked else None,
             "contact": bill_contact.contact_for(bill) if unlocked else None,
             "insurance": insurance_check.view(bill),
             "own_price": prices,
+            "ask": ask,
+            "free_care": free_care_card(bill),
             "denial_code": bill.get("eob_denial_code")}
 
 

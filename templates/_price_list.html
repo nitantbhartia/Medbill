@@ -39,6 +39,7 @@
         </div>
     </details>
     {% endfor %}
+    <p style="margin: 14px 0 0; line-height: 1.55"><strong>Have a bill from here?</strong> <a href="/scan">Check it free</a>. If it asks for more than these cash prices, we&rsquo;ll show you the number to ask for. <a href="/example-report">See an example</a>.</p>
     <p class="bk-muted" style="margin: 14px 0 0; font-size: 14px; line-height: 1.55">
         Copied from <a href="{{ price_list.source_url }}" target="_blank" rel="noopener nofollow">the hospital's own price file</a>,
         {% if price_list.starts_later %}which takes effect on{% else %}dated{% endif %} {{ price_list.updated_on }}.

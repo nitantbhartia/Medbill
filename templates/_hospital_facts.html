@@ -1,0 +1,87 @@
+{# What the hospital's Medicare filings say. Expects h.facts from hospital_facts.py. #}
+{% from "_money.html" import money %}
+{% set f = h.facts %}
+{% macro millions(v) %}{% if v >= 1000000000 %}${{ "%.1f"|format(v / 1000000000) }} billion{% elif v >= 1000000 %}${{ "%.1f"|format(v / 1000000) }} million{% else %}{{ money(v) }}{% endif %}{% endmacro %}
+{% macro source(kind, words) %}<a href="{{ f.sources[kind] }}" target="_blank" rel="noopener">{{ words }}</a>{% endmacro %}
+<section id="medicare-records" aria-labelledby="records-heading">
+    <h2 id="records-heading" class="bk-h2">What its Medicare records show</h2>
+    <p class="bk-lede">Official figures you can mention when you ask for a lower price or for help.</p>
+    <ul class="bk-rows">
+        {% if f.charges_to_cost %}
+        <li>
+            <div style="min-width: 0">
+                <div class="bk-row-title">List charges were {{ "%.1f"|format(f.charges_to_cost) }} times its costs</div>
+                <div class="bk-row-sub">All patients, year ending {{ f.year_ending }}.{% if f.peers %} The middle {{ f.peers }}: {{ "%.1f"|format(f.peer_ratio) }} times.{% endif %} Ask what discount it gives off the list price. Source: {{ source("costs", "Medicare cost report") }}</div>
+            </div>
+        </li>
+        {% endif %}
+        {% for setting, what, paid in (("inpatient", "hospital stay", "was paid"), ("outpatient", "outpatient procedure or observation visit", "was allowed")) %}
+        {% set top = f[setting][0] if f[setting] else none %}
+        {% if top and top.paid < top.charge %}
+        <li>
+            <div style="min-width: 0">
+                <div class="bk-row-title">{{ top.name }}: {{ money(top.charge) }} charged, {{ money(top.paid) }} {{ "paid" if setting == "inpatient" else "allowed" }}</div>
+                <div class="bk-row-sub">Averages for its most common Medicare {{ what }} in {{ f.services_year }} ({{ "{:,}".format(top.cases) }} {{ "stays" if setting == "inpatient" else "visits" }}). What it {{ paid }} includes the patient's share. Source: {{ source(setting, "Medicare " ~ setting ~ " data") }}</div>
+            </div>
+        </li>
+        {% endif %}
+        {% endfor %}
+        {% if f.charity_cost %}
+        <li>
+            <div style="min-width: 0">
+                <div class="bk-row-title">{{ millions(f.charity_cost) }} in free and discounted care</div>
+                <div class="bk-row-sub">What that care cost the hospital in the year ending {{ f.year_ending }}{% if f.charity_pct %}, equal to {{ "%.1f"|format(f.charity_pct) }}% of its patient revenue{% endif %}. <a href="#financial-assistance">See if you qualify</a>. Source: {{ source("costs", "Medicare cost report") }}</div>
+            </div>
+        </li>
+        {% endif %}
+    </ul>
+
+    <details style="border-bottom: 1px solid var(--rule)">
+        <summary style="padding: 16px 0; font-size: 17px; font-weight: 700; cursor: pointer">More about this hospital</summary>
+        <dl class="bk-facts" style="margin: 4px 0 0; max-width: 560px">
+            {% if f.stars %}<dt>CMS quality rating</dt><dd>{{ f.stars }} of 5</dd>{% endif %}
+            {% if f.owner %}<dt>Ownership</dt><dd>{{ f.owner }}</dd>{% endif %}
+            {% if f.beds %}<dt>Beds</dt><dd>{{ "{:,}".format(f.beds) }}</dd>{% endif %}
+            {% if f.net_patient_revenue %}<dt>Patient revenue after discounts</dt><dd>{{ millions(f.net_patient_revenue) }}</dd>{% endif %}
+            {% if f.uncompensated_cost %}<dt>Cost of free care and unpaid bills together</dt><dd>{{ millions(f.uncompensated_cost) }}</dd>{% endif %}
+            <dt>Medicare number (CCN)</dt><dd>{{ f.ccn }}</dd>
+        </dl>
+        <p class="bk-muted" style="margin: 12px 0 28px; font-size: 14px; line-height: 1.55">
+            {% if f.stars or f.owner %}Rating and ownership: {{ source("directory", "CMS hospital directory") }}, {{ f.stars_release }}.{% endif %}
+            {% if f.beds or f.net_patient_revenue or f.uncompensated_cost %}Beds and dollar amounts: {{ source("costs", "Medicare cost report") }}, year ending {{ f.year_ending }}.{% endif %}
+        </p>
+        {% for setting, title in (("inpatient", "Most common Medicare hospital stays"), ("outpatient", "Most common Medicare outpatient procedures")) %}
+        {% if f[setting] %}
+        <h3 style="margin: 0; font-size: 17px; font-weight: 700">{{ title }}, {{ f.services_year }}</h3>
+        <div class="bk-table-box" style="margin: 12px 0 24px">
+            <table class="bk-table">
+                <thead><tr>
+                    <th scope="col">{{ "Stay" if setting == "inpatient" else "Procedure" }}</th>
+                    <th scope="col" class="bk-num">Average charge</th>
+                    <th scope="col" class="bk-num">{{ "Average paid" if setting == "inpatient" else "Medicare allowed" }}</th>
+                    <th scope="col" class="bk-num">US average charge</th>
+                    <th scope="col" class="bk-num">{{ "Stays" if setting == "inpatient" else "Visits" }}</th>
+                </tr></thead>
+                <tbody>
+                    {% for s in f[setting] %}
+                    <tr>
+                        <td class="bk-wide">{{ s.name }} <small>{{ "DRG" if setting == "inpatient" else "APC" }} {{ s.code }}</small></td>
+                        <td class="bk-num">{{ money(s.charge) }}</td>
+                        <td class="bk-num">{{ money(s.paid) }}</td>
+                        <td class="bk-num">{{ money(s.us_charge) }}</td>
+                        <td class="bk-num">{{ "{:,}".format(s.cases) }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% endif %}
+        {% endfor %}
+        <p class="bk-muted" style="margin: 0 0 20px; font-size: 14px; line-height: 1.55">
+            Filed with Medicare as {{ f.name }}; one filing can cover several campuses.
+            {% if f.charges_to_cost %}Charges above costs don't show that a bill is wrong: most hospitals' list prices are well above their costs, and most insurers pay less than list.{% endif %}
+            {% if f.inpatient or f.outpatient %}Charges and payments are for people with Original Medicare, not what you will owe, and sicker patients cost more. Medicare pays teaching hospitals and those with many low-income patients extra. "Complications" includes other serious conditions a patient already had. Care given to 10 or fewer patients isn't shown.{% endif %}
+            Something wrong? Email <a href="mailto:corrections@billkarma.app">corrections@billkarma.app</a>.
+        </p>
+    </details>
+</section>

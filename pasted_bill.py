@@ -9,8 +9,10 @@ import re
 from datetime import date
 
 import analyzer
+import ask_number
 import config
 import scan_dates
+import own_price
 import scan_pipeline
 from charge_summary import group_findings_by_charge
 from mobile_view import free_charge
@@ -153,7 +155,7 @@ def save(text: str, zip_code: str, provider: str, referral_code: str | None) -> 
     return scan_pipeline.check_and_save(extracted, zip_code, None, referral_code, input_kind="paste")[0]
 
 
-def check(lines: list[dict], zip_code: str = "", amount_owed: float | None = None, insurer: str = "") -> dict:
+def check(lines: list[dict], zip_code: str = "", amount_owed: float | None = None, insurer: str = "", hospital: dict | None = None) -> dict:
     """Check charges without keeping anything. The same free answer the website gives: how many, how much, and one in full."""
     items = []
     for line in lines[:config.PASTE_MAX_LINES]:
@@ -174,5 +176,10 @@ def check(lines: list[dict], zip_code: str = "", amount_owed: float | None = Non
     findings = [{**f, "id": n, "finding_type": f["type"], "parsed_details": f} for n, f in enumerate(analysis["findings"])]
     total = round(sum(item["charged_amount"] for item in items), 2)
     summary = group_findings_by_charge(findings, amount_owed or total)
-    return {"checked": len(items), "bill_total": total, "summary": summary,
+    ask = None
+    if hospital:
+        lines = [{**item, "id": n} for n, item in enumerate(extracted["line_items"])]
+        results = {"bill": {**extracted, "total_charged": total}, "line_items": lines, "findings": findings}
+        ask = ask_number.work_out(results, own_price.compare_lines(results, hospital))
+    return {"checked": len(items), "bill_total": total, "summary": summary, "ask": ask,
             "free": free_charge({"bill": extracted, "findings": findings})}
