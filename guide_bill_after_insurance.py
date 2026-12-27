@@ -82,7 +82,7 @@ register("why-you-owe-after-insurance-paid", {
         <tr><th>#</th><th>Reason</th><th>Typical amount</th><th>Can you fight it?</th></tr>
     </thead>
     <tbody>
-        <tr><td>1</td><td><strong>Deductible not met yet</strong> &mdash; you pay 100% of the allowed amount until your annual deductible is satisfied</td><td>$500&ndash;$9,450</td><td>Only if the deductible was applied incorrectly</td></tr>
+        <tr><td>1</td><td><strong>Deductible not met yet</strong> &mdash; you pay 100% of the allowed amount until your annual deductible is satisfied</td><td>$500&ndash;$10,600</td><td>Only if the deductible was applied incorrectly</td></tr>
         <tr><td>2</td><td><strong>Coinsurance / copay</strong> &mdash; your cost-share after the deductible is met (e.g., 20% coinsurance or $50 copay)</td><td>$20&ndash;$3,000+</td><td>Only if the wrong rate was applied</td></tr>
         <tr><td>3</td><td><strong>Out-of-network provider</strong> &mdash; even at an in-network facility, some providers (anesthesiologists, radiologists, pathologists) may be out-of-network</td><td>$500&ndash;$10,000+</td><td>Yes &mdash; No Surprises Act protections apply</td></tr>
         <tr><td>4</td><td><strong>Non-covered service</strong> &mdash; your plan excludes the service (cosmetic, experimental, not medically necessary per the insurer)</td><td>Full billed amount</td><td>Yes &mdash; appeal the coverage denial</td></tr>
@@ -330,7 +330,7 @@ register("why-you-owe-after-insurance-paid", {
 
 <h2 id="oop-max">8. Checking if you&rsquo;ve hit your out-of-pocket maximum</h2>
 
-<p>If you&rsquo;ve had a major medical event or ongoing treatment, you may have already hit your out-of-pocket maximum &mdash; meaning you should owe <strong>$0</strong> for any further covered in-network services. In 2026, the ACA cap is <strong>$9,450 for individuals</strong> and <strong>$18,900 for families</strong>.</p>
+<p>If you&rsquo;ve had a major medical event or ongoing treatment, you may have already hit your out-of-pocket maximum &mdash; meaning you should owe <strong>$0</strong> for any further covered in-network services. The ACA cap is <strong>$10,600 for individuals</strong> and <strong>$21,200 for families</strong> in 2026, and $12,000 and $24,000 in 2027.</p>
 
 <p>Here&rsquo;s how to check:</p>
 
@@ -378,7 +378,7 @@ register("why-you-owe-after-insurance-paid", {
 
     <div class="faq-item">
         <h3>How do I check if I&rsquo;ve hit my out-of-pocket maximum?</h3>
-        <p>Log into your insurer&rsquo;s member portal and look for your accumulator balance, or call the number on the back of your insurance card. In 2026, the ACA cap is $9,450 for individuals and $18,900 for families. If you&rsquo;ve hit it, you owe $0 for further covered in-network services. See our <a href="/guides/out-of-pocket-maximum/">out-of-pocket maximum guide</a> for common billing traps.</p>
+        <p>Log into your insurer&rsquo;s member portal and look for your accumulator balance, or call the number on the back of your insurance card. The ACA cap is $10,600 for individuals and $21,200 for families in 2026, and $12,000 and $24,000 in 2027. If you&rsquo;ve hit it, you owe $0 for further covered in-network services. See our <a href="/guides/out-of-pocket-maximum/">out-of-pocket maximum guide</a> for common billing traps.</p>
     </div>
 </div>
 

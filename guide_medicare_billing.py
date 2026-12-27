@@ -8,13 +8,13 @@ register(
         "title": "How Medicare Billing Works: Part A, Part B, and What You Owe",
         "meta_description": "Medicare covers 67 million Americans. Learn how Part A and Part B billing work, what you'll owe, and how to catch and fix errors.",
         "published": "2026-02-23",
-        "reviewed_on": "2026-12-17",
+        "reviewed_on": "2026-12-26",
         "author": "BillKarma Team",
         "category": "Insurance Basics",
         "faqs": [
             {
                 "q": "What is the Medicare Part A deductible?",
-                "a": "The Medicare Part A deductible in 2026 is $1,736 per benefit period. A benefit period starts the day you're admitted as an inpatient and ends after you've been out of the hospital or skilled nursing facility for 60 consecutive days. You can pay this deductible more than once per year if you have multiple hospital stays separated by 60 days."
+                "a": "The Medicare Part A deductible is $1,736 per benefit period in 2026 and $1,776 in 2027. A benefit period starts the day you're admitted as an inpatient and ends after you've been out of the hospital or skilled nursing facility for 60 consecutive days. You can pay this deductible more than once per year if you have multiple hospital stays separated by 60 days."
             },
             {
                 "q": "What does Medicare not cover?",
@@ -67,7 +67,7 @@ register(
 <p>
   <strong>Part B</strong> covers outpatient care&mdash;doctor visits, emergency department visits (when you&rsquo;re
   not formally admitted), lab work, imaging, outpatient surgery, durable medical equipment, and preventive services.
-  Part B requires a monthly premium ($202.90/month in 2026 for most beneficiaries, higher for high earners under IRMAA).
+  Part B requires a monthly premium ($202.90/month in 2026 and $209.40 in 2027 for most beneficiaries, higher for high earners under IRMAA).
 </p>
 
 <h2 id="what-you-owe">2. 2026 Deductibles, Premiums, and Coinsurance</h2>
@@ -88,13 +88,13 @@ register(
   <tbody>
     <tr>
       <td>Annual Deductible</td>
-      <td>$1,736 per benefit period</td>
-      <td>$240 per calendar year</td>
+      <td>$1,736 in 2026, $1,776 in 2027, per benefit period</td>
+      <td>$283 in 2026, $292 in 2027</td>
     </tr>
     <tr>
       <td>Monthly Premium</td>
       <td>$0 (most beneficiaries)</td>
-      <td>$202.90 (standard; higher with IRMAA)</td>
+      <td>$202.90 in 2026, $209.40 in 2027 (standard; higher with IRMAA)</td>
     </tr>
     <tr>
       <td>Coinsurance &mdash; Days 1&ndash;60</td>
@@ -103,17 +103,17 @@ register(
     </tr>
     <tr>
       <td>Coinsurance &mdash; Days 61&ndash;90</td>
-      <td>$434/day</td>
+      <td>$434/day in 2026, $444 in 2027</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td>Coinsurance &mdash; Days 91+</td>
-      <td>$868/day (lifetime reserve)</td>
+      <td>$868/day in 2026, $888 in 2027 (lifetime reserve)</td>
       <td>N/A</td>
     </tr>
     <tr>
       <td>Skilled Nursing (Days 21&ndash;100)</td>
-      <td>$217/day</td>
+      <td>$217/day in 2026, $222 in 2027</td>
       <td>N/A</td>
     </tr>
     <tr>
@@ -282,8 +282,8 @@ register(
   <tbody>
     <tr>
       <td>Deductible</td>
-      <td>$1,736 per benefit period</td>
-      <td>$240 per year, then 20% coinsurance</td>
+      <td>$1,736 in 2026, $1,776 in 2027, per benefit period</td>
+      <td>$283 in 2026, $292 in 2027, then 20% coinsurance</td>
     </tr>
     <tr>
       <td>Drug Coverage During Stay</td>
@@ -390,7 +390,7 @@ register(
   <div class="faq-item">
     <h3>What is the Medicare Part A deductible?</h3>
     <p>
-      The Medicare Part A deductible in 2026 is $1,736 per benefit period. A benefit period starts the day you&rsquo;re
+      The Medicare Part A deductible is $1,736 per benefit period in 2026 and $1,776 in 2027. A benefit period starts the day you&rsquo;re
       admitted as an inpatient and ends after you&rsquo;ve been out of the hospital or skilled nursing facility for
       60 consecutive days. You can pay this deductible more than once per year if you have multiple hospital stays
       separated by 60 days.

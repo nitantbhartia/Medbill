@@ -6,7 +6,7 @@ register("dual-eligible-medicare-medicaid-billing", {
     "title": "Dual Eligible Billing: Medicare + Medicaid and Why You Should Never Owe Anything",
     "meta_description": "Dual eligible patients (Medicare + Medicaid) cannot be billed. Learn how Medicare pays first, Medicaid pays second, QMB/SLMB programs, D-SNPs, and what to do when billed incorrectly.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -107,23 +107,23 @@ register("dual-eligible-medicare-medicaid-billing", {
 <h3>Qualified Medicare Beneficiary (QMB)</h3>
 <ul>
     <li><strong>Covers:</strong> Medicare Part A and Part B premiums, deductibles, copays, and coinsurance</li>
-    <li><strong>2026 income limits:</strong> Approximately $1,275/month (individual), $1,724/month (couple)</li>
+    <li><strong>2026 income limits:</strong> $1,350/month (individual), $1,824/month (couple)</li>
     <li><strong>Billing protection:</strong> Providers cannot bill QMB patients for any Medicare cost-sharing</li>
     <li><strong>Automatic Extra Help:</strong> QMB enrollment automatically qualifies you for Part D Extra Help</li>
 </ul>
 
 <h3>Specified Low-Income Medicare Beneficiary (SLMB)</h3>
 <ul>
-    <li><strong>Covers:</strong> Medicare Part B premium ($202.90/month in 2026)</li>
-    <li><strong>2026 income limits:</strong> Approximately $1,526/month (individual), $2,063/month (couple)</li>
-    <li><strong>Annual savings:</strong> $2,220/year in Part B premiums</li>
+    <li><strong>Covers:</strong> Medicare Part B premium ($202.90/month in 2026, $209.40 in 2027)</li>
+    <li><strong>2026 income limits:</strong> $1,616/month (individual), $2,184/month (couple)</li>
+    <li><strong>Annual savings:</strong> About $2,435 in Part B premiums in 2026, or $2,513 in 2027</li>
     <li><strong>Automatic Extra Help:</strong> SLMB enrollment qualifies you for Part D Extra Help</li>
 </ul>
 
 <h3>Qualifying Individual (QI)</h3>
 <ul>
     <li><strong>Covers:</strong> A portion of the Medicare Part B premium</li>
-    <li><strong>2026 income limits:</strong> Approximately $1,715/month (individual), $2,319/month (couple)</li>
+    <li><strong>2026 income limits:</strong> $1,816/month (individual), $2,455/month (couple)</li>
     <li><strong>Note:</strong> Funding is limited and enrollment is first-come, first-served. Apply early each year.</li>
 </ul>
 

@@ -80,7 +80,7 @@ register("long-term-care-insurance", {
         <tr><th>Care type</th><th>Medicare covers?</th><th>Details</th></tr>
     </thead>
     <tbody>
-        <tr><td>Skilled nursing after hospital stay</td><td>Yes — limited</td><td>Up to 100 days after 3-day qualifying hospital stay. Days 21–100 require copay ($200/day in 2026).</td></tr>
+        <tr><td>Skilled nursing after hospital stay</td><td>Yes — limited</td><td>Up to 100 days after 3-day qualifying hospital stay. Days 21–100 require copay ($217/day in 2026, $222 in 2027).</td></tr>
         <tr><td>Custodial nursing home care</td><td><strong>No</strong></td><td>Help with bathing, dressing, eating — not covered by Medicare regardless of duration</td></tr>
         <tr><td>Assisted living</td><td><strong>No</strong></td><td>Medicare does not cover assisted living at all</td></tr>
         <tr><td>Home health aide (medical)</td><td>Yes — limited</td><td>Skilled nursing visits only, after homebound determination</td></tr>
@@ -138,7 +138,7 @@ register("long-term-care-insurance", {
     </tbody>
 </table>
 
-<p>Federal tax deductions for qualified LTC premiums are age-based (2026 limits): under 40: $480; 41–50: $890; 51–60: $1,790; 61–70: $4,770; over 70: $5,960 per year.</p>
+<p>Federal tax deductions for qualified LTC premiums are age-based (2026 limits): 40 or under: $500; 41–50: $930; 51–60: $1,860; 61–70: $4,960; over 70: $6,200 per year. For 2027: $500, $945, $1,890, $5,030 and $6,290.</p>
 
 <h2 id="hybrid-policies">6. Hybrid policies and alternatives</h2>
 

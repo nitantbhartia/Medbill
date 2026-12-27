@@ -120,7 +120,7 @@ register("stroke-treatment-cost", {
     </tbody>
 </table>
 
-<p>Medicare Part A covers inpatient rehab in full for days 1–20 (after the $1,632 Part A deductible), with a daily copay of $204 for days 21–100 in a SNF. IRF stays are covered differently — Medicare pays 100% for qualifying stays after the Part A deductible.</p>
+<p>Medicare Part A covers inpatient rehab in full for days 1–20 (after the Part A deductible, $1,736 in 2026, $1,776 in 2027), with a daily copay of $217 in 2026 ($222 in 2027) for days 21–100 in a SNF. IRF stays are covered differently — Medicare pays 100% for qualifying stays after the Part A deductible.</p>
 
 <h2 id="medicare-coverage">5. Medicare coverage and the observation status trap</h2>
 

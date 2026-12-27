@@ -6,7 +6,7 @@ register("what-does-medicare-cover", {
     "title": "What Does Medicare Cover? Complete 2026 Guide",
     "meta_description": "Learn exactly what Medicare covers in 2026: Part A hospital, Part B medical, Part C Advantage, Part D drugs, what Medicare does NOT cover, and how to avoid billing errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -16,7 +16,7 @@ register("what-does-medicare-cover", {
         },
         {
             "q": "What is the Medicare Part B premium for 2026?",
-            "a": "The standard Medicare Part B premium for 2026 is $202.90 per month. Higher-income beneficiaries pay more through IRMAA (Income-Related Monthly Adjustment Amount) surcharges, which can push the premium to $628.90/month for the highest earners. Low-income beneficiaries may qualify for Extra Help or Medicare Savings Programs that cover Part B premiums.",
+            "a": "The standard Medicare Part B premium is $202.90 per month in 2026 and $209.40 in 2027. Higher-income beneficiaries pay more through IRMAA (Income-Related Monthly Adjustment Amount) surcharges, which can push the premium to $689.90/month in 2026 ($711.80 in 2027) for the highest earners. Low-income beneficiaries may qualify for Extra Help or Medicare Savings Programs that cover Part B premiums.",
         },
         {
             "q": "What is the difference between Medicare and Medicare Advantage?",
@@ -55,13 +55,13 @@ register("what-does-medicare-cover", {
 
 <h2 id="part-a">1. Part A: Hospital insurance</h2>
 
-<p>Part A covers inpatient care in hospitals and certain other facilities. Most people pay <strong>no monthly premium</strong> for Part A if they or their spouse worked and paid Medicare taxes for at least 40 quarters (10 years). If you have fewer than 30 quarters, you pay $518/month in 2026; 30&ndash;39 quarters, $284/month.</p>
+<p>Part A covers inpatient care in hospitals and certain other facilities. Most people pay <strong>no monthly premium</strong> for Part A if they or their spouse worked and paid Medicare taxes for at least 40 quarters (10 years). If you have fewer than 30 quarters, you pay $565/month in 2026 ($597 in 2027); 30&ndash;39 quarters, $311/month ($328 in 2027).</p>
 
 <p><strong>What Part A covers:</strong></p>
 
 <ul>
-    <li><strong>Inpatient hospital stays</strong> &mdash; semi-private room, meals, nursing care, drugs administered during the stay. Cost-sharing in 2026: $1,736 deductible per benefit period, then $0/day for days 1&ndash;60, $434/day for days 61&ndash;90, $868/day for lifetime reserve days.</li>
-    <li><strong>Skilled nursing facility (SNF)</strong> &mdash; following a qualifying hospital stay of at least 3 days. Covered for up to 100 days per benefit period: $0/day for days 1&ndash;20, $217/day for days 21&ndash;100.</li>
+    <li><strong>Inpatient hospital stays</strong> &mdash; semi-private room, meals, nursing care, drugs administered during the stay. Cost-sharing in 2026: $1,736 deductible per benefit period, then $0/day for days 1&ndash;60, $434/day for days 61&ndash;90, $868/day for lifetime reserve days. In 2027: $1,776, $444/day and $888/day.</li>
+    <li><strong>Skilled nursing facility (SNF)</strong> &mdash; following a qualifying hospital stay of at least 3 days. Covered for up to 100 days per benefit period: $0/day for days 1&ndash;20, $217/day in 2026 ($222 in 2027) for days 21&ndash;100.</li>
     <li><strong>Hospice care</strong> &mdash; for terminal illness (life expectancy of 6 months or less if disease runs its normal course). Covers pain relief, symptom management, counseling, and respite care. Small copays apply for outpatient drugs and respite care.</li>
     <li><strong>Home health care</strong> &mdash; part-time skilled nursing, physical therapy, occupational therapy, and speech-language pathology for homebound patients. No cost to you if Medicare-certified agency is used.</li>
 </ul>
@@ -72,7 +72,7 @@ register("what-does-medicare-cover", {
 
 <h2 id="part-b">2. Part B: Medical insurance</h2>
 
-<p>Part B covers medically necessary services and preventive care. The standard 2026 premium is <strong>$202.90/month</strong>, deducted automatically from Social Security for most enrollees. The Part B deductible is $283/year. After the deductible, you typically pay 20% of the Medicare-approved amount with no out-of-pocket cap in Original Medicare.</p>
+<p>Part B covers medically necessary services and preventive care. The standard premium is <strong>$202.90/month in 2026</strong> and $209.40 in 2027, deducted automatically from Social Security for most enrollees. The Part B deductible is $283 in 2026 and $292 in 2027. After the deductible, you typically pay 20% of the Medicare-approved amount with no out-of-pocket cap in Original Medicare.</p>
 
 <p><strong>What Part B covers:</strong></p>
 
@@ -102,7 +102,7 @@ register("what-does-medicare-cover", {
         <tr><td>Prescription drugs</td><td>Requires separate Part D plan</td><td>Usually bundled (MAPD plan)</td></tr>
         <tr><td>Annual out-of-pocket cap</td><td>None (no cap in Original Medicare)</td><td>Required cap (max $9,250 in-network, 2026)</td></tr>
         <tr><td>Prior authorization</td><td>Rarely required</td><td>Commonly required</td></tr>
-        <tr><td>Monthly premium</td><td>$185 (Part B) + Medigap premium</td><td>$0&ndash;$150/month (varies by plan)</td></tr>
+        <tr><td>Monthly premium</td><td>Part B ($202.90 in 2026, $209.40 in 2027) + Medigap premium</td><td>$0&ndash;$150/month (varies by plan)</td></tr>
     </tbody>
 </table>
 
@@ -150,7 +150,7 @@ register("what-does-medicare-cover", {
     <li><strong>Annual Enrollment Period (AEP)</strong> &mdash; October 15&ndash;December 7. Change Medicare Advantage or Part D plans for the following year.</li>
 </ul>
 
-<p><strong>Late enrollment penalties are permanent.</strong> Part B penalty: 10% added to your premium for each full 12-month period you could have enrolled but didn&rsquo;t. On the 2026 premium of $202.90/month, one year late adds about $20.30/month&mdash;forever. Part D penalty: 1% of the national base premium ($38.99 in 2026, $41.33 in 2027) per month delayed, rounded to the nearest $0.10, added permanently.</p>
+<p><strong>Late enrollment penalties are permanent.</strong> Part B penalty: 10% added to your premium for each full 12-month period you could have enrolled but didn&rsquo;t. On the 2026 premium of $202.90/month, one year late adds about $20.30/month ($20.90 on the 2027 premium of $209.40)&mdash;for as long as you have Part B. Part D penalty: 1% of the national base premium ($38.99 in 2026, $41.33 in 2027) per month delayed, rounded to the nearest $0.10, added permanently.</p>
 
 <h2 id="billing-issues">7. Common Medicare billing issues</h2>
 
@@ -181,7 +181,7 @@ register("what-does-medicare-cover", {
 
     <div class="faq-item">
         <h3>What is the Medicare Part B premium for 2026?</h3>
-        <p>The standard 2026 Part B premium is $202.90/month. Higher earners pay more via IRMAA surcharges. Low-income beneficiaries may qualify for programs that cover the premium entirely.</p>
+        <p>The standard Part B premium is $202.90/month in 2026 and $209.40 in 2027. Higher earners pay more via IRMAA surcharges. Low-income beneficiaries may qualify for programs that cover the premium entirely.</p>
     </div>
 
     <div class="faq-item">

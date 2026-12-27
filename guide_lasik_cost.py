@@ -16,7 +16,7 @@ register("lasik-eye-surgery-cost", {
         },
         {
             "q": "Can I use my FSA or HSA to pay for LASIK?",
-            "a": "Yes, and this is one of the most valuable financial moves available to LASIK candidates. Both FSA and HSA funds fully cover LASIK, PRK, and SMILE because the IRS classifies vision correction surgery as a qualified medical expense. In the 22% federal tax bracket, paying $4,400 in LASIK fees from an FSA saves $968. In the 32% bracket, the savings reach $1,408. FSA funds must be spent within the plan year (or grace period), so timing your surgery to match your FSA election is important.",
+            "a": "Yes, and this is one of the most valuable financial moves available to LASIK candidates. Both FSA and HSA funds fully cover LASIK, PRK, and SMILE because the IRS classifies vision correction surgery as a qualified medical expense. In the 22% federal tax bracket, paying $4,400 in LASIK fees with pre-tax money saves $968. In the 32% bracket, the savings reach $1,408. One year of FSA contributions tops out at $3,400 in 2026 and $3,500 in 2027, so an FSA alone may not cover the full fee. FSA funds must be spent within the plan year (or grace period), so timing your surgery to match your FSA election is important.",
         },
         {
             "q": "What does the $999 per eye LASIK ad actually include?",
@@ -32,7 +32,7 @@ register("lasik-eye-surgery-cost", {
         },
     ],
     "body": f"""
-<p class="lead">LASIK eye surgery costs an average of <strong>$2,200 per eye ($4,400 total)</strong> in 2026, but prices range from $1,000 to $3,000 per eye depending on the technology, your prescription, and whether post-operative care is bundled. Health insurance will not pay a dollar&mdash;but your FSA or HSA will cover the entire bill with pre-tax dollars, saving you $968 to $1,760 depending on your tax bracket. This guide breaks down exactly what is included in a LASIK quote, why the $999/eye ads rarely reflect final cost, and how to evaluate surgeons on quality rather than price alone.</p>
+<p class="lead">LASIK eye surgery costs an average of <strong>$2,200 per eye ($4,400 total)</strong> in 2026, but prices range from $1,000 to $3,000 per eye depending on the technology, your prescription, and whether post-operative care is bundled. Health insurance will not pay a dollar&mdash;but you can use FSA or HSA money, which is pre-tax. On a $4,400 bill that saves $968 in the 22% bracket and $1,408 in the 32% bracket. This guide breaks down exactly what is included in a LASIK quote, why the $999/eye ads rarely reflect final cost, and how to evaluate surgeons on quality rather than price alone.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -154,10 +154,10 @@ register("lasik-eye-surgery-cost", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>FSA (22% bracket)</td><td>$3,300</td><td>$968 on FSA portion</td><td>Elect max January 1; schedule surgery before June to use full year&rsquo;s funds</td></tr>
-        <tr><td>FSA (32% bracket)</td><td>$3,300</td><td>$1,056 on FSA portion</td><td>Same; consider splitting across two plan years if surgery straddled</td></tr>
-        <tr><td>HSA (individual, 24% bracket)</td><td>$4,300</td><td>$1,056 on HSA portion</td><td>Accumulate 1&ndash;2 years; HSA funds roll over so timing is flexible</td></tr>
-        <tr><td>HSA (family, 24% bracket)</td><td>$8,550</td><td>$1,056 on $4,400</td><td>Single-year payment possible; excess rolls over for future expenses</td></tr>
+        <tr><td>FSA (22% bracket)</td><td>$3,400 in 2026, $3,500 in 2027</td><td>$748 or $770 on FSA portion</td><td>Elect max January 1; schedule surgery before June to use full year&rsquo;s funds</td></tr>
+        <tr><td>FSA (32% bracket)</td><td>$3,400 in 2026, $3,500 in 2027</td><td>$1,088 or $1,120 on FSA portion</td><td>Same; consider splitting across two plan years if surgery straddled</td></tr>
+        <tr><td>HSA (individual, 24% bracket)</td><td>$4,400 in 2026, $4,500 in 2027</td><td>$1,056 on $4,400</td><td>Accumulate 1&ndash;2 years; HSA funds roll over so timing is flexible</td></tr>
+        <tr><td>HSA (family, 24% bracket)</td><td>$8,750 in 2026, $9,000 in 2027</td><td>$1,056 on $4,400</td><td>Single-year payment possible; excess rolls over for future expenses</td></tr>
     </tbody>
 </table>
 
@@ -212,7 +212,7 @@ register("lasik-eye-surgery-cost", {
     </div>
     <div class="faq-item">
         <h3>Can I use my FSA or HSA to pay for LASIK?</h3>
-        <p>Yes. Both FSA and HSA funds fully cover LASIK, PRK, and SMILE because the IRS classifies vision correction surgery as a qualified medical expense. In the 22% federal tax bracket, paying $4,400 in LASIK fees from an FSA saves $968. In the 32% bracket, the savings reach $1,408. FSA funds must be spent within the plan year, so timing your surgery to match your FSA election is important.</p>
+        <p>Yes. Both FSA and HSA funds fully cover LASIK, PRK, and SMILE because the IRS classifies vision correction surgery as a qualified medical expense. In the 22% federal tax bracket, paying $4,400 in LASIK fees with pre-tax money saves $968. In the 32% bracket, the savings reach $1,408. One year of FSA contributions tops out at $3,400 in 2026 and $3,500 in 2027, so an FSA alone may not cover the full fee. FSA funds must be spent within the plan year, so timing your surgery to match your FSA election is important.</p>
     </div>
     <div class="faq-item">
         <h3>What does the $999 per eye LASIK ad actually include?</h3>

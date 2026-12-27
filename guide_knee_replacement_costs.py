@@ -16,7 +16,7 @@ register("knee-replacement-surgery-cost", {
         },
         {
             "q": 'How much will I pay with private insurance?',
-            "a": 'It depends on your deductible, coinsurance and out-of-pocket maximum. For 2026, a Marketplace plan’s out-of-pocket limit is no more than $10,600 for one person. The limit counts covered in-network care.',
+            "a": 'It depends on your deductible, coinsurance and out-of-pocket maximum. For 2026, a Marketplace plan’s out-of-pocket limit is no more than $10,600 for one person. For 2027 it is $12,000. The limit counts covered in-network care.',
         },
         {
             "q": 'What do I pay with Original Medicare?',
@@ -65,7 +65,7 @@ register("knee-replacement-surgery-cost", {
 
 <h2 id="with-without-insurance">3. Private insurance or no insurance</h2>
 
-<p>With private insurance, ask your plan for your remaining deductible, your coinsurance and your remaining out-of-pocket maximum. The 2026 Marketplace limit is <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">no more than $10,600 for one person and $21,200 for a family</a>.</p>
+<p>With private insurance, ask your plan for your remaining deductible, your coinsurance and your remaining out-of-pocket maximum. The 2026 Marketplace limit is <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">no more than $10,600 for one person and $21,200 for a family</a>. For 2027 it is $12,000 and $24,000.</p>
 
 <p>Prices paid by private plans are often well above Medicare. <a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND</a> found an average of about 254% of Medicare rates for hospital services in 2022, so where you go matters.</p>
 
@@ -99,7 +99,7 @@ register("knee-replacement-surgery-cost", {
     </div>
     <div class="faq-item">
         <h3>How much will I pay with private insurance?</h3>
-        <p>It depends on your deductible, coinsurance and out-of-pocket maximum. For 2026, a Marketplace plan’s out-of-pocket limit is no more than $10,600 for one person. The limit counts covered in-network care.</p>
+        <p>It depends on your deductible, coinsurance and out-of-pocket maximum. For 2026, a Marketplace plan’s out-of-pocket limit is no more than $10,600 for one person. For 2027 it is $12,000. The limit counts covered in-network care.</p>
     </div>
     <div class="faq-item">
         <h3>What do I pay with Original Medicare?</h3>

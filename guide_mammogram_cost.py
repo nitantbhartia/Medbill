@@ -6,7 +6,7 @@ register("mammogram-cost", {
     "title": "Mammogram Cost: 2026 Pricing With & Without Insurance",
     "meta_description": "Screening mammograms are free on most plans, and most must now cover callback imaging too. See 2026 Medicare rates, billing codes and how to dispute a charge.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -161,7 +161,7 @@ register("mammogram-cost", {
     </thead>
     <tbody>
         <tr><td>ACA-compliant commercial plan</td><td>$0 (in-network)</td><td>$0 to finish a screening*; deductible + coinsurance for symptoms</td><td>Usually $0; confirm with plan</td></tr>
-        <tr><td>Medicare Part B (Original)</td><td>$0 annually (age 40+)</td><td>$283 deductible (2026) + 20%</td><td>$0 with screening</td></tr>
+        <tr><td>Medicare Part B (Original)</td><td>$0 annually (age 40+)</td><td>Deductible ($283 in 2026, $292 in 2027) + 20%</td><td>$0 with screening</td></tr>
         <tr><td>Medicare Advantage</td><td>$0 (required)</td><td>Plan-specific copay</td><td>$0 with screening</td></tr>
         <tr><td>Medicaid</td><td>$0 (most states)</td><td>Minimal or $0</td><td>Varies by state</td></tr>
         <tr><td>No insurance</td><td>$180&ndash;$380 at half of hospitals</td><td>$160&ndash;$500 at half of hospitals</td><td>+$40&ndash;$110</td></tr>

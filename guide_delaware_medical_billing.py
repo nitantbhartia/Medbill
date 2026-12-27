@@ -68,7 +68,7 @@ register("delaware-medical-billing", {
 
 <h2 id="charity-care">2. Charity care: who qualifies and how to apply</h2>
 
-<p>Delaware is changing its charity care rules. A new law, <a href="https://delcode.delaware.gov/title16/c099/sc07/index.html" target="_blank" rel="noopener">16 Del. C. &sect; 9962</a>, sets minimum help for Delaware residents <strong>starting January 1, 2027</strong>. It covers medically necessary hospital care. It does not cover hospitals that provide only psychiatric, rehabilitation or long-term acute care.</p>
+<p>Delaware has a new charity care law. <a href="https://delcode.delaware.gov/title16/c099/sc07/index.html" target="_blank" rel="noopener">16 Del. C. &sect; 9962</a> sets minimum help for Delaware residents <strong>starting January 1, 2027</strong>. It covers medically necessary hospital care. It does not cover hospitals that provide only psychiatric, rehabilitation or long-term acute care.</p>
 
 <table>
     <thead>

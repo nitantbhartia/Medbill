@@ -114,7 +114,7 @@ register("heart-bypass-surgery-cost", {
 
 <ul>
     <li><strong>Deductible:</strong> Most plans have a deductible of $1,500 to $6,000 for in-network care. You pay this amount first before cost-sharing applies. If bypass surgery is your first major expense of the year, expect to pay your full deductible.</li>
-    <li><strong>Coinsurance:</strong> After your deductible, you typically pay 20% of the allowed amount until you hit your out-of-pocket maximum (for 2026, <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">no more than $10,600 for one person in a Marketplace plan</a>).</li>
+    <li><strong>Coinsurance:</strong> After your deductible, you typically pay 20% of the allowed amount until you hit your out-of-pocket maximum (<a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">no more than $10,600 for one person in a Marketplace plan in 2026, $12,000 in 2027</a>).</li>
     <li><strong>Out-of-pocket maximum:</strong> Once you hit this cap, your plan pays 100% of in-network costs for the rest of the plan year. Given the cost of bypass surgery, most patients with commercial insurance will hit their out-of-pocket max during the hospitalization itself.</li>
     <li><strong>Prior authorization:</strong> Except in true cardiac emergencies, insurance requires prior authorization for bypass surgery. Ensure your surgical team has obtained PA before the procedure date. Failure to obtain PA can result in the entire claim being denied.</li>
 </ul>
@@ -127,7 +127,7 @@ register("heart-bypass-surgery-cost", {
 
 <ol>
     <li><strong>Part A deductible:</strong> $1,736 per benefit period in 2026, $1,776 in 2027, which covers the first 60 days of inpatient care.</li>
-    <li><strong>Part B costs:</strong> Surgeon, anesthesiologist, and cardiologist fees are covered under Part B at 80% of the approved amount after your $283 deductible (2026). You owe the remaining 20%.</li>
+    <li><strong>Part B costs:</strong> Surgeon, anesthesiologist, and cardiologist fees are covered under Part B at 80% of the approved amount after your deductible ($283 in 2026, $292 in 2027). You owe the remaining 20%.</li>
     <li><strong>Medicare Supplement (Medigap):</strong> If you have a Medigap plan, it covers most or all of the 20% coinsurance and the Part A deductible, leaving you with little to no out-of-pocket cost.</li>
 </ol>
 

@@ -190,7 +190,7 @@ register("hernia-repair-cost", {
     </tbody>
 </table>
 
-<p>For Medicare beneficiaries, the Part A inpatient deductible ($1,632 in 2026) applies if surgery requires an overnight stay. Most routine inguinal hernia repairs for Medicare patients are done outpatient, billed under the Hospital Outpatient Prospective Payment System (OPPS), where Medicare pays a fixed Ambulatory Payment Classification (APC) rate rather than DRG.</p>
+<p>For Medicare beneficiaries, the Part A inpatient deductible ($1,736 in 2026, $1,776 in 2027) applies if surgery requires an overnight stay. Most routine inguinal hernia repairs for Medicare patients are done outpatient, billed under the Hospital Outpatient Prospective Payment System (OPPS), where Medicare pays a fixed Ambulatory Payment Classification (APC) rate rather than DRG.</p>
 
 <h2 id="billing-errors">7. Common billing errors in hernia surgery</h2>
 

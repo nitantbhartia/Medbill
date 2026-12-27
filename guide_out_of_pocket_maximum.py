@@ -4,15 +4,15 @@ from guides import register, _embed
 
 register("out-of-pocket-maximum", {
     "title": "Out-of-Pocket Maximum Explained: The Most Important Number in Your Plan",
-    "meta_description": "Your out-of-pocket maximum is the most you'll pay in a year for covered in-network care. Learn the 2026 ACA limits, what counts, what doesn't, and how to use it.",
+    "meta_description": "Your out-of-pocket maximum is the most you'll pay in a year for covered in-network care. Learn the 2026 and 2027 ACA limits, what counts, what doesn't, and how to use it.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
         {
             "q": "What is the out-of-pocket maximum for 2026?",
-            "a": "Under the ACA, the 2026 out-of-pocket maximum limits are $10,600 for an individual and $21,200 for a family on marketplace and most employer plans. These are federal ceilings — your plan's actual OOP max may be lower, but it cannot be higher for covered in-network services.",
+            "a": "Under the ACA, the 2026 out-of-pocket maximum limits are $10,600 for an individual and $21,200 for a family on marketplace and most employer plans. For 2027 they are $12,000 and $24,000. These are federal ceilings — your plan's actual OOP max may be lower, but it cannot be higher for covered in-network services.",
         },
         {
             "q": "What happens after I reach my out-of-pocket maximum?",
@@ -32,13 +32,13 @@ register("out-of-pocket-maximum", {
         },
     ],
     "body": f"""
-<p class="lead">Your out-of-pocket maximum is the single most important number in your health insurance plan &mdash; yet most people only discover it after a major diagnosis or hospitalization. It is the <strong>absolute most you will pay in a year</strong> for covered in-network services. After you hit it, insurance pays 100% for the rest of the year. In 2026, the ACA caps this at <strong>$10,600 for individuals and $21,200 for families</strong>. But billing errors can push patients past their legitimate maximum.</p>
+<p class="lead">Your out-of-pocket maximum is the single most important number in your health insurance plan &mdash; yet most people only discover it after a major diagnosis or hospitalization. It is the <strong>absolute most you will pay in a year</strong> for covered in-network services. After you hit it, insurance pays 100% for the rest of the year. The ACA caps this at <strong>$10,600 for individuals and $21,200 for families in 2026</strong>, and $12,000 and $24,000 in 2027. But billing errors can push patients past their legitimate maximum.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
     <ol>
         <li><a href="#what-is-oop-max">What the out-of-pocket maximum actually does</a></li>
-        <li><a href="#2026-limits">2026 ACA out-of-pocket maximum limits</a></li>
+        <li><a href="#2026-limits">2026 and 2027 ACA out-of-pocket maximum limits</a></li>
         <li><a href="#what-counts">What counts toward your OOP max</a></li>
         <li><a href="#what-doesnt-count">What does NOT count toward your OOP max</a></li>
         <li><a href="#family-oop">Embedded vs. aggregate family OOP maximums</a></li>
@@ -87,23 +87,23 @@ register("out-of-pocket-maximum", {
 
 {_embed(mode="cost", cpt="27447", title="Look up procedure costs", subtitle="See what Medicare pays for major procedures &mdash; a useful benchmark for your expected costs.")}
 
-<h2 id="2026-limits">2. 2026 ACA out-of-pocket maximum limits</h2>
+<h2 id="2026-limits">2. 2026 and 2027 ACA out-of-pocket maximum limits</h2>
 
 <p>The ACA sets annual federal ceilings on OOP maximums for non-grandfathered plans. Your plan&rsquo;s OOP max cannot exceed these limits for covered in-network services:</p>
 
 <table>
     <thead>
-        <tr><th>Coverage Type</th><th>2026 ACA OOP Max Limit</th><th>2025 Limit</th><th>Change</th></tr>
+        <tr><th>Coverage Type</th><th>2026 ACA OOP Max Limit</th><th>2027 Limit</th><th>Change</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>Individual</strong></td><td>$10,600</td><td>$9,200</td><td>+$1,400</td></tr>
-        <tr><td><strong>Family</strong></td><td>$21,200</td><td>$18,400</td><td>+$2,800</td></tr>
+        <tr><td><strong>Individual</strong></td><td>$10,600</td><td>$12,000</td><td>+$1,400</td></tr>
+        <tr><td><strong>Family</strong></td><td>$21,200</td><td>$24,000</td><td>+$2,800</td></tr>
     </tbody>
 </table>
 
 <p>These are <strong>ceilings, not targets.</strong> Many plans set their OOP max below the ACA limit. Check your Summary of Benefits and Coverage for your plan&rsquo;s specific number. Out-of-network costs often have a <strong>separate, higher OOP max</strong> &mdash; or no cap at all &mdash; because they fall under different cost-sharing rules.</p>
 
-<p><strong>Medicare note:</strong> The standard Medicare Part D out-of-pocket cap for 2026 is <strong>$2,100</strong> under the Inflation Reduction Act. After $2,100 in out-of-pocket drug costs, Part D covers 100% for the rest of the year. Original Medicare Parts A and B have no unified OOP max without a Medigap supplement.</p>
+<p><strong>Medicare note:</strong> The standard Medicare Part D out-of-pocket cap is <strong>$2,100 in 2026</strong> and $2,400 in 2027 under the Inflation Reduction Act. After that, Part D covers 100% for the rest of the year. Original Medicare Parts A and B have no unified OOP max without a Medigap supplement.</p>
 
 <h2 id="what-counts">3. What counts toward your OOP max</h2>
 
@@ -184,7 +184,7 @@ register("out-of-pocket-maximum", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the out-of-pocket maximum for 2026?</h3>
-        <p>The ACA 2026 limits are $10,600 for an individual and $21,200 for a family. These are the maximum allowed limits &mdash; your plan may set a lower OOP max. Check your Summary of Benefits and Coverage for your specific number.</p>
+        <p>The ACA 2026 limits are $10,600 for an individual and $21,200 for a family. The 2027 limits are $12,000 and $24,000. These are the maximum allowed limits &mdash; your plan may set a lower OOP max. Check your Summary of Benefits and Coverage for your specific number.</p>
     </div>
 
     <div class="faq-item">

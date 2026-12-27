@@ -6,7 +6,7 @@ register("what-is-a-deductible", {
     "title": "What Is a Health Insurance Deductible? (Plain-English Guide)",
     "meta_description": "A deductible is the amount you pay before insurance kicks in. Learn how deductibles work, individual vs. family deductibles, HDHPs, and what counts toward yours.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -27,8 +27,8 @@ register("what-is-a-deductible", {
             "a": "Usually not in the traditional sense. Copays are flat fees you pay at the time of service, and many plans apply them before or instead of the deductible for certain services (like primary care visits). Whether copays count toward your deductible varies by plan — check your Summary of Benefits and Coverage.",
         },
         {
-            "q": "What is the deductible for a high-deductible health plan (HDHP) in 2026?",
-            "a": "For 2026, the IRS defines an HDHP as a plan with a deductible of at least $1,650 for an individual or $3,300 for a family. Meeting this threshold is required to contribute to a Health Savings Account (HSA).",
+            "q": "What is the deductible for a high-deductible health plan (HDHP) in 2026 and 2027?",
+            "a": "For 2026, the IRS defines an HDHP as a plan with a deductible of at least $1,700 for an individual or $3,400 for a family. For 2027 it is $1,750 or $3,500. Meeting this threshold is generally required to contribute to a Health Savings Account (HSA).",
         },
     ],
     "body": f"""
@@ -160,15 +160,17 @@ register("what-is-a-deductible", {
 
 <h2 id="hdhp-hsa">5. HDHPs and Health Savings Accounts</h2>
 
-<p>A <strong>High-Deductible Health Plan (HDHP)</strong> is any plan that meets the IRS minimum deductible threshold. In 2026:</p>
+<p>A <strong>High-Deductible Health Plan (HDHP)</strong> is any plan that meets the IRS minimum deductible threshold:</p>
 
 <table>
     <thead>
-        <tr><th>Coverage Type</th><th>Minimum Deductible (HDHP)</th><th>HSA Contribution Limit (2026)</th></tr>
+        <tr><th>Coverage Type</th><th>Minimum Deductible (HDHP)</th><th>HSA Contribution Limit</th></tr>
     </thead>
     <tbody>
-        <tr><td>Individual</td><td>$1,650</td><td>$4,300</td></tr>
-        <tr><td>Family</td><td>$3,300</td><td>$8,550</td></tr>
+        <tr><td>Individual, 2026</td><td>$1,700</td><td>$4,400</td></tr>
+        <tr><td>Family, 2026</td><td>$3,400</td><td>$8,750</td></tr>
+        <tr><td>Individual, 2027</td><td>$1,750</td><td>$4,500</td></tr>
+        <tr><td>Family, 2027</td><td>$3,500</td><td>$9,000</td></tr>
     </tbody>
 </table>
 
@@ -229,8 +231,8 @@ register("what-is-a-deductible", {
     </div>
 
     <div class="faq-item">
-        <h3>What is the HDHP deductible threshold in 2026?</h3>
-        <p>The IRS defines an HDHP as a plan with a deductible of at least $1,650 for an individual or $3,300 for a family in 2026. Meeting this threshold is required to open and contribute to an HSA.</p>
+        <h3>What is the HDHP deductible threshold in 2026 and 2027?</h3>
+        <p>The IRS defines an HDHP as a plan with a deductible of at least $1,700 for an individual or $3,400 for a family in 2026, and $1,750 or $3,500 in 2027. Meeting this threshold is generally required to open and contribute to an HSA.</p>
     </div>
 </div>
 

@@ -32,7 +32,7 @@ register("copay-vs-coinsurance-vs-deductible", {
         },
         {
             "q": "What is the out-of-pocket maximum?",
-            "a": "The out-of-pocket maximum is the most you'll pay for covered in-network services in a plan year. In 2026, the ACA cap is $9,450 for individual coverage and $18,900 for family coverage. Once you hit this limit, your insurance pays 100% for the rest of the year. Copays, coinsurance, and deductible payments all count toward this cap.",
+            "a": "The out-of-pocket maximum is the most you'll pay for covered in-network services in a plan year. In 2026, the ACA cap is $10,600 for individual coverage and $21,200 for family coverage. In 2027 it is $12,000 and $24,000. Once you hit this limit, your insurance pays 100% for the rest of the year. Copays, coinsurance, and deductible payments all count toward this cap.",
         },
     ],
     "body": f"""
@@ -185,7 +185,7 @@ register("copay-vs-coinsurance-vs-deductible", {
     <tbody>
         <tr><td>HMO</td><td>$0&ndash;$1,500</td><td>Yes, low ($10&ndash;$30)</td><td>0&ndash;20%</td><td>In-network only</td></tr>
         <tr><td>PPO</td><td>$500&ndash;$3,000</td><td>Yes ($20&ndash;$50)</td><td>10&ndash;30%</td><td>In + out-of-network</td></tr>
-        <tr><td>HDHP / HSA</td><td>$1,600&ndash;$8,000+</td><td>Usually no (pre-deductible)</td><td>10&ndash;30%</td><td>In + out-of-network</td></tr>
+        <tr><td>HDHP / HSA</td><td>$1,700&ndash;$8,000+</td><td>Usually no (pre-deductible)</td><td>10&ndash;30%</td><td>In + out-of-network</td></tr>
         <tr><td>EPO</td><td>$500&ndash;$2,500</td><td>Yes</td><td>10&ndash;20%</td><td>In-network only</td></tr>
     </tbody>
 </table>
@@ -225,8 +225,8 @@ register("copay-vs-coinsurance-vs-deductible", {
     </div>
 
     <div class="faq-item">
-        <h3>What is the out-of-pocket maximum for 2026?</h3>
-        <p>The ACA-mandated out-of-pocket maximum for 2026 is $9,450 for individual coverage and $18,900 for family coverage on marketplace plans. Employer-sponsored plans may have lower caps. Once you hit this limit, your insurer must cover 100% of covered in-network services for the rest of the plan year.</p>
+        <h3>What is the out-of-pocket maximum for 2026 and 2027?</h3>
+        <p>The ACA-mandated out-of-pocket maximum for 2026 is $10,600 for individual coverage and $21,200 for family coverage on marketplace plans. For 2027 it is $12,000 and $24,000. Employer-sponsored plans may have lower caps. Once you hit this limit, your insurer must cover 100% of covered in-network services for the rest of the plan year.</p>
     </div>
 </div>
 

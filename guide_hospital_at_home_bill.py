@@ -6,7 +6,7 @@ register("hospital-at-home-bill", {
     "title": "Hospital at Home Bill: What You Owe and What to Check",
     "meta_description": "Hospital at home is billed as an inpatient stay, so your inpatient deductible applies. See the codes, 2026 and 2027 Medicare costs, and extras to question.",
     "published": "2026-12-15",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -110,7 +110,7 @@ register("hospital-at-home-bill", {
         <tr><td>Oxygen concentrator, separate supplier bill</td><td>Dec 3&ndash;7</td><td>$190</td><td><strong>Yes.</strong> Dates fall inside the stay</td></tr>
     </tbody>
 </table>
-<p>The patient&rsquo;s own Part A cost is still the $1,736 deductible, if it wasn&rsquo;t already met in this benefit period. The extra room night may not change what a Medicare patient owes, but it can raise the bill for someone uninsured or paying a percentage. The $190 supplier bill should go back to the hospital&rsquo;s billing office.</p>
+<p>The patient&rsquo;s own Part A cost is still the Part A deductible ($1,736 in 2026, $1,776 in 2027), if it wasn&rsquo;t already met in this benefit period. The extra room night may not change what a Medicare patient owes, but it can raise the bill for someone uninsured or paying a percentage. The $190 supplier bill should go back to the hospital&rsquo;s billing office.</p>
 </div>
 
 <div class="key-takeaway">

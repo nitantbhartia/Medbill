@@ -6,7 +6,7 @@ register("er-transfer-two-hospital-bills", {
     "title": "Transferred Between Hospitals? Why You Got Two ER Bills",
     "meta_description": "Transferred to a second hospital? Each hospital bills for its own care, and the ambulance bills too. See which bills are protected and how to check each.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -24,7 +24,7 @@ register("er-transfer-two-hospital-bills", {
         },
         {
             "q": "If I have Medicare and was admitted at the second hospital, do I pay two deductibles?",
-            "a": "Not for the inpatient part. Original Medicare charges the Part A deductible ($1,736 in 2026) once per benefit period, which ends after you have not been an inpatient for 60 days in a row. Medicare Advantage plans set their own cost-sharing.",
+            "a": "Not for the inpatient part. Original Medicare charges the Part A deductible ($1,736 in 2026, $1,776 in 2027) once per benefit period, which ends after you have not been an inpatient for 60 days in a row. Medicare Advantage plans set their own cost-sharing.",
         },
         {
             "q": "Can both hospitals bill me for the same test?",
@@ -154,7 +154,7 @@ register("er-transfer-two-hospital-bills", {
 
 <h2 id="admitted">5. If you were admitted at the second hospital</h2>
 
-<p><strong>Original Medicare.</strong> Part A covers inpatient care. In 2026 you pay a $1,736 deductible, then $0 per day for days 1 to 60 and $434 per day for days 61 to 90. Medicare.gov lists the 2027 deductible as $1,776.</p>
+<p><strong>Original Medicare.</strong> Part A covers inpatient care. You pay a deductible ($1,736 in 2026, $1,776 in 2027), then $0 per day for days 1 to 60 and $434 per day in 2026 ($444 in 2027) for days 61 to 90.</p>
 
 <p>The deductible applies per <strong>benefit period</strong>. Under 42 CFR 409.60, a benefit period starts when you begin inpatient care and ends once you have gone at least 60 days in a row without being an inpatient in a hospital or skilled nursing facility.</p>
 
@@ -202,7 +202,7 @@ register("er-transfer-two-hospital-bills", {
     </div>
     <div class="faq-item">
         <h3>If I have Medicare and was admitted at the second hospital, do I pay two deductibles?</h3>
-        <p>Not for the inpatient part. Original Medicare charges the Part A deductible ($1,736 in 2026) once per benefit period, which ends after you have not been an inpatient for 60 days in a row. Medicare Advantage plans set their own cost-sharing.</p>
+        <p>Not for the inpatient part. Original Medicare charges the Part A deductible ($1,736 in 2026, $1,776 in 2027) once per benefit period, which ends after you have not been an inpatient for 60 days in a row. Medicare Advantage plans set their own cost-sharing.</p>
     </div>
     <div class="faq-item">
         <h3>Can both hospitals bill me for the same test?</h3>
