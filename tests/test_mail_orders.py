@@ -88,6 +88,7 @@ def lob(monkeypatch):
 
 @pytest.fixture
 def stripe(monkeypatch):
+    monkeypatch.setattr(payment, "_stripe_get", lambda path: {"data": []})  # the payment was for a letter, so no report was bought with it
     fake = FakeStripe()
     monkeypatch.setattr(payment, "create_mail_checkout", fake.checkout)
     monkeypatch.setattr(payment, "get_session", lambda session_id: fake.sessions[session_id])
