@@ -70,7 +70,8 @@ def check_hospital_charge(billing_code: str, amount_charged: float | None = None
 
 def _prefilled_link(charges: list[dict]) -> str:
     """The paste page with these charges filled in. They ride after the #, which browsers never send to a server."""
-    rows = ["*".join(quote(str(value or ""), safe="") for value in (
+    # quote() leaves "~" alone, and "~" separates the rows.
+    rows = ["*".join(quote(str(value or ""), safe="").replace("~", "%7E") for value in (
         c.get("billing_code") or c.get("description"), c.get("amount"), c.get("date"), c.get("units"))).rstrip("*") for c in charges]
     return f"{_link('/paste-bill')}#{'~'.join(rows)}"
 
