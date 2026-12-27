@@ -104,7 +104,7 @@ def test_bad_json_and_unknown_method_and_get():
 
 def test_ai_page_shows_connector_url_and_every_tool():
     html = client.get("/ai").text
-    assert "/mcp" in html and "Add custom connector" in html and "Developer mode" in html
+    assert "/mcp" in html and "Add custom connector" in html and "Add custom MCP server" in html
     for name in ("check_hospital_charge", "find_hospital_billing_office", "write_itemized_bill_request", "get_dispute_price"):
         assert name in html
     assert "/ai</loc>" in client.get("/sitemap-core.xml").text
@@ -142,3 +142,9 @@ def test_hospital_prices_fills_missing_description_from_medicare_rate_table():
                    "VALUES (?, ?, ?, ?, ?, ?, ?)", ("440053", "74176", 4699.40, 1409.82, 243.77, 19.3, 2026))
     price = call("get_hospital_prices", {"facility_id": "440053", "billing_code": "74176"})["structuredContent"]["prices"][0]
     assert price["description"] == "CT abdomen and pelvis without contrast"
+
+
+def test_a_link_that_already_has_a_question_mark_keeps_both_parts():
+    import mcp_server
+    assert mcp_server._link("/itemized-bill?facility=100128").count("?") == 1
+    assert "facility=100128&utm_source=ai_assistant" in mcp_server._link("/itemized-bill?facility=100128")

@@ -28,7 +28,7 @@ INSTRUCTIONS = (
 
 
 def _link(path: str) -> str:
-    return f"{config.APP_URL.rstrip('/')}{path}?{config.MCP_LINK_TAG}"
+    return f"{config.APP_URL.rstrip('/')}{path}{'&' if '?' in path else '?'}{config.MCP_LINK_TAG}"
 
 
 def check_hospital_charge(billing_code: str, amount_charged: float | None = None, zip_code: str = "") -> dict:

@@ -2534,6 +2534,14 @@ async def favicon():
     return RedirectResponse(url="/static/img/favicon.svg", status_code=301)
 
 
+@app.get("/.well-known/openai-apps-challenge")
+async def openai_domain_check():
+    """The token OpenAI gives the owner, to prove this site is theirs before listing the connector in ChatGPT."""
+    if not config.OPENAI_APPS_CHALLENGE:
+        raise HTTPException(status_code=404, detail="Not found")
+    return Response(config.OPENAI_APPS_CHALLENGE, media_type="text/plain")
+
+
 @app.get("/.well-known/apple-app-site-association")
 async def apple_app_site_association():
     """Universal links: lets the iOS app open /scan and /app/* links."""
