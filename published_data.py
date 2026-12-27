@@ -29,7 +29,7 @@ from hospital_seo import (
 
 log = logging.getLogger(__name__)
 
-PRICES_SOURCE = "published_hospital_prices_2026_12k"  # k: 119 hospitals that had no prices: Denver Health, Carolinas Medical Center, UH Cleveland
+PRICES_SOURCE = "published_hospital_prices_2026_12l"  # l: 216 hospitals that had no prices: Orlando Health, UW Medical Center, Wesley Medical Center
 DETAILS_SOURCE = "hospital_details_2026_12e"
 ZIP_SOURCE = "zip_locations_census_2024"
 
