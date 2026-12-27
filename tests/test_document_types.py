@@ -170,3 +170,11 @@ def test_the_stricter_visit_and_insurance_rules_are_on_unless_turned_off():
 def test_no_zero_dollar_headline_when_there_is_only_a_question(client, monkeypatch):
     bill_id, _ = save(bill(724.0, line("99284", 2900.0), insurer_name="Example Health Plan"))
     assert "$0</span>" not in client.get(f"/results/{bill_id}").text
+
+
+@pytest.mark.parametrize("kind,says", [("insurance_statement", "not a bill"), ("collection_letter", "prove the debt"), ("bill", None)])
+def test_the_app_is_told_when_the_page_is_not_a_bill(kind, says):
+    import mobile_view
+    bill_id, _ = save(bill(724.0, insurer_name="Example Health Plan", document_type=kind))
+    warning = mobile_view.build_bill_view(bill_id, "device-1")["read_warning"]
+    assert (says in warning) if says else warning is None
