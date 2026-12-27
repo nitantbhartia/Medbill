@@ -31,7 +31,7 @@ register("billkarma-vs-resolve-medical-bills", {
         },
     ],
     "body": f"""
-<p class="lead"><strong>Short answer:</strong> pick <a href="https://www.resolvemedicalbills.com/how-we-work" target="_blank" rel="noopener">Resolve</a> if your bill is over about $15,000, involves insurance denials, or you want a person making the calls. Pick BillKarma if the bill is under that, the problem is errors or prices far above Medicare, and you'd rather pay <strong>$29&ndash;$149 flat</strong> than <strong>10%&ndash;25% of your savings</strong>.</p>
+<p class="lead"><strong>Short answer:</strong> pick <a href="https://www.resolvemedicalbills.com/how-we-work" target="_blank" rel="noopener">Resolve</a> if your bill is over about $15,000, involves insurance denials, or you want a person making the calls. Pick BillKarma if the bill is under that, the problem is errors or prices far above Medicare, and you'd rather pay <strong>$19.99 for the report</strong> than <strong>10%&ndash;25% of your savings</strong>.</p>
 
 <p>We make BillKarma, so read this with that in mind. Every fact about Resolve below comes from Resolve's own website, checked in November 2026, and we say plainly where Resolve is the better choice.</p>
 
@@ -81,10 +81,10 @@ register("billkarma-vs-resolve-medical-bills", {
         <tr><th>Bill</th><th>Example savings</th><th>Resolve fee</th><th>BillKarma fee</th></tr>
     </thead>
     <tbody>
-        <tr><td>$2,400 ER visit</td><td>$900</td><td>Not offered (under $5,000)</td><td>$49</td></tr>
-        <tr><td>$8,000 outpatient surgery</td><td>$3,000</td><td>$1,000 (minimum fee: lower of $1,000 or half of $3,000)</td><td>$99</td></tr>
-        <tr><td>$12,000 surgery</td><td>$4,000</td><td>$1,000 (25%)</td><td>$99</td></tr>
-        <tr><td>$40,000 inpatient stay</td><td>$15,000</td><td>$2,500 (minimum fee)</td><td>$149</td></tr>
+        <tr><td>$2,400 ER visit</td><td>$900</td><td>Not offered (under $5,000)</td><td>$19.99</td></tr>
+        <tr><td>$8,000 outpatient surgery</td><td>$3,000</td><td>$1,000 (minimum fee: lower of $1,000 or half of $3,000)</td><td>$19.99</td></tr>
+        <tr><td>$12,000 surgery</td><td>$4,000</td><td>$1,000 (25%)</td><td>$19.99</td></tr>
+        <tr><td>$40,000 inpatient stay</td><td>$15,000</td><td>$2,500 (minimum fee)</td><td>$19.99</td></tr>
     </tbody>
 </table>
 

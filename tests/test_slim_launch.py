@@ -185,6 +185,27 @@ def test_a_bill_with_nothing_flagged_is_never_charged(clean_bill, monkeypatch):
     assert "Unlock my report" not in page
 
 
+def test_a_second_try_goes_back_to_the_checkout_that_is_still_open(flagged_bill, monkeypatch):
+    stub_stripe(monkeypatch)
+    client.post("/report/checkout", data={"bill_id": flagged_bill, "email": "buyer@example.com"})
+    monkeypatch.setattr(payment, "get_session", lambda sid: {"payment_status": "unpaid", "status": "open", "url": "https://checkout.stripe.test/still-open",
+                                                             "customer_email": "buyer@example.com"})
+    monkeypatch.setattr(payment, "create_report_checkout", lambda *a: pytest.fail("two open checkouts could both be paid"))
+    again = client.post("/report/checkout", data={"bill_id": flagged_bill, "email": "buyer@example.com"})
+    assert again.headers["location"] == "https://checkout.stripe.test/still-open"
+
+
+def test_a_corrected_email_closes_the_first_checkout(flagged_bill, monkeypatch):
+    stub_stripe(monkeypatch)
+    client.post("/report/checkout", data={"bill_id": flagged_bill, "email": "typo@example.com"})
+    closed = []
+    monkeypatch.setattr(payment, "get_session", lambda sid: {"payment_status": "unpaid", "status": "open", "url": "https://x", "customer_email": "typo@example.com"})
+    monkeypatch.setattr(payment, "expire_session", closed.append)
+    stub_stripe(monkeypatch, "cs_test_2")
+    again = client.post("/report/checkout", data={"bill_id": flagged_bill, "email": "buyer@example.com"})
+    assert closed == ["cs_test_1"] and again.headers["location"].endswith("cs_test_2")
+
+
 def test_an_already_unlocked_bill_is_not_charged_again(flagged_bill, monkeypatch):
     unlock(flagged_bill)
     monkeypatch.setattr(payment, "create_report_checkout", lambda *a: pytest.fail("must not charge twice"))

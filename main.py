@@ -888,10 +888,16 @@ async def report_checkout(request: Request, background: BackgroundTasks, bill_id
     # A buyer who paid but came back before the webhook landed must not be charged twice.
     for pending_id in report_module.pending_session_ids(bill_id)[:3]:
         try:
-            if payment_module.get_session(pending_id).get("payment_status") == "paid":
+            pending = payment_module.get_session(pending_id)
+            if pending.get("payment_status") == "paid":
                 if report_module.mark_paid(pending_id):
                     background.add_task(report_links.email_buyer, bill_id)
                 return RedirectResponse(f"{back}?unlocked=1", status_code=303)
+            # Two open checkouts could both be paid. Go back to the one already open, or close it if the email changed.
+            if pending.get("status") == "open":
+                if pending.get("url") and pending.get("customer_email") == email:
+                    return RedirectResponse(pending["url"], status_code=303)
+                payment_module.expire_session(pending_id)
         except RuntimeError as exc:
             logging.getLogger(__name__).error("Could not check pending report payment %s: %s", pending_id, exc)
     try:

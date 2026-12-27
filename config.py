@@ -349,6 +349,8 @@ HOSPITAL_PROCEDURE_MIN_HOSPITALS = 30  # codes priced by fewer hospitals are noi
 AI_READS_PER_DAY = int(os.getenv("AI_READS_PER_DAY", "3000"))  # one scan makes several
 AI_TEXTS_PER_DAY = int(os.getenv("AI_TEXTS_PER_DAY", "500"))  # chat, strategy, negotiation, hospital replies
 EMAILS_PER_DAY = int(os.getenv("EMAILS_PER_DAY", "500"))
+FREE_REPORT_EMAILS_PER_DAY = 200  # reports nobody paid for; the rest of EMAILS_PER_DAY is left for receipts and paid links
+FREE_REPORT_EMAILS_PER_IP = 5
 # Free-scan limits (see scan_limits.py). All are counts over the last 24 hours.
 SCAN_DAILY_LIMIT_PER_VISITOR = int(os.getenv("SCAN_DAILY_LIMIT_PER_VISITOR", "3"))  # web: successful scans per browser
 SCAN_DAILY_LIMIT_PER_IP = int(os.getenv("SCAN_DAILY_LIMIT_PER_IP", "20"))  # web: attempts per network address; phone carriers share them

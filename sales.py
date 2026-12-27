@@ -18,7 +18,7 @@ def since(start: date) -> dict:
             "SELECT SUM(stripe_session_id NOT LIKE 'iap:%') AS web, SUM(stripe_session_id LIKE 'iap:%') AS app, "
             "SUM(CASE WHEN stripe_session_id NOT LIKE 'iap:%' THEN amount_cents ELSE 0 END) AS web_cents, "
             "SUM(CASE WHEN stripe_session_id LIKE 'iap:%' THEN amount_cents ELSE 0 END) AS app_cents "
-            "FROM report_unlocks WHERE status = 'paid' AND COALESCE(paid_at, created_at) >= ?", (day,)).fetchone()
+            "FROM report_unlocks WHERE status = 'paid' AND stripe_session_id NOT LIKE 'plus:%' AND COALESCE(paid_at, created_at) >= ?", (day,)).fetchone()
         mail = db.execute(
             "SELECT COUNT(*) AS n, SUM(amount_cents) AS cents FROM mail_orders WHERE prepaid = 0 AND paid_at >= ? "
             "AND status NOT IN ('refunded', 'refund_pending', 'awaiting_payment', 'expired')", (day,)).fetchone()

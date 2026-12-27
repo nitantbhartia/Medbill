@@ -23,6 +23,7 @@ import mail_orders
 import scan_limits
 import scan_pipeline
 import scanner
+import spend_limits
 import analyzer
 import negotiation
 import payment as payment_module
@@ -730,6 +731,10 @@ async def email_report(request: Request):
     client_key = _request_client_key(request)
     if not _check_email_report_limits(client_key, int(bill_id), to_email):
         raise HTTPException(429, "Too many email report requests. Please try again later.")
+    if not report_module.is_paid(int(bill_id)) and not (
+            _check_named_rate_limit(_email_report_rate_buckets, f"free:{client_key}", config.FREE_REPORT_EMAILS_PER_IP, 86400)
+            and spend_limits.free_report_email_allowed()):
+        raise HTTPException(429, "That's all the free reports we can email today. Please try again tomorrow.")
 
     results = analyzer.get_bill_results(int(bill_id))
     if not results:
@@ -1505,14 +1510,14 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
                           resource_id=session_id, metadata={"bill_id": bill_id})
     elif event_type == "charge.refunded":
         await run_in_threadpool(mail_orders.record_outside_refund, data)
-        await run_in_threadpool(payment_module.revoke_refunded, data)
         import web_appeals
         await run_in_threadpool(web_appeals.revoke_refunded, data)
+        await run_in_threadpool(payment_module.revoke_refunded, data)  # last: it asks Stripe, and a failure makes Stripe retry
     elif event_type == "charge.dispute.created":
         await run_in_threadpool(mail_orders.record_chargeback, data)
-        await run_in_threadpool(payment_module.revoke_refunded, {**data, "refunded": True})
         import web_appeals
         await run_in_threadpool(web_appeals.revoke_refunded, {**data, "refunded": True})
+        await run_in_threadpool(payment_module.revoke_refunded, {**data, "refunded": True})
     elif event_type == "charge.dispute.closed":
         await run_in_threadpool(mail_orders.record_chargeback_closed, data)
     elif event_type in ("customer.subscription.updated", "customer.subscription.deleted"):
