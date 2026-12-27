@@ -19,7 +19,8 @@ from procedure_names import GROUP_OF, GROUPS, NAMES
 
 log = logging.getLogger(__name__)
 
-SOURCE = "hospital_price_lists_2026_12k"
+SOURCE = "hospital_price_lists_2026_12l"
+READ_THROUGH = "2026-12-26"  # the last day any shipped file was read. Move it with SOURCE: the tracker measures file ages from it
 MIN_HOSPITALS = 5  # a typical price needs at least this many hospitals
 STALE_DAYS = 366  # hospitals must update their price file at least once a year
 # On no 2026 Medicare list (doctors, hospitals or labs), though hospitals still post prices for them
@@ -64,6 +65,8 @@ def load_price_lists_once() -> int | None:
         prices, hospitals = db.execute("SELECT COUNT(*), COUNT(DISTINCT facility_id) FROM price_list").fetchone()
     import cash_price_report
     cash_price_report.forget()
+    import price_file_tracker
+    price_file_tracker.forget()
     log_refresh(SOURCE, prices, "success", f"hospitals={hospitals}")
     log.warning("Hospital price lists loaded: %s prices at %s hospitals", prices, hospitals)
     return prices

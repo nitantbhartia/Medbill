@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% import "_macros.html" as seo with context %}
+{% macro pct(value) %}{{ "%.0f"|format(value * 100) }}%{% endmacro %}
+{% macro th(label, cls="", asc=false) %}<th class="{{ cls }}"{% if asc %} data-asc{% endif %}><button type="button">{{ label }}</button></th>{% endmacro %}
+{% set read_through = t.read_through %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Press", "/press/"), (title, request.url.path)]) }}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Dataset", "name": "US hospital price file dates",
+ "description": {{ meta_description | tojson }}, "url": "{{ canonical_url }}", "image": "{{ og_image }}",
+ "creator": {"@type": "Organization", "name": "BillKarma", "url": "{{ site }}/"},
+ "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "dateModified": "{{ t.read_through }}",
+ "spatialCoverage": {"@type": "Place", "name": "United States"},
+ "distribution": [
+  {"@type": "DataDownload", "encodingFormat": "text/csv", "name": "By state", "contentUrl": "{{ canonical_url }}{{ csv_files.states }}"},
+  {"@type": "DataDownload", "encodingFormat": "text/csv", "name": "By hospital", "contentUrl": "{{ canonical_url }}{{ csv_files.hospitals }}"}]}
+</script>
+{% endblock %}
+
+{% block content %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="/press/">Press</a> / Research</p>
+        <h1>{{ title }}</h1>
+        <p class="bk-lede">Hospitals publish their prices in a file they must update at least once a year. We hold {{ "{:,}".format(n.files) }} of those files. Here is how recent they are, with a link to each hospital&rsquo;s own copy.</p>
+        <p class="bk-article-meta"><span>Files collected through {{ t.read_through | say_date }}</span></p>
+    </div>
+</header>
+
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
+    <h2 class="bk-h2">Key findings</h2>
+    <ol class="bk-report-findings">
+        <li><strong>The typical file was about {{ n.months }} months old when we collected it.</strong> Half of the {{ "{:,}".format(n.dated) }} files with a date we can use were newer than that, and half older.</li>
+        <li><strong>{{ pct(n.recent) }} were dated within the past six months.</strong></li>
+        <li><strong>{{ pct(t.common_share) }} carry the same date: {{ t.common_day | say_date }}.</strong>{% if t.common_day == "2026-04-01" %} That is the day federal regulators <a href="https://www.cms.gov/files/document/hospital-price-transparency-frequently-asked-questions.pdf" rel="noopener">said they would start enforcing</a> new requirements for these files.{% endif %}</li>
+        {% if t.states | length > 1 %}<li><strong>It varies by state.</strong> The typical file was about {{ t.states[0].months }} months old in {{ t.states[0].name }}, the newest. In {{ t.states | selectattr("months", "equalto", t.states[-1].months) | list | length }} of the {{ t.states | length }} states and territories below, it was about {{ t.states[-1].months }}.</li>{% endif %}
+    </ol>
+    <p class="bk-muted" style="max-width: 72ch">These figures describe the files we hold, not every US hospital. We left out files dated before 2025. <a href="#method">Method and limits</a></p>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="states">Find a hospital by state</h2>
+    <p class="bk-muted" style="margin: 8px 0 0; max-width: 72ch">Newest typical file first. States with at least {{ config.PRICE_FILE_TRACKER_MIN_FILES_PER_STATE }} dated files. Select a heading to sort. <a href="{{ csv_files.states }}" download>Download states (CSV)</a> or <a href="{{ csv_files.hospitals }}" download>every hospital (CSV)</a></p>
+    <div class="bk-table-box">
+        <table class="bk-table" data-sortable>
+            <thead><tr>{{ th("State", asc=true) }}{{ th("Typical age", "bk-num", asc=true) }}{{ th("Past six months", "bk-num") }}{{ th("Files", "bk-num") }}</tr></thead>
+            <tbody>
+                {% for s in t.states %}
+                <tr><td data-sort="{{ s.name }}"><a href="{{ request.url.path }}{{ s.slug }}/">{{ s.name }}</a></td><td class="bk-num" data-sort="{{ s.median_days }}">{{ s.months }} months</td>
+                    <td class="bk-num" data-sort="{{ s.recent }}">{{ pct(s.recent) }}</td><td class="bk-num" data-sort="{{ s.files }}">{{ s.files }}</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="months">Files by month on the file</h2>
+    <div class="bk-table-box" style="max-width: 640px">
+        <table class="bk-table">
+            <thead><tr><th scope="col">Month</th><th scope="col" style="width: 55%"><span class="bk-sr-only">Share</span></th><th scope="col" class="bk-num">Files</th></tr></thead>
+            <tbody>
+                {% for m in t.months %}
+                <tr><td>{{ m.month | say_month }}</td><td><div aria-hidden="true" style="height: 12px; min-width: 2px; background: var(--ink-2); width: {{ "%.1f"|format(m.share * 100) }}%"></div></td><td class="bk-num">{{ m.files }}</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <p class="bk-muted" style="margin: 12px 0 0; max-width: 72ch">Not in the chart: {{ n.later }} files dated after we collected them and {{ n.unconfirmed }} whose date we haven&rsquo;t confirmed.</p>
+
+    <section class="bk-cta-band" style="margin-top: 56px">
+        <div><h2>Already have a bill?</h2><p>See which charges are worth asking about. Free, no account.</p></div>
+        <a href="/scan?utm_source=price_file_tracker" class="bk-btn" data-cta="file-tracker-scan">Check your hospital bill</a>
+    </section>
+
+    {% include "_price_file_method.html" %}
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="share">Cite this</h2>
+    <p style="max-width: 72ch">BillKarma. &ldquo;{{ title }}.&rdquo; Files collected through {{ t.read_through | say_date }}. {{ canonical_url }}</p>
+    <p class="bk-muted" style="max-width: 72ch">Free to use under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> with a link to this page. Before naming a hospital in a story, open its source file: it may have changed since we read it.</p>
+</div>
+{% endblock %}
+
+{% block scripts %}{% include "_sort_table.html" %}{% endblock %}

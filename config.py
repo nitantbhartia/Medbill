@@ -7,7 +7,7 @@ APP_URL = os.getenv("APP_URL", "https://billkarma.app")
 # so Google recrawls them. 2026-11-11: relaunch, redesign and hospital regrade.
 SITE_UPDATED = "2026-11-11"
 # The same, for hospital and price pages. Bump it with each release of data/published.
-HOSPITAL_DATA_UPDATED = "2026-12-22"
+HOSPITAL_DATA_UPDATED = "2026-12-26"
 SECRET_KEY = os.getenv("SECRET_KEY", "change-me-in-production")
 DEBUG = os.getenv("DEBUG", "false").lower() == "true"
 ENV = os.getenv("ENV", "development").lower()
@@ -28,6 +28,7 @@ WHOLE_PRICE_MIN_MULTIPLE = 0.75
 FEE_LIST_MIN_MULTIPLE = 1.5  # when half of a hospital's surgery prices are that low, the whole list is doctors' fees
 SURGERY_CODES = (10000, 69999)
 MEDICARE_MARKUP_THRESHOLD = 3.0  # flag charges > 3x Medicare rate
+PRICE_QUESTION_MIN_GAP = 25.0  # dollars: a $4 pill at 10x Medicare's limit isn't worth a phone call
 HIGH_MARKUP_THRESHOLD = 5.0  # high severity if > 5x Medicare
 HIGH_CHARGE_FLAG = 50000  # flag individual charges over $50k for review
 HIGH_QUANTITY_FLAG = 3  # flag quantities > 3 for review
@@ -291,6 +292,11 @@ CASH_REPORT_MIN_HOSPITALS_PER_SERVICE = 300
 CASH_REPORT_MIN_HOSPITALS_PER_STATE = 10
 CASH_REPORT_MIN_HOSPITALS_PER_STATE_SERVICE = 5
 CASH_REPORT_STATE_SERVICES = ("99283", "99284", "99285", "96360", "70450", "74177", "70551", "72148", "71046", "76700", "77067", "45378", "93000", "80053", "85025", "36415")
+PRICE_FILE_TRACKER_MIN_FILES_PER_STATE = 10
+PRICE_FILE_FIRST_DATE = "2021-01-01"  # the federal price file rule took effect, so an earlier file date is a misreading
+PRICE_FILE_MAX_DAYS_AHEAD = 92  # some hospitals post next quarter's file early; a date beyond that is a misreading
+PRICE_FILE_RECENT_DAYS = 183
+PRICE_FILE_LINKS_SHOWN = 4  # hospital pages named for one shared file
 MCP_SERVER_VERSION = "1.0.0"
 MCP_LINK_TAG = "utm_source=ai_assistant&utm_medium=mcp"
 
@@ -609,7 +615,9 @@ VERIFY_REWARD_MIN_DAYS = int(os.getenv("VERIFY_REWARD_MIN_DAYS", "7"))
 VERIFY_NAME_MATCH_MIN_SHARED_WORDS = 2
 
 # B16: stricter findings. Each rule change is behind its own flag, off until scripts/finding_diff.py has been read by hand.
-QUANTITY_RULE_V2 = os.getenv("QUANTITY_RULE_V2", "false").lower() == "true"
+# The quantity rule's diff was read on December 26, 2026: the old rule called every unit after the first "extra", $9,555 on a
+# correct 40-unit infusion. The new one flags only units over Medicare's daily limit, so it is on unless turned off.
+QUANTITY_RULE_V2 = os.getenv("QUANTITY_RULE_V2", "true").lower() == "true"
 ER_LEVEL_RULE_V2 = os.getenv("ER_LEVEL_RULE_V2", "false").lower() == "true"
 DUPLICATE_MODIFIERS = os.getenv("DUPLICATE_MODIFIERS", "false").lower() == "true"
 INSURED_PRICE_INFO_ONLY = os.getenv("INSURED_PRICE_INFO_ONLY", "false").lower() == "true"
@@ -688,10 +696,12 @@ MOBILE_JSON_MAX_BYTES = 100_000  # mobile JSON bodies are tiny; uploads use mult
 # B16.5: lines whose code or revenue code points to a drug or supply, where a Medicare comparison is weak
 DRUG_SUPPLY_CODE_PREFIXES = ("J", "A", "C", "Q")
 DRUG_SUPPLY_REVENUE_CODES = {"250", "251", "252", "270", "271", "272", "636"}
+MILEAGE_CODES = {"A0425", "A0435", "A0436"}  # ambulance miles: one unit is one mile, so a high quantity is normal
+AMBULANCE_CODES = MILEAGE_CODES | {f"A04{n}" for n in range(26, 35)}
 LLM_REVIEW_ENABLED = os.environ.get("LLM_REVIEW_ENABLED", "false").lower() == "true"
 
 # B16.8: bump with any rule change so old reports can be rechecked
-RULES_VERSION = "2026-12-21"
+RULES_VERSION = "2026-12-26"
 RECHECK_DAYS = 90
 APPLE_REFUND_URL = "https://reportaproblem.apple.com"
 
@@ -715,6 +725,7 @@ HOSPITAL_FIXES_SECONDS = 600
 # Public data behind prices, grades, financial help and denial rates: {name: (url, year)}. The bill checks list their own.
 OTHER_PUBLIC_SOURCES = {
     "CMS hospital outpatient rates (OPPS)": ("https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient", 2026),
+    "CMS ZIP code to Medicare locality file": ("https://www.cms.gov/medicare/payment/fee-schedules", 2027),
     "CMS Clinical Laboratory Fee Schedule": ("https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs", 2026),
     "HHS poverty guidelines": ("https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines", 2026),
     "CMS HealthCare.gov plan data on denied claims": ("https://www.cms.gov/marketplace/resources/data/public-use-files", None),

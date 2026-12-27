@@ -197,7 +197,7 @@
         <div class="results-area" id="costResults">
             <p class="result-description" id="costDesc"></p>
             <div class="result-grid" id="costGrid"></div>
-            <p class="result-note">Medicare rates are from CMS Physician Fee Schedule and OPPS. Benchmarks are based on hospital claims data. Actual costs vary by insurance and facility.</p>
+            <p class="result-note">Medicare rates are from CMS Physician Fee Schedule, OPPS and Ambulance Fee Schedule. Benchmarks are based on hospital claims data. Actual costs vary by insurance and facility.</p>
         </div>
     </div>
 
@@ -316,6 +316,10 @@ $('costForm').addEventListener('submit', function() {
             }
 
             var d = json.data;
+            if (d.ambulance && !d.medicare_rate) {
+                showError('costError', d.ambulance);
+                return;
+            }
             if (!d.medicare_rate && !d.benchmark) {
                 showError('costError', 'No pricing data found for CPT ' + d.cpt_code + '. Check the code and try again.');
                 return;
@@ -324,8 +328,9 @@ $('costForm').addEventListener('submit', function() {
             $('costDesc').textContent = d.description ? d.cpt_code + ' — ' + d.description : 'CPT ' + d.cpt_code;
 
             var html = '';
-            if (d.medicare_rate) html += tile('Medicare Physician Rate', fmt(d.medicare_rate), d.locality !== '0000000' ? 'Locality: ' + d.locality : 'National rate');
-            if (d.opps_rate) html += tile('Hospital Facility Fee (OPPS)', fmt(d.opps_rate), 'Outpatient');
+            if (d.ambulance) html += tile('Medicare Ambulance Rate', fmt(d.medicare_rate), d.ambulance);
+            else if (d.medicare_rate) html += tile('Medicare Physician Rate', fmt(d.medicare_rate), d.rate_is_local ? 'Local rate for ZIP ' + d.zip_code : 'National rate');
+            if (d.opps_rate) html += tile('Hospital Facility Fee (OPPS)', fmt(d.opps_rate), 'Outpatient, national rate');
             if (d.total_medicare) html += tile('Total Medicare Allowable', fmt(d.total_medicare), 'Physician + facility');
             if (d.benchmark) {
                 html += tile('Median Hospital Charge', fmt(d.benchmark.median_charged), d.benchmark.sample_size ? d.benchmark.sample_size.toLocaleString() + ' claims (' + d.benchmark.region + ')' : d.benchmark.region);
@@ -368,7 +373,7 @@ $('markupForm').addEventListener('submit', function() {
 
             var d = json.data;
             if (!d.medicare && !d.benchmark) {
-                showError('markupError', 'No pricing data found for CPT ' + d.cpt_code + '. Check the code and try again.');
+                showError('markupError', d.ambulance || 'No pricing data found for CPT ' + d.cpt_code + '. Check the code and try again.');
                 return;
             }
 
@@ -380,7 +385,7 @@ $('markupForm').addEventListener('submit', function() {
             if (d.medicare) {
                 var badge = '<span class="assessment-badge ' + d.medicare.assessment + '">' + d.medicare.markup + 'x Medicare</span>';
                 html += tile('Markup', badge, d.medicare.assessment === 'fair' ? 'Within normal range' : d.medicare.assessment === 'elevated' ? 'Above typical markup' : 'Significantly above fair pricing');
-                html += tile('Medicare Rate', fmt(d.medicare.rate), d.medicare.total_medicare ? 'Total w/ facility: ' + fmt(d.medicare.total_medicare) : '');
+                html += tile('Medicare Rate', fmt(d.medicare.rate), d.medicare.total_medicare ? 'Doctor and facility together. The facility part is a national rate' : d.medicare.rate_is_local ? 'Local rate for ZIP ' + d.zip_code : 'National rate');
                 if (d.medicare.potential_savings > 0) {
                     html += tile('Potential Savings', fmt(d.medicare.potential_savings), 'vs. 3x Medicare estimate');
                 }

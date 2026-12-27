@@ -4,7 +4,7 @@ from guides import register, _embed
 
 register("cataract-surgery-cost", {
     "title": "Cataract Surgery Cost in 2026: What Insurance Covers",
-    "meta_description": "Cataract surgery costs $3,500&ndash;$7,000 per eye without insurance. Medicare covers standard lenses after a $283 deductible (2026). Learn what's covered, what's not, and how to spot billing errors.",
+    "meta_description": "Cataract surgery costs $3,500&ndash;$7,000 per eye without insurance. Medicare covers standard lenses after a deductible ($283 in 2026, $292 in 2027). Learn what's covered, what's not, and how to spot billing errors.",
     "published": "2026-04-05",
     "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
@@ -35,7 +35,7 @@ register("cataract-surgery-cost", {
 <p class="lead">Cataract surgery is the most common surgery performed in the United States&mdash;more than 4 million procedures each year. For Medicare patients, the out-of-pocket cost can be close to zero for a standard procedure. But the bill can climb to <strong>$5,000 or more per eye</strong> when premium lens upgrades, laser add-ons, and facility fees enter the picture. This guide breaks down every cost component, explains exactly what Medicare and commercial insurance cover.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
-    <strong>Direct answer:</strong> Without insurance, cataract surgery costs <strong>$3,500&ndash;$7,000 per eye</strong> for a standard procedure. With Medicare, you pay only the 20% coinsurance after your $283 Part B deductible (2026)&mdash;typically <strong>$200&ndash;$500 out of pocket per eye</strong> for the basic procedure. Medigap plans cover the 20%, bringing your cost to near zero. Premium IOL lenses ($1,500&ndash;$3,000/eye) and laser-assisted surgery ($500&ndash;$1,500/eye) are <strong>never covered</strong> by Medicare or commercial insurance.
+    <strong>Direct answer:</strong> Without insurance, cataract surgery costs <strong>$3,500&ndash;$7,000 per eye</strong> for a standard procedure. With Medicare, you pay only the 20% coinsurance after your Part B deductible ($283 in 2026, $292 in 2027)&mdash;typically <strong>$200&ndash;$500 out of pocket per eye</strong> for the basic procedure. Medigap plans cover the 20%, bringing your cost to near zero. Premium IOL lenses ($1,500&ndash;$3,000/eye) and laser-assisted surgery ($500&ndash;$1,500/eye) are <strong>never covered</strong> by Medicare or commercial insurance.
 </div>
 
 <nav class="toc">
@@ -85,10 +85,10 @@ register("cataract-surgery-cost", {
 
 <p>Medicare Part B covers cataract surgery as a medically necessary procedure when a physician documents that the cataract is impairing your vision and daily functioning. Coverage applies to both the surgeon fee and the facility fee, and it covers one pair of eyeglasses or contact lenses after the surgery.</p>
 
-<p>Here is how the cost-sharing works under Medicare in 2026:</p>
+<p>Here is how the cost-sharing works under Medicare:</p>
 
 <ul>
-    <li><strong>Part B deductible:</strong> $283 per year. Once met, it applies to all Part B services for the rest of the year.</li>
+    <li><strong>Part B deductible:</strong> $283 in 2026, $292 in 2027. Once met, it applies to all Part B services for the rest of the year.</li>
     <li><strong>Medicare pays:</strong> 80% of the Medicare-approved amount for the surgeon and facility.</li>
     <li><strong>You pay:</strong> 20% coinsurance. For a combined surgeon plus facility charge with an approved amount of $1,500, that is $300 out of pocket per eye.</li>
     <li><strong>With Medigap:</strong> Medigap Plans C, D, F, G, and N cover the 20% coinsurance entirely or in part, reducing your cost to near zero for the base procedure.</li>

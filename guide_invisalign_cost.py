@@ -145,10 +145,10 @@ register("invisalign-braces-cost", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>Front-load FSA in January, pay ortho upfront</td><td>FSA</td><td>Elect $3,300 for the year; pay the full FSA-eligible portion at start of treatment before year-end</td><td>$726 (22% bracket)</td></tr>
-        <tr><td>Use full FSA two years in a row</td><td>FSA</td><td>Spread payments across two FSA plan years to use up to $6,600 pre-tax</td><td>$1,452 (22% bracket)</td></tr>
+        <tr><td>Front-load FSA in January, pay ortho upfront</td><td>FSA</td><td>Elect the maximum ($3,400 in 2026, $3,500 in 2027); pay the full FSA-eligible portion at start of treatment before year-end</td><td>$748 in 2026, $770 in 2027 (22% bracket)</td></tr>
+        <tr><td>Use full FSA two years in a row</td><td>FSA</td><td>Spread payments across two FSA plan years to use up to $6,900 pre-tax across 2026 and 2027</td><td>$1,518 (22% bracket)</td></tr>
         <tr><td>HSA accumulation then lump sum</td><td>HSA</td><td>Save 2&ndash;3 years of HSA contributions, then pay treatment in full for a cash discount</td><td>$1,188&ndash;$2,090 (24% bracket)</td></tr>
-        <tr><td>LPFSA alongside HSA</td><td>LPFSA</td><td>If enrolled in HDHP with HSA, a Limited Purpose FSA can be used for dental costs without affecting HSA eligibility</td><td>$726/year (22% bracket)</td></tr>
+        <tr><td>LPFSA alongside HSA</td><td>LPFSA</td><td>If enrolled in HDHP with HSA, a Limited Purpose FSA can be used for dental costs without affecting HSA eligibility</td><td>$748 in 2026, $770 in 2027 (22% bracket)</td></tr>
     </tbody>
 </table>
 

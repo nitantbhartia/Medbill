@@ -49,7 +49,7 @@ def check_quantities_v2(line_items: list[dict]) -> list[dict]:
                 "potential_savings": round(min(excess * unit_price, charged), 2),
                 "message": f"Medicare's limit for code {code} is {limit[0]} per day; you were billed {total}.",
             })
-        elif not limit and total > config.HIGH_QUANTITY_FLAG:
+        elif not limit and total > config.HIGH_QUANTITY_FLAG and code not in config.MILEAGE_CODES:
             findings.append({
                 "type": "quantity_question", "severity": "low", "line_item": first, "potential_savings": 0,
                 "message": f"You were billed {total} units of code {code}. If fewer were given, ask the hospital to explain.",

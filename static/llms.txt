@@ -34,6 +34,8 @@ Coverage: US hospitals; state rights pages for all 50 states
 
 - Is a hospital's cash price lower than insurance?
   https://billkarma.app/research/2026-cash-price-report/
+- How recent are hospitals' published price files? By state and hospital, with source links:
+  https://billkarma.app/research/hospital-price-file-tracker/
 - How often each insurer and state denies claims:
   https://billkarma.app/research/2026-insurer-denial-report/
 

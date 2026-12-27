@@ -16,7 +16,7 @@ register("radiation-therapy-cost", {
         },
         {
             "q": "Does insurance cover radiation therapy?",
-            "a": "Yes. Commercial insurance covers radiation therapy as a medically necessary cancer treatment. Prior authorization is almost always required before treatment begins&mdash;your radiation oncologist&rsquo;s office initiates this process. After your deductible, you usually pay a share of the allowed amount for in-network treatment. Your out-of-pocket cost for a full radiation course can reach your plan&rsquo;s out-of-pocket maximum (no more than $10,600 for one person in a 2026 Marketplace plan, per HealthCare.gov) if the course occurs within a single plan year.",
+            "a": "Yes. Commercial insurance covers radiation therapy as a medically necessary cancer treatment. Prior authorization is almost always required before treatment begins&mdash;your radiation oncologist&rsquo;s office initiates this process. After your deductible, you usually pay a share of the allowed amount for in-network treatment. Your out-of-pocket cost for a full radiation course can reach your plan&rsquo;s out-of-pocket maximum (no more than $10,600 for one person in a Marketplace plan in 2026, or $12,000 in 2027, per HealthCare.gov) if the course occurs within a single plan year.",
         },
         {
             "q": "What CPT codes are used for radiation therapy?",

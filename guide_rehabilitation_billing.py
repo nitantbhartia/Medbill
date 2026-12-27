@@ -6,7 +6,7 @@ register("rehabilitation-billing", {
     "title": "Inpatient Rehab Billing: Costs",
     "meta_description": "Inpatient rehab stays average $38,000. Medicare requires the 60% rule and 3 hours of daily therapy. Learn IRF vs SNF costs, coverage rules, and how to appeal.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -108,8 +108,8 @@ register("rehabilitation-billing", {
         </tr>
         <tr>
             <td><strong>Patient cost (Medicare, days 1&ndash;60)</strong></td>
-            <td>$1,736 deductible (2026), then $0/day</td>
-            <td>$0/day for days 1&ndash;20, $204.50/day for days 21&ndash;100</td>
+            <td>$1,736 deductible in 2026 ($1,776 in 2027), then $0/day</td>
+            <td>$0/day for days 1&ndash;20, $217/day in 2026 ($222 in 2027) for days 21&ndash;100</td>
         </tr>
         <tr>
             <td><strong>Prior hospital stay required</strong></td>
@@ -223,7 +223,7 @@ register("rehabilitation-billing", {
 <p>
     For Medicare beneficiaries, the out-of-pocket cost for an IRF stay is relatively straightforward: you pay
     the Part A inpatient deductible of $1,736 in 2026, $1,776 in 2027 for the benefit period, and Medicare covers the rest for
-    days 1 through 60. If your stay extends beyond 60 days, a coinsurance of $434 per day applies for days
+    days 1 through 60. If your stay extends beyond 60 days, a coinsurance of $434 per day in 2026 ($444 in 2027) applies for days
     61 through 90. For privately insured patients, cost-sharing depends on your plan's inpatient rehabilitation
     benefit. Use our <a href="/calculator">cost calculator</a> to look up Medicare rates for any CPT code
     used during your rehab stay.
@@ -312,7 +312,7 @@ register("rehabilitation-billing", {
 </p>
 
 <p>
-    <strong>Level 3 &mdash; Administrative Law Judge:</strong> If the amount in dispute exceeds $200 (2026),
+    <strong>Level 3 &mdash; Administrative Law Judge:</strong> If the amount in dispute exceeds $200 (2026 and 2027),
     you can request an ALJ hearing within 60 days. ALJ hearings have historically high overturn rates for
     rehabilitation denials because the judge reviews the complete clinical picture.
 </p>

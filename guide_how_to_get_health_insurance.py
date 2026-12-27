@@ -152,7 +152,7 @@ register("how-to-get-health-insurance", {
 
 <ul>
     <li><strong>Part A (Hospital Insurance):</strong> Covers inpatient hospital stays, skilled nursing facility care, hospice. Most people pay $0 premium if they or a spouse worked 40+ quarters paying Medicare taxes.</li>
-    <li><strong>Part B (Medical Insurance):</strong> Covers outpatient services, doctor visits, preventive care. Standard 2026 premium: $202.90/month.</li>
+    <li><strong>Part B (Medical Insurance):</strong> Covers outpatient services, doctor visits, preventive care. Standard premium: $202.90/month in 2026, $209.40 in 2027.</li>
     <li><strong>Part C (Medicare Advantage):</strong> Private insurance plans that bundle Part A and B, often with drug coverage. May offer lower cost-sharing and extra benefits.</li>
     <li><strong>Part D (Prescription Drug Coverage):</strong> Standalone drug plans or included with Medicare Advantage.</li>
 </ul>
@@ -178,7 +178,7 @@ register("how-to-get-health-insurance", {
 <ol>
     <li><strong>Monthly premium:</strong> What you pay every month regardless of whether you use healthcare.</li>
     <li><strong>Annual deductible:</strong> What you pay before insurance kicks in. A $7,000 deductible plan with a $200 premium may cost more than a $3,000 deductible plan with a $350 premium if you use medical care.</li>
-    <li><strong>Out-of-pocket maximum:</strong> The most you can owe in a plan year for in-network covered services. After this point, insurance pays 100%. For 2026 marketplace plans, the limit can be no more than $10,600 for an individual (<a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov</a>).</li>
+    <li><strong>Out-of-pocket maximum:</strong> The most you can owe in a plan year for in-network covered services. After this point, insurance pays 100%. For marketplace plans, the limit can be no more than $10,600 for an individual in 2026 and $12,000 in 2027 (<a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov</a>).</li>
     <li><strong>Network:</strong> Are your current doctors and preferred hospitals in-network? Call the provider&rsquo;s office directly&mdash;online directories are often out of date.</li>
     <li><strong>Formulary:</strong> If you take ongoing medications, check whether they are covered and at what cost-sharing tier on each plan you&rsquo;re considering.</li>
 </ol>

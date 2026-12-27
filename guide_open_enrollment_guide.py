@@ -6,13 +6,13 @@ register("open-enrollment-health-insurance", {
     "title": "Open Enrollment 2026: Choose the Right Health Plan",
     "meta_description": "Open enrollment for employers runs Nov 1–Dec 15, 2026. Learn how to compare HMO, PPO, HDHP, and EPO plans and avoid the 5 most costly mistakes.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
         {
-            "q": "When is open enrollment for 2026 health insurance?",
-            "a": "For employer-sponsored plans, open enrollment typically runs from November 1 through December 15, 2026, with coverage starting January 1, 2027. Your employer sets the exact dates&mdash;check your HR system or benefits email in late October. For ACA marketplace plans, open enrollment runs November 1, 2026 through January 15, 2027 on HealthCare.gov (and state-run exchanges). Coverage purchased by December 15 starts January 1; coverage purchased January 1&ndash;15 starts February 1.",
+            "q": "When is open enrollment for 2027 health insurance?",
+            "a": "For employer-sponsored plans, open enrollment typically runs from November 1 through December 15, 2026, with coverage starting January 1, 2027. Your employer sets the exact dates&mdash;check your HR system or benefits email in late October. For ACA marketplace plans, open enrollment runs November 1, 2026 through January 15, 2027 on HealthCare.gov (and state-run exchanges). Coverage purchased by December 15 starts January 1; coverage purchased December 16&ndash;January 15 starts February 1.",
         },
         {
             "q": "When does an HDHP with HSA make more financial sense than a PPO?",
@@ -28,7 +28,7 @@ register("open-enrollment-health-insurance", {
         },
         {
             "q": "What is the most common open enrollment mistake?",
-            "a": "Auto-renewal without reviewing. Most employers and marketplace plans automatically re-enroll you in your current plan if you take no action during open enrollment. In 2026, plan designs, premiums, formularies, and provider networks can all change. A plan that included your specialist and your $50/month medication last year may have changed dramatically. Take 30 minutes every open enrollment period to review the Summary of Benefits and Coverage (SBC) for your current plan and at least one alternative.",
+            "a": "Auto-renewal without reviewing. Most employers and marketplace plans automatically re-enroll you in your current plan if you take no action during open enrollment. Plan designs, premiums, formularies, and provider networks can all change each year. A plan that included your specialist and your $50/month medication last year may have changed dramatically. Take 30 minutes every open enrollment period to review the Summary of Benefits and Coverage (SBC) for your current plan and at least one alternative.",
         },
     ],
     "body": f"""
@@ -63,7 +63,7 @@ register("open-enrollment-health-insurance", {
     </thead>
     <tbody>
         <tr><td>Employer-sponsored plan</td><td>Typically Nov 1&ndash;Dec 15 (employer sets exact dates)</td><td>January 1, 2027</td><td>Your employer&rsquo;s HR portal or benefits platform</td></tr>
-        <tr><td>ACA marketplace (federal)</td><td>Nov 1, 2026 &ndash; Jan 15, 2027</td><td>Jan 1 (if enrolled by Dec 15) or Feb 1 (Jan 1&ndash;15)</td><td>HealthCare.gov</td></tr>
+        <tr><td>ACA marketplace (federal)</td><td>Nov 1, 2026 &ndash; Jan 15, 2027</td><td>Jan 1 (if enrolled by Dec 15) or Feb 1 (Dec 16&ndash;Jan 15)</td><td>HealthCare.gov</td></tr>
         <tr><td>ACA marketplace (state-run)</td><td>Nov 1, 2026 &ndash; Jan 15, 2027 (varies by state)</td><td>Same as above</td><td>Your state&rsquo;s exchange website</td></tr>
         <tr><td>Medicare Advantage / Part D</td><td>Oct 15 &ndash; Dec 7, 2026</td><td>January 1, 2027</td><td>Medicare.gov or plan directly</td></tr>
         <tr><td>Medicaid / CHIP</td><td>Year-round</td><td>Often same month</td><td>Your state Medicaid agency</td></tr>
@@ -99,7 +99,7 @@ register("open-enrollment-health-insurance", {
     </tbody>
 </table>
 
-<p>An HDHP is a plan design (high deductible), not a separate plan type&mdash;an HDHP can be structured as an HMO or PPO. The key HDHP threshold for HSA eligibility in 2026 is a minimum deductible of <strong>$1,650 (individual)</strong> or <strong>$3,300 (family)</strong>, with out-of-pocket maximums of <strong>$8,300 (individual)</strong> or <strong>$16,600 (family)</strong>.</p>
+<p>An HDHP is a plan design (high deductible), not a separate plan type&mdash;an HDHP can be structured as an HMO or PPO. The key HDHP threshold for HSA eligibility in 2027 is a minimum deductible of <strong>$1,750 (individual)</strong> or <strong>$3,500 (family)</strong>, with out-of-pocket maximums of <strong>$8,700 (individual)</strong> or <strong>$17,400 (family)</strong>. For 2026 it was $1,700 or $3,400, with maximums of $8,500 or $17,000.</p>
 
 <h2 id="true-cost">3. How to calculate your true annual cost</h2>
 
@@ -154,7 +154,7 @@ register("open-enrollment-health-insurance", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>The 2026 HSA contribution limits</strong> are $4,300 for individuals and $8,550 for families (age 55+ can add $1,000 catch-up). Maxing the HSA and investing the funds in low-cost index funds creates a triple tax-advantaged account&mdash;contributions are pre-tax, growth is tax-free, and withdrawals for medical expenses are tax-free. Over 20 years, this compounds into a powerful healthcare reserve.
+    <strong>The 2027 HSA contribution limits</strong> are $4,500 for individuals and $9,000 for families (age 55+ can add $1,000 catch-up). For 2026 they are $4,400 and $8,750. Maxing the HSA and investing the funds in low-cost index funds creates a triple tax-advantaged account&mdash;contributions are pre-tax, growth is tax-free, and withdrawals for medical expenses are tax-free. Over 20 years, this compounds into a powerful healthcare reserve.
 </div>
 
 <h2 id="check-network">5. How to check if your doctors are in-network</h2>
@@ -188,12 +188,12 @@ register("open-enrollment-health-insurance", {
     </tbody>
 </table>
 
-<h2 id="aca-subsidies">7. ACA subsidies and who qualifies in 2026</h2>
+<h2 id="aca-subsidies">7. ACA subsidies and who qualifies in 2026 and 2027</h2>
 
 <p>The ACA marketplace offers two types of financial assistance:</p>
 
 <ul>
-    <li><strong>Premium tax credits (PTCs):</strong> Available to households with income 100&ndash;400% of the federal poverty level (FPL). People above 400% FPL get no credit in 2026.</li>
+    <li><strong>Premium tax credits (PTCs):</strong> Available to households with income 100&ndash;400% of the federal poverty level (FPL). People above 400% FPL get no credit in 2026 or 2027.</li>
     <li><strong>Cost-sharing reductions (CSRs):</strong> Available to households with income 100&ndash;250% FPL who enroll in a silver plan. CSRs reduce deductibles, copays, and out-of-pocket maximums significantly&mdash;a silver plan at 150% FPL can have a $300 deductible instead of $1,500.</li>
 </ul>
 
@@ -239,8 +239,8 @@ register("open-enrollment-health-insurance", {
 
 <div class="faq-section">
     <div class="faq-item">
-        <h3>When is open enrollment for 2026 health insurance?</h3>
-        <p>For employer-sponsored plans, open enrollment typically runs November 1 through December 15, 2026, with coverage starting January 1, 2027. For ACA marketplace plans, open enrollment runs November 1, 2026 through January 15, 2027. Coverage purchased by December 15 starts January 1; coverage purchased January 1&ndash;15 starts February 1.</p>
+        <h3>When is open enrollment for 2027 health insurance?</h3>
+        <p>For employer-sponsored plans, open enrollment typically runs November 1 through December 15, 2026, with coverage starting January 1, 2027. For ACA marketplace plans, open enrollment runs November 1, 2026 through January 15, 2027. Coverage purchased by December 15 starts January 1; coverage purchased December 16&ndash;January 15 starts February 1.</p>
     </div>
     <div class="faq-item">
         <h3>When does an HDHP with HSA make more financial sense than a PPO?</h3>

@@ -6,7 +6,7 @@ register("appendectomy-cost", {
     "title": "How Much Does an Appendectomy Cost in 2026?",
     "meta_description": "Emergency appendectomy costs $20,000–$50,000 on average. Perforated appendix can reach $100,000+. See CPT codes 44950, 44970, 44960 and how to fight surprise OON bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -140,7 +140,7 @@ register("appendectomy-cost", {
 <ul>
     <li><strong>Deductible:</strong> You pay 100% of allowed charges until your deductible is met. For a $20,000 appendectomy claim, if your deductible is $3,000, you pay $3,000 and insurance covers the rest (subject to coinsurance).</li>
     <li><strong>Coinsurance:</strong> After your deductible, you typically pay 20 to 30% of allowed charges until you hit your out-of-pocket maximum.</li>
-    <li><strong>Out-of-pocket maximum:</strong> In 2026, the ACA caps in-network out-of-pocket costs at $10,600 for one person ($21,200 for a family), per HealthCare.gov. Once you hit your maximum, insurance covers 100% for the rest of the plan year. An appendectomy will frequently push patients to or near their out-of-pocket maximum.</li>
+    <li><strong>Out-of-pocket maximum:</strong> The ACA caps in-network out-of-pocket costs at $10,600 for one person ($21,200 for a family) in 2026 and $12,000 ($24,000) in 2027, per HealthCare.gov. Once you hit your maximum, insurance covers 100% for the rest of the plan year. An appendectomy will frequently push patients to or near their out-of-pocket maximum.</li>
 </ul>
 
 <p><strong>If you are uninsured:</strong> Request charity care immediately. As an emergency patient, you are among the most likely to qualify for significant financial assistance. Federal law requires nonprofit hospitals to screen uninsured patients for charity care. Do not pay any bill before asking about financial assistance programs.</p>
@@ -166,7 +166,7 @@ register("appendectomy-cost", {
     </tbody>
 </table>
 
-<p>Medicare pays the hospital a fixed DRG rate regardless of what the hospital charges. The surgeon, anesthesiologist, and other physicians are paid separately under Part B. Medicare beneficiaries are responsible for the Part A deductible ($1,632 in 2026) and Part B coinsurance (20% after the Part B deductible ($283 in 2026, $292 in 2027)).</p>
+<p>Medicare pays the hospital a fixed DRG rate regardless of what the hospital charges. The surgeon, anesthesiologist, and other physicians are paid separately under Part B. Medicare beneficiaries are responsible for the Part A deductible ($1,736 in 2026, $1,776 in 2027) and Part B coinsurance (20% after the Part B deductible ($283 in 2026, $292 in 2027)).</p>
 
 <h2 id="billing-errors">7. Common billing errors in appendectomy claims</h2>
 
@@ -218,7 +218,7 @@ register("appendectomy-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family)</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family; 2027: $12,000 and $24,000)</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/fee-schedules/physician" target="_blank" rel="noopener">CMS Medicare Physician Fee Schedule 2026 &mdash; Surgery</a></li>
     <li><a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">CMS: No Surprises Act &mdash; Consumer Protections</a></li>
     <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient" target="_blank" rel="noopener">CMS Hospital Outpatient Prospective Payment System (OPPS) 2026</a></li>

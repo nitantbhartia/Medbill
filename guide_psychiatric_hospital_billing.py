@@ -67,7 +67,7 @@ register("psychiatric-hospital-billing", {
     </tbody>
 </table>
 
-<p>With insurance, your out-of-pocket exposure is capped at your plan's annual out-of-pocket maximum for covered in-network care. For 2026 it is <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">no more than $10,600 for one person in a Marketplace plan</a>. Without insurance or if your claim is denied, these full amounts can land on your bill.</p>
+<p>With insurance, your out-of-pocket exposure is capped at your plan's annual out-of-pocket maximum for covered in-network care. For 2026 it is <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">no more than $10,600 for one person in a Marketplace plan</a>, and for 2027 no more than $12,000. Without insurance or if your claim is denied, these full amounts can land on your bill.</p>
 
 <div class="key-takeaway">
     <strong>Before paying anything, check your bill for errors.</strong> <a href="/scan">Upload your psychiatric hospital bill to BillKarma</a> &mdash; we check for wrong place-of-service codes, duplicate charges, and level-of-care mismatches that are common in psych billing.

@@ -15,6 +15,9 @@ import scan_pipeline
 from charge_summary import group_findings_by_charge
 from mobile_view import free_charge
 from procedure_names import NAMES
+from validators import ambulance
+from validators.modifiers import modifiers_of
+from validators.official_prices import lookup as official_price
 from validators.pricing import get_medicare_rate, get_opps_rate
 
 # Lengths are capped so a wall of digits and commas can't keep the pattern, and the whole site, busy.
@@ -23,7 +26,7 @@ _DIGITS = r"(?:(?<!\d,)\d{1,3}(?:,\d{3}){1,4}|\d{1,12})"
 _AMOUNT = re.compile(rf"(?<![\w.])(?P<neg>[-(\u2212]\s?)?(?:\$\s?(?P<neg2>[-\u2212])?\s?{_DIGITS}(?:\.\d{{1,2}})?|{_DIGITS}\.\d{{2}})(?![\d.])")
 _LINE_MAX_CHARS = 500
 _DATE = re.compile(r"\b(?:\d{4}-\d{1,2}-\d{1,2}|\d{1,2}[/-]\d{1,2}[/-](?:\d{4}|\d{2}))\b")
-_CODE = re.compile(r"\b(\d{5}|[A-Z]\d{4}|\d{4}[A-Z])(?:[- ]((?:\d{2}|LT|RT|TC|X[EPSU])(?:[, -](?:\d{2}|LT|RT|TC|X[EPSU]))*))?(?![\w.])", re.I)
+_CODE = re.compile(r"\b(\d{5}|[A-Z]\d{4}|\d{4}[A-Z])(?:[- ]((?:\d{2}|LT|RT|TC|NU|RR|UE|K[CEFU]|X[EPSU])(?:[, -](?:\d{2}|LT|RT|TC|NU|RR|UE|K[CEFU]|X[EPSU]))*))?(?![\w.])", re.I)
 _QUANTITY = re.compile(r"\b(?:qty|quantity|units?)\b\s*[:=]?\s*(\d{1,3})\b|(?<!\S)[x\u00d7]\s?(\d{1,3})\b|\b(\d{1,3})\s?(?:units?|x)\b", re.I)
 _OWED = re.compile(r"\b(?:amount (?:you owe|due)|balance due|you owe|your (?:balance|share|responsibility)|patient (?:responsibility|balance|owes)|pay this amount|total due)\b", re.I)
 _TOTAL = re.compile(r"\b(?:total (?:charges?|billed|amount)|total|charges total)\b", re.I)
@@ -46,7 +49,7 @@ def _amounts(line: str) -> list[float]:
 
 def _known(code: str) -> bool:
     today = date.today().isoformat()  # a code can be new this year, or gone since the bill was sent
-    return code in NAMES or any(get_medicare_rate(code, date_of_service=day) or get_opps_rate(code, day) for day in (None, today))
+    return code in NAMES or code in ambulance.NAMES or bool(official_price(code)) or any(get_medicare_rate(code, date_of_service=day) or get_opps_rate(code, day) for day in (None, today))
 
 
 def _code_in(text: str) -> tuple[re.Match | None, str | None]:
@@ -80,7 +83,7 @@ def _charge(line: str, day: str | None) -> dict | None:
     return {
         "date_of_service": date_found[0] if date_found else day,
         "cpt_code": code,
-        "description": words[:200] or NAMES.get(code or "") or f"Code {code}",
+        "description": words[:200] or NAMES.get(code or "") or ambulance.NAMES.get(code or "") or f"Code {code}",
         "quantity": max(1, int(next(g for g in quantity.groups() if g))) if quantity else 1,
         "column": int(column[1]) if column else None,
         "charged_amount": max(amounts),  # the charge is never smaller than the discount, the payment or what's left to pay
@@ -160,8 +163,8 @@ def check(lines: list[dict], zip_code: str = "", amount_owed: float | None = Non
             continue
         items.append({
             "date_of_service": line.get("date") or None, "cpt_code": code, "charged_amount": amount,
-            "description": str(line.get("description") or NAMES.get(code or "") or f"Code {code}")[:200],
-            "quantity": max(1, int(line.get("units") or 1)), "modifiers": [], "confidence": "high",
+            "description": str(line.get("description") or NAMES.get(code or "") or ambulance.NAMES.get(code or "") or f"Code {code}")[:200],
+            "quantity": max(1, int(line.get("units") or 1)), "modifiers": sorted(modifiers_of(line)), "confidence": "high",
         })
     if not items:
         raise NothingToCheck("Send at least one charge with an amount and a billing code or description.")

@@ -147,7 +147,7 @@ register("how-much-does-c-section-cost", {
 <ul>
     <li><strong>Deductible:</strong> You pay the full allowed amount for covered care until you meet your deductible. Check your plan for the amount. For a C-section, you will almost certainly meet it.</li>
     <li><strong>Coinsurance:</strong> After the deductible, you pay a percentage (typically 20%) until you hit your out-of-pocket maximum.</li>
-    <li><strong>Out-of-pocket maximum:</strong> The most you can owe in a plan year. For 2026, the ACA cap is $9,450 individual / $18,900 family. Most employer plans set lower limits ($4,000&ndash;$8,000).</li>
+    <li><strong>Out-of-pocket maximum:</strong> The most you can owe in a plan year. The ACA cap is $10,600 individual / $21,200 family for 2026, and $12,000 / $24,000 for 2027. Most employer plans set lower limits ($4,000&ndash;$8,000).</li>
 </ul>
 
 <div class="key-takeaway">

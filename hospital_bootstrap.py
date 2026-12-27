@@ -250,6 +250,19 @@ def ensure_2027_medicare_rates() -> bool:
     return True
 
 
+def ensure_local_medicare_rates() -> bool:
+    """Load doctor rates by locality and ambulance rates once per version, from files we ship. Without them doctor rates
+    stay national and ambulance prices aren't compared. Returns True if it loaded."""
+    import local_rates
+
+    try:
+        return local_rates.load_once() is not None
+    except Exception as exc:
+        log.exception("Loading the local Medicare rates failed; it will retry on the next deploy")
+        log_refresh(local_rates.VERSION, 0, "error", str(exc)[:200])
+        return False
+
+
 def ensure_current_ncci_edits() -> bool:
     """Load the current quarter's NCCI edit pairs once (cms_loader.NCCI_QUARTER). Without them, unbundling flags use
     old pairs and are marked low-confidence as stale. Recorded in data_refresh_log. Returns True if it loaded."""

@@ -6,13 +6,13 @@ register("nursing-home-billing", {
     "title": "Nursing Home Billing: Common Errors and How to Dispute Them",
     "meta_description": "Nursing homes average $8,929/month. Medicare covers only days 1–100. Learn common billing errors like therapy upcoding and phantom charges, and how to dispute.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "How many days does Medicare cover in a nursing home?",
-            "a": "Medicare Part A covers up to 100 days per benefit period in a skilled nursing facility (SNF) following a qualifying 3-day inpatient hospital stay. Days 1&ndash;20 are fully covered. Days 21&ndash;100 require a daily copay of $204 (2026). Day 101 and beyond are not covered by Medicare Part A at all. After Medicare ends, Medicaid covers long-term nursing home care for patients who qualify financially.",
+            "a": "Medicare Part A covers up to 100 days per benefit period in a skilled nursing facility (SNF) following a qualifying 3-day inpatient hospital stay. Days 1&ndash;20 are fully covered. Days 21&ndash;100 require a daily copay of $217 in 2026 ($222 in 2027). Day 101 and beyond are not covered by Medicare Part A at all. After Medicare ends, Medicaid covers long-term nursing home care for patients who qualify financially.",
         },
         {
             "q": "What is therapy upcoding in nursing home billing?",
@@ -54,11 +54,11 @@ register("nursing-home-billing", {
 
 <table>
     <thead>
-        <tr><th>Days in SNF</th><th>Medicare Coverage (2026)</th><th>Patient Daily Copay</th><th>What You Owe</th></tr>
+        <tr><th>Days in SNF</th><th>Medicare Coverage</th><th>Patient Daily Copay</th><th>What You Owe</th></tr>
     </thead>
     <tbody>
         <tr><td>Days 1&ndash;20</td><td>100% covered</td><td>$0</td><td>Nothing (after qualifying stay)</td></tr>
-        <tr><td>Days 21&ndash;100</td><td>Covered after daily copay</td><td>$204/day</td><td>Up to $16,320 total</td></tr>
+        <tr><td>Days 21&ndash;100</td><td>Covered after daily copay</td><td>$217/day in 2026, $222 in 2027</td><td>Up to $17,360 in 2026, $17,760 in 2027</td></tr>
         <tr><td>Day 101+</td><td>Not covered</td><td>N/A</td><td>Full cost (Medicaid or private pay)</td></tr>
     </tbody>
 </table>
@@ -176,7 +176,7 @@ register("nursing-home-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How many days does Medicare cover in a nursing home?</h3>
-        <p>Medicare Part A covers up to 100 days per benefit period in a skilled nursing facility following a qualifying 3-day inpatient hospital stay. Days 1&ndash;20 are fully covered at no cost. Days 21&ndash;100 require a daily copay of $204 (2026). Day 101+ is not covered by Medicare; Medicaid covers long-term care for qualifying patients.</p>
+        <p>Medicare Part A covers up to 100 days per benefit period in a skilled nursing facility following a qualifying 3-day inpatient hospital stay. Days 1&ndash;20 are fully covered at no cost. Days 21&ndash;100 require a daily copay of $217 in 2026 ($222 in 2027). Day 101+ is not covered by Medicare; Medicaid covers long-term care for qualifying patients.</p>
     </div>
     <div class="faq-item">
         <h3>What is therapy upcoding in nursing home billing?</h3>

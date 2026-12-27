@@ -6,7 +6,7 @@ register("florida-hospital-billing-rights", {
     "title": "Florida Hospital Billing Rights: Wage Garnishment Exemptions",
     "meta_description": "Florida shields many heads of family from wage garnishment for medical debt. Learn the rules, the 3-year hospital debt limit, and how to dispute a bill.",
     "published": "2026-02-22",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -124,7 +124,7 @@ register("florida-hospital-billing-rights", {
 <h3>Observation status misclassification</h3>
 <p>Medicare patients are sometimes placed in &ldquo;observation status&rdquo; (an outpatient designation) instead of being admitted as inpatients, even when they spend multiple nights in the hospital. This matters because:</p>
 <ul>
-    <li>Observation patients owe a <strong>20% Medicare Part B coinsurance</strong> on most charges, rather than the flat Part A inpatient deductible ($1,632 in 2024)</li>
+    <li>Observation patients owe a <strong>20% Medicare Part B coinsurance</strong> on most charges, rather than the flat Part A inpatient deductible ($1,736 in 2026, $1,776 in 2027)</li>
     <li>Observation status means Part A does <strong>not</strong> cover a subsequent skilled nursing facility (SNF) stay &mdash; a potentially catastrophic cost</li>
     <li>Florida hospitals have a financial incentive to classify patients as observation rather than inpatient because of lower Medicare audit risk</li>
 </ul>
@@ -139,7 +139,7 @@ register("florida-hospital-billing-rights", {
     </thead>
     <tbody>
         <tr><td>Daily room charge</td><td>$0 after deductible (days 1&ndash;60)</td><td>20% coinsurance on facility charges</td></tr>
-        <tr><td>Deductible / coinsurance</td><td>$1,632 per benefit period (2024)</td><td>$240/year Part B deductible, then 20%</td></tr>
+        <tr><td>Deductible / coinsurance</td><td>$1,736 in 2026, $1,776 in 2027, per benefit period</td><td>Part B deductible ($283 in 2026, $292 in 2027), then 20%</td></tr>
         <tr><td>Subsequent SNF coverage</td><td>Covered after 3-day inpatient stay</td><td>Not covered &mdash; requires new inpatient admission</td></tr>
         <tr><td>Prescription drugs during stay</td><td>Covered under Part A</td><td>Patient pays retail price (unless Part D applies)</td></tr>
     </tbody>
@@ -154,7 +154,7 @@ register("florida-hospital-billing-rights", {
     <div class="bill-header">Explanation of Benefits &mdash; Sample Hospital &mdash; Date of Service: 01/18/2026</div>
     <div class="line-item">
         <span>DRG 291 &mdash; Heart Failure with Major Complication (Inpatient Day 1) &mdash; Part A</span>
-        <span>Medicare paid: $9,840 &nbsp;|&nbsp; Patient Part A deductible: $1,632.00</span>
+        <span>Medicare paid: $9,840 &nbsp;|&nbsp; Patient Part A deductible: $1,736.00</span>
     </div>
     <div class="line-item">
         <span>99233 &mdash; Subsequent Hospital Care, Attending Physician (Part B)</span>
@@ -174,11 +174,11 @@ register("florida-hospital-billing-rights", {
     </div>
     <div class="line-total">
         <span>TOTAL PATIENT LIABILITY (AS BILLED)</span>
-        <span>$6,712.40</span>
+        <span>$6,816.40</span>
     </div>
     <div class="line-total">
         <span>POTENTIAL LIABILITY IF OBSERVATION CORRECTED AND BALANCE BILL REMOVED</span>
-        <span>$1,672.40</span>
+        <span>$1,776.40</span>
     </div>
 </div>
 

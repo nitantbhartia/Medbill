@@ -6,7 +6,7 @@ register("therapy-cost-per-session", {
     "title": "How Much Does Therapy Cost Per Session? (2026 Prices)",
     "meta_description": "Therapy costs $100–$200/session without insurance, $20–$50 with insurance. See 2026 rates by therapy type, billing codes, and how to find affordable care.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -166,7 +166,7 @@ register("therapy-cost-per-session", {
     <li>Nurse practitioners and physician assistants</li>
 </ul>
 
-<p>Medicare&rsquo;s approved amount for CPT 90837 (60-minute individual therapy) is approximately $114 in 2026. After your $283 Part B deductible (2026), you owe 20%, or roughly $23 per session. If you have a Medicare Supplement (Medigap) plan, it typically covers that 20% coinsurance, making therapy effectively free after the deductible.</p>
+<p>Medicare&rsquo;s approved amount for CPT 90837 (60-minute individual therapy) is approximately $114 in 2026. After your Part B deductible ($283 in 2026, $292 in 2027), you owe 20%, or roughly $23 per session. If you have a Medicare Supplement (Medigap) plan, it typically covers that 20% coinsurance, making therapy effectively free after the deductible.</p>
 
 <p><strong>Medicaid</strong> covers mental health services in all 50 states, though the scope and cost sharing vary significantly by state. Most Medicaid plans cover therapy with $0 to $4 copays. If you are on Medicaid, use your state&rsquo;s Medicaid provider directory to find covered therapists&mdash;not all private therapists accept Medicaid.</p>
 

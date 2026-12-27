@@ -6,7 +6,7 @@ register("questions-before-surgery-cost", {
     "title": "15 Questions to Ask Before Surgery to Avoid Bill Surprises",
     "meta_description": "Questions to ask before surgery about cost: billing codes, who else will bill you, prior authorization, estimates, and what to do if surgery changes.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -81,7 +81,7 @@ register("questions-before-surgery-cost", {
 <p><strong>Why it matters:</strong> Every estimate depends on the codes. A CPT code is the standard billing code for a medical service. The American Medical Association, which maintains the code set, describes CPT as a list of terms and five-digit codes for services and procedures. Estimates start from these codes, so ask for the exact numbers.</p>
 
 <h3>2. &ldquo;Will this be inpatient, hospital outpatient, or at a surgery center?&rdquo;</h3>
-<p><strong>Why it matters:</strong> The setting changes what you pay. Medicare is a clear example. In 2026, Medicare&rsquo;s inpatient (Part A) deductible is $1,736 per benefit period. In a hospital outpatient department, you pay the Part B deductible ($283 in 2026), then usually a copayment for each hospital service plus 20% of the approved amount for the doctor. At an ambulatory surgical center (a stand-alone surgery center), you pay 20% of the approved amount to both the center and the doctors after the Part B deductible. An overnight stay does not automatically make you an inpatient. Private plans set their own rules. See our guide on <a href="/guides/inpatient-vs-outpatient-billing/">inpatient vs. outpatient billing</a>.</p>
+<p><strong>Why it matters:</strong> The setting changes what you pay. Medicare is a clear example. Medicare&rsquo;s inpatient (Part A) deductible is $1,736 per benefit period in 2026 and $1,776 in 2027. In a hospital outpatient department, you pay the Part B deductible ($283 in 2026, $292 in 2027), then usually a copayment for each hospital service plus 20% of the approved amount for the doctor. At an ambulatory surgical center (a stand-alone surgery center), you pay 20% of the approved amount to both the center and the doctors after the Part B deductible. An overnight stay does not automatically make you an inpatient. Private plans set their own rules. See our guide on <a href="/guides/inpatient-vs-outpatient-billing/">inpatient vs. outpatient billing</a>.</p>
 
 <h3>3. &ldquo;Who else will send me a bill, and are they in my network?&rdquo;</h3>
 <p><strong>Why it matters:</strong> Surgery often brings separate bills from anesthesia, pathology (lab review of tissue), radiology, and an assistant surgeon. Get their group names. If you have a job-based or individual plan and the facility is in network, federal rules (45 CFR 149.420) list anesthesiology, pathology, radiology, neonatology, assistant surgeons, hospitalists, intensivists, and lab services as providers that cannot ask you to give up your surprise-billing protections. CMS says you pay in-network cost-sharing for that protected care. For other out-of-network doctors, a written notice and consent form is the only way they can bill more, and it must reach you at least 72 hours before a scheduled visit when you book that far ahead.</p>
@@ -134,7 +134,7 @@ register("questions-before-surgery-cost", {
 <p><strong>Why it matters:</strong> Under the Transparency in Coverage rule (45 CFR 147.211), most health plans must offer an online self-service tool that shows your estimated cost-sharing, the in-network rate, how much you have paid toward your deductible and out-of-pocket limit, and whether the service needs prior authorization. This applies to all covered items and services for plan years starting on or after January 1, 2024. Plans must also mail the information on paper, free, within 2 business days of a request. Grandfathered plans are not covered.</p>
 
 <h3>13. &ldquo;Where am I on my deductible and out-of-pocket maximum?&rdquo;</h3>
-<p><strong>Why it matters:</strong> Your deductible is what you pay before your plan shares costs. Your out-of-pocket maximum is the most you pay for covered in-network care in a plan year. HealthCare.gov lists the 2026 limit as $10,600 for an individual and $21,200 for a family. Your plan&rsquo;s limit may be lower.</p>
+<p><strong>Why it matters:</strong> Your deductible is what you pay before your plan shares costs. Your out-of-pocket maximum is the most you pay for covered in-network care in a plan year. HealthCare.gov lists the limit as $10,600 for an individual and $21,200 for a family in 2026, and $12,000 and $24,000 in 2027. Your plan&rsquo;s limit may be lower.</p>
 <p><strong>Example:</strong> Your deductible is $3,000 and you have paid $1,200 so far. Your plan pays after that with 20% coinsurance. The insurer&rsquo;s allowed amount for the surgery is $8,000. You pay the remaining $1,800 of deductible, then 20% of the other $6,200, which is $1,240. Total: $3,040, as long as you have not reached your out-of-pocket maximum. See <a href="/guides/copay-vs-coinsurance-vs-deductible/">copay vs. coinsurance vs. deductible</a>.</p>
 
 <h3>14. &ldquo;Is prior authorization approved, and for exactly what?&rdquo;</h3>

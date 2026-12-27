@@ -60,10 +60,10 @@ register("medical-expenses-tax-deduction", {
     <li><strong>Deduct</strong> only the amount that exceeds that 7.5% threshold.</li>
 </ul>
 
-<p>This means the deduction only helps if your unreimbursed medical expenses are <em>substantial</em> relative to your income. It also only helps if your total itemized deductions (medical + state/local taxes + mortgage interest + charitable contributions) exceed the standard deduction ($15,700 single / $31,400 married filing jointly in 2026).</p>
+<p>This means the deduction only helps if your unreimbursed medical expenses are <em>substantial</em> relative to your income. It also only helps if your total itemized deductions (medical + state/local taxes + mortgage interest + charitable contributions) exceed the standard deduction ($16,100 single / $32,200 married filing jointly in 2026; $16,600 / $33,200 in 2027).</p>
 
 <div class="key-takeaway">
-    <strong>The 7.5% threshold is not permanent.</strong> Congress has historically debated raising it to 10%. The 7.5% threshold is currently set through 2026 under the Consolidated Appropriations Act. If it reverts to 10%, fewer taxpayers will benefit. Claim eligible expenses while the lower threshold applies.
+    <strong>The 7.5% threshold has no end date.</strong> <a href="https://www.law.cornell.edu/uscode/text/26/213" target="_blank" rel="noopener">Federal law</a> sets it at 7.5% of AGI for tax years after 2020. It was 10% in some earlier years.
 </div>
 
 <h2 id="what-qualifies">2. What qualifies as a deductible medical expense</h2>
@@ -82,7 +82,7 @@ register("medical-expenses-tax-deduction", {
         <tr><td>Mental health</td><td>Therapy, psychiatry, inpatient mental health treatment, substance abuse treatment</td></tr>
         <tr><td>Insurance premiums</td><td>After-tax premiums for health, dental, vision, Medicare Part B/D, Medigap, COBRA, long-term care (age-based limits)</td></tr>
         <tr><td>Medical equipment</td><td>Wheelchairs, hearing aids, crutches, blood sugar monitors, CPAP machines, prosthetics</td></tr>
-        <tr><td>Transportation</td><td>Mileage to/from medical appointments (22&cent; per mile in 2026), parking fees, tolls, ambulance costs, bus/train fare</td></tr>
+        <tr><td>Transportation</td><td>Mileage to/from medical appointments (for 2026, 20.5&cent; per mile through June 30 and 23.5&cent; from July 1), parking fees, tolls, ambulance costs, bus/train fare</td></tr>
         <tr><td>Home modifications</td><td>Ramps, widened doorways, grab bars, and other modifications for medical necessity (deductible to the extent they exceed any increase in home value)</td></tr>
         <tr><td>Long-term care</td><td>Nursing home expenses if the primary reason for residence is medical care; in-home nursing care</td></tr>
         <tr><td>Other</td><td>Fertility treatments (IVF, egg freezing if medically necessary), childbirth classes, lead paint removal, special education for learning disabilities</td></tr>
@@ -130,13 +130,13 @@ register("medical-expenses-tax-deduction", {
         <li>After-tax health insurance premiums: $3,600</li>
         <li>Prescription medications: $1,400</li>
         <li>Physical therapy co-pays: $960</li>
-        <li>Medical mileage (800 miles &times; $0.22): $176</li>
+        <li>Medical mileage (800 miles in spring 2026 &times; $0.205): $164</li>
         <li>New eyeglasses for two family members: $640</li>
     </ul>
-    <p><strong>Total qualifying expenses:</strong> $16,776</p>
+    <p><strong>Total qualifying expenses:</strong> $16,764</p>
     <p><strong>7.5% of AGI:</strong> $90,000 &times; 0.075 = $6,750</p>
-    <p><strong>Deductible amount:</strong> $16,776 &minus; $6,750 = <strong>$10,026</strong></p>
-    <p>At a 22% marginal tax rate, this $10,026 deduction is worth up to <strong>$2,206</strong> in federal taxes. The real saving is smaller unless the family would already itemize without it.</p>
+    <p><strong>Deductible amount:</strong> $16,764 &minus; $6,750 = <strong>$10,014</strong></p>
+    <p>At a 22% marginal tax rate, this $10,014 deduction is worth up to <strong>$2,203</strong> in federal taxes. The real saving is smaller unless the family would already itemize without it.</p>
 </div>
 
 <h3>Step-by-step instructions</h3>
@@ -168,7 +168,7 @@ register("medical-expenses-tax-deduction", {
 <ul>
     <li>Marketplace (ACA) premiums, minus any premium tax credit received</li>
     <li>COBRA continuation premiums</li>
-    <li>Medicare Part B ($202.90/month in 2026) and Part D premiums</li>
+    <li>Medicare Part B ($202.90/month in 2026, $209.40 in 2027) and Part D premiums</li>
     <li>Medigap/Medicare Supplement premiums</li>
     <li>Dental and vision insurance premiums (if paid after-tax)</li>
 </ul>
@@ -177,18 +177,18 @@ register("medical-expenses-tax-deduction", {
 
 <h3>Long-term care insurance</h3>
 
-<p>Long-term care insurance premiums are deductible up to age-based limits set by the IRS each year. For 2026, the limits are approximately:</p>
+<p>Long-term care insurance premiums are deductible up to age-based limits set by the IRS each year. The limits are:</p>
 
 <table>
     <thead>
-        <tr><th>Age at End of Tax Year</th><th>Maximum Deductible Premium</th></tr>
+        <tr><th>Age at End of Tax Year</th><th>2026 Maximum</th><th>2027 Maximum</th></tr>
     </thead>
     <tbody>
-        <tr><td>40 or under</td><td>$480</td></tr>
-        <tr><td>41&ndash;50</td><td>$900</td></tr>
-        <tr><td>51&ndash;60</td><td>$1,790</td></tr>
-        <tr><td>61&ndash;70</td><td>$4,770</td></tr>
-        <tr><td>71 or older</td><td>$5,960</td></tr>
+        <tr><td>40 or under</td><td>$500</td><td>$500</td></tr>
+        <tr><td>41&ndash;50</td><td>$930</td><td>$945</td></tr>
+        <tr><td>51&ndash;60</td><td>$1,860</td><td>$1,890</td></tr>
+        <tr><td>61&ndash;70</td><td>$4,960</td><td>$5,030</td></tr>
+        <tr><td>71 or older</td><td>$6,200</td><td>$6,290</td></tr>
     </tbody>
 </table>
 

@@ -73,7 +73,7 @@ register("hip-replacement-cost", {
         <tr><td>Implant device (hip system)</td><td>$4,000&ndash;$10,000</td><td>Bundled in DRG 470 (not separate)</td></tr>
         <tr><td>Inpatient hospital stay (1&ndash;3 days)</td><td>$3,000&ndash;$8,000/day</td><td>Part A: $0 days 1&ndash;60 after deductible</td></tr>
         <tr><td>Physical therapy (inpatient rehab)</td><td>$2,000&ndash;$6,000</td><td>Part A (if SNF) or Part B (outpatient PT)</td></tr>
-        <tr><td>Post-acute skilled nursing facility (if needed)</td><td>$500&ndash;$900/day</td><td>Part A: $0 days 1&ndash;20; $194.50/day days 21&ndash;100</td></tr>
+        <tr><td>Post-acute skilled nursing facility (if needed)</td><td>$500&ndash;$900/day</td><td>Part A: $0 days 1&ndash;20; $217/day in 2026 ($222 in 2027) days 21&ndash;100</td></tr>
         <tr><td>Radiology (X-rays pre/post-op)</td><td>$200&ndash;$800</td><td>Part B: 80% after deductible</td></tr>
     </tbody>
 </table>
@@ -93,7 +93,7 @@ register("hip-replacement-cost", {
 
 <p>The DRG payment is <strong>all-inclusive for the facility</strong>&mdash;it covers the operating room, the implant device, nursing care, standard medications, and most ancillary services during the hospitalization. The hospital cannot bill Medicare separately for the hip implant as though it were an additional item on top of the DRG. If your itemized bill shows a separate implant charge alongside a DRG code on a Medicare claim, that is a potential billing error.</p>
 
-<p>The surgeon and anesthesiologist bill separately under Medicare Part B, as the DRG only covers the facility. Your Part A deductible ($1,736 in 2026, $1,776 in 2027) covers the first 60 days of inpatient care with no daily coinsurance. After day 60, coinsurance of $434/day applies through day 90.</p>
+<p>The surgeon and anesthesiologist bill separately under Medicare Part B, as the DRG only covers the facility. Your Part A deductible ($1,736 in 2026, $1,776 in 2027) covers the first 60 days of inpatient care with no daily coinsurance. After day 60, coinsurance of $434/day in 2026 ($444 in 2027) applies through day 90.</p>
 
 <h2 id="implant-types">3. Implant types and cost: titanium, ceramic, and metal</h2>
 

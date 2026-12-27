@@ -6,7 +6,7 @@ register("leaving-hospital-against-medical-advice-bill", {
     "title": "Leaving Against Medical Advice: Will Insurance Pay?",
     "meta_description": "Leaving the hospital against medical advice does not by itself void your insurance. What research found, what can change, and how to check the bill.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -120,11 +120,11 @@ register("leaving-hospital-against-medical-advice-bill", {
 <p>Patients who leave AMA are more likely to be readmitted within 30 days, according to studies cited in the Schaefer paper. A second admission is a new set of charges.</p>
 
 <ul>
-    <li><strong>Original Medicare:</strong> Part A uses a &ldquo;benefit period.&rdquo; Under federal rules, a benefit period ends only after you have gone at least 60 days in a row without being an inpatient in a hospital or skilled nursing facility. You pay the Part A deductible ($1,736 in 2026) once per benefit period. So if you are readmitted within 60 days, you are usually still in the same benefit period and would not owe a second deductible.</li>
+    <li><strong>Original Medicare:</strong> Part A uses a &ldquo;benefit period.&rdquo; Under federal rules, a benefit period ends only after you have gone at least 60 days in a row without being an inpatient in a hospital or skilled nursing facility. You pay the Part A deductible ($1,736 in 2026, $1,776 in 2027) once per benefit period. So if you are readmitted within 60 days, you are usually still in the same benefit period and would not owe a second deductible.</li>
     <li><strong>Private plans and Medicare Advantage:</strong> rules vary. Some plans charge a copay for each admission. Check your plan&rsquo;s summary of benefits or call member services.</li>
 </ul>
 
-<p><em>Example:</em> You have Original Medicare. You pay the $1,736 Part A deductible for a hospital stay, leave AMA, and are readmitted 20 days later. Because fewer than 60 days have passed, you are in the same benefit period, so you would not owe another $1,736 deductible for the second stay. Other costs, like doctor bills under Part B, are separate.</p>
+<p><em>Example:</em> You have Original Medicare. In 2026 you pay the $1,736 Part A deductible for a hospital stay, leave AMA, and are readmitted 20 days later. Because fewer than 60 days have passed, you are in the same benefit period, so you would not owe another $1,736 deductible for the second stay. Other costs, like doctor bills under Part B, are separate.</p>
 
 <h3>Care you didn&rsquo;t receive</h3>
 

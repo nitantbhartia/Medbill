@@ -19,8 +19,8 @@ register("hmo-ppo-epo-hdhp-plan-types", {
             "a": "An EPO (Exclusive Provider Organization) is like an HMO in that it only covers in-network care (except emergencies), but unlike an HMO you do not need referrals to see specialists. EPOs typically have lower premiums than PPOs but no out-of-network coverage.",
         },
         {
-            "q": "What qualifies as an HDHP in 2026?",
-            "a": "A High-Deductible Health Plan (HDHP) in 2026 must have a deductible of at least $1,650 for an individual or $3,300 for a family. HDHPs can be any network type (HMO, PPO, or EPO) as long as they meet the deductible threshold. Qualifying HDHPs allow you to open and contribute to a Health Savings Account (HSA).",
+            "q": "What qualifies as an HDHP in 2026 and 2027?",
+            "a": "A High-Deductible Health Plan (HDHP) in 2026 must have a deductible of at least $1,700 for an individual or $3,400 for a family. For 2027 it is $1,750 or $3,500. HDHPs can be any network type (HMO, PPO, or EPO) as long as they meet the deductible threshold. Qualifying HDHPs allow you to open and contribute to a Health Savings Account (HSA).",
         },
         {
             "q": "Can I see a specialist without a referral on an HMO?",
@@ -97,7 +97,7 @@ register("hmo-ppo-epo-hdhp-plan-types", {
 </table>
 
 <div class="key-takeaway">
-    <strong>HDHP is a cost structure, not a network type.</strong> An HDHP can be an HMO, PPO, or EPO. The &ldquo;high-deductible&rdquo; designation refers only to the deductible threshold ($1,650+ individual in 2026) that qualifies you for an HSA. Always check what network type your HDHP uses.
+    <strong>HDHP is a cost structure, not a network type.</strong> An HDHP can be an HMO, PPO, or EPO. The &ldquo;high-deductible&rdquo; designation refers only to the deductible threshold ($1,700+ individual in 2026, $1,750+ in 2027) that qualifies you for an HSA. Always check what network type your HDHP uses.
 </div>
 
 <h2 id="hmo">2. HMO: lowest cost, most restrictions</h2>
@@ -144,19 +144,21 @@ register("hmo-ppo-epo-hdhp-plan-types", {
 
 <h2 id="hdhp">5. HDHP: low premium, pairs with HSA</h2>
 
-<p>A High-Deductible Health Plan (HDHP) is defined by its deductible, not its network structure. To qualify as an HDHP in 2026, the plan must have:</p>
+<p>A High-Deductible Health Plan (HDHP) is defined by its deductible, not its network structure. To qualify as an HDHP, the plan must have:</p>
 
 <table>
     <thead>
-        <tr><th>Coverage</th><th>Minimum Deductible (2026)</th><th>Maximum OOP (2026)</th><th>HSA Contribution Limit (2026)</th></tr>
+        <tr><th>Coverage</th><th>Minimum Deductible</th><th>Maximum OOP</th><th>HSA Contribution Limit</th></tr>
     </thead>
     <tbody>
-        <tr><td>Individual</td><td>$1,650</td><td>$8,300</td><td>$4,300</td></tr>
-        <tr><td>Family</td><td>$3,300</td><td>$16,600</td><td>$8,550</td></tr>
+        <tr><td>Individual, 2026</td><td>$1,700</td><td>$8,500</td><td>$4,400</td></tr>
+        <tr><td>Family, 2026</td><td>$3,400</td><td>$17,000</td><td>$8,750</td></tr>
+        <tr><td>Individual, 2027</td><td>$1,750</td><td>$8,700</td><td>$4,500</td></tr>
+        <tr><td>Family, 2027</td><td>$3,500</td><td>$17,400</td><td>$9,000</td></tr>
     </tbody>
 </table>
 
-<p>The key benefit: HDHPs pair with a <strong>Health Savings Account (HSA)</strong>. HSA contributions are pre-tax, grow tax-free, and are withdrawn tax-free for qualified medical expenses. For a person in the 22% federal tax bracket, the tax benefit alone on a $4,300 HSA contribution saves $946 per year.</p>
+<p>The key benefit: HDHPs pair with a <strong>Health Savings Account (HSA)</strong>. HSA contributions are pre-tax, grow tax-free, and are withdrawn tax-free for qualified medical expenses. For a person in the 22% federal tax bracket, the tax benefit alone on a $4,400 HSA contribution (the 2026 limit) saves $968 per year.</p>
 
 <div class="bill-example">
     <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
@@ -236,8 +238,8 @@ register("hmo-ppo-epo-hdhp-plan-types", {
     </div>
 
     <div class="faq-item">
-        <h3>What qualifies as an HDHP in 2026?</h3>
-        <p>A plan with a deductible of at least $1,650 for individuals or $3,300 for families in 2026. HDHPs can be any network type. Meeting the HDHP threshold qualifies you to open a Health Savings Account (HSA).</p>
+        <h3>What qualifies as an HDHP in 2026 and 2027?</h3>
+        <p>A plan with a deductible of at least $1,700 for individuals or $3,400 for families in 2026, and $1,750 or $3,500 in 2027. HDHPs can be any network type. Meeting the HDHP threshold qualifies you to open a Health Savings Account (HSA).</p>
     </div>
 
     <div class="faq-item">
