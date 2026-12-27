@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{% endblock %}
+
+{% block content %}
+{% set letter = free_page("/charity-care/apply") %}
+{% if "?" in letter %}{% set letter = letter ~ "&hospital_name=" ~ (h.name | urlencode) %}{% endif %}
+{% set phone = links.phone or h.phone %}
+{% set form_url = links.application_form_url %}
+<div class="bk-wrap" style="max-width: 860px; padding-top: 32px; padding-bottom: 88px">
+    <p class="bk-crumbs"><a href="/free-care/">Free hospital care</a> / {{ h.city }}, {{ h.state }}</p>
+    <h1 style="margin: 16px 0 0; font-size: clamp(30px, 5vw, 46px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800">Free or discounted care at {{ h.name }}</h1>
+    {% if closed_on %}
+    <p class="bk-lede" style="margin-top: 14px">This hospital closed on {{ closed_on.strftime("%B %-d, %Y") }}. Call the number on your bill. <a href="/guides/hospital-closed-who-do-i-pay/">Who to pay when a hospital closes</a>.</p>
+    {% else %}
+    <section aria-label="Income limits" style="margin-top: 20px">{% include "_free_care_check.html" %}</section>
+
+    <h2 class="bk-h2" style="margin-top: 48px">How to apply</h2>
+    <ul class="bk-rows">
+        <li>
+            <div style="flex: 1 1 320px; min-width: 0"><div class="bk-row-title">1. Get the application</div>
+                <div class="bk-row-sub">{% if form_url %}Free from the hospital. If the page has moved, call and ask for it.{% else %}Call and say: &ldquo;Please send me your financial assistance policy and application.&rdquo;{% endif %}
+                {% if links.policy_url and links.policy_url != form_url %}<a href="{{ links.policy_url }}" target="_blank" rel="nofollow noopener">Read the policy</a>.{% endif %}</div></div>
+            {% if form_url %}<a href="{{ form_url }}" class="bk-btn-outline bk-btn-sm" target="_blank" rel="nofollow noopener">{{ "Open the hospital&rsquo;s page"|safe if form_url == links.policy_url else "Open the application page" }}</a>
+            {% elif phone %}<a href="tel:+1{{ phone | select('in', '0123456789') | join }}" class="bk-btn-outline bk-btn-sm">Call {{ phone }}</a>
+            {% else %}<span class="bk-muted" style="font-size: 15px">The number is on your bill.</span>{% endif %}
+        </li>
+        <li>
+            <div style="flex: 1 1 320px; min-width: 0"><div class="bk-row-title">2. Send it with proof of income</div>
+                <div class="bk-row-sub">Pay stubs or a tax return usually do. Keep a copy. No form yet? Send a letter asking to apply.</div></div>
+            <a href="{{ letter }}" class="bk-btn-outline bk-btn-sm">Write the letter</a>
+        </li>
+        <li>
+            <div style="flex: 1 1 320px; min-width: 0"><div class="bk-row-title">3. Don&rsquo;t wait</div>
+                <div class="bk-row-sub">{% if free_care.filing or free_care.kind == "nonprofit" %}Under <a href="{{ application_period_link }}" target="_blank" rel="noopener">federal rules</a>, a tax-exempt nonprofit hospital must take applications for at least 240 days after the first bill it sends once you&rsquo;re home. {% else %}Each hospital sets its own deadline. {% endif %}You can ask even if you have insurance or the bill is late.</div></div>
+        </li>
+    </ul>
+    {% endif %}
+    <p style="margin-top: 28px; font-size: 16px"><a href="/hospitals/{{ h.state_slug }}/{{ h.city_slug }}/{{ h.slug }}/">Prices and billing contacts for {{ h.name }}</a></p>
+</div>
+{% endblock %}

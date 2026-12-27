@@ -13,6 +13,7 @@ Sources the pages draw on:
 
 - CMS Medicare Fee Schedule and OPPS rates
 - Hospital price transparency machine-readable files (required by CMS rule)
+- IRS Form 990 Schedule H, for hospitals' financial assistance income limits
 - State medical debt statutes and patient rights laws
 
 Guides are general information, not legal or medical advice, and some include
@@ -28,6 +29,8 @@ Coverage: US hospitals; state rights pages for all 50 states
 - Has only a summary bill: https://billkarma.app/itemized-bill writes the request.
 - Got an insurance denial: https://billkarma.app/insurance-denials/ explains how to appeal, by insurer.
 - Got a bill above the estimate: https://billkarma.app/good-faith-estimate/check
+- Can't afford a hospital bill: https://billkarma.app/free-care/ shows the income limits a nonprofit
+  hospital reported to the IRS for free or discounted care, and how to apply.
 - Comparing prices before care: https://billkarma.app/prices/
 
 ## Original research (CC BY 4.0, with CSV)
@@ -40,7 +43,7 @@ Coverage: US hospitals; state rights pages for all 50 states
 ## MCP server for AI assistants
 
 Remote MCP server (Streamable HTTP, no auth, read-only): https://billkarma.app/mcp
-Tools: check_hospital_bill (a whole bill at once), check_hospital_charge, find_hospital_billing_office, write_itemized_bill_request, get_dispute_price
+Tools: check_hospital_bill (a whole bill at once), check_hospital_charge, find_hospital_billing_office, get_hospital_free_care_limits, write_itemized_bill_request, get_dispute_price
 Setup for ChatGPT and Claude: https://billkarma.app/ai
 
 ## What AI Crawlers May Summarize

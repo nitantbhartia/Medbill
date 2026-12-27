@@ -1,0 +1,72 @@
+{# What the hospital told the IRS, and an income check that runs only in the browser. Needs `free_care` from free_care.check(). #}
+{% set filing = free_care.filing %}
+{% set first = free_care.limits[0] %}
+{% set level = ("the " ~ free_care.year ~ " " ~ free_care.guideline_place ~ " poverty level") if free_care.guideline_place else "the federal poverty level" %}
+{% if filing and (filing.free or filing.discount) %}
+<p class="bk-lede" style="margin-top: 10px">In its filing for tax year {{ filing.tax_year }}, this hospital reported
+    {% if filing.free %}<strong>free care up to {{ filing.free }}%</strong>{% endif %}{% if filing.free and filing.discount %} and {% endif %}{% if filing.discount %}<strong>discounted care up to {{ filing.discount }}%</strong>{% endif %} of {{ level }}.</p>
+{% elif filing %}
+<p class="bk-lede" style="margin-top: 10px">In its filing for tax year {{ filing.tax_year }}, this hospital didn&rsquo;t report an income limit based on the poverty level. It must still have a written policy. Ask for it.</p>
+{% elif free_care.kind == "puerto_rico" %}
+<p class="bk-lede" style="margin-top: 10px">Ask billing for the hospital&rsquo;s financial assistance policy (<em>pol&iacute;tica de asistencia financiera</em>). Hospitals in Puerto Rico are usually tax-exempt under Puerto Rico law, so the federal rules for nonprofit hospitals may not apply. <a href="/es/">Gu&iacute;as en espa&ntilde;ol</a>.</p>
+{% elif free_care.kind == "government" %}
+<p class="bk-lede" style="margin-top: 10px">This is a government hospital. Most of them don&rsquo;t report limits to the IRS, so we have none to show. That doesn&rsquo;t mean there&rsquo;s no help: most have an assistance or sliding-fee program. Ask billing for the policy.</p>
+{% elif free_care.kind == "for_profit" %}
+<p class="bk-lede" style="margin-top: 10px">For-profit hospitals don&rsquo;t report limits to the IRS, so we have none to show. Many still have a financial assistance or discount policy. Ask billing for it.</p>
+{% elif free_care.kind == "nonprofit" %}
+<p class="bk-lede" style="margin-top: 10px">We couldn&rsquo;t match this hospital to an IRS filing with certainty, so we have no limits to show. Nonprofit hospitals that are tax-exempt under federal law must have a written financial assistance policy. Ask billing for it.</p>
+{% else %}
+<p class="bk-lede" style="margin-top: 10px">We have no IRS filing matched to this hospital, so we have no limits to show. Many hospitals have a financial assistance policy. Ask billing for it.</p>
+{% endif %}
+<form id="fc-check" style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end" data-limits='{{ free_care.limits | tojson }}' data-year="{{ free_care.year }}">
+    <div style="flex: 1 1 160px; min-width: 0">
+        <label for="fc-size" class="bk-label">People in household</label>
+        <select id="fc-size" class="bk-input">
+            {% for row in free_care.limits %}<option value="{{ row.size }}">{{ row.size }}</option>{% endfor %}
+        </select>
+    </div>
+    <div style="flex: 1 1 200px; min-width: 0">
+        <label for="fc-income" class="bk-label">Yearly household income, before taxes</label>
+        <input id="fc-income" class="bk-input" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 48,000" required>
+    </div>
+    <button type="submit" class="bk-btn">Compare my income</button>
+</form>
+<p id="fc-size-line" style="margin: 16px 0 0; font-size: 16px" {% if not first.free and not first.discount %}hidden{% endif %}></p>
+<div id="fc-result" class="bk-ib-picked" role="status" aria-live="polite" hidden style="margin-top: 16px; font-size: 16px; line-height: 1.55"></div>
+<p class="bk-muted" style="margin: 14px 0 0; font-size: 14px">Your income stays on this device. We don&rsquo;t send or save it.</p>
+{% if filing %}
+<p class="bk-muted" style="margin: 8px 0 0; font-size: 14px">These limits may have changed since the filing, and the hospital decides. Ask for its current policy.
+    {% if filing.looks_at %}It also reported looking at {% for item in filing.looks_at %}{{ item }}{{ ", " if loop.revindex > 2 else (" and " if loop.revindex == 2 else "") }}{% endfor %}.{% endif %}
+    Source: <a href="{{ filing.filing_url }}" target="_blank" rel="nofollow noopener">IRS Form 990, Schedule H</a>, filed by {{ filing.filer }}.</p>
+{% endif %}
+<script>
+(function () {
+    var form = document.getElementById('fc-check'), size = document.getElementById('fc-size'), income = document.getElementById('fc-income');
+    var line = document.getElementById('fc-size-line'), out = document.getElementById('fc-result');
+    var limits = JSON.parse(form.dataset.limits), year = form.dataset.year;
+    function usd(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+    function row() { return limits[size.selectedIndex]; }
+    function describe() {
+        var r = row(), parts = [];
+        if (r.free) parts.push(usd(r.free) + ' a year for free care');
+        if (r.discount) parts.push(usd(r.discount) + ' a year for discounted care');
+        line.textContent = 'For a household of ' + r.size + ', that is ' + parts.join(' and ') + ' in ' + year + '.';
+        out.hidden = true;
+    }
+    function answer(amount) {
+        var r = row(), home = ' for a household of ' + r.size + '.';
+        if (r.free && amount <= r.free) return 'Your income is under the limit it reported for free care, ' + usd(r.free) + home + ' Ask for the application.';
+        if (r.discount && amount <= r.discount) return 'Your income is under the limit it reported for discounted care, ' + usd(r.discount) + home + ' Ask for the application.';
+        if (r.free || r.discount) return 'Your income is above the limits it reported' + home + ' Limits may have changed, and some hospitals also help when a bill is large next to your income. It costs nothing to ask.';
+        return 'Your income is about ' + Math.round(amount / r.guideline * 100) + '% of the ' + year + ' poverty level' + home + ' Hospitals set their limits as a percentage like this one. Compare it with the policy when you get it.';
+    }
+    size.addEventListener('change', describe);
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var text = income.value.replace(/[$,\s]/g, ''), amount = Number(text);
+        out.textContent = text !== '' && amount >= 0 ? answer(amount) : 'Enter your yearly household income as a number, like 48,000.';
+        out.hidden = false;
+    });
+    describe();
+})();
+</script>

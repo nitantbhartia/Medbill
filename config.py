@@ -463,6 +463,7 @@ FPL_EACH_ADDITIONAL_PERSON = 5680
 FPL_BY_STATE = {"AK": (19950, 7100), "HI": (18360, 6530)}
 FPL_STATE_ZIP_PREFIXES = {"995": "AK", "996": "AK", "997": "AK", "998": "AK", "999": "AK", "967": "HI", "968": "HI"}
 MAX_FPL_PERCENT = 5000
+FREE_CARE_HOUSEHOLD_SIZES = 10  # household sizes offered on the free-care pages
 
 # The Medicare year used for charges with no date, for hospital price comparisons and on pages. A dated charge uses its own
 # year (validators.pricing). 2027 rates are loaded beside 2026 (cms_loader.RAW_CMS_URLS_2027); move these to 2027 only

@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% import "_macros.html" as seo with context %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Free hospital care", "/free-care/")]) }}
+{% endblock %}
+
+{% block content %}
+<section class="bk-hero">
+    <div class="bk-wrap">
+        <h1>Could your hospital bill be <span class="bk-mark">cut or erased?</span></h1>
+        <p class="bk-lede">Nonprofit hospitals must have a written policy for free or discounted care, and report its income limits to the IRS. Find your hospital to see what it reported and how to apply. Having insurance doesn&rsquo;t rule you out.</p>
+        <form action="/free-care/" method="get" role="search" style="margin-top: 24px; max-width: 640px">
+            <label for="fc-q" class="bk-label">Hospital name or city</label>
+            <div class="bk-search">
+                <input id="fc-q" name="q" class="bk-input" type="search" autocomplete="off" value="{{ query }}" placeholder="e.g. Cleveland Clinic" minlength="2" required>
+                <button type="submit" class="bk-btn">Find my hospital</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px; max-width: 860px">
+    {% if query %}
+    <h2 class="bk-h2">{% if hospitals %}Pick your hospital{% else %}No hospital found for &ldquo;{{ query }}&rdquo;{% endif %}</h2>
+    {% if hospitals %}
+    <ul class="bk-rows">
+        {% for h in hospitals %}
+        <li><div style="min-width: 0"><a class="bk-row-title" href="/free-care/{{ h.state_slug }}/{{ h.city_slug }}/{{ h.slug }}/">{{ h.name }}</a><div class="bk-row-sub">{{ h.city }}, {{ h.state }}</div></div></li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p class="bk-lede">Try fewer words, or the city. If it isn&rsquo;t listed, call the billing number on your bill and ask for the financial assistance policy and application.</p>
+    {% endif %}
+    {% else %}
+    <h2 class="bk-h2">How it works</h2>
+    <ol style="margin: 16px 0 0; padding-left: 22px; list-style: decimal; font-size: 17px; line-height: 1.6">
+        <li><strong>Find your hospital.</strong> {% if covered %}We have reported limits or policy details for {{ "{:,}".format(covered) }} hospitals.{% endif %}</li>
+        <li><strong>Compare your income.</strong> It stays on your device.</li>
+        <li><strong>Apply.</strong> The hospital decides. You can apply even if you have insurance or the bill is already late.</li>
+    </ol>
+    <h2 class="bk-h2" style="margin-top: 40px">Where the limits come from</h2>
+    <p style="margin-top: 10px; font-size: 17px; line-height: 1.6">Nonprofit hospitals report them each year on IRS Form 990, Schedule H. We use each one&rsquo;s newest filing and show its tax year. The filings run a year or more behind, so ask for the current policy. Government and for-profit hospitals mostly don&rsquo;t file this form. Many of them still offer help.</p>
+    <p style="margin-top: 12px; font-size: 17px"><a href="/guides/hospital-financial-assistance-charity-care/">How financial assistance works</a></p>
+    {% endif %}
+</div>
+{% endblock %}
