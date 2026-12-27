@@ -21,7 +21,7 @@
 
 <div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
     <h2 class="bk-h2">Typical prices in {{ s.name }}</h2>
-    <p class="bk-muted" style="max-width: 72ch">The middle price at {{ s.name }} hospitals that post a list price, a cash price and insurer rates. Pick a service to compare hospitals near you.</p>
+    <p class="bk-muted" style="margin: 8px 0 0; max-width: 72ch">The middle price at {{ s.name }} hospitals that post a list price, a cash price and insurer rates. Pick a service to compare hospitals near you.</p>
     <div class="bk-table-box">
         <table class="bk-table">
             <thead><tr><th scope="col">Service</th><th scope="col" class="bk-num">Cash, {{ s.name }}</th><th scope="col" class="bk-num">Cash, US</th><th scope="col" class="bk-num">List price</th><th scope="col" class="bk-num bk-phone-hide">Highest insurer</th><th scope="col" class="bk-num bk-phone-hide">Hospitals</th></tr></thead>
@@ -32,10 +32,10 @@
             </tbody>
         </table>
     </div>
-    <p style="max-width: 72ch">Across the country, cash was lower than at least one insurer&rsquo;s rate in {{ pct(n.below_highest) }} of comparisons. The typical {{ s.name }} cash discount is {{ pct(s.discount) }} off the list price, and {{ pct(n.discount) }} nationally.</p>
+    <p style="margin-top: 16px; max-width: 72ch">Across the country, cash was lower than at least one insurer&rsquo;s rate in {{ pct(n.below_highest) }} of comparisons. The typical {{ s.name }} cash discount is {{ pct(s.discount) }} off the list price, and {{ pct(n.discount) }} nationally.</p>
 
     <h2 class="bk-h2" style="margin-top: 48px">Before you choose cash</h2>
-    <p style="max-width: 72ch">Ask the hospital for its cash price and your plan&rsquo;s rate for the billing code. A cash payment may not count toward your deductible, and doctors often bill separately. <a href="{{ report_path }}#method">How we compared prices, and the limits</a>.</p>
+    <p style="margin-top: 8px; max-width: 72ch">Ask the hospital for its cash price and your plan&rsquo;s rate for the billing code. A cash payment may not count toward your deductible, and doctors often bill separately. <a href="{{ report_path }}#method">How we compared prices, and the limits</a>.</p>
 
     <section class="bk-cta-band" style="margin-top: 48px">
         <div><h2>Already have a bill?</h2><p>See which charges are worth asking about. Free, no account.</p></div>

@@ -50,11 +50,11 @@
     </ol>
 
     <h2 class="bk-h2" style="margin-top: 56px">What this means for your bill</h2>
-    <p style="max-width: 72ch">Ask the billing office two questions before you pay: &ldquo;What is your cash price for this?&rdquo; and &ldquo;What is my plan&rsquo;s rate?&rdquo; If you pay cash instead of using your plan, the payment may not count toward your deductible, and the hospital may not let you switch after it has billed your insurer.</p>
+    <p style="margin-top: 8px; max-width: 72ch">Ask the billing office two questions before you pay: &ldquo;What is your cash price for this?&rdquo; and &ldquo;What is my plan&rsquo;s rate?&rdquo; If you pay cash instead of using your plan, the payment may not count toward your deductible, and the hospital may not let you switch after it has billed your insurer.</p>
     <p><a href="/scan?utm_source=cash_report" class="bk-btn" data-cta="cash-report-scan">Check your hospital bill free</a></p>
 
     <h2 class="bk-h2" style="margin-top: 56px" id="services">Cash and insurer prices by service</h2>
-    <p class="bk-muted" style="max-width: 72ch">Middle price at the hospitals that post all of them. {{ r.services | length }} services with at least {{ config.CASH_REPORT_MIN_HOSPITALS_PER_SERVICE }} such hospitals. Select a heading to sort. <a href="{{ csv_files.services }}" download>Download this table (CSV)</a></p>
+    <p class="bk-muted" style="margin: 8px 0 0; max-width: 72ch">Middle price at the hospitals that post all of them. {{ r.services | length }} services with at least {{ config.CASH_REPORT_MIN_HOSPITALS_PER_SERVICE }} such hospitals. Select a heading to sort. <a href="{{ csv_files.services }}" download>Download this table (CSV)</a></p>
     <label for="service-filter" style="display: block; margin-top: 14px; font-size: 14px; font-weight: 600">Find a service or code</label>
     <input id="service-filter" class="bk-input" type="search" placeholder="e.g. MRI or 99284" style="max-width: 320px; margin-top: 6px" autocomplete="off">
     <div class="bk-table-box" style="max-height: 620px; overflow: auto">
@@ -72,7 +72,7 @@
     </div>
 
     <h2 class="bk-h2" style="margin-top: 56px" id="states">By state</h2>
-    <p class="bk-muted" style="max-width: 72ch">States with at least {{ config.CASH_REPORT_MIN_HOSPITALS_PER_STATE }} hospitals we could compare. <a href="{{ csv_files.states }}" download>Download this table (CSV)</a></p>
+    <p class="bk-muted" style="margin: 8px 0 0; max-width: 72ch">States with at least {{ config.CASH_REPORT_MIN_HOSPITALS_PER_STATE }} hospitals we could compare. <a href="{{ csv_files.states }}" download>Download this table (CSV)</a></p>
     <div class="bk-table-box">
         <table class="bk-table" data-sortable>
             <thead><tr>{{ th("State", asc=true) }}{{ th("Cash under highest insurer", "bk-num") }}{{ th("Cash under every insurer", "bk-num") }}{{ th("Typical cash discount", "bk-num") }}{{ th("Hospitals", "bk-num") }}</tr></thead>
@@ -94,7 +94,7 @@
     </div>
 
     <h2 class="bk-h2" style="margin-top: 56px" id="share">Cite and embed</h2>
-    <p class="bk-muted" style="max-width: 72ch">Free to use under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> with a link to this page.</p>
+    <p class="bk-muted" style="margin: 8px 0 0; max-width: 72ch">Free to use under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> with a link to this page.</p>
     <p style="max-width: 72ch">BillKarma. &ldquo;The 2026 Hospital Cash Price Report.&rdquo; Published {{ published_text }}. {{ canonical_url }}</p>
     <label for="embed-image" style="display: block; margin-top: 16px; font-weight: 600">Embed the summary image</label>
     <textarea id="embed-image" class="bk-report-code" rows="3" readonly>&lt;a href="{{ canonical_url }}"&gt;&lt;img src="{{ og_image }}" alt="Hospital cash prices compared with insurer rates, 2026 (BillKarma)" width="600"&gt;&lt;/a&gt;</textarea>

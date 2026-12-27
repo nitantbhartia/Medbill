@@ -102,3 +102,13 @@ def test_the_directory_connector_sells_nothing_and_asks_for_no_personal_details(
     said = json.dumps(tools).lower()
     assert "19.99" not in said and "your_name" not in said and "account_number" not in said
     assert "error" in _call("/mcp/bill-check", "get_dispute_price", {})
+
+
+def test_a_number_that_belongs_to_the_name_is_not_a_quantity():
+    lines = pasted_bill.read("11/03/2026 99285 ER visit level 5 $4,500.00\n11/03/2026 82607 Vitamin B 12 $80.00\n11/03/2026 85025 Blood count $118.00")["line_items"]
+    assert [line["quantity"] for line in lines] == [1, 1, 1]
+    assert lines[0]["description"] == "ER visit level 5"
+
+
+def test_no_bill_total_is_made_up_when_none_was_pasted():
+    assert pasted_bill.read("11/03/2026 99285 ER visit level 5 $4,500.00")["total_charged"] is None

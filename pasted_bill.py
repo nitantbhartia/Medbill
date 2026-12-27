@@ -68,8 +68,6 @@ def _charge(line: str, day: str | None) -> dict | None:
     words = re.sub(r"^0\d{3}\s+(?=\D)", "", words)  # the hospital's department (revenue) code
     first = _AMOUNT.search(line)
     column = re.search(r"\s(\d{1,2})[\s|]*$", line[:first.start()]) if first and code and not quantity else None  # an unlabelled quantity column
-    if column:
-        words = re.sub(rf"\s{column[1]}$", "", words)
     modifiers = re.split(r"[, -]", match[2].upper()) if match and match[2] else []
     if not code and not re.search(r"[A-Za-z]{3}", words):
         return None
@@ -77,7 +75,8 @@ def _charge(line: str, day: str | None) -> dict | None:
         "date_of_service": date_found[0] if date_found else day,
         "cpt_code": code,
         "description": words[:200] or NAMES.get(code or "") or f"Code {code}",
-        "quantity": max(1, int(next(g for g in quantity.groups() if g) if quantity else column[1] if column else 1)),
+        "quantity": max(1, int(next(g for g in quantity.groups() if g))) if quantity else 1,
+        "column": int(column[1]) if column else None,
         "charged_amount": max(amounts),  # the charge is never smaller than the discount, the payment or what's left to pay
         "modifiers": modifiers,
         "confidence": "high",
@@ -113,6 +112,14 @@ def read(text: str) -> dict:
             waiting = [*waiting, line][-4:] if line else waiting
         if len(lines) > config.PASTE_MAX_LINES:
             raise NothingToCheck(f"That's more than {config.PASTE_MAX_LINES} charges. Check it in two parts.")
+    # "ER visit level 5" and "vitamin B 12" also end in a number, so it's a quantity only when every coded line has one.
+    columns = [(line, line.pop("column")) for line in lines]
+    coded = [number for line, number in columns if line["cpt_code"]]
+    is_column = len(coded) > 1 and all(coded)
+    for line, number in columns:
+        if number == 1 or (number and is_column):
+            line["quantity"] = number
+            line["description"] = re.sub(rf"\s{number}$", "", line["description"])
     if not lines:
         raise NothingToCheck("We couldn't find any charges in that. Each one needs a billing code or a description, and an amount.")
     return _bill(lines, printed.get("total"), printed.get("owed"))
@@ -124,7 +131,7 @@ def _bill(lines: list[dict], total: float | None = None, owed: float | None = No
         "provider_address": None,
         "bill_date": None,
         "insurer_name": insurer.strip()[:config.MAX_NAME_LEN] or None,
-        "total_charged": total or round(sum(item["charged_amount"] for item in lines), 2),
+        "total_charged": total,
         "total_patient_owes": owed,
         "line_items": lines,
     }
@@ -155,6 +162,7 @@ def check(lines: list[dict], zip_code: str = "", amount_owed: float | None = Non
     extracted = scan_dates.normalise(_bill(items, owed=amount_owed, insurer=insurer))
     analysis = analyzer.analyze_bill(extracted, zip_code)
     findings = [{**f, "id": n, "finding_type": f["type"], "parsed_details": f} for n, f in enumerate(analysis["findings"])]
-    summary = group_findings_by_charge(findings, amount_owed or extracted["total_charged"])
-    return {"checked": len(items), "bill_total": extracted["total_charged"], "summary": summary,
+    total = round(sum(item["charged_amount"] for item in items), 2)
+    summary = group_findings_by_charge(findings, amount_owed or total)
+    return {"checked": len(items), "bill_total": total, "summary": summary,
             "free": free_charge({"bill": extracted, "findings": findings})}
