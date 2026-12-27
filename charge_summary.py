@@ -24,10 +24,12 @@ ERROR_TYPES = {"duplicate_charge", "unbundling", "quantity_flag", "eob_mismatch"
 
 # Findings that are questions or information, not errors: $0 in every total and never "strong". An ER level needs the
 # medical record to prove, so it is never strong either.
-NOTE_TYPES = {"quantity_question", "upcoding", "price_info"}
+NOTE_TYPES = {"quantity_question", "upcoding", "price_info", "ambulance_price", "ambulance_question"}
 
 REASON_LABELS = {
     "quantity_question": "Quantity worth asking about",
+    "ambulance_price": "Ambulance price worth asking about",
+    "ambulance_question": "Ambulance charges worth asking about",
     "price_info": "High list price, already discounted by your insurer",
     "duplicate_charge": "Billed more than once",
     "insurer_rate": "Above your insurer's contracted rate",

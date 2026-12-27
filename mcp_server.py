@@ -15,6 +15,7 @@ import price_list
 from itemized_request import build_request_letter, find_billing_contacts, validate_letter_request
 from db import get_db
 from tools_engine import _hospital_by_name, _lookup_cpt
+from validators import ambulance
 
 
 INSTRUCTIONS = (
@@ -32,8 +33,29 @@ def _link(path: str) -> str:
     return f"{config.APP_URL.rstrip('/')}{path}{'&' if '?' in path else '?'}{config.MCP_LINK_TAG}"
 
 
+def _check_ambulance_charge(found: dict, amount_charged: float | None) -> dict:
+    code, rates = found["cpt_code"], found["ambulance_rates"]
+    result = {
+        "found": bool(rates),
+        "billing_code": code,
+        "description": found["description"],
+        "medicare_pays": found["ambulance"],
+        "keep_in_mind": ambulance.NOT_BOUND[code in ambulance.AIR],
+        "check_whole_bill": _link("/scan"),
+    }
+    if rates and amount_charged and code in ambulance.MILES:
+        result["amount_charged"] = amount_charged
+        result["compare"] = "Divide the charge by the miles on the bill to compare it with Medicare's rate per mile."
+    elif rates and amount_charged:
+        result["amount_charged"] = amount_charged
+        result["times_medicare"] = round(amount_charged / rates["rate"], 1)
+    return result
+
+
 def check_hospital_charge(billing_code: str, amount_charged: float | None = None, zip_code: str = "") -> dict:
     found = _lookup_cpt(billing_code, zip_code)
+    if found and found.get("ambulance"):
+        return _check_ambulance_charge(found, amount_charged)
     if not found or not found.get("medicare_rate"):
         return {
             "found": False,
@@ -48,7 +70,9 @@ def check_hospital_charge(billing_code: str, amount_charged: float | None = None
         "billing_code": found["cpt_code"],
         "description": found.get("description"),
         "medicare_physician_rate": physician,
+        "medicare_physician_rate_is": f"local to ZIP {zip_code.strip()[:5]}" if found.get("rate_is_local") else "national",
         "medicare_hospital_rate": facility or None,
+        "medicare_hospital_rate_is": "national" if facility else None,
         "medicare_total": round(medicare_total, 2),
         "region": found.get("region"),
         "check_whole_bill": _link("/scan"),
@@ -233,7 +257,7 @@ TOOLS = {
                         "required": ["amount"],
                     },
                 },
-                "zip_code": {"type": "string", "description": "ZIP code of the hospital, for regional rates"},
+                "zip_code": {"type": "string", "description": "ZIP code where care was given, for local doctor rates. For an ambulance, where the patient was picked up"},
                 "amount_owed": {"type": "number", "description": "What the patient still owes, if the bill says"},
                 "insurer": {"type": "string", "description": "Health insurer's name, if the person was insured"},
             },
@@ -242,13 +266,14 @@ TOOLS = {
     },
     "check_hospital_charge": {
         "handler": check_hospital_charge,
-        "description": "Compare a hospital charge for one billing code (CPT or HCPCS) with what Medicare pays for it, physician and hospital parts combined.",
+        "description": ("Compare a hospital charge for one billing code (CPT or HCPCS) with what Medicare pays for it, physician and hospital parts combined. "
+                        "Also covers ambulance rides and miles (A0425 to A0436) when given the ZIP code of the pickup."),
         "inputSchema": {
             "type": "object",
             "properties": {
                 "billing_code": {"type": "string", "description": "CPT or HCPCS code from the itemized bill, e.g. 99285"},
                 "amount_charged": {"type": "number", "description": "The amount the hospital charged for that line, in dollars"},
-                "zip_code": {"type": "string", "description": "ZIP code of the hospital, for regional rates"},
+                "zip_code": {"type": "string", "description": "ZIP code where care was given, for local doctor rates. For an ambulance, where the patient was picked up"},
             },
             "required": ["billing_code"],
         },

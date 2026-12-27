@@ -184,7 +184,7 @@
 
                 if (MODE === 'markup') {
                     if (!d.medicare && !d.benchmark) {
-                        $('eError').textContent = 'No data for CPT ' + d.cpt_code;
+                        $('eError').textContent = d.ambulance || 'No data for CPT ' + d.cpt_code;
                         $('eError').classList.add('visible');
                         return;
                     }
@@ -200,13 +200,13 @@
                     $('eGrid').innerHTML = html;
                 } else {
                     if (!d.medicare_rate && !d.benchmark) {
-                        $('eError').textContent = 'No data for CPT ' + d.cpt_code;
+                        $('eError').textContent = d.ambulance || 'No data for CPT ' + d.cpt_code;
                         $('eError').classList.add('visible');
                         return;
                     }
                     $('eDesc').textContent = d.description ? d.cpt_code + ' \u2014 ' + d.description : 'CPT ' + d.cpt_code;
                     var html = '';
-                    if (d.medicare_rate) html += tile('Medicare Rate', fmt(d.medicare_rate), '');
+                    if (d.medicare_rate) html += tile('Medicare Rate', fmt(d.medicare_rate), d.ambulance || (d.rate_is_local ? 'ZIP ' + d.zip_code : 'National'));
                     if (d.opps_rate) html += tile('Facility Fee', fmt(d.opps_rate), 'OPPS');
                     if (d.total_medicare) html += tile('Total Medicare', fmt(d.total_medicare), '');
                     if (d.benchmark) {

@@ -688,10 +688,12 @@ MOBILE_JSON_MAX_BYTES = 100_000  # mobile JSON bodies are tiny; uploads use mult
 # B16.5: lines whose code or revenue code points to a drug or supply, where a Medicare comparison is weak
 DRUG_SUPPLY_CODE_PREFIXES = ("J", "A", "C", "Q")
 DRUG_SUPPLY_REVENUE_CODES = {"250", "251", "252", "270", "271", "272", "636"}
+MILEAGE_CODES = {"A0425", "A0435", "A0436"}  # ambulance miles: one unit is one mile, so a high quantity is normal
+AMBULANCE_CODES = MILEAGE_CODES | {f"A04{n}" for n in range(26, 35)}
 LLM_REVIEW_ENABLED = os.environ.get("LLM_REVIEW_ENABLED", "false").lower() == "true"
 
 # B16.8: bump with any rule change so old reports can be rechecked
-RULES_VERSION = "2026-12-21"
+RULES_VERSION = "2026-12-26"
 RECHECK_DAYS = 90
 APPLE_REFUND_URL = "https://reportaproblem.apple.com"
 
@@ -715,6 +717,7 @@ HOSPITAL_FIXES_SECONDS = 600
 # Public data behind prices, grades, financial help and denial rates: {name: (url, year)}. The bill checks list their own.
 OTHER_PUBLIC_SOURCES = {
     "CMS hospital outpatient rates (OPPS)": ("https://www.cms.gov/medicare/payment/prospective-payment-systems/hospital-outpatient", 2026),
+    "CMS ZIP code to Medicare locality file": ("https://www.cms.gov/medicare/payment/fee-schedules", 2027),
     "CMS Clinical Laboratory Fee Schedule": ("https://www.cms.gov/medicare/payment/fee-schedules/clinical-laboratory-fee-schedule-clfs", 2026),
     "HHS poverty guidelines": ("https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines", 2026),
     "CMS HealthCare.gov plan data on denied claims": ("https://www.cms.gov/marketplace/resources/data/public-use-files", None),

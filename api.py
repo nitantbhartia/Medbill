@@ -1049,12 +1049,12 @@ async def update_claim_status(request: Request, claim_id: int, status: str = For
 async def calculator_cost_lookup(cpt_code: str, zip_code: str = ""):
     """Look up Medicare rate and benchmarks for a procedure by CPT code and ZIP."""
     cpt_code = cpt_code.strip().upper()
-    zip_code = zip_code.strip()
+    zip_code = zip_code.strip()[:5]
 
     if not cpt_code:
         raise HTTPException(400, "cpt_code is required")
 
-    from validators.pricing import get_medicare_rate, get_opps_rate
+    from validators.pricing import get_medicare_rate, get_opps_rate, is_local_rate
     from validators.geo import get_medicare_locality, get_region
     from validators.benchmarks import get_benchmark
 
@@ -1070,6 +1070,11 @@ async def calculator_cost_lookup(cpt_code: str, zip_code: str = ""):
         ).fetchone()
 
     description = desc_row["description"] if desc_row else None
+    rate_is_local, ambulance = is_local_rate(cpt_code, locality), None
+    if cpt_code in config.AMBULANCE_CODES:
+        from tools_engine import lookup_ambulance
+        found = lookup_ambulance(cpt_code, zip_code)
+        description, medicare_rate, rate_is_local, ambulance = (found[key] for key in ("description", "medicare_rate", "rate_is_local", "ambulance"))
     total_medicare = None
     if medicare_rate and opps_rate:
         total_medicare = round(medicare_rate + opps_rate, 2)
@@ -1082,6 +1087,8 @@ async def calculator_cost_lookup(cpt_code: str, zip_code: str = ""):
         "opps_rate": opps_rate,
         "total_medicare": total_medicare,
         "locality": locality,
+        "rate_is_local": rate_is_local,
+        "ambulance": ambulance,
         "region": get_region(zip_code) if zip_code else "national",
     }
 
@@ -1101,14 +1108,14 @@ async def calculator_cost_lookup(cpt_code: str, zip_code: str = ""):
 async def calculator_markup_check(cpt_code: str, charged: float, zip_code: str = ""):
     """Check how a charge compares to Medicare and regional benchmarks."""
     cpt_code = cpt_code.strip().upper()
-    zip_code = zip_code.strip()
+    zip_code = zip_code.strip()[:5]
 
     if not cpt_code:
         raise HTTPException(400, "cpt_code is required")
     if charged <= 0:
         raise HTTPException(400, "charged must be positive")
 
-    from validators.pricing import medicare_total
+    from validators.pricing import is_local_rate, medicare_total
     from validators.geo import get_medicare_locality, get_region
     from validators.benchmarks import get_benchmark
 
@@ -1130,6 +1137,9 @@ async def calculator_markup_check(cpt_code: str, charged: float, zip_code: str =
         "zip_code": zip_code or None,
         "description": description,
     }
+    if cpt_code in config.AMBULANCE_CODES:
+        from tools_engine import lookup_ambulance
+        result["ambulance"] = lookup_ambulance(cpt_code, zip_code)["ambulance"]
 
     if rates:
         markup = round(charged / rates["total"], 1)
@@ -1138,6 +1148,7 @@ async def calculator_markup_check(cpt_code: str, charged: float, zip_code: str =
 
         result["medicare"] = {
             "rate": round(rates["total"], 2),
+            "rate_is_local": is_local_rate(cpt_code, locality),
             "opps_rate": rates["hospital"] or None,
             "total_medicare": round(rates["total"], 2) if rates["hospital"] else None,
             "markup": markup,
