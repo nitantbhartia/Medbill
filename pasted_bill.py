@@ -6,6 +6,7 @@ checks what we read before seeing results."""
 from __future__ import annotations
 
 import re
+from datetime import date
 
 import analyzer
 import config
@@ -40,7 +41,8 @@ def _amounts(line: str) -> list[float]:
 
 
 def _known(code: str) -> bool:
-    return code in NAMES or bool(get_medicare_rate(code) or get_opps_rate(code))
+    today = date.today().isoformat()  # a code can be new this year, or gone since the bill was sent
+    return code in NAMES or any(get_medicare_rate(code, date_of_service=day) or get_opps_rate(code, day) for day in (None, today))
 
 
 def _code_in(text: str) -> tuple[re.Match | None, str | None]:

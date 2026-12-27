@@ -678,10 +678,12 @@ def _finish_startup() -> None:
     except Exception:
         logging.exception("Removing the invented benchmark prices failed; it will retry on the next deploy")
     import threading
-    from hospital_bootstrap import ensure_current_mue_limits, ensure_current_ncci_edits, ensure_full_medicare_rates
+    from hospital_bootstrap import (ensure_2027_medicare_rates, ensure_current_mue_limits, ensure_current_ncci_edits,
+                                    ensure_full_medicare_rates)
     if config.ENV == "production":
         def _cms_rates():
             ensure_full_medicare_rates()
+            ensure_2027_medicare_rates()
             ensure_current_ncci_edits()
             ensure_current_mue_limits()
         threading.Thread(target=_cms_rates, daemon=True).start()

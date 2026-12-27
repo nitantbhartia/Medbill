@@ -157,8 +157,9 @@ def basis_for(rule_id: str | None, details: dict) -> dict | None:
     text = rule["explanation"].format(**values) if complete else rule["fallback"]
     if complete and rule_id == "RULE_MARKUP_VS_MEDICARE":
         text += _counted_above_medicare(details)
-    year = details.get("rate_year") or details.get("source_version") if rule_id in ("RULE_INSURER_CONTRACTED_RATE", "RULE_QUANTITY_OVER_MUE") \
-        else (rule["source_year"]() if "source_year" in rule else None)
+    dated = rule_id in ("RULE_INSURER_CONTRACTED_RATE", "RULE_QUANTITY_OVER_MUE", "RULE_MARKUP_VS_MEDICARE")
+    year = (details.get("rate_year") or details.get("source_version") if dated else None) \
+        or (rule["source_year"]() if "source_year" in rule else None)
     basis = {"kind": rule["kind"], "rule_id": rule_id, "explanation": text,
              "source_name": rule["source_name"], "source_url": (details.get("rate_source_url") if rule_id == "RULE_INSURER_CONTRACTED_RATE" else None) or rule.get("source_url")}
     if year:

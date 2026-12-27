@@ -1,4 +1,7 @@
+from datetime import date
+
 import config
+import scan_dates
 from validators.modifiers import modifiers_of
 from validators.pricing import get_medicare_rate
 from db import get_db
@@ -70,30 +73,24 @@ UNBUNDLING_RULES = [
     },
 ]
 
-def _check_ncci_modifier(code1: str, code2: str) -> str | None:
+def _check_ncci_modifier(code1: str, code2: str, date_of_service: str | None = None) -> str | None:
     """
-    Check NCCI edit modifier indicator for a code pair.
+    Check NCCI edit modifier indicator for a code pair on the day of service (today when the bill gives no date).
     Returns "0" (never allowed), "1" (allowed with modifier), or None (no edit found).
     """
+    on = (scan_dates.parse(date_of_service) or date.today()).isoformat()
     with get_db() as db:
-        row = db.execute(
-            "SELECT modifier_indicator FROM ncci_edits "
-            "WHERE column_1_code = ? AND column_2_code = ? "
-            "AND (deletion_date IS NULL OR deletion_date > date('now')) "
-            "ORDER BY effective_date DESC LIMIT 1",
-            (code1, code2),
-        ).fetchone()
-        if row:
-            return row["modifier_indicator"]
-
-        row = db.execute(
-            "SELECT modifier_indicator FROM ncci_edits "
-            "WHERE column_1_code = ? AND column_2_code = ? "
-            "AND (deletion_date IS NULL OR deletion_date > date('now')) "
-            "ORDER BY effective_date DESC LIMIT 1",
-            (code2, code1),
-        ).fetchone()
-        return row["modifier_indicator"] if row else None
+        for pair in ((code1, code2), (code2, code1)):
+            row = db.execute(
+                "SELECT modifier_indicator FROM ncci_edits "
+                "WHERE column_1_code = ? AND column_2_code = ? "
+                "AND (deletion_date IS NULL OR deletion_date > ?) "
+                "ORDER BY effective_date <= ? DESC, effective_date DESC LIMIT 1",
+                (*pair, on, on),
+            ).fetchone()
+            if row:
+                return row["modifier_indicator"]
+    return None
 
 
 def check_unbundling(item: dict, all_items: list[dict]) -> dict | None:
@@ -139,7 +136,7 @@ def check_unbundling(item: dict, all_items: list[dict]) -> dict | None:
                 *(r.get("charged_amount", 0) for r in related),
             )
         else:
-            correct_rate = get_medicare_rate(rule["correct_code"]) or (
+            correct_rate = get_medicare_rate(rule["correct_code"], date_of_service=item.get("date_of_service")) or (
                 total_charged * 0.6
             )
 
@@ -149,7 +146,7 @@ def check_unbundling(item: dict, all_items: list[dict]) -> dict | None:
         ]
 
         # Check NCCI modifier indicator
-        modifier_ind = _check_ncci_modifier(item["cpt_code"], matching[0])
+        modifier_ind = _check_ncci_modifier(item["cpt_code"], matching[0], item.get("date_of_service"))
         if config.DUPLICATE_MODIFIERS and modifier_ind == "1" and (
                 modifiers_of(item) | set().union(*(modifiers_of(r) for r in related))) & config.DISTINCT_SERVICE_MODIFIERS:
             return None  # NCCI allows the pair with 59/X{EPSU}, and the bill carries one
