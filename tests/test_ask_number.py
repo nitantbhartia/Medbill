@@ -18,8 +18,8 @@ def line(code, name, amount, **more):
     return {"cpt_code": code, "description": name, "quantity": 1, "charged_amount": amount, "date_of_service": "2026-11-03", **more}
 
 
-def save(lines, total, owes=None):
-    bill = {"provider_name": "Test Hospital", "total_charged": total, "total_patient_owes": owes, "line_items": [dict(item) for item in lines]}  # saving fills in shares on the lines
+def save(lines, total, owes=None, insurer=None):
+    bill = {"provider_name": "Test Hospital", "insurer_name": insurer, "total_charged": total, "total_patient_owes": owes, "line_items": [dict(item) for item in lines]}  # saving fills in shares on the lines
     return save_bill_and_findings(None, bill, analyze_bill(bill, "33606"), "33606")
 
 
@@ -44,6 +44,12 @@ def test_no_number_without_a_cash_price_or_when_the_lines_dont_fit_the_total():
     assert ask_number.build(save([LAB, dict(LAB)], 800.0)) is None
     assert ask_number.build(save([ER, CT], 6000.0)) is None, "the lines add up to more than the bill: something was misread"
     assert ask_number.build(save([ER, CT], 9000.0, owes=1200.0)) is None, "insurance paid part, and the bill doesn't say of what"
+
+
+def test_an_insured_bill_needs_a_balance():
+    assert ask_number.build(save([ER, CT], 9000.0, insurer="Aetna")) is None, "the full charges aren't what an insured person is asked to pay"
+    assert own_price.compare(save([ER, CT], 9000.0, insurer="Aetna"))["lines"] == []
+    assert ask_number.build(save([ER, CT], 9000.0, owes=9000.0, insurer="Aetna"))["number"] == 3500.0
 
 
 def test_a_share_shown_per_line_is_what_comes_down():

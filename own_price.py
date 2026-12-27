@@ -70,6 +70,9 @@ def asked_for(item: dict, bill: dict) -> float | None:
     if _has_share(item):
         return _money(item.get("patient_responsibility"))
     owed_total, charged_total = _money(bill.get("total_patient_owes")), _money(bill.get("total_charged"))
+    # An insured person isn't asked to pay the full charges, so without a balance the bill doesn't say what they're asked for.
+    if not owed_total and (bill.get("insurer_name") or "").strip():
+        return None
     # Someone who owes less than the charges isn't asked to pay any line in full, and the bill doesn't say how much of each.
     full_charge = not owed_total or not charged_total or owed_total >= charged_total * 0.99
     return _money(item.get("charged_amount")) if full_charge else None
