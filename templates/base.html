@@ -156,7 +156,7 @@
                 {% if appeals_open is defined and appeals_open() %}<a href="/appeals/">Insurance denials</a>{% endif %}
                 <a href="/guides/">Guides</a>
                 <a href="/rights/">Your rights</a>
-                {% if config.ES_PAGES_ENABLED %}<a href="/es/" lang="es" hreflang="es">Espa&ntilde;ol</a>{% endif %}
+                {% if config.ES_PAGES_ENABLED %}<a href="{{ es_url or '/es/' }}" lang="es" hreflang="es">Espa&ntilde;ol</a>{% endif %}
             </nav>
             <a href="/scan" class="bk-btn bk-btn-sm bk-header-cta">Check a bill</a>
             <details class="bk-menu">
@@ -172,13 +172,14 @@
                     <a href="/my-bills">My bills<span class="bk-chev"></span></a>
                     <a href="/itemized-bill">Get your itemized bill<span class="bk-chev"></span></a>
                     <a href="/tools/">Free tools<span class="bk-chev"></span></a>
-                    {% if config.ES_PAGES_ENABLED %}<a href="/es/" lang="es" hreflang="es">Espa&ntilde;ol<span class="bk-chev"></span></a>{% endif %}
+                    {% if config.ES_PAGES_ENABLED %}<a href="{{ es_url or '/es/' }}" lang="es" hreflang="es">Espa&ntilde;ol<span class="bk-chev"></span></a>{% endif %}
                     <a href="/scan" class="bk-btn">Check my bill free</a>
                 </nav>
             </details>
             {% endblock %}
         </div>
-    </header>
+    </header>{% if es_url %}
+    {% block same_step_link %}<p class="bk-wrap bk-lang-switch"><a href="{{ es_url }}" lang="es" hreflang="es">Ver esta p&aacute;gina en espa&ntilde;ol</a></p>{% endblock %}{% endif %}
 
     <main class="flex-1" id="main">
         {% block content %}{% endblock %}
@@ -224,7 +225,7 @@
                     <li><a href="/ai">Use in ChatGPT or Claude</a></li>
                     <li><a href="/press/">Press</a></li>
                     <li><a href="/partners/">Partners</a></li>
-                    {% if config.ES_PAGES_ENABLED %}<li><a href="/es/" lang="es" hreflang="es">Espa&ntilde;ol</a></li>{% endif %}
+                    {% if config.ES_PAGES_ENABLED %}<li><a href="{{ es_url or '/es/' }}" lang="es" hreflang="es">Espa&ntilde;ol</a></li>{% endif %}
                 </ul>
             </div>
         </div>

@@ -16,6 +16,7 @@ import scan_pipeline
 from access_control import get_or_create_session_id, grant_bill_access, set_session_cookie
 from api import _check_tools_rate_limit, _request_client_key
 from compliance import log_audit
+from es_pages import hreflang_links_for_english, spanish_url
 from referrals import valid_referral
 from web_templates import Templates
 
@@ -39,6 +40,8 @@ async def paste_page(request: Request):
         "report_price": report.price_text(),
         "max_chars": config.PASTE_MAX_CHARS,
         "canonical_url": f"{config.APP_URL.rstrip('/')}{PATH}",
+        "hreflang_links": hreflang_links_for_english(PATH),
+        "es_url": spanish_url(PATH),
         "page_title": "Paste Your Hospital Bill to Check It Free | BillKarma",
         "og_title": "Paste your hospital bill and check it free",
         "meta_description": "No photo needed. Copy the charges from your hospital's website, paste them here, and see which ones are worth asking about. Free, no account.",

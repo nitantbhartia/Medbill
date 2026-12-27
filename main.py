@@ -3,11 +3,13 @@ import re
 
 from fastapi import BackgroundTasks, FastAPI, Form, Query, Request
 from fastapi.concurrency import run_in_threadpool
+from fastapi.exception_handlers import http_exception_handler
 from fastapi.staticfiles import StaticFiles
 from emails import valid_email
 from web_templates import Templates
 from fastapi.responses import HTMLResponse, RedirectResponse, Response, JSONResponse
 from fastapi.middleware.gzip import GZipMiddleware
+from starlette.exceptions import HTTPException as StarletteHTTPException
 
 import body_limit
 import head_requests
@@ -51,8 +53,9 @@ from data_routes import router as data_router
 from denial_routes import router as denial_router
 from external_review_routes import router as external_review_router
 from hospital_downloads import build_embed_snippet
+import es_flow
 from es_appeals import router as es_appeals_router
-from es_pages import router as es_router, hreflang_links_for_english
+from es_pages import router as es_router, hreflang_links_for_english, spanish_url
 from analyzer import compute_case_summary, get_bill_results, get_stats
 from compliance import log_audit
 from hospital_procedure_pages import get_hospital_procedure_page, get_hospital_procedure_sitemap_paths, has_set_aside_price
@@ -125,14 +128,22 @@ async def page_not_found(request: Request, exc: Exception):
     """A person who follows a dead link gets a page with somewhere to go; programs keep getting JSON."""
     detail = getattr(exc, "detail", "Not Found")
     if request.url.path.startswith("/api/") or "text/html" not in request.headers.get("accept", ""):
-        return JSONResponse({"detail": detail}, status_code=404)
+        return JSONResponse({"detail": es_flow.error_text(request, detail)}, status_code=404)
     message = "Page not found" if detail == "Not Found" else detail
+    if es_flow.wanted(request) or (config.ES_PAGES_ENABLED and request.url.path.startswith("/es/")):
+        return es_flow.error_page(request, message)
     return templates.TemplateResponse("error.html", {"request": request, "message": message}, status_code=404)
+
+
+@app.exception_handler(StarletteHTTPException)
+async def error_in_the_pages_language(request: Request, exc: StarletteHTTPException):
+    exc.detail = es_flow.error_text(request, exc.detail)
+    return await http_exception_handler(request, exc)
 
 
 @app.exception_handler(body_limit.BodyTooLarge)
 async def _body_too_large(request: Request, exc: Exception):
-    return JSONResponse({"status": "error", "detail": "That upload is too large. Send fewer or smaller pages."}, status_code=413)
+    return JSONResponse({"status": "error", "detail": es_flow.error_text(request, "That upload is too large. Send fewer or smaller pages.")}, status_code=413)
 app.include_router(api_router)
 app.include_router(web_bill_router)
 app.include_router(paste_router)
@@ -159,6 +170,7 @@ app.include_router(price_game_router)
 app.include_router(denial_router)
 app.include_router(external_review_router)
 app.include_router(es_router)
+app.include_router(es_flow.router)
 app.include_router(es_appeals_router)
 app.mount("/static", _CachedStaticFiles(directory="static"), name="static")
 
@@ -220,7 +232,7 @@ async def security_headers(request: Request, call_next):
     uploads = request.url.path in ("/api/scan", "/api/m/scan", "/api/m/appeals/scan") or (
         request.url.path.startswith("/api/m/appeals/") and request.url.path.endswith("/files") and request.method == "POST")
     if uploads and declared.isdigit() and int(declared) > config.SCAN_MAX_REQUEST_MB * 1024 * 1024:
-        return JSONResponse({"status": "error", "detail": "That upload is too large. Send fewer or smaller pages."}, status_code=413)
+        return JSONResponse({"status": "error", "detail": es_flow.error_text(request, "That upload is too large. Send fewer or smaller pages.")}, status_code=413)
     if request.url.path.startswith(("/api/", "/mcp", "/account/", "/newsletter/")) and request.headers.get("content-type", "").startswith("application/json") \
             and declared.isdigit() and int(declared) > config.MOBILE_JSON_MAX_BYTES:
         return JSONResponse({"status": "error", "data": {"message": "Request too large"}}, status_code=413)
@@ -829,6 +841,7 @@ async def scan_page(request: Request):
             "report_price": report_module.price_text(),
             "canonical_url": f"{config.APP_URL.rstrip('/')}/scan",
             "hreflang_links": hreflang_links_for_english("/scan"),
+            "es_url": spanish_url("/scan"),
             "og_title": "Scan Your Medical Bill for Errors | BillKarma",
             "og_description": "Upload a medical bill and get a free line-by-line analysis against Medicare benchmarks. Find overcharges in about 60 seconds.",
             "meta_description": "Upload a medical bill and get a free line-by-line analysis against Medicare benchmarks. No account needed.",
@@ -836,15 +849,21 @@ async def scan_page(request: Request):
     )
 
 
+def _missing(request: Request, message: str):
+    if es_flow.wanted(request):
+        return es_flow.error_page(request, message)
+    return templates.TemplateResponse("error.html", {"request": request, "message": message}, status_code=404)
+
+
 @app.get("/confirm/{bill_id}", response_class=HTMLResponse)
 async def confirm_page(request: Request, bill_id: int):
     require_bill_access(request, bill_id)
     results = get_bill_results(bill_id)
     if not results:
-        return templates.TemplateResponse("error.html", {"request": request, "message": "Bill not found"}, status_code=404)
+        return _missing(request, "Bill not found")
     results["lines_need_review"] = line_confirmation.lines_need_review(bill_id)
     log_audit(action="view_confirm", resource_type="bill", resource_id=str(bill_id), bill_id=bill_id)
-    return templates.TemplateResponse("confirm.html", {"request": request, "data": results, "meta_robots": "noindex, nofollow"})
+    return es_flow.bill_page(request, templates, "confirm.html", {"request": request, "data": results, "meta_robots": "noindex, nofollow"})
 
 
 @app.get("/results/{bill_id}", response_class=HTMLResponse)
@@ -852,7 +871,7 @@ async def results_page(request: Request, bill_id: int):
     require_bill_access(request, bill_id)
     results = get_bill_results(bill_id)
     if not results:
-        return templates.TemplateResponse("error.html", {"request": request, "message": "Bill not found"}, status_code=404)
+        return _missing(request, "Bill not found")
     log_audit(action="view_results_page", resource_type="bill", resource_id=str(bill_id), bill_id=bill_id)
 
     bill = results.get("bill") or {}
@@ -878,19 +897,20 @@ async def results_page(request: Request, bill_id: int):
     if unlocked:
         from negotiation import generate_phone_script
         context["phone_script"] = build_phone_script(bill_id) or generate_phone_script(bill_id)
-    return templates.TemplateResponse("results.html", context)
+    return es_flow.bill_page(request, templates, "results.html", context)
 
 
 @app.post("/report/checkout")
 async def report_checkout(request: Request, background: BackgroundTasks, bill_id: int = Form(...), email: str = Form(...)):
     """Start the Stripe checkout for one bill, then send the browser to Stripe."""
     require_bill_access(request, bill_id)
-    back = f"/results/{bill_id}"
+    in_spanish = es_flow.wanted(request)
+    back = f"/results/{bill_id}?" + ("lang=es&" if in_spanish else "")
     email = email.strip()
     if not valid_email(email):
-        return RedirectResponse(f"{back}?checkout_error=email#unlock", status_code=303)
+        return RedirectResponse(f"{back}checkout_error=email#unlock", status_code=303)
     if not get_bill_results(bill_id) or report_module.is_unlocked(bill_id):
-        return RedirectResponse(back, status_code=303)
+        return RedirectResponse(back.rstrip("?&"), status_code=303)
     # A buyer who paid but came back before the webhook landed must not be charged twice.
     for pending_id in report_module.pending_session_ids(bill_id)[:3]:
         try:
@@ -898,7 +918,7 @@ async def report_checkout(request: Request, background: BackgroundTasks, bill_id
             if pending.get("payment_status") == "paid":
                 if report_module.mark_paid(pending_id):
                     background.add_task(report_links.email_buyer, bill_id)
-                return RedirectResponse(f"{back}?unlocked=1", status_code=303)
+                return RedirectResponse(f"{back}unlocked=1", status_code=303)
             # Two open checkouts could both be paid. Go back to the one already open, or close it if the email changed.
             if pending.get("status") == "open":
                 if pending.get("url") and pending.get("customer_email") == email:
@@ -907,10 +927,10 @@ async def report_checkout(request: Request, background: BackgroundTasks, bill_id
         except RuntimeError as exc:
             logging.getLogger(__name__).error("Could not check pending report payment %s: %s", pending_id, exc)
     try:
-        session = payment_module.create_report_checkout(bill_id, email)
+        session = payment_module.create_report_checkout(bill_id, email, **({"lang": "es"} if in_spanish else {}))
     except RuntimeError as exc:
         logging.getLogger(__name__).error("Report checkout failed for bill %s: %s", bill_id, exc)
-        return RedirectResponse(f"{back}?checkout_error=unavailable#unlock", status_code=303)
+        return RedirectResponse(f"{back}checkout_error=unavailable#unlock", status_code=303)
     report_module.record_pending(bill_id, session["id"], email)
     log_audit(action="report_checkout_started", resource_type="bill", resource_id=str(bill_id), bill_id=bill_id)
     return RedirectResponse(session["url"], status_code=303)
@@ -936,7 +956,7 @@ async def report_success(request: Request, background: BackgroundTasks, session_
     """Where Stripe sends the buyer back. Confirms payment (the webhook may be a moment behind) and opens the report."""
     bill_id = report_module.bill_for_session(session_id) if 0 < len(session_id) <= 200 else None
     if not bill_id:
-        return templates.TemplateResponse("error.html", {"request": request, "message": "We couldn't find that payment."}, status_code=404)
+        return _missing(request, "We couldn't find that payment.")
     if not report_module.is_paid(bill_id):
         try:
             if payment_module.get_session(session_id).get("payment_status") == "paid":
@@ -945,9 +965,9 @@ async def report_success(request: Request, background: BackgroundTasks, session_
         except RuntimeError as exc:
             logging.getLogger(__name__).error("Could not confirm report payment %s: %s", session_id, exc)
     if report_module.is_paid(bill_id):
-        return RedirectResponse(f"/results/{bill_id}?unlocked=1", status_code=303)
-    return templates.TemplateResponse(
-        "report_pending.html",
+        return RedirectResponse(f"/results/{bill_id}?{'lang=es&' if es_flow.wanted(request) else ''}unlocked=1", status_code=303)
+    return es_flow.bill_page(
+        request, templates, "report_pending.html",
         {"request": request, "bill_id": bill_id, "meta_robots": "noindex, nofollow"},
     )
 
