@@ -268,14 +268,25 @@ def _their_reason(case: dict) -> str:
     return " " + title.replace("your plan", "my plan").replace("you weren't", "I wasn't") + "."
 
 
+def _their_words(case: dict) -> str | None:
+    """What the insurer wrote, so the doctor can answer that exact point. A bare code tells a doctor nothing."""
+    quote = (case.get("denial_reason_text") or "").strip().strip('"\u201c\u201d')
+    if len(quote.split()) < 3:
+        return None
+    return f"They wrote: \u201c{quote}\u201d"
+
+
 def doctor_request(case: dict, name: str, deadline: date | None) -> str:
     """A message the person sends their doctor's office asking for a letter of medical necessity."""
     service = _in_sentence(case.get("service_description")) or "my care"
     when = _when(case.get("service_date"))
     insurer = case.get("insurer_name") or "My insurer"
+    quote = _their_words(case)
     lines = [
         f"Hi, {insurer} denied {service}{f' from {when}' if when else ''}." + _their_reason(case),
+        *([quote] if quote else []),
         "I'm appealing. Could the doctor write a letter of medical necessity for my appeal? It helps if it says:",
+        *(["- the doctor's answer to what they wrote above"] if quote else []),
         "- my diagnosis and symptoms, and how long I've had them",
         "- any treatments I tried first, and why they weren't enough",
         f"- why I need {service} now" if _future(case) else f"- why {service} was needed when it was",

@@ -25,7 +25,7 @@ Match the checking to the risk. Report what you ran, what you saw, and what you 
 ```
 
 Never weaken a test to make it pass. Change one only when it asserts something you changed on purpose, and say so.
-A change to scanning or findings must also pass `python scripts/accuracy_gate.py`, which blocks the deploy if accuracy drops.
+A change to scanning, findings or reading denial letters must also pass `python scripts/accuracy_gate.py`, which blocks the deploy if accuracy drops.
 
 ## 2. Look at it
 
