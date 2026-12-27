@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 import cash_price_report
 import insurer_report
+import price_file_tracker
 import price_list
 from guides import get_guide
 
@@ -69,6 +70,10 @@ def _words(slug: str) -> dict | None:
         national = found["national"]
         return {"figure": f"{national['below_highest']:.0%}", "title": "of the time, a hospital's cash price was lower than what at least one insurer agreed to pay",
                 "detail": f"{national['comparisons']:,} prices at {national['hospitals']:,} hospitals"}
+    if slug == "hospital-price-file-tracker" and (found := price_file_tracker.tracker()):
+        national = found["national"]
+        return {"figure": f"{national['months']} months", "title": "the typical age of a hospital price file when we collected it",
+                "detail": f"{national['dated']:,} hospital price files, by state"}
     if slug == "2026-insurer-denial-report" and (found := insurer_report.findings()):
         return {"figure": f"{found['national']['denial_rate']:.1%}", "title": f"of in-network claims were denied on HealthCare.gov plans in {found['year']}", "detail": "Source: CMS"}
     if slug.startswith("price-") and (found := price_list.for_procedure(slug[6:].upper())):
