@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+{% import "_macros.html" as seo with context %}
+{% from "_money.html" import money, spread %}
+{% macro pct(value) %}{{ "%.0f"|format(value * 100) }}%{% endmacro %}
+{% macro th(label, cls="", asc=false) %}<th class="{{ cls }}"{% if asc %} data-asc{% endif %}><button type="button">{{ label }}</button></th>{% endmacro %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Press", "/press/"), ("The 2026 Hospital Cash Price Report", request.url.path)]) }}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "The 2026 Hospital Cash Price Report",
+ "description": {{ meta_description | tojson }}, "url": "{{ canonical_url }}", "mainEntityOfPage": "{{ canonical_url }}", "image": "{{ og_image }}",
+ "datePublished": "{{ published }}", "dateModified": "{{ published }}",
+ "author": {"@type": "Organization", "name": "BillKarma", "url": "{{ site }}/"},
+ "publisher": {"@type": "Organization", "name": "BillKarma", "url": "{{ site }}/"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Dataset", "name": "US hospital cash prices compared with insurer rates, 2026",
+ "description": {{ ("Typical list price, cash price and insurer rates for " ~ r.services | length ~ " hospital services, and how often the cash price is lower than an insurer's rate, from " ~ "{:,}".format(n.hospitals) ~ " hospitals' own price files.") | tojson }},
+ "url": "{{ canonical_url }}", "creator": {"@type": "Organization", "name": "BillKarma", "url": "{{ site }}/"},
+ "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true, "datePublished": "{{ published }}",
+ "spatialCoverage": {"@type": "Place", "name": "United States"},
+ "distribution": [
+  {"@type": "DataDownload", "encodingFormat": "text/csv", "name": "By service", "contentUrl": "{{ canonical_url }}{{ csv_files.services }}"},
+  {"@type": "DataDownload", "encodingFormat": "text/csv", "name": "By state", "contentUrl": "{{ canonical_url }}{{ csv_files.states }}"}]}
+</script>
+{% endblock %}
+
+{% block content %}
+{% set top, bottom = r.states | first, r.states | last %}
+{% set er = r.services | selectattr("code", "equalto", "99284") | first %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="/press/">Press</a> / Research</p>
+        <h1>The 2026 Hospital Cash Price Report</h1>
+        <p class="bk-lede">Is it cheaper to pay a hospital in cash than to use insurance? We compared {{ "{:,}".format(n.comparisons) }} prices in {{ "{:,}".format(n.hospitals) }} hospitals&rsquo; own price files.</p>
+        <p class="bk-article-meta"><span>Published {{ published_text }}</span><span>Price files dated up to {{ newest_text }}</span></p>
+    </div>
+</header>
+
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
+    <h2 class="bk-h2">Key findings</h2>
+    <ol class="bk-report-findings">
+        <li><strong>In {{ pct(n.below_highest) }} of comparisons, the cash price was lower than what at least one insurer agreed to pay</strong> the same hospital for the same service.</li>
+        <li><strong>Cash rarely beats every insurer.</strong> It was lower than all of them in only {{ pct(n.below_lowest) }} of comparisons. Which plan you have decides which is cheaper.</li>
+        <li><strong>The typical cash discount is {{ pct(n.discount) }} off the list price.</strong> Half of the cash prices we compared were discounted more than that, and half less.</li>
+        {% if er %}<li><strong>A level 4 ER visit typically costs {{ money(er.cash) }} in cash.</strong> At the same hospitals, insurers&rsquo; rates typically run from {{ money(er.insurer_low) }} to {{ money(er.insurer_high) }}. The doctor bills separately.</li>{% endif %}
+        <li><strong>It depends on the state.</strong> The cash price was lower than at least one insurer&rsquo;s rate in {{ pct(top.below_highest) }} of comparisons in {{ top.name }}, and {{ pct(bottom.below_highest) }} in {{ bottom.name }}.</li>
+    </ol>
+
+    <h2 class="bk-h2" style="margin-top: 56px">What this means for your bill</h2>
+    <p style="max-width: 72ch">Ask the billing office two questions before you pay: &ldquo;What is your cash price for this?&rdquo; and &ldquo;What is my plan&rsquo;s rate?&rdquo; If you pay cash instead of using your plan, the payment may not count toward your deductible, and the hospital may not let you switch after it has billed your insurer.</p>
+    <p><a href="/scan?utm_source=cash_report" class="bk-btn" data-cta="cash-report-scan">Check your hospital bill free</a></p>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="services">Cash and insurer prices by service</h2>
+    <p class="bk-muted" style="max-width: 72ch">Middle price at the hospitals that post all of them. {{ r.services | length }} services with at least {{ config.CASH_REPORT_MIN_HOSPITALS_PER_SERVICE }} such hospitals. Select a heading to sort. <a href="{{ csv_files.services }}" download>Download this table (CSV)</a></p>
+    <label for="service-filter" style="display: block; margin-top: 14px; font-size: 14px; font-weight: 600">Find a service or code</label>
+    <input id="service-filter" class="bk-input" type="search" placeholder="e.g. MRI or 99284" style="max-width: 320px; margin-top: 6px" autocomplete="off">
+    <div class="bk-table-box" style="max-height: 620px; overflow: auto">
+        <table class="bk-table" data-sortable id="service-table">
+            <thead><tr>{{ th("Service", asc=true) }}{{ th("Cash", "bk-num") }}{{ th("Lowest insurer", "bk-num") }}{{ th("Highest insurer", "bk-num") }}{{ th("Cash under highest", "bk-num") }}{{ th("Hospitals", "bk-num bk-phone-hide") }}</tr></thead>
+            <tbody>
+                {% for s in r.services %}
+                <tr><td class="bk-wide" data-sort="{{ s.name }}"><a href="/prices/{{ s.code }}/">{{ s.name }}</a> <span class="bk-muted" style="font-size: 13px">{{ s.code }}</span></td>
+                    <td class="bk-num" data-sort="{{ s.cash }}">{{ money(s.cash) }}</td><td class="bk-num" data-sort="{{ s.insurer_low }}">{{ money(s.insurer_low) }}</td>
+                    <td class="bk-num" data-sort="{{ s.insurer_high }}">{{ money(s.insurer_high) }}</td><td class="bk-num" data-sort="{{ s.below_highest }}">{{ pct(s.below_highest) }}</td>
+                    <td class="bk-num bk-phone-hide" data-sort="{{ s.hospitals }}">{{ "{:,}".format(s.hospitals) }}</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="states">By state</h2>
+    <p class="bk-muted" style="max-width: 72ch">States with at least {{ config.CASH_REPORT_MIN_HOSPITALS_PER_STATE }} hospitals we could compare. <a href="{{ csv_files.states }}" download>Download this table (CSV)</a></p>
+    <div class="bk-table-box">
+        <table class="bk-table" data-sortable>
+            <thead><tr>{{ th("State", asc=true) }}{{ th("Cash under highest insurer", "bk-num") }}{{ th("Cash under every insurer", "bk-num") }}{{ th("Typical cash discount", "bk-num") }}{{ th("Hospitals", "bk-num") }}</tr></thead>
+            <tbody>
+                {% for s in r.states %}
+                <tr><td data-sort="{{ s.name }}">{% if s.services %}<a href="{{ request.url.path }}{{ s.slug }}/">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}</td><td class="bk-num" data-sort="{{ s.below_highest }}">{{ pct(s.below_highest) }}</td><td class="bk-num" data-sort="{{ s.below_lowest }}">{{ pct(s.below_lowest) }}</td>
+                    <td class="bk-num" data-sort="{{ s.discount }}">{{ pct(s.discount) }}</td><td class="bk-num" data-sort="{{ s.hospitals }}">{{ s.hospitals }}</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="method">Method and limits</h2>
+    <div class="bk-findings">
+        <div><h3>Where the prices come from</h3><p>Hospitals must publish a <a href="https://www.cms.gov/priorities/key-initiatives/hospital-price-transparency" rel="noopener">machine-readable price file</a>. We read the list price, the cash price and the lowest and highest rate agreed with any insurer for each billing code. Each hospital&rsquo;s file is linked from its page.</p></div>
+        <div><h3>What we compared</h3><p>A comparison is one service at one hospital that posts a list price, a cash price and insurer rates. A file shared by several sites counts once. Hospitals that post more services count more in the national figure. &ldquo;Typical&rdquo; means the middle value.</p></div>
+        <div><h3>What an insurer&rsquo;s highest rate is</h3><p>It can come from a small plan that few patients have, and some hospitals list rates above their own list price. A cash price under the highest rate doesn&rsquo;t mean it&rsquo;s under yours.</p></div>
+        <div><h3>What isn&rsquo;t counted</h3><p>Hospitals with no usable price file, prices set as a percentage or per day with no dollar amount, and doctors&rsquo; separate bills. What you pay with insurance also depends on your deductible and coinsurance.</p></div>
+    </div>
+
+    <h2 class="bk-h2" style="margin-top: 56px" id="share">Cite and embed</h2>
+    <p class="bk-muted" style="max-width: 72ch">Free to use under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> with a link to this page.</p>
+    <p style="max-width: 72ch">BillKarma. &ldquo;The 2026 Hospital Cash Price Report.&rdquo; Published {{ published_text }}. {{ canonical_url }}</p>
+    <label for="embed-image" style="display: block; margin-top: 16px; font-weight: 600">Embed the summary image</label>
+    <textarea id="embed-image" class="bk-report-code" rows="3" readonly>&lt;a href="{{ canonical_url }}"&gt;&lt;img src="{{ og_image }}" alt="Hospital cash prices compared with insurer rates, 2026 (BillKarma)" width="600"&gt;&lt;/a&gt;</textarea>
+    <label for="embed-price" style="display: block; margin-top: 16px; font-weight: 600">Embed prices for one service (change the code at the end of the address)</label>
+    <textarea id="embed-price" class="bk-report-code" rows="3" readonly>&lt;iframe src="{{ site }}/embed/price/99284" title="Hospital prices" width="100%" height="260" style="border:0;max-width:440px" loading="lazy"&gt;&lt;/iframe&gt;</textarea>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.querySelectorAll("table[data-sortable]").forEach(function (table) {
+    var heads = table.querySelectorAll("th");
+    heads.forEach(function (th, column) {
+        th.querySelector("button").addEventListener("click", function () {
+            var current = th.getAttribute("aria-sort");
+            var ascending = current ? current !== "ascending" : th.hasAttribute("data-asc");
+            heads.forEach(function (other) { other.removeAttribute("aria-sort"); });
+            th.setAttribute("aria-sort", ascending ? "ascending" : "descending");
+            var body = table.tBodies[0];
+            Array.prototype.slice.call(body.rows).sort(function (a, b) {
+                var x = a.cells[column].dataset.sort, y = b.cells[column].dataset.sort;
+                var diff = isNaN(x) || isNaN(y) ? x.localeCompare(y) : x - y;
+                return ascending ? diff : -diff;
+            }).forEach(function (row) { body.appendChild(row); });
+        });
+    });
+});
+document.getElementById("service-filter").addEventListener("input", function () {
+    var words = this.value.toLowerCase().trim();
+    Array.prototype.forEach.call(document.getElementById("service-table").tBodies[0].rows, function (row) {
+        row.hidden = row.cells[0].textContent.toLowerCase().indexOf(words) < 0;
+    });
+});
+</script>
+{% endblock %}

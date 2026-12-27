@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+<style>
+    .paste-text { width: 100%; min-height: 220px; resize: vertical; font-family: ui-monospace, Menlo, monospace; font-size: 16px; line-height: 1.5; }
+    .paste-row { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 20px; }
+    .paste-row > div:first-child { flex: 0 0 130px; }
+    .paste-row > div:last-child { flex: 1 1 220px; }
+    .paste-error { margin: 16px 0 0; padding: 12px 14px; border-radius: 8px; background: #fdecea; color: #8a1c12; }
+</style>
+{% endblock %}
+
+{% block content %}
+<section class="bk-hero">
+    <div class="bk-wrap" style="max-width: 816px">
+        <h1>Paste your hospital bill</h1>
+        <p class="bk-lede">Copy the charges from your hospital&rsquo;s website or a PDF. We&rsquo;ll show you which ones are worth asking about.</p>
+    </div>
+</section>
+
+<div class="bk-wrap" style="max-width: 816px; padding-top: 40px; padding-bottom: 88px">
+    <form id="paste-form" novalidate>
+        <label class="bk-label" for="paste-text">Your charges</label>
+        <textarea id="paste-text" class="bk-input paste-text" maxlength="{{ max_chars }}" autocomplete="off" spellcheck="false" aria-describedby="paste-help"
+                  placeholder="11/03/2026  99285  ER visit level 5  $4,500.00&#10;11/03/2026  74177  CT abdomen     $4,699.00"></textarea>
+        <p id="paste-help" class="bk-muted" style="margin: 8px 0 0; font-size: 14.5px">Include the date, the 5-digit code and the amount for each charge. Leave out your name and account number.</p>
+        <div class="paste-row">
+            <div>
+                <label class="bk-label" for="paste-zip">ZIP code of care</label>
+                <input id="paste-zip" class="bk-input" type="text" inputmode="numeric" maxlength="5" autocomplete="off">
+            </div>
+            <div>
+                <label class="bk-label" for="paste-hospital">Hospital <span class="bk-muted">(optional)</span></label>
+                <input id="paste-hospital" class="bk-input" type="text" maxlength="200" autocomplete="off">
+            </div>
+        </div>
+        <p id="paste-error" class="paste-error" role="alert" hidden></p>
+        <button type="submit" id="paste-submit" class="bk-btn" style="margin-top: 24px">Check my charges</button>
+        <p class="bk-muted" style="margin: 12px 0 0; font-size: 14.5px">Free to check, no account. ${{ report_price }} only if you want the full report.</p>
+    </form>
+
+    <section style="margin-top: 56px">
+        <h2 class="bk-h3">No codes on your bill?</h2>
+        <p style="margin: 10px 0 0">That&rsquo;s a summary bill, and it can&rsquo;t be checked line by line. <a href="/itemized-bill">Ask the hospital for the itemized one</a>, or <a href="/scan">upload a photo or PDF</a> instead.</p>
+        <p class="bk-muted" style="margin: 14px 0 0; font-size: 14.5px">No AI reads what you paste. We save the charges so you can come back to your results, but not the text itself. <a href="/privacy/">Privacy</a></p>
+    </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(function () {
+    var form = document.getElementById('paste-form'), text = document.getElementById('paste-text'), zip = document.getElementById('paste-zip');
+    var hospital = document.getElementById('paste-hospital'), error = document.getElementById('paste-error'), button = document.getElementById('paste-submit');
+
+    // Charges sent over by an AI assistant: code*amount*date*units, joined with ~, after the #. The # part never reaches our server.
+    if (location.hash.length > 1) {
+        try {
+            text.value = location.hash.slice(1).split('~').map(function (row) {
+                var part = row.split('*').map(decodeURIComponent), amount = parseFloat(part[1]);
+                if (!isFinite(amount)) return '';
+                return [part[2], part[0], '$' + amount.toFixed(2), part[3] ? 'qty ' + part[3] : ''].filter(Boolean).join('  ');
+            }).filter(Boolean).join('\n');
+        } catch (e) { text.value = ''; }
+        history.replaceState(null, '', location.pathname + location.search);
+    }
+
+    function fail(message, field) {
+        error.textContent = message;
+        error.hidden = false;
+        button.disabled = false;
+        button.textContent = 'Check my charges';
+        if (field) field.focus();
+    }
+
+    form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        error.hidden = true;
+        if (!text.value.trim()) return fail('Paste at least one charge first.', text);
+        if (!/^\d{5}$/.test(zip.value.trim())) return fail('Enter the 5-digit ZIP code where you had the care.', zip);
+        button.disabled = true;
+        button.textContent = 'Checking\u2026';
+        fetch('/api/paste-bill', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ text: text.value, zip_code: zip.value.trim(), hospital: hospital.value })
+        }).then(function (res) {
+            return res.json().catch(function () { return {}; }).then(function (body) {
+                if (!res.ok || !body.data) throw new Error(typeof body.detail === 'string' ? body.detail : 'Something went wrong. Please try again in a minute.');
+                bkTrack('scan_completed', { from: 'paste' });
+                window.location.href = body.data.next;
+            });
+        }).catch(function (problem) {
+            fail(problem instanceof TypeError ? 'We couldn\u2019t reach BillKarma. Check your connection and try again.' : problem.message);
+        });
+    });
+    window.addEventListener('pageshow', function () { button.disabled = false; button.textContent = 'Check my charges'; });
+})();
+</script>
+{% endblock %}

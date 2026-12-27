@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% import "_macros.html" as seo with context %}
+{% from "_money.html" import money %}
+{% macro pct(value) %}{{ "%.0f"|format(value * 100) }}%{% endmacro %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Hospital Cash Price Report", report_path), (s.name, request.url.path)]) }}
+{% endblock %}
+
+{% block content %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="{{ report_path }}">The 2026 Hospital Cash Price Report</a> / {{ s.name }}</p>
+        <h1>Is cash cheaper than insurance at {{ s.name }} hospitals?</h1>
+        <p class="bk-lede">Sometimes. At {{ s.hospitals }} {{ s.name }} hospitals, the cash price was lower than what at least one insurer agreed to pay in {{ pct(s.below_highest) }} of comparisons. It was lower than every insurer&rsquo;s rate in {{ pct(s.below_lowest) }}.</p>
+        <p class="bk-article-meta"><span>Published {{ published_text }}</span><span>From hospitals&rsquo; own price files</span></p>
+    </div>
+</header>
+
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
+    <h2 class="bk-h2">Typical prices in {{ s.name }}</h2>
+    <p class="bk-muted" style="max-width: 72ch">The middle price at {{ s.name }} hospitals that post a list price, a cash price and insurer rates. Pick a service to compare hospitals near you.</p>
+    <div class="bk-table-box">
+        <table class="bk-table">
+            <thead><tr><th scope="col">Service</th><th scope="col" class="bk-num">Cash, {{ s.name }}</th><th scope="col" class="bk-num">Cash, US</th><th scope="col" class="bk-num">List price</th><th scope="col" class="bk-num bk-phone-hide">Highest insurer</th><th scope="col" class="bk-num bk-phone-hide">Hospitals</th></tr></thead>
+            <tbody>
+                {% for row in s.services %}
+                <tr><td class="bk-wide"><a href="/prices/{{ row.code }}/">{{ row.name }}</a></td><td class="bk-num">{{ money(row.cash) }}</td><td class="bk-num">{{ money(row.us_cash) }}</td><td class="bk-num">{{ money(row.gross) }}</td><td class="bk-num bk-phone-hide">{{ money(row.insurer_high) }}</td><td class="bk-num bk-phone-hide">{{ row.hospitals }}</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <p style="max-width: 72ch">Across the country, cash was lower than at least one insurer&rsquo;s rate in {{ pct(n.below_highest) }} of comparisons. The typical {{ s.name }} cash discount is {{ pct(s.discount) }} off the list price, and {{ pct(n.discount) }} nationally.</p>
+
+    <h2 class="bk-h2" style="margin-top: 48px">Before you choose cash</h2>
+    <p style="max-width: 72ch">Ask the hospital for its cash price and your plan&rsquo;s rate for the billing code. A cash payment may not count toward your deductible, and doctors often bill separately. <a href="{{ report_path }}#method">How we compared prices, and the limits</a>.</p>
+
+    <section class="bk-cta-band" style="margin-top: 48px">
+        <div><h2>Already have a bill?</h2><p>See which charges are worth asking about. Free, no account.</p></div>
+        <a href="/scan?utm_source=cash_report" class="bk-btn" data-cta="cash-state-scan">Check your hospital bill</a>
+    </section>
+</div>
+{% endblock %}

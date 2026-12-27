@@ -7,9 +7,10 @@ reply. Every tool is read-only and nothing a tool receives is stored."""
 from __future__ import annotations
 
 import json
+from urllib.parse import quote
 
 import config
-import payment
+import pasted_bill
 from itemized_request import build_request_letter, find_billing_contacts, validate_letter_request
 from db import get_db
 from tools_engine import _hospital_by_name, _lookup_cpt
@@ -17,7 +18,8 @@ from tools_engine import _hospital_by_name, _lookup_cpt
 
 INSTRUCTIONS = (
     "BillKarma checks U.S. hospital bills against what Medicare pays for the same billing code. "
-    "Use check_hospital_charge when someone asks whether a hospital charge is too high, "
+    "Use check_hospital_bill when someone has two or more charges from a bill: send every line with its code, amount and date. "
+    "Use check_hospital_charge when someone asks whether a single hospital charge is too high, "
     "find_hospital_billing_office for a hospital's billing phone and address, "
     "write_itemized_bill_request when they only have a summary bill, and get_dispute_price when they "
     "ask what it costs to have BillKarma dispute a bill. Medicare rates are a benchmark, not what a "
@@ -62,6 +64,37 @@ def check_hospital_charge(billing_code: str, amount_charged: float | None = None
             f"for {found.get('description') or found['cpt_code']}."
             + (" That's high enough to question in writing." if multiple >= config.MEDICARE_MARKUP_THRESHOLD else "")
         )
+    return result
+
+
+def _prefilled_link(charges: list[dict]) -> str:
+    """The paste page with these charges filled in. They ride after the #, which browsers never send to a server."""
+    rows = ["*".join(quote(str(value or ""), safe="") for value in (
+        c.get("billing_code") or c.get("description"), c.get("amount"), c.get("date"), c.get("units"))).rstrip("*") for c in charges]
+    return f"{_link('/paste-bill')}#{'~'.join(rows)}"
+
+
+def check_hospital_bill(charges: list, zip_code: str = "", amount_owed: float | None = None, insurer: str = "") -> dict:
+    if not isinstance(charges, list) or not all(isinstance(c, dict) for c in charges):
+        raise ValueError("charges must be a list of lines")
+    found = pasted_bill.check(charges, zip_code, amount_owed, insurer)
+    summary, free = found["summary"], found["free"]
+    flagged = 0 if summary["info_only"] else len(summary["charges"])
+    result = {
+        "charges_checked": found["checked"],
+        "bill_total": found["bill_total"],
+        "charges_worth_asking_about": flagged,
+        "amount_in_question": summary["headline_amount"] if flagged else 0,
+        "amount_is": "possible billing errors" if summary["headline_kind"] == "errors" else f"the part above {config.MEDICARE_MARKUP_THRESHOLD:g} times what Medicare pays",
+        "not_a_promise": "These are charges worth asking the hospital about. The hospital may have a good reason, and may not lower the bill.",
+    }
+    if free and flagged:
+        result["strongest_example"] = {key: value for key, value in {
+            "billing_code": free["code"], "description": free["description"], "charged": free.get("charged"),
+            "problem": free["reason_label"], "why": free.get("reason_message")}.items() if value}
+    if not any(c.get("date") for c in charges):
+        result["add_dates"] = "Without dates we can't tell whether the same charge was billed twice on one day."
+    result["see_every_flagged_charge"] = _prefilled_link(charges[:config.PASTE_MAX_LINES])
     return result
 
 
@@ -153,6 +186,35 @@ def get_dispute_price(bill_total: float | None = None) -> dict:
 _READ_ONLY = {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": False}
 
 TOOLS = {
+    "check_hospital_bill": {
+        "handler": check_hospital_bill,
+        "description": ("Check a whole hospital bill at once: prices far above Medicare, the same charge billed twice, tests that should be billed "
+                        "together and visit levels that look high. Send only the charges. Never send a name, birth date, address, account number or member ID."),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "charges": {
+                    "type": "array", "minItems": 1, "maxItems": config.PASTE_MAX_LINES,
+                    "description": "Every charge line on the itemized bill",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "billing_code": {"type": "string", "description": "CPT or HCPCS code, e.g. 99285"},
+                            "description": {"type": "string", "description": "What the bill calls it. Needed only when there's no code"},
+                            "amount": {"type": "number", "description": "The amount charged for the line, in dollars"},
+                            "date": {"type": "string", "description": "Date of service, YYYY-MM-DD. Needed to find repeated charges"},
+                            "units": {"type": "integer", "description": "Quantity, if more than 1"},
+                        },
+                        "required": ["amount"],
+                    },
+                },
+                "zip_code": {"type": "string", "description": "ZIP code of the hospital, for regional rates"},
+                "amount_owed": {"type": "number", "description": "What the patient still owes, if the bill says"},
+                "insurer": {"type": "string", "description": "Health insurer's name, if the person was insured"},
+            },
+            "required": ["charges"],
+        },
+    },
     "check_hospital_charge": {
         "handler": check_hospital_charge,
         "description": "Compare a hospital charge for one billing code (CPT or HCPCS) with what Medicare pays for it, physician and hospital parts combined.",
@@ -229,16 +291,25 @@ def _reply(msg_id, result=None, error=None) -> dict:
     return body
 
 
-def _tool_list() -> list[dict]:
+# For app directories that don't allow selling digital services or collecting personal details: no prices, no letter fields.
+DIRECTORY_TOOLS = ("check_hospital_bill", "check_hospital_charge", "find_hospital_billing_office", "get_hospital_prices")
+DIRECTORY_INSTRUCTIONS = (
+    "BillKarma checks U.S. hospital bills against what Medicare pays for the same billing code. Use check_hospital_bill for two or more "
+    "charges and check_hospital_charge for one. Send only codes, amounts and dates, never a name, account number or member ID. "
+    "Medicare rates are a benchmark, not what a hospital is required to charge. Not legal or medical advice."
+)
+
+
+def _tool_list(names) -> list[dict]:
     return [
         {"name": name, "title": name.replace("_", " ").capitalize(), "description": spec["description"],
          "inputSchema": spec["inputSchema"], "annotations": _READ_ONLY}
-        for name, spec in TOOLS.items()
+        for name, spec in TOOLS.items() if name in names
     ]
 
 
-def _call_tool(params: dict) -> dict:
-    spec = TOOLS.get(params.get("name"))
+def _call_tool(params: dict, names) -> dict:
+    spec = TOOLS.get(params.get("name")) if params.get("name") in names else None
     if not spec:
         raise LookupError(f"Unknown tool: {params.get('name')}")
     args = params.get("arguments") or {}
@@ -253,8 +324,9 @@ def _call_tool(params: dict) -> dict:
     return {"content": [{"type": "text", "text": json.dumps(data, indent=1)}], "structuredContent": data, "isError": False}
 
 
-def handle_message(message) -> dict | None:
-    """One JSON-RPC message in, one reply out (None for notifications)."""
+def handle_message(message, directory: bool = False) -> dict | None:
+    """One JSON-RPC message in, one reply out (None for notifications). directory: only the tools app directories allow."""
+    names = DIRECTORY_TOOLS if directory else tuple(TOOLS)
     if not isinstance(message, dict) or message.get("jsonrpc") != "2.0" or "method" not in message:
         return _reply(message.get("id") if isinstance(message, dict) else None,
                       error={"code": _INVALID_REQUEST, "message": "Expected a JSON-RPC 2.0 request"})
@@ -268,15 +340,15 @@ def handle_message(message) -> dict | None:
             "protocolVersion": version,
             "capabilities": {"tools": {"listChanged": False}},
             "serverInfo": {"name": "billkarma", "title": "BillKarma", "version": config.MCP_SERVER_VERSION},
-            "instructions": INSTRUCTIONS,
+            "instructions": DIRECTORY_INSTRUCTIONS if directory else INSTRUCTIONS,
         })
     if method == "ping":
         return _reply(msg_id, {})
     if method == "tools/list":
-        return _reply(msg_id, {"tools": _tool_list()})
+        return _reply(msg_id, {"tools": _tool_list(names)})
     if method == "tools/call":
         try:
-            return _reply(msg_id, _call_tool(params))
+            return _reply(msg_id, _call_tool(params, names))
         except LookupError as exc:
             return _reply(msg_id, error={"code": _INVALID_PARAMS, "message": str(exc)})
     return _reply(msg_id, error={"code": _METHOD_NOT_FOUND, "message": f"Method not found: {method}"})

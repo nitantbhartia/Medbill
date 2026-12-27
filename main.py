@@ -30,6 +30,9 @@ from mobile_mail_routes import router as mobile_mail_router
 from mobile_appeal_routes import callback_router as fax_callback_router
 from mobile_appeal_routes import router as mobile_appeal_router
 from mobile_price_routes import router as mobile_price_router
+import cash_price_report
+from cash_price_routes import router as cash_price_router
+from paste_routes import router as paste_router
 from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
 from mobile_purchase_routes import router as mobile_purchase_router
 from mobile_account_routes import router as mobile_account_router
@@ -128,6 +131,8 @@ async def _body_too_large(request: Request, exc: Exception):
     return JSONResponse({"status": "error", "detail": "That upload is too large. Send fewer or smaller pages."}, status_code=413)
 app.include_router(api_router)
 app.include_router(web_bill_router)
+app.include_router(paste_router)
+app.include_router(cash_price_router)
 app.include_router(mobile_router)
 app.include_router(mobile_bill_router)
 app.include_router(mobile_assistance_router)
@@ -1442,6 +1447,7 @@ async def ai_assistants_page(request: Request):
 
 
 @app.post("/mcp")
+@app.post("/mcp/bill-check")
 async def mcp_endpoint(request: Request):
     """MCP over stateless Streamable HTTP for AI assistants. One JSON-RPC message per POST."""
     import json as _json
@@ -1453,13 +1459,14 @@ async def mcp_endpoint(request: Request):
         message = _json.loads(await request.body())
     except (ValueError, UnicodeDecodeError):
         return JSONResponse({"jsonrpc": "2.0", "id": None, "error": {"code": PARSE_ERROR, "message": "Invalid JSON"}}, status_code=400)
-    reply = handle_message(message)
+    reply = handle_message(message, directory=request.url.path == "/mcp/bill-check")
     if reply is None:
         return Response(status_code=202)
     return JSONResponse(reply)
 
 
 @app.get("/mcp")
+@app.get("/mcp/bill-check")
 async def mcp_endpoint_get():
     """No server-to-client stream; this server only answers POSTs."""
     return Response(status_code=405, headers={"Allow": "POST"})
@@ -2248,6 +2255,7 @@ async def core_sitemap():
         (f"{base}/sources/", "0.6"),
         (f"{base}/map/", "0.7"),
         (f"{base}/guides/", "0.8"),
+        (f"{base}/paste-bill", "0.9"),
         (f"{base}/itemized-bill", "0.9"),
         (f"{base}/good-faith-estimate/check", "0.9"),
         (f"{base}/ai", "0.7"),
@@ -2259,10 +2267,12 @@ async def core_sitemap():
         (f"{base}/glossary/", "0.8"),
         (f"{base}/about/", "0.7"),
         (f"{base}/press/", "0.7"),
+        (f"{base}/research/2026-cash-price-report/", "0.9"),
         (f"{base}/partners/", "0.7"),
         (f"{base}/chargemaster/", "0.9"),
         (f"{base}/data/", "0.7"),
     ]
+    core_urls += [(f"{base}{path}", "0.7") for path in cash_price_report.sitemap_paths()]
     if feature_flags.is_on("appeals"):
         core_urls.append((f"{base}/appeals/", "0.9"))
     if config.SLIM_LAUNCH:

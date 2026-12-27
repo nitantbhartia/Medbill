@@ -47,7 +47,7 @@ def test_notification_is_accepted_without_body():
 def test_tools_are_listed_read_only():
     tools = rpc("tools/list").json()["result"]["tools"]
     names = {t["name"] for t in tools}
-    assert names == {"check_hospital_charge", "find_hospital_billing_office", "get_hospital_prices", "write_itemized_bill_request", "get_dispute_price"}
+    assert names == {"check_hospital_bill", "check_hospital_charge", "find_hospital_billing_office", "get_hospital_prices", "write_itemized_bill_request", "get_dispute_price"}
     assert all(t["annotations"]["readOnlyHint"] for t in tools)
 
 
