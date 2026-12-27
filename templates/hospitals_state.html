@@ -61,6 +61,7 @@
                     <th scope="col">City</th>
                     <th scope="col">Grade</th>
                     <th scope="col" class="bk-num">Markup</th>
+                    <th scope="col" class="bk-num">Charges vs. costs</th>
                     <th scope="col" class="bk-num">CMS Stars</th>
                 </tr>
             </thead>
@@ -71,15 +72,17 @@
                     <td>{{ row.city or "—" }}</td>
                     <td>{% if row.billing_grade %}<span class="bk-grade-chip">{{ row.billing_grade }}</span>{% else %}—{% endif %}</td>
                     <td class="bk-num">{{ "%.1fx"|format(row.avg_markup_vs_medicare) if row.avg_markup_vs_medicare is not none else "—" }}</td>
+                    <td class="bk-num">{{ "%.1fx"|format(row.charges_to_cost) if row.charges_to_cost else "—" }}</td>
                     <td class="bk-num">{{ row.cms_star_rating if row.cms_star_rating is not none else "—" }}</td>
                 </tr>
                 {% endfor %}
                 {% if not hospitals %}
-                <tr><td colspan="5" class="bk-muted">No hospitals here match that filter. <a href="/hospitals/{{ state_slug }}/">Show all of them</a>.</td></tr>
+                <tr><td colspan="6" class="bk-muted">No hospitals here match that filter. <a href="/hospitals/{{ state_slug }}/">Show all of them</a>.</td></tr>
                 {% endif %}
             </tbody>
         </table>
     </div>
+    <p class="bk-muted" style="margin: 12px 0 0; font-size: 14px">Markup: list prices next to what Medicare pays for the same care. Charges vs. costs: all of a hospital's charges divided by its costs, from its newest full-year <a href="https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report" rel="noopener" target="_blank">Medicare cost report</a>.</p>
 
     {% set filters = {"sort": sort if sort != "grade" else "", "ownership": ownership} %}
     {% include "_pager.html" %}
