@@ -122,3 +122,25 @@ def test_another_hospitals_prices_come_off_the_page_and_its_grade(monkeypatch, t
         for table in ("hospital_prices", "procedure_prices"):
             assert not db.execute(f"SELECT 1 FROM {table} WHERE facility_id = '100030' AND data_year = 2026").fetchall()
         assert db.execute("SELECT billing_grade FROM billing_metrics WHERE facility_id = '100030'").fetchone()["billing_grade"] == "N/A"
+
+
+def test_only_hospitals_whose_prices_changed_are_written_again(monkeypatch, tmp_path):
+    hospital("100021", c70551=5000)
+    row = {"hospital": page_of("100021"), "cpt_code": "70551", "gross_charge": 1200, "cash_price": 600}
+
+    def load(**change):
+        publish(monkeypatch, tmp_path, [{**row, **change}])
+        with get_db() as db:
+            db.execute("DELETE FROM data_refresh_log WHERE source = ?", (published_data.PRICES_SOURCE,))
+        return published_data.load_hospital_prices_once()
+
+    assert load()["changed"] == 1
+    again = load()
+    assert (again["changed"], again["hospitals"]) == (0, 1)
+    assert load(gross_charge=1300)["changed"] == 1
+    assert load(gross_charge=1300, updated_on="2026-08-01")["changed"] == 1
+    assert load(gross_charge=1300, updated_on="2026-08-01", cash_price="")["changed"] == 1, "the hospital took its cash price down"
+    with get_db() as db:
+        assert db.execute("SELECT cash_price FROM hospital_prices WHERE facility_id = '100021' AND cpt_code = '70551'").fetchone()["cash_price"] is None
+        db.execute("UPDATE hospital_opps_rates SET national_payment_rate = 250 WHERE cpt_code = '70551'")
+    assert load(gross_charge=1300, updated_on="2026-08-01", cash_price="")["changed"] == 1, "Medicare's rate moved"

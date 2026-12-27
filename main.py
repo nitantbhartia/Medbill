@@ -729,9 +729,9 @@ def _finish_startup() -> None:
         import published_data  # after the regrade, so the two never recompute grades at the same time
         # The corrections run before the prices, so a second page or a closed hospital doesn't count in what's typical, and again after.
         for load in (published_data.load_zip_locations_once, published_data.load_hospital_details_once, hospital_corrections.apply,
-                     published_data.load_assistance_filings_once,
-                     published_data.load_hospital_prices_once, price_list.load_price_lists_once, hospital_corrections.apply,
-                     hospital_facts.load_hospital_facts_once):
+                     published_data.load_assistance_filings_once, hospital_facts.load_hospital_facts_once,
+                     price_list.load_price_lists_once,  # quick, so it doesn't wait for the slow one
+                     published_data.load_hospital_prices_once, hospital_corrections.apply):
             try:
                 load()
             except Exception:

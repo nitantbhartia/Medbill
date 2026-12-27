@@ -94,3 +94,14 @@ def test_the_app_gets_the_number_and_a_locked_bill_hides_the_charges(monkeypatch
     monkeypatch.setattr(report, "is_unlocked", lambda bill_id: True)
     ask = client.get(f"/api/m/bills/{bill}/own-prices", headers=phone).json()["data"]["ask"]
     assert ask["repeat_lines"][0]["asked"] == 5000.0
+
+
+@pytest.mark.parametrize("lang,title", [("", "You may qualify for free or lower-cost care"), ("?lang=es", "Es posible que califique")])
+def test_income_limits_show_without_paying(monkeypatch, lang, title):
+    monkeypatch.setattr(config, "ES_PAGES_ENABLED", True)
+    monkeypatch.setattr("free_care.reported_limits", lambda facility: {"free_percent": 200, "discount_percent": None, "tax_year": "2024",
+                        "source_url": "https://example.org/filing", "page_url": "/free-care/fl/tampa/test-hospital/"})
+    page = client.get(f"/results/{save([LAB], 400.0)}{lang}").text
+    card = page[page.index('id="free-care"'):]
+    assert title in card and f"${2 * config.FPL_ONE_PERSON:,}" in card and "2024" in card
+    assert "Discounted care" not in card and "con descuento" not in card, "only the limits it reported"

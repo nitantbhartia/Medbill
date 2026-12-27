@@ -17,11 +17,12 @@ import json
 import logging
 import os
 from collections import defaultdict
+from functools import lru_cache
 
 import config
 from assistance_policies import IRS_SOURCE
 from db import get_db
-from hospital_etl import upsert_facility_procedure_price
+from hospital_etl import get_latest_opps_rate, upsert_facility_procedure_price
 from hospital_seo import (
     generate_and_save_hospital_content,
     log_refresh,
@@ -33,6 +34,7 @@ log = logging.getLogger(__name__)
 
 PRICES_SOURCE = "published_hospital_prices_2026_12m"  # m: 404 hospitals that had no prices, and insurer rates that files give on rows of their own
 DETAILS_SOURCE = "hospital_details_2026_12e"
+SAVED_AS = {"updated_on": "source_updated_on"}  # the file's column names that differ from the table's
 ASSISTANCE_SOURCE = "irs_schedule_h_2026_12a"
 ZIP_SOURCE = "zip_locations_census_2024"
 
@@ -136,6 +138,29 @@ def _drop_replaced_prices(facility_id: str, source_urls: set[str]) -> None:
             db.execute("DELETE FROM hospital_procedure_prices WHERE facility_id = ? AND cpt_code = ?", (facility_id, code))
 
 
+def _unchanged(facility_id: str, prices: list[dict], medicare_rate) -> bool:
+    """Every price is already saved as published, so writing it again would only slow the load down. A hospital with a price
+    set aside is always written again, because the regrade decides afresh."""
+    with get_db() as db:
+        saved = {r["cpt_code"]: r for r in db.execute(
+            "SELECT * FROM hospital_prices WHERE facility_id = ? AND data_year = ? AND source_url IS NOT NULL", (facility_id, config.PUBLISHED_PRICES_YEAR))}
+    if saved.keys() != {p["cpt_code"] for p in prices} or any(r["set_aside_gross"] or r["set_aside_cash"] for r in saved.values()):
+        return False
+    if any(_number(r["medicare_rate"]) != _number(medicare_rate(code)) for code, r in saved.items()):
+        return False  # Medicare's rate moved, so the comparison has to be worked out again
+    same = lambda old, new: str(old or "") == new or (_number(new) is not None and _number(new) == _number(old))
+    # A blank insurer rate keeps the one we have. A blank list or cash price means the hospital took it down.
+    return all(same(saved[p["cpt_code"]][SAVED_AS.get(key, key)], value) for p in prices for key, value in p.items()
+               if key != "hospital" and (value or key in ("gross_charge", "cash_price")))
+
+
+def _number(value) -> float | None:
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return None
+
+
 def load_hospital_prices_once() -> dict | None:
     """Save each hospital's published prices, then regrade. A hospital is found by its page address on this site."""
     if _done(PRICES_SOURCE):
@@ -146,11 +171,15 @@ def load_hospital_prices_once() -> dict | None:
     with get_db() as db:
         ids = {f"{r['state_slug']}/{r['city_slug']}/{r['slug']}": r["facility_id"]
                for r in db.execute("SELECT facility_id, state_slug, city_slug, slug FROM hospitals")}
-    loaded, unknown = set(), []
+    loaded, unknown, unchanged = set(), [], 0
+    medicare_rate = lru_cache(maxsize=None)(get_latest_opps_rate)
     for hospital, prices in by_hospital.items():
         facility_id = ids.get(hospital)
         if not facility_id:
             unknown.append(hospital)
+            continue
+        if _unchanged(facility_id, prices, medicare_rate):
+            unchanged += 1
             continue
         with get_db() as db:
             negotiated = {r["cpt_code"]: dict(r) for r in db.execute(
@@ -170,7 +199,7 @@ def load_hospital_prices_once() -> dict | None:
     recompute_billing_metrics()
     recompute_facility_billing_metrics()
     generate_and_save_hospital_content(only_facility_ids=loaded | withdrawn)
-    result = {"hospitals": len(loaded), "prices": sum(map(len, by_hospital.values())), "withdrawn": len(withdrawn), "unknown": unknown}
-    log_refresh(PRICES_SOURCE, len(loaded), "success", json.dumps(result))
+    result = {"hospitals": len(loaded) + unchanged, "changed": len(loaded), "prices": sum(map(len, by_hospital.values())), "withdrawn": len(withdrawn), "unknown": unknown}
+    log_refresh(PRICES_SOURCE, len(loaded) + unchanged, "success", json.dumps(result))
     log.warning("Published hospital prices loaded: %s", json.dumps(result))
     return result

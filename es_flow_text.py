@@ -455,6 +455,7 @@ ASK = {
     "Get the letter, for ${{ report_price }}": "Obtener la carta, por ${{ report_price }}",
     "<strong>Is money tight?</strong> Ask about financial assistance first. It can lower a bill further, sometimes to $0.":
         "<strong>¿Le cuesta pagar?</strong> Pregunte primero por la ayuda económica. Puede bajar más la factura, a veces hasta $0.",
+    ">See this hospital&rsquo;s income limits</a>": ">Vea los límites de ingresos de este hospital</a>",
     ">See this hospital&rsquo;s program</a>": ">Ver el programa de este hospital</a>",
     ">See if you may qualify</a>": ">Vea si podría calificar (en inglés)</a>",
     "The hospital decides what it will change. Cash prices are for people who pay without insurance, and paying that way may not count toward your deductible.":
@@ -474,4 +475,17 @@ REPORT_PENDING = SPANISH_LAYOUT | {
         'Si no se abre en un minuto, <a href="/results/{{ bill_id }}?lang=es">vaya a sus resultados</a> y actualice la página. No le cobraremos dos veces.',
 }
 
-TEXT = {"scan.html": SCAN, "paste_bill.html": PASTE, "confirm.html": CONFIRM, "results.html": RESULTS | CASH_PRICE | ASK, "report_pending.html": REPORT_PENDING}
+FREE_CARE = {
+    ">You may qualify for free or lower-cost care</h2>": ">Es posible que califique para atención gratis o más barata</h2>",
+    "In its tax filing for {{ free_care.tax_year }}, this hospital reported income limits for help with bills. With {{ config.FPL_YEAR }} poverty levels, they come to this much a year:":
+        "En su declaración de impuestos de {{ free_care.tax_year }}, este hospital informó límites de ingresos para dar ayuda con las facturas. Con los niveles de pobreza de {{ config.FPL_YEAR }}, equivalen a esto por año:",
+    ">People in your home</th>": ">Personas en su hogar</th>",
+    ">Free care</th>": ">Atención gratis</th>",
+    ">Discounted care</th>": ">Atención con descuento</th>",
+    ">See how to apply</a>, before you pay if you can.": ">Vea cómo solicitarla (en inglés)</a>, antes de pagar si puede.",
+    "The hospital decides, and it may look at more than income. Limits change, so ask for its current policy.":
+        "El hospital decide, y puede fijarse en algo más que los ingresos. Los límites cambian, así que pida la política vigente.",
+    ">See its tax filings</a>": ">Ver sus declaraciones de impuestos</a>",
+}
+
+TEXT = {"scan.html": SCAN, "paste_bill.html": PASTE, "confirm.html": CONFIRM, "results.html": RESULTS | CASH_PRICE | ASK | FREE_CARE, "report_pending.html": REPORT_PENDING}
