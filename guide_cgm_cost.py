@@ -6,7 +6,7 @@ register("continuous-glucose-monitor-cost", {
     "title": "Continuous Glucose Monitor (CGM) Cost & Insurance Coverage (2026)",
     "meta_description": "CGMs cost $100–$400/month without insurance. Learn what Medicare and commercial plans cover, the 2024 CMS rule change for Type 2 patients, HCPCS codes, and how to appeal a CGM denial.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -195,7 +195,7 @@ register("continuous-glucose-monitor-cost", {
 
     <div class="faq-item">
         <h3>Does Medicare cover CGMs?</h3>
-        <p>Yes. Medicare Part B covers CGMs as DME for patients with diabetes on insulin, and since the 2024 CMS rule change, also for Type 2 patients on basal insulin or sulfonylureas. Medicare pays 80% of the approved amount after the $283 Part B deductible (2026). Coverage requires a physician prescription and documentation of diabetes diagnosis and medication regimen.</p>
+        <p>Yes. Medicare Part B covers CGMs as DME for patients with diabetes on insulin, and since the 2024 CMS rule change, also for Type 2 patients on basal insulin or sulfonylureas. Medicare pays 80% of the approved amount after the Part B deductible ($283 in 2026, $292 in 2027). Coverage requires a physician prescription and documentation of diabetes diagnosis and medication regimen.</p>
     </div>
 
     <div class="faq-item">

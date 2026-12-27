@@ -6,9 +6,9 @@ register(
     "hsa-fsa-pay-medical-bills",
     {
         "title": "How to Use Your HSA or FSA to Pay Medical Bills",
-        "meta_description": "HSA contribution limits hit $4,300 in 2026. Learn which medical expenses qualify, how to use HSA and FSA funds strategically, and why your HSA beats a.",
+        "meta_description": "The HSA limit is $4,400 in 2026 and $4,500 in 2027. Learn which medical expenses qualify, how to use HSA and FSA funds strategically, and why your HSA beats a.",
         "published": "2026-02-23",
-        "reviewed_on": "2026-12-15",
+        "reviewed_on": "2026-12-26",
         "author": "BillKarma Team",
         "category": "Insurance Basics",
         "faqs": [
@@ -29,14 +29,14 @@ register(
                 "a": "Yes. Most HSA providers allow you to invest your balance in mutual funds, ETFs, or other securities once your balance exceeds a minimum threshold (typically $500&ndash;$1,000). HSA investments grow tax-free and can be withdrawn tax-free for qualified medical expenses at any age. After age 65, HSA funds can be withdrawn for any reason and are taxed as ordinary income&mdash;just like a traditional IRA&mdash;but without penalty."
             },
             {
-                "q": "What is the HSA contribution limit for 2026?",
-                "a": "The IRS set the 2026 HSA contribution limit at $4,300 for self-only HDHP coverage and $8,550 for family HDHP coverage. Individuals 55 or older can make an additional $1,000 catch-up contribution annually. These limits apply to combined contributions from you and your employer. You cannot contribute to an HSA once you enroll in Medicare."
+                "q": "What is the HSA contribution limit for 2026 and 2027?",
+                "a": "The IRS set the 2026 HSA contribution limit at $4,400 for self-only HDHP coverage and $8,750 for family HDHP coverage. For 2027 it is $4,500 and $9,000. Individuals 55 or older can make an additional $1,000 catch-up contribution annually. These limits apply to combined contributions from you and your employer. You cannot contribute to an HSA once you enroll in Medicare."
             },
         ],
         "body": f"""
 <p class="lead">
   Health Savings Accounts and Flexible Spending Accounts are among the most underutilized tools in personal finance.
-  With HSA contribution limits reaching $4,300 for individuals and $8,550 for families in 2026,
+  With HSA contribution limits of $4,400 for individuals and $8,750 for families in 2026, and $4,500 and $9,000 in 2027,
   the tax advantage alone is worth hundreds of dollars annually for most account holders.
 </p>
 
@@ -44,7 +44,7 @@ register(
   <strong>In this guide</strong>
   <ol>
     <li><a href="#hsa-vs-fsa">HSA vs. FSA: Core Differences at a Glance</a></li>
-    <li><a href="#2026-limits">2026 Contribution Limits and Eligibility</a></li>
+    <li><a href="#2026-limits">2026 and 2027 Contribution Limits and Eligibility</a></li>
     <li><a href="#eligible-expenses">What Qualifies (and What Doesn&rsquo;t)</a></li>
     <li><a href="#how-to-pay">How to Use HSA/FSA to Pay a Medical Bill</a></li>
     <li><a href="#invest-strategy">The Strategic HSA: Invest Now, Reimburse Later</a></li>
@@ -75,19 +75,19 @@ register(
       <td>Any employer-sponsored health plan</td>
     </tr>
     <tr>
-      <td>2026 Contribution Limit (Individual)</td>
-      <td>$4,300</td>
-      <td>$3,300</td>
+      <td>Contribution Limit (Individual)</td>
+      <td>$4,400 in 2026, $4,500 in 2027</td>
+      <td>$3,400 in 2026, $3,500 in 2027</td>
     </tr>
     <tr>
-      <td>2026 Contribution Limit (Family)</td>
-      <td>$8,550</td>
-      <td>$3,300 (per employee)</td>
+      <td>Contribution Limit (Family)</td>
+      <td>$8,750 in 2026, $9,000 in 2027</td>
+      <td>$3,400 in 2026, $3,500 in 2027 (per employee)</td>
     </tr>
     <tr>
       <td>Rollover</td>
       <td>100% rolls over every year</td>
-      <td>Up to $640 (2026 limit) or grace period only</td>
+      <td>Up to $680 from a 2026 plan year ($700 from 2027), or grace period only</td>
     </tr>
     <tr>
       <td>Ownership</td>
@@ -127,11 +127,12 @@ register(
   </p>
 </div>
 
-<h2 id="2026-limits">2. 2026 Contribution Limits and Eligibility</h2>
+<h2 id="2026-limits">2. 2026 and 2027 Contribution Limits and Eligibility</h2>
 <p>
   To contribute to an HSA, you must be enrolled in a High-Deductible Health Plan (HDHP).
-  For 2026, the IRS defines an HDHP as a plan with a minimum annual deductible of $1,650 (self-only)
-  or $3,300 (family) and an out-of-pocket maximum that does not exceed $8,300 (self-only) or $16,600 (family).
+  For 2026, the IRS defines an HDHP as a plan with a minimum annual deductible of $1,700 (self-only)
+  or $3,400 (family) and an out-of-pocket maximum that does not exceed $8,500 (self-only) or $17,000 (family).
+  For 2027, the minimum deductible is $1,750 or $3,500, and the out-of-pocket cap is $8,700 or $17,400.
 </p>
 <p>
   You cannot contribute to an HSA if you are enrolled in Medicare (any part), claimed as a dependent
@@ -143,22 +144,22 @@ register(
   <thead>
     <tr>
       <th>Coverage Type</th>
-      <th>2025 Limit</th>
       <th>2026 Limit</th>
+      <th>2027 Limit</th>
       <th>Change</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>HSA &mdash; Self-Only</td>
-      <td>$4,150</td>
-      <td>$4,300</td>
-      <td>+$150</td>
+      <td>$4,400</td>
+      <td>$4,500</td>
+      <td>+$100</td>
     </tr>
     <tr>
       <td>HSA &mdash; Family</td>
-      <td>$8,300</td>
-      <td>$8,550</td>
+      <td>$8,750</td>
+      <td>$9,000</td>
       <td>+$250</td>
     </tr>
     <tr>
@@ -169,14 +170,14 @@ register(
     </tr>
     <tr>
       <td>FSA &mdash; Healthcare</td>
-      <td>$3,200</td>
-      <td>$3,300</td>
+      <td>$3,400</td>
+      <td>$3,500</td>
       <td>+$100</td>
     </tr>
     <tr>
       <td>FSA &mdash; Dependent Care</td>
-      <td>$5,000</td>
-      <td>$5,000</td>
+      <td>$7,500</td>
+      <td>$7,500</td>
       <td>No change</td>
     </tr>
   </tbody>
@@ -250,7 +251,7 @@ register(
     <tr>
       <td>Long-term care insurance premiums</td>
       <td>Yes (age-based limits)</td>
-      <td>IRS caps vary by age; $5,880 max at age 70+ (2026)</td>
+      <td>IRS caps vary by age; $6,200 max over age 70 in 2026 ($6,290 in 2027)</td>
     </tr>
   </tbody>
 </table>
@@ -357,7 +358,7 @@ register(
 <p>
   The FSA &ldquo;use-it-or-lose-it&rdquo; rule means unspent funds at plan year-end are forfeited to your employer.
   The IRS allows employers to offer one of two options (but not both): a grace period of up to 2.5 months into
-  the new plan year, or a rollover of up to $640 (2026 limit). Many employers offer neither.
+  the new plan year, or a rollover of up to $680 from a 2026 plan year ($700 from 2027). Many employers offer neither.
 </p>
 <p>
   Avoid over-electing into your FSA. Estimate conservatively based on your known upcoming expenses.
@@ -424,10 +425,10 @@ register(
   </div>
 
   <div class="faq-item">
-    <h3>What is the HSA contribution limit for 2026?</h3>
+    <h3>What is the HSA contribution limit for 2026 and 2027?</h3>
     <p>
-      The IRS set the 2026 HSA contribution limit at $4,300 for self-only HDHP coverage and $8,550 for
-      family HDHP coverage. Individuals 55 or older can make an additional $1,000 catch-up contribution.
+      The IRS set the 2026 HSA contribution limit at $4,400 for self-only HDHP coverage and $8,750 for
+      family HDHP coverage. For 2027 it is $4,500 and $9,000. Individuals 55 or older can make an additional $1,000 catch-up contribution.
       These limits apply to combined contributions from you and your employer. You cannot contribute
       to an HSA once you enroll in Medicare.
     </p>
@@ -437,6 +438,8 @@ register(
 <ul class="sources-list">
   <li><a href="https://www.irs.gov/publications/p502" target="_blank" rel="noopener">IRS Publication 502 &mdash; Medical and Dental Expenses</a></li>
   <li><a href="https://www.irs.gov/pub/irs-drop/rp-25-19.pdf" target="_blank" rel="noopener">IRS Revenue Procedure 2025-19 &mdash; HSA Limits for 2026</a></li>
+  <li><a href="https://www.irs.gov/pub/irs-drop/rp-26-24.pdf" target="_blank" rel="noopener">IRS Revenue Procedure 2026-24 &mdash; HSA Limits for 2027</a></li>
+  <li><a href="https://www.irs.gov/pub/irs-drop/rp-26-35.pdf" target="_blank" rel="noopener">IRS Revenue Procedure 2026-35 &mdash; FSA Limits for 2027</a></li>
   <li><a href="https://www.healthcare.gov/high-deductible-health-plan/" target="_blank" rel="noopener">HealthCare.gov: Health Savings Account-Eligible Plans</a></li>
   <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
 </ul>

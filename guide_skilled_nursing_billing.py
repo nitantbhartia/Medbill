@@ -12,7 +12,7 @@ register("skilled-nursing-facility-billing", {
     "faqs": [
         {
             "q": "How many days does Medicare cover in a skilled nursing facility?",
-            "a": "Medicare covers up to 100 days per benefit period in a skilled nursing facility. Days 1 through 20 are covered in full with no coinsurance. Days 21 through 100 require a daily coinsurance payment of $204.50 in 2026. After day 100, Medicare coverage ends entirely and you are responsible for the full daily rate, which averages $250 to $400 or more depending on location and facility type."
+            "a": "Medicare covers up to 100 days per benefit period in a skilled nursing facility. Days 1 through 20 are covered in full with no coinsurance. Days 21 through 100 require a daily coinsurance payment of $217 in 2026 ($222 in 2027). After day 100, Medicare coverage ends entirely and you are responsible for the full daily rate, which averages $250 to $400 or more depending on location and facility type."
         },
         {
             "q": "What qualifies me for Medicare SNF coverage?",
@@ -32,7 +32,7 @@ register("skilled-nursing-facility-billing", {
         },
     ],
     "body": f"""
-<p class="lead">A skilled nursing facility stay after a hospital discharge is one of the most expensive healthcare events most families will face. Medicare covers up to 100 days per benefit period, but <strong>coinsurance of $204.50 per day kicks in at day 21</strong> — meaning a full 100-day stay can cost a Medicare patient over <strong>$16,000 in coinsurance alone</strong>. After day 100, private-pay rates of $250 to $400 per day take over entirely. Understanding the coverage timeline, knowing when to appeal, and exploring financial assistance options can save families tens of thousands of dollars.</p>
+<p class="lead">A skilled nursing facility stay after a hospital discharge is one of the most expensive healthcare events most families will face. Medicare covers up to 100 days per benefit period, but <strong>coinsurance of $217 per day in 2026 ($222 in 2027) kicks in at day 21</strong> — meaning a full 100-day stay can cost a Medicare patient over <strong>$17,000 in coinsurance alone</strong>. After day 100, private-pay rates of $250 to $400 per day take over entirely. Understanding the coverage timeline, knowing when to appeal, and exploring financial assistance options can save families tens of thousands of dollars.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -50,7 +50,7 @@ register("skilled-nursing-facility-billing", {
 
 <h2 id="medicare-coverage">1. Medicare SNF coverage: the 100-day rule explained</h2>
 
-<p>Medicare Part A covers skilled nursing facility care in a tiered structure. The cost to the patient changes dramatically depending on how long the stay lasts. Here is the full breakdown for 2026:</p>
+<p>Medicare Part A covers skilled nursing facility care in a tiered structure. The cost to the patient changes dramatically depending on how long the stay lasts. Here is the full breakdown for 2026 and 2027:</p>
 
 <table>
     <thead>
@@ -71,8 +71,8 @@ register("skilled-nursing-facility-billing", {
         <tr>
             <td><strong>Days 21&ndash;100</strong></td>
             <td>All costs except coinsurance</td>
-            <td>$204.50 per day (2026 rate)</td>
-            <td>Up to $16,360</td>
+            <td>$217 per day in 2026, $222 in 2027</td>
+            <td>Up to $17,360 in 2026, $17,760 in 2027</td>
         </tr>
         <tr>
             <td><strong>Days 101+</strong></td>
@@ -124,10 +124,10 @@ register("skilled-nursing-facility-billing", {
             <td>N/A</td>
         </tr>
         <tr>
-            <td>Medicare days 21&ndash;100 (coinsurance)</td>
-            <td>$204.50</td>
-            <td>$6,135</td>
-            <td>$14,315 (days 21&ndash;90)</td>
+            <td>Medicare days 21&ndash;100 (2026 coinsurance)</td>
+            <td>$217</td>
+            <td>$6,510</td>
+            <td>$15,190 (days 21&ndash;90)</td>
         </tr>
         <tr>
             <td>Private pay (no Medicare)</td>
@@ -144,7 +144,7 @@ register("skilled-nursing-facility-billing", {
     </tbody>
 </table>
 
-<p>For a typical Medicare patient who stays the full 100 days: the first 20 days cost nothing, and days 21 through 100 cost $204.50 per day &times; 80 days = <strong>$16,360 in total coinsurance</strong>. If you have a Medigap policy (Medicare Supplement Insurance), many plans cover some or all of the day 21&ndash;100 coinsurance. Medigap Plan C, Plan F, and Plan G all cover the full SNF coinsurance. Check your Medigap plan benefits before assuming you will owe the full amount. You can <a href="/calculator">look up Medicare rates</a> for specific SNF services to verify the charges on your statement.</p>
+<p>For a typical Medicare patient who stays the full 100 days: the first 20 days cost nothing, and days 21 through 100 cost $217 per day &times; 80 days = <strong>$17,360 in total coinsurance</strong> in 2026. In 2027 it is $222 &times; 80 = $17,760. If you have a Medigap policy (Medicare Supplement Insurance), many plans cover some or all of the day 21&ndash;100 coinsurance. Medigap Plan C, Plan F, and Plan G all cover the full SNF coinsurance. Check your Medigap plan benefits before assuming you will owe the full amount. You can <a href="/calculator">look up Medicare rates</a> for specific SNF services to verify the charges on your statement.</p>
 
 <p>Private-pay rates vary significantly by state. The national median for a semi-private room is approximately $290 per day ($8,700 per month), while a private room averages $330 per day ($9,900 per month). In high-cost areas like the Northeast and West Coast, rates can exceed $400 per day. You can <a href="/hospitals/">check your facility's billing grade</a> in our hospital directory to see how their charges compare to regional averages.</p>
 
@@ -170,9 +170,9 @@ register("skilled-nursing-facility-billing", {
 <ol>
     <li><strong>Level 1 — Redetermination.</strong> File with your Medicare Administrative Contractor (MAC) within 120 days of the denial notice. Include a detailed letter from the treating physician explaining exactly what skilled services are needed and why they can only be provided in a SNF.</li>
     <li><strong>Level 2 — Reconsideration.</strong> If the redetermination is denied, request a reconsideration by a Qualified Independent Contractor (QIC) within 180 days. The QIC is an independent organization, not the same entity that made the initial decision. Provide any additional medical records or physician statements.</li>
-    <li><strong>Level 3 — Administrative Law Judge (ALJ) hearing.</strong> If the amount in dispute exceeds $200 (2026 threshold), you can request a hearing before an ALJ within 60 days.</li>
+    <li><strong>Level 3 — Administrative Law Judge (ALJ) hearing.</strong> If the amount in dispute exceeds $200 (2026 and 2027 threshold), you can request a hearing before an ALJ within 60 days.</li>
     <li><strong>Level 4 — Medicare Appeals Council.</strong> If the ALJ rules against you, request review by the Medicare Appeals Council within 60 days.</li>
-    <li><strong>Level 5 — Federal court.</strong> For amounts exceeding $1,960 (2026), you can file in federal district court within 60 days of the Council decision.</li>
+    <li><strong>Level 5 — Federal court.</strong> For amounts of at least $1,960 (2026) or $2,000 (2027), you can file in federal district court within 60 days of the Council decision.</li>
 </ol>
 
 <p><strong>While the appeal is pending:</strong> If you file a timely appeal (before the SNF stops providing services), Medicare may be required to continue coverage during the appeal process. Ask the SNF about continuing coverage pending appeal — this is your right under the expedited review process if your care is being terminated.</p>
@@ -185,9 +185,9 @@ register("skilled-nursing-facility-billing", {
 <p>Medicaid eligibility for long-term care requires meeting strict financial thresholds that vary by state but generally include:</p>
 
 <ul>
-    <li><strong>Income limit:</strong> Typically under $2,829 per month for an individual (2026, varies by state). Some states use a "medically needy" pathway that allows higher-income individuals to "spend down" to the limit.</li>
+    <li><strong>Income limit:</strong> In many states, up to $2,982 per month for an individual in 2026 and $3,087 in 2027 (varies by state). Some states use a "medically needy" pathway that allows higher-income individuals to "spend down" to the limit.</li>
     <li><strong>Asset limit:</strong> Typically $2,000 in countable assets for an individual. Your home (up to a certain equity value), one vehicle, personal belongings, and a small amount of life insurance are generally exempt.</li>
-    <li><strong>Spousal protections:</strong> If one spouse needs nursing home care, the community spouse (the one still living at home) can keep a portion of the couple's assets — the Community Spouse Resource Allowance, which ranges from approximately $30,000 to $154,000 depending on the state.</li>
+    <li><strong>Spousal protections:</strong> If one spouse needs nursing home care, the community spouse (the one still living at home) can keep a portion of the couple's assets — the Community Spouse Resource Allowance, which ranges from $32,532 to $162,660 in 2026, and $33,744 to $168,720 in 2027, depending on the state.</li>
 </ul>
 
 <p>Medicaid has a <strong>five-year lookback period</strong> for asset transfers. If you gave away assets within five years of applying for Medicaid, those transfers can trigger a penalty period during which Medicaid will not pay for your care. This is why families should consult an elder law attorney well before a nursing home admission is imminent. Many nonprofit SNFs also offer <a href="/guides/hospital-financial-assistance-guide/">financial assistance programs</a> separate from Medicaid — check your facility's charity care policy before assuming you must pay the full private rate.</p>
@@ -199,7 +199,7 @@ register("skilled-nursing-facility-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How many days does Medicare cover in a skilled nursing facility?</h3>
-        <p>Medicare covers up to 100 days per benefit period. Days 1 through 20 are fully covered. Days 21 through 100 require a daily coinsurance of $204.50 (2026). After day 100, Medicare pays nothing. A benefit period resets after you have been out of a hospital or SNF for 60 consecutive days.</p>
+        <p>Medicare covers up to 100 days per benefit period. Days 1 through 20 are fully covered. Days 21 through 100 require a daily coinsurance of $217 in 2026 ($222 in 2027). After day 100, Medicare pays nothing. A benefit period resets after you have been out of a hospital or SNF for 60 consecutive days.</p>
     </div>
 
     <div class="faq-item">

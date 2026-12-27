@@ -6,7 +6,7 @@ register("medicaid-income-limits-2026", {
     "title": "2026 Medicaid Income Limits by State: Do You Qualify?",
     "meta_description": "Find out if you qualify for Medicaid in 2026. See income limits by household size, ACA expansion vs. non-expansion states, CHIP thresholds, and how to apply.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -116,8 +116,8 @@ register("medicaid-income-limits-2026", {
 <ul>
     <li>Countable assets: $2,000 for an individual (varies by state; some states have eliminated asset tests)</li>
     <li>Exempt assets: your primary home (if you plan to return), one vehicle, personal belongings, burial funds up to a set amount</li>
-    <li>Income limit: typically at or near the SSI level (~$943/month individual in 2026), but states can set their own limits</li>
-    <li>Spousal protections: a community spouse (the one not in a nursing home) can retain a &ldquo;community spouse resource allowance&rdquo; of up to $157,920 (2026) in countable assets</li>
+    <li>Income limit: typically at or near the SSI level ($994/month for an individual in 2026, $1,029 in 2027), but states can set their own limits</li>
+    <li>Spousal protections: a community spouse (the one not in a nursing home) can retain a &ldquo;community spouse resource allowance&rdquo; of up to $162,660 in 2026 ($168,720 in 2027) in countable assets</li>
 </ul>
 
 <h2 id="chip">5. Children and CHIP coverage</h2>

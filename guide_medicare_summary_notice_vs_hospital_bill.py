@@ -6,7 +6,7 @@ register("medicare-summary-notice-vs-hospital-bill", {
     "title": "Medicare Summary Notice vs Hospital Bill: How to Match",
     "meta_description": "Your Medicare Summary Notice is not a bill. Learn how to match it to your hospital bill, what you can owe in 2026, and how to appeal within 120 days.",
     "published": "2026-11-20",
-    "reviewed_on": "2026-11-20",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -24,7 +24,7 @@ register("medicare-summary-notice-vs-hospital-bill", {
         },
         {
             "q": "What are the Medicare deductibles in 2026?",
-            "a": "According to CMS, the 2026 Part A inpatient hospital deductible is $1,736 per benefit period, and the 2026 Part B annual deductible is $283. After the Part B deductible, you usually pay 20% of the Medicare-approved amount for doctor services, plus a hospital copayment for each outpatient service.",
+            "a": "According to CMS, the 2026 Part A inpatient hospital deductible is $1,736 per benefit period, and the 2026 Part B annual deductible is $283. For 2027 they are $1,776 and $292. After the Part B deductible, you usually pay 20% of the Medicare-approved amount for doctor services, plus a hospital copayment for each outpatient service.",
         },
         {
             "q": "Can a hospital bill me if I have QMB?",
@@ -248,7 +248,7 @@ register("medicare-summary-notice-vs-hospital-bill", {
     </div>
     <div class="faq-item">
         <h3>What are the Medicare deductibles in 2026?</h3>
-        <p>According to CMS, the 2026 Part A inpatient hospital deductible is $1,736 per benefit period, and the 2026 Part B annual deductible is $283. After the Part B deductible, you usually pay 20% of the Medicare-approved amount for doctor services, plus a hospital copayment for each outpatient service.</p>
+        <p>According to CMS, the 2026 Part A inpatient hospital deductible is $1,736 per benefit period, and the 2026 Part B annual deductible is $283. For 2027 they are $1,776 and $292. After the Part B deductible, you usually pay 20% of the Medicare-approved amount for doctor services, plus a hospital copayment for each outpatient service.</p>
     </div>
     <div class="faq-item">
         <h3>Can a hospital bill me if I have QMB?</h3>

@@ -4,19 +4,19 @@ from guides import register
 
 register("health-care-extenders-improvement-act-hospital-bills", {
     "title": "Health Care Extenders Act: Will It Lower Your Bill?",
-    "meta_description": "The House passed the Health Care Extenders and Improvement Act 358-6. See what it would change for patients, what it leaves out, and the start dates.",
+    "meta_description": "Congress passed the Health Care Extenders and Improvement Act in December 2026. See what it would change for patients, what it leaves out, and the start dates.",
     "published": "2026-12-15",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "Did the Health Care Extenders and Improvement Act become law?",
-            "a": "No, not as of December 15, 2026. The House passed it on December 14 by a vote of 358 to 6. The Senate must pass it and the president must sign it before it takes effect.",
+            "a": "We found no record of a signature as of December 26, 2026. The House passed it on December 14 by a vote of 358 to 6, the Senate passed it by voice vote on December 20, and it went to the president on December 22. It takes effect only if it becomes law.",
         },
         {
             "q": "Would the bill make my doctor visits cost more on Medicare?",
-            "a": "Possibly by a small amount. It raises 2027 Medicare payments to most doctors by 2.365%, and your 20% coinsurance is based on that payment. On a $100 visit, that is about 47 cents more than without the bill.",
+            "a": "Possibly by a small amount. A separate law already raises Medicare payments to most doctors by 2.365% from January through March 2027, and this bill would keep that going through December 2027. Your 20% coinsurance is based on that payment. On a $100 visit, that is about 47 cents more than without the increase.",
         },
         {
             "q": "Can I get a fine paid to me if my hospital hides its prices?",
@@ -28,7 +28,7 @@ register("health-care-extenders-improvement-act-hospital-bills", {
         },
     ],
     "body": """
-<p class="lead">The Health Care Extenders and Improvement Act would not lower a hospital bill you have today. The House passed it 358 to 6 on December 14, 2026, but the Senate has not, so it is not law as of December 15. If it passes, the parts patients would notice most, such as price lists, cost estimates and faster Medicare Advantage approvals, start in 2028 or 2029.</p>
+<p class="lead">The Health Care Extenders and Improvement Act would not lower a hospital bill you have today. The House passed it on December 14, 2026 and the Senate on December 20. It went to the president on December 22, and we found no record of a signature as of December 26. If it becomes law, the parts patients would notice most, such as price lists, cost estimates and faster Medicare Advantage approvals, start in 2028 or 2029.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -46,9 +46,15 @@ register("health-care-extenders-improvement-act-hospital-bills", {
 
 <h2 id="status">Where the bill stands</h2>
 
-<p>The bill is H.R. 11321. It passed under a fast-track process that <a href="https://www.yahoo.com/news/politics/articles/house-passes-healthcare-package-sending-001449789.html" target="_blank" rel="noopener">needs a two-thirds majority</a>, and now goes to the Senate. UPI reported that Senate committee leaders want to pass it before the end of the year, but <a href="https://www.yahoo.com/news/politics/articles/house-lawmakers-pass-bipartisan-end-044334507.html" target="_blank" rel="noopener">no announcement has been made</a> about a vote. The Hill reported that the Senate unveiled an identical package, and that time is short in the last week before the recess.</p>
+<p>The bill was introduced as H.R. 11321. Congress passed it inside another bill, H.R. 2290. The <a href="https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2290.xml" target="_blank" rel="noopener">official bill record</a> shows these steps:</p>
 
-<p>If the Senate does not act before this Congress ends, the bill dies and would have to be introduced again. We read the version <a href="https://www.congress.gov/119/bills/hr11321/BILLS-119hr11321ih.htm" target="_blank" rel="noopener">introduced on December 10</a>. Anything here could change.</p>
+<ul>
+    <li><strong>December 14, 2026:</strong> the House passed it.</li>
+    <li><strong>December 20, 2026:</strong> the Senate agreed to it by voice vote.</li>
+    <li><strong>December 22, 2026:</strong> it was sent to the president.</li>
+</ul>
+
+<p>We checked that record on December 26, 2026, and it did not show a signature or a veto. For anything later, check <a href="https://www.congress.gov/bill/119th-congress/house-bill/2290" target="_blank" rel="noopener">H.R. 2290 on Congress.gov</a>. The details below are from the <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr2290enr/html/BILLS-119hr2290enr.htm" target="_blank" rel="noopener">final text both chambers passed</a>.</p>
 
 <h2 id="timeline">What would start when</h2>
 
@@ -57,7 +63,7 @@ register("health-care-extenders-improvement-act-hospital-bills", {
         <tr><th>Start date in the bill</th><th>What changes</th><th>Who would notice</th></tr>
     </thead>
     <tbody>
-        <tr><td>January 1, 2027</td><td>Medicare pays doctors 2.365% more than it otherwise would (1.864% for doctors in certain payment programs)</td><td>People with Original Medicare: a slightly higher 20% share than without the bill</td></tr>
+        <tr><td>April 1, 2027</td><td>A temporary Medicare pay increase for doctors (2.365%, or 1.864% in certain payment programs) keeps going through December 2027. <a href="https://www.acr.org/News-and-Publications/2026/house-moves-on-healthcare-package" target="_blank" rel="noopener">A separate law</a> already covers January through March</td><td>People with Original Medicare: a slightly higher 20% share than without the increase</td></tr>
         <tr><td>January 1, 2028</td><td>Hospital price lists required by statute, with new fines and a public list of hospitals told they fell short</td><td>Anyone comparing a bill with a posted price</td></tr>
         <tr><td>Plan years from January 1, 2029</td><td>Health plans must give cost estimates on request, including any prior authorization rule</td><td>People with job-based or individual insurance</td></tr>
         <tr><td>Plan years from January 1, 2029</td><td>Medicare Advantage plans that use prior authorization must accept electronic requests and publish denial and appeal numbers</td><td>Medicare Advantage members</td></tr>
@@ -69,7 +75,7 @@ register("health-care-extenders-improvement-act-hospital-bills", {
 
 <div class="key-takeaway">
     <h3>Holding a bill now?</h3>
-    <p>None of this is in force, and you do not need it to question a charge. <a href="/scan">Check your hospital bill free</a> against Medicare rates today.</p>
+    <p>The price and estimate rules here do not start before 2028, and you do not need them to question a charge. <a href="/scan">Check your hospital bill free</a> against Medicare rates today.</p>
 </div>
 
 <h2 id="hospital-prices">Hospital prices: mostly today’s rule, made harder to undo</h2>
@@ -114,7 +120,7 @@ register("health-care-extenders-improvement-act-hospital-bills", {
 
 <h2 id="not-in-bill">What the bill leaves alone</h2>
 
-<p>We searched the text for the changes patients ask about most. In the version we read:</p>
+<p>We searched the final text for the changes patients ask about most:</p>
 
 <ul>
     <li><strong>Facility fees</strong> are not limited. There is no new rule cutting what hospitals charge at off-campus clinics. Medicare’s own changes are separate: see <a href="/guides/site-neutral-facility-fees-2026/">site-neutral facility fees</a>.</li>
@@ -131,7 +137,7 @@ register("health-care-extenders-improvement-act-hospital-bills", {
 
 <div class="key-takeaway">
     <h3>What you can do this month</h3>
-    <p>Ask for an itemized bill, ask your plan for its cost estimate, and compare both with the Medicare rate using our <a href="/scan">free bill check</a>. Those three steps work whether or not the Senate votes.</p>
+    <p>Ask for an itemized bill, ask your plan for its cost estimate, and compare both with the Medicare rate using our <a href="/scan">free bill check</a>. Those three steps work whether or not the bill becomes law.</p>
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
@@ -139,11 +145,11 @@ register("health-care-extenders-improvement-act-hospital-bills", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Did the Health Care Extenders and Improvement Act become law?</h3>
-        <p>No, not as of December 15, 2026. The House passed it on December 14 by a vote of 358 to 6. The Senate must pass it and the president must sign it before it takes effect.</p>
+        <p>We found no record of a signature as of December 26, 2026. The House passed it on December 14 by a vote of 358 to 6, the Senate passed it by voice vote on December 20, and it went to the president on December 22. It takes effect only if it becomes law.</p>
     </div>
     <div class="faq-item">
         <h3>Would the bill make my doctor visits cost more on Medicare?</h3>
-        <p>Possibly by a small amount. It raises 2027 Medicare payments to most doctors by 2.365%, and your 20% coinsurance is based on that payment. On a $100 visit, that is about 47 cents more than without the bill.</p>
+        <p>Possibly by a small amount. A separate law already raises Medicare payments to most doctors by 2.365% from January through March 2027, and this bill would keep that going through December 2027. Your 20% coinsurance is based on that payment. On a $100 visit, that is about 47 cents more than without the increase.</p>
     </div>
     <div class="faq-item">
         <h3>Can I get a fine paid to me if my hospital hides its prices?</h3>
@@ -158,7 +164,9 @@ register("health-care-extenders-improvement-act-hospital-bills", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.congress.gov/119/bills/hr11321/BILLS-119hr11321ih.htm" target="_blank" rel="noopener">Congress.gov &mdash; H.R. 11321, text as introduced</a></li>
+    <li><a href="https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2290.xml" target="_blank" rel="noopener">GovInfo &mdash; H.R. 2290, bill status (checked Dec. 26, 2026)</a></li>
+    <li><a href="https://www.govinfo.gov/content/pkg/BILLS-119hr2290enr/html/BILLS-119hr2290enr.htm" target="_blank" rel="noopener">GovInfo &mdash; H.R. 2290, final text passed by both chambers</a></li>
+    <li><a href="https://www.ajmc.com/view/year-end-health-care-package-clears-congress-awaits-trump-signature" target="_blank" rel="noopener">AJMC &mdash; Year-end package clears Congress, awaits signature</a></li>
     <li><a href="https://waysandmeans.house.gov/2026/12/14/house-passes-solutions-to-expand-access-to-care-and-hold-health-care-empires-accountable/" target="_blank" rel="noopener">House Ways and Means Committee &mdash; House passage statement, Dec. 14, 2026</a></li>
     <li><a href="https://www.yahoo.com/news/politics/articles/house-lawmakers-pass-bipartisan-end-044334507.html" target="_blank" rel="noopener">UPI via Yahoo News &mdash; House passes year-end healthcare package</a></li>
     <li><a href="https://www.yahoo.com/news/politics/articles/house-passes-healthcare-package-sending-001449789.html" target="_blank" rel="noopener">The Hill via Yahoo News &mdash; House passes healthcare package</a></li>

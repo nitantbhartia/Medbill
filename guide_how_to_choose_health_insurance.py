@@ -6,13 +6,13 @@ register("how-to-choose-health-insurance", {
     "title": "How to Choose Health Insurance: A 2026 Guide",
     "meta_description": "Choosing the wrong plan costs the average family $2,000+/year. Compare HMO vs PPO vs HDHP, estimate total costs, and pick the best plan for your situation.",
     "published": "2026-04-04",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
         {
             "q": "What is the difference between HMO, PPO, and HDHP plans?",
-            "a": "HMO (Health Maintenance Organization) plans have lower premiums but require you to use in-network providers and get referrals for specialists. PPO (Preferred Provider Organization) plans cost more monthly but let you see any doctor without referrals. HDHP (High Deductible Health Plans) have the lowest premiums but highest deductibles ($1,650+ individual, $3,300+ family in 2026), and they pair with tax-advantaged HSAs.",
+            "a": "HMO (Health Maintenance Organization) plans have lower premiums but require you to use in-network providers and get referrals for specialists. PPO (Preferred Provider Organization) plans cost more monthly but let you see any doctor without referrals. HDHP (High Deductible Health Plans) have the lowest premiums but highest deductibles ($1,700+ individual, $3,400+ family in 2026; $1,750+ and $3,500+ in 2027), and they pair with tax-advantaged HSAs.",
         },
         {
             "q": "How do I estimate my total annual healthcare cost?",
@@ -56,7 +56,7 @@ register("how-to-choose-health-insurance", {
     </thead>
     <tbody>
         <tr><td><strong>Monthly premium</strong></td><td>$$</td><td>$$$</td><td>$$</td><td>$</td></tr>
-        <tr><td><strong>Deductible</strong></td><td>Low ($500&ndash;$1,500)</td><td>Medium ($1,000&ndash;$3,000)</td><td>Medium</td><td>High ($1,650&ndash;$8,050)</td></tr>
+        <tr><td><strong>Deductible</strong></td><td>Low ($500&ndash;$1,500)</td><td>Medium ($1,000&ndash;$3,000)</td><td>Medium</td><td>High ($1,700&ndash;$8,500 in 2026)</td></tr>
         <tr><td><strong>Out-of-network coverage</strong></td><td>No (except emergencies)</td><td>Yes (at higher cost)</td><td>No</td><td>Varies</td></tr>
         <tr><td><strong>Referrals needed</strong></td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr>
         <tr><td><strong>Primary care doctor required</strong></td><td>Yes</td><td>No</td><td>Usually no</td><td>No</td></tr>
@@ -98,7 +98,7 @@ register("how-to-choose-health-insurance", {
     <li><strong>You can cover the deductible</strong> &mdash; You have savings to absorb a $3,000&ndash;$8,000 deductible without financial hardship</li>
     <li><strong>Your employer contributes to the HSA</strong> &mdash; Free money that offsets the higher deductible</li>
     <li><strong>You want long-term tax savings</strong> &mdash; HSA contributions are tax-deductible, grow tax-free, and withdrawals for medical expenses are tax-free (triple tax advantage)</li>
-    <li><strong>2026 HSA limits:</strong> $4,300 individual, $8,550 family. Over-55 catch-up: extra $1,000</li>
+    <li><strong>HSA limits:</strong> $4,400 individual, $8,750 family in 2026; $4,500 and $9,000 in 2027. Over-55 catch-up: extra $1,000</li>
 </ul>
 
 <p>An HDHP is usually NOT the best choice when:</p>
@@ -122,7 +122,7 @@ register("how-to-choose-health-insurance", {
     <tbody>
         <tr><td>1</td><td><strong>Is your doctor in-network?</strong></td><td>Out-of-network visits can cost 2&ndash;5x more. Check every doctor you see regularly.</td></tr>
         <tr><td>2</td><td><strong>Are your medications on the formulary?</strong></td><td>A plan that doesn&rsquo;t cover your $300/month medication costs you $3,600/year extra.</td></tr>
-        <tr><td>3</td><td><strong>What&rsquo;s the out-of-pocket maximum?</strong></td><td>This is your worst-case annual cost (plus premiums). The 2026 ACA max is $10,600 individual, $21,200 family (HealthCare.gov).</td></tr>
+        <tr><td>3</td><td><strong>What&rsquo;s the out-of-pocket maximum?</strong></td><td>This is your worst-case annual cost (plus premiums). The ACA max is $10,600 individual, $21,200 family in 2026, and $12,000 and $24,000 in 2027 (HealthCare.gov).</td></tr>
         <tr><td>4</td><td><strong>What&rsquo;s the total annual cost in 3 scenarios?</strong></td><td>Run healthy, typical, and worst-case calculations for each plan.</td></tr>
         <tr><td>5</td><td><strong>Are the hospitals you&rsquo;d use in-network?</strong></td><td>Check your local hospitals in our <a href="/hospitals/">hospital directory</a> and verify network status.</td></tr>
     </tbody>
@@ -174,7 +174,7 @@ register("how-to-choose-health-insurance", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>What is the difference between HMO, PPO, and HDHP?</h3>
-        <p>HMO: lower premiums, in-network only, referrals required. PPO: higher premiums, any doctor, no referrals. HDHP: lowest premiums, highest deductible ($1,650+ individual), HSA eligible. EPO: like HMO but no referrals needed.</p>
+        <p>HMO: lower premiums, in-network only, referrals required. PPO: higher premiums, any doctor, no referrals. HDHP: lowest premiums, highest deductible ($1,700+ individual in 2026, $1,750+ in 2027), HSA eligible. EPO: like HMO but no referrals needed.</p>
     </div>
 
     <div class="faq-item">
@@ -201,10 +201,10 @@ register("how-to-choose-health-insurance", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family)</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family; 2027: $12,000 and $24,000)</a></li>
     <li><a href="https://www.healthcare.gov/choose-a-plan/" target="_blank" rel="noopener noreferrer">HealthCare.gov: How to Choose a Health Insurance Plan</a></li>
     <li><a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF: 2026 Employer Health Benefits Survey</a></li>
-    <li><a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener noreferrer">IRS Publication 969: HSA Contribution Limits (2026)</a></li>
+    <li><a href="https://www.irs.gov/publications/p969" target="_blank" rel="noopener noreferrer">IRS Publication 969: Health Savings Accounts</a></li>
     <li><a href="https://www.cms.gov/marketplace" target="_blank" rel="noopener noreferrer">CMS: Health Insurance Marketplace Information</a></li>
     <li><a href="https://www.kff.org/interactive/subsidy-calculator/" target="_blank" rel="noopener noreferrer">KFF: Health Insurance Marketplace Subsidy Calculator</a></li>
 </ul>

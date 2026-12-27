@@ -128,7 +128,7 @@ register("medicare-office-visit-and-procedure-same-day-2027", {
     <p>Start with the office, then appeal if Medicare processed it wrong. Our guide to <a href="/guides/how-to-dispute-medicare-bill/">disputing a Medicare bill</a> has the steps and deadlines.</p>
 </div>
 
-<p>For the rest of next year’s numbers, including the Part B deductible, see <a href="/guides/medicare-2027-costs-what-changes/">Medicare costs in 2027</a>.</p>
+<p>For the rest of the 2027 numbers, including the Part B deductible, see <a href="/guides/medicare-2027-costs-what-changes/">Medicare costs in 2027</a>.</p>
 
 <h2 id="faq">Frequently asked questions</h2>
 

@@ -27,7 +27,7 @@ BALANCE_BILLING_LAWS = {
     "GA": "Covers emergency care and non-emergency care at in-network facilities.",
     "HI": "In-network providers cannot bill you for what your insurer owes them.",
     "ID": "In-network providers cannot charge you more than your cost share for covered services.",
-    "IL": "Limits out-of-network bills for emergency care and care at in-network facilities. Ground ambulances are added January 1, 2027.",
+    "IL": "Limits out-of-network bills for emergency care and care at in-network facilities. Ground ambulances are covered from January 1, 2027.",
     "IN": "Out-of-network practitioners at in-network facilities cannot charge more than your plan's rate without advance notice and your written consent.",
     "KS": "Members of one type of insurer, a service corporation, cannot be billed extra by professionals they did not choose at in-network facilities.",
     "KY": "In-network providers in managed care plans cannot bill you for covered care beyond your cost share.",
