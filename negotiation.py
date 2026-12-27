@@ -679,14 +679,14 @@ def _phone_lines_for_finding(finding: dict, details: dict, li: dict) -> list[str
                 f"For {li.get('description', 'this service')}, my out-of-pocket "
                 f"is ${patient_resp:,.2f}. The median hospital charge nationally "
                 f"is ${details.get('median_charged', 0):,.2f} "
-                f"(based on {details.get('sample_size', 'thousands of')} claims). "
+                f"(based on {details['sample_size']} claims). "
                 f"Given that, are there any options to reduce my balance?"
             ]
         return [
             f"My charge of ${details.get('charged', 0):,.2f} for "
             f"{li.get('description', 'this service')} is above what most hospitals charge. "
             f"The median charge nationally is ${details.get('median_charged', 0):,.2f} "
-            f"based on {details.get('sample_size', 'thousands of')} bills. "
+            f"based on {details['sample_size']} bills. "
             f"Can we discuss a more reasonable price?"
         ]
 

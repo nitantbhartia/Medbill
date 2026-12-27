@@ -98,46 +98,6 @@ OPPS_RATES = [
 ]
 
 # ---------------------------------------------------------------------------
-# Regional procedure benchmarks
-#
-# Realistic price distribution data for common procedures.
-# avg/median/p25/p75/min/max represent what hospitals actually charge
-# (not what Medicare pays). Region "national" is a baseline;
-# specific regions reflect geographic variation.
-# ---------------------------------------------------------------------------
-
-PROCEDURE_BENCHMARKS = [
-    # CPT      region       sample  avg       median    p25       p75       min      max       medicare
-    ("99283",  "national",  5200,   920.00,   850.00,   480.00,  1200.00,   195.00,  3800.00,   98.00),
-    ("99284",  "national",  4100,  1650.00,  1500.00,   850.00,  2100.00,   350.00,  6500.00,  157.00),
-    ("99285",  "national",  3800,  2800.00,  2500.00,  1400.00,  3600.00,   550.00, 12000.00,  227.00),
-    ("71046",  "national",  6100,   450.00,   380.00,   180.00,   620.00,    45.00,  2200.00,   13.00),
-    ("72148",  "national",  2900,  2800.00,  2400.00,  1200.00,  3800.00,   400.00,  8500.00,   97.00),
-    ("70553",  "national",  2200,  3200.00,  2800.00,  1500.00,  4200.00,   500.00,  9800.00,  123.00),
-    ("74177",  "national",  3400,  2200.00,  1900.00,   950.00,  2900.00,   300.00,  7200.00,   88.00),
-    ("80053",  "national",  8500,   185.00,   150.00,    65.00,   250.00,    20.00,   900.00,   14.49),
-    ("85025",  "national",  7800,   110.00,    85.00,    35.00,   150.00,    12.00,   550.00,   10.59),
-    ("93000",  "national",  5600,   320.00,   270.00,   120.00,   450.00,    30.00,  1500.00,   11.00),
-    ("27447",  "national",  1800, 48000.00, 42000.00, 28000.00, 62000.00, 15000.00,125000.00, 1576.00),
-    ("43239",  "national",  2100,  3200.00,  2700.00,  1400.00,  4200.00,   500.00, 12000.00,  147.00),
-    ("45380",  "national",  2400,  4100.00,  3500.00,  1800.00,  5400.00,   600.00, 15000.00,  198.00),
-    ("36415",  "national",  9200,    45.00,    35.00,    15.00,    60.00,     5.00,   250.00,    3.00),
-    # Southeast region (FL, GA, etc.)
-    ("99285",  "southeast", 1200,  3100.00,  2800.00,  1600.00,  4000.00,   600.00, 13000.00,  227.00),
-    ("71046",  "southeast", 1800,   500.00,   420.00,   200.00,   680.00,    50.00,  2400.00,   13.00),
-    ("80053",  "southeast", 2500,   200.00,   165.00,    70.00,   275.00,    22.00,   950.00,   14.49),
-    # Northeast region
-    ("99285",  "northeast", 1000,  3500.00,  3100.00,  1800.00,  4500.00,   700.00, 14000.00,  227.00),
-    ("71046",  "northeast", 1500,   550.00,   460.00,   220.00,   750.00,    55.00,  2600.00,   13.00),
-    # Midwest region
-    ("99285",  "midwest",    900,  2400.00,  2100.00,  1200.00,  3100.00,   450.00, 10000.00,  227.00),
-    ("71046",  "midwest",   1400,   380.00,   320.00,   150.00,   520.00,    40.00,  1800.00,   13.00),
-    # West region
-    ("99285",  "west",      1100,  3300.00,  2900.00,  1700.00,  4200.00,   650.00, 13500.00,  227.00),
-    ("71046",  "west",      1600,   480.00,   400.00,   190.00,   650.00,    48.00,  2300.00,   13.00),
-]
-
-# ---------------------------------------------------------------------------
 # NCCI (National Correct Coding Initiative) edit pairs
 #
 # column_1_code is the comprehensive/primary code.
@@ -247,23 +207,6 @@ def seed_if_empty() -> None:
         else:
             logger.debug("hospital_opps_rates already contains %d rows -- skipping seed.", row["cnt"])
 
-        # ---- Procedure benchmarks ---------------------------------------------
-        row = db.execute("SELECT COUNT(*) AS cnt FROM procedure_benchmarks").fetchone()
-        if row["cnt"] == 0:
-            logger.info("procedure_benchmarks table is empty -- seeding %d rows", len(PROCEDURE_BENCHMARKS))
-            db.executemany(
-                """
-                INSERT INTO procedure_benchmarks
-                    (cpt_code, region, sample_size, avg_charged, median_charged,
-                     p25_charged, p75_charged, min_charged, max_charged, medicare_rate)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-                """,
-                PROCEDURE_BENCHMARKS,
-            )
-            logger.info("Procedure benchmark seed complete.")
-        else:
-            logger.debug("procedure_benchmarks already contains %d rows -- skipping seed.", row["cnt"])
-
         # ---- ZIP locality map --------------------------------------------------
         row = db.execute("SELECT COUNT(*) AS cnt FROM zip_locality_map").fetchone()
         if row["cnt"] == 0:
@@ -279,3 +222,32 @@ def seed_if_empty() -> None:
             logger.info("ZIP locality map seed complete.")
         else:
             logger.debug("zip_locality_map already contains %d rows -- skipping seed.", row["cnt"])
+
+
+SAMPLE_BENCHMARKS_REMOVED = "remove_sample_benchmarks_v1"
+
+
+def remove_sample_benchmarks_once() -> bool:
+    """Until December 2026 this file also filled procedure_benchmarks with invented prices and bill counts, and reports quoted
+    them as real. This clears them, and the findings that came from them, from an existing database. No real benchmark
+    data was ever loaded. Recorded in data_refresh_log so data loaded later is never touched. Returns True if it ran."""
+    with get_db() as db:
+        if db.execute("SELECT 1 FROM data_refresh_log WHERE source = ? AND status = 'success' LIMIT 1", (SAMPLE_BENCHMARKS_REMOVED,)).fetchone():
+            return False
+        prices = db.execute("DELETE FROM procedure_benchmarks").rowcount
+        # Most saved totals include these amounts. analyze_bill had left a few out already, so those bills now read slightly low, never high.
+        bills = db.execute(
+            "SELECT bill_id, COUNT(*) AS found, SUM(COALESCE(potential_savings, 0)) AS amount "
+            "FROM findings WHERE finding_type = 'benchmark_outlier' GROUP BY bill_id").fetchall()
+        for row in bills:
+            db.execute("UPDATE bills SET total_findings = MAX(COALESCE(total_findings, 0) - ?, 0), "
+                       "total_potential_savings = ROUND(MAX(COALESCE(total_potential_savings, 0) - ?, 0), 2) WHERE id = ?",
+                       (row["found"], row["amount"], row["bill_id"]))
+        findings = db.execute("DELETE FROM findings WHERE finding_type = 'benchmark_outlier'").rowcount
+        # Unsent drafts may already quote the numbers. They are counted here, not changed: people may have edited them.
+        drafts = db.execute("SELECT COUNT(*) AS n FROM negotiation_messages WHERE direction = 'outbound' AND sent_at IS NULL AND body LIKE '%median%'").fetchone()["n"]
+        drafts += db.execute("SELECT COUNT(*) AS n FROM case_letters WHERE marked_sent = 0 AND content LIKE '%median hospital%'").fetchone()["n"]
+        notes = f"prices={prices} findings={findings} bills={len(bills)} unsent drafts quoting a median={drafts}"
+        db.execute("INSERT INTO data_refresh_log (source, records_updated, status, notes) VALUES (?, ?, 'success', ?)", (SAMPLE_BENCHMARKS_REMOVED, findings, notes))
+    logger.warning("Invented benchmark prices removed: %s", notes)
+    return True

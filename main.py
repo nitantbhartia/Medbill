@@ -664,8 +664,12 @@ def _finish_startup() -> None:
             # Serve the site with the data it already has; the bootstrap retries on the next deploy.
             logging.exception("Hospital data bootstrap failed; starting without it")
     # Seed data if database is empty
-    from seed_data import seed_if_empty
+    from seed_data import remove_sample_benchmarks_once, seed_if_empty
     seed_if_empty()
+    try:
+        remove_sample_benchmarks_once()
+    except Exception:
+        logging.exception("Removing the invented benchmark prices failed; it will retry on the next deploy")
     import threading
     from hospital_bootstrap import ensure_current_mue_limits, ensure_current_ncci_edits, ensure_full_medicare_rates
     if config.ENV == "production":
