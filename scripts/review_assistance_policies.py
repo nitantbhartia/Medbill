@@ -10,7 +10,7 @@ from db import get_db
 
 def main() -> None:
     with get_db() as db:
-        rows = db.execute("SELECT * FROM hospital_assistance_policies WHERE review_status = 'auto' ORDER BY id").fetchall()
+        rows = db.execute("SELECT * FROM hospital_assistance_policies WHERE review_status = 'auto' AND source = 'hcai' ORDER BY id").fetchall()
         for row in rows:
             print(f"\n=== {row['hospital_name']} ({row['city']}), effective {row['effective_date']}\n{row['source_url']}")
             for field, quote in json.loads(row["evidence"]).items():

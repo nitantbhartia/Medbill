@@ -4,6 +4,7 @@ hospital_prices.csv.gz  list prices copied from hospitals' own standard-charges 
 price_lists.csv.gz      the same hospitals' full lists, about 460 procedures (loaded by price_list.py)
 withdrawn_prices.csv.gz hospitals whose earlier prices turned out to be another hospital's, so they come off the site
 hospital_details.csv.gz exact map positions and facts from the federal hospital directory, and which of our pages are the same hospital
+assistance_filings.csv.gz what each nonprofit hospital told the IRS its free-care limits are (see assistance_filings_README.md)
 zip_locations.csv.gz    ZIP code centers from the US Census Bureau's 2024 ZCTA gazetteer
 
 Both are prepared offline: hospitals' files run to hundreds of megabytes each, too much for the web server to read."""
@@ -18,6 +19,7 @@ import os
 from collections import defaultdict
 
 import config
+from assistance_policies import IRS_SOURCE
 from db import get_db
 from hospital_etl import upsert_facility_procedure_price
 from hospital_seo import (
@@ -31,6 +33,7 @@ log = logging.getLogger(__name__)
 
 PRICES_SOURCE = "published_hospital_prices_2026_12m"  # m: 404 hospitals that had no prices, and insurer rates that files give on rows of their own
 DETAILS_SOURCE = "hospital_details_2026_12e"
+ASSISTANCE_SOURCE = "irs_schedule_h_2026_12a"
 ZIP_SOURCE = "zip_locations_census_2024"
 
 
@@ -88,6 +91,26 @@ def load_hospital_details_once() -> dict | None:
     log_refresh(DETAILS_SOURCE, len(placed), "success", json.dumps(result))
     log.warning("Hospital details loaded: %s", json.dumps(result))
     return result
+
+
+def load_assistance_filings_once() -> int | None:
+    """Each hospital's free-care limits from its newest IRS Schedule H, beside the policies read from California's files."""
+    if _done(ASSISTANCE_SOURCE):
+        return None
+    with get_db() as db:
+        found = {f"{r['state_slug']}/{r['city_slug']}/{r['slug']}": r for r in db.execute(
+            "SELECT facility_id, name, city, zip, state_slug, city_slug, slug FROM hospitals")}
+        rows = [(found[r["hospital"]], r) for r in _rows("assistance_filings.csv.gz") if r["hospital"] in found]
+        db.execute("DELETE FROM hospital_assistance_policies WHERE source = ?", (IRS_SOURCE,))
+        db.executemany(
+            "INSERT INTO hospital_assistance_policies (facility_id, hospital_name, city, zip, source, source_url, document_sha256, effective_date, "
+            "free_care_max_fpl, discount_max_fpl, application_form_url, evidence) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            [(h["facility_id"], h["name"], h["city"], h["zip"], IRS_SOURCE, r["policy_url"], r["object_id"], r["period_end"],
+              r["free_fpl"] or None, r["discount_fpl"] or None, r["application_url"] or None,
+              json.dumps({k: r[k] for k in ("tax_year", "filer", "ein", "object_id", "looks_at")})) for h, r in rows])
+    log_refresh(ASSISTANCE_SOURCE, len(rows), "success")
+    log.warning("IRS assistance filings loaded for %s hospitals", len(rows))
+    return len(rows)
 
 
 def same_hospital_path(state_slug: str, city_slug: str, slug: str) -> str | None:

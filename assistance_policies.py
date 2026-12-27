@@ -1,7 +1,10 @@
 """Each hospital's own charity care rules, read from the policy it filed, with the exact sentence as proof.
 
 California hospitals file their policies with HCAI, which posts them. The model reads the policy text, and nothing it
-returns is kept unless its quoted sentence really appears in that text."""
+returns is kept unless its quoted sentence really appears in that text.
+
+Nonprofit hospitals everywhere report their limits to the IRS (Form 990, Schedule H). Those rows share the table, marked
+IRS_SOURCE, and are read by free_care.py: they are what the hospital told the IRS, not the wording of its policy."""
 
 from __future__ import annotations
 
@@ -17,6 +20,7 @@ from analyzer import find_hospital_match
 from db import get_db
 from google.genai import types
 
+IRS_SOURCE = "irs_schedule_h"
 USER_AGENT = "Mozilla/5.0 (compatible; BillKarma policy research)"
 TEXT_FIELDS = ("discount_rule", "asset_test", "application_deadline", "contact_phone")
 LIST_FIELDS = ("presumptive_programs", "required_documents")
@@ -157,7 +161,7 @@ def get_policy(facility_id: str) -> dict | None:
     """The newest policy for a hospital that hasn't been rejected, with each term next to its quote."""
     with get_db() as db:
         row = db.execute("SELECT * FROM hospital_assistance_policies WHERE facility_id = ? AND review_status != 'rejected' "
-                         "ORDER BY id DESC LIMIT 1", (facility_id,)).fetchone()
+                         "AND source != ? ORDER BY id DESC LIMIT 1", (facility_id, IRS_SOURCE)).fetchone()
     if not row:
         return None
     policy = dict(row)
@@ -169,4 +173,4 @@ def get_policy(facility_id: str) -> dict | None:
 
 def policies_exist() -> bool:
     with get_db() as db:
-        return db.execute("SELECT 1 FROM hospital_assistance_policies LIMIT 1").fetchone() is not None
+        return db.execute("SELECT 1 FROM hospital_assistance_policies WHERE source != ? LIMIT 1", (IRS_SOURCE,)).fetchone() is not None

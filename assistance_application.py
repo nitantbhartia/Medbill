@@ -9,6 +9,7 @@ from __future__ import annotations
 import assistance_policies
 import debt_fighter
 import dispute_timeline
+import free_care
 from analyzer import find_hospital_match
 from db import get_db
 from dispute_workflow import _readable_date
@@ -18,7 +19,7 @@ NONPROFIT_DEADLINE = ("Nonprofit hospitals must accept applications for at least
 OTHER_DEADLINE = "Each hospital sets its own deadline, so send your application soon."
 
 
-def _links(facility_id: str | None) -> dict:
+def links(facility_id: str | None) -> dict:
     """The hospital's own application form, policy page and billing phone, from whichever source has them."""
     found = {"application_form_url": None, "policy_url": None, "phone": None}
     if not facility_id:
@@ -38,6 +39,10 @@ def _links(facility_id: str | None) -> dict:
         found["phone"] = found["phone"] or contacts["billing_phone"]
     if financials:
         found["application_form_url"] = found["application_form_url"] or financials["fa_application_url"]
+    filing = free_care.filing(facility_id)
+    if filing:
+        found["application_form_url"] = found["application_form_url"] or filing["application_url"]
+        found["policy_url"] = found["policy_url"] or filing["policy_url"]
     return found
 
 
@@ -61,7 +66,7 @@ def build(bill_id: int, percent: int, size: int, state: str | None, documents: l
     provider = bill["provider_name"] or "Patient Financial Services"
     match = find_hospital_match(bill["provider_name"] or "", bill["zip_code"])
     nonprofit = bool(match and match.get("is_nonprofit"))
-    links = _links(match["facility_id"] if match else None)
+    found_links = links(match["facility_id"] if match else None)
     # The balance is what the bill says is owed. The charges before insurance are not a balance.
     owed = bill["total_patient_owes"]
     balance = f"Balance: ${owed:,.2f}" if owed else "Balance: [the amount on your latest statement]"
@@ -110,5 +115,5 @@ Sincerely,
         "nonprofit": nonprofit,
         "deadline_note": NONPROFIT_DEADLINE if nonprofit else OTHER_DEADLINE,
         "documents_needed": documents,
-        **links,
+        **found_links,
     }
