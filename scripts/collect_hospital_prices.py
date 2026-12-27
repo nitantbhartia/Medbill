@@ -41,14 +41,14 @@ import urllib.error
 import urllib.request
 import zipfile
 import zlib
-from collections import defaultdict
+from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from datetime import date, datetime, timedelta
 from urllib.parse import quote, urljoin, urlparse
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from procedure_names import NAMES
+from procedure_names import GROUP_OF, NAMES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "published")
@@ -483,6 +483,36 @@ def write_published(name: str, rows: list[dict], folder: str = DATA) -> None:
         packed.write(text.getvalue().encode())
 
 
+def doubtful_cash(lists: list[dict]) -> tuple[dict[str, float], set[tuple[str, str]]]:
+    """(the least each code's cash price can be, {(hospital, code)} whose cash price is one flat figure posted for unrelated services).
+    Either is a part price, a fee or a placeholder. We tell people to ask for the cash price, so a doubtful one is left out."""
+    by_code, by_price, counts = defaultdict(list), defaultdict(list), Counter()
+    for r in lists:
+        if r["cash"]:
+            by_code[r["cpt_code"]].append(float(r["cash"]))
+            by_price[r["hospital"], r["cash"]].append(r)
+            counts[r["hospital"]] += 1
+    least = {code: statistics.median(prices) / 20 for code, prices in by_code.items() if len(prices) >= 50}  # the middle hardly moves, so daily runs agree
+    flat = set()
+    for (hospital, _), rows in by_price.items():
+        gross = [float(r["gross"]) for r in rows]
+        if len(rows) >= max(10, counts[hospital] / 10) and len({GROUP_OF[r["cpt_code"]] for r in rows}) >= 5 and max(gross) > 3 * min(gross):
+            flat |= {(hospital, r["cpt_code"]) for r in rows}
+    return least, flat
+
+
+def drop_doubtful_cash(lists: list[dict], graded: list[dict]) -> int:
+    """Blank those cash prices in both files, and say how many."""
+    least, flat = doubtful_cash(lists)
+    dropped = 0
+    for rows, column in ((lists, "cash"), (graded, "cash_price")):
+        for r in rows:
+            if r[column] and ((r["hospital"], r["cpt_code"]) in flat or float(r[column]) < least.get(r["cpt_code"], 0)):
+                r[column] = ""
+                dropped += 1
+    return dropped
+
+
 def publish(new: dict[str, dict], folder: str = DATA) -> None:
     """Put {hospital: {"url", "updated", "prices"}} in place of whatever those hospitals had."""
     lists, files, graded = (read_published(n, folder) for n in ("price_lists.csv.gz", "price_list_files.csv.gz", "hospital_prices.csv.gz"))
@@ -499,6 +529,7 @@ def publish(new: dict[str, dict], folder: str = DATA) -> None:
         if len(single) >= GRADED_MIN or hospital in counted:
             graded += [{"hospital": hospital, "cpt_code": c, "description": described.get((hospital, c), ""), "gross_charge": short(p["gross"]), "cash_price": short(p["cash"]),
                         "min_negotiated_rate": short(p["insurer_low"]), "max_negotiated_rate": short(p["insurer_high"]), **source} for c, p in single.items()]
+    print(drop_doubtful_cash(lists, graded), "doubtful cash prices left out")
     for name, rows in (("price_lists.csv.gz", lists), ("price_list_files.csv.gz", files), ("hospital_prices.csv.gz", graded)):
         write_published(name, rows, folder)
 

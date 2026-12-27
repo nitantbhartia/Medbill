@@ -14,6 +14,7 @@
         <p class="bk-crumbs"><a href="/hospitals/">Hospitals</a> / <a href="/hospitals/{{ state_slug }}/">{{ state_name }}</a> / {{ city_name }}</p>
         <h1>{{ "Hospital" if total == 1 else "Hospitals" }} in {{ city_name }}, {{ state_name }}</h1>
         <p class="bk-lede">{{ total }} hospital{{ "" if total == 1 else "s" }}, with billing phone numbers and how list prices compare with Medicare.</p>
+        {% if compares_prices %}<p style="margin-top: 12px"><a href="/city-prices/{{ state_slug }}/{{ city_slug }}/">Compare what {{ city_name }} hospitals charge for the same care</a></p>{% endif %}
     </div>
 </section>
 

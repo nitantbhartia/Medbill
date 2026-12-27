@@ -129,3 +129,17 @@ def test_a_file_dated_in_the_future_waits():
     assert "hasn't come yet" in collect.wrong_date("2027-01-01", "2026-04-01", "2026-12-27")
     assert collect.wrong_date("2026-12-27", "2026-04-01", "2026-12-27") == ""
     assert collect.wrong_date("2026-04-01", "2026-04-01", "2026-12-27") == "no newer than what we have"
+
+
+def test_a_cash_price_that_cannot_be_the_whole_price_is_left_out():
+    from procedure_names import GROUP_OF, NAMES
+    row = lambda hospital, code, gross, cash: {"hospital": hospital, "cpt_code": code, "gross": str(gross), "cash": str(cash)}
+    first_of_group = list({group: code for code, group in GROUP_OF.items()}.values())
+    mixed = first_of_group + [c for c in NAMES if c not in first_of_group][:10]
+    lists = [row(f"h{i}", "74177", 6000, 2500 + i) for i in range(60)]
+    lists += [row("part-price", "74177", 6000, 64.76), row("low-but-real", "74177", 6000, 342.69)]
+    lists += [row("flat", code, 50 + 100 * i, 24.67) for i, code in enumerate(mixed)]
+    graded = [{"hospital": "part-price", "cpt_code": "74177", "cash_price": "64.76"}]
+    assert collect.drop_doubtful_cash(lists, graded) == len(mixed) + 2
+    kept = {r["hospital"] for r in lists if r["cash"]}
+    assert "low-but-real" in kept and not kept & {"part-price", "flat"} and graded[0]["cash_price"] == ""
