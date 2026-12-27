@@ -8,6 +8,7 @@ from datetime import date, timedelta
 from fastapi import APIRouter, File, HTTPException, Request, UploadFile
 from fastapi.responses import Response
 
+import ask_number
 import bill_contact
 import config
 import dispute_timeline
@@ -77,10 +78,14 @@ def page_context(bill_id: int, unlocked: bool) -> dict:
     if prices and prices["source_updated_on"]:
         dated = date.fromisoformat(prices["source_updated_on"][:10])
         prices["source_updated_on"] = f"{dated:%B} {dated.day}, {dated.year}"
+    ask = ask_number.view(bill_id, unlocked)
+    if ask and prices:
+        ask["source_updated_on"] = prices["source_updated_on"]
     return {"dispute": timeline_for_page(bill_id) if unlocked else None,
             "contact": bill_contact.contact_for(bill) if unlocked else None,
             "insurance": insurance_check.view(bill),
             "own_price": prices,
+            "ask": ask,
             "denial_code": bill.get("eob_denial_code")}
 
 
