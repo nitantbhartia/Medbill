@@ -74,6 +74,24 @@ RULES = {
         "source_name": "CMS DMEPOS fee schedule",
         "source_url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule",
     },
+    "RULE_AMBULANCE_VS_MEDICARE": {
+        "kind": "official",
+        "explanation": "Medicare's ambulance fee schedule pays {medicare} for this under code {code}. This bill charges {charged}, which is {markup}× that. Ambulance companies generally don't have to charge Medicare's price unless the patient has Medicare.",
+        "needs": ("medicare", "code", "charged", "markup"),
+        "fallback": "Medicare's ambulance fee schedule pays much less for this than the bill charges. Ambulance companies generally don't have to charge Medicare's price unless the patient has Medicare.",
+        "source_name": "CMS Medicare Ambulance Fee Schedule",
+        "source_url": "https://www.cms.gov/medicare/payment/fee-schedules/ambulance/ambulance-fee-schedule-public-use-files",
+        "source_year": lambda: config.MEDICARE_PFS_YEAR,
+    },
+    "RULE_AMBULANCE_PAIRS": {
+        "kind": "official",
+        "explanation": "Medicare's billing manual expects one ride charge and one mileage charge for each one-way ambulance trip.",
+        "needs": (),
+        "fallback": "",
+        "source_name": "CMS Medicare Claims Processing Manual, chapter 15",
+        "source_url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c15.pdf",
+        "source_year": lambda: None,
+    },
     "RULE_NCCI_UNBUNDLING": {
         "kind": "official",
         "explanation": "Medicare's coding rules count {code} and {other} as one service. Billing both separately is usually not allowed.",
@@ -182,7 +200,7 @@ def basis_for(rule_id: str | None, details: dict) -> dict | None:
     if complete and rule_id in ("RULE_MARKUP_VS_MEDICARE", "RULE_SURGERY_CENTER_VS_MEDICARE"):
         text += _counted_above_medicare(details)
     dated = rule_id in ("RULE_INSURER_CONTRACTED_RATE", "RULE_QUANTITY_OVER_MUE", "RULE_MARKUP_VS_MEDICARE") \
-        or rule_id in ("RULE_SURGERY_CENTER_VS_MEDICARE", "RULE_DRUG_VS_MEDICARE_LIMIT", "RULE_EQUIPMENT_VS_MEDICARE")
+        or rule_id in ("RULE_SURGERY_CENTER_VS_MEDICARE", "RULE_DRUG_VS_MEDICARE_LIMIT", "RULE_EQUIPMENT_VS_MEDICARE", "RULE_AMBULANCE_VS_MEDICARE")
     year = (details.get("rate_year") or details.get("source_version") if dated else None) \
         or (rule["source_year"]() if "source_year" in rule else None)
     basis = {"kind": rule["kind"], "rule_id": rule_id, "explanation": text,

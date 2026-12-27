@@ -850,7 +850,7 @@ def _message_line_for_finding(num: int, finding: dict, details: dict, li: dict) 
                 f"{num}. Pricing concern: {li.get('description', 'A service')} "
                 f"(CPT {li.get('cpt_code', 'N/A')}) was charged at "
                 f"${details.get('charged', 0):,.2f}, while the Medicare rate "
-                f"for my area is ${details.get('medicare_rate', 0):,.2f} "
+                f"{'for my area ' if details.get('local_doctor_rate') and not details.get('opps_rate') else ''}is ${details.get('medicare_rate', 0):,.2f} "
                 f"({details.get('markup_multiple', 0)}x markup)."
             )
         if details.get("total_medicare"):

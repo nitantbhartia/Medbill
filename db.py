@@ -1789,6 +1789,23 @@ CREATE TABLE IF NOT EXISTS zip_locality_map (
 
 CREATE INDEX IF NOT EXISTS idx_zip_locality_state ON zip_locality_map(state);
 
+-- Medicare's local doctor and ambulance rates (local_rates.py). Column order matches the files in data/published.
+CREATE TABLE IF NOT EXISTS local_relative_values (
+    year INTEGER, code TEXT, work REAL, office REAL, facility REAL, malpractice REAL, conversion_factor REAL,
+    PRIMARY KEY (code, year)
+) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS local_cost_indices (
+    year INTEGER, locality TEXT, state TEXT, work REAL, practice REAL, malpractice REAL,
+    PRIMARY KEY (locality, year)
+) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS local_zip_codes (
+    zip TEXT PRIMARY KEY, locality TEXT, density_2026 TEXT, density_2027 TEXT
+) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS ambulance_fees (
+    year INTEGER, locality TEXT, code TEXT, urban REAL, rural REAL, super_rural REAL, rural_miles_1_17 REAL,
+    PRIMARY KEY (code, locality, year)
+) WITHOUT ROWID;
+
 -- Consent logs
 CREATE TABLE IF NOT EXISTS consent_logs (
     id INTEGER PRIMARY KEY AUTOINCREMENT,

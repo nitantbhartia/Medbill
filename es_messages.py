@@ -16,7 +16,11 @@ _MONEY = r"\$\d+(?:,\d{3})*(?:\.\d\d)?"
 
 # What each placeholder may hold. The name ends in a digit when a sentence has two of a kind. Anything else is free text.
 KINDS = {"money": _MONEY, "n": r"\d+", "x": r"[\d.]+", "code": r"[A-Z0-9]+", "times": r"twice|\d+ times",
-         "paid": rf"{_MONEY} in total \({_MONEY} to the doctor and {_MONEY} to the hospital\)|{_MONEY}"}
+         "paid": rf"{_MONEY} in total \({_MONEY} to the doctor and {_MONEY} to the hospital\)|{_MONEY}",
+         # validators/pricing.py says which part is a local rate; the first form above is in findings saved before that
+         "rate": rf"{_MONEY} for this in your area(?: \(ZIP \d{{5}}\))?|{_MONEY} for this \(national rate\)"
+                 rf"|{_MONEY} in total for this \({_MONEY} to the doctor in your area(?: \(ZIP \d{{5}}\))?, and {_MONEY} to the hospital at the national rate\)"
+                 rf"|{_MONEY} in total for this \(national rates: {_MONEY} to the doctor and {_MONEY} to the hospital\)"}
 
 SERVICES = {"assistant surgeon": "cirujano asistente", "anesthesia": "anestesia", "radiology": "radiología",
             "lab or pathology": "laboratorio o patología", "services": "servicios"}
@@ -32,10 +36,16 @@ FINDINGS = {
         "Nota: las reglas de Medicare (NCCI) permiten cobrar estos códigos juntos con un modificador adecuado (por ejemplo, el 59). Si la factura muestra un modificador, el cobro puede ser válido.",
     "You were charged {money} for {what}. Medicare pays {paid} for this in your area. That's {x}× Medicare.":
         "Le cobraron {money} por “{what}”. Medicare paga {paid} por esto en su área. El cobro es {x} veces lo que paga Medicare.",
+    "You were charged {money} for {what}. Medicare pays {rate}. That's {x}× Medicare.":
+        "Le cobraron {money} por “{what}”. Medicare paga {rate}. El cobro es {x} veces lo que paga Medicare.",
     "About {money1} of what you owe is for {what}, but the total charge of {money2} is {x}× what Medicare pays: {paid}. A high price can raise your share.":
         "Aproximadamente {money1} de lo que usted debe es por “{what}”, pero el cargo total de {money2} es {x} veces lo que paga Medicare: {paid}. Un precio alto puede aumentar la parte que le toca pagar a usted.",
+    "About {money1} of what you owe is for {what}, but the total charge of {money2} is {x}× what Medicare pays: {rate}. A high price can raise your share.":
+        "Aproximadamente {money1} de lo que usted debe es por “{what}”, pero el cargo total de {money2} es {x} veces lo que paga Medicare: {rate}. Un precio alto puede aumentar la parte que le toca pagar a usted.",
     "You owe {money1} for {what}, but the total charge of {money2} is {x}× what Medicare pays: {paid}. A high price can raise your share.":
         "La factura dice que usted debe {money1} por “{what}”, pero el cargo total de {money2} es {x} veces lo que paga Medicare: {paid}. Un precio alto puede aumentar la parte que le toca pagar a usted.",
+    "You owe {money1} for {what}, but the total charge of {money2} is {x}× what Medicare pays: {rate}. A high price can raise your share.":
+        "La factura dice que usted debe {money1} por “{what}”, pero el cargo total de {money2} es {x} veces lo que paga Medicare: {rate}. Un precio alto puede aumentar la parte que le toca pagar a usted.",
     "Priced at {x}× Medicare. Your insurer already applied its discount, so this mostly affects the insurer, not you.":
         "El precio es {x} veces lo que paga Medicare. Su seguro ya aplicó su descuento, así que esto afecta sobre todo al seguro, no a usted.",
     "You were billed for a Level {n1} visit ({money1}), but many visits billed at this level are actually Level {n2} ({money2}). Potential overcharge: {money3}.":
@@ -191,11 +201,20 @@ def _what(text: str) -> str:
     return "este servicio" if text == "this service" else text
 
 
+def _rate(text: str) -> str:
+    for english, spanish in (("in total for this", "en total por esto"), ("national rates:", "tarifas nacionales:"), ("(national rate)", "(tarifa nacional)"),
+                             ("at the national rate", "según la tarifa nacional"), ("to the doctor", "al médico"), (", and ", " y "), (" and ", " y "),
+                             ("to the hospital", "al hospital"), ("for this", "por esto"), ("in your area", "en su área")):
+        text = text.replace(english, spanish)
+    return text
+
+
 VALUES = {
     "what": _what,
     "times": lambda text: "dos veces" if text == "twice" else text.replace("times", "veces"),
     "date": lambda text: "en la misma fecha" if text == "the same date" else f"el {fecha(text)}",
     "paid": lambda text: text.replace("in total", "en total").replace("to the doctor and", "al médico y").replace("to the hospital", "al hospital"),
+    "rate": _rate,
     "bundle": lambda text: "solo el de mayor valor" if text == "highest_only" else text,
     "region": lambda text: "nacionales" if text == "national" else f"de la región “{text}”",
     "place": {"above the highest reported price": "por encima del precio más alto reportado",

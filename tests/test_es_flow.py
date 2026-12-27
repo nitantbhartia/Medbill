@@ -243,3 +243,12 @@ def test_the_cash_price_card_is_spanish_with_an_english_letter(paid_bill, monkey
     english = {w for w in reader.words if re.search(r"\b(the|you|your|hospital's|cash|price|letter|charge)\b", w, re.I)}
     assert not english, english
     assert "Este hospital publica precios más bajos al contado" in card and "Dear Billing Department," in card
+
+
+@pytest.mark.parametrize("local", [True, False])
+@pytest.mark.parametrize("hospital", [220.0, 0.0])
+def test_local_and_national_rates_read_in_spanish(local, hospital):
+    from validators import pricing
+    paid = pricing._medicare_pays(180.0, hospital, local, "94110")
+    said = es_messages.say(f"You were charged $4,500.00 for ER VISIT. Medicare pays {paid}. That's 11.3\u00d7 Medicare.")
+    assert said and "Medicare paga" in said and not re.search(r"\b(the|for this|national|doctor)\b", said), said

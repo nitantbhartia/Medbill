@@ -16,6 +16,7 @@ import scanner
 from compliance import scrub_extracted_data
 from db import get_db
 from dispute_workflow import build_dispute_letter, build_appeal_letter
+from validators.geo import extract_zip
 from debt_fighter import generate_fdcpa_letter, generate_charity_care_letter, LEGAL_DISCLAIMER
 
 log = logging.getLogger(__name__)
@@ -457,13 +458,7 @@ def run_analysis(case_id: int, org_id: int) -> dict:
     if not merged or not merged.get("line_items"):
         raise HTTPException(400, "No extractable data found. Upload documents or enter fields manually.")
 
-    zip_code = "00000"
-    address = merged.get("provider_address", "")
-    if address:
-        import re
-        zip_match = re.search(r"\b(\d{5})\b", address)
-        if zip_match:
-            zip_code = zip_match.group(1)
+    zip_code = extract_zip(merged.get("provider_address")) or "00000"
 
     analysis = analyzer.analyze_bill(merged, zip_code)
 
@@ -490,7 +485,7 @@ def run_analysis(case_id: int, org_id: int) -> dict:
             # Re-save line items and findings
             from validators.pricing import get_medicare_rate
             for item in merged.get("line_items", []):
-                medicare_rate = get_medicare_rate(item["cpt_code"], date_of_service=item.get("date_of_service")) if item.get("cpt_code") else None
+                medicare_rate = get_medicare_rate(item["cpt_code"], analysis["medicare_locality"], item.get("date_of_service")) if item.get("cpt_code") else None
                 markup = (
                     round(item["charged_amount"] / medicare_rate, 2)
                     if medicare_rate and item.get("charged_amount")

@@ -1,10 +1,11 @@
 import config
+import local_rates
 import scan_dates
 from db import get_db
 from validators.geo import get_medicare_locality as _geo_medicare_locality, extract_zip
 
 
-def _years(date_of_service: str | None) -> tuple[int, int]:
+def years_for(date_of_service: str | None) -> tuple[int, int]:
     """(the year wanted, the newest year allowed) for a charge. No readable date means config.MEDICARE_PFS_YEAR, so
     loading next year's rates early never changes an undated charge, a page or a lookup. A dated charge is never
     compared with a later year's rates, except that one from before our first year gets that first year."""
@@ -15,24 +16,31 @@ def _years(date_of_service: str | None) -> tuple[int, int]:
 
 def medicare_year(date_of_service: str | None = None) -> int | None:
     """The year of the loaded fee schedule that a charge on this date is compared with."""
-    wanted, newest = _years(date_of_service)
+    wanted, newest = years_for(date_of_service)
     with get_db() as db:
         row = db.execute("SELECT effective_year FROM medicare_rates WHERE effective_year <= ? "
                          "ORDER BY ABS(effective_year - ?) LIMIT 1", (newest, wanted)).fetchone()
     return row["effective_year"] if row else None
 
 
-def _doctor_rate(column: str, cpt_code: str, locality: str, date_of_service: str | None) -> tuple[float, int] | None:
-    """(rate, its year): the closest year to the service, then this locality before the national rate."""
-    wanted, newest = _years(date_of_service)
+def _doctor_rate(column: str, cpt_code: str, locality: str, date_of_service: str | None) -> tuple[float, int, bool] | None:
+    """(rate, its year, whether it is this locality's own): the closest year to the service, then this locality's rate
+    before the national one."""
+    wanted, newest = years_for(date_of_service)
     with get_db() as db:
         row = db.execute(
-            f"SELECT {column} AS rate, effective_year FROM medicare_rates "
+            f"SELECT {column} AS rate, effective_year, locality FROM medicare_rates "
             f"WHERE cpt_code = ? AND effective_year <= ? AND {column} IS NOT NULL "
             "ORDER BY ABS(effective_year - ?), locality = ? DESC, locality LIMIT 1",
             (cpt_code, newest, wanted, locality),
         ).fetchone()
-    return (row["rate"], row["effective_year"]) if row else None
+    if not row:
+        return None
+    if row["locality"] != local_rates.NATIONAL:
+        return row["rate"], row["effective_year"], row["locality"] == locality
+    setting = "office" if column == "non_facility_rate" else "facility"
+    local = local_rates.doctor_rate(cpt_code, locality, row["effective_year"], setting, row["rate"])
+    return local or row["rate"], row["effective_year"], bool(local)
 
 
 def get_medicare_rate(cpt_code: str, locality: str = "0000000", date_of_service: str | None = None) -> float | None:
@@ -41,9 +49,15 @@ def get_medicare_rate(cpt_code: str, locality: str = "0000000", date_of_service:
     return found[0] if found else None
 
 
-def get_medicare_locality(zip_code: str, provider_address: str | None = None) -> str:
+def is_local_rate(cpt_code: str, locality: str, date_of_service: str | None = None) -> bool:
+    """Whether get_medicare_rate's answer is this locality's own. Lab tests, and places we can't price, get the national rate."""
+    found = _doctor_rate("facility_rate", cpt_code, locality, date_of_service)
+    return bool(found and found[2])
+
+
+def get_medicare_locality(zip_code: str, provider_address: str | None = None, hospital_zip: str | None = None) -> str:
     """Resolve Medicare pricing locality using ZIP-driven mapping first."""
-    return _geo_medicare_locality(zip_code, provider_address)
+    return _geo_medicare_locality(zip_code, provider_address, hospital_zip)
 
 
 def validate_geo_match(user_zip: str, provider_address: str | None) -> str | None:
@@ -71,7 +85,7 @@ def validate_geo_match(user_zip: str, provider_address: str | None) -> str | Non
 def get_opps_rate(cpt_code: str, date_of_service: str | None = None) -> float | None:
     """The Medicare OPPS (hospital outpatient) rate for a code, from the list of the year of service. A code missing from
     that year's list has no separate hospital payment, so an older year's rate is not used in its place."""
-    wanted, newest = _years(date_of_service)
+    wanted, newest = years_for(date_of_service)
     with get_db() as db:
         row = db.execute(
             "SELECT national_payment_rate FROM hospital_opps_rates WHERE cpt_code = ? AND effective_year = "
@@ -85,11 +99,12 @@ def medicare_total(cpt_code: str, locality: str = "0000000", date_of_service: st
     """The most Medicare pays for one unit: {"doctor", "hospital", "total", "year"}. A hospital line is mostly the facility
     charge, so when Medicare has a hospital outpatient (OPPS) rate for the code it is added to the physician fee; the
     physician fee alone would overstate a markup several-fold. With no hospital rate, the doctor's office fee may be the
-    higher one. Both parts come from the same year."""
+    higher one. Both parts come from the same year. Only the doctor's part can be local (see is_local_rate): the hospital
+    part is always the national rate, before Medicare's wage adjustment for each hospital."""
     found = _doctor_rate("facility_rate", cpt_code, locality, date_of_service)
     if not found or not found[0]:
         return None
-    doctor, year = found
+    doctor, year, _ = found
     same_year = f"{year}-01-01"
     hospital = get_opps_rate(cpt_code, same_year) or 0
     if not hospital:
@@ -111,13 +126,24 @@ def units_of(item: dict) -> int:
         return 1
 
 
+def _medicare_pays(doctor: float, hospital: float, local: bool, zip_code: str | None) -> str:
+    """What Medicare pays, saying which part is a local rate and which is national."""
+    here = f"in your area (ZIP {zip_code})" if zip_code else "in your area"
+    if not hospital:
+        return f"${doctor:,.2f} for this {here}" if local else f"${doctor:,.2f} for this (national rate)"
+    if local:
+        return f"${doctor + hospital:,.2f} in total for this (${doctor:,.2f} to the doctor {here}, and ${hospital:,.2f} to the hospital at the national rate)"
+    return f"${doctor + hospital:,.2f} in total for this (national rates: ${doctor:,.2f} to the doctor and ${hospital:,.2f} to the hospital)"
+
+
 def check_pricing(
     item: dict,
     locality: str,
     markup_threshold: float | None = None,
     high_markup_threshold: float | None = None,
+    zip_code: str | None = None,
 ) -> dict | None:
-    """Compare a line item's charge against Medicare rates."""
+    """Compare a line item's charge against Medicare rates. zip_code is the one the locality came from, to name it."""
     if not item.get("cpt_code") or not item.get("charged_amount"):
         return None
 
@@ -150,10 +176,8 @@ def check_pricing(
     description = item.get("description") or "this service"
     if units > 1:
         description = f"{units} units of {description}"
-    paid_for = (
-        f"${benchmark:,.2f} in total (${medicare_rate:,.2f} to the doctor and ${opps_rate:,.2f} to the hospital)"
-        if opps_rate else f"${medicare_rate:,.2f}"
-    )
+    local = is_local_rate(item["cpt_code"], locality, item.get("date_of_service"))
+    paid_for = _medicare_pays(medicare_rate, opps_rate, local, zip_code)
 
     if patient_resp is not None:
         # Most bills give one amount owed. Split over the lines it's our estimate, so it isn't said as a fact.
@@ -168,7 +192,7 @@ def check_pricing(
     else:
         message = (
             f"You were charged ${item['charged_amount']:,.2f} for {description}. "
-            f"Medicare pays {paid_for} for this in your area. "
+            f"Medicare pays {paid_for}. "
             f"That's {markup:.1f}× Medicare."
         )
 
@@ -181,6 +205,8 @@ def check_pricing(
         "physician_rate": medicare_rate,
         "units": units,
         "rate_year": rates.get("year"),
+        "local_doctor_rate": local,
+        "rate_zip": zip_code if local else None,
         "markup_multiple": round(markup, 1),
         "potential_savings": max(0, round(savings, 2)),
         "message": message,

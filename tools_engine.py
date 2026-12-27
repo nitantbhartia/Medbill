@@ -12,11 +12,12 @@ from debt_limits import (CHECKED_ON, DEBT_LIMITS, STATE_NAMES, describe_limit,
 from tools_catalog import get_tool
 from tools_deadlines import run_financial_assistance_deadline, run_medicaid_retro_checker
 from tools_denials import DEADLINE_SLUG, LOOKUP_SLUG, run_appeal_deadline, run_denial_code_lookup
+from validators import ambulance
 from validators.benchmarks import get_benchmark
 from validators.duplicates import find_duplicates
 from validators.geo import get_medicare_locality, get_region
 from validators.official_prices import lookup as official_price, surgery_center_note
-from validators.pricing import get_medicare_rate, get_opps_rate, medicare_total, units_of
+from validators.pricing import get_medicare_rate, get_opps_rate, is_local_rate, medicare_total, units_of
 from validators.unbundling import check_unbundling
 
 
@@ -122,10 +123,33 @@ def _hospital_by_name(name: str) -> dict[str, Any] | None:
     return dict(row) if row else None
 
 
+def lookup_ambulance(code: str, pickup_zip: str) -> dict[str, Any]:
+    """An ambulance code in the same shape as _lookup_cpt. "ambulance" says in words what Medicare pays, or what we need to know."""
+    pickup_zip = (pickup_zip or "").strip()[:5]
+    rates = ambulance.fee(code, pickup_zip)
+    words = (f"For a pickup in ZIP {pickup_zip} ({rates['density']}), Medicare pays {ambulance.rate_words(rates, code)}." if rates
+             else "Medicare's ambulance rate depends on the ZIP code where the patient was picked up, and we have no rate for "
+                  f"{pickup_zip}." if pickup_zip else "Medicare's ambulance rate depends on where the patient was picked up. Add that ZIP code.")
+    return {
+        "cpt_code": code,
+        "description": ambulance.NAMES[code],
+        "medicare_rate": rates["rate"] if rates else None,
+        "rate_is_local": bool(rates),
+        "opps_rate": None,
+        "benchmark": None,
+        "locality": get_medicare_locality(pickup_zip),
+        "region": get_region(pickup_zip) if pickup_zip else "national",
+        "ambulance": words,
+        "ambulance_rates": rates,
+    }
+
+
 def _lookup_cpt(cpt_code: str, zip_code: str = "") -> dict[str, Any] | None:
     cpt = (cpt_code or "").strip().upper()
     if not cpt:
         return None
+    if cpt in ambulance.NAMES:
+        return lookup_ambulance(cpt, zip_code)
     locality = get_medicare_locality((zip_code or "").strip())
     medicare = get_medicare_rate(cpt, locality)
     opps = get_opps_rate(cpt)
@@ -144,6 +168,7 @@ def _lookup_cpt(cpt_code: str, zip_code: str = "") -> dict[str, Any] | None:
         "official_price": official,
         "surgery_center": surgery_center_note(cpt),
         "medicare_rate": medicare,
+        "rate_is_local": is_local_rate(cpt, locality),
         "opps_rate": opps,
         "benchmark": benchmark,
         "locality": locality,
@@ -241,11 +266,13 @@ def _run_medical_bill_error_checker(payload: dict[str, Any]) -> tuple[str, str, 
         if idx > 40:
             break
 
+    issues += [{"type": found["type"], "message": found["message"], "potential_savings": 0} for found in ambulance.check_ambulance(items, zip_code)]
     issues = sorted(issues, key=lambda x: x.get("potential_savings", 0), reverse=True)[:12]
     if issues:
         return (
             "issues_found",
-            f"Found {len(issues)} potential issue(s) with estimated overcharges around ${total_savings:,.2f}.",
+            f"Found {len(issues)} potential issue(s) with estimated overcharges around ${total_savings:,.2f}." if total_savings
+            else f"Found {len(issues)} thing(s) worth asking about.",
             {"issues": issues, "issue_count": len(issues), "estimated_overcharge": round(total_savings, 2)},
         )
     return (
@@ -373,6 +400,8 @@ def _run_procedure_cost_estimator(payload: dict[str, Any]) -> tuple[str, str, di
     cpt = (payload.get("cpt_code") or "").strip().upper()
     zip_code = (payload.get("zip_code") or "").strip()
     lookup = _lookup_cpt(cpt, zip_code)
+    if lookup and lookup.get("ambulance"):
+        return ("estimated", lookup["ambulance"], {"lookup": lookup})
     if not lookup:
         return ("estimated", "No benchmark record found. Try another CPT code.", {"cpt_code": cpt, "zip_code": zip_code})
     if lookup["official_price"]:
@@ -570,6 +599,8 @@ def _run_cpt_lookup(payload: dict[str, Any]) -> tuple[str, str, dict[str, Any]]:
     lookup = _lookup_cpt(cpt, zip_code)
     if not lookup:
         return ("not_found", f"No benchmark entry found for CPT {cpt}.", {"cpt_code": cpt, "zip_code": zip_code})
+    if lookup.get("ambulance"):
+        return ("found", f"{cpt}: {lookup['description']}. {lookup['ambulance']}", {"lookup": lookup})
     if lookup["official_price"]:
         return ("found", lookup["official_price"]["summary"], {"code": cpt, "source": lookup["official_price"]["source"]})
     med = _to_float(lookup.get("medicare_rate"))
@@ -580,6 +611,8 @@ def _run_medicare_rate_lookup(payload: dict[str, Any]) -> tuple[str, str, dict[s
     cpt = (payload.get("cpt_code") or "").strip().upper()
     zip_code = (payload.get("zip_code") or "").strip()
     lookup = _lookup_cpt(cpt, zip_code)
+    if lookup and lookup.get("ambulance"):
+        return ("found" if lookup["medicare_rate"] else "not_found", lookup["ambulance"], {"lookup": lookup})
     if lookup and lookup["official_price"]:
         return ("found", lookup["official_price"]["summary"], {"code": cpt, "source": lookup["official_price"]["source"]})
     if not lookup or not lookup.get("medicare_rate"):
@@ -589,7 +622,8 @@ def _run_medicare_rate_lookup(payload: dict[str, Any]) -> tuple[str, str, dict[s
     median = _to_float(benchmark.get("median_charged"))
     multiple = round(median / med, 1) if med and median else None
     details = {"lookup": lookup, "average_charge_multiple": multiple}
-    summary = f"Medicare rate for {cpt} in this locality is ${med:,.2f}."
+    summary = (f"Medicare's doctor rate for {cpt} in ZIP {zip_code[:5]} is ${med:,.2f}." if lookup["rate_is_local"]
+               else f"Medicare's national rate for {cpt} is ${med:,.2f}.")
     if multiple:
         summary += f" Typical billed charges are around {multiple}x that benchmark."
     return ("found", summary, details)

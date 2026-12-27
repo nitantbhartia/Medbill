@@ -40,6 +40,8 @@ REASON_LABELS_ES = {
     "quantity_question": "Cantidad que vale la pena preguntar",
     "drug_price": "Precio de un medicamento por el que vale la pena preguntar",
     "equipment_price": "Precio de un equipo por el que vale la pena preguntar",
+    "ambulance_price": "Precio de ambulancia por el que vale la pena preguntar",
+    "ambulance_question": "Cargos de ambulancia por los que vale la pena preguntar",
     "price_info": "Precio de lista alto, ya con el descuento de su seguro",
     "no_surprises_act": "Puede estar protegido por la Ley No Surprises (No Surprises Act)",
 }
