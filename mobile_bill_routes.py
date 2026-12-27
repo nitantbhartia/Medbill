@@ -7,6 +7,7 @@ import re
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
 from fastapi.concurrency import run_in_threadpool
 
+import ask_number
 import bill_contact
 import config
 import contributors
@@ -174,7 +175,11 @@ async def get_bill(bill_id: int, device_id: str = Depends(mobile_auth.device_fro
 async def own_prices(bill_id: int, device_id: str = Depends(mobile_auth.device_from_request)):
     """Each charge against the cash price the same hospital posts. Locked bills get the totals and the biggest gap."""
     mobile_auth.require_device_bill_access(device_id, bill_id)
-    found = own_price.view(bill_id, unlocked=report.is_unlocked(bill_id))
+    unlocked = report.is_unlocked(bill_id)
+    found = own_price.view(bill_id, unlocked=unlocked)
+    if found and (ask := ask_number.view(bill_id, unlocked)):
+        # The one number to ask for. A locked bill gets it without the charges behind it.
+        found["ask"] = {key: ask[key] for key in ("now", "number", "less", "cash_off", "repeat_off", "cash_count", "repeat_count", "repeat_lines")}
     if found is None:
         raise HTTPException(404, "Bill not found")
     return ok(found)

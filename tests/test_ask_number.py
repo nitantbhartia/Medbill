@@ -82,3 +82,15 @@ def test_the_number_reads_in_spanish(monkeypatch, unlocked):
     reader.feed("<div " + card)
     english = {w for w in reader.words if any(word in w.lower().split() for word in ("the", "you", "your", "letter", "charge", "charges", "ask", "hospital's"))}
     assert not english, english
+
+
+def test_the_app_gets_the_number_and_a_locked_bill_hides_the_charges(monkeypatch):
+    from tests.test_own_price import device
+    phone = device()
+    bill = save([ER, CT, dict(CT), LAB], 14400.0)
+    monkeypatch.setattr("mobile_auth.require_device_bill_access", lambda *a: None)
+    ask = client.get(f"/api/m/bills/{bill}/own-prices", headers=phone).json()["data"]["ask"]
+    assert (ask["number"], ask["now"], ask["repeat_count"], ask["repeat_lines"]) == (3900.0, 14400.0, 1, [])
+    monkeypatch.setattr(report, "is_unlocked", lambda bill_id: True)
+    ask = client.get(f"/api/m/bills/{bill}/own-prices", headers=phone).json()["data"]["ask"]
+    assert ask["repeat_lines"][0]["asked"] == 5000.0
