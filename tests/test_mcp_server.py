@@ -126,6 +126,17 @@ def test_hospital_prices_shows_list_cash_and_medicare_for_real_scan_rows():
     assert (one["list_price"], one["cash_price"], one["medicare_hospital_rate"], one["list_times_medicare"]) == (1910.0, 573.0, 156.87, 12.2)
 
 
+def test_a_hospital_with_only_a_price_file_still_gets_an_answer():
+    from db import get_db
+    with get_db() as db:
+        db.execute("INSERT OR REPLACE INTO price_list_files VALUES ('L77777', 'https://hospital.example/prices.csv', '2026-03-01')")
+        db.execute("INSERT OR REPLACE INTO price_list (facility_id, cpt_code, gross, cash) VALUES ('L77777', '74177', 8097, 2833.95)")
+    answer = call("get_hospital_prices", {"facility_id": "L77777", "billing_code": "74177"})["structuredContent"]
+    assert (answer["prices"][0]["list_price"], answer["prices"][0]["cash_price"]) == (8097, 2833.95)
+    assert answer["source_file"] == "https://hospital.example/prices.csv" and "insurers_pay_from" not in answer["prices"][0]
+    assert call("get_hospital_prices", {"facility_id": "L77777", "billing_code": "99285"})["structuredContent"]["found"] is False
+
+
 def test_hospital_prices_without_data_says_so():
     data = call("get_hospital_prices", {"facility_id": "999999"})["structuredContent"]
     assert data["found"] is False

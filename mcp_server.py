@@ -11,6 +11,7 @@ from urllib.parse import quote
 
 import config
 import pasted_bill
+import price_list
 from itemized_request import build_request_letter, find_billing_contacts, validate_letter_request
 from db import get_db
 from tools_engine import _hospital_by_name, _lookup_cpt
@@ -117,6 +118,28 @@ def find_hospital_billing_office(query: str) -> dict:
     return {"hospitals": hospitals, "count": len(hospitals)}
 
 
+def _from_price_list(facility_id: str, code: str) -> dict | None:
+    """The hospital's own price file, for the many hospitals without a Medicare comparison: posted prices next to the typical US hospital's."""
+    hospital = price_list.for_hospital(facility_id)
+    rows = [r for group in hospital["groups"] for r in group["rows"] if code in ("", r["cpt_code"])] if hospital else []
+    if not rows:
+        return None
+    if not code:
+        rows.sort(key=lambda r: r["gross"] / (r["typical"] or r["gross"]), reverse=True)
+    return {
+        "found": True,
+        "facility_id": facility_id,
+        "prices": [{key: value for key, value in {
+            "billing_code": r["cpt_code"], "description": r["name"], "list_price": r["gross"], "cash_price": r["cash"],
+            "typical_us_list_price": r["typical"], "insurers_pay_from": r["insurer_low"], "insurers_pay_to": r["insurer_high"],
+            "compare_hospitals": _link(f"/prices/{r['cpt_code']}/")}.items() if value is not None}
+            for r in rows[:config.MCP_MAX_PRICE_ROWS]],
+        "source_file": hospital["source_url"],
+        "source_file_updated": hospital["updated_on"],
+        "note": "List price is not what most insured patients pay. The cash price is the hospital's posted self-pay price.",
+    }
+
+
 def get_hospital_prices(facility_id: str, billing_code: str = "") -> dict:
     code = billing_code.strip().upper()
     query = """
@@ -135,6 +158,8 @@ def get_hospital_prices(facility_id: str, billing_code: str = "") -> dict:
     query += " ORDER BY markup_vs_medicare DESC LIMIT ?"
     with get_db() as db:
         rows = db.execute(query, (*params, config.MCP_MAX_PRICE_ROWS)).fetchall()
+    if not rows and (listed := _from_price_list(facility_id.strip(), code)):
+        return listed
     if not rows:
         return {"found": False, "message": "No list-price data loaded for this hospital" + (f" and code {code}." if code else " yet."),
                 "check_whole_bill": _link("/scan")}
@@ -239,7 +264,7 @@ TOOLS = {
     },
     "get_hospital_prices": {
         "handler": get_hospital_prices,
-        "description": "A hospital's own posted list price and cash price next to Medicare's hospital rate, for its highest-markup procedures or one billing code. Get facility_id from find_hospital_billing_office.",
+        "description": "A hospital's own posted list price and cash price for one billing code, or for its highest-markup procedures, next to Medicare's hospital rate or the typical US hospital's price. Get facility_id from find_hospital_billing_office.",
         "inputSchema": {
             "type": "object",
             "properties": {
