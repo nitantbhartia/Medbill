@@ -132,5 +132,8 @@ FOLKLORE = re.compile(
 
 @pytest.mark.parametrize("slug", sorted(GUIDES))
 def test_guide_does_not_repeat_figures_nobody_can_source(slug):
-    found = FOLKLORE.search(guide_text(GUIDES[slug]))
-    assert not found, found[0]
+    text = guide_text(GUIDES[slug])
+    for found in FOLKLORE.finditer(text):
+        # Naming the figure to say nobody can source it is fine, as long as the page says so right there.
+        nearby = text[max(0, found.start() - 300):found.end() + 300]
+        assert re.search(r"could not find (?:a|one|any)\b", nearby), found[0]
