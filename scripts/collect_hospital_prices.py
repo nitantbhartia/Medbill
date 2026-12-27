@@ -246,10 +246,10 @@ def prices(rows, limit: dict[str, dict]) -> dict[str, dict]:
     gross is the lowest list price and gross_high the highest, when departments differ by no more than double; for an ER visit or
     a procedure, where lines that differ are different services, the code is left out. cash is given only when there is just one.
     The insurer range is the file's own, and is left out when it can't be right next to the list price."""
-    by_code = defaultdict(list)
+    by_code, rates_only = defaultdict(list), defaultdict(list)
     for r in rows:
-        if r["gross"] and r["setting"] != "inpatient" and r["class"] != "professional" and not r["modifiers"] and not DOCTORS_FEE.search(r["text"]):
-            by_code[r["code"]].append(r)
+        if r["setting"] != "inpatient" and r["class"] != "professional" and not r["modifiers"] and not DOCTORS_FEE.search(r["text"]):
+            (by_code if r["gross"] else rates_only)[r["code"]].append(r)
     found = {}
     for code, lines in by_code.items():
         ok = limit.get(code)
@@ -258,13 +258,16 @@ def prices(rows, limit: dict[str, dict]) -> dict[str, dict]:
             continue
         cash = {r["cash"] for r in lines if r["cash"]}
         cash = cash.pop() if len(cash) == 1 else None
+        text = lines[0]["text"]
+        if not any(r["low"] or r["high"] or r["paid_low"] or r["stand_in"] for r in lines):
+            lines = rates_only[code]  # many files give insurers' rates on rows of their own, without a list price
         if any(r["stand_in"] for r in lines):  # the file's own range counts the stand-in as an insurer
             low, high = [r["paid_low"] for r in lines if r["paid_low"]], [r["paid_high"] for r in lines if r["paid_high"]]
         else:
             low = [r["low"] for r in lines if r["low"]] or [r["paid_low"] for r in lines if r["paid_low"]]
             high = [r["high"] for r in lines if r["high"]] or [r["paid_high"] for r in lines if r["paid_high"]]
         paid = low and high and max(gross[0] / 100, ok["paid_low"]) <= min(low) <= max(high) <= 3 * gross[0]
-        found[code] = {"gross": gross[0], "gross_high": gross[-1] if len(gross) > 1 else None, "text": lines[0]["text"],
+        found[code] = {"gross": gross[0], "gross_high": gross[-1] if len(gross) > 1 else None, "text": text,
                        "cash": cash if cash and gross[0] / 50 <= cash <= gross[0] else None,
                        "insurer_low": min(low) if paid else None, "insurer_high": max(high) if paid else None}
     return found
@@ -274,9 +277,12 @@ def why_not(found: dict[str, dict], limit: dict[str, dict]) -> str:
     """Why a whole file is held back, or an empty string."""
     if len(found) < MIN_SERVICES:
         return f"only {len(found)} services with a list price"
-    middle = statistics.median(v["gross"] / limit[c]["typical"] for c, v in found.items())
+    times = [v["gross"] / limit[c]["typical"] for c, v in found.items()]
+    middle = statistics.median(times)
     if not 0.15 <= middle <= 7:
         return f"list prices are {middle:.2f} times the typical ones"
+    if sum(not 0.2 <= t <= 5 for t in times) > len(times) / 3:  # often a clinic's or doctor's charges mixed in
+        return "over a third of the list prices are far from typical"
     if len({v["gross"] for v in found.values()}) < len(found) / 5:
         return "too few different prices"
     visits = [found[c]["gross"] for c in ("99281", "99282", "99283", "99284", "99285") if c in found]

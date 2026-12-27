@@ -19,7 +19,7 @@ from procedure_names import GROUP_OF, GROUPS, NAMES
 
 log = logging.getLogger(__name__)
 
-SOURCE = "hospital_price_lists_2026_12l"
+SOURCE = "hospital_price_lists_2026_12m"
 MIN_HOSPITALS = 5  # a typical price needs at least this many hospitals
 STALE_DAYS = 366  # hospitals must update their price file at least once a year
 # On no 2026 Medicare list (doctors, hospitals or labs), though hospitals still post prices for them
