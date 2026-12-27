@@ -286,7 +286,7 @@
     {% endif %}
 </div>
 
-{% if unlocked and (issue_count or dispute) %}
+{% if dispute or (issue_count and unlocked) %}
 <div class="bk-wrap bk-results-more">
     {% if dispute %}
     <section id="dispute" class="bk-card bk-mb-32">
@@ -309,7 +309,7 @@
         {% endif %}
         <div class="flex gap-2" style="flex-wrap: wrap">
             {% if dispute.state != "resolved" %}<button type="button" id="reply-open" class="bk-btn bk-btn-sm">They replied</button>{% endif %}
-            {% if dispute.letters and charge_summary.charges %}<button type="button" id="follow-up-btn" class="bk-btn-outline bk-btn-sm">Write a follow-up</button>{% endif %}
+            {% if dispute.letters and unlocked and charge_summary.charges %}<button type="button" id="follow-up-btn" class="bk-btn-outline bk-btn-sm">Write a follow-up</button>{% endif %}
             {% if dispute.reply_due %}<a href="/api/bills/{{ data.bill.id }}/reminder.ics" class="bk-btn-outline bk-btn-sm">Add a reminder to my calendar</a>{% endif %}
         </div>
         <form id="reply-form" class="hidden bk-mt-20">
@@ -333,7 +333,7 @@
         </form>
     </section>
     {% endif %}
-    {% if issue_count %}
+    {% if issue_count and unlocked %}
     <div id="toolkit" class="mb-10">
         <h2 class="bk-h3 bk-mb-8">Your next steps</h2>
         <ol class="bk-steps-list" style="margin: 0 0 20px; padding-left: 22px; line-height: 1.6; list-style: decimal">

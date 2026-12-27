@@ -26,11 +26,14 @@ CASH_PRICE_ASK = "ASK_HOSPITAL_CASH_PRICE"  # not a finding: the person asked fo
 
 
 def bill_rule_ids(bill_id: int) -> list[str]:
+    """What an answer from the hospital is about. When the person asked only for the cash price, it says nothing about the flagged charges."""
     with get_db() as db:
         rows = db.execute("SELECT DISTINCT rule_id FROM findings WHERE bill_id = ? AND rule_id IS NOT NULL", (bill_id,)).fetchall()
-        asked = db.execute("SELECT 1 FROM dispute_events WHERE bill_id = ? AND kind = 'sent' AND json_extract(detail_json, '$.about') = 'cash_price' LIMIT 1",
-                           (bill_id,)).fetchone()
-    return [row["rule_id"] for row in rows] + ([CASH_PRICE_ASK] if asked else [])
+        asks = {row["about"] for row in db.execute(
+            "SELECT json_extract(detail_json, '$.about') AS about FROM dispute_events WHERE bill_id = ? AND kind = 'sent'", (bill_id,))}
+    if asks == {"cash_price"}:
+        return [CASH_PRICE_ASK]
+    return [row["rule_id"] for row in rows] + ([CASH_PRICE_ASK] if "cash_price" in asks else [])
 
 
 def facility_for(bill: dict) -> str | None:

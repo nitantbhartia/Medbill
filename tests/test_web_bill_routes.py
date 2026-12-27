@@ -151,3 +151,22 @@ def test_a_bill_with_nothing_flagged_still_shows_the_request_and_the_reply_form(
     post(bill, "sent", channel="call", about="cash_price")
     text = page(bill)
     assert 'id="dispute"' in text and 'id="reply-form"' in text and "/reply'" in text and 'id="toolkit"' not in text
+
+
+def test_without_the_report_people_can_say_they_asked_for_the_cash_price_but_not_dispute(bill_id, monkeypatch):
+    monkeypatch.setattr(report, "is_unlocked", lambda _: False)
+    assert post(bill_id, "sent", channel="mail").status_code == 402
+    assert post(bill_id, "sent", channel="mail", about="cash_price").status_code == 200
+    text = page(bill_id)
+    assert 'id="dispute"' in text and 'id="toolkit"' not in text and 'id="follow-up-btn"' not in text
+    assert post(bill_id, "reply", kind="no_change").status_code == 200
+
+
+def test_a_no_to_the_cash_price_does_not_count_against_the_flagged_charges(bill_id):
+    from outcome_verification import CASH_PRICE_ASK, bill_rule_ids
+    with get_db() as db:
+        db.execute("INSERT INTO findings (bill_id, rule_id, message) VALUES (?, 'RULE_MARKUP_VS_MEDICARE', 'x')", (bill_id,))
+    post(bill_id, "sent", channel="call", about="cash_price")
+    assert bill_rule_ids(bill_id) == [CASH_PRICE_ASK]
+    post(bill_id, "sent", channel="mail")
+    assert set(bill_rule_ids(bill_id)) >= {CASH_PRICE_ASK, "RULE_MARKUP_VS_MEDICARE"}
