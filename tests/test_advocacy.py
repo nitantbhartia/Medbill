@@ -899,3 +899,15 @@ class TestCaseTemplates:
             if t.get("builtin"):
                 assert "tags" in t["default_fields"]
                 assert "notes" in t["default_fields"]
+
+
+def test_a_case_export_never_holds_a_live_formula(monkeypatch):
+    import csv
+    import io
+
+    import advocacy
+    case = {"id": 1, "patient_label": '=HYPERLINK("https://example.com","Open")', "status": "new", "hospital_name": "@SUM(1)", "bill_amount": -5}
+    monkeypatch.setattr(advocacy, "bulk_export", lambda *a, **k: [case])
+    row = list(csv.reader(io.StringIO(advocacy.bulk_export_csv(1))))[1]
+    assert row[1] == '\'=HYPERLINK("https://example.com","Open")' and row[3] == "'@SUM(1)"
+    assert row[6] == "-5"  # a number stays a number
