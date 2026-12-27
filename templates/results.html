@@ -51,7 +51,7 @@
             {% if ask.letter %}
             <label for="cash-letter" class="bk-h3" style="display: block; margin: 20px 0 6px">The letter that asks for it</label>
             <p class="bk-muted bk-m0 bk-mb-8 bk-text-sm">You can change anything. Fill in the parts in [brackets].</p>
-            <textarea id="cash-letter" class="bk-input" rows="14" style="height: auto; padding: 12px; font-size: 16px; line-height: 1.5; resize: vertical">{{ ask.letter }}</textarea>
+            <textarea id="cash-letter" lang="en" class="bk-input" rows="14" style="height: auto; padding: 12px; font-size: 16px; line-height: 1.5; resize: vertical">{{ ask.letter }}</textarea>
             <button type="button" id="cash-letter-copy" class="bk-btn bk-btn-block" style="margin-top: 10px">Copy the letter</button>
             {% else %}
             <div class="bk-summary-cta"><a href="#unlock" class="bk-btn bk-btn-block">Get the letter, for ${{ report_price }}</a></div>
@@ -239,8 +239,9 @@
             <p class="bk-decide-label">Bill Check Report</p>
             <p class="bk-decide-price"><strong>${{ report_price }}</strong> one time</p>
             <ul class="bk-checks">
+                {% if ask %}<li>The letter that asks for ${{ "{:,.0f}".format(ask.number) }}, ready to send</li>{% endif %}
                 <li>Every flagged charge, with the Medicare rate and why it&rsquo;s flagged</li>
-                {% if own_price and own_price.hidden %}<li>Each charge above the hospital&rsquo;s own cash price</li>{% endif %}
+                {% if own_price and own_price.hidden and not ask %}<li>Each charge above the hospital&rsquo;s own cash price</li>{% endif %}
                 <li>A dispute letter filled in for the charges you pick</li>
                 <li>A phone script for the billing office</li>
                 <li>Yours to keep. You send it, so you stay in control</li>
@@ -312,12 +313,14 @@
         <h2 class="bk-h3 bk-mb-8">Your next steps</h2>
         <ol class="bk-steps-list" style="margin: 0 0 20px; padding-left: 22px; line-height: 1.6; list-style: decimal">
             <li>Call the billing office and ask for a hold on collections while you dispute.</li>
-            <li>Send the dispute letter below by mail or email and keep a copy.</li>
+            {% if ask %}<li>Send the letter at the top of this page by mail or email and keep a copy.</li>
+            {% else %}<li>Send the dispute letter below by mail or email and keep a copy.</li>{% endif %}
             <li>Follow up in 30 days if you haven&rsquo;t heard back.</li>
         </ol>
         <div class="grid sm:grid-cols-2 gap-3">
             <div class="border border-gray-200 rounded-lg p-4">
-                <h3 class="text-sm font-semibold text-gray-900 mb-1">Your dispute letter</h3>
+                {% if ask %}<h3 class="text-sm font-semibold text-gray-900 mb-1">If they say no: a second letter</h3>
+                {% else %}<h3 class="text-sm font-semibold text-gray-900 mb-1">Your dispute letter</h3>{% endif %}
                 <p class="text-sm text-gray-500 mb-3">Pre-filled with the charges you checked above, the Medicare rates and the specific errors.</p>
                 <div class="grid grid-cols-2 gap-2 mb-3">
                     <div>

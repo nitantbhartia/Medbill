@@ -435,6 +435,35 @@ CASH_PRICE = {
     "cashCopy.textContent = 'Copied'; }, selectIt);": "cashCopy.textContent = 'Copiado'; }, selectIt);",
 }
 
+ASK = {
+    """<h1>Ask to pay ${{ "{:,.0f}".format(ask.number) }}, not ${{ "{:,.0f}".format(ask.now) }}</h1>""":
+        """<h1>Pida pagar ${{ "{:,.0f}".format(ask.number) }}, no ${{ "{:,.0f}".format(ask.now) }}</h1>""",
+    ">Why this number</h2>": ">Por qué esta cantidad</h2>",
+    """<td class="bk-wide">You&rsquo;re asked to pay</td>""": """<td class="bk-wide">Le piden pagar</td>""",
+    "{% if ask.repeat_count == 1 %}A charge{% else %}{{ ask.repeat_count }} charges{% endif %} billed more than once":
+        "{% if ask.repeat_count == 1 %}Un cargo cobrado{% else %}{{ ask.repeat_count }} cargos cobrados{% endif %} más de una vez",
+    "{% if ask.cash_count == 1 %}A charge{% else %}{{ ask.cash_count }} charges{% endif %} above the hospital&rsquo;s own cash price":
+        "{% if ask.cash_count == 1 %}Un cargo{% else %}{{ ask.cash_count }} cargos{% endif %} por encima del precio al contado del propio hospital",
+    "<strong>Ask to pay</strong>": "<strong>Pida pagar</strong>",
+    "<li>Send the letter at the top of this page by mail or email and keep a copy.</li>": "<li>Envíe por correo o por email la carta que está al principio de esta página y guarde una copia.</li>",
+    ">If they say no: a second letter</h3>": ">Si dicen que no: una segunda carta</h3>",
+    """<li>The letter that asks for ${{ "{:,.0f}".format(ask.number) }}, ready to send</li>""": """<li>La carta que pide pagar ${{ "{:,.0f}".format(ask.number) }}, lista para enviar</li>""",
+    ">The letter that asks for it</label>": ">La carta que lo pide (en inglés)</label>",
+    """<p class="bk-muted bk-m0 bk-mb-8 bk-text-sm">You can change anything. Fill in the parts in [brackets].</p>""":
+        """<p class="bk-muted bk-m0 bk-mb-8 bk-text-sm">Está en inglés porque la lee la oficina de facturación. Puede cambiar lo que quiera. Complete las partes entre [corchetes].</p>""",
+    "Get the letter, for ${{ report_price }}": "Obtener la carta, por ${{ report_price }}",
+    "<strong>Is money tight?</strong> Ask about financial assistance first. It can lower a bill further, sometimes to $0.":
+        "<strong>¿Le cuesta pagar?</strong> Pregunte primero por la ayuda económica. Puede bajar más la factura, a veces hasta $0.",
+    ">See this hospital&rsquo;s program</a>": ">Ver el programa de este hospital</a>",
+    ">See if you may qualify</a>": ">Vea si podría calificar (en inglés)</a>",
+    "The hospital decides what it will change. Cash prices are for people who pay without insurance, and paying that way may not count toward your deductible.":
+        "El hospital decide qué cambia. Los precios al contado son para quienes pagan sin seguro, y es posible que pagar así no cuente para su deducible.",
+    """Get the letter that asks for ${{ "{:,.0f}".format(ask.number) }}, and the full report</h2>""":
+        """Obtenga la carta que pide pagar ${{ "{:,.0f}".format(ask.number) }} y el informe completo</h2>""",
+    "Open the hospital&rsquo;s price file</a>{% if ask.source_updated_on %}, dated {{ ask.source_updated_on }}{% endif %}.":
+        "Abrir la lista de precios del hospital</a>{% if ask.source_updated_on %} (fecha del archivo: {{ ask.source_updated_on }}){% endif %}.",
+}
+
 REPORT_PENDING = SPANISH_LAYOUT | {
     "Confirming your payment - BillKarma": "Confirmando su pago - BillKarma",
     "Confirming your payment&hellip;": "Confirmando su pago&hellip;",
@@ -444,4 +473,4 @@ REPORT_PENDING = SPANISH_LAYOUT | {
         'Si no se abre en un minuto, <a href="/results/{{ bill_id }}?lang=es">vaya a sus resultados</a> y actualice la página. No le cobraremos dos veces.',
 }
 
-TEXT = {"scan.html": SCAN, "paste_bill.html": PASTE, "confirm.html": CONFIRM, "results.html": RESULTS | CASH_PRICE, "report_pending.html": REPORT_PENDING}
+TEXT = {"scan.html": SCAN, "paste_bill.html": PASTE, "confirm.html": CONFIRM, "results.html": RESULTS | CASH_PRICE | ASK, "report_pending.html": REPORT_PENDING}

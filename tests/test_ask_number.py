@@ -61,3 +61,18 @@ def test_the_number_is_free_and_the_letter_comes_with_the_report(monkeypatch):
     monkeypatch.setattr(report, "is_unlocked", lambda bill_id: True)
     page = client.get(f"/results/{bill}").text
     assert "correct it to $3,900.00" in page and "Your posted cash price is $1,500.00" in page and page.count("Dear Billing Department") == 1
+
+
+@pytest.mark.parametrize("unlocked", [False, True])
+def test_the_number_reads_in_spanish(monkeypatch, unlocked):
+    from tests.test_es_flow import _Words
+    monkeypatch.setattr(config, "ES_PAGES_ENABLED", True)
+    bill = save([ER, CT, dict(CT), LAB], 14400.0)
+    monkeypatch.setattr(report, "is_unlocked", lambda bill_id: unlocked)
+    page = client.get(f"/results/{bill}?lang=es").text
+    assert "Pida pagar $3,900, no $14,400" in page and ("Dear Billing Department" in page) == unlocked
+    card = page[page.index('id="ask"'):page.index("Abrir la lista de precios del hospital")]
+    reader = _Words()
+    reader.feed("<div " + card)
+    english = {w for w in reader.words if any(word in w.lower().split() for word in ("the", "you", "your", "letter", "charge", "charges", "ask", "hospital's"))}
+    assert not english, english
