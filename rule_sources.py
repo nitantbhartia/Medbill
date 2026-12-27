@@ -57,6 +57,7 @@ RULES = {
         "fallback": "Medicare's published rate for this at a surgery center is far below what this bill charges.",
         "source_name": "CMS surgery center payment rates",
         "source_url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc/asc-payment-rates-addenda",
+        "source_year": lambda: None,
     },
     "RULE_DRUG_VS_MEDICARE_LIMIT": {
         "kind": "official",
@@ -65,6 +66,7 @@ RULES = {
         "fallback": "Medicare's limit for this drug is far below what this bill charges. Hospitals don't have to charge Medicare's limit.",
         "source_name": "CMS Medicare Part B drug payment limits",
         "source_url": "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files",
+        "source_year": lambda: None,
     },
     "RULE_EQUIPMENT_VS_MEDICARE": {
         "kind": "official",
@@ -73,6 +75,7 @@ RULES = {
         "fallback": "Medicare's fee for this equipment is far below what this bill charges. Suppliers don't have to charge Medicare's fee.",
         "source_name": "CMS DMEPOS fee schedule",
         "source_url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule",
+        "source_year": lambda: None,
     },
     "RULE_AMBULANCE_VS_MEDICARE": {
         "kind": "official",
