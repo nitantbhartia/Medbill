@@ -1,4 +1,4 @@
-"""Spanish-language section: /es/ home, /es/escanear/, the translated guides, and /es/apelaciones/ (in es_appeals.py)."""
+"""Spanish-language section: /es/ home and the translated guides. The bill check is in es_flow.py and /es/apelaciones/ in es_appeals.py."""
 
 import re
 import json
@@ -9,7 +9,7 @@ from web_templates import Templates
 
 import config
 import feature_flags
-from es_content import HOME, SCAN
+from es_content import HOME
 from es_guides_appeals import GUIDES as APPEAL_STEP_GUIDES
 from es_guides_bills import GUIDES as BILL_GUIDES
 from es_guides_debt import GUIDES as DEBT_GUIDES
@@ -52,7 +52,7 @@ def without_hidden_links(html: str) -> str:
 
 # English path -> Spanish path. The English paths match each English page's canonical URL.
 APPEALS_EN_PATH = "/appeals/"
-ES_PATH_FOR_EN_PATH = {"/": "/es/", "/scan": "/es/escanear/", APPEALS_EN_PATH: "/es/apelaciones/"}
+ES_PATH_FOR_EN_PATH = {"/": "/es/", "/scan": "/es/escanear/", "/paste-bill": "/es/pegar-factura/", APPEALS_EN_PATH: "/es/apelaciones/"}
 ES_PATH_FOR_EN_PATH.update({f"/guides/{g['en_slug']}/": f"/es/guias/{g['slug']}/" for g in GUIDES_BY_SLUG.values()})
 
 
@@ -74,6 +74,11 @@ def hreflang_links_for_english(en_path: str) -> list[tuple[str, str]]:
     if not config.ES_PAGES_ENABLED or not es_path:
         return []
     return [("en", _absolute(en_path)), ("es", _absolute(es_path)), ("x-default", _absolute(en_path))]
+
+
+def spanish_url(en_path: str) -> str | None:
+    """Where the "Español" link on an English page goes when the same page exists in Spanish."""
+    return live_paths().get(en_path) if config.ES_PAGES_ENABLED else None
 
 
 def spanish_context(request: Request, en_path: str, **extra) -> dict:
@@ -128,14 +133,6 @@ async def es_home(request: Request):
     return templates.TemplateResponse("es_page.html", context)
 
 
-@router.get("/es/escanear/", response_class=HTMLResponse)
-async def es_scan(request: Request):
-    context = spanish_context(
-        request, "/scan", page=SCAN, og_title=SCAN["title"], og_description=SCAN["description"],
-    )
-    return templates.TemplateResponse("es_page.html", context)
-
-
 @router.get("/es/guias/{slug}/", response_class=HTMLResponse)
 async def es_guide(request: Request, slug: str):
     guide = GUIDES_BY_SLUG.get(slug)
@@ -143,7 +140,7 @@ async def es_guide(request: Request, slug: str):
         guide = None
     if not guide:
         return templates.TemplateResponse(
-            "error.html", {"request": request, "lang": "es", "message": "Guía no encontrada"}, status_code=404
+            "es_error.html", {"request": request, "lang": "es", "en_url": "/guides/", "message": "No encontramos esa guía"}, status_code=404
         )
     from guides import get_guide
     english = get_guide(guide["en_slug"])
