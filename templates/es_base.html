@@ -9,7 +9,7 @@
     {% if appeals_open is defined and appeals_open() %}<a href="/es/apelaciones/">Negaciones del seguro</a>{% endif %}
     <a href="{{ en_url }}" lang="en" hreflang="en">English</a>
 </nav>
-<a href="/es/escanear/" class="bk-btn bk-btn-sm bk-header-cta">Revisar mi factura</a>
+<a href="/es/escanear/" class="bk-btn bk-btn-sm bk-header-cta">Revisar factura</a>
 <details class="bk-menu">
     <summary aria-label="Men&uacute;"><span class="bk-menu-icon"></span></summary>
     <nav class="bk-menu-panel" aria-label="M&oacute;vil">
@@ -21,6 +21,8 @@
     </nav>
 </details>
 {% endblock %}
+
+{% block same_step_link %}<p class="bk-wrap bk-lang-switch"><a href="{{ en_url }}" lang="en" hreflang="en">See this page in English</a></p>{% endblock %}
 
 {% block site_footer %}
 <footer class="bk-footer">

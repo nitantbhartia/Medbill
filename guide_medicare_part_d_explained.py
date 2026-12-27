@@ -4,9 +4,9 @@ from guides import register, _embed
 
 register("medicare-part-d-explained", {
     "title": "Medicare Part D Explained: Drug Coverage in 2026",
-    "meta_description": "Medicare Part D caps out-of-pocket drug costs at $2,100 in 2026. Learn formulary tiers, the late enrollment penalty, Extra Help, and how to appeal a denial.",
+    "meta_description": "Medicare Part D caps out-of-pocket drug costs at $2,100 in 2026 and $2,400 in 2027. Learn formulary tiers, the late enrollment penalty, Extra Help, and how to appeal a denial.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -15,16 +15,16 @@ register("medicare-part-d-explained", {
             "a": "Medicare Part D is optional prescription drug coverage offered through private insurance companies approved by Medicare. It covers outpatient prescription drugs&mdash;medications you pick up at a pharmacy, not drugs administered in a hospital or infusion center (those are covered under Part A or Part B). You need Part D if you take prescription drugs regularly or want protection against future drug costs. If you skip Part D when first eligible and later enroll, you&rsquo;ll pay a permanent late enrollment penalty of 1% per uncovered month added to your premium for life.",
         },
         {
-            "q": "What is the Part D out-of-pocket cap in 2026?",
-            "a": "In 2026, the Medicare Part D out-of-pocket cap is $2,100. It rises to $2,400 in 2027. This is a landmark change enacted by the Inflation Reduction Act of 2022. Once you have spent $2,100 in true out-of-pocket drug costs (copays and coinsurance), your plan pays 100% of covered drug costs for the rest of the year. The cap does not include your monthly premium, and it only counts costs for covered drugs on your plan&rsquo;s formulary.",
+            "q": "What is the Part D out-of-pocket cap in 2026 and 2027?",
+            "a": "In 2026, the Medicare Part D out-of-pocket cap is $2,100. It rises to $2,400 in 2027. This is a landmark change enacted by the Inflation Reduction Act of 2022. Once you have spent that much in true out-of-pocket drug costs (copays and coinsurance), your plan pays 100% of covered drug costs for the rest of the year. The cap does not include your monthly premium, and it only counts costs for covered drugs on your plan&rsquo;s formulary.",
         },
         {
             "q": "What is the Medicare Part D coverage gap (donut hole)?",
-            "a": "The coverage gap&mdash;commonly called the &ldquo;donut hole&rdquo;&mdash;was a phase of Part D where beneficiaries paid a higher percentage of drug costs after their total drug spending exceeded an initial coverage limit. The Inflation Reduction Act eliminated the donut hole effective January 1, 2025. In 2026, there is no gap phase&mdash;cost sharing moves directly from the initial coverage phase to the catastrophic phase (where the $2,100 cap applies).",
+            "a": "The coverage gap&mdash;commonly called the &ldquo;donut hole&rdquo;&mdash;was a phase of Part D where beneficiaries paid a higher percentage of drug costs after their total drug spending exceeded an initial coverage limit. The Inflation Reduction Act eliminated the donut hole effective January 1, 2025. In 2026, there is no gap phase&mdash;cost sharing moves directly from the initial coverage phase to the catastrophic phase (where the yearly cap applies).",
         },
         {
             "q": "What is the Medicare Part D late enrollment penalty?",
-            "a": "If you do not enroll in Part D when you first become eligible (typically at age 65) and go more than 63 days without creditable drug coverage, you will owe a permanent late enrollment penalty. The penalty is 1% of the national base beneficiary premium ($38.99 in 2026, $41.33 in 2027) for each full month you were without coverage. For example, 24 months without coverage adds a permanent $8.83/month penalty&mdash;for life. The penalty increases each year as the base premium rises.",
+            "a": "If you do not enroll in Part D when you first become eligible (typically at age 65) and go more than 63 days without creditable drug coverage, you will owe a permanent late enrollment penalty. The penalty is 1% of the national base beneficiary premium ($38.99 in 2026, $41.33 in 2027) for each full month you were without coverage. For example, 24 months without coverage adds a penalty of $9.40 a month in 2026 and $9.90 in 2027, for as long as you have Part D. The penalty increases each year as the base premium rises.",
         },
         {
             "q": "How do I appeal a Part D formulary denial?",
@@ -38,7 +38,7 @@ register("medicare-part-d-explained", {
     <h2>In this guide</h2>
     <ol>
         <li><a href="#how-part-d-works">How Medicare Part D works in 2026</a></li>
-        <li><a href="#oop-cap">The $2,100 out-of-pocket cap explained</a></li>
+        <li><a href="#oop-cap">The out-of-pocket cap explained</a></li>
         <li><a href="#formulary-tiers">Formulary tiers and what you pay</a></li>
         <li><a href="#late-penalty">Late enrollment penalty</a></li>
         <li><a href="#compare-plans">How to compare Part D plans</a></li>
@@ -60,32 +60,32 @@ register("medicare-part-d-explained", {
     <thead>
         <tr>
             <th>Part D Cost Element</th>
-            <th>2026 Value</th>
+            <th>Value</th>
             <th>Notes</th>
         </tr>
     </thead>
     <tbody>
-        <tr><td>Annual deductible (maximum)</td><td>$615</td><td>Many plans waive deductible for Tier 1&ndash;2 drugs</td></tr>
-        <tr><td>Out-of-pocket cap</td><td>$2,100</td><td>Inflation Reduction Act; eliminates donut hole</td></tr>
-        <tr><td>Average monthly premium</td><td>$40&ndash;$80</td><td>Does not count toward $2,100 OOP cap</td></tr>
+        <tr><td>Annual deductible (maximum)</td><td>$615 in 2026, $700 in 2027</td><td>Many plans waive deductible for Tier 1&ndash;2 drugs</td></tr>
+        <tr><td>Out-of-pocket cap</td><td>$2,100 in 2026, $2,400 in 2027</td><td>Inflation Reduction Act; eliminates donut hole</td></tr>
+        <tr><td>Average monthly premium</td><td>$40&ndash;$80</td><td>Does not count toward the OOP cap</td></tr>
         <tr><td>Late enrollment penalty</td><td>1% per uncovered month</td><td>Permanent, added to premium for life</td></tr>
         <tr><td>Extra Help (LIS) income limit</td><td>~150% FPL</td><td>Eliminates premium and reduces cost sharing</td></tr>
     </tbody>
 </table>
 
-<h2 id="oop-cap">2. The $2,100 out-of-pocket cap explained</h2>
+<h2 id="oop-cap">2. The out-of-pocket cap explained</h2>
 
-<p>The $2,100 cap is the most consequential change to Medicare drug coverage since the program launched in 2006. Here is exactly how it works:</p>
+<p>The cap ($2,100 in 2026, $2,400 in 2027) is the most consequential change to Medicare drug coverage since the program launched in 2006. Here is exactly how it works:</p>
 
 <ul>
     <li><strong>What counts toward the cap:</strong> Your copays and coinsurance for covered drugs. The deductible counts.</li>
     <li><strong>What does not count:</strong> Your monthly premium. Costs for drugs not on your plan&rsquo;s formulary. Costs for drugs purchased outside your plan&rsquo;s pharmacy network.</li>
-    <li><strong>After you hit $2,100:</strong> Your plan pays 100% of covered drug costs. You owe $0 in cost sharing for the remainder of the calendar year.</li>
+    <li><strong>After you hit the cap:</strong> Your plan pays 100% of covered drug costs. You owe $0 in cost sharing for the remainder of the calendar year.</li>
     <li><strong>Monthly Installment Option:</strong> The Medicare Prescription Payment Plan (M3P) lets you pay your Part D cost sharing in equal monthly installments throughout the year rather than a large lump sum when a high-cost drug is filled.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>The $2,100 cap resets every January 1.</strong> If you take expensive brand-name medications, plan high-cost fills strategically early in the plan year to hit your cap sooner and get the rest of the year at $0 cost sharing.
+    <strong>The cap resets every January 1.</strong> If you take expensive brand-name medications, plan high-cost fills strategically early in the plan year to hit your cap sooner and get the rest of the year at $0 cost sharing.
 </div>
 
 <div class="bill-example">
@@ -173,7 +173,7 @@ register("medicare-part-d-explained", {
     <li><strong>Formulary Exception:</strong> If the drug is not on the formulary, your doctor can submit a statement explaining why the formulary alternatives are not appropriate for your condition.</li>
     <li><strong>Redetermination (Appeal Level 1):</strong> If the coverage determination is unfavorable, file a redetermination request with your plan <a href="https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/drug-plans" target="_blank" rel="noopener">within 65 days of the date on the denial notice</a>. Plans must decide within 7 days (standard) or 72 hours (expedited).</li>
     <li><strong>Independent Review Entity (IRE):</strong> If the plan upholds the denial, escalate to the Independent Review Entity contracted by CMS. The IRE makes its decision within 7 days (standard) or 72 hours (expedited).</li>
-    <li><strong>ALJ Hearing and beyond:</strong> If your drug costs exceed $200 (2026 threshold), you can escalate further to an Administrative Law Judge hearing, the Medicare Appeals Council, and federal district court.</li>
+    <li><strong>ALJ Hearing and beyond:</strong> If your drug costs exceed $200 (2026 and 2027 threshold), you can escalate further to an Administrative Law Judge hearing, the Medicare Appeals Council, and federal district court.</li>
 </ol>
 
 <h2 id="step-therapy">8. Step therapy and biosimilar substitution</h2>
@@ -185,7 +185,7 @@ register("medicare-part-d-explained", {
 <div class="case-study">
     <p class="example-label"><strong>Made-up example.</strong> The people and amounts are not real.</p>
     <h3>Example: asking for a step therapy exception</h3>
-    <p>A doctor can ask the plan for an exception and include notes showing which drugs have already failed. Plans must answer an expedited request within 24 hours and a standard one within 72 hours. Once the exception is approved, the yearly cap still applies: no more than $2,100 in 2026 for covered drugs.</p>
+    <p>A doctor can ask the plan for an exception and include notes showing which drugs have already failed. Plans must answer an expedited request within 24 hours and a standard one within 72 hours. Once the exception is approved, the yearly cap still applies: no more than $2,100 in 2026 or $2,400 in 2027 for covered drugs.</p>
 </div>
 
 <div class="key-takeaway">
@@ -200,12 +200,12 @@ register("medicare-part-d-explained", {
         <p>Medicare Part D is optional prescription drug coverage offered through private insurance companies approved by Medicare. It covers outpatient prescription drugs. You need Part D if you take prescription drugs regularly or want protection against future drug costs. If you skip Part D when first eligible and later enroll, you&rsquo;ll pay a permanent late enrollment penalty of 1% per uncovered month for life.</p>
     </div>
     <div class="faq-item">
-        <h3>What is the Part D out-of-pocket cap in 2026?</h3>
-        <p>In 2026, the Medicare Part D out-of-pocket cap is $2,100. It rises to $2,400 in 2027. This landmark change was enacted by the Inflation Reduction Act of 2022. Once you have spent $2,100 in true out-of-pocket drug costs, your plan pays 100% of covered drug costs for the rest of the year.</p>
+        <h3>What is the Part D out-of-pocket cap in 2026 and 2027?</h3>
+        <p>In 2026, the Medicare Part D out-of-pocket cap is $2,100. It rises to $2,400 in 2027. This landmark change was enacted by the Inflation Reduction Act of 2022. Once you have spent that much in true out-of-pocket drug costs, your plan pays 100% of covered drug costs for the rest of the year.</p>
     </div>
     <div class="faq-item">
         <h3>What is the Medicare Part D coverage gap (donut hole)?</h3>
-        <p>The donut hole was a phase where beneficiaries paid higher drug cost-sharing after their total spending exceeded an initial limit. The Inflation Reduction Act eliminated the donut hole effective January 1, 2025. In 2026, there is no gap phase&mdash;you move directly from initial coverage to the $2,100 cap.</p>
+        <p>The donut hole was a phase where beneficiaries paid higher drug cost-sharing after their total spending exceeded an initial limit. The Inflation Reduction Act eliminated the donut hole effective January 1, 2025. In 2026, there is no gap phase&mdash;you move directly from initial coverage to the yearly cap.</p>
     </div>
     <div class="faq-item">
         <h3>What is the Medicare Part D late enrollment penalty?</h3>

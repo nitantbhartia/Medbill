@@ -1,0 +1,10 @@
+{% extends "es_base.html" %}
+{% block title %}{{ message }} - BillKarma{% endblock %}
+{% block robots_meta %}<meta name="robots" content="noindex, follow">{% endblock %}
+
+{% block content %}
+<section class="bk-wrap" style="max-width: 640px; padding-top: 72px; padding-bottom: 72px">
+    <h1 class="bk-h2">{{ message }}</h1>
+    <p class="bk-lede">Puede <a href="/es/escanear/">revisar una factura</a> o <a href="/es/">volver al inicio en espa&ntilde;ol</a>.</p>
+</section>
+{% endblock %}

@@ -83,7 +83,7 @@ register("hip-replacement-surgery-cost", {
     </thead>
     <tbody>
         <tr><td>Employer PPO</td><td>$35,000&ndash;$52,000</td><td>$3,000&ndash;$8,000 (deductible + coinsurance up to OOP max)</td></tr>
-        <tr><td>Original Medicare</td><td>$12,000&ndash;$14,000 (DRG rate)</td><td>$1,736 in 2026 (Part A deductible)</td></tr>
+        <tr><td>Original Medicare</td><td>$12,000&ndash;$14,000 (DRG rate)</td><td>$1,736 in 2026, $1,776 in 2027 (Part A deductible)</td></tr>
         <tr><td>Medicare Advantage</td><td>Varies</td><td>$1,500&ndash;$5,000 (plan copay)</td></tr>
         <tr><td>Medicaid</td><td>$8,000&ndash;$12,000</td><td>$0&ndash;$4</td></tr>
         <tr><td>Uninsured (chargemaster)</td><td>$35,000&ndash;$65,000</td><td>Full amount (ask for a discount)</td></tr>
@@ -182,7 +182,7 @@ register("hip-replacement-surgery-cost", {
 
     <div class="faq-item">
         <h3>How much does a hip replacement cost with insurance?</h3>
-        <p>$3,000&ndash;$8,000 out of pocket (deductible + coinsurance up to your OOP max). Many patients hit their annual maximum with this surgery. Medicare patients pay the $1,736 Part A deductible (2026).</p>
+        <p>$3,000&ndash;$8,000 out of pocket (deductible + coinsurance up to your OOP max). Many patients hit their annual maximum with this surgery. Medicare patients pay the Part A deductible ($1,736 in 2026, $1,776 in 2027).</p>
     </div>
 
     <div class="faq-item">

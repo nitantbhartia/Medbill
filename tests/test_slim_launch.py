@@ -415,3 +415,23 @@ def test_scan_response_hides_findings_until_unlocked(monkeypatch):
     assert data["analysis"]["locked"] is True
     assert "findings" not in data["analysis"]
     assert data["analysis"]["charge_count"] > 0
+
+
+def test_the_results_page_shows_the_hospitals_cash_price(flagged_bill, monkeypatch):
+    import ask_number
+    import own_price
+    monkeypatch.setattr(ask_number, "build", lambda bill_id: None)  # the card shows when there is no single number to ask for
+    lines = [{"code": code, "description": name, "asked": asked, "cash_price": cash, "gap": asked - cash, "units": 1, "date": None}
+             for code, name, asked, cash in (("70551", "MRI brain", 2840.0, 753.0), ("80053", "Secret blood panel", 120.0, 40.0))]
+    found = {"hospital": {"name": "Test Hospital"}, "lines": lines, "over": 2, "asked_total": 2960.0, "cash_total": 793.0, "source_url": "https://example.org/prices.csv", "source_updated_on": "2026-06-01"}
+    monkeypatch.setattr(own_price, "compare", lambda bill_id: {**found, "lines": [dict(line) for line in lines]})
+    html = client.get(f"/results/{flagged_bill}").text
+    assert "$2,960.00" in html and "$793.00" in html and "MRI brain" in html, "the totals and the biggest gap are free"
+    assert "dated June 1, 2026" in html and "above the hospital&rsquo;s own cash price" in html
+    assert "Secret blood panel" not in html and "The other one is in the full report" in html
+    assert "cash-letter" not in html.split("<script")[0], "the letter names every charge, so it comes with the report"
+    monkeypatch.setattr(report, "is_unlocked", lambda bill_id: True)
+    html = client.get(f"/results/{flagged_bill}").text
+    assert "Secret blood panel" in html and "To: Patient Financial Services, Test Hospital" in html
+    monkeypatch.setattr(own_price, "compare", lambda bill_id: {**found, "lines": [], "over": 0})
+    assert 'id="cash-price"' not in client.get(f"/results/{flagged_bill}").text

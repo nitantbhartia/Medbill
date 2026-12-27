@@ -6,7 +6,7 @@ register("medicare-part-d-drug-coverage", {
     "title": "Medicare Part D Drug Coverage: Formulary Tiers, the Donut Hole, and Extra Help",
     "meta_description": "Medicare Part D drug coverage explained: formulary tiers 1-5, coverage gap status, catastrophic threshold, formulary exceptions, Extra Help LIS program, and comparing Part D plans in 2026.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-16",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -16,7 +16,7 @@ register("medicare-part-d-drug-coverage", {
         },
         {
             "q": "Is the Medicare donut hole still in effect in 2026?",
-            "a": "The coverage gap (donut hole) was largely eliminated by the Inflation Reduction Act. In 2026, once you spend $2,100 out-of-pocket on Part D drugs (the catastrophic threshold), your cost-sharing drops to $0 for the rest of the year. The traditional donut hole structure no longer creates a period of dramatically increased drug costs the way it did before 2024.",
+            "a": "The coverage gap (donut hole) was largely eliminated by the Inflation Reduction Act. Once you spend $2,100 out-of-pocket on Part D drugs in 2026, or $2,400 in 2027 (the catastrophic threshold), your cost-sharing drops to $0 for the rest of the year. The traditional donut hole structure no longer creates a period of dramatically increased drug costs the way it did before 2024.",
         },
         {
             "q": "What is the Extra Help program for Medicare Part D?",
@@ -32,7 +32,7 @@ register("medicare-part-d-drug-coverage", {
         },
     ],
     "body": f"""<article>
-<div class="answer-box"><strong>Quick Answer:</strong> Medicare Part D covers outpatient prescription drugs through private plans using a tiered formulary system. In 2026, your out-of-pocket drug costs are capped at $2,100/year after which you pay nothing. If you have a low income, the Extra Help program can cut your premium, deductible and copays. Comparing Part D plans annually during open enrollment is essential because formularies change every year.</div>
+<div class="answer-box"><strong>Quick Answer:</strong> Medicare Part D covers outpatient prescription drugs through private plans using a tiered formulary system. Your out-of-pocket drug costs are capped at $2,100 in 2026 and $2,400 in 2027, after which you pay nothing. If you have a low income, the Extra Help program can cut your premium, deductible and copays. Comparing Part D plans annually during open enrollment is essential because formularies change every year.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -58,16 +58,16 @@ register("medicare-part-d-drug-coverage", {
     <li><strong>Medicare Advantage Prescription Drug (MA-PD) plans:</strong> Combine all Medicare coverage (Parts A, B, and D) through a Medicare Advantage plan.</li>
 </ul>
 
-<p>Key 2026 Part D parameters:</p>
+<p>Key Part D parameters:</p>
 <table>
     <thead>
-        <tr><th>Parameter</th><th>2026 Standard</th></tr>
+        <tr><th>Parameter</th><th>2026</th><th>2027</th></tr>
     </thead>
     <tbody>
-        <tr><td>Annual Deductible (standard maximum)</td><td>$615</td></tr>
-        <tr><td>Out-of-Pocket Cap (catastrophic threshold)</td><td>$2,100</td></tr>
-        <tr><td>Average premium, stand-alone drug plan (CMS projection)</td><td><a href="https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2026" target="_blank" rel="noopener">$34.50/month</a></td></tr>
-        <tr><td>Late Enrollment Penalty</td><td>1% per month without coverage</td></tr>
+        <tr><td>Annual Deductible (standard maximum)</td><td>$615</td><td>$700</td></tr>
+        <tr><td>Out-of-Pocket Cap (catastrophic threshold)</td><td>$2,100</td><td>$2,400</td></tr>
+        <tr><td>Average premium, stand-alone drug plan (CMS projection)</td><td><a href="https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2026" target="_blank" rel="noopener">$34.50/month</a></td><td>Compare plans at Medicare.gov</td></tr>
+        <tr><td>Late Enrollment Penalty</td><td>1% per month without coverage</td><td>Same</td></tr>
     </tbody>
 </table>
 
@@ -101,21 +101,21 @@ register("medicare-part-d-drug-coverage", {
 
 <p>The IRA changed Part D:</p>
 <ul>
-    <li>The catastrophic out-of-pocket cap is <strong>$2,100 in 2026</strong> and $2,400 in 2027. Once you spend $2,100 out-of-pocket on covered Part D drugs, you pay <strong>$0</strong> for the rest of the year.</li>
+    <li>The catastrophic out-of-pocket cap is <strong>$2,100 in 2026</strong> and $2,400 in 2027. Once you reach it, you pay <strong>$0</strong> for the rest of the year.</li>
     <li>The traditional "donut hole" gap is gone. There is no longer a period where you suddenly pay 25&ndash;100% of drug costs after reaching a certain spending threshold.</li>
     <li>Drug makers must give discounts on many brand-name drugs, but since 2025 those discounts <a href="https://www.govinfo.gov/content/pkg/FR-2025-11-28/html/2025-21456.htm" target="_blank" rel="noopener">do not count toward your out-of-pocket total</a>.</li>
-    <li>For beneficiaries on expensive specialty drugs (e.g., cancer medications, MS drugs, biologics), the $2,100 cap provides enormous protection compared to the previous system.</li>
+    <li>For beneficiaries on expensive specialty drugs (e.g., cancer medications, MS drugs, biologics), the cap provides enormous protection compared to the previous system.</li>
 </ul>
 
 <div class="key-takeaway">
-    <strong>The $2,100 out-of-pocket cap is one of the most significant Medicare improvements in decades.</strong> Before 2024, there was no catastrophic limit on Part D drug costs. A $100,000/year specialty drug could cost a beneficiary $10,000+ annually in Part D. In 2026, the maximum you pay for covered Part D drugs is $2,100.
+    <strong>The out-of-pocket cap is one of the most significant Medicare improvements in decades.</strong> Before 2024, there was no catastrophic limit on Part D drug costs. A $100,000/year specialty drug could cost a beneficiary $10,000+ annually in Part D. The most you pay for covered Part D drugs is $2,100 in 2026 and $2,400 in 2027.
 </div>
 
 <h2 id="catastrophic">Catastrophic Coverage Threshold</h2>
 
-<p>In 2026, once you've paid <strong>$2,100 out-of-pocket</strong> in covered Part D drugs, you enter the "catastrophic coverage" phase where your cost-sharing drops to $0 for the rest of the plan year.</p>
+<p>Once you've paid <strong>$2,100 out-of-pocket in 2026</strong> ($2,400 in 2027) for covered Part D drugs, you enter the "catastrophic coverage" phase where your cost-sharing drops to $0 for the rest of the plan year.</p>
 
-<p>What counts toward the $2,100 out-of-pocket:</p>
+<p>What counts toward the out-of-pocket cap:</p>
 <ul>
     <li>Your actual copays and coinsurance for covered drugs</li>
     <li>Your annual deductible payments</li>

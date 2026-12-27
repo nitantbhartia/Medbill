@@ -214,7 +214,7 @@ register("hospital-cash-pay-self-pay-discount", {
 <p>For complex, multi-day, or unpredictably expensive care, bypassing insurance removes your annual out-of-pocket maximum protection. A planned $2,000 procedure that turns into a $40,000 complication leaves you with no limit on what you owe if you&rsquo;re paying cash. Only use cash for shoppable, predictable procedures where the scope of care is well defined.</p>
 
 <div class="key-takeaway">
-    <strong>Before you decide, scan your bill or estimate first.</strong> <a href="/scan">Upload an existing bill to BillKarma</a> &mdash; we show you the cash price, the Medicare rate, and estimated insured rate for every procedure, so you can make the comparison with real numbers before your next visit.
+    <strong>Already have the bill?</strong> <a href="/scan">Check it free</a>. When the hospital posts a lower cash price than it is asking you to pay, we show you the number to ask for. <a href="/example-report">See an example report</a>.
 </div>
 
 <h2 id="step-by-step">6. Step-by-step: how to pay cash for a planned procedure</h2>

@@ -189,3 +189,13 @@ def test_unbundling_does_not_crash_when_a_scanned_line_has_no_description():
     first = {**line("80048"), "description": None}
     second = {**line("80053"), "description": None}
     assert isinstance(run(first, second), list)
+
+
+def test_the_daily_limit_rule_is_on_unless_turned_off():
+    """conftest turns the flags off for every test, so this reads the setting as a server would."""
+    import os
+    import subprocess
+    import sys
+    env = {k: v for k, v in os.environ.items() if k != "QUANTITY_RULE_V2"}
+    said = subprocess.run([sys.executable, "-c", "import config; print(config.QUANTITY_RULE_V2)"], capture_output=True, text=True, env=env, check=True)
+    assert said.stdout.strip() == "True"

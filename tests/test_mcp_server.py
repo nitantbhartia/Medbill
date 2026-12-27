@@ -159,3 +159,9 @@ def test_a_link_that_already_has_a_question_mark_keeps_both_parts():
     import mcp_server
     assert mcp_server._link("/itemized-bill?facility=100128").count("?") == 1
     assert "facility=100128&utm_source=ai_assistant" in mcp_server._link("/itemized-bill?facility=100128")
+
+
+def test_a_tilde_in_a_description_does_not_split_the_prefilled_row():
+    import mcp_server
+    link = mcp_server._prefilled_link([{"description": "Supplies ~ misc", "amount": 40}, {"billing_code": "99285", "amount": 4500}])
+    assert link.split("#")[1].split("~") == ["Supplies%20%7E%20misc*40", "99285*4500"]

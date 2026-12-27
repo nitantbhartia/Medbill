@@ -87,7 +87,7 @@ ITEMIZED = {
     <li><strong>Hable con su aseguradora.</strong> Si el error afectó cómo la aseguradora procesó el reclamo, presente también una apelación a la aseguradora con la información corregida.</li>
 </ol>
 <div class="key-takeaway">
-    <strong>BillKarma puede ayudarle con esta revisión.</strong> Suba su factura detallada y marcamos cargos duplicados, comparamos cada código CPT con las tarifas de Medicare y señalamos posibles códigos de nivel más alto. <a href="/es/escanear/">Vea cómo funciona</a>. La herramienta está en inglés.
+    <strong>BillKarma puede ayudarle con esta revisión.</strong> Suba su factura detallada y marcamos cargos duplicados, comparamos cada código CPT con las tarifas de Medicare y señalamos posibles códigos de nivel más alto. <a href="/es/escanear/">Revise su factura gratis</a>, en español.
 </div>
 """,
     "faqs": [
@@ -203,7 +203,7 @@ DISPUTE = {
 </table>
 <p><strong>Durante la disputa:</strong> pague a tiempo la parte de la factura que no disputa. Pida por escrito que la cantidad en disputa no se envíe a cobros (collections) mientras dure la revisión. Muchos hospitales aceptan.</p>
 <div class="key-takeaway">
-    <strong>¿Quiere ver qué podría estar mal en su factura antes de disputar?</strong> <a href="/es/escanear/">Vea cómo funciona la revisión gratuita de BillKarma</a>. La herramienta marca duplicados, cargos que deberían ir juntos y cargos altos. Está en inglés.
+    <strong>¿Quiere ver qué podría estar mal en su factura antes de disputar?</strong> <a href="/es/escanear/">Vea cómo funciona la revisión gratuita de BillKarma</a>. La herramienta marca duplicados, cargos que deberían ir juntos y cargos altos. Está en español.
 </div>
 """,
     "faqs": [

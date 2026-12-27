@@ -258,7 +258,7 @@ PRIOR_AUTH = {
 </table>
 
 <div class="key-takeaway">
-    <strong>¿Ya le llegó una factura por un servicio negado?</strong> <a href="/es/escanear/">Súbala a BillKarma</a> y revisamos si los cargos tienen los códigos correctos. Un código equivocado muchas veces es la causa de la negación y una base fuerte para apelar. La revisión está en inglés.
+    <strong>¿Ya le llegó una factura por un servicio negado?</strong> <a href="/es/escanear/">Súbala a BillKarma</a> y revisamos si los cargos tienen los códigos correctos. Un código equivocado muchas veces es la causa de la negación y una base fuerte para apelar. La revisión está en español.
 </div>
 
 <h2 id="como-apelar">Cómo apelar una negación de autorización previa</h2>

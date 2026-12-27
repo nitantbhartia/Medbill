@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}{{ page_title }}{% endblock %}
+{% block content %}
+{% macro usd(amount) %}${{ "{:,.2f}".format(amount) }}{% endmacro %}
+<section class="bk-results-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs">Example report. The hospital, bill and prices are made up.</p>
+        <h1>Ask to pay ${{ "{:,.0f}".format(example.number) }}, not ${{ "{:,.0f}".format(example.now) }}</h1>
+        <p class="bk-results-meta"><span>{{ example.hospital.name }}</span><span>ER visit, November 3, 2026</span></p>
+    </div>
+</section>
+<div class="bk-wrap bk-results">
+    <div class="bk-results-main">
+        <div class="bk-result-summary">
+            <h2 class="bk-h3 bk-m0 bk-mb-12">Why this number</h2>
+            <div class="bk-table-box bk-m0 bk-mb-12"><table class="bk-table"><tbody>
+                <tr><td class="bk-wide">You&rsquo;re asked to pay</td><td class="bk-num">{{ usd(example.now) }}</td></tr>
+                {% for line in example.repeat_lines %}<tr><td class="bk-wide">{{ line.description }}: billed more than once</td><td class="bk-num">&minus;{{ usd(line.asked) }}</td></tr>{% endfor %}
+                {% for line in example.cash_lines %}<tr><td class="bk-wide">{{ line.description }}: the hospital&rsquo;s own cash price is {{ usd(line.cash_price) }}</td><td class="bk-num">&minus;{{ usd(line.gap) }}</td></tr>{% endfor %}
+                <tr><td class="bk-wide"><strong>Ask to pay</strong></td><td class="bk-num"><strong>{{ usd(example.number) }}</strong></td></tr>
+            </tbody></table></div>
+            <p class="bk-muted bk-m0 bk-text-sm">The hospital decides what it will change. We can&rsquo;t promise it will lower a bill.</p>
+        </div>
+        <h2 class="bk-h3 bk-m0 bk-mt-40 bk-mb-12">The letter</h2>
+        <div class="bk-card bk-m0" style="white-space: pre-wrap; line-height: 1.6">{{ example.letter }}</div>
+        <h2 class="bk-h3 bk-m0 bk-mt-40 bk-mb-12">What to say on the phone</h2>
+        <div class="bk-card bk-m0 bk-mb-24" style="white-space: pre-wrap; line-height: 1.6">{{ example.script }}</div>
+    </div>
+    <aside class="bk-results-side bk-mb-32">
+        <h2 class="bk-h3">Check your own bill</h2>
+        <p class="bk-m0 bk-mb-16">Checking is free, and so is your number when your hospital posts lower cash prices. The letter, script and every flagged charge are ${{ report_price }}, one time.</p>
+        <a href="/scan" class="bk-btn bk-btn-block" onclick="bkTrack('example_report_scan')">Check my bill free</a>
+    </aside>
+</div>
+{% endblock %}

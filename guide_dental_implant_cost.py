@@ -144,9 +144,9 @@ register("dental-implant-cost", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>FSA (employer)</td><td>$3,300/year</td><td>Up to $660 (use-it-or-lose-it)</td><td>Front-load contributions in January for implant planned mid-year</td></tr>
-        <tr><td>HSA (with HDHP)</td><td>$4,300 (individual) / $8,550 (family)</td><td>Full rollover, grows tax-free</td><td>Accumulate over 2&ndash;3 years for large implant bills</td></tr>
-        <tr><td>LPFSA (Limited Purpose)</td><td>$3,300/year</td><td>Up to $660</td><td>Available alongside HSA; dental expenses qualify</td></tr>
+        <tr><td>FSA (employer)</td><td>$3,400 in 2026, $3,500 in 2027</td><td>Up to $680 from 2026, $700 from 2027 (use-it-or-lose-it)</td><td>Front-load contributions in January for implant planned mid-year</td></tr>
+        <tr><td>HSA (with HDHP)</td><td>$4,400 (individual) / $8,750 (family) in 2026; $4,500 / $9,000 in 2027</td><td>Full rollover, grows tax-free</td><td>Accumulate over 2&ndash;3 years for large implant bills</td></tr>
+        <tr><td>LPFSA (Limited Purpose)</td><td>$3,400 in 2026, $3,500 in 2027</td><td>Up to $680 from 2026, $700 from 2027</td><td>Available alongside HSA; dental expenses qualify</td></tr>
     </tbody>
 </table>
 

@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% import "_macros.html" as seo with context %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), (title, tracker_path), (s.name, request.url.path)]) }}
+{% endblock %}
+
+{% block content %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="{{ tracker_path }}">{{ title }}</a> / {{ s.name }}</p>
+        <h1>How recent are {{ s.name }} hospitals&rsquo; price files?</h1>
+        <p class="bk-lede">The typical {{ s.name }} file was about {{ s.months }} months old when we collected it, {% if s.months == n.months %}about the same as{% else %}compared with {{ n.months }} months{% endif %} nationally. {{ "%.0f"|format(s.recent * 100) }}% were dated within the past six months.</p>
+        <p class="bk-article-meta"><span>{{ s.files }} files</span><span>Collected through {{ read_through | say_date }}</span></p>
+    </div>
+</header>
+
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
+    <h2 class="bk-h2">{{ s.name }} hospitals and their files</h2>
+    <p class="bk-muted" style="margin: 8px 0 0; max-width: 72ch">Select a hospital to see its prices, or open its own file. A hospital may have posted a newer file since. One that isn&rsquo;t here is one we haven&rsquo;t read, which says nothing about whether it posts prices. <a href="{{ tracker_path }}{{ csv_files.hospitals }}" download>Download every state (CSV)</a></p>
+    <label for="hospital-filter" style="display: block; margin-top: 14px; font-size: 14px; font-weight: 600">Find a hospital or city</label>
+    <input id="hospital-filter" class="bk-input" type="search" style="max-width: 320px; margin-top: 6px" autocomplete="off">
+    <div class="bk-table-box">
+        <table class="bk-table" id="hospital-table">
+            <thead><tr><th scope="col">Hospital</th><th scope="col">Date on the file</th><th scope="col">Source</th></tr></thead>
+            <tbody>
+                {% for f in s.file_list %}
+                <tr>
+                    <td class="bk-wide">{% for h in f.hospitals[:config.PRICE_FILE_LINKS_SHOWN] %}<div><a href="{{ h.path }}">{{ h.name }}</a> <span class="bk-muted" style="font-size: 13px">{{ h.city }}</span></div>{% endfor %}
+                        {% if f.hospitals | length > config.PRICE_FILE_LINKS_SHOWN %}<div class="bk-muted" style="font-size: 13px">and {{ f.hospitals | length - config.PRICE_FILE_LINKS_SHOWN }} more pages on the same file</div>{% endif %}</td>
+                    <td>{% if f.status == "unconfirmed" %}<a href="#method">Not confirmed</a>{% else %}{{ f.updated_on | say_date }}<div class="bk-muted" style="font-size: 13px">{% if f.status == "later" %}Dated ahead{% elif f.months < 1 %}Under a month old{% else %}{{ f.months }} month{{ "s" if f.months != 1 }} old{% endif %}</div>{% endif %}</td>
+                    <td><a href="{{ f.source_url }}" target="_blank" rel="noopener nofollow" aria-label="Price file for {{ f.hospitals[0].name }}">Open file</a></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <p class="bk-muted" style="margin: 12px 0 0; max-width: 72ch">Ages are as of {{ read_through | say_date }}. Files can be very large.</p>
+
+    <section class="bk-cta-band" style="margin-top: 48px">
+        <div><h2>Already have a bill?</h2><p>See which charges are worth asking about. Free, no account.</p></div>
+        <a href="/scan?utm_source=price_file_tracker" class="bk-btn" data-cta="file-tracker-state-scan">Check your hospital bill</a>
+    </section>
+
+    {% include "_price_file_method.html" %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.getElementById("hospital-filter").addEventListener("input", function () {
+    var words = this.value.toLowerCase().trim();
+    Array.prototype.forEach.call(document.getElementById("hospital-table").tBodies[0].rows, function (row) {
+        row.hidden = row.cells[0].textContent.toLowerCase().indexOf(words) < 0;
+    });
+});
+</script>
+{% endblock %}

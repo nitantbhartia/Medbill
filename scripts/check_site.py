@@ -9,13 +9,14 @@ Read only: it never fills in a form, buys, mails or signs in. Exits 1 when somet
 import argparse
 import random
 import re
+import time
 import sys
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 LIVE = "https://billkarma.app"
-CORE_PAGES = ("/", "/scan", "/guides/", "/hospitals/", "/tools/", "/calculator", "/appeals/", "/privacy/", "/terms/")
+CORE_PAGES = ("/", "/scan", "/paste-bill", "/price-game/", "/research/2026-cash-price-report/", "/research/hospital-price-file-tracker/", "/guides/", "/hospitals/", "/tools/", "/calculator", "/appeals/", "/privacy/", "/terms/")
 SLOW_BYTES = 3_000_000
 TIMEOUT_SECONDS = 30
 WORKERS = 6
@@ -57,8 +58,12 @@ def page_problems(status: int, html: str) -> list[str]:
 
 
 def sitemap_urls(base: str, path: str) -> list[str]:
-    status, xml = fetch(base + path)
-    if status != 200:
+    for wait in (0, 20):  # the first build of a big sitemap after a deploy can time out
+        time.sleep(wait)
+        status, xml = fetch(base + path)
+        if status == 200:
+            break
+    else:
         return []
     return [url.replace(LIVE, base) for url in re.findall(r"<loc>([^<]+)</loc>", xml)]
 

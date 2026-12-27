@@ -6,7 +6,7 @@ register("asthma-treatment-cost", {
     "title": "Asthma Treatment Cost in 2026: Inhalers, Biologics & What Insurance Pays",
     "meta_description": "Asthma costs $2,000–$10,000+ per year. Here is what you actually pay for rescue inhalers, controller medications, and biologics — and how to reduce your costs.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -167,7 +167,7 @@ register("asthma-treatment-cost", {
     </div>
 </div>
 
-<p>Hospitalization for a severe asthma exacerbation costs <strong>$15,000&ndash;$30,000</strong> in allowed charges for a 2&ndash;3 day stay. For patients who have met their deductible, this typically means paying 20% coinsurance until reaching the out-of-pocket maximum. For patients on a plan with the highest out-of-pocket maximum allowed in 2026 ($10,600 for one person) who have not yet met their deductible, a hospitalization can mean paying the full OOP max in a single admission.</p>
+<p>Hospitalization for a severe asthma exacerbation costs <strong>$15,000&ndash;$30,000</strong> in allowed charges for a 2&ndash;3 day stay. For patients who have met their deductible, this typically means paying 20% coinsurance until reaching the out-of-pocket maximum. For patients on a plan with the highest out-of-pocket maximum allowed ($10,600 for one person in 2026, $12,000 in 2027) who have not yet met their deductible, a hospitalization can mean paying the full OOP max in a single admission.</p>
 
 <h2 id="cost-reduction">6. How to reduce your asthma costs</h2>
 
@@ -224,7 +224,7 @@ register("asthma-treatment-cost", {
 <h2 id="sources">Sources</h2>
 
 <ul class="sources-list">
-    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family)</a></li>
+    <li><a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov &mdash; Out-of-pocket maximum/limit (2026: $10,600 individual, $21,200 family; 2027: $12,000 and $24,000)</a></li>
 </ul>
 """,
 })

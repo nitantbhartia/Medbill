@@ -107,7 +107,7 @@ FINANCIAL_ASSISTANCE = {
 <h3>Un rechazo no es la respuesta final</h3>
 <p>Puede apelar con más documentos, escalar al defensor del paciente o presentar una queja ante el fiscal general de su estado. También puede <a href="/es/guias/como-disputar-factura-medica/">disputar cargos específicos</a> de la factura, por separado del proceso de asistencia financiera.</p>
 <div class="key-takeaway">
-    <strong>Antes de solicitarla,</strong> puede <a href="/es/escanear/">revisar su factura con lo que paga Medicare</a> para tener una lista de puntos que preguntar. La herramienta está en inglés.
+    <strong>Antes de solicitarla,</strong> puede <a href="/es/escanear/">revisar su factura con lo que paga Medicare</a> para tener una lista de puntos que preguntar. La herramienta está en español.
 </div>
 """,
     "faqs": [
@@ -169,7 +169,7 @@ CANT_AFFORD = {
     <li>Seguro que no se aplicó (reclamos que nunca se enviaron o que se rechazaron por error)</li>
     <li>Visitas cobradas con un nivel más alto que el que ocurrió (upcoding)</li>
 </ul>
-<p>Pida su <a href="/es/guias/como-obtener-factura-detallada-hospital/">factura detallada</a> o <a href="/es/escanear/">vea cómo funciona la revisión de BillKarma</a> (en inglés).</p>
+<p>Pida su <a href="/es/guias/como-obtener-factura-detallada-hospital/">factura detallada</a> o <a href="/es/escanear/">revise la suya gratis con BillKarma</a>.</p>
 
 <h3>Opción 2: Solicite asistencia financiera del hospital (charity care)</h3>
 <p>Si el hospital es sin fines de lucro (alrededor del 60% de los hospitales de Estados Unidos lo son), debe ofrecer asistencia financiera según la Sección 501(r) del IRS. Cada hospital fija sus propios límites de ingresos para la atención gratuita o con descuento, y algunos estados fijan un mínimo por ley. Puede solicitarla aunque ya tenga la factura: muchos hospitales aceptan solicitudes hasta 240 días después. Vea nuestra guía de <a href="/es/guias/asistencia-financiera-hospital/">asistencia financiera</a>.</p>

@@ -6,7 +6,7 @@ register("medicare-vs-medicaid-explained", {
     "title": "Medicare vs Medicaid: Key Differences Explained (2026)",
     "meta_description": "Medicare is for 65+ and disabled. Medicaid is income-based. See the key differences in coverage, costs, eligibility, and what happens if you qualify for both.",
     "published": "2026-04-04",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -24,7 +24,7 @@ register("medicare-vs-medicaid-explained", {
         },
         {
             "q": "How much does Medicare cost per month in 2026?",
-            "a": "Medicare Part A (hospital) is premium-free for most people who paid Medicare taxes for 10+ years. Part B (medical) costs $202.90/month in 2026 for most enrollees, with higher-income individuals paying more. Part D (drugs) premiums vary by plan but average $35-55/month. You also pay deductibles, copays, and coinsurance on top of premiums.",
+            "a": "Medicare Part A (hospital) is premium-free for most people who paid Medicare taxes for 10+ years. Part B (medical) costs $202.90/month in 2026 and $209.40 in 2027 for most enrollees, with higher-income individuals paying more. Part D (drugs) premiums vary by plan but average $35-55/month. You also pay deductibles, copays, and coinsurance on top of premiums.",
         },
         {
             "q": "What income level qualifies for Medicaid?",
@@ -59,8 +59,8 @@ register("medicare-vs-medicaid-explained", {
         <tr><td><strong>Who it&rsquo;s for</strong></td><td>65+, disabled, ESRD</td><td>Low-income individuals and families</td></tr>
         <tr><td><strong>Run by</strong></td><td>Federal government (CMS)</td><td>States (with federal funding/rules)</td></tr>
         <tr><td><strong>Eligibility basis</strong></td><td>Age or disability</td><td>Income and household size</td></tr>
-        <tr><td><strong>Monthly premium</strong></td><td>$0 (Part A) + $185 (Part B) + $35&ndash;55 (Part D)</td><td>$0 in most states</td></tr>
-        <tr><td><strong>Deductibles</strong></td><td>2026: $1,736 (Part A), $283 (Part B)</td><td>$0 or minimal</td></tr>
+        <tr><td><strong>Monthly premium</strong></td><td>$0 (Part A) + $202.90 in 2026, $209.40 in 2027 (Part B) + $35&ndash;55 (Part D)</td><td>$0 in most states</td></tr>
+        <tr><td><strong>Deductibles</strong></td><td>2026: $1,736 (Part A), $283 (Part B). 2027: $1,776, $292</td><td>$0 or minimal</td></tr>
         <tr><td><strong>Copays</strong></td><td>20% coinsurance typical</td><td>$0&ndash;$4 for most services</td></tr>
         <tr><td><strong>Dental/vision</strong></td><td>Not covered (basic Medicare)</td><td>Covered in most states</td></tr>
         <tr><td><strong>Long-term care</strong></td><td>Limited (100 days max)</td><td>Covered</td></tr>
@@ -81,13 +81,13 @@ register("medicare-vs-medicaid-explained", {
 <p>Covers inpatient hospital stays, skilled nursing facility care (up to 100 days), hospice, and some home health. Most people pay <strong>$0 in premiums</strong> if they or their spouse paid Medicare taxes for 10+ years. The 2026 deductible is <strong>$1,736 per benefit period</strong> ($1,776 in 2027).</p>
 
 <h3>Part B &mdash; Medical insurance</h3>
-<p>Covers doctor visits, outpatient care, preventive services, durable medical equipment, and lab tests. The 2026 premium is <strong>$202.90/month</strong> (higher for incomes above $109,000). The annual deductible is <strong>$283</strong> in 2026 ($292 in 2027), then you pay 20% coinsurance.</p>
+<p>Covers doctor visits, outpatient care, preventive services, durable medical equipment, and lab tests. The premium is <strong>$202.90/month</strong> in 2026 (higher for incomes above $109,000) and $209.40 in 2027 (higher above $112,000). The annual deductible is <strong>$283</strong> in 2026 ($292 in 2027), then you pay 20% coinsurance.</p>
 
 <h3>Part C &mdash; Medicare Advantage</h3>
 <p>Private insurance plans that bundle Parts A, B, and usually D. Often include dental, vision, and hearing. May have lower out-of-pocket costs but restrict you to a provider network. About 54% of Medicare beneficiaries now choose Medicare Advantage. See our <a href="/guides/medicare-advantage-billing/">Medicare Advantage billing guide</a> for details on how MA plans bill differently.</p>
 
 <h3>Part D &mdash; Prescription drugs</h3>
-<p>Covers prescription medications through private plans. Premiums average $35&ndash;55/month. The 2026 out-of-pocket cap is <strong>$2,100/year</strong> thanks to the Inflation Reduction Act.</p>
+<p>Covers prescription medications through private plans. Premiums average $35&ndash;55/month. The out-of-pocket cap is <strong>$2,100 in 2026</strong> and $2,400 in 2027, thanks to the Inflation Reduction Act.</p>
 
 <div class="key-takeaway">
     <strong>Medicare&rsquo;s biggest gap:</strong> Original Medicare (Parts A + B) has <strong>no out-of-pocket maximum</strong>. A serious illness can result in unlimited cost-sharing. That&rsquo;s why most beneficiaries add Medigap or choose Medicare Advantage.
@@ -136,7 +136,7 @@ register("medicare-vs-medicaid-explained", {
         <tr><th>Cost Type</th><th>Medicare Pays</th><th>Medicaid Covers</th></tr>
     </thead>
     <tbody>
-        <tr><td>Part B premium ($185/mo)</td><td>&mdash;</td><td>Yes, Medicaid pays it</td></tr>
+        <tr><td>Part B premium ($202.90/mo in 2026, $209.40 in 2027)</td><td>&mdash;</td><td>Yes, Medicaid pays it</td></tr>
         <tr><td>Hospital deductible ($1,736 in 2026, $1,776 in 2027)</td><td>&mdash;</td><td>Yes</td></tr>
         <tr><td>20% coinsurance</td><td>80%</td><td>Remaining 20%</td></tr>
         <tr><td>Dental/vision</td><td>Not covered</td><td>Covered</td></tr>
@@ -170,7 +170,7 @@ register("medicare-vs-medicaid-explained", {
     <tbody>
         <tr><td>Observation status surprise</td><td>Stay billed as outpatient; higher copays, no SNF coverage</td><td>Ask admission status within 24 hours; appeal if misclassified</td></tr>
         <tr><td>Excess charges from non-participating providers</td><td>Provider charges up to 15% above Medicare rate</td><td>Confirm provider participation before procedures</td></tr>
-        <tr><td>Part D coverage gap</td><td>Drug costs in the &ldquo;donut hole&rdquo; phase</td><td>2026 cap is $2,100; use manufacturer discounts</td></tr>
+        <tr><td>Part D coverage gap</td><td>Drug costs in the &ldquo;donut hole&rdquo; phase</td><td>Cap is $2,100 in 2026, $2,400 in 2027; use manufacturer discounts</td></tr>
         <tr><td>Denied skilled nursing after observation</td><td>Medicare requires 3-day inpatient stay for SNF coverage</td><td><a href="/guides/hospital-changed-inpatient-to-observation-appeal/">Fast appeal</a>, if you were admitted and then switched to observation</td></tr>
     </tbody>
 </table>
@@ -217,9 +217,9 @@ register("medicare-vs-medicaid-explained", {
         <tr><th>Program</th><th>Income Limit (2026, individual)</th><th>What It Covers</th></tr>
     </thead>
     <tbody>
-        <tr><td>QMB (Qualified Medicare Beneficiary)</td><td>~$1,275/month</td><td>Part A &amp; B premiums, deductibles, copays</td></tr>
-        <tr><td>SLMB (Specified Low-Income Beneficiary)</td><td>~$1,528/month</td><td>Part B premium only</td></tr>
-        <tr><td>QI (Qualifying Individual)</td><td>~$1,715/month</td><td>Part B premium only</td></tr>
+        <tr><td>QMB (Qualified Medicare Beneficiary)</td><td>$1,350/month</td><td>Part A &amp; B premiums, deductibles, copays</td></tr>
+        <tr><td>SLMB (Specified Low-Income Beneficiary)</td><td>$1,616/month</td><td>Part B premium only</td></tr>
+        <tr><td>QI (Qualifying Individual)</td><td>$1,816/month</td><td>Part B premium only</td></tr>
     </tbody>
 </table>
 
@@ -243,7 +243,7 @@ register("medicare-vs-medicaid-explained", {
 
     <div class="faq-item">
         <h3>How much does Medicare cost per month in 2026?</h3>
-        <p>Part A is $0 for most people. Part B is $202.90/month. Part D averages $35&ndash;55/month. You also pay deductibles ($1,736 for Part A and $283 for Part B in 2026) and 20% coinsurance on most Part B services. Total annual out-of-pocket costs average $6,000&ndash;$8,000 for Original Medicare without supplemental coverage.</p>
+        <p>Part A is $0 for most people. Part B is $202.90/month in 2026 and $209.40 in 2027. Part D averages $35&ndash;55/month. You also pay deductibles ($1,736 for Part A and $283 for Part B in 2026; $1,776 and $292 in 2027) and 20% coinsurance on most Part B services. Total annual out-of-pocket costs average $6,000&ndash;$8,000 for Original Medicare without supplemental coverage.</p>
     </div>
 
     <div class="faq-item">

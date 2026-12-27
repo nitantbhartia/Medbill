@@ -74,7 +74,7 @@ register("going-uninsured-2027-hospital-bills", {
 <p><strong>Deadlines on HealthCare.gov.</strong></p>
 <ul>
     <li>November 1, 2026: open enrollment began.</li>
-    <li>December 15, 2026: the listed last day to pick a plan that starts January 1, 2027. That day Reuters, citing the Wall Street Journal, <a href="https://kelo.com/2026/12/15/trump-administration-will-extend-affordable-care-act-enrollment-period-wsj-reports/" target="_blank" rel="noopener">reported</a> that the government will move it to December 22, so check HealthCare.gov now.</li>
+    <li>December 15, 2026: the listed last day to pick a plan that starts January 1, 2027. That day Reuters, citing the Wall Street Journal, <a href="https://kelo.com/2026/12/15/trump-administration-will-extend-affordable-care-act-enrollment-period-wsj-reports/" target="_blank" rel="noopener">reported</a> that the government would move it to December 22, so check HealthCare.gov for your start date.</li>
     <li>January 15, 2027: open enrollment ends, for coverage that starts February 1. The same report says this will move to the end of January. After that, you generally need a qualifying life event (such as losing other coverage) for a Special Enrollment Period.</li>
 </ul>
 

@@ -8,10 +8,14 @@ from difflib import SequenceMatcher
 import config
 from code_lookup import CODE_SOURCE, fill_codes
 from db import get_db
+from local_rates import NATIONAL
 from rule_learning import demoted_rules
 from rule_sources import RULES
-from validators.geo import state_of_zip
+from validators.ambulance import check_ambulance
+from validators.geo import service_zip, state_of_zip
 from validators.pricing import units_of, check_pricing, get_medicare_locality, get_medicare_rate, validate_geo_match
+from validators.official_prices import check_official_price
+from validators.surgery_center import is_surgery_center
 from validators.llm_review import review_findings
 from validators.innocent_explanations import apply_innocent_explanations
 from validators.duplicates import find_duplicates
@@ -117,6 +121,10 @@ RULE_ID_BY_TYPE = {
     "insurer_rate": "RULE_INSURER_CONTRACTED_RATE",
     "quantity_question": "RULE_HIGH_QUANTITY_CHECK",
     "price_info": "RULE_MARKUP_VS_MEDICARE",
+    "drug_price": "RULE_DRUG_VS_MEDICARE_LIMIT",
+    "equipment_price": "RULE_EQUIPMENT_VS_MEDICARE",
+    "ambulance_price": "RULE_AMBULANCE_VS_MEDICARE",
+    "ambulance_question": "RULE_AMBULANCE_PAIRS",
 }
 
 
@@ -275,6 +283,8 @@ def _ensure_evidence_panel(finding: dict, freshness: dict) -> None:
             "no_surprises_act": "nsa_rule_heuristic",
             "eob_mismatch": "insurance_reconciliation",
             "bill_above_eob": "insurance_statement",
+            "ambulance_price": "cms_ambulance_fee_schedule",
+            "ambulance_question": "cms_claims_processing_manual",
         }.get(finding.get("type"), "internal_rule")
 
     data_date = (
@@ -562,13 +572,16 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
     findings = []
     warnings = []
     total_potential_savings = 0.0
-    locality = get_medicare_locality(zip_code, extracted_data.get("provider_address"))
     freshness = get_data_freshness()
     adaptive = _get_adaptive_thresholds()
 
     _drop_payment_rows(extracted_data)
     _clean_billing_codes(extracted_data)
     matched_hospital = find_hospital_match(extracted_data.get("provider_name") or "", zip_code)
+    # Without the person's own ZIP code a name can match a hospital in another state, so its address proves nothing.
+    hospital_zip = matched_hospital["zip"] if matched_hospital and matched_hospital["state"] == state_of_zip(zip_code) else None
+    care_zip = service_zip(zip_code, extracted_data.get("provider_address"), hospital_zip)
+    locality = get_medicare_locality(zip_code, extracted_data.get("provider_address"), hospital_zip)
     fill_codes(extracted_data, matched_hospital)
     line_items = extracted_data.get("line_items", [])
 
@@ -612,7 +625,15 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
             findings.append(finding)
             total_potential_savings += finding["potential_savings"]
 
+    for finding in check_ambulance(line_items, zip_code, adaptive["pricing_markup_threshold"]):
+        if finding["type"] == "ambulance_price" and config.INSURED_PRICE_INFO_ONLY and _insured_in_network(finding["line_item"], extracted_data):
+            finding = _as_price_info(finding)
+        _apply_evidence_policy(finding, freshness)
+        findings.append(finding)
+
     hospital = matched_hospital if extracted_data.get("insurer_name") else None
+    at_surgery_center = (not matched_hospital and infer_bill_type(line_items) not in ("er", "hospital_stay")
+                         and is_surgery_center(extracted_data.get("provider_name")))
     for item in line_items:
         # CHECK 0: the insurer's own contracted rate at this hospital, which beats the Medicare comparison
         insurer_finding = check_insurer_rate(item, hospital["facility_id"], extracted_data["insurer_name"], hospital["name"]) if hospital else None
@@ -628,11 +649,16 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
             total_potential_savings += insurer_finding["potential_savings"]
 
         # CHECK 1: Price vs Medicare rate (the fallback when no insurer rate was found)
-        pricing_finding = None if insurer_finding and not file_unreliable and insurer_finding is not peer_finding else check_pricing(
+        insurer_rate_stands = insurer_finding and not file_unreliable and insurer_finding is not peer_finding
+        # Drugs, equipment and surgery centers have price lists of their own
+        official = None if insurer_rate_stands else check_official_price(
+            item, zip_code, locality, at_surgery_center, adaptive["pricing_markup_threshold"], adaptive["pricing_high_threshold"])
+        pricing_finding = None if insurer_rate_stands else official["finding"] if official else check_pricing(
             item,
             locality,
             markup_threshold=adaptive["pricing_markup_threshold"],
             high_markup_threshold=adaptive["pricing_high_threshold"],
+            zip_code=care_zip,
         )
         if pricing_finding and config.INSURED_PRICE_INFO_ONLY and _insured_in_network(item, extracted_data):
             pricing_finding = _as_price_info(pricing_finding)
@@ -667,7 +693,7 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
             total_potential_savings += upcode_finding["potential_savings"]
 
         # CHECK 5: Quantity flags (the old rule; QUANTITY_RULE_V2 replaces it below, once per bill)
-        if not config.QUANTITY_RULE_V2 and item.get("quantity") and item["quantity"] > 1 and item.get("charged_amount"):
+        if not config.QUANTITY_RULE_V2 and item.get("quantity") and item["quantity"] > 1 and item.get("charged_amount") and item.get("cpt_code") not in config.MILEAGE_CODES:
             extra = item["charged_amount"] * (item["quantity"] - 1) / item["quantity"]
             findings.append(
                 {
@@ -779,6 +805,7 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
         "findings": findings,
         "shadow_findings": shadow,
         "warnings": warnings,
+        "medicare_locality": locality,
         "bill_total": extracted_data.get("total_charged"),
         "patient_owes": extracted_data.get("total_patient_owes"),
         "patient_owes_inferred_source": inferred_patient_owes_source,
@@ -901,7 +928,7 @@ def save_bill_and_findings(
                    (config.RULES_VERSION, json.dumps(dataset_versions()), bill_id))
 
         for item in extracted.get("line_items", []):
-            medicare_rate = get_medicare_rate(item["cpt_code"], date_of_service=item.get("date_of_service")) if item.get("cpt_code") else None
+            medicare_rate = get_medicare_rate(item["cpt_code"], analysis.get("medicare_locality") or NATIONAL, item.get("date_of_service")) if item.get("cpt_code") else None
             markup = (
                 round(item["charged_amount"] / (medicare_rate * units_of(item)), 2)
                 if medicare_rate and item.get("charged_amount")

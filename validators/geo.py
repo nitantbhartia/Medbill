@@ -2,6 +2,7 @@
 
 import re
 
+import local_rates
 from db import get_db
 from validators.zip_states import state_of_prefix
 
@@ -21,11 +22,28 @@ ZIP_DIGIT_TO_REGION = {
 
 
 def extract_zip(text: str | None) -> str | None:
-    """Extract a 5-digit ZIP code from free text."""
-    if not text:
+    """The ZIP code in an address: the last 5-digit number, because a street number can have five digits too."""
+    found = re.findall(r"\b\d{5}\b", text or "")
+    return found[-1] if found else None
+
+
+# A mailbox is where payments go, not where anyone is treated.
+MAIL_ADDRESS = re.compile(r"\bP\.?\s*O\.?\s*Box\b|\bremit|\block\s*box\b", re.I)
+
+
+def service_zip(user_zip: str | None = None, provider_address: str | None = None, hospital_zip: str | None = None) -> str | None:
+    """The ZIP code where care was given, which is the one Medicare prices by. Best evidence first: the hospital we matched
+    the bill to, then the address printed on the bill, then the ZIP code the person gave. A mailbox is ignored. An address in
+    another state than the person's ZIP code may be a billing office, or they may have been traveling. We can't tell which,
+    so the answer is None and the national rate is used."""
+    if hospital_zip:
+        return hospital_zip[:5]
+    given = extract_zip(user_zip)
+    given = None if given == "00000" else given
+    printed = None if MAIL_ADDRESS.search(provider_address or "") else extract_zip(provider_address)
+    if given and printed and state_of_zip(given) != state_of_zip(printed):
         return None
-    match = re.search(r"\b(\d{5})\b", text)
-    return match.group(1) if match else None
+    return printed or given
 
 
 def _lookup_zip_mapping(zip_code: str | None) -> dict | None:
@@ -53,8 +71,11 @@ def get_preferred_zip(user_zip: str | None = None, provider_address: str | None 
     return extract_zip(provider_address) or (str(user_zip).strip() if user_zip else None)
 
 
-def get_medicare_locality(user_zip: str | None = None, provider_address: str | None = None) -> str:
-    """Resolve Medicare locality using ZIP mapping, then legacy state lookup."""
+def get_medicare_locality(user_zip: str | None = None, provider_address: str | None = None, hospital_zip: str | None = None) -> str:
+    """The Medicare locality where care was given (see service_zip), from CMS's ZIP code file. "0000000" is national."""
+    locality = local_rates.locality_of(service_zip(user_zip, provider_address, hospital_zip))
+    if locality:
+        return locality
     preferred_zip = get_preferred_zip(user_zip, provider_address)
     mapping = _lookup_zip_mapping(preferred_zip)
     if mapping and mapping.get("locality"):

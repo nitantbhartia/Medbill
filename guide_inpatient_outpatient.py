@@ -6,7 +6,7 @@ register("inpatient-vs-outpatient-billing", {
     "title": "Inpatient vs. Outpatient Billing",
     "meta_description": "Inpatient vs. outpatient billing changes your cost dramatically — the same knee surgery can cost $4,800 or $18,000. Learn how to check your status and.",
     "published": "2026-02-22",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -148,7 +148,7 @@ register("inpatient-vs-outpatient-billing", {
         <tr><th>Cost element</th><th>Inpatient (Part A)</th><th>Outpatient/observation (Part B)</th></tr>
     </thead>
     <tbody>
-        <tr><td>Deductible (2026)</td><td>$1,736 per benefit period</td><td>$283 per year (annual Part B deductible)</td></tr>
+        <tr><td>Deductible</td><td>$1,736 in 2026, $1,776 in 2027, per benefit period</td><td>$283 in 2026, $292 in 2027 (annual Part B deductible)</td></tr>
         <tr><td>Daily copay (days 1-60)</td><td>$0 (covered by deductible)</td><td>20% coinsurance per service</td></tr>
         <tr><td>Prescription drugs</td><td>Covered under Part A</td><td>NOT covered (must use Part D)</td></tr>
         <tr><td>SNF eligibility</td><td>Counts toward 3-day requirement</td><td>Does NOT count</td></tr>

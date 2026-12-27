@@ -9,11 +9,13 @@ import re
 import sqlite3
 import time
 from collections import defaultdict
+from datetime import date
 
 from config import APP_URL, ENABLE_FREE_MAPS, GRADED_LETTERS, RANKING_MIN_PROCEDURES, SEO_META_MAX_CHARS, SEO_TITLE_MAX_CHARS
 import price_screen
 from procedure_names import NAMES
 from db import get_db
+from hospital_facts import JOIN as FACTS_JOIN, for_hospital as hospital_facts_for
 
 log = logging.getLogger(__name__)
 
@@ -838,9 +840,10 @@ def get_state_hospitals(
             f"""
             SELECT h.facility_id, h.name, h.city, h.state, h.ownership, h.cms_star_rating,
                    h.slug, h.state_slug, h.city_slug,
-                   m.billing_grade, m.avg_markup_vs_medicare
+                   m.billing_grade, m.avg_markup_vs_medicare, f.charges_to_cost
             FROM listed_hospitals h
             LEFT JOIN billing_metrics m ON m.facility_id = h.facility_id
+            {FACTS_JOIN}
             WHERE {where_sql}
             ORDER BY {order_by}
             LIMIT ? OFFSET ?
@@ -1198,6 +1201,7 @@ def get_hospital_profile(state_slug: str, city_slug: str, hospital_slug: str) ->
     map_data = _build_hospital_map_data(hospital_d, nearby)
     surgery_center_alternatives = _get_nearby_asc_alternatives(hospital_d, prices_d) if (hospital_d.get("billing_grade") or "").upper() in {"D", "F"} else []
 
+    hospital_d["facts"] = hospital_facts_for(hospital_d["facility_id"])
     hospital_markup = hospital_d.get("avg_markup_vs_medicare")
     state_markup = comparison_d.get("state_avg_markup")
     national_markup = comparison_d.get("national_avg_markup")
@@ -2398,6 +2402,9 @@ def _build_meta_description(hospital_d: dict, prices_d: list[dict]) -> str:
         parts.append(f"List prices average {markup} (grade {grade}).")
     elif markup:
         parts.append(f"List prices average {markup}.")
+    elif (hospital_d.get("facts") or {}).get("charges_to_cost"):
+        year = date.fromisoformat(hospital_d["facts"]["year_end"]).strftime("%b %Y")
+        parts.append(f"Charges were {hospital_d['facts']['charges_to_cost']:.1f} times its costs (year to {year}).")
     parts.append("Free itemized-bill letter, financial assistance check and bill review.")
     desc = " ".join(parts)
     named = f"{hospital_d.get('name')}, {hospital_d['city']}. {desc}" if hospital_d.get("name") and hospital_d.get("city") else desc

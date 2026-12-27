@@ -31,6 +31,19 @@ def filing(facility_id: str | None) -> dict | None:
             "looks_at": details["looks_at"].split(";") if details["looks_at"] else [], "filing_url": FILING_LINK.format(**details)}
 
 
+def reported_limits(facility_id: str | None) -> dict | None:
+    """For other pages: the reported limits as percentages of the poverty level, or None when we have none. Either limit can be None."""
+    found = filing(facility_id)
+    if not found or not (found["free"] or found["discount"]):
+        return None
+    with get_db() as db:
+        row = db.execute("SELECT state_slug, city_slug, slug FROM listed_hospitals WHERE facility_id = ?", (facility_id,)).fetchone()
+    if not row:
+        return None
+    return {"free_percent": found["free"], "discount_percent": found["discount"], "tax_year": found["tax_year"], "source_url": found["filing_url"],
+            "page_url": f"{PATH}{row['state_slug']}/{row['city_slug']}/{row['slug']}/"}
+
+
 def yearly_limits(found: dict | None, state: str | None) -> list[dict]:
     """The poverty guideline and this hospital's limits in dollars a year, for each household size on the page."""
     rows = []

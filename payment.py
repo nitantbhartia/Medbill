@@ -143,16 +143,17 @@ def create_payment_checkout(
     return _stripe_post("checkout/sessions", params)
 
 
-def create_report_checkout(bill_id: int, email: str) -> dict:
-    """Stripe Checkout session for the one-time Bill Check Report. Returns the session (id, url)."""
+def create_report_checkout(bill_id: int, email: str, lang: str = "") -> dict:
+    """Stripe Checkout session for the one-time Bill Check Report. Returns the session (id, url).
+    lang only changes the addresses Stripe sends the buyer back to."""
     app_url = config.APP_URL.rstrip("/")
     return create_payment_checkout(
         product_name="BillKarma Bill Check Report",
         amount_cents=config.REPORT_PRICE_CENTS,
         email=email,
         metadata={"payment_purpose": config.REPORT_PAYMENT_PURPOSE, "bill_id": bill_id},
-        success_url=f"{app_url}/report/success?session_id={{CHECKOUT_SESSION_ID}}",
-        cancel_url=f"{app_url}/results/{bill_id}#unlock",
+        success_url=f"{app_url}/report/success?session_id={{CHECKOUT_SESSION_ID}}{'&lang=es' if lang == 'es' else ''}",
+        cancel_url=f"{app_url}/results/{bill_id}{'?lang=es' if lang == 'es' else ''}#unlock",
         cards_only=True,  # a bank debit settles days later, and a report opens at once
     )
 

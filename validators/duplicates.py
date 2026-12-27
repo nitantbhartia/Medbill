@@ -29,6 +29,9 @@ def find_duplicates(item: dict, all_items: list[dict]) -> dict | None:
 
     if config.DUPLICATE_MODIFIERS:
         matches = [other for other in matches if modifiers_of(item) == modifiers_of(other) and not explains_repeat(item, other)]
+    ambulance = item["cpt_code"] in config.AMBULANCE_CODES
+    if ambulance:  # the modifiers say where each ride began and ended: different ones are a trip there and a trip back
+        matches = [other for other in matches if modifiers_of(item) == modifiers_of(other)]
     if not matches:
         return None
 
@@ -50,6 +53,14 @@ def find_duplicates(item: dict, all_items: list[dict]) -> dict | None:
             "potential_savings": 0,
             "message": (f"{description} is billed {times} on {date_str}. If this test was repeated, "
                         "the bill should show modifier 91. Ask them to confirm."),
+        }
+
+    if ambulance and not modifiers_of(item):  # Medicare has each one-way trip billed on its own, even at the same price
+        return {
+            "type": "duplicate_charge", "severity": "low", "line_item": item, "duplicate_of": matches,
+            "potential_savings": 0,
+            "message": (f"{description} is billed {times} on {date_str}. A trip back is billed as a ride of its own. "
+                        f"If you didn't take {len(matches) + 1} rides that day, ask them to check it."),
         }
 
     return {

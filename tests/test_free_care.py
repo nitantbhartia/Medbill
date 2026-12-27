@@ -60,6 +60,13 @@ def test_limits_are_the_poverty_guideline_times_the_reported_percent(loaded):
     assert alaska["free"] == 39900 and alaska["discount"] is None
 
 
+def test_other_pages_can_ask_for_the_limits(loaded):
+    assert free_care.reported_limits("FC1") == {"free_percent": 200, "discount_percent": 400, "tax_year": "2024", "page_url": "/free-care/oh/town/fc1/",
+                                                "source_url": "https://projects.propublica.org/nonprofits/organizations/340000001"}
+    assert free_care.reported_limits("FC5")["discount_percent"] is None
+    assert free_care.reported_limits("FC2") is None and free_care.reported_limits(None) is None
+
+
 def test_the_result_page_says_who_reported_what_and_when(loaded):
     page = client.get("/free-care/oh/town/fc1/").text
     assert "In its filing for tax year 2024, this hospital reported" in page and "free care up to 200%" in page and "discounted care up to 400%" in page

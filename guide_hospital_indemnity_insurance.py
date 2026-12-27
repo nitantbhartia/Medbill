@@ -6,7 +6,7 @@ register("hospital-indemnity-insurance", {
     "title": "Hospital Indemnity Insurance: What It Pays & When It's Worth It (2026)",
     "meta_description": "Hospital indemnity insurance pays a fixed daily cash benefit when you're hospitalized — regardless of your actual bills. Here's when it makes sense and when it doesn't.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -106,7 +106,7 @@ register("hospital-indemnity-insurance", {
     <li><strong>High-deductible health plan (HDHP):</strong> If your deductible is $3,000–$7,000, a hospitalization will trigger the full deductible before insurance pays anything. A hospital indemnity benefit can cover some or all of the deductible. This is the most common use case.</li>
     <li><strong>Self-employed or gig worker:</strong> No employer-sponsored disability, no paid sick leave. A hospitalization means zero income. Hospital indemnity cash helps bridge the income gap while you recover.</li>
     <li><strong>Limited emergency fund:</strong> If you have less than 3 months of expenses saved, a $5,000 hospital deductible could be financially catastrophic. Hospital indemnity is a cheap way to transfer that risk.</li>
-    <li><strong>Supplementing Medicare:</strong> Medicare has a $1,632 Part A deductible per benefit period and daily copays in SNFs. A hospital indemnity policy can cover these predictable gaps without the cost of a full Medigap plan.</li>
+    <li><strong>Supplementing Medicare:</strong> Medicare has a Part A deductible per benefit period ($1,736 in 2026, $1,776 in 2027) and daily copays in SNFs. A hospital indemnity policy can cover these predictable gaps without the cost of a full Medigap plan.</li>
     <li><strong>Pregnancy:</strong> Childbirth is a guaranteed hospitalization. A hospital indemnity policy that covers maternity (check for this specifically) can offset the hospital deductible.</li>
 </ul>
 

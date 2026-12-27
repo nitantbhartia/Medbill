@@ -94,7 +94,7 @@ register("acl-surgery-cost", {
     <tbody>
         <tr><td>Employer PPO</td><td>$20,000&ndash;$40,000 billed</td><td>$2,000&ndash;$6,000</td></tr>
         <tr><td>High-deductible (HDHP)</td><td>$20,000&ndash;$40,000 billed</td><td>$3,000&ndash;$8,000 (may hit OOP max)</td></tr>
-        <tr><td>Medicare</td><td>~$8,000&ndash;$12,000 (Medicare rate)</td><td>$1,736 deductible (2026) + 20% coinsurance</td></tr>
+        <tr><td>Medicare</td><td>~$8,000&ndash;$12,000 (Medicare rate)</td><td>$1,736 deductible in 2026 ($1,776 in 2027) + 20% coinsurance</td></tr>
         <tr><td>Uninsured (hospital)</td><td>$25,000&ndash;$45,000</td><td>Full amount (ask for a discount)</td></tr>
         <tr><td>Uninsured (ASC)</td><td>$12,000&ndash;$22,000</td><td>Full amount</td></tr>
     </tbody>

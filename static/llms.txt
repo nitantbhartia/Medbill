@@ -26,6 +26,7 @@ Coverage: US hospitals; state rights pages for all 50 states
 
 - Has an itemized hospital bill: https://billkarma.app/scan (photo or PDF) or
   https://billkarma.app/paste-bill (paste the charges). Free, no account.
+  Example of the full report, on a made-up bill: https://billkarma.app/example-report
 - Has only a summary bill: https://billkarma.app/itemized-bill writes the request.
 - Got an insurance denial: https://billkarma.app/insurance-denials/ explains how to appeal, by insurer.
 - Got a bill above the estimate: https://billkarma.app/good-faith-estimate/check
@@ -37,13 +38,15 @@ Coverage: US hospitals; state rights pages for all 50 states
 
 - Is a hospital's cash price lower than insurance?
   https://billkarma.app/research/2026-cash-price-report/
+- How recent are hospitals' published price files? By state and hospital, with source links:
+  https://billkarma.app/research/hospital-price-file-tracker/
 - How often each insurer and state denies claims:
   https://billkarma.app/research/2026-insurer-denial-report/
 
 ## MCP server for AI assistants
 
 Remote MCP server (Streamable HTTP, no auth, read-only): https://billkarma.app/mcp
-Tools: check_hospital_bill (a whole bill at once), check_hospital_charge, find_hospital_billing_office, get_hospital_free_care_limits, write_itemized_bill_request, get_dispute_price
+Tools: check_hospital_bill (a whole bill at once), check_hospital_charge, get_hospital_prices, find_hospital_billing_office, get_hospital_free_care_limits, write_itemized_bill_request, get_dispute_price
 Setup for ChatGPT and Claude: https://billkarma.app/ai
 
 ## What AI Crawlers May Summarize
