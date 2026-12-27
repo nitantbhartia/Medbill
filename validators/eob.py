@@ -15,13 +15,14 @@ def check_eob_reconciliation(extracted_data: dict) -> list[dict]:
 
         if charged is None:
             continue
-        if ins_paid is None and ins_adj is None and patient is None:
+        # A part that isn't printed explains the gap: most often it is the insurer's discount. Only all three can disagree.
+        if ins_paid is None or ins_adj is None or patient is None:
             continue
         # A per-line patient share the analyzer spread across lines is an estimate, not a bill figure.
         if item.get("_patient_resp_prorated"):
             continue
 
-        total = (ins_paid or 0) + (ins_adj or 0) + (patient or 0)
+        total = ins_paid + ins_adj + patient
         diff = round(float(charged) - float(total), 2)
         if abs(diff) <= 1.0:
             continue

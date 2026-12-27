@@ -2630,7 +2630,10 @@ async def robots_txt():
         "Disallow: /advocacy/\n"
         "Disallow: /my-bills\n"
         "Disallow: /my-report/\n"
-        "Disallow: /ops/\n\n"
+        "Disallow: /ops/\n"
+        # One form each, linked with a different hospital from thousands of pages. The plain addresses stay open.
+        "Disallow: /itemized-bill?\n"
+        "Disallow: /tools/medical-bill-dispute-letter-generator/?\n\n"
         f"Sitemap: {config.APP_URL.rstrip('/')}/sitemap.xml\n"
     )  # the index names every other sitemap
     return Response(content=body, media_type="text/plain")

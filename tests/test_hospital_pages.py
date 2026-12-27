@@ -315,6 +315,7 @@ class TestHospitalSeoPages:
         assert "User-agent: *" in robots.text
         assert "Allow: /" in robots.text
         assert "Sitemap: https://billkarma.app/sitemap.xml" in robots.text
+        assert "Disallow: /itemized-bill?\n" in robots.text and "Disallow: /itemized-bill\n" not in robots.text
 
     def test_profile_uses_description_fallback_and_cash_column_logic(self):
         _seed_hospital()

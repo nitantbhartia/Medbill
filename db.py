@@ -117,7 +117,8 @@ def _run_migrations(db):
     ensure_columns("mobile_devices", {"account_id": "INTEGER", "data_improvement": "INTEGER DEFAULT 0", "inbound_token": "TEXT"})
     db.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_mobile_devices_inbound ON mobile_devices(inbound_token)")
     db.execute("CREATE INDEX IF NOT EXISTS idx_mobile_devices_account ON mobile_devices(account_id)")
-    ensure_columns("bills", {"referral_code": "TEXT", "insurer_name": "TEXT", "rules_version": "TEXT", "dataset_versions": "TEXT", "input_kind": "TEXT"})
+    ensure_columns("bills", {"referral_code": "TEXT", "insurer_name": "TEXT", "rules_version": "TEXT", "dataset_versions": "TEXT", "input_kind": "TEXT",
+                             "document_type": "TEXT", "insurer_discounted": "INTEGER"})
     ensure_columns("dispute_outcomes", {"verified": "INTEGER DEFAULT 0", "evidence_upload_id": "TEXT",
                                         "rule_ids": "TEXT", "facility_id": "TEXT",
                                         "rejected_rule_ids": "TEXT", "reason_category": "TEXT"})
