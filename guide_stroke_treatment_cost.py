@@ -6,7 +6,7 @@ register("stroke-treatment-cost", {
     "title": "Stroke Treatment Cost in 2026: ER, Hospitalization & Rehab",
     "meta_description": "A stroke hospitalization averages $20,000–$100,000+ depending on type and severity. Here's what each phase costs, what Medicare covers, and the billing errors most common in stroke care.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -142,7 +142,7 @@ register("stroke-treatment-cost", {
 <p>The financial impact of stroke extends well beyond the hospital bills:</p>
 
 <ul>
-    <li><strong>Work absence:</strong> The majority of stroke survivors under 65 miss weeks to months of work. Most employers offer short-term disability (STD) insurance covering 60–70% of salary for 3–6 months. Long-term disability (LTD) kicks in after STD ends.</li>
+    <li><strong>Work absence:</strong> The majority of stroke survivors under 65 miss weeks to months of work. Some employers offer short-term disability (STD) insurance that replaces part of your salary for a limited time. Long-term disability (LTD) kicks in after STD ends.</li>
     <li><strong>SSDI (Social Security Disability):</strong> Stroke is a recognized qualifying condition. Apply immediately — SSDI has a 5-month waiting period before benefits begin, and the approval process takes 3–6 months on average.</li>
     <li><strong>Cognitive impairment and insurance:</strong> Post-stroke cognitive impairment can affect your ability to manage ongoing insurance claims, appeals, and billing disputes. Designate a family member or patient advocate early.</li>
     <li><strong>Ongoing outpatient costs:</strong> Stroke survivors often need PT, OT, and speech therapy for 6–24 months. Under Medicare Part B, these services are covered at 80% after the Part B deductible, but the 20% can add up quickly over a long course of treatment.</li>

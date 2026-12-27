@@ -6,7 +6,7 @@ register("medical-debt-buying-house", {
     "title": "Medical Debt and Buying a House",
     "meta_description": "Medical debt rules changed for homebuyers. Learn how medical collections affect mortgage approval, FICO scores lenders use, and strategies to buy a house.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -24,7 +24,7 @@ register("medical-debt-buying-house", {
         },
         {
             "q": "Should I pay off medical collections before applying for a mortgage?",
-            "a": "It depends on the amount. If the debt is under $500, it is already off your report &mdash; paying it won&rsquo;t change your credit score. If it is over $500, paying it will trigger removal under bureau policy and can improve your score. But negotiate the amount first: collectors buy medical debt for 4&ndash;7 cents on the dollar, so you should settle for 30&ndash;50% of the balance. Time your payment at least 60 days before your mortgage application to allow the bureau update to process.",
+            "a": "It depends on the amount. If the debt is under $500, it is already off your report &mdash; paying it won&rsquo;t change your credit score. If it is over $500, paying it will trigger removal under bureau policy and can improve your score. But negotiate the amount first: collectors often accept less than the full balance, so ask what they will take. Time your payment at least 60 days before your mortgage application to allow the bureau update to process.",
         },
         {
             "q": "Which FICO score do mortgage lenders use for medical debt?",
@@ -171,7 +171,7 @@ register("medical-debt-buying-house", {
 
 <h2 id="dti-ratio">3. DTI ratio: the hidden impact of medical debt</h2>
 
-<p>Your credit score is only half the equation. Mortgage lenders also calculate your debt-to-income (DTI) ratio &mdash; the percentage of your gross monthly income going to debt payments. Most conventional loans require a DTI below 43%. FHA loans may allow up to 50% with compensating factors. This is where medical debt can hurt even if it is not on your credit report.</p>
+<p>Your credit score is only half the equation. Mortgage lenders also calculate your debt-to-income (DTI) ratio &mdash; the percentage of your gross monthly income going to debt payments. Lenders set a DTI limit, and it differs by loan type and lender, so ask yours. This is where medical debt can hurt even if it is not on your credit report.</p>
 
 <p><strong>When medical debt affects DTI:</strong> If you have active payment plans with hospitals, clinics, or collection agencies, those monthly payments count toward your DTI if the lender discovers them. A $200/month hospital payment plan on a $40,000 income adds 6 percentage points to your DTI &mdash; potentially enough to disqualify you.</p>
 
@@ -204,13 +204,13 @@ register("medical-debt-buying-house", {
         <tr>
             <td>Conventional (Fannie/Freddie)</td>
             <td>Score-driven &mdash; medical collections affect FICO; no separate medical debt review</td>
-            <td>43&ndash;45%</td>
+            <td>Varies; ask</td>
             <td>Borrowers with 660+ score, no large unpaid medical debt</td>
         </tr>
         <tr>
             <td>FHA</td>
             <td>Medical collections explicitly excluded from outstanding collection calculation; manual underwriting may review large debts</td>
-            <td>43% (up to 50% with compensating factors)</td>
+            <td>Varies; ask</td>
             <td>Borrowers with 580+ score, medical debt in collections</td>
         </tr>
         <tr>
@@ -239,7 +239,7 @@ register("medical-debt-buying-house", {
 
 <p><strong>If the debt is under $500:</strong> It is already off your credit report. Paying it will not change your credit score. Do not rush to pay it before a mortgage application &mdash; it is invisible to lenders. Focus your cash on your down payment and closing costs instead.</p>
 
-<p><strong>If the debt is over $500 and unpaid:</strong> Negotiate before paying. Collectors bought the debt for 4&ndash;7 cents on the dollar. Use the strategies in Section 7 to <a href="/guides/settle-medical-debt-collections/">settle for 30&ndash;50% of the balance</a>. Once you pay (even a settlement), the bureau policy removes the paid collection from your report. Time your payment at least 45&ndash;60 days before your mortgage application to allow the bureau update to process.</p>
+<p><strong>If the debt is over $500 and unpaid:</strong> Negotiate before paying. Use the strategies in Section 7 to <a href="/guides/settle-medical-debt-collections/">ask to settle for less</a>. Once you pay (even a settlement), the bureau policy removes the paid collection from your report. Time your payment at least 45&ndash;60 days before your mortgage application to allow the bureau update to process.</p>
 
 <p><strong>If the debt is in collections and you want it deleted fast:</strong> Negotiate a <a href="/guides/pay-for-delete-medical-debt/">pay-for-delete agreement</a>. While paid medical collections are already removed under bureau policy, a pay-for-delete adds a written guarantee and may speed up removal. Some mortgage lenders can also request a &ldquo;rapid rescore&rdquo; through their credit reporting provider, which updates your score within 3&ndash;5 business days after you provide proof of payment.</p>
 
@@ -249,7 +249,7 @@ register("medical-debt-buying-house", {
 
 <div class="key-takeaway">
     <h3>Key takeaway</h3>
-    <p>Do not deplete your savings to pay off medical debt before a mortgage application. If the debt is under $500, it is already invisible. If it is over $500, negotiate a settlement at 30&ndash;50% and time the payment 45&ndash;60 days before your application. Preserving cash for your down payment and closing costs is often more important than eliminating a medical collection. Use our <a href="/guides/settle-medical-debt-collections/">settlement guide</a> to negotiate the lowest possible amount.</p>
+    <p>Do not deplete your savings to pay off medical debt before a mortgage application. If the debt is under $500, it is already invisible. If it is over $500, ask for a lower settlement and time the payment 45&ndash;60 days before your application. Preserving cash for your down payment and closing costs is often more important than eliminating a medical collection. Use our <a href="/guides/settle-medical-debt-collections/">settlement guide</a> to negotiate the lowest possible amount.</p>
 </div>
 
 <h2 id="explanation-letter">6. Letter of explanation for medical debt</h2>
@@ -283,7 +283,7 @@ register("medical-debt-buying-house", {
 
 <p>If you have medical debt that could affect your mortgage application, the weeks before you apply are the time to act. Here are the strategies that produce the best results for homebuyers.</p>
 
-<p><strong>Strategy 1: Settle collections for less.</strong> Collectors purchased your medical debt for pennies. Offer 30&ndash;40% of the balance as a lump-sum settlement. Once paid, the collection is removed from your credit report under bureau policy. See our full guide on <a href="/guides/settle-medical-debt-collections/">settling medical debt in collections</a> for scripts and letter templates.</p>
+<p><strong>Strategy 1: Settle collections for less.</strong> Collectors may accept less than the full amount. Offer a lump sum you can afford. Once paid, the collection is removed from your credit report under bureau policy. See our full guide on <a href="/guides/settle-medical-debt-collections/">settling medical debt in collections</a> for scripts and letter templates.</p>
 
 <p><strong>Strategy 2: Get a pay-for-delete agreement.</strong> While paying any medical collection triggers removal under bureau policy, a <a href="/guides/pay-for-delete-medical-debt/">written pay-for-delete agreement</a> provides an additional guarantee and may expedite the process. Get the agreement in writing before sending any payment.</p>
 
@@ -341,7 +341,7 @@ register("medical-debt-buying-house", {
 
     <div class="faq-item">
         <h3>Should I pay off medical collections before applying for a mortgage?</h3>
-        <p>If the debt is under $500, do not pay it to improve your credit &mdash; it is already off your report. If it is over $500, negotiate a settlement at 30&ndash;50% of the balance and pay at least 45&ndash;60 days before your application. Do not deplete your down payment savings to pay off medical debt. For FHA and VA loans, medical collections are treated more leniently than other debts, so paying them off may be less urgent than preserving cash.</p>
+        <p>If the debt is under $500, do not pay it to improve your credit &mdash; it is already off your report. If it is over $500, ask to settle for less than the balance and pay at least 45&ndash;60 days before your application. Do not deplete your down payment savings to pay off medical debt. For FHA and VA loans, medical collections are treated more leniently than other debts, so paying them off may be less urgent than preserving cash.</p>
     </div>
 
     <div class="faq-item">

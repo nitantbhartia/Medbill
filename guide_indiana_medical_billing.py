@@ -6,7 +6,7 @@ register("indiana-medical-billing-laws", {
     "title": "Indiana Medical Billing Laws: Facility Fee Restrictions",
     "meta_description": "Indiana limits hospital-style billing for office visits at large nonprofit systems. Learn your rights on charity care, surprise bills and medical debt.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -194,7 +194,7 @@ register("indiana-medical-billing-laws", {
 <p><strong>What HIP 2.0 means for hospital billing:</strong></p>
 
 <ul>
-    <li>Hospitals must bill at <strong>Medicaid rates</strong> for HIP enrollees &mdash; typically 60&ndash;70% lower than commercial rates</li>
+    <li>Hospitals must bill at <strong>Medicaid rates</strong> for HIP enrollees</li>
     <li>HIP Plus members owe <strong>minimal out-of-pocket costs</strong> for most services</li>
     <li>HIP Basic members may owe <a href="https://www.in.gov/fssa/hip/about-hip/hip-basic-copayment-amounts/" target="_blank" rel="noopener">copays</a> of <strong>$4</strong> for an outpatient visit and <strong>$75</strong> for an inpatient stay</li>
     <li>Using the emergency room for a <strong>non-emergency</strong> has an <strong>$8</strong> copay in both HIP Plus and HIP Basic</li>
@@ -235,7 +235,7 @@ register("indiana-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>What is HIP 2.0 and how does it affect my medical bills?</h3>
-        <p>HIP 2.0 (Healthy Indiana Plan) is Indiana&rsquo;s Medicaid expansion program for adults 19&ndash;64 earning up to 138% FPL. It uses POWER accounts built around monthly contributions of $1 to $20. HIP Plus members get fuller benefits with few copays. HIP Basic members have more copays and more limited benefits. Ask FSSA whether contributions are being collected now. If you qualify, hospitals must bill at Medicaid rates &mdash; typically 60&ndash;70% lower than commercial rates.</p>
+        <p>HIP 2.0 (Healthy Indiana Plan) is Indiana&rsquo;s Medicaid expansion program for adults 19&ndash;64 earning up to 138% FPL. It uses POWER accounts built around monthly contributions of $1 to $20. HIP Plus members get fuller benefits with few copays. HIP Basic members have more copays and more limited benefits. Ask FSSA whether contributions are being collected now. If you qualify, hospitals must bill at Medicaid rates.</p>
     </div>
 
     <div class="faq-item">

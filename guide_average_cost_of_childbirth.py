@@ -6,7 +6,7 @@ register("average-cost-of-childbirth-2026", {
     "title": "Average Cost of Childbirth in 2026: State-by-State Breakdown",
     "meta_description": "The average cost of childbirth in the U.S. is $18,865 for vaginal delivery and $26,280 for C-section in 2026. See costs by state, what insurance covers, and.",
     "published": "2026-03-01",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -256,11 +256,11 @@ register("average-cost-of-childbirth-2026", {
 
 <h3>b) Use a certified nurse-midwife</h3>
 
-<p>Midwife-attended births cost 20&ndash;30% less than OB-attended births on average. Certified nurse-midwives (CNMs) are fully licensed, covered by most insurance plans, and can practice in both hospitals and birth centers. For low-risk pregnancies, outcomes are comparable to OB-attended births with lower intervention rates and lower costs.</p>
+<p>Midwife-attended births can cost less than OB-attended births, so compare estimates. Certified nurse-midwives (CNMs) are fully licensed, covered by most insurance plans, and can practice in both hospitals and birth centers. For low-risk pregnancies, outcomes are comparable to OB-attended births with lower intervention rates and lower costs.</p>
 
 <h3>c) Pre-negotiate with your hospital</h3>
 
-<p>You know you&rsquo;re having a baby &mdash; use that lead time. At 30&ndash;32 weeks, call the hospital&rsquo;s billing department and request a Good Faith Estimate for your expected delivery type. If you&rsquo;re uninsured or self-pay, ask about their cash-pay rate and <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance program</a>. Many hospitals offer 30&ndash;60% discounts for patients who arrange payment before delivery.</p>
+<p>You know you&rsquo;re having a baby &mdash; use that lead time. At 30&ndash;32 weeks, call the hospital&rsquo;s billing department and request a Good Faith Estimate for your expected delivery type. If you&rsquo;re uninsured or self-pay, ask about their cash-pay rate and <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance program</a>. Ask whether there is a discount for arranging payment before delivery.</p>
 
 <h3>d) Verify every provider is in-network</h3>
 

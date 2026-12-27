@@ -6,7 +6,7 @@ register("hmo-ppo-epo-hdhp-plan-types", {
     "title": "HMO vs. PPO vs. EPO vs. HDHP: Which Plan Is Right for You?",
     "meta_description": "HMO, PPO, EPO, HDHP — what's the difference? This plain-English guide compares all four plan types on cost, network flexibility, referrals, and who each is best for.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -125,7 +125,7 @@ register("hmo-ppo-epo-hdhp-plan-types", {
 <ul>
     <li>See <strong>any provider</strong> &mdash; in-network or out-of-network &mdash; without a referral</li>
     <li>Visit <strong>specialists directly</strong> without PCP approval</li>
-    <li>Receive <strong>partial coverage for out-of-network care</strong> (typically 50&ndash;70% of the allowed amount, with the rest as your responsibility)</li>
+    <li>Receive <strong>partial coverage for out-of-network care</strong> (a smaller share of the allowed amount than in network, with the rest as your responsibility)</li>
 </ul>
 
 <p>PPOs typically have the highest monthly premiums and the broadest provider choice. Out-of-network care is covered, but at a higher cost-sharing percentage &mdash; and you may also face <strong>balance billing</strong> from out-of-network providers who charge more than the plan&rsquo;s allowed amount.</p>

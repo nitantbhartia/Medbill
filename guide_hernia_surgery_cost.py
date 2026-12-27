@@ -6,7 +6,7 @@ register("hernia-repair-cost", {
     "title": "Hernia Repair Surgery Cost in 2026: All Types Explained",
     "meta_description": "Hernia repair costs $4,000–$15,000 for inguinal, $10,000–$25,000 for hiatal. See 2026 Medicare rates for CPT codes 49505, 49650, 43280 and learn how to dispute billing errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -32,7 +32,7 @@ register("hernia-repair-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Hernia repair is one of the most common surgeries in the United States&mdash;about <strong>800,000 inguinal hernia repairs</strong> are performed every year. Total costs range from <strong>$4,000 to $25,000</strong> depending on the hernia type, surgical approach, and where you have it done. Ambulatory surgery centers charge 40 to 55 percent less than hospitals for routine repairs. This guide shows you what each type of hernia repair should cost, what the billing looks like, and how to protect yourself.</p>
+<p class="lead">Hernia repair is one of the most common surgeries in the United States&mdash;about <strong>800,000 inguinal hernia repairs</strong> are performed every year. Total costs range from <strong>$4,000 to $25,000</strong> depending on the hernia type, surgical approach, and where you have it done. Ambulatory surgery centers often charge less than hospitals for routine repairs. This guide shows you what each type of hernia repair should cost, what the billing looks like, and how to protect yourself.</p>
 
 <div class="answer-box">
     <strong>Quick answer:</strong> Inguinal hernia repair averages <strong>$4,000&ndash;$15,000</strong> at a hospital or <strong>$2,500&ndash;$7,000</strong> at an ASC. Insurance covers medically necessary repairs but almost always requires prior authorization. Medicare pays approximately <strong>$800&ndash;$1,200</strong> for the surgeon&rsquo;s fee on a standard inguinal repair.
@@ -43,7 +43,7 @@ register("hernia-repair-cost", {
     <ol>
         <li><a href="#cost-by-type">Cost by hernia type and CPT code</a></li>
         <li><a href="#open-vs-lap">Open vs. laparoscopic hernia repair</a></li>
-        <li><a href="#asc-vs-hospital">ASC vs. hospital: the 40&ndash;55% price gap</a></li>
+        <li><a href="#asc-vs-hospital">ASC vs. hospital: the price gap</a></li>
         <li><a href="#mesh-costs">Mesh vs. non-mesh: what it costs on your bill</a></li>
         <li><a href="#insurance-coverage">Insurance coverage and prior auth requirements</a></li>
         <li><a href="#medicare-drg">Medicare DRG payments for hernia repair</a></li>
@@ -105,14 +105,14 @@ register("hernia-repair-cost", {
 
 <p>The higher equipment cost of laparoscopic repair is often offset by shorter hospital stays and lower complication rates. For bilateral inguinal hernias, laparoscopic repair at an ASC is frequently the most cost-effective option when all costs&mdash;including time off work&mdash;are considered.</p>
 
-<h2 id="asc-vs-hospital">3. ASC vs. hospital: the 40&ndash;55% price gap</h2>
+<h2 id="asc-vs-hospital">3. ASC vs. hospital: the price gap</h2>
 
 <p>Routine inguinal and umbilical hernia repairs are outpatient procedures that do not require an overnight hospital stay for most patients. That makes them ideal candidates for ambulatory surgery centers, which charge significantly less than hospital outpatient departments.</p>
 
 <ul>
     <li><strong>Hospital outpatient facility fee</strong> for inguinal hernia repair: $3,000 to $12,000</li>
     <li><strong>ASC facility fee</strong> for the same procedure: $1,500 to $5,500</li>
-    <li><strong>Savings at an ASC: 40 to 55 percent</strong> on the facility fee alone</li>
+    <li><strong>Savings at an ASC:</strong> compare both facility fee estimates</li>
 </ul>
 
 <p>The surgeon&rsquo;s fee is the same regardless of where surgery is performed&mdash;the facility fee is where the price difference lives. Before scheduling, ask your surgeon which ASCs they operate at, confirm the ASC is in your insurance network, and request a cost estimate from both the ASC and the hospital. The savings can be thousands of dollars even after accounting for your cost-sharing.</p>

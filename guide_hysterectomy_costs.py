@@ -6,7 +6,7 @@ register("hysterectomy-costs", {
     "title": "Hysterectomy Cost: What You\u2019ll Pay in 2026",
     "meta_description": "Hysterectomy costs $12,000\u2013$35,000+ depending on approach and facility. See 2026 CPT codes, robotic surgery markups, and how to dispute billing errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -115,7 +115,7 @@ register("hysterectomy-costs", {
 
 <h2 id="robotic">3. Why robotic hysterectomy costs more</h2>
 
-<p>Robotic-assisted hysterectomy uses the da Vinci Surgical System (made by Intuitive Surgical), which allows surgeons to operate through small incisions using robotic arms they control from a console. Hospitals typically pay $1&ndash;$2 million to purchase the system and hundreds of thousands more annually in maintenance and disposable supplies.</p>
+<p>Robotic-assisted hysterectomy uses the da Vinci Surgical System (made by Intuitive Surgical), which allows surgeons to operate through small incisions using robotic arms they control from a console. Hospitals pay a large sum to buy the system, plus ongoing maintenance and disposable supply costs.</p>
 
 <p>To recover those costs, facilities add a <strong>robotic technology surcharge</strong> to every procedure. This fee typically appears as a separate line item on your bill ranging from $2,500 to $6,000. It is worth noting that for straightforward hysterectomies, multiple studies have found no significant clinical benefit of robotic-assisted over standard laparoscopic techniques &mdash; yet the cost difference is substantial.</p>
 

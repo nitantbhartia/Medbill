@@ -253,7 +253,7 @@ def _build_guide(state: str, sol: str, sol_note: str, sol_citation: str, sol_url
         ),
         "category": "State Guides",
         "published": "2026-04-15",
-        "reviewed_on": "2026-12-15",
+        "reviewed_on": "2026-12-26",
         "author": "BillKarma Team",
         "faqs": [
             {
@@ -325,9 +325,9 @@ def _build_guide(state: str, sol: str, sol_note: str, sol_citation: str, sol_url
   <li><strong>Request an itemized bill.</strong> Federal privacy law (HIPAA) also lets you get copies of your billing records. Audit each line against Medicare rates before paying anything.</li>
   <li><strong>Apply for financial assistance.</strong> All nonprofit hospitals are required by IRS rules to offer charity care programs. Each hospital sets its own income limits.</li>
   <li><strong>Verify the statute of limitations.</strong> If the debt is past the {sol} limit with no payment activity, it may be time-barred and unenforceable in court.</li>
-  <li><strong>Negotiate before paying.</strong> Medical debt collectors typically buy debt for 5–10 cents on the dollar — they will often settle for 20–40% of face value.</li>
+  <li><strong>Negotiate before paying.</strong> Some collectors will accept less than the full amount. Get any agreement in writing.</li>
   <li><strong>Never ignore a lawsuit.</strong> Default judgments are the most common path to wage garnishment. Always respond to court notices even if only to request more time.</li>
-  <li><strong>If you cannot pay, consider bankruptcy.</strong> Medical debt is fully dischargeable in Chapter 7 bankruptcy. Medical bills are the leading cause of personal bankruptcy in the US.</li>
+  <li><strong>If you cannot pay, consider bankruptcy.</strong> Medical debt is fully dischargeable in Chapter 7 bankruptcy.</li>
 </ol>
 
 <div class="key-takeaway"><strong>Bottom line:</strong> {state} has a {sol} statute of limitations on medical debt. Wage rule: {wage_garn[0].lower() + wage_garn[1:]}. Audit your bill first, apply for charity care, and never make a payment on old debt without understanding whether it's time-barred.</div>

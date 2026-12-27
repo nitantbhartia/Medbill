@@ -134,6 +134,35 @@
         </div>
         {% endif %}
 
+        {% if own_price and own_price.over %}
+        {% set top = own_price.lines[0] %}
+        <div class="bk-card bk-m0 bk-mt-24 bk-mb-24" id="cash-price">
+            <h2 class="bk-h3 bk-m0 bk-mb-8">This hospital posts lower cash prices</h2>
+            <p class="bk-m0 bk-mb-12">{% if own_price.over == 1 %}You&rsquo;re asked to pay <strong>${{ "{:,.2f}".format(own_price.asked_total) }}</strong> for {{ top.description or top.code }}. The hospital&rsquo;s own price file lists a cash price of <strong>${{ "{:,.2f}".format(own_price.cash_total) }}</strong>.{% else %}For {{ own_price.over }} charges you&rsquo;re asked to pay <strong>${{ "{:,.2f}".format(own_price.asked_total) }}</strong>. The hospital&rsquo;s own price file lists cash prices that add up to <strong>${{ "{:,.2f}".format(own_price.cash_total) }}</strong>.{% endif %}</p>
+            {% if own_price.over > 1 %}
+            <div class="bk-table-box bk-m0 bk-mb-12"><table class="bk-table">
+                <thead><tr><th scope="col">Charge</th><th scope="col" class="bk-num">You&rsquo;re asked</th><th scope="col" class="bk-num">Cash price</th></tr></thead>
+                <tbody>
+                    {% for line in own_price.lines if line.gap %}
+                    <tr><td class="bk-wide">{{ line.description or line.code }}</td><td class="bk-num">${{ "{:,.2f}".format(line.asked) }}</td><td class="bk-num">${{ "{:,.2f}".format(line.cash_price) }}</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table></div>
+            {% if own_price.hidden %}<p class="bk-muted bk-m0 bk-mb-12 bk-text-sm">{% if own_price.hidden == 1 %}The other one is{% else %}The other {{ own_price.hidden }} are{% endif %} in the full report.</p>{% endif %}
+            {% endif %}
+            <p class="bk-m0 bk-mb-12"><strong>What to say:</strong> &ldquo;Your price file lists a lower cash price for {{ 'this service' if own_price.over == 1 else 'these services' }}. Can I pay that instead?&rdquo;</p>
+            {% if own_price.letter %}
+            <details class="bk-mb-12">
+                <summary style="cursor: pointer; padding: 6px 0"><strong>Or send this letter</strong></summary>
+                <label for="cash-letter" class="bk-muted bk-text-sm" style="display: block; margin: 8px 0">You can change anything. Fill in the parts in [brackets].</label>
+                <textarea id="cash-letter" class="bk-input" rows="14" style="height: auto; padding: 12px; font-size: 16px; line-height: 1.5; resize: vertical">{{ own_price.letter }}</textarea>
+                <button type="button" id="cash-letter-copy" class="bk-btn-outline bk-btn-sm" style="margin-top: 8px">Copy the letter</button>
+            </details>
+            {% endif %}
+            <p class="bk-muted bk-m0 bk-text-sm">These prices are for people who pay without insurance, and the hospital decides whether to offer them on a bill it has already sent. If you use insurance, a cash payment may not count toward your deductible.{% if own_price.source_url %} <a href="{{ own_price.source_url }}" target="_blank" rel="noopener nofollow">Open the hospital&rsquo;s price file</a>{% if own_price.source_updated_on %}, dated {{ own_price.source_updated_on }}{% endif %}.{% endif %}</p>
+        </div>
+        {% endif %}
+
         {% if denial_code and appeals_open() %}
         <div class="bk-card bk-m0 bk-mt-24 bk-mb-24" id="denial">
             <h2 class="bk-h3 bk-m0 bk-mb-8">Your insurer denied part of this. You can appeal it.</h2>
@@ -182,6 +211,7 @@
             <p class="bk-decide-price"><strong>${{ report_price }}</strong> one time</p>
             <ul class="bk-checks">
                 <li>Every flagged charge, with the Medicare rate and why it&rsquo;s flagged</li>
+                {% if own_price and own_price.hidden %}<li>Each charge above the hospital&rsquo;s own cash price</li>{% endif %}
                 <li>A dispute letter filled in for the charges you pick</li>
                 <li>A phone script for the billing office</li>
                 <li>Yours to keep. You send it, so you stay in control</li>
@@ -327,6 +357,17 @@
 {% block scripts %}
 <script>
     bkTrack('{{ "purchase" if just_unlocked else "results_viewed" }}', { flagged: {{ charge_summary.charges | length }}{% if just_unlocked %}, value: {{ config.REPORT_PRICE_CENTS / 100 }}, currency: 'USD', transaction_id: 'bill-{{ data.bill.id }}'{% endif %} });
+    var cashCopy = document.getElementById('cash-letter-copy');
+    if (cashCopy) cashCopy.addEventListener('click', function () {
+        var letter = document.getElementById('cash-letter');
+        function selectIt() {  // in-app browsers often refuse the clipboard
+            letter.select();
+            cashCopy.textContent = document.execCommand('copy') ? 'Copied' : 'Press and hold to copy';
+        }
+        bkTrack('own_price_letter_copied');
+        if (!navigator.clipboard) return selectIt();
+        navigator.clipboard.writeText(letter.value).then(function () { cashCopy.textContent = 'Copied'; }, selectIt);
+    });
 </script>
 <script>
     /* Sends JSON (or a form) and gives back the data, or an error in words people can act on. */

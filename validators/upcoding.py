@@ -41,7 +41,7 @@ def check_upcoding(item: dict) -> dict | None:
     likely_level = billed_level - 1
     likely_code = f"9928{likely_level}"
 
-    correct_rate = get_medicare_rate(likely_code)
+    correct_rate = get_medicare_rate(likely_code, date_of_service=item.get("date_of_service"))
     billed_rate = item.get("charged_amount", 0)
 
     if not correct_rate:

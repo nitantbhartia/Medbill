@@ -6,7 +6,7 @@ register("north-carolina-medical-debt-laws", {
     "title": "North Carolina Medical Debt Laws: No Wage Garnishment",
     "meta_description": "North Carolina courts do not let hospitals or collectors garnish your wages for medical debt. Learn the 3-year limit, hospital discounts and collection rules.",
     "published": "2026-02-22",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -97,7 +97,7 @@ register("north-carolina-medical-debt-laws", {
     </tbody>
 </table>
 
-<p>This is a program that hospitals agreed to join in return for higher Medicaid payments. Ask your hospital how it applies to you.</p>
+<p>This is a <a href="https://www.ncdhhs.gov/about/department-initiatives/nc-medical-debt" target="_blank" rel="noopener">program</a> that hospitals agreed to join in return for higher Medicaid payments. Ask your hospital how it applies to you.</p>
 
 <p>State law also sets <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_131E/GS_131E-91.pdf" target="_blank" rel="noopener">fair billing rules (G.S. &sect; 131E-91)</a> for hospitals and outpatient surgery centers:</p>
 

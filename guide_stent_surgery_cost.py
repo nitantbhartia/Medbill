@@ -6,7 +6,7 @@ register("stent-surgery-cost", {
     "title": "Heart Stent Surgery Cost in 2026: What You'll Actually Pay",
     "meta_description": "A heart stent procedure (PCI) costs $20,000–$60,000+. Medicare pays $8,000–$15,000. See the full cost breakdown, billing errors to check, and questions to ask before surgery.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -93,7 +93,7 @@ register("stent-surgery-cost", {
         <tr><td>Medicare (inpatient)</td><td>$8,000&ndash;$15,000 (DRG payment)</td><td>$1,736 Part A deductible (2026); $0 for days 1&ndash;60</td></tr>
         <tr><td>Medicare (outpatient)</td><td>APC payment</td><td>20% of approved amount after Part B deductible</td></tr>
         <tr><td>Medicare Advantage</td><td>Varies by plan</td><td>$250&ndash;$3,500 (plan-specific copay)</td></tr>
-        <tr><td>Uninsured (chargemaster)</td><td>$40,000&ndash;$80,000</td><td>Full amount (negotiate&mdash;hospitals typically reduce 40&ndash;60%)</td></tr>
+        <tr><td>Uninsured (chargemaster)</td><td>$40,000&ndash;$80,000</td><td>Full amount (ask for the self-pay rate)</td></tr>
     </tbody>
 </table>
 
@@ -210,7 +210,7 @@ register("stent-surgery-cost", {
 
     <div class="faq-item">
         <h3>Can I negotiate a stent procedure bill if I&rsquo;m uninsured?</h3>
-        <p>Yes. Hospitals typically reduce chargemaster prices by 40&ndash;60% for uninsured patients who request the self-pay rate. Nonprofit hospitals are required to have financial assistance programs. Each sets its own income limits for free or discounted care. See our <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance guide</a>.</p>
+        <p>Yes. Many hospitals lower chargemaster prices for uninsured patients who request the self-pay rate. Nonprofit hospitals are required to have financial assistance programs. Each sets its own income limits for free or discounted care. See our <a href="/guides/hospital-financial-assistance-charity-care/">financial assistance guide</a>.</p>
     </div>
 </div>
 

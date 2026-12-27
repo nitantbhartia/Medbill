@@ -47,7 +47,7 @@ def test_page_renders_with_seo_tags_and_schema():
     resp = client.get(PATH)
     assert resp.status_code == 200
     assert f'<link rel="canonical" href="{config.APP_URL.rstrip("/")}{PATH}"/>' in resp.text
-    assert '<meta property="og:image" content="' + config.APP_URL.rstrip("/") + insurer_report.SHARE_IMAGES["summary"] in resp.text
+    assert '<meta property="og:image" content="' + config.APP_URL.rstrip("/") + "/og/2026-insurer-denial-report.png" in resp.text
     blocks = [json.loads(block) for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', resp.text, re.S)]
     by_type = {block.get("@type"): block for block in blocks}
     assert by_type["Article"]["datePublished"] == config.INSURER_REPORT_PUBLISHED

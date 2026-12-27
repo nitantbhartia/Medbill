@@ -185,6 +185,27 @@ def test_a_bill_with_nothing_flagged_is_never_charged(clean_bill, monkeypatch):
     assert "Unlock my report" not in page
 
 
+def test_a_second_try_goes_back_to_the_checkout_that_is_still_open(flagged_bill, monkeypatch):
+    stub_stripe(monkeypatch)
+    client.post("/report/checkout", data={"bill_id": flagged_bill, "email": "buyer@example.com"})
+    monkeypatch.setattr(payment, "get_session", lambda sid: {"payment_status": "unpaid", "status": "open", "url": "https://checkout.stripe.test/still-open",
+                                                             "customer_email": "buyer@example.com"})
+    monkeypatch.setattr(payment, "create_report_checkout", lambda *a: pytest.fail("two open checkouts could both be paid"))
+    again = client.post("/report/checkout", data={"bill_id": flagged_bill, "email": "buyer@example.com"})
+    assert again.headers["location"] == "https://checkout.stripe.test/still-open"
+
+
+def test_a_corrected_email_closes_the_first_checkout(flagged_bill, monkeypatch):
+    stub_stripe(monkeypatch)
+    client.post("/report/checkout", data={"bill_id": flagged_bill, "email": "typo@example.com"})
+    closed = []
+    monkeypatch.setattr(payment, "get_session", lambda sid: {"payment_status": "unpaid", "status": "open", "url": "https://x", "customer_email": "typo@example.com"})
+    monkeypatch.setattr(payment, "expire_session", closed.append)
+    stub_stripe(monkeypatch, "cs_test_2")
+    again = client.post("/report/checkout", data={"bill_id": flagged_bill, "email": "buyer@example.com"})
+    assert closed == ["cs_test_1"] and again.headers["location"].endswith("cs_test_2")
+
+
 def test_an_already_unlocked_bill_is_not_charged_again(flagged_bill, monkeypatch):
     unlock(flagged_bill)
     monkeypatch.setattr(payment, "create_report_checkout", lambda *a: pytest.fail("must not charge twice"))
@@ -394,3 +415,21 @@ def test_scan_response_hides_findings_until_unlocked(monkeypatch):
     assert data["analysis"]["locked"] is True
     assert "findings" not in data["analysis"]
     assert data["analysis"]["charge_count"] > 0
+
+
+def test_the_results_page_shows_the_hospitals_cash_price(flagged_bill, monkeypatch):
+    import own_price
+    lines = [{"code": code, "description": name, "asked": asked, "cash_price": cash, "gap": asked - cash, "units": 1, "date": None}
+             for code, name, asked, cash in (("70551", "MRI brain", 2840.0, 753.0), ("80053", "Secret blood panel", 120.0, 40.0))]
+    found = {"hospital": {"name": "Test Hospital"}, "lines": lines, "over": 2, "asked_total": 2960.0, "cash_total": 793.0, "source_url": "https://example.org/prices.csv", "source_updated_on": "2026-06-01"}
+    monkeypatch.setattr(own_price, "compare", lambda bill_id: {**found, "lines": [dict(line) for line in lines]})
+    html = client.get(f"/results/{flagged_bill}").text
+    assert "$2,960.00" in html and "$793.00" in html and "MRI brain" in html, "the totals and the biggest gap are free"
+    assert "dated June 1, 2026" in html and "above the hospital&rsquo;s own cash price" in html
+    assert "Secret blood panel" not in html and "The other one is in the full report" in html
+    assert "cash-letter" not in html.split("<script")[0], "the letter names every charge, so it comes with the report"
+    monkeypatch.setattr(report, "is_unlocked", lambda bill_id: True)
+    html = client.get(f"/results/{flagged_bill}").text
+    assert "Secret blood panel" in html and "To: Patient Financial Services, Test Hospital" in html
+    monkeypatch.setattr(own_price, "compare", lambda bill_id: {**found, "lines": [], "over": 0})
+    assert 'id="cash-price"' not in client.get(f"/results/{flagged_bill}").text

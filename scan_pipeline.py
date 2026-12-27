@@ -80,13 +80,7 @@ def run_scan(
         if eob_images:
             eob_data = scrub_extracted_data(extract_pages(eob_images))
             extracted = analyzer.merge_eob_into_extracted(extracted, eob_data)
-        analysis = analyzer.analyze_bill(extracted, zip_code)
-        bill_id = analyzer.save_bill_and_findings(user_id, extracted, analysis, zip_code, referral_code)
-        with get_db() as db:
-            db.execute("UPDATE bills SET input_kind = ? WHERE id = ?", (input_kind, bill_id))
-        bill_contact.store_from_extraction(bill_id, extracted)
-        billing_directory.record_from_bill(bill_id)
-        insurance_check.record_denial(bill_id, extracted, eob_data)
+        bill_id, analysis = _analyze_and_save(extracted, zip_code, user_id, referral_code, input_kind, eob_data)
         if eob_data:
             insurance_check.record(bill_id, eob_data, extracted.get("total_patient_owes"))
             if share_observations:
@@ -95,6 +89,27 @@ def run_scan(
         log.error("Analysis/save failed: %s", exc, exc_info=True)
         raise AnalysisFailed(str(exc)) from exc
     return bill_id, extracted, analysis
+
+
+def _analyze_and_save(extracted: dict, zip_code: str, user_id: int | None, referral_code: str | None,
+                      input_kind: str | None, eob_data: dict | None = None) -> tuple[int, dict]:
+    analysis = analyzer.analyze_bill(extracted, zip_code)
+    bill_id = analyzer.save_bill_and_findings(user_id, extracted, analysis, zip_code, referral_code)
+    with get_db() as db:
+        db.execute("UPDATE bills SET input_kind = ? WHERE id = ?", (input_kind, bill_id))
+    bill_contact.store_from_extraction(bill_id, extracted)
+    billing_directory.record_from_bill(bill_id)
+    insurance_check.record_denial(bill_id, extracted, eob_data)
+    return bill_id, analysis
+
+
+def check_and_save(extracted: dict, zip_code: str, user_id: int | None, referral_code: str | None, input_kind: str) -> tuple[int, dict]:
+    """Analyze and keep a bill whose lines didn't come from a photo."""
+    try:
+        return _analyze_and_save(scan_dates.normalise(scrub_extracted_data(extracted)), zip_code, user_id, referral_code, input_kind)
+    except Exception as exc:
+        log.error("Analysis/save failed: %s", exc, exc_info=True)
+        raise AnalysisFailed(str(exc)) from exc
 
 
 def _share_observations(bill_id: int, eob_data: dict, extracted: dict, zip_code: str) -> None:

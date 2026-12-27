@@ -76,6 +76,8 @@
         <p class="text-xs mt-1 {% if bill_total and recon_pct > 2 %}text-amber-700{% else %}text-green-700{% endif %}">
             {% if bill_total and recon_pct > 2 %}
                 The lines are more than 2% off the bill total. Check for a missing or misread line before you continue.
+            {% elif not bill_total %}
+                We didn't see a total for the bill. Check that this matches yours.
             {% else %}
                 The lines match the bill total.
             {% endif %}

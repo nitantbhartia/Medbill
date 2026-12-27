@@ -2,7 +2,9 @@ import logging
 import re
 
 from fastapi import BackgroundTasks, FastAPI, Form, Query, Request
+from fastapi.concurrency import run_in_threadpool
 from fastapi.staticfiles import StaticFiles
+from emails import valid_email
 from web_templates import Templates
 from fastapi.responses import HTMLResponse, RedirectResponse, Response, JSONResponse
 from fastapi.middleware.gzip import GZipMiddleware
@@ -30,6 +32,10 @@ from mobile_mail_routes import router as mobile_mail_router
 from mobile_appeal_routes import callback_router as fax_callback_router
 from mobile_appeal_routes import router as mobile_appeal_router
 from mobile_price_routes import router as mobile_price_router
+import cash_price_report
+from cash_price_routes import router as cash_price_router
+from paste_routes import router as paste_router
+from share_image import router as share_image_router
 from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
 from mobile_purchase_routes import router as mobile_purchase_router
 from mobile_account_routes import router as mobile_account_router
@@ -40,6 +46,7 @@ import feature_flags
 from household_routes import router as household_router
 from ops_routes import router as ops_router
 from partner_routes import router as partner_router
+from price_game import router as price_game_router
 from data_routes import router as data_router
 from denial_routes import router as denial_router
 from external_review_routes import router as external_review_router
@@ -128,6 +135,9 @@ async def _body_too_large(request: Request, exc: Exception):
     return JSONResponse({"status": "error", "detail": "That upload is too large. Send fewer or smaller pages."}, status_code=413)
 app.include_router(api_router)
 app.include_router(web_bill_router)
+app.include_router(paste_router)
+app.include_router(share_image_router)
+app.include_router(cash_price_router)
 app.include_router(mobile_router)
 app.include_router(mobile_bill_router)
 app.include_router(mobile_assistance_router)
@@ -145,6 +155,7 @@ app.include_router(household_router)
 app.include_router(ops_router)
 app.include_router(partner_router)
 app.include_router(data_router)
+app.include_router(price_game_router)
 app.include_router(denial_router)
 app.include_router(external_review_router)
 app.include_router(es_router)
@@ -210,13 +221,15 @@ async def security_headers(request: Request, call_next):
         request.url.path.startswith("/api/m/appeals/") and request.url.path.endswith("/files") and request.method == "POST")
     if uploads and declared.isdigit() and int(declared) > config.SCAN_MAX_REQUEST_MB * 1024 * 1024:
         return JSONResponse({"status": "error", "detail": "That upload is too large. Send fewer or smaller pages."}, status_code=413)
-    if request.url.path.startswith("/api/m/") and request.headers.get("content-type", "").startswith("application/json") \
+    if request.url.path.startswith(("/api/", "/mcp", "/account/", "/newsletter/")) and request.headers.get("content-type", "").startswith("application/json") \
             and declared.isdigit() and int(declared) > config.MOBILE_JSON_MAX_BYTES:
         return JSONResponse({"status": "error", "data": {"message": "Request too large"}}, status_code=413)
 
     response = await call_next(request)
     response.headers.setdefault("X-Content-Type-Options", "nosniff")
     path = request.url.path
+    if path.split("/")[1] in ("results", "confirm", "my-bills"):  # a shared computer must not show someone's bill again
+        response.headers.setdefault("Cache-Control", "no-store, private")
     if path == "/calculator/embed":  # framed by our own guides
         response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
         frames = "'self'"
@@ -671,10 +684,12 @@ def _finish_startup() -> None:
     except Exception:
         logging.exception("Removing the invented benchmark prices failed; it will retry on the next deploy")
     import threading
-    from hospital_bootstrap import ensure_current_mue_limits, ensure_current_ncci_edits, ensure_full_medicare_rates
+    from hospital_bootstrap import (ensure_2027_medicare_rates, ensure_current_mue_limits, ensure_current_ncci_edits,
+                                    ensure_full_medicare_rates)
     if config.ENV == "production":
         def _cms_rates():
             ensure_full_medicare_rates()
+            ensure_2027_medicare_rates()
             ensure_current_ncci_edits()
             ensure_current_mue_limits()
         threading.Thread(target=_cms_rates, daemon=True).start()
@@ -872,17 +887,23 @@ async def report_checkout(request: Request, background: BackgroundTasks, bill_id
     require_bill_access(request, bill_id)
     back = f"/results/{bill_id}"
     email = email.strip()
-    if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", email):
+    if not valid_email(email):
         return RedirectResponse(f"{back}?checkout_error=email#unlock", status_code=303)
     if not get_bill_results(bill_id) or report_module.is_unlocked(bill_id):
         return RedirectResponse(back, status_code=303)
     # A buyer who paid but came back before the webhook landed must not be charged twice.
     for pending_id in report_module.pending_session_ids(bill_id)[:3]:
         try:
-            if payment_module.get_session(pending_id).get("payment_status") == "paid":
+            pending = payment_module.get_session(pending_id)
+            if pending.get("payment_status") == "paid":
                 if report_module.mark_paid(pending_id):
                     background.add_task(report_links.email_buyer, bill_id)
                 return RedirectResponse(f"{back}?unlocked=1", status_code=303)
+            # Two open checkouts could both be paid. Go back to the one already open, or close it if the email changed.
+            if pending.get("status") == "open":
+                if pending.get("url") and pending.get("customer_email") == email:
+                    return RedirectResponse(pending["url"], status_code=303)
+                payment_module.expire_session(pending_id)
         except RuntimeError as exc:
             logging.getLogger(__name__).error("Could not check pending report payment %s: %s", pending_id, exc)
     try:
@@ -1252,6 +1273,7 @@ async def price_procedure_page(request: Request, cpt_code: str, zip: str = ""):
         "request": request, "p": procedure, "zip": zip, "near": price_list.near_zip(procedure["code"], zip) if zip else None,
         "radius": config.PRICE_LIST_RADIUS_MILES,
         "canonical_url": f"{config.APP_URL.rstrip('/')}/prices/{procedure['code']}/",
+        "og_image": f"{config.APP_URL.rstrip('/')}/og/price-{cpt_code.upper()}.png",
         "og_title": title + (" | BillKarma" if len(title) + len(" | BillKarma") <= config.SEO_TITLE_MAX_CHARS else ""),
         "meta_description": f"{procedure['name']}: ${procedure['us']['typical']:,.0f} is the typical US hospital list price. See cash prices, what insurers pay, and hospitals near you.",
         "meta_robots": "index, follow",
@@ -1442,6 +1464,7 @@ async def ai_assistants_page(request: Request):
 
 
 @app.post("/mcp")
+@app.post("/mcp/bill-check")
 async def mcp_endpoint(request: Request):
     """MCP over stateless Streamable HTTP for AI assistants. One JSON-RPC message per POST."""
     import json as _json
@@ -1453,13 +1476,14 @@ async def mcp_endpoint(request: Request):
         message = _json.loads(await request.body())
     except (ValueError, UnicodeDecodeError):
         return JSONResponse({"jsonrpc": "2.0", "id": None, "error": {"code": PARSE_ERROR, "message": "Invalid JSON"}}, status_code=400)
-    reply = handle_message(message)
+    reply = await run_in_threadpool(handle_message, message, request.url.path == "/mcp/bill-check")
     if reply is None:
         return Response(status_code=202)
     return JSONResponse(reply)
 
 
 @app.get("/mcp")
+@app.get("/mcp/bill-check")
 async def mcp_endpoint_get():
     """No server-to-client stream; this server only answers POSTs."""
     return Response(status_code=405, headers={"Allow": "POST"})
@@ -2248,6 +2272,7 @@ async def core_sitemap():
         (f"{base}/sources/", "0.6"),
         (f"{base}/map/", "0.7"),
         (f"{base}/guides/", "0.8"),
+        (f"{base}/paste-bill", "0.9"),
         (f"{base}/itemized-bill", "0.9"),
         (f"{base}/good-faith-estimate/check", "0.9"),
         (f"{base}/ai", "0.7"),
@@ -2259,10 +2284,13 @@ async def core_sitemap():
         (f"{base}/glossary/", "0.8"),
         (f"{base}/about/", "0.7"),
         (f"{base}/press/", "0.7"),
+        (f"{base}/research/2026-cash-price-report/", "0.9"),
         (f"{base}/partners/", "0.7"),
         (f"{base}/chargemaster/", "0.9"),
         (f"{base}/data/", "0.7"),
+        (f"{base}/price-game/", "0.7"),
     ]
+    core_urls += [(f"{base}{path}", "0.7") for path in cash_price_report.sitemap_paths()]
     if feature_flags.is_on("appeals"):
         core_urls.append((f"{base}/appeals/", "0.9"))
     if config.SLIM_LAUNCH:
@@ -2432,8 +2460,11 @@ async def newsletter_subscribe(request: Request):
     form = await request.form()
     email = str(form.get("email", "")).strip().lower()
     source = str(form.get("source", "unknown"))[:100]
-    if not email or "@" not in email or len(email) > 254:
+    if not valid_email(email):
         return JSONResponse({"status": "error", "message": "Invalid email"}, status_code=400)
+    from api import _check_tools_rate_limit, _request_client_key
+    if not _check_tools_rate_limit(_request_client_key(request)):
+        return JSONResponse({"status": "error", "message": "Too many requests"}, status_code=429)
     try:
         with db.get_db() as conn:
             conn.execute(
@@ -2518,6 +2549,14 @@ async def favicon():
     return RedirectResponse(url="/static/img/favicon.svg", status_code=301)
 
 
+@app.get("/.well-known/openai-apps-challenge")
+async def openai_domain_check():
+    """The token OpenAI gives the owner, to prove this site is theirs before listing the connector in ChatGPT."""
+    if not config.OPENAI_APPS_CHALLENGE:
+        raise HTTPException(status_code=404, detail="Not found")
+    return Response(config.OPENAI_APPS_CHALLENGE, media_type="text/plain")
+
+
 @app.get("/.well-known/apple-app-site-association")
 async def apple_app_site_association():
     """Universal links: lets the iOS app open /scan and /app/* links."""
@@ -2556,7 +2595,9 @@ async def robots_txt():
 
 
 @app.get("/ops/data-quality")
-async def ops_data_quality():
+async def ops_data_quality(request: Request):
+    from ops_routes import _require_ops
+    _require_ops(request)
     with db.get_db() as conn:
         hospitals_total = conn.execute("SELECT COUNT(*) AS n FROM hospitals").fetchone()["n"]
         metrics_with_avg = conn.execute(
@@ -3235,8 +3276,8 @@ async def about_page(request: Request):
     return templates.TemplateResponse("about.html", {
         "request": request,
         "canonical_url": canonical_url,
-        "og_title": "About BillKarma — Medical Billing Transparency for Patients",
-        "meta_description": "BillKarma helps patients understand and dispute hospital bills using CMS price transparency data, Medicare rates, and billing error detection tools. Free for everyone.",
+        "og_title": "About BillKarma: How the Bill Check Works, Costs and Sources",
+        "meta_description": "BillKarma helps patients understand and dispute hospital bills using CMS price transparency data, Medicare rates, and billing rules. Checking a bill is free; the full report is $19.99.",
     })
 
 

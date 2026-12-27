@@ -6,7 +6,7 @@ register("hawaii-medical-billing", {
     "title": "Hawaii Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Hawaii requires most employers to offer health insurance. Learn your surprise billing rights, garnishment limits, and how to dispute Hawaii medical bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -20,7 +20,7 @@ register("hawaii-medical-billing", {
         },
         {
             "q": "What is the Hawaii Prepaid Health Care Act?",
-            "a": "The Hawaii Prepaid Health Care Act (PHCA), enacted in 1974, requires most employers to provide health insurance to employees who work 20 or more hours per week. This makes Hawaii's employer health coverage mandate one of the oldest in the nation and is a primary reason Hawaii has among the highest insured rates in the US at over 97%. The law is administered by the Hawaii Department of Labor and Industrial Relations.",
+            "a": "The Hawaii Prepaid Health Care Act (PHCA), enacted in 1974, requires most employers to provide health insurance to employees who work 20 or more hours per week. This makes Hawaii's employer health coverage mandate one of the oldest in the nation and helps many workers get health coverage. The law is administered by the Hawaii Department of Labor and Industrial Relations.",
         },
         {
             "q": "Does Hawaii have Medicaid expansion?",
@@ -32,7 +32,7 @@ register("hawaii-medical-billing", {
         },
     ],
     "body": f"""
-<p class="lead">The state&rsquo;s 1974 Prepaid Health Care Act employer mandate and a 97%+ insured rate create a healthcare market fundamentally different from most states. Federal law protects Hawaii patients from most surprise bills, and state law limits how much of your pay a creditor can take. Here&rsquo;s what every Hawaii patient needs to know.</p>
+<p class="lead">The state&rsquo;s 1974 Prepaid Health Care Act employer mandate makes health coverage in Hawaii different from most states. Federal law protects Hawaii patients from most surprise bills, and state law limits how much of your pay a creditor can take. Here&rsquo;s what every Hawaii patient needs to know.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -57,7 +57,7 @@ register("hawaii-medical-billing", {
     <li><strong>Employer contribution</strong>: Employers must pay <a href="https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0393/HRS_0393-0013.htm" target="_blank" rel="noopener">at least half of the premium</a>. Your share cannot be more than 1.5% of your wages.</li>
     <li><strong>Coverage scope</strong>: Plans must include <a href="https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0393/HRS_0393-0007.htm" target="_blank" rel="noopener">hospital, surgical, medical and diagnostic benefits</a>.</li>
     <li><strong>Broad applicability</strong>: The law covers most private employers. It does <a href="https://data.capitol.hawaii.gov/hrscurrent/Vol07_Ch0346-0398/HRS0393/HRS_0393-0003.htm" target="_blank" rel="noopener">not cover federal, state or local government jobs</a>.</li>
-    <li><strong>Result</strong>: Hawaii consistently maintains an insured rate above 97% &mdash; the highest in the nation &mdash; and this broad coverage keeps negotiated rates and actual charges lower relative to other states.</li>
+    <li><strong>What it means for you</strong>: If you work 20 or more hours a week, check whether your employer must cover you.</li>
 </ul>
 
 <div class="key-takeaway">
@@ -190,7 +190,7 @@ register("hawaii-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>What is the Hawaii Prepaid Health Care Act?</h3>
-        <p>The Hawaii PHCA (1974) requires most employers to provide health insurance to employees working 20+ hours per week, with employers paying at least 50% of premiums. This law is the primary reason Hawaii has an insured rate of over 97% &mdash; the highest in the nation.</p>
+        <p>The Hawaii PHCA (1974) requires most employers to provide health insurance to employees working 20+ hours per week, with employers paying at least 50% of premiums. Some jobs, including government jobs, are not covered by this law.</p>
     </div>
     <div class="faq-item">
         <h3>Does Hawaii have Medicaid expansion?</h3>

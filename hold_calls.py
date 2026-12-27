@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 
 import billing_directory
 import config
+import fax_client
 import mobile_purchases
 import report
 import twilio_client
@@ -51,10 +52,8 @@ class HoldCallError(Exception):
 
 
 def to_e164(number: str) -> str:
-    digits = re.sub(r"\D", "", number or "")
-    if len(digits) == 11 and digits.startswith("1"):
-        digits = digits[1:]
-    return f"+1{digits}" if len(digits) == 10 else ""
+    """A normal US or Canadian number, or "". Premium and overseas numbers are refused: someone could own one and profit from our calls."""
+    return fax_client.to_e164(number) or ""
 
 
 def phone_hash(number: str) -> str:
@@ -124,7 +123,7 @@ def phone_is_verified(device_id: str, number: str) -> bool:
 def todays_estimated_spend_cents() -> int:
     with get_db() as db:
         return db.execute("SELECT COALESCE(SUM(MAX(cost_cents, ?)), 0) FROM hold_calls WHERE date(COALESCE(started_at, created_at)) = date('now') "
-                          "AND status != 'failed'", (config.HOLD_CALL_COST_ESTIMATE_CENTS,)).fetchone()[0]
+                          "AND NOT (status = 'failed' AND started_at IS NULL)", (config.HOLD_CALL_COST_ESTIMATE_CENTS,)).fetchone()[0]
 
 
 def address_call_refusal(device_id: str, bill_id: int) -> tuple[int, str] | None:

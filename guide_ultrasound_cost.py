@@ -6,7 +6,7 @@ register("ultrasound-cost", {
     "title": "How Much Does an Ultrasound Cost in 2026?",
     "meta_description": "Ultrasound costs range from $200 to $3,000+ depending on type and location. See what you should pay with and without insurance, common CPT codes, and how to spot billing errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -171,7 +171,7 @@ register("ultrasound-cost", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does an ultrasound cost without insurance?</h3>
-        <p>Without insurance, common ultrasounds cost $200&ndash;$1,000 at a hospital radiology department and $100&ndash;$500 at a freestanding imaging center. Echocardiograms run $1,000&ndash;$3,000. Always ask for the self-pay rate before your appointment&mdash;many facilities offer 20&ndash;40% discounts for cash-pay patients.</p>
+        <p>Without insurance, common ultrasounds cost $200&ndash;$1,000 at a hospital radiology department and $100&ndash;$500 at a freestanding imaging center. Echocardiograms run $1,000&ndash;$3,000. Always ask for the self-pay rate before your appointment&mdash;some facilities offer discounts for cash-pay patients.</p>
     </div>
 
     <div class="faq-item">

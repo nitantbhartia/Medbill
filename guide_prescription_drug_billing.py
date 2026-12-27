@@ -6,7 +6,7 @@ register("prescription-drug-billing-errors", {
     "title": "Prescription Drug Billing Errors: How Pharmacies Overcharge",
     "meta_description": "Pharmacy billing errors cost Americans billions annually. A generic drug that costs $4 can be billed at $80. Learn the most common prescription billing.",
     "published": "2026-02-23",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -314,8 +314,7 @@ register("prescription-drug-billing-errors", {
 </p>
 <p>
   For commercially insured patients, the landscape changed voluntarily in 2023 when Eli Lilly, Novo Nordisk,
-  and Sanofi &mdash; the three largest insulin manufacturers &mdash; reduced list prices for their most common
-  insulins by 70&ndash;78% and capped out-of-pocket costs at $35/month. This was a voluntary action, and
+  and Sanofi &mdash; the three largest insulin manufacturers &mdash; announced large list price cuts for several common insulins, and some offer programs that limit what you pay each month. Check the maker&rsquo;s website. This was a voluntary action, and
   coverage varies by plan.
 </p>
 <p>

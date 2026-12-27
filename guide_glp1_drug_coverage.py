@@ -6,7 +6,7 @@ register("glp1-drug-coverage", {
     "title": "GLP-1 Drug Coverage: Why Insurance Denies Ozempic",
     "meta_description": "Learn why insurers cover Ozempic for diabetes but deny the same drug for obesity.",
     "published": "2026-02-23",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -60,8 +60,10 @@ register("glp1-drug-coverage", {
 <p>GLP-1 agonists (glucagon-like peptide-1 receptor agonists) are a class of drugs that mimic a hormone
 your gut naturally releases after eating. That hormone signals the pancreas to release insulin, slows
 stomach emptying, and reduces appetite. For patients with type 2 diabetes, that translates to better blood
-sugar control. For patients with obesity, it translates to significant weight loss &mdash; clinical trials
-showed Wegovy produced an average 15% body weight reduction over 68 weeks.</p>
+sugar control. For patients with obesity, it translates to significant weight loss &mdash; in one 68-week
+trial of adults without diabetes, alongside diet and activity changes, people on Wegovy lost an average of
+14.9% of body weight and people on placebo lost 2.4%
+(<a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/215256s007lbl.pdf" target="_blank" rel="noopener">FDA label</a>).</p>
 
 <p>Novo Nordisk (maker of Ozempic and Wegovy) and Eli Lilly (maker of Mounjaro and Zepbound) hold patents
 on these drugs. No generics exist. With no competition and enormous demand, list prices are set at whatever

@@ -23,7 +23,11 @@
         </form>
         {% if zip and near is none %}<p role="alert" style="margin: 14px 0 0">We don't know that ZIP code. Check the five digits.</p>
         {% elif zip and not near %}<p role="status" style="margin: 14px 0 0">No hospital within {{ radius }} miles has a clear price for this yet. The lowest prices in the country are below.</p>
-        {% elif near %}{% set rows = near %}{% set show_miles = true %}{% include "_price_hospitals.html" %}{% endif %}
+        {% elif near %}{% set rows = near %}{% set show_miles = true %}{% include "_price_hospitals.html" %}
+        <div class="bk-box" style="max-width: 640px; margin-top: 20px">
+            <h3 style="margin: 0; font-size: 17px">What to say when you call</h3>
+            <p style="margin: 8px 0 0; line-height: 1.6">&ldquo;Hi, I need code {{ p.code }}, {{ p.name[0] | lower if p.name[1:2].islower() else p.name[0] }}{{ p.name[1:] }}. What is your cash price, and what is my insurance plan&rsquo;s rate? Does that include the doctor&rsquo;s fee? Please send me a written estimate.&rdquo;</p>
+        </div>{% endif %}
     </section>
     <section aria-labelledby="by-state">
         <h2 id="by-state" class="bk-h2">Typical price by state</h2>

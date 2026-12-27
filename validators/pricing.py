@@ -1,62 +1,44 @@
-from datetime import datetime
-
-from db import get_db
 import config
+import scan_dates
+from db import get_db
 from validators.geo import get_medicare_locality as _geo_medicare_locality, extract_zip
 
 
-def get_medicare_rate(cpt_code: str, locality: str = "0000000", date_of_service: str | None = None) -> float | None:
-    """
-    Look up the Medicare facility rate for a CPT code and locality.
-    If date_of_service is provided, match rates by that year first.
-    """
-    target_year = None
-    if date_of_service:
-        try:
-            target_year = datetime.strptime(date_of_service, "%Y-%m-%d").year
-        except ValueError:
-            pass
+def _years(date_of_service: str | None) -> tuple[int, int]:
+    """(the year wanted, the newest year allowed) for a charge. No readable date means config.MEDICARE_PFS_YEAR, so
+    loading next year's rates early never changes an undated charge, a page or a lookup. A dated charge is never
+    compared with a later year's rates, except that one from before our first year gets that first year."""
+    found = scan_dates.parse(date_of_service)
+    wanted = found.year if found else config.MEDICARE_PFS_YEAR
+    return wanted, max(wanted, config.MEDICARE_PFS_YEAR)
 
+
+def medicare_year(date_of_service: str | None = None) -> int | None:
+    """The year of the loaded fee schedule that a charge on this date is compared with."""
+    wanted, newest = _years(date_of_service)
     with get_db() as db:
-        # Try exact locality + year match
-        if target_year:
-            row = db.execute(
-                "SELECT facility_rate FROM medicare_rates "
-                "WHERE cpt_code = ? AND locality = ? AND effective_year = ?",
-                (cpt_code, locality, target_year),
-            ).fetchone()
-            if row and row["facility_rate"]:
-                return row["facility_rate"]
+        row = db.execute("SELECT effective_year FROM medicare_rates WHERE effective_year <= ? "
+                         "ORDER BY ABS(effective_year - ?) LIMIT 1", (newest, wanted)).fetchone()
+    return row["effective_year"] if row else None
 
-        # Try exact locality, most recent year
+
+def _doctor_rate(column: str, cpt_code: str, locality: str, date_of_service: str | None) -> tuple[float, int] | None:
+    """(rate, its year): the closest year to the service, then this locality before the national rate."""
+    wanted, newest = _years(date_of_service)
+    with get_db() as db:
         row = db.execute(
-            "SELECT facility_rate FROM medicare_rates "
-            "WHERE cpt_code = ? AND locality = ? "
-            "ORDER BY effective_year DESC LIMIT 1",
-            (cpt_code, locality),
+            f"SELECT {column} AS rate, effective_year FROM medicare_rates "
+            f"WHERE cpt_code = ? AND effective_year <= ? AND {column} IS NOT NULL "
+            "ORDER BY ABS(effective_year - ?), locality = ? DESC, locality LIMIT 1",
+            (cpt_code, newest, wanted, locality),
         ).fetchone()
-        if row and row["facility_rate"]:
-            return row["facility_rate"]
+    return (row["rate"], row["effective_year"]) if row else None
 
-        # Fall back to any locality, match year if available
-        if target_year:
-            row = db.execute(
-                "SELECT facility_rate FROM medicare_rates "
-                "WHERE cpt_code = ? AND effective_year = ? AND facility_rate IS NOT NULL "
-                "LIMIT 1",
-                (cpt_code, target_year),
-            ).fetchone()
-            if row and row["facility_rate"]:
-                return row["facility_rate"]
 
-        # Final fallback: any locality, most recent year
-        row = db.execute(
-            "SELECT facility_rate FROM medicare_rates "
-            "WHERE cpt_code = ? AND facility_rate IS NOT NULL "
-            "ORDER BY effective_year DESC LIMIT 1",
-            (cpt_code,),
-        ).fetchone()
-        return row["facility_rate"] if row else None
+def get_medicare_rate(cpt_code: str, locality: str = "0000000", date_of_service: str | None = None) -> float | None:
+    """The Medicare facility rate for a code, from the fee schedule of the year of service."""
+    found = _doctor_rate("facility_rate", cpt_code, locality, date_of_service)
+    return found[0] if found else None
 
 
 def get_medicare_locality(zip_code: str, provider_address: str | None = None) -> str:
@@ -87,52 +69,38 @@ def validate_geo_match(user_zip: str, provider_address: str | None) -> str | Non
 
 
 def get_opps_rate(cpt_code: str, date_of_service: str | None = None) -> float | None:
-    """Look up the Medicare OPPS (hospital outpatient) rate for a CPT code."""
-    target_year = None
-    if date_of_service:
-        try:
-            target_year = datetime.strptime(date_of_service, "%Y-%m-%d").year
-        except ValueError:
-            pass
-
+    """The Medicare OPPS (hospital outpatient) rate for a code, from the list of the year of service. A code missing from
+    that year's list has no separate hospital payment, so an older year's rate is not used in its place."""
+    wanted, newest = _years(date_of_service)
     with get_db() as db:
-        if target_year:
-            row = db.execute(
-                "SELECT national_payment_rate FROM hospital_opps_rates "
-                "WHERE cpt_code = ? AND effective_year = ?",
-                (cpt_code, target_year),
-            ).fetchone()
-            if row and row["national_payment_rate"]:
-                return row["national_payment_rate"]
-
         row = db.execute(
-            "SELECT national_payment_rate FROM hospital_opps_rates "
-            "WHERE cpt_code = ? AND national_payment_rate IS NOT NULL "
-            "ORDER BY effective_year DESC LIMIT 1",
-            (cpt_code,),
+            "SELECT national_payment_rate FROM hospital_opps_rates WHERE cpt_code = ? AND effective_year = "
+            "(SELECT effective_year FROM hospital_opps_rates WHERE effective_year <= ? ORDER BY ABS(effective_year - ?) LIMIT 1)",
+            (cpt_code, newest, wanted),
         ).fetchone()
-        return row["national_payment_rate"] if row else None
+    return row["national_payment_rate"] if row else None
 
 
 def medicare_total(cpt_code: str, locality: str = "0000000", date_of_service: str | None = None) -> dict | None:
-    """The most Medicare pays for one unit: {"doctor", "hospital", "total"}. A hospital line is mostly the facility charge,
-    so when Medicare has a hospital outpatient (OPPS) rate for the code it is added to the physician fee; the physician
-    fee alone would overstate a markup several-fold. With no hospital rate, the doctor's office fee may be the higher one."""
-    doctor = get_medicare_rate(cpt_code, locality, date_of_service)
-    if not doctor:
+    """The most Medicare pays for one unit: {"doctor", "hospital", "total", "year"}. A hospital line is mostly the facility
+    charge, so when Medicare has a hospital outpatient (OPPS) rate for the code it is added to the physician fee; the
+    physician fee alone would overstate a markup several-fold. With no hospital rate, the doctor's office fee may be the
+    higher one. Both parts come from the same year."""
+    found = _doctor_rate("facility_rate", cpt_code, locality, date_of_service)
+    if not found or not found[0]:
         return None
-    hospital = get_opps_rate(cpt_code, date_of_service) or 0
+    doctor, year = found
+    same_year = f"{year}-01-01"
+    hospital = get_opps_rate(cpt_code, same_year) or 0
     if not hospital:
-        doctor = max(doctor, get_office_rate(cpt_code, locality) or 0)
-    return {"doctor": doctor, "hospital": hospital, "total": doctor + hospital}
+        doctor = max(doctor, get_office_rate(cpt_code, locality, same_year) or 0)
+    return {"doctor": doctor, "hospital": hospital, "total": doctor + hospital, "year": year}
 
 
-def get_office_rate(cpt_code: str, locality: str) -> float | None:
+def get_office_rate(cpt_code: str, locality: str, date_of_service: str | None = None) -> float | None:
     """Medicare's fee when the same service is given in a doctor's office, which pays for the room and staff too."""
-    with get_db() as db:
-        row = db.execute("SELECT non_facility_rate AS rate FROM medicare_rates WHERE cpt_code = ? AND non_facility_rate > 0 "
-                         "ORDER BY locality = ? DESC, effective_year DESC LIMIT 1", (cpt_code, locality)).fetchone()
-    return row["rate"] if row else None
+    found = _doctor_rate("non_facility_rate", cpt_code, locality, date_of_service)
+    return found[0] or None if found else None
 
 
 def units_of(item: dict) -> int:
@@ -212,6 +180,7 @@ def check_pricing(
         "medicare_rate": round(benchmark, 2),
         "physician_rate": medicare_rate,
         "units": units,
+        "rate_year": rates.get("year"),
         "markup_multiple": round(markup, 1),
         "potential_savings": max(0, round(savings, 2)),
         "message": message,

@@ -6,7 +6,7 @@ register("medicare-part-b-coverage-explained", {
     "title": "Medicare Part B Coverage Explained: What's Covered, What's Not, and the 20% Problem",
     "meta_description": "Medicare Part B covers doctor visits, outpatient care, and preventive services, but leaves you with 20% coinsurance forever. Learn costs, exclusions, and IRMAA surcharges for 2026.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -52,7 +52,7 @@ register("medicare-part-b-coverage-explained", {
 
 <p>Medicare Part B is the outpatient component of Original Medicare. While Part A covers hospital stays and inpatient services, Part B covers the medical side: physician services, outpatient procedures, diagnostic tests, preventive care, mental health services, and durable medical equipment (DME).</p>
 
-<p>Unlike Part A, Part B is not free. You pay a monthly premium that is deducted automatically from your Social Security benefit. Enrollment in Part B is optional, but most beneficiaries who skip it and enroll later pay a permanent late enrollment penalty of 10% per year they went without coverage.</p>
+<p>Unlike Part A, Part B is not free. You pay a monthly premium that is deducted automatically from your Social Security benefit. Enrollment in Part B is optional, but if you sign up late you may pay a penalty: <a href="https://www.medicare.gov/basics/costs/medicare-costs/avoid-penalties" target="_blank" rel="noopener">an extra 10% for each year you could have signed up but didn&rsquo;t</a>. It usually lasts as long as you have Part B. It generally doesn&rsquo;t apply if you qualify for a Special Enrollment Period.</p>
 
 <h2 id="what-is-covered">What Part B Covers</h2>
 

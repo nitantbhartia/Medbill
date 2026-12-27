@@ -6,7 +6,7 @@ register("ambulance-bill", {
     "title": "Ambulance Bill: Why It\u2019s So High & How to Fight It (2026)",
     "meta_description": "Ground ambulance bills average $1,200\u2013$2,500 and air ambulance $12,000\u2013$50,000+. Learn the HCPCS codes on your bill, what the No Surprises Act covers, and how to negotiate your balance.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -157,7 +157,7 @@ register("ambulance-bill", {
     <li><strong>Check your EOB for insurance payment.</strong> If your insurer already paid a significant portion, your negotiating position is different from someone without insurance. Ask the ambulance service what they would accept as payment in full.</li>
     <li><strong>Challenge medical necessity if applicable.</strong> If you or a family member called 911 for a condition that turned out to be minor, your insurer may have denied the claim as not medically necessary. You can appeal this denial with a letter from your treating physician documenting your symptoms at the time of the call.</li>
     <li><strong>Ask about hardship or charity programs.</strong> Many ambulance services have hardship programs that are not widely advertised. Ask directly: &ldquo;Do you have a financial hardship or charity care program?&rdquo;</li>
-    <li><strong>Negotiate a payment plan or lump-sum settlement.</strong> Offer 20&ndash;40% of the balance as a lump-sum settlement. Many providers will accept it rather than refer the account to collections.</li>
+    <li><strong>Negotiate a payment plan or lump-sum settlement.</strong> Ask whether the provider will take a smaller one-time payment to settle the balance. Some do. Get the offer in writing before you pay.</li>
 </ol>
 
 <div class="key-takeaway">

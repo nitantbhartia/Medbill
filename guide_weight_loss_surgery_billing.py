@@ -6,13 +6,13 @@ register("weight-loss-surgery-billing", {
     "title": "Bariatric Surgery Costs: Insurance Requirements",
     "meta_description": "Bariatric surgery costs $15,000-$35,000. Learn insurance BMI requirements, the 6-month diet rule, how to appeal denials, and Centers of Excellence discounts.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
         {
             "q": "How much does bariatric surgery cost without insurance?",
-            "a": "Without insurance, gastric bypass costs $20,000-$35,000, gastric sleeve costs $15,000-$25,000, and lap-band costs $10,000-$18,000. These figures include the surgeon fee, anesthesia, hospital facility fee, and standard follow-up. Cash-pay programs at Centers of Excellence often offer bundled pricing 20-40% below standard hospital rates.",
+            "a": "Without insurance, gastric bypass costs $20,000-$35,000, gastric sleeve costs $15,000-$25,000, and lap-band costs $10,000-$18,000. These figures include the surgeon fee, anesthesia, hospital facility fee, and standard follow-up. Cash-pay programs at Centers of Excellence often offer bundled pricing that may be below standard hospital rates.",
         },
         {
             "q": "What BMI do I need for insurance to cover bariatric surgery?",
@@ -32,7 +32,7 @@ register("weight-loss-surgery-billing", {
         },
         {
             "q": "What is a Center of Excellence and does it save money?",
-            "a": "A Center of Excellence (COE) is a hospital or surgical practice that meets specific volume and outcomes standards for bariatric surgery, as certified by the Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program (MBSAQIP). Many insurers require surgery at a COE for coverage. COE facilities often have lower complication rates and offer bundled pricing that includes surgeon, anesthesia, facility, and 90-day follow-up in one price, which can be 20-40% less than unbundled hospital pricing.",
+            "a": "A Center of Excellence (COE) is a hospital or surgical practice that meets specific volume and outcomes standards for bariatric surgery, as certified by the Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program (MBSAQIP). Many insurers require surgery at a COE for coverage. COE facilities often have lower complication rates and offer bundled pricing that includes surgeon, anesthesia, facility, and 90-day follow-up in one price, which may be less than unbundled hospital pricing.",
         },
     ],
     "body": f"""
@@ -129,7 +129,7 @@ register("weight-loss-surgery-billing", {
     <li><strong>Sleep study results</strong> if sleep apnea is listed as a comorbidity (see our <a href="/guides/sleep-study-billing/">sleep study billing guide</a> for what to expect)</li>
 </ol>
 
-<p>Turnaround time for prior authorization is typically 15&ndash;30 business days. Denials are common&mdash;roughly 25&ndash;30% of initial bariatric surgery authorizations are denied, most frequently for incomplete supervised diet documentation or BMI that dropped below the threshold during the diet period.</p>
+<p>Turnaround time for prior authorization is typically 15&ndash;30 business days. Denials happen, for reasons such as incomplete supervised diet documentation or BMI that dropped below the threshold during the diet period.</p>
 
 <p>Check your hospital&rsquo;s track record with bariatric billing in our <a href="/hospitals/">hospital directory</a>&mdash;some facilities have coordinators who handle these authorizations often and know the paperwork.</p>
 
@@ -222,7 +222,7 @@ register("weight-loss-surgery-billing", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does bariatric surgery cost without insurance?</h3>
-        <p>Gastric bypass costs $20,000&ndash;$35,000, sleeve gastrectomy costs $15,000&ndash;$25,000, and lap-band costs $10,000&ndash;$18,000 without insurance. Centers of Excellence often offer bundled cash-pay pricing 20&ndash;40% below standard hospital rates. Use our <a href="/calculator">cost calculator</a> to look up Medicare rates for bariatric CPT codes and establish a baseline for negotiation.</p>
+        <p>Gastric bypass costs $20,000&ndash;$35,000, sleeve gastrectomy costs $15,000&ndash;$25,000, and lap-band costs $10,000&ndash;$18,000 without insurance. Centers of Excellence often offer bundled cash-pay pricing that may be below standard hospital rates. Use our <a href="/calculator">cost calculator</a> to look up Medicare rates for bariatric CPT codes and establish a baseline for negotiation.</p>
     </div>
 
     <div class="faq-item">
@@ -247,7 +247,7 @@ register("weight-loss-surgery-billing", {
 
     <div class="faq-item">
         <h3>What is a Center of Excellence and does it save money?</h3>
-        <p>A Center of Excellence (COE) is a bariatric program accredited by MBSAQIP that meets strict volume, safety, and outcomes standards. COE facilities often offer bundled pricing that includes surgeon, anesthesia, facility, and 90-day follow-up in one price&mdash;typically 20&ndash;40% less than unbundled hospital charges. Many insurers require surgery at a COE for coverage.</p>
+        <p>A Center of Excellence (COE) is a bariatric program accredited by MBSAQIP that meets strict volume, safety, and outcomes standards. COE facilities often offer bundled pricing that includes surgeon, anesthesia, facility, and 90-day follow-up in one price&mdash;which may cost less than unbundled hospital charges. Many insurers require surgery at a COE for coverage.</p>
     </div>
 </div>
 

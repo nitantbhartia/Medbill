@@ -69,7 +69,7 @@ def _messages(change: dict) -> list[tuple[str, str, list[str]]]:
     if change["withdrawn"]:
         names, one = change["withdrawn"], len(change["withdrawn"]) == 1
         listed = names[0] if one else f"{', '.join(names[:-1])} and {names[-1]}"
-        text = f"We made a mistake on your {provider} report. {listed} {'is' if one else 'are'} probably right after all. You can ask Apple for a refund."
+        text = f"We made a mistake on your {provider} report. {listed} {'is' if one else 'are'} probably right after all. If you'd like a refund, write to support@billkarma.app, or ask Apple if you paid in the app."
         if change["letter_sent"]:
             text += " You already sent your letter, so call the billing office and withdraw " + ("that item." if one else "those items.")
         notices.append(("withdrawn", text, change["withdrawn"]))

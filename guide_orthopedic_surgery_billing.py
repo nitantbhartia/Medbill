@@ -6,7 +6,7 @@ register("orthopedic-surgery-billing-costs", {
     "title": "Orthopedic Surgery Billing: What Knee",
     "meta_description": "Knee replacements average $35,000. Learn how to pay less.",
     "published": "2026-02-23",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -24,11 +24,11 @@ register("orthopedic-surgery-billing-costs", {
         },
         {
             "q": "What is a bundled payment for orthopedic surgery?",
-            "a": "A bundled payment is a single fixed price that covers all costs for an episode of care &mdash; including surgery, anesthesia, facility, and sometimes post-acute rehabilitation. Some insurers and employers negotiate bundled rates with specific hospitals or surgery centers. The price is typically 20&ndash;40% below the sum of individual fee-for-service charges. Ask your insurer whether your plan offers a bundled payment option before scheduling."
+            "a": "A bundled payment is a single fixed price that covers all costs for an episode of care &mdash; including surgery, anesthesia, facility, and sometimes post-acute rehabilitation. Some insurers and employers negotiate bundled rates with specific hospitals or surgery centers. The price may be lower than the sum of individual fee-for-service charges. Ask your insurer whether your plan offers a bundled payment option before scheduling."
         },
         {
             "q": "Should I have joint replacement at a hospital or surgery center?",
-            "a": "For eligible patients (generally healthy, no significant comorbidities), an ambulatory surgery center (ASC) can perform knee and hip replacements at 40&ndash;60% lower cost than a hospital outpatient department. Medicare reimburses ASCs at a lower rate, and facilities pass some of that savings to patients. However, complex cases requiring overnight monitoring should be done at a hospital. Ask your surgeon whether you are a candidate for outpatient joint replacement."
+            "a": "For eligible patients (generally healthy, no significant comorbidities), an ambulatory surgery center (ASC) can often perform knee and hip replacements at a lower cost than a hospital outpatient department. Medicare reimburses ASCs at a lower rate, and facilities pass some of that savings to patients. However, complex cases requiring overnight monitoring should be done at a hospital. Ask your surgeon whether you are a candidate for outpatient joint replacement."
         },
     ],
     "body": f"""
@@ -190,8 +190,7 @@ register("orthopedic-surgery-billing-costs", {
 </p>
 <p>
   <strong>Step 4:</strong> Ask whether an ambulatory surgery center is an option. For straightforward primary knee
-  and hip replacements in healthy patients, ASCs typically cost 40&ndash;60% less than hospital outpatient departments
-  with equivalent surgical outcomes.
+  and hip replacements in healthy patients, ASCs often cost less than hospital outpatient departments.
 </p>
 
 <table>
@@ -282,7 +281,7 @@ register("orthopedic-surgery-billing-costs", {
 
 <div class="key-takeaway">
   <strong>Key Takeaway 3:</strong> For eligible patients, outpatient joint replacement at an ambulatory surgery
-  center costs 40&ndash;60% less than at a hospital outpatient department with comparable surgical outcomes.
+  center often costs less than at a hospital outpatient department.
   Ask your surgeon whether you are a candidate before assuming you must have surgery in a hospital.
   <a href="/calculator">Calculate your estimated out-of-pocket cost for orthopedic surgery.</a>
 </div>
@@ -297,7 +296,7 @@ register("orthopedic-surgery-billing-costs", {
 </p>
 <p>
   Several large insurers (Aetna, Cigna, UnitedHealthcare) and major employers offer bundled payment options for
-  joint replacement. The fixed price is typically 20&ndash;40% below the expected sum of individual charges,
+  joint replacement. The fixed price may be lower than the expected sum of individual charges,
   and patients often pay a flat copay rather than coinsurance on a large unpredictable total.
 </p>
 <p>
@@ -334,11 +333,11 @@ register("orthopedic-surgery-billing-costs", {
   </div>
   <div class="faq-item">
     <h3>What is a bundled payment for orthopedic surgery?</h3>
-    <p>A bundled payment is a single fixed price that covers all costs for an episode of care &mdash; including surgery, anesthesia, facility, and sometimes post-acute rehabilitation. Some insurers and employers negotiate bundled rates with specific hospitals or surgery centers. The price is typically 20&ndash;40% below the sum of individual fee-for-service charges. Ask your insurer whether your plan offers a bundled payment option before scheduling.</p>
+    <p>A bundled payment is a single fixed price that covers all costs for an episode of care &mdash; including surgery, anesthesia, facility, and sometimes post-acute rehabilitation. Some insurers and employers negotiate bundled rates with specific hospitals or surgery centers. The price may be lower than the sum of individual fee-for-service charges. Ask your insurer whether your plan offers a bundled payment option before scheduling.</p>
   </div>
   <div class="faq-item">
     <h3>Should I have joint replacement at a hospital or surgery center?</h3>
-    <p>For eligible patients (generally healthy, no significant comorbidities), an ambulatory surgery center (ASC) can perform knee and hip replacements at 40&ndash;60% lower cost than a hospital outpatient department. Medicare reimburses ASCs at a lower rate, and facilities pass some of that savings to patients. However, complex cases requiring overnight monitoring should be done at a hospital. Ask your surgeon whether you are a candidate for outpatient joint replacement.</p>
+    <p>For eligible patients (generally healthy, no significant comorbidities), an ambulatory surgery center (ASC) can often perform knee and hip replacements at a lower cost than a hospital outpatient department. Medicare reimburses ASCs at a lower rate, and facilities pass some of that savings to patients. However, complex cases requiring overnight monitoring should be done at a hospital. Ask your surgeon whether you are a candidate for outpatient joint replacement.</p>
   </div>
 </div>
 

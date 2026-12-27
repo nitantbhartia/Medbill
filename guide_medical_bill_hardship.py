@@ -6,7 +6,7 @@ register("medical-bill-financial-hardship", {
     "title": "Financial Hardship and Medical Bills",
     "meta_description": "Struggling with medical bills? 9 programs can help — from charity care to Medicaid to state aid. Learn who qualifies and how to apply for free assistance.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -59,11 +59,11 @@ register("medical-bill-financial-hardship", {
         <tr><td>Hospital charity care (501(r))</td><td>Low or moderate income; each hospital sets its limit</td><td>Up to 100% of bill</td><td>Application through hospital billing</td></tr>
         <tr><td>Medicaid (retroactive)</td><td>Income under 138% FPL in expansion states</td><td>Covers most or all charges</td><td>State Medicaid office or healthcare.gov</td></tr>
         <tr><td>State hospital discount programs</td><td>Varies by state — some cover up to 600% FPL</td><td>25-100% of bill</td><td>Through hospital or state program</td></tr>
-        <tr><td>Hospital hardship programs</td><td>Bill exceeds 20-30% of annual income</td><td>50-100% of bill</td><td>Request through patient financial services</td></tr>
+        <tr><td>Hospital hardship programs</td><td>Bill exceeds 20-30% of annual income</td><td>Varies; ask</td><td>Request through patient financial services</td></tr>
         <tr><td>Pharmaceutical patient assistance</td><td>Income-based; varies by manufacturer</td><td>Free or reduced-cost medications</td><td>Through drug manufacturer or NeedyMeds.org</td></tr>
         <tr><td>Nonprofit organizations</td><td>Varies — disease-specific or income-based</td><td>Grants covering copays, deductibles, premiums</td><td>PAN Foundation, HealthWell, Patient Advocate</td></tr>
-        <tr><td>Community health centers</td><td>Open to everyone — sliding scale fees</td><td>60-90% discount on future care</td><td>Find centers at findahealthcenter.hrsa.gov</td></tr>
-        <tr><td>Medical bill negotiation</td><td>Anyone — no income test</td><td>30-60% reduction</td><td>Call billing; use Medicare rates as benchmark</td></tr>
+        <tr><td>Community health centers</td><td>Open to everyone — sliding scale fees</td><td>Reduced fees on future care; ask</td><td>Find centers at findahealthcenter.hrsa.gov</td></tr>
+        <tr><td>Medical bill negotiation</td><td>Anyone — no income test</td><td>Varies; ask</td><td>Call billing; use Medicare rates as benchmark</td></tr>
         <tr><td>Crowdfunding</td><td>Anyone — last resort</td><td>Varies</td><td>GoFundMe, GiveSendGo</td></tr>
     </tbody>
 </table>
@@ -206,7 +206,7 @@ register("medical-bill-financial-hardship", {
 
 <h3>Community health centers (FQHCs)</h3>
 
-<p>Federally Qualified Health Centers (FQHCs) serve anyone regardless of ability to pay, using a sliding-scale fee structure. There are over 1,400 FQHCs nationwide with 14,000+ locations. They offer primary care, dental, mental health, and pharmacy services at 60-90% below private rates. Find one at <a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">findahealthcenter.hrsa.gov</a>.</p>
+<p>Federally Qualified Health Centers (FQHCs) serve anyone regardless of ability to pay, using a sliding-scale fee structure. There are over 1,400 FQHCs nationwide with 14,000+ locations. They offer primary care, dental, mental health, and pharmacy services, with fees based on what you can pay. Find one at <a href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">findahealthcenter.hrsa.gov</a>.</p>
 
 <h2 id="how-to-apply">7. How to apply — step by step</h2>
 

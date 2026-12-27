@@ -6,7 +6,7 @@ register("hospital-payment-plans", {
     "title": "Hospital Payment Plans: 0% Interest Options (2026)",
     "meta_description": "Many hospitals offer interest-free payment plans if you ask, but not all do. How to get one, what to negotiate, and traps to avoid.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -63,7 +63,7 @@ register("hospital-payment-plans", {
     </tbody>
 </table>
 
-<p>The math is simple. A hospital payment plan at 0% interest saves you <strong>$1,380 compared to a credit card</strong> on a $5,000 balance over 2 years. There is almost no scenario where paying medical debt with a credit card makes sense.</p>
+<p>The math is simple. A hospital payment plan at 0% interest saves you about <strong>$1,380 compared to a credit card</strong> on a $5,000 balance paid over 2 years, if the card charges 24.6% APR. There is almost no scenario where paying medical debt with a credit card makes sense.</p>
 
 <div class="key-takeaway">
     <strong>Before setting up a payment plan, check your bill for errors.</strong> <a href="/scan">Upload your bill to BillKarma</a> &mdash; why pay installments on charges that shouldn't be there? Fix the bill first, then set up the plan on the correct amount.
@@ -222,7 +222,7 @@ register("hospital-payment-plans", {
 
     <div class="faq-item">
         <h3>Should I pay medical bills with a credit card or hospital payment plan?</h3>
-        <p>Hospital payment plan. A $5,000 bill on a credit card at 25% APR costs $1,380 in interest over 2 years. The same bill on a hospital payment plan costs $0 in interest. The only exception is a 0% intro APR credit card where you can pay the full balance before the promotional period ends. Check our <a href="/calculator">calculator</a> to verify the bill amount is correct first.</p>
+        <p>Hospital payment plan. A $5,000 bill on a credit card at 24.6% APR costs about $1,380 in interest over 2 years. The same bill on a hospital payment plan costs $0 in interest. The only exception is a 0% intro APR credit card where you can pay the full balance before the promotional period ends. Check our <a href="/calculator">calculator</a> to verify the bill amount is correct first.</p>
     </div>
 </div>
 

@@ -6,7 +6,7 @@ register("medical-bill-hardship-payment-plan", {
     "title": "Medical Bill Hardship Payment Plans: How to Negotiate Zero-Interest Installments",
     "meta_description": "No federal law makes hospital payment plans interest-free, but some states do and you can ask. How to request a hardship plan and what to do if refused.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -28,7 +28,7 @@ register("medical-bill-hardship-payment-plan", {
         },
         {
             "q": "What if the hospital wants to charge interest on the payment plan?",
-            "a": "First, ask whether you qualify for their financial assistance program&mdash;patients who qualify can&rsquo;t be charged more than the hospital&rsquo;s amounts generally billed, and in some states, such as California, their extended payment plans must be interest-free. If you don&rsquo;t qualify, negotiate: ask for a 0% interest plan in exchange for a longer payment term. Most hospitals will agree rather than risk non-payment. If they insist on interest, ask what rate and whether it can be waived if you maintain consecutive on-time payments for a set period. Get any agreement in writing before making the first payment.",
+            "a": "First, ask whether you qualify for their financial assistance program&mdash;patients who qualify can&rsquo;t be charged more than the hospital&rsquo;s amounts generally billed, and in some states, such as California, their extended payment plans must be interest-free. If you don&rsquo;t qualify, negotiate: ask for a 0% interest plan in exchange for a longer payment term. Some hospitals will agree. If they insist on interest, ask what rate and whether it can be waived if you maintain consecutive on-time payments for a set period. Get any agreement in writing before making the first payment.",
         },
     ],
     "body": f"""<article>
@@ -61,7 +61,7 @@ register("medical-bill-hardship-payment-plan", {
 <ul>
     <li>If you qualify for full or partial charity care, ask the hospital to apply the discount before you set up any plan, so you are paying off the reduced balance.</li>
     <li>Several states have enacted stronger rules. California hospitals must offer <a href="https://california.public.law/codes/health_and_safety_code_section_127425" target="_blank" rel="noopener">interest-free payment plans</a> to patients who qualify for financial assistance. New York <a href="https://newyork.public.law/laws/n.y._public_health_law_section_2807-k" target="_blank" rel="noopener">caps interest at 2%</a> on hospital financial assistance payment plans. Colorado <a href="https://leg.colorado.gov/bills/sb23-093" target="_blank" rel="noopener">caps medical debt interest at 3%</a>.</li>
-    <li>Even if you are above the charity care threshold, you can often negotiate a 0% plan by framing it as a hardship situation and offering consistent on-time payments.</li>
+    <li>Even if you are above the charity care threshold, you can ask for a 0% plan by framing it as a hardship situation and offering consistent on-time payments.</li>
 </ul>
 
 <p>For-profit hospitals are not subject to 501(r), but they typically offer payment plans as standard practice. They have more flexibility in terms but also more room to negotiate.</p>
@@ -73,7 +73,7 @@ register("medical-bill-hardship-payment-plan", {
 <ul>
     <li>An interest-free payment plan with monthly amounts based on your income</li>
     <li>A temporary billing hold while your financial situation is reviewed</li>
-    <li>A lump-sum settlement offer at a reduced balance (sometimes 20&ndash;40% of the original amount)</li>
+    <li>A lump-sum settlement offer at a reduced balance</li>
     <li>A combination of an upfront partial payment and a reduced ongoing balance</li>
 </ul>
 
@@ -179,25 +179,25 @@ Sincerely,
             <td>$500&ndash;$2,000</td>
             <td>6&ndash;12 months, 0&ndash;12% interest</td>
             <td>12&ndash;24 months, 0% interest</td>
-            <td>50&ndash;70% of balance</td>
+            <td>Varies; ask</td>
         </tr>
         <tr>
             <td>$2,000&ndash;$10,000</td>
             <td>12&ndash;24 months, 0&ndash;18% interest</td>
             <td>24&ndash;48 months, 0% interest</td>
-            <td>30&ndash;60% of balance</td>
+            <td>Varies; ask</td>
         </tr>
         <tr>
             <td>$10,000&ndash;$50,000</td>
             <td>12&ndash;36 months, interest-bearing</td>
             <td>36&ndash;60 months, 0% interest</td>
-            <td>20&ndash;40% of balance</td>
+            <td>Varies; ask</td>
         </tr>
         <tr>
             <td>Over $50,000</td>
             <td>Varies widely by system</td>
             <td>Case-by-case; charity care likely</td>
-            <td>10&ndash;30% of balance; requires negotiation</td>
+            <td>Varies; ask</td>
         </tr>
     </tbody>
 </table>

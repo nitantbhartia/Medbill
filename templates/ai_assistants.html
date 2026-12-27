@@ -27,10 +27,10 @@
         <section>
             <h2 class="bk-h2">Add it to ChatGPT</h2>
             <ol class="bk-ai-steps">
-                <li>Open <strong>Settings</strong>, then <strong>Apps &amp; Connectors</strong>, then <strong>Advanced</strong>, and turn on <strong>Developer mode</strong>. It&rsquo;s available on paid plans.</li>
-                <li>Back in Apps &amp; Connectors, choose <strong>Create</strong>.</li>
-                <li>Name it BillKarma, paste the connector URL, and choose <strong>No authentication</strong>.</li>
-                <li>In a chat, add BillKarma from the <strong>+</strong> menu, then ask your question.</li>
+                <li>You need a <strong>Business</strong>, <strong>Enterprise</strong> or <strong>Edu</strong> plan, on the web. On other plans, <a href="/paste-bill">paste your charges here</a> instead.</li>
+                <li>Open <strong>Plugins</strong>, select <strong>+</strong>, then <strong>Add custom MCP server</strong>. On Business plans an admin or owner does this.</li>
+                <li>Name it BillKarma, paste the connector URL and choose no authentication.</li>
+                <li>Read the warning, accept it if you&rsquo;re comfortable, then ask about your bill in a chat.</li>
             </ol>
         </section>
         <section>
@@ -48,10 +48,10 @@
     <section style="margin-top: 64px">
         <h2 class="bk-h2">Things to ask</h2>
         <ul class="bk-ai-asks">
+            <li>&ldquo;Here&rsquo;s my itemized bill. Check every charge with BillKarma.&rdquo;</li>
             <li>&ldquo;My ER bill charged $4,500 for code 99285. Is that too high?&rdquo;</li>
             <li>&ldquo;What&rsquo;s the billing phone number for Tampa General Hospital?&rdquo;</li>
             <li>&ldquo;I only have a summary bill. Write me a request for the itemized one.&rdquo;</li>
-            <li>&ldquo;What would BillKarma charge to dispute a $12,000 bill?&rdquo;</li>
         </ul>
     </section>
 
@@ -62,7 +62,7 @@
             <li><div><div class="bk-row-title bk-mono" style="font-size: 15px">{{ tool.name }}</div><div class="bk-row-sub">{{ tool.description }}</div></div></li>
             {% endfor %}
         </ul>
-        <p class="bk-muted" style="margin-top: 18px; font-size: 15px">Every tool only reads data. To check a whole bill, upload it at <a href="/scan">billkarma.app/scan</a>. Medicare rates are a benchmark, not what hospitals must charge, and nothing here is legal advice.</p>
+        <p class="bk-muted" style="margin-top: 18px; font-size: 15px">Every tool only reads data. Cover your name and account number before you share a bill with any assistant. You can also <a href="/scan">upload a bill</a> or <a href="/paste-bill">paste its charges</a> here. Medicare rates are a benchmark, not what hospitals must charge, and nothing here is legal advice.</p>
     </section>
 </div>
 {% endblock %}

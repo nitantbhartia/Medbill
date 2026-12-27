@@ -62,6 +62,8 @@ def load_price_lists_once() -> int | None:
             db.executemany("INSERT INTO price_typical VALUES (?, ?, ?, ?, ?, ?, ?)",
                            [(scope, code, *_typical(prices)) for scope, prices in by_scope.items() if len(prices) >= MIN_HOSPITALS])
         prices, hospitals = db.execute("SELECT COUNT(*), COUNT(DISTINCT facility_id) FROM price_list").fetchone()
+    import cash_price_report
+    cash_price_report.forget()
     log_refresh(SOURCE, prices, "success", f"hospitals={hospitals}")
     log.warning("Hospital price lists loaded: %s prices at %s hospitals", prices, hospitals)
     return prices

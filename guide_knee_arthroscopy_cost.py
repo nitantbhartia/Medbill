@@ -4,15 +4,15 @@ from guides import register, _embed
 
 register("knee-arthroscopy-cost", {
     "title": "Knee Arthroscopy Cost in 2026: What to Expect",
-    "meta_description": "Knee arthroscopy costs $5,000–$25,000+. At a surgery center it's 40–60% less. See costs by procedure type, Medicare coverage, CPT codes, and how to spot billing errors.",
+    "meta_description": "Knee arthroscopy costs $5,000–$25,000+. Surgery centers often charge less. See costs by procedure type, Medicare coverage, CPT codes, and how to spot billing errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
         {
             "q": "How much does knee arthroscopy cost without insurance?",
-            "a": "Knee arthroscopy costs $5,000–$25,000+ without insurance depending on the procedure performed. A diagnostic-only arthroscopy runs $5,000–$10,000. A meniscus repair or partial meniscectomy costs $8,000–$18,000. ACL reconstruction is the most expensive at $15,000–$25,000+. Choosing an ambulatory surgery center over a hospital can reduce costs by 40–60% for the same procedure.",
+            "a": "Knee arthroscopy costs $5,000–$25,000+ without insurance depending on the procedure performed. A diagnostic-only arthroscopy runs $5,000–$10,000. A meniscus repair or partial meniscectomy costs $8,000–$18,000. ACL reconstruction is the most expensive at $15,000–$25,000+. Choosing an ambulatory surgery center over a hospital can lower the cost of the same procedure.",
         },
         {
             "q": "How much does knee arthroscopy cost with insurance?",
@@ -24,7 +24,7 @@ register("knee-arthroscopy-cost", {
         },
         {
             "q": "Is it cheaper to have knee arthroscopy at a surgery center vs. a hospital?",
-            "a": "Yes, significantly. Knee arthroscopy at an ambulatory surgery center (ASC) typically costs 40–60% less than at a hospital. A meniscectomy that costs $15,000 at a hospital may cost $6,000–$9,000 at an ASC. The procedure itself is identical; you're paying for the lower overhead of a dedicated surgical facility vs. a full hospital. Check our surgery center directory at /surgery-centers/ to find ASCs near you.",
+            "a": "Yes, significantly. Knee arthroscopy at an ambulatory surgery center (ASC) often costs less than at a hospital. A meniscectomy that costs $15,000 at a hospital may cost $6,000–$9,000 at an ASC. The procedure itself is identical; you're paying for the lower overhead of a dedicated surgical facility vs. a full hospital. Check our surgery center directory at /surgery-centers/ to find ASCs near you.",
         },
         {
             "q": "What are the most common knee arthroscopy billing errors?",
@@ -32,10 +32,10 @@ register("knee-arthroscopy-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Knee arthroscopy costs <strong>$5,000&ndash;$25,000+</strong> without insurance. At an ambulatory surgery center, the same procedure costs <strong>40&ndash;60% less</strong> than at a hospital. With insurance, most patients pay <strong>$1,500&ndash;$6,000</strong> out of pocket. Here&rsquo;s the full breakdown.</p>
+<p class="lead">Knee arthroscopy costs <strong>$5,000&ndash;$25,000+</strong> without insurance. At an ambulatory surgery center, the same procedure often <strong>costs less</strong> than at a hospital. With insurance, most patients pay <strong>$1,500&ndash;$6,000</strong> out of pocket. Here&rsquo;s the full breakdown.</p>
 
 <div class="answer-box">
-    <strong>Quick answer:</strong> Knee arthroscopy costs $5,000&ndash;$25,000+ without insurance depending on what&rsquo;s done. Surgery centers charge 40&ndash;60% less than hospitals for identical procedures. Medicare covers it when medically necessary, but not for osteoarthritis alone. Request an itemized bill with CPT codes and check it.
+    <strong>Quick answer:</strong> Knee arthroscopy costs $5,000&ndash;$25,000+ without insurance depending on what&rsquo;s done. Surgery centers often charge less than hospitals for the same procedure. Medicare covers it when medically necessary, but not for osteoarthritis alone. Request an itemized bill with CPT codes and check it.
 </div>
 
 <nav class="toc">
@@ -90,7 +90,7 @@ register("knee-arthroscopy-cost", {
         <tr><td>Employer PPO (deductible met)</td><td>$12,000&ndash;$18,000</td><td>20% coinsurance (~$1,200&ndash;$1,800) up to OOP max</td></tr>
         <tr><td>Medicare (outpatient, Part B)</td><td>APC payment</td><td>20% after Part B deductible ($283 in 2026, $292 in 2027)</td></tr>
         <tr><td>Medicaid</td><td>Medicaid rate</td><td>$0&ndash;$4</td></tr>
-        <tr><td>Uninsured (hospital cash price)</td><td>$12,000&ndash;$25,000</td><td>Full amount (negotiate 40&ndash;60% reduction)</td></tr>
+        <tr><td>Uninsured (hospital cash price)</td><td>$12,000&ndash;$25,000</td><td>Full amount (ask for a discount)</td></tr>
         <tr><td>Uninsured (ASC cash price)</td><td>$5,000&ndash;$12,000</td><td>Full amount (often posted online by ASCs)</td></tr>
     </tbody>
 </table>
@@ -202,7 +202,7 @@ register("knee-arthroscopy-cost", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does knee arthroscopy cost without insurance?</h3>
-        <p>$5,000&ndash;$25,000+ depending on the procedure. Diagnostic arthroscopy costs $5,000&ndash;$10,000. Partial meniscectomy runs $8,000&ndash;$16,000. ACL reconstruction is $15,000&ndash;$25,000+. Choosing an ASC over a hospital saves 40&ndash;60%.</p>
+        <p>$5,000&ndash;$25,000+ depending on the procedure. Diagnostic arthroscopy costs $5,000&ndash;$10,000. Partial meniscectomy runs $8,000&ndash;$16,000. ACL reconstruction is $15,000&ndash;$25,000+. An ASC often costs less than a hospital, so ask both for a price.</p>
     </div>
 
     <div class="faq-item">
@@ -212,7 +212,7 @@ register("knee-arthroscopy-cost", {
 
     <div class="faq-item">
         <h3>How much cheaper is an ASC than a hospital for knee arthroscopy?</h3>
-        <p>40&ndash;60% cheaper. A meniscectomy costing $15,000 at a hospital typically runs $6,000&ndash;$9,000 at an ASC for the same procedure with the same surgeon. The lower overhead of an ASC is passed through as lower facility fees.</p>
+        <p>Often cheaper. A meniscectomy costing $15,000 at a hospital typically runs $6,000&ndash;$9,000 at an ASC for the same procedure with the same surgeon. The lower overhead of an ASC is passed through as lower facility fees.</p>
     </div>
 
     <div class="faq-item">

@@ -6,7 +6,7 @@ register("hospice-billing", {
     "title": "Hospice Billing: What Medicare Covers",
     "meta_description": "Medicare hospice covers nearly all end-of-life care. Learn the 4 care levels, what is NOT covered, room and board rules, and how to spot billing errors.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -76,7 +76,7 @@ register("hospice-billing", {
         <tr><td>Chaplain / spiritual counseling</td><td>Yes</td><td>$0</td></tr>
         <tr><td>Bereavement counseling for family (13 months)</td><td>Yes</td><td>$0</td></tr>
         <tr><td>Short-term inpatient care (symptom management)</td><td>Yes</td><td>$0</td></tr>
-        <tr><td>Respite care (up to 5 days)</td><td>Yes</td><td>5% of Medicare-approved rate (~$10/day)</td></tr>
+        <tr><td>Respite care (up to 5 days)</td><td>Yes</td><td>5% of the Medicare-approved amount</td></tr>
     </tbody>
 </table>
 
@@ -95,12 +95,12 @@ register("hospice-billing", {
     <tbody>
         <tr><td><strong>Routine Home Care</strong></td><td>Standard hospice: periodic visits by nurses, aides, social workers. Patient is stable.</td><td>Home (or nursing facility)</td><td>$218/day (days 1&ndash;60), $172/day (61+)</td><td>$0</td></tr>
         <tr><td><strong>Continuous Home Care</strong></td><td>8&ndash;24 hours of nursing during a crisis period (uncontrolled pain, acute distress).</td><td>Home</td><td>$63/hour (minimum 8 hours)</td><td>$0</td></tr>
-        <tr><td><strong>Inpatient Respite Care</strong></td><td>Up to 5 consecutive days in a facility to relieve family caregivers.</td><td>Hospital, SNF, or hospice facility</td><td>$203/day</td><td>5% coinsurance (~$10/day)</td></tr>
+        <tr><td><strong>Inpatient Respite Care</strong></td><td>Up to 5 consecutive days in a facility to relieve family caregivers.</td><td>Hospital, SNF, or hospice facility</td><td>$203/day</td><td>5% coinsurance</td></tr>
         <tr><td><strong>General Inpatient Care (GIP)</strong></td><td>Short-term inpatient stay for acute symptom management that cannot be handled at home.</td><td>Hospital or hospice inpatient facility</td><td>$1,145/day</td><td>$0</td></tr>
     </tbody>
 </table>
 
-<p>The most common level is Routine Home Care, which covers approximately 97% of all hospice days. General Inpatient Care is the most expensive level and is reserved for acute crises&mdash;uncontrolled pain requiring IV medication adjustments, severe respiratory distress, or other symptoms that cannot be managed at home. GIP stays are typically 3&ndash;7 days.</p>
+<p>The most common level is Routine Home Care, which makes up the large majority of hospice days. General Inpatient Care is the most expensive level and is reserved for acute crises&mdash;uncontrolled pain requiring IV medication adjustments, severe respiratory distress, or other symptoms that cannot be managed at home. GIP stays are typically 3&ndash;7 days.</p>
 
 <p>A common billing issue arises when a hospice agency bills Medicare for Routine Home Care on days the patient is actually receiving General Inpatient Care, or vice versa. This can affect family responsibility if the patient has Medicaid or a secondary insurer. Use our <a href="/calculator">cost calculator</a> to look up hospice-related CPT codes and compare charges.</p>
 
@@ -167,7 +167,7 @@ register("hospice-billing", {
     <li><strong>Patient is at home:</strong> No room and board charge. Medicare pays the hospice agency a daily rate, and the agency provides all services at the patient&rsquo;s home.</li>
     <li><strong>Patient is in a nursing home (Routine Home Care level):</strong> Medicare hospice covers the hospice care (nursing visits, medications, supplies). Room and board at the nursing home is <strong>not</strong> covered by hospice. If the patient qualifies for Medicaid, Medicaid pays the nursing home room and board. Otherwise, the patient or family pays privately.</li>
     <li><strong>Patient is admitted for General Inpatient Care (GIP):</strong> Medicare hospice covers <strong>everything</strong>, including room and board. This is for acute symptom crises requiring inpatient-level management. The patient owes $0 for a GIP stay.</li>
-    <li><strong>Patient is admitted for Respite Care:</strong> Medicare hospice covers the stay with a <strong>5% coinsurance</strong> charged to the patient (approximately $10 per day). Respite stays are limited to 5 consecutive days.</li>
+    <li><strong>Patient is admitted for Respite Care:</strong> Medicare hospice covers the stay with a <strong>5% coinsurance</strong> charged to the patient of the Medicare-approved amount. Respite stays are limited to 5 consecutive days.</li>
 </ul>
 
 <p>A significant billing problem occurs when a patient in a nursing home is on hospice at the Routine Home Care level, but the nursing home bills the family for &ldquo;hospice-related&rdquo; supplies or services that should be provided by the hospice agency. If you receive a bill from the nursing facility for supplies like wound care materials, oxygen, or catheter kits for a hospice patient, contact the hospice agency&mdash;these items are their responsibility, not the nursing home&rsquo;s to bill. Learn more about nursing facility billing in our <a href="/guides/skilled-nursing-billing/">skilled nursing billing guide</a>. You can also check the nursing home&rsquo;s billing track record in our <a href="/hospitals/">hospital and provider directory</a>.</p>
@@ -211,7 +211,7 @@ register("hospice-billing", {
 
     <div class="faq-item">
         <h3>Who pays for room and board during hospice?</h3>
-        <p>At home: no room and board charge. In a nursing home: Medicaid or the patient pays room and board; hospice covers only the hospice care. For General Inpatient Care: Medicare hospice covers everything including room and board ($0 to patient). For Respite Care: Medicare covers with a 5% coinsurance (~$10/day to patient).</p>
+        <p>At home: no room and board charge. In a nursing home: Medicaid or the patient pays room and board; hospice covers only the hospice care. For General Inpatient Care: Medicare hospice covers everything including room and board ($0 to patient). For Respite Care: Medicare covers with a 5% coinsurance of the Medicare-approved amount.</p>
     </div>
 </div>
 

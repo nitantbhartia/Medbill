@@ -166,7 +166,8 @@ def test_the_return_page_unlocks_even_before_the_webhook(web):
     assert case(appeal_id)["web_plan"] == "letter"
 
 
-def test_a_refund_locks_the_appeal_again(web):
+def test_a_refund_locks_the_appeal_again(web, monkeypatch):
+    monkeypatch.setattr(payment, "_stripe_get", lambda path: {"data": []})  # no bill report was bought with this payment
     page = browser()
     appeal_id = upload(page)
     session = buy(page, web["stripe"], appeal_id, "letter")

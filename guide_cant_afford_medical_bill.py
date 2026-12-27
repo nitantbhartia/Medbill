@@ -4,9 +4,9 @@ from guides import register, _embed
 
 register("cant-afford-medical-bill", {
     "title": "Can't Afford Your Medical Bill? 7 Options Before It Goes to",
-    "meta_description": "Can't pay your medical bill? You have 7 real options — from charity care to payment plans to negotiation. Act before collections and save 50-100% on what you.",
+    "meta_description": "Can't pay your medical bill? You have 7 real options — from charity care to payment plans to negotiation. Act before collections and lower what you owe.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -16,7 +16,7 @@ register("cant-afford-medical-bill", {
         },
         {
             "q": "Can I negotiate a medical bill I can't afford?",
-            "a": "Yes. Hospitals and medical providers negotiate bills regularly. You can ask for a self-pay discount (typically 20-40% off), negotiate a lower total amount by referencing Medicare rates, or set up a zero-interest payment plan. The key is to call the billing department before the bill goes to collections. Many hospitals would rather accept a reduced amount than send the bill to a collector where they'll receive only 4-7 cents per dollar.",
+            "a": "Yes. Hospitals and medical providers negotiate bills regularly. You can ask for a self-pay discount, negotiate a lower total amount by referencing Medicare rates, or set up a zero-interest payment plan. The key is to call the billing department before the bill goes to collections. Many hospitals would rather accept a reduced amount than send the bill to a collector where they'll receive only 4-7 cents per dollar.",
         },
         {
             "q": "Does medical debt affect your credit score?",
@@ -105,7 +105,7 @@ register("cant-afford-medical-bill", {
 <p>Call the hospital billing department and negotiate. The sticker price is not the final price. Strategies that work:</p>
 
 <ul>
-    <li><strong>Ask for the self-pay discount.</strong> Many hospitals offer 20-40% off for patients paying out of pocket.</li>
+    <li><strong>Ask for the self-pay discount.</strong> Many hospitals have a discount for patients paying out of pocket. Ask how much it is.</li>
     <li><strong>Reference the Medicare rate.</strong> Use our <a href="/calculator">cost calculator</a> to look up what Medicare pays for each CPT code. Offer to pay 150-200% of Medicare — still far less than most hospital charges.</li>
     <li><strong>Offer a lump sum.</strong> "I can pay $X today to settle this" is powerful. Hospitals prefer one payment now over chasing you for months.</li>
 </ul>
@@ -118,7 +118,7 @@ register("cant-afford-medical-bill", {
     <li>Hospital payment plans are almost always <strong>zero-interest</strong></li>
     <li>Monthly amounts should be based on what you can actually afford, not what the hospital suggests</li>
     <li>Get the payment plan agreement in writing before making the first payment</li>
-    <li><strong>Never put medical bills on a credit card</strong> — you trade 0% hospital interest for 20-30% credit card interest</li>
+    <li><strong>Never put medical bills on a credit card</strong> — you can trade a no-interest hospital plan for high credit card interest</li>
 </ul>
 
 <div class="key-takeaway">
@@ -206,12 +206,12 @@ register("cant-afford-medical-bill", {
         <tr><th>Your situation</th><th>Best first step</th><th>Expected savings</th></tr>
     </thead>
     <tbody>
-        <tr><td>Income under $66,000 (family of 4)</td><td>Apply for <a href="/charity-care">charity care</a> first</td><td>50-100% of the bill</td></tr>
-        <tr><td>You suspect billing errors</td><td><a href="/scan">Scan your bill</a> for errors</td><td>10-30% on average</td></tr>
+        <tr><td>Income under $66,000 (family of 4)</td><td>Apply for <a href="/charity-care">charity care</a> first</td><td>Varies by hospital policy</td></tr>
+        <tr><td>You suspect billing errors</td><td><a href="/scan">Scan your bill</a> for errors</td><td>Depends on the errors found</td></tr>
         <tr><td>Insurance denied coverage</td><td><a href="/guides/how-to-appeal-insurance-denial/">Appeal the denial</a></td><td>Varies by plan and denial reason</td></tr>
-        <tr><td>Can pay something, just not full price</td><td>Negotiate using <a href="/calculator">Medicare rates</a></td><td>30-60% reduction</td></tr>
+        <tr><td>Can pay something, just not full price</td><td>Negotiate using <a href="/calculator">Medicare rates</a></td><td>Varies; ask</td></tr>
         <tr><td>Cannot pay anything right now</td><td>Request a zero-interest payment plan</td><td>Spreads cost; avoids collections</td></tr>
-        <tr><td>Already in collections</td><td><a href="/guides/medical-bill-collections-rights/">Know your rights</a> and negotiate</td><td>25-40% settlement typical</td></tr>
+        <tr><td>Already in collections</td><td><a href="/guides/medical-bill-collections-rights/">Know your rights</a> and negotiate</td><td>Varies; ask</td></tr>
     </tbody>
 </table>
 
@@ -250,7 +250,7 @@ register("cant-afford-medical-bill", {
 
     <div class="faq-item">
         <h3>Can I negotiate a medical bill I can't afford?</h3>
-        <p>Yes. Hospitals negotiate regularly. Ask for a self-pay discount (20-40% off), reference <a href="/calculator">Medicare rates</a> for your procedures, or offer a lump-sum payment at a reduced amount. Hospitals would rather accept 50-60% of the bill from you directly than sell the debt to a collector for 4-7 cents per dollar.</p>
+        <p>Yes. Hospitals negotiate regularly. Ask for a self-pay discount, reference <a href="/calculator">Medicare rates</a> for your procedures, or offer a lump-sum payment at a reduced amount. A hospital may prefer a smaller payment from you now over sending the debt to a collector.</p>
     </div>
 
     <div class="faq-item">

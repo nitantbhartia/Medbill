@@ -6,7 +6,7 @@ register("root-canal-cost", {
     "title": "Root Canal Cost: What to Expect in 2026",
     "meta_description": "Front-tooth root canals average $700–$900; molars run $1,200–$1,800. See CDT codes, insurance limits, and how to dispute upcoded dental bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -16,7 +16,7 @@ register("root-canal-cost", {
         },
         {
             "q": "What is the cheapest way to get a root canal?",
-            "a": "The least expensive options are dental schools (50&ndash;70% below private-practice rates), community health centers, and negotiating a cash-pay discount with a general dentist. Dental schools perform root canals under faculty supervision; quality is generally good but appointments take longer. Search HRSA&rsquo;s health center finder for federally qualified health centers in your area that offer sliding-scale dental fees.",
+            "a": "The least expensive options are dental schools, community health centers, and negotiating a cash-pay discount with a general dentist. Dental schools perform root canals under faculty supervision; quality is generally good but appointments take longer. Search HRSA&rsquo;s health center finder for federally qualified health centers in your area that offer sliding-scale dental fees.",
         },
         {
             "q": "How do I know if I was billed for the wrong root canal code?",
@@ -24,11 +24,11 @@ register("root-canal-cost", {
         },
         {
             "q": "Can I negotiate a lower price on a root canal?",
-            "a": "Yes. Paying cash (or check) before the appointment often yields a 10&ndash;20% discount since the dentist avoids credit card fees and billing overhead. Ask directly: &ldquo;Do you offer a cash-pay or prompt-pay discount?&rdquo; Many practices say yes without hesitation. You can also request a payment plan to spread costs over three to six months with no interest&mdash;most dental offices offer this for balances over $500.",
+            "a": "Yes. Paying cash (or check) before the appointment may get you a discount. Ask directly: &ldquo;Do you offer a cash-pay or prompt-pay discount?&rdquo; You can also request a payment plan to spread costs over three to six months with no interest&mdash;ask whether the office offers this.",
         },
         {
             "q": "Do I need a crown after a root canal?",
-            "a": "For back teeth (premolars and molars) the answer is almost always yes. A root canal removes the pulp that keeps the tooth hydrated, making it brittle and prone to fracture under chewing forces. A crown protects the tooth and typically costs $1,000 to $3,000 separately, with dental insurance covering 50% up to the annual max. Front teeth are lower-stress and sometimes only need a bonded restoration, but your dentist will advise based on how much natural tooth structure remains.",
+            "a": "For back teeth (premolars and molars) the answer is almost always yes. A root canal removes the pulp that keeps the tooth hydrated, making it brittle and prone to fracture under chewing forces. A crown protects the tooth and typically costs $1,000 to $3,000 separately, and dental insurance often covers only part of it, up to the annual max. Front teeth are lower-stress and sometimes only need a bonded restoration, but your dentist will advise based on how much natural tooth structure remains.",
         },
     ],
     "body": f"""
@@ -166,7 +166,7 @@ register("root-canal-cost", {
     </div>
     <div class="faq-item">
         <h3>What is the cheapest way to get a root canal?</h3>
-        <p>The least expensive options are dental schools (50&ndash;70% below private-practice rates), community health centers, and negotiating a cash-pay discount with a general dentist. Dental schools perform root canals under faculty supervision; quality is generally good but appointments take longer. Search HRSA&rsquo;s health center finder for federally qualified health centers in your area that offer sliding-scale dental fees.</p>
+        <p>The least expensive options are dental schools, community health centers, and negotiating a cash-pay discount with a general dentist. Dental schools perform root canals under faculty supervision; quality is generally good but appointments take longer. Search HRSA&rsquo;s health center finder for federally qualified health centers in your area that offer sliding-scale dental fees.</p>
     </div>
     <div class="faq-item">
         <h3>How do I know if I was billed for the wrong root canal code?</h3>
@@ -174,11 +174,11 @@ register("root-canal-cost", {
     </div>
     <div class="faq-item">
         <h3>Can I negotiate a lower price on a root canal?</h3>
-        <p>Yes. Paying cash before the appointment often yields a 10&ndash;20% discount since the dentist avoids billing overhead. Ask directly: &ldquo;Do you offer a cash-pay or prompt-pay discount?&rdquo; You can also request a payment plan to spread costs over three to six months with no interest&mdash;most dental offices offer this for balances over $500.</p>
+        <p>Yes. Paying cash before the appointment may get you a discount. Ask directly: &ldquo;Do you offer a cash-pay or prompt-pay discount?&rdquo; You can also request a payment plan to spread costs over three to six months with no interest&mdash;ask whether the office offers this.</p>
     </div>
     <div class="faq-item">
         <h3>Do I need a crown after a root canal?</h3>
-        <p>For back teeth (premolars and molars) the answer is almost always yes. A root canal removes the pulp that keeps the tooth hydrated, making it brittle and prone to fracture under chewing forces. A crown protects the tooth and typically costs $1,000 to $3,000 separately, with dental insurance covering 50% up to the annual max. Front teeth sometimes only need a bonded restoration, but your dentist will advise based on remaining tooth structure.</p>
+        <p>For back teeth (premolars and molars) the answer is almost always yes. A root canal removes the pulp that keeps the tooth hydrated, making it brittle and prone to fracture under chewing forces. A crown protects the tooth and typically costs $1,000 to $3,000 separately, and dental insurance often covers only part of it, up to the annual max. Front teeth sometimes only need a bonded restoration, but your dentist will advise based on remaining tooth structure.</p>
     </div>
 </div>
 

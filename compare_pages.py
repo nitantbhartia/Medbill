@@ -261,8 +261,8 @@ def build_comparison_seo(h_a: dict, h_b: dict, common: list[dict], distance_mile
         "meta_description": desc,
         "reviewed_on": date.today().isoformat(),
         "top_procedure": top_proc,
-        "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
-        "webpage_schema_json": json.dumps(web_page_schema, ensure_ascii=False),
+        "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False).replace("<", "\\u003c"),
+        "webpage_schema_json": json.dumps(web_page_schema, ensure_ascii=False).replace("<", "\\u003c"),
     }
 
 

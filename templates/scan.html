@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% set faqs = [
-    {"q": "Is the bill check really free?", "a": "Yes. Uploading your bill and seeing how many charges look wrong, and the most you could save, is free with no account. If we flag charges, you can unlock the full report, with every flagged charge, a dispute letter and a phone script, for $" ~ report_price ~ "."},
+    {"q": "Is the bill check really free?", "a": "Yes. Uploading your bill and seeing how many charges look wrong, and how much money they add up to, is free with no account. If we flag charges, you can unlock the full report, with every flagged charge, a dispute letter and a phone script, for $" ~ report_price ~ "."},
     {"q": "What do you check for?", "a": "Each line against what Medicare pays for the same code, the same charge billed twice, tests that should have been billed together, and visit levels that look higher than the care."},
     {"q": "What do I need?", "a": "An itemized bill, as a photo or PDF, and the zip code where you had the care. A summary bill has no codes to check, so ask the hospital for the itemized one first."},
 ] %}
@@ -82,6 +82,8 @@
                             + Add more pages
                         </button>
                     </div>
+
+                    <p class="text-sm" style="margin: 12px 0 0"><a href="/paste-bill">No photo? Paste the charges instead</a></p>
 
                     <!-- Optional insurance statement -->
                     <details>

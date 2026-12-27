@@ -6,7 +6,7 @@ register("carpal-tunnel-surgery-cost", {
     "title": "Carpal Tunnel Surgery Cost: 2026 Prices & Insurance",
     "meta_description": "Carpal tunnel surgery costs $2,000–$8,000. See 2026 Medicare rates for CPT 64721 and 29848, ASC vs. hospital savings, and how to dispute inflated bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -24,7 +24,7 @@ register("carpal-tunnel-surgery-cost", {
         },
         {
             "q": "How much can I save by choosing an ASC over a hospital for carpal tunnel surgery?",
-            "a": "Choosing an ambulatory surgery center (ASC) over a hospital outpatient department typically saves 40 to 60% on the facility fee alone. For open carpal tunnel release, a hospital facility fee often runs $2,500 to $5,000, while an ASC facility fee is $700 to $1,800. Because carpal tunnel release is a same-day outpatient procedure, there is no clinical reason it must be performed at a hospital in most cases.",
+            "a": "Choosing an ambulatory surgery center (ASC) over a hospital outpatient department often lowers the facility fee. For open carpal tunnel release, a hospital facility fee often runs $2,500 to $5,000, while an ASC facility fee is $700 to $1,800. Because carpal tunnel release is a same-day outpatient procedure, there is no clinical reason it must be performed at a hospital in most cases.",
         },
         {
             "q": "What should I do if my post-op physical therapy bill looks inflated?",
@@ -32,7 +32,7 @@ register("carpal-tunnel-surgery-cost", {
         },
     ],
     "body": f"""
-<p class="lead">Open carpal tunnel release surgery costs <strong>$2,000 to $6,000</strong> at a hospital outpatient department&mdash;but the same procedure at an ambulatory surgery center (ASC) runs <strong>$800 to $2,500</strong>, a savings of 40 to 60%. With 500,000+ carpal tunnel surgeries performed in the U.S. each year, knowing which CPT codes appear on your bill, what Medicare pays, and where the common billing errors occur can save you thousands of dollars before and after the procedure.</p>
+<p class="lead">Open carpal tunnel release surgery costs <strong>$2,000 to $6,000</strong> at a hospital outpatient department&mdash;but the same procedure at an ambulatory surgery center (ASC) runs <strong>$800 to $2,500</strong>. With 500,000+ carpal tunnel surgeries performed in the U.S. each year, knowing which CPT codes appear on your bill, what Medicare pays, and where the common billing errors occur can save you thousands of dollars before and after the procedure.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -154,11 +154,11 @@ register("carpal-tunnel-surgery-cost", {
 <h2 id="five-ways">6. Five ways to lower your carpal tunnel surgery cost</h2>
 
 <ol>
-    <li><strong>Choose an ASC over a hospital.</strong> Ask your surgeon if the procedure can be performed at an affiliated ASC. This single step typically saves 40 to 60% on the facility fee&mdash;$1,500 to $3,000 in most markets.</li>
+    <li><strong>Choose an ASC over a hospital.</strong> Ask your surgeon if the procedure can be performed at an affiliated ASC. The facility fee is often much lower there, so ask both places for a price.</li>
     <li><strong>Get a bundled cash price quote.</strong> Many ASCs offer a single all-inclusive cash price for common outpatient procedures. For carpal tunnel release, bundled ASC cash prices of $1,500 to $2,500 are common&mdash;often lower than insurance cost-sharing at a hospital.</li>
     <li><strong>Negotiate pre-surgery.</strong> Call the facility&rsquo;s billing department before your procedure date and ask: &ldquo;What is your cash price for CPT 64721?&rdquo; and &ldquo;What is the Medicare allowed amount?&rdquo; Use those figures as your opening negotiating position.</li>
     <li><strong>Question the EMG.</strong> If your surgeon is confident in the clinical diagnosis, ask whether the EMG is required or optional. Skipping an unnecessary EMG saves $500 to $2,000.</li>
-    <li><strong>Choose an independent PT clinic over a hospital-affiliated one.</strong> Hospital outpatient PT charges are subject to the same facility fee surcharges as surgical procedures. An independent PT clinic typically charges 40 to 60% less for the identical CPT codes.</li>
+    <li><strong>Choose an independent PT clinic over a hospital-affiliated one.</strong> Hospital outpatient PT charges are subject to the same facility fee surcharges as surgical procedures. An independent PT clinic may charge less for the same CPT codes, so ask for prices.</li>
 </ol>
 
 <h2 id="how-to-dispute">7. How to dispute inflated carpal tunnel surgery charges</h2>
@@ -196,7 +196,7 @@ register("carpal-tunnel-surgery-cost", {
     </div>
     <div class="faq-item">
         <h3>How much can I save by choosing an ASC over a hospital for carpal tunnel surgery?</h3>
-        <p>Choosing an ambulatory surgery center (ASC) over a hospital outpatient department typically saves 40 to 60% on the facility fee alone. For open carpal tunnel release, a hospital facility fee often runs $2,500 to $5,000, while an ASC facility fee is $700 to $1,800. Because carpal tunnel release is a same-day outpatient procedure, there is no clinical reason it must be performed at a hospital in most cases.</p>
+        <p>Choosing an ambulatory surgery center (ASC) over a hospital outpatient department often lowers the facility fee. For open carpal tunnel release, a hospital facility fee often runs $2,500 to $5,000, while an ASC facility fee is $700 to $1,800. Because carpal tunnel release is a same-day outpatient procedure, there is no clinical reason it must be performed at a hospital in most cases.</p>
     </div>
     <div class="faq-item">
         <h3>What should I do if my post-op physical therapy bill looks inflated?</h3>

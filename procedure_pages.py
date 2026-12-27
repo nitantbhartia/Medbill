@@ -7,7 +7,7 @@ import json
 import math
 import re
 
-from config import APP_URL
+from config import APP_URL, MEDICARE_PFS_YEAR
 from db import get_db
 from validators.geo import state_of_zip
 
@@ -352,7 +352,7 @@ def get_top_cpt_codes(limit: int = 100) -> list[dict]:
 
 def get_procedure_profile(cpt_code: str) -> dict | None:
     """Return full data dict for a procedure detail page."""
-    resolved_rate_expr = """
+    resolved_rate_expr = f"""
     COALESCE(
         hp.medicare_benchmark_rate,
         hp.medicare_rate,
@@ -361,6 +361,7 @@ def get_procedure_profile(cpt_code: str) -> dict | None:
             FROM medicare_rates mr
             WHERE mr.cpt_code = hp.cpt_code
               AND mr.facility_rate IS NOT NULL
+              AND mr.effective_year <= {MEDICARE_PFS_YEAR}
             ORDER BY mr.effective_year DESC
             LIMIT 1
         )
@@ -1161,7 +1162,7 @@ def _build_procedure_seo(
         "meta_description": desc,
         "reviewed_on": reviewed_on,
         "data_year": latest_data_year,
-        "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
-        "procedure_schema_json": json.dumps(procedure_schema, ensure_ascii=False),
-        "faq_schema_json": json.dumps(faq_schema, ensure_ascii=False),
+        "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False).replace("<", "\\u003c"),
+        "procedure_schema_json": json.dumps(procedure_schema, ensure_ascii=False).replace("<", "\\u003c"),
+        "faq_schema_json": json.dumps(faq_schema, ensure_ascii=False).replace("<", "\\u003c"),
     }

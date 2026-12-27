@@ -99,6 +99,11 @@ def count_email() -> None:
         raise RuntimeError("Daily email limit reached")
 
 
+def free_report_email_allowed() -> bool:
+    """Reports nobody paid for can't use up the emails that receipts and paid links need."""
+    return bool(_take("free report emails", config.FREE_REPORT_EMAILS_PER_DAY))
+
+
 def _tell_the_team(what: str, setting: str, limit: int) -> None:
     log.error("Spending ceiling reached: %s %s in 24h", limit, what)
     if not config.OPS_NOTIFY_EMAIL:

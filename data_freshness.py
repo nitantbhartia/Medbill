@@ -3,6 +3,7 @@
 from datetime import datetime, date, timedelta
 
 from db import get_db
+from validators.pricing import medicare_year
 
 
 def get_data_freshness() -> dict:
@@ -158,23 +159,21 @@ def get_data_freshness_warnings(date_of_service: date | str) -> list[str]:
             return ["Could not parse date of service for freshness check."]
 
     warnings = []
+    rate_year = medicare_year(date_of_service.isoformat())
 
     with get_db() as db:
-        row = db.execute("SELECT MAX(effective_year) as yr FROM medicare_rates").fetchone()
-        latest_pfs = row["yr"] if row else None
-
         row = db.execute("SELECT MAX(effective_date) as dt FROM ncci_edits").fetchone()
         latest_ncci_str = row["dt"] if row else None
 
-    if latest_pfs and date_of_service.year > latest_pfs:
+    if rate_year and date_of_service.year > rate_year:
         warnings.append(
             f"Your bill is from {date_of_service.year} but our Medicare rates "
-            f"are from {latest_pfs}. Rates may differ slightly."
+            f"are from {rate_year}. Rates may differ slightly."
         )
 
-    if latest_pfs and date_of_service.year < latest_pfs:
+    if rate_year and date_of_service.year < rate_year:
         warnings.append(
-            f"Your bill is from {date_of_service.year}. We're using {latest_pfs} rates, "
+            f"Your bill is from {date_of_service.year}. We're using {rate_year} rates, "
             f"which may differ slightly from {date_of_service.year} rates."
         )
 

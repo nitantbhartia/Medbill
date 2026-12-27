@@ -6,7 +6,7 @@ register("acl-surgery-cost", {
     "title": "ACL Surgery Cost in 2026: Full Price Breakdown",
     "meta_description": "ACL reconstruction costs $20,000-$40,000 without insurance. With insurance, expect $2,000-$6,000. See costs by graft type, setting, and how to save.",
     "published": "2026-04-04",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -95,7 +95,7 @@ register("acl-surgery-cost", {
         <tr><td>Employer PPO</td><td>$20,000&ndash;$40,000 billed</td><td>$2,000&ndash;$6,000</td></tr>
         <tr><td>High-deductible (HDHP)</td><td>$20,000&ndash;$40,000 billed</td><td>$3,000&ndash;$8,000 (may hit OOP max)</td></tr>
         <tr><td>Medicare</td><td>~$8,000&ndash;$12,000 (Medicare rate)</td><td>$1,736 deductible (2026) + 20% coinsurance</td></tr>
-        <tr><td>Uninsured (hospital)</td><td>$25,000&ndash;$45,000</td><td>Full amount (negotiate 40&ndash;60% off)</td></tr>
+        <tr><td>Uninsured (hospital)</td><td>$25,000&ndash;$45,000</td><td>Full amount (ask for a discount)</td></tr>
         <tr><td>Uninsured (ASC)</td><td>$12,000&ndash;$22,000</td><td>Full amount</td></tr>
     </tbody>
 </table>
@@ -109,7 +109,7 @@ register("acl-surgery-cost", {
     </thead>
     <tbody>
         <tr><td>Total cost</td><td>$20,000&ndash;$40,000</td><td>$12,000&ndash;$22,000</td></tr>
-        <tr><td>Savings</td><td>&mdash;</td><td>35&ndash;45%</td></tr>
+        <tr><td>Savings</td><td>&mdash;</td><td>Varies; ask</td></tr>
         <tr><td>Typical stay</td><td>Same-day or 1 night</td><td>Same-day (go home 2&ndash;4 hours after)</td></tr>
         <tr><td>Complication rates</td><td>Comparable</td><td>Comparable</td></tr>
     </tbody>
@@ -137,7 +137,7 @@ register("acl-surgery-cost", {
 <h2 id="lower-bill">6. 5 ways to lower your ACL surgery bill</h2>
 
 <h3>a) Choose an ASC</h3>
-<p>Saves 35&ndash;45% on the facility fee. Most ACL reconstructions are done outpatient anyway.</p>
+<p>The facility fee is often lower than at a hospital, so ask both for a price. Most ACL reconstructions are done outpatient anyway.</p>
 
 <h3>b) Choose autograft over allograft</h3>
 <p>Saves $2,000&ndash;$5,000 in graft costs and has lower re-tear rates for young athletes.</p>

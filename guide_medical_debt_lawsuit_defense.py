@@ -6,7 +6,7 @@ register("sued-for-medical-debt", {
     "title": "Sued for Medical Debt? How to Defend Yourself in 2026",
     "meta_description": "Got a lawsuit summons for medical debt? Don't ignore it. Learn how to respond, raise defenses like expired SOL, and avoid a default judgment — step by step.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -206,13 +206,13 @@ register("sued-for-medical-debt", {
 
 <p>Even after being sued, you can negotiate a settlement. In fact, your bargaining position may be stronger now that you have filed an Answer and raised defenses. Collectors prefer settlements over trials because trials cost them money and time.</p>
 
-<p>Typical settlement ranges for medical debt lawsuits after an Answer is filed:</p>
+<p>What a collector will accept varies. These points can affect it:</p>
 
 <ul>
-    <li><strong>Debt is time-barred:</strong> Collector may dismiss the case or accept 10-20% to avoid sanctions</li>
-    <li><strong>Collector has weak documentation:</strong> 15-30% of the claimed amount</li>
-    <li><strong>Amount has billing errors:</strong> Corrected amount minus 20-40% for lump-sum</li>
-    <li><strong>Collector has strong documentation:</strong> 40-60% as a lump-sum settlement</li>
+    <li><strong>Debt is time-barred:</strong> Raise this as a defense. The collector may drop the case</li>
+    <li><strong>Collector has weak documentation:</strong> Ask for proof before you discuss any amount</li>
+    <li><strong>Amount has billing errors:</strong> Ask to have the amount corrected before you negotiate</li>
+    <li><strong>Collector has strong documentation:</strong> Ask whether it will take a smaller lump sum</li>
 </ul>
 
 <p>Always get the settlement in writing before paying. The agreement should state the amount, that it resolves the debt in full, and that the lawsuit will be dismissed with prejudice (meaning they cannot refile). Consider using our <a href="/settle-debt">settlement offer tool</a> to draft a protective settlement letter.</p>

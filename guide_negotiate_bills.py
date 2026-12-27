@@ -4,9 +4,9 @@ from guides import register, _embed
 
 register("how-to-negotiate-medical-bills", {
     "title": "How to Negotiate Medical Bills: Scripts That Work (2026)",
-    "meta_description": "Practical scripts and strategies to negotiate your medical bill down by 30-60%. Works whether you have insurance or not. Examples with dollar amounts.",
+    "meta_description": "Practical scripts and strategies to negotiate your medical bill. Works whether you have insurance or not. Examples with dollar amounts.",
     "published": "2026-02-18",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
@@ -16,7 +16,7 @@ register("how-to-negotiate-medical-bills", {
         },
         {
             "q": "How much can I negotiate off a medical bill?",
-            "a": "Typical negotiation results vary by approach: asking for a self-pay discount yields 30-60% off, negotiating based on Medicare rates can reduce bills by 40-70%, and financial hardship programs at nonprofit hospitals can reduce bills by 50-100%. The larger the bill and the stronger your evidence, the better your results.",
+            "a": "Typical negotiation results vary by approach: you can ask for a self-pay discount, make an offer based on Medicare rates, or apply for financial assistance at a nonprofit hospital, which can cut or clear the bill if you qualify. The larger the bill and the stronger your evidence, the better your results.",
         },
         {
             "q": "When should I negotiate vs. dispute a medical bill?",
@@ -24,7 +24,7 @@ register("how-to-negotiate-medical-bills", {
         },
         {
             "q": "Will a hospital accept a lump sum payment for less?",
-            "a": "Often yes. Hospitals prefer a guaranteed payment today over the uncertainty of collecting the full amount over time. Offering 40-60% of the bill as a one-time lump sum payment is a common and effective strategy. Get any agreement in writing before you pay.",
+            "a": "Often yes. Hospitals prefer a guaranteed payment today over the uncertainty of collecting the full amount over time. Offering a smaller one-time lump sum payment is a common strategy. Get any agreement in writing before you pay.",
         },
         {
             "q": "What if I can't afford to pay anything on my medical bill?",
@@ -32,9 +32,9 @@ register("how-to-negotiate-medical-bills", {
         },
     ],
     "body": f"""
-<p class="lead">Hospitals accept less than the billed amount on virtually every bill. Insurance companies negotiate 40&ndash;60% discounts. Medicare pays a fraction of chargemaster prices. Yet most patients pay the sticker price without question. Here are the specific scripts and strategies to negotiate your medical bill down&mdash;step by step.</p>
+<p class="lead">Hospitals often accept less than the billed amount. Insurance companies negotiate discounts. Medicare pays a fraction of chargemaster prices. Yet most patients pay the sticker price without question. Here are the specific scripts and strategies to negotiate your medical bill down&mdash;step by step.</p>
 
-<div class="answer-box"><strong>Quick answer</strong>Call the billing department, ask for the "self-pay discount" or "prompt-pay rate" (typically 20–40% off), then offer a lump sum. Hospitals accept settlements in writing. Most patients who ask get at least 20% off without any hardship documentation.</div>
+<div class="answer-box"><strong>Quick answer</strong>Call the billing department, ask for the "self-pay discount" or "prompt-pay rate", then offer a lump sum. Get any settlement in writing.</div>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -52,11 +52,11 @@ register("how-to-negotiate-medical-bills", {
 
 <h2 id="why-negotiable">1. Why every medical bill is negotiable</h2>
 
-<p>Hospital prices are not like prices at a grocery store. Here&rsquo;s proof:</p>
+<p>Hospital prices are not like prices at a grocery store. Here&rsquo;s a made-up example:</p>
 
 <table>
     <thead>
-        <tr><th>Who&rsquo;s Paying</th><th>Typical Payment for a $5,000 Hospital Bill</th><th>Discount</th></tr>
+        <tr><th>Who&rsquo;s Paying</th><th>Example Payment on a $5,000 Hospital Bill</th><th>Discount</th></tr>
     </thead>
     <tbody>
         <tr><td>Medicare</td><td>$1,200&ndash;$1,800</td><td>64&ndash;76% off</td></tr>
@@ -95,13 +95,13 @@ register("how-to-negotiate-medical-bills", {
 <h3>Strategy 1: Ask for the self-pay / uninsured discount</h3>
 
 <p><strong>Best for:</strong> Uninsured patients, or insured patients whose plan didn&rsquo;t cover the service.</p>
-<p><strong>Typical result:</strong> 30&ndash;60% reduction.</p>
+<p><strong>What to expect:</strong> Discounts vary by hospital. Ask what yours offers.</p>
 
 
 <h3>Strategy 2: Negotiate using Medicare rates as your anchor</h3>
 
 <p><strong>Best for:</strong> Any bill where charges exceed 3x Medicare rates.</p>
-<p><strong>Typical result:</strong> 40&ndash;70% reduction on individual line items.</p>
+<p><strong>What to expect:</strong> Results vary. The hospital may lower some line items or refuse.</p>
 
 
 
@@ -113,13 +113,13 @@ register("how-to-negotiate-medical-bills", {
 <h3>Strategy 3: Offer a lump-sum settlement</h3>
 
 <p><strong>Best for:</strong> Large bills ($2,000+) when you can pay a significant portion upfront.</p>
-<p><strong>Typical result:</strong> 40&ndash;60% reduction.</p>
+<p><strong>What to expect:</strong> Some hospitals take less for a one-time payment. The amount varies.</p>
 
 
 <h3>Strategy 4: Request financial hardship consideration</h3>
 
 <p><strong>Best for:</strong> Patients with income below 400% of the federal poverty level ($63,840 for an individual in 2026).</p>
-<p><strong>Typical result:</strong> 50&ndash;100% reduction at nonprofit hospitals.</p>
+<p><strong>What to expect:</strong> If you qualify at a nonprofit hospital, the bill may be reduced or cleared.</p>
 
 
 <p>All nonprofit hospitals must have financial assistance programs under IRS Section 501(r). Check whether your hospital is nonprofit and review their charity care policy in our <a href="/hospitals/">hospital directory</a>.</p>
@@ -127,7 +127,7 @@ register("how-to-negotiate-medical-bills", {
 <h3>Strategy 5: Dispute errors first, then negotiate the rest</h3>
 
 <p><strong>Best for:</strong> Bills with both billing errors and high markups.</p>
-<p><strong>Typical result:</strong> Errors removed + remaining charges reduced 20&ndash;40%.</p>
+<p><strong>What to expect:</strong> Errors removed, and possibly a lower price on the rest.</p>
 
 
 
@@ -195,7 +195,7 @@ register("how-to-negotiate-medical-bills", {
 
     <div class="faq-item">
         <h3>How much can I negotiate off a medical bill?</h3>
-        <p>Typical results: self-pay discounts yield 30&ndash;60% off, negotiating based on Medicare rates can reduce bills by 40&ndash;70%, and financial hardship programs at nonprofit hospitals can reduce bills by 50&ndash;100%.</p>
+        <p>Typical results: you can ask for a self-pay discount, make an offer based on Medicare rates, or apply for financial assistance at a nonprofit hospital, which can cut or clear the bill if you qualify.</p>
     </div>
 
     <div class="faq-item">
@@ -205,7 +205,7 @@ register("how-to-negotiate-medical-bills", {
 
     <div class="faq-item">
         <h3>Will a hospital accept a lump sum payment for less?</h3>
-        <p>Often yes. Hospitals prefer guaranteed payment today over uncertain collection over time. Offering 40&ndash;60% of the bill as a one-time payment is a common strategy. Always get the agreement in writing before you pay.</p>
+        <p>Often yes. Hospitals prefer guaranteed payment today over uncertain collection over time. Offering a smaller one-time payment is a common strategy. Always get the agreement in writing before you pay.</p>
     </div>
 
     <div class="faq-item">

@@ -6,7 +6,7 @@ register("why-you-owe-after-insurance-paid", {
     "title": "Why Do I Still Owe Money After Insurance Paid? (2026)",
     "meta_description": "You had insurance and they paid — so why is there still a balance? Learn the 7 reasons you owe after insurance, spot billing errors, and fight back.",
     "published": "2026-02-27",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -28,7 +28,7 @@ register("why-you-owe-after-insurance-paid", {
         },
         {
             "q": "What if I can't afford the balance after insurance?",
-            "a": "You have options: ask for a payment plan (most providers offer 0% interest plans), apply for the hospital's financial assistance program (nonprofit hospitals are required to have one), request a hardship discount, or negotiate the balance down — especially if it exceeds what Medicare would pay for the same services.",
+            "a": "You have options: ask for a payment plan (many providers offer 0% interest plans), apply for the hospital's financial assistance program (nonprofit hospitals are required to have one), request a hardship discount, or negotiate the balance down — especially if it exceeds what Medicare would pay for the same services.",
         },
         {
             "q": "How do I check if I've hit my out-of-pocket maximum?",
@@ -317,10 +317,10 @@ register("why-you-owe-after-insurance-paid", {
         <tr><th>Option</th><th>How it works</th><th>Who qualifies</th></tr>
     </thead>
     <tbody>
-        <tr><td><strong>Payment plan</strong></td><td>Most providers offer 0% interest plans spreading the balance over 6&ndash;24 months</td><td>Anyone &mdash; just ask</td></tr>
+        <tr><td><strong>Payment plan</strong></td><td>Many providers offer payment plans. Ask for one with no interest</td><td>Anyone &mdash; just ask</td></tr>
         <tr><td><strong>Financial assistance / charity care</strong></td><td>Nonprofit hospitals are required by law to offer financial assistance. If you qualify, it can cover part or all of the balance.</td><td>Income-based &mdash; each hospital sets its limit</td></tr>
-        <tr><td><strong>Hardship discount</strong></td><td>Even for-profit providers often offer 20&ndash;40% discounts for financial hardship. Ask for the &ldquo;prompt pay&rdquo; or &ldquo;uninsured&rdquo; discount even if you have insurance.</td><td>Anyone experiencing hardship</td></tr>
-        <tr><td><strong>Negotiate the balance</strong></td><td>Offer to pay a lump sum that&rsquo;s less than the full balance. Providers often accept 40&ndash;60% of the bill to avoid sending it to collections.</td><td>Anyone &mdash; works best if the bill is 90+ days old</td></tr>
+        <tr><td><strong>Hardship discount</strong></td><td>Some providers, including for-profit ones, discount bills for financial hardship. Ask for the &ldquo;prompt pay&rdquo; or &ldquo;uninsured&rdquo; discount even if you have insurance.</td><td>Anyone experiencing hardship</td></tr>
+        <tr><td><strong>Negotiate the balance</strong></td><td>Offer to pay a lump sum that&rsquo;s less than the full balance. Some providers will take less than the full balance for one payment.</td><td>Anyone &mdash; works best if the bill is 90+ days old</td></tr>
         <tr><td><strong>Medical credit card (use caution)</strong></td><td>Cards like CareCredit offer 0% intro periods, but deferred interest kicks in if not paid in full by the end of the promo period</td><td>Anyone approved &mdash; but read the terms carefully</td></tr>
     </tbody>
 </table>
@@ -373,7 +373,7 @@ register("why-you-owe-after-insurance-paid", {
 
     <div class="faq-item">
         <h3>What if I can&rsquo;t afford the balance after insurance?</h3>
-        <p>Ask for a 0% interest payment plan, apply for the hospital&rsquo;s financial assistance program (nonprofit hospitals are required to have one), negotiate a lump-sum discount, or request a hardship reduction. Many providers will accept 40&ndash;60% of the bill to avoid sending it to collections. See our <a href="/guides/copay-vs-coinsurance-vs-deductible/">cost-sharing guide</a> for details on what you should actually owe.</p>
+        <p>Ask for a 0% interest payment plan, apply for the hospital&rsquo;s financial assistance program (nonprofit hospitals are required to have one), negotiate a lump-sum discount, or request a hardship reduction. Some providers will take less than the full balance for one payment. See our <a href="/guides/copay-vs-coinsurance-vs-deductible/">cost-sharing guide</a> for details on what you should actually owe.</p>
     </div>
 
     <div class="faq-item">

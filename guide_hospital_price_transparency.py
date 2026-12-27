@@ -8,7 +8,7 @@ register("hospital-price-transparency", {
     "title": "Hospital Price Transparency: Who Posts Their Prices (2026)",
     "meta_description": "CMS requires all hospitals to post machine-readable price files or face fines up to $5,500/day. Learn who's complying, who isn't, and how to find your.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -81,7 +81,7 @@ register("hospital-price-transparency", {
         <tr>
             <td><strong>Discounted cash price</strong></td>
             <td>The price offered to self-pay patients who pay promptly without insurance</td>
-            <td>Often 40&ndash;60% below gross charge; a useful negotiation anchor</td>
+            <td>Usually below the gross charge; a useful negotiation anchor</td>
         </tr>
         <tr>
             <td><strong>Payer-specific negotiated rate</strong></td>

@@ -6,7 +6,7 @@ register("wisdom-teeth-removal-cost", {
     "title": "Wisdom Teeth Removal Cost: What to Pay in 2026",
     "meta_description": "Simple wisdom tooth extraction costs $75–$300; impacted removal runs $350–$950 per tooth. See CDT codes, insurance rules, and how to spot upcoded bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -16,7 +16,7 @@ register("wisdom-teeth-removal-cost", {
         },
         {
             "q": "Does dental insurance cover wisdom tooth removal?",
-            "a": "Most dental PPO plans cover wisdom tooth removal at 50&ndash;80% after your deductible, up to the annual maximum. The key variable is your remaining annual maximum: if you&rsquo;ve already used $800 of a $1,500 annual max on other dental work, only $700 of coverage remains for wisdom teeth. Medical insurance (not dental) sometimes covers wisdom tooth removal if a physician documents it as medically necessary&mdash;for example, if impaction is causing cysts, infections, or nerve damage.",
+            "a": "Many dental PPO plans pay part of the cost of wisdom tooth removal after your deductible, up to the annual maximum. Ask your plan what percentage it pays. The key variable is your remaining annual maximum: if you&rsquo;ve already used $800 of a $1,500 annual max on other dental work, only $700 of coverage remains for wisdom teeth. Medical insurance (not dental) sometimes covers wisdom tooth removal if a physician documents it as medically necessary&mdash;for example, if impaction is causing cysts, infections, or nerve damage.",
         },
         {
             "q": "What is the difference between a simple and surgical extraction?",
@@ -62,11 +62,11 @@ register("wisdom-teeth-removal-cost", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>D7140</td><td>Simple extraction</td><td>Fully erupted tooth, forceps only</td><td>$75&ndash;$300</td><td>50&ndash;80%</td></tr>
-        <tr><td>D7210</td><td>Surgical extraction</td><td>Erupted tooth requiring tissue incision or bone removal</td><td>$225&ndash;$600</td><td>50&ndash;80%</td></tr>
-        <tr><td>D7220</td><td>Soft-tissue impaction</td><td>Crown covered by soft tissue, not bone</td><td>$225&ndash;$500</td><td>50&ndash;80%</td></tr>
-        <tr><td>D7230</td><td>Partially bony impaction</td><td>Part of crown covered by bone</td><td>$275&ndash;$700</td><td>50&ndash;80%</td></tr>
-        <tr><td>D7240</td><td>Complete bony impaction</td><td>Crown fully covered by bone</td><td>$350&ndash;$950</td><td>50&ndash;80%</td></tr>
+        <tr><td>D7140</td><td>Simple extraction</td><td>Fully erupted tooth, forceps only</td><td>$75&ndash;$300</td><td>Varies; ask</td></tr>
+        <tr><td>D7210</td><td>Surgical extraction</td><td>Erupted tooth requiring tissue incision or bone removal</td><td>$225&ndash;$600</td><td>Varies; ask</td></tr>
+        <tr><td>D7220</td><td>Soft-tissue impaction</td><td>Crown covered by soft tissue, not bone</td><td>$225&ndash;$500</td><td>Varies; ask</td></tr>
+        <tr><td>D7230</td><td>Partially bony impaction</td><td>Part of crown covered by bone</td><td>$275&ndash;$700</td><td>Varies; ask</td></tr>
+        <tr><td>D7240</td><td>Complete bony impaction</td><td>Crown fully covered by bone</td><td>$350&ndash;$950</td><td>Varies; ask</td></tr>
     </tbody>
 </table>
 
@@ -106,7 +106,7 @@ register("wisdom-teeth-removal-cost", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>Dental PPO</td><td>50&ndash;80% after deductible, up to annual max</td><td>Must have remaining annual maximum</td></tr>
+        <tr><td>Dental PPO</td><td>Varies; after deductible, up to annual max</td><td>Must have remaining annual maximum</td></tr>
         <tr><td>Dental HMO</td><td>Fixed copay per tooth ($25&ndash;$100)</td><td>Must use in-network provider</td></tr>
         <tr><td>Medical insurance</td><td>Sometimes 80&ndash;100% after deductible</td><td>Must be documented as medically necessary</td></tr>
         <tr><td>Medicare</td><td>No coverage (dental exclusion)</td><td>N/A</td></tr>
@@ -187,7 +187,7 @@ register("wisdom-teeth-removal-cost", {
     </div>
     <div class="faq-item">
         <h3>Does dental insurance cover wisdom tooth removal?</h3>
-        <p>Most dental PPO plans cover wisdom tooth removal at 50&ndash;80% after your deductible, up to the annual maximum. Medical insurance sometimes covers removal if a physician documents it as medically necessary due to infection, cysts, or nerve involvement. FSA and HSA funds can be used for the full cost.</p>
+        <p>Many dental PPO plans pay part of the cost of wisdom tooth removal after your deductible, up to the annual maximum. Ask your plan what percentage it pays. Medical insurance sometimes covers removal if a physician documents it as medically necessary due to infection, cysts, or nerve involvement. FSA and HSA funds can be used for the full cost.</p>
     </div>
     <div class="faq-item">
         <h3>What is the difference between a simple and surgical extraction?</h3>

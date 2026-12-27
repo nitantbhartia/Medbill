@@ -6,7 +6,7 @@ register("medical-debt-bankruptcy", {
     "title": "Medical Debt & Bankruptcy: When It Makes Sense (2026 Guide)",
     "meta_description": "Medical debt is the #1 cause of US bankruptcies. Learn when Chapter 7 or Chapter 13 makes sense, what it costs, alternatives that may eliminate debt without filing, and free legal resources.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -28,7 +28,7 @@ register("medical-debt-bankruptcy", {
         },
         {
             "q": "Are there alternatives to bankruptcy for medical debt?",
-            "a": "Yes, and they should be explored first. Hospital charity care (financial assistance programs) can eliminate 100% of your debt if your income qualifies. Medical debt negotiation can reduce balances 40&ndash;60%. Payment plan arrangements stop collection activity. CFPB complaints against aggressive collectors are effective. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old.",
+            "a": "Yes, and they should be explored first. Hospital charity care (financial assistance programs) can eliminate 100% of your debt if your income qualifies. Negotiating may lower the balance. Payment plan arrangements stop collection activity. CFPB complaints against aggressive collectors are effective. The three credit bureaus choose not to report paid medical collections, medical collections under $500, or unpaid ones less than a year old.",
         },
     ],
     "body": f"""
@@ -169,7 +169,7 @@ register("medical-debt-bankruptcy", {
 
 <ol>
     <li><strong>Hospital charity care (financial assistance programs).</strong> By law, all nonprofit hospitals must offer charity care to patients who cannot afford their bills. Each hospital sets its own income limits, so read its policy. Some states <a href="/guides/hospital-charity-care-by-state/">set a minimum by law</a>. This is the single most underutilized resource in medical debt. <a href="/fight-debt">Use BillKarma</a> to apply for charity care at your hospital.</li>
-    <li><strong>Medical debt negotiation.</strong> Hospitals and medical practices routinely settle debts for 40&ndash;60 cents on the dollar, especially if the debt is in collections. Call the billing department and ask for a &ldquo;settlement offer&rdquo; for a lump sum payment. Start your offer at 25&ndash;30% of the balance and negotiate up.</li>
+    <li><strong>Medical debt negotiation.</strong> Hospitals, medical practices and collectors sometimes accept less than the full balance. Call the billing department and ask for a &ldquo;settlement offer&rdquo; for a lump sum payment. Offer an amount you can pay, and get the agreement in writing before paying.</li>
     <li><strong>Interest-free payment plans.</strong> Many hospitals offer interest-free payment plans if you ask, and some states require them for patients who qualify for financial help (California is one). No federal law requires them everywhere. Even small monthly payments ($25&ndash;$50) typically prevent the account from going to collections.</li>
     <li><strong>CFPB complaints against collectors.</strong> If a medical debt has been sold to a collection agency, file a CFPB complaint at consumerfinance.gov/complaint if the collector is using illegal collection tactics. Many collection agencies will resolve disputed accounts rather than face regulatory scrutiny.</li>
     <li><strong>State patient protection programs.</strong> Several states have enacted laws capping medical debt interest, extending charity care eligibility, or creating state-funded medical debt relief programs. Check your state health department&rsquo;s website.</li>

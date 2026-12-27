@@ -1,22 +1,22 @@
-"""Guide: Uninsured Hospital Bills — How to Cut Them by 50-80%."""
+"""Guide: Uninsured Hospital Bills — How to Lower Them."""
 
 from guides import register, _embed
 
 register("uninsured-hospital-bill", {
-    "title": "Uninsured and Got a Hospital Bill? How to Cut It by 50-80%",
+    "title": "Uninsured and Got a Hospital Bill? How to Lower It",
     "meta_description": "Uninsured patients are billed 2-4x more than insured patients for the same care. Learn how to get the self-pay discount, charity care, and negotiate your.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Negotiation",
     "faqs": [
         {
             "q": "Why do uninsured patients pay more for hospital care?",
-            "a": "Hospitals have a 'chargemaster' — a price list that sets the sticker price for every service. Insurance companies negotiate discounts of 40-70% off these rates. Uninsured patients are billed the full chargemaster price, which is typically 2-4x what Medicare pays and 1.5-3x what private insurance pays. This means an uninsured patient can be charged $8,000 for the same ER visit that an insured patient pays $3,000 for (before deductibles).",
+            "a": "Hospitals have a 'chargemaster' — a price list that sets the sticker price for every service. Insurance companies negotiate discounts off these rates. Uninsured patients are billed the full chargemaster price, which can be far more than what Medicare or private insurers pay. This means an uninsured patient can be charged $8,000 for the same ER visit that an insured patient pays $3,000 for (before deductibles).",
         },
         {
             "q": "What is a self-pay discount and how do I get one?",
-            "a": "A self-pay discount (also called a cash-pay discount or uninsured discount) is a percentage reduction that hospitals offer to patients paying out of pocket. Discounts typically range from 20-50% off the chargemaster price. Many hospitals offer this automatically, but some require you to ask. Call billing and say: 'I'm uninsured. What is your self-pay discount?' Under the No Surprises Act, hospitals must provide a good faith estimate of costs before non-emergency services.",
+            "a": "A self-pay discount (also called a cash-pay discount or uninsured discount) is a percentage reduction that hospitals offer to patients paying out of pocket. The amount varies by hospital. Many hospitals offer this automatically, but some require you to ask. Call billing and say: 'I'm uninsured. What is your self-pay discount?' Under the No Surprises Act, hospitals must provide a good faith estimate of costs before non-emergency services.",
         },
         {
             "q": "Can an uninsured patient apply for hospital charity care?",
@@ -32,7 +32,7 @@ register("uninsured-hospital-bill", {
         },
     ],
     "body": f"""
-<p class="lead">Roughly <strong>27 million Americans have no health insurance</strong>, and they face a hidden penalty: chargemaster prices. The same ER visit that costs an insured patient $2,800 can be billed at <strong>$7,400 or more to an uninsured patient</strong>. But you don't have to pay it. Between self-pay discounts, charity care, and negotiation, most uninsured patients can reduce their bills by 50-80%.</p>
+<p class="lead">Roughly <strong>27 million Americans have no health insurance</strong>, and they face a hidden penalty: chargemaster prices. The same ER visit that costs an insured patient $2,800 can be billed at <strong>$7,400 or more to an uninsured patient</strong>. But you don't have to pay it. Self-pay discounts, charity care, and negotiation may lower what you pay.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -50,7 +50,7 @@ register("uninsured-hospital-bill", {
 
 <h2 id="why-more">1. Why uninsured patients pay more</h2>
 
-<p>Every hospital has a <strong>chargemaster</strong> — a master price list for every service, from aspirin to open-heart surgery. Insurance companies negotiate steep discounts off these prices (typically 40-70%). Medicare pays fixed rates set by the government. But uninsured patients? They get the full sticker price.</p>
+<p>Every hospital has a <strong>chargemaster</strong> — a master price list for every service, from aspirin to open-heart surgery. Insurance companies negotiate steep discounts off these prices. Medicare pays fixed rates set by the government. But uninsured patients? They get the full sticker price.</p>
 
 <table>
     <thead>
@@ -68,7 +68,7 @@ register("uninsured-hospital-bill", {
 
 <h2 id="self-pay">2. The self-pay discount: your first line of defense</h2>
 
-<p>Many hospitals offer a <strong>self-pay discount</strong> (also called a cash-pay discount) to uninsured patients. This is a percentage off the chargemaster price, typically 20-50%. Some hospitals apply it automatically; others require you to ask.</p>
+<p>Many hospitals offer a <strong>self-pay discount</strong> (also called a cash-pay discount) to uninsured patients. This is a percentage off the chargemaster price, and the amount varies. Some hospitals apply it automatically; others require you to ask.</p>
 
 <p>Many hospitals offer a self-pay discount, but the size varies and you usually have to ask.</p>
 
@@ -121,7 +121,7 @@ register("uninsured-hospital-bill", {
     </thead>
     <tbody>
         <tr><td>Chargemaster price (uninsured, no discount)</td><td>$5,326</td><td>—</td></tr>
-        <tr><td>With 40% self-pay discount</td><td>$3,196</td><td>$2,130 (40%)</td></tr>
+        <tr><td>Example: with a 40% self-pay discount</td><td>$3,196</td><td>$2,130 (40%)</td></tr>
         <tr><td>At 200% of Medicare rates</td><td>$1,742</td><td>$3,584 (67%)</td></tr>
         <tr><td>With full charity care</td><td>$0</td><td>$5,326 (100%)</td></tr>
     </tbody>
@@ -140,7 +140,7 @@ register("uninsured-hospital-bill", {
     <li>Approximate annual income</li>
 </ul>
 
-<p>Even if you don't qualify for full free care, you may qualify for a 50-80% discount. And here is the key: <strong>charity care plus the self-pay discount can stack</strong>. Apply for charity care first (which addresses the remaining balance after any initial discount), then negotiate on whatever is left.</p>
+<p>Even if you don't qualify for full free care, you may qualify for a partial discount. And here is the key: <strong>charity care plus the self-pay discount can stack</strong>. Apply for charity care first (which addresses the remaining balance after any initial discount), then negotiate on whatever is left.</p>
 
 <div class="key-takeaway">
     <strong>Know the Medicare rate before you negotiate.</strong> Use our <a href="/calculator">free calculator</a> to look up what Medicare pays for every CPT code on your bill &mdash; offering 150-200% of Medicare is a fair deal that hospitals frequently accept from uninsured patients.
@@ -165,7 +165,7 @@ register("uninsured-hospital-bill", {
 
 <ol>
     <li><strong>Ask for the self-pay discount.</strong> This should be automatic but sometimes requires asking.</li>
-    <li><strong>Apply for charity care.</strong> Do this before negotiating — it may cover 50-100% of the bill.</li>
+    <li><strong>Apply for charity care.</strong> Do this before negotiating — it may cover part or all of the bill.</li>
     <li><strong>Check the bill for errors.</strong> <a href="/scan">Upload to BillKarma</a>. Errors are even more costly when you're paying out of pocket at full rates.</li>
     <li><strong>Look up Medicare rates.</strong> Use our <a href="/calculator">calculator</a> for every CPT code. This is your benchmark.</li>
     <li><strong>Make an offer.</strong> "I've looked up the Medicare rates for these services, which total $[amount]. I'd like to offer $[150-200% of Medicare] to resolve this bill. I can pay that as a lump sum."</li>
@@ -190,12 +190,12 @@ register("uninsured-hospital-bill", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Why do uninsured patients pay more for hospital care?</h3>
-        <p>Hospitals charge uninsured patients the chargemaster rate — the full sticker price that insurance companies negotiate 40-70% discounts from. Uninsured patients pay the most for the same services because no one is negotiating on their behalf. The self-pay discount and <a href="/charity-care">charity care</a> are designed to correct this.</p>
+        <p>Hospitals charge uninsured patients the chargemaster rate — the full sticker price that insurance companies negotiate discounts from. Uninsured patients pay the most for the same services because no one is negotiating on their behalf. The self-pay discount and <a href="/charity-care">charity care</a> are designed to correct this.</p>
     </div>
 
     <div class="faq-item">
         <h3>What is a self-pay discount and how do I get one?</h3>
-        <p>A self-pay discount reduces the chargemaster price by 20-50% for uninsured patients. Call billing and ask: "What is your self-pay or cash-pay discount?" If the front desk doesn't know, ask for patient financial services. Under the No Surprises Act, hospitals must provide pricing information to uninsured patients.</p>
+        <p>A self-pay discount reduces the chargemaster price for uninsured patients. Call billing and ask: "What is your self-pay or cash-pay discount?" If the front desk doesn't know, ask for patient financial services. Under the No Surprises Act, hospitals must provide pricing information to uninsured patients.</p>
     </div>
 
     <div class="faq-item">

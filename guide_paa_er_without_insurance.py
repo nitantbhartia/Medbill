@@ -4,7 +4,7 @@ GUIDE = {
     "meta_description": "Going to the ER without insurance? Expect a large bill — but EMTALA requires treatment regardless of ability to pay. Here's what to do before, during, and after.",
     "category": "Medical Debt",
     "published": "2026-04-15",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "faqs": [
         {"q": "Will the ER treat me if I have no insurance?", "a": "Yes. Federal law (EMTALA — the Emergency Medical Treatment and Labor Act) requires all hospital emergency departments that accept Medicare to provide a medical screening exam and stabilizing treatment regardless of insurance status or ability to pay. You cannot be turned away or asked for payment before receiving emergency care."},
@@ -26,14 +26,14 @@ GUIDE = {
 <ol>
   <li><strong>Audit the bill first.</strong> ER bills are among the most error-prone. Common issues: facility level upcoded (level 5 vs. level 3), duplicate charges for supplies, physician charge billed separately from facility. Use BillKarma to check every CPT code against Medicare rates.</li>
   <li><strong>Apply for charity care.</strong> Nonprofit hospitals are required to have financial assistance programs. Each hospital sets its own income limits, so ask for the policy even if you think you earn too much.</li>
-  <li><strong>Request the self-pay / uninsured discount.</strong> Most hospitals have a standing discount of 20–50% for uninsured patients who ask. You don't have to qualify for charity care to get this.</li>
+  <li><strong>Request the self-pay / uninsured discount.</strong> Many hospitals have a discount for uninsured patients, so ask. You don't have to qualify for charity care to get this.</li>
   <li><strong>Negotiate to Medicare rates.</strong> The Medicare rate for a level 3 ER visit (CPT 99283) is approximately $130 facility + $95 physician. If your bill shows $2,500 for the same, cite the CMS rate in a formal dispute letter.</li>
-  <li><strong>Set up a payment plan.</strong> Most hospitals offer 12–24 month 0% interest payment plans. This keeps your account current while you dispute and negotiate.</li>
+  <li><strong>Set up a payment plan.</strong> Ask for a payment plan with 0% interest. This keeps your account current while you dispute and negotiate.</li>
 </ol>
 
 <h2>How ER billing actually works</h2>
 <p>An ER visit generates at least two separate bills: the <strong>facility fee</strong> (from the hospital) and a <strong>physician fee</strong> (from the emergency medicine group). You may also receive separate bills from radiologists, anesthesiologists, or labs. Each bill can be negotiated independently.</p>
 <p>The facility fee is coded on a scale of 1–5 by complexity (CPT 99281–99285). Level 5 is the most expensive — a common upcoding target. Check your medical records to verify the documented complexity matches what was billed.</p>
 
-<div class="key-takeaway"><strong>Bottom line:</strong> You'll get treated, but the bill will be large. Audit first (ER bills are error-prone), apply for charity care (free for many uninsured patients), and negotiate down to Medicare rates. Most uninsured patients who engage can cut the bill by 40–70%.</div>""",
+<div class="key-takeaway"><strong>Bottom line:</strong> You'll get treated, but the bill will be large. Audit first (ER bills are error-prone), apply for charity care (free for many uninsured patients), and negotiate down to Medicare rates. Asking for these can lower what you pay.</div>""",
 }

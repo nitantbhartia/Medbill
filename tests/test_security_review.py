@@ -202,6 +202,22 @@ def test_a_refunded_web_report_locks_again(monkeypatch):
     assert not report.is_paid(77)
 
 
+def test_a_refund_we_could_not_look_up_is_sent_again_by_stripe(monkeypatch):
+    def down(path):
+        raise RuntimeError("Stripe is down")
+    monkeypatch.setattr(payment, "_stripe_get", down)
+    with pytest.raises(RuntimeError):
+        payment.revoke_refunded({"payment_intent": "pi_down", "refunded": True})
+
+
+def test_free_report_emails_leave_room_for_receipts(monkeypatch):
+    monkeypatch.setattr(config, "FREE_REPORT_EMAILS_PER_DAY", 2)
+    monkeypatch.setattr(config, "EMAILS_PER_DAY", 3)
+    monkeypatch.setattr(spend_limits, "_recent", {})
+    assert [spend_limits.free_report_email_allowed() for _ in range(3)] == [True, True, False]
+    spend_limits.count_email()  # a receipt still goes out
+
+
 def test_a_partial_refund_leaves_the_report_unlocked(monkeypatch):
     with get_db() as db:
         db.execute("INSERT INTO bills (id) VALUES (78)")

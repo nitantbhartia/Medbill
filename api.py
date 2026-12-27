@@ -16,6 +16,7 @@ from fastapi.responses import JSONResponse, StreamingResponse
 
 import appeals
 import config
+from emails import valid_email
 import line_confirmation
 import email_service
 import household
@@ -23,6 +24,7 @@ import mail_orders
 import scan_limits
 import scan_pipeline
 import scanner
+import spend_limits
 import analyzer
 import negotiation
 import payment as payment_module
@@ -313,8 +315,7 @@ CLAIM_TRANSITIONS = {
 
 
 def _validate_email(email: str) -> bool:
-    token = (email or "").strip()
-    return bool(re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", token))
+    return valid_email(email)
 
 
 async def _parse_json_object(request: Request) -> dict:
@@ -357,7 +358,7 @@ async def scan_bill(
     if not re.fullmatch(r"\d{5}", zip_code):
         raise HTTPException(400, "zip_code must be a 5-digit US ZIP code")
     email = email.strip()
-    if email and (len(email) > 254 or not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", email)):
+    if email and not valid_email(email):
         raise HTTPException(400, "Please enter a valid email address, or leave it empty.")
 
     # Burst limit per address, then the daily free-scan limits (per visitor, per address, site-wide)
@@ -730,6 +731,10 @@ async def email_report(request: Request):
     client_key = _request_client_key(request)
     if not _check_email_report_limits(client_key, int(bill_id), to_email):
         raise HTTPException(429, "Too many email report requests. Please try again later.")
+    if not report_module.is_paid(int(bill_id)) and not (
+            _check_named_rate_limit(_email_report_rate_buckets, f"free:{client_key}", config.FREE_REPORT_EMAILS_PER_IP, 86400)
+            and spend_limits.free_report_email_allowed()):
+        raise HTTPException(429, "That's all the free reports we can email today. Please try again tomorrow.")
 
     results = analyzer.get_bill_results(int(bill_id))
     if not results:
@@ -1269,15 +1274,15 @@ async def provider_intel(provider_name: str):
 @router.post("/consent")
 async def capture_consent(
     request: Request,
-    user_id: int = Form(None),
-    bill_id: int = Form(None),
-    consent_type: str = Form(...),
-    consent_version: str = Form(...),
+    bill_id: int = Form(...),
+    consent_type: str = Form(..., max_length=40),
+    consent_version: str = Form(..., max_length=40),
 ):
-    if bill_id is not None:
-        require_bill_access(request, bill_id)  # no consent records on someone else's bill
+    if not _check_tools_rate_limit(_request_client_key(request)):
+        raise HTTPException(429, "Too many requests. Please try again later.")
+    require_bill_access(request, bill_id)  # no consent records on someone else's bill
     consent_id = record_consent(
-        user_id=user_id,
+        user_id=None,
         bill_id=bill_id,
         consent_type=consent_type,
         consent_version=consent_version,
@@ -1288,7 +1293,6 @@ async def capture_consent(
         action="capture_consent",
         resource_type="consent",
         resource_id=str(consent_id),
-        user_id=user_id,
         bill_id=bill_id,
         metadata={"consent_type": consent_type, "consent_version": consent_version},
     )
@@ -1368,7 +1372,7 @@ async def create_dispute_checkout(
 ):
     """Create a Stripe Checkout session for the dispute service fee."""
     require_bill_access(request, bill_id)
-    if not re.fullmatch(r"[^@]+@[^@]+\.[^@]+", email):
+    if not valid_email(email):
         raise HTTPException(400, "Invalid email address")
 
     with get_db() as db:
@@ -1396,7 +1400,7 @@ async def inbound_email_webhook(request: Request, token: str = ""):
     """Resend 'email.received' webhook: read the hospital's reply to a dispute."""
     if not config.INBOUND_WEBHOOK_SECRET:
         raise HTTPException(503, "Inbound email webhook is not configured")
-    if not secrets.compare_digest(token, config.INBOUND_WEBHOOK_SECRET):
+    if not secrets.compare_digest(token.encode(), config.INBOUND_WEBHOOK_SECRET.encode()):
         raise HTTPException(403, "Invalid token")
     event = await request.json()
     email_id = (event.get("data") or {}).get("email_id")
@@ -1505,14 +1509,14 @@ async def stripe_webhook(request: Request, background: BackgroundTasks):
                           resource_id=session_id, metadata={"bill_id": bill_id})
     elif event_type == "charge.refunded":
         await run_in_threadpool(mail_orders.record_outside_refund, data)
-        await run_in_threadpool(payment_module.revoke_refunded, data)
         import web_appeals
         await run_in_threadpool(web_appeals.revoke_refunded, data)
+        await run_in_threadpool(payment_module.revoke_refunded, data)  # last: it asks Stripe, and a failure makes Stripe retry
     elif event_type == "charge.dispute.created":
         await run_in_threadpool(mail_orders.record_chargeback, data)
-        await run_in_threadpool(payment_module.revoke_refunded, {**data, "refunded": True})
         import web_appeals
         await run_in_threadpool(web_appeals.revoke_refunded, {**data, "refunded": True})
+        await run_in_threadpool(payment_module.revoke_refunded, {**data, "refunded": True})
     elif event_type == "charge.dispute.closed":
         await run_in_threadpool(mail_orders.record_chargeback_closed, data)
     elif event_type in ("customer.subscription.updated", "customer.subscription.deleted"):
@@ -1597,7 +1601,7 @@ async def record_esign(
     if len(patient_name) > config.MAX_NAME_LEN:
         raise HTTPException(400, f"patient_name exceeds {config.MAX_NAME_LEN} characters")
 
-    if not re.fullmatch(r"[^@]+@[^@]+\.[^@]+", patient_email):
+    if not valid_email(patient_email):
         raise HTTPException(400, "Invalid email address")
 
     ip = request.client.host if request.client else "unknown"

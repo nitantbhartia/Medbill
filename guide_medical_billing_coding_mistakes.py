@@ -6,7 +6,7 @@ register("medical-billing-coding-mistakes", {
     "title": "10 Medical Billing and Coding Mistakes That Cost You Money",
     "meta_description": "Learn 10 common medical billing and coding mistakes, how to spot each one on an itemized bill, and how to ask the billing office to correct an overcharge.",
     "published": "2026-03-01",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -20,7 +20,7 @@ register("medical-billing-coding-mistakes", {
         },
         {
             "q": "What is unbundling in medical billing?",
-            "a": "Unbundling is billing individual components of a procedure as separate line items when they should be billed under a single bundled code. For example, billing each step of a blood panel as a separate test instead of using the comprehensive panel code. Unbundling typically inflates bills by 25&ndash;75% above what the bundled rate would be. The CMS National Correct Coding Initiative (NCCI) maintains official edit pairs that define which codes should not be billed together.",
+            "a": "Unbundling is billing individual components of a procedure as separate line items when they should be billed under a single bundled code. For example, billing each step of a blood panel as a separate test instead of using the comprehensive panel code. Unbundling can make a bill higher than the bundled rate would be. The CMS National Correct Coding Initiative (NCCI) maintains official edit pairs that define which codes should not be billed together.",
         },
         {
             "q": "How do I check my medical bill for coding errors?",
@@ -107,7 +107,7 @@ register("medical-billing-coding-mistakes", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>Unbundling red flag:</strong> If your bill shows 5 or more individual lab test codes on the same date of service, check whether a panel code (CPT 80048, 80050, 80053, or 80076) would cover them. Panel codes are almost always 50&ndash;70% cheaper than the sum of individual tests. Use our <a href="/calculator">calculator</a> to look up the Medicare rate for each code.
+    <strong>Unbundling red flag:</strong> If your bill shows 5 or more individual lab test codes on the same date of service, check whether a panel code (CPT 80048, 80050, 80053, or 80076) would cover them. A panel code usually costs less than the tests billed one by one. Use our <a href="/calculator">calculator</a> to look up the Medicare rate for each code.
 </div>
 
 
@@ -304,7 +304,7 @@ register("medical-billing-coding-mistakes", {
 
     <div class="faq-item">
         <h3>What is unbundling in medical billing?</h3>
-        <p>Unbundling is billing individual components of a procedure as separate line items when they should be billed under a single bundled code. For example, billing each step of a blood panel as a separate test instead of using the comprehensive panel code. Unbundling typically inflates bills by 25&ndash;75% above what the bundled rate would be.</p>
+        <p>Unbundling is billing individual components of a procedure as separate line items when they should be billed under a single bundled code. For example, billing each step of a blood panel as a separate test instead of using the comprehensive panel code. Unbundling can make a bill higher than the bundled rate would be.</p>
     </div>
 
     <div class="faq-item">

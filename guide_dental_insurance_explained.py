@@ -6,7 +6,7 @@ register("dental-insurance-explained", {
     "title": "Dental Insurance: Coverage, Limits & Hidden Gaps (2026)",
     "meta_description": "Dental plans cap benefits at $1,500 yet a crown costs $2,000. Learn how waiting periods, downgrades, and frequency limits slash your real coverage.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -145,7 +145,7 @@ register("dental-insurance-explained", {
         <tr><td>D2740</td><td>Crown, porcelain/ceramic</td><td>Major (50%)</td><td>Frequency limit: one crown per tooth per 5 years; waiting period may apply</td></tr>
         <tr><td>D3330</td><td>Root canal, molar</td><td>Major (50%)</td><td>Often requires X-ray proof of necessity; may need pre-authorization</td></tr>
         <tr><td>D4341</td><td>Periodontal scaling (per quadrant)</td><td>Basic (70&ndash;80%)</td><td>Frequency limit: typically covered once per 24 months per quadrant</td></tr>
-        <tr><td>D6010</td><td>Implant fixture placement</td><td>Excluded or Major (50%)</td><td>Most plans exclude implants; some cover D6010 at 50% with 24-month wait</td></tr>
+        <tr><td>D6010</td><td>Implant fixture placement</td><td>Excluded or Major (50%)</td><td>Most plans exclude implants; some cover D6010 as a major service, often after a waiting period</td></tr>
         <tr><td>D5110</td><td>Complete maxillary denture</td><td>Major (50%)</td><td>Missing tooth clause may exclude teeth lost before coverage began</td></tr>
     </tbody>
 </table>
@@ -203,7 +203,7 @@ register("dental-insurance-explained", {
     <li><strong>Time elective procedures across calendar years.</strong> If you need a crown and a bridge, schedule one in December and one in January to use two annual maximums instead of one.</li>
     <li><strong>Verify the missing tooth clause before enrolling.</strong> If you need a replacement for a tooth you already lost, confirm the plan covers it before buying.</li>
     <li><strong>Ask about frequency limits in writing.</strong> Call the insurer and ask when each of your covered services was last submitted. Frequency clocks can reset mid-year depending on the date of your last claim.</li>
-    <li><strong>Consider a dental discount plan to cover post-maximum costs.</strong> Once your insurance annual maximum is exhausted, a dental discount plan can reduce remaining costs 20&ndash;50%.</li>
+    <li><strong>Consider a dental discount plan to cover post-maximum costs.</strong> Once your insurance annual maximum is exhausted, a dental discount plan may lower the fees for the rest of your care. Ask your dentist which plans they accept.</li>
     <li><strong>Choose composite over amalgam only if you will pay the difference.</strong> If your plan downgrades composites on back teeth to amalgam rates, ask your dentist to note your preference and confirm what you will owe before treatment.</li>
 </ol>
 

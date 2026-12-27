@@ -2490,6 +2490,6 @@ def generate_seo_elements(
     return {
         "page_title": page_title,
         "meta_description": meta_description,
-        "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
-        "hospital_schema_json": json.dumps(hospital_schema, ensure_ascii=False),
+        "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False).replace("<", "\\u003c"),
+        "hospital_schema_json": json.dumps(hospital_schema, ensure_ascii=False).replace("<", "\\u003c"),
     }

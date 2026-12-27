@@ -6,7 +6,7 @@ register("invisalign-braces-cost", {
     "title": "Invisalign & Braces Cost: 2026 Insurance Guide",
     "meta_description": "Invisalign costs $3,000–$8,000 in 2026; braces run $2,500–$7,500. See insurance lifetime maximums, FSA rules, and how to negotiate orthodontic fees.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -20,7 +20,7 @@ register("invisalign-braces-cost", {
         },
         {
             "q": "How do I negotiate a lower price on braces or Invisalign?",
-            "a": "Three strategies consistently work: (1) Pay a larger upfront deposit&mdash;many practices offer 5&ndash;10% off the total fee if you pay in full or pay 50% upfront. (2) Ask for a cash discount and pay by check instead of credit card&mdash;orthodontists save 2&ndash;3% in processing fees and often pass that along. (3) Get quotes from two or three orthodontists in your area&mdash;pricing for identical treatment varies by $1,000 to $2,500 in most markets. Do not assume the first quote is the best.",
+            "a": "Three strategies consistently work: (1) Pay a larger upfront deposit&mdash;some practices take money off the total fee if you pay in full or pay a large part upfront. (2) Ask for a cash discount and pay by check instead of credit card&mdash;orthodontists save 2&ndash;3% in processing fees and often pass that along. (3) Get quotes from two or three orthodontists in your area&mdash;pricing for identical treatment varies by $1,000 to $2,500 in most markets. Do not assume the first quote is the best.",
         },
         {
             "q": "Are monthly aligner subscriptions (like byte or Candid) a good alternative?",
@@ -160,7 +160,7 @@ register("invisalign-braces-cost", {
 
 <ol>
     <li><strong>Get three quotes.</strong> Fees for identical Invisalign Full treatment vary by $1,000 to $2,500 within the same city. Use the lowest quote as your baseline and tell higher-priced orthodontists what competitors are charging.</li>
-    <li><strong>Offer to pay in full upfront.</strong> Ask: &ldquo;If I pay the full fee today, what discount do you offer?&rdquo; Many practices will discount 5&ndash;10%, which on a $6,000 treatment is $300 to $600.</li>
+    <li><strong>Offer to pay in full upfront.</strong> Ask: &ldquo;If I pay the full fee today, what discount do you offer?&rdquo; For example, a 5% discount on a $6,000 treatment would save $300.</li>
     <li><strong>Pay by check, not credit card.</strong> Orthodontists pay 2&ndash;3% in credit card processing fees. Paying by check or bank transfer removes that cost and many practices pass it on as a discount.</li>
     <li><strong>Ask about a records fee waiver.</strong> The $250&ndash;$400 records fee (photos, x-rays, digital scan) is sometimes waived during promotional periods or if you have recent records from your general dentist that can be transferred.</li>
     <li><strong>Inquire about new-patient promotions.</strong> Many practices run seasonal promotions (back-to-school, January) with reduced fees or free whitening included. Timing your consultation around these periods can save $200 to $500.</li>
@@ -194,7 +194,7 @@ register("invisalign-braces-cost", {
     </div>
     <div class="faq-item">
         <h3>How do I negotiate a lower price on braces or Invisalign?</h3>
-        <p>Three strategies consistently work: (1) Pay a larger upfront deposit&mdash;many practices offer 5&ndash;10% off if you pay in full or pay 50% upfront. (2) Ask for a cash discount and pay by check instead of credit card. (3) Get quotes from two or three orthodontists in your area&mdash;pricing for identical treatment varies by $1,000 to $2,500 in most markets.</p>
+        <p>Three strategies consistently work: (1) Pay a larger upfront deposit&mdash;some practices take money off if you pay in full or pay a large part upfront. (2) Ask for a cash discount and pay by check instead of credit card. (3) Get quotes from two or three orthodontists in your area&mdash;pricing for identical treatment varies by $1,000 to $2,500 in most markets.</p>
     </div>
     <div class="faq-item">
         <h3>Are monthly aligner subscriptions a good alternative?</h3>

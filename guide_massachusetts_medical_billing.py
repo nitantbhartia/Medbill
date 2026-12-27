@@ -6,7 +6,7 @@ register("massachusetts-medical-billing-laws", {
     "title": "Massachusetts Medical Billing Laws: Health Safety Net",
     "meta_description": "Massachusetts patient rights: Health Safety Net help up to 300% FPL, out-of-network notice rules, wage protections and Chapter 93A for unfair billing.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -28,11 +28,11 @@ register("massachusetts-medical-billing-laws", {
         },
         {
             "q": "How does the Massachusetts individual mandate affect my medical bills?",
-            "a": "Massachusetts has maintained its own individual health insurance mandate since 2006, independent of the now-unenforced federal mandate. Residents who can afford insurance but choose not to buy it face a state tax penalty. The mandate has helped Massachusetts achieve the lowest uninsured rate in the nation at approximately 2.5%. For billing purposes, the mandate means most Massachusetts residents have some coverage. If you are uninsured, you may still qualify for HSN based on income. HSN may not help if you could get affordable insurance and did not take it. Hospitals must still treat you in an emergency.",
+            "a": "Massachusetts has maintained its own individual health insurance mandate since 2006, independent of the now-unenforced federal mandate. Residents who can afford insurance but choose not to buy it face a state tax penalty. The mandate has helped Massachusetts achieve the lowest uninsured rate in the nation, 2.8% in 2024. For billing purposes, the mandate means most Massachusetts residents have some coverage. If you are uninsured, you may still qualify for HSN based on income. HSN may not help if you could get affordable insurance and did not take it. Hospitals must still treat you in an emergency.",
         },
     ],
     "body": f"""
-<p class="lead">Massachusetts pioneered universal health coverage in 2006 &mdash; a full four years before the Affordable Care Act &mdash; and maintains the lowest uninsured rate in the nation at roughly 2.5%. But near-universal coverage does not mean zero billing problems. Underinsured residents still face high deductibles. The good news: Massachusetts offers uniquely powerful patient protections, including the Health Safety Net (HSN) program, strong limits on wage garnishment, and Chapter 93A, a consumer protection law that allows <strong>up to triple damages</strong> for willful unfair or deceptive acts. This guide explains every tool available to Massachusetts patients.</p>
+<p class="lead">Massachusetts pioneered universal health coverage in 2006 &mdash; a full four years before the Affordable Care Act &mdash; and maintains the lowest uninsured rate in the nation, 2.8% in 2024. But near-universal coverage does not mean zero billing problems. Underinsured residents still face high deductibles. The good news: Massachusetts offers uniquely powerful patient protections, including the Health Safety Net (HSN) program, strong limits on wage garnishment, and Chapter 93A, a consumer protection law that allows <strong>up to triple damages</strong> for willful unfair or deceptive acts. This guide explains every tool available to Massachusetts patients.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -56,7 +56,7 @@ register("massachusetts-medical-billing-laws", {
 <p>Key features of the Massachusetts mandate:</p>
 
 <ul>
-    <li><strong>Lowest uninsured rate in the nation.</strong> Approximately 2.5% of Massachusetts residents lack insurance, compared to a national average of roughly 8%. This means the vast majority of billing disputes in Massachusetts involve insured patients facing high cost-sharing, not fully uninsured patients.</li>
+    <li><strong>Lowest uninsured rate in the nation.</strong> In <a href="https://usafacts.org/articles/who-lacks-health-insurance-in-the-us/" target="_blank" rel="noopener">Census Bureau data for 2024</a>, 2.8% of Massachusetts residents lacked insurance, compared with about 8% nationally. This means the vast majority of billing disputes in Massachusetts involve insured patients facing high cost-sharing, not fully uninsured patients.</li>
     <li><strong>Health Connector marketplace.</strong> The Massachusetts Health Connector (the state&rsquo;s ACA exchange) offers subsidized plans with ConnectorCare, a program with lower premiums and copays for residents who meet its income rules.</li>
     <li><strong>Tax penalty for noncompliance.</strong> Residents who do not maintain Minimum Creditable Coverage (MCC) face a penalty on their state income tax return. The penalty can be up to 50% of the <a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXVI/Chapter111M/Section2" target="_blank" rel="noopener">lowest premium available to you</a>.</li>
     <li><strong>Still eligible for help if uninsured.</strong> Even residents who are uninsured &mdash; whether because they cannot afford coverage or chose not to enroll &mdash; can apply for the Health Safety Net and hospital financial assistance. There are limits: under <a href="https://www.law.cornell.edu/regulations/massachusetts/101-CMR-613-04" target="_blank" rel="noopener">state rules</a>, you may not get full HSN help if you could get affordable insurance or job-based coverage.</li>
@@ -238,7 +238,7 @@ register("massachusetts-medical-billing-laws", {
 
     <div class="faq-item">
         <h3>How does the Massachusetts individual mandate affect my medical bills?</h3>
-        <p>The mandate requires most residents to have health insurance, resulting in the lowest uninsured rate in the nation (~2.5%). If you lack insurance, you may face a tax penalty, but you can still apply for the Health Safety Net, MassHealth and hospital financial assistance. HSN may not help if you turned down affordable coverage. If you are between jobs or cannot afford marketplace coverage, apply for MassHealth or HSN immediately.</p>
+        <p>The mandate requires most residents to have health insurance, and the state has the lowest uninsured rate in the nation (2.8% in 2024). If you lack insurance, you may face a tax penalty, but you can still apply for the Health Safety Net, MassHealth and hospital financial assistance. HSN may not help if you turned down affordable coverage. If you are between jobs or cannot afford marketplace coverage, apply for MassHealth or HSN immediately.</p>
     </div>
 </div>
 

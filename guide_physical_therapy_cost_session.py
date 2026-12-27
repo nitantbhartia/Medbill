@@ -6,7 +6,7 @@ register("physical-therapy-cost-per-session", {
     "title": "Physical Therapy Cost Per Session in 2026 (With & Without Insurance)",
     "meta_description": "Physical therapy costs $75–$350/session without insurance. With insurance, most patients pay a $20–$75 copay. See PT billing codes, visit limits, and how to spot billing errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -156,7 +156,7 @@ register("physical-therapy-cost-per-session", {
     <li><strong>Outpatient clinic:</strong> The most common setting. Fully equipped gym, hands-on manual therapy, specialized equipment. Costs $100&ndash;$350/session without insurance. Most insurance applies here.</li>
     <li><strong>Home health PT:</strong> A PT comes to your home. Covered by Medicare when you&rsquo;re &ldquo;homebound&rdquo; (substantial effort to leave home). Post-surgical patients often qualify immediately after discharge. No cost-sharing under Original Medicare Part A.</li>
     <li><strong>Telehealth PT:</strong> Video-based PT for exercises, education, and monitoring. Costs $50&ndash;$150/session. Excellent for maintaining gains after in-person care ends. Coverage varies&mdash;most major insurers cover it, but not all plans do at the same rate as in-person.</li>
-    <li><strong>Hospital outpatient PT department:</strong> Higher cost than independent clinic (facility fee applies). Expect 30&ndash;50% more per session. Use only when your condition requires hospital-level equipment or supervision.</li>
+    <li><strong>Hospital outpatient PT department:</strong> Higher cost than independent clinic (facility fee applies). Expect to pay more per session. Use only when your condition requires hospital-level equipment or supervision.</li>
 </ul>
 
 <h2 id="billing-codes">6. PT billing codes explained</h2>
@@ -206,7 +206,7 @@ register("physical-therapy-cost-per-session", {
 
 <p><strong>Finding in-network PT:</strong> Use your insurer&rsquo;s online provider directory, filtering by specialty "Physical Therapy" in your zip code. Call the clinic before your first appointment to confirm they accept your specific plan&mdash;provider directories are often outdated. Confirm both the clinic and your specific PT are in-network (sometimes the facility is in-network but an individual PT is not).</p>
 
-<p><strong>Out-of-network PT reimbursement:</strong> If you choose an OON PT (or your insurer has no in-network PTs in your area), most PPO plans reimburse 50&ndash;70% of the &ldquo;allowed amount&rdquo; after your OON deductible. HMO plans typically pay nothing OON except emergencies. If you&rsquo;re seeing an OON PT, request a superbill (itemized receipt with CPT codes and diagnosis codes) and submit it directly to your insurer for reimbursement.</p>
+<p><strong>Out-of-network PT reimbursement:</strong> If you choose an OON PT (or your insurer has no in-network PTs in your area), PPO plans often reimburse part of the &ldquo;allowed amount&rdquo; after your OON deductible. HMO plans typically pay nothing OON except emergencies. If you&rsquo;re seeing an OON PT, request a superbill (itemized receipt with CPT codes and diagnosis codes) and submit it directly to your insurer for reimbursement.</p>
 
 <p><strong>Prior authorization for PT:</strong> Many commercial plans require prior auth for PT, especially if requesting more than the initial approved sessions (commonly 6&ndash;10 sessions initially). Your PT&rsquo;s office typically handles prior auth, but confirm it&rsquo;s been approved before each new set of authorized visits to avoid unexpected bills.</p>
 
@@ -215,7 +215,7 @@ register("physical-therapy-cost-per-session", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does physical therapy cost per session without insurance?</h3>
-        <p>$75&ndash;$350 depending on session type and location. Initial evaluations cost more ($150&ndash;$300). Telehealth PT costs $50&ndash;$150. Urban clinics are typically 30&ndash;50% more expensive than suburban or rural practices.</p>
+        <p>$75&ndash;$350 depending on session type and location. Initial evaluations cost more ($150&ndash;$300). Telehealth PT costs $50&ndash;$150. Prices also differ by area, so compare local clinics.</p>
     </div>
 
     <div class="faq-item">

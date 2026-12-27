@@ -6,7 +6,7 @@ register("pay-for-delete-medical-debt", {
     "title": "Pay-for-Delete Medical Collections: 2026 Guide",
     "meta_description": "A pay-for-delete agreement can erase medical debt from your credit report. Free letter template and step-by-step negotiation guide.",
     "published": "2026-02-24",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -24,7 +24,7 @@ register("pay-for-delete-medical-debt", {
         },
         {
             "q": "How much should I offer in a pay-for-delete letter?",
-            "a": "Start by offering 25-40% of the balance for a lump-sum settlement. Collectors buy medical debt for 4-7 cents per dollar, so any payment above that is profit. For older debts (3+ years), you may settle for even less. Always make the payment conditional on the written agreement to delete. Never pay first and hope they delete later — get the agreement in writing before sending any money.",
+            "a": "Start with a lump sum you can afford that is less than the balance. The collector may counter or refuse. Always make the payment conditional on the written agreement to delete. Never pay first and hope they delete later — get the agreement in writing before sending any money.",
         },
         {
             "q": "What if the collector refuses pay-for-delete?",
@@ -56,7 +56,7 @@ register("pay-for-delete-medical-debt", {
 
 <ul>
     <li><strong>Identifies the debt</strong> — account number, amount, original creditor</li>
-    <li><strong>Offers a specific settlement amount</strong> — typically 25-40% of the balance</li>
+    <li><strong>Offers a specific settlement amount</strong> — an amount you can pay, below the balance if you want to settle</li>
     <li><strong>Conditions payment on deletion</strong> — "I will send payment within 10 business days of receiving your written agreement to delete this tradeline"</li>
     <li><strong>Does not acknowledge the debt as valid</strong> — important for statute of limitations protection</li>
     <li><strong>Does not waive any rights</strong> — preserves your FDCPA protections</li>
@@ -71,7 +71,7 @@ register("pay-for-delete-medical-debt", {
         <tr><th>Factor</th><th>What it means for pay-for-delete</th></tr>
     </thead>
     <tbody>
-        <tr><td>Collectors buy medical debt for 4-7¢ per dollar</td><td>A $3,000 debt cost the collector $120-$210. Any payment above that is profit.</td></tr>
+        <tr><td>Debt buyers often pay less than the full balance for a debt</td><td>A collector may accept less than you owe, so it is worth asking.</td></tr>
         <tr><td>Medical debt has high dispute rates</td><td>Collectors know medical debt is often challenged. Settling quickly is attractive.</td></tr>
         <tr><td>2023 credit bureau rules favor patients</td><td>Paid medical collections are already removed. The "delete" part costs the collector nothing extra.</td></tr>
         <tr><td>Many medical debts have billing errors</td><td>Collectors know they may be collecting on incorrect amounts.</td></tr>
@@ -125,7 +125,7 @@ register("pay-for-delete-medical-debt", {
         <span></span>
     </div>
     <div class="line-item flagged">
-        <span>"I offer $[amount] as full and final settlement, contingent on..." &nbsp; &#9888; <em>Specific dollar amount — start at 25-40% of balance</em></span>
+        <span>"I offer $[amount] as full and final settlement, contingent on..." &nbsp; &#9888; <em>Specific dollar amount — start with an amount you can afford</em></span>
         <span></span>
     </div>
     <div class="line-item flagged">
@@ -153,7 +153,7 @@ register("pay-for-delete-medical-debt", {
 <ol>
     <li><strong>Check the statute of limitations first.</strong> Use our <a href="/statute-of-limitations">SOL calculator</a>. If the debt is time-barred, you may not need to pay at all.</li>
     <li><strong>Verify the original bill.</strong> <a href="/scan">Upload to BillKarma</a> to check for errors. If the original charges were wrong, the collection amount is wrong.</li>
-    <li><strong>Determine your offer.</strong> Start at 25-40% of the balance. For older debts, start lower (15-25%). Check what the collector likely paid for the debt (4-7¢ per dollar).</li>
+    <li><strong>Determine your offer.</strong> Pick an amount you can pay in one lump sum. Know the most you can pay before you start.</li>
     <li><strong>Send the letter via certified mail.</strong> Keep the tracking receipt and a copy of the letter.</li>
     <li><strong>Wait for a written response.</strong> Do not discuss the offer by phone — keep everything in writing for your protection.</li>
     <li><strong>If they accept: Get the agreement in writing before paying.</strong> The written agreement must state: the settlement amount, that payment constitutes full and final resolution, and that they will request deletion from all three credit bureaus.</li>
@@ -168,7 +168,7 @@ register("pay-for-delete-medical-debt", {
 <h2 id="negotiation-tips">6. Negotiation tips for the best outcome</h2>
 
 <ul>
-    <li><strong>Start low.</strong> Your first offer should be 25-30% of the balance. The collector will counter. Most medical debt settlements land at 30-50%.</li>
+    <li><strong>Start low.</strong> Make a first offer below your limit. The collector may counter or refuse.</li>
     <li><strong>Mention the SOL.</strong> If the debt is approaching the statute of limitations, note it: "Given the age of this account, I believe a reasonable settlement is in both our interests."</li>
     <li><strong>Use the billing error angle.</strong> If you found errors in the original bill, mention it: "My review of the original charges indicates potential billing discrepancies. Rather than pursuing a formal dispute, I am offering to settle."</li>
     <li><strong>Reference the 2023 credit rules.</strong> Since paid medical collections are already removed from credit reports, the collector's "delete" concession costs them nothing. Point this out: "Given that paid medical collections are already removed under current credit bureau rules, deletion should not be a barrier to our agreement."</li>
@@ -207,7 +207,7 @@ register("pay-for-delete-medical-debt", {
 
     <div class="faq-item">
         <h3>How much should I offer in a pay-for-delete letter?</h3>
-        <p>Start at 25-40% for a lump sum. Collectors buy medical debt for 4-7 cents per dollar, so any payment well above that is profit. For older debts near the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a>, offer 15-25%. Always make payment conditional on a written deletion agreement.</p>
+        <p>Offer a lump sum you can afford. For older debts, check the <a href="/guides/medical-debt-statute-of-limitations/">statute of limitations</a> before you pay anything. Always make payment conditional on a written deletion agreement.</p>
     </div>
 
     <div class="faq-item">

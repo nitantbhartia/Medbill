@@ -6,7 +6,7 @@ register("dermatology-billing", {
     "title": "Dermatology Billing: Mohs Surgery",
     "meta_description": "Dermatology bills are full of upcoded biopsies and unbundled Mohs surgery fees. Learn 7 common errors, CPT codes, and how to dispute overcharges.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -36,7 +36,7 @@ register("dermatology-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Dermatology procedures generate some of the most confusing medical bills in healthcare. A simple mole removal that should cost <strong>$400&ndash;$600</strong> routinely shows up on bills at <strong>$2,000&ndash;$6,000</strong> when facility fees, pathology charges, and upcoded procedure codes are added. With over <strong>3.5 million skin cancer cases</strong> diagnosed in the U.S. each year and Mohs surgery volumes rising 5% annually, understanding how dermatology billing works can save you thousands on even a single visit.</p>
+<p class="lead">Dermatology procedures generate some of the most confusing medical bills in healthcare. A simple mole removal that should cost <strong>$400&ndash;$600</strong> routinely shows up on bills at <strong>$2,000&ndash;$6,000</strong> when facility fees, pathology charges, and upcoded procedure codes are added. Skin cancer is very common, and understanding how dermatology billing works can save you thousands on even a single visit.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>

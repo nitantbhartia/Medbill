@@ -6,7 +6,7 @@ register("eating-disorder-treatment-insurance", {
     "title": "Eating Disorder Treatment: Insurance Coverage & Cost (2026)",
     "meta_description": "Eating disorder residential treatment costs $1,000–$2,000/day. Learn how mental health parity law protects you, how to appeal a premature discharge denial.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -67,7 +67,7 @@ register("eating-disorder-treatment-insurance", {
     </tbody>
 </table>
 
-<p><strong>Residential treatment total cost:</strong> At $1,500/day average, a 60-day residential stay costs $90,000. With a $9,100 out-of-pocket maximum (2026 ACA individual plan cap), your cost should be capped at that amount if coverage is in force. If the stay is denied, you face the full amount.</p>
+<p><strong>Residential treatment total cost:</strong> At $1,500/day average, a 60-day residential stay costs $90,000. For covered in-network care, your cost is capped at your plan&rsquo;s out-of-pocket maximum, which for 2026 is <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">no more than $10,600 for one person in a Marketplace plan</a>. If the stay is denied, you face the full amount.</p>
 
 <p><strong>A note on the PHP/residential distinction:</strong> PHP (partial hospitalization) and residential treatment are often confused but bill differently. PHP is billed as outpatient (typically per diem H0035 or per-service codes). Residential treatment centers are not hospitals — they bill under H0017 or H0018 and are subject to more variable insurance coverage and utilization review.</p>
 

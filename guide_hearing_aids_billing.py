@@ -6,7 +6,7 @@ register("hearing-aids-billing", {
     "title": "Hearing Aid Costs and Insurance: Coverage",
     "meta_description": "Hearing aids cost $1,000-$6,000 per ear. OTC options start at $200. Learn insurance coverage rules, Medicare limits, state mandates, and how to save.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -20,7 +20,7 @@ register("hearing-aids-billing", {
         },
         {
             "q": "What is the difference between OTC and prescription hearing aids?",
-            "a": "OTC hearing aids are FDA-regulated devices for adults with mild to moderate hearing loss. They are self-fitting, available without a prescription, and sold at retail stores and online. Prescription hearing aids are fitted by an audiologist, can address all levels of hearing loss including severe and profound, and include professional programming, fitting, and ongoing adjustments. For mild to moderate loss, many OTC devices provide comparable benefit at 70 to 90 percent lower cost."
+            "a": "OTC hearing aids are FDA-regulated devices for adults with mild to moderate hearing loss. They are self-fitting, available without a prescription, and sold at retail stores and online. Prescription hearing aids are fitted by an audiologist, can address all levels of hearing loss including severe and profound, and include professional programming, fitting, and ongoing adjustments. For mild to moderate loss, many OTC devices provide comparable benefit at a much lower cost."
         },
         {
             "q": "Do any states require insurance to cover hearing aids?",
@@ -32,15 +32,15 @@ register("hearing-aids-billing", {
         },
         {
             "q": "Are Costco hearing aids as good as audiologist hearing aids?",
-            "a": "Costco sells brand-name hearing aids from major manufacturers (Phonak, Rexton, and their own Kirkland Signature brand) at prices 30 to 60 percent below typical audiologist pricing. A pair that costs $4,000 to $5,000 at a private audiologist is often available for $1,500 to $2,500 at Costco, including fitting and adjustments by a licensed hearing instrument specialist. Multiple independent studies have found comparable patient satisfaction between Costco and private audiologist fittings."
+            "a": "Costco sells brand-name hearing aids from major manufacturers (Phonak, Rexton, and their own Kirkland Signature brand) often below typical audiologist pricing. A pair that costs $4,000 to $5,000 at a private audiologist is often available for $1,500 to $2,500 at Costco, including fitting and adjustments by a licensed hearing instrument specialist. Multiple independent studies have found comparable patient satisfaction between Costco and private audiologist fittings."
         },
     ],
     "body": f"""
 <p class="lead">
     The average American pays <strong>$4,600 per pair</strong> for prescription hearing aids, making them one of the
     most expensive out-of-pocket medical devices. Yet since the FDA's 2022 OTC hearing aid rule, comparable devices
-    for mild to moderate hearing loss are available for as little as <strong>$200 to $800 per pair</strong> &mdash;
-    a savings of 80% or more. Despite this, most patients are not told about OTC options by their audiologist, and
+    for mild to moderate hearing loss are available for as little as <strong>$200 to $800 per pair</strong>, far less
+    than prescription pairs. Despite this, most patients are not told about OTC options by their audiologist, and
     many do not realize that <strong>Medicare does not cover hearing aids at all</strong>. This guide breaks down
     every cost, coverage option, and alternative so you can hear better without overpaying.
 </p>
@@ -63,9 +63,9 @@ register("hearing-aids-billing", {
 <h2 id="costs-by-type">1. Hearing aid costs by type and technology</h2>
 
 <p>
-    Hearing aid pricing depends on the style, technology level, and where you purchase. The device itself
-    accounts for roughly 40 to 60 percent of the total cost at an audiologist's office; the remainder covers
-    fitting, programming, follow-up visits, and adjustments over the life of the device (typically 3 to 5 years).
+    Hearing aid pricing depends on the style, technology level, and where you purchase. At an audiologist's office, the price
+    often covers the device plus
+    fitting, programming, follow-up visits, and adjustments over the life of the device (ask how many years are included).
 </p>
 
 <table>
@@ -286,7 +286,7 @@ register("hearing-aids-billing", {
 </p>
 
 <p>
-    <strong>Costco ($750&ndash;$1,250 per ear):</strong> Sells brand-name hearing aids at 30 to 60 percent
+    <strong>Costco ($750&ndash;$1,250 per ear):</strong> Sells brand-name hearing aids, often
     below audiologist pricing. Fitting is performed by a licensed hearing instrument specialist (not a
     doctoral-level audiologist in most states). Includes free follow-up appointments and a generous return
     policy. Costco's Kirkland Signature brand is manufactured by major hearing aid companies and offers
@@ -382,7 +382,7 @@ register("hearing-aids-billing", {
 
     <div class="faq-item">
         <h3>Are Costco hearing aids as good as audiologist hearing aids?</h3>
-        <p>Costco sells the same major brands (Phonak, Rexton) at 30 to 60 percent below audiologist pricing. Independent studies show comparable patient satisfaction. The main difference is that Costco employs hearing instrument specialists rather than doctoral-level audiologists. For straightforward hearing loss, the clinical outcome is comparable. For complex cases, a private audiologist may offer advantages. Check pricing with our <a href="/guides/how-to-negotiate-medical-bills/">negotiation guide</a>.</p>
+        <p>Costco sells the same major brands (Phonak, Rexton) often below audiologist pricing. Independent studies show comparable patient satisfaction. The main difference is that Costco employs hearing instrument specialists rather than doctoral-level audiologists. For straightforward hearing loss, the clinical outcome is comparable. For complex cases, a private audiologist may offer advantages. Check pricing with our <a href="/guides/how-to-negotiate-medical-bills/">negotiation guide</a>.</p>
     </div>
 </div>
 

@@ -283,6 +283,14 @@ GFE_FIELD_MAX_CHARS = 200
 # MCP endpoint (/mcp) for AI assistants such as ChatGPT and Claude
 MCP_PROTOCOL_VERSIONS = ("2025-11-25", "2025-06-18", "2025-03-26")
 MCP_MAX_PRICE_ROWS = 10
+PASTE_MAX_CHARS = 60000  # charges pasted as text instead of photographed
+PASTE_MAX_LINES = 200
+OPENAI_APPS_CHALLENGE = os.getenv("OPENAI_APPS_CHALLENGE", "")
+CASH_REPORT_PUBLISHED = "2026-12-26"
+CASH_REPORT_MIN_HOSPITALS_PER_SERVICE = 300
+CASH_REPORT_MIN_HOSPITALS_PER_STATE = 10
+CASH_REPORT_MIN_HOSPITALS_PER_STATE_SERVICE = 5
+CASH_REPORT_STATE_SERVICES = ("99283", "99284", "99285", "96360", "70450", "74177", "70551", "72148", "71046", "76700", "77067", "45378", "93000", "80053", "85025", "36415")
 MCP_SERVER_VERSION = "1.0.0"
 MCP_LINK_TAG = "utm_source=ai_assistant&utm_medium=mcp"
 
@@ -341,6 +349,8 @@ HOSPITAL_PROCEDURE_MIN_HOSPITALS = 30  # codes priced by fewer hospitals are noi
 AI_READS_PER_DAY = int(os.getenv("AI_READS_PER_DAY", "3000"))  # one scan makes several
 AI_TEXTS_PER_DAY = int(os.getenv("AI_TEXTS_PER_DAY", "500"))  # chat, strategy, negotiation, hospital replies
 EMAILS_PER_DAY = int(os.getenv("EMAILS_PER_DAY", "500"))
+FREE_REPORT_EMAILS_PER_DAY = 200  # reports nobody paid for; the rest of EMAILS_PER_DAY is left for receipts and paid links
+FREE_REPORT_EMAILS_PER_IP = 5
 # Free-scan limits (see scan_limits.py). All are counts over the last 24 hours.
 SCAN_DAILY_LIMIT_PER_VISITOR = int(os.getenv("SCAN_DAILY_LIMIT_PER_VISITOR", "3"))  # web: successful scans per browser
 SCAN_DAILY_LIMIT_PER_IP = int(os.getenv("SCAN_DAILY_LIMIT_PER_IP", "20"))  # web: attempts per network address; phone carriers share them
@@ -454,10 +464,12 @@ FPL_BY_STATE = {"AK": (19950, 7100), "HI": (18360, 6530)}
 FPL_STATE_ZIP_PREFIXES = {"995": "AK", "996": "AK", "997": "AK", "998": "AK", "999": "AK", "967": "HI", "968": "HI"}
 MAX_FPL_PERCENT = 5000
 
-# Years of the CMS files the analyzer actually loads (cms_loader.RAW_CMS_URLS_2026). Update with the data.
+# The Medicare year used for charges with no date, for hospital price comparisons and on pages. A dated charge uses its own
+# year (validators.pricing). 2027 rates are loaded beside 2026 (cms_loader.RAW_CMS_URLS_2027); move these to 2027 only
+# together with the pages that say "2026" and the hospital price benchmarks.
 MEDICARE_PFS_YEAR = 2026
 MEDICARE_OPPS_YEAR = 2026
-NCCI_EDITS_VERSION = "2026 Q4, v32.3"
+NCCI_EDITS_VERSION = "2027 Q1, v33.0"
 
 # EOB check: the bill matches the insurer's statement when it asks for no more than this much extra.
 EOB_MATCH_TOLERANCE_DOLLARS = 5.0

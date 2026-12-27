@@ -233,8 +233,8 @@ def get_cost_page_data(slug: str) -> dict | None:
             "meta_description": meta_description,
             "reviewed_on": reviewed_on,
             "data_year": profile.get("header", {}).get("latest_data_year"),
-            "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
-            "webpage_schema_json": json.dumps(webpage_schema, ensure_ascii=False),
+            "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False).replace("<", "\\u003c"),
+            "webpage_schema_json": json.dumps(webpage_schema, ensure_ascii=False).replace("<", "\\u003c"),
         },
     }
 

@@ -6,7 +6,7 @@ register("why-emergency-room-bills-are-so-high", {
     "title": "Why Emergency Room Bills Are So High (And How to Lower Them)",
     "meta_description": "The average ER visit costs $2,200 before insurance. Learn why ER bills are so expensive, what each charge actually covers, and 6 proven ways to reduce your.",
     "published": "2026-02-18",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -24,7 +24,7 @@ register("why-emergency-room-bills-are-so-high", {
         },
         {
             "q": "Can I negotiate my ER bill if I don't have insurance?",
-            "a": "Yes. Uninsured patients often receive the full chargemaster price, which can be 3-10x what insurance companies pay. Ask the billing department for the 'self-pay discount' or 'uninsured discount' - most hospitals offer 30-60% off. Also ask about financial assistance programs under the hospital's charity care policy, which is required for all nonprofit hospitals.",
+            "a": "Yes. Uninsured patients often receive the full chargemaster price, which can be 3-10x what insurance companies pay. Ask the billing department for the 'self-pay discount' or 'uninsured discount' - many hospitals discount bills for uninsured patients. Also ask about financial assistance programs under the hospital's charity care policy, which is required for all nonprofit hospitals.",
         },
         {
             "q": "What does ER Level 4 or Level 5 mean on my bill?",
@@ -70,7 +70,7 @@ register("why-emergency-room-bills-are-so-high", {
     <strong>What&rsquo;s the Medicare rate for your ER visit level?</strong> Use our <a href="/calculator?cpt=99284">free calculator</a> &mdash; enter the CPT code from your bill (99281&ndash;99285) to see what Medicare actually pays vs. what you were charged.
 </div>
 
-<p>The facility fee alone accounts for 40&ndash;60% of most ER bills. It&rsquo;s set by the ER visit level (Level 1&ndash;5), which the hospital assigns based on the complexity of your visit. This is where the most money hides.</p>
+<p>The facility fee is often one of the largest charges on an ER bill. It&rsquo;s set by the ER visit level (Level 1&ndash;5), which the hospital assigns based on the complexity of your visit. This is where the most money hides.</p>
 
 <h2 id="real-er-bill">2. A real ER bill, annotated</h2>
 
@@ -175,7 +175,7 @@ register("why-emergency-room-bills-are-so-high", {
 
 <h3>c) Ask for the self-pay or uninsured discount</h3>
 
-<p>If you&rsquo;re uninsured or underinsured, ask for the hospital&rsquo;s self-pay discount. Most hospitals offer 30&ndash;60% off the chargemaster price for uninsured patients. Some will match the rate they accept from Medicare or large insurance plans.</p>
+<p>If you&rsquo;re uninsured or underinsured, ask for the hospital&rsquo;s self-pay discount. Many hospitals discount the chargemaster price for uninsured patients. Some will match the rate they accept from Medicare or large insurance plans.</p>
 
 <h3>d) Apply for financial assistance</h3>
 
@@ -183,7 +183,7 @@ register("why-emergency-room-bills-are-so-high", {
 
 <h3>e) Negotiate a payment plan</h3>
 
-<p>If you can&rsquo;t pay in full, ask for a zero-interest payment plan. Many hospitals offer 12&ndash;24 month plans with no interest. Some will also accept a lump-sum payment at a discount (offer 40&ndash;60% of the total as a one-time payment).</p>
+<p>If you can&rsquo;t pay in full, ask for a zero-interest payment plan. Many hospitals offer plans with no interest. Some will also take less than the total for a one-time payment, so ask.</p>
 
 <h3>f) File a formal dispute</h3>
 
@@ -234,7 +234,7 @@ register("why-emergency-room-bills-are-so-high", {
 
     <div class="faq-item">
         <h3>Can I negotiate my ER bill if I don&rsquo;t have insurance?</h3>
-        <p>Yes. Uninsured patients often receive the full chargemaster price, which can be 3&ndash;10x what insurance companies pay. Ask for the &ldquo;self-pay discount&rdquo;&mdash;most hospitals offer 30&ndash;60% off. Also ask about financial assistance programs, which are required at all nonprofit hospitals.</p>
+        <p>Yes. Uninsured patients often receive the full chargemaster price, which can be 3&ndash;10x what insurance companies pay. Ask for the &ldquo;self-pay discount&rdquo;&mdash;many hospitals discount bills for uninsured patients. Also ask about financial assistance programs, which are required at all nonprofit hospitals.</p>
     </div>
 
     <div class="faq-item">

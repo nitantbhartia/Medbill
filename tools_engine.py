@@ -221,7 +221,7 @@ def _run_medical_bill_error_checker(payload: dict[str, Any]) -> tuple[str, str, 
         if not item.get("cpt_code"):
             continue
         locality = get_medicare_locality(zip_code)
-        rates = medicare_total(item["cpt_code"], locality)
+        rates = medicare_total(item["cpt_code"], locality, item.get("date_of_service"))
         medicare_rate = rates["total"] * units_of(item) if rates else None
         if medicare_rate and item["charged_amount"] > (medicare_rate * 3):
             savings = max(0.0, item["charged_amount"] - (medicare_rate * 3))

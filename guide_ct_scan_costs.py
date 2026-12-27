@@ -6,13 +6,13 @@ register("ct-scan-costs", {
     "title": "How Much Does a CT Scan Cost? (2026 Price Guide)",
     "meta_description": "CT scans often cost far more at hospitals than at imaging centers. See 2026 Medicare rates for 5 common CPT codes and how to dispute inflated bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "How much does a CT scan cost without insurance in 2026?",
-            "a": "Without insurance, a CT scan costs $270 to $900 at a freestanding imaging center and $1,000 to $7,500 at a hospital outpatient department, depending on the body part and whether contrast dye is used. The average price was $1,438 in 2022, according to HCCI. Always ask for the cash or self-pay price before scheduling, which is often 30&ndash;50% lower than the standard rate.",
+            "a": "Without insurance, a CT scan costs $270 to $900 at a freestanding imaging center and $1,000 to $7,500 at a hospital outpatient department, depending on the body part and whether contrast dye is used. The average price was $1,438 in 2022, according to HCCI. Always ask for the cash or self-pay price before scheduling, which may be lower than the standard rate.",
         },
         {
             "q": "What is the Medicare rate for a CT scan of the abdomen and pelvis?",
@@ -172,7 +172,7 @@ register("ct-scan-costs", {
 <p>If your condition is not an emergency and your doctor orders a CT scan, you have options to significantly reduce the cost:</p>
 
 <ul>
-    <li><strong>Request a referral to a freestanding imaging center.</strong> Ask your doctor to send the referral to an independent radiology center rather than the hospital. Prices are typically 60&ndash;80% lower. The scan quality and the radiologist&rsquo;s report are equivalent for routine outpatient CT scans.</li>
+    <li><strong>Request a referral to a freestanding imaging center.</strong> Ask your doctor to send the referral to an independent radiology center rather than the hospital. Prices are often much lower. The scan quality and the radiologist&rsquo;s report are equivalent for routine outpatient CT scans.</li>
     <li><strong>Ask for the cash price.</strong> Many freestanding imaging centers offer cash prices of $270 to $600 for CT scans. If you&rsquo;re pre-deductible, paying cash can be cheaper than going through insurance at a hospital.</li>
     <li><strong>Use hospital price transparency data.</strong> Since 2021, hospitals must publish their prices. Use our <a href="/hospitals/">pricing directory</a> to compare CT scan prices at every hospital in your area before you schedule.</li>
     <li><strong>Check if prior authorization is required.</strong> If your insurer requires PA and your doctor doesn&rsquo;t get it, your claim may be denied. Confirm PA status before your scan date.</li>
@@ -205,7 +205,7 @@ register("ct-scan-costs", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does a CT scan cost without insurance in 2026?</h3>
-        <p>Without insurance, a CT scan costs $270 to $900 at a freestanding imaging center and $1,000 to $7,500 at a hospital outpatient department, depending on the body part and whether contrast dye is used. The average price was $1,438 in 2022, according to HCCI. Always ask for the cash or self-pay price before scheduling, which is often 30&ndash;50% lower than the standard rate.</p>
+        <p>Without insurance, a CT scan costs $270 to $900 at a freestanding imaging center and $1,000 to $7,500 at a hospital outpatient department, depending on the body part and whether contrast dye is used. The average price was $1,438 in 2022, according to HCCI. Always ask for the cash or self-pay price before scheduling, which may be lower than the standard rate.</p>
     </div>
     <div class="faq-item">
         <h3>What is the Medicare rate for a CT scan of the abdomen and pelvis?</h3>

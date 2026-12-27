@@ -6,7 +6,7 @@ register("hospital-financial-assistance-charity-care", {
     "title": "Hospital Charity Care: Do You Qualify? (2026 Guide)",
     "meta_description": "Nonprofit hospitals must have a financial assistance policy by law. Check income limits, get the application steps, and see what your hospital offers.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -99,7 +99,7 @@ register("hospital-financial-assistance-charity-care", {
 <ul>
     <li><strong>Asset tests</strong> &mdash; Some hospitals look at savings and assets, but many do not. If your hospital does count assets, primary residences and retirement accounts are usually excluded.</li>
     <li><strong>Special circumstances</strong> &mdash; Recent job loss, divorce, a new major illness, existing medical debt, or other financial hardships can strengthen your application even if your income is slightly above the threshold.</li>
-    <li><strong>Medical debt burden</strong> &mdash; If your existing medical bills exceed a certain percentage of your income (often 10&ndash;25%), some hospitals will qualify you even at higher income levels.</li>
+    <li><strong>Medical debt burden</strong> &mdash; If your existing medical bills exceed a certain percentage of your income, some hospitals will qualify you even at higher income levels.</li>
     <li><strong>Insurance status</strong> &mdash; Being uninsured is not required. Insured patients can apply for assistance on their out-of-pocket costs (deductibles, coinsurance, copays).</li>
 </ul>
 
@@ -237,7 +237,7 @@ register("hospital-financial-assistance-charity-care", {
 <ul>
     <li>Single individual, no dependents</li>
     <li>Annual income: $38,000</li>
-    <li>Income as percentage of FPL: 245% (between 200% and 300%)</li>
+    <li>Income as percentage of FPL: 238% (between 200% and 300%)</li>
     <li>Uninsured</li>
 </ul>
 

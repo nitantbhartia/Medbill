@@ -431,17 +431,18 @@ async function searchByZip(e) {
             '<th class="px-4 py-3 font-semibold">Markup</th>' +
             '<th class="px-4 py-3 font-semibold">Distance</th>' +
             '</tr></thead><tbody>';
+        const safe = text => String(text ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
         for (const p of json.providers) {
             const grade = p.billing_grade || 'N/A';
             const charge = p.gross_charge ? '$' + p.gross_charge.toLocaleString('en-US', {maximumFractionDigits: 0}) : 'N/A';
             const benchmark = p.medicare_rate ? '$' + p.medicare_rate.toLocaleString('en-US', {maximumFractionDigits: 0}) : 'N/A';
             const markup = p.markup_vs_medicare ? p.markup_vs_medicare.toFixed(1) + 'x' : 'N/A';
             const dist = p.distance_miles ? p.distance_miles + ' mi' : '';
-            const ownership = p.facility_type === 'hospital' ? '' : `<div class="text-[11px] text-gray-500">${p.ownership_badge || ''}</div>`;
+            const ownership = p.facility_type === 'hospital' ? '' : `<div class="text-[11px] text-gray-500">${safe(p.ownership_badge)}</div>`;
             html += `<tr class="border-b border-gray-100 hover:bg-gray-50">` +
-                `<td class="px-4 py-3"><a href="${p.profile_url}" class="font-medium text-accent-700 hover:text-accent-800">${p.name}</a></td>` +
+                `<td class="px-4 py-3"><a href="${safe(p.profile_url)}" class="font-medium text-accent-700 hover:text-accent-800">${safe(p.name)}</a></td>` +
                 `<td class="px-4 py-3"><span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold bg-gray-100 text-gray-700">${p.facility_type_label || 'Provider'}</span>${ownership}</td>` +
-                `<td class="px-4 py-3 text-gray-500">${p.city}, ${p.state}</td>` +
+                `<td class="px-4 py-3 text-gray-500">${safe(p.city)}, ${safe(p.state)}</td>` +
                 `<td class="px-4 py-3"><span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold ${p.badge_class}">${grade}</span></td>` +
                 `<td class="px-4 py-3 font-medium">${charge}</td>` +
                 `<td class="px-4 py-3 text-gray-500">${benchmark}<div class="text-[11px] text-gray-400">${p.benchmark_label || 'Medicare'}</div></td>` +

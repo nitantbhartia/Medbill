@@ -13,8 +13,8 @@ from data_refresh import refresh_medicare_rates, refresh_opps_rates, refresh_ncc
 
 # The NCCI practitioner edit pairs CMS publishes each quarter (January, April, July, October). Update both with
 # config.NCCI_EDITS_VERSION; production loads a new release once (hospital_bootstrap.ensure_current_ncci_edits).
-NCCI_QUARTER = "2026q4"
-NCCI_RELEASE = "v323r0"
+NCCI_QUARTER = "q1-2027"  # as spelled in CMS's file names, which changed from "2026q4"
+NCCI_RELEASE = "v330r0"
 
 RAW_CMS_URLS_2026 = {
     "rvu26a.zip": "https://www.cms.gov/files/zip/rvu26a-updated-12-29-2025.zip",
@@ -28,6 +28,19 @@ RAW_CMS_URLS_2026 = {
         )
         for part in range(1, 5)
     },
+}
+
+
+# 2027 rates, loaded beside 2026 and used only for services dated in 2027.
+# RVU27A (December 17, 2026) has two conversion factors: $33.4002, and $33.5691 for doctors in advanced payment models.
+# They include the pay increase Congress extended through March 31, 2027, so check the April file (RVU27B) for new ones.
+# Hospital rates are the final rule's Addendum B, updated December 22, 2026; CMS had not posted the January 2027 quarterly
+# list or the 2027 lab fee schedule by December 26, 2026. Lab tests dated 2027 use 2026 fees until the lab file is added.
+MIN_RATES_PER_SCHEDULE = 5000  # each real file holds more; fewer means CMS changed the layout
+RATES_2027_VERSION = "medicare_rates_2027_rvu27a_addendum_b_1222"
+RAW_CMS_URLS_2027 = {
+    "rvu27a.zip": "https://www.cms.gov/files/zip/rvu27a-updated-12-17-2026.zip",
+    "opps_addenda_2027.zip": "https://www.cms.gov/files/zip/2027-fr-opps-addenda-updated-11-10-2026.zip",
 }
 
 
@@ -234,22 +247,25 @@ def build_opps_rates_csv(
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     best_by_code: dict[str, tuple[str | None, str, float]] = {}
+    apc_at = payment_at = 0
     with input_path.open(newline="", encoding="utf-8-sig", errors="ignore") as f_in:
         reader = csv.reader(f_in)
 
         header_found = False
         for row in reader:
             if not header_found:
-                if row and row[0].strip() == "HCPCS Code":
+                if row and row[0].strip() == "HCPCS Code":  # by name: 2027 added a column before these
                     header_found = True
+                    names = [name.strip() for name in row]
+                    apc_at, payment_at = names.index("APC"), names.index("Payment Rate")
                 continue
 
-            if len(row) < 6:
+            if len(row) <= payment_at:
                 continue
             code = row[0].strip()
             desc = row[1].strip()
-            apc = row[3].strip() or None
-            payment = _parse_float(row[5])
+            apc = row[apc_at].strip() or None
+            payment = _parse_float(row[payment_at])
 
             if not code or payment is None or payment <= 0:
                 continue
@@ -366,30 +382,65 @@ def load_transformed_cms_2026(processed_dir: str = "data/cms/processed") -> dict
     }
 
 
+def _csv_in(zip_path: Path, name_part: str, output_path: Path) -> Path:
+    """Copy the one CSV whose name contains name_part out of a ZIP."""
+    with zipfile.ZipFile(zip_path) as zf:
+        found = [m for m in zf.namelist() if name_part in Path(m).name and m.lower().endswith(".csv")]
+        if len(found) != 1:
+            raise FileNotFoundError(f"Expected one '{name_part}' CSV in {zip_path.name}, found {len(found)}")
+        output_path.write_bytes(zf.read(found[0]))
+    return output_path
+
+
+def refresh_rates_2027(raw_dir: str = "data/cms/raw", processed_dir: str = "data/cms/processed") -> dict[str, int]:
+    """Download, transform and load the 2027 doctor and hospital outpatient rates. The 2026 rows are left alone."""
+    raw_path, processed_path = Path(raw_dir), Path(processed_dir)
+    raw_path.mkdir(parents=True, exist_ok=True)
+    processed_path.mkdir(parents=True, exist_ok=True)
+    for filename, url in RAW_CMS_URLS_2027.items():
+        if not (raw_path / filename).exists():
+            urlretrieve(url, raw_path / filename)
+    pfs_out, opps_out = processed_path / "medicare_pfs_2027.csv", processed_path / "opps_rates_2027.csv"
+    counts = {
+        "medicare_rates": build_medicare_rates_csv_from_rvu(
+            str(_csv_in(raw_path / "rvu27a.zip", "PPRRVU2027", raw_path / "pprrvu_2027.csv")), str(pfs_out), 2027),
+        "opps_rates": build_opps_rates_csv(
+            str(_csv_in(raw_path / "opps_addenda_2027.zip", "Addendum B", raw_path / "addendum_b_2027.csv")), str(opps_out), 2027),
+    }
+    if min(counts.values()) < MIN_RATES_PER_SCHEDULE:
+        raise ValueError(f"The 2027 files held too few rates: {counts}")
+    refresh_medicare_rates(str(pfs_out))
+    refresh_opps_rates(str(opps_out))
+    return counts
+
+
 # Medically unlikely edits (most units of a code per patient per day), published quarterly with the NCCI edits.
-MUE_QUARTER = "2026-q4"
-MUE_VERSION = "2026 Q4"
-MUE_EFFECTIVE_DATE = "2026-10-01"
-MUE_TABLES = {
-    "practitioner": f"https://www.cms.gov/files/zip/medicare-ncci-{MUE_QUARTER}-practitioner-services-mue-table.zip",
-    "outpatient": f"https://www.cms.gov/files/zip/medicare-ncci-{MUE_QUARTER}-facility-outpatient-hospital-services-mue-table.zip",
+# Every quarter bills may still be dated in stays loaded: a charge is judged by the limit in effect on its day.
+MUE_RELEASES = {  # quarter as spelled in CMS's file names: (version shown, first day in effect)
+    "2026-q4": ("2026 Q4", "2026-10-01"),
+    "q1-2027": ("2027 Q1", "2027-01-01"),
+}
+MUE_URLS = {
+    "practitioner": "https://www.cms.gov/files/zip/medicare-ncci-{quarter}-practitioner-services-mue-table.zip",
+    "outpatient": "https://www.cms.gov/files/zip/medicare-ncci-{quarter}-facility-outpatient-hospital-services-mue-table.zip",
 }
 
 
-def refresh_mue_release(raw_dir: str = "data/cms/raw") -> dict[str, int]:
-    """Download and load the current practitioner and outpatient hospital MUE tables. Returns limits loaded per setting."""
+def refresh_mue_release(quarter: str, raw_dir: str = "data/cms/raw") -> dict[str, int]:
+    """Download and load one quarter's practitioner and outpatient hospital MUE tables. Returns limits loaded per setting."""
+    version, effective_date = MUE_RELEASES[quarter]
     raw_path = Path(raw_dir)
     raw_path.mkdir(parents=True, exist_ok=True)
     loaded = {}
-    for setting, url in MUE_TABLES.items():
-        zip_path = raw_path / f"mue_{MUE_QUARTER}_{setting}.zip"
-        urlretrieve(url, zip_path)
+    for setting, url in MUE_URLS.items():
+        zip_path = raw_path / f"mue_{quarter}_{setting}.zip"
+        urlretrieve(url.format(quarter=quarter), zip_path)
         with zipfile.ZipFile(zip_path) as zf:
             member = next(m for m in zf.namelist() if m.lower().endswith(".csv"))
-            csv_path = raw_path / f"mue_{MUE_QUARTER}_{setting}.csv"
+            csv_path = raw_path / f"mue_{quarter}_{setting}.csv"
             csv_path.write_bytes(zf.read(member))
         try:
-            loaded[setting] = load_mue_limits(str(csv_path), setting, MUE_VERSION, MUE_EFFECTIVE_DATE)
+            loaded[setting] = load_mue_limits(str(csv_path), setting, version, effective_date)
         finally:
             csv_path.unlink(missing_ok=True)
             zip_path.unlink(missing_ok=True)
