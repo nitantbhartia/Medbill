@@ -26,7 +26,7 @@ def posted_price(facility_id: str, code: str) -> dict | None:
     """The newest posted price row for one code at one hospital, preferring rows with a cash price."""
     with get_db() as db:
         row = db.execute(
-            "SELECT cash_price, gross_charge, min_negotiated_rate, data_year, source_url, source_updated_on "
+            "SELECT cash_price, gross_charge, min_negotiated_rate, data_year, source_url, source_updated_on, set_aside_gross "
             "FROM hospital_prices WHERE facility_id = ? AND cpt_code = ? "
             "ORDER BY (cash_price IS NULL OR cash_price <= 0), data_year DESC LIMIT 1",
             (facility_id, code),
@@ -41,7 +41,14 @@ def posted_price(facility_id: str, code: str) -> dict | None:
         ).fetchone()
         if other and other["cash_price"]:
             return dict(other)
-        return dict(row) if row else None
+        if row and row["set_aside_gross"]:  # we doubted this hospital's price for this code, and the full list repeats it
+            return dict(row)
+        listed = db.execute(
+            "SELECT p.cash AS cash_price, COALESCE(p.gross_high, p.gross) AS gross_charge, p.insurer_low AS min_negotiated_rate, "
+            "CAST(substr(f.updated_on, 1, 4) AS INTEGER) AS data_year, f.source_url, f.updated_on AS source_updated_on "
+            "FROM price_list p JOIN price_list_files f ON f.facility_id = p.facility_id "
+            "WHERE p.facility_id = ? AND p.cpt_code = ? AND p.cash > 0 AND f.updated_on <= date('now')", (facility_id, code)).fetchone()
+        return dict(listed) if listed else dict(row) if row else None
 
 
 def _money(value) -> float | None:
@@ -121,7 +128,7 @@ def compare(bill_id: int) -> dict | None:
 
 
 def view(bill_id: int, unlocked: bool) -> dict | None:
-    """What the app shows. Locked, the totals and the biggest gap are free; the other lines stay hidden."""
+    """What the app and the results page show. Locked, the totals and the biggest gap are free; the other lines stay hidden."""
     found = compare(bill_id)
     if found is None:
         return None

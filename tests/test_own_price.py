@@ -111,3 +111,44 @@ def test_the_route_needs_the_bills_device(bill, monkeypatch):
     data = client.get("/api/m/bills/1/own-prices", headers=device()).json()["data"]
     assert data["locked"] is True and data["hidden"] == 1 and len(data["lines"]) == 1
     assert client.get("/api/m/bills/2/own-prices", headers=device()).status_code == 404
+
+
+def add_list_price(db, facility_id="059901", code="70551", cash=700.0, updated_on="2026-06-01"):
+    db.execute("INSERT OR REPLACE INTO price_list_files VALUES (?, 'https://example.org/prices.csv', ?)", (facility_id, updated_on))
+    db.execute("INSERT OR REPLACE INTO price_list (facility_id, cpt_code, gross, gross_high, cash) VALUES (?, ?, 2000, 2200, ?)", (facility_id, code, cash))
+
+
+@pytest.fixture
+def full_list():
+    def clean():
+        with get_db() as db:
+            for table in ("price_list", "price_list_files", "hospital_prices"):
+                db.execute(f"DELETE FROM {table} WHERE facility_id = '059901'")
+            db.execute("DELETE FROM hospitals WHERE facility_id = '059901'")
+    clean()
+    with get_db() as db:
+        db.execute("INSERT INTO hospitals (facility_id, name, city, state, state_slug, city_slug, slug) VALUES ('059901', 'List Hospital', 'Reno', 'NV', 'nv', 'reno', 'list-hospital')")
+    yield
+    clean()
+
+
+def test_the_full_price_list_fills_in_codes_the_small_table_lacks(full_list):
+    with get_db() as db:
+        add_list_price(db)
+    found = own_price.posted_price("059901", "70551")
+    assert (found["cash_price"], found["gross_charge"], found["data_year"]) == (700.0, 2200.0, 2026)
+    assert (found["source_url"], found["source_updated_on"]) == ("https://example.org/prices.csv", "2026-06-01")
+    assert own_price.posted_price("059901", "70552") is None
+
+
+def test_a_price_we_set_aside_or_one_not_in_force_yet_is_not_quoted(full_list):
+    with get_db() as db:
+        add_list_price(db)
+        db.execute("INSERT INTO hospital_prices (facility_id, cpt_code, data_year, set_aside_gross, set_aside_cash) VALUES ('059901', '70551', 2026, 2000, 700)")
+        add_list_price(db, code="70552")
+    assert not own_price.posted_price("059901", "70551")["cash_price"]
+    assert own_price.posted_price("059901", "70552")["cash_price"] == 700.0
+    with get_db() as db:
+        add_list_price(db, code="70552", updated_on="2099-01-01")
+    assert own_price.posted_price("059901", "70552") is None
+
