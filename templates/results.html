@@ -13,7 +13,9 @@
 <section class="bk-results-head">
     <div class="bk-wrap">
         <p class="bk-crumbs"><a href="/scan">Upload</a> / <a href="/confirm/{{ data.bill.id }}">Confirm</a> / Results</p>
-        {% if issue_count %}
+        {% if ask %}
+        <h1>Ask to pay ${{ "{:,.0f}".format(ask.number) }}, not ${{ "{:,.0f}".format(ask.now) }}</h1>
+        {% elif issue_count %}
         <h1>{% if cs.strong_count %}{{ cs.strong_count }} charge{{ 's' if cs.strong_count != 1 }} on this bill look{{ 's' if cs.strong_count == 1 }} wrong{% else %}{{ issue_count }} charge{{ 's' if issue_count != 1 }} worth questioning{% endif %}</h1>
         {% elif not has_codes %}
         <h1>We couldn&rsquo;t check the prices on this bill</h1>
@@ -35,7 +37,32 @@
         <p class="bk-notice" role="status" style="margin: 0 0 20px; padding: 14px 18px; border: 2px solid var(--ink); background: #e8f6ec"><strong>Your report is unlocked.</strong> Every flagged charge, the dispute letter and the phone script are below.</p>
         {% endif %}
 
+        {% if ask %}
+        <div class="bk-result-summary" id="ask">
+            <h2 class="bk-h3 bk-m0 bk-mb-12">Why this number</h2>
+            <div class="bk-table-box bk-m0 bk-mb-12"><table class="bk-table">
+                <tbody>
+                    <tr><td class="bk-wide">You&rsquo;re asked to pay</td><td class="bk-num">${{ "{:,.2f}".format(ask.now) }}</td></tr>
+                    {% if ask.repeat_count %}<tr><td class="bk-wide">{% if ask.repeat_count == 1 %}A charge{% else %}{{ ask.repeat_count }} charges{% endif %} billed more than once</td><td class="bk-num">&minus;${{ "{:,.2f}".format(ask.repeat_off) }}</td></tr>{% endif %}
+                    <tr><td class="bk-wide">{% if ask.cash_count == 1 %}A charge{% else %}{{ ask.cash_count }} charges{% endif %} above the hospital&rsquo;s own cash price</td><td class="bk-num">&minus;${{ "{:,.2f}".format(ask.cash_off) }}</td></tr>
+                    <tr><td class="bk-wide"><strong>Ask to pay</strong></td><td class="bk-num"><strong>${{ "{:,.2f}".format(ask.number) }}</strong></td></tr>
+                </tbody>
+            </table></div>
+            {% if ask.letter %}
+            <label for="cash-letter" class="bk-h3" style="display: block; margin: 20px 0 6px">The letter that asks for it</label>
+            <p class="bk-muted bk-m0 bk-mb-8 bk-text-sm">You can change anything. Fill in the parts in [brackets].</p>
+            <textarea id="cash-letter" class="bk-input" rows="14" style="height: auto; padding: 12px; font-size: 16px; line-height: 1.5; resize: vertical">{{ ask.letter }}</textarea>
+            <button type="button" id="cash-letter-copy" class="bk-btn bk-btn-block" style="margin-top: 10px">Copy the letter</button>
+            {% else %}
+            <div class="bk-summary-cta"><a href="#unlock" class="bk-btn bk-btn-block">Get the letter, for ${{ report_price }}</a></div>
+            {% endif %}
+            <p class="bk-m0 bk-mt-16"><strong>Is money tight?</strong> Ask about financial assistance first. It can lower a bill further, sometimes to $0. {% if data.hospital_match and data.hospital_match.fa_application_url %}<a href="{{ data.hospital_match.fa_application_url }}" target="_blank" rel="noopener">See this hospital&rsquo;s program</a>{% else %}<a href="/tools/hospital-financial-assistance-calculator/">See if you may qualify</a>{% endif %}.</p>
+            <p class="bk-muted bk-m0 bk-mt-12 bk-text-sm">The hospital decides what it will change. Cash prices are for people who pay without insurance, and paying that way may not count toward your deductible.{% if ask.source_url %} <a href="{{ ask.source_url }}" target="_blank" rel="noopener nofollow">Open the hospital&rsquo;s price file</a>{% if ask.source_updated_on %}, dated {{ ask.source_updated_on }}{% endif %}.{% endif %}</p>
+        </div>
+        {% endif %}
+
         {% if issue_count %}
+        {% if not ask %}
         <div class="bk-result-summary">
             <div class="bk-result-figures">
                 <div>{% if cs.headline_kind == "errors" %}<span class="bk-result-num save">${{ "{:,.0f}".format(cs.headline_amount) }}</span><span>in billing errors we found</span>{% else %}<span class="bk-result-num save">${{ "{:,.0f}".format(total_savings) }}</span><span>above typical Medicare pricing (hospitals rarely cut to that)</span>{% endif %}</div>
@@ -48,6 +75,7 @@
             {% endif %}
             <p class="bk-muted bk-m0 bk-mt-16 bk-text-sm">Each charge is counted once, at its largest estimate{% if patient_balance %}, and the total never exceeds what you owe{% endif %}. The hospital decides what it will change.</p>
         </div>
+        {% endif %}
 
         {% if not unlocked %}
         <h2 class="bk-h3 bk-m0 bk-mt-40 bk-mb-12">What we found</h2>
@@ -124,7 +152,7 @@
             {% endfor %}
         </ol>
         {% endif %}
-        {% else %}
+        {% elif not ask %}
         <div class="bk-result-summary">
             {% if not has_codes %}
             <p class="bk-m0 bk-text-lg">It doesn&rsquo;t list billing codes, and we need those to compare a charge with what Medicare pays. <a href="/itemized-bill">Ask the hospital for an itemized bill</a>, then check that one. It&rsquo;s free, and they have to give it to you when you ask.</p>
@@ -134,7 +162,7 @@
         </div>
         {% endif %}
 
-        {% if own_price and own_price.over %}
+        {% if own_price and own_price.over and not ask %}
         {% set top = own_price.lines[0] %}
         <div class="bk-card bk-m0 bk-mt-24 bk-mb-24" id="cash-price">
             <h2 class="bk-h3 bk-m0 bk-mb-8">This hospital posts lower cash prices</h2>
@@ -202,7 +230,8 @@
 
     {% if issue_count and not unlocked %}
     <aside class="bk-results-side" id="unlock">
-        <h2 class="bk-h3">Get the full report: every flagged charge, the letter and the script</h2>
+        {% if ask %}<h2 class="bk-h3">Get the letter that asks for ${{ "{:,.0f}".format(ask.number) }}, and the full report</h2>
+        {% else %}<h2 class="bk-h3">Get the full report: every flagged charge, the letter and the script</h2>{% endif %}
         {% if config.ES_PAGES_ENABLED %}
         <p class="bk-muted bk-m0 bk-mb-12 bk-text-sm" lang="es">En español: la carta de disputa está escrita en inglés, que es el idioma de la oficina de facturación. <a href="/es/guias/como-disputar-factura-medica/">Lea cómo funciona una disputa</a>.</p>
         {% endif %}

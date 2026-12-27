@@ -229,7 +229,9 @@ def test_bills_with_nothing_to_sell_are_spanish_too(line, heading):
 
 @pytest.mark.parametrize("over", [1, 2])
 def test_the_cash_price_card_is_spanish_with_an_english_letter(paid_bill, monkeypatch, over):
+    import ask_number
     import own_price
+    monkeypatch.setattr(ask_number, "view", lambda *a: None)
     line = {"code": "99285", "description": "ER VISIT", "asked": 900.0, "cash_price": 300.0, "gap": 600.0}
     monkeypatch.setattr(own_price, "compare", lambda *a, **k: {
         "hospital": "Example Hospital", "lines": [line] * over, "over": over, "hidden": 0, "asked_total": 900.0 * over, "cash_total": 300.0 * over,

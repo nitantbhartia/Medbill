@@ -59,6 +59,22 @@ def _money(value) -> float | None:
     return round(number, 2) if number > 0 else None
 
 
+def _has_share(item: dict) -> bool:
+    """The patient's share when the bill shows one, even $0: a line insurance covered isn't theirs to pay.
+    A share we worked out ourselves is not on the bill, so it can't be quoted back to the hospital."""
+    return item.get("patient_responsibility") is not None and not item.get("patient_share_estimated")
+
+
+def asked_for(item: dict, bill: dict) -> float | None:
+    """What the patient is asked to pay for one line, or None when the bill doesn't say."""
+    if _has_share(item):
+        return _money(item.get("patient_responsibility"))
+    owed_total, charged_total = _money(bill.get("total_patient_owes")), _money(bill.get("total_charged"))
+    # Someone who owes less than the charges isn't asked to pay any line in full, and the bill doesn't say how much of each.
+    full_charge = not owed_total or not charged_total or owed_total >= charged_total * 0.99
+    return _money(item.get("charged_amount")) if full_charge else None
+
+
 def compare(bill_id: int) -> dict | None:
     """Every coded line the hospital posts a cash price for, with what the patient is asked to pay for it."""
     results = get_bill_results(bill_id)
@@ -77,22 +93,14 @@ def compare(bill_id: int) -> dict | None:
         return base
     lines = []
     owed_total = _money(bill.get("total_patient_owes"))
-    charged_total = _money(bill.get("total_charged"))
-    # Someone who owes less than the charges isn't asked to pay any line in full, and the bill doesn't say how much of each.
-    full_charge = not owed_total or not charged_total or owed_total >= charged_total * 0.99
     for item in results["line_items"]:
         code = _code(item.get("cpt_code"))
         units = int(item.get("quantity") or 1)
         if not code or units < 1 or units > MAX_UNITS:
             continue
         charged = _money(item.get("charged_amount"))
-        # The patient's share when the bill shows one, even $0: a line insurance covered isn't theirs to pay.
-        # A share we worked out ourselves is not on the bill, so it can't be quoted back to the hospital.
-        has_share = item.get("patient_responsibility") is not None and not item.get("patient_share_estimated")
-        if not has_share and not full_charge:
-            continue
-        owed = _money(item.get("patient_responsibility"))
-        asked = owed if has_share else charged
+        has_share = _has_share(item)
+        asked = asked_for(item, bill)
         if not asked:
             continue
         posted = posted_price(match["facility_id"], code)
