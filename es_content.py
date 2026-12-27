@@ -67,6 +67,8 @@ REASON_LABELS_ES = {
     "bill_above_eob": "Más de lo que su seguro dice que usted debe",
     "insurer_rate": "Por encima de la tarifa contratada de su seguro",
     "quantity_question": "Cantidad que vale la pena preguntar",
+    "drug_price": "Precio de un medicamento por el que vale la pena preguntar",
+    "equipment_price": "Precio de un equipo por el que vale la pena preguntar",
     "price_info": "Precio de lista alto, ya con el descuento de su seguro",
     "no_surprises_act": "Puede estar protegido por la Ley No Surprises (No Surprises Act)",
 }

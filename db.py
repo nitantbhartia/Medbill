@@ -1468,6 +1468,33 @@ CREATE TABLE IF NOT EXISTS mue_limits (
     PRIMARY KEY (code, setting, version)
 );
 CREATE INDEX IF NOT EXISTS idx_mue_code ON mue_limits(code);
+-- CMS prices for drugs (one billing unit, by quarter) and medical equipment (official_price_loader.py). state_fees is
+-- {"TX": {"NR": fee, "R": rural fee}}; area_fees is {former bidding area: fee}, for the ZIP codes in equipment_zip_areas.
+CREATE TABLE IF NOT EXISTS drug_price_limits (
+    code TEXT NOT NULL,
+    starts_on TEXT NOT NULL,
+    ends_on TEXT NOT NULL,
+    description TEXT NOT NULL,
+    dosage TEXT NOT NULL,
+    payment_limit REAL NOT NULL,
+    PRIMARY KEY (code, starts_on)
+);
+CREATE TABLE IF NOT EXISTS equipment_fees (
+    code TEXT NOT NULL,
+    modifier TEXT NOT NULL,
+    modifier2 TEXT NOT NULL,
+    year INTEGER NOT NULL,
+    description TEXT NOT NULL,
+    state_fees TEXT NOT NULL,
+    area_fees TEXT NOT NULL,
+    PRIMARY KEY (code, year, modifier, modifier2)
+);
+CREATE TABLE IF NOT EXISTS equipment_zip_areas (
+    zip TEXT NOT NULL,
+    year INTEGER NOT NULL,
+    area TEXT NOT NULL,
+    PRIMARY KEY (zip, year)
+);
 CREATE TABLE IF NOT EXISTS hold_calls (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     bill_id INTEGER NOT NULL,

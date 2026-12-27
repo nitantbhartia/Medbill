@@ -50,6 +50,30 @@ RULES = {
         "source_url": CMS_PFS_URL,
         "source_year": lambda: config.MEDICARE_PFS_YEAR,
     },
+    "RULE_SURGERY_CENTER_VS_MEDICARE": {
+        "kind": "official",
+        "explanation": "Medicare pays {medicare} in total for code {code} at a surgery center. This bill charges {charged}, which is {markup}× that.",
+        "needs": ("medicare", "code", "charged", "markup"),
+        "fallback": "Medicare's published rate for this at a surgery center is far below what this bill charges.",
+        "source_name": "CMS surgery center payment rates",
+        "source_url": "https://www.cms.gov/medicare/payment/prospective-payment-systems/ambulatory-surgical-center-asc/asc-payment-rates-addenda",
+    },
+    "RULE_DRUG_VS_MEDICARE_LIMIT": {
+        "kind": "official",
+        "explanation": "Medicare sets a limit for each unit of code {code}. This bill charges {markup}× that. Hospitals don't have to charge Medicare's limit.",
+        "needs": ("code", "markup"),
+        "fallback": "Medicare's limit for this drug is far below what this bill charges. Hospitals don't have to charge Medicare's limit.",
+        "source_name": "CMS Medicare Part B drug payment limits",
+        "source_url": "https://www.cms.gov/medicare/payment/part-b-drugs/asp-pricing-files",
+    },
+    "RULE_EQUIPMENT_VS_MEDICARE": {
+        "kind": "official",
+        "explanation": "Medicare's equipment fee for code {code} is {medicare}. This bill charges {charged}, which is {markup}× that. Suppliers don't have to charge Medicare's fee.",
+        "needs": ("medicare", "code", "charged", "markup"),
+        "fallback": "Medicare's fee for this equipment is far below what this bill charges. Suppliers don't have to charge Medicare's fee.",
+        "source_name": "CMS DMEPOS fee schedule",
+        "source_url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule",
+    },
     "RULE_NCCI_UNBUNDLING": {
         "kind": "official",
         "explanation": "Medicare's coding rules count {code} and {other} as one service. Billing both separately is usually not allowed.",
@@ -155,9 +179,10 @@ def basis_for(rule_id: str | None, details: dict) -> dict | None:
     values = _values(details)
     complete = all(values[name] is not None for name in rule["needs"])
     text = rule["explanation"].format(**values) if complete else rule["fallback"]
-    if complete and rule_id == "RULE_MARKUP_VS_MEDICARE":
+    if complete and rule_id in ("RULE_MARKUP_VS_MEDICARE", "RULE_SURGERY_CENTER_VS_MEDICARE"):
         text += _counted_above_medicare(details)
-    dated = rule_id in ("RULE_INSURER_CONTRACTED_RATE", "RULE_QUANTITY_OVER_MUE", "RULE_MARKUP_VS_MEDICARE")
+    dated = rule_id in ("RULE_INSURER_CONTRACTED_RATE", "RULE_QUANTITY_OVER_MUE", "RULE_MARKUP_VS_MEDICARE") \
+        or rule_id in ("RULE_SURGERY_CENTER_VS_MEDICARE", "RULE_DRUG_VS_MEDICARE_LIMIT", "RULE_EQUIPMENT_VS_MEDICARE")
     year = (details.get("rate_year") or details.get("source_version") if dated else None) \
         or (rule["source_year"]() if "source_year" in rule else None)
     basis = {"kind": rule["kind"], "rule_id": rule_id, "explanation": text,

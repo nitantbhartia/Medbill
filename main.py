@@ -686,12 +686,14 @@ def _finish_startup() -> None:
     import threading
     from hospital_bootstrap import (ensure_2027_medicare_rates, ensure_current_mue_limits, ensure_current_ncci_edits,
                                     ensure_full_medicare_rates)
+    from official_price_loader import ensure_official_prices
     if config.ENV == "production":
         def _cms_rates():
             ensure_full_medicare_rates()
             ensure_2027_medicare_rates()
             ensure_current_ncci_edits()
             ensure_current_mue_limits()
+            ensure_official_prices()
         threading.Thread(target=_cms_rates, daemon=True).start()
     # One-time regrade against Medicare's hospital rate; in the background so startup stays fast
     from hospital_bootstrap import apply_opps_benchmark_once

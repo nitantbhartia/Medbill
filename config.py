@@ -28,6 +28,7 @@ WHOLE_PRICE_MIN_MULTIPLE = 0.75
 FEE_LIST_MIN_MULTIPLE = 1.5  # when half of a hospital's surgery prices are that low, the whole list is doctors' fees
 SURGERY_CODES = (10000, 69999)
 MEDICARE_MARKUP_THRESHOLD = 3.0  # flag charges > 3x Medicare rate
+PRICE_QUESTION_MIN_GAP = 25.0  # dollars: a $4 pill at 10x Medicare's limit isn't worth a phone call
 HIGH_MARKUP_THRESHOLD = 5.0  # high severity if > 5x Medicare
 HIGH_CHARGE_FLAG = 50000  # flag individual charges over $50k for review
 HIGH_QUANTITY_FLAG = 3  # flag quantities > 3 for review
@@ -691,7 +692,7 @@ DRUG_SUPPLY_REVENUE_CODES = {"250", "251", "252", "270", "271", "272", "636"}
 LLM_REVIEW_ENABLED = os.environ.get("LLM_REVIEW_ENABLED", "false").lower() == "true"
 
 # B16.8: bump with any rule change so old reports can be rechecked
-RULES_VERSION = "2026-12-21"
+RULES_VERSION = "2026-12-26"
 RECHECK_DAYS = 90
 APPLE_REFUND_URL = "https://reportaproblem.apple.com"
 
