@@ -31,6 +31,7 @@ def get_hospital_outcomes(hospital_id: str) -> dict:
 
 
 RULE_PHRASES = {
+    "ASK_HOSPITAL_CASH_PRICE": "prices above its own cash price",
     "RULE_DUPLICATE_SAME_CODE_DATE_AMOUNT": "duplicate charges",
     "RULE_NCCI_UNBUNDLING": "unbundled charges",
     "RULE_MARKUP_VS_MEDICARE": "prices far above Medicare",

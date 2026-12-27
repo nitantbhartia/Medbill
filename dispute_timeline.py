@@ -39,8 +39,9 @@ def valid_reply_date(value) -> date:
     return day
 
 
-def record_sent(bill_id: int, channel: str, disputed: float | None) -> None:
-    mail_orders.add_event(bill_id, "sent", "user", detail={"channel": channel, "amount": disputed})
+def record_sent(bill_id: int, channel: str, disputed: float | None, about: str | None = None) -> None:
+    """`about` is "cash_price" when the person asked for the hospital's own price, so its results are counted apart from disputes."""
+    mail_orders.add_event(bill_id, "sent", "user", detail={"channel": channel, "amount": disputed, **({"about": about} if about else {})})
 
 
 def record_reply(bill_id: int, kind: str, received_on: date) -> None:

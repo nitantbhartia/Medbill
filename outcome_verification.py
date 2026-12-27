@@ -22,10 +22,15 @@ def _same_hospital(first: str | None, second: str | None) -> bool:
     return bool(a and b) and len(a & b) >= min(config.VERIFY_NAME_MATCH_MIN_SHARED_WORDS, len(a), len(b))
 
 
+CASH_PRICE_ASK = "ASK_HOSPITAL_CASH_PRICE"  # not a finding: the person asked for the hospital's own posted price
+
+
 def bill_rule_ids(bill_id: int) -> list[str]:
     with get_db() as db:
         rows = db.execute("SELECT DISTINCT rule_id FROM findings WHERE bill_id = ? AND rule_id IS NOT NULL", (bill_id,)).fetchall()
-    return [row["rule_id"] for row in rows]
+        asked = db.execute("SELECT 1 FROM dispute_events WHERE bill_id = ? AND kind = 'sent' AND json_extract(detail_json, '$.about') = 'cash_price' LIMIT 1",
+                           (bill_id,)).fetchone()
+    return [row["rule_id"] for row in rows] + ([CASH_PRICE_ASK] if asked else [])
 
 
 def facility_for(bill: dict) -> str | None:

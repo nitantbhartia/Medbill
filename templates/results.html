@@ -2,6 +2,14 @@
 {% block title %}{% if unlocked %}Your Bill Check Report{% else %}Your bill check results{% endif %} - BillKarma{% endblock %}
 {% block head %}{% endblock %}
 
+{% macro tell_us(amount) %}
+<p class="bk-m0 bk-mt-16 bk-mb-8"><strong>Asked them?</strong> Tell us, and we&rsquo;ll show when to follow up.</p>
+<div class="flex gap-2" style="flex-wrap: wrap">
+    <button type="button" data-sent="call" data-about="cash_price" data-amount="{{ amount }}" class="bk-btn-outline bk-btn-sm">I called</button>
+    <button type="button" data-sent="mail" data-about="cash_price" data-amount="{{ amount }}" class="bk-btn-outline bk-btn-sm">I mailed it</button>
+    <button type="button" data-sent="email" data-about="cash_price" data-amount="{{ amount }}" class="bk-btn-outline bk-btn-sm">I emailed it</button>
+</div>
+{% endmacro %}
 {% block content %}
 {% set cs = charge_summary %}
 {% set issue_count = cs.charges | length %}
@@ -53,6 +61,7 @@
             <p class="bk-muted bk-m0 bk-mb-8 bk-text-sm">You can change anything. Fill in the parts in [brackets].</p>
             <textarea id="cash-letter" lang="en" class="bk-input" rows="14" style="height: auto; padding: 12px; font-size: 16px; line-height: 1.5; resize: vertical">{{ ask.letter }}</textarea>
             <button type="button" id="cash-letter-copy" class="bk-btn bk-btn-block" style="margin-top: 10px">Copy the letter</button>
+            {% if not dispute %}{{ tell_us(ask.less) }}{% endif %}
             {% else %}
             <div class="bk-summary-cta"><a href="#unlock" class="bk-btn bk-btn-block">Get the letter, for ${{ report_price }}</a></div>
             {% endif %}
@@ -199,6 +208,7 @@
                 <textarea id="cash-letter" class="bk-input" rows="14" style="height: auto; padding: 12px; font-size: 16px; line-height: 1.5; resize: vertical">{{ own_price.letter }}</textarea>
                 <button type="button" id="cash-letter-copy" class="bk-btn-outline bk-btn-sm" style="margin-top: 8px">Copy the letter</button>
             </details>
+            {% if not dispute %}{{ tell_us(own_price.savings) }}{% endif %}
             {% endif %}
             <p class="bk-muted bk-m0 bk-text-sm">These prices are for people who pay without insurance, and the hospital decides whether to offer them on a bill it has already sent. If you use insurance, a cash payment may not count toward your deductible.{% if own_price.source_url %} <a href="{{ own_price.source_url }}" target="_blank" rel="noopener nofollow">Open the hospital&rsquo;s price file</a>{% if own_price.source_updated_on %}, dated {{ own_price.source_updated_on }}{% endif %}.{% endif %}</p>
         </div>
@@ -276,7 +286,7 @@
     {% endif %}
 </div>
 
-{% if issue_count and unlocked %}
+{% if unlocked and (issue_count or dispute) %}
 <div class="bk-wrap bk-results-more">
     {% if dispute %}
     <section id="dispute" class="bk-card bk-mb-32">
@@ -299,7 +309,7 @@
         {% endif %}
         <div class="flex gap-2" style="flex-wrap: wrap">
             {% if dispute.state != "resolved" %}<button type="button" id="reply-open" class="bk-btn bk-btn-sm">They replied</button>{% endif %}
-            {% if dispute.letters %}<button type="button" id="follow-up-btn" class="bk-btn-outline bk-btn-sm">Write a follow-up</button>{% endif %}
+            {% if dispute.letters and charge_summary.charges %}<button type="button" id="follow-up-btn" class="bk-btn-outline bk-btn-sm">Write a follow-up</button>{% endif %}
             {% if dispute.reply_due %}<a href="/api/bills/{{ data.bill.id }}/reminder.ics" class="bk-btn-outline bk-btn-sm">Add a reminder to my calendar</a>{% endif %}
         </div>
         <form id="reply-form" class="hidden bk-mt-20">
@@ -323,6 +333,7 @@
         </form>
     </section>
     {% endif %}
+    {% if issue_count %}
     <div id="toolkit" class="mb-10">
         <h2 class="bk-h3 bk-mb-8">Your next steps</h2>
         <ol class="bk-steps-list" style="margin: 0 0 20px; padding-left: 22px; line-height: 1.6; list-style: decimal">
@@ -391,6 +402,7 @@
             <div id="email-error" class="hidden text-center py-2"><p class="text-sm text-red-700 font-semibold" id="email-error-msg">Failed to send.</p></div>
         </div>
     </div>
+    {% endif %}
 </div>
 {% endif %}
 
@@ -445,6 +457,34 @@
             .then(function() { location.hash = 'insurance'; location.reload(); })
             .catch(function(err) { bkProblem('statement-error', err.message); statementBtn.disabled = false; statementBtn.textContent = 'Check my statement'; });
     });
+    document.querySelectorAll('[data-sent]').forEach(function(button) {
+        button.addEventListener('click', function() {
+            button.disabled = true;
+            bkTrack('asked_hospital', { channel: button.dataset.sent, about: button.dataset.about || 'charges' });
+            bkSend('/api/bills/{{ data.bill.id }}/sent', { channel: button.dataset.sent, about: button.dataset.about || null, disputed: button.dataset.amount ? Number(button.dataset.amount) : window.bkDisputed })
+                .then(function() { location.hash = 'dispute'; location.reload(); })
+                .catch(function(err) { button.disabled = false; alert(err.message); });
+        });
+    });
+
+    var replyForm = document.getElementById('reply-form');
+    if (replyForm) {
+        var kind = document.getElementById('reply-kind');
+        var day = document.getElementById('reply-date');
+        var now = new Date();
+        day.value = day.max = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+        kind.addEventListener('change', function() { document.getElementById('now-owed-row').classList.toggle('hidden', kind.value !== 'lowered'); });
+        var open = document.getElementById('reply-open');
+        if (open) open.addEventListener('click', function() { replyForm.classList.toggle('hidden'); });
+        replyForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            var typed = document.getElementById('now-owed').value.replace(/[$,\s]/g, '');
+            if (kind.value === 'lowered' && !/^\d+(\.\d+)?$/.test(typed)) { bkProblem('reply-error', 'Enter what you owe now, as a number.'); return; }
+            bkSend('/api/bills/{{ data.bill.id }}/reply', { kind: kind.value, received_on: day.value || null, now_owed: typed ? Number(typed) : null })
+                .then(function() { location.hash = 'dispute'; location.reload(); })
+                .catch(function(err) { bkProblem('reply-error', err.message); });
+        });
+    }
 </script>
 {% if unlocked and charge_summary.charges %}
 <script>
@@ -462,43 +502,14 @@
 
     var letterText = document.getElementById('letter-text');
     var letterOutput = document.getElementById('letter-output');
-    var disputed = null;
 
     function showLetter(letter) {
         letterText.value = letter.letter;
-        disputed = letter.total_disputed;
+        window.bkDisputed = letter.total_disputed;
         delete letterOutput.dataset.edited;
         letterOutput.classList.remove('hidden');
     }
     letterText.addEventListener('input', function() { letterOutput.dataset.edited = '1'; });
-
-    document.querySelectorAll('[data-sent]').forEach(function(button) {
-        button.addEventListener('click', function() {
-            button.disabled = true;
-            bkSend('/api/bills/' + billId + '/sent', { channel: button.dataset.sent, disputed: disputed })
-                .then(function() { location.hash = 'dispute'; location.reload(); })
-                .catch(function(err) { button.disabled = false; showError(err.message); });
-        });
-    });
-
-    var replyForm = document.getElementById('reply-form');
-    if (replyForm) {
-        var kind = document.getElementById('reply-kind');
-        var day = document.getElementById('reply-date');
-        var now = new Date();
-        day.value = day.max = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
-        kind.addEventListener('change', function() { document.getElementById('now-owed-row').classList.toggle('hidden', kind.value !== 'lowered'); });
-        var open = document.getElementById('reply-open');
-        if (open) open.addEventListener('click', function() { replyForm.classList.toggle('hidden'); });
-        replyForm.addEventListener('submit', function(event) {
-            event.preventDefault();
-            var typed = document.getElementById('now-owed').value.replace(/[$,\s]/g, '');
-            if (kind.value === 'lowered' && !/^\d+(\.\d+)?$/.test(typed)) { bkProblem('reply-error', 'Enter what you owe now, as a number.'); return; }
-            bkSend('/api/bills/' + billId + '/reply', { kind: kind.value, received_on: day.value || null, now_owed: typed ? Number(typed) : null })
-                .then(function() { location.hash = 'dispute'; location.reload(); })
-                .catch(function(err) { bkProblem('reply-error', err.message); });
-        });
-    }
 
     var followUpBtn = document.getElementById('follow-up-btn');
     if (followUpBtn) followUpBtn.addEventListener('click', function() {

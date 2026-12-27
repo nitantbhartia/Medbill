@@ -126,7 +126,8 @@ def sent(request: Request, bill_id: int, payload: dict):
     if payload.get("channel") not in config.SENT_CHANNELS:
         raise HTTPException(400, f"channel must be one of: {', '.join(sorted(config.SENT_CHANNELS))}")
     bill_contact.mark_sent(bill_id, payload["channel"])
-    dispute_timeline.record_sent(bill_id, payload["channel"], _number(payload.get("disputed")))
+    about = "cash_price" if payload.get("about") == "cash_price" else None
+    dispute_timeline.record_sent(bill_id, payload["channel"], _number(payload.get("disputed")), about)
     return ok({"saved": True})
 
 
