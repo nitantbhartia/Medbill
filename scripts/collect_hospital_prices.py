@@ -583,6 +583,13 @@ def parse(urls: list[str], folder: str, limit: dict[str, dict]) -> dict[str, dic
         return dict(pool.map(one, urls))
 
 
+def wrong_date(updated: str, ours: str, today: str) -> str:
+    """Why a file's date keeps it out, or "". Prices dated in the future aren't what the hospital charges yet."""
+    if updated > today:
+        return f"dated {updated}, which hasn't come yet"
+    return "no newer than what we have" if updated <= ours else ""
+
+
 def main() -> None:
     args = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     args.add_argument("step", choices=["find", "parse", "check", "write", "bump"])
@@ -617,9 +624,7 @@ def main() -> None:
         accepted = {}
         for name, urls in found.items():
             file = files.get(urls[0], {"error": "more than one file names it: " + " ".join(urls)})
-            reason = file.get("error") or why_not(file["prices"], limit)
-            if not reason and file["updated"] <= have.get(name, ""):
-                reason = "no newer than what we have"
+            reason = file.get("error") or wrong_date(file["updated"], have.get(name, ""), today) or why_not(file["prices"], limit)
             if args.step == "parse":
                 print(name, file.get("error") or f"{len(file['prices'])} services")
                 continue

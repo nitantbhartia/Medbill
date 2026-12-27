@@ -123,3 +123,9 @@ def test_bump_changes_every_version(tmp_path):
     collect.bump(str(tmp_path))
     text = "".join((tmp_path / n).read_text() for n in ("price_list.py", "published_data.py", "config.py"))
     assert '"a"' not in text and "2026-01-01" not in text and text.count("# note") == 1
+
+
+def test_a_file_dated_in_the_future_waits():
+    assert "hasn't come yet" in collect.wrong_date("2027-01-01", "2026-04-01", "2026-12-27")
+    assert collect.wrong_date("2026-12-27", "2026-04-01", "2026-12-27") == ""
+    assert collect.wrong_date("2026-04-01", "2026-04-01", "2026-12-27") == "no newer than what we have"

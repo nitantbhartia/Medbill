@@ -1114,6 +1114,10 @@ def bulk_export_csv(org_id: int, case_ids: list[int] = None, status: str = None)
 
     cases = bulk_export(org_id, case_ids=case_ids, status=status)
 
+    def plain(value):
+        """Text a spreadsheet would run as a formula is marked as text."""
+        return "'" + value if isinstance(value, str) and value.lstrip().startswith(("=", "+", "-", "@")) else value
+
     output = io.StringIO()
     writer = csv.writer(output)
     writer.writerow([
@@ -1122,7 +1126,7 @@ def bulk_export_csv(org_id: int, case_ids: list[int] = None, status: str = None)
         "Appeal Deadline", "Follow-up Date", "Assigned To", "Created", "Updated",
     ])
     for c in cases:
-        writer.writerow([
+        writer.writerow(plain(v) for v in [
             c["id"], c["patient_label"], c["status"], c.get("hospital_name", ""),
             c.get("insurance_carrier", ""), c.get("date_of_service", ""),
             c.get("bill_amount", ""), c.get("outcome", ""), c.get("outcome_amount", ""),
