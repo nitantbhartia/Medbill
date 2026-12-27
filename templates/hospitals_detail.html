@@ -149,6 +149,8 @@
                 <a href="/scan" class="bk-btn-ink">Check my bill</a>
             </section>
 
+            {% if h.facts and h.facts.highlights %}{% include '_hospital_facts.html' %}{% endif %}
+
             {% if data.intro_paragraph %}
             <p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink-2)">{{ data.intro_paragraph }}</p>
             {% endif %}

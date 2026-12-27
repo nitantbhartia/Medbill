@@ -2120,6 +2120,48 @@ CREATE TABLE IF NOT EXISTS price_typical (
     PRIMARY KEY (scope, cpt_code)
 ) WITHOUT ROWID;
 
+-- What hospitals' Medicare filings say, see hospital_facts.py
+CREATE TABLE IF NOT EXISTS hospital_facts (
+    ccn TEXT PRIMARY KEY,
+    name TEXT NOT NULL,
+    state TEXT NOT NULL,
+    kind TEXT,
+    year_start TEXT,
+    year_end TEXT,
+    beds INTEGER,
+    charges_to_cost REAL,
+    peer_ratio REAL,
+    peer_scope TEXT,
+    peer_hospitals INTEGER,
+    charity_cost INTEGER,
+    charity_pct REAL,
+    uncompensated_cost INTEGER,
+    net_patient_revenue INTEGER,
+    stars INTEGER,
+    ownership TEXT
+) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS hospital_services (
+    ccn TEXT NOT NULL,
+    setting TEXT NOT NULL,
+    code TEXT NOT NULL,
+    cases INTEGER NOT NULL,
+    charge INTEGER NOT NULL,
+    paid INTEGER NOT NULL,
+    PRIMARY KEY (ccn, setting, code)
+) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS hospital_service_names (
+    setting TEXT NOT NULL,
+    code TEXT NOT NULL,
+    name TEXT NOT NULL,
+    us_charge INTEGER NOT NULL,
+    us_paid INTEGER NOT NULL,
+    PRIMARY KEY (setting, code)
+) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS hospital_npi_ccn (
+    npi TEXT PRIMARY KEY,
+    ccn TEXT NOT NULL
+) WITHOUT ROWID;
+
 CREATE TABLE IF NOT EXISTS billing_metrics (
     facility_id TEXT PRIMARY KEY REFERENCES hospitals(facility_id),
     avg_markup_vs_medicare REAL,

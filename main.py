@@ -701,11 +701,13 @@ def _finish_startup() -> None:
         except Exception:
             logging.exception("OPPS re-benchmark failed; it will retry on the next deploy")
         import hospital_corrections
+        import hospital_facts
         import price_list
         import published_data  # after the regrade, so the two never recompute grades at the same time
         # The corrections run before the prices, so a second page or a closed hospital doesn't count in what's typical, and again after.
         for load in (published_data.load_zip_locations_once, published_data.load_hospital_details_once, hospital_corrections.apply,
-                     published_data.load_hospital_prices_once, price_list.load_price_lists_once, hospital_corrections.apply):
+                     published_data.load_hospital_prices_once, price_list.load_price_lists_once, hospital_corrections.apply,
+                     hospital_facts.load_hospital_facts_once):
             try:
                 load()
             except Exception:
