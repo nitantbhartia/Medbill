@@ -33,6 +33,7 @@ from mobile_price_routes import router as mobile_price_router
 import cash_price_report
 from cash_price_routes import router as cash_price_router
 from paste_routes import router as paste_router
+from share_image import router as share_image_router
 from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
 from mobile_purchase_routes import router as mobile_purchase_router
 from mobile_account_routes import router as mobile_account_router
@@ -133,6 +134,7 @@ async def _body_too_large(request: Request, exc: Exception):
 app.include_router(api_router)
 app.include_router(web_bill_router)
 app.include_router(paste_router)
+app.include_router(share_image_router)
 app.include_router(cash_price_router)
 app.include_router(mobile_router)
 app.include_router(mobile_bill_router)
@@ -1259,6 +1261,7 @@ async def price_procedure_page(request: Request, cpt_code: str, zip: str = ""):
         "request": request, "p": procedure, "zip": zip, "near": price_list.near_zip(procedure["code"], zip) if zip else None,
         "radius": config.PRICE_LIST_RADIUS_MILES,
         "canonical_url": f"{config.APP_URL.rstrip('/')}/prices/{procedure['code']}/",
+        "og_image": f"{config.APP_URL.rstrip('/')}/og/price-{cpt_code.upper()}.png",
         "og_title": title + (" | BillKarma" if len(title) + len(" | BillKarma") <= config.SEO_TITLE_MAX_CHARS else ""),
         "meta_description": f"{procedure['name']}: ${procedure['us']['typical']:,.0f} is the typical US hospital list price. See cash prices, what insurers pay, and hospitals near you.",
         "meta_robots": "index, follow",
@@ -3248,8 +3251,8 @@ async def about_page(request: Request):
     return templates.TemplateResponse("about.html", {
         "request": request,
         "canonical_url": canonical_url,
-        "og_title": "About BillKarma — Medical Billing Transparency for Patients",
-        "meta_description": "BillKarma helps patients understand and dispute hospital bills using CMS price transparency data, Medicare rates, and billing error detection tools. Free for everyone.",
+        "og_title": "About BillKarma: How the Bill Check Works, Costs and Sources",
+        "meta_description": "BillKarma helps patients understand and dispute hospital bills using CMS price transparency data, Medicare rates, and billing rules. Checking a bill is free; the full report is $19.99.",
     })
 
 

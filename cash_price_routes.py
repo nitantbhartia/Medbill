@@ -42,7 +42,7 @@ def cash_price_page(request: Request):
         "og_title": f"{cash_price_report.TITLE}: Is Cash Cheaper Than Insurance?",
         "meta_description": (f"In {national['below_highest']:.0%} of the prices we compared, the hospital's cash price was lower than what at least one "
                              f"insurer agreed to pay there. {national['hospitals']:,} hospitals, by service and state, with a free CSV."),
-        "og_image": f"{_base()}{cash_price_report.SHARE_IMAGE}",
+        "og_image": f"{_base()}/og/2026-cash-price-report.png",
         "published": config.CASH_REPORT_PUBLISHED, "published_text": _say(config.CASH_REPORT_PUBLISHED), "newest_text": _say(found["newest"]),
     })
 

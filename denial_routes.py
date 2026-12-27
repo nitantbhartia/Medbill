@@ -105,7 +105,7 @@ async def insurer_report_page(request: Request):
                    f=findings, insurers=insurer_report.insurers(), states=insurer_report.states(),
                    csv_files=insurer_report.CSV_FILES, share_images=insurer_report.SHARE_IMAGES, site=_base(),
                    published=config.INSURER_REPORT_PUBLISHED, published_text=f"{published:%B} {published.day}, {published.year}",
-                   og_image=f"{_base()}{insurer_report.SHARE_IMAGES['summary']}")
+                   og_image=f"{_base()}/og/2026-insurer-denial-report.png")
 
 
 @router.get(insurer_report.PATH + "{filename}")

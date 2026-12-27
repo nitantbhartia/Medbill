@@ -1,10 +1,8 @@
 {% extends "base.html" %}
-{% block title %}About BillKarma — Medical Billing Transparency Platform{% endblock %}
+{% block title %}About BillKarma: How the Bill Check Works, Costs and Sources{% endblock %}
 
 {% block head %}
 <meta name="description" content="{{ meta_description }}">
-<meta property="og:title" content="{{ og_title }}">
-<meta property="og:description" content="{{ meta_description }}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{ canonical_url }}">
 <script type="application/ld+json">
@@ -43,18 +41,27 @@
 <div class="bk-wrap" style="padding-top: 56px; padding-bottom: 88px">
 <div class="bk-narrow">
     <h2 class="bk-h2">Why it exists</h2>
-    <p class="bk-lede">Hospital billing departments know what each code normally pays. Patients usually don&rsquo;t. BillKarma puts the public numbers next to your bill, for free, so you can see which charges are worth questioning without hiring a billing advocate or an attorney.</p>
+    <p class="bk-lede">Hospital billing departments know what each code normally pays. Patients usually don&rsquo;t. BillKarma puts the public numbers next to your bill so you can see which charges are worth questioning.</p>
+
+    <h2 class="bk-h2" style="margin-top: 64px">What it costs</h2>
+    <dl class="bk-sources">
+        <div><dt>Free</dt><dd>Checking a bill, how many charges were flagged, one of them in full, hospital prices and every guide.</dd></div>
+        <div><dt>${{ "%.2f"|format(config.REPORT_PRICE_CENTS / 100) }} once</dt><dd>The full report for one bill: every flagged charge, a dispute letter and a phone script.</dd></div>
+    </dl>
+
+    <h2 class="bk-h2" style="margin-top: 64px">What it can&rsquo;t do</h2>
+    <p style="margin: 14px 0 0; color: var(--ink-2)">BillKarma reads the bill, not your medical record, so it can&rsquo;t tell whether care was needed or given. It doesn&rsquo;t call or negotiate for you, as a billing advocate would, and the hospital decides whether to change a charge. It works best with an itemized bill that lists billing codes.</p>
 
     <h2 class="bk-h2" style="margin-top: 64px">Where the data comes from</h2>
     <dl class="bk-sources">
-        <div><dt>Hospital prices</dt><dd>The machine-readable price files hospitals publish under the federal Hospital Price Transparency Rule (45 CFR Part 180). Updated annually.</dd></div>
+        <div><dt>Hospital prices</dt><dd>The machine-readable price files hospitals publish under the federal Hospital Price Transparency Rule (45 CFR Part 180). Hospitals must update them at least once a year.</dd></div>
         <div><dt>Medicare rates</dt><dd>The CMS Medicare Physician Fee Schedule and Outpatient Prospective Payment System. Both are public.</dd></div>
         <div><dt>Billing rules</dt><dd>CMS National Correct Coding Initiative (NCCI) edits, AMA CPT guidelines and ICD-10-CM coding rules, used to flag likely billing errors.</dd></div>
     </dl>
     <p style="margin: 16px 0 0"><a href="/guides/hospital-billing-grades-explained/">How we grade hospitals</a></p>
 
     <h2 class="bk-h2" style="margin-top: 64px">How guides are written</h2>
-    <p style="margin: 14px 0 0; color: var(--ink-2)">Guides are checked against <a href="https://www.cms.gov" rel="nofollow noopener" target="_blank">CMS.gov</a>, <a href="https://www.kff.org" rel="nofollow noopener" target="_blank">KFF.org</a> and <a href="https://www.ama-assn.org/practice-management/cpt" rel="nofollow noopener" target="_blank">AMA CPT</a> sources before publication. Guides about patient rights cite the federal law involved, such as the No Surprises Act, the Fair Debt Collection Practices Act and HIPAA. Data pages show the source and the year the data was collected.</p>
+    <p style="margin: 14px 0 0; color: var(--ink-2)">Guides link to the law, agency or study behind their facts. We&rsquo;re reviewing older guides and removing any number we can&rsquo;t trace to a source. Guides name no individual author or medical reviewer. Data pages show the source and the year the data was collected.</p>
     <p style="margin: 14px 0 0; color: var(--ink-2)">We correct errors when we find them. To report one, email <a href="mailto:corrections@billkarma.app">corrections@billkarma.app</a>.</p>
 
     <h2 class="bk-h2" style="margin-top: 64px">Independence</h2>
