@@ -15,6 +15,7 @@ from tools_denials import DEADLINE_SLUG, LOOKUP_SLUG, run_appeal_deadline, run_d
 from validators.benchmarks import get_benchmark
 from validators.duplicates import find_duplicates
 from validators.geo import get_medicare_locality, get_region
+from validators.official_prices import lookup as official_price, surgery_center_note
 from validators.pricing import get_medicare_rate, get_opps_rate, medicare_total, units_of
 from validators.unbundling import check_unbundling
 
@@ -134,11 +135,14 @@ def _lookup_cpt(cpt_code: str, zip_code: str = "") -> dict[str, Any] | None:
             "SELECT description FROM medicare_rates WHERE cpt_code = ? AND description IS NOT NULL LIMIT 1",
             (cpt,),
         ).fetchone()
-    if not any([medicare, opps, benchmark, row]):
+    official = None if medicare else official_price(cpt, zip_code)
+    if not any([medicare, opps, benchmark, row, official]):
         return None
     return {
         "cpt_code": cpt,
-        "description": row["description"] if row else None,
+        "description": row["description"] if row else official["description"] if official else None,
+        "official_price": official,
+        "surgery_center": surgery_center_note(cpt),
         "medicare_rate": medicare,
         "opps_rate": opps,
         "benchmark": benchmark,
@@ -371,6 +375,8 @@ def _run_procedure_cost_estimator(payload: dict[str, Any]) -> tuple[str, str, di
     lookup = _lookup_cpt(cpt, zip_code)
     if not lookup:
         return ("estimated", "No benchmark record found. Try another CPT code.", {"cpt_code": cpt, "zip_code": zip_code})
+    if lookup["official_price"]:
+        return ("estimated", lookup["official_price"]["summary"], {"code": cpt, "source": lookup["official_price"]["source"]})
 
     benchmark = lookup.get("benchmark") or {}
     low = benchmark.get("p25_charged")
@@ -564,6 +570,8 @@ def _run_cpt_lookup(payload: dict[str, Any]) -> tuple[str, str, dict[str, Any]]:
     lookup = _lookup_cpt(cpt, zip_code)
     if not lookup:
         return ("not_found", f"No benchmark entry found for CPT {cpt}.", {"cpt_code": cpt, "zip_code": zip_code})
+    if lookup["official_price"]:
+        return ("found", lookup["official_price"]["summary"], {"code": cpt, "source": lookup["official_price"]["source"]})
     med = _to_float(lookup.get("medicare_rate"))
     return ("found", f"CPT {cpt} found. Medicare reference is ${med:,.2f}.", {"lookup": lookup})
 
@@ -572,6 +580,8 @@ def _run_medicare_rate_lookup(payload: dict[str, Any]) -> tuple[str, str, dict[s
     cpt = (payload.get("cpt_code") or "").strip().upper()
     zip_code = (payload.get("zip_code") or "").strip()
     lookup = _lookup_cpt(cpt, zip_code)
+    if lookup and lookup["official_price"]:
+        return ("found", lookup["official_price"]["summary"], {"code": cpt, "source": lookup["official_price"]["source"]})
     if not lookup or not lookup.get("medicare_rate"):
         return ("not_found", "No direct Medicare rate found for this query.", {"cpt_code": cpt, "zip_code": zip_code})
     med = _to_float(lookup.get("medicare_rate"))

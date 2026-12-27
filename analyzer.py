@@ -12,6 +12,8 @@ from rule_learning import demoted_rules
 from rule_sources import RULES
 from validators.geo import state_of_zip
 from validators.pricing import units_of, check_pricing, get_medicare_locality, get_medicare_rate, validate_geo_match
+from validators.official_prices import check_official_price
+from validators.surgery_center import is_surgery_center
 from validators.llm_review import review_findings
 from validators.innocent_explanations import apply_innocent_explanations
 from validators.duplicates import find_duplicates
@@ -117,6 +119,8 @@ RULE_ID_BY_TYPE = {
     "insurer_rate": "RULE_INSURER_CONTRACTED_RATE",
     "quantity_question": "RULE_HIGH_QUANTITY_CHECK",
     "price_info": "RULE_MARKUP_VS_MEDICARE",
+    "drug_price": "RULE_DRUG_VS_MEDICARE_LIMIT",
+    "equipment_price": "RULE_EQUIPMENT_VS_MEDICARE",
 }
 
 
@@ -613,6 +617,8 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
             total_potential_savings += finding["potential_savings"]
 
     hospital = matched_hospital if extracted_data.get("insurer_name") else None
+    at_surgery_center = (not matched_hospital and infer_bill_type(line_items) not in ("er", "hospital_stay")
+                         and is_surgery_center(extracted_data.get("provider_name")))
     for item in line_items:
         # CHECK 0: the insurer's own contracted rate at this hospital, which beats the Medicare comparison
         insurer_finding = check_insurer_rate(item, hospital["facility_id"], extracted_data["insurer_name"], hospital["name"]) if hospital else None
@@ -628,7 +634,11 @@ def analyze_bill(extracted_data: dict, zip_code: str) -> dict:
             total_potential_savings += insurer_finding["potential_savings"]
 
         # CHECK 1: Price vs Medicare rate (the fallback when no insurer rate was found)
-        pricing_finding = None if insurer_finding and not file_unreliable and insurer_finding is not peer_finding else check_pricing(
+        insurer_rate_stands = insurer_finding and not file_unreliable and insurer_finding is not peer_finding
+        # Drugs, equipment and surgery centers have price lists of their own
+        official = None if insurer_rate_stands else check_official_price(
+            item, zip_code, locality, at_surgery_center, adaptive["pricing_markup_threshold"], adaptive["pricing_high_threshold"])
+        pricing_finding = None if insurer_rate_stands else official["finding"] if official else check_pricing(
             item,
             locality,
             markup_threshold=adaptive["pricing_markup_threshold"],
