@@ -409,6 +409,32 @@ RESULTS = SPANISH_LAYOUT | {
     "sendBtn.textContent = 'Email report'": "sendBtn.textContent = 'Enviar'",
 }
 
+CASH_PRICE = {
+    ">This hospital posts lower cash prices</h2>": ">Este hospital publica precios más bajos al contado</h2>",
+    """You&rsquo;re asked to pay <strong>${{ "{:,.2f}".format(own_price.asked_total) }}</strong> for {{ top.description or top.code }}. The hospital&rsquo;s own price file lists a cash price of""":
+        """Le piden <strong>${{ "{:,.2f}".format(own_price.asked_total) }}</strong> por {{ top.description or top.code }}. La lista de precios del propio hospital muestra un precio al contado de""",
+    """For {{ own_price.over }} charges you&rsquo;re asked to pay <strong>${{ "{:,.2f}".format(own_price.asked_total) }}</strong>. The hospital&rsquo;s own price file lists cash prices that add up to""":
+        """Por {{ own_price.over }} cargos le piden <strong>${{ "{:,.2f}".format(own_price.asked_total) }}</strong>. En la lista de precios del propio hospital, los precios al contado suman""",
+    """<th scope="col">Charge</th><th scope="col" class="bk-num">You&rsquo;re asked</th><th scope="col" class="bk-num">Cash price</th>""":
+        """<th scope="col">Cargo</th><th scope="col" class="bk-num">Le piden</th><th scope="col" class="bk-num">Precio al contado</th>""",
+    "{% if own_price.hidden == 1 %}The other one is{% else %}The other {{ own_price.hidden }} are{% endif %} in the full report.":
+        "{% if own_price.hidden == 1 %}El otro está{% else %}Los otros {{ own_price.hidden }} están{% endif %} en el informe completo.",
+    """<strong>What to say:</strong> &ldquo;Your price file lists a lower cash price for {{ 'this service' if own_price.over == 1 else 'these services' }}. Can I pay that instead?&rdquo;""":
+        """<strong>Qué decir, en inglés:</strong> <span lang="en">&ldquo;Your price file lists a lower cash price for {{ 'this service' if own_price.over == 1 else 'these services' }}. Can I pay that instead?&rdquo;</span> (Su lista de precios muestra un precio al contado más bajo. ¿Puedo pagar ese precio?)""",
+    "<strong>Or send this letter</strong>": "<strong>O envíe esta carta (en inglés)</strong>",
+    "You can change anything. Fill in the parts in [brackets].": "La carta está en inglés porque la lee la oficina de facturación. Puede cambiar lo que quiera. Complete las partes entre [corchetes].",
+    """<textarea id="cash-letter" class""": """<textarea id="cash-letter" lang="en" class""",
+    ">Copy the letter</button>": ">Copiar la carta</button>",
+    "These prices are for people who pay without insurance, and the hospital decides whether to offer them on a bill it has already sent. If you use insurance, a cash payment may not count toward your deductible.":
+        "Estos precios son para quienes pagan sin seguro, y el hospital decide si los ofrece en una factura que ya envió. Si usa su seguro, es posible que un pago al contado no cuente para su deducible.",
+    "Open the hospital&rsquo;s price file</a>{% if own_price.source_updated_on %}, dated {{ own_price.source_updated_on }}{% endif %}.":
+        "Abrir la lista de precios del hospital</a>{% if own_price.source_updated_on %} (fecha del archivo: {{ own_price.source_updated_on }}){% endif %}.",
+    "<li>Each charge above the hospital&rsquo;s own cash price</li>": "<li>Cada cargo que supera el precio al contado del propio hospital</li>",
+    "cashCopy.textContent = document.execCommand('copy') ? 'Copied' : 'Press and hold to copy';":
+        "cashCopy.textContent = document.execCommand('copy') ? 'Copiado' : 'Mantenga presionado para copiar';",
+    "cashCopy.textContent = 'Copied'; }, selectIt);": "cashCopy.textContent = 'Copiado'; }, selectIt);",
+}
+
 REPORT_PENDING = SPANISH_LAYOUT | {
     "Confirming your payment - BillKarma": "Confirmando su pago - BillKarma",
     "Confirming your payment&hellip;": "Confirmando su pago&hellip;",
@@ -418,4 +444,4 @@ REPORT_PENDING = SPANISH_LAYOUT | {
         'Si no se abre en un minuto, <a href="/results/{{ bill_id }}?lang=es">vaya a sus resultados</a> y actualice la página. No le cobraremos dos veces.',
 }
 
-TEXT = {"scan.html": SCAN, "paste_bill.html": PASTE, "confirm.html": CONFIRM, "results.html": RESULTS, "report_pending.html": REPORT_PENDING}
+TEXT = {"scan.html": SCAN, "paste_bill.html": PASTE, "confirm.html": CONFIRM, "results.html": RESULTS | CASH_PRICE, "report_pending.html": REPORT_PENDING}

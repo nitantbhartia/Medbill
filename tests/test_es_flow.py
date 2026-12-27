@@ -225,3 +225,21 @@ def test_bills_with_nothing_to_sell_are_spanish_too(line, heading):
         english, spanish_page = (client.get(f"/{page}/{bill_id}{query}").text for query in ("", "?lang=es"))
         left = words(english) & words(spanish_page) - SAME_IN_BOTH - {"OFFICE VISIT", "PHARMACY"}
         assert not {text for text in left if re.search(r"[a-z]{3}", text)}
+
+
+@pytest.mark.parametrize("over", [1, 2])
+def test_the_cash_price_card_is_spanish_with_an_english_letter(paid_bill, monkeypatch, over):
+    import own_price
+    line = {"code": "99285", "description": "ER VISIT", "asked": 900.0, "cash_price": 300.0, "gap": 600.0}
+    monkeypatch.setattr(own_price, "compare", lambda *a, **k: {
+        "hospital": "Example Hospital", "lines": [line] * over, "over": over, "hidden": 0, "asked_total": 900.0 * over, "cash_total": 300.0 * over,
+        "gap": 600.0 * over, "source_url": "https://example.org/prices.csv", "source_updated_on": "2026-04-01"})
+    monkeypatch.setattr(own_price, "letter", lambda found: "Dear Billing Department,")
+    page = client.get(f"/results/{paid_bill}?lang=es").text
+    card = page[page.index('id="cash-price"'):]
+    card = card[:card.index("Abrir la lista de precios del hospital")]
+    reader = _Words()
+    reader.feed("<div " + card)
+    english = {w for w in reader.words if re.search(r"\b(the|you|your|hospital's|cash|price|letter|charge)\b", w, re.I)}
+    assert not english, english
+    assert "Este hospital publica precios más bajos al contado" in card and "Dear Billing Department," in card
