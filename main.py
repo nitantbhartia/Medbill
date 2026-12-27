@@ -46,6 +46,8 @@ import feature_flags
 from household_routes import router as household_router
 from ops_routes import router as ops_router
 from partner_routes import router as partner_router
+import price_file_tracker
+from price_file_tracker_routes import router as price_file_tracker_router
 from price_game import router as price_game_router
 from data_routes import router as data_router
 from denial_routes import router as denial_router
@@ -138,6 +140,7 @@ app.include_router(web_bill_router)
 app.include_router(paste_router)
 app.include_router(share_image_router)
 app.include_router(cash_price_router)
+app.include_router(price_file_tracker_router)
 app.include_router(mobile_router)
 app.include_router(mobile_bill_router)
 app.include_router(mobile_assistance_router)
@@ -2285,12 +2288,13 @@ async def core_sitemap():
         (f"{base}/about/", "0.7"),
         (f"{base}/press/", "0.7"),
         (f"{base}/research/2026-cash-price-report/", "0.9"),
+        (f"{base}{price_file_tracker.PATH}", "0.9"),
         (f"{base}/partners/", "0.7"),
         (f"{base}/chargemaster/", "0.9"),
         (f"{base}/data/", "0.7"),
         (f"{base}/price-game/", "0.7"),
     ]
-    core_urls += [(f"{base}{path}", "0.7") for path in cash_price_report.sitemap_paths()]
+    core_urls += [(f"{base}{path}", "0.7") for path in [*cash_price_report.sitemap_paths(), *price_file_tracker.sitemap_paths()]]
     if feature_flags.is_on("appeals"):
         core_urls.append((f"{base}/appeals/", "0.9"))
     if config.SLIM_LAUNCH:

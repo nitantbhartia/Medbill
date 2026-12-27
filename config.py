@@ -291,6 +291,11 @@ CASH_REPORT_MIN_HOSPITALS_PER_SERVICE = 300
 CASH_REPORT_MIN_HOSPITALS_PER_STATE = 10
 CASH_REPORT_MIN_HOSPITALS_PER_STATE_SERVICE = 5
 CASH_REPORT_STATE_SERVICES = ("99283", "99284", "99285", "96360", "70450", "74177", "70551", "72148", "71046", "76700", "77067", "45378", "93000", "80053", "85025", "36415")
+PRICE_FILE_TRACKER_MIN_FILES_PER_STATE = 10
+PRICE_FILE_FIRST_DATE = "2021-01-01"  # the federal price file rule took effect, so an earlier file date is a misreading
+PRICE_FILE_MAX_DAYS_AHEAD = 92  # some hospitals post next quarter's file early; a date beyond that is a misreading
+PRICE_FILE_RECENT_DAYS = 183
+PRICE_FILE_LINKS_SHOWN = 4  # hospital pages named for one shared file
 MCP_SERVER_VERSION = "1.0.0"
 MCP_LINK_TAG = "utm_source=ai_assistant&utm_medium=mcp"
 

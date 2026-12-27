@@ -104,24 +104,8 @@
 {% endblock %}
 
 {% block scripts %}
+{% include "_sort_table.html" %}
 <script>
-document.querySelectorAll("table[data-sortable]").forEach(function (table) {
-    var heads = table.querySelectorAll("th");
-    heads.forEach(function (th, column) {
-        th.querySelector("button").addEventListener("click", function () {
-            var current = th.getAttribute("aria-sort");
-            var ascending = current ? current !== "ascending" : th.hasAttribute("data-asc");
-            heads.forEach(function (other) { other.removeAttribute("aria-sort"); });
-            th.setAttribute("aria-sort", ascending ? "ascending" : "descending");
-            var body = table.tBodies[0];
-            Array.prototype.slice.call(body.rows).sort(function (a, b) {
-                var x = a.cells[column].dataset.sort, y = b.cells[column].dataset.sort;
-                var diff = isNaN(x) || isNaN(y) ? x.localeCompare(y) : x - y;
-                return ascending ? diff : -diff;
-            }).forEach(function (row) { body.appendChild(row); });
-        });
-    });
-});
 document.getElementById("service-filter").addEventListener("input", function () {
     var words = this.value.toLowerCase().trim();
     Array.prototype.forEach.call(document.getElementById("service-table").tBodies[0].rows, function (row) {
