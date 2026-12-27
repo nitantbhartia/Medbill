@@ -142,3 +142,25 @@ def view(bill_id: int, unlocked: bool) -> dict | None:
         found["hidden"] = max(len(over) - 1, 0)
         found["lines"] = over[:1]
     return found
+
+
+def letter(found: dict) -> str:
+    """Asks the hospital to bill at its own cash prices. The iPhone app writes the same letter (OwnPrice.swift)."""
+    from dispute_timeline import today
+    from dispute_workflow import _readable_date
+    over = [line for line in found["lines"] if line["gap"] > 0]
+    charges = []
+    for line in over:
+        units = f" ({line['units']} units)" if line["units"] > 1 else ""
+        when = f" on {_readable_date(line['date'])}" if line["date"] else ""
+        charges.append(f"- {line['code']} {(line['description'] or '').strip()}".rstrip() + f"{units}{when}: I am asked to pay ${line['asked']:,.2f}. "
+                       f"Your posted cash price is ${line['cash_price']:,.2f}.")
+    return "\n".join([
+        _readable_date(today().isoformat()), "", f"To: Patient Financial Services, {found['hospital']['name']}",
+        "Re: Request to bill at your posted cash prices (account [Account Number])", "", "Dear Billing Department,", "",
+        "Federal price transparency rules (45 CFR Part 180) require your hospital to publish its standard charges, including a discounted cash price "
+        "for each service. Your published file lists a cash price lower than what I am being asked to pay for these services:", "", *charges, "",
+        f"Please adjust my balance for these services to your posted cash prices, ${found['cash_total']:,.2f} in place of ${found['asked_total']:,.2f}, "
+        "and send me a corrected statement.", "",
+        "If you cannot, please tell me in writing why your posted price does not apply to my care. Please also hold this account from collections "
+        "while you review this request.", "", "Thank you.", "", "Sincerely,", "[Your Name]"])

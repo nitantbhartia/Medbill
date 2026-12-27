@@ -152,3 +152,10 @@ def test_a_price_we_set_aside_or_one_not_in_force_yet_is_not_quoted(full_list):
         add_list_price(db, code="70552", updated_on="2099-01-01")
     assert own_price.posted_price("059901", "70552") is None
 
+
+
+def test_the_letter_names_each_higher_charge_and_the_totals(bill):
+    text = own_price.letter(own_price.compare(1))
+    assert "- 72148 MRI lumbar spine without contrast on November 2, 2026: I am asked to pay $2,840.00. Your posted cash price is $753.25." in text
+    assert "- 80053 Metabolic panel (2 units) on November 2, 2026: I am asked to pay $120.00. Your posted cash price is $80.00." in text
+    assert "$833.25 in place of $2,960.00" in text and "85025" not in text, "a line at the posted price isn't asked about"
