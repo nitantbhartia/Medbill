@@ -7,7 +7,7 @@ APP_URL = os.getenv("APP_URL", "https://billkarma.app")
 # so Google recrawls them. 2026-11-11: relaunch, redesign and hospital regrade.
 SITE_UPDATED = "2026-11-11"
 # The same, for hospital and price pages. Bump it with each release of data/published.
-HOSPITAL_DATA_UPDATED = "2026-12-22"
+HOSPITAL_DATA_UPDATED = "2026-12-26"
 SECRET_KEY = os.getenv("SECRET_KEY", "change-me-in-production")
 DEBUG = os.getenv("DEBUG", "false").lower() == "true"
 ENV = os.getenv("ENV", "development").lower()
@@ -615,7 +615,9 @@ VERIFY_REWARD_MIN_DAYS = int(os.getenv("VERIFY_REWARD_MIN_DAYS", "7"))
 VERIFY_NAME_MATCH_MIN_SHARED_WORDS = 2
 
 # B16: stricter findings. Each rule change is behind its own flag, off until scripts/finding_diff.py has been read by hand.
-QUANTITY_RULE_V2 = os.getenv("QUANTITY_RULE_V2", "false").lower() == "true"
+# The quantity rule's diff was read on December 26, 2026: the old rule called every unit after the first "extra", $9,555 on a
+# correct 40-unit infusion. The new one flags only units over Medicare's daily limit, so it is on unless turned off.
+QUANTITY_RULE_V2 = os.getenv("QUANTITY_RULE_V2", "true").lower() == "true"
 ER_LEVEL_RULE_V2 = os.getenv("ER_LEVEL_RULE_V2", "false").lower() == "true"
 DUPLICATE_MODIFIERS = os.getenv("DUPLICATE_MODIFIERS", "false").lower() == "true"
 INSURED_PRICE_INFO_ONLY = os.getenv("INSURED_PRICE_INFO_ONLY", "false").lower() == "true"
