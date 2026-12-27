@@ -93,7 +93,7 @@ def page_context(bill_id: int, unlocked: bool) -> dict:
     ask = ask_number.view(bill_id, unlocked)
     if ask and prices:
         ask["source_updated_on"] = prices["source_updated_on"]
-    return {"dispute": timeline_for_page(bill_id) if unlocked else None,
+    return {"dispute": timeline_for_page(bill_id),
             "contact": bill_contact.contact_for(bill) if unlocked else None,
             "insurance": insurance_check.view(bill),
             "own_price": prices,
@@ -122,11 +122,13 @@ def delete_bill(request: Request, bill_id: int):
 @router.post("/{bill_id}/sent")
 def sent(request: Request, bill_id: int, payload: dict):
     _owned(request, bill_id)
-    report.require_unlocked(bill_id)
+    about = "cash_price" if payload.get("about") == "cash_price" else None
+    if not about:  # what to say about the cash price is free, so telling us you said it is too
+        report.require_unlocked(bill_id)
     if payload.get("channel") not in config.SENT_CHANNELS:
         raise HTTPException(400, f"channel must be one of: {', '.join(sorted(config.SENT_CHANNELS))}")
     bill_contact.mark_sent(bill_id, payload["channel"])
-    dispute_timeline.record_sent(bill_id, payload["channel"], _number(payload.get("disputed")))
+    dispute_timeline.record_sent(bill_id, payload["channel"], _number(payload.get("disputed")), about)
     return ok({"saved": True})
 
 
