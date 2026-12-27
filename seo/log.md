@@ -98,3 +98,11 @@ Not fixed, needs a person (details in the audit report): unsourced statistics an
 - nicu-bills-explained: Health Care Cost Institute 2021 figures replace unsourced daily rates. Corrected the 2026 out-of-pocket limit and the birth-weight codes.
 - Re-check in January 2027: poverty-level dollar amounts, and hospital policies that change with them.
 - Same day: the hospital price page sitemap now lists only prices traced to a hospital's own file, and no duplicate hospitals. Takes out 1,682 of 40,000 pages. The pages still load.
+
+## 2026-12-26 (cash price report, paste a bill, better previews, guide numbers)
+- Search Console, last 28 days: 0 clicks, 34 impressions. 148 pages indexed, about 52,600 not. No manual action. Three old sitemaps are still submitted and dead: `sitemap-costs.xml`, `sitemap-legacy-cost-pages.xml`, `sitemap-facilities.xml` (owner: remove them in Search Console).
+- ChatGPT's reader opens the homepage, the UnitedHealthcare denial page, the insurer report, `/scan` and `/household` most, so AI answers bring more readers than Google for now.
+- New: `/research/2026-cash-price-report/` with state editions, downloads and an embeddable price chart; `/paste-bill`; `/price-game/`; a whole-bill check for ChatGPT and Claude, and posted prices for every hospital with a price file.
+- Link previews: SVG images don't show on Facebook, X, iMessage or LinkedIn. Home, reports, price pages and guides now have PNG previews.
+- Guides: about 300 statistics that named no source were checked. Kept with a source, reworded or removed.
+- Next: in late January, check impressions for the report and state editions, and whether assistants cite them.
