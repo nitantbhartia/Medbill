@@ -107,6 +107,14 @@ def test_the_doctor_note_is_in_the_patients_voice():
     assert "They said my plan doesn't cover it." in covered and "why I need MRI of the knee now" in covered
 
 
+def test_the_doctor_note_quotes_what_the_insurer_wrote():
+    reason = "The records do not show six weeks of treatment before imaging."
+    text = appeal_case_letter.doctor_request(_case(denial_reason_text=f'"{reason}"'), "Ana", None)
+    assert f"They wrote: \u201c{reason}\u201d" in text and "- the doctor's answer to what they wrote above" in text
+    for nothing in (None, "", "CO-50"):
+        assert "They wrote" not in appeal_case_letter.doctor_request(_case(denial_reason_text=nothing), "Ana", None)
+
+
 # ── The dispute letter and the phone script ──
 
 def test_words_keep_their_apostrophes_and_capitals():

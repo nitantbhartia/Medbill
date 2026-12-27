@@ -57,15 +57,20 @@ def _date(value) -> date | None:
         return None
 
 
+def printed_deadline(found: dict) -> str | None:
+    """The last day the letter itself gives: a printed date, or its number of days counted from the letter's date."""
+    start = _date(found.get("letter_date"))
+    if found.get("printed_appeal_deadline") or not (start and found.get("printed_appeal_days")):
+        return found.get("printed_appeal_deadline")
+    return (start + timedelta(days=found["printed_appeal_days"])).isoformat()
+
+
 def create(device_id: str, found: dict, source: str = "scan", referral_code: str | None = None, from_bill_id: int | None = None) -> int:
     """A new case from what the reader found. Names and full IDs are not stored; `referral_code` is a partner's code."""
     timing = "pre_service" if found.get("is_prior_authorization") and not found.get("service_date") else "post_service"
     category, confidence, basis = rules.classify(found.get("denial_codes") or [], found.get("denial_reason_text") or "",
                                                  found.get("plan_paid"), found.get("amount_denied"))
-    printed = found.get("printed_appeal_deadline")
-    if not printed and found.get("printed_appeal_days") and found.get("letter_date"):
-        start = _date(found["letter_date"])
-        printed = (start + timedelta(days=found["printed_appeal_days"])).isoformat() if start else None
+    printed = printed_deadline(found)
     with get_db() as db:
         cursor = db.execute(
             "INSERT INTO device_appeals (device_id, document_kind, insurer_name, insurer_state, plan_name, plan_type, plan_type_hint, "

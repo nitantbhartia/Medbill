@@ -264,6 +264,7 @@ def test_the_doctor_request_is_free_and_names_the_deadline(device):
     appeal = scan_denial(device[1])
     text = client.post(f"/api/m/appeals/{appeal['id']}/doctor-request", json={"name": "Alex Rivera"}, headers=device[1]).json()["data"]["text"]
     assert "Ambetter" in text and "MRI of the lower back" in text and "Alex Rivera" in text
+    assert "They wrote: \u201cThe service is not medically necessary.\u201d" in text
 
 
 def test_steps_go_in_order(device):

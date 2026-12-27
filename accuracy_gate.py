@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 import config
+import denial_benchmark
 from ocr_benchmark import run_manifest
 
 
@@ -38,7 +39,7 @@ def run_gate(suites=None, accept: bool = False) -> list[str]:
         print(f"{name}: {current}")
         failures += [f"{name}: {metric} dropped {points} points (allowed {config.OCR_GATE_MAX_DROP_PCT})"
                      for metric, points in lost.items()]
-    return failures + (rule_gate(accept) if suites is None else [])
+    return failures + (rule_gate(accept) + denial_benchmark.gate() if suites is None else [])
 
 
 def rule_gate(accept: bool = False) -> list[str]:

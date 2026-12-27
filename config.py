@@ -589,6 +589,7 @@ OCR_MAX_CONFIRM_LINES = 5
 
 # Accuracy gate (B14.2): a deploy is blocked when amount or code accuracy drops by more than this many points.
 OCR_GATE_MAX_DROP_PCT = 1.0
+DENIAL_BENCHMARK_DIR = "data/denial_benchmark"
 OCR_GATE_METRICS = ("amount_accuracy", "cpt_accuracy")
 OCR_GATE_SUITES = (
     ("synthetic", "data/ocr_benchmark/manifest.json", "data/ocr_benchmark/baseline.json"),
