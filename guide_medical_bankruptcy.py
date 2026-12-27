@@ -6,7 +6,7 @@ register("medical-bankruptcy-guide", {
     "title": "Medical Bankruptcy: When It Makes Sense (2026 Guide)",
     "meta_description": "Chapter 7 can eliminate medical debt in 4 months, but it's not right for everyone. Learn when it makes sense.",
     "published": "2026-02-23",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -239,7 +239,7 @@ register("medical-bankruptcy-guide", {
     </tr>
     <tr>
       <td>Billing error dispute</td>
-      <td>10&ndash;40% (errors are common)</td>
+      <td>Depends on the errors found</td>
       <td>2&ndash;8 weeks to resolve</td>
       <td>None</td>
     </tr>
@@ -251,7 +251,7 @@ register("medical-bankruptcy-guide", {
     </tr>
     <tr>
       <td>Medical debt settlement</td>
-      <td>40&ndash;80% (settle for 20&ndash;60&cent; on the dollar)</td>
+      <td>Varies; ask</td>
       <td>1&ndash;3 months to negotiate</td>
       <td>Moderate (settled account notation)</td>
     </tr>

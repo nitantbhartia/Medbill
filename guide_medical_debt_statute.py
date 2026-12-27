@@ -6,7 +6,7 @@ register("medical-debt-statute-of-limitations", {
     "title": "Medical Debt Statute of Limitations by State (2026)",
     "meta_description": "Can they still sue you? Look up your state's exact deadline. Most are 3 to 6 years. Free 50-state table with the law behind each one.",
     "published": "2026-02-22",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -236,8 +236,8 @@ register("medical-debt-statute-of-limitations", {
     </thead>
     <tbody>
         <tr><td>Bill is recent (under 90 days old)</td><td>Dispute errors, apply for charity care, negotiate payment plan</td><td>Errors are most correctable early; charity care programs are still accessible</td></tr>
-        <tr><td>Bill is 90 days&ndash;1 year old</td><td>Negotiate lump-sum settlement (40&ndash;60 cents on dollar is common)</td><td>Providers will negotiate more aggressively before sending to collections</td></tr>
-        <tr><td>Bill is in collections (1&ndash;3 years)</td><td>Dispute validity, negotiate settlement, check SOL</td><td>Debt buyers purchase for 2&ndash;5 cents on dollar; 25&ndash;50% settlements are achievable</td></tr>
+        <tr><td>Bill is 90 days&ndash;1 year old</td><td>Ask for a lump-sum settlement</td><td>Providers will negotiate more aggressively before sending to collections</td></tr>
+        <tr><td>Bill is in collections (1&ndash;3 years)</td><td>Dispute validity, negotiate settlement, check SOL</td><td>Debt buyers may accept less than the full amount</td></tr>
         <tr><td>Bill is approaching or past SOL</td><td>Do not pay; send validation request; assert SOL defense if sued</td><td>Do NOT reset the clock with a payment</td></tr>
         <tr><td>Overwhelming debt, multiple accounts</td><td>Consult a consumer attorney or bankruptcy attorney</td><td>Chapter 7 bankruptcy discharges most medical debt</td></tr>
     </tbody>

@@ -529,7 +529,7 @@ def get_facility_profile(facility_type: str, state_slug: str, city_slug: str, sl
             "imaging_groups": imaging_groups,
             "seo": {
                 **seo,
-                "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
+                "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False).replace("<", "\\u003c"),
             },
         }
     )

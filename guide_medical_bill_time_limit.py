@@ -6,7 +6,7 @@ register("how-long-to-pay-medical-bill", {
     "title": "How Long Do You Have to Pay a Medical Bill? Deadlines, Grace",
     "meta_description": "Medical bill due dates are not as final as they look. Learn the real timeline from billing to collections, grace periods, and how to use time strategically.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -129,10 +129,10 @@ register("how-long-to-pay-medical-bill", {
 <p>This is when you have maximum leverage. The hospital hasn&rsquo;t given up on collecting, hasn&rsquo;t sold the debt, and has every reason to work with you. During this window:</p>
 
 <ol>
-    <li><strong>Check for billing errors first.</strong> <a href="/scan">Upload your bill to BillKarma</a> to check it for errors. Fixing errors can reduce your bill by 10&ndash;30% before you negotiate anything else.</li>
-    <li><strong>Apply for financial assistance.</strong> Use our <a href="/charity-care">charity care eligibility checker</a> to see if you qualify. Nonprofit hospitals must accept applications for at least 240 days from the first billing statement. Qualifying can mean 50&ndash;100% of the bill written off.</li>
+    <li><strong>Check for billing errors first.</strong> <a href="/scan">Upload your bill to BillKarma</a> to check it for errors. Fix any errors before you negotiate anything else.</li>
+    <li><strong>Apply for financial assistance.</strong> Use our <a href="/charity-care">charity care eligibility checker</a> to see if you qualify. Nonprofit hospitals must accept applications for at least 240 days from the first billing statement. Qualifying can mean part or all of the bill is written off.</li>
     <li><strong>Negotiate the total.</strong> Reference <a href="/calculator">Medicare rates</a> for your procedures and offer 150&ndash;200% of Medicare as a fair price. Hospitals routinely accept less than sticker price from patients who negotiate during this window.</li>
-    <li><strong>Set up a payment plan.</strong> Hospital payment plans are almost always 0% interest. See our <a href="/guides/hospital-payment-plans/">payment plan guide</a> for negotiation scripts and red flags to watch for.</li>
+    <li><strong>Set up a payment plan.</strong> Many hospital payment plans charge 0% interest. See our <a href="/guides/hospital-payment-plans/">payment plan guide</a> for negotiation scripts and red flags to watch for.</li>
 </ol>
 
 <h3>Days 90&ndash;120: the pre-collection window</h3>
@@ -140,7 +140,7 @@ register("how-long-to-pay-medical-bill", {
 <p>If you&rsquo;ve received a &ldquo;final notice&rdquo; or pre-collection warning, the hospital is signaling that the account will be sent to an outside agency. This is actually a strong negotiation moment &mdash; the hospital knows it will recover only 4&ndash;7 cents per dollar from a collection agency, so it&rsquo;s motivated to settle with you directly for more than that.</p>
 
 <ul>
-    <li><strong>Offer a lump-sum settlement.</strong> &ldquo;I can pay $X today to resolve this in full&rdquo; is powerful at this stage. Hospitals will often accept 40&ndash;60% of the balance rather than send it to collections.</li>
+    <li><strong>Offer a lump-sum settlement.</strong> &ldquo;I can pay $X today to resolve this in full&rdquo; is powerful at this stage. Some hospitals will take less than the full balance rather than send it to collections.</li>
     <li><strong>Financial assistance is still open.</strong> Even at 90+ days, you can apply for <a href="/charity-care">charity care</a> at nonprofit hospitals. The 240-day application window hasn&rsquo;t closed yet.</li>
 </ul>
 
@@ -159,7 +159,7 @@ register("how-long-to-pay-medical-bill", {
     <li><strong>First contact:</strong> In its first communication, or within five days after it, the collector must give you a validation notice. It shows the amount owed, the creditor, and the end date of your 30-day period to dispute.</li>
     <li><strong>Phone calls begin:</strong> Collectors may start calling. Under the FDCPA, they cannot call before 8 a.m. or after 9 p.m., cannot call your workplace if you tell them not to, and cannot use threats or harassment.</li>
     <li><strong>30-day validation window:</strong> You have 30 days after you receive the validation notice to dispute the debt. If you dispute in writing in that time, the collector must stop collecting until it sends verification. This is your most critical right &mdash; use it.</li>
-    <li><strong>Ongoing collection attempts:</strong> If you don&rsquo;t respond, the collector continues calling and sending letters. They may offer settlement options (often 40&ndash;60% of the balance).</li>
+    <li><strong>Ongoing collection attempts:</strong> If you don&rsquo;t respond, the collector continues calling and sending letters. They may offer to settle for less than the balance.</li>
     <li><strong>Potential lawsuit:</strong> If the debt is within the statute of limitations and the balance is large enough (typically over $3,000&ndash;$5,000), the collector may file a lawsuit. You must respond to any court summons &mdash; ignoring it results in a default judgment.</li>
 </ol>
 
@@ -228,27 +228,27 @@ register("how-long-to-pay-medical-bill", {
         <tr>
             <td><strong>Bill is 0&ndash;30 days old</strong></td>
             <td><a href="/scan">Scan your bill for errors</a>, request an itemized statement, check your EOB</td>
-            <td> Average savings from error correction: 10&ndash;30%</td>
+            <td> Savings depend on what errors you find</td>
         </tr>
         <tr>
             <td><strong>Bill is 30&ndash;90 days old</strong></td>
             <td>Apply for <a href="/charity-care">financial assistance</a>, negotiate total balance, set up <a href="/guides/hospital-payment-plans/">payment plan</a></td>
-            <td>Charity care can reduce 50&ndash;100%. Payment plans are typically 0% interest</td>
+            <td>Charity care can reduce or clear the bill. Ask for a 0% interest payment plan</td>
         </tr>
         <tr>
             <td><strong>Bill is 90&ndash;120 days old</strong></td>
             <td>Offer lump-sum settlement before collections transfer, or apply for charity care</td>
-            <td>Hospitals accept 40&ndash;60% lump-sum settlements to avoid sending to collections</td>
+            <td>Some hospitals take a smaller lump sum before sending a bill to collections</td>
         </tr>
         <tr>
             <td><strong>Bill is 120+ days old (in collections)</strong></td>
             <td><a href="/fight-debt">Validate the debt</a> within 30 days of receiving the validation notice, check for errors, negotiate</td>
-            <td>Settlements of 25&ndash;50% of balance are common with collection agencies</td>
+            <td>Some collection agencies settle for less than the balance</td>
         </tr>
         <tr>
             <td><strong>Already in collections, nearing SOL</strong></td>
             <td>Check <a href="/statute-of-limitations">statute of limitations</a>, do NOT make any payment that could reset the clock</td>
-            <td>Time-barred debts cannot be collected by lawsuit. Collectors may settle for 10&ndash;20%</td>
+            <td>Time-barred debts cannot be collected by lawsuit. Some collectors settle for less</td>
         </tr>
         <tr>
             <td><strong>Can&rsquo;t afford to pay anything</strong></td>

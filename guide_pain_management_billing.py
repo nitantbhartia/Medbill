@@ -6,7 +6,7 @@ register("pain-management-billing", {
     "title": "Pain Management Billing: Injections, Procedures & Insurance (2026)",
     "meta_description": "Epidural injections, nerve blocks, and spinal cord stimulators generate some of the most error-prone bills in medicine. Learn CPT codes, prior auth rules, and how to catch upcoding.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -81,7 +81,7 @@ register("pain-management-billing", {
     <li><strong>Specific diagnosis:</strong> A vague diagnosis like "back pain" (M54.5) is often insufficient. Insurers want a specific, anatomically-documented diagnosis — lumbar radiculopathy (M54.4), lumbar spinal stenosis (M48.06), or cervical disc herniation (M50.12) with corroborating imaging.</li>
     <li><strong>Imaging evidence:</strong> MRI or CT scan documenting pathology at the treated level. The imaging must be recent enough to be clinically relevant — most insurers want imaging within 6–12 months.</li>
     <li><strong>Failed conservative treatment:</strong> Insurers typically require 6 or more weeks of documented conservative treatment (physical therapy, oral analgesics, activity modification) before approving injections. The documentation must exist in the medical record — not just a note that it "was tried."</li>
-    <li><strong>Procedure-specific criteria:</strong> RFA requires documented response to prior diagnostic nerve blocks. Spinal cord stimulator implant requires a successful trial period (typically 5–7 days of ≥50% pain reduction). These sequential criteria cannot be shortcut.</li>
+    <li><strong>Procedure-specific criteria:</strong> RFA requires documented response to prior diagnostic nerve blocks. Spinal cord stimulator implant requires a successful trial period that shows enough pain relief (ask your plan what it requires). These sequential criteria cannot be shortcut.</li>
 </ul>
 
 <h2 id="prior-auth">3. Prior authorization requirements</h2>

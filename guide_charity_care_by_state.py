@@ -6,7 +6,7 @@ register("hospital-charity-care-by-state", {
     "title": "Hospital Charity Care by State: Income Limits, How to Apply, and What to Say",
     "meta_description": "Federal law requires nonprofit hospitals to offer charity care. See income thresholds by state, what documents to bring, and exactly what to say to get help.",
     "published": "2026-04-10",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Financial Assistance",
     "faqs": [
@@ -28,7 +28,7 @@ register("hospital-charity-care-by-state", {
         },
         {
             "q": "Do for-profit hospitals offer charity care?",
-            "a": "They are not required to by federal law, but many do. For-profit hospital systems like HCA Healthcare and Tenet Health maintain voluntary financial assistance programs. Call the billing department and ask directly. If they don&rsquo;t have a formal program, ask about self-pay discounts or uninsured discounts, which can reduce your bill by 30&ndash;60% regardless of income.",
+            "a": "They are not required to by federal law, but many do. For-profit hospital systems like HCA Healthcare and Tenet Health maintain voluntary financial assistance programs. Call the billing department and ask directly. If they don&rsquo;t have a formal program, ask about self-pay discounts or uninsured discounts, which may lower your bill regardless of income.",
         },
     ],
     "body": f"""<article>
@@ -58,7 +58,7 @@ register("hospital-charity-care-by-state", {
 
 <ol>
     <li><strong>Written Financial Assistance Policy (FAP):</strong> The hospital must maintain and publicize a written policy that describes who qualifies, what assistance is available, and how to apply. The FAP must be posted on the hospital&rsquo;s website and be available in paper form on request, in plain language, and translated into the primary languages spoken in the community.</li>
-    <li><strong>Limits on charges:</strong> Patients who qualify for financial assistance cannot be charged more than &ldquo;amounts generally billed&rdquo; (AGB)&mdash;the rate Medicare or Medicaid would pay. At most hospitals, AGB is 20&ndash;40% of the chargemaster (sticker) price. Even partial qualification results in meaningful savings.</li>
+    <li><strong>Limits on charges:</strong> Patients who qualify for financial assistance cannot be charged more than &ldquo;amounts generally billed&rdquo; (AGB)&mdash;a limit based on what insured patients are billed. It is usually below the chargemaster (sticker) price. Even partial qualification results in meaningful savings.</li>
     <li><strong>Billing and collections restrictions:</strong> Before taking any &ldquo;extraordinary collection action&rdquo;&mdash;credit reporting, lawsuits, wage garnishment, property liens&mdash;the hospital must wait at least 120 days after the first billing statement and must make a &ldquo;reasonable effort&rdquo; to screen you for financial assistance eligibility.</li>
     <li><strong>240-day application window:</strong> The hospital must accept financial assistance applications for at least 240 days after the first post-discharge bill. An approved application during this window can result in refunds of amounts already paid.</li>
 </ol>
@@ -246,7 +246,7 @@ register("hospital-charity-care-by-state", {
     <li><strong>&ldquo;Financial assistance application&rdquo;</strong> &mdash; This is the legal term under 501(r). Using it signals you know your rights.</li>
     <li><strong>&ldquo;Billing hold while under review&rdquo;</strong> &mdash; Request this explicitly. Most hospitals will agree to 30&ndash;60 days.</li>
     <li><strong>&ldquo;Written confirmation of the application deadline&rdquo;</strong> &mdash; Ask for the exact date your 240-day window closes.</li>
-    <li><strong>&ldquo;Self-pay discount&rdquo;</strong> &mdash; Even if you don&rsquo;t qualify for charity care, ask about a self-pay or uninsured discount. This often yields 30&ndash;60% off independently.</li>
+    <li><strong>&ldquo;Self-pay discount&rdquo;</strong> &mdash; Even if you don&rsquo;t qualify for charity care, ask about a self-pay or uninsured discount. Ask how much it would take off your bill.</li>
 </ul>
 
 <h2 id="if-denied">What to do if you&rsquo;re denied</h2>

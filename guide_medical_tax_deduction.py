@@ -6,7 +6,7 @@ register("medical-expenses-tax-deduction", {
     "title": "Medical Expense Tax Deduction: How to Deduct Medical Bills",
     "meta_description": "You can deduct medical expenses exceeding 7.5% of your AGI. See what qualifies, how to calculate your deduction, and common mistakes that trigger audits.",
     "published": "2026-04-04",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -136,7 +136,7 @@ register("medical-expenses-tax-deduction", {
     <p><strong>Total qualifying expenses:</strong> $16,776</p>
     <p><strong>7.5% of AGI:</strong> $90,000 &times; 0.075 = $6,750</p>
     <p><strong>Deductible amount:</strong> $16,776 &minus; $6,750 = <strong>$10,026</strong></p>
-    <p>At a 22% marginal tax rate, this deduction saves the family <strong>$2,206</strong> in federal taxes.</p>
+    <p>At a 22% marginal tax rate, this $10,026 deduction is worth up to <strong>$2,206</strong> in federal taxes. The real saving is smaller unless the family would already itemize without it.</p>
 </div>
 
 <h3>Step-by-step instructions</h3>

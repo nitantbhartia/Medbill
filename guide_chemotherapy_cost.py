@@ -6,7 +6,7 @@ register("chemotherapy-cost", {
     "title": "How Much Does Chemotherapy Cost? (2026 Complete Guide)",
     "meta_description": "Chemotherapy costs $10,000–$200,000+ per treatment cycle. See drug-by-drug costs, Medicare coverage, patient assistance programs, and how hospitals mark up chemo drugs.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -24,7 +24,7 @@ register("chemotherapy-cost", {
         },
         {
             "q": "How do hospitals mark up chemotherapy drugs?",
-            "a": "Hospitals typically mark up chemotherapy drugs at an average of 3.5 times the Average Wholesale Price (AWP). For a drug with an AWP of $2,100 per dose, the hospital charges $7,000. The hospital&rsquo;s actual acquisition cost under the 340B Drug Pricing Program (which many cancer centers participate in) may be 25 to 50% below AWP, meaning the effective markup can exceed 10 times acquisition cost. Patients can request the drug&rsquo;s NDC code and AWP to benchmark charges.",
+            "a": "Hospitals typically mark up chemotherapy drugs at an average of 3.5 times the Average Wholesale Price (AWP). For a drug with an AWP of $2,100 per dose, the hospital charges $7,000. The hospital&rsquo;s actual acquisition cost under the 340B Drug Pricing Program (which many cancer centers participate in) may be well below AWP, so the markup over what they paid can be higher still. Patients can request the drug&rsquo;s NDC code and AWP to benchmark charges.",
         },
         {
             "q": "What financial assistance is available for chemotherapy costs?",
@@ -147,7 +147,7 @@ register("chemotherapy-cost", {
 
 <h2 id="drug-markups">5. How hospitals mark up chemotherapy drugs</h2>
 
-<p>Chemotherapy drug markups are among the highest in all of medicine. Hospitals purchase drugs at the Average Wholesale Price (AWP) or below (especially 340B-eligible hospitals, which can purchase drugs at 25 to 50% below AWP), then charge patients and insurers multiples of that price.</p>
+<p>Chemotherapy drug markups are among the highest in all of medicine. Hospitals purchase drugs at the Average Wholesale Price (AWP) or below (340B-eligible hospitals can buy many drugs at a discount), then charge patients and insurers multiples of that price.</p>
 
 <p>At a 340B-eligible hospital that acquired the drug for $1,500, the effective markup is 7 times acquisition cost.</p>
 
@@ -242,7 +242,7 @@ register("chemotherapy-cost", {
     </div>
     <div class="faq-item">
         <h3>How do hospitals mark up chemotherapy drugs?</h3>
-        <p>Hospitals typically mark up chemotherapy drugs at an average of 3.5 times the Average Wholesale Price (AWP). Hospitals participating in the 340B Drug Pricing Program acquire drugs at 25 to 50% below AWP, meaning effective markups can exceed 10 times acquisition cost. Patients can request the drug&rsquo;s NDC code and look up the AWP to benchmark charges.</p>
+        <p>Hospitals typically mark up chemotherapy drugs at an average of 3.5 times the Average Wholesale Price (AWP). Hospitals in the 340B Drug Pricing Program can buy many drugs at a discount, so their markup over what they paid can be higher still. Patients can request the drug&rsquo;s NDC code and look up the AWP to benchmark charges.</p>
     </div>
     <div class="faq-item">
         <h3>What financial assistance is available for chemotherapy costs?</h3>

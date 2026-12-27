@@ -6,13 +6,13 @@ register("cpap-machine-cost", {
     "title": "CPAP Machine Cost & Insurance Coverage Guide (2026)",
     "meta_description": "CPAP machines cost $500–$1,500. BiPAP costs $800–$3,000. Insurance usually covers CPAP as DME after a sleep study. See 2026 prices, HCPCS codes, and billing errors to watch for.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
         {
             "q": "How much does a CPAP machine cost in 2026?",
-            "a": "A CPAP machine costs $500 to $1,500 without insurance in 2026. The ResMed AirSense 10 and AirSense 11 are the most widely used models and retail for $700 to $1,100. Auto-adjusting CPAP (APAP) machines cost $600 to $1,800, while BiPAP machines range from $800 to $3,000. Buying directly from an online retailer or CPAP specialty site is typically 30 to 50% less expensive than purchasing through a hospital-affiliated DME supplier.",
+            "a": "A CPAP machine costs $500 to $1,500 without insurance in 2026. The ResMed AirSense 10 and AirSense 11 are the most widely used models and retail for $700 to $1,100. Auto-adjusting CPAP (APAP) machines cost $600 to $1,800, while BiPAP machines range from $800 to $3,000. Buying directly from an online retailer or CPAP specialty site is often less expensive than purchasing through a hospital-affiliated DME supplier.",
         },
         {
             "q": "Does insurance cover CPAP machines?",
@@ -159,7 +159,7 @@ register("cpap-machine-cost", {
 
 <h2 id="without-insurance">6. Buying CPAP without insurance</h2>
 
-<p>Buying CPAP directly without going through a DME supplier or insurance is legal and can save 30 to 50% on equipment costs. A few key points:</p>
+<p>Buying CPAP directly without going through a DME supplier or insurance is legal and can cost less. Compare prices first. A few key points:</p>
 
 <ul>
     <li><strong>You still need a prescription:</strong> CPAP devices are FDA Class II medical devices and require a physician prescription to purchase, even online.</li>
@@ -212,7 +212,7 @@ register("cpap-machine-cost", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does a CPAP machine cost in 2026?</h3>
-        <p>A CPAP machine costs $500 to $1,500 without insurance in 2026. The ResMed AirSense 10 and AirSense 11 retail for $700 to $1,100. Auto-adjusting CPAP (APAP) machines cost $600 to $1,800, while BiPAP machines range from $800 to $3,000. Buying directly from an online retailer is typically 30 to 50% less expensive than purchasing through a hospital-affiliated DME supplier.</p>
+        <p>A CPAP machine costs $500 to $1,500 without insurance in 2026. The ResMed AirSense 10 and AirSense 11 retail for $700 to $1,100. Auto-adjusting CPAP (APAP) machines cost $600 to $1,800, while BiPAP machines range from $800 to $3,000. Buying directly from an online retailer is often less expensive than purchasing through a hospital-affiliated DME supplier.</p>
     </div>
     <div class="faq-item">
         <h3>Does insurance cover CPAP machines?</h3>

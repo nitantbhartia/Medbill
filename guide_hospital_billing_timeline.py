@@ -6,7 +6,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
     "title": "How Long Before a Medical Bill Goes to Collections? (2026)",
     "meta_description": "Most hospitals wait 90–180 days before sending bills to collections. Here's the exact timeline, your rights under ACA and CFPB rules, and how to stop it.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -138,7 +138,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
     <li><strong>Send a debt validation letter within 30 days.</strong> Under the FDCPA, you have 30 days after you receive the collector's validation notice to dispute the debt in writing. The notice shows the end date. A timely dispute pauses collection until the collector sends verification.</li>
     <li><strong>Check if you were offered financial assistance.</strong> If the hospital is nonprofit and never informed you about charity care or financial assistance eligibility before sending to collections, they may have violated IRS 501(r). You can use this as grounds to dispute the collection with the credit bureaus.</li>
     <li><strong>Request an itemized bill.</strong> Even at the collections stage, you have the right to a detailed itemized bill. Check it for errors — overbilling is common, and you should not pay inflated charges.</li>
-    <li><strong>Negotiate a settlement.</strong> Collectors who purchased your debt bought it cheaply. Offer 40–60% of the balance as a lump-sum settlement and get the agreement in writing before sending any payment.</li>
+    <li><strong>Negotiate a settlement.</strong> Collectors who purchased your debt bought it cheaply. Offer a lump-sum settlement for less than the balance and get the agreement in writing before sending any payment.</li>
     <li><strong>Get written confirmation before paying.</strong> Any payment or settlement agreement must be in writing, specifying the amount, that it satisfies the full debt, and that they will not pursue further collection.</li>
 </ol>
 
@@ -150,7 +150,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
     <li><strong>Request an itemized bill immediately.</strong> You cannot negotiate effectively without knowing what you're being charged for. Ask for the bill with CPT codes included.</li>
     <li><strong>Check for billing errors first.</strong> <a href="/scan">Upload your bill to BillKarma</a>. Paying the wrong amount — even on a payment plan — is a waste. Correct errors before negotiating the balance.</li>
     <li><strong>Ask about charity care.</strong> Each hospital sets its own income limits. If yours is under them, you may get a discount or a full write-off. Ask the billing department directly: "Do you have a financial assistance or charity care program, and how do I apply?"</li>
-    <li><strong>Request a self-pay or prompt-pay discount.</strong> Even if you have insurance, once your deductible is exhausted you are paying out of pocket. Ask: "What is your self-pay rate?" — discounts of 20–50% are common.</li>
+    <li><strong>Request a self-pay or prompt-pay discount.</strong> Even if you have insurance, once your deductible is exhausted you are paying out of pocket. Ask: "What is your self-pay rate?"  and whether there is a discount.</li>
     <li><strong>Set up a payment plan on the corrected amount.</strong></li>
 </ol>
 
@@ -185,7 +185,7 @@ register("how-long-before-medical-bill-goes-to-collections", {
 
     <div class="faq-item">
         <h3>Can I still negotiate after a bill goes to collections?</h3>
-        <p>Yes. Third-party collectors often purchased your debt for 3–10 cents on the dollar and may settle for 40–60% of face value. Request debt validation in writing first, then negotiate. Always get settlement agreements in writing before making any payment.</p>
+        <p>Yes. Third-party collectors often purchased your debt for 3–10 cents on the dollar and may settle for less than face value. Request debt validation in writing first, then negotiate. Always get settlement agreements in writing before making any payment.</p>
     </div>
 
     <div class="faq-item">

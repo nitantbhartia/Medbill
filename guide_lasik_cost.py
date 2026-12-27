@@ -6,13 +6,13 @@ register("lasik-eye-surgery-cost", {
     "title": "LASIK Eye Surgery Cost: 2026 Pricing Guide",
     "meta_description": "LASIK averages $2,200 per eye ($4,400 total) in 2026. See what's included vs. excluded, FSA eligibility, and how to evaluate $999/eye ads before you buy.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
         {
             "q": "Does health insurance cover LASIK eye surgery?",
-            "a": "Standard health insurance does not cover LASIK because it is classified as an elective cosmetic procedure. The same is true for PRK and SMILE. A small number of employer-sponsored vision plans offer a LASIK discount program&mdash;typically 15&ndash;20% off at partner centers&mdash;but this is a negotiated discount, not insurance coverage. Military members may receive LASIK through the Department of Defense at no cost. Always check your vision plan&rsquo;s benefits booklet under &ldquo;refractive surgery&rdquo; before assuming no benefit exists.",
+            "a": "Standard health insurance does not cover LASIK because it is classified as an elective cosmetic procedure. The same is true for PRK and SMILE. A small number of employer-sponsored vision plans offer a LASIK discount at partner centers, but this is a negotiated discount, not insurance coverage. Military members may receive LASIK through the Department of Defense at no cost. Always check your vision plan&rsquo;s benefits booklet under &ldquo;refractive surgery&rdquo; before assuming no benefit exists.",
         },
         {
             "q": "Can I use my FSA or HSA to pay for LASIK?",
@@ -208,7 +208,7 @@ register("lasik-eye-surgery-cost", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>Does health insurance cover LASIK eye surgery?</h3>
-        <p>Standard health insurance does not cover LASIK because it is classified as an elective cosmetic procedure. A small number of employer-sponsored vision plans offer a LASIK discount program&mdash;typically 15&ndash;20% off at partner centers&mdash;but this is a negotiated discount, not insurance coverage. Military members may receive LASIK through the Department of Defense at no cost.</p>
+        <p>Standard health insurance does not cover LASIK because it is classified as an elective cosmetic procedure. A small number of employer-sponsored vision plans offer a LASIK discount at partner centers, but this is a negotiated discount, not insurance coverage. Military members may receive LASIK through the Department of Defense at no cost.</p>
     </div>
     <div class="faq-item">
         <h3>Can I use my FSA or HSA to pay for LASIK?</h3>

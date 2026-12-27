@@ -6,7 +6,7 @@ register("aca-marketplace-subsidies", {
     "title": "ACA Marketplace Subsidies: How Much Can You Save in 2026?",
     "meta_description": "Learn how premium tax credits and cost-sharing reductions work and how to claim what you're owed.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -227,7 +227,7 @@ register("aca-marketplace-subsidies", {
     </div>
     <div class="faq-item">
         <h3>Can self-employed and freelance workers get ACA subsidies?</h3>
-        <p>Yes. Self-employed individuals qualify for APTC based on net self-employment income. They can also separately deduct 100% of health insurance premiums on their federal tax return, which further reduces taxable income. Because freelance income fluctuates, update your income estimate quarterly at healthcare.gov to keep your APTC accurate and avoid year-end surprises.</p>
+        <p>Yes. Self-employed individuals qualify for APTC based on net self-employment income. They may also be able to deduct health insurance premiums on their federal return. <a href="https://www.irs.gov/instructions/i7206" target="_blank" rel="noopener">IRS limits apply</a>: for example, there is no deduction for months you could join an employer plan, and extra rules apply if you also get a premium tax credit. Because freelance income fluctuates, update your income estimate quarterly at healthcare.gov to keep your APTC accurate and avoid year-end surprises.</p>
     </div>
 </div>
 

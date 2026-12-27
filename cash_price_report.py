@@ -77,6 +77,11 @@ def report() -> dict:
     return found
 
 
+def forget() -> None:
+    """New price lists are in, so work the figures out again."""
+    _report.cache_clear()
+
+
 def state_report(slug: str) -> dict | None:
     """One state's figures, or None when too few of its hospitals post comparable prices."""
     return next((s for s in report().get("states", []) if s["slug"] == slug and s["services"]), None)

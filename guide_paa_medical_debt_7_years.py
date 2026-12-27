@@ -4,7 +4,7 @@ GUIDE = {
     "meta_description": "Medical debt is not automatically forgiven after 7 years — but it falls off your credit report. The debt still legally exists unless paid, settled, or the statute of limitations expires.",
     "category": "Medical Debt",
     "published": "2026-04-15",
-    "reviewed_on": "2026-04-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "faqs": [
         {"q": "Does medical debt go away after 7 years?", "a": "Medical debt falls off your credit report after 7 years under the Fair Credit Reporting Act (FCRA) — but the debt itself is not legally forgiven. The hospital or collections agency can still attempt to collect, though depending on your state's statute of limitations, they may lose the right to sue you to collect it."},
@@ -46,8 +46,8 @@ GUIDE = {
 <p>The debt doesn't disappear automatically — but there are legitimate ways to eliminate it:</p>
 <ul>
   <li><strong>Hospital charity care:</strong> Nonprofit hospitals must offer financial assistance programs. Apply retroactively — many hospitals accept applications for up to a year after the visit.</li>
-  <li><strong>Debt negotiation:</strong> Collections agencies buy medical debt for pennies on the dollar (often 3–10 cents per dollar). They will frequently settle for 20–40% of the face value.</li>
-  <li><strong>Bankruptcy:</strong> Medical debt is dischargeable in Chapter 7 bankruptcy. Medical bills are the leading cause of personal bankruptcy in the US.</li>
+  <li><strong>Debt negotiation:</strong> Collection agencies may accept less than the full amount, so ask. Get any agreement in writing before you pay.</li>
+  <li><strong>Bankruptcy:</strong> Medical debt is dischargeable in Chapter 7 bankruptcy.</li>
   <li><strong>State forgiveness programs:</strong> Some states (CO, NY, CA, others) have medical debt relief programs through budget appropriations or nonprofit debt forgiveness organizations like RIP Medical Debt.</li>
 </ul>
 

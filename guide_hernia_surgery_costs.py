@@ -6,13 +6,13 @@ register("hernia-surgery-costs", {
     "title": "Hernia Surgery Cost: What to Expect (2026 Price Guide)",
     "meta_description": "Hernia repair costs $3,500\u2013$15,000 depending on type and facility. See 2026 CPT codes, Medicare rates, and how to dispute overcharges on your surgery bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "How much does hernia surgery cost without insurance?",
-            "a": "Without insurance, hernia repair typically costs $3,500\u2013$15,000 at a hospital and $2,000\u2013$8,000 at an ambulatory surgery center (ASC). The wide range reflects hernia type, surgical approach (open vs. laparoscopic), and geographic location. Asking for the cash-pay rate or a prompt-pay discount can reduce the bill by 20%\u201340%.",
+            "a": "Without insurance, hernia repair typically costs $3,500\u2013$15,000 at a hospital and $2,000\u2013$8,000 at an ambulatory surgery center (ASC). The wide range reflects hernia type, surgical approach (open vs. laparoscopic), and geographic location. Asking for the cash-pay rate or a prompt-pay discount may lower the bill.",
         },
         {
             "q": "What CPT codes are used for hernia surgery?",
@@ -28,7 +28,7 @@ register("hernia-surgery-costs", {
         },
         {
             "q": "What is a mesh implant charge and should I dispute it?",
-            "a": "Surgical mesh is billed as a separate line item, typically $800\u2013$3,500. The charge is legitimate, but the markup over invoice cost is often 300%\u2013500%. Request the invoice price from the billing department. Most hospitals will negotiate this line item if you provide the manufacturer\u2019s list price.",
+            "a": "Surgical mesh is billed as a separate line item, typically $800\u2013$3,500. The charge is legitimate, but it can be marked up well above the invoice cost. Request the invoice price from the billing department. Most hospitals will negotiate this line item if you provide the manufacturer\u2019s list price.",
         },
     ],
     "body": f"""
@@ -253,7 +253,7 @@ register("hernia-surgery-costs", {
 
 <ul>
     <li><strong>Anesthesia time units:</strong> Anesthesia is billed in 15-minute increments. Compare units billed against actual procedure time in the operative report.</li>
-    <li><strong>Mesh implant markup:</strong> Request the invoice price. A 200%&ndash;300% markup is typical; anything higher is negotiable and worth challenging.</li>
+    <li><strong>Mesh implant markup:</strong> Request the invoice price. Compare it with the charge and ask the hospital to explain or lower a large gap.</li>
     <li><strong>Wrong CPT code:</strong> Open repair (49505) billed when laparoscopic (49650) was performed, or vice versa. The Medicare rates differ by ~$140, but hospital charge differences can exceed $2,000.</li>
     <li><strong>Unbundled charges:</strong> Facilities sometimes break one procedure into multiple billing codes that should be included in the primary code. This is a billing violation.</li>
     <li><strong>Duplicate charges:</strong> The same supply or service billed twice under different line item descriptions.</li>
@@ -270,7 +270,7 @@ register("hernia-surgery-costs", {
 <div class="faq-section">
     <div class="faq-item">
         <h3>How much does hernia surgery cost without insurance?</h3>
-        <p>Without insurance, hernia repair typically costs $3,500&ndash;$15,000 at a hospital and $2,000&ndash;$8,000 at an ambulatory surgery center. The wide range reflects hernia type, surgical approach, and geography. Asking for the cash-pay rate or a prompt-pay discount can reduce the bill by 20%&ndash;40%.</p>
+        <p>Without insurance, hernia repair typically costs $3,500&ndash;$15,000 at a hospital and $2,000&ndash;$8,000 at an ambulatory surgery center. The wide range reflects hernia type, surgical approach, and geography. Asking for the cash-pay rate or a prompt-pay discount may lower the bill.</p>
     </div>
     <div class="faq-item">
         <h3>What CPT codes are used for hernia surgery?</h3>
@@ -286,7 +286,7 @@ register("hernia-surgery-costs", {
     </div>
     <div class="faq-item">
         <h3>What is a mesh implant charge and should I dispute it?</h3>
-        <p>Surgical mesh is billed as a separate line item, typically $800&ndash;$3,500. The charge is legitimate, but the markup over invoice cost is often 300%&ndash;500%. Request the invoice price and provide the manufacturer&rsquo;s list price. Most hospitals will negotiate this line item.</p>
+        <p>Surgical mesh is billed as a separate line item, typically $800&ndash;$3,500. The charge is legitimate, but it can be marked up well above the invoice cost. Request the invoice price and provide the manufacturer&rsquo;s list price. Most hospitals will negotiate this line item.</p>
     </div>
 </div>
 

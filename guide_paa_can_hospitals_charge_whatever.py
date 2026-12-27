@@ -4,11 +4,11 @@ GUIDE = {
     "meta_description": "No — but in practice, US hospitals have wide latitude to set prices. Hospital chargemaster prices are often 2–10x Medicare rates, and there's no federal cap. Here's what limits them.",
     "category": "Billing Basics",
     "published": "2026-04-15",
-    "reviewed_on": "2026-04-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "faqs": [
         {"q": "Is there a law that limits hospital prices?", "a": "There is no federal law capping what hospitals can charge uninsured or self-pay patients. Hospitals that accept Medicare or Medicaid must accept those payment rates for those patients, but they can still charge commercial patients much more."},
-        {"q": "Why do hospitals charge so much?", "a": "Hospitals set chargemaster prices — their list prices — at artificial highs to anchor negotiations with insurers. Insurers negotiate discounts of 30–60%, so hospitals set list prices high to ensure their negotiated rate is still profitable. Uninsured patients are often billed the full chargemaster rate."},
+        {"q": "Why do hospitals charge so much?", "a": "Hospitals set chargemaster prices — their list prices — at artificial highs to anchor negotiations with insurers. Insurers negotiate discounts, so hospitals set list prices high to ensure their negotiated rate is still profitable. Uninsured patients are often billed the full chargemaster rate."},
         {"q": "What is the Medicare rate and why does it matter?", "a": "The Medicare rate is what the federal government pays hospitals for each procedure. It's the most transparent public benchmark. Hospitals typically charge 3–10x the Medicare rate on their list price. If your bill is more than 3x the Medicare rate, it is worth disputing."},
         {"q": "Can I negotiate a hospital bill down?", "a": "Yes. Most hospitals have financial assistance programs, and many will negotiate with uninsured or underinsured patients. Getting the bill reduced to 1–3x Medicare rate is realistic with a written dispute letter backed by pricing data."},
     ],
@@ -38,7 +38,7 @@ GUIDE = {
   <li>Look up the Medicare rate for each CPT code in your bill.</li>
   <li>If any charge exceeds 3x the Medicare rate, write a formal dispute letter citing the CMS benchmark.</li>
   <li>Apply for financial assistance — nonprofit hospitals are required to have charity care programs.</li>
-  <li>Negotiate directly. Hospitals routinely reduce bills by 20–40% for patients who ask.</li>
+  <li>Negotiate directly. Some hospitals lower a bill for patients who ask, so ask what discount they offer.</li>
 </ol>
 
 <div class="key-takeaway"><strong>Bottom line:</strong> Hospitals can charge almost anything on paper — but you don't have to pay it. The Medicare rate is your anchor. Bills over 3x that rate are worth disputing, and most hospitals will negotiate.</div>""",

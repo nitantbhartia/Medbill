@@ -6,7 +6,7 @@ register("medical-billing-advocate", {
     "title": "Medical Billing Advocates: Are They Worth It? (2026 Guide)",
     "meta_description": "Medical billing advocates review bills, negotiate with hospitals, and file appeals. Learn what they cost, when to hire one, how to find a certified advocate, and when BillKarma can do it for free.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Negotiating Bills",
     "faqs": [
@@ -16,7 +16,7 @@ register("medical-billing-advocate", {
         },
         {
             "q": "How much does a medical billing advocate cost?",
-            "a": "Most advocates charge in one of three ways: contingency fee (a share of the amount they save you (10&ndash;25% at the services we compared)), hourly rate ($100&ndash;$350/hour), or flat fee ($300&ndash;$1,500 depending on complexity). Contingency-based advocates cost you nothing upfront and only get paid if they save you money. Hourly and flat-fee arrangements make sense for specific tasks like a single appeal or bill review.",
+            "a": "Most advocates charge in one of three ways: contingency fee (a share of the amount they save you), hourly rate ($100&ndash;$350/hour), or flat fee ($300&ndash;$1,500 depending on complexity). Contingency-based advocates cost you nothing upfront and only get paid if they save you money. Hourly and flat-fee arrangements make sense for specific tasks like a single appeal or bill review.",
         },
         {
             "q": "What is a Board Certified Patient Advocate (BCPA)?",
@@ -32,7 +32,7 @@ register("medical-billing-advocate", {
         },
     ],
     "body": f"""
-<p class="lead">Professional medical billing advocates reduce bills by an average of <strong>23&ndash;47%</strong> for the patients they work with. That is a compelling number&mdash;but it comes with a catch: advocates typically charge a share of what they save you (10&ndash;25% at the services we compared), and their services are not free. Whether hiring one makes financial sense depends on the size of your bill, the complexity of your situation, and what free alternatives are available. Here is how to evaluate the decision honestly.</p>
+<p class="lead">Professional medical billing advocates can help lower some bills. The catch: their services are not free, and many charge a share of what they save you (for example, <a href="https://resolvemedicalbills.com/faqs/how-much-does-it-cost-to-work-with-resolve" target="_blank" rel="noopener">Resolve charges 25% or 10% of savings</a>, with minimum fees). Whether hiring one makes financial sense depends on the size of your bill, the complexity of your situation, and what free alternatives are available. Here is how to evaluate the decision honestly.</p>
 
 <div class="answer-box" style="background:#e8f5e9;border-left:4px solid #2e7d32;padding:1rem 1.25rem;margin:1.5rem 0;border-radius:4px;">
     <strong>The honest answer:</strong> For most patients with bills under $5,000 or single billing errors, free tools and a few phone calls will get the job done. For bills over $5,000, complex hospitalization billing, or denied high-value claims, a certified independent advocate can pay for themselves many times over. The key word is <em>independent</em>&mdash;hospital-employed &ldquo;advocates&rdquo; work for the hospital, not for you.
@@ -93,7 +93,7 @@ register("medical-billing-advocate", {
 
 <p>There are three common fee structures:</p>
 
-<p><strong>Contingency (percentage of savings):</strong> The advocate takes a share of the amount they save you (10&ndash;25% at the services we compared). You pay nothing if they save nothing. This is the most common structure for bill reduction work. Example: Your $20,000 hospital bill is reduced to $12,000 ($8,000 saved). At 30%, the advocate earns $2,400. You keep $5,600 in savings.</p>
+<p><strong>Contingency (percentage of savings):</strong> The advocate takes a share of the amount they save you. Ask what the share is, and whether there is a minimum fee or deposit. This is the most common structure for bill reduction work. Example: Your $20,000 hospital bill is reduced to $12,000 ($8,000 saved). In this example, at 30%, the advocate earns $2,400. You keep $5,600 in savings.</p>
 
 <p><strong>Hourly rate ($100&ndash;$350/hour):</strong> Common for complex cases, insurance appeals, or situations where &ldquo;savings&rdquo; is hard to quantify (e.g., getting a claim approved for future care). Suitable when you need specific expertise for a defined task. Ask for a time estimate before engaging.</p>
 
@@ -129,10 +129,10 @@ register("medical-billing-advocate", {
 <p>Hiring a professional advocate makes the most financial sense in these situations:</p>
 
 <ul>
-    <li><strong>Bills over $5,000.</strong> At a 30% contingency rate, even a modest 20% reduction on a $10,000 bill generates a $700 net benefit to you after the advocate&rsquo;s fee. The math gets more favorable as the bill grows.</li>
+    <li><strong>Bills over $5,000.</strong> At a 30% contingency rate, even a modest 20% reduction on a $10,000 bill generates a $1,400 net benefit to you after the advocate&rsquo;s fee. The math gets more favorable as the bill grows.</li>
     <li><strong>Denied high-value claims.</strong> If insurance denied a $15,000+ claim, a professional appeal is often worth the investment. Experienced advocates know what documentation to include and which arguments payers respond to.</li>
     <li><strong>Complex multi-provider hospitalizations.</strong> A major surgery or ICU stay typically generates 5&ndash;15 separate bills from the hospital, surgeon, anesthesiologist, radiologist, hospitalist, and others. Coordinating appeals and error checks across all of them is time-consuming and expertise-dependent.</li>
-    <li><strong>Bills in collections that you dispute.</strong> Once a bill goes to collections, the negotiating leverage changes. An advocate who specializes in collections disputes can often settle for 30&ndash;50 cents on the dollar and prevent credit damage.</li>
+    <li><strong>Bills in collections that you dispute.</strong> Once a bill goes to collections, the negotiating leverage changes. An advocate who specializes in collections disputes may be able to settle for less than the full amount. Ask how they handle credit reporting.</li>
     <li><strong>Chronic illness with ongoing billing.</strong> If you have a condition generating monthly or quarterly bills (chemotherapy, dialysis, specialty drug infusions), the cumulative billing errors over time can be substantial. Ongoing advocacy management may pay for itself every few months.</li>
 </ul>
 
@@ -218,7 +218,7 @@ register("medical-billing-advocate", {
 
     <div class="faq-item">
         <h3>How much does a medical billing advocate cost?</h3>
-        <p>Contingency (most common): a share of savings, 10&ndash;25% at the services we compared. Hourly: $100&ndash;$350/hour. Flat fee: $300&ndash;$1,500. On contingency, you pay nothing if they save nothing. Always get the fee structure in writing before engaging.</p>
+        <p>Contingency: a share of savings, which varies by service. Hourly: $100&ndash;$350/hour. Flat fee: $300&ndash;$1,500. Ask about minimum fees and deposits. Always get the fee structure in writing before engaging.</p>
     </div>
 
     <div class="faq-item">

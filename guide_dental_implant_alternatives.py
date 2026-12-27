@@ -6,7 +6,7 @@ register("dental-implant-alternatives", {
     "title": "Dental Implant Alternatives: Bridges, Dentures & Cost",
     "meta_description": "Implants cost $3,000–$6,000 per tooth.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -82,7 +82,7 @@ register("dental-implant-alternatives", {
 
 <p><strong>The process:</strong> The dentist shaves down the two abutment teeth&mdash;removing healthy enamel and dentin even if those teeth have no decay&mdash;to prepare them for crowns. Impressions are taken, a temporary bridge is placed, and the permanent bridge is cemented at a follow-up appointment. Total treatment time: 2&ndash;3 weeks.</p>
 
-<p><strong>CDT codes and insurance:</strong> A 3-unit bridge is billed as three separate units: D6751 (or similar) for each crown abutment and D6240 (or similar) for the pontic. Insurance covers each unit as a major restorative service (typically 50%), but your annual maximum is consumed by all three units simultaneously. A $4,500 bridge exhausts a $2,000 annual maximum in one claim, leaving $2,250 as your patient responsibility before the maximum is hit.</p>
+<p><strong>CDT codes and insurance:</strong> A 3-unit bridge is billed as three separate units: D6751 (or similar) for each crown abutment and D6240 (or similar) for the pontic. Insurance covers each unit as a major restorative service (typically 50%), but your annual maximum is consumed by all three units simultaneously. For example, 50% of a $4,500 bridge is $2,250, but a $2,000 annual maximum caps the plan&rsquo;s payment, leaving you $2,500.</p>
 
 <div class="bill-example">
     <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>

@@ -6,7 +6,7 @@ register("copay-vs-coinsurance-vs-deductible", {
     "title": "Copay vs. Coinsurance vs. Deductible",
     "meta_description": "Copay, coinsurance, deductible — most Americans mix them up and overpay. Learn what each term means, how they interact, and how to spot billing errors.",
     "published": "2026-02-22",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -62,7 +62,7 @@ register("copay-vs-coinsurance-vs-deductible", {
         <tr><td><strong>Deductible</strong></td><td>Fixed annual amount you pay before insurance starts covering services</td><td>$1,500/year individual</td><td>At the start of each plan year until met</td></tr>
         <tr><td><strong>Copay</strong></td><td>Flat fee per visit or service, regardless of total cost</td><td>$30 per primary care visit</td><td>At the time of service, every time</td></tr>
         <tr><td><strong>Coinsurance</strong></td><td>Percentage of the allowed amount you pay after your deductible</td><td>20% of a $500 specialist visit = $100</td><td>After deductible is met, until out-of-pocket max is hit</td></tr>
-        <tr><td><strong>Out-of-pocket max</strong></td><td>The most you&rsquo;ll pay in a plan year; insurance covers 100% after this</td><td>$7,000 individual (2026)</td><td>Automatically applies once reached</td></tr>
+        <tr><td><strong>Out-of-pocket max</strong></td><td>The most you&rsquo;ll pay in a plan year; insurance covers 100% after this</td><td>$7,000 individual (example)</td><td>Automatically applies once reached</td></tr>
     </tbody>
 </table>
 

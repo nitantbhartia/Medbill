@@ -6,7 +6,7 @@ register("vision-insurance-explained", {
     "title": "Vision Insurance Explained: What It Covers & Is It Worth It (2026)",
     "meta_description": "Learn how vision insurance works, what VSP, EyeMed, and Spectera cover, what they don't cover, and whether a standalone vision plan is worth the cost.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -20,7 +20,7 @@ register("vision-insurance-explained", {
         },
         {
             "q": "Does vision insurance cover LASIK?",
-            "a": "Vision insurance typically does not cover LASIK as a benefit. Most plans offer a negotiated discount&mdash;usually 15% off the provider's retail price or a fixed dollar discount. If LASIK is important to you, check whether your plan has a LASIK discount program and compare the discounted price to what LASIK centers advertise independently, as their advertised prices are sometimes already competitive.",
+            "a": "Vision insurance typically does not cover LASIK as a benefit. Many plans offer a discount off the provider's retail price, as a percentage or a dollar amount. If LASIK is important to you, check whether your plan has a LASIK discount program and compare the discounted price to what LASIK centers advertise independently, as their advertised prices are sometimes already competitive.",
         },
         {
             "q": "Why did I get two bills from one eye doctor visit?",
@@ -83,7 +83,7 @@ register("vision-insurance-explained", {
 <p>Understanding exclusions prevents bill shock after your appointment:</p>
 
 <ul>
-    <li><strong>LASIK and refractive surgery:</strong> Not a covered benefit. Most plans offer a 15% discount off the practice&rsquo;s listed price through a partner program&mdash;verify the discount against independent LASIK center pricing before assuming it saves money.</li>
+    <li><strong>LASIK and refractive surgery:</strong> Not a covered benefit. Many plans offer a discount off the practice&rsquo;s listed price through a partner program&mdash;verify the discount against independent LASIK center pricing before assuming it saves money.</li>
     <li><strong>Medical eye conditions:</strong> Glaucoma, cataracts, diabetic eye exams, macular degeneration, and dry eye disease are billed through your health insurance (not vision insurance) using medical diagnosis codes. See Section 5 on dual billing.</li>
     <li><strong>Premium lens upgrades:</strong> Anti-reflective coating, blue light blocking, photochromic (Transitions) lenses, and high-index lenses are usually available at a discount but not fully covered. These add-ons can easily total $100&ndash;$250 above your benefit.</li>
     <li><strong>Sunglasses (non-prescription):</strong> Not covered.</li>
@@ -201,7 +201,7 @@ register("vision-insurance-explained", {
 
     <div class="faq-item">
         <h3>Does vision insurance cover LASIK?</h3>
-        <p>No. Vision insurance offers a discount on LASIK (typically 15%) through partner programs, but does not cover it as a benefit. Compare the discounted price to what LASIK centers advertise directly before assuming the discount is meaningful.</p>
+        <p>No. Vision insurance offers a discount on LASIK through partner programs, but does not cover it as a benefit. Compare the discounted price to what LASIK centers advertise directly before assuming the discount is meaningful.</p>
     </div>
 
     <div class="faq-item">

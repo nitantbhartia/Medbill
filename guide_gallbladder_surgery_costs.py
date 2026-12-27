@@ -6,7 +6,7 @@ register("gallbladder-surgery-cost", {
     "title": "Gallbladder Surgery Cost in 2026: Full Breakdown",
     "meta_description": "Gallbladder removal costs $10,000-$25,000 at a hospital. Laparoscopic saves 30% vs open. See costs with and without insurance plus 5 ways to lower your bill.",
     "published": "2026-04-04",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -114,7 +114,7 @@ register("gallbladder-surgery-cost", {
         <tr><td>HDHP</td><td>$12,000&ndash;$28,000</td><td>$3,000&ndash;$7,000</td></tr>
         <tr><td>Medicare (inpatient)</td><td>$8,500&ndash;$10,000 (DRG)</td><td>$1,736 in 2026 (Part A deductible)</td></tr>
         <tr><td>Medicaid</td><td>$6,000&ndash;$9,000</td><td>$0&ndash;$4</td></tr>
-        <tr><td>Uninsured</td><td>$12,000&ndash;$35,000</td><td>Full amount (negotiate 40&ndash;60% off)</td></tr>
+        <tr><td>Uninsured</td><td>$12,000&ndash;$35,000</td><td>Full amount (ask for a discount)</td></tr>
     </tbody>
 </table>
 
@@ -190,7 +190,7 @@ register("gallbladder-surgery-cost", {
 
     <div class="faq-item">
         <h3>Can gallbladder surgery be done at a surgery center?</h3>
-        <p>Yes, for scheduled cases. ASCs save 35&ndash;45% vs. hospitals. However, most gallbladder removals are semi-urgent after ER diagnosis, which typically means hospital surgery.</p>
+        <p>Yes, for scheduled cases. ASCs usually cost less than hospitals. However, most gallbladder removals are semi-urgent after ER diagnosis, which typically means hospital surgery.</p>
     </div>
 </div>
 

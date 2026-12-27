@@ -6,7 +6,7 @@ register("ivf-cost", {
     "title": "IVF Cost in 2026: What Insurance Covers & How to Afford It",
     "meta_description": "A single IVF cycle costs $12,000–$25,000 without insurance. See what 20 state mandates cover, employer fertility benefits, CPT codes, and how to spot billing errors on fertility claims.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -78,7 +78,7 @@ register("ivf-cost", {
     </tbody>
 </table>
 
-<p>A realistic first-attempt budget for a patient doing a fresh cycle with PGT-A screening is <strong>$20,000&ndash;$30,000</strong> out of pocket. Multi-cycle packages (typically two to three cycles) are offered by many clinics at 10&ndash;20% discounts, and &ldquo;shared risk&rdquo; refund programs guarantee a refund if live birth does not occur after a defined number of cycles.</p>
+<p>A realistic first-attempt budget for a patient doing a fresh cycle with PGT-A screening is <strong>$20,000&ndash;$30,000</strong> out of pocket. Multi-cycle packages (typically two to three cycles) are offered by many clinics at a discount, and &ldquo;shared risk&rdquo; refund programs guarantee a refund if live birth does not occur after a defined number of cycles.</p>
 
 {_embed(mode="cost", cpt="58970", title="Look up egg retrieval billing rates", subtitle="See what Medicare and payers allow for CPT 58970 (follicle aspiration).")}
 
@@ -129,7 +129,7 @@ register("ivf-cost", {
     </tbody>
 </table>
 
-<p>IVF medications and monitoring are FSA/HSA-eligible expenses when not covered by insurance, so maximizing your health savings account before a cycle can save 22&ndash;37% through the tax deduction.</p>
+<p>IVF medications and monitoring are FSA/HSA-eligible expenses when not covered by insurance, so maximizing your health savings account before a cycle can lower your taxes. How much you save depends on your tax bracket.</p>
 
 <h2 id="lgbtq-coverage">4. LGBTQ+ fertility coverage gaps</h2>
 
@@ -220,7 +220,7 @@ register("ivf-cost", {
     <li><strong>Verify your state mandate status.</strong> Even if you work for a company that seems exempt, check with your HR department&mdash;some employers opt into mandate compliance voluntarily.</li>
     <li><strong>Check your employer&rsquo;s fertility benefit independently.</strong> Benefits are often handled through specialty platforms (Progyny, WIN, Carrot). Call the number on your insurance card and ask if a fertility navigator program is available.</li>
     <li><strong>Maximize your HSA or FSA before the cycle starts.</strong> Contribute the maximum allowed ($4,300 HSA individual, $3,300 FSA in 2026) to cover uncovered expenses tax-free.</li>
-    <li><strong>Ask about multi-cycle discounts and shared risk programs.</strong> If your clinic offers a two-or-three cycle package at 15% discount, calculate whether the odds math makes it worth paying upfront.</li>
+    <li><strong>Ask about multi-cycle discounts and shared risk programs.</strong> If your clinic offers a two-or-three cycle package at a discount, calculate whether the odds math makes it worth paying upfront.</li>
     <li><strong>Compare medication costs across pharmacies.</strong> Specialty fertility pharmacies (Freedom Fertility, MDR Pharmacy) often price fertility medications 20&ndash;40% below local retail pharmacies. International pharmacy options are also used by some patients, though regulatory considerations apply.</li>
     <li><strong>Review your EOB line by line after each claim.</strong> Compare the date of service, the CPT code, and the billed amount against your clinic&rsquo;s itemized receipt. Dispute any line that appears on both your global cycle fee and as a separate claim.</li>
 </ol>

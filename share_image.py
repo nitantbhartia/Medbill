@@ -37,6 +37,7 @@ def _wrap(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFont) ->
     return lines
 
 
+@lru_cache(maxsize=200)
 def png(title: str, detail: str = "", figure: str = "") -> bytes:
     """A card with BillKarma's name, an optional big highlighted figure, a title and a line under it."""
     image = Image.new("RGB", (WIDTH, HEIGHT), PAPER)

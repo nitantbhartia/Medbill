@@ -6,7 +6,7 @@ register("psychiatric-hospital-billing", {
     "title": "Psychiatric Hospital Billing: What to Expect & Your Rights (2026)",
     "meta_description": "Psychiatric hospitalization can cost $10,000–$50,000. Learn how mental health parity law protects you, how prior auth works for psych admissions, and how to appeal a denial.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -67,7 +67,7 @@ register("psychiatric-hospital-billing", {
     </tbody>
 </table>
 
-<p>With insurance, your out-of-pocket exposure is capped at your plan's annual out-of-pocket maximum — typically $3,000–$9,100 for individual plans in 2026. Without insurance or if your claim is denied, these full amounts can land on your bill.</p>
+<p>With insurance, your out-of-pocket exposure is capped at your plan's annual out-of-pocket maximum for covered in-network care. For 2026 it is <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">no more than $10,600 for one person in a Marketplace plan</a>. Without insurance or if your claim is denied, these full amounts can land on your bill.</p>
 
 <div class="key-takeaway">
     <strong>Before paying anything, check your bill for errors.</strong> <a href="/scan">Upload your psychiatric hospital bill to BillKarma</a> &mdash; we check for wrong place-of-service codes, duplicate charges, and level-of-care mismatches that are common in psych billing.

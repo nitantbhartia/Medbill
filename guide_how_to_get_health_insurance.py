@@ -6,7 +6,7 @@ register("how-to-get-health-insurance", {
     "title": "How to Get Health Insurance in 2026: All Your Options",
     "meta_description": "6 ways to get health insurance in 2026: employer, ACA marketplace, Medicaid, Medicare, CHIP, and COBRA. Step-by-step guide to finding and enrolling in coverage.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -81,7 +81,7 @@ register("how-to-get-health-insurance", {
 
 <h2 id="employer-sponsored">2. Employer-sponsored insurance</h2>
 
-<p>About <strong>156 million Americans</strong> get coverage through an employer. This is the most common path and, for most people with access to it, the best value. Employers typically cover 70&ndash;80% of the premium, meaning a plan that costs $700/month in total premiums might only cost you $150&ndash;200/month via payroll deduction.</p>
+<p>About <strong>156 million Americans</strong> get coverage through an employer. This is the most common path and, for most people with access to it, the best value. In 2026, covered workers paid on average 18% of the premium for single coverage and 27% for family coverage (<a href="https://www.kff.org/health-costs/2026-employer-health-benefits-survey/" target="_blank" rel="noopener">KFF</a>). For example, at 18%, a $700 monthly premium would cost you $126 through payroll deduction.</p>
 
 <p>Key things to know about employer-sponsored plans:</p>
 <ul>
@@ -178,7 +178,7 @@ register("how-to-get-health-insurance", {
 <ol>
     <li><strong>Monthly premium:</strong> What you pay every month regardless of whether you use healthcare.</li>
     <li><strong>Annual deductible:</strong> What you pay before insurance kicks in. A $7,000 deductible plan with a $200 premium may cost more than a $3,000 deductible plan with a $350 premium if you use medical care.</li>
-    <li><strong>Out-of-pocket maximum:</strong> The most you can owe in a plan year for in-network covered services. After this point, insurance pays 100%. The 2026 ACA maximum is $9,450 for individuals.</li>
+    <li><strong>Out-of-pocket maximum:</strong> The most you can owe in a plan year for in-network covered services. After this point, insurance pays 100%. For 2026 marketplace plans, the limit can be no more than $10,600 for an individual (<a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/" target="_blank" rel="noopener">HealthCare.gov</a>).</li>
     <li><strong>Network:</strong> Are your current doctors and preferred hospitals in-network? Call the provider&rsquo;s office directly&mdash;online directories are often out of date.</li>
     <li><strong>Formulary:</strong> If you take ongoing medications, check whether they are covered and at what cost-sharing tier on each plan you&rsquo;re considering.</li>
 </ol>

@@ -6,7 +6,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     "title": "What Happens If You Don\u2019t Pay Medical Bills? (2026)",
     "meta_description": "What really happens when you don\u2019t pay medical bills? Month-by-month timeline from first notice to collections, credit damage, lawsuits, and wage garnishment.",
     "published": "2026-03-01",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -176,7 +176,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
     </div>
 </div>
 
-<p>A $6,800 bill can balloon to over $10,000 after collection fees, attorney costs, and interest. By contrast, most hospitals will accept a 40&ndash;60% reduction if you negotiate before the bill goes to collections, and many will offer 0% interest payment plans. The cost of ignoring a medical bill is almost always higher than the cost of addressing it early.</p>
+<p>A $6,800 bill can balloon to over $10,000 after collection fees, attorney costs, and interest. By contrast, some hospitals will lower a bill if you negotiate before it goes to collections, and many will offer 0% interest payment plans. The cost of ignoring a medical bill is almost always higher than the cost of addressing it early.</p>
 
 {_embed(mode="cost", cpt="99285", title="Check the Medicare rate for your ER visit", subtitle="Enter your CPT code to see what Medicare actually pays for emergency visits.")}
 
@@ -264,7 +264,7 @@ register("what-happens-if-you-dont-pay-medical-bills", {
 
 <h3>e) Set up a payment plan</h3>
 
-<p>Most hospitals offer 0% interest payment plans for balances under $10,000&ndash;$25,000. Payment plans prevent the bill from going to collections, protect your credit, and give you time to apply for financial assistance or negotiate a reduction. Ask for the longest term available &mdash; many hospitals will accept $50&ndash;$100 per month even on large balances.</p>
+<p>Many hospitals offer 0% interest payment plans. Payment plans prevent the bill from going to collections, protect your credit, and give you time to apply for financial assistance or negotiate a reduction. Ask for the longest term available &mdash; ask for a monthly amount you can afford.</p>
 
 <h3>f) If the bill is already in collections</h3>
 

@@ -4,7 +4,7 @@ GUIDE = {
     "meta_description": "A medical bill audit is a line-by-line review of your hospital bill against Medicare rates and billing rules to find overcharges, duplicates, and errors. Here's how it works.",
     "category": "Billing Basics",
     "published": "2026-04-15",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "faqs": [
         {"q": "What does a medical bill audit check for?", "a": "A medical bill audit checks for duplicate charges (same service billed twice), upcoding (billing a more complex procedure than performed), unbundling (splitting a bundled service into multiple expensive codes), charges for services not received, incorrect quantities, and charges that significantly exceed the Medicare benchmark rate."},
@@ -41,7 +41,7 @@ GUIDE = {
 </ol>
 
 <h2>When to hire a professional</h2>
-<p>For bills over $10,000, complex surgical stays, or ICU/NICU admissions, hiring a certified medical billing advocate (CMBA) is worth it. They typically work on contingency (15–25% of savings) and have access to commercial rate databases beyond Medicare.</p>
+<p>For bills over $10,000, complex surgical stays, or ICU/NICU admissions, hiring a certified medical billing advocate (CMBA) is worth it. Many work on contingency (10–25% of savings at the <a href="/guides/medical-bill-negotiation-service-cost/">services we compared</a>) and have access to commercial rate databases beyond Medicare.</p>
 
 <div class="key-takeaway"><strong>Bottom line:</strong> A medical bill audit is the most reliable way to recover overpayments. Do it yourself in 30 minutes with BillKarma, or hire an advocate for complex cases.</div>""",
 }

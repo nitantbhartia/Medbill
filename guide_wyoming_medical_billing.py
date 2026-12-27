@@ -6,7 +6,7 @@ register("wyoming-medical-billing", {
     "title": "Wyoming Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Wyoming did not expand Medicaid. Learn your rights, charity care options, and how to dispute WY bills.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -28,7 +28,7 @@ register("wyoming-medical-billing", {
         },
         {
             "q": "Why are Wyoming hospital markups so high?",
-            "a": "Wyoming's hospital prices reflect several factors: low patient volume at many rural and critical access hospitals (which must spread fixed costs across fewer patients), lack of Medicaid expansion leaving many uninsured patients unable to pay, high uninsured rates (approximately 17%), and limited competition in most Wyoming markets with only one hospital serving large geographic areas.",
+            "a": "Wyoming's hospital prices reflect several factors: low patient volume at many rural and critical access hospitals (which must spread fixed costs across fewer patients), lack of Medicaid expansion leaving many uninsured patients unable to pay, many uninsured residents, and limited competition in most Wyoming markets with only one hospital serving large geographic areas.",
         },
     ],
     "body": f"""
@@ -207,7 +207,7 @@ register("wyoming-medical-billing", {
     </div>
     <div class="faq-item">
         <h3>Why are Wyoming hospital markups so high?</h3>
-        <p>Wyoming&rsquo;s hospital prices reflect low patient volumes at rural hospitals, lack of competition in most markets (one hospital per region), a 17% uninsured rate, and no Medicaid expansion to help offset uncompensated care costs. Jackson Hole-area hospitals also charge resort-market premium prices that pull up the state average.</p>
+        <p>Wyoming&rsquo;s hospital prices reflect low patient volumes at rural hospitals, lack of competition in most markets (one hospital per region), many uninsured residents, and no Medicaid expansion to help offset uncompensated care costs. Jackson Hole-area hospitals also charge resort-market premium prices that pull up the state average.</p>
     </div>
 </div>
 

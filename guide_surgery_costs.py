@@ -6,7 +6,7 @@ register("how-much-does-surgery-cost", {
     "title": "How Much Does Surgery Cost? Common Procedure Prices (2026)",
     "meta_description": "Surgery costs range from $3,500 to $100,000+ depending on procedure and location. Learn what drives costs, compare prices, and find ways to save thousands.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -262,7 +262,7 @@ register("how-much-does-surgery-cost", {
 
     <div class="faq-item">
         <h3>What is a facility fee?</h3>
-        <p>A facility fee is what the hospital or surgery center charges for using the operating room, recovery area, nursing staff, and equipment&mdash;separate from the surgeon&rsquo;s fee and anesthesia. It&rsquo;s typically the largest single item on a surgery bill (50&ndash;60% of the total). Hospital facility fees are generally 2&ndash;4x higher than ASC facility fees for the same procedure.</p>
+        <p>A facility fee is what the hospital or surgery center charges for using the operating room, recovery area, nursing staff, and equipment&mdash;separate from the surgeon&rsquo;s fee and anesthesia. It&rsquo;s often the largest single item on a surgery bill. Hospital facility fees are generally 2&ndash;4x higher than ASC facility fees for the same procedure.</p>
     </div>
 
     <div class="faq-item">

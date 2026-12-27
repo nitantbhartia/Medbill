@@ -6,7 +6,7 @@ register("maryland-medical-billing-laws", {
     "title": "Maryland Medical Billing Laws: The All-Payer System",
     "meta_description": "Maryland sets hospital rates for every payer. Learn how the all-payer system works, who gets free care, and the rules on medical debt and credit reports.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -64,7 +64,7 @@ register("maryland-medical-billing-laws", {
 </ul>
 
 <div class="key-takeaway">
-    <strong>Maryland&rsquo;s HSCRC system means you should never see the 500%&ndash;1,000% chargemaster markups common in other states.</strong> If your Maryland hospital bill seems inflated, check the HSCRC-approved rate for the service. If the charge exceeds the approved rate, the hospital is in violation of state law. File a complaint with the HSCRC at <a href="https://hscrc.maryland.gov" target="_blank" rel="noopener">hscrc.maryland.gov</a>. To compare your charges to Medicare benchmarks across states, <a href="/scan">upload your bill to BillKarma</a> for an instant audit.
+    <strong>Maryland&rsquo;s HSCRC system means hospital rates are set by the state, not by each hospital&rsquo;s own price list.</strong> If your Maryland hospital bill seems inflated, check the HSCRC-approved rate for the service. If the charge exceeds the approved rate, the hospital is in violation of state law. File a complaint with the HSCRC at <a href="https://hscrc.maryland.gov" target="_blank" rel="noopener">hscrc.maryland.gov</a>. To compare your charges to Medicare benchmarks across states, <a href="/scan">upload your bill to BillKarma</a> for an instant audit.
 </div>
 
 <h2 id="pricing-difference">2. How Maryland hospital pricing differs from every other state</h2>
@@ -78,8 +78,8 @@ register("maryland-medical-billing-laws", {
     <tbody>
         <tr><td>Who sets the price?</td><td>HSCRC (government commission)</td><td>Each hospital sets its own chargemaster</td></tr>
         <tr><td>Medicare rate</td><td>HSCRC-approved rate (same as all payers)</td><td>National PPS rate (typically lowest payer)</td></tr>
-        <tr><td>Private insurance rate</td><td>Same HSCRC-approved rate</td><td>Negotiated &mdash; often 200%&ndash;400% of Medicare</td></tr>
-        <tr><td>Uninsured/self-pay rate</td><td>Same HSCRC-approved rate</td><td>Full chargemaster &mdash; often 400%&ndash;1,000% of Medicare</td></tr>
+        <tr><td>Private insurance rate</td><td>Same HSCRC-approved rate</td><td>Negotiated; varies by plan</td></tr>
+        <tr><td>Uninsured/self-pay rate</td><td>Same HSCRC-approved rate</td><td>Full chargemaster; varies by hospital</td></tr>
         <tr><td>Can hospital negotiate different rates?</td><td>No &mdash; rate is fixed by law</td><td>Yes &mdash; every insurer gets a different rate</td></tr>
         <tr><td>Total knee replacement (avg. total cost)</td><td>~$28,000&ndash;$35,000</td><td>$40,000&ndash;$80,000+ (varies by insurer)</td></tr>
         <tr><td>Surprise chargemaster markup risk</td><td>None &mdash; rate is the rate</td><td>High &mdash; uninsured may see 5&times;&ndash;10&times; Medicare</td></tr>

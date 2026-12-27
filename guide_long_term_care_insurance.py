@@ -6,7 +6,7 @@ register("long-term-care-insurance", {
     "title": "Long-Term Care Insurance: What It Covers & Is It Worth It (2026)",
     "meta_description": "Medicare does not cover nursing home or home care costs. Long-term care insurance does. Here's what it covers, what it costs, and how to decide if you need it.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance & Coverage",
     "faqs": [
@@ -117,7 +117,7 @@ register("long-term-care-insurance", {
     <li><strong>Daily/monthly benefit amount</strong> — the maximum the policy pays per day or month ($150–$400/day is typical). Choose an amount that covers care costs in your area.</li>
     <li><strong>Benefit period</strong> — how long benefits last (2 years, 3 years, 5 years, or lifetime). Longer = more expensive but more protection.</li>
     <li><strong>Elimination period</strong> — the waiting period before benefits begin, during which you pay out of pocket. Ninety days is standard. Shorter periods cost more.</li>
-    <li><strong>Inflation protection</strong> — since care costs rise over time, most advisors recommend 3–5% compound inflation protection so your benefit keeps pace. Without it, a policy bought at 55 may only cover a fraction of care costs at 80.</li>
+    <li><strong>Inflation protection</strong> — since care costs rise over time, consider compound inflation protection so your benefit has a better chance of keeping pace. Without it, a policy bought at 55 may only cover a fraction of care costs at 80.</li>
     <li><strong>Benefit triggers</strong> — the conditions that must be met for claims to begin: inability to perform 2+ ADLs or cognitive impairment.</li>
     <li><strong>Tax qualification</strong> — qualified LTC policies meet federal standards, making premiums partially deductible (age-based limits apply) and benefits tax-free.</li>
 </ol>

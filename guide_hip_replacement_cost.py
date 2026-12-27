@@ -6,7 +6,7 @@ register("hip-replacement-cost", {
     "title": "Hip Replacement Surgery Cost in 2026: Full Breakdown",
     "meta_description": "Hip replacement surgery costs $30,000&ndash;$70,000+ without insurance. Medicare pays ~$12,000&ndash;$18,000 (DRG 470). See implant costs, ASC savings, and how to catch billing errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -78,7 +78,7 @@ register("hip-replacement-cost", {
     </tbody>
 </table>
 
-<p>The total charged amount ($30,000&ndash;$70,000) looks alarming, but it is the hospital&rsquo;s &ldquo;chargemaster&rdquo; rate&mdash;not what any payer actually pays. Medicare&rsquo;s DRG payment is $12,000&ndash;$18,000 for the entire inpatient episode. Commercial insurers negotiate rates typically 150&ndash;250% of Medicare. Cash-pay rates at hospitals are often available on request and may be significantly lower than the chargemaster rate.</p>
+<p>The total charged amount ($30,000&ndash;$70,000) looks alarming, but it is the hospital&rsquo;s &ldquo;chargemaster&rdquo; rate&mdash;not what any payer actually pays. Medicare&rsquo;s DRG payment is $12,000&ndash;$18,000 for the entire inpatient episode. Commercial insurers negotiate their own rates, which are often higher than Medicare&rsquo;s. Cash-pay rates at hospitals are often available on request and may be significantly lower than the chargemaster rate.</p>
 
 {_embed(mode="cost", cpt="27130", title="Look up hip replacement CPT costs", subtitle="See what Medicare pays for total hip arthroplasty (CPT 27130).")}
 

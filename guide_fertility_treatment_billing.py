@@ -6,7 +6,7 @@ register("fertility-treatment-billing", {
     "title": "IVF and Fertility Treatment Costs: Insurance",
     "meta_description": "A single IVF cycle costs $15,000-$30,000. Learn which states mandate coverage, how to appeal denials, medication savings, and financing options that cut.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -20,7 +20,7 @@ register("fertility-treatment-billing", {
         },
         {
             "q": "What is a multi-cycle IVF discount?",
-            "a": "Many fertility clinics offer multi-cycle packages where you pay upfront for 2 or 3 IVF cycles at a discounted rate, often 20-30% less than paying per cycle. Some packages include a refund guarantee: if you do not achieve a live birth after the agreed number of cycles, you receive a partial or full refund. These programs reduce financial risk but require a large upfront payment of $20,000-$50,000.",
+            "a": "Many fertility clinics offer multi-cycle packages where you pay upfront for 2 or 3 IVF cycles which can cost less than paying per cycle. Some packages include a refund guarantee: if you do not achieve a live birth after the agreed number of cycles, you receive a partial or full refund. These programs reduce financial risk but require a large upfront payment of $20,000-$50,000.",
         },
         {
             "q": "Can I appeal an insurance denial for fertility treatment?",
@@ -28,7 +28,7 @@ register("fertility-treatment-billing", {
         },
         {
             "q": "How can I save money on IVF medications?",
-            "a": "IVF medication costs can be cut by 30-60% through several strategies: use specialty pharmacies that negotiate fertility drug prices, ask your clinic about medication discount programs from manufacturers like EMD Serono or Ferring, check if your clinic participates in compassionate care programs, consider purchasing medications from verified international pharmacies, and ask about mini-IVF protocols that use lower medication doses.",
+            "a": "IVF medication costs can sometimes be lowered in several ways: use specialty pharmacies that negotiate fertility drug prices, ask your clinic about medication discount programs from manufacturers like EMD Serono or Ferring, check if your clinic participates in compassionate care programs, consider purchasing medications from verified international pharmacies, and ask about mini-IVF protocols that use lower medication doses.",
         },
         {
             "q": "What fertility treatments are cheaper than IVF?",
@@ -124,11 +124,11 @@ register("fertility-treatment-billing", {
 
 <h2 id="medication-savings">4. How to save on fertility medications</h2>
 
-<p>Medications represent 20&ndash;30% of the total IVF cost and are one of the areas where savings are most achievable. Here are proven strategies:</p>
+<p>Medications are a large part of IVF cost and one place to look for savings. Here are proven strategies:</p>
 
-<p><strong>Specialty pharmacies.</strong> Do not fill fertility prescriptions at your clinic's in-house pharmacy without comparing prices. Specialty pharmacies like Freedom Fertility, Village Fertility, and Encompass Fertility often offer the same medications at 20&ndash;40% lower prices. Your clinic can send prescriptions to the pharmacy of your choice.</p>
+<p><strong>Specialty pharmacies.</strong> Do not fill fertility prescriptions at your clinic's in-house pharmacy without comparing prices. Specialty pharmacies like Freedom Fertility, Village Fertility, and Encompass Fertility may offer the same medications at lower prices. Your clinic can send prescriptions to the pharmacy of your choice.</p>
 
-<p><strong>Manufacturer compassionate care programs.</strong> EMD Serono (maker of Gonal-F) offers a compassionate care program providing up to 75% discount on gonadotropins for qualifying patients. Ferring Pharmaceuticals (Menopur) has a similar program. Ask your clinic's financial coordinator about enrollment.</p>
+<p><strong>Manufacturer compassionate care programs.</strong> EMD Serono (maker of Gonal-F) has offered a compassionate care program that discounts gonadotropins for qualifying patients. Ferring Pharmaceuticals (Menopur) has a similar program. Ask your clinic's financial coordinator about enrollment.</p>
 
 <p><strong>Mini-IVF protocols.</strong> Conventional IVF uses high-dose gonadotropins ($3,000&ndash;$7,000 per cycle). Mini-IVF uses lower doses or oral medications like clomid combined with minimal injections, reducing medication costs to $500&ndash;$1,500. Mini-IVF produces fewer eggs per cycle but has lower side effects and significantly lower costs.</p>
 
@@ -138,7 +138,7 @@ register("fertility-treatment-billing", {
 
 <h2 id="financing-options">5. Financing and multi-cycle discounts</h2>
 
-<p><strong>Multi-cycle packages.</strong> Many clinics offer bundled pricing for 2&ndash;3 IVF cycles at a 20&ndash;30% discount over individual cycle pricing. A clinic charging $18,000 per cycle might offer a 3-cycle package for $38,000&ndash;$42,000 (saving $12,000&ndash;$16,000). Some include a partial refund guarantee if no live birth results.</p>
+<p><strong>Multi-cycle packages.</strong> Many clinics offer bundled pricing for 2&ndash;3 IVF cycles that can cost less than paying per cycle. A clinic charging $18,000 per cycle might offer a 3-cycle package for $38,000&ndash;$42,000 (saving $12,000&ndash;$16,000). Some include a partial refund guarantee if no live birth results.</p>
 
 <p><strong>Fertility-specific lenders.</strong> Companies like CapexMD, Future Family, and Prosper Healthcare Lending offer fertility treatment loans with terms of 24&ndash;84 months. Interest rates range from 5% to 20% depending on credit score. Compare rates carefully&mdash;a $30,000 loan at 15% over 5 years costs $12,700 in interest.</p>
 
@@ -215,7 +215,7 @@ register("fertility-treatment-billing", {
 
     <div class="faq-item">
         <h3>What is a multi-cycle IVF discount?</h3>
-        <p>Clinics offer bundled pricing for 2&ndash;3 cycles at 20&ndash;30% off individual pricing. Some include refund guarantees if no live birth results. A 3-cycle package might cost $38,000&ndash;$42,000 versus $54,000&ndash;$60,000 for three individual cycles.</p>
+        <p>Some clinics offer bundled pricing for 2&ndash;3 cycles. Some include refund guarantees if no live birth results. A 3-cycle package might cost $38,000&ndash;$42,000 versus $54,000&ndash;$60,000 for three individual cycles.</p>
     </div>
 
     <div class="faq-item">
@@ -225,7 +225,7 @@ register("fertility-treatment-billing", {
 
     <div class="faq-item">
         <h3>How can I save money on IVF medications?</h3>
-        <p>Compare prices at specialty pharmacies (savings of 20&ndash;40%), apply for manufacturer compassionate care programs (up to 75% off gonadotropins), consider mini-IVF protocols with lower medication needs, and check medication sharing programs for sealed, unexpired surplus medications.</p>
+        <p>Compare prices at specialty pharmacies, apply for manufacturer compassionate care programs, consider mini-IVF protocols with lower medication needs, and check medication sharing programs for sealed, unexpired surplus medications.</p>
     </div>
 
     <div class="faq-item">

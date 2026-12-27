@@ -33,7 +33,7 @@ def test_a_wall_of_characters_is_read_quickly(text):
     assert time.perf_counter() - start < 1
 
 
-@pytest.mark.parametrize("text, amount", [("$1,234.50", 1234.5), ("450.00", 450), ("-$12.00", -12), ("(300.00)", -300), ("$1,234,567.89", 1234567.89)])
+@pytest.mark.parametrize("text, amount", [("$1,234.50", 1234.5), ("450.00", 450), ("-$12.00", -12), ("(300.00)", -300), ("$1,234,567.89", 1234567.89), ("$4500", 4500), ("$12,000", 12000)])
 def test_ordinary_amounts_still_read(text, amount):
     assert pasted_bill._amounts(f"99285 ER visit {text}") == [amount]
 
@@ -87,3 +87,12 @@ def test_the_appeal_link_page_tells_google_nothing(monkeypatch):
 
 def test_pages_about_a_bill_are_not_stored_by_the_browser():
     assert client.get("/my-bills").headers["cache-control"] == "no-store, private"
+
+
+def test_every_page_escapes_names_inside_its_scripts():
+    """JSON-LD goes into the page unescaped, so a name from an imported file must not be able to close the script tag."""
+    from pathlib import Path
+    for path in Path(".").glob("*.py"):
+        for line in path.read_text().splitlines():
+            if "_schema_json" in line and "json.dumps" in line:
+                assert "u003c" in line, f"{path}: {line.strip()}"

@@ -6,7 +6,7 @@ register("hospital-chargemaster-explained", {
     "title": "Hospital Chargemaster Explained",
     "meta_description": "Every hospital has a chargemaster with 10,000&ndash;50,000 items at wildly inflated prices. Learn how it works, who pays full price, and how to use it to.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -16,11 +16,11 @@ register("hospital-chargemaster-explained", {
         },
         {
             "q": "Does anyone actually pay the full chargemaster price?",
-            "a": "Almost no one pays the full chargemaster price. Insurance companies negotiate 20\u201360% discounts off chargemaster rates. Medicare and Medicaid pay fixed rates based on their own fee schedules, which are typically far below chargemaster prices. The patients most likely to be billed the full chargemaster price are the uninsured and those who receive out-of-network care \u2014 the people least able to afford it.",
+            "a": "Almost no one pays the full chargemaster price. Insurance companies negotiate discounts off chargemaster rates. Medicare and Medicaid pay fixed rates based on their own fee schedules, which are typically far below chargemaster prices. The patients most likely to be billed the full chargemaster price are the uninsured and those who receive out-of-network care \u2014 the people least able to afford it.",
         },
         {
             "q": "Why are chargemaster prices so high?",
-            "a": "Chargemaster prices are inflated because they serve as the starting point for negotiations with insurers. Hospitals set high list prices so that even after giving insurers a 40\u201360% discount, they still receive a profitable rate.",
+            "a": "Chargemaster prices are inflated because they serve as the starting point for negotiations with insurers. Hospitals set high list prices so that even after giving insurers a discount, they still receive a profitable rate.",
         },
         {
             "q": "How can I find my hospital\u2019s chargemaster?",
@@ -59,17 +59,17 @@ register("hospital-chargemaster-explained", {
 
 <p>The chargemaster originated in the 1960s as a bookkeeping tool. When Medicare was created in 1965, hospitals needed a standardized way to report their charges to the federal government for reimbursement. The chargemaster was that tool &mdash; a master list of services and their prices, used to generate claims and track revenue.</p>
 
-<p>Over the following decades, the chargemaster morphed from an administrative record into a strategic pricing instrument. As private insurers began negotiating discounts off hospital list prices in the 1980s and 1990s, hospitals responded by raising their chargemaster prices higher and higher. The logic was simple: if an insurer demands a 40% discount, start with a price high enough that 60% of it is still profitable. This upward spiral has continued for decades, and today&rsquo;s chargemaster prices are the result.</p>
+<p>Over the following decades, the chargemaster morphed from an administrative record into a strategic pricing instrument. As private insurers began negotiating discounts off hospital list prices in the 1980s and 1990s, hospitals responded by raising their chargemaster prices higher and higher. The logic was simple: if an insurer demands a discount, start with a price high enough that what is left is still profitable. This upward spiral has continued for decades, and today&rsquo;s chargemaster prices are the result.</p>
 
 <p>Each line item in a chargemaster typically includes a description, a revenue code, a CPT or HCPCS code (for procedures), and the hospital&rsquo;s list price. When you receive care, the hospital&rsquo;s billing system pulls the relevant codes from your medical record and generates a bill using the chargemaster prices as the starting point.</p>
 
 <div class="key-takeaway">
-    <strong>The chargemaster is the starting point, not the final price.</strong> Almost nobody pays the full chargemaster rate. Insurance companies negotiate discounts of 20&ndash;60%. Medicare pays its own fixed rates. But if you&rsquo;re uninsured or out-of-network, the chargemaster price is what appears on your bill &mdash; and it&rsquo;s on you to negotiate it down. <a href="/scan">Upload your bill to BillKarma</a> to see how your charges compare to Medicare rates.
+    <strong>The chargemaster is the starting point, not the final price.</strong> Almost nobody pays the full chargemaster rate. Insurance companies negotiate discounts. Medicare pays its own fixed rates. But if you&rsquo;re uninsured or out-of-network, the chargemaster price is what appears on your bill &mdash; and it&rsquo;s on you to negotiate it down. <a href="/scan">Upload your bill to BillKarma</a> to see how your charges compare to Medicare rates.
 </div>
 
 <h2 id="why-prices-absurd">2. Why chargemaster prices are absurd</h2>
 
-<p>The chargemaster is not a cost-based pricing system. It is a negotiation-based pricing system. Hospitals set their list prices high so that after insurers negotiate discounts of 30&ndash;60%, the remaining payment is still profitable. The result is a price list where individual items are marked up anywhere from 10x to 1,000x their actual cost.</p>
+<p>The chargemaster is not a cost-based pricing system. It is a negotiation-based pricing system. Hospitals set their list prices high so that after insurers negotiate discounts, the remaining payment is still profitable. The result is a price list where individual items are marked up anywhere from 10x to 1,000x their actual cost.</p>
 
 <p>Here are ten commonly inflated chargemaster items, with typical chargemaster prices compared to what the items actually cost the hospital to purchase or produce:</p>
 
@@ -106,7 +106,7 @@ register("hospital-chargemaster-explained", {
 
 <p>The short answer: almost nobody pays the full chargemaster price. But the people who come closest to paying it are the ones who can least afford it.</p>
 
-<p><strong>Insurance companies</strong> negotiate rates with hospitals that are 20&ndash;60% below chargemaster prices. Large insurers with significant market share negotiate the deepest discounts. The negotiated rate is what appears in price transparency files as the &ldquo;payer-specific negotiated rate.&rdquo; RAND found that employers and private insurers paid hospitals <a href="https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html" target="_blank" rel="noopener">254% of what Medicare would have paid</a> in 2022.</p>
+<p><strong>Insurance companies</strong> negotiate rates with hospitals that are below chargemaster prices. Large insurers with significant market share negotiate the deepest discounts. The negotiated rate is what appears in price transparency files as the &ldquo;payer-specific negotiated rate.&rdquo; RAND found that employers and private insurers paid hospitals <a href="https://www.rand.org/pubs/research_reports/RRA1144-2-v2.html" target="_blank" rel="noopener">254% of what Medicare would have paid</a> in 2022.</p>
 
 <p><strong>Medicare</strong> does not use the chargemaster at all. Medicare pays hospitals based on its own fee schedule &mdash; the Outpatient Prospective Payment System (OPPS) for outpatient services and the Inpatient Prospective Payment System (IPPS) based on Diagnosis-Related Groups (DRGs) for inpatient admissions. These rates are calculated by CMS based on cost data submitted by hospitals. The chargemaster is irrelevant to what Medicare pays.</p>
 
@@ -142,7 +142,7 @@ register("hospital-chargemaster-explained", {
 
 <p>The chargemaster affects you differently depending on your insurance status. Here is exactly how it flows through to your wallet in each scenario:</p>
 
-<p><strong>If you&rsquo;re insured and in-network:</strong> The chargemaster price is the starting point for your hospital&rsquo;s negotiation with your insurer. Your insurer has a negotiated rate for each service &mdash; typically 20&ndash;60% below the chargemaster price. Your out-of-pocket cost is then determined by your plan&rsquo;s cost-sharing structure (deductible, coinsurance, copay) applied to the negotiated rate, not the chargemaster rate. The chargemaster still matters, though: if you haven&rsquo;t met your deductible, your coinsurance percentage may be calculated against a rate that is itself inflated relative to cost.</p>
+<p><strong>If you&rsquo;re insured and in-network:</strong> The chargemaster price is the starting point for your hospital&rsquo;s negotiation with your insurer. Your insurer has a negotiated rate for each service &mdash; usually below the chargemaster price. Your out-of-pocket cost is then determined by your plan&rsquo;s cost-sharing structure (deductible, coinsurance, copay) applied to the negotiated rate, not the chargemaster rate. The chargemaster still matters, though: if you haven&rsquo;t met your deductible, your coinsurance percentage may be calculated against a rate that is itself inflated relative to cost.</p>
 
 <p><strong>If you&rsquo;re uninsured:</strong> You may receive a bill at the full chargemaster rate unless you proactively ask for the discounted cash price. Under CMS rules, hospitals must post a cash price, and many will offer it to self-pay patients who ask. But the default bill that arrives in the mail is often the gross charge. <a href="/scan">Upload your bill to BillKarma</a> to see exactly how much your charges exceed Medicare rates and to identify the best negotiation targets.</p>
 
@@ -241,7 +241,7 @@ register("hospital-chargemaster-explained", {
 
 <p><strong>State-level reforms are expanding.</strong> Several states have enacted their own price transparency and anti-gouging laws that go beyond the CMS rule. These include caps on chargemaster markups for uninsured patients, requirements to provide price estimates before scheduled procedures, and restrictions on balance billing. The No Surprises Act, effective January 2022, has also limited balance billing for emergency services and certain out-of-network situations.</p>
 
-<p><strong>Employer and insurer pushback is growing.</strong> Large employers and self-insured plans are using chargemaster data to steer employees toward lower-cost facilities, creating competitive pressure on the most aggressively priced hospitals. Some employer coalitions have begun contracting directly with hospitals at rates pegged to Medicare plus a fixed percentage (typically Medicare + 50&ndash;100%), bypassing the chargemaster entirely.</p>
+<p><strong>Employer and insurer pushback is growing.</strong> Large employers and self-insured plans are using chargemaster data to steer employees toward lower-cost facilities, creating competitive pressure on the most aggressively priced hospitals. Some employer coalitions have begun contracting directly with hospitals at rates pegged to Medicare plus a set percentage, bypassing the chargemaster entirely.</p>
 
 <p><strong>Industry resistance remains strong.</strong> Hospital trade associations, led by the American Hospital Association (AHA), have challenged the price transparency rule in court (and lost), lobbied against further reforms, and argued that publishing negotiated rates harms the competitive negotiating process. Some hospitals have also raised their chargemaster prices in response to price transparency &mdash; reasoning that if all prices are public, there is less incentive to moderate list prices.</p>
 
@@ -260,11 +260,11 @@ register("hospital-chargemaster-explained", {
     </div>
     <div class="faq-item">
         <h3>Does anyone actually pay the full chargemaster price?</h3>
-        <p>Almost no one pays the full chargemaster price. Insurance companies negotiate 20&ndash;60% discounts. Medicare pays fixed rates based on its own fee schedule, typically far below chargemaster prices. The patients most likely to face the full chargemaster price are the uninsured and those who receive out-of-network care &mdash; though the CMS price transparency rule now requires hospitals to post a discounted cash price for self-pay patients.</p>
+        <p>Almost no one pays the full chargemaster price. Insurance companies negotiate discounts. Medicare pays fixed rates based on its own fee schedule, typically far below chargemaster prices. The patients most likely to face the full chargemaster price are the uninsured and those who receive out-of-network care &mdash; though the CMS price transparency rule now requires hospitals to post a discounted cash price for self-pay patients.</p>
     </div>
     <div class="faq-item">
         <h3>Why are chargemaster prices so high?</h3>
-        <p>Chargemaster prices are inflated because they serve as the starting point for negotiations with insurers. Hospitals set high list prices so that even after giving insurers a 40&ndash;60% discount, they still receive a profitable rate. For-profit hospitals and those in low-competition markets tend to have the highest markups.</p>
+        <p>Chargemaster prices are inflated because they serve as the starting point for negotiations with insurers. Hospitals set high list prices so that even after giving insurers a discount, they still receive a profitable rate. For-profit hospitals and those in low-competition markets tend to have the highest markups.</p>
     </div>
     <div class="faq-item">
         <h3>How can I find my hospital&rsquo;s chargemaster?</h3>

@@ -6,7 +6,7 @@ register("kentucky-medical-billing", {
     "title": "Kentucky Medical Billing Laws & Patient Rights (2026)",
     "meta_description": "Kentucky patient rights: Medicaid through kynect, federal charity care rules, free itemized bills, 5- and 10-year debt limits and how to cut your bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "State Guides",
     "faqs": [
@@ -153,7 +153,7 @@ register("kentucky-medical-billing", {
 <p>Use our <a href="/calculator">Medicare rate calculator</a> to benchmark each charge. Look for upcoded E&amp;M visits, duplicate charges, and unbundled lab panels. Dispute errors in writing with specific CPT code citations.</p>
 
 <h3>Step 4: Negotiate or set up a payment plan</h3>
-<p>If you don&rsquo;t qualify for charity care, negotiate a lump-sum settlement (often 40&ndash;60% of billed charges for self-pay patients) or request an interest-free payment plan.</p>
+<p>If you don&rsquo;t qualify for charity care, negotiate a lump-sum settlement for less than the billed charges or request an interest-free payment plan.</p>
 
 <h3>Step 5: File complaints if unresolved</h3>
 <ul>

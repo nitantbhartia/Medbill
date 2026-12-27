@@ -17,7 +17,9 @@ from procedure_names import NAMES
 from validators.pricing import get_medicare_rate, get_opps_rate
 
 # Lengths are capped so a wall of digits and commas can't keep the pattern, and the whole site, busy.
-_AMOUNT = re.compile(r"(?<![\w.,])(?P<neg>[-(\u2212]\s?)?(?:\$\s?(?P<neg2>[-\u2212])?\s?\d[\d,]{0,14}(?:\.\d{1,2})?|\d[\d,]{0,14}\.\d{2})(?![\d.])")
+# A comma inside an amount only separates thousands, so rows copied from a spreadsheet ("99285,1,450.00") keep their columns apart.
+_DIGITS = r"(?:(?<!\d,)\d{1,3}(?:,\d{3}){1,4}|\d{1,12})"
+_AMOUNT = re.compile(rf"(?<![\w.])(?P<neg>[-(\u2212]\s?)?(?:\$\s?(?P<neg2>[-\u2212])?\s?{_DIGITS}(?:\.\d{{1,2}})?|{_DIGITS}\.\d{{2}})(?![\d.])")
 _LINE_MAX_CHARS = 500
 _DATE = re.compile(r"\b(?:\d{4}-\d{1,2}-\d{1,2}|\d{1,2}[/-]\d{1,2}[/-](?:\d{4}|\d{2}))\b")
 _CODE = re.compile(r"\b(\d{5}|[A-Z]\d{4}|\d{4}[A-Z])(?:[- ]((?:\d{2}|LT|RT|TC|X[EPSU])(?:[, -](?:\d{2}|LT|RT|TC|X[EPSU]))*))?(?![\w.])", re.I)
@@ -161,6 +163,7 @@ def check(lines: list[dict], zip_code: str = "", amount_owed: float | None = Non
         })
     if not items:
         raise NothingToCheck("Send at least one charge with an amount and a billing code or description.")
+    amount_owed = amount_owed if amount_owed and 0 < amount_owed < 100_000_000 else None
     extracted = scan_dates.normalise(_bill(items, owed=amount_owed, insurer=insurer))
     analysis = analyzer.analyze_bill(extracted, zip_code)
     findings = [{**f, "id": n, "finding_type": f["type"], "parsed_details": f} for n, f in enumerate(analysis["findings"])]

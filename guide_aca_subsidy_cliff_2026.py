@@ -6,7 +6,7 @@ register("aca-subsidy-cliff-2026", {
     "title": "ACA Subsidy Cliff 2026: What to Do If Your Premium Doubled",
     "meta_description": "Enhanced ACA subsidies expired in 2026, raising premiums for 22 million Americans. Learn your coverage options, how to appeal bills, and financial help.",
     "published": "2026-02-27",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -28,7 +28,7 @@ register("aca-subsidy-cliff-2026", {
         },
         {
             "q": "What rights do I have if I\u2019m now uninsured after losing my ACA plan?",
-            "a": "Several federal protections still apply. The No Surprises Act protects you from surprise bills for emergency services and requires good faith estimates before scheduled care. Nonprofit hospitals must offer financial assistance under IRS Section 501(r). You can negotiate self-pay discounts, which typically range from 20\u201350% off chargemaster rates. EMTALA guarantees emergency treatment regardless of insurance status or ability to pay.",
+            "a": "Several federal protections still apply. The No Surprises Act protects you from surprise bills for emergency services and requires good faith estimates before scheduled care. Nonprofit hospitals must offer financial assistance under IRS Section 501(r). You can ask for a self-pay discount off the chargemaster (list) price. EMTALA guarantees emergency treatment regardless of insurance status or ability to pay.",
         },
         {
             "q": "Will Congress renew the enhanced ACA subsidies?",
@@ -169,7 +169,7 @@ register("aca-subsidy-cliff-2026", {
 
 <p><strong>Hospital financial assistance.</strong> Nonprofit hospitals (about 60% of all U.S. hospitals) are required by IRS Section 501(r) to offer charity care programs. Each hospital sets its own income limits for free and discounted care. <a href="/charity-care">Check if you qualify for hospital financial assistance</a>.</p>
 
-<p><strong>Self-pay discounts.</strong> Most hospitals offer a cash-pay or self-pay discount of 20&ndash;50% off the chargemaster rate. Some apply it automatically; others require you to ask. Always ask billing: &ldquo;What is your uninsured or self-pay discount?&rdquo;</p>
+<p><strong>Self-pay discounts.</strong> Many hospitals have a cash-pay or self-pay discount off the chargemaster (list) price. Some apply it automatically; others require you to ask. Always ask billing: &ldquo;What is your uninsured or self-pay discount?&rdquo;</p>
 
 <p><strong>No Surprises Act.</strong> Even without insurance, the No Surprises Act protects you from surprise bills for emergency services at hospitals and from out-of-network providers at in-network facilities. Emergency services must be billed at in-network rates or a reasonable amount&mdash;not the inflated chargemaster price.</p>
 
@@ -179,16 +179,16 @@ register("aca-subsidy-cliff-2026", {
 
 <h2 id="handle-bills">5. How to handle medical bills without insurance</h2>
 
-<p>If you&rsquo;re now paying for medical care out of pocket, these steps can reduce your costs by 40&ndash;80%:</p>
+<p>If you&rsquo;re now paying for medical care out of pocket, these steps can lower your costs:</p>
 
 <ol>
     <li><strong>Negotiate upfront pricing before any procedure.</strong> Call the provider&rsquo;s billing department and ask: &ldquo;What is the self-pay rate for this service?&rdquo; Many providers have a separate, lower fee schedule for uninsured patients that isn&rsquo;t advertised.</li>
-    <li><strong>Ask for the cash-pay rate.</strong> Cash-pay rates are often 30&ndash;60% lower than chargemaster prices. Paying upfront or at time of service frequently unlocks additional discounts.</li>
+    <li><strong>Ask for the cash-pay rate.</strong> Cash-pay rates can be much lower than chargemaster prices. Ask whether paying upfront or at time of service lowers the price further.</li>
     <li><strong>Use hospital price transparency data.</strong> Federal rules require hospitals to publish their prices online. Check our <a href="/hospitals/">hospital pricing directory</a> to compare prices across facilities in your area before scheduling care.</li>
     <li><strong>Apply for charity care.</strong> <a href="/charity-care">Check your eligibility</a> at every hospital where you receive care. Apply before you pay anything&mdash;most hospitals will not refund payments already made if you later qualify for financial assistance.</li>
     <li><strong>Reference Medicare rates.</strong> Use our <a href="/calculator">cost calculator</a> to look up what Medicare pays for every CPT code on your bill. Offering 150&ndash;200% of the Medicare rate as a lump sum is a fair deal that hospitals frequently accept from self-pay patients.</li>
     <li><strong>Scan every bill for errors.</strong> When you&rsquo;re paying out of pocket, every error costs you directly. <a href="/scan">Upload your bill to BillKarma</a> to check for duplicate charges, upcoding, and inflated markups.</li>
-    <li><strong>Request a payment plan.</strong> If you can&rsquo;t pay the negotiated amount upfront, ask for a zero-interest payment plan. Most hospitals offer plans of 6&ndash;24 months at 0% interest.</li>
+    <li><strong>Request a payment plan.</strong> If you can&rsquo;t pay the negotiated amount upfront, ask for a zero-interest payment plan. Ask how many months you can have and confirm in writing that no interest is charged.</li>
 </ol>
 
 <div class="bill-example">
@@ -222,7 +222,7 @@ register("aca-subsidy-cliff-2026", {
     </thead>
     <tbody>
         <tr><td>Full chargemaster price (no negotiation)</td><td>$4,591</td><td>&mdash;</td></tr>
-        <tr><td>Self-pay discount (40%)</td><td>$2,755</td><td>$1,836 (40%)</td></tr>
+        <tr><td>Example: a 40% self-pay discount</td><td>$2,755</td><td>$1,836 (40%)</td></tr>
         <tr><td>Negotiated to 200% of Medicare</td><td>$1,478</td><td>$3,113 (68%)</td></tr>
         <tr><td>Charity care (if eligible)</td><td>$0</td><td>$4,591 (100%)</td></tr>
     </tbody>

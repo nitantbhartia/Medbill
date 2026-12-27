@@ -6,7 +6,7 @@ register("how-to-dispute-a-medical-bill", {
     "title": "How to Dispute a Medical Bill",
     "meta_description": "Learn exactly how to dispute a medical bill with sample letters, phone scripts, and step-by-step instructions. Know your rights and save hundreds.",
     "published": "2026-02-18",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -141,7 +141,7 @@ register("how-to-dispute-a-medical-bill", {
     <li><strong>Your insurance company</strong> &mdash; If you&rsquo;re insured, call your insurer&rsquo;s member services number and ask them to review the charges. Insurers have leverage that individual patients don&rsquo;t.</li>
     <li><strong>State regulators</strong> &mdash; If your insurer processed the claim wrongly, complain to your state insurance department. For the hospital&rsquo;s own billing, complain to your state health department or the attorney general&rsquo;s consumer protection office. For a surprise bill covered by the No Surprises Act, call the federal help desk at 1-800-985-3059.</li>
     <li><strong>State attorney general</strong> &mdash; For patterns of overcharging, your state AG&rsquo;s consumer protection division may investigate.</li>
-    <li><strong>Medical billing advocate</strong> &mdash; For complex disputes (over $5,000 in potential savings), a professional billing advocate typically charges a share of the savings (often 10&ndash;25%) or an hourly fee.</li>
+    <li><strong>Medical billing advocate</strong> &mdash; For complex disputes (over $5,000 in potential savings), a professional billing advocate typically charges a share of the savings (10–25% at the <a href="/guides/medical-bill-negotiation-service-cost/">services we compared</a>) or an hourly fee.</li>
 </ol>
 
 <div class="key-takeaway">

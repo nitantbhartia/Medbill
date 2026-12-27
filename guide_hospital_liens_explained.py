@@ -6,7 +6,7 @@ register("hospital-liens-explained", {
     "title": "Hospital Liens: What They Are and How to Fight Them (2026)",
     "meta_description": "A hospital lien lets hospitals claim part of your injury settlement. Learn how liens work, your rights, and strategies to reduce or eliminate them.",
     "published": "2026-03-01",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Patient Rights",
     "faqs": [
@@ -67,7 +67,7 @@ register("hospital-liens-explained", {
         <tr><td>What it attaches to</td><td>Your personal injury settlement or judgment</td><td>Your credit report and general obligation to pay</td></tr>
         <tr><td>When it applies</td><td>Only when a third party caused your injury</td><td>Any unpaid medical bill</td></tr>
         <tr><td>Who must pay</td><td>Paid from settlement proceeds before distribution</td><td>You pay directly or face collections</td></tr>
-        <tr><td>Negotiable?</td><td>Yes &mdash; often reduced 30&ndash;60%</td><td>Yes &mdash; but with less leverage</td></tr>
+        <tr><td>Negotiable?</td><td>Yes &mdash; often possible; ask</td><td>Yes &mdash; but with less leverage</td></tr>
         <tr><td>Affects credit?</td><td>No (not reported to credit bureaus)</td><td>Yes (if sent to collections)</td></tr>
     </tbody>
 </table>
@@ -171,7 +171,7 @@ register("hospital-liens-explained", {
 <ul>
     <li><strong>Medicare comparison:</strong> Compare each line item on the lien against the Medicare reimbursement rate. If the hospital is charging 5&ndash;10x Medicare, document the gap. Courts and arbitrators increasingly recognize Medicare rates as a benchmark for reasonableness.</li>
     <li><strong>Itemized bill review:</strong> Request a fully itemized bill and check for duplicate charges, unbundled services, upcoded procedures, and charges for services not actually provided. See our <a href="/guides/how-to-get-itemized-hospital-bill/">itemized bill guide</a> for how to request and review one.</li>
-    <li><strong>Insurance rate comparison:</strong> If you have health insurance, compare the lien amount against what your insurer would have paid for the same services. The gap between billed charges and negotiated rates is often 50&ndash;80%.</li>
+    <li><strong>Insurance rate comparison:</strong> If you have health insurance, compare the lien amount against what your insurer would have paid for the same services. The gap between billed charges and negotiated rates can be large.</li>
 </ul>
 
 
@@ -181,7 +181,7 @@ register("hospital-liens-explained", {
 
 <h3>a) Compare against Medicare rates</h3>
 
-<p>Pull up the Medicare reimbursement rate for every CPT code on the hospital&rsquo;s lien using our <a href="/calculator">calculator</a>. Present a side-by-side comparison of billed charges vs. Medicare rates. In many cases, the Medicare rate is 15&ndash;25% of the hospital&rsquo;s billed charges. Offering to pay 150&ndash;200% of Medicare is a common negotiation starting point that hospitals frequently accept.</p>
+<p>Pull up the Medicare reimbursement rate for every CPT code on the hospital&rsquo;s lien using our <a href="/calculator">calculator</a>. Present a side-by-side comparison of billed charges vs. Medicare rates. In many cases, the Medicare rate is 15&ndash;25% of the hospital&rsquo;s billed charges. Offering to pay 150&ndash;200% of Medicare is a common negotiation starting point that a hospital may accept.</p>
 
 <h3>b) Involve your attorney</h3>
 
@@ -195,7 +195,7 @@ register("hospital-liens-explained", {
 
 <h3>c) Argue proportional reduction</h3>
 
-<p>Courts in some states use the &ldquo;common fund&rdquo; doctrine, which holds that when an attorney&rsquo;s work creates the settlement fund from which the lien will be paid, the lienholder should bear a proportional share of the attorney&rsquo;s fees. If your attorney&rsquo;s fee is 33% and case costs are 5%, you can argue the hospital&rsquo;s lien should be reduced by 38% proportionally.</p>
+<p>Courts in some states use the &ldquo;common fund&rdquo; doctrine, which holds that when an attorney&rsquo;s work creates the settlement fund from which the lien will be paid, the lienholder should bear a proportional share of the attorney&rsquo;s fees. For example, if your attorney&rsquo;s fee is 33% and case costs are 5%, you can argue the hospital&rsquo;s lien should be reduced by 38% proportionally.</p>
 
 <h3>d) Request the hospital&rsquo;s financial assistance policy</h3>
 
@@ -207,7 +207,7 @@ register("hospital-liens-explained", {
 
 
 <div class="key-takeaway">
-    <strong>Don&rsquo;t accept the lien amount at face value.</strong> Hospital liens are based on chargemaster prices that bear little relationship to actual costs or what any insurer would pay. The average hospital lien is reduced by 30&ndash;60% through negotiation. <a href="/scan">Upload your bill to BillKarma</a> to get a line-by-line Medicare comparison you can use in negotiations.
+    <strong>Don&rsquo;t accept the lien amount at face value.</strong> Hospital liens are based on chargemaster prices that bear little relationship to actual costs or what any insurer would pay. Liens can often be negotiated down. <a href="/scan">Upload your bill to BillKarma</a> to get a line-by-line Medicare comparison you can use in negotiations.
 </div>
 
 <h2 id="state-by-state">7. State-by-state hospital lien laws</h2>

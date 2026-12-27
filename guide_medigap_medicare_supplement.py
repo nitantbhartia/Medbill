@@ -6,7 +6,7 @@ register("medigap-medicare-supplement", {
     "title": "Medigap Plans Explained: Medicare Supplement Guide (2026)",
     "meta_description": "Medigap Plan G covers nearly all Medicare gaps for $100\u2013$400/month. Compare Plans A\u2013N, premiums, and Advantage vs. Medigap to find your best fit in 2026.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
@@ -164,7 +164,7 @@ register("medigap-medicare-supplement", {
     </tbody>
 </table>
 
-<p>Premiums increase with age. A 75-year-old typically pays 30 to 60% more than a 65-year-old for the same plan, depending on the insurer&rsquo;s age-rating methodology (attained-age vs. issue-age vs. community-rated). When comparing plans, ask each insurer how their premiums change as you age.</p>
+<p>Premiums increase with age. A 75-year-old often pays more than a 65-year-old for the same plan, depending on the insurer&rsquo;s age-rating methodology (attained-age vs. issue-age vs. community-rated). When comparing plans, ask each insurer how their premiums change as you age.</p>
 
 <div class="guide-cta-inline">
     <p><strong>Already enrolled in Medicare and wondering if your bills are being processed correctly?</strong> <a href="/scan">Upload a Medicare Explanation of Benefits to BillKarma</a>&mdash;we verify that your Medigap plan was applied correctly and flag any charges where coordination of benefits was missed.</p>

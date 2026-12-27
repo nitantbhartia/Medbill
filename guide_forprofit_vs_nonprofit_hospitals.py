@@ -6,7 +6,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     "title": "For-Profit vs. Nonprofit Hospitals",
     "meta_description": "For-profit hospitals charge higher markups on average — but nonprofit doesn't mean fair billing. Learn how ownership type affects your bill and your rights.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -132,7 +132,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
     </tbody>
 </table>
 
-<p>For-profit hospitals have historically maintained higher ratios than nonprofits &mdash; but the gap has narrowed as large nonprofit systems have grown more dominant in regional markets. When one nonprofit system controls 60&ndash;80% of hospital beds in a metropolitan area, it faces the same reduced pricing pressure that for-profit chains experience in low-competition markets.</p>
+<p>For-profit hospitals have historically maintained higher ratios than nonprofits &mdash; but the gap has narrowed as large nonprofit systems have grown more dominant in regional markets. When one nonprofit system controls most of the hospital beds in a metropolitan area, it faces the same reduced pricing pressure that for-profit chains experience in low-competition markets.</p>
 
 <h2 id="nonprofit-paradox">3. The nonprofit paradox: tax breaks vs. billing reality</h2>
 
@@ -198,7 +198,7 @@ register("for-profit-vs-nonprofit-hospital-billing", {
 <p><strong>After you receive a bill:</strong></p>
 <ol>
     <li>If you&rsquo;re at a nonprofit hospital: immediately ask for the financial assistance policy and application. You may be eligible for free or reduced-cost care even if you weren&rsquo;t screened at the time of service.</li>
-    <li>If you&rsquo;re at a for-profit hospital: ask specifically for the &ldquo;self-pay discount&rdquo; and &ldquo;cash settlement&rdquo; rates. Many for-profit systems offer 40&ndash;60% discounts off gross charges to cash-paying patients.</li>
+    <li>If you&rsquo;re at a for-profit hospital: ask specifically for the &ldquo;self-pay discount&rdquo; and &ldquo;cash settlement&rdquo; rates. Some for-profit systems discount gross charges for cash-paying patients.</li>
     <li>If you&rsquo;re at a government hospital: ask about sliding-scale payment programs and income-based waivers, which are often more generous than private hospital programs.</li>
     <li><a href="/scan">Upload your itemized bill to BillKarma</a> &mdash; ownership type changes what to ask for, but every bill can be checked for coding errors and markup anomalies regardless of who owns the facility.</li>
 </ol>

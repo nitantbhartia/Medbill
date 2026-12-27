@@ -6,7 +6,7 @@ register("hip-replacement-surgery-cost", {
     "title": "Hip Replacement Cost in 2026: What You'll Actually Pay",
     "meta_description": "Total hip replacement averages $32,000-$52,000. With insurance you'll pay $3,000-$8,000. See the full cost breakdown, Medicare rates, and 5 ways to save.",
     "published": "2026-04-04",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -28,7 +28,7 @@ register("hip-replacement-surgery-cost", {
         },
         {
             "q": "Is hip replacement cheaper at a surgery center?",
-            "a": "Yes, typically 30-45% cheaper. A hip replacement at an ASC costs $20,000-$32,000 vs. $32,000-$52,000 at a hospital. CMS approved total hip replacement for ASCs, and outcomes are comparable for healthy patients. The savings come from lower facility fees and shorter stays.",
+            "a": "Usually, yes. A hip replacement at an ASC costs $20,000-$32,000 vs. $32,000-$52,000 at a hospital. CMS approved total hip replacement for ASCs, and outcomes are comparable for healthy patients. The savings come from lower facility fees and shorter stays.",
         },
     ],
     "body": f"""
@@ -86,7 +86,7 @@ register("hip-replacement-surgery-cost", {
         <tr><td>Original Medicare</td><td>$12,000&ndash;$14,000 (DRG rate)</td><td>$1,736 in 2026 (Part A deductible)</td></tr>
         <tr><td>Medicare Advantage</td><td>Varies</td><td>$1,500&ndash;$5,000 (plan copay)</td></tr>
         <tr><td>Medicaid</td><td>$8,000&ndash;$12,000</td><td>$0&ndash;$4</td></tr>
-        <tr><td>Uninsured (chargemaster)</td><td>$35,000&ndash;$65,000</td><td>Full amount (negotiate 40&ndash;60% off)</td></tr>
+        <tr><td>Uninsured (chargemaster)</td><td>$35,000&ndash;$65,000</td><td>Full amount (ask for a discount)</td></tr>
         <tr><td>Uninsured (cash pay rate)</td><td>$20,000&ndash;$30,000</td><td>Full amount</td></tr>
     </tbody>
 </table>
@@ -137,7 +137,7 @@ register("hip-replacement-surgery-cost", {
     <tbody>
         <tr><td>Hospital inpatient (1&ndash;3 nights)</td><td>$35,000&ndash;$52,000</td><td>&mdash;</td></tr>
         <tr><td>Hospital outpatient (same-day)</td><td>$28,000&ndash;$40,000</td><td>15&ndash;25%</td></tr>
-        <tr><td>Ambulatory surgery center</td><td>$20,000&ndash;$32,000</td><td>30&ndash;45%</td></tr>
+        <tr><td>Ambulatory surgery center</td><td>$20,000&ndash;$32,000</td><td>Varies; ask</td></tr>
     </tbody>
 </table>
 
@@ -146,7 +146,7 @@ register("hip-replacement-surgery-cost", {
 <h2 id="cost-factors">6. Factors that affect your cost</h2>
 
 <ul>
-    <li><strong>Geography:</strong> Hip replacement costs 40&ndash;60% more in major metros vs. rural areas. Medicare rates also vary by region.</li>
+    <li><strong>Geography:</strong> Hip replacement prices differ between areas. Medicare rates also vary by region.</li>
     <li><strong>Hospital type:</strong> Academic centers &gt; community hospitals &gt; ASCs in cost. Check your hospital&rsquo;s pricing in our <a href="/hospitals/">hospital directory</a>.</li>
     <li><strong>Implant choice:</strong> Standard ($5K&ndash;$8K) vs. ceramic ($10K&ndash;$14K). Similar outcomes for most patients.</li>
     <li><strong>Surgical approach:</strong> Anterior approach = shorter stay = lower cost.</li>
@@ -160,7 +160,7 @@ register("hip-replacement-surgery-cost", {
 <p>Get a Good Faith Estimate from your surgeon&rsquo;s hospital/ASC and at least one alternative. Price differences of $15,000&ndash;$25,000 for the same procedure in the same city are common.</p>
 
 <h3>b) Choose an ASC if you&rsquo;re a candidate</h3>
-<p>If you&rsquo;re healthy (BMI under 40, no major cardiac issues), an ASC can save 30&ndash;45%. Ask your surgeon: &ldquo;Do you perform this at a surgery center?&rdquo;</p>
+<p>If you&rsquo;re healthy (BMI under 40, no major cardiac issues), an ASC may cost less. Ask your surgeon: &ldquo;Do you perform this at a surgery center?&rdquo;</p>
 
 <h3>c) Audit your itemized bill</h3>
 <p>Request a line-by-line itemized statement after surgery. Common errors: duplicate implant charges, DRG 469 (with complications) when there were none, inflated supply charges. <a href="/scan">Upload to BillKarma</a> for an instant audit.</p>
@@ -197,7 +197,7 @@ register("hip-replacement-surgery-cost", {
 
     <div class="faq-item">
         <h3>Is hip replacement cheaper at a surgery center?</h3>
-        <p>Yes, 30&ndash;45% cheaper ($20,000&ndash;$32,000 vs. $32,000&ndash;$52,000). CMS approved hip replacement at ASCs, and outcomes are comparable for healthy patients. Find ASCs in our <a href="/surgery-centers/">directory</a>.</p>
+        <p>Usually, yes ($20,000&ndash;$32,000 vs. $32,000&ndash;$52,000). CMS approved hip replacement at ASCs, and outcomes are comparable for healthy patients. Find ASCs in our <a href="/surgery-centers/">directory</a>.</p>
     </div>
 </div>
 

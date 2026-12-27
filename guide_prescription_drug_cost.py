@@ -6,7 +6,7 @@ register("prescription-drug-cost-without-insurance", {
     "title": "How to Pay Less for Prescription Drugs in 2026",
     "meta_description": "Learn 11 proven strategies\u2014from GoodRx to Cost Plus Drugs\u2014that can cut your drug costs by 50\u201390%.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -147,7 +147,7 @@ register("prescription-drug-cost-without-insurance", {
 
 <h2 id="supply-strategies">5. 90-day supply, pill splitting, and OTC switches</h2>
 
-<p><strong>90-day supply:</strong> For any maintenance medication (taken daily for a chronic condition), switching from a 30-day supply to a 90-day mail-order fill typically reduces cost per dose by 20 to 33%. Most health plans encourage this through lower copays on mail-order 90-day fills. Ask your doctor to write prescriptions for 90-day supplies with refills for all chronic medications.</p>
+<p><strong>90-day supply:</strong> For any maintenance medication (taken daily for a chronic condition), switching from a 30-day supply to a 90-day mail-order fill can lower the cost per dose. Most health plans encourage this through lower copays on mail-order 90-day fills. Ask your doctor to write prescriptions for 90-day supplies with refills for all chronic medications.</p>
 
 <p><strong>Pill splitting:</strong> For medications where double-strength tablets cost approximately the same as single-strength, your doctor may prescribe double-strength tablets and instruct you to split them with an inexpensive pill splitter. This effectively doubles your supply at the same cost. This works for certain blood pressure medications, statins, and antidepressants where the tablet is scored and splittable. <em>Never split capsules, extended-release tablets, or enteric-coated tablets without your doctor\u2019s explicit guidance.</em></p>
 

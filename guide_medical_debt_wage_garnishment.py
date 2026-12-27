@@ -6,7 +6,7 @@ register("medical-debt-wage-garnishment", {
     "title": "Can Hospitals Garnish Your Wages for Medical Debt? (2026)",
     "meta_description": "Hospitals can garnish wages for medical debt only after a court judgment. Federal law caps garnishment at 25%. Learn state protections and how to prevent it.",
     "published": "2026-02-27",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Medical Debt",
     "faqs": [
@@ -227,7 +227,7 @@ register("medical-debt-wage-garnishment", {
 
 <h3>1. Negotiate before a judgment is entered</h3>
 
-<p>The best time to negotiate is before the collector obtains a court judgment. Once a judgment exists, the creditor has legal authority to garnish. Before that, they have only the threat of a lawsuit &mdash; and lawsuits cost them money. Offer a lump-sum settlement at 30&ndash;50% of the balance, or propose a payment plan. Get any agreement in writing before paying.</p>
+<p>The best time to negotiate is before the collector obtains a court judgment. Once a judgment exists, the creditor has legal authority to garnish. Before that, they have only the threat of a lawsuit &mdash; and lawsuits cost them money. Offer a smaller lump-sum settlement, or propose a payment plan. Get any agreement in writing before paying.</p>
 
 <h3>2. File a hardship exemption</h3>
 
@@ -235,7 +235,7 @@ register("medical-debt-wage-garnishment", {
 
 <h3>3. Settle the judgment</h3>
 
-<p>You can negotiate with the creditor to settle the judgment for less than the full amount. Many creditors will accept 40&ndash;60% of the judgment balance as a lump-sum payment to avoid the cost and delay of ongoing garnishment. Make sure the settlement agreement states that the judgment will be marked as &ldquo;satisfied&rdquo; with the court.</p>
+<p>You can negotiate with the creditor to settle the judgment for less than the full amount. Some creditors will accept less than the judgment balance as a lump-sum payment. Make sure the settlement agreement states that the judgment will be marked as &ldquo;satisfied&rdquo; with the court.</p>
 
 <h3>4. Set up a payment plan</h3>
 
@@ -288,7 +288,7 @@ register("medical-debt-wage-garnishment", {
 
 <h3>File a motion to reduce the garnishment</h3>
 
-<p>Even if you don&rsquo;t qualify for a full exemption, you can ask the court to reduce the garnishment amount. Provide documentation: pay stubs, a list of monthly expenses, and evidence that the current garnishment level causes hardship. Many judges will reduce garnishment to 10&ndash;15% of disposable earnings when the debtor demonstrates genuine financial difficulty.</p>
+<p>Even if you don&rsquo;t qualify for a full exemption, you can ask the court to reduce the garnishment amount. Provide documentation: pay stubs, a list of monthly expenses, and evidence that the current garnishment level causes hardship. Whether a judge can lower it depends on your state&rsquo;s law.</p>
 
 <h3>Challenge the underlying judgment</h3>
 
@@ -303,7 +303,7 @@ register("medical-debt-wage-garnishment", {
 
 <h3>Negotiate a settlement to stop garnishment</h3>
 
-<p>Creditors often prefer a lump-sum settlement over months or years of garnishment. Offer a lump sum of 40&ndash;60% of the remaining judgment balance in exchange for the creditor filing a satisfaction of judgment and stopping the garnishment. Get the agreement in writing before paying.</p>
+<p>Creditors often prefer a lump-sum settlement over months or years of garnishment. Offer a lump sum smaller than the remaining judgment balance in exchange for the creditor filing a satisfaction of judgment and stopping the garnishment. Get the agreement in writing before paying.</p>
 
 <h3>Consider bankruptcy</h3>
 

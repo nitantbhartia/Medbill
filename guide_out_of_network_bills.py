@@ -6,13 +6,13 @@ register("out-of-network-medical-bills", {
     "title": "Out-of-Network Medical Bills: Your Rights",
     "meta_description": "Out-of-network bills can cost 2-5x more. Learn your No Surprises Act rights, how insurance calculates OON reimbursement, and 7 ways to reduce your bill.",
     "published": "2026-02-28",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Insurance Basics",
     "faqs": [
         {
             "q": "What does out-of-network mean on a medical bill?",
-            "a": "Out-of-network means the provider does not have a contract with your insurance company. Without a contract, the provider can charge whatever they want (their full chargemaster rate), and your insurer will only reimburse a fraction of that amount — often 50-80% of what they consider 'usual and customary.' You are responsible for the gap between the insurer's payment and the provider's full charge, which is called a balance bill.",
+            "a": "Out-of-network means the provider does not have a contract with your insurance company. Without a contract, the provider can charge whatever they want (their full chargemaster rate), and your insurer will only reimburse a fraction of that amount — often only part of what they consider 'usual and customary.' You are responsible for the gap between the insurer's payment and the provider's full charge, which is called a balance bill.",
         },
         {
             "q": "Am I protected from surprise out-of-network bills?",
@@ -24,7 +24,7 @@ register("out-of-network-medical-bills", {
         },
         {
             "q": "Can I negotiate an out-of-network medical bill?",
-            "a": "Yes. Out-of-network bills are often the most negotiable because the provider's chargemaster rate is not a contracted price — it's their starting ask. Request a cash-pay or self-pay discount (many providers offer 30-60% off). Use the Medicare rate or FAIR Health benchmark as a negotiating anchor. Ask for an itemized bill first to identify errors. Many providers will accept significantly less than the initial charge rather than send the account to collections.",
+            "a": "Yes. Out-of-network bills are often the most negotiable because the provider's chargemaster rate is not a contracted price — it's their starting ask. Request a cash-pay or self-pay discount (ask what discount they offer). Use the Medicare rate or FAIR Health benchmark as a negotiating anchor. Ask for an itemized bill first to identify errors. Many providers will accept significantly less than the initial charge rather than send the account to collections.",
         },
         {
             "q": "What is an in-network exception and how do I get one?",
@@ -163,7 +163,7 @@ register("out-of-network-medical-bills", {
 
 <p>These ranges reflect national averages. Your actual cost depends on your plan&rsquo;s out-of-network benefits (deductible, coinsurance, out-of-pocket maximum), the provider&rsquo;s charges, and how your insurer calculates out-of-network reimbursement.</p>
 
-<p><strong>Why the gap is so large:</strong> It&rsquo;s not just that the provider charges more &mdash; your insurer also covers less. In-network, your plan might cover 80% of the negotiated rate. Out-of-network, it might cover only 50&ndash;60% of a much lower &ldquo;allowed amount.&rdquo; You get squeezed on both sides.</p>
+<p><strong>Why the gap is so large:</strong> It&rsquo;s not just that the provider charges more &mdash; your insurer also covers less. In-network, your plan might cover 80% of the negotiated rate. Out-of-network, it might cover a smaller share of a much lower &ldquo;allowed amount.&rdquo; You get squeezed on both sides.</p>
 
 <p><a href="/scan">Upload your out-of-network bill to BillKarma</a> to see how your charges compare to Medicare rates and FAIR Health benchmarks. We&rsquo;ll show you exactly how much above the market rate you were charged.</p>
 
@@ -272,7 +272,7 @@ register("out-of-network-medical-bills", {
 <p>If your insurer processed the claim at out-of-network rates and you believe it should be in-network (or the allowed amount is unreasonably low), file a formal appeal. Include FAIR Health data, Medicare rates, and any evidence that the charge exceeds reasonable market rates. For a step-by-step walkthrough, see our <a href="/guides/how-to-appeal-insurance-denial-and-win/">appeal guide</a>.</p>
 
 <h3>Step 5: Negotiate a cash-pay rate with the provider</h3>
-<p>Call the provider&rsquo;s billing department and ask: &ldquo;What is your cash-pay or self-pay rate for this service?&rdquo; Many providers offer a cash-pay discount of 30&ndash;60% off their chargemaster rate. If the cash-pay rate is lower than what you owe after insurance, it may be cheaper to pay cash and skip insurance entirely.</p>
+<p>Call the provider&rsquo;s billing department and ask: &ldquo;What is your cash-pay or self-pay rate for this service?&rdquo; Some providers give a discount off their chargemaster rate to people who pay directly. If the cash-pay rate is lower than what you owe after insurance, it may be cheaper to pay cash and skip insurance entirely.</p>
 
 <h3>Step 6: Request an in-network exception</h3>
 <p>If you had a valid reason for seeing an out-of-network provider (no in-network specialist available, continuity of care), ask your insurer for an in-network exception. This means they&rsquo;ll reprocess the claim at in-network rates. See Section 7 below for details on how to request one.</p>
@@ -357,7 +357,7 @@ register("out-of-network-medical-bills", {
 
     <div class="faq-item">
         <h3>Can I negotiate an out-of-network medical bill?</h3>
-        <p>Yes &mdash; out-of-network bills are often the most negotiable because the chargemaster rate is a starting price, not a contract. Request a cash-pay discount (often 30&ndash;60% off), use the Medicare rate or FAIR Health data as a benchmark, and get an itemized bill to identify errors. Many providers will accept significantly less than their initial charge rather than pursue collections.</p>
+        <p>Yes &mdash; out-of-network bills are often the most negotiable because the chargemaster rate is a starting price, not a contract. Ask for a cash-pay discount, use the Medicare rate or FAIR Health data as a benchmark, and get an itemized bill to identify errors. Many providers will accept significantly less than their initial charge rather than pursue collections.</p>
     </div>
 
     <div class="faq-item">

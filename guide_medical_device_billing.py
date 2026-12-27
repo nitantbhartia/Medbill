@@ -4,358 +4,102 @@ from guides import register, _embed
 
 register("medical-device-billing", {
     "title": "Medical Device and Implant Billing",
-    "meta_description": "Hospitals mark up medical devices 300-1000%. A $3,500 knee implant gets billed at $47,000. Learn how device pricing works, common markups, and how to dispute.",
+    "meta_description": 'Implants and devices can be large lines on a hospital bill. Learn how Medicare and private plans handle them, what to ask for, and how to dispute errors.',
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
-            "q": "Why do hospitals charge so much for medical devices?",
-            "a": "Hospitals purchase devices from manufacturers at negotiated wholesale prices, then bill patients and insurers at dramatically higher chargemaster rates. A hip implant that costs the hospital $4,200 may appear on your bill at $28,000. Hospitals justify these markups as covering overhead, storage, sterilization, and implant-related services, but the markups far exceed those costs. The lack of price transparency in device contracts has allowed markups of 300 to 1000 percent to persist."
+            "q": 'Why can a medical device cost so much on a bill?',
+            "a": 'The amount on your bill is the hospital’s charge, not what the hospital paid the maker. Charges are set by each hospital. Your insurer may have negotiated a lower amount, so check your explanation of benefits.',
         },
         {
-            "q": "Can I find out how much a hospital paid for my implant?",
-            "a": "You can request the manufacturer name, product line, and catalog number from your operative report and itemized bill. With the catalog number, you can research the manufacturer's list price and compare it to what the hospital charged. Hospitals are not legally required to disclose their acquisition cost, but the list price establishes a ceiling. If the hospital bills above list price, that is a strong basis for a dispute."
+            "q": 'Can I find out which implant I received?',
+            "a": 'Ask for your operative report and implant record. They should identify the device. Ask for the maker, model and catalog or serial number, and compare them with the itemized bill.',
         },
         {
-            "q": "Are medical device costs included in the DRG payment for inpatient stays?",
-            "a": "For Medicare inpatient stays, device costs are generally bundled into the DRG payment. The hospital receives a fixed amount for the entire stay, and devices are included in that payment. However, for commercial insurance, devices are often billed separately as line items, and the markup is applied on top of the facility fee. This is why commercial patients often see much higher device charges than Medicare patients."
+            "q": 'Does Medicare bill implants separately for a hospital stay?',
+            "a": 'Medicare generally pays a hospital one amount for an inpatient stay based on its diagnosis group, rather than paying for each item. In Original Medicare you pay the Part A deductible, which is $1,736 in 2026 and $1,776 in 2027, for days 1 to 60 of a benefit period.',
         },
         {
-            "q": "How can I dispute an inflated medical device charge?",
-            "a": "Request an itemized bill with the specific device catalog number and manufacturer. Research the device's list price through manufacturer websites or medical supply databases. Write a dispute letter to the hospital billing department citing the published list price and requesting justification for the markup. If the hospital does not respond, escalate to your insurer's member advocacy team or file a complaint with your state's attorney general or insurance commissioner."
-        },
-        {
-            "q": "Do ambulatory surgery centers charge less for implants?",
-            "a": "Yes. Ambulatory surgery centers typically charge 30 to 60 percent less for the same implants than hospital outpatient departments. ASCs have lower overhead, simpler supply chains, and often negotiate better device contracts because they can offer manufacturers higher volume for specific procedures. For eligible patients, having surgery at an ASC can reduce the total bill and your cost-sharing significantly."
-        },
-        {
-            "q": "What is the most overpriced medical device?",
-            "a": "Spinal fusion hardware consistently has the highest markups. A set of pedicle screws and rods that costs the manufacturer $800 to $2,000 to produce is billed to patients at $15,000 to $50,000. A single titanium pedicle screw with a manufacturing cost under $200 can appear on a hospital bill at $3,000 to $5,000. Spinal hardware markups of 1000 percent or more are not uncommon."
+            "q": 'How do I dispute a device charge?',
+            "a": 'Ask the hospital to show the device in your medical record. Dispute charges for devices you did not receive, duplicates and wrong quantities in writing. Ask your insurer to review the claim too.',
         },
     ],
     "body": f"""
-<p class="lead">
-    A single titanium pedicle screw costs a manufacturer roughly <strong>$150 to $200</strong> to produce. By the time
-    it appears on your hospital bill, it is listed at <strong>$3,000 to $5,000</strong> &mdash; a markup of up to
-    2,500%. Medical device and implant charges are the least transparent and most inflated component of hospital billing.</p>
+<p class="lead">An implant can be one of the largest lines on a surgery bill. You can check that it matches what you received, and ask how your plan prices it.</p>
 
-<nav class="toc">
-    <h2>In this guide</h2>
-    <ol>
-        <li><a href="#how-pricing-works">How hospital device pricing works</a></li>
-        <li><a href="#common-markups">Common devices and their markups</a></li>
-        <li><a href="#drg-bundling">DRG bundling vs. itemized billing</a></li>
-        <li><a href="#bill-example">Reading a device-heavy hospital bill</a></li>
-        <li><a href="#how-to-dispute">How to dispute inflated device charges</a></li>
-        <li><a href="#reduce-costs">How to reduce device costs before surgery</a></li>
-        <li><a href="#faq">Frequently asked questions</a></li>
-    </ol>
-</nav>
+<h2 id="how-pricing-works">1. Charge, allowed amount and cost</h2>
 
-<h2 id="how-pricing-works">1. How hospital device pricing works</h2>
+<p>The <strong>charge</strong> is the hospital&rsquo;s own list price. The <strong>allowed amount</strong> is what your insurer agrees the service is worth under its contract. What the hospital paid the device maker is usually not shown on your bill.</p>
 
-<p>
-    Medical devices travel from manufacturer to patient through a supply chain that multiplies the price at
-    each step. Understanding this chain explains why your bill is so high &mdash; and where the negotiable
-    margin sits.
-</p>
+<h2 id="drg-bundling">2. Bundled or itemized</h2>
 
-<p>
-    <strong>Manufacturer cost:</strong> The cost to design, test, manufacture, and obtain FDA clearance for
-    an orthopedic implant, cardiac device, or surgical instrument. For a standard total knee implant system,
-    manufacturing cost is estimated at $1,500 to $2,500 per unit at scale.
-</p>
+<p><strong>Medicare inpatient stays:</strong> Medicare pays by <a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">diagnosis group, one payment per case</a>. Your share in Original Medicare is mainly the <a href="https://www.medicare.gov/coverage/inpatient-hospital-care" target="_blank" rel="noopener">Part A deductible: $1,736 in 2026 and $1,776 in 2027</a>, plus your share of doctor services.</p>
 
-<p>
-    <strong>Manufacturer list price:</strong> The published price before hospital discounts. For that same
-    knee implant, the list price is typically $6,000 to $9,000. Manufacturers like Stryker, Zimmer Biomet,
-    DePuy Synthes, and Smith+Nephew publish list prices but sell to hospitals at negotiated discounts of 20
-    to 50 percent depending on volume.
-</p>
+<p><strong>Private insurance:</strong> Contracts differ. Some plans pay one bundled amount and some pay for implants separately. Ask your insurer which applies.</p>
 
-<p>
-    <strong>Hospital acquisition cost:</strong> What the hospital actually pays. A hospital with a good
-    purchasing contract acquires a standard total knee system for $3,500 to $5,500. This number is
-    confidential &mdash; hospitals and manufacturers both consider it proprietary.
-</p>
-
-<p>
-    <strong>Hospital billed charge:</strong> What appears on your bill. That same $3,500 knee implant is
-    billed at $18,000 to $47,000 depending on the hospital's chargemaster. The markup is not regulated,
-    not standardized, and rarely disclosed. Your cost-sharing (coinsurance, copay, or full self-pay amount)
-    is calculated on the billed charge, not the acquisition cost. <a href="/scan">Upload your bill to
-    BillKarma</a> to see how your device charges compare to manufacturer pricing benchmarks.
-</p>
-
-<h2 id="common-markups">2. Common devices and their markups</h2>
-
-<table>
-    <thead>
-        <tr>
-            <th>Device</th>
-            <th>Manufacturer Cost</th>
-            <th>Hospital Acquisition</th>
-            <th>Typical Billed Charge</th>
-            <th>Markup</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Total knee implant system</td>
-            <td>$1,800&ndash;$2,500</td>
-            <td>$3,500&ndash;$5,500</td>
-            <td>$18,000&ndash;$47,000</td>
-            <td>400&ndash;1,200%</td>
-        </tr>
-        <tr>
-            <td>Total hip implant system</td>
-            <td>$2,200&ndash;$3,000</td>
-            <td>$4,200&ndash;$6,500</td>
-            <td>$20,000&ndash;$42,000</td>
-            <td>350&ndash;900%</td>
-        </tr>
-        <tr>
-            <td>Pacemaker (single-chamber)</td>
-            <td>$2,000&ndash;$3,500</td>
-            <td>$4,500&ndash;$7,000</td>
-            <td>$15,000&ndash;$35,000</td>
-            <td>300&ndash;700%</td>
-        </tr>
-        <tr>
-            <td>Coronary stent (drug-eluting)</td>
-            <td>$400&ndash;$700</td>
-            <td>$1,200&ndash;$2,000</td>
-            <td>$6,000&ndash;$18,000</td>
-            <td>400&ndash;1,400%</td>
-        </tr>
-        <tr>
-            <td>Spinal pedicle screw (each)</td>
-            <td>$150&ndash;$200</td>
-            <td>$400&ndash;$800</td>
-            <td>$3,000&ndash;$5,000</td>
-            <td>500&ndash;2,500%</td>
-        </tr>
-        <tr>
-            <td>Spinal interbody cage</td>
-            <td>$600&ndash;$1,000</td>
-            <td>$1,500&ndash;$3,000</td>
-            <td>$8,000&ndash;$20,000</td>
-            <td>400&ndash;1,200%</td>
-        </tr>
-        <tr>
-            <td>Intraocular lens (cataract)</td>
-            <td>$50&ndash;$150</td>
-            <td>$150&ndash;$400</td>
-            <td>$1,500&ndash;$4,000</td>
-            <td>500&ndash;2,500%</td>
-        </tr>
-        <tr>
-            <td>Defibrillator (ICD)</td>
-            <td>$8,000&ndash;$12,000</td>
-            <td>$15,000&ndash;$22,000</td>
-            <td>$40,000&ndash;$80,000</td>
-            <td>250&ndash;450%</td>
-        </tr>
-    </tbody>
-</table>
-
-<div class="key-takeaway">
-    <strong>Key point:</strong> Your cost-sharing is based on the hospital's billed charge, not the device's
-    actual cost. A 20% coinsurance on a $47,000 knee implant charge is $9,400 &mdash; but 20% of the hospital's
-    $3,500 acquisition cost would be just $700. This is why disputing inflated device charges directly reduces
-    your out-of-pocket cost. Check your hospital's billing grade in our <a href="/hospitals/">hospital
-    directory</a> to see how its markups compare.
-</div>
-
-<h2 id="drg-bundling">3. DRG bundling vs. itemized billing</h2>
-
-<p>
-    How device costs appear on your bill depends on your insurance type and whether the procedure is inpatient
-    or outpatient. This distinction is critical for understanding your financial exposure.
-</p>
-
-<p>
-    <strong>Medicare inpatient (DRG-based):</strong> For Medicare inpatient stays, device costs are bundled
-    into the DRG payment. The hospital receives a single fixed payment for the entire episode &mdash; for
-    example, approximately $12,000 for DRG 470 (major joint replacement without complications). The device
-    is included. Medicare patients do not see an itemized device charge because the hospital absorbs it
-    within the DRG payment. Your out-of-pocket is the Part A deductible ($1,736 in 2026, $1,776 in 2027), regardless of
-    which implant was used.
-</p>
-
-<p>
-    <strong>Commercial insurance (itemized):</strong> Most commercial insurers negotiate rates that include
-    separate device charges. The implant appears as a line item with the hospital's markup applied. Your
-    coinsurance or copay is calculated on the billed amount, so a $40,000 implant charge with 20% coinsurance
-    costs you $8,000 &mdash; even though the hospital paid $4,000 for the device.
-</p>
-
-<p>
-    <strong>Self-pay / uninsured:</strong> Without insurance, you face the full chargemaster rate. A hip
-    replacement that costs the hospital $6,000 in implant acquisition can appear on a self-pay bill at
-    $35,000 for the device alone. Always negotiate before the procedure. Many hospitals will accept 40 to
-    60 percent of the chargemaster rate for self-pay patients. For negotiation strategies, see our
-    <a href="/guides/how-to-negotiate-medical-bills/">negotiation guide</a>.
-</p>
+<p><strong>No insurance:</strong> Ask for a written estimate before surgery and ask what discount applies.</p>
 
 {_embed(mode="markup", title="Check your device charge markup", subtitle="Enter the CPT code from your implant procedure to compare billed charges vs. Medicare rates.", height="420")}
 
-<h2 id="bill-example">4. Reading a device-heavy hospital bill</h2>
+<h2 id="bill-example">3. What to check on the bill</h2>
 
-<div class="bill-example">
-    <p class="example-label"><strong>Made-up example.</strong> Not a real bill, patient or provider.</p>
-    <div class="line-item">Surgeon fee &mdash; 27447 total knee arthroplasty | $5,200</div>
-    <div class="line-item">Anesthesia &mdash; 01402 knee arthroplasty | $1,840</div>
-    <div class="line-item flagged">Implant &mdash; knee system (tibial, femoral, patellar) | $47,000 <span class="flag-reason">Manufacturer list price for this system: $7,500&ndash;$9,000. Hospital acquisition cost estimated at $3,500&ndash;$5,500. Markup: 750&ndash;1,200%. Request catalog number from operative report.</span></div>
-    <div class="line-item flagged">Bone cement &mdash; PMMA (2 units) | $3,400 <span class="flag-reason">Standard bone cement costs $80&ndash;$150 per unit wholesale. Two units billed at $1,700 each represents a 1,000%+ markup.</span></div>
-    <div class="line-item">Facility fee &mdash; OR time, recovery, nursing | $18,600</div>
-    <div class="line-item error">Surgical supplies &mdash; misc (unitemized) | $4,800 <span class="flag-reason">No itemization. Request line-by-line supply list. May include duplicate charges for items already counted in the facility fee.</span></div>
-    <div class="line-total">Total Billed: $80,840 | Device charges alone: $50,400 | Estimated fair device cost: $4,500&ndash;$6,500 | Dispute potential: $43,900+</div>
-</div>
+<ul>
+    <li>Each implant on the bill appears in your operative report or implant record.</li>
+    <li>The number of screws, anchors or other pieces matches the record.</li>
+    <li>Nothing is listed twice.</li>
+    <li>Large &ldquo;supplies&rdquo; lines are broken out item by item.</li>
+</ul>
 
-<p>
-    The bill above illustrates a common pattern: device charges account for more than 60% of the total bill,
-    with markups that dwarf every other line item. <strong>Have your bill handy?</strong>
-    <a href="/scan">Scan it with BillKarma</a> &mdash; we flag overcharges in seconds.
-</p>
+<h2 id="how-to-dispute">4. How to dispute a device charge</h2>
 
-<h2 id="how-to-dispute">5. How to dispute inflated device charges</h2>
+<ol>
+    <li>Ask for the itemized bill, operative report and implant record.</li>
+    <li>Compare the three.</li>
+    <li>Write to the billing department and list each line you question. See our <a href="/guides/medical-bill-dispute-letter/">dispute letter guide</a>.</li>
+    <li>Ask your insurer to review the claim. You can also contact your state attorney general or insurance department.</li>
+</ol>
 
-<p>
-    Disputing device charges is one of the highest-return actions you can take on a hospital bill. Here is
-    the step-by-step process:
-</p>
+<h2 id="reduce-costs">5. Before surgery</h2>
 
-<p>
-    <strong>Step 1 &mdash; Get the catalog number.</strong> Request an itemized bill and ask for the
-    manufacturer name, product line, and catalog number for every implanted device. This information is
-    documented in your operative report, which you have a right to obtain.
-</p>
+<ul>
+    <li>Ask your surgeon which implant is planned and why.</li>
+    <li>Ask whether a surgery center is safe for you. In Original Medicare you generally pay <a href="https://www.medicare.gov/coverage/ambulatory-surgical-centers" target="_blank" rel="noopener">20% of the approved amount</a> there after the Part B deductible. Compare the dollar amounts, not just the percentage.</li>
+    <li>Ask for one bundled price and compare it with an itemized estimate.</li>
+    <li>If you are not using insurance, you can ask for a good faith estimate. You may be able to <a href="https://www.cms.gov/newsroom/fact-sheets/no-surprises-understand-your-rights-against-surprise-medical-bills" target="_blank" rel="noopener">dispute a bill that is at least $400 over it</a>, within 120 days of the bill date.</li>
+</ul>
 
-<p>
-    <strong>Step 2 &mdash; Research the list price.</strong> With the catalog number, search the
-    manufacturer's website, medical device databases, and published price lists. The list price is not
-    what the hospital paid (they pay less), but it establishes a maximum reasonable charge.
-</p>
-
-<p>
-    <strong>Step 3 &mdash; Write the dispute letter.</strong> Address it to the billing department and
-    include: the device catalog number, the manufacturer's published list price, the hospital's billed
-    charge, and a request that the charge be reduced to a reasonable markup over list price. For a template,
-    see our <a href="/guides/medical-bill-dispute-letter/">dispute letter guide</a>.
-</p>
-
-<p>
-    <strong>Step 4 &mdash; Escalate if needed.</strong> If the hospital does not respond within 30 days,
-    escalate to your insurer's member advocacy team. If uninsured, file a complaint with your state's
-    attorney general or health care cost transparency office.
-</p>
-
-<h2 id="reduce-costs">6. How to reduce device costs before surgery</h2>
-
-<p>
-    The best time to address device costs is before surgery, not after. These strategies can reduce your
-    exposure to inflated device charges:
-</p>
-
-<p>
-    <strong>Ask your surgeon about implant choice.</strong> Some surgeons use premium implant systems by
-    default when a standard device achieves equivalent outcomes. Ask whether a lower-cost alternative
-    exists for your case. The clinical evidence rarely supports the premium device's higher price.
-</p>
-
-<p>
-    <strong>Compare facilities.</strong> Device markups vary dramatically between hospitals. An ambulatory
-    surgery center may charge $12,000 for the same implant that a hospital bills at $35,000. Use our
-    <a href="/hospitals/">hospital directory</a> to compare facility pricing grades before scheduling.
-</p>
-
-<p>
-    <strong>Request a bundled price.</strong> Ask the hospital for a single all-inclusive price that covers
-    the procedure, device, facility, and anesthesia. Bundled prices eliminate the opportunity for inflated
-    line-item markups and are typically 20 to 40 percent below the sum of individual charges.
-</p>
-
-<p>
-    <strong>Check if your insurer has a center of excellence program.</strong> Many large insurers negotiate
-    bundled rates with specific hospitals for high-volume procedures like joint replacement. These programs
-    often include travel benefits if the nearest participating facility is out of your area.
-</p>
-
-<table>
-    <thead>
-        <tr>
-            <th>Strategy</th>
-            <th>Typical Savings</th>
-            <th>When to Use</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Choose ASC over hospital</td>
-            <td>30&ndash;60% lower device charges</td>
-            <td>Before scheduling, if medically eligible</td>
-        </tr>
-        <tr>
-            <td>Request standard vs. premium implant</td>
-            <td>$2,000&ndash;$8,000 per device</td>
-            <td>During surgical consultation</td>
-        </tr>
-        <tr>
-            <td>Negotiate bundled price</td>
-            <td>20&ndash;40% below itemized total</td>
-            <td>Before admission, especially self-pay</td>
-        </tr>
-        <tr>
-            <td>Dispute post-procedure with catalog data</td>
-            <td>$5,000&ndash;$30,000 per device</td>
-            <td>After receiving itemized bill</td>
-        </tr>
-    </tbody>
-</table>
-
-<div class="key-takeaway">
-    <strong>Key point:</strong> The single most effective action you can take is requesting the device
-    catalog number from your operative report and researching the manufacturer's list price. This gives
-    you objective data to dispute any charge above a reasonable markup. Use our
-    <a href="/calculator">cost calculator</a> to look up Medicare rates for your procedure as a benchmark.
-</div>
-
-<h2 id="faq">7. Frequently asked questions</h2>
+<h2 id="faq">Frequently asked questions</h2>
 
 <div class="faq-section">
     <div class="faq-item">
-        <h3>Why do hospitals charge so much for medical devices?</h3>
-        <p>Hospitals purchase devices at negotiated wholesale prices, then bill patients at chargemaster rates that are 300 to 1,000 percent higher. A hip implant costing the hospital $4,200 may appear on your bill at $28,000. The lack of price transparency in device contracts allows these markups to persist unchallenged.</p>
+        <h3>Why can a medical device cost so much on a bill?</h3>
+        <p>The amount on your bill is the hospital’s charge, not what the hospital paid the maker. Charges are set by each hospital. Your insurer may have negotiated a lower amount, so check your explanation of benefits.</p>
     </div>
-
     <div class="faq-item">
-        <h3>Can I find out how much a hospital paid for my implant?</h3>
-        <p>You can request the manufacturer name and catalog number from your operative report. With this, you can look up the manufacturer's list price as a benchmark. Hospitals are not required to disclose their acquisition cost, but if they bill above list price, that is a strong basis for dispute. <a href="/scan">Upload your bill to BillKarma</a> for a device charge analysis.</p>
+        <h3>Can I find out which implant I received?</h3>
+        <p>Ask for your operative report and implant record. They should identify the device. Ask for the maker, model and catalog or serial number, and compare them with the itemized bill.</p>
     </div>
-
     <div class="faq-item">
-        <h3>Are medical device costs included in the DRG payment?</h3>
-        <p>For Medicare inpatient stays, yes &mdash; devices are bundled into the DRG payment and do not appear as separate line items. For commercial insurance, devices are typically billed separately with markups applied. This difference means commercially insured patients often face much higher device charges than Medicare patients for the same procedure.</p>
+        <h3>Does Medicare bill implants separately for a hospital stay?</h3>
+        <p>Medicare generally pays a hospital one amount for an inpatient stay based on its diagnosis group, rather than paying for each item. In Original Medicare you pay the Part A deductible, which is $1,736 in 2026 and $1,776 in 2027, for days 1 to 60 of a benefit period.</p>
     </div>
-
     <div class="faq-item">
-        <h3>How can I dispute an inflated medical device charge?</h3>
-        <p>Request the device catalog number from your operative report. Research the manufacturer's list price. Write a dispute letter citing the published price and requesting a reduction. If the hospital does not respond, escalate to your insurer or state attorney general. See our <a href="/guides/how-to-dispute-a-medical-bill/">dispute guide</a> for a full walkthrough.</p>
-    </div>
-
-    <div class="faq-item">
-        <h3>Do ambulatory surgery centers charge less for implants?</h3>
-        <p>Yes. ASCs typically charge 30 to 60 percent less for the same implants compared to hospital outpatient departments. ASCs have lower overhead and often negotiate better volume-based contracts with device manufacturers. For eligible patients, choosing an ASC can significantly reduce both the total bill and out-of-pocket costs.</p>
-    </div>
-
-    <div class="faq-item">
-        <h3>What is the most overpriced medical device?</h3>
-        <p>Spinal fusion hardware has the highest documented markups. A single titanium pedicle screw with a manufacturing cost under $200 can appear on a hospital bill at $3,000 to $5,000 &mdash; a markup of 1,000 to 2,500 percent. A complete set of spinal fusion hardware costing the hospital $6,000 to $8,000 is routinely billed at $40,000 to $55,000.</p>
+        <h3>How do I dispute a device charge?</h3>
+        <p>Ask the hospital to show the device in your medical record. Dispute charges for devices you did not receive, duplicates and wrong quantities in writing. Ask your insurer to review the claim too.</p>
     </div>
 </div>
 
+<h2 id="sources">Sources</h2>
+
+<ul class="sources-list">
+    <li><a href="https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps" target="_blank" rel="noopener">CMS: Inpatient hospital payment system</a></li>
+    <li><a href="https://www.medicare.gov/coverage/inpatient-hospital-care" target="_blank" rel="noopener">Medicare.gov: Inpatient hospital care costs</a></li>
+    <li><a href="https://www.medicare.gov/coverage/ambulatory-surgical-centers" target="_blank" rel="noopener">Medicare.gov: Ambulatory surgical center costs</a></li>
+    <li><a href="https://www.cms.gov/newsroom/fact-sheets/no-surprises-understand-your-rights-against-surprise-medical-bills" target="_blank" rel="noopener">CMS: No Surprises Act and good faith estimates</a></li>
+    <li><a href="https://www.rand.org/pubs/research_reports/RRA1144-2.html" target="_blank" rel="noopener">RAND: Prices paid to hospitals by private health plans</a></li>
+</ul>
 """,
 })

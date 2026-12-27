@@ -6,7 +6,7 @@ register("cataract-surgery-cost", {
     "title": "Cataract Surgery Cost in 2026: What Insurance Covers",
     "meta_description": "Cataract surgery costs $3,500&ndash;$7,000 per eye without insurance. Medicare covers standard lenses after a $283 deductible (2026). Learn what's covered, what's not, and how to spot billing errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -67,7 +67,7 @@ register("cataract-surgery-cost", {
         </tr>
     </thead>
     <tbody>
-        <tr><td>Surgeon fee (CPT 66984)</td><td>$500&ndash;$1,500</td><td>$500&ndash;$1,500</td><td>~80% of $900 approved amt</td></tr>
+        <tr><td>Surgeon fee (CPT 66984)</td><td>$500&ndash;$1,500</td><td>$500&ndash;$1,500</td><td>80% of approved amount</td></tr>
         <tr><td>Facility fee (ASC or hospital)</td><td>$1,500&ndash;$2,500</td><td>$2,500&ndash;$3,500</td><td>80% of facility rate</td></tr>
         <tr><td>Standard monofocal IOL (included)</td><td>Bundled in facility fee</td><td>Bundled in facility fee</td><td>Covered under Part B</td></tr>
         <tr><td>Premium IOL upgrade (optional)</td><td>$1,500&ndash;$3,000/eye</td><td>$1,500&ndash;$3,000/eye</td><td>Not covered</td></tr>

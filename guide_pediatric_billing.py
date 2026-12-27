@@ -6,13 +6,13 @@ register("pediatric-billing", {
     "title": "Children's Hospital Bills: Pediatric Billing",
     "meta_description": "Children's hospitals charge 2-3x more than adult facilities. Learn CHIP eligibility, NICU billing, vaccine coverage under the ACA, and how to dispute.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
         {
             "q": "Why do children's hospitals charge more than regular hospitals?",
-            "a": "Children's hospitals are typically standalone specialty facilities with higher operating costs: pediatric-trained staff at every level, specialized equipment sized for children, lower patient volumes than adult hospitals, and 24/7 pediatric subspecialists on call. They also treat a disproportionate share of Medicaid patients (over 50% at many children's hospitals), and Medicaid reimburses below cost. To compensate, children's hospitals charge higher rates to commercially insured patients. The markup on commercial insurance at children's hospitals averages 6-8x Medicare rates, compared to 3-4x at adult hospitals.",
+            "a": "Children's hospitals are typically standalone specialty facilities with higher operating costs: pediatric-trained staff at every level, specialized equipment sized for children, lower patient volumes than adult hospitals, and 24/7 pediatric subspecialists on call. They also treat a disproportionate share of Medicaid patients (a large share at many children's hospitals), and Medicaid reimburses below cost. To compensate, children's hospitals charge higher rates to commercially insured patients. The markup on commercial insurance at children's hospitals averages 6-8x Medicare rates, compared to 3-4x at adult hospitals.",
         },
         {
             "q": "What is CHIP and does my child qualify?",
@@ -28,7 +28,7 @@ register("pediatric-billing", {
         },
         {
             "q": "How do I dispute a NICU bill?",
-            "a": "Request an itemized NICU bill broken down by day and compare it against the medical record. Verify the number of billed days matches the admission and discharge dates. Check the level of NICU care billed (Level II vs. III vs. IV) against what was documented. Look for duplicate daily monitoring charges, which are common in NICU billing. If the total exceeds $25,000, consider hiring a medical billing advocate who can typically save 30-50% on NICU bills.",
+            "a": "Request an itemized NICU bill broken down by day and compare it against the medical record. Verify the number of billed days matches the admission and discharge dates. Check the level of NICU care billed (Level II vs. III vs. IV) against what was documented. Look for duplicate daily monitoring charges, which are common in NICU billing. If the total exceeds $25,000, consider hiring a medical billing advocate. Ask what they charge first.",
         },
     ],
     "body": f"""
@@ -55,7 +55,7 @@ register("pediatric-billing", {
 <ul>
     <li><strong>Specialized staffing:</strong> Every nurse, respiratory therapist, and pharmacist is pediatric-trained. Pediatric anesthesiologists command higher salaries than general anesthesiologists.</li>
     <li><strong>Equipment costs:</strong> Pediatric equipment (ventilators, IV pumps, surgical instruments) is sized for children and produced in lower volumes, making it more expensive than adult equivalents.</li>
-    <li><strong>Payer mix:</strong> Over 50% of children&rsquo;s hospital patients are on Medicaid or CHIP, which reimburses at rates that typically do not cover the full cost of care. To compensate, children&rsquo;s hospitals charge higher rates to commercially insured families.</li>
+    <li><strong>Payer mix:</strong> Many children&rsquo;s hospital patients are on Medicaid or CHIP, which reimburses at rates that typically do not cover the full cost of care. To compensate, children&rsquo;s hospitals charge higher rates to commercially insured families.</li>
     <li><strong>Low volume, high acuity:</strong> Children&rsquo;s hospitals treat rare and complex conditions (congenital heart defects, childhood cancers, genetic disorders) that require expensive subspecialists who may see relatively few patients.</li>
 </ul>
 
@@ -74,7 +74,7 @@ register("pediatric-billing", {
 </table>
 
 <div class="key-takeaway">
-    <strong>Not all children need a children&rsquo;s hospital.</strong> For routine procedures like ear tube placement, tonsillectomy, or fracture treatment, a general hospital with pediatric capabilities may charge 30&ndash;50% less. Check your options in our <a href="/hospitals/">hospital directory</a> before scheduling elective procedures.
+    <strong>Not all children need a children&rsquo;s hospital.</strong> For routine procedures like ear tube placement, tonsillectomy, or fracture treatment, a general hospital with pediatric capabilities may charge less. Check your options in our <a href="/hospitals/">hospital directory</a> before scheduling elective procedures.
 </div>
 
 <h2 id="chip-coverage">2. CHIP coverage and eligibility</h2>
@@ -109,7 +109,7 @@ register("pediatric-billing", {
     <li>Emergency services</li>
 </ul>
 
-<p>Premiums range from $0 to $50 per month depending on income and state. Copays are minimal ($5&ndash;$20 for most services) and capped so that total cost-sharing cannot exceed 5% of family income.</p>
+<p>Premiums range from $0 to $50 per month depending on income and state. Copays vary by state. For families above 150% of the poverty level, <a href="https://www.medicaid.gov/chip/chip-cost-sharing" target="_blank" rel="noopener">total CHIP cost sharing cannot exceed 5% of family income</a>.</p>
 
 <h2 id="newborn-billing">3. Newborn billing: the separate-patient surprise</h2>
 
@@ -207,7 +207,7 @@ register("pediatric-billing", {
     <li><strong>Compare charges to Medicare rates.</strong> Even though Medicare does not typically cover children, Medicare rates serve as a benchmark for fair pricing. Use our <a href="/calculator">cost calculator</a> to look up any CPT code. If the children&rsquo;s hospital is charging 8&ndash;10x the Medicare rate, that is the basis for a negotiation.</li>
     <li><strong>Apply for financial assistance.</strong> Nonprofit children&rsquo;s hospitals (which is most of them) are required to have financial assistance programs under IRS Section 501(r). Each hospital sets its own income limits. Apply even if you have insurance, as financial assistance can cover the portion insurance did not pay.</li>
     <li><strong>Check for CHIP eligibility.</strong> If your child is uninsured or underinsured, CHIP coverage may be available retroactively. Many states allow CHIP enrollment with coverage backdated to the first day of the month of application.</li>
-    <li><strong>Negotiate a cash-pay rate.</strong> If you are paying out of pocket, ask for the hospital&rsquo;s self-pay rate. Many children&rsquo;s hospitals offer 40&ndash;60% discounts from chargemaster prices for uninsured families who do not qualify for full financial assistance.</li>
+    <li><strong>Negotiate a cash-pay rate.</strong> If you are paying out of pocket, ask for the hospital&rsquo;s self-pay rate. Some children&rsquo;s hospitals lower the price for uninsured families who do not qualify for full financial assistance, so ask.</li>
 </ol>
 
 <div class="key-takeaway">
@@ -239,7 +239,7 @@ register("pediatric-billing", {
 
     <div class="faq-item">
         <h3>How do I dispute a NICU bill?</h3>
-        <p>Request an itemized NICU bill and compare it against the medical record day by day. Verify the NICU level billed matches documentation, check for duplicate daily charges, and confirm the day count matches admission and discharge dates. For bills over $25,000, a medical billing advocate can often save 30&ndash;50%. Start by <a href="/scan">scanning your NICU bill with BillKarma</a> to flag errors automatically.</p>
+        <p>Request an itemized NICU bill and compare it against the medical record day by day. Verify the NICU level billed matches documentation, check for duplicate daily charges, and confirm the day count matches admission and discharge dates. For bills over $25,000, a medical billing advocate may be able to help. Ask what they charge first. Start by <a href="/scan">scanning your NICU bill with BillKarma</a> to flag errors automatically.</p>
     </div>
 </div>
 

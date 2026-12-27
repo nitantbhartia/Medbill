@@ -6,7 +6,7 @@ register("understanding-dental-billing", {
     "title": "Dental Billing: Codes, Insurance & How to Save (2026)",
     "meta_description": "Dental bills use CDT codes, not CPT codes. Learn how dental billing works, what common procedures cost, insurance coverage tiers, and how to fight.",
     "published": "2026-02-26",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -24,7 +24,7 @@ register("understanding-dental-billing", {
         },
         {
             "q": "Can I negotiate my dental bill?",
-            "a": "Yes. Ask your dentist for a cash-pay or self-pay discount, which is typically 10-20% off the standard fee. For expensive procedures, get a second opinion and a competing quote. You can also ask about payment plans. Dental schools offer procedures at 30-60% less than private practices, performed by supervised students.",
+            "a": "Yes. Ask your dentist for a cash-pay or self-pay discount, and ask how much it takes off the standard fee. For expensive procedures, get a second opinion and a competing quote. You can also ask about payment plans. Dental schools often charge less than private practices, with care performed by supervised students.",
         },
         {
             "q": "What is dental balance billing?",
@@ -32,7 +32,7 @@ register("understanding-dental-billing", {
         },
     ],
     "body": f"""
-<p class="lead">Americans spend over <strong>$160 billion</strong> on dental care annually, yet dental billing remains one of the most confusing areas of healthcare. Dental offices use an entirely different coding system than medical providers, insurance coverage is split into tiers that pay vastly different percentages, and annual maximums haven&rsquo;t kept pace with actual costs. Here&rsquo;s how dental billing actually works&mdash;and how to avoid overpaying.</p>
+<p class="lead">Dental billing remains one of the most confusing areas of healthcare. Dental offices use an entirely different coding system than medical providers, insurance coverage is split into tiers that pay vastly different percentages, and annual maximums haven&rsquo;t kept pace with actual costs. Here&rsquo;s how dental billing actually works&mdash;and how to avoid overpaying.</p>
 
 <nav class="toc">
     <h2>In this guide</h2>
@@ -172,15 +172,15 @@ register("understanding-dental-billing", {
 
 <h2 id="save-money">6. 5 ways to save on dental care</h2>
 
-<p><strong>Use dental schools.</strong> Accredited dental schools offer cleanings, fillings, crowns, and other procedures at 30&ndash;60% less than private practices. The work is performed by dental students under direct faculty supervision. A crown that costs $1,400 at a private office may cost $500&ndash;700 at a dental school.</p>
+<p><strong>Use dental schools.</strong> Accredited dental schools offer cleanings, fillings, crowns, and other procedures often for less than private practices charge. The work is performed by dental students under direct faculty supervision. A crown that costs $1,400 at a private office may cost $500&ndash;700 at a dental school.</p>
 
-<p><strong>Join a dental discount plan.</strong> If you don&rsquo;t have insurance, dental discount plans (not insurance) charge $80&ndash;200/year and give you 10&ndash;60% off procedures at participating dentists. For expensive work, the savings can be significant.</p>
+<p><strong>Join a dental discount plan.</strong> If you don&rsquo;t have insurance, dental discount plans (not insurance) charge a yearly fee and give reduced rates at participating dentists. For expensive work, the savings can be significant.</p>
 
 <p><strong>Maximize preventive care.</strong> Use all your covered preventive visits (typically two cleanings and exams per year). Catching problems early with a $0 exam prevents $1,500 crowns later.</p>
 
 <p><strong>Get a pre-treatment estimate.</strong> Before any procedure over $300, ask the dental office to submit a pre-treatment estimate to your insurance. This tells you exactly what insurance will pay and what you&rsquo;ll owe before the work begins.</p>
 
-<p><strong>Negotiate cash-pay rates.</strong> If you are paying out of pocket, ask for a cash-pay discount. Most dental offices offer 10&ndash;20% off their standard fees for patients who pay at the time of service, because they avoid the cost of insurance processing.</p>
+<p><strong>Negotiate cash-pay rates.</strong> If you are paying out of pocket, ask for a cash-pay discount. Some dental offices give a discount to patients who pay at the time of service, so ask what they offer.</p>
 
 <div class="key-takeaway">
     <strong>Before any major dental work:</strong> Get an itemized treatment plan with CDT codes, request a pre-treatment estimate from your insurance, and get a second opinion if the total exceeds $1,000. These three steps catch most overcharges before they happen. After the procedure, <a href="/scan">upload your final bill to BillKarma</a> to verify every charge.
@@ -206,7 +206,7 @@ register("understanding-dental-billing", {
 
     <div class="faq-item">
         <h3>Can I negotiate my dental bill?</h3>
-        <p>Yes. Ask for a cash-pay discount (10&ndash;20% off), get competing quotes from other dentists, and consider dental schools for major procedures (30&ndash;60% savings). For bills over $1,000, always get a second opinion on whether all the recommended treatment is clinically necessary.</p>
+        <p>Yes. Ask for a cash-pay discount, get competing quotes from other dentists, and consider dental schools for major procedures, which often cost less there. For bills over $1,000, always get a second opinion on whether all the recommended treatment is clinically necessary.</p>
     </div>
 
     <div class="faq-item">

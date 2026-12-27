@@ -23,7 +23,7 @@ register("billkarma-vs-goodbill-medical-bills", {
         },
         {
             "q": "Which costs less, BillKarma or Goodbill?",
-            "a": "BillKarma on each example bill, because its fee is flat. Goodbill can be cheaper when the savings are small: on a bill in BillKarma's $49 tier, Goodbill's 20% is lower if the savings are under $245. On large bills Goodbill's $1,000 cap narrows the gap.",
+            "a": "BillKarma on each example bill, because its fee is flat. Goodbill can be cheaper when the savings are small: Goodbill's 20% is less than $19.99 if the savings are under $99.95, and Goodbill charges nothing if it gets no offer. On large bills Goodbill's $1,000 cap narrows the gap.",
         },
         {
             "q": "Can I use both?",
@@ -78,10 +78,10 @@ register("billkarma-vs-goodbill-medical-bills", {
         <tr><th>Bill</th><th>Example savings</th><th>Goodbill fee</th><th>BillKarma fee</th></tr>
     </thead>
     <tbody>
-        <tr><td>$2,400 ER visit</td><td>$900</td><td>$180</td><td>$49</td></tr>
-        <tr><td>$8,000 outpatient surgery</td><td>$3,000</td><td>$600</td><td>$99</td></tr>
-        <tr><td>$12,000 surgery</td><td>$4,000</td><td>$800</td><td>$99</td></tr>
-        <tr><td>$40,000 inpatient stay</td><td>$15,000</td><td>$1,000 (20% would be $3,000; capped)</td><td>$149</td></tr>
+        <tr><td>$2,400 ER visit</td><td>$900</td><td>$180</td><td>$19.99</td></tr>
+        <tr><td>$8,000 outpatient surgery</td><td>$3,000</td><td>$600</td><td>$19.99</td></tr>
+        <tr><td>$12,000 surgery</td><td>$4,000</td><td>$800</td><td>$19.99</td></tr>
+        <tr><td>$40,000 inpatient stay</td><td>$15,000</td><td>$1,000 (20% would be $3,000; capped)</td><td>$19.99</td></tr>
     </tbody>
 </table>
 
@@ -106,7 +106,7 @@ register("billkarma-vs-goodbill-medical-bills", {
 <ul>
     <li><strong>You want to see the problems.</strong> BillKarma shows each charge next to the Medicare rate for the same code, so you know what is being disputed and why.</li>
     <li><strong>Clear errors.</strong> Duplicate lines, wrong quantities or services you didn't receive. A written dispute fixes these without a negotiator.</li>
-    <li><strong>A fixed price.</strong> You know the fee before you start, and it doesn't grow with the savings: a $3,000 reduction costs $99.</li>
+    <li><strong>A fixed price.</strong> You know the fee before you start, and it doesn't grow with the savings: the report is $19.99 whether the reduction is $300 or $3,000.</li>
     <li><strong>A paper trail.</strong> Every request is in writing and dated, which helps if the bill later goes to collections.</li>
 </ul>
 
@@ -131,7 +131,7 @@ register("billkarma-vs-goodbill-medical-bills", {
     </div>
     <div class="faq-item">
         <h3>Which costs less, BillKarma or Goodbill?</h3>
-        <p>BillKarma on each example bill, because its fee is flat. Goodbill can be cheaper when the savings are small: on a bill in BillKarma's $49 tier, Goodbill's 20% is lower if the savings are under $245. On large bills Goodbill's $1,000 cap narrows the gap.</p>
+        <p>BillKarma on each example bill, because its fee is flat. Goodbill can be cheaper when the savings are small: Goodbill's 20% is less than $19.99 if the savings are under $99.95, and Goodbill charges nothing if it gets no offer. On large bills Goodbill's $1,000 cap narrows the gap.</p>
     </div>
     <div class="faq-item">
         <h3>Can I use both?</h3>

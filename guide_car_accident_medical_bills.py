@@ -6,7 +6,7 @@ register("car-accident-medical-bills", {
     "title": "Car Accident Medical Bills: Who Pays & How It Works (2026)",
     "meta_description": "Learn who pays first, how PIP and MedPay work, and how to manage bills while your case is open.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Understanding Your Bill",
     "faqs": [
@@ -86,7 +86,7 @@ register("car-accident-medical-bills", {
 
 <ul>
     <li><strong>Coverage amounts:</strong> Typically $10,000 to $50,000 per person per accident. Michigan offers unlimited PIP coverage as an option, which is unique nationally.</li>
-    <li><strong>What it covers:</strong> Emergency care, hospitalization, surgery, rehabilitation, lost wages (typically 60&ndash;80% of income up to the policy limit), household services if you&rsquo;re incapacitated.</li>
+    <li><strong>What it covers:</strong> Emergency care, hospitalization, surgery, rehabilitation, part of lost wages (the share and limit depend on your state and policy), household services if you&rsquo;re incapacitated.</li>
     <li><strong>How to file a PIP claim:</strong> Notify your own auto insurer immediately after the accident. They will open a PIP claim and assign a claim number. Provide this claim number to every medical provider&mdash;hospitals, ambulance services, specialists&mdash;so they bill PIP directly.</li>
     <li><strong>PIP deductibles:</strong> Some PIP policies have a deductible ($250&ndash;$1,000). This is separate from your health insurance deductible.</li>
     <li><strong>PIP exhaustion:</strong> Once PIP limits are exhausted, your health insurance becomes the payer (if you have it). Track how much PIP has been paid so you know when this transition occurs.</li>
@@ -153,7 +153,7 @@ register("car-accident-medical-bills", {
 <ul>
     <li><strong>You are personally liable</strong> if the case does not settle or settles for less than the medical bills.</li>
     
-    <li><strong>Negotiating down LOP bills</strong> at settlement is standard practice. Most providers expect it. An experienced PI attorney should be able to reduce LOP balances by 30&ndash;60% at settlement.</li>
+    <li><strong>Negotiating down LOP bills</strong> at settlement is standard practice. Most providers expect it. A PI attorney can ask providers to lower LOP balances at settlement.</li>
 </ul>
 
 <p>A <strong>medical lien</strong> is a formal legal claim filed against your future settlement by a medical provider (or their lien purchasing company) to ensure payment. Hospitals, ambulance services, and specialty providers may file liens directly against your settlement proceeds. Once a lien is filed, the settlement funds cannot be disbursed without resolving the lien.</p>
@@ -181,7 +181,7 @@ register("car-accident-medical-bills", {
 <ol>
     <li><strong>Request itemized bills with CPT codes</strong> from every provider.</li>
     <li><strong>Compare each charge to the Medicare rate</strong> using BillKarma&rsquo;s <a href="/calculator">cost calculator</a>. Bills in PI cases are frequently 3&ndash;10x Medicare rates.</li>
-    <li><strong>Call the billing department</strong> and state that you are settling a personal injury case and requesting a reduction. Most providers will negotiate&mdash;receiving 50&ndash;70 cents on the dollar immediately is often preferable to waiting for a lien to be satisfied.</li>
+    <li><strong>Call the billing department</strong> and state that you are settling a personal injury case and requesting a reduction. Some providers will take less if paid now rather than wait for a lien to be satisfied.</li>
     <li><strong>For hospital bills,</strong> ask about the prompt-pay discount and financial hardship programs. These apply even to accident-related bills.</li>
     <li><strong>Get any reduction agreement in writing</strong> before making payment. This prevents the provider from later claiming the full original amount.</li>
 </ol>

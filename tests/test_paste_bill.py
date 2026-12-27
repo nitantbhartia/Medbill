@@ -112,3 +112,16 @@ def test_a_number_that_belongs_to_the_name_is_not_a_quantity():
 
 def test_no_bill_total_is_made_up_when_none_was_pasted():
     assert pasted_bill.read("11/03/2026 99285 ER visit level 5 $4,500.00")["total_charged"] is None
+
+
+@pytest.mark.parametrize("row, amount, units", [
+    ("11/03/2026,99285,ER visit,4500.00", 4500, 1), ("99285,1,450.00", 450, 1), ('11/03/2026,74177,CT abdomen,"$4,699.00"', 4699, 1),
+])
+def test_rows_copied_from_a_spreadsheet_keep_their_columns_apart(row, amount, units):
+    line = pasted_bill.read(row)["line_items"][0]
+    assert (line["charged_amount"], line["quantity"]) == (amount, units)
+
+
+def test_an_amount_owed_that_is_not_a_number_is_ignored():
+    found = pasted_bill.check([{"billing_code": "99285", "amount": 4500}], "33606", float("nan"))
+    assert found["summary"]["headline_amount"] == found["summary"]["headline_amount"]

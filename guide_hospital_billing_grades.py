@@ -6,7 +6,7 @@ register("hospital-billing-grades-explained", {
     "title": "Hospital Billing Grades Explained: What A Through F Means",
     "meta_description": "BillKarma grades every hospital A–F based on how much they charge vs. Medicare. Learn what each grade means, how it's calculated, and how to use it before.",
     "published": "2026-02-20",
-    "reviewed_on": "2026-12-17",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -192,7 +192,7 @@ register("hospital-billing-grades-explained", {
 
 <h2 id="how-to-use">6. How to use a hospital&rsquo;s grade</h2>
 
-<p><strong>Before a planned procedure:</strong> If you have a non-emergency surgery or imaging study scheduled, check your hospital&rsquo;s grade first. If it&rsquo;s a D or F, ask your doctor whether an equivalent hospital with a better grade is available in your area. For elective procedures, switching from a D-grade to a B-grade hospital can reduce your out-of-pocket costs by 30&ndash;60%.</p>
+<p><strong>Before a planned procedure:</strong> If you have a non-emergency surgery or imaging study scheduled, check your hospital&rsquo;s grade first. If it&rsquo;s a D or F, ask your doctor whether an equivalent hospital with a better grade is available in your area. For elective procedures, switching from a D-grade to a B-grade hospital may lower your out-of-pocket costs.</p>
 
 <p><strong>After you receive a bill:</strong> If you were treated at a C, D, or F-grade hospital, upload your bill for a line-by-line review. High-markup hospitals are more likely to also have coding errors, duplicate charges, and unbundling issues on top of the baseline markup.</p>
 
@@ -218,7 +218,7 @@ register("hospital-billing-grades-explained", {
 
 <p><strong>Step 4: Ask about financial assistance.</strong> All nonprofit hospitals and many for-profit hospitals have financial assistance programs. Ask specifically: &ldquo;What is your charity care income threshold?&rdquo; Limits differ from one hospital to the next.</p>
 
-<p><strong>Step 5: Negotiate the cash settlement.</strong> If you have an outstanding balance, offer a cash settlement at 30&ndash;50% of the remaining bill. Hospitals routinely accept this, especially on self-pay balances, because they know the actual cost of the procedure is far below the chargemaster price.</p>
+<p><strong>Step 5: Negotiate the cash settlement.</strong> If you have an outstanding balance, offer a lump sum you can afford and ask for the balance to be settled. Some hospitals accept less, especially on self-pay balances. Get any agreement in writing.</p>
 
 <div class="key-takeaway">
     <strong>Already got the bill?</strong> <a href="/scan">Upload it to BillKarma</a> &mdash; we&rsquo;ll cross-check every line item against Medicare rates, flag charges above the hospital&rsquo;s own grade tier, and identify any coding errors worth disputing.

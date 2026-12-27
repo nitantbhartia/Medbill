@@ -6,7 +6,7 @@ register("shoulder-surgery-cost", {
     "title": "Shoulder Surgery Cost: Prices by Procedure (2026)",
     "meta_description": "Shoulder surgery costs $5,000\u2013$50,000 depending on procedure. See 2026 Medicare rates for rotator cuff repair, SLAP repair, and replacement, plus how to cut your bill.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -167,7 +167,7 @@ register("shoulder-surgery-cost", {
 <h2 id="lower-your-cost">7. Five ways to lower your shoulder surgery cost</h2>
 
 <ol>
-    <li><strong>Choose an ASC over a hospital outpatient department.</strong> For arthroscopic shoulder procedures, an ASC saves 30 to 50% on the facility fee with no difference in clinical outcomes for healthy patients.</li>
+    <li><strong>Choose an ASC over a hospital outpatient department.</strong> For arthroscopic shoulder procedures, an ASC often has a lower facility fee. Ask your surgeon whether it is a safe choice for you.</li>
     <li><strong>Negotiate the facility&rsquo;s cash price.</strong> If you have a high deductible and will pay out-of-pocket regardless, ask the ASC for a self-pay rate. Many ASCs will quote an all-in cash price that is 20 to 40% below their standard insurance billing rate.</li>
     <li><strong>Time your surgery to maximize your out-of-pocket maximum.</strong> If you have already met your deductible and are approaching your out-of-pocket maximum, schedule surgery before year-end so subsequent care (PT, follow-up imaging) is covered at 100%.</li>
     <li><strong>Request an itemized bill and check for bundling errors.</strong> A 30-minute review of your itemized bill can identify $500 to $5,000 in correctable errors.</li>

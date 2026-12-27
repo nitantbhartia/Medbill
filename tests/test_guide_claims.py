@@ -122,3 +122,15 @@ def test_example_boxes_say_they_are_made_up(slug):
 def test_made_up_label_is_styled():
     css = (Path(__file__).parent.parent / "static/css/site.css").read_text()
     assert ".article-body .example-label {" in css
+
+
+# Figures repeated all over the web that no study we could open supports.
+FOLKLORE = re.compile(
+    r"\b\d{2}\s?(?:%|percent)\s+of\s+(?:all\s+)?(?:medical|hospital)\s+bills\s+(?:contain|have|include)"
+    r"|medical (?:bills|debt) (?:are|is) the (?:leading|number one|#1) cause of (?:personal )?bankruptcy", re.IGNORECASE)
+
+
+@pytest.mark.parametrize("slug", sorted(GUIDES))
+def test_guide_does_not_repeat_figures_nobody_can_source(slug):
+    found = FOLKLORE.search(guide_text(GUIDES[slug]))
+    assert not found, found[0]

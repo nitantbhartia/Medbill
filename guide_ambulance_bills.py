@@ -6,7 +6,7 @@ register("how-to-fight-an-ambulance-bill", {
     "title": "How to Fight an Ambulance Bill: Why They Cost So Much",
     "meta_description": "Ambulance bills average $1,200–$2,500 for ground transport. Learn why they're so expensive, when balance billing is illegal, and how to dispute or reduce.",
     "published": "2026-02-19",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Taking Action",
     "faqs": [
@@ -20,7 +20,7 @@ register("how-to-fight-an-ambulance-bill", {
         },
         {
             "q": "Can I negotiate an ambulance bill?",
-            "a": "Yes, and it often works. Ambulance companies—especially private ones—will frequently accept 50–70% of the billed amount as payment in full, particularly if you are uninsured or underinsured. Always ask for the hardship or uninsured rate before negotiating.",
+            "a": "Yes, and it often works. Some ambulance companies will accept less than the billed amount as payment in full, particularly if you are uninsured or underinsured. Always ask for the hardship or uninsured rate before negotiating.",
         },
         {
             "q": "What if my insurance denied my ambulance claim?",
@@ -186,9 +186,9 @@ register("how-to-fight-an-ambulance-bill", {
         <tr><th>Approach</th><th>Typical Outcome</th><th>How to Ask</th></tr>
     </thead>
     <tbody>
-        <tr><td>Uninsured/hardship discount</td><td>30–50% reduction</td><td>"What is your self-pay or uninsured rate?"</td></tr>
+        <tr><td>Uninsured/hardship discount</td><td>Varies; ask</td><td>"What is your self-pay or uninsured rate?"</td></tr>
         <tr><td>Medicare rate settlement</td><td>Pay ~$450–$750 on a $2,000 bill</td><td>"I'd like to settle at the Medicare rate."</td></tr>
-        <tr><td>Lump-sum settlement</td><td>40–60% of billed amount</td><td>"I can pay $X today as payment in full."</td></tr>
+        <tr><td>Lump-sum settlement</td><td>Varies; ask</td><td>"I can pay $X today as payment in full."</td></tr>
         <tr><td>Payment plan</td><td>Full amount, extended timeline</td><td>"Can I set up a payment plan with no interest?"</td></tr>
     </tbody>
 </table>

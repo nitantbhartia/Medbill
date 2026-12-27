@@ -4,7 +4,7 @@ GUIDE = {
     "meta_description": "Since 2021, hospitals are required to post their prices online. Here's how to find them — and how to use Medicare rates to judge whether the price is fair.",
     "category": "Billing Basics",
     "published": "2026-04-15",
-    "reviewed_on": "2026-04-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "faqs": [
         {"q": "Are hospitals required to post prices?", "a": "Yes. Since January 1, 2021, CMS requires all hospitals that accept Medicare to post a machine-readable file of all standard charges (chargemaster prices and payer-negotiated rates) and a consumer-friendly display of 300 shoppable services. Hospitals that don't comply face fines up to $2 million per year."},
@@ -55,7 +55,7 @@ GUIDE = {
 <ol>
   <li>Get quotes from 2–3 hospitals if the procedure is non-emergency. Prices for the same procedure at hospitals in the same city can vary by 5–10x.</li>
   <li>Call your insurer to verify the facility is in-network and get your estimated cost-sharing before scheduling.</li>
-  <li>Negotiate upfront. If you can pay at time of service, many hospitals offer 10–20% discounts.</li>
+  <li>Negotiate upfront. If you can pay at time of service, ask whether there is a discount.</li>
   <li>After the procedure, audit the itemized bill against the quoted CPT codes to make sure you were only billed for what was discussed.</li>
 </ol>
 

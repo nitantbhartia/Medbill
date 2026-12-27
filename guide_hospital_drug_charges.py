@@ -6,7 +6,7 @@ register("hospital-drug-charges", {
     "title": "Hospital Drug Markups: What a $30 Tylenol Really Costs",
     "meta_description": "A hospital bills $15–$50 for one Tylenol tablet and $180+ for an IV dose, up to 2,500x its cost. See chargemaster prices and how to dispute them.",
     "published": "2026-02-19",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Billing Basics",
     "faqs": [
@@ -24,7 +24,7 @@ register("hospital-drug-charges", {
         },
         {
             "q": "What is the 340B drug program?",
-            "a": "The 340B program requires pharmaceutical manufacturers to sell outpatient drugs to qualifying safety-net hospitals and clinics at a discount of 20-50% off the manufacturer's list price. However, these hospitals are allowed to bill patients and insurers at standard rates, creating a significant profit margin. As of 2024, about 2,500 hospitals participate in 340B. The program is meant to fund care for low-income patients, but critics argue the savings aren't always passed on.",
+            "a": "The 340B program requires pharmaceutical manufacturers to sell outpatient drugs to qualifying safety-net hospitals and clinics at a discount. However, these hospitals are allowed to bill patients and insurers at standard rates, creating a significant profit margin. As of 2024, about 2,500 hospitals participate in 340B. The program is meant to fund care for low-income patients, but critics argue the savings aren't always passed on.",
         },
         {
             "q": "What are J-codes on a medical bill?",
@@ -166,11 +166,11 @@ register("hospital-drug-charges", {
 
 <h2 id="340b">5. The 340B program: what it means for your bill</h2>
 
-<p>The <strong>340B Drug Pricing Program</strong> (named for the section of the Public Health Service Act that created it) requires pharmaceutical manufacturers to sell certain outpatient drugs to qualifying hospitals and clinics at a discount of approximately 20&ndash;50% off the manufacturer&rsquo;s list price. The program is meant to help safety-net providers stretch resources to serve more low-income and uninsured patients.</p>
+<p>The <strong>340B Drug Pricing Program</strong> (named for the section of the Public Health Service Act that created it) requires pharmaceutical manufacturers to sell certain outpatient drugs to qualifying hospitals and clinics at a discount. The program is meant to help safety-net providers stretch resources to serve more low-income and uninsured patients.</p>
 
 <p>As of 2024, approximately 2,500 hospitals and 50,000+ associated clinics participate in 340B. You may be at a 340B hospital and not know it.</p>
 
-<p>Here&rsquo;s the issue: 340B hospitals are allowed &mdash; and often required by their insurance contracts &mdash; to bill patients and insurers at the <strong>standard market rate</strong> for the drug, not at the discounted 340B acquisition price. The difference is profit that the hospital keeps. A drug that the hospital bought at a 50% 340B discount might still appear on your bill at the full chargemaster price.</p>
+<p>Here&rsquo;s the issue: 340B hospitals are allowed &mdash; and often required by their insurance contracts &mdash; to bill patients and insurers at the <strong>standard market rate</strong> for the drug, not at the discounted 340B acquisition price. The difference is profit that the hospital keeps. A drug that the hospital bought at a 340B discount might still appear on your bill at the full chargemaster price.</p>
 
 <div class="key-takeaway">
     <strong>340B is not a discount program for patients.</strong> It&rsquo;s a discount for the hospital. Patients at 340B hospitals don&rsquo;t automatically pay less &mdash; the savings are meant to fund uncompensated care programs. But it does mean that at a 340B hospital, the hospital&rsquo;s margin on your drug charges may be even higher than usual.
@@ -216,7 +216,7 @@ register("hospital-drug-charges", {
 
     <div class="faq-item">
         <h3>What is the 340B drug program?</h3>
-        <p>The 340B program lets qualifying safety-net hospitals buy drugs at 20&ndash;50% off the manufacturer price. Patients don&rsquo;t automatically pay less at 340B hospitals &mdash; the hospital bills at standard rates and keeps the difference to fund uncompensated care. About 2,500 hospitals participate. Check the HRSA 340B database to see if your hospital qualifies.</p>
+        <p>The 340B program lets qualifying safety-net hospitals buy drugs at a discount. Patients don&rsquo;t automatically pay less at 340B hospitals &mdash; the hospital bills at standard rates and keeps the difference to fund uncompensated care. About 2,500 hospitals participate. Check the HRSA 340B database to see if your hospital qualifies.</p>
     </div>
 
     <div class="faq-item">
@@ -226,7 +226,7 @@ register("hospital-drug-charges", {
 
     <div class="faq-item">
         <h3>Are drug charges on a hospital bill negotiable?</h3>
-        <p>Yes &mdash; drug charges are often the most negotiable line items on a hospital bill. Billing departments know these markups are high and will frequently offer reductions of 30&ndash;60% when challenged with specific J-codes and Medicare reference rates. <a href="/scan">Upload your bill to BillKarma</a> to identify the highest-markup drug charges automatically.</p>
+        <p>Yes &mdash; drug charges are often the most negotiable line items on a hospital bill. Billing departments know these markups are high and may lower them when you ask about specific J-codes and Medicare reference rates. <a href="/scan">Upload your bill to BillKarma</a> to identify the highest-markup drug charges automatically.</p>
     </div>
 
     <div class="faq-item">

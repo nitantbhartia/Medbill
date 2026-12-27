@@ -6,7 +6,7 @@ register("endoscopy-cost", {
     "title": "Endoscopy Cost in 2026: Upper GI, Lower GI & What Insurance Pays",
     "meta_description": "Upper endoscopy costs $1,500–$6,000; colonoscopy $2,000–$4,500. Learn what insurance covers, how to verify anesthesia is in-network, and common GI billing errors.",
     "published": "2026-04-05",
-    "reviewed_on": "2026-12-15",
+    "reviewed_on": "2026-12-26",
     "author": "BillKarma Team",
     "category": "Procedure Costs",
     "faqs": [
@@ -20,7 +20,7 @@ register("endoscopy-cost", {
         },
         {
             "q": "Is an ambulatory surgery center cheaper than a hospital for an endoscopy?",
-            "a": "Yes, significantly. Ambulatory surgery centers (ASCs) typically charge 35&ndash;50% less than hospital outpatient departments for the same endoscopy procedure. This affects both the facility fee and, in some cases, anesthesia fees. If your procedure is not urgent and you have flexibility in scheduling, asking for an ASC location can substantially reduce your out-of-pocket cost. Your gastroenterologist can often perform the same procedure at either location.",
+            "a": "Yes, significantly. Ambulatory surgery centers (ASCs) often charge less than hospital outpatient departments for the same endoscopy procedure. This affects both the facility fee and, in some cases, anesthesia fees. If your procedure is not urgent and you have flexibility in scheduling, asking for an ASC location can substantially reduce your out-of-pocket cost. Your gastroenterologist can often perform the same procedure at either location.",
         },
         {
             "q": "What is the difference between a diagnostic and preventive colonoscopy for billing?",
@@ -118,7 +118,7 @@ register("endoscopy-cost", {
     </thead>
     <tbody>
         <tr><td><strong>Hospital outpatient department</strong></td><td>$2,500&ndash;$4,500</td><td>Highest</td><td>Includes hospital overhead; subject to hospital-specific cost-sharing on some plans</td></tr>
-        <tr><td><strong>Ambulatory surgery center (ASC)</strong></td><td>$1,200&ndash;$2,500</td><td>35&ndash;50% less than hospital</td><td>Often same gastroenterologist; lower overhead; may require separate anesthesia verification</td></tr>
+        <tr><td><strong>Ambulatory surgery center (ASC)</strong></td><td>$1,200&ndash;$2,500</td><td>Often less than hospital</td><td>Often same gastroenterologist; lower overhead; may require separate anesthesia verification</td></tr>
         <tr><td><strong>Independent GI center</strong></td><td>$900&ndash;$2,000</td><td>Lowest</td><td>May have narrower network participation; verify insurance acceptance before scheduling</td></tr>
     </tbody>
 </table>
@@ -199,7 +199,7 @@ register("endoscopy-cost", {
 
     <div class="faq-item">
         <h3>Is an ambulatory surgery center cheaper than a hospital for an endoscopy?</h3>
-        <p>Yes. ASCs typically charge 35&ndash;50% less than hospital outpatient departments for the same procedure. If you have flexibility in scheduling location, asking your gastroenterologist about ASC availability can save $1,000&ndash;$1,500 or more per procedure.</p>
+        <p>Yes. ASCs often charge less than hospital outpatient departments for the same procedure. If you have flexibility in scheduling location, asking your gastroenterologist about ASC availability can lower your cost.</p>
     </div>
 
     <div class="faq-item">
