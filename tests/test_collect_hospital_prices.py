@@ -9,7 +9,7 @@ import pytest
 
 from scripts import collect_hospital_prices as collect
 
-LIMIT = {c: {"low": 10, "high": 90000, "typical": 1000, "paid_low": 1, "ranged": c == "85025"} for c in ("85025", "99284", "70551", "80053", "71046")}
+LIMIT = {c: {"low": 10, "high": 90000, "typical": 1000, "paid_low": 1, "ranged": c == "85025"} for c in ("85025", "99284", "70551", "80053", "71046", "99285")}
 TOP = [["hospital_name", "last_updated_on", "version", "location_name", "hospital_address", "type_2_npi"],
        ["Example Health", "7/1/2026", "3.0.0", "Example General Hospital|Example Clinic", "100 North Main Street, Springfield, IL 62701|9 Oak Ave, Springfield, IL 62701", "1234567893"]]
 TALL = ["description", "code | 1", "code|1|type", "code|[ii]", "code|[ii]|type", "modifiers", "setting", "billing_class", "standard_charge | gross",
@@ -31,11 +31,11 @@ def test_tall_csv_keeps_outpatient_hospital_charges_only(tmp_path):
         TALL, row("85025", "$40.00", "20"), row("85025", "60", "20"), row("85025", "900", setting="inpatient"), row("85025", "900", kind="professional"),
         row("85025", "900", modifier="26"), row("85025", "900", text="CBC PROF FEE"),
         row("80053", "300", payer="", low="", high=""), row("80053", "", low="20", high="250"),
-        row("99284", "1,000"), row("99284", "1500"), row("71046", "2"), row("70551", "1000", "2000", payer="CDM Default")])
+        row("99284", "1,000"), row("99284", "1500"), row("99285", "2000"), row("99285", "900", modifier="25"), row("71046", "2"), row("70551", "1000", "2000", payer="CDM Default")])
     assert facts["updated"] == "2026-07-01" and facts["locations"][0] == "Example General Hospital"
     assert (found["85025"]["gross"], found["85025"]["gross_high"], found["85025"]["cash"]) == (40, 60, 20)
     assert (found["85025"]["insurer_low"], found["85025"]["insurer_high"]) == (15, 45)
-    assert "99284" not in found  # two different ER prices
+    assert "99284" not in found and "99285" not in found  # two different ER prices
     assert (found["80053"]["insurer_low"], found["80053"]["insurer_high"]) == (20, 250)  # rates on a row of their own
     assert "71046" not in found  # below anything a hospital lists
     assert found["70551"]["cash"] is None and found["70551"]["insurer_low"] is None  # cash above list; the only payer is a stand-in
@@ -94,6 +94,8 @@ def test_publishing_replaces_only_that_hospital(tmp_path):
     assert [(r["hospital"], r["gross"], r["cash"]) for r in lists] == [("a", "40", "20.5"), ("b", "5", "")]
     assert [r["updated_on"] for r in collect.read_published("price_list_files.csv.gz", str(tmp_path))] == ["2026-07-01", "2025-01-02"]
     assert [r["hospital"] for r in collect.read_published("hospital_prices.csv.gz", str(tmp_path))] == ["b"]  # one procedure isn't enough for a grade
+    collect.publish({"b": {"url": "https://example.org/new.csv", "updated": "2026-07-01", "prices": {"85025": new}}}, str(tmp_path))
+    assert [r["gross_charge"] for r in collect.read_published("hospital_prices.csv.gz", str(tmp_path))] == ["40"]  # but one that counted stays
 
 
 def test_a_site_that_refuses_is_never_asked_again(monkeypatch):

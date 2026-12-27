@@ -246,14 +246,18 @@ def prices(rows, limit: dict[str, dict]) -> dict[str, dict]:
     gross is the lowest list price and gross_high the highest, when departments differ by no more than double; for an ER visit or
     a procedure, where lines that differ are different services, the code is left out. cash is given only when there is just one.
     The insurer range is the file's own, and is left out when it can't be right next to the list price."""
-    by_code, rates_only = defaultdict(list), defaultdict(list)
+    by_code, rates_only, er_visits = defaultdict(list), defaultdict(list), defaultdict(set)
     for r in rows:
-        if r["setting"] != "inpatient" and r["class"] != "professional" and not r["modifiers"] and not DOCTORS_FEE.search(r["text"]):
+        if r["setting"] == "inpatient" or r["class"] == "professional" or DOCTORS_FEE.search(r["text"]):
+            continue
+        if r["modifiers"] in ("25", "27") and r["code"].startswith("9928") and r["gross"]:
+            er_visits[r["code"]].add(r["gross"])  # the same visit on a day when more was done
+        if not r["modifiers"]:
             (by_code if r["gross"] else rates_only)[r["code"]].append(r)
     found = {}
     for code, lines in by_code.items():
         ok = limit.get(code)
-        gross = sorted({r["gross"] for r in lines})
+        gross = sorted({r["gross"] for r in lines} | er_visits[code])
         if not ok or not ok["low"] <= gross[0] <= ok["high"] or (len(gross) > 1 and (not ok["ranged"] or gross[-1] > 2 * gross[0])):
             continue
         cash = {r["cash"] for r in lines if r["cash"]}
@@ -482,7 +486,8 @@ def write_published(name: str, rows: list[dict], folder: str = DATA) -> None:
 def publish(new: dict[str, dict], folder: str = DATA) -> None:
     """Put {hospital: {"url", "updated", "prices"}} in place of whatever those hospitals had."""
     lists, files, graded = (read_published(n, folder) for n in ("price_lists.csv.gz", "price_list_files.csv.gz", "hospital_prices.csv.gz"))
-    basket = {r["cpt_code"] for r in graded}
+    basket, described = {r["cpt_code"] for r in graded}, {(r["hospital"], r["cpt_code"]): r["description"] for r in graded}
+    counted = {r["hospital"] for r in graded}  # already part of a grade: a newer file must not drop it
     lists, files, graded = ([r for r in rows if r["hospital"] not in new] for rows in (lists, files, graded))
     short = lambda v: "" if v is None else str(int(v)) if v == int(v) else str(round(v, 2))
     for hospital, item in new.items():
@@ -491,8 +496,8 @@ def publish(new: dict[str, dict], folder: str = DATA) -> None:
         lists += [{"hospital": hospital, "cpt_code": c, **{k: short(p[k]) for k in ("gross", "gross_high", "cash", "insurer_low", "insurer_high")}}
                   for c, p in item["prices"].items()]
         single = {c: p for c, p in item["prices"].items() if c in basket and p["gross_high"] is None}
-        if len(single) >= GRADED_MIN:
-            graded += [{"hospital": hospital, "cpt_code": c, "description": "", "gross_charge": short(p["gross"]), "cash_price": short(p["cash"]),
+        if len(single) >= GRADED_MIN or hospital in counted:
+            graded += [{"hospital": hospital, "cpt_code": c, "description": described.get((hospital, c), ""), "gross_charge": short(p["gross"]), "cash_price": short(p["cash"]),
                         "min_negotiated_rate": short(p["insurer_low"]), "max_negotiated_rate": short(p["insurer_high"]), **source} for c, p in single.items()]
     for name, rows in (("price_lists.csv.gz", lists), ("price_list_files.csv.gz", files), ("hospital_prices.csv.gz", graded)):
         write_published(name, rows, folder)
