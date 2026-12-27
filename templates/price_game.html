@@ -1,0 +1,219 @@
+{% extends "base.html" %}
+{% block title %}{{ og_title }}{% endblock %}
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+<style>
+    .bk-game { padding-top: 24px; padding-bottom: 64px; }
+    .bk-game h1 { margin: 0; font-size: 26px; line-height: 1.15; }
+    .bk-game h2 { margin: 4px 0 0; font-size: 22px; line-height: 1.25; }
+    .bk-game :is(h2, [tabindex="-1"]):focus { outline: none; }
+    .bk-game-step { margin: 16px 0 0; font-size: 15px; color: var(--muted); }
+    .bk-game-pair { display: grid; gap: 12px; margin: 16px 0; }
+    .bk-game-pick { display: flex; flex-direction: column; padding: 14px 16px; text-align: left; font: inherit; color: var(--ink); background: var(--paper); border: 2px solid var(--rule-strong); border-radius: var(--r-card); cursor: pointer; }
+    .bk-game-pick:not([aria-disabled]):hover, .bk-game-pick.is-picked { border-color: var(--ink); }
+    .bk-game-pick[aria-disabled] { cursor: default; }
+    .bk-game-pick.is-higher { background: var(--mark-soft); }
+    .bk-game-name { font-size: 17px; font-weight: 600; line-height: 1.3; }
+    .bk-game-place { font-size: 15px; color: var(--muted); }
+    .bk-game-price { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 12px; margin-top: auto; padding-top: 6px; font-size: 14px; }
+    .bk-game-price b { font-size: 20px; }
+    /* The answer keeps its space before it shows, so nothing moves when it does. */
+    .bk-game-answer.is-waiting { visibility: hidden; }
+    .bk-game-answer p { margin: 0; }
+    .bk-game-verdict { font-size: 18px; font-weight: 600; }
+    .bk-game-answer .bk-btn { width: 100%; margin: 12px 0 4px; }
+    .bk-game-links { margin: 0; padding: 0; list-style: none; font-size: 15px; }
+    .bk-game-links a { display: block; padding: 11px 0; text-decoration: underline; text-decoration-color: var(--link-line); border-bottom: 1px solid var(--rule); }
+    .bk-game-source { margin: 20px 0 0; font-size: 14px; color: var(--muted); }
+    #game-end-title { margin-top: 16px; }
+    .bk-game-score { margin: 8px 0 0; font-family: var(--display); font-size: 44px; font-weight: 600; line-height: 1.1; }
+    .bk-game-squares { margin: 8px 0; font-size: 28px; letter-spacing: 4px; }
+    .bk-game-actions { display: grid; gap: 12px; margin: 20px 0 0; }
+    .bk-game-shared { min-height: 24px; margin: 8px 0 0; font-size: 15px; overflow-wrap: anywhere; white-space: pre-line; }
+    @media (min-width: 640px) {
+        .bk-game { padding-top: 48px; }
+        .bk-game h1 { font-size: 36px; }
+        .bk-game-pair { grid-template-columns: 1fr 1fr; }
+        .bk-game-answer .bk-btn { width: auto; }
+        .bk-game-actions { grid-template-columns: auto auto; justify-content: start; }
+    }
+</style>
+{% endblock %}
+{% block content %}
+<div class="bk-wrap bk-narrow bk-game">
+    <h1>Which hospital charges more?</h1>
+    {% if not puzzle %}
+    <p class="bk-lede">There&rsquo;s no game today. We don&rsquo;t have enough hospital prices ready to make one. Please try again tomorrow.</p>
+    <p class="bk-mt-24"><a href="/prices/" class="bk-btn">See hospital prices</a></p>
+    {% else %}
+    <noscript><p class="bk-lede">This game needs JavaScript. You can still <a href="/prices/">look up hospital prices</a>.</p></noscript>
+    <section id="game-round" hidden>
+        <p class="bk-game-step" id="game-step"></p>
+        <h2 id="game-service" tabindex="-1"></h2>
+        <p class="bk-m0" id="game-ask">Pick the hospital with the higher list price.</p>
+        <div class="bk-game-pair" role="group" aria-labelledby="game-ask">
+            {% for _ in range(2) %}
+            <button type="button" class="bk-game-pick">
+                <span class="bk-game-name"></span>
+                <span class="bk-game-place"></span>
+                <span class="bk-game-price"><b class="bk-num"></b><span class="bk-game-tag"></span></span>
+            </button>
+            {% endfor %}
+        </div>
+        <div class="bk-game-answer is-waiting" id="game-answer">
+            <div id="game-result" tabindex="-1">
+                <p class="bk-game-verdict" id="game-verdict">&nbsp;</p>
+                <p id="game-times"></p>
+                <p class="bk-sr-only" id="game-prices"></p>
+            </div>
+            <button type="button" class="bk-btn" id="game-next"></button>
+            <ul class="bk-game-links">
+                <li><a class="bk-game-link"></a></li>
+                <li><a class="bk-game-link"></a></li>
+                <li><a class="bk-game-link"></a></li>
+            </ul>
+        </div>
+    </section>
+    <section id="game-end" hidden>
+        <h2 id="game-end-title" tabindex="-1">Your score today</h2>
+        <p class="bk-game-score" id="game-score"></p>
+        <p class="bk-game-squares" id="game-squares" role="img"></p>
+        <p class="bk-m0" id="game-streak"></p>
+        <p class="bk-m0">New prices tomorrow.</p>
+        <div class="bk-game-actions">
+            <a href="/scan?utm_source=price_game" class="bk-btn">Check my hospital bill</a>
+            <button type="button" class="bk-btn-outline" id="game-share">Share my score</button>
+        </div>
+        <p class="bk-game-shared" id="game-shared" role="status"></p>
+    </section>
+    <p class="bk-game-source">List prices come from each hospital&rsquo;s own price file. What you pay can be different.</p>
+    {% endif %}
+</div>
+{% endblock %}
+{% block scripts %}
+{% if puzzle %}
+<script type="application/json" id="game-data">{{ {"puzzle": puzzle, "share_url": share_url} | tojson }}</script>
+<script>
+(function () {
+    var data = JSON.parse(document.getElementById('game-data').textContent);
+    var puzzle = data.puzzle, rounds = puzzle.rounds, KEY = 'bk_price_game';
+    var el = function (id) { return document.getElementById('game-' + id); };
+    var picks = document.querySelectorAll('.bk-game-pick'), links = document.querySelectorAll('.bk-game-link');
+    var saved = load();
+    // results: true or false for each round answered on `day`. streak: days in a row finished, up to `finished`.
+    var results = saved.day === puzzle.day ? saved.results : [];
+
+    function load() {
+        try {
+            var found = JSON.parse(localStorage.getItem(KEY));
+            return found && Array.isArray(found.results) ? found : {};
+        } catch (e) {
+            return {};  // storage is blocked or unreadable: play from the start
+        }
+    }
+
+    function save() {
+        saved.day = puzzle.day;
+        saved.results = results;
+        if (results.length === rounds.length) {
+            saved.streak = saved.finished === puzzle.yesterday ? saved.streak + 1 : 1;
+            saved.finished = puzzle.day;
+        }
+        try {
+            localStorage.setItem(KEY, JSON.stringify(saved));
+        } catch (e) {
+            console.warn('Price game: this browser did not save the result', e);
+        }
+    }
+
+    function showRound(focus) {
+        var r = rounds[results.length];
+        el('step').textContent = 'Round ' + (results.length + 1) + ' of ' + rounds.length;
+        el('service').textContent = r.service;
+        picks.forEach(function (button, i) {
+            button.className = 'bk-game-pick';
+            button.removeAttribute('aria-disabled');
+            button.querySelector('.bk-game-name').textContent = r.hospitals[i].name;
+            button.querySelector('.bk-game-place').textContent = r.hospitals[i].place;
+            button.querySelector('b').textContent = '$ ?';
+            button.querySelector('.bk-game-tag').textContent = '';
+            links[i].textContent = r.hospitals[i].name + ': all its prices';
+            links[i].href = r.hospitals[i].url;
+        });
+        links[2].textContent = r.service + ': prices across the US';
+        links[2].href = r.service_url;
+        el('times').textContent = 'These two list prices are ' + r.times + ' times apart.';
+        el('next').textContent = results.length + 1 < rounds.length ? 'Next round' : 'See my score';
+        el('answer').classList.add('is-waiting');
+        el('round').hidden = false;
+        if (focus) show(el('service'));
+    }
+
+    function answer(picked) {
+        if (picks[0].hasAttribute('aria-disabled')) return;
+        var r = rounds[results.length], right = picked === r.higher;
+        results.push(right);
+        save();
+        picks.forEach(function (button, i) {
+            button.setAttribute('aria-disabled', 'true');
+            button.classList.toggle('is-picked', i === picked);
+            button.classList.toggle('is-higher', i === r.higher);
+            button.querySelector('b').textContent = r.hospitals[i].price;
+            button.querySelector('.bk-game-tag').textContent = [i === picked && 'Your pick', i === r.higher && 'Higher'].filter(Boolean).join(' · ');
+        });
+        el('verdict').textContent = right ? 'Right!' : 'Not this time.';
+        el('prices').textContent = r.hospitals.map(function (h) { return h.name + ' lists it at ' + h.price + '.'; }).join(' ');
+        el('answer').classList.remove('is-waiting');
+        el('result').focus({ preventScroll: true });
+        el('next').scrollIntoView({ block: 'nearest' });
+    }
+
+    function show(heading) {
+        heading.focus({ preventScroll: true });
+        window.scrollTo(0, 0);
+    }
+
+    function squares() {
+        return results.map(function (right) { return right ? '🟩' : '🟥'; }).join('');
+    }
+
+    function score() {
+        return results.filter(Boolean).length + '/' + rounds.length;
+    }
+
+    function showEnd(focus) {
+        el('round').hidden = true;
+        el('end').hidden = false;
+        el('score').textContent = score().replace('/', ' out of ');
+        el('squares').textContent = squares();
+        el('squares').setAttribute('aria-label', results.map(function (right, i) { return 'Round ' + (i + 1) + (right ? ' right' : ' wrong'); }).join(', '));
+        el('streak').textContent = saved.streak > 1 ? 'You’ve played ' + saved.streak + ' days in a row.' : '';
+        if (focus) show(el('end-title'));
+    }
+
+    async function share() {
+        var text = 'Which hospital charges more? ' + puzzle.date + ': ' + score() + '\n' + squares() + '\n' + data.share_url;
+        if (navigator.share) {
+            try {
+                await navigator.share({ text: text });
+                return;
+            } catch (e) {
+                if (e.name === 'AbortError') return;  // they closed the share sheet
+            }
+        }
+        try {
+            await navigator.clipboard.writeText(text);
+            el('shared').textContent = 'Copied. Paste it anywhere.';
+        } catch (e) {
+            el('shared').textContent = 'Copy this to share:\n' + text;
+        }
+    }
+
+    picks.forEach(function (button, i) { button.addEventListener('click', function () { answer(i); }); });
+    el('next').addEventListener('click', function () { results.length < rounds.length ? showRound(true) : showEnd(true); });
+    el('share').addEventListener('click', share);
+    results.length < rounds.length ? showRound(false) : showEnd(false);
+})();
+</script>
+{% endif %}
+{% endblock %}

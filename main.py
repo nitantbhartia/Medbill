@@ -43,6 +43,7 @@ import feature_flags
 from household_routes import router as household_router
 from ops_routes import router as ops_router
 from partner_routes import router as partner_router
+from price_game import router as price_game_router
 from data_routes import router as data_router
 from denial_routes import router as denial_router
 from external_review_routes import router as external_review_router
@@ -150,6 +151,7 @@ app.include_router(household_router)
 app.include_router(ops_router)
 app.include_router(partner_router)
 app.include_router(data_router)
+app.include_router(price_game_router)
 app.include_router(denial_router)
 app.include_router(external_review_router)
 app.include_router(es_router)
@@ -2271,6 +2273,7 @@ async def core_sitemap():
         (f"{base}/partners/", "0.7"),
         (f"{base}/chargemaster/", "0.9"),
         (f"{base}/data/", "0.7"),
+        (f"{base}/price-game/", "0.7"),
     ]
     core_urls += [(f"{base}{path}", "0.7") for path in cash_price_report.sitemap_paths()]
     if feature_flags.is_on("appeals"):
