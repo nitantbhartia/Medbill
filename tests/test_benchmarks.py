@@ -2,6 +2,15 @@
 
 from validators.benchmarks import check_benchmark, get_benchmark, _get_region
 from db import get_db
+import pytest
+from tests.sample_benchmarks import clear_sample_benchmarks, load_sample_benchmarks
+
+
+@pytest.fixture(autouse=True)
+def sample_benchmarks():
+    load_sample_benchmarks()
+    yield
+    clear_sample_benchmarks()
 
 
 class TestGetRegion:

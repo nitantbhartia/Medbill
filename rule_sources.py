@@ -137,6 +137,16 @@ def _values(details: dict) -> dict:
     }
 
 
+def _counted_above_medicare(details: dict) -> str:
+    """Why the amount is smaller than charge minus Medicare's price. Empty when a cap (what the patient owes) set the amount."""
+    counted, medicare = details.get("potential_savings"), details.get("medicare_rate")
+    charged = (details.get("line_item") or {}).get("charged_amount")
+    if not (counted and medicare and charged) or counted != details.get("gross_potential_savings", counted):
+        return ""
+    times = round((charged - counted) / medicare, 1)
+    return f" We count only the part above {times:g}× Medicare: ${counted:,.2f}." if times > 1 else ""
+
+
 def basis_for(rule_id: str | None, details: dict) -> dict | None:
     """The evidence behind one finding, or None for a rule we have no source for."""
     rule = RULES.get(rule_id or "")
@@ -145,6 +155,8 @@ def basis_for(rule_id: str | None, details: dict) -> dict | None:
     values = _values(details)
     complete = all(values[name] is not None for name in rule["needs"])
     text = rule["explanation"].format(**values) if complete else rule["fallback"]
+    if complete and rule_id == "RULE_MARKUP_VS_MEDICARE":
+        text += _counted_above_medicare(details)
     year = details.get("rate_year") or details.get("source_version") if rule_id in ("RULE_INSURER_CONTRACTED_RATE", "RULE_QUANTITY_OVER_MUE") \
         else (rule["source_year"]() if "source_year" in rule else None)
     basis = {"kind": rule["kind"], "rule_id": rule_id, "explanation": text,

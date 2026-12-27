@@ -86,8 +86,8 @@ def get_data_freshness() -> dict:
             "name": "Procedure Benchmarks",
             "count": benchmark_count,
             "expected_frequency": "As new data becomes available",
-            "fresh": benchmark_count > 0,
-            "warning": None if benchmark_count > 0 else "No procedure benchmarks loaded.",
+            "fresh": True,  # optional: with none loaded, reports leave the regional comparison out
+            "warning": None,
         }
 
         # Hospital profiles
@@ -136,14 +136,12 @@ def get_data_freshness() -> dict:
         depth_points += 1
     if sources["opps_row_count"] >= 15:
         depth_points += 1
-    if sources["benchmark_row_count"] >= 20:
-        depth_points += 1
     if sources["zip_locality_row_count"] >= 10:
         depth_points += 1
     sources["reference_depth"] = {
         "score": depth_points,
-        "max_score": 5,
-        "warning": None if depth_points >= 4 else "Reference dataset depth is limited.",
+        "max_score": 4,
+        "warning": None if depth_points >= 3 else "Reference dataset depth is limited.",
     }
 
     return sources
