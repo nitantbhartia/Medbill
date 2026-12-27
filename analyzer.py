@@ -901,7 +901,7 @@ def save_bill_and_findings(
                    (config.RULES_VERSION, json.dumps(dataset_versions()), bill_id))
 
         for item in extracted.get("line_items", []):
-            medicare_rate = get_medicare_rate(item.get("cpt_code", "")) if item.get("cpt_code") else None
+            medicare_rate = get_medicare_rate(item["cpt_code"], date_of_service=item.get("date_of_service")) if item.get("cpt_code") else None
             markup = (
                 round(item["charged_amount"] / (medicare_rate * units_of(item)), 2)
                 if medicare_rate and item.get("charged_amount")

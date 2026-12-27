@@ -1,19 +1,24 @@
 """Quantities, judged against CMS's medically unlikely edits (the most units of a code in one day)."""
 
+from datetime import date
+
 import config
+import scan_dates
 from db import get_db
 from validators.duplicates import find_duplicates
 
 MUE_URL = "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medically-unlikely-edits"
 
 
-def mue_limit(code: str) -> tuple[int, str] | None:
+def mue_limit(code: str, date_of_service: str | None = None) -> tuple[int, str] | None:
     """The highest daily limit CMS publishes for a code in any setting (the most generous, so flags stay conservative),
-    from the newest quarter that lists the code: an older quarter's limit no longer applies."""
+    from the newest quarter in effect on the day of service (today when there is no date) that lists the code. A day
+    before the first quarter we hold gets that first quarter."""
+    on = (scan_dates.parse(date_of_service) or date.today()).isoformat()
     with get_db() as db:
         row = db.execute(
-            "SELECT max_units, version FROM mue_limits WHERE code = ? "
-            "ORDER BY COALESCE(effective_date, '') DESC, max_units DESC LIMIT 1", (code,)).fetchone()
+            "SELECT max_units, version FROM mue_limits WHERE code = ? ORDER BY COALESCE(effective_date, '') <= ? DESC, "
+            "ABS(julianday(COALESCE(effective_date, '2000-01-01')) - julianday(?)), max_units DESC LIMIT 1", (code, on, on)).fetchone()
     return (row["max_units"], row["version"]) if row else None
 
 
@@ -25,11 +30,11 @@ def check_quantities_v2(line_items: list[dict]) -> list[dict]:
         if item.get("cpt_code") and item.get("quantity"):
             groups.setdefault((item["cpt_code"], item.get("date_of_service")), []).append(item)
     findings = []
-    for (code, date), items in groups.items():
+    for (code, day), items in groups.items():
         total = sum(int(i["quantity"]) for i in items)
         charged = sum(float(i.get("charged_amount") or 0) for i in items)
         first = {**items[0], "quantity": total, "charged_amount": charged or items[0].get("charged_amount")}
-        limit = mue_limit(code)
+        limit = mue_limit(code, day)
         if limit and total > limit[0]:
             unit_price = charged / total if total else 0
             # A repeated line that is already reported as billed twice is the same money: only units still over the

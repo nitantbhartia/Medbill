@@ -68,7 +68,7 @@ def test_the_mue_tables_load_once(tmp_path, monkeypatch):
             zf.writestr("MCR_MUE_Eff_10-01-2026.csv", (MUE_CSV + rows).encode("latin-1"))
     monkeypatch.setattr(cms_loader, "urlretrieve", fake_download)
     original = cms_loader.refresh_mue_release
-    monkeypatch.setattr(cms_loader, "refresh_mue_release", lambda: original(str(tmp_path)))
+    monkeypatch.setattr(cms_loader, "refresh_mue_release", lambda quarter: original(quarter, str(tmp_path)))
     with get_db() as db:
         db.execute("DELETE FROM data_refresh_log WHERE source LIKE 'mue_%'")
     assert hospital_bootstrap.ensure_current_mue_limits() is True

@@ -16,6 +16,7 @@ from datetime import date
 from typing import Iterable
 
 import code_lookup
+import config
 import payer_rates
 from db import get_db
 from payer_rates import WIDE_COLUMN
@@ -362,11 +363,11 @@ def get_latest_medicare_rate(cpt_code: str) -> float | None:
             """
             SELECT COALESCE(facility_rate, non_facility_rate) AS rate
             FROM medicare_rates
-            WHERE cpt_code = ?
+            WHERE cpt_code = ? AND effective_year <= ?
             ORDER BY effective_year DESC
             LIMIT 1
             """,
-            (cpt_code,),
+            (cpt_code, config.MEDICARE_PFS_YEAR),
         ).fetchone()
     return float(row["rate"]) if row and row["rate"] is not None else None
 
@@ -424,11 +425,11 @@ def get_medicare_rate_for_facility(facility_id: str, cpt_code: str) -> float | N
                 """
                 SELECT COALESCE(facility_rate, non_facility_rate) AS rate
                 FROM medicare_rates
-                WHERE cpt_code = ? AND locality = ?
+                WHERE cpt_code = ? AND locality = ? AND effective_year <= ?
                 ORDER BY effective_year DESC
                 LIMIT 1
                 """,
-                (cpt_code, locality),
+                (cpt_code, locality, config.MEDICARE_PFS_YEAR),
             ).fetchone()
             if row and row["rate"] is not None:
                 return float(row["rate"])
@@ -437,11 +438,11 @@ def get_medicare_rate_for_facility(facility_id: str, cpt_code: str) -> float | N
             """
             SELECT COALESCE(facility_rate, non_facility_rate) AS rate
             FROM medicare_rates
-            WHERE cpt_code = ?
+            WHERE cpt_code = ? AND effective_year <= ?
             ORDER BY effective_year DESC
             LIMIT 1
             """,
-            (cpt_code,),
+            (cpt_code, config.MEDICARE_PFS_YEAR),
         ).fetchone()
     return float(row["rate"]) if row and row["rate"] is not None else None
 
@@ -452,11 +453,11 @@ def get_latest_opps_rate(cpt_code: str) -> float | None:
             """
             SELECT national_payment_rate AS rate
             FROM hospital_opps_rates
-            WHERE cpt_code = ?
+            WHERE cpt_code = ? AND effective_year <= ?
             ORDER BY effective_year DESC
             LIMIT 1
             """,
-            (cpt_code,),
+            (cpt_code, config.MEDICARE_PFS_YEAR),
         ).fetchone()
     return float(row["rate"]) if row and row["rate"] is not None else None
 
@@ -467,11 +468,11 @@ def get_latest_asc_rate(cpt_code: str) -> tuple[float | None, bool]:
             """
             SELECT medicare_asc_rate AS rate, is_covered_asc_procedure AS covered
             FROM asc_medicare_rates
-            WHERE cpt_code = ?
+            WHERE cpt_code = ? AND effective_year <= ?
             ORDER BY effective_year DESC
             LIMIT 1
             """,
-            (cpt_code,),
+            (cpt_code, config.MEDICARE_PFS_YEAR),
         ).fetchone()
     if not row:
         return None, False
@@ -512,9 +513,11 @@ def rebenchmark_hospital_prices() -> int:
             for row in db.execute(
                 """
                 SELECT cpt_code, national_payment_rate AS rate FROM hospital_opps_rates o
-                WHERE effective_year = (SELECT MAX(effective_year) FROM hospital_opps_rates p WHERE p.cpt_code = o.cpt_code)
+                WHERE effective_year = (SELECT MAX(effective_year) FROM hospital_opps_rates p
+                                        WHERE p.cpt_code = o.cpt_code AND p.effective_year <= ?)
                   AND national_payment_rate > 0
-                """
+                """,
+                (config.MEDICARE_OPPS_YEAR,),
             ).fetchall()
         }
         rows = db.execute("SELECT id, cpt_code, gross_charge FROM hospital_prices").fetchall()

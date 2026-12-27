@@ -211,9 +211,10 @@ def ensure_full_medicare_rates() -> bool:
     Safe to repeat: each load replaces that year's rows. Returns True if it loaded.
     """
     with get_db() as db:
-        count = db.execute("SELECT COUNT(*) AS n FROM medicare_rates").fetchone()["n"]
+        count = db.execute("SELECT COUNT(*) AS n FROM medicare_rates WHERE effective_year = ?", (config.MEDICARE_PFS_YEAR,)).fetchone()["n"]
         has_labs = db.execute(
-            "SELECT 1 FROM medicare_rates WHERE cpt_code = ? LIMIT 1", (config.LAB_RATE_MARKER_CODE,)
+            "SELECT 1 FROM medicare_rates WHERE cpt_code = ? AND effective_year = ? LIMIT 1",
+            (config.LAB_RATE_MARKER_CODE, config.MEDICARE_PFS_YEAR),
         ).fetchone()
     if count >= config.MIN_FULL_MEDICARE_RATE_COUNT and has_labs:
         log.info("Medicare rates already complete (%s codes).", count)
@@ -228,6 +229,25 @@ def ensure_full_medicare_rates() -> bool:
     except Exception:
         log.exception("Loading CMS rates failed; savings estimates may use the built-in sample rates")
         return False
+
+
+def ensure_2027_medicare_rates() -> bool:
+    """Load the 2027 rates beside 2026's once per CMS version (cms_loader.RATES_2027_VERSION). Without them every price
+    finding is marked low-confidence as out of date from January 1. Returns True if it loaded."""
+    from cms_loader import RATES_2027_VERSION, refresh_rates_2027
+
+    with get_db() as db:
+        if db.execute("SELECT 1 FROM data_refresh_log WHERE source = ? AND status = 'success' LIMIT 1", (RATES_2027_VERSION,)).fetchone():
+            return False
+    try:
+        loaded = refresh_rates_2027()
+    except Exception as exc:
+        log.exception("Loading the 2027 Medicare rates failed; it will retry on the next deploy")
+        log_refresh(RATES_2027_VERSION, 0, "error", str(exc)[:200])
+        return False
+    log_refresh(RATES_2027_VERSION, sum(loaded.values()), "success")
+    log.warning("Loaded 2027 Medicare rates: %s", loaded)
+    return True
 
 
 def ensure_current_ncci_edits() -> bool:
@@ -255,22 +275,27 @@ def ensure_current_ncci_edits() -> bool:
 
 
 def ensure_current_mue_limits() -> bool:
-    """Load the current quarter's MUE tables once (cms_loader.MUE_QUARTER); quantity checks use them. Returns True if it loaded."""
-    from cms_loader import MUE_QUARTER, MUE_VERSION, refresh_mue_release
-    from hospital_seo import log_refresh
+    """Load each quarter's MUE tables once (cms_loader.MUE_RELEASES); quantity checks use them. Returns True if any loaded."""
+    from cms_loader import MUE_RELEASES
 
-    source = f"mue_{MUE_QUARTER}"
+    return any([_load_mue_quarter(quarter, version) for quarter, (version, _) in MUE_RELEASES.items()])
+
+
+def _load_mue_quarter(quarter: str, version: str) -> bool:
+    from cms_loader import refresh_mue_release
+
+    source = f"mue_{quarter}"
     with get_db() as db:
         if db.execute("SELECT 1 FROM data_refresh_log WHERE source = ? AND status = 'success' LIMIT 1", (source,)).fetchone():
             return False
     try:
-        loaded = refresh_mue_release()
+        loaded = refresh_mue_release(quarter)
     except Exception as exc:
-        log.exception("Loading the MUE %s tables failed; it will retry on the next deploy", MUE_QUARTER)
+        log.exception("Loading the MUE %s tables failed; it will retry on the next deploy", quarter)
         log_refresh(source, 0, "error", str(exc)[:200])
         return False
-    log_refresh(source, sum(loaded.values()), "success", MUE_VERSION)
-    log.warning("Loaded MUE %s limits: %s", MUE_QUARTER, loaded)
+    log_refresh(source, sum(loaded.values()), "success", version)
+    log.warning("Loaded MUE %s limits: %s", quarter, loaded)
     return True
 
 

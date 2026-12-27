@@ -2,6 +2,7 @@
 
 import math
 
+import config
 from db import get_db
 
 FACILITY_TYPE_LABELS = {
@@ -58,8 +59,8 @@ def shop_for_procedure(
         # Get medicare rate for reference
         medicare_row = db.execute(
             "SELECT facility_rate, non_facility_rate FROM medicare_rates "
-            "WHERE cpt_code = ? ORDER BY effective_year DESC LIMIT 1",
-            (cpt_code,),
+            "WHERE cpt_code = ? AND effective_year <= ? ORDER BY effective_year DESC LIMIT 1",
+            (cpt_code, config.MEDICARE_PFS_YEAR),
         ).fetchone()
         medicare_rate = None
         if medicare_row:
