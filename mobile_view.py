@@ -127,8 +127,17 @@ def confirm_lines(results: dict) -> list[dict]:
     return lines
 
 
+NOT_A_BILL = {
+    "insurance_statement": "This is your insurance statement, not a bill. Scan the hospital's bill, then add this statement to it, and we'll compare them.",
+    "collection_letter": "This looks like a debt collector's letter. Before you pay, ask the collector in writing to prove the debt. "
+                         "There's a free letter at billkarma.app/tools/debt-validation-letter-generator",
+}
+
+
 def read_check(results: dict) -> str | None:
-    """Warn when the scan probably misread the bill: line items that don't add up to the total."""
+    """Warn when the page isn't a bill, or when the scan probably misread it: line items that don't add up to the total."""
+    if note := NOT_A_BILL.get(results["bill"].get("document_type")):
+        return note
     total = float(results["bill"].get("total_charged") or 0)
     lines = sum(float(item.get("charged_amount") or 0) for item in results["line_items"])
     if not results["line_items"] or not total or not lines:
