@@ -16,7 +16,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 LIVE = "https://billkarma.app"
-CORE_PAGES = ("/", "/scan", "/paste-bill", "/price-game/", "/research/2026-cash-price-report/", "/research/hospital-price-file-tracker/", "/guides/", "/hospitals/", "/tools/", "/calculator", "/appeals/", "/privacy/", "/terms/")
+CORE_PAGES = ("/", "/scan", "/paste-bill", "/price-game/", "/research/2026-cash-price-report/", "/city-prices/", "/free-care/", "/example-report", "/research/hospital-price-file-tracker/", "/guides/", "/hospitals/", "/tools/", "/calculator", "/appeals/", "/privacy/", "/terms/")
 SLOW_BYTES = 3_000_000
 TIMEOUT_SECONDS = 30
 WORKERS = 6

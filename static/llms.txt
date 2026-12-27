@@ -32,6 +32,8 @@ Coverage: US hospitals; state rights pages for all 50 states
 - Got a bill above the estimate: https://billkarma.app/good-faith-estimate/check
 - Can't afford a hospital bill: https://billkarma.app/free-care/ shows the income limits a nonprofit
   hospital reported to the IRS for free or discounted care, and how to apply.
+- Comparing the hospitals in one city: https://billkarma.app/city-prices/ lists each hospital's own posted cash
+  price for the same service, with a link to its price file
 - Comparing prices before care: https://billkarma.app/prices/
 
 ## Original research (CC BY 4.0, with CSV)

@@ -35,8 +35,10 @@ from mobile_appeal_routes import callback_router as fax_callback_router
 from mobile_appeal_routes import router as mobile_appeal_router
 from mobile_price_routes import router as mobile_price_router
 import cash_price_report
+import city_prices
 import free_care
 from cash_price_routes import router as cash_price_router
+from city_price_routes import router as city_price_router
 from free_care_routes import router as free_care_router
 from example_report import router as example_report_router
 from paste_routes import router as paste_router
@@ -155,6 +157,7 @@ app.include_router(paste_router)
 app.include_router(example_report_router)
 app.include_router(share_image_router)
 app.include_router(cash_price_router)
+app.include_router(city_price_router)
 app.include_router(free_care_router)
 app.include_router(price_file_tracker_router)
 app.include_router(mobile_router)
@@ -1762,6 +1765,7 @@ async def hospital_city_page(
             "hospitals": hospitals,
             "city_name": city_name,
             "city_slug": city_slug,
+            "compares_prices": city_prices.city(state_slug, city_slug) is not None,
             "state_name": state_name,
             "state_slug": state_slug,
             "sort": sort,
@@ -2328,7 +2332,7 @@ async def core_sitemap():
         (f"{base}/data/", "0.7"),
         (f"{base}/price-game/", "0.7"),
     ]
-    core_urls += [(f"{base}{path}", "0.7") for path in [*cash_price_report.sitemap_paths(), *price_file_tracker.sitemap_paths()]]
+    core_urls += [(f"{base}{path}", "0.7") for path in [*cash_price_report.sitemap_paths(), *city_prices.sitemap_paths(), *price_file_tracker.sitemap_paths()]]
     if feature_flags.is_on("appeals"):
         core_urls.append((f"{base}/appeals/", "0.9"))
     if config.SLIM_LAUNCH:

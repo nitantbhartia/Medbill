@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% import "_macros.html" as seo with context %}
+{% from "_money.html" import money %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Hospital prices by city", request.url.path)]) }}
+{% endblock %}
+
+{% block content %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <h1>The same hospital care, a very different price</h1>
+        <p class="bk-lede">Pick your city to compare what its hospitals charge people who pay cash, from their own price files.</p>
+    </div>
+</header>
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
+    <div class="bk-table-box">
+        <table class="bk-table">
+            <thead><tr><th scope="col">City</th><th scope="col">Example</th><th scope="col" class="bk-num">Lowest cash</th><th scope="col" class="bk-num">Highest cash</th></tr></thead>
+            <tbody>
+                {% for c in cities %}
+                <tr><td class="bk-wide"><a href="{{ c.path }}">{{ c.city }}, {{ c.state }}</a></td><td>{{ c.lead.name }}</td><td class="bk-num">{{ money(c.lead.low) }}</td><td class="bk-num">{{ money(c.lead.high) }}</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <p class="bk-muted" style="margin-top: 16px; max-width: 72ch">A city is listed when at least {{ config.CITY_PRICES_MIN_HOSPITALS }} of its hospitals post cash prices for at least {{ config.CITY_PRICES_MIN_SERVICES }} of these services. Looking for another place? <a href="/prices/">Compare prices near your ZIP code</a>.</p>
+</div>
+{% endblock %}

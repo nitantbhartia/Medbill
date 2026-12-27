@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% import "_macros.html" as seo with context %}
+{% from "_money.html" import money %}
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block head %}
+<meta name="description" content="{{ meta_description }}">
+{{ seo.breadcrumbs([("Home", "/"), ("Hospital prices by city", index_path), (c.city, c.path)]) }}
+<style>
+.city-bars { list-style: none; margin: 20px 0 0; padding: 0; max-width: 820px }
+.city-bars li { margin: 0 0 14px }
+.city-bars .who { display: flex; justify-content: space-between; gap: 16px }
+.city-bars .bar { display: block; height: 10px; margin-top: 6px; border-radius: 5px; background: #007D4D; min-width: 4px }
+.city-service { border-top: 1px solid #D9DEE5; padding: 14px 0 }
+.city-service summary { cursor: pointer; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px }
+</style>
+{% endblock %}
+
+{% block content %}
+<header class="bk-article-head">
+    <div class="bk-wrap">
+        <p class="bk-crumbs"><a href="{{ index_path }}">Hospital prices by city</a> / {{ c.city }}</p>
+        <h1>What {{ c.city }} hospitals charge for the same care</h1>
+        <p class="bk-lede">{{ lead.name }}: the cash price is {{ money(lead.low) }} at {{ lead.hospitals[0].name }} and {{ money(lead.high) }} at {{ lead.hospitals[-1].name }}.</p>
+        <p class="bk-article-meta"><span>{{ c.hospitals }} hospitals</span><span>Newest file: {{ c.newest | say_date }}</span></p>
+    </div>
+</header>
+
+<div class="bk-wrap" style="padding-top: 40px; padding-bottom: 88px">
+    <h2 class="bk-h2">{{ lead.name }}</h2>
+    <p class="bk-muted" style="margin: 8px 0 0; max-width: 72ch">The price each hospital posts for people who pay without insurance. Pick a hospital to see its other prices.</p>
+    <ol class="city-bars">
+        {% for h in lead.hospitals %}
+        <li><span class="who"><a href="{{ h.path }}">{{ h.name }}</a><strong>{{ money(h.cash) }}</strong></span><span class="bar" style="width: {{ "%.1f"|format(h.cash / lead.high * 100) }}%"></span></li>
+        {% endfor %}
+    </ol>
+
+    <h2 class="bk-h2" style="margin-top: 48px">More services in {{ c.city }}</h2>
+    <p class="bk-muted" style="margin: 8px 0 16px; max-width: 72ch">Lowest to highest cash price. Open one to see every hospital and its price file.</p>
+    {% for s in c.services %}
+    <details class="city-service">
+        <summary><span>{{ s.name }}</span><strong>{{ money(s.low) }} to {{ money(s.high) }}</strong></summary>
+        <div class="bk-table-box">
+            <table class="bk-table">
+                <thead><tr><th scope="col">Hospital</th><th scope="col" class="bk-num">Cash</th><th scope="col" class="bk-num">List price</th><th scope="col">Source</th></tr></thead>
+                <tbody>
+                    {% for h in s.hospitals %}
+                    <tr><td class="bk-wide"><a href="{{ h.path }}">{{ h.name }}</a></td><td class="bk-num">{{ money(h.cash) }}</td><td class="bk-num">{{ money(h.gross) }}</td><td><a href="{{ h.source_url }}" rel="nofollow noopener">Price file</a>, {{ h.updated_on | say_date }}</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </details>
+    {% endfor %}
+
+    <h2 class="bk-h2" style="margin-top: 48px">What these prices leave out</h2>
+    <p style="margin-top: 8px; max-width: 72ch">This is the hospital&rsquo;s charge. Doctors often bill separately, and your own care may include other services. Some hospitals offer free or cheaper care by income. Prices can change, and a hospital&rsquo;s file can contain mistakes, so ask for a written estimate first. If you have insurance, paying cash may not count toward your deductible.</p>
+    <p style="margin-top: 12px; max-width: 72ch"><strong>Reporters:</strong> you may use these figures with credit to BillKarma and a link to this page. Please confirm a price with the hospital before you publish it.</p>
+
+    <section class="bk-cta-band" style="margin-top: 48px">
+        <div><h2>Already have a bill?</h2><p>See if your hospital&rsquo;s own cash price is lower. Free, no account.</p></div>
+        <a href="/scan?utm_source=city_prices" class="bk-btn" data-cta="city-prices-scan">Check your hospital bill</a>
+    </section>
+</div>
+{% endblock %}
