@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from analyzer import find_hospital_match, get_bill_results
 from db import get_db
+from hospital_seo import _display_name
 
 # A line has to be at least this far above the posted price to count: rounding and small fees aren't worth a letter.
 MIN_GAP = 10.0
@@ -94,7 +95,7 @@ def compare_lines(results: dict, match: dict | None) -> dict:
             "data_year": None, "source_url": None, "source_updated_on": None}
     if not match:
         return base
-    base["hospital"] = {"facility_id": match["facility_id"], "name": match.get("name"), "city": match.get("city"),
+    base["hospital"] = {"facility_id": match["facility_id"], "name": _display_name(match.get("name"), match["facility_id"]), "city": match.get("city"),
                         "state": match.get("state"), "phone": match.get("phone")}
     # Nothing left to pay means nothing to save, whatever the lines were charged at.
     if bill.get("total_patient_owes") is not None and float(bill["total_patient_owes"]) <= 0:
