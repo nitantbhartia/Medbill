@@ -16,7 +16,9 @@ from mobile_view import free_charge
 from procedure_names import NAMES
 from validators.pricing import get_medicare_rate, get_opps_rate
 
-_AMOUNT = re.compile(r"(?<![\w.])(?P<neg>[-(\u2212]\s?)?(?:\$\s?(?P<neg2>[-\u2212])?\s?\d[\d,]*(?:\.\d{1,2})?|\d[\d,]*\.\d{2})(?![\d.])")
+# Lengths are capped so a wall of digits and commas can't keep the pattern, and the whole site, busy.
+_AMOUNT = re.compile(r"(?<![\w.,])(?P<neg>[-(\u2212]\s?)?(?:\$\s?(?P<neg2>[-\u2212])?\s?\d[\d,]{0,14}(?:\.\d{1,2})?|\d[\d,]{0,14}\.\d{2})(?![\d.])")
+_LINE_MAX_CHARS = 500
 _DATE = re.compile(r"\b(?:\d{4}-\d{1,2}-\d{1,2}|\d{1,2}[/-]\d{1,2}[/-](?:\d{4}|\d{2}))\b")
 _CODE = re.compile(r"\b(\d{5}|[A-Z]\d{4}|\d{4}[A-Z])(?:[- ]((?:\d{2}|LT|RT|TC|X[EPSU])(?:[, -](?:\d{2}|LT|RT|TC|X[EPSU]))*))?(?![\w.])", re.I)
 _QUANTITY = re.compile(r"\b(?:qty|quantity|units?)\b\s*[:=]?\s*(\d{1,3})\b|(?<!\S)[x\u00d7]\s?(\d{1,3})\b|\b(\d{1,3})\s?(?:units?|x)\b", re.I)
@@ -87,7 +89,7 @@ def read(text: str) -> dict:
     """The bill in the shape a scan produces. Raises NothingToCheck when there are no charges."""
     lines, waiting, day, printed, label = [], [], None, {}, None
     for raw in text[:config.PASTE_MAX_CHARS].splitlines():
-        line = " ".join(raw.replace("\u00a0", " ").split())
+        line = " ".join(raw[:_LINE_MAX_CHARS].replace("\u00a0", " ").split())
         if not line or _HEADER.match(line):
             continue
         amounts, (_, code) = _amounts(line), _code_in(_DATE.sub(" ", _AMOUNT.sub(" ", line)))
@@ -150,7 +152,7 @@ def check(lines: list[dict], zip_code: str = "", amount_owed: float | None = Non
     for line in lines[:config.PASTE_MAX_LINES]:
         amount = float(line.get("amount") or 0)
         code = str(line.get("billing_code") or "").strip().upper() or None
-        if amount <= 0 or not (code or line.get("description")):
+        if not 0 < amount < 100_000_000 or not (code or line.get("description")):
             continue
         items.append({
             "date_of_service": line.get("date") or None, "cpt_code": code, "charged_amount": amount,

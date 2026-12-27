@@ -228,9 +228,9 @@ def verify_webhook_signature(payload: bytes, sig_header: str, secret: str) -> bo
     if abs(time.time() - ts) > 300:
         return False
 
-    signed_payload = f"{ts}.{payload.decode()}".encode()
+    signed_payload = f"{ts}.".encode() + payload
     expected = hmac.new(secret.encode(), signed_payload, hashlib.sha256).hexdigest()
-    return any(hmac.compare_digest(expected, sig) for sig in sigs)
+    return any(hmac.compare_digest(expected.encode(), sig.encode()) for sig in sigs)
 
 
 def record_payment_success(session_id: str) -> int | None:

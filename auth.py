@@ -13,11 +13,11 @@ from fastapi import HTTPException, Request
 
 import config
 from db import get_db
+from emails import valid_email
 from access_control import SESSION_COOKIE_NAME
 
 log = logging.getLogger(__name__)
 
-_EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 _SESSION_MAX_AGE = 60 * 60 * 24 * 45  # 45 days
 
 
@@ -31,7 +31,7 @@ def verify_password(password: str, hashed: str) -> bool:
 
 def validate_registration(email: str, password: str, name: str) -> None:
     """Raise HTTPException if inputs are invalid."""
-    if not email or not _EMAIL_RE.fullmatch(email.strip()):
+    if not valid_email(email):
         raise HTTPException(400, "Valid email required")
     if not password or len(password) < 8:
         raise HTTPException(400, "Password must be at least 8 characters")

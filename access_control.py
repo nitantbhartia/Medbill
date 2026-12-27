@@ -28,7 +28,7 @@ def is_admin_request(request: Request) -> bool:
     token = (config.ADMIN_API_TOKEN or "").strip()
     if token:
         presented = request.headers.get("x-admin-token", "")
-        return bool(presented and secrets.compare_digest(presented, token))
+        return bool(presented and secrets.compare_digest(presented.encode(), token.encode()))
 
     # Local fallback for non-production when no admin token is configured.
     if config.ENV != "production" and _client_ip(request) in {"127.0.0.1", "::1", "testclient"}:

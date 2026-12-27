@@ -165,8 +165,9 @@ function makeAutocomplete(inputId, resultsId, selectedId, selectedNameId, fidHid
               const el = document.createElement('button');
               el.type = 'button';
               el.className = 'w-full text-left px-4 py-3 text-sm hover:bg-gray-50 border-b border-gray-100 last:border-0';
-              el.innerHTML = `<div class="font-medium text-gray-900">${h.name}</div>
-                <div class="text-xs text-gray-500">${h.city}, ${h.state} · ${h.billing_grade ? 'Grade ' + h.billing_grade : 'No grade'}</div>`;
+              el.innerHTML = '<div class="font-medium text-gray-900"></div><div class="text-xs text-gray-500"></div>';
+              el.children[0].textContent = h.name;
+              el.children[1].textContent = `${h.city}, ${h.state} · ${h.billing_grade ? 'Grade ' + h.billing_grade : 'No grade'}`;
               el.addEventListener('click', () => {
                 onSelect(h);
                 document.getElementById(selectedNameId).textContent = `${h.name} — ${h.city}, ${h.state}`;

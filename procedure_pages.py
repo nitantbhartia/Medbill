@@ -1161,7 +1161,7 @@ def _build_procedure_seo(
         "meta_description": desc,
         "reviewed_on": reviewed_on,
         "data_year": latest_data_year,
-        "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False),
-        "procedure_schema_json": json.dumps(procedure_schema, ensure_ascii=False),
-        "faq_schema_json": json.dumps(faq_schema, ensure_ascii=False),
+        "breadcrumb_schema_json": json.dumps(breadcrumb_schema, ensure_ascii=False).replace("<", "\\u003c"),
+        "procedure_schema_json": json.dumps(procedure_schema, ensure_ascii=False).replace("<", "\\u003c"),
+        "faq_schema_json": json.dumps(faq_schema, ensure_ascii=False).replace("<", "\\u003c"),
     }

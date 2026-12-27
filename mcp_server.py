@@ -308,18 +308,26 @@ def _tool_list(names) -> list[dict]:
     ]
 
 
+_JSON_TYPES = {"string": str, "number": (int, float), "integer": int, "array": list, "object": dict, "boolean": bool}
+
+
 def _call_tool(params: dict, names) -> dict:
     spec = TOOLS.get(params.get("name")) if params.get("name") in names else None
     if not spec:
         raise LookupError(f"Unknown tool: {params.get('name')}")
     args = params.get("arguments") or {}
+    if not isinstance(args, dict):
+        return {"content": [{"type": "text", "text": "arguments must be an object"}], "isError": True}
     allowed = spec["inputSchema"]["properties"]
+    wrong = [k for k, v in args.items() if k in allowed and v is not None and not isinstance(v, _JSON_TYPES.get(allowed[k].get("type"), object))]
+    if wrong:
+        return {"content": [{"type": "text", "text": f"Wrong type: {', '.join(wrong)}"}], "isError": True}
     missing = [k for k in spec["inputSchema"].get("required", []) if args.get(k) in (None, "")]
     if missing:
         return {"content": [{"type": "text", "text": f"Missing: {', '.join(missing)}"}], "isError": True}
     try:
         data = spec["handler"](**{k: v for k, v in args.items() if k in allowed})
-    except (TypeError, ValueError) as exc:
+    except (TypeError, ValueError, OverflowError, AttributeError) as exc:
         return {"content": [{"type": "text", "text": f"Couldn't run {params['name']}: {exc}"}], "isError": True}
     return {"content": [{"type": "text", "text": json.dumps(data, indent=1)}], "structuredContent": data, "isError": False}
 
@@ -331,6 +339,8 @@ def handle_message(message, directory: bool = False) -> dict | None:
         return _reply(message.get("id") if isinstance(message, dict) else None,
                       error={"code": _INVALID_REQUEST, "message": "Expected a JSON-RPC 2.0 request"})
     method, msg_id, params = message["method"], message.get("id"), message.get("params") or {}
+    if not isinstance(params, dict):
+        return _reply(msg_id, error={"code": _INVALID_PARAMS, "message": "params must be an object"})
     if msg_id is None:
         return None
     if method == "initialize":

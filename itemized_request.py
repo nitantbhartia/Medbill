@@ -9,9 +9,9 @@ from datetime import date, timedelta
 import config
 import dispute_timeline
 from db import get_db
+from emails import valid_email
 from hospital_seo import _display_city, _display_name
 
-_EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 _FIELD_MAX_CHARS = 300
 
 _CONTACT_SQL = """
@@ -146,7 +146,7 @@ def build_request_letter(payload: dict, today: date | None = None) -> dict:
 def save_reminder(email: str, hospital_name: str, sent_on: date | None = None) -> str:
     """Store one reminder for the day the hospital's response is due. Returns that date."""
     email = (email or "").strip()
-    if not _EMAIL_RE.match(email):
+    if not valid_email(email):
         raise ValueError("Enter a valid email address.")
     hospital_name = (hospital_name or "").strip()[:_FIELD_MAX_CHARS]
     if not hospital_name:

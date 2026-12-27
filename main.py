@@ -2,7 +2,9 @@ import logging
 import re
 
 from fastapi import BackgroundTasks, FastAPI, Form, Query, Request
+from fastapi.concurrency import run_in_threadpool
 from fastapi.staticfiles import StaticFiles
+from emails import valid_email
 from web_templates import Templates
 from fastapi.responses import HTMLResponse, RedirectResponse, Response, JSONResponse
 from fastapi.middleware.gzip import GZipMiddleware
@@ -219,13 +221,15 @@ async def security_headers(request: Request, call_next):
         request.url.path.startswith("/api/m/appeals/") and request.url.path.endswith("/files") and request.method == "POST")
     if uploads and declared.isdigit() and int(declared) > config.SCAN_MAX_REQUEST_MB * 1024 * 1024:
         return JSONResponse({"status": "error", "detail": "That upload is too large. Send fewer or smaller pages."}, status_code=413)
-    if request.url.path.startswith("/api/m/") and request.headers.get("content-type", "").startswith("application/json") \
+    if request.url.path.startswith(("/api/", "/mcp", "/account/", "/newsletter/")) and request.headers.get("content-type", "").startswith("application/json") \
             and declared.isdigit() and int(declared) > config.MOBILE_JSON_MAX_BYTES:
         return JSONResponse({"status": "error", "data": {"message": "Request too large"}}, status_code=413)
 
     response = await call_next(request)
     response.headers.setdefault("X-Content-Type-Options", "nosniff")
     path = request.url.path
+    if path.split("/")[1] in ("results", "confirm", "my-bills"):  # a shared computer must not show someone's bill again
+        response.headers.setdefault("Cache-Control", "no-store, private")
     if path == "/calculator/embed":  # framed by our own guides
         response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
         frames = "'self'"
@@ -881,7 +885,7 @@ async def report_checkout(request: Request, background: BackgroundTasks, bill_id
     require_bill_access(request, bill_id)
     back = f"/results/{bill_id}"
     email = email.strip()
-    if not re.fullmatch(r"[^@\s]+@[^@\s]+\.[^@\s]+", email):
+    if not valid_email(email):
         return RedirectResponse(f"{back}?checkout_error=email#unlock", status_code=303)
     if not get_bill_results(bill_id) or report_module.is_unlocked(bill_id):
         return RedirectResponse(back, status_code=303)
@@ -1470,7 +1474,7 @@ async def mcp_endpoint(request: Request):
         message = _json.loads(await request.body())
     except (ValueError, UnicodeDecodeError):
         return JSONResponse({"jsonrpc": "2.0", "id": None, "error": {"code": PARSE_ERROR, "message": "Invalid JSON"}}, status_code=400)
-    reply = handle_message(message, directory=request.url.path == "/mcp/bill-check")
+    reply = await run_in_threadpool(handle_message, message, request.url.path == "/mcp/bill-check")
     if reply is None:
         return Response(status_code=202)
     return JSONResponse(reply)
@@ -2454,8 +2458,11 @@ async def newsletter_subscribe(request: Request):
     form = await request.form()
     email = str(form.get("email", "")).strip().lower()
     source = str(form.get("source", "unknown"))[:100]
-    if not email or "@" not in email or len(email) > 254:
+    if not valid_email(email):
         return JSONResponse({"status": "error", "message": "Invalid email"}, status_code=400)
+    from api import _check_tools_rate_limit, _request_client_key
+    if not _check_tools_rate_limit(_request_client_key(request)):
+        return JSONResponse({"status": "error", "message": "Too many requests"}, status_code=429)
     try:
         with db.get_db() as conn:
             conn.execute(
@@ -2586,7 +2593,9 @@ async def robots_txt():
 
 
 @app.get("/ops/data-quality")
-async def ops_data_quality():
+async def ops_data_quality(request: Request):
+    from ops_routes import _require_ops
+    _require_ops(request)
     with db.get_db() as conn:
         hospitals_total = conn.execute("SELECT COUNT(*) AS n FROM hospitals").fetchone()["n"]
         metrics_with_avg = conn.execute(

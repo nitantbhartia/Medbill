@@ -308,9 +308,11 @@ class TestNegotiationCopilotEndpoint:
 
 class TestComplianceEndpoints:
     def test_capture_consent(self):
+        bill_id = save_bill_and_findings(None, SAMPLE_BILL, analyze_bill(SAMPLE_BILL, "33021"))
         resp = client.post(
             "/api/consent",
             data={
+                "bill_id": bill_id,
                 "consent_type": "tos",
                 "consent_version": "v1",
             },
