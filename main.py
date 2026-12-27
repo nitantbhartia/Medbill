@@ -36,6 +36,7 @@ from mobile_appeal_routes import router as mobile_appeal_router
 from mobile_price_routes import router as mobile_price_router
 import cash_price_report
 from cash_price_routes import router as cash_price_router
+from example_report import router as example_report_router
 from paste_routes import router as paste_router
 from share_image import router as share_image_router
 from web_bill_routes import TITLES as DISPUTE_TITLES, page_context, router as web_bill_router
@@ -149,6 +150,7 @@ async def _body_too_large(request: Request, exc: Exception):
 app.include_router(api_router)
 app.include_router(web_bill_router)
 app.include_router(paste_router)
+app.include_router(example_report_router)
 app.include_router(share_image_router)
 app.include_router(cash_price_router)
 app.include_router(price_file_tracker_router)
@@ -2301,6 +2303,7 @@ async def core_sitemap():
         (f"{base}/map/", "0.7"),
         (f"{base}/guides/", "0.8"),
         (f"{base}/paste-bill", "0.9"),
+        (f"{base}/example-report", "0.7"),
         (f"{base}/itemized-bill", "0.9"),
         (f"{base}/good-faith-estimate/check", "0.9"),
         (f"{base}/ai", "0.7"),

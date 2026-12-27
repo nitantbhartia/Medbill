@@ -108,10 +108,12 @@ def _prefilled_link(charges: list[dict]) -> str:
     return f"{_link('/paste-bill')}#{'~'.join(rows)}"
 
 
-def check_hospital_bill(charges: list, zip_code: str = "", amount_owed: float | None = None, insurer: str = "") -> dict:
+def check_hospital_bill(charges: list, zip_code: str = "", amount_owed: float | None = None, insurer: str = "", facility_id: str = "") -> dict:
     if not isinstance(charges, list) or not all(isinstance(c, dict) for c in charges):
         raise ValueError("charges must be a list of lines")
-    found = pasted_bill.check(charges, zip_code, amount_owed, insurer)
+    with get_db() as db:
+        row = db.execute("SELECT facility_id, name, city, state, phone FROM hospitals WHERE facility_id = ?", (str(facility_id or ""),)).fetchone()
+    found = pasted_bill.check(charges, zip_code, amount_owed, insurer, dict(row) if row else None)
     summary, free = found["summary"], found["free"]
     flagged = 0 if summary["info_only"] else len(summary["charges"])
     result = {
@@ -122,6 +124,11 @@ def check_hospital_bill(charges: list, zip_code: str = "", amount_owed: float | 
         "amount_is": "possible billing errors" if summary["headline_kind"] == "errors" else f"the part above {config.MEDICARE_MARKUP_THRESHOLD:g} times what Medicare pays",
         "not_a_promise": "These are charges worth asking the hospital about. The hospital may have a good reason, and may not lower the bill.",
     }
+    if ask := found["ask"]:
+        result["number_to_ask_for"] = {
+            "ask_to_pay": ask["number"], "instead_of": ask["now"], "taken_off_for_repeated_charges": ask["repeat_off"],
+            "taken_off_to_match_the_hospitals_own_cash_prices": ask["cash_off"], "hospital": ask["hospital"]["name"], "price_file": ask["source_url"],
+            "keep_in_mind": "The hospital decides. Cash prices are for people who pay without insurance, and paying that way may not count toward a deductible."}
     if free and flagged:
         result["strongest_example"] = {key: value for key, value in {
             "billing_code": free["code"], "description": free["description"], "charged": free.get("charged"),
@@ -274,6 +281,7 @@ TOOLS = {
                 "zip_code": {"type": "string", "description": "ZIP code where care was given, for local doctor rates. For an ambulance, where the patient was picked up"},
                 "amount_owed": {"type": "number", "description": "What the patient still owes, if the bill says"},
                 "insurer": {"type": "string", "description": "Health insurer's name, if the person was insured"},
+                "facility_id": {"type": "string", "description": "The hospital's id from find_hospital_billing_office. With it, the answer includes one number to ask to pay, from the hospital's own posted cash prices"},
             },
             "required": ["charges"],
         },

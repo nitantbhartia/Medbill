@@ -29,8 +29,11 @@ def _repeats(results: dict) -> set[int]:
 def build(bill_id: int) -> dict | None:
     """The number and where it comes from. None unless the hospital's own cash prices are part of the reason."""
     results = get_bill_results(bill_id)
-    prices = own_price.compare(bill_id)
-    if not results or not prices or not prices.get("over"):
+    return work_out(results, own_price.compare(bill_id)) if results else None
+
+
+def work_out(results: dict, prices: dict | None) -> dict | None:
+    if not prices or not prices.get("over"):
         return None
     bill = results["bill"]
     now = own_price._money(bill.get("total_patient_owes")) or own_price._money(bill.get("total_charged"))
@@ -75,6 +78,16 @@ def letter(found: dict) -> str:
              "If you cannot make this correction, please tell me in writing why. Please also send me your financial assistance policy and application, "
              "and hold this account from collections while you review this request.", "", "Thank you.", "", "Sincerely,", "[Your Name]"]
     return "\n".join(text)
+
+
+def say(found: dict) -> str:
+    """What to say on the phone, in the order the letter makes the same points."""
+    said = [f"My balance is ${found['now']:,.2f}. I'm asking you to correct it to ${found['number']:,.2f}."]
+    if found["repeat_lines"]:
+        said.append("One charge appears more than once for the same day." if len(found["repeat_lines"]) == 1 else f"{len(found['repeat_lines'])} charges are repeats of others on the same day.")
+    said.append("Your own price file lists a lower cash price for " + ("one of these services." if len(found["cash_lines"]) == 1 else f"{len(found['cash_lines'])} of these services."))
+    said.append("Can you bill me at your posted cash price?")
+    return f'"{" ".join(said)}"\n\nIf they say cash prices are only for people without insurance, ask: "Which price applies to me, and can you send me that in writing?"\nIf money is tight, ask: "Before I pay anything, can you send me your financial assistance application?"'
 
 
 def view(bill_id: int, unlocked: bool) -> dict | None:

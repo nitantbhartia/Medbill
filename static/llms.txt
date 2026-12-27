@@ -25,6 +25,7 @@ Coverage: US hospitals; state rights pages for all 50 states
 
 - Has an itemized hospital bill: https://billkarma.app/scan (photo or PDF) or
   https://billkarma.app/paste-bill (paste the charges). Free, no account.
+  Example of the full report, on a made-up bill: https://billkarma.app/example-report
 - Has only a summary bill: https://billkarma.app/itemized-bill writes the request.
 - Got an insurance denial: https://billkarma.app/insurance-denials/ explains how to appeal, by insurer.
 - Got a bill above the estimate: https://billkarma.app/good-faith-estimate/check

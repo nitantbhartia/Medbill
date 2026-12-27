@@ -19,7 +19,7 @@
             <input type="file" id="bill-file" accept="image/*,.pdf" multiple hidden aria-label="Itemized bill, photo or PDF">
         </div>
         <p class="bk-drop-status" id="bill-status" role="status"></p>
-        <p class="bk-home-note">No account, no card.{% if config.APP_STORE_ID %} <a href="https://apps.apple.com/app/id{{ config.APP_STORE_ID }}">Get the iPhone app</a>{% endif %}</p>
+        <p class="bk-home-note">No account, no card. <a href="/example-report">See an example report</a>.{% if config.APP_STORE_ID %} <a href="https://apps.apple.com/app/id{{ config.APP_STORE_ID }}">Get the iPhone app</a>{% endif %}</p>
         {% if appeals_open() %}
         <p class="bk-home-alt">Insurance denied your claim? <a href="/appeals/" class="bk-link" onclick="bkTrack('home_appeal_path')">Check the denial free</a></p>
         {% endif %}

@@ -471,6 +471,10 @@ def build_phone_script(bill_id: int) -> str | None:
     else:
         have, about = "your date of service", "for services on [your date of service]"
 
+    import ask_number  # it reads the bill through analyzer, which loads after this module
+    asking = ask_number.build(bill_id)
+    number_section = f"THE NUMBER TO ASK FOR\n{'─' * 50}\n{ask_number.say(asking)}\n\n" if asking else ""
+
     return (
         withdrawn_line +
         f"BEFORE YOU CALL\n"
@@ -483,6 +487,7 @@ def build_phone_script(bill_id: int) -> str | None:
         f'{about}. My account number is [your account number]. '
         f"I've reviewed my itemized bill and I'd like to request a formal billing review "
         f'for some specific charges."\n\n'
+        + number_section +
         f"FOR EACH DISPUTED CHARGE\n"
         f"{'─' * 50}\n"
         f"{findings_text}\n\n"

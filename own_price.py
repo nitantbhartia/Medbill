@@ -81,7 +81,12 @@ def compare(bill_id: int) -> dict | None:
     if not results:
         return None
     bill = results["bill"]
-    match = find_hospital_match(bill.get("provider_name") or "", bill.get("zip_code"))
+    return compare_lines(results, find_hospital_match(bill.get("provider_name") or "", bill.get("zip_code")))
+
+
+def compare_lines(results: dict, match: dict | None) -> dict:
+    """The same comparison for a bill that isn't saved: {"bill", "line_items"} and the hospital it came from."""
+    bill = results["bill"]
     base = {"hospital": None, "lines": [], "matched": 0, "asked_total": 0.0, "cash_total": 0.0, "savings": 0.0,
             "data_year": None, "source_url": None, "source_updated_on": None}
     if not match:

@@ -445,6 +445,7 @@ ASK = {
     "{% if ask.cash_count == 1 %}A charge{% else %}{{ ask.cash_count }} charges{% endif %} above the hospital&rsquo;s own cash price":
         "{% if ask.cash_count == 1 %}Un cargo{% else %}{{ ask.cash_count }} cargos{% endif %} por encima del precio al contado del propio hospital",
     "<strong>Ask to pay</strong>": "<strong>Pida pagar</strong>",
+    ">See an example report</a>": ">Ver un ejemplo del informe (en inglés)</a>",
     "<li>Send the letter at the top of this page by mail or email and keep a copy.</li>": "<li>Envíe por correo o por email la carta que está al principio de esta página y guarde una copia.</li>",
     ">If they say no: a second letter</h3>": ">Si dicen que no: una segunda carta</h3>",
     """<li>The letter that asks for ${{ "{:,.0f}".format(ask.number) }}, ready to send</li>""": """<li>La carta que pide pagar ${{ "{:,.0f}".format(ask.number) }}, lista para enviar</li>""",
