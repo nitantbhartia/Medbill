@@ -3366,6 +3366,17 @@ async def privacy_page(request: Request):
     })
 
 
+@app.get("/weeksworth/", response_class=HTMLResponse)
+async def weeksworth_support(request: Request):
+    """Support page for our dinner planning app. Its App Store listing links here."""
+    return templates.TemplateResponse("weeksworth.html", {"request": request, "page": "Support"})
+
+
+@app.get("/weeksworth/privacy/", response_class=HTMLResponse)
+async def weeksworth_privacy(request: Request):
+    return templates.TemplateResponse("weeksworth.html", {"request": request, "page": "Privacy"})
+
+
 @app.get("/terms/", response_class=HTMLResponse)
 async def terms_page(request: Request):
     return templates.TemplateResponse("terms.html", {
